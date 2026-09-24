@@ -32,3 +32,9 @@ Die Pfade zeigen auf das Arbeitsverzeichnis der damaligen Sitzung und muessen an
 - news.py: 08:30/10:00-Veroeffentlichungen per Volumensprung erkannt, FOMC aus dem Fed-Kalender
   (fomccalendars.htm vorher nach ../fomc.htm laden). 08:30-Reaktion sagt den restlichen Tag nicht voraus (50 %).
   10:00-Reaktion (5 min) mit Trend >= 3, gehalten bis Tagesschluss: n=68, PF 1,62 (beide Haelften > 1,5).
+
+## Beide in einem Code, immer nur 1 Trade (seriell.py -> pine/gold-kombi-1m.pine)
+- "Wer zuerst kommt": der Korb ist fast immer im Trade, der Ausbruch kommt nur 2x zum Zug.
+- Ausbruch mit Vorrang (schliesst Korb-Trade), Korb nur Long (Netto >= 5, Stop 3 ATR60):
+  1.189 Trades, PF 1,25, +87,5 R, max. DD 14,1 R, jedes Jahr positiv (2021 +1 ... 2025 +36).
+  Zum Vergleich nur Korb 5/5: PF 1,18, DD 18,2 R; nur Ausbruch: PF 1,62, DD 8,2 R.
