@@ -438,11 +438,11 @@ if pos == 0
     aktSL  := na
     aktTP  := na
 
-pEin = plot(zeichne ? aktEin : na, "Einstieg", color = color.new(color.gray, 20), style = plot.style_linebr, linewidth = 1)
-pSL  = plot(zeichne ? aktSL : na, "SL", color = color.new(color.red, 0), style = plot.style_linebr, linewidth = 2)
-pTP  = plot(zeichne ? aktTP : na, "TP", color = color.new(color.green, 0), style = plot.style_linebr, linewidth = 2)
-fill(pEin, pSL, color = color.new(color.red, 85), title = "Risiko")
-fill(pEin, pTP, color = color.new(color.green, 85), title = "Ziel")
+plEin = plot(zeichne ? aktEin : na, "Einstieg", color = color.new(color.gray, 20), style = plot.style_linebr, linewidth = 1)
+plSL  = plot(zeichne ? aktSL : na, "SL", color = color.new(color.red, 0), style = plot.style_linebr, linewidth = 2)
+plTP  = plot(zeichne ? aktTP : na, "TP", color = color.new(color.green, 0), style = plot.style_linebr, linewidth = 2)
+fill(plEin, plSL, color = color.new(color.red, 85), title = "Risiko")
+fill(plEin, plTP, color = color.new(color.green, 85), title = "Ziel")
 plot(zeichne and pDir != 0 ? pX : na, "Fibonacci-Limit", color = color.new(color.blue, 0), style = plot.style_linebr, linewidth = 2)
 
 // COMEX-Spanne (eine kleine Box pro Tag)
