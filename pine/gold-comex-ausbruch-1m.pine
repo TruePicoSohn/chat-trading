@@ -1,0 +1,261 @@
+//@version=6
+// ============================================================================
+//  GOLD COMEX-AUSBRUCH MIT TRENDFILTER (1-Minuten-Chart MGC1!)
+//
+//  1. Eroeffnungsspanne: Hoch/Tief von 08:20 bis 08:50 New York (COMEX-Eroeffnung).
+//  2. Danach bis 10:50: der ERSTE 1m-Schlusskurs ausserhalb der Spanne ist der Ausbruch des Tages.
+//  3. Gehandelt wird er nur, wenn der Trend auf 60m in dieselbe Richtung zeigt:
+//     5 Trendsignale (Golden Cross 50/200, SMA 10/50, Donchian 50, MACD, Abstimmung+4h),
+//     Summe -5 ... +5, Standard: alle 5 muessen einig sein.
+//  4. Stop = andere Seite der Spanne (+2 Ticks), Ziel = 3 x Stop-Abstand (3R).
+//  5. Hoechstens 1 Trade pro Tag, spaetestens 16:10 New York flat.
+//  Optional: Ausbruch ueber Vortageshoch / unter Vortagestief (03:00-16:00) mit demselben Trendfilter.
+//
+//  Backtest Sep 2021 - Sep 2026, 1m-Ausfuehrung (Einstieg naechste Kerze + 1 Tick, Stop vor Ziel,
+//  1,24 $ Gebuehr), Trend 5/5, Ziel 3R:
+//    Long + Short: 129 Trades (~2/Monat), Trefferquote 48 %, PF 1,60, +32,6 R, max. Drawdown 8,2 R
+//    nur Long:      73 Trades, PF 2,21, +32,9 R, max. Drawdown 5,2 R  (Short allein ~ +/- 0)
+//    R je Jahr (beide): 2021 +0,9 | 2022 +9,7 | 2023 +5,5 | 2024 +9,7 | 2025 +5,3 | 2026 +1,6
+//  Bei 200 $ Risiko je Trade: ca. +110 $/Monat, max. Drawdown ca. 1.650 $.
+//  Ausgewaehlt aus vielen getesteten Varianten -> echte Zahlen vermutlich schlechter.
+//  Vortageshoch/-tief-Zusatz: PF 1,24, aber 2021 und 2024 deutlich im Minus (daher aus).
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
+//    Einstieg mit Stop-Loss und Take-Profit (Bracket). Unbedingt zuerst im Paper-Konto pruefen.
+// ============================================================================
+strategy("Gold COMEX-Ausbruch 1m", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 0,
+     process_orders_on_close = false,
+     max_boxes_count = 500, max_labels_count = 500)
+
+// ============================================================ Einstellungen
+grpR = "Risiko"
+risikoUSD = input.float(200, "Risiko je Trade ($)", minval = 10, group = grpR,
+     tooltip = "Kontrakte = Risiko / (Stop-Abstand x 10 $). Mindestens 1 Kontrakt. Getestet: max. Drawdown ca. 8 x Risiko.")
+maxKt     = input.int(5, "Max. Kontrakte", minval = 1, group = grpR)
+minStop   = input.float(1.0, "Min. Stop-Abstand (Punkte)", minval = 0.1, step = 0.1, group = grpR,
+     tooltip = "Kleinere Spannen werden nicht gehandelt (Kosten waeren zu gross im Verhaeltnis zum Risiko).")
+crv       = input.float(3.0, "Ziel (x Stop-Abstand)", minval = 0.5, step = 0.5, group = grpR)
+
+grpS = "Einstieg"
+trendMin  = input.int(5, "Mindest-Trend (von 5 Signalen)", minval = 1, maxval = 5, group = grpS,
+     tooltip = "5 = alle 5 Trendsignale einig (getestet, bestes Ergebnis). 3 = PF 1,35, mehr Trades. 1 = PF 1,14.")
+longAn    = input.bool(true, "Long erlauben", group = grpS)
+shortAn   = input.bool(true, "Short erlauben", group = grpS,
+     tooltip = "Im Backtest brachte Short netto ca. 0 (Gold war im Aufwaertstrend). Aus = nur Long, geringerer Drawdown.")
+orStart   = input.int(820, "Spanne ab (HHMM New York)", group = grpS)
+orLaenge  = input.int(30, "Spannenlaenge (Minuten)", minval = 5, group = grpS)
+fenster   = input.int(120, "Ausbruch gueltig (Minuten nach Spannenende)", minval = 10, group = grpS)
+pdAn      = input.bool(false, "Zusatz: Vortageshoch/-tief-Ausbruch", group = grpS,
+     tooltip = "Zweiter Einstieg: 1m-Schluss ueber Vortageshoch (Long) bzw. unter Vortagestief (Short) in Trendrichtung, Stop unter/ueber dem 5-Kerzen-Tief/-Hoch. Instabiler (2021, 2024 im Minus).")
+pdVon     = input.int(300, "Vortages-Ausbruch ab (HHMM New York)", group = grpS)
+pdBis     = input.int(1600, "Vortages-Ausbruch bis (HHMM New York)", group = grpS)
+
+grpT = "Tagesschluss (sonst schliesst der Broker)"
+flatHHMM = input.int(1610, "Spaetestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
+
+grpA = "Anzeige"
+zeichne = input.bool(true, "Spanne, TP und SL einzeichnen", group = grpA)
+
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MGCZ2026)", group = grpW)
+
+// ============================================================ Trend (60m, letzte fertige Kerze)
+donch(int T, float vorher) =>
+    hi = ta.highest(close, T)[1]
+    lo = ta.lowest(close, T)[1]
+    close <= lo ? -1.0 : close >= hi ? 1.0 : vorher
+
+trend60() =>
+    s50 = ta.sma(close, 50)
+    g   = math.sign(s50 - ta.sma(close, 200))
+    z   = math.sign(ta.sma(close, 10) - s50)
+    var float k50 = 0.0
+    k50 := donch(50, k50)
+    var float k20 = 0.0
+    k20 := donch(20, k20)
+    mL  = ta.ema(close, 12) - ta.ema(close, 26)
+    ms  = math.sign(mL - ta.ema(mL, 9))
+    st  = math.sign(close - s50) + ms + k20 + math.sign(close / close[16] - 1) + math.sign(ta.ema(close, 5) - ta.ema(close, 13))
+    e   = st >= 4 ? 1.0 : st <= -4 ? -1.0 : 0.0
+    [nz(g[1]), nz(z[1]), nz(k50[1]), nz(ms[1]), nz(e[1])]
+
+[golden, zweiMA, kanal50, macdSg, ens] = request.security(syminfo.tickerid, "60", trend60(), lookahead = barmerge.lookahead_on)
+trend4h = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+ens4h   = ens == trend4h ? ens : 0.0
+trend   = golden + zweiMA + kanal50 + macdSg + ens4h
+
+pdh = request.security(syminfo.tickerid, "D", high[1], lookahead = barmerge.lookahead_on)
+pdl = request.security(syminfo.tickerid, "D", low[1], lookahead = barmerge.lookahead_on)
+
+// ============================================================ Zeit
+hhmm(int x) => math.floor(x / 100) * 60 + x % 100
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+tfMin    = timeframe.in_seconds() / 60
+cutMin   = hhmm(flatHHMM)
+letzteVorCut = schlussM <= cutMin and schlussM + tfMin > cutMin
+nachCut      = schlussM > cutMin and schlussM < 18 * 60
+gesperrt     = letzteVorCut or nachCut
+orA  = hhmm(orStart)
+orE  = orA + orLaenge
+inOR      = nyMin >= orA and nyMin < orE
+inFenster = nyMin >= orE and nyMin < orE + fenster
+inPD      = nyMin >= hhmm(pdVon) and nyMin < hhmm(pdBis)
+
+// ============================================================ Webhook
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+// ============================================================ Tageszustand
+var float orH = na
+var float orL = na
+var int   orN = 0
+var bool  orErledigt = false
+var bool  pdLErledigt = false
+var bool  pdSErledigt = false
+var box   orBox = na
+if timeframe.change("1D")
+    orH := na
+    orL := na
+    orN := 0
+    orErledigt := false
+    pdLErledigt := false
+    pdSErledigt := false
+    orBox := na
+if inOR
+    orH := na(orH) ? high : math.max(orH, high)
+    orL := na(orL) ? low : math.min(orL, low)
+    orN += 1
+orOK = orN >= orLaenge - 1 and not na(orH)
+
+// ============================================================ Signale
+tick = syminfo.mintick
+lo5  = ta.lowest(low, 5)
+hi5  = ta.highest(high, 5)
+pc1  = close[1]
+richt = 0
+dist  = 0.0
+art   = ""
+flat  = strategy.position_size == 0
+// 1) COMEX-Ausbruch: nur der erste Schluss ausserhalb der Spanne zaehlt
+if inFenster and orOK and not orErledigt
+    rauf   = close > orH
+    runter = close < orL
+    if rauf or runter
+        orErledigt := true
+        d  = rauf ? 1 : -1
+        ds = rauf ? close - orL + 2 * tick : orH - close + 2 * tick
+        if d * trend >= trendMin and (d > 0 ? longAn : shortAn) and ds >= minStop
+            richt := d
+            dist  := ds
+            art   := "COMEX"
+// 2) optional: Vortageshoch/-tief-Ausbruch (erste Beruehrung je Richtung und Tag)
+if pdAn and inPD and richt == 0 and not na(pdh)
+    if not pdLErledigt and pc1 <= pdh and close > pdh and trend >= trendMin
+        pdLErledigt := true
+        ds = close - lo5 + 2 * tick
+        if longAn and ds >= minStop
+            richt := 1
+            dist  := ds
+            art   := "PDH"
+    if richt == 0 and not pdSErledigt and pc1 >= pdl and close < pdl and trend <= -trendMin
+        pdSErledigt := true
+        ds = hi5 - close + 2 * tick
+        if shortAn and ds >= minStop
+            richt := -1
+            dist  := ds
+            art   := "PDL"
+
+// ============================================================ Auftraege
+var float slPx = na
+var float tpPx = na
+var float einPx = na
+var int   einBar = na
+if richt != 0 and flat and not gesperrt
+    q    = int(math.max(1, math.min(maxKt, math.floor(risikoUSD / (dist * syminfo.pointvalue)))))
+    slPx := close - richt * dist
+    tpPx := close + richt * crv * dist
+    einPx := close
+    einBar := bar_index
+    eid = richt > 0 ? "Long " + art : "Short " + art
+    strategy.entry(eid, richt > 0 ? strategy.long : strategy.short, qty = q, alert_message = jsonEin(richt > 0, slPx, tpPx, q))
+    strategy.exit("TP/SL", from_entry = eid, stop = slPx, limit = tpPx, alert_message = jsonAus())
+
+if gesperrt and strategy.position_size != 0
+    strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
+
+// ============================================================ Zeichnen
+if zeichne
+    // Spanne
+    if inOR and not na(orH)
+        if na(orBox)
+            orBox := box.new(bar_index, orH, bar_index + 1, orL, border_color = color.new(color.orange, 30),
+                 bgcolor = color.new(color.orange, 88))
+        box.set_top(orBox, orH)
+        box.set_bottom(orBox, orL)
+        box.set_right(orBox, bar_index + 1)
+    else if inFenster and not na(orBox)
+        box.set_right(orBox, bar_index + 1)
+
+var box   tpBox = na
+var box   slBox = na
+var label tpLab = na
+var label slLab = na
+if zeichne and richt != 0 and flat and not gesperrt
+    q = int(math.max(1, math.min(maxKt, math.floor(risikoUSD / (dist * syminfo.pointvalue)))))
+    tpBox := box.new(bar_index, math.max(einPx, tpPx), bar_index + 1, math.min(einPx, tpPx),
+         border_color = color.new(color.green, 30), bgcolor = color.new(color.green, 85))
+    slBox := box.new(bar_index, math.max(einPx, slPx), bar_index + 1, math.min(einPx, slPx),
+         border_color = color.new(color.red, 30), bgcolor = color.new(color.red, 85))
+    tpLab := label.new(bar_index + 1, tpPx, "TP " + px(tpPx) + "  +" + str.tostring(crv * dist * syminfo.pointvalue * q, "#,##0") + " $",
+         style = label.style_label_left, color = color.new(color.green, 20), textcolor = color.white, size = size.small)
+    slLab := label.new(bar_index + 1, slPx, "SL " + px(slPx) + "  -" + str.tostring(dist * syminfo.pointvalue * q, "#,##0") + " $  (" + str.tostring(q) + " Kt, " + art + ")",
+         style = label.style_label_left, color = color.new(color.red, 20), textcolor = color.white, size = size.small)
+else if not na(tpBox) and (strategy.position_size != 0 or bar_index == einBar + 1)
+    box.set_right(tpBox, bar_index + 1)
+    box.set_right(slBox, bar_index + 1)
+    label.set_x(tpLab, bar_index + 1)
+    label.set_x(slLab, bar_index + 1)
+
+// ============================================================ Anzeige
+bgcolor(gesperrt ? color.new(color.gray, 90) : na, title = "Tagesschluss")
+bgcolor(trend >= trendMin ? color.new(color.green, 94) : trend <= -trendMin ? color.new(color.red, 94) : na, title = "Trendrichtung")
+plot(pdAn ? pdh : na, "Vortageshoch", color = color.new(color.teal, 30), style = plot.style_linebr)
+plot(pdAn ? pdl : na, "Vortagestief", color = color.new(color.maroon, 30), style = plot.style_linebr)
+
+f(x) => (x > 0 ? "▲" : x < 0 ? "▼" : "–")
+var table t = table.new(position.bottom_right, 2, 10, bgcolor = color.new(color.black, 78), border_width = 1,
+     border_color = color.new(color.gray, 60))
+if barstate.islast
+    table.cell(t, 0, 0, "GOLD COMEX-AUSBRUCH", text_color = color.yellow, text_size = size.small)
+    table.cell(t, 1, 0, "Trend " + str.tostring(trend, "#") + " / 5", text_color = color.yellow, text_size = size.small)
+    table.cell(t, 0, 1, "Golden Cross 50/200", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 1, f(golden), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 2, "SMA 10/50", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 2, f(zweiMA), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 3, "Donchian 50", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 3, f(kanal50), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 4, "MACD 12/26/9", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 4, f(macdSg), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 5, "Abstimmung + 4h", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 5, f(ens4h), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 6, "Spanne heute", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 6, na(orH) ? "–" : px(orL) + " – " + px(orH), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 7, "Ausbruch heute", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 7, orErledigt ? "erledigt" : "offen", text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 8, "Position (Kt)", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 8, str.tostring(strategy.position_size), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 9, timeframe.period == "1" ? "Webhook-Symbol" : "ACHTUNG", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)
+    table.cell(t, 1, 9, timeframe.period == "1" ? symB : "1-Minuten-Chart nutzen", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)
