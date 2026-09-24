@@ -48,7 +48,7 @@ int OnInit()
 {
    // ATR-Laenge wie im Pine-Code: ein Tag an Kerzen, mindestens 10 (H2 -> 12)
    int minuten = PeriodSeconds(PERIOD_CURRENT) / 60;
-   atrLen = (int)MathMax(10, MathRound(1440.0 / minuten));
+   atrLen = (int)MathMax(10.0, MathRound(1440.0 / minuten));
 
    hE9  = iMA(_Symbol, PERIOD_CURRENT, 9,  0, MODE_EMA, PRICE_CLOSE);
    hE20 = iMA(_Symbol, PERIOD_CURRENT, 20, 0, MODE_EMA, PRICE_CLOSE);
@@ -174,7 +174,7 @@ double BerechneLots(const double stopAbstand, const ENUM_ORDER_TYPE typ, const d
    }
    lots = MathMin(lots, vMax);
 
-   int stellen = (int)MathMax(0, MathCeil(-MathLog10(schritt)));
+   int stellen = (int)MathMax(0.0, MathCeil(-MathLog10(schritt)));
    return NormalizeDouble(lots, stellen);
 }
 
