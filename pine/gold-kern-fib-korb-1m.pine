@@ -40,7 +40,7 @@ strategy("Gold Kern+Fib+Korb 1m", overlay = true,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
      slippage = 1, pyramiding = 5,
      process_orders_on_close = false,
-     max_boxes_count = 500, max_labels_count = 500, max_lines_count = 500)
+     max_boxes_count = 500, max_labels_count = 500)
 
 // ============================================================ Einstellungen
 grpR = "Risiko"
@@ -406,14 +406,43 @@ else
             pDir := 0
 
 // ============================================================ Zeichnen
-var box   slBox = na
-var box   tpBox = na
-var label slLab = na
-var label tpLab = na
-var line  fibLinie = na
+// SL/TP und Fibonacci-Limit als Linien (plot): bleiben beim Scrollen und Zoomen stabil,
+// kein Objekt-Limit. Nur beim Einstieg ein fester Text mit Betraegen.
 neuerTrade = nOffen > 0 and strategy.opentrades.entry_bar_index(nOffen - 1) == bar_index
+var float aktEin = na
+var float aktSL  = na
+var float aktTP  = na
+if neuerTrade
+    typ  = prioVon(curId)
+    ein  = strategy.opentrades.entry_price(nOffen - 1)
+    dr   = pos > 0 ? 1 : -1
+    aktEin := ein
+    aktSL  := ein - dr * (typ == 4 ? fibAbs : planAbsAlt)
+    tzA    = typ == 4 ? fibZiel : planZielAlt
+    aktTP  := na(tzA) ? na : ein + dr * tzA
+    if zeichne
+        q    = int(math.abs(pos))
+        name = typ == 1 ? "COMEX" : typ == 2 ? "News" : typ == 3 ? "FOMC" : typ == 4 ? "Fibonacci" : "Korb"
+        txt  = name + (dr > 0 ? " Long " : " Short ") + str.tostring(q) + " Kt\nSL " + px(aktSL) + "  -" +
+             str.tostring(math.abs(ein - aktSL) * syminfo.pointvalue * q, "#,##0") + " $\n" +
+             (na(aktTP) ? (typ == 5 ? "kein TP (raus bei Signalwechsel)" : "kein TP (halten bis 16:10)") :
+             "TP " + px(aktTP) + "  +" + str.tostring(math.abs(aktTP - ein) * syminfo.pointvalue * q, "#,##0") + " $")
+        label.new(bar_index, ein, txt, style = dr > 0 ? label.style_label_up : label.style_label_down,
+             color = color.new(dr > 0 ? color.teal : color.maroon, 20), textcolor = color.white, size = size.small)
+if pos == 0
+    aktEin := na
+    aktSL  := na
+    aktTP  := na
+
+pEin = plot(zeichne ? aktEin : na, "Einstieg", color = color.new(color.gray, 20), style = plot.style_linebr, linewidth = 1)
+pSL  = plot(zeichne ? aktSL : na, "SL", color = color.new(color.red, 0), style = plot.style_linebr, linewidth = 2)
+pTP  = plot(zeichne ? aktTP : na, "TP", color = color.new(color.green, 0), style = plot.style_linebr, linewidth = 2)
+fill(pEin, pSL, color = color.new(color.red, 85), title = "Risiko")
+fill(pEin, pTP, color = color.new(color.green, 85), title = "Ziel")
+plot(zeichne and pDir != 0 ? pX : na, "Fibonacci-Limit", color = color.new(color.blue, 0), style = plot.style_linebr, linewidth = 2)
+
+// COMEX-Spanne (eine kleine Box pro Tag)
 if zeichne
-    // COMEX-Spanne
     if inOR and not na(orH)
         if na(orBox)
             orBox := box.new(bar_index, orH, bar_index + 1, orL, border_color = color.new(color.orange, 30), bgcolor = color.new(color.orange, 88))
@@ -422,44 +451,6 @@ if zeichne
         box.set_right(orBox, bar_index + 1)
     else if inFenster and not na(orBox)
         box.set_right(orBox, bar_index + 1)
-    // wartendes Fibonacci-Limit
-    if pDir != 0
-        if na(fibLinie) or neuFib
-            fibLinie := line.new(bar_index, pX, bar_index + 1, pX, color = color.new(color.blue, 20), style = line.style_dashed, width = 2)
-        line.set_y1(fibLinie, pX)
-        line.set_y2(fibLinie, pX)
-        line.set_x2(fibLinie, bar_index + 1)
-    else
-        fibLinie := na
-    // TP / SL des laufenden Trades
-    if neuerTrade
-        typ  = prioVon(curId)
-        ein  = strategy.opentrades.entry_price(nOffen - 1)
-        dr   = pos > 0 ? 1 : -1
-        sl   = ein - dr * (typ == 4 ? fibAbs : planAbsAlt)
-        tzA  = typ == 4 ? fibZiel : planZielAlt
-        tp   = na(tzA) ? na : ein + dr * tzA
-        q    = int(math.abs(pos))
-        name = typ == 1 ? "COMEX" : typ == 2 ? "News" : typ == 3 ? "FOMC" : typ == 4 ? "Fibonacci" : "Korb"
-        slBox := box.new(bar_index, math.max(ein, sl), bar_index + 1, math.min(ein, sl), border_color = color.new(color.red, 30), bgcolor = color.new(color.red, 85))
-        slLab := label.new(bar_index + 1, sl, "SL " + px(sl) + "  -" + str.tostring(math.abs(ein - sl) * syminfo.pointvalue * q, "#,##0") + " $  (" + str.tostring(q) + " Kt, " + name + ")",
-             style = label.style_label_left, color = color.new(color.red, 20), textcolor = color.white, size = size.small)
-        if not na(tp)
-            tpBox := box.new(bar_index, math.max(ein, tp), bar_index + 1, math.min(ein, tp), border_color = color.new(color.green, 30), bgcolor = color.new(color.green, 85))
-            tpLab := label.new(bar_index + 1, tp, "TP " + px(tp) + "  +" + str.tostring(math.abs(tp - ein) * syminfo.pointvalue * q, "#,##0") + " $",
-                 style = label.style_label_left, color = color.new(color.green, 20), textcolor = color.white, size = size.small)
-        else
-            tpBox := na
-            tpLab := label.new(bar_index + 1, ein, typ == 5 ? "kein TP: raus bei Signalwechsel" : "kein TP: halten bis Tagesschluss",
-                 style = label.style_label_left, color = color.new(color.gray, 40), textcolor = color.white, size = size.small)
-    else if pos != 0
-        if not na(slBox)
-            box.set_right(slBox, bar_index + 1)
-            label.set_x(slLab, bar_index + 1)
-        if not na(tpBox)
-            box.set_right(tpBox, bar_index + 1)
-        if not na(tpLab)
-            label.set_x(tpLab, bar_index + 1)
 
 // ============================================================ Anzeige
 bgcolor(gesperrt ? color.new(color.gray, 90) : na, title = "Tagesschluss")
