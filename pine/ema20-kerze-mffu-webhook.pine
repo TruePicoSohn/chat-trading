@@ -28,7 +28,7 @@ strategy("EMA20-Kerze + MFFU + Webhook", overlay = true,
 
 // ============================================================ Strategie
 grpS = "Strategie (getestet – nur ändern, wenn du neu testest)"
-minATR   = input.float(1.8, "Mindestgröße der Kerze (x ATR)", step = 0.1, group = grpS)
+minATR   = input.float(1.6, "Mindestgröße der Kerze (x ATR)", step = 0.1, group = grpS)
 stopATR  = input.float(3.0, "Stop (x ATR)",                   step = 0.1, group = grpS)
 crv      = input.float(3.0, "Ziel (x Risiko)",                step = 0.5, group = grpS)
 maxBars  = input.int(60,    "Max. Haltedauer (Kerzen)",       minval = 1, group = grpS)
