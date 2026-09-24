@@ -1,0 +1,366 @@
+//@version=6
+// ============================================================================
+//  Große Kerze am EMA20  +  MyFundedFutures-Kontrolle  +  Webhook
+//
+//  STRATEGIE (unverändert getestet, MGC 2h, Okt 2021 – Sep 2026):
+//    153 Trades | 44 % Treffer | PF 1,72 ($) | OOS ab 2023-04 PF 1,66 (R)
+//    Hält Trades bis zu 60 Kerzen (auch über Nacht – bei MFFU erlaubt).
+//    Nur auf Gold bestätigt. Auf MNQ PF ~1,0.
+//
+//  MFFU Rapid EOD 50K (Voreinstellung, alles änderbar):
+//    Eval  : Ziel 3.000 $, EOD-Drawdown 2.000 $, kein Tageslimit,
+//            Konsistenz 30 %, mind. 4 Handelstage, Tier-1-News erlaubt
+//    Funded: Drawdown stoppt beim Startkapital, keine Konsistenz,
+//            Auszahlung ab 2.100 $ Puffer, min. 500 $, 90/10,
+//            Tier-1-News NICHT erlaubt -> News-Schutz macht vorher flat.
+//
+//  WEBHOOK: Alarm auf diese Strategie, Bedingung "Order fills only",
+//    Nachricht exakt:  {{strategy.order.alert_message}}
+//    Einstieg schickt Stop und Ziel gleich mit (Bracket beim Broker).
+// ============================================================================
+strategy("EMA20-Kerze + MFFU + Webhook", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.60,
+     slippage = 1, pyramiding = 0,
+     process_orders_on_close = true, use_bar_magnifier = false,
+     max_boxes_count = 500, max_labels_count = 500)
+
+// ============================================================ Strategie
+grpS = "Strategie (getestet – nur ändern, wenn du neu testest)"
+minATR   = input.float(1.8, "Mindestgröße der Kerze (x ATR)", step = 0.1, group = grpS)
+stopATR  = input.float(3.0, "Stop (x ATR)",                   step = 0.1, group = grpS)
+crv      = input.float(3.0, "Ziel (x Risiko)",                step = 0.5, group = grpS)
+maxBars  = input.int(60,    "Max. Haltedauer (Kerzen)",       minval = 1, group = grpS)
+erlaubeL = input.bool(true, "Long erlauben",  group = grpS)
+erlaubeS = input.bool(true, "Short erlauben", group = grpS)
+
+// ============================================================ Position
+grpP = "Position und Risiko"
+kontrakte = input.int(1, "Kontrakte", minval = 1, group = grpP)
+maxRisiko = input.float(0, "Max. Risiko je Trade in $ (0 = aus)", minval = 0, group = grpP,
+     tooltip = "Trade wird ausgelassen, wenn Stop-Abstand x Punktwert x Kontrakte größer ist. MFFU 50K (2.000 $ Drawdown): 700–1.000 $ empfohlen.")
+
+grpA = "Anzeige"
+zeichne  = input.bool(true, "TP/SL als Boxen einzeichnen", group = grpA)
+zeigeLab = input.bool(true, "Preis und Betrag an TP/SL",   group = grpA)
+
+// ============================================================ Zeitfenster
+grpZ = "Zeitfenster"
+zeitAn = input.bool(false, "Nur in den angehakten Fenstern einsteigen", group = grpZ)
+zone   = input.string("Asia/Ho_Chi_Minh", "Zeitzone der Fenster", group = grpZ,
+     options = ["Asia/Ho_Chi_Minh", "Europe/Berlin", "America/New_York", "UTC"])
+f1 = input.bool(true, "", inline = "f1", group = grpZ)
+s1 = input.session("0700-1000", "Fenster 1", inline = "f1", group = grpZ)
+f2 = input.bool(true, "", inline = "f2", group = grpZ)
+s2 = input.session("1200-1300", "Fenster 2", inline = "f2", group = grpZ)
+f3 = input.bool(true, "", inline = "f3", group = grpZ)
+s3 = input.session("1500-1600", "Fenster 3", inline = "f3", group = grpZ)
+f4 = input.bool(true, "", inline = "f4", group = grpZ)
+s4 = input.session("2000-2130", "Fenster 4", inline = "f4", group = grpZ)
+
+// ============================================================ MFFU-Konto
+grpK = "MyFundedFutures-Konto"
+phase      = input.string("Eval", "Phase", options = ["Eval", "Funded"], group = grpK)
+propAn     = input.bool(false, "Konto-Regeln durchsetzen", group = grpK,
+     tooltip = "Aus = nur Anzeige (Backtest wie getestet). An = Drawdown-Bruch stoppt den Handel, Tageslimit (falls gesetzt) sperrt den Tag.")
+kontoStart = input.time(timestamp("01 Sep 2026 00:00 +0000"), "Kontostart (ab hier wird gezählt)", group = grpK)
+ddBetrag   = input.float(2000, "EOD-Drawdown ($)",                         minval = 0, group = grpK)
+sperreAb   = input.float(0,    "Grenze stoppt bei Startkapital + x $",     minval = 0, group = grpK,
+     tooltip = "MFFU Rapid EOD: Die Grenze stoppt beim Startkapital (0).")
+tagesLimit = input.float(0,    "Tageslimit ($, 0 = keins)",               minval = 0, group = grpK)
+
+grpE = "Eval-Regeln"
+zielGewinn = input.float(3000, "Gewinnziel ($)",                           minval = 0, group = grpE)
+konsiMax   = input.float(30,   "Konsistenz: bester Tag max. % vom Gewinn", minval = 1, maxval = 100, group = grpE)
+minTageE   = input.int(4,      "Mindestanzahl Handelstage",                minval = 0, group = grpE)
+
+grpF = "Funded-Regeln"
+zyklusStart = input.time(timestamp("01 Sep 2026 00:00 +0000"), "Letzte Auszahlung (Zyklusstart)", group = grpF,
+     tooltip = "Nach jeder Auszahlung auf das Auszahlungsdatum setzen.")
+ausgezahlt = input.float(0,    "Bisher ausgezahlt, brutto ($)",            minval = 0, group = grpF)
+puffer     = input.float(2100, "Puffer: auszahlbar erst über Start + x $", minval = 0, group = grpF)
+nettoSchw  = input.float(500,  "Mindestgewinn seit letzter Auszahlung ($)", minval = 0, group = grpF)
+auszMin    = input.float(500,  "Mindestauszahlung ($)",                    minval = 0, group = grpF)
+auszMax    = input.float(0,    "Höchstauszahlung ($, 0 = keine)",          minval = 0, group = grpF)
+konsiF     = input.float(0,    "Konsistenz % (0 = keine Regel)",           minval = 0, maxval = 100, group = grpF)
+split      = input.float(90,   "Dein Anteil (%)",                          minval = 1, maxval = 100, group = grpF)
+istF  = phase == "Funded"
+abzug = istF ? ausgezahlt : 0.0
+
+// ============================================================ News-Schutz
+grpN = "News-Schutz (Tier 1: NFP, CPI, FOMC)"
+newsModus = input.string("nur im Funded", "News-Schutz", options = ["aus", "nur im Funded", "immer"], group = grpN,
+     tooltip = "MFFU: Im Eval sind Tier-1-News erlaubt, im Funded nicht. Vor dem Termin wird flat gemacht und bis danach nicht eingestiegen.")
+nfpAuto   = input.bool(true, "NFP automatisch (1. Freitag im Monat, 08:30 New York)", group = grpN)
+puffMin   = input.int(3, "Abstand vor/nach dem Termin (Minuten)", minval = 1, group = grpN)
+AUS = timestamp("01 Jan 2000 00:00 +0000")
+n1 = input.time(AUS, "Termin 1 (CPI, FOMC ...)", group = grpN, tooltip = "Datum und Uhrzeit in der Zeitzone deines Charts. 01.01.2000 = unbenutzt.")
+n2 = input.time(AUS, "Termin 2", group = grpN)
+n3 = input.time(AUS, "Termin 3", group = grpN)
+n4 = input.time(AUS, "Termin 4", group = grpN)
+n5 = input.time(AUS, "Termin 5", group = grpN)
+n6 = input.time(AUS, "Termin 6", group = grpN)
+
+// ============================================================ Webhook
+grpW = "Automatisierung (Webhook)"
+whFormat  = input.string("TradersPost", "Webhook-Format", group = grpW,
+     options = ["TradersPost", "PickMyTrade"])
+whTicker  = input.string("", "Symbol für den Broker (leer = automatisch)", group = grpW,
+     tooltip = "Leer = automatisch: TradersPost bekommt den aktuellen Kontrakt (z. B. MGCZ2026), PickMyTrade das Wurzelsymbol (MGC).")
+pmtToken  = input.string("", "PickMyTrade: Token",      group = grpW,
+     tooltip = "Nur für PickMyTrade. Nie in Screenshots oder Chats zeigen.")
+pmtKonto  = input.string("", "PickMyTrade: Account-ID", group = grpW)
+zeigeJSON = input.bool(true, "Webhook-Nachricht im Chart zeigen (Maus über das Blitz-Symbol)", group = grpW)
+
+kontraktRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTeile      = str.split(kontraktRoh, ":")
+kontrakt    = array.get(kTeile, array.size(kTeile) - 1)
+symB = whTicker != "" ? whTicker : whFormat == "TradersPost" ? kontrakt : syminfo.root
+px(float x) => str.tostring(math.round_to_mintick(x))
+
+jsonEin(bool lang, float sl, float tp) =>
+    if whFormat == "TradersPost"
+        '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(kontrakte) +
+          ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+          '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+    else
+        '{"symbol":"' + symB + '","date":"' + str.format_time(timenow, "yyyy-MM-dd'T'HH:mm:ss", "UTC") +
+          '","data":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(kontrakte) +
+          ',"price":' + px(close) + ',"tp":' + px(tp) + ',"sl":' + px(sl) +
+          ',"token":"' + pmtToken + '","account_id":"' + pmtKonto + '","reverse_order_close":true,"pyramid":false}'
+
+jsonAus() =>
+    if whFormat == "TradersPost"
+        '{"ticker":"' + symB + '","action":"exit"}'
+    else
+        '{"symbol":"' + symB + '","date":"' + str.format_time(timenow, "yyyy-MM-dd'T'HH:mm:ss", "UTC") +
+          '","data":"close","quantity":' + str.tostring(kontrakte) +
+          ',"token":"' + pmtToken + '","account_id":"' + pmtKonto + '"}'
+
+// ============================================================ Indikatoren
+minutenTF = timeframe.in_seconds() / 60.0
+atrLen    = math.max(10, math.round(1440.0 / minutenTF))
+atr       = ta.sma(ta.tr(true), atrLen)
+e9        = ta.ema(close, 9)
+e20       = ta.ema(close, 20)
+e50       = ta.ema(close, 50)
+
+w1 = not na(time(timeframe.period, s1, zone))
+w2 = not na(time(timeframe.period, s2, zone))
+w3 = not na(time(timeframe.period, s3, zone))
+w4 = not na(time(timeframe.period, s4, zone))
+inFenster = (f1 and w1) or (f2 and w2) or (f3 and w3) or (f4 and w4)
+zeitOK    = not zeitAn or inFenster
+
+// ============================================================ News-Prüfung
+// Das Skript rechnet nur zum Kerzenschluss. Deshalb wird bereits zum Schluss der
+// Kerze VOR dem Termin flat gemacht, sobald der Termin (± Abstand) in die nächste
+// Kerze fällt oder gerade läuft.
+tfMs     = timeframe.in_seconds() * 1000
+puffMs   = puffMin * 60 * 1000
+naechst  = time_close + tfMs
+nyZ      = "America/New_York"
+nfpT = nfpAuto and dayofweek(naechst, nyZ) == dayofweek.friday and dayofmonth(naechst, nyZ) <= 7 ?
+     timestamp(nyZ, year(naechst, nyZ), month(naechst, nyZ), dayofmonth(naechst, nyZ), 8, 30) : AUS
+trifft(int t) => t > AUS and time_close < t + puffMs and t - puffMs < naechst
+newsAktiv = newsModus == "immer" or (newsModus == "nur im Funded" and istF)
+newsJetzt = newsAktiv and (trifft(nfpT) or trifft(n1) or trifft(n2) or trifft(n3) or trifft(n4) or trifft(n5) or trifft(n6))
+
+// ============================================================ Konto-Buchführung
+neuerTag = ta.change(time("D")) != 0
+eqVor    = nz(strategy.equity[1], strategy.initial_capital)
+
+var bool  gestartet = false
+var float basis     = na
+var float tagStart  = na
+var float eodHoch   = 0.0
+var bool  gesperrt  = false
+var float grenze    = na
+var float besterTag = 0.0
+var int   aTage     = 0        // aktive Handelstage
+var bool  tagBlock  = false
+var bool  kontoWeg  = false
+var int   bruchZeit = na
+
+if time >= kontoStart and not gestartet
+    gestartet := true
+    basis     := eqVor
+    tagStart  := eqVor
+    eodHoch   := 0.0
+    grenze    := -ddBetrag
+else if gestartet and neuerTag
+    vortag = eqVor - tagStart
+    stand  = eqVor - basis - abzug
+    if vortag > besterTag
+        besterTag := vortag
+    if vortag != 0
+        aTage += 1
+    if stand > eodHoch
+        eodHoch := stand
+    if not gesperrt and eodHoch >= ddBetrag + sperreAb
+        gesperrt := true
+    grenze   := gesperrt ? sperreAb : eodHoch - ddBetrag
+    tagStart := eqVor
+    tagBlock := false
+
+var bool  zyklusLauf  = false
+var float zyklusBasis = na
+if istF and gestartet and not zyklusLauf and time >= zyklusStart
+    zyklusLauf  := true
+    zyklusBasis := eqVor
+    besterTag   := 0.0
+
+gewinn  = gestartet ? strategy.equity - basis - abzug : na
+tagesPL = gestartet ? strategy.equity - tagStart : na
+
+if gestartet and not kontoWeg and gewinn <= grenze
+    kontoWeg  := true
+    bruchZeit := time
+if gestartet and tagesLimit > 0 and tagesPL <= -tagesLimit
+    tagBlock := true
+
+sperre      = propAn and gestartet and (tagBlock or kontoWeg)
+darfHandeln = not sperre and not newsJetzt
+
+if (sperre or newsJetzt) and strategy.position_size != 0
+    strategy.close_all(comment = newsJetzt ? "News" : kontoWeg ? "Konto-DD" : "Tageslimit", alert_message = jsonAus())
+
+// ============================================================ Signale
+gross    = (high - low) >= minATR * atr
+beruehrt = low <= e20 and high >= e20
+longSig  = gross and beruehrt and close > open and e9 > e20 and e20 > e50
+shortSig = gross and beruehrt and close < open and e9 < e20 and e20 < e50
+
+risikoUSD = stopATR * atr * syminfo.pointvalue * kontrakte
+risikoOK  = maxRisiko <= 0 or risikoUSD <= maxRisiko
+
+flach = strategy.position_size == 0
+basisOK = flach and zeitOK and risikoOK and darfHandeln and not na(atr)
+darfL = basisOK and longSig  and erlaubeL
+darfS = basisOK and shortSig and erlaubeS
+
+var float stp = na
+var float zie = na
+
+var string letzteNachricht = ""
+if darfL
+    stp := close - stopATR * atr
+    zie := close + crv * (close - stp)
+    letzteNachricht := jsonEin(true, stp, zie)
+    strategy.entry("Long", strategy.long, qty = kontrakte, alert_message = letzteNachricht)
+else if darfS
+    stp := close + stopATR * atr
+    zie := close - crv * (stp - close)
+    letzteNachricht := jsonEin(false, stp, zie)
+    strategy.entry("Short", strategy.short, qty = kontrakte, alert_message = letzteNachricht)
+if zeigeJSON and (darfL or darfS)
+    label.new(bar_index, darfL ? low : high, "⚡", style = darfL ? label.style_label_up : label.style_label_down,
+         color = color.new(color.yellow, 20), textcolor = color.black, size = size.tiny, tooltip = letzteNachricht)
+
+// ---------------------------------------------------------------- TP/SL zeichnen
+var box   tpBox = na
+var box   slBox = na
+var label tpLab = na
+var label slLab = na
+if zeichne and (darfL or darfS)
+    ein  = close
+    wert = syminfo.pointvalue * kontrakte
+    tpBox := box.new(bar_index, darfL ? zie : ein, bar_index + 1, darfL ? ein : zie,
+         border_color = color.new(color.green, 30), bgcolor = color.new(color.green, 85))
+    slBox := box.new(bar_index, darfL ? ein : stp, bar_index + 1, darfL ? stp : ein,
+         border_color = color.new(color.red, 30), bgcolor = color.new(color.red, 85))
+    if zeigeLab
+        tpLab := label.new(bar_index + 1, zie,
+             "TP " + str.tostring(zie, format.mintick) + "   +" + str.tostring(math.abs(zie - ein) * wert, "#,##0") + " $",
+             style = label.style_label_left, color = color.new(color.green, 15), textcolor = color.white, size = size.small)
+        slLab := label.new(bar_index + 1, stp,
+             "SL " + str.tostring(stp, format.mintick) + "   -" + str.tostring(math.abs(ein - stp) * wert, "#,##0") + " $",
+             style = label.style_label_left, color = color.new(color.red, 15), textcolor = color.white, size = size.small)
+    else
+        tpLab := na
+        slLab := na
+else if zeichne and strategy.position_size != 0 and not na(tpBox)
+    box.set_right(tpBox, bar_index + 1)
+    box.set_right(slBox, bar_index + 1)
+    if not na(tpLab)
+        label.set_x(tpLab, bar_index + 1)
+        label.set_x(slLab, bar_index + 1)
+
+if strategy.position_size > 0 or darfL
+    strategy.exit("L-Ausstieg", "Long", stop = stp, limit = zie, alert_message = jsonAus())
+if strategy.position_size < 0 or darfS
+    strategy.exit("S-Ausstieg", "Short", stop = stp, limit = zie, alert_message = jsonAus())
+
+if strategy.opentrades > 0
+    if bar_index - strategy.opentrades.entry_bar_index(0) >= maxBars
+        strategy.close_all(comment = "Zeit", alert_message = jsonAus())
+
+// ============================================================ Anzeige
+plot(e9,  "EMA 9",  color = color.new(color.teal, 30))
+plot(e20, "EMA 20", color = color.new(color.orange, 0), linewidth = 2)
+plot(e50, "EMA 50", color = color.new(color.purple, 30))
+imTrade = strategy.position_size != 0
+plot(imTrade and not zeichne ? stp : na, "Stop", color = color.red,   style = plot.style_linebr)
+plot(imTrade and not zeichne ? zie : na, "Ziel", color = color.green, style = plot.style_linebr)
+plotshape(darfL, "Long",  shape.triangleup,   location.belowbar, color.green, size = size.small)
+plotshape(darfS, "Short", shape.triangledown, location.abovebar, color.red,   size = size.small)
+ausgelassen = flach and ((longSig and erlaubeL) or (shortSig and erlaubeS)) and not (darfL or darfS) and not na(atr)
+plotshape(ausgelassen, "Ausgelassen", shape.xcross, location.abovebar, color.new(color.gray, 30), size = size.tiny)
+bgcolor(zeitAn and inFenster ? color.new(color.blue, 92) : na, title = "Zeitfenster")
+bgcolor(newsJetzt ? color.new(color.yellow, 85) : na, title = "News-Sperre")
+bgcolor(sperre ? color.new(color.red, 88) : na, title = "Gesperrt")
+
+// ============================================================ Auswertung
+bestInkl  = gestartet ? math.max(besterTag, nz(tagesPL)) : na
+aHeute    = gestartet and nz(tagesPL) != 0 ? 1 : 0
+konsiE    = gestartet and gewinn > 0 ? bestInkl / gewinn * 100 : na
+zGewinn   = istF and zyklusLauf ? strategy.equity - zyklusBasis : na
+konsiFw   = zGewinn > 0 ? bestInkl / zGewinn * 100 : na
+konsi     = istF ? konsiFw : konsiE
+konsiGr   = istF ? konsiF : konsiMax
+konsiOK   = istF ? (konsiF <= 0 or (not na(konsiFw) and konsiFw <= konsiF)) : (not na(konsiE) and konsiE <= konsiMax)
+zielOK    = not istF and gestartet and not kontoWeg and gewinn >= zielGewinn and konsiOK and aTage + aHeute >= minTageE
+roh       = gestartet ? math.max(0.0, gewinn - puffer) : na
+auszBrutto = auszMax > 0 ? math.min(roh, auszMax) : roh
+auszOK    = istF and zyklusLauf and not kontoWeg and zGewinn >= nettoSchw and konsiOK and auszBrutto >= auszMin
+
+f(x) => str.tostring(x, "#,##0")
+weiss = color.white
+var table t = table.new(position.bottom_right, 2, 10, bgcolor = color.new(color.black, 78),
+     border_width = 1, border_color = color.new(color.gray, 60))
+table.cell(t, 0, 0, "MFFU-KONTROLLE", text_color = color.yellow, text_size = size.small)
+table.cell(t, 1, 0, phase + (propAn ? " · Regeln AN" : " · nur Anzeige"), text_color = color.yellow, text_size = size.small)
+if not gestartet
+    table.cell(t, 0, 1, "Status", text_color = weiss, text_size = size.small)
+    table.cell(t, 1, 1, "vor Kontostart", text_color = color.gray, text_size = size.small)
+else
+    table.cell(t, 0, 1, istF ? "Kontogewinn / auszahlbar" : "Gewinn / Ziel", text_color = weiss, text_size = size.small)
+    table.cell(t, 1, 1, f(gewinn) + " / " + (istF ? f(auszBrutto) + " (netto " + f(auszBrutto * split / 100) + ")" : f(zielGewinn)) + " $",
+         text_color = gewinn >= 0 ? color.lime : color.red, text_size = size.small)
+    table.cell(t, 0, 2, "Heute", text_color = weiss, text_size = size.small)
+    table.cell(t, 1, 2, f(tagesPL) + " $" + (tagesLimit > 0 ? "  (Limit -" + f(tagesLimit) + ")" : "  (kein Tageslimit)") + (tagBlock ? "  GESPERRT" : ""),
+         text_color = tagBlock ? color.red : tagesPL >= 0 ? color.lime : color.orange, text_size = size.small)
+    table.cell(t, 0, 3, "DD-Grenze / Abstand", text_color = weiss, text_size = size.small)
+    table.cell(t, 1, 3, f(grenze) + " / " + f(gewinn - grenze) + " $" + (gesperrt ? "  (fest)" : ""),
+         text_color = gewinn - grenze < 1000 ? color.orange : weiss, text_size = size.small)
+    table.cell(t, 0, 4, "Bester Tag / Konsistenz", text_color = weiss, text_size = size.small)
+    table.cell(t, 1, 4, istF and konsiF <= 0 ? "keine Regel" :
+         f(bestInkl) + " $ / " + (na(konsi) ? "–" : str.tostring(konsi, "#") + " %") + "  (max " + str.tostring(konsiGr, "#") + " %)",
+         text_color = konsiOK or na(konsi) ? weiss : color.orange, text_size = size.small)
+    table.cell(t, 0, 5, istF ? "Gewinn seit Auszahlung" : "Handelstage", text_color = weiss, text_size = size.small)
+    table.cell(t, 1, 5, istF ? (zyklusLauf ? f(zGewinn) + " / " + f(nettoSchw) + " $" : "vor Zyklusstart") :
+         str.tostring(aTage + aHeute) + " / " + str.tostring(minTageE),
+         text_color = weiss, text_size = size.small)
+    table.cell(t, 0, 6, "Status", text_color = weiss, text_size = size.small)
+    table.cell(t, 1, 6, kontoWeg ? "DD verletzt am " + str.format_time(bruchZeit, "dd.MM.yyyy", "UTC") :
+         zielOK ? "ZIEL ERREICHT" : auszOK ? "AUSZAHLUNG MÖGLICH: " + f(auszBrutto) + " $" : "läuft",
+         text_color = kontoWeg ? color.red : (zielOK or auszOK) ? color.lime : weiss, text_size = size.small)
+table.cell(t, 0, 7, "Risiko je Trade", text_color = weiss, text_size = size.small)
+table.cell(t, 1, 7, f(risikoUSD) + " $" + (risikoOK ? "" : "  > Grenze"),
+     text_color = risikoOK ? weiss : color.orange, text_size = size.small)
+table.cell(t, 0, 8, "News-Schutz", text_color = weiss, text_size = size.small)
+table.cell(t, 1, 8, newsJetzt ? "FLAT – Termin" : newsAktiv ? "aktiv" : "aus",
+     text_color = newsJetzt ? color.yellow : weiss, text_size = size.small)
+table.cell(t, 0, 9, "Webhook-Symbol", text_color = weiss, text_size = size.small)
+table.cell(t, 1, 9, symB + "  (" + whFormat + ")", text_color = weiss, text_size = size.small)
