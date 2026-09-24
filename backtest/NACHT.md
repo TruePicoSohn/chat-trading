@@ -32,3 +32,24 @@ Crabel (Ausbruch aus der Vortagesspanne nach engem Tag NR7/NR4/Innenstab), Willi
 
 - Nur Crabel (Gold + Oel): wenige Trades (~3,5/Monat), Eval dauert im Median ~97 Handelstage, aber sehr selten geplatzt.
 - Vorsicht: Rohoel-Teil ist teilweise aus den besten Varianten gewaehlt; Gold-Crabel ist der robuste Kern.
+
+## Runde 7-9 - Crabel fuer Prop-Konten, Robustheit (r7.py, r8.py, r9.py)
+- **Robustheit:** Crabel funktioniert mit jedem getesteten Trendfilter (5-Signal-Trend, Tages-SMA20/50, 20-Tage-Momentum, 4h-EMA50):
+  alle 24 Varianten PF > 1 (Gold 1,34-2,50, Oel 1,09-1,76), sogar ohne Filter 1,17-1,34. Kein Zufallsfund.
+- COMEX-Eroeffnungsausbruch nur an engen Tagen (NR7/Innenstab) + Trend >= 3: 64 Trades, WR 52 %, PF 1,89 (IS 2,15 / OOS 1,69).
+- Prop-Simulation, ganze Kontrakte, max. 10 je Markt, mind. 1:
+
+| Portfolio | Risiko | Firma | Trades/Monat | Trefferq. | bestanden | geplatzt | mit Auszahlung | Ø ausgezahlt/Konto |
+|---|---|---|---|---|---|---|---|---|
+| Crabel Gold + Oel | 750 $ | Lucid | 3,6 | 61 % | 90 % | 10 % | 85 % | 3.499 $ |
+| **Crabel Gold + Oel** | **1.000 $** | **Lucid** | 3,6 | 61 % | **90 %** | **10 %** | **89 %** | **4.746 $** |
+| Crabel Gold + Oel + ORB enge Tage | 750 $ | Lucid | 4,6 | 58 % | 91 % | 9 % | 87 % | 4.244 $ |
+| Crabel Gold + Oel | 1.000 $ | MFFU | 3,6 | 61 % | 89 % | 10 % | 73 % | 2.612 $ |
+
+"Risiko" ist die Obergrenze je Trade; durch max. 10 Kontrakte ist das echte Risiko oft kleiner.
+Eval dauert bei Lucid im Median 60-80 Handelstage (wenige Trades), bei MFFU wegen 30 %-Konsistenz ~130.
+
+## Zwischenfazit
+Beste Kandidaten fuer Prop-Konten: **Crabel (Ausbruch nach engem Tag) mit Trendfilter auf Gold und Rohoel**,
+optional plus COMEX-Ausbruch nur an engen Tagen. Hohe Trefferquote (~60 %), kleiner Drawdown, jedes Jahr positiv.
+Noch kein Pine - erst nach Freigabe.

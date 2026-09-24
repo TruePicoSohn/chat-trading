@@ -11,3 +11,8 @@ r4: Crabel+Trend: MGC 97% der 288 Var. PF>1, Median-PF steigt mit Trend (0:1.16 
     MNQ/ES versagen (27%/8%). -> r5: Crabel MGC (nr7|inside, 0-14, Stop Seite, Trend>=3, 2R) + MCL (nr7|inside 8-12 Mitte Trend>=3 2R) in Kombi + Prop-Sim
 r5: Crabel+Fib+Korb (MGC) + Crabel MCL: n=1832 PF 1.26 +146R DD 13.4R, jedes Jahr + ; Lucid 250$: 65% bestanden, 58% Auszahlung, 2.416$/Konto (Fib+Korb: 57%/48%/2.234)
     nur Crabel MGC+MCL: WR 61% PF 2.19 DD 4.5R, aber nur 3.5 Trades/Monat -> r6: echte ganze Kontrakte + Auslassen wenn 1 Kt > Risiko, hoehere Risiken fuer Crabel-only
+r6/r7: realistisch (ganze Kt): Crabel Gold+Oel Lucid 1000$ max10Kt: 90% bestanden, 10% geplatzt, 89% Auszahlung, 4.746$/Konto, WR 61%.
+    COMEX-ORB nur an engen Tagen (NR7/Innenstab) + Trend>=5: PF 2.22 (n=45), Trend>=3: 1.89 (n=64). Thema: Vola-Kontraktion + Trend.
+r8: Crabel mit anderen Trendfiltern (Tages-SMA50, 20-Tage-Momentum, 4h-EMA50) -> Robustheit
+r8: Crabel robust gegen Trendfilter-Wahl: alle 12 Filter-Varianten je Markt PF>1 (Gold 1.34-2.50, Oel 1.09-1.76), selbst ohne Filter 1.17-1.34.
+r9: Portfolio Crabel Gold+Oel + COMEX-ORB enge Tage (Trend>=3) Prop-Sim
