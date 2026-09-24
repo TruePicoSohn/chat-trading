@@ -16,6 +16,10 @@
 //  Kontraktzahl = abgerundet (Risiko je Trade / Risiko je Micro), max. 30.
 //  Ist schon 1 Micro teurer als das Risiko je Trade, wird der Trade ausgelassen.
 //
+//  TAGESSCHLUSS: Standardmäßig wird jeden Tag vor 16:10 New York flat gemacht
+//    (einstellbar). Die Testzahlen oben sind OHNE Tagesschluss entstanden und
+//    gelten damit nicht mehr 1:1 – im Strategietester mit an/aus vergleichen.
+//
 //  WEBHOOK: Alarm "Order fills only", Nachricht exakt {{strategy.order.alert_message}}
 //  Einstieg schickt Stop und Ziel gleich mit (Bracket beim Broker).
 // ============================================================================
@@ -233,6 +237,23 @@ darfHandeln = not sperre and not newsJetzt
 if (sperre or newsJetzt) and strategy.position_size != 0
     strategy.close_all(comment = newsJetzt ? "News" : kontoWeg ? "Konto-DD" : "Tageslimit", alert_message = jsonAus())
 
+// ============================================================ Tagesschluss
+// Jeden Handelstag vor Börsenschluss flat, sonst schließt der Broker die Position.
+grpT = "Tagesschluss (sonst schließt der Broker)"
+flatAn   = input.bool(true, "Jeden Tag vor Handelsschluss flat", group = grpT,
+     tooltip = "Schließt zum Schluss der letzten Kerze, die vor der Uhrzeit endet, und eröffnet bis 18:00 New York (neuer Handelstag) nichts Neues. Uhrzeit an die Regel deines Brokers bzw. Prop-Kontos anpassen.")
+flatHHMM = input.int(1610, "Spätestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
+tfMinTS  = timeframe.in_seconds() / 60
+cutMin   = math.floor(flatHHMM / 100) * 60 + flatHHMM % 100
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+// diese Kerze ist die letzte, die vor der Uhrzeit schließt
+letzteVorCut = flatAn and schlussM <= cutMin and schlussM + tfMinTS > cutMin
+// Kerze schließt nach der Uhrzeit, aber vor dem neuen Handelstag (18:00)
+nachCut      = flatAn and schlussM > cutMin and schlussM < 18 * 60
+tsSperre     = letzteVorCut or nachCut
+if letzteVorCut and strategy.position_size != 0
+    strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
+
 // ============================================================ Signale
 gross    = (high - low) >= minATR * atr
 beruehrt = low <= e20 and high >= e20
@@ -245,7 +266,7 @@ risikoUSD   = qty * nz(risikoMicro)
 risikoOK    = qty >= 1
 
 flach = strategy.position_size == 0
-basisOK = flach and zeitOK and risikoOK and darfHandeln and not na(atr)
+basisOK = flach and zeitOK and risikoOK and darfHandeln and not tsSperre and not na(atr)
 darfL = basisOK and longSig  and erlaubeL
 darfS = basisOK and shortSig and erlaubeS
 
@@ -351,6 +372,7 @@ plotshape(ausgelassen, "Ausgelassen", shape.xcross, location.abovebar, color.new
 bgcolor(zeitAn and inFenster ? color.new(color.blue, 92) : na, title = "Zeitfenster")
 bgcolor(newsJetzt ? color.new(color.yellow, 85) : na, title = "News-Sperre")
 bgcolor(sperre ? color.new(color.red, 88) : na, title = "Gesperrt")
+bgcolor(tsSperre ? color.new(color.gray, 90) : na, title = "Tagesschluss")
 
 // ============================================================ Auswertung
 bestInkl  = gestartet ? math.max(besterTag, nz(tagesPL)) : na

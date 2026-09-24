@@ -7,6 +7,9 @@
 //  SHORT: spiegelbildlich
 //  Nur Einstiege in Kerzen, die zwischen 12:00 und 17:00 New York beginnen
 //  (18:00-23:00 deutsche Zeit). Stop 2 ATR, Ziel 2 R, max. 48 Kerzen.
+//  TAGESSCHLUSS: Standardmäßig wird jeden Tag vor 16:10 New York flat gemacht
+//    (einstellbar). Die Testzahlen oben sind OHNE Tagesschluss entstanden und
+//    gelten damit nicht mehr 1:1 – im Strategietester mit an/aus vergleichen.
 //
 //  Backtest 5 Jahre, Minuten-Ausführung, mit Kosten:
 //   Gold:   199 Trades, 45 % Treffer, PF 1,44 (2021-23: 1,41 / 2023-26: 1,45)
@@ -91,8 +94,25 @@ risikoPkt = stopATR * atr
 risikoKt  = risikoPkt * syminfo.pointvalue
 qty = na(risikoKt) or risikoKt <= 0 ? 0 : math.min(maxKt, int(math.floor(risikoZiel / risikoKt)))
 
+// ============================================================ Tagesschluss
+// Jeden Handelstag vor Börsenschluss flat, sonst schließt der Broker die Position.
+grpT = "Tagesschluss (sonst schließt der Broker)"
+flatAn   = input.bool(true, "Jeden Tag vor Handelsschluss flat", group = grpT,
+     tooltip = "Schließt zum Schluss der letzten Kerze, die vor der Uhrzeit endet, und eröffnet bis 18:00 New York (neuer Handelstag) nichts Neues. Uhrzeit an die Regel deines Brokers bzw. Prop-Kontos anpassen.")
+flatHHMM = input.int(1610, "Spätestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
+tfMinTS  = timeframe.in_seconds() / 60
+cutMin   = math.floor(flatHHMM / 100) * 60 + flatHHMM % 100
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+// diese Kerze ist die letzte, die vor der Uhrzeit schließt
+letzteVorCut = flatAn and schlussM <= cutMin and schlussM + tfMinTS > cutMin
+// Kerze schließt nach der Uhrzeit, aber vor dem neuen Handelstag (18:00)
+nachCut      = flatAn and schlussM > cutMin and schlussM < 18 * 60
+tsSperre     = letzteVorCut or nachCut
+if letzteVorCut and strategy.position_size != 0
+    strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
+
 flach = strategy.position_size == 0
-basis = flach and imFenster and not newsJetzt and qty >= 1 and not na(atr) and not na(eL)
+basis = flach and imFenster and not newsJetzt and not tsSperre and qty >= 1 and not na(atr) and not na(eL)
 darfL = basis and erlaubeL and longSig
 darfS = basis and erlaubeS and shortSig
 
@@ -128,6 +148,7 @@ plot(dcL, "Donchian Tief", color = color.new(color.teal, 40))
 plot(eF, "EMA 50",  color = color.new(color.blue, 0))
 plot(eL, "EMA 200", color = color.new(color.red, 0))
 bgcolor(imFenster ? color.new(color.yellow, 93) : na, title = "Einstiegsfenster")
+bgcolor(tsSperre ? color.new(color.gray, 90) : na, title = "Tagesschluss")
 
 var table t = table.new(position.top_right, 2, 4, bgcolor = color.new(color.black, 20))
 table.cell(t, 0, 0, "Symbol",  text_color = color.white, text_size = size.small)
