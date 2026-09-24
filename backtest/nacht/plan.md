@@ -16,3 +16,7 @@ r6/r7: realistisch (ganze Kt): Crabel Gold+Oel Lucid 1000$ max10Kt: 90% bestande
 r8: Crabel mit anderen Trendfiltern (Tages-SMA50, 20-Tage-Momentum, 4h-EMA50) -> Robustheit
 r8: Crabel robust gegen Trendfilter-Wahl: alle 12 Filter-Varianten je Markt PF>1 (Gold 1.34-2.50, Oel 1.09-1.76), selbst ohne Filter 1.17-1.34.
 r9: Portfolio Crabel Gold+Oel + COMEX-ORB enge Tage (Trend>=3) Prop-Sim
+r10: enger = besser (Gold Spanne<0.6xATR20: WR 75% PF 3.48 n=67; NR7|Inside|<0.6ATR: n=120 WR 68% PF 2.70 IS/OOS 2.69/2.70). 2. Tag: mehr Trades, PF ~1.6-1.8.
+r11: Prop-Sim mit erweiterten Crabel-Varianten
+r11: Erweiterungen (breitere Enge-Def., 2. Tag) verbessern Prop NICHT (beste: 91%/9%/2.824$ bei 750 Lucid; mit 2. Tag schlechter). -> Original (NR7|Inside) bleibt.
+Naechste Ideen (niedrige Prio): Korb-Stop 2 ATR/Vola-Filter; Crabel auf weiteren Rohstoffen (Daten noetig, kostet -> nur mit Freigabe)

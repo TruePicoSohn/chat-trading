@@ -53,3 +53,9 @@ Eval dauert bei Lucid im Median 60-80 Handelstage (wenige Trades), bei MFFU wege
 Beste Kandidaten fuer Prop-Konten: **Crabel (Ausbruch nach engem Tag) mit Trendfilter auf Gold und Rohoel**,
 optional plus COMEX-Ausbruch nur an engen Tagen. Hohe Trefferquote (~60 %), kleiner Drawdown, jedes Jahr positiv.
 Noch kein Pine - erst nach Freigabe.
+
+## Runde 10/11 - Crabel-Erweiterungen (r10.py, r11.py)
+- Je enger der Vortag, desto besser: Gold Spanne < 0,6 x ATR20: 67 Trades, WR 75 %, PF 3,48 (IS 3,80 / OOS 3,30).
+  NR7 oder Innenstab oder < 0,6 ATR: 120 Trades, WR 68 %, PF 2,70 (IS 2,69 / OOS 2,70).
+- Einstieg auch am 2. Tag: mehr Trades, aber PF nur 1,6-1,8 und in der Prop-Simulation schlechter.
+- Prop-Simulation: die Erweiterungen schlagen das Original (Crabel Gold + Oel, NR7/Innenstab) nicht -> Original bleibt Empfehlung.
