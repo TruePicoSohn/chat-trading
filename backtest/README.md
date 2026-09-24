@@ -53,3 +53,6 @@ Donchian NY 60m 1,22 | EMA20-Kerze 30m 1,16. Prioritaet nach IS-PF (bis 2023), h
 - optionen.py: Optionsverkauf auf Gold synthetisch (Black-76 mit GVZ, kein Skew, 0,30 $/oz je Bein):
   GVZ im Mittel 18,8 % vs. echte Vola 16,9 % (Praemie vorhanden). PF 0,93-1,32, 2025 bei fast allen Varianten im Minus,
   Drawdowns sehr gross im Verhaeltnis zum Gewinn (z. B. Strangle bis Verfall: +195 $/Monat je Kontrakt, max. DD 16.500 $).
+- portfolio.py: Fib+Korb 30m (100 $ je R) + 1 woechentlicher Iron Fly (synthetisch): Monats-Korrelation -0,35,
+  +308 $/Monat, max. DD 1.484 $ (Trend allein: +224 $/Monat, DD 1.673 $), 72 % Monate im Plus, jedes Jahr positiv.
+  Iron Condor 30T und Strangle vergroessern den Drawdown. ironfly.py: Kosten 0,50 statt 0,30 $/oz -> PF 1,26 -> 1,12.
