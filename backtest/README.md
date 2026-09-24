@@ -46,3 +46,10 @@ Donchian NY 60m 1,22 | EMA20-Kerze 30m 1,16. Prioritaet nach IS-PF (bis 2023), h
 - Kern (COMEX + News 10:00 + FOMC): 205 Trades, PF 1,56 (IS 1,60 / OOS 1,54), DD 11,8 R, jedes Jahr +.
 - Kern + Fibonacci: 732 Trades, PF 1,34, +114 R, DD 16,5 R, jedes Jahr +.
 - Kern + Fibonacci + Korb: 1.897 Trades, PF 1,24, +154 R, DD 20,3 R, Rendite/DD 7,6, jedes Jahr +.
+
+## Videos getestet (zonen.py, optionen.py)
+- zonen.py: Patrick-Zonen (P/b) auf 15m mechanisch: Fehlausbruch zurueckgeholt und Ausbruch mit Bestaetigung,
+  115 Varianten, nur 17 % PF > 1, Median-PF 0,74 (zurueckgeholt) / 0,87 (Ausbruch). Beste Varianten fallen ab 2024 unter 1.
+- optionen.py: Optionsverkauf auf Gold synthetisch (Black-76 mit GVZ, kein Skew, 0,30 $/oz je Bein):
+  GVZ im Mittel 18,8 % vs. echte Vola 16,9 % (Praemie vorhanden). PF 0,93-1,32, 2025 bei fast allen Varianten im Minus,
+  Drawdowns sehr gross im Verhaeltnis zum Gewinn (z. B. Strangle bis Verfall: +195 $/Monat je Kontrakt, max. DD 16.500 $).

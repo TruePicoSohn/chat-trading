@@ -19,7 +19,8 @@
 //    R je Jahr: 2021 (Q4) -3 | 2022 +13 | 2023 +12 | 2024 +17 | 2025 +67 | 2026 +18
 //  Beispiel 100 $ Risiko je Trade: ca. +200 $/Monat, max. Drawdown ca. 1.700 $.
 //  Korb-Stop (3 ATR) 2026 ca. 500-800 $ je MGC-Kontrakt -> siehe "Wenn 1 Kontrakt mehr Risiko hat".
-//  Tipp: Bar Magnifier (Premium) macht Stop/Ziel innerhalb der 30m-Kerze genauer.
+//  Laeuft mit jedem TradingView-Plan (auch Essential). Mit Premium kann man in den Eigenschaften
+//  "Bar Magnifier" einschalten, dann werden Stop/Ziel innerhalb der 30m-Kerze genauer berechnet.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
 //    TradingView verwaltet alles (auch Stop und Ziel), jede Ausfuehrung schickt eine Market-Order.
@@ -31,7 +32,7 @@ strategy("Gold Fib+Korb 30m", overlay = true,
      default_qty_type = strategy.fixed, default_qty_value = 1,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
      slippage = 1, pyramiding = 5,
-     process_orders_on_close = false, use_bar_magnifier = true,
+     process_orders_on_close = false,
      max_labels_count = 500)
 
 // ============================================================ Einstellungen
