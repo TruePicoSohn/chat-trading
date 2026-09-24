@@ -59,3 +59,28 @@ Noch kein Pine - erst nach Freigabe.
   NR7 oder Innenstab oder < 0,6 ATR: 120 Trades, WR 68 %, PF 2,70 (IS 2,69 / OOS 2,70).
 - Einstieg auch am 2. Tag: mehr Trades, aber PF nur 1,6-1,8 und in der Prop-Simulation schlechter.
 - Prop-Simulation: die Erweiterungen schlagen das Original (Crabel Gold + Oel, NR7/Innenstab) nicht -> Original bleibt Empfehlung.
+
+## Runde 12/13 - "Enger Vortag" als gemeinsamer Filter (r12.py, r13.py)
+Enger Vortag = NR7 oder Innenstab (Vola-Kontraktion). Wirkung auf die bisherigen Gold-Strategien:
+
+| Strategie | alle Tage | nach engem Vortag | sonst |
+|---|---|---|---|
+| Fibonacci 30m | PF 1,25 (548) | **PF 1,66** (139) | 1,16 / weiter Vortag 1,01 |
+| COMEX-Ausbruch Trend 5/5 | PF 1,60 (129) | **PF 2,22** (45), WR 58 % | 0,85 |
+| Korb-Trades | PF 1,25 | 1,33 | weiter Vortag 1,64 (Korb mag Trendtage) |
+
+**Paket "enger Vortag"** (Crabel Gold + Crabel Oel + COMEX-Ausbruch eng + Fibonacci eng), ~7 Trades/Monat, WR 57 %:
+
+| Risiko je Trade | Firma | bestanden | geplatzt | mit Auszahlung | Ø ausgezahlt/Konto |
+|---|---|---|---|---|---|
+| **500 $** | **Lucid** | **97 %** | **3 %** | **96 %** | **5.233 $** |
+| 500 $ | MFFU | 87 % | 3 % | 85 % | 3.054 $ |
+| 750 $ | Lucid | 85 % | 15 % | 80 % | 4.659 $ |
+
+Vorsicht: Die drei Gold-Teile laufen in der Simulation unabhaengig nebeneinander (in der Praxis ggf. gleichzeitige Positionen);
+der Filter "enger Vortag" wurde nach Sichtung der Ergebnisse gewaehlt; Lucid-Auszahlungsregeln angenommen.
+
+## Empfehlung fuer den Morgen
+1. **Kandidat Nr. 1 fuer Prop:** Paket "enger Vortag" mit 500 $ Risiko je Trade bei Lucid (Backtest: 97 % bestanden, 3 % geplatzt).
+2. Einfachere Alternative: nur Crabel Gold + Oel (3,5 Trades/Monat, WR 61 %, 90 % bestanden).
+3. Vor Pine/EA: auf dein GO warten; dann als ein Skript mit "immer nur 1 Trade je Markt" bauen und das Paket mit dieser Regel nachtesten.
