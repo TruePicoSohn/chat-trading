@@ -21,3 +21,14 @@ Die Pfade zeigen auf das Arbeitsverzeichnis der damaligen Sitzung und muessen an
   Stop andere Spannenseite, Ziel 2R: n=339, PF 1,33 (bis 2023 1,48 / ab 2024 1,26), t = 2,3, aus 237 Varianten.
   Haltedauer im Median 2,5 Std. -> eher Intraday-Trade als Scalp.
 - kontrolle.py: gleicher Tag und Stop, aber Einstieg ohne Ausbruch -> PF 1,04. Der Ausbruch bringt also etwas.
+
+## Symmetrischer Trend, Tages-Volumenblöcke, News (levels1m.py, levelscalp.py, multilevel.py, news.py)
+- Trend = Summe der 5 Korb-Signale (-5..+5), Long und Short gleich gewichtet.
+- levels1m.py: Volumenprofil je Handelstag (18:00-17:00 NY) aus 1m-Kerzen; VAH/VAL weichen im Median 0,3 Pkt vom Tickprofil ab, POC 1,45 Pkt.
+- levelscalp.py / multilevel.py: Abpraller und Ausbruch an POC/VAH/VAL/Tageshoch/-tief der letzten 1/5/20 Tage (auch "nackte" Levels),
+  459 Varianten, nur 6 % mit PF > 1, Abpraller im Median PF 0,77, POC am schlechtesten.
+  Bester: Ausbruch Vortageshoch/-tief bei Trend 5/5, Ziel 3R: n=246, PF 1,24 (Short 1,36), aber 2021 und 2024 PF 0,53.
+- ORB COMEX 30m mit Trend 5/5, Ziel 3R: n=129, PF 1,60, jedes Jahr > 1, Short-Seite nur PF ~1,0.
+- news.py: 08:30/10:00-Veroeffentlichungen per Volumensprung erkannt, FOMC aus dem Fed-Kalender
+  (fomccalendars.htm vorher nach ../fomc.htm laden). 08:30-Reaktion sagt den restlichen Tag nicht voraus (50 %).
+  10:00-Reaktion (5 min) mit Trend >= 3, gehalten bis Tagesschluss: n=68, PF 1,62 (beide Haelften > 1,5).
