@@ -1,0 +1,161 @@
+//@version=6
+// ============================================================================
+//  GOLD-TRENDKORB (60-Minuten-Chart MGC1!)
+//
+//  10 Trendsignale gleichzeitig, die Position ist ihre Summe:
+//    5 Strategien  x  (Long+Short  und  nur Long)
+//    1 Golden Cross   SMA 50 / SMA 200
+//    2 Zwei MA        SMA 10 / SMA 50
+//    3 Donchian-Ausbruch 50 (Schluss ueber/unter den letzten 50 Schlusskursen)
+//    4 MACD 12/26/9   (MACD ueber/unter Signallinie)
+//    5 Trend-Abstimmung: mind. 4 von 5 Trendstimmen, nur in Richtung des 4h-Trends
+//  Netto-Signal = Summe (-5 ... +10). Zielposition = Netto/10 x Budget/(ATR x Punktwert),
+//  neu berechnet, sobald sich das Netto-Signal aendert.
+//
+//  Tagesschluss: jeden Tag vor 16:10 New York flat, bis 18:00 kein neuer Einstieg.
+//
+//  Backtest Sep 2021 - Sep 2026 (Minuten-Ausfuehrung, ganze Kontrakte, 0,62 $/Seite + 1 Tick):
+//    Budget 100 $/ATR: +298 $/Monat | 56 % Monate im Plus | max. Drawdown 4.529 $
+//      2021 (Q4) -1.552 | 2022 -263 | 2023 +4.517 | 2024 +2.746 | 2025 +10.335 | 2026 +2.383
+//    Budget 300 $/ATR: +901 $/Monat | max. Drawdown 11.657 $
+//  Nur auf Gold getestet. 2025 war das mit Abstand beste Jahr.
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
+//    Die Position wird in Schritten angepasst (kaufen/verkaufen einzelner Kontrakte).
+//    In TradersPost muss "Hinzufuegen zu bestehender Position" erlaubt sein.
+//    Unbedingt zuerst im Paper-Konto pruefen.
+// ============================================================================
+strategy("Gold-Trendkorb 60m", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 100,
+     process_orders_on_close = true, use_bar_magnifier = false)
+
+// ============================================================ Einstellungen
+grpP = "Position und Risiko"
+budget = input.float(100, "Budget je ATR ($)", minval = 1, group = grpP,
+     tooltip = "Wie viel $ die volle Korb-Position (alle 10 Signale einig) je 1 ATR (60m) bewegt. Getestet: 100 $ -> max. Drawdown ca. 4.500 $.")
+maxKt  = input.int(30, "Max. Kontrakte", minval = 1, group = grpP)
+
+grpT = "Tagesschluss (sonst schliesst der Broker)"
+flatAn   = input.bool(true, "Jeden Tag vor Handelsschluss flat", group = grpT)
+flatHHMM = input.int(1610, "Spaetestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
+
+grpN = "Notfall-Stop (NICHT im Backtest enthalten)"
+stopAn  = input.bool(false, "Notfall-Stop an", group = grpN,
+     tooltip = "Schliesst, wenn der Schlusskurs x ATR gegen den Durchschnittseinstieg laeuft, und wartet bis das Netto-Signal sich aendert. Ungetestet.")
+stopATR = input.float(3.0, "Notfall-Stop (x ATR)", minval = 0.5, step = 0.5, group = grpN)
+
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MGCZ2026)", group = grpW)
+
+// ============================================================ Signale
+sma50  = ta.sma(close, 50)
+golden = math.sign(sma50 - ta.sma(close, 200))
+zweiMA = math.sign(ta.sma(close, 10) - sma50)
+
+donchian(int T, float vorher) =>
+    hi = ta.highest(close, T)[1]
+    lo = ta.lowest(close, T)[1]
+    close <= lo ? -1.0 : close >= hi ? 1.0 : vorher
+var float kanal50 = 0.0
+kanal50 := donchian(50, kanal50)
+
+macdL  = ta.ema(close, 12) - ta.ema(close, 26)
+macdS  = ta.ema(macdL, 9)
+macdSg = math.sign(macdL - macdS)
+
+var float kanal20 = 0.0
+kanal20 := donchian(20, kanal20)
+stimmen = math.sign(close - sma50) + macdSg + kanal20 + math.sign(close / close[16] - 1) + math.sign(ta.ema(close, 5) - ta.ema(close, 13))
+ens     = stimmen >= 4 ? 1.0 : stimmen <= -4 ? -1.0 : 0.0
+trend4h = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+ens4h   = ens == trend4h ? ens : 0.0
+
+sig   = array.from(nz(golden), nz(zweiMA), nz(kanal50), nz(macdSg), nz(ens4h))
+netto = 0.0
+for s in sig
+    netto += s + math.max(s, 0.0)
+
+atr = ta.sma(ta.tr(true), 14)
+
+// ============================================================ Tagesschluss
+tfMin    = timeframe.in_seconds() / 60
+cutMin   = math.floor(flatHHMM / 100) * 60 + flatHHMM % 100
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+letzteVorCut = flatAn and schlussM <= cutMin and schlussM + tfMin > cutMin
+nachCut      = flatAn and schlussM > cutMin and schlussM < 18 * 60
+gesperrtZeit = letzteVorCut or nachCut
+
+// ============================================================ Webhook
+kRoh  = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl   = str.split(kRoh, ":")
+symB  = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+jsonOrder(int menge, int ziel) =>
+    '{"ticker":"' + symB + '","action":"' + (menge > 0 ? "buy" : "sell") + '","quantity":' + str.tostring(math.abs(menge)) +
+      ',"orderType":"market","sentiment":"' + (ziel > 0 ? "bullish" : ziel < 0 ? "bearish" : "flat") + '"}'
+
+// ============================================================ Zielposition
+var int   ziel      = 0
+var float letztNet  = na
+var bool  stopSperre = false
+if gesperrtZeit
+    ziel := 0
+    letztNet := na
+else if not na(atr) and atr > 0 and (na(letztNet) or netto != letztNet)
+    q = budget / (atr * syminfo.pointvalue)
+    ziel := int(math.max(-maxKt, math.min(maxKt, math.round(netto / 10 * q))))
+    letztNet := netto
+    stopSperre := false
+
+// Notfall-Stop (optional, ungetestet)
+pos = int(strategy.position_size)
+if stopAn and pos != 0 and not stopSperre
+    weg = pos > 0 ? strategy.position_avg_price - close : close - strategy.position_avg_price
+    if weg >= stopATR * atr
+        stopSperre := true
+if stopSperre
+    ziel := 0
+
+// ============================================================ Auftraege
+if ziel != pos
+    if ziel == 0
+        strategy.close_all(comment = gesperrtZeit ? "Tagesschluss" : stopSperre ? "Notfall-Stop" : "flat", alert_message = jsonAus())
+    else if pos != 0 and math.sign(ziel) != math.sign(pos)
+        // Richtungswechsel in zwei Schritten: erst flat, dann neue Position
+        strategy.close_all(comment = "Wechsel", alert_message = jsonAus())
+        strategy.order("Korb", ziel > 0 ? strategy.long : strategy.short, qty = math.abs(ziel), alert_message = jsonOrder(ziel, ziel))
+    else
+        diff = ziel - pos
+        strategy.order("Korb", diff > 0 ? strategy.long : strategy.short, qty = math.abs(diff), alert_message = jsonOrder(diff, ziel))
+
+// ============================================================ Anzeige
+plot(sma50, "SMA 50", color = color.new(color.orange, 20))
+plot(ta.sma(close, 200), "SMA 200", color = color.new(color.purple, 20))
+bgcolor(gesperrtZeit ? color.new(color.gray, 90) : na, title = "Tagesschluss")
+bgcolor(netto >= 5 ? color.new(color.green, 92) : netto <= -3 ? color.new(color.red, 92) : na, title = "Korb-Richtung")
+
+f(x) => (x > 0 ? "▲" : x < 0 ? "▼" : "–")
+var table t = table.new(position.bottom_right, 2, 9, bgcolor = color.new(color.black, 78), border_width = 1,
+     border_color = color.new(color.gray, 60))
+table.cell(t, 0, 0, "GOLD-TRENDKORB", text_color = color.yellow, text_size = size.small)
+table.cell(t, 1, 0, "Netto " + str.tostring(netto, "#") + " / 10", text_color = color.yellow, text_size = size.small)
+table.cell(t, 0, 1, "Golden Cross 50/200", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 1, f(golden), text_color = color.white, text_size = size.small)
+table.cell(t, 0, 2, "Zwei MA 10/50", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 2, f(zweiMA), text_color = color.white, text_size = size.small)
+table.cell(t, 0, 3, "Donchian 50", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 3, f(kanal50), text_color = color.white, text_size = size.small)
+table.cell(t, 0, 4, "MACD 12/26/9", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 4, f(macdSg), text_color = color.white, text_size = size.small)
+table.cell(t, 0, 5, "Abstimmung + 4h", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 5, f(ens4h), text_color = color.white, text_size = size.small)
+table.cell(t, 0, 6, "Ziel / aktuell (Kt)", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 6, str.tostring(ziel) + " / " + str.tostring(pos), text_color = color.white, text_size = size.small)
+table.cell(t, 0, 7, "Status", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 7, gesperrtZeit ? "Tagesschluss" : stopSperre ? "Notfall-Stop" : "aktiv", text_color = color.white, text_size = size.small)
+table.cell(t, 0, 8, "Webhook-Symbol", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 8, symB, text_color = color.white, text_size = size.small)
