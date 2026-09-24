@@ -28,6 +28,8 @@
 //  Aus vielen Varianten ausgewaehlt -> echte Zahlen vermutlich schlechter. TradingView fuellt Limits schon
 //  bei Beruehrung (Backtest: erst 1 Tick durch) und nutzt 4h-Kerzen ab 18:00 -> kleine Abweichungen.
 //
+//  CHART: MGC1! auf 1 Minute, Sitzung "Verlaengerte Handelszeiten" (ETH), sonst stimmen 60m-Trend und Zeiten nicht.
+//
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
 //    TradingView verwaltet ALLES (auch Stop und Ziel): jede Ausfuehrung schickt eine Market-Order
 //    (buy/sell mit Menge, Tagesschluss/Wechsel = "exit"). Beim Broker liegt KEIN Stop!
@@ -206,6 +208,8 @@ if timeframe.change("1D")
     orErledigt := false
     orBox := na
     newsHeute := false
+    vorNews := na
+    vorFomc := na
     nH := na
     nL := na
     fH := na
