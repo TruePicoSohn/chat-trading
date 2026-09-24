@@ -56,3 +56,10 @@ Donchian NY 60m 1,22 | EMA20-Kerze 30m 1,16. Prioritaet nach IS-PF (bis 2023), h
 - portfolio.py: Fib+Korb 30m (100 $ je R) + 1 woechentlicher Iron Fly (synthetisch): Monats-Korrelation -0,35,
   +308 $/Monat, max. DD 1.484 $ (Trend allein: +224 $/Monat, DD 1.673 $), 72 % Monate im Plus, jedes Jahr positiv.
   Iron Condor 30T und Strangle vergroessern den Drawdown. ironfly.py: Kosten 0,50 statt 0,30 $/oz -> PF 1,26 -> 1,12.
+
+## Prop-Konto-Simulation (prop.py, prop2.py, prop3.py)
+201 Konten (Start jede Woche 2021-2026), Eval max. 120 Tage, danach 180 Tage Funded. Regeln: +3.000 $ Ziel, 2.000 $ EOD-Verlustgrenze,
+Konsistenz 30 % (MFFU) / 50 % (Lucid), Auszahlung MFFU ab 2.100 $ Puffer, Lucid ohne Puffer (Annahme), 90 % Anteil.
+- Beste: Fib+Korb 30m, 250 $ je R: Lucid 57 % bestanden, 48 % mit Auszahlung, Ø 2.234 $ ausgezahlt je gestartetem Konto;
+  MFFU 50 % / 31 % / 1.397 $. Hoehere Trefferquote (Fibonacci-Ziel 1R) schneidet schlechter ab. Tages-Gewinn-/Verluststopps ohne Wirkung.
+- Nur Fibonacci (ohne Korb): deutlich schlechter (Lucid 400 $: 40 % bestanden, Ø 808 $).
