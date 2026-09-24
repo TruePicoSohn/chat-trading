@@ -1,0 +1,140 @@
+//@version=6
+// ============================================================================
+//  DONCHIAN NY-NACHMITTAG  (1-Stunden-Chart, Gold MGC und Nasdaq MNQ)
+//
+//  LONG:  Kerze schließt über dem Hoch der letzten 20 Kerzen
+//         UND Schluss > EMA 50 > EMA 200 (Aufwärtstrend)
+//  SHORT: spiegelbildlich
+//  Nur Einstiege in Kerzen, die zwischen 12:00 und 17:00 New York beginnen
+//  (18:00-23:00 deutsche Zeit). Stop 2 ATR, Ziel 2 R, max. 48 Kerzen.
+//
+//  Backtest 5 Jahre, Minuten-Ausführung, mit Kosten:
+//   Gold:   199 Trades, 45 % Treffer, PF 1,44 (2021-23: 1,41 / 2023-26: 1,45)
+//   Nasdaq: 330 Trades, 42 % Treffer, PF 1,30 (2021-23: 1,42 / 2023-26: 1,24)
+//  TradingView kann leicht abweichen (andere Kontrakt-Verkettung).
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only",
+//  Nachricht exakt {{strategy.order.alert_message}}
+// ============================================================================
+strategy("Donchian NY-Nachmittag 1h", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.60,
+     slippage = 1, pyramiding = 0,
+     process_orders_on_close = true, use_bar_magnifier = false,
+     max_boxes_count = 500, max_labels_count = 500)
+
+// ============================================================ Strategie
+grpS = "Strategie (getestet – nur ändern, wenn du neu testest)"
+dcLen    = input.int(20,     "Donchian-Länge (Kerzen)",        minval = 2, group = grpS)
+emaF     = input.int(50,     "EMA schnell",                    minval = 1, group = grpS)
+emaL     = input.int(200,    "EMA langsam",                    minval = 1, group = grpS)
+stopATR  = input.float(2.0,  "Stop (x ATR)",   step = 0.25,    minval = 0.25, group = grpS)
+crv      = input.float(2.0,  "Ziel (x Risiko)", step = 0.5,    minval = 0.5, group = grpS)
+maxBars  = input.int(48,     "Max. Haltedauer (Kerzen)",       minval = 1, group = grpS)
+sess     = input.session("1200-1700", "Einstiegsfenster (New York)", group = grpS)
+erlaubeL = input.bool(true,  "Long erlauben",  group = grpS)
+erlaubeS = input.bool(true,  "Short erlauben", group = grpS)
+
+// ============================================================ Position
+grpP = "Position und Risiko"
+risikoZiel = input.float(400, "Risiko je Trade ($)", minval = 10, group = grpP,
+     tooltip = "Kontraktzahl = Risiko / (Stop-Abstand x Punktwert). MFFU 50K: 300-500 $ empfohlen (2.000 $ Drawdown).")
+maxKt      = input.int(30,    "Max. Kontrakte", minval = 1, group = grpP)
+
+// ============================================================ News-Schutz
+grpN = "News-Schutz (MFFU Funded: Tier-1-News verboten)"
+newsAn  = input.bool(false, "News-Schutz an", group = grpN)
+nfpAuto = input.bool(true,  "NFP automatisch (1. Freitag, 08:30 New York)", group = grpN)
+puffMin = input.int(3, "Abstand vor/nach Termin (Minuten)", minval = 1, group = grpN)
+AUS = timestamp("01 Jan 2000 00:00 +0000")
+n1 = input.time(AUS, "Termin 1 (CPI, FOMC ...)", group = grpN)
+n2 = input.time(AUS, "Termin 2", group = grpN)
+n3 = input.time(AUS, "Termin 3", group = grpN)
+nyZ = "America/New_York"
+puffMs = puffMin * 60000
+naechst = time_close
+nfpT = nfpAuto and dayofweek(naechst, nyZ) == dayofweek.friday and dayofmonth(naechst, nyZ) <= 7 ?
+     timestamp(nyZ, year(naechst, nyZ), month(naechst, nyZ), dayofmonth(naechst, nyZ), 8, 30) : AUS
+trifft(int t) => t > AUS and time_close + puffMs > t and time - puffMs < t
+newsJetzt = newsAn and (trifft(nfpT) or trifft(n1) or trifft(n2) or trifft(n3))
+
+// ============================================================ Webhook (TradersPost)
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol für den Broker (leer = aktueller Kontrakt, z. B. MGCZ2026)", group = grpW)
+zeichne  = input.bool(true, "TP/SL als Boxen einzeichnen", group = grpW)
+kontraktRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTeile = str.split(kontraktRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTeile, array.size(kTeile) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+// ============================================================ Indikatoren
+minutenTF = timeframe.in_seconds() / 60.0
+atrLen = math.max(14, math.round(1440.0 / minutenTF))
+atr  = ta.sma(ta.tr(true), atrLen)
+eF   = ta.ema(close, emaF)
+eL   = ta.ema(close, emaL)
+dcH  = ta.highest(high, dcLen)[1]
+dcL  = ta.lowest(low, dcLen)[1]
+imFenster = not na(time(timeframe.period, sess, nyZ))
+
+longSig  = close > dcH and close > eF and eF > eL
+shortSig = close < dcL and close < eF and eF < eL
+
+risikoPkt = stopATR * atr
+risikoKt  = risikoPkt * syminfo.pointvalue
+qty = na(risikoKt) or risikoKt <= 0 ? 0 : math.min(maxKt, int(math.floor(risikoZiel / risikoKt)))
+
+flach = strategy.position_size == 0
+basis = flach and imFenster and not newsJetzt and qty >= 1 and not na(atr) and not na(eL)
+darfL = basis and erlaubeL and longSig
+darfS = basis and erlaubeS and shortSig
+
+var float stp = na
+var float zie = na
+if darfL
+    stp := close - risikoPkt
+    zie := close + crv * risikoPkt
+    strategy.entry("Long", strategy.long, qty = qty, alert_message = jsonEin(true, stp, zie, qty))
+    if zeichne
+        box.new(bar_index, zie, bar_index + 12, close, border_color = na, bgcolor = color.new(color.green, 80))
+        box.new(bar_index, close, bar_index + 12, stp, border_color = na, bgcolor = color.new(color.red, 80))
+else if darfS
+    stp := close + risikoPkt
+    zie := close - crv * risikoPkt
+    strategy.entry("Short", strategy.short, qty = qty, alert_message = jsonEin(false, stp, zie, qty))
+    if zeichne
+        box.new(bar_index, stp, bar_index + 12, close, border_color = na, bgcolor = color.new(color.red, 80))
+        box.new(bar_index, close, bar_index + 12, zie, border_color = na, bgcolor = color.new(color.green, 80))
+
+if strategy.position_size > 0
+    strategy.exit("L-Aus", "Long", stop = stp, limit = zie, alert_message = jsonAus())
+if strategy.position_size < 0
+    strategy.exit("S-Aus", "Short", stop = stp, limit = zie, alert_message = jsonAus())
+if strategy.position_size != 0 and bar_index - strategy.opentrades.entry_bar_index(0) >= maxBars
+    strategy.close_all(comment = "Zeit", alert_message = jsonAus())
+if newsJetzt and strategy.position_size != 0
+    strategy.close_all(comment = "News", alert_message = jsonAus())
+
+// ============================================================ Anzeige
+plot(dcH, "Donchian Hoch", color = color.new(color.teal, 40))
+plot(dcL, "Donchian Tief", color = color.new(color.teal, 40))
+plot(eF, "EMA 50",  color = color.new(color.blue, 0))
+plot(eL, "EMA 200", color = color.new(color.red, 0))
+bgcolor(imFenster ? color.new(color.yellow, 93) : na, title = "Einstiegsfenster")
+
+var table t = table.new(position.top_right, 2, 4, bgcolor = color.new(color.black, 20))
+table.cell(t, 0, 0, "Symbol",  text_color = color.white, text_size = size.small)
+table.cell(t, 1, 0, symB,      text_color = color.yellow, text_size = size.small)
+table.cell(t, 0, 1, "Fenster", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 1, imFenster ? "offen" : "zu", text_color = imFenster ? color.lime : color.gray, text_size = size.small)
+table.cell(t, 0, 2, "Nächster Trade", text_color = color.white, text_size = size.small)
+table.cell(t, 1, 2, str.tostring(qty) + " Kt, Risiko " + str.tostring(qty * nz(risikoKt), "#,##0") + " $", text_color = color.white, text_size = size.small)
+table.cell(t, 0, 3, "Trend",   text_color = color.white, text_size = size.small)
+table.cell(t, 1, 3, close > eF and eF > eL ? "auf" : close < eF and eF < eL ? "ab" : "neutral", text_color = color.white, text_size = size.small)
