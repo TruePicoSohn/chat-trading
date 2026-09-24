@@ -34,6 +34,9 @@ crv      = input.float(3.0, "Ziel (x Risiko)",                step = 0.5, group 
 maxBars  = input.int(60,    "Max. Haltedauer (Kerzen)",       minval = 1, group = grpS)
 erlaubeL = input.bool(true, "Long erlauben",  group = grpS)
 erlaubeS = input.bool(true, "Short erlauben", group = grpS)
+laufen   = input.bool(false, "Gewinner nach Zeitlimit weiterlaufen lassen", group = grpS,
+     tooltip = "Aus = nach der max. Haltedauer immer raus (getestet). An = liegt der Trade dann mindestens x Risiko im Gewinn, läuft er weiter bis TP oder SL.")
+minR     = input.float(1.0, "… wenn im Gewinn von mind. (x Risiko)", minval = 0, step = 0.25, group = grpS)
 
 // ============================================================ Position
 grpP = "Position und Risiko"
@@ -294,7 +297,11 @@ if strategy.position_size < 0 or darfS
 
 if strategy.opentrades > 0
     if bar_index - strategy.opentrades.entry_bar_index(0) >= maxBars
-        strategy.close_all(comment = "Zeit", alert_message = jsonAus())
+        einP    = strategy.position_avg_price
+        risiko  = math.abs(einP - stp)
+        gewinnR = risiko > 0 ? (strategy.position_size > 0 ? close - einP : einP - close) / risiko : 0.0
+        if not (laufen and gewinnR >= minR)
+            strategy.close_all(comment = "Zeit", alert_message = jsonAus())
 
 // ============================================================ Anzeige
 plot(e9,  "EMA 9",  color = color.new(color.teal, 30))

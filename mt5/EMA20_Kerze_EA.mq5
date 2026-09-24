@@ -24,6 +24,8 @@ input double InpCRV      = 3.0;   // Ziel (x Risiko)
 input int    InpMaxBars  = 60;    // Max. Haltedauer (Kerzen)
 input bool   InpLong     = true;  // Long erlauben
 input bool   InpShort    = true;  // Short erlauben
+input bool   InpLaufen   = false; // Gewinner nach Zeitlimit weiterlaufen lassen (bis TP/SL)
+input double InpMinR     = 1.0;   // ... wenn im Gewinn von mind. x Risiko
 
 input group "Positionsgroesse"
 input double InpLots        = 0.10; // Feste Lotgroesse (Gold: 0.10 Lot = 10 oz = 1 MGC)
@@ -115,7 +117,7 @@ double BerechneATR()
 //+------------------------------------------------------------------+
 //| Offene Position dieses EAs auf diesem Symbol suchen               |
 //+------------------------------------------------------------------+
-bool FindePosition(ulong &ticket, datetime &eroeffnet)
+bool FindePosition(ulong &ticket, datetime &eroeffnet, bool &istLong, double &einstieg, double &stop)
 {
    for(int i = PositionsTotal() - 1; i >= 0; i--)
    {
@@ -128,6 +130,9 @@ bool FindePosition(ulong &ticket, datetime &eroeffnet)
          continue;
       ticket    = t;
       eroeffnet = (datetime)PositionGetInteger(POSITION_TIME);
+      istLong   = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY;
+      einstieg  = PositionGetDouble(POSITION_PRICE_OPEN);
+      stop      = PositionGetDouble(POSITION_SL);
       return true;
    }
    return false;
@@ -194,12 +199,23 @@ void OnTick()
    // ------------------------------------------------ offene Position
    ulong    ticket;
    datetime eroeffnet;
-   if(FindePosition(ticket, eroeffnet))
+   bool     istLong;
+   double   einstieg, stop;
+   if(FindePosition(ticket, eroeffnet, istLong, einstieg, stop))
    {
       // Kerzen seit dem Signal. Der Einstieg liegt in der Kerze nach dem Signal,
       // daher ergibt iBarShift genau die Zahl der Kerzen wie bar_index-Differenz in Pine.
       int gehalten = iBarShift(_Symbol, PERIOD_CURRENT, eroeffnet, false);
-      if(gehalten >= InpMaxBars)
+
+      // Gewinn in Vielfachen des Risikos, gemessen am Schluss der letzten Kerze
+      double risiko   = MathAbs(einstieg - stop);
+      double kurs     = iClose(_Symbol, PERIOD_CURRENT, 1);
+      double gewinnR  = risiko > 0.0 ? (istLong ? kurs - einstieg : einstieg - kurs) / risiko : 0.0;
+      bool   weiter   = InpLaufen && gewinnR >= InpMinR;
+
+      if(gehalten >= InpMaxBars && weiter)
+         letzteMeldung = StringFormat("Zeitlimit erreicht, im Gewinn (%.2f R) -> laeuft weiter bis TP/SL", gewinnR);
+      else if(gehalten >= InpMaxBars)
       {
          if(!trade.PositionClose(ticket) || trade.ResultRetcode() != TRADE_RETCODE_DONE)
          {
