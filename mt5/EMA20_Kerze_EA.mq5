@@ -18,7 +18,7 @@
 #include <Trade/Trade.mqh>
 
 input group "Strategie (wie in TradingView getestet)"
-input double InpMinATR   = 1.8;   // Mindestgroesse der Kerze (x ATR)
+input double InpMinATR   = 1.6;   // Mindestgroesse der Kerze (x ATR)
 input double InpStopATR  = 3.0;   // Stop (x ATR)
 input double InpCRV      = 3.0;   // Ziel (x Risiko)
 input int    InpMaxBars  = 60;    // Max. Haltedauer (Kerzen)
