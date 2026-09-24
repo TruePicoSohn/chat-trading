@@ -21,3 +21,4 @@ r11: Prop-Sim mit erweiterten Crabel-Varianten
 r11: Erweiterungen (breitere Enge-Def., 2. Tag) verbessern Prop NICHT (beste: 91%/9%/2.824$ bei 750 Lucid; mit 2. Tag schlechter). -> Original (NR7|Inside) bleibt.
 Naechste Ideen (niedrige Prio): Korb-Stop 2 ATR/Vola-Filter; Crabel auf weiteren Rohstoffen (Daten noetig, kostet -> nur mit Freigabe)
 r12/r13: enger Vortag hilft auch Fib (1.25->1.66) und ORB (1.60->2.22), Korb eher an weiten Tagen. Paket Crabel G+O + ORB eng + Fib eng, 500$ Lucid: 97% bestanden, 3% geplatzt, 96% Auszahlung, 5.233$/Konto; MFFU 87/3/85%/3.054$.
+r14: Paket mit nur 1 Gold-Position gleichzeitig (Crabel>ORB>Fib): 221 Gold-Trades PF 1.89; Lucid 500$: 95%/5%/91%/4.039$, 750$: 91%/9%/89%/5.336$. Bestaetigt.

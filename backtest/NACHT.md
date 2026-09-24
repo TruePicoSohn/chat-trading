@@ -84,3 +84,15 @@ der Filter "enger Vortag" wurde nach Sichtung der Ergebnisse gewaehlt; Lucid-Aus
 1. **Kandidat Nr. 1 fuer Prop:** Paket "enger Vortag" mit 500 $ Risiko je Trade bei Lucid (Backtest: 97 % bestanden, 3 % geplatzt).
 2. Einfachere Alternative: nur Crabel Gold + Oel (3,5 Trades/Monat, WR 61 %, 90 % bestanden).
 3. Vor Pine/EA: auf dein GO warten; dann als ein Skript mit "immer nur 1 Trade je Markt" bauen und das Paket mit dieser Regel nachtesten.
+
+## Runde 14 - Paket realistisch mit nur 1 Gold-Position gleichzeitig (r14.py)
+Gold-Teile nacheinander (Vorrang Crabel > COMEX eng > Fibonacci eng), Oel parallel: 221 Gold-Trades, PF 1,89, ~5,5 Trades/Monat, WR 57 %.
+
+| Risiko je Trade | Firma | bestanden | geplatzt | mit Auszahlung | Ø ausgezahlt/Konto |
+|---|---|---|---|---|---|
+| 500 $ | Lucid | **95 %** | **5 %** | 91 % | 4.039 $ |
+| 750 $ | Lucid | 91 % | 9 % | 89 % | **5.336 $** |
+| 500 $ | MFFU | 87 % | 5 % | 80 % | 1.991 $ |
+| 750 $ | MFFU | 81 % | 9 % | 81 % | 3.353 $ |
+
+Die Empfehlung bleibt: Paket "enger Vortag" bei Lucid, 500-750 $ Risiko-Obergrenze je Trade, max. 10 Kontrakte.
