@@ -1,0 +1,264 @@
+//@version=6
+strategy("MNQ Scalp — 90% Win Rate Anspruch | PropFirm 50k", overlay=true,
+     initial_capital=50000, currency=currency.USD,
+     default_qty_type=strategy.fixed, default_qty_value=1,
+     commission_type=strategy.commission.cash_per_contract, commission_value=0.85,
+     slippage=1, pyramiding=0,
+     process_orders_on_close=true, use_bar_magnifier=false)
+
+// =============================================================================
+// INPUTS – High-Win-Rate Optimierung
+// =============================================================================
+grpTrade = "Scalp Parameter"
+stopTicks    = input.int(2, "Stop (Ticks MNQ) – sehr tight für hohe WR", minval=1, maxval=5, group=grpTrade)
+takeTicks    = input.int(4, "Take-Profit (Ticks MNQ) – 1:2 RR bei 2-Tick Stop", minval=1, maxval=10, group=grpTrade)
+partialTicks = input.int(2, "Partieller Ausgang nach 1R (Ticks)", minval=0, maxval=10, group=grpTrade)
+usePartial   = input.bool(true, "Teilausgang nach 1R?", group=grpTrade)
+maxContracts = input.int(2, "Max Contracts", minval=1, maxval=4, group=grpTrade)
+
+grpZscore = "Z-Score Entry (Mean-Reversion bei extremer VWAP-Abweichung)"
+zScoreEntry    = input.float(2.5, "Minimum Z-Score für Entry (2.5 = 2.5σ-Abweichung)", step=0.1, group=grpZscore)
+zScoreConfirm  = input.bool(true, "Bestätigung: Preis muss sich zum VWAP bewegen (nächste Kerze)", group=grpZscore)
+maxZscore      = input.float(5.0, "Max Z-Score (Entry bei über 5σ unterbleiben)", step=0.1, group=grpZscore)
+
+grpSession = "Session-Filter"
+useSession  = input.bool(true, "Nur NY Open (9:30-11:30 ET)?", group=grpSession)
+sessStartET  = input.float(9.5, "Start (ET Stunden, 9.5 = 9:30)", group=grpSession)
+sessEndET    = input.float(11.5, "Ende (ET Stunden, 11.5 = 11:30)", group=grpSession)
+
+grpProp = "PropFirm 50k"
+dailyLossUSD   = input.float(1200, "Tageslimit ($)", group=grpProp)
+eodDDUSD       = input.float(2000, "EOD Max DD ($)", group=grpProp)
+payoutMinUSD   = input.float(150,  "Payout-Min pro Tag ($)", group=grpProp)
+payoutDays     = input.int(5,      "Payout-Tage", group=grpProp)
+fundMinUSD     = input.float(3000, "Funded-Gewinn ($)", group=grpProp)
+fundDays       = input.int(2,      "Funded-Tage", group=grpProp)
+useAdaptive    = input.bool(true, "Adaptives Risiko?", group=grpProp)
+riskNearPct    = input.float(0.7, "Gefahrenschwelle", step=0.05, group=grpProp)
+
+// =============================================================================
+// INDIKATOREN
+// =============================================================================
+vwap = ta.vwap(hlc3)
+ema9 = ta.ema(close, 9)
+ema20 = ta.ema(close, 20)
+atr = ta.atr(14)
+
+// Z-Score der Abweichung vom VWAP berechnen
+// Z = (Close - VWAP) / Stdev(Close - VWAP, lookback)
+devFromVwap = close - vwap
+lookback = 50  // Period für Stdev-Berechnung
+stdevDev = ta.stdev(devFromVwap, lookback)
+zScore = devFromVwap / (stdevDev != 0 ? stdevDev : na)
+
+// =============================================================================
+// SESSION-FILTER
+// =============================================================================
+utcHour = hour(time, "UTC") + minute(time, "UTC") / 60.0
+etHour = utcHour + 5.0
+inSession = not useSession or (etHour >= sessStartET and etHour < sessEndET)
+
+// =============================================================================
+// SIGNALE – Mean-Reversion bei extremer VWAP-Abweichung
+// =============================================================================
+// Long: Preis ist VERY weit unter VWAP (Z < -2.5), und beginnt Rückkehr
+zLongExtrem  = zScore < -zScoreEntry and zScore > -maxZscore   // Extreme Abweichung unter VWAP
+zLongConfirm = zScoreConfirm and devFromVwap > devFromVwap[1]   // Preis bewegt sich zum VWAP (Rückkehr beginnt)
+
+// Short: Preis ist VERY weit über VWAP (Z > 2.5), und beginnt Rückkehr
+zShortExtrem  = zScore > zScoreEntry and zScore < maxZscore    // Extreme Abweichung über VWAP
+zShortConfirm = zScoreConfirm and devFromVwap < devFromVwap[1]   // Preis bewegt sich zum VWAP
+
+longSig  = inSession and zLongExtrem and (not zScoreConfirm or zLongConfirm)
+shortSig = inSession and zShortExtrem and (not zScoreConfirm or zShortConfirm)
+
+// =============================================================================
+// PROPFIRM-ZUSTAND
+// =============================================================================
+var int     dayCount         = 0
+var float   dayEquityStart   = 0.0
+var float   dayHighEquity    = 0.0
+var float   dailyPL          = 0.0
+var float   cumProfit        = 0.0
+var int     payDaysCount     = 0
+var int     fundDaysCount    = 0
+var bool    isFunded         = false
+var bool    dailyStopActive  = false
+var float   dailyMaxLoss     = 0.0
+var float   sumWinDays       = 0.0
+var float   maxWinDay        = 0.0
+var float   lastDayPL        = 0.0
+var int     lastDayHasTrade  = 0
+
+int today = int(time / 86400000)
+if today != dayCount
+    if dayCount > 0
+        if lastDayHasTrade == 1 and lastDayPL >= payoutMinUSD
+            payDaysCount += 1
+        if lastDayHasTrade == 1 and lastDayPL > 0
+            fundDaysCount += 1
+        if lastDayHasTrade == 1 and lastDayPL > 0
+            sumWinDays := sumWinDays + lastDayPL
+            if lastDayPL > maxWinDay
+                maxWinDay := lastDayPL
+        if cumProfit >= fundMinUSD and fundDaysCount >= fundDays
+            isFunded := true
+    dayCount := today
+    dayHighEquity := strategy.equity
+    dayEquityStart := strategy.equity
+    dailyPL := 0.0
+    dailyMaxLoss := 0.0
+    dailyStopActive := false
+    lastDayPL := 0.0
+    lastDayHasTrade := 0
+
+dailyPL := strategy.equity - dayEquityStart
+cumProfit := strategy.equity - 50000
+dayHighEquity := math.max(dayHighEquity, strategy.equity)
+dailyMaxLoss := math.max(dailyMaxLoss, -dailyPL)
+lastDayPL := dailyPL
+
+dailyStopHit = dailyPL <= -dailyLossUSD
+if dailyStopHit
+    dailyStopActive := true
+
+eodDDValue = dayHighEquity - strategy.equity
+eodStopHit = eodDDValue >= eodDDUSD
+
+int tradesQty = maxContracts
+if useAdaptive and dailyMaxLoss >= riskNearPct * dailyLossUSD
+    float pct = dailyMaxLoss / dailyLossUSD
+    if pct >= 0.85
+        tradesQty := 1
+    else if pct >= 0.70
+        tradesQty := 2
+
+bool entryOK = not dailyStopActive and not eodStopHit and inSession and tradesQty > 0
+
+// =============================================================================
+// ORDERLOGIK
+// =============================================================================
+flach = strategy.position_size == 0
+stopPx = stopTicks * syminfo.mintick
+takePx = takeTicks * syminfo.mintick
+partialPx = partialTicks * syminfo.mintick
+
+// Entry: direkt, aber mit entryOK (Schutzfunktionen)
+if flach and longSig and entryOK
+    strategy.entry("Long", strategy.long, qty=tradesQty)
+if flach and shortSig and entryOK
+    strategy.entry("Short", strategy.short, qty=tradesQty)
+
+// Ausstieg: Stop + Take + Optional Partial
+if strategy.position_size > 0
+    if usePartial and partialTicks > 0
+        strategy.exit("Long-Partial", "Long",
+                      stop=close - stopPx,
+                      limit=close + partialPx,
+                      qty_percent=50)
+        strategy.exit("Long-Remainder", "Long",
+                      stop=close - stopPx,
+                      limit=close + takePx)
+    else
+        strategy.exit("Long-Exit", "Long",
+                      stop=close - stopPx,
+                      limit=close + takePx)
+
+if strategy.position_size < 0
+    if usePartial and partialTicks > 0
+        strategy.exit("Short-Partial", "Short",
+                      stop=close + stopPx,
+                      limit=close - partialPx,
+                      qty_percent=50)
+        strategy.exit("Short-Remainder", "Short",
+                      stop=close + stopPx,
+                      limit=close - takePx)
+    else
+        strategy.exit("Short-Exit", "Short",
+                      stop=close + stopPx,
+                      limit=close - takePx)
+
+// =============================================================================
+// PLOTS
+// =============================================================================
+plot(vwap, "VWAP", color=color.blue, linewidth=2)
+plot(ema9, "EMA9", color=color.teal, linewidth=1)
+plot(ema20, "EMA20", color=color.orange, linewidth=1)
+
+// Z-Score-Bänder: ±2.5σ als Entry-Grenzen plotten (für Visualisierung)
+stdevDev_val = ta.stdev(devFromVwap, lookback)
+upperBand = vwap + zScoreEntry * stdevDev_val
+lowerBand = vwap - zScoreEntry * stdevDev_val
+plot(upperBand, "Z-score +2.5σ Band", color=color.red, linewidth=1, style=plot.style_circles)
+plot(lowerBand, "Z-score -2.5σ Band", color=color.green, linewidth=1, style=plot.style_circles)
+
+plotshape(longSig and entryOK, "Long-Signal", shape.triangleup, location.belowbar, color.green, size=size.small)
+plotshape(shortSig and entryOK, "Short-Signal", shape.triangledown, location.abovebar, color.red, size=size.small)
+plot(strategy.equity, "Equity", color=color.orange, linewidth=2, display=display.data_window)
+
+// =============================================================================
+// DASHBOARD
+// =============================================================================
+var table d = table.new(position.top_right, 2, 9,
+                         bgcolor=color.new(color.black, 80),
+                         border_width=1, border_color=color.gray)
+
+table.cell(d, 0, 0, "METRIC", text_color=color.yellow, text_size=size.small)
+table.cell(d, 1, 0, "WERT", text_color=color.yellow, text_size=size.small)
+
+table.cell(d, 0, 1, "Equity", text_color=color.white, text_size=size.small)
+table.cell(d, 1, 1, str.tostring(strategy.equity, "#.##"),
+           text_color=strategy.equity >= 50000 ? color.green : color.red, text_size=size.small)
+
+table.cell(d, 0, 2, "Daily PnL ($)", text_color=color.white, text_size=size.small)
+table.cell(d, 1, 2, str.tostring(dailyPL, "#.#"),
+           text_color=dailyPL >= 0 ? color.green : color.red, text_size=size.small)
+
+table.cell(d, 0, 3, "Tageslimit ($1200)", text_color=color.white, text_size=size.small)
+table.cell(d, 1, 3, dailyStopActive ? "VERLETZT" : "OK",
+           text_color=dailyStopActive ? color.red : color.green, text_size=size.small)
+
+table.cell(d, 0, 4, "EOD DD ($2000)", text_color=color.white, text_size=size.small)
+table.cell(d, 1, 4, eodStopHit ? "VERLETZT" : "OK",
+           text_color=eodStopHit ? color.red : color.green, text_size=size.small)
+
+float consistencyMetric = sumWinDays > 0 ? maxWinDay / sumWinDays : 0.0
+table.cell(d, 0, 5, "Konsistenz (≤50%)", text_color=color.white, text_size=size.small)
+table.cell(d, 1, 5, str.tostring(consistencyMetric, "#.0%") + " " +
+           (consistencyMetric <= 0.5 ? "OK" : "FAIL"),
+           text_color=consistencyMetric <= 0.5 ? color.green : color.red, text_size=size.small)
+
+table.cell(d, 0, 6, "Payout (" + str.tostring(payoutMinUSD, "#") + "$ x " +
+           str.tostring(payoutDays, "#") + "d)", text_color=color.white, text_size=size.small)
+table.cell(d, 1, 6, payDaysCount >= payoutDays ? "READY" :
+           str.tostring(payDaysCount, "#") + "/" + str.tostring(payoutDays, "#"),
+           text_color=payDaysCount >= payoutDays ? color.green : color.orange, text_size=size.small)
+
+table.cell(d, 0, 7, "Funded ($" + str.tostring(fundMinUSD, "#") + " / " +
+           str.tostring(fundDays, "#") + "d)", text_color=color.white, text_size=size.small)
+table.cell(d, 1, 7, isFunded ? "FUNDED" : "Noch nicht",
+           text_color=isFunded ? color.green : color.orange, text_size=size.small)
+
+table.cell(d, 0, 8, "Adaptive Risk", text_color=color.white, text_size=size.small)
+table.cell(d, 1, 8, tradesQty == maxContracts ? "Normal (" + str.tostring(tradesQty, "#") + "C)" :
+           "Reduziert (" + str.tostring(tradesQty, "#") + "C)",
+           text_color=tradesQty == maxContracts ? color.green : color.orange, text_size=size.small)
+
+// ATR / Stop Info
+var table a = table.new(position.top_left, 2, 3, bgcolor=color.new(color.black, 80))
+table.cell(a, 0, 0, "ATR (14)", text_color=color.white)
+table.cell(a, 1, 0, str.tostring(atr, "#.#"), text_color=color.white)
+table.cell(a, 0, 1, "Stop ($)", text_color=color.white)
+table.cell(a, 1, 1, str.tostring(stopPx, "#.#"), text_color=color.white)
+table.cell(a, 0, 2, "Take ($)", text_color=color.white)
+table.cell(a, 1, 2, str.tostring(takePx, "#.#"), text_color=color.white)
+
+// Z-Score Info (für Diagnose)
+var table z = table.new(position.bottom_left, 2, 3, bgcolor=color.new(color.black, 80))
+table.cell(z, 0, 0, "Z-Score (aktuell)", text_color=color.white)
+table.cell(z, 1, 0, str.tostring(zScore, "#.##"), text_color=zScore > 0 ? color.red : color.green, text_size=size.small)
+table.cell(z, 0, 1, "Z-Score Entry (Min)", text_color=color.white)
+table.cell(z, 1, 1, str.tostring(zScoreEntry, "#.##"), text_color=color.white, text_size=size.small)
+table.cell(z, 0, 2, "Position", text_color=color.white)
+table.cell(z, 1, 2, strategy.position_size != 0 ? (strategy.position_size > 0 ? "LONG" : "SHORT") : "FLAT",
+           text_color=strategy.position_size != 0 ? color.orange : color.gray, text_size=size.small)
