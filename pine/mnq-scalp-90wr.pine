@@ -54,8 +54,8 @@ zScore = devFromVwap / (stdevDev != 0 ? stdevDev : na)
 // =============================================================================
 // SESSION-FILTER
 // =============================================================================
-utcHour = hour(time, "UTC") + minute(time, "UTC") / 60.0
-etHour = utcHour + 5.0
+// Uhrzeit direkt in New York (berücksichtigt Sommer-/Winterzeit)
+etHour = hour(time, "America/New_York") + minute(time, "America/New_York") / 60.0
 inSession = not useSession or (etHour >= sessStartET and etHour < sessEndET)
 
 // =============================================================================
@@ -89,10 +89,15 @@ var float   sumWinDays       = 0.0
 var float   maxWinDay        = 0.0
 var float   lastDayPL        = 0.0
 var int     lastDayHasTrade  = 0
+var float   eodHighEquity    = strategy.initial_capital   // höchster Tagesschluss
+var int     closedAtDayStart = 0
 
-int today = int(time / 86400000)
+// Handelstag wie beim Broker (Session-Beginn), nicht UTC-Mitternacht
+int today = int(time("D") / 86400000)
 if today != dayCount
     if dayCount > 0
+        // Tagesschluss des Vortags für den EOD-Drawdown merken
+        eodHighEquity := math.max(eodHighEquity, strategy.equity[1])
         if lastDayHasTrade == 1 and lastDayPL >= payoutMinUSD
             payDaysCount += 1
         if lastDayHasTrade == 1 and lastDayPL > 0
@@ -111,9 +116,14 @@ if today != dayCount
     dailyStopActive := false
     lastDayPL := 0.0
     lastDayHasTrade := 0
+    closedAtDayStart := strategy.closedtrades
+
+// Tag zählt als Handelstag, sobald heute ein Trade offen war oder geschlossen wurde
+if strategy.position_size != 0 or strategy.closedtrades > closedAtDayStart
+    lastDayHasTrade := 1
 
 dailyPL := strategy.equity - dayEquityStart
-cumProfit := strategy.equity - 50000
+cumProfit := strategy.equity - strategy.initial_capital
 dayHighEquity := math.max(dayHighEquity, strategy.equity)
 dailyMaxLoss := math.max(dailyMaxLoss, -dailyPL)
 lastDayPL := dailyPL
@@ -122,7 +132,8 @@ dailyStopHit = dailyPL <= -dailyLossUSD
 if dailyStopHit
     dailyStopActive := true
 
-eodDDValue = dayHighEquity - strategy.equity
+// EOD-Drawdown: Abstand zum höchsten Tagesschluss (nicht nur zum Tageshoch von heute)
+eodDDValue = eodHighEquity - strategy.equity
 eodStopHit = eodDDValue >= eodDDUSD
 
 int tradesQty = maxContracts
@@ -144,39 +155,46 @@ takePx = takeTicks * syminfo.mintick
 partialPx = partialTicks * syminfo.mintick
 
 // Entry: direkt, aber mit entryOK (Schutzfunktionen)
-if flach and longSig and entryOK
+longNeu  = flach and longSig and entryOK
+shortNeu = flach and shortSig and entryOK
+if longNeu
     strategy.entry("Long", strategy.long, qty=tradesQty)
-if flach and shortSig and entryOK
+if shortNeu
     strategy.entry("Short", strategy.short, qty=tradesQty)
 
-// Ausstieg: Stop + Take + Optional Partial
-if strategy.position_size > 0
+// Stop und Ziel werden vom EINSTIEGSPREIS aus gerechnet (nicht vom aktuellen Close,
+// sonst wandern sie jede Kerze mit). In der Einstiegskerze ist das der Close,
+// danach der tatsächliche Einstiegspreis der Position.
+basisPx = strategy.position_size != 0 ? strategy.position_avg_price : close
+
+// Ausstieg: Stop + Take + Optional Partial – schon in der Einstiegskerze setzen
+if strategy.position_size > 0 or longNeu
     if usePartial and partialTicks > 0
         strategy.exit("Long-Partial", "Long",
-                      stop=close - stopPx,
-                      limit=close + partialPx,
+                      stop=basisPx - stopPx,
+                      limit=basisPx + partialPx,
                       qty_percent=50)
         strategy.exit("Long-Remainder", "Long",
-                      stop=close - stopPx,
-                      limit=close + takePx)
+                      stop=basisPx - stopPx,
+                      limit=basisPx + takePx)
     else
         strategy.exit("Long-Exit", "Long",
-                      stop=close - stopPx,
-                      limit=close + takePx)
+                      stop=basisPx - stopPx,
+                      limit=basisPx + takePx)
 
-if strategy.position_size < 0
+if strategy.position_size < 0 or shortNeu
     if usePartial and partialTicks > 0
         strategy.exit("Short-Partial", "Short",
-                      stop=close + stopPx,
-                      limit=close - partialPx,
+                      stop=basisPx + stopPx,
+                      limit=basisPx - partialPx,
                       qty_percent=50)
         strategy.exit("Short-Remainder", "Short",
-                      stop=close + stopPx,
-                      limit=close - takePx)
+                      stop=basisPx + stopPx,
+                      limit=basisPx - takePx)
     else
         strategy.exit("Short-Exit", "Short",
-                      stop=close + stopPx,
-                      limit=close - takePx)
+                      stop=basisPx + stopPx,
+                      limit=basisPx - takePx)
 
 // =============================================================================
 // PLOTS
@@ -249,9 +267,10 @@ var table a = table.new(position.top_left, 2, 3, bgcolor=color.new(color.black, 
 table.cell(a, 0, 0, "ATR (14)", text_color=color.white)
 table.cell(a, 1, 0, str.tostring(atr, "#.#"), text_color=color.white)
 table.cell(a, 0, 1, "Stop ($)", text_color=color.white)
-table.cell(a, 1, 1, str.tostring(stopPx, "#.#"), text_color=color.white)
+// Preisabstand x Punktwert = Dollar je Kontrakt
+table.cell(a, 1, 1, str.tostring(stopPx * syminfo.pointvalue, "#.##"), text_color=color.white)
 table.cell(a, 0, 2, "Take ($)", text_color=color.white)
-table.cell(a, 1, 2, str.tostring(takePx, "#.#"), text_color=color.white)
+table.cell(a, 1, 2, str.tostring(takePx * syminfo.pointvalue, "#.##"), text_color=color.white)
 
 // Z-Score Info (für Diagnose)
 var table z = table.new(position.bottom_left, 2, 3, bgcolor=color.new(color.black, 80))
