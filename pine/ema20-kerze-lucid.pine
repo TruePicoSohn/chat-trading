@@ -32,6 +32,9 @@ crv      = input.float(3.0, "Ziel (x Risiko)",                step = 0.5, group 
 maxBars  = input.int(60,    "Max. Haltedauer (Kerzen)",       minval = 1, group = grpS)
 erlaubeL = input.bool(true, "Long erlauben",  group = grpS)
 erlaubeS = input.bool(true, "Short erlauben", group = grpS)
+beAn     = input.bool(false, "Stop auf Einstieg ziehen (Break-even)", group = grpS,
+     tooltip = "Hat der Kurs den eingestellten Anteil des Weges zum Ziel erreicht (0.5 = Mitte), wird der Stop auf den Einstiegspreis gezogen. Geprüft wird zum Kerzenschluss.")
+beAnteil = input.float(0.5, "… wenn Anteil des Weges zum Ziel erreicht", minval = 0.1, maxval = 0.95, step = 0.05, group = grpS)
 
 // ============================================================ Position
 grpP = "Position und Risiko"
@@ -155,16 +158,19 @@ basisOK = flach and zeitOK and risikoOK and darfHandeln and not na(atr)
 darfL = basisOK and longSig  and erlaubeL
 darfS = basisOK and shortSig and erlaubeS
 
-var float stp = na
-var float zie = na
+var float stp     = na
+var float zie     = na
+var bool  beAktiv = false
 
 if darfL
     stp := close - stopATR * atr
     zie := close + crv * (close - stp)
+    beAktiv := false
     strategy.entry("Long", strategy.long, qty = kontrakte)
 else if darfS
     stp := close + stopATR * atr
     zie := close - crv * (stp - close)
+    beAktiv := false
     strategy.entry("Short", strategy.short, qty = kontrakte)
 
 // ---------------------------------------------------------------- TP/SL zeichnen
@@ -195,6 +201,14 @@ else if zeichne and strategy.position_size != 0 and not na(tpBox)
     if not na(tpLab)
         label.set_x(tpLab, bar_index + 1)
         label.set_x(slLab, bar_index + 1)
+
+// Break-even: Stop auf den Einstieg, sobald der Anteil des Weges zum Ziel erreicht war
+if beAn and strategy.position_size != 0 and not beAktiv
+    einBE = strategy.position_avg_price
+    auslBE = einBE + (zie - einBE) * beAnteil
+    if strategy.position_size > 0 ? high >= auslBE : low <= auslBE
+        stp     := einBE
+        beAktiv := true
 
 if strategy.position_size > 0 or darfL
     strategy.exit("L-Ausstieg", "Long", stop = stp, limit = zie)

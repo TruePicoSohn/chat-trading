@@ -26,6 +26,8 @@ input bool   InpLong     = true;  // Long erlauben
 input bool   InpShort    = true;  // Short erlauben
 input bool   InpLaufen   = false; // Gewinner nach Zeitlimit weiterlaufen lassen (bis TP/SL)
 input double InpMinR     = 1.0;   // ... wenn im Gewinn von mind. x Risiko
+input bool   InpBE       = false; // Stop auf Einstieg ziehen (Break-even)
+input double InpBEAnteil = 0.5;   // ... wenn dieser Anteil des Weges zum Ziel erreicht ist (0.5 = Mitte)
 
 input group "Positionsgroesse"
 input double InpLots        = 0.10; // Feste Lotgroesse (Gold: 0.10 Lot = 10 oz = 1 MGC)
@@ -118,7 +120,7 @@ double BerechneATR()
 //+------------------------------------------------------------------+
 //| Offene Position dieses EAs auf diesem Symbol suchen               |
 //+------------------------------------------------------------------+
-bool FindePosition(ulong &ticket, datetime &eroeffnet, bool &istLong, double &einstieg, double &stop)
+bool FindePosition(ulong &ticket, datetime &eroeffnet, bool &istLong, double &einstieg, double &stop, double &ziel)
 {
    for(int i = PositionsTotal() - 1; i >= 0; i--)
    {
@@ -134,9 +136,44 @@ bool FindePosition(ulong &ticket, datetime &eroeffnet, bool &istLong, double &ei
       istLong   = PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY;
       einstieg  = PositionGetDouble(POSITION_PRICE_OPEN);
       stop      = PositionGetDouble(POSITION_SL);
+      ziel      = PositionGetDouble(POSITION_TP);
       return true;
    }
    return false;
+}
+
+//+------------------------------------------------------------------+
+//| Break-even: Stop auf den Einstieg ziehen, sobald der Kurs den     |
+//| eingestellten Anteil des Weges zum Ziel erreicht hat.             |
+//| Wird bei jedem Tick geprueft, nicht nur zum Kerzenschluss.        |
+//+------------------------------------------------------------------+
+void PruefeBreakeven(const ulong ticket, const bool istLong, const double einstieg,
+                     const double stop, const double ziel)
+{
+   if(ziel <= 0.0)
+      return;
+   // Stop steht schon auf dem Einstieg oder besser
+   if(istLong ? stop >= einstieg : (stop > 0.0 && stop <= einstieg))
+      return;
+
+   double ausloeser = einstieg + (ziel - einstieg) * InpBEAnteil;
+   double kurs      = istLong ? SymbolInfoDouble(_Symbol, SYMBOL_BID) : SymbolInfoDouble(_Symbol, SYMBOL_ASK);
+   if(istLong ? kurs < ausloeser : kurs > ausloeser)
+      return;
+
+   double neu = NormalizeDouble(einstieg, _Digits);
+   double mindestAbstand = SymbolInfoInteger(_Symbol, SYMBOL_TRADE_STOPS_LEVEL) * _Point;
+   if(MathAbs(kurs - neu) <= mindestAbstand)
+      return;
+
+   if(trade.PositionModify(ticket, neu, ziel) && trade.ResultRetcode() == TRADE_RETCODE_DONE)
+   {
+      letzteMeldung = "Stop auf Einstieg gezogen (Break-even) @ " + DoubleToString(neu, _Digits);
+      Print(letzteMeldung);
+      Anzeige();
+   }
+   else
+      Print("Break-even fehlgeschlagen: ", trade.ResultRetcodeDescription());
 }
 
 //+------------------------------------------------------------------+
@@ -212,23 +249,30 @@ void Anzeige()
 //+------------------------------------------------------------------+
 void OnTick()
 {
+   ulong    ticket;
+   datetime eroeffnet;
+   bool     istLong;
+   double   einstieg, stop, ziel;
+   bool     hatPosition = FindePosition(ticket, eroeffnet, istLong, einstieg, stop, ziel);
+
+   if(hatPosition && InpBE)
+      PruefeBreakeven(ticket, istLong, einstieg, stop, ziel);
+
    datetime kerze = iTime(_Symbol, PERIOD_CURRENT, 0);
    if(kerze == 0 || kerze == lastBar)
       return;
 
    // ------------------------------------------------ offene Position
-   ulong    ticket;
-   datetime eroeffnet;
-   bool     istLong;
-   double   einstieg, stop;
-   if(FindePosition(ticket, eroeffnet, istLong, einstieg, stop))
+   if(hatPosition)
    {
       // Kerzen seit dem Signal. Der Einstieg liegt in der Kerze nach dem Signal,
       // daher ergibt iBarShift genau die Zahl der Kerzen wie bar_index-Differenz in Pine.
       int gehalten = iBarShift(_Symbol, PERIOD_CURRENT, eroeffnet, false);
 
-      // Gewinn in Vielfachen des Risikos, gemessen am Schluss der letzten Kerze
-      double risiko   = MathAbs(einstieg - stop);
+      // Gewinn in Vielfachen des Risikos, gemessen am Schluss der letzten Kerze.
+      // Das Risiko wird aus dem Ziel zurueckgerechnet, weil der Stop nach
+      // Break-even auf dem Einstieg steht.
+      double risiko   = ziel > 0.0 ? MathAbs(ziel - einstieg) / InpCRV : MathAbs(einstieg - stop);
       double kurs     = iClose(_Symbol, PERIOD_CURRENT, 1);
       double gewinnR  = risiko > 0.0 ? (istLong ? kurs - einstieg : einstieg - kurs) / risiko : 0.0;
       bool   weiter   = InpLaufen && gewinnR >= InpMinR;

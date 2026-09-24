@@ -37,6 +37,9 @@ erlaubeS = input.bool(true, "Short erlauben", group = grpS)
 laufen   = input.bool(false, "Gewinner nach Zeitlimit weiterlaufen lassen", group = grpS,
      tooltip = "Aus = nach der max. Haltedauer immer raus (getestet). An = liegt der Trade dann mindestens x Risiko im Gewinn, läuft er weiter bis TP oder SL.")
 minR     = input.float(1.0, "… wenn im Gewinn von mind. (x Risiko)", minval = 0, step = 0.25, group = grpS)
+beAn     = input.bool(false, "Stop auf Einstieg ziehen (Break-even)", group = grpS,
+     tooltip = "Hat der Kurs den eingestellten Anteil des Weges zum Ziel erreicht (0.5 = Mitte), wird der Stop auf den Einstiegspreis gezogen. Geprüft wird zum Kerzenschluss.")
+beAnteil = input.float(0.5, "… wenn Anteil des Weges zum Ziel erreicht", minval = 0.1, maxval = 0.95, step = 0.05, group = grpS)
 
 // ============================================================ Position
 grpP = "Position und Risiko"
@@ -243,18 +246,24 @@ basisOK = flach and zeitOK and risikoOK and darfHandeln and not na(atr)
 darfL = basisOK and longSig  and erlaubeL
 darfS = basisOK and shortSig and erlaubeS
 
-var float stp = na
-var float zie = na
+var float stp     = na
+var float zie     = na
+var float risiko0 = na     // Stop-Abstand beim Einstieg (bleibt nach Break-even erhalten)
+var bool  beAktiv = false
 
 var string letzteNachricht = ""
 if darfL
     stp := close - stopATR * atr
     zie := close + crv * (close - stp)
+    risiko0 := stopATR * atr
+    beAktiv := false
     letzteNachricht := jsonEin(true, stp, zie)
     strategy.entry("Long", strategy.long, qty = kontrakte, alert_message = letzteNachricht)
 else if darfS
     stp := close + stopATR * atr
     zie := close - crv * (stp - close)
+    risiko0 := stopATR * atr
+    beAktiv := false
     letzteNachricht := jsonEin(false, stp, zie)
     strategy.entry("Short", strategy.short, qty = kontrakte, alert_message = letzteNachricht)
 if zeigeJSON and (darfL or darfS)
@@ -290,6 +299,14 @@ else if zeichne and strategy.position_size != 0 and not na(tpBox)
         label.set_x(tpLab, bar_index + 1)
         label.set_x(slLab, bar_index + 1)
 
+// Break-even: Stop auf den Einstieg, sobald der Anteil des Weges zum Ziel erreicht war
+if beAn and strategy.position_size != 0 and not beAktiv
+    einBE = strategy.position_avg_price
+    auslBE = einBE + (zie - einBE) * beAnteil
+    if strategy.position_size > 0 ? high >= auslBE : low <= auslBE
+        stp     := einBE
+        beAktiv := true
+
 if strategy.position_size > 0 or darfL
     strategy.exit("L-Ausstieg", "Long", stop = stp, limit = zie, alert_message = jsonAus())
 if strategy.position_size < 0 or darfS
@@ -298,7 +315,7 @@ if strategy.position_size < 0 or darfS
 if strategy.opentrades > 0
     if bar_index - strategy.opentrades.entry_bar_index(0) >= maxBars
         einP    = strategy.position_avg_price
-        risiko  = math.abs(einP - stp)
+        risiko  = risiko0
         gewinnR = risiko > 0 ? (strategy.position_size > 0 ? close - einP : einP - close) / risiko : 0.0
         if not (laufen and gewinnR >= minR)
             strategy.close_all(comment = "Zeit", alert_message = jsonAus())
