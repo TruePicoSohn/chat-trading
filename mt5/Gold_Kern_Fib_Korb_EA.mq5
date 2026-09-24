@@ -478,7 +478,8 @@ void Anzeige()
 {
    string pf = pDir == 0 ? "nein" : StringFormat("%s @ %.2f", pDir > 0 ? "Long" : "Short", pX);
    double lotWert = 0;
-   OrderCalcProfit(ORDER_TYPE_BUY, _Symbol, 0.1, 1000.0, 1000.0 - KORB_ATR * atr60, lotWert);
+   if(atr60 <= 0 || !OrderCalcProfit(ORDER_TYPE_BUY, _Symbol, 0.1, 1000.0, 1000.0 - KORB_ATR * atr60, lotWert))
+      lotWert = 0;
    Comment(StringFormat(
       "GOLD KERN+FIB+KORB   (New York %s)\n"
       "Netto %.0f/10 | Trend %.0f/5   [GC %.0f  MA %.0f  Donch %.0f  MACD %.0f  Abst.4h %.0f]\n"
