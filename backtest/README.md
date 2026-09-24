@@ -38,3 +38,11 @@ Die Pfade zeigen auf das Arbeitsverzeichnis der damaligen Sitzung und muessen an
 - Ausbruch mit Vorrang (schliesst Korb-Trade), Korb nur Long (Netto >= 5, Stop 3 ATR60):
   1.189 Trades, PF 1,25, +87,5 R, max. DD 14,1 R, jedes Jahr positiv (2021 +1 ... 2025 +36).
   Zum Vergleich nur Korb 5/5: PF 1,18, DD 18,2 R; nur Ausbruch: PF 1,62, DD 8,2 R.
+
+## Alle Gold-Strategien in einem Code, immer 1 Trade (alle.py, alle2.py)
+Einzeln: COMEX-Ausbruch PF 1,60 | News 10:00 1,62 | FOMC 1,65 (25 Trades) | Fibonacci 30m 1,25 | Vortag-Ausbruch 1,24 |
+Donchian NY 60m 1,22 | EMA20-Kerze 30m 1,16. Prioritaet nach IS-PF (bis 2023), hoehere Prioritaet schliesst niedrigere.
+- ALLE + Korb: +187 R, DD 31 R, PF 1,19, 2024 ~0.
+- Kern (COMEX + News 10:00 + FOMC): 205 Trades, PF 1,56 (IS 1,60 / OOS 1,54), DD 11,8 R, jedes Jahr +.
+- Kern + Fibonacci: 732 Trades, PF 1,34, +114 R, DD 16,5 R, jedes Jahr +.
+- Kern + Fibonacci + Korb: 1.897 Trades, PF 1,24, +154 R, DD 20,3 R, Rendite/DD 7,6, jedes Jahr +.
