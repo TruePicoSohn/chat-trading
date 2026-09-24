@@ -12,7 +12,8 @@
 //      Stop Reaktionsspanne, halten bis 16:10.
 //   4) Fibonacci 30m: Impuls (bestaetigtes Tief -> Hoch, mind. 2 ATR, gleicher Tag, Signal 08:00-12:00 NY),
 //      Limit bei 61,8 % Ruecksetzer, nur in Richtung des 4h-Trends (Schluss vs. EMA 50).
-//      Stop hinter 100 % (+3 Ticks), Ziel 2R. Gueltig bis Tagesschluss, ein neues Setup ersetzt das alte.
+//      Stop-Abstand = Limit bis 100 % (+3 Ticks), ab dem echten Einstiegspreis, Ziel 2R.
+//      Gueltig bis Tagesschluss, ein neues Setup ersetzt das alte.
 //   5) Trendkorb-Trade (Lueckenfueller): Netto-Signal (60m) >= 5 -> Long, Stop 3 ATR(60m),
 //      raus wenn das Signal unter 5 faellt. Nach einem Stop erst wieder, wenn sich das Signal aendert.
 //  Jeden Tag spaetestens 16:10 New York flat, bis 18:00 kein neuer Einstieg.
@@ -301,16 +302,22 @@ if fibAn and neuFib and curPrio != 4
         pX  := kX
         pSP := kSP
         pTP := kX + kandDir * FIB_CRV * math.abs(kX - kSP)
-if curPrio == 4
+fibGefuellt = str.startswith(curId, "Fib")
+if nZu > nz(nZu[1])
+    for i = nz(nZu[1]) to nZu - 1
+        if str.startswith(strategy.closedtrades.entry_id(i), "Fib")
+            fibGefuellt := true
+if fibGefuellt
     pDir := 0
 
 // ============================================================ Auftraege
-var float planSL = na
-var float planTP = na
-var float fibSL  = na
-var float fibTP  = na
-planSLalt = planSL          // Werte des Trades, der in DIESER Kerze eroeffnet wurde (fuers Zeichnen)
-planTPalt = planTP
+// Stop/Ziel sind ABSTAENDE ab dem tatsaechlichen Einstiegspreis (wie im Backtest)
+var float planAbs  = na
+var float planZiel = na
+var float fibAbs   = na
+var float fibZiel  = na
+planAbsAlt  = planAbs       // Werte des Trades, der in DIESER Kerze eroeffnet wurde (fuers Zeichnen)
+planZielAlt = planZiel
 marktEin = false
 korbEin  = false
 korbNeuQ = 0
@@ -334,13 +341,13 @@ else
             if pos != 0
                 strategy.close_all(comment = "Vorrang", alert_message = jsonAus())
             nm = (mPrio == 1 ? "COMEX" : mPrio == 2 ? "News" : "FOMC") + (mDir > 0 ? " L" : " S")
-            planSL := close - mDir * mAbs
-            planTP := mPrio == 1 ? close + mDir * ORB_CRV * mAbs : na
+            planAbs  := mAbs
+            planZiel := mPrio == 1 ? ORB_CRV * mAbs : na
             strategy.order(nm, mDir > 0 ? strategy.long : strategy.short, qty = q, alert_message = jsonTrade(mDir > 0, q))
             if mPrio == 1
-                strategy.exit("x" + nm, from_entry = nm, stop = planSL, limit = planTP, alert_message = jsonTrade(mDir < 0, q))
+                strategy.exit("x" + nm, from_entry = nm, loss = mAbs / tick, profit = ORB_CRV * mAbs / tick, alert_message = jsonTrade(mDir < 0, q))
             else
-                strategy.exit("x" + nm, from_entry = nm, stop = planSL, alert_message = jsonTrade(mDir < 0, q))
+                strategy.exit("x" + nm, from_entry = nm, loss = mAbs / tick, alert_message = jsonTrade(mDir < 0, q))
             marktEin := true
     if not marktEin
         // Korb: raus bei Signalwechsel, rein wenn flat
@@ -352,10 +359,10 @@ else
             q  = menge(ab)
             if q > 0
                 nm = korbWunsch > 0 ? "Korb L" : "Korb S"
-                planSL := close - korbWunsch * ab
-                planTP := na
+                planAbs  := ab
+                planZiel := na
                 strategy.order(nm, korbWunsch > 0 ? strategy.long : strategy.short, qty = q, alert_message = jsonTrade(korbWunsch > 0, q))
-                strategy.exit("xKorb", from_entry = nm, stop = planSL, alert_message = jsonTrade(korbWunsch < 0, q))
+                strategy.exit("xKorb", from_entry = nm, loss = ab / tick, alert_message = jsonTrade(korbWunsch < 0, q))
                 korbEin := true
                 korbNeuQ := q
                 korbNeuD := korbWunsch
@@ -364,14 +371,15 @@ else
         korbD = korbEin ? korbNeuD : curDir
         blockiert = curPrio <= 4 and not korbZu
         if pDir != 0 and not blockiert
-            q = menge(math.abs(pX - pSP))
+            fAbs = math.abs(pX - pSP)
+            q = menge(fAbs)
             if q > 0
                 nm = pDir > 0 ? "Fib L" : "Fib S"
                 strategy.cancel(pDir > 0 ? "Fib S" : "Fib L")
                 strategy.order(nm, pDir > 0 ? strategy.long : strategy.short, qty = q, limit = pX, alert_message = jsonTrade(pDir > 0, q))
-                strategy.exit("xFib", from_entry = nm, stop = pSP, limit = pTP, alert_message = jsonTrade(pDir < 0, q))
-                fibSL := pSP
-                fibTP := pTP
+                strategy.exit("xFib", from_entry = nm, loss = fAbs / tick, profit = FIB_CRV * fAbs / tick, alert_message = jsonTrade(pDir < 0, q))
+                fibAbs  := fAbs
+                fibZiel := FIB_CRV * fAbs
                 // laufenden Korb-Trade am selben Preis schliessen (Fibonacci hat Vorrang)
                 if korbQ > 0
                     unter = pX < close
@@ -427,8 +435,10 @@ if zeichne
     if neuerTrade
         typ  = prioVon(curId)
         ein  = strategy.opentrades.entry_price(nOffen - 1)
-        sl   = typ == 4 ? fibSL : planSLalt
-        tp   = typ == 4 ? fibTP : planTPalt
+        dr   = pos > 0 ? 1 : -1
+        sl   = ein - dr * (typ == 4 ? fibAbs : planAbsAlt)
+        tzA  = typ == 4 ? fibZiel : planZielAlt
+        tp   = na(tzA) ? na : ein + dr * tzA
         q    = int(math.abs(pos))
         name = typ == 1 ? "COMEX" : typ == 2 ? "News" : typ == 3 ? "FOMC" : typ == 4 ? "Fibonacci" : "Korb"
         slBox := box.new(bar_index, math.max(ein, sl), bar_index + 1, math.min(ein, sl), border_color = color.new(color.red, 30), bgcolor = color.new(color.red, 85))
