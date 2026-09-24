@@ -30,6 +30,7 @@ input double InpMinR     = 1.0;   // ... wenn im Gewinn von mind. x Risiko
 input group "Positionsgroesse"
 input double InpLots        = 0.10; // Feste Lotgroesse (Gold: 0.10 Lot = 10 oz = 1 MGC)
 input double InpRiskPercent = 0.0;  // Risiko je Trade in % vom Konto (0 = feste Lots)
+input double InpMaxRiskUSD  = 0.0;  // Max. Risiko je Trade in $ - groessere Stops auslassen (0 = aus)
 
 input group "Sonstiges"
 input ulong  InpMagic    = 202609; // Magic Number (Kennung der EA-Trades)
@@ -175,7 +176,26 @@ double BerechneLots(const double stopAbstand, const ENUM_ORDER_TYPE typ, const d
    lots = MathMin(lots, vMax);
 
    int stellen = (int)MathMax(0.0, MathCeil(-MathLog10(schritt)));
-   return NormalizeDouble(lots, stellen);
+   lots = NormalizeDouble(lots, stellen);
+
+   // Wie "Max. Risiko je Trade in $" im Pine-Code: zu grosse Stops auslassen
+   if(InpMaxRiskUSD > 0.0)
+   {
+      double stopPreis = (typ == ORDER_TYPE_BUY) ? preis - stopAbstand : preis + stopAbstand;
+      double verlust   = 0.0;
+      if(!OrderCalcProfit(typ, _Symbol, lots, preis, stopPreis, verlust))
+      {
+         Print("Risiko konnte nicht berechnet werden.");
+         return 0.0;
+      }
+      if(-verlust > InpMaxRiskUSD)
+      {
+         letzteMeldung = StringFormat("Signal ausgelassen: Risiko %.0f $ > Grenze %.0f $", -verlust, InpMaxRiskUSD);
+         Print(letzteMeldung);
+         return 0.0;
+      }
+   }
+   return lots;
 }
 
 //+------------------------------------------------------------------+
