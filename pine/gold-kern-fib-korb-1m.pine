@@ -327,6 +327,13 @@ korbEin  = false
 korbNeuQ = 0
 korbNeuD = 0
 
+// Sicherheitsnetz: nach Fibonacci-Uebernahme darf kein Korb-Rest offen bleiben, verwaiste "KorbZu"-Position schliessen
+if nOffen > 1 and str.startswith(curId, "Fib")
+    for i = 0 to nOffen - 2
+        idR = strategy.opentrades.entry_id(i)
+        qR  = strategy.opentrades.size(i)
+        if not str.startswith(idR, "Fib")
+            strategy.close(idR, comment = "Rest", alert_message = jsonTrade(qR < 0, int(math.abs(qR))))
 if gesperrt
     if pos != 0
         strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
@@ -371,21 +378,24 @@ else
                 korbNeuQ := q
                 korbNeuD := korbWunsch
         // offene Korb-Menge nach dieser Kerze
-        korbQ = korbEin ? korbNeuQ : (curPrio == 5 and not korbZu) ? int(math.abs(pos)) : 0
-        korbD = korbEin ? korbNeuD : curDir
+        korbQ = (curPrio == 5 and not korbZu) ? int(math.abs(pos)) : 0
+        korbD = curDir
         blockiert = curPrio <= 4 and not korbZu
-        if pDir != 0 and not blockiert
+        if pDir != 0 and not blockiert and not korbEin
             fAbs = math.abs(pX - pSP)
             q = menge(fAbs)
             if q > 0
                 nm = pDir > 0 ? "Fib L" : "Fib S"
                 strategy.cancel(pDir > 0 ? "Fib S" : "Fib L")
-                strategy.order(nm, pDir > 0 ? strategy.long : strategy.short, qty = q, limit = pX, alert_message = jsonTrade(pDir > 0, q))
+                // Korb in Gegenrichtung: EINE Order schliesst den Korb und eroeffnet Fibonacci (Pine verrechnet netto)
+                gegen = korbQ > 0 and korbD != pDir
+                qGes  = gegen ? q + korbQ : q
+                strategy.order(nm, pDir > 0 ? strategy.long : strategy.short, qty = qGes, limit = pX, alert_message = jsonTrade(pDir > 0, qGes))
                 strategy.exit("xFib", from_entry = nm, loss = fAbs / tick, profit = FIB_CRV * fAbs / tick, alert_message = jsonTrade(pDir < 0, q))
                 fibAbs  := fAbs
                 fibZiel := FIB_CRV * fAbs
-                // laufenden Korb-Trade am selben Preis schliessen (Fibonacci hat Vorrang)
-                if korbQ > 0
+                // Korb in gleicher Richtung: am selben Preis schliessen
+                if korbQ > 0 and not gegen
                     unter = pX < close
                     if korbD > 0
                         strategy.order("KorbZu", strategy.short, qty = korbQ, stop = unter ? pX : na, limit = unter ? na : pX, alert_message = jsonTrade(false, korbQ))
@@ -395,6 +405,11 @@ else
                     strategy.cancel("KorbZu")
             else
                 pDir := 0
+        else if pDir != 0 and korbEin
+            // Korb-Einstieg in dieser Kerze: Fibonacci erst ab der naechsten Kerze (sonst verrechnet Pine beide)
+            strategy.cancel("Fib L")
+            strategy.cancel("Fib S")
+            strategy.cancel("KorbZu")
         else
             // blockiert: Setup verfaellt, wenn der Preis es erreicht (wie im Backtest)
             if pDir != 0 and ((pDir > 0 and low <= pX - tick) or (pDir < 0 and high >= pX + tick))
