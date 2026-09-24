@@ -31,7 +31,8 @@ strategy("Gold-Trendkorb 60m", overlay = true,
      default_qty_type = strategy.fixed, default_qty_value = 1,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
      slippage = 1, pyramiding = 100,
-     process_orders_on_close = true, use_bar_magnifier = false)
+     process_orders_on_close = true, use_bar_magnifier = false,
+     max_boxes_count = 500, max_labels_count = 500)
 
 // ============================================================ Einstellungen
 grpP = "Position und Risiko"
@@ -47,6 +48,10 @@ grpN = "Notfall-Stop (NICHT im Backtest enthalten)"
 stopAn  = input.bool(false, "Notfall-Stop an", group = grpN,
      tooltip = "Schliesst, wenn der Schlusskurs x ATR gegen den Durchschnittseinstieg laeuft, und wartet bis das Netto-Signal sich aendert. Ungetestet.")
 stopATR = input.float(3.0, "Notfall-Stop (x ATR)", minval = 0.5, step = 0.5, group = grpN)
+
+grpA = "Anzeige"
+zeichne = input.bool(true, "Einstieg und Stop einzeichnen", group = grpA,
+     tooltip = "Rote Box vom Einstieg (Durchschnittspreis) bis zum Notfall-Stop. Ein festes Ziel (TP) gibt es nicht: Ausstieg bei Signalwechsel oder Tagesschluss.")
 
 grpW = "Automatisierung (TradersPost)"
 whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MGCZ2026)", group = grpW)
@@ -111,11 +116,14 @@ else if not na(atr) and atr > 0 and (na(letztNet) or netto != letztNet)
     letztNet := netto
     stopSperre := false
 
-// Notfall-Stop (optional, ungetestet)
+// Notfall-Stop (optional, ungetestet). Abstand = x ATR beim Beginn des Trades.
 pos = int(strategy.position_size)
+var float atrEin = na
+if pos != 0 and pos[1] == 0
+    atrEin := atr
 if stopAn and pos != 0 and not stopSperre
     weg = pos > 0 ? strategy.position_avg_price - close : close - strategy.position_avg_price
-    if weg >= stopATR * atr
+    if weg >= stopATR * nz(atrEin, atr)
         stopSperre := true
 if stopSperre
     ziel := 0
@@ -131,6 +139,33 @@ if ziel != pos
     else
         diff = ziel - pos
         strategy.order("Korb", diff > 0 ? strategy.long : strategy.short, qty = math.abs(diff), alert_message = jsonOrder(diff, ziel))
+
+// ============================================================ Einstieg und Stop zeichnen
+var box   slBox = na
+var label slLab = na
+if zeichne and pos != 0
+    richt  = math.sign(pos)
+    ein    = strategy.position_avg_price
+    stopPx = ein - richt * stopATR * nz(atrEin, atr)
+    oben   = richt > 0 ? ein : stopPx
+    unten  = richt > 0 ? stopPx : ein
+    txt    = (stopAn ? "SL " : "SL (aus) ") + str.tostring(stopPx, format.mintick) + "   -" +
+         str.tostring(math.abs(ein - stopPx) * syminfo.pointvalue * math.abs(pos), "#,##0") + " $   |   Einstieg " +
+         str.tostring(ein, format.mintick) + "  (" + str.tostring(pos) + " Kt)"
+    if na(slBox)
+        slBox := box.new(bar_index, oben, bar_index + 1, unten, border_color = color.new(color.red, stopAn ? 30 : 70),
+             bgcolor = color.new(color.red, stopAn ? 80 : 93))
+        slLab := label.new(bar_index + 1, stopPx, txt, style = label.style_label_left,
+             color = color.new(color.red, stopAn ? 15 : 60), textcolor = color.white, size = size.small)
+    else
+        box.set_right(slBox, bar_index + 1)
+        box.set_top(slBox, oben)
+        box.set_bottom(slBox, unten)
+        label.set_xy(slLab, bar_index + 1, stopPx)
+        label.set_text(slLab, txt)
+else if not na(slBox)
+    slBox := na
+    slLab := na
 
 // ============================================================ Anzeige
 plot(sma50, "SMA 50", color = color.new(color.orange, 20))
