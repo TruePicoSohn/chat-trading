@@ -527,3 +527,10 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
   ACHTUNG: Auswahl auf allen Daten -> Ergebnis ist geschoent; im Split-Test (r67c) war der Zugewinn 2025/26 kleiner.
 - r67f Risiko fuer 26 Bots (Lucid): dyn 15/8 % 100 %/0 %, Ø 15.512 $, 1. Ausz. Tag 50 | dyn 20/10 % 93 %/7 %, 17.386 $, Tag 44 |
   dyn 25/12 % 85 %/15 %, 18.163 $, Tag 38, 57/57 Monate mit Payout | dyn 30/15 % 70 %/30 % | fest 300 81 %/19 %. Empfehlung: dyn 15/8 % (oder 20/10 %).
+
+## Runde 69: Ideen aus dem Internet (r69)
+- Getestet (350 Kombis, alle 4 Maerkte, 2021-2026): ICT Silver Bullet (03-04 / 10-11 / 14-15), SMT-Divergenz ES/MNQ, Intraday-Momentum (Gao et al., JFE 2018),
+  Power of 3 mit Midnight Open 00:00 / True Open 06:00, EIA-Bericht Oel mittwochs 10:30, News-Ausbruch 08:30 (alle Tage / 1. Freitag),
+  Gold London-PM-Fix 10:00 ausblenden, First Presented FVG 09:30.
+- Ergebnis: KEINE Kombi robust (PF >= 1,3 und jedes Jahr 2022-25 >= 1,0). Median-PF meist 0,6-1,0. Am besten: MNQ Intraday-Momentum 15:00 (PF 1,20-1,27),
+  MNQ PO3 Midnight Open (bis 1,27), Oel Silver Bullet 14-15 (bis 1,24) - aber nicht in jedem Jahr. Nichts davon ins Paket.
