@@ -4,3 +4,30 @@ MGC 60 210
 MNQ 5 288
 MNQ 15 363
 MNQ 60 429
+ES 5 507
+ES 15 582
+ES 60 648
+MCL 5 726
+MCL 15 798
+MCL 60 855
+
+855 Kombis
+== je Indikator: Median-PF, bester PF, Anzahl robust
+                                                      pf_median  pf_max  robust
+idee                                                                           
+Fibonacci 61,8 % Ruecksetzer (Limit)                       0.93    1.08       0
+Bollinger im Trend (Band beruehrt, zurueck ins Band)       0.88    1.30       0
+Bollinger-Squeeze-Ausbruch                                 0.88    1.35       4
+Ichimoku-Wolkenausbruch                                    0.85    1.19       0
+RSI-Divergenz                                              0.84    1.04       0
+MACD-Divergenz                                             0.84    1.14       0
+Stochastik-Kreuz 20/80                                     0.83    1.14       0
+MFI 20/80 (Umkehr zurueck)                                 0.81    1.08       0
+RSI-Failure-Swing                                          0.81    1.11       0
+
+== robust: 4
+  m                                          strategie   n  mon   wr   pf  avgR  pf_min_jahr                       idee
+MNQ Bollinger-Squeeze-Ausbruch | 60m | Trend >= 2 | 3R 226 3.77 0.41 1.35  0.21         1.05 Bollinger-Squeeze-Ausbruch
+MNQ Bollinger-Squeeze-Ausbruch | 60m | Trend >= 2 | 2R 236 3.93 0.45 1.33  0.17         1.30 Bollinger-Squeeze-Ausbruch
+MNQ          Bollinger-Squeeze-Ausbruch | 60m | - | 2R 508 8.47 0.43 1.27  0.15         1.01 Bollinger-Squeeze-Ausbruch
+MNQ  Bollinger-Squeeze-Ausbruch | 60m | 60m-EMA20 | 2R 507 8.45 0.42 1.26  0.15         1.01 Bollinger-Squeeze-Ausbruch

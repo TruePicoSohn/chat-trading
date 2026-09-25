@@ -553,3 +553,12 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - Ihre Saisonalitaet "NY-Sitzung negativ, Nacht positiv" in 2021-26 NICHT bestaetigt (NY Ø +0,006 bis +0,008 ATR bei MES/MNQ/Gold); Nacht leicht besser (Gold 56 % positive Naechte).
   Nacht-Long 18:05-09:25: Gold mit Trend PF 1,26 (schlechtestes Jahr 0,87), MNQ 1,12, MES 1,05.
 - Zum 26er-Paket: keine Verbesserung (gierig 0 Aufnahmen).
+
+## Runde 72: DAYTRADING - Indikatoren aus Optimus-Futures-Artikel (r72, r72b)
+- Neu getestet (855 Kombis, 5m/15m/60m, Filter keiner/Trend/60m-EMA20, Ziele 1-3R): Stochastik 20/80, RSI-Failure-Swing, RSI-/MACD-Divergenz, MFI 20/80,
+  Ichimoku-Wolkenausbruch, Fibonacci 61,8 % (Limit), Bollinger-Squeeze, Bollinger im Trend (unteres Band -> Mitte).
+- Median-PF 0,81-0,93 (alle Verlust). Robust nur MNQ Bollinger-Squeeze 60m (PF 1,26-1,35, 4-8 Trades/Monat). Zum 26er-Paket: keine Verbesserung.
+
+## Runde 73: ECHTES SCALPING (max. 3/5/10 min, Ziel 4-32 Ticks) - getrennt vom Daytrading (r73)
+- 6.048 Kombis, 12 Einstiege, Kosten 1,24 $ + 1 Tick Schlupf, nur 1-min-Kerzen (Stop zuerst, wenn beides in derselben Minute).
+- Median-PF 0,42, KEINE einzige Kombi mit PF > 1. Kleinere Ziele schlechter (MES 4 Ticks PF 0,20, MNQ 8 Ticks 0,16). Gebuehren + Spread fressen alles.

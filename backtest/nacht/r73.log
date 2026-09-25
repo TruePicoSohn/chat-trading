@@ -10,3 +10,114 @@ MGC Innenkerze5m 1026
 MGC IFVG 1m 1188
 MGC EMA20-Ruecksetzer 1350
 MGC Stop-Run-Fade 30 1512
+MNQ ORB asien20_30 1566
+MNQ ORB london03_15 1674
+MNQ ORB comex0820_15 1728
+MNQ ORB nyse0930_5 1836
+MNQ ORB nyse0930_15 1944
+MNQ ORB us1000_15 2052
+MNQ Donchian30 2214
+MNQ VWAP-Ruecksetzer 2376
+MNQ Innenkerze5m 2538
+MNQ IFVG 1m 2700
+MNQ EMA20-Ruecksetzer 2862
+MNQ Stop-Run-Fade 30 3024
+ES ORB asien20_30 3078
+ES ORB london03_15 3186
+ES ORB comex0820_15 3240
+ES ORB nyse0930_5 3348
+ES ORB nyse0930_15 3456
+ES ORB us1000_15 3564
+ES Donchian30 3726
+ES VWAP-Ruecksetzer 3888
+ES Innenkerze5m 4050
+ES IFVG 1m 4212
+ES EMA20-Ruecksetzer 4374
+ES Stop-Run-Fade 30 4536
+MCL ORB asien20_30 4590
+MCL ORB london03_15 4698
+MCL ORB comex0820_15 4752
+MCL ORB nyse0930_5 4860
+MCL ORB nyse0930_15 4968
+MCL ORB us1000_15 5076
+MCL Donchian30 5238
+MCL VWAP-Ruecksetzer 5400
+MCL Innenkerze5m 5562
+MCL IFVG 1m 5724
+MCL EMA20-Ruecksetzer 5886
+MCL Stop-Run-Fade 30 6048
+
+6048 Kombis | Median-PF 0.42 | Anteil PF > 1: 0.0%
+
+== Median-PF je signal
+m                   ES  MCL  MGC  MNQ
+signal                               
+Donchian30        0.40 0.42 0.42 0.41
+EMA20-Ruecksetzer 0.39 0.43 0.46 0.44
+IFVG 1m           0.37 0.39 0.44 0.48
+Innenkerze5m      0.40 0.42 0.43 0.43
+ORB asien20_30    0.31 0.33 0.39 0.51
+ORB comex0820_15  0.38 0.44 0.42 0.46
+ORB london03_15   0.38 0.39 0.43 0.54
+ORB nyse0930_15   0.45 0.45 0.48 0.24
+ORB nyse0930_5    0.44 0.42 0.45 0.23
+ORB us1000_15     0.41 0.45 0.44 0.32
+Stop-Run-Fade 30  0.42 0.46 0.46 0.45
+VWAP-Ruecksetzer  0.40 0.44 0.44 0.40
+
+== Median-PF je ziel_ticks
+m            ES  MCL  MGC  MNQ
+ziel_ticks                    
+4          0.20  NaN  NaN  NaN
+5           NaN 0.26 0.24  NaN
+8          0.41  NaN  NaN 0.16
+10          NaN 0.45 0.44  NaN
+12         0.51  NaN  NaN  NaN
+16          NaN  NaN  NaN 0.42
+20          NaN 0.52 0.59  NaN
+32          NaN  NaN  NaN 0.67
+
+== Median-PF je stop_ticks
+m            ES  MCL  MGC  MNQ
+stop_ticks                    
+4.0        0.17  NaN  NaN  NaN
+5.0         NaN 0.23 0.22  NaN
+6.0        0.22  NaN  NaN  NaN
+7.5         NaN 0.30 0.27  NaN
+8.0        0.39  NaN  NaN 0.16
+10.0        NaN 0.43 0.43  NaN
+12.0       0.47  NaN  NaN 0.19
+15.0        NaN 0.47 0.47  NaN
+16.0        NaN  NaN  NaN 0.39
+18.0       0.54  NaN  NaN  NaN
+20.0        NaN 0.52 0.58  NaN
+24.0        NaN  NaN  NaN 0.45
+30.0        NaN 0.53 0.60  NaN
+32.0        NaN  NaN  NaN 0.63
+48.0        NaN  NaN  NaN 0.69
+
+== Median-PF je max_min
+m         ES  MCL  MGC  MNQ
+max_min                    
+3       0.35 0.38 0.40 0.41
+5       0.41 0.44 0.44 0.42
+10      0.45 0.49 0.48 0.43
+
+== Median-PF je filter
+m            ES  MCL  MGC  MNQ
+filter                        
+-          0.39 0.42 0.44 0.42
+60m-EMA20  0.40 0.42 0.44 0.41
+Trend >= 2 0.39 0.42 0.44 0.42
+
+== Median-PF je zeit
+m                ES  MCL  MGC  MNQ
+zeit                              
+London 03-05   0.37 0.40 0.43 0.54
+NY 09:30-11:30 0.43 0.47 0.46 0.28
+alle Zeiten    0.39 0.41 0.43 0.43
+
+== robust (PF >= 1,2, jedes Jahr 2022-25 >= 1,0, >= 200 Trades): 0
+Empty DataFrame
+Columns: [m, signal, filter, zeit, ziel_ticks, stop_ticks, max_min, n, je_tag, wr, pf, usd_je_trade_1kt, pf_min_jahr, haltedauer_min]
+Index: []
