@@ -40,6 +40,7 @@ input double  InpAtrMult    = 1.5;     // Inversionskerze mind. x ATR(14) (0 = a
 input GROESSE InpAtrArt     = G_SPANNE; // Groesse gemessen als
 input bool    InpLong       = true;    // Long
 input bool    InpShort      = true;    // Short
+input bool    InpNurNY      = false;   // Nur 08:00-12:00 New York (zusaetzlich zu den Zeitfenstern)
 
 input group "Zeitfenster (deutsche Zeit)"
 input ANAUS   InpZeitFilter = AN;      // Zeitfilter (An = nur in den Fenstern, Aus = ganzer Tag)
@@ -125,6 +126,7 @@ int MinutenBisSchluss()
 }
 bool ImFenster(datetime server)
 {
+   if(InpNurNY) { int ny = MinTag(NY(server)); if(ny < 480 || ny >= 720) return false; }
    if(InpZeitFilter == AUS) return true;
    int m = MinTag(DE(server));
    return (InpFen1 == AN && m >= 420 && m < 480) || (InpFen2 == AN && m >= 600 && m < 660) || (InpFen3 == AN && m >= 960 && m < 1020);
@@ -290,8 +292,8 @@ void OnTick()
       else meldung = "Risiko fuer Mindestlot zu gross, ausgelassen";
    }
    else if(sig != 0) meldung = StringFormat("Signal %s DE ausgelassen (%s)", zeit, hatPos ? "Position offen" : gesperrt ? "Tagesschluss" : "ausserhalb Zeitfenster");
-   Comment(StringFormat("IFVG 3 Kerzen + CISD   Zeit DE %s   NY %s\nZeitfilter: %s  (07-08 %s | 10-11 %s | 16-17 %s)  jetzt %s\nOffene FVGs: %d\n%s",
-           TimeToString(DE(jetzt), TIME_MINUTES), TimeToString(NY(jetzt), TIME_MINUTES), InpZeitFilter == AN ? "An" : "Aus",
+   Comment(StringFormat("IFVG 3 Kerzen + CISD   Zeit DE %s   NY %s\nNur 08-12 NY: %s   Zeitfilter: %s  (07-08 %s | 10-11 %s | 16-17 %s)  jetzt %s\nOffene FVGs: %d\n%s",
+           TimeToString(DE(jetzt), TIME_MINUTES), TimeToString(NY(jetzt), TIME_MINUTES), InpNurNY ? "an" : "aus", InpZeitFilter == AN ? "An" : "Aus",
            InpFen1 == AN ? "an" : "aus", InpFen2 == AN ? "an" : "aus", InpFen3 == AN ? "an" : "aus",
            ImFenster(jetzt) ? "IM FENSTER" : "ausserhalb", ArraySize(offen), meldung));
 }
