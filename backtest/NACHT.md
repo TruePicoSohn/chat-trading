@@ -660,3 +660,14 @@ part04 mit ZIP-Verzeichnis fehlt, XBTUSD wird per Range-Download direkt im ZIP g
 - Auswahl 01/24-06/25: 153 | TEST 07/25-09/26 Median-PF 1,12 (69 % > 1) vs Muenzwurf 0,76 (15 %); rueckwaerts 2021-23 nur 0,85 (25 % > 1).
 - In allen 3 Zeitraeumen >= 1,2: 0. Stabil >= 1,1 in allen 3: nur ORB Asien 18:00 60m + 60m-EMA20 bis Schluss (PF 1,18/1,13/1,19, ~130 Trades/Zeitraum)
   und PO3 Midnight Open + 60m-EMA20 / Trend (PF ~1,15-1,37, nur 40-65 Trades). Zu schwach fuer einen Bot.
+
+## Runde 86 – BTC-Strategien aus dem Internet (nacht/r86.py), MBT-Bedingungen (6 $ je Runde + 2 Ticks), flat 16:10
+Quellen: Quantpedia/Padysak-Vojtko (21-23 UTC, MAX10/MIN10), Concretum (Monday Asia Open), Shen/Urquhart/Wang 2022 (Intraday-Momentum),
+CME-Gap-Studien, Turn-of-the-Candle (nicht getestet: 0,6 bp/min << Gebuehr ~20 bp). CME handelt BTC seit 29.05.2026 rund um die Uhr (keine Gaps mehr).
+PF 2021-23 | 01/24-06/25 | 07/25-09/26:
+- Abend-Long ab 18:00 NY 1-4 h: 0,32-0,53 | 0,70-0,80 | 0,43-0,66 (Kontrollstunden gleich schlecht) -> Gebuehren fressen alles.
+- Monday-Asia-Open Long So 18:00 -> Mo 16:10: 0,72-0,79 | 1,43-1,45 | 1,22-1,50 (Di-Fr: 0,82 | 0,96 | 0,72). Nur 2024-26, 2021-23 Verlust.
+- Intraday-Momentum -> 15:30-16:00: 0,33-0,37 | 0,53-0,55 | 0,41 (= Muenzwurf).
+- MAX10-Ausbruch Long: 0,59 | 1,14-1,41 | 1,15-1,73 (nur 44 Trades im Test); MIN10 Short/Long: verlieren oder instabil.
+- CME-Gap-Fill (>= 0,5 %): 0,29-0,32 | 0,46-0,52 | 0,55-0,62 (schlechter als Muenzwurf).
+Schluss: keine BTC-Strategie besteht alle 3 Zeitraeume; MBT-Kosten (~20 bp je Runde) zu hoch fuer kurze Haltedauer.
