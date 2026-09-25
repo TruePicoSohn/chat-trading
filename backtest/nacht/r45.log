@@ -1,0 +1,54 @@
+MGC
+MCL
+ES
+MNQ
+
+Anteil, bei denen der VA-Filter in BEIDEN Zeitraeumen hilft:
+m        ES   MCL   MGC   MNQ
+va                           
+Monat  0.04  0.52  0.48  0.17
+Tag    0.27  0.19  0.34  0.22
+Woche  0.31  0.32  0.32  0.30
+
+== VA-Filter hilft in beiden Zeitraeumen, beide PF > 1,2, >= 80 Trades
+  m                                                                    strategie    va  n_basis  n_filter  basis_21_23  basis_24_26  filter_21_23  filter_24_26  filter_gesamt  hilft_beide
+MGC                                             asien20_30 3R T>=3 unter_schnitt   Tag       98        81         1.69         1.45          2.04          1.69           1.85         True
+ ES                                            nyse0930_15 3R T>=3 unter_schnitt Woche      105        86         1.79         1.63          1.89          1.78           1.82         True
+MGC                                                           crabel 2R T>=2 nr4 Monat      206        96         1.43         1.64          1.44          2.33           1.80         True
+MGC                                                     comex0820_15 3R T>=2 nr4 Woche      130        86         1.24         1.35          1.46          1.92           1.71         True
+ ES                                                      nyse0930_15 3R T>=2 nr4 Woche      143       104         1.56         1.12          1.90          1.56           1.70         True
+MNQ S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter) [T>=3]   Tag      132       120         1.40         1.83          1.43          1.96           1.69         True
+MCL                                            london03_15 3R T>=3 unter_schnitt   Tag      111       103         2.06         1.16          2.36          1.22           1.66         True
+MGC                                             asien20_30 3R T>=2 unter_schnitt   Tag      240       124         1.14         1.29          1.83          1.50           1.64         True
+ ES                                                      nyse0930_5 3R T>=3 alle   Tag      150       138         1.47         1.64          1.55          1.71           1.63         True
+MCL                                                       nyse0930_5 3R T>=2 nr4 Monat      156        91         1.39         1.02          1.98          1.26           1.62         True
+MNQ                S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne, ohne Mo/Do [T>=3]   Tag       96        92         1.57         1.52          1.64          1.57           1.60         True
+MGC                                             asien18_60 3R T>=2 unter_schnitt Woche      129       100         3.10         1.17          5.98          1.29           1.56         True
+MNQ S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter) [ohne] Woche      721       290         1.27         1.15          1.34          1.71           1.53         True
+MNQ             S2 IB Limit, Ziel 50% IB ab Einstieg (mit Groessenfilter) [ohne] Monat      721       254         1.18         1.14          1.32          1.64           1.49         True
+MGC S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter) [ohne] Monat      648       220         1.26         1.16          1.55          1.43           1.48         True
+MNQ             S2 IB Limit, Ziel 50% IB ab Einstieg (mit Groessenfilter) [T>=3]   Tag      132       120         1.19         1.53          1.25          1.65           1.46         True
+MCL                                                        us1000_15 3R T>=2 nr4 Woche      166       111         1.38         1.13          1.64          1.23           1.43         True
+MNQ             S2 IB Limit, Ziel 50% IB ab Einstieg (mit Groessenfilter) [ohne] Woche      721       290         1.18         1.14          1.28          1.57           1.43         True
+ ES                              S4 Stretch, Stop Eroeffnung, bis Schluss [T>=3]   Tag      173       167         1.37         1.38          1.40          1.44           1.42         True
+MNQ S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter) [ohne] Monat      721       254         1.27         1.15          1.36          1.48           1.42         True
+MGC S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter) [ohne] Woche      648       274         1.26         1.16          1.45          1.38           1.40         True
+MNQ                            S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne [ohne] Monat     1100       370         1.10         1.13          1.21          1.57           1.39         True
+MNQ                                  S4 Stretch, Stop Eroeffnung, Ziel 2R [T>=3] Woche      175       138         1.13         1.34          1.26          1.48           1.38         True
+ ES                                                     nyse0930_15 3R T>=3 alle Woche      170       145         1.21         1.42          1.27          1.47           1.38         True
+MGC                                           comex0820_15 3R T>=2 unter_schnitt Woche      257       173         1.05         1.09          1.27          1.42           1.37         True
+MGC                                                      asien20_30 3R T>=2 alle   Tag      424       234         0.86         1.20          1.31          1.40           1.36         True
+ ES                                            nyse0930_15 3R T>=2 unter_schnitt Woche      287       215         1.35         1.12          1.48          1.24           1.34         True
+MNQ                                                     nyse0930_15 3R T>=2 alle   Tag      473       356         1.10         1.24          1.26          1.43           1.34         True
+MGC                                            nyse0930_15 3R T>=3 unter_schnitt Monat      161        84         0.92         0.99          1.33          1.30           1.32         True
+MGC                                                      asien20_30 3R T>=3 alle   Tag      222       176         0.93         1.22          1.24          1.36           1.30         True
+MGC             S2 IB Limit, Ziel 50% IB ab Einstieg (mit Groessenfilter) [ohne] Woche      648       274         1.21         1.17          1.42          1.23           1.30         True
+MNQ                                                        us1000_15 3R T>=2 nr4   Tag      145       112         1.22         1.26          1.25          1.35           1.30         True
+MNQ                            S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne [ohne] Woche     1100       428         1.10         1.13          1.26          1.33           1.30         True
+MNQ                         S2 IB Markt beim Ausbruch, Stop 60%, Ziel 50% [T>=3] Monat      200       108         1.19         1.19          1.40          1.22           1.29         True
+ ES                                                       nyse0930_5 3R T>=2 nr4 Woche      149       109         1.03         1.00          1.38          1.20           1.28         True
+MGC S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter) [ohne]   Tag      648       294         1.26         1.16          1.30          1.26           1.27         True
+MNQ                         S2 IB Markt beim Ausbruch, Stop 60%, Ziel 50% [T>=3]   Tag      200       190         1.19         1.19          1.21          1.29           1.25         True
+MNQ                                                     nyse0930_15 3R T>=2 alle Woche      473       379         1.10         1.24          1.24          1.26           1.25         True
+MNQ                         S2 IB Markt beim Ausbruch, Stop 60%, Ziel 50% [T>=3] Woche      200       173         1.19         1.19          1.29          1.22           1.25         True
+MGC             S2 IB Limit, Ziel 50% IB ab Einstieg (mit Groessenfilter) [ohne] Monat      648       220         1.21         1.17          1.24          1.25           1.25         True

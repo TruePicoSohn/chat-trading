@@ -313,3 +313,10 @@ Auswahl auf 01/2024-06/2025 (A), Kontrolle auf 07/2025-09/2026 (B):
 - **Top-20 nach A: PF A 2,50 -> B 0,78 (verliert Geld).**
 - **Aktuelles Paket (5 Jahre robust ausgewaehlt): PF A 1,88 -> B 1,98 (haelt).** Gold Crabel ruhig: A 2,14 / B 2,57; MES: A 2,05 / B 1,27.
 Fazit: Was nur in den letzten 1-2 Jahren gut war, sagt die naechsten Monate nicht voraus. Das Paket ist auch 2024-2026 das beste.
+
+## Runde 45 - Value-Area-Filter auf alle Strategien/Maerkte (r45.py)
+Filter "Kurs ausserhalb der Value Area (Vortag / Vorwoche / Vormonat) in Trade-Richtung" auf alle Eroeffnungsspannen, Crabel und Internet-Strategien, 4 Maerkte.
+- Hilft in BEIDEN Zeitraeumen nur bei 4-52 % der Strategien (Woche: ~30 % in jedem Markt) - etwa Zufallsniveau (~25 %). Kein allgemeiner Vorteil.
+- Treffer mit beiden PF > 1,2: u. a. Gold Asien 20:00 T>=3 unter Schnitt + Tages-VA (81 Tr., 2,04 / 1,69), Gold Crabel T>=2 NR4 + Monats-VA (96 Tr., 1,44 / 2,33),
+  MNQ-IB + Wochen-VA (290 Tr., 1,34 / 1,71), Gold-IB + Monats-VA (220 Tr., 1,55 / 1,43).
+- Vorsicht: bei so vielen Kombinationen sind einzelne Treffer auch durch Zufall zu erwarten.
