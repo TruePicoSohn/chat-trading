@@ -8,16 +8,17 @@
 //
 //   1) Crabel (Vorrang): erster 1m-Schluss ueber Vortageshoch / unter Vortagestief (00:00-14:00 NY).
 //      Stop andere Seite der Vortagesspanne +2 Ticks, Ziel 2R.
-//   2) COMEX-Scalp: Spanne 08:20-08:35, erster Schluss ausserhalb bis 09:35, Stop andere Seite +2 Ticks, Ziel 1R.
-//      (wahlweise alte Variante: Spanne 08:20-08:50, bis 10:50, Ziel 3R)
-//   3) London-Scalp: Spanne 03:00-03:15, erster Schluss ausserhalb bis 04:15, Stop andere Seite +2 Ticks, Ziel 1R.
-//   4) Fibonacci 30m (Standard AUS): Limit 61,8 %, 4h-Trend, Ziel 2R, nur wenn flat.
+//   2) COMEX-Scalp: Spanne 08:20-08:35, erster Schluss ausserhalb bis 09:35, Stop andere Seite +2 Ticks, Ziel 3R.
+//   3) London-Scalp: Spanne 03:00-03:15, Ausbruch bis 04:15, Ziel 3R.
+//   4) Asien-Scalp: Spanne 20:00-20:30 NY, Ausbruch bis 21:30, Ziel 3R.
+//   5) NYSE-Scalp (Standard aus): Spanne 09:30-09:45, Ausbruch bis 10:45, Ziel 3R.
+//   6) Fibonacci 30m (Standard aus): Limit 61,8 %, 4h-Trend, Ziel 2R, nur wenn flat.
 //  Tagesschluss 16:10 NY, bis 18:00 kein Einstieg.
 //
-//  Backtest Sep 2021 - Sep 2026 (1m, 1 Tick Schlupf, 1,24 $ Gebuehr), Standard (1-3), nur 1 Trade gleichzeitig:
-//    138 Trades (~2,3/Monat), Trefferquote 67 %, PF 2,32. Scalps halten im Median 40-50 Minuten.
-//    Mit "Oel Ruhetag" (halbes Risiko), 750 $ Risiko, ganze Kontrakte (max. 10), Prop-Simulation Lucid 50K:
-//    100 % bestanden, 0 % geplatzt, Eval dauert im Median ~128 Handelstage (wenige Trades).
+//  Backtest Sep 2021 - Sep 2026 (1m, 1 Tick Schlupf, 1,24 $ Gebuehr), Standard (1-4), nur 1 Trade gleichzeitig:
+//    166 Trades (~2,8/Monat), Trefferquote 58 %, PF 2,36, jedes volle Jahr positiv.
+//    Mit "Oel Ruhetag" (375 $), Gold 750 $, ganze Kontrakte (max. 10), Prop-Simulation:
+//    Lucid 50K 100 % bestanden, 0 % geplatzt (Eval ~91 Handelstage); MFFU 90 % (mit NYSE-Scalp 95 %).
 //  Aus vielen Tests ausgewaehlt, echte Zahlen vermutlich schlechter.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
@@ -50,7 +51,12 @@ crabelAn = input.bool(true, "1) Crabel-Ausbruch", group = grpS)
 comexAn  = input.bool(true, "2) COMEX-Scalp", group = grpS)
 comexAlt = input.bool(false, "   COMEX alte Variante (30 min, Ziel 3R)", group = grpS)
 londonAn = input.bool(true, "3) London-Scalp", group = grpS)
-fibAn    = input.bool(false, "4) Fibonacci 30m", group = grpS,
+asienAn  = input.bool(true, "4) Asien-Scalp (20:00 NY)", group = grpS)
+nyseAn   = input.bool(false, "5) NYSE-Scalp (09:30 NY)", group = grpS,
+     tooltip = "Im Test: bei MFFU besser (95 % statt 90 % bestanden), bei Lucid etwa gleich. Standard aus.")
+scalpCrv = input.float(3.0, "Ziel der Scalps (x Stop-Abstand)", minval = 0.5, step = 0.5, group = grpS,
+     tooltip = "Getestet: 3R besser als 1R (mehr Gewinn, Trefferquote kaum niedriger).")
+fibAn    = input.bool(false, "6) Fibonacci 30m", group = grpS,
      tooltip = "Im Test mit Scalps schlechter fuer Prop-Konten (mehr geplatzte Konten). Standard aus.")
 
 grpT = "Tagesschluss (sonst schliesst der Broker)"
@@ -68,11 +74,17 @@ CRABEL_CRV = 2.0
 ORB_START  = 8 * 60 + 20
 ORB_LEN    = comexAlt ? 30 : 15
 ORB_FENST  = comexAlt ? 120 : 60
-ORB_CRV    = comexAlt ? 3.0 : 1.0
+ORB_CRV    = comexAlt ? 3.0 : scalpCrv
 LON_START  = 3 * 60
 LON_LEN    = 15
 LON_FENST  = 60
-LON_CRV    = 1.0
+LON_CRV    = scalpCrv
+ASI_START  = 20 * 60
+ASI_LEN    = 30
+ASI_FENST  = 60
+NYS_START  = 9 * 60 + 30
+NYS_LEN    = 15
+NYS_FENST  = 60
 FIB_TIEFE  = 0.618
 FIB_CRV    = 2.0
 TAG_ENDE   = 16 * 60 + 10
@@ -175,6 +187,14 @@ var int   orN = 0
 var bool  orErledigt = false
 var box   orBox = na
 var float loH = na
+var float asH = na
+var float asL = na
+var int   asN = 0
+var bool  asErledigt = false
+var float nsH = na
+var float nsL = na
+var int   nsN = 0
+var bool  nsErledigt = false
 var float loL = na
 var int   loN = 0
 var bool  loErledigt = false
@@ -198,6 +218,14 @@ if timeframe.change("1D")
     orErledigt := false
     orBox := na
     loH := na
+    asH := na
+    asL := na
+    asN := 0
+    asErledigt := false
+    nsH := na
+    nsL := na
+    nsN := 0
+    nsErledigt := false
     loL := na
     loN := 0
     loErledigt := false
@@ -251,6 +279,38 @@ if inLOF and loN >= LON_LEN - 1 and not na(loH) and not loErledigt and (close > 
     if londonAn and nurEinMin and vRuhig and d * trend >= TREND_MIN and ds >= minStop
         loDir := d
         loAbs := ds
+
+// 4) Asien-Scalp (20:00 NY, 30-min-Spanne) und 5) NYSE-Scalp (09:30 NY, 15-min-Spanne)
+inAS  = nyMin >= ASI_START and nyMin < ASI_START + ASI_LEN
+inASF = nyMin >= ASI_START + ASI_LEN and nyMin < ASI_START + ASI_LEN + ASI_FENST
+if inAS
+    asH := na(asH) ? high : math.max(asH, high)
+    asL := na(asL) ? low : math.min(asL, low)
+    asN += 1
+asDir = 0
+asAbs = 0.0
+if inASF and asN >= ASI_LEN - 1 and not na(asH) and not asErledigt and (close > asH or close < asL)
+    asErledigt := true
+    d  = close > asH ? 1 : -1
+    ds = d > 0 ? close - asL + 2 * tick : asH - close + 2 * tick
+    if asienAn and nurEinMin and vRuhig and d * trend >= TREND_MIN and ds >= minStop
+        asDir := d
+        asAbs := ds
+inNS  = nyMin >= NYS_START and nyMin < NYS_START + NYS_LEN
+inNSF = nyMin >= NYS_START + NYS_LEN and nyMin < NYS_START + NYS_LEN + NYS_FENST
+if inNS
+    nsH := na(nsH) ? high : math.max(nsH, high)
+    nsL := na(nsL) ? low : math.min(nsL, low)
+    nsN += 1
+nsDir = 0
+nsAbs = 0.0
+if inNSF and nsN >= NYS_LEN - 1 and not na(nsH) and not nsErledigt and (close > nsH or close < nsL)
+    nsErledigt := true
+    d  = close > nsH ? 1 : -1
+    ds = d > 0 ? close - nsL + 2 * tick : nsH - close + 2 * tick
+    if nyseAn and nurEinMin and vRuhig and d * trend >= TREND_MIN and ds >= minStop
+        nsDir := d
+        nsAbs := ds
 
 // ============================================================ Webhook
 kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
@@ -306,13 +366,14 @@ if gesperrt
     strategy.cancel("Fib S")
     pDir := 0
 else
-    mDir = crDir != 0 ? crDir : orDir != 0 ? orDir : loDir
-    mAbs = crDir != 0 ? crAbs : orDir != 0 ? orAbs : loAbs
-    mCrv = crDir != 0 ? CRABEL_CRV : orDir != 0 ? ORB_CRV : LON_CRV
+    art  = crDir != 0 ? 1 : orDir != 0 ? 2 : loDir != 0 ? 3 : asDir != 0 ? 4 : nsDir != 0 ? 5 : 0
+    mDir = art == 1 ? crDir : art == 2 ? orDir : art == 3 ? loDir : art == 4 ? asDir : art == 5 ? nsDir : 0
+    mAbs = art == 1 ? crAbs : art == 2 ? orAbs : art == 3 ? loAbs : art == 4 ? asAbs : nsAbs
+    mCrv = art == 1 ? CRABEL_CRV : art == 2 ? ORB_CRV : scalpCrv
     q0 = mDir != 0 ? menge(mAbs) : 0
     if flat and mDir != 0 and q0 > 0
         q  = q0
-        nm = (crDir != 0 ? "Crabel" : orDir != 0 ? "COMEX" : "London") + (mDir > 0 ? " L" : " S")
+        nm = (art == 1 ? "Crabel" : art == 2 ? "COMEX" : art == 3 ? "London" : art == 4 ? "Asien" : "NYSE") + (mDir > 0 ? " L" : " S")
         planAbs  := mAbs
         planZiel := mCrv * mAbs
         strategy.entry(nm, mDir > 0 ? strategy.long : strategy.short, qty = q,
@@ -398,8 +459,8 @@ if barstate.islast
     table.cell(t, 1, 2, vRuhig ? "JA" : "nein", text_color = vRuhig ? color.orange : color.white, text_size = size.small)
     table.cell(t, 0, 3, "Vortagesspanne", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 3, na(vH) ? "–" : px(vL) + " – " + px(vH) + (crabelErledigt ? " (erledigt)" : ""), text_color = color.white, text_size = size.small)
-    table.cell(t, 0, 4, "London / COMEX-Spanne heute", text_color = color.white, text_size = size.small)
-    table.cell(t, 1, 4, (na(loH) ? "–" : px(loL) + "–" + px(loH)) + " / " + (na(orH) ? "–" : px(orL) + "–" + px(orH)), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 4, "London / COMEX / Asien-Spanne", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 4, (na(loH) ? "–" : px(loL) + "–" + px(loH)) + " / " + (na(orH) ? "–" : px(orL) + "–" + px(orH)) + " / " + (na(asH) ? "–" : px(asL) + "–" + px(asH)), text_color = color.white, text_size = size.small)
     table.cell(t, 0, 5, "Fibonacci-Limit wartet", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 5, pDir == 0 ? "nein" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX), text_color = color.white, text_size = size.small)
     table.cell(t, 0, 6, "Aktueller Trade / Kontrakte", text_color = color.white, text_size = size.small)
