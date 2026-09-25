@@ -576,3 +576,6 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - Daytrading: 199.827 Kombis, Median-PF 0,89, 25 % > 1; robust (PF >= 1,3, jedes Jahr 2022-25 >= 1,0) 1.936. Filter heben den Median NICHT (0,90 / 0,88 / 0,89).
   Beste Einstiege nach Anzahl robuster Kombis: Open-Drive 11:00, ORB Asien 18/20, PO3 Midnight Open, ORB NYSE 15m, BB-Squeeze 60m, ICT Fortsetzung.
 - Scalping (max 5/10 min, Ziel in Ticks): 135.153 Kombis, Median-PF 0,53, nur 0,2 % > 1, robust 8 (alle ~2 Trades/Monat).
+- r75b (Rollover-korrigierte Daten): Basis 26 Bots jetzt Lucid 93 % bestanden / 7 % geplatzt, Ø 12.967 $ (vorher roh 100 %/0 %, 15.512 $) -
+  Ursache: Wochen-/Monats-Value-Area der IB-Bots war an Kontraktwechseln verfaelscht. + 15 Kombis aus r75 (gierig, ganzer Zeitraum): 79 Trades/Monat,
+  Lucid 98 %/2 %, Ø 27.456 $, 1. Auszahlung Tag 31, 57/57 Monate mit Payout - Auswahl aus 200.000 Kombis auf allen Daten -> stark geschoent.

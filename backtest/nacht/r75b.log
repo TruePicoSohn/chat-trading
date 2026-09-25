@@ -2,3 +2,20 @@ Kandidaten 1936
 Basis 26 Bots: t 8.94 usd 101736
 (1, 'MNQ', 'day: Little Rizzy 60m | Killzone NY 08:30-11:00 + nicht Montag/Freitag | 1R', np.float64(9.42), 112262)
 (2, 'MCL', 'day: BB-Squeeze 60m | Asien-Richtung + nicht Montag/Freitag | bis Schluss', np.float64(9.77), 120883)
+(3, 'MGC', 'day: ORB COMEX 08:20 15m | Vortagesschluss-Seite + nur Tage London-Manipulation | 2R max 90 min', np.float64(10.09), 126672)
+(4, 'MGC', 'day: Open-Drive 10:30 | RSI60 nicht ueberdehnt + 240m-SMA50 | 1R', np.float64(10.41), 133129)
+(5, 'MCL', 'day: BB im Trend 60m | Konfluenz Innenkerze 5m + 60m-EMA20 | 3R', np.float64(10.65), 137697)
+(6, 'ES', 'day: PO3 Midnight Open | 240m-SMA50 + nur Tage London-Manipulation | BE 1R + Trail 1,5R ab 2R', np.float64(10.87), 143504)
+(7, 'ES', 'day: MACD-Kreuz 15m | VWAP-Seite + NY Nachmittag 13:30-15:30 | 3R', np.float64(11.11), 148018)
+(8, 'MGC', 'day: ORB London 03:00 30m | 60m-EMA20 + Volatil (ATR > 60-Tage-Median) | 2R max 90 min', np.float64(11.34), 151978)
+(9, 'MNQ', 'day: VWAP-Ruecksetzer | Konfluenz ORB NYSE 09:30 15m + Trend >= 2 | 2R', np.float64(11.57), 155609)
+(10, 'MGC', 'day: IFVG 15m | 240m-SMA50 + Midnight-Open-Seite | 3R', np.float64(11.79), 159442)
+(11, 'ES', 'day: MACD-Kreuz 60m | 60m-EMA20 + nur Tage London-Manipulation | bis Schluss', np.float64(11.96), 164824)
+(12, 'MNQ', 'day: Stochastik 15m | Trend >= 2 + NY Nachmittag 13:30-15:30 | 1R', np.float64(12.12), 167332)
+(13, 'MNQ', 'day: ORB NYSE 09:30 15m | Discount/Premium (gegen Tagesmitte) + ICT-Filter (NY nicht an LonExp/S&D) | 2R max 90 min', np.float64(12.27), 169357)
+(14, 'MNQ', 'day: Little Rizzy 60m | Trend >= 3 + nur Tage London-Manipulation | bis Schluss', np.float64(12.45), 174070)
+(15, 'MNQ', 'day: ORB NYSE 09:30 5m | Asien-Richtung + Discount/Premium (gegen Tagesmitte) | 2R max 90 min', np.float64(12.63), 177233)
+26 Bots                      Lucid | Tr/Mon 46.5 | bestanden 93% geplatzt 7% | 1. Ausz. Tag 51 | Ø je Konto 12,967 $ | 1 Konto 2021-26 86,939 $, Monate mit Payout 51/57
+26 Bots                      MFFU  | Tr/Mon 46.5 | bestanden 93% geplatzt 7% | 1. Ausz. Tag 87 | Ø je Konto 12,462 $ | 1 Konto 2021-26 84,338 $, Monate mit Payout 44/57
+26 Bots + 15 neue            Lucid | Tr/Mon 79.2 | bestanden 98% geplatzt 2% | 1. Ausz. Tag 31 | Ø je Konto 27,456 $ | 1 Konto 2021-26 220,776 $, Monate mit Payout 57/57
+26 Bots + 15 neue            MFFU  | Tr/Mon 79.2 | bestanden 98% geplatzt 2% | 1. Ausz. Tag 52 | Ø je Konto 24,784 $ | 1 Konto 2021-26 149,856 $, Monate mit Payout 49/57

@@ -1,7 +1,7 @@
 # Erzeugt die Uebersichtsseite dashboard/bot-labor.html aus den Backtest-Ergebnissen (kein Handtippen noetig -> kaum Credits je Aktualisierung).
 # Aufruf: python nacht/dashboard.py
 import sys, io, os, json, glob, contextlib, pickle, numpy as np, pandas as pd; sys.path.insert(0, "."); sys.path.insert(0, "nacht")
-os.environ["ROH"] = "1"   # Paket-Trades stammen aus den Runden vor der Rollover-Korrektur
+# Rollover-korrigierte Daten (seit Runde 74) - beeinflusst v. a. die Value-Area-Filter der IB-Bots
 src = open("nacht/r67e.py").read(); src = src[:src.index("pol = POL")]
 with contextlib.redirect_stdout(io.StringIO()): exec(src)
 import scalp
@@ -55,7 +55,7 @@ out["runden"] = [
     ["67-68", "Automatische Kombination, ICT-Tagesablauf", "26-Bot-Paket: Ø 15.512 $ je Konto, 1. Auszahlung Tag 50"],
     ["69-73", "Internet-Ideen, Podcast, Indikatoren, echtes Scalping", "nichts Robustes dazu; Scalping Median-PF 0,42"],
     ["74", "Fehlerprüfung", "Kontraktwechsel-Sprünge korrigiert (Paket ~5 % schwächer), Look-ahead in neuen Filtern behoben"],
-    ["75-76", "Alles mit allem (Daytrading / Scalping getrennt)", "siehe unten"]]
+    ["75-76", "Alles mit allem (Daytrading / Scalping getrennt)", "Daytrading 1.936 robuste Kombis, Scalping Median-PF 0,53; +15 Kombis zum Paket: Lucid 98 % bestanden (Auswahl auf allen Daten, geschönt)"]]
 os.makedirs("../dashboard", exist_ok=True)
 html = open("nacht/dashboard_vorlage.html").read().replace("/*DATEN*/null", json.dumps(out, ensure_ascii=False))
 open("../dashboard/bot-labor.html", "w").write(html); print("geschrieben ../dashboard/bot-labor.html", len(html) // 1024, "KB")
