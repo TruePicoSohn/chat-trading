@@ -3,14 +3,20 @@
 //  MNQ "INITIAL BALANCE" (1-Minuten-Chart MNQ1!, Sitzung ETH)
 //
 //  Initial Balance (IB) = Spanne der ersten NY-Stunde 09:30-10:30. Erster 1m-Schluss ausserhalb der IB bis 15:00 (nur der
-//  erste Ausbruch des Tages zaehlt). Nur in Richtung des 60m-Trends (5 Trendsignale, mind. +3 bzw. -3) und nur, wenn die
-//  IB 0,3-1,5 % des Kurses gross ist. Dann Limit-Einstieg 25 % der IB zurueck in der IB (Long: IB-Hoch - 25 %),
+//  erste Ausbruch des Tages zaehlt), nur wenn die IB 0,3-1,5 % des Kurses gross ist. Filter (Einstellung):
+//   a) "Vorwoche Value Area" (Standard): das Limit ist nur aktiv, solange der Kurs ausserhalb der Value Area (70 %) des
+//      Volumenprofils der VORWOCHE liegt, in Ausbruchsrichtung (Long: ueber VAH, Short: unter VAL).
+//   b) "Trend >= 3": nur in Richtung des 60m-Trends (5 Trendsignale, mind. +3 bzw. -3).
+//  Dann Limit-Einstieg 25 % der IB zurueck in der IB (Long: IB-Hoch - 25 %),
 //  Stop 60 % der IB, Ziel 75 % der IB ab Einstieg (= IB-Rand + 50 %). Tagesschluss 16:10 NY (offenes Limit wird geloescht).
 //  Idee nach tradethatswing.com (Gold-IB-Strategie), hier auf MNQ mit Trendfilter.
 //
-//  Backtest Sep 2021 - Sep 2026 (1m, 1 Tick Schlupf, 1,24 $ Gebuehr): 132 Trades (~2,2/Monat), Trefferquote 55 %,
-//  PF 1,61 (2021-23: 1,40 | 2024-26: 1,83), alle 5 Jahre im Plus.
-//  Paket (Gold Ruhetag 500 $ + MES NYSE-Ausbruch 250 $ + dieses Skript 250 $), Lucid 50K: 97 % bestanden, 3 % geplatzt.
+//  Backtest Sep 2021 - Sep 2026 (1m, 1 Tick Schlupf, 1,24 $ Gebuehr):
+//   a) Vorwoche Value Area: 290 Trades (~4,8/Monat), Trefferquote 55 %, PF 1,53 (2021-23: 1,34 | 2024-26: 1,71), jedes Jahr 1,29-2,22.
+//   b) Trend >= 3:          132 Trades (~2,2/Monat), Trefferquote 55 %, PF 1,61 (2021-23: 1,40 | 2024-26: 1,83).
+//  Paket (Gold Ruhetag 500 $ + MES NYSE-Ausbruch 250 $ + dieses Skript 250 $), Lucid 50K:
+//   a) 10,1 Trades/Monat, 92 % bestanden, 8 % geplatzt, Ø 6.539 $ ausgezahlt (MFFU 4.399 $)
+//   b)  7,5 Trades/Monat, 97 % bestanden, 3 % geplatzt, Ø 5.989 $ ausgezahlt (MFFU 3.644 $)
 //  Aus vielen Tests ausgewaehlt, echte Zahlen vermutlich schlechter.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
@@ -35,6 +41,9 @@ schutz    = input.bool(true, "Trade auslassen, wenn 1 Kontrakt mehr als 2x Risik
      tooltip = "Schutz z. B. bei falschem Symbol (NQ statt MNQ): dann waere schon 1 Kontrakt viel zu gross.")
 
 grpS = "Strategie"
+filterArt = input.string("Vorwoche Value Area", "Filter", options = ["Vorwoche Value Area", "Trend >= 3"], group = grpS,
+     tooltip = "Value Area: mehr Trades (~4,8 statt 2,2 im Monat), jedes Jahr im Plus. Trend >= 3: etwas hoeherer PF, weniger Trades.")
+vpBin   = input.float(5.0, "Volumenprofil: Preisstufe (Punkte)", minval = 0.25, step = 0.25, group = grpS)
 zurueck = input.float(25, "Limit zurueck in die IB (%)", minval = 0, maxval = 100, step = 5, group = grpS)
 stopPct = input.float(60, "Stop (% der IB)", minval = 10, step = 5, group = grpS)
 zielPct = input.float(75, "Ziel ab Einstieg (% der IB)", minval = 10, step = 5, group = grpS)
@@ -92,6 +101,45 @@ nachCut      = schlussM > cutMin and schlussM < 18 * 60
 gesperrt     = letzteVorCut or nachCut
 nurEinMin    = timeframe.in_seconds() <= 60
 
+// ============================================================ Volumenprofil der VORWOCHE (POC, VAH, VAL 70 %)
+var map<float, float> vp = map.new<float, float>()
+var float wPOC = na
+var float wVAH = na
+var float wVAL = na
+if timeframe.change("1W") and map.size(vp) > 0
+    ks = map.keys(vp)
+    array.sort(ks)
+    n  = array.size(ks)
+    vs = array.new_float(n)
+    tot = 0.0
+    iP  = 0
+    for i = 0 to n - 1
+        v = map.get(vp, array.get(ks, i))
+        array.set(vs, i, v)
+        tot += v
+        if v > array.get(vs, iP)
+            iP := i
+    lo  = iP
+    hi  = iP
+    acc = array.get(vs, iP)
+    while acc < 0.7 * tot and (lo > 0 or hi < n - 1)
+        a = lo > 0 ? array.get(vs, lo - 1) : -1.0
+        b = hi < n - 1 ? array.get(vs, hi + 1) : -1.0
+        if a >= b
+            lo -= 1
+            acc += a
+        else
+            hi += 1
+            acc += b
+    wPOC := array.get(ks, iP)
+    wVAH := array.get(ks, hi)
+    wVAL := array.get(ks, lo)
+    map.clear(vp)
+stufe = math.round((high + low + close) / 3 / vpBin) * vpBin
+map.put(vp, stufe, nz(map.get(vp, stufe)) + nz(volume))
+nutzeVA = filterArt == "Vorwoche Value Area"
+vaOk(int d) => d > 0 ? close > wVAH : close < wVAL
+
 // ============================================================ Initial Balance und Ausbruch
 var float ibH = na
 var float ibL = na
@@ -114,7 +162,8 @@ if nachIB and ibN >= IB_LEN - 5 and not na(ibH) and not ibErledigt and (close > 
     ibErledigt := true                       // nur der erste Ausbruch des Tages zaehlt
     d   = close > ibH ? 1 : -1
     rel = ibW / close * 100
-    if nurEinMin and d * trend >= TREND_MIN and rel >= ibMin and rel <= ibMax
+    trendOk = nutzeVA ? true : d * trend >= TREND_MIN
+    if nurEinMin and trendOk and rel >= ibMin and rel <= ibMax
         sDir := d
 
 // ============================================================ Webhook
@@ -139,6 +188,7 @@ var int   pDir  = 0
 var float pX    = na
 var float pAbs  = na
 var float pZiel = na
+var int   pQ    = 0
 if timeframe.change("1D")
     pDir := 0
 if gesperrt
@@ -153,14 +203,24 @@ else if flat and sDir != 0
     zi  = zielPct / 100 * ibW
     q   = menge(ab)
     if q > 0
-        nm = sDir > 0 ? "IB L" : "IB S"
         pDir  := sDir
         pX    := lim
         pAbs  := ab
         pZiel := zi
-        strategy.entry(nm, sDir > 0 ? strategy.long : strategy.short, qty = q, limit = lim,
-             alert_message = jsonEin(sDir > 0, lim - sDir * ab, lim + sDir * zi, q))
-        strategy.exit("x" + nm, from_entry = nm, loss = ab / tick, profit = zi / tick, alert_message = jsonAus())
+        pQ    := q
+// Trade (auch innerhalb einer Kerze) abgeschlossen: Limit verbraucht, nur 1 Trade je Tag
+nZu0 = strategy.closedtrades
+if nZu0 > nz(nZu0[1])
+    pDir := 0
+// Limit (neu oder wartend): mit Value-Area-Filter nur aktiv, solange der letzte Schluss ausserhalb der Vorwochen-VA liegt
+if not gesperrt and flat and pDir != 0
+    nm = pDir > 0 ? "IB L" : "IB S"
+    if not nutzeVA or (not na(wVAH) and vaOk(pDir))
+        strategy.entry(nm, pDir > 0 ? strategy.long : strategy.short, qty = pQ, limit = pX,
+             alert_message = jsonEin(pDir > 0, pX - pDir * pAbs, pX + pDir * pZiel, pQ))
+        strategy.exit("x" + nm, from_entry = nm, loss = pAbs / tick, profit = pZiel / tick, alert_message = jsonAus())
+    else
+        strategy.cancel(nm)
 
 // ============================================================ Zeichnen (Linien bleiben beim Scrollen stabil)
 nOffen     = strategy.opentrades
@@ -205,7 +265,10 @@ bgcolor(gesperrt ? color.new(color.gray, 90) : na, title = "Tagesschluss")
 bgcolor(inIB ? color.new(color.orange, 94) : na, title = "Initial Balance")
 
 f(x) => (x > 0 ? "▲" : x < 0 ? "▼" : "–")
-var table t = table.new(position.bottom_right, 2, 6, bgcolor = color.new(color.black, 78), border_width = 1, border_color = color.new(color.gray, 60))
+plot(zeichne and nutzeVA ? wVAH : na, "Vorwoche VAH", color = color.new(color.purple, 30), style = plot.style_linebr, linewidth = 1)
+plot(zeichne and nutzeVA ? wVAL : na, "Vorwoche VAL", color = color.new(color.purple, 30), style = plot.style_linebr, linewidth = 1)
+plot(zeichne and nutzeVA ? wPOC : na, "Vorwoche POC", color = color.new(color.purple, 60), style = plot.style_linebr, linewidth = 1)
+var table t = table.new(position.bottom_right, 2, 7, bgcolor = color.new(color.black, 78), border_width = 1, border_color = color.new(color.gray, 60))
 if barstate.islastconfirmedhistory or barstate.isrealtime
     idA = nOffen > 0 ? strategy.opentrades.entry_id(nOffen - 1) : "keiner"
     table.cell(t, 0, 0, "MNQ INITIAL BALANCE", text_color = color.yellow, text_size = size.small)
@@ -219,6 +282,9 @@ if barstate.islastconfirmedhistory or barstate.isrealtime
     table.cell(t, 1, 3, pDir == 0 or not flat ? "nein" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX), text_color = color.white, text_size = size.small)
     table.cell(t, 0, 4, "Aktueller Trade / Kontrakte", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 4, idA + " / " + str.tostring(pos), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 6, "Vorwoche VAL / POC / VAH", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 6, nutzeVA ? (na(wVAH) ? "noch keine volle Woche" : px(wVAL) + " / " + px(wPOC) + " / " + px(wVAH)) : "Filter Trend >= 3",
+         text_color = color.white, text_size = size.small)
     okTF = nurEinMin and syminfo.root == "MNQ"
     table.cell(t, 0, 5, okTF ? "Webhook-Symbol" : "ACHTUNG", text_color = okTF ? color.white : color.red, text_size = size.small)
     table.cell(t, 1, 5, syminfo.root != "MNQ" ? "Symbol MNQ1! nutzen" : not nurEinMin ? "nur 1-Minuten-Chart" : symB,
