@@ -1,0 +1,15 @@
+
+Kontrolle: Original-R Summe 531.4 | nachsimuliert 521.7 | gleich (+-0,05R) 97%
+Original (Kontrolle)                 | PF 1.51 (2021-23 1.61, 2024-26 1.45) | Summe R   393.0 | $ bei 150 $/Trade 58,226 | Lucid bestanden 94% geplatzt 4% Ø je Konto 7,106 $
+Trailing 0.5R ab 95 % des TP, TP offen | PF 1.50 (2021-23 1.60, 2024-26 1.44) | Summe R   382.1 | $ bei 150 $/Trade 56,503 | Lucid bestanden 98% geplatzt 0% Ø je Konto 7,041 $
+Trailing 1R ab 95 % des TP, TP offen | PF 1.53 (2021-23 1.63, 2024-26 1.46) | Summe R   399.8 | $ bei 150 $/Trade 58,038 | Lucid bestanden 94% geplatzt 0% Ø je Konto 7,641 $
+Trailing 1.5R ab 95 % des TP, TP offen | PF 1.58 (2021-23 1.66, 2024-26 1.53) | Summe R   441.0 | $ bei 150 $/Trade 63,104 | Lucid bestanden 91% geplatzt 7% Ø je Konto 7,159 $
+Trailing 0.5R ab 1R Gewinn, TP offen | PF 1.28 (2021-23 1.35, 2024-26 1.23) | Summe R   186.7 | $ bei 150 $/Trade 31,600 | Lucid bestanden 68% geplatzt 20% Ø je Konto 1,852 $
+Trailing 1R ab 1R Gewinn, TP offen   | PF 1.36 (2021-23 1.46, 2024-26 1.28) | Summe R   237.4 | $ bei 150 $/Trade 36,835 | Lucid bestanden 81% geplatzt 14% Ø je Konto 3,123 $
+Trailing 1.5R ab 1R Gewinn, TP offen | PF 1.51 (2021-23 1.57, 2024-26 1.46) | Summe R   348.6 | $ bei 150 $/Trade 51,920 | Lucid bestanden 92% geplatzt 7% Ø je Konto 5,960 $
+Trailing 0.5R von Anfang an, TP offen | PF 1.43 (2021-23 1.40, 2024-26 1.46) | Summe R   162.5 | $ bei 150 $/Trade 27,206 | Lucid bestanden 81% geplatzt 0% Ø je Konto 2,078 $
+Trailing 1R von Anfang an, TP offen  | PF 1.40 (2021-23 1.58, 2024-26 1.28) | Summe R   227.1 | $ bei 150 $/Trade 34,930 | Lucid bestanden 93% geplatzt 4% Ø je Konto 3,998 $
+Trailing 1.5R von Anfang an, TP offen | PF 1.49 (2021-23 1.62, 2024-26 1.40) | Summe R   332.2 | $ bei 150 $/Trade 48,874 | Lucid bestanden 91% geplatzt 7% Ø je Konto 5,385 $
+TP = naechstes Profil-Level          | PF 1.44 (2021-23 1.51, 2024-26 1.40) | Summe R   339.7 | $ bei 150 $/Trade 51,149 | Lucid bestanden 75% geplatzt 25% Ø je Konto 4,996 $
+Profil-Leiter, Stop Level-0,25R      | PF 1.47 (2021-23 1.55, 2024-26 1.42) | Summe R   363.8 | $ bei 150 $/Trade 54,164 | Lucid bestanden 78% geplatzt 22% Ø je Konto 5,832 $
+Profil-Leiter, Stop auf Level        | PF 1.47 (2021-23 1.54, 2024-26 1.41) | Summe R   357.8 | $ bei 150 $/Trade 53,820 | Lucid bestanden 81% geplatzt 19% Ø je Konto 6,165 $

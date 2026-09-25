@@ -724,3 +724,11 @@ Original: PF 1,51, Lucid 94 %/4 %, Ø 7.106 $.
 - nur Stop, bei 1R auf Einstand: 1,40 | 1,43; 92-93 % bestanden, 6-7 % geplatzt, Ø 4.370 | 4.659 $.
 - nur Stop, bei 2R auf +1R: 1,44 | 1,46; 93-94 %, 0 % geplatzt, Ø 5.803 | 6.087 $.
 Keine Variante schlaegt den festen TP/SL beim Ertrag je Konto; enge Stops haengen stark vom Ablauf innerhalb der Minute ab (unsicher).
+
+## Runde 92d – Trailing Stop mit offenem TP ("SL 1R, TP immer weiter") und Volumenprofil-Level als Ziel (nacht/exits92.py)
+17er-Paket: Original PF 1,51, Lucid 94 %/4 %, Ø 7.106 $.
+- Trailing 1R ab 95 % des TP: PF 1,53, 94 %/0 %, Ø 7.641 $ | 1,5R ab 95 %: 1,58, 91 %/7 %, 7.159 $ | 0,5R ab 95 %: 1,50, 98 %/0 %, 7.041 $.
+- Trailing ab 1R Gewinn oder von Anfang an: schlechter (PF 1,28-1,51, bis 20 % geplatzt).
+- Ziel = naechstes Profil-Level (VAH/POC/VAL/PDH/PDL): PF 1,44, 75 %/25 %; Profil-Leiter: PF 1,47, 78-81 %/19-22 %. Schlechter.
+Ehrliches 9er-Paket: Original PF 1,62, 100 %/0 %, Ø 3.016 $ | Trailing 1R ab 95 %: 1,62, 99 %/0 %, 2.953 $ | 1,5R: 1,66, 99 %/0 %, 3.377 $.
+Schluss: Trailing ab 95 % des TP ist etwa gleich gut wie fester TP (kein klarer Vorteil); Profil-Level als Ziel schlechter.

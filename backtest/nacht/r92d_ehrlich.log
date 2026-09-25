@@ -1,0 +1,5 @@
+Kontrolle: Original-R Summe 272.8 | nachsimuliert 269.5 | gleich (+-0,05R) 99%
+Original (Kontrolle)                 | PF 1.62 (2021-23 1.82, 2024-26 1.47) | Summe R   204.2 | $ bei 150 $/Trade 30,824 | Lucid bestanden 100% geplatzt 0% Ø je Konto 3,016 $
+Trailing 0.5R ab 95 % des TP, TP offen | PF 1.61 (2021-23 1.82, 2024-26 1.47) | Summe R   202.1 | $ bei 150 $/Trade 30,648 | Lucid bestanden 99% geplatzt 0% Ø je Konto 2,856 $
+Trailing 1R ab 95 % des TP, TP offen | PF 1.62 (2021-23 1.80, 2024-26 1.50) | Summe R   205.4 | $ bei 150 $/Trade 30,447 | Lucid bestanden 99% geplatzt 0% Ø je Konto 2,953 $
+Trailing 1.5R ab 95 % des TP, TP offen | PF 1.66 (2021-23 1.78, 2024-26 1.58) | Summe R   217.6 | $ bei 150 $/Trade 31,962 | Lucid bestanden 99% geplatzt 0% Ø je Konto 3,377 $
