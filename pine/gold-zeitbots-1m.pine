@@ -264,7 +264,13 @@ crOk = crAn and crD != 0 and crD * trend >= 3 and crS >= MINSTOP and ruhig
 cxOk = cxAn and ok(cxD, cxS, 3) and ruhig
 // Initial Balance 09:30-10:30: erster Schluss ausserhalb bis 15:00, IB 0,3-1,5 % vom Kurs, Limit 25 % zurueck, Stop 60 %, Ziel 75 % der IB.
 // Limit nur aktiv, solange der letzte Schluss ausserhalb der Value Area der Vormonats liegt (in Richtung).
-[vaPoc, vaVah, vaVal] = request.security(syminfo.tickerid, "15", vaVor("1M", 1.0), lookahead = barmerge.lookahead_on)   // 15-min-Daten: 1 min reicht bei Essential nicht fuer einen Monat
+// Vormonats-Profil aus 15-min-Daten (naeher am Backtest); falls TradingView dafuer zu wenig Historie liefert, aus 60-min-Daten
+[va15P, va15H, va15L] = request.security(syminfo.tickerid, "15", vaVor("1M", 1.0), lookahead = barmerge.lookahead_on)
+[va60P, va60H, va60L] = request.security(syminfo.tickerid, "60", vaVor("1M", 1.0), lookahead = barmerge.lookahead_on)
+vaQuelle = na(va15H) ? "60m" : "15m"
+vaPoc = na(va15H) ? va60P : va15P
+vaVah = na(va15H) ? va60H : va15H
+vaVal = na(va15H) ? va60L : va15L
 var float ibH = na
 var float ibL = na
 var int   ibN = 0
@@ -454,7 +460,7 @@ if barstate.islastconfirmedhistory or barstate.isrealtime
     table.cell(t, 0, 4, "Aktueller Trade / Kontrakte", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 4, (nOffen > 0 ? strategy.opentrades.entry_id(nOffen - 1) : "keiner") + " / " + str.tostring(pos), text_color = color.white, text_size = size.small)
     table.cell(t, 0, 5, "IB-Limit / Vormonat VAL-VAH", text_color = color.white, text_size = size.small)
-    table.cell(t, 1, 5, (pDir == 0 ? "kein Limit" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX)) + " / " + (na(vaVah) ? "–" : px(vaVal) + "-" + px(vaVah)), text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 5, (pDir == 0 ? "kein Limit" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX)) + " / " + (na(vaVah) ? "–" : px(vaVal) + "-" + px(vaVah) + " (" + vaQuelle + ")"), text_color = color.white, text_size = size.small)
     okS = nurEinMin and richtigesSymbol
     table.cell(t, 0, 6, okS ? "Webhook-Symbol" : "ACHTUNG", text_color = okS ? color.white : color.red, text_size = size.small)
     table.cell(t, 1, 6, not richtigesSymbol ? "Symbol MGC1! nutzen" : not nurEinMin ? "nur 1-Minuten-Chart" : symB, text_color = okS ? color.white : color.red, text_size = size.small)

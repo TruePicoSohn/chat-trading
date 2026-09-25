@@ -448,9 +448,15 @@ crOk = crAn and crD != 0 and crD * trend >= 3 and crS >= MINSTOP and ruhig'''),
 for b, k in zip(g, ["Asien20", "Asien18", "London", "Crabel", "COMEX"]): b["kurzname"] = k
 baue("gold-zeitbots-1m.pine", "GOLD", "Gold Zeit-Bots 1m", "MGC1!", "MGC", "MGCZ2026", "1.0", g,
      'ibAn = input.bool(true, "Initial Balance NY (Limit, Vormonats-Value-Area)", group = grpB)', "",
-     ib=dict(va_name="Vormonats", va_zeile='[vaPoc, vaVah, vaVal] = request.security(syminfo.tickerid, "15", vaVor("1M", 1.0), lookahead = barmerge.lookahead_on)   // 15-min-Daten: 1 min reicht bei Essential nicht fuer einen Monat'),
+     ib=dict(va_name="Vormonats", va_zeile='''// Vormonats-Profil aus 15-min-Daten (naeher am Backtest); falls TradingView dafuer zu wenig Historie liefert, aus 60-min-Daten
+[va15P, va15H, va15L] = request.security(syminfo.tickerid, "15", vaVor("1M", 1.0), lookahead = barmerge.lookahead_on)
+[va60P, va60H, va60L] = request.security(syminfo.tickerid, "60", vaVor("1M", 1.0), lookahead = barmerge.lookahead_on)
+vaQuelle = na(va15H) ? "60m" : "15m"
+vaPoc = na(va15H) ? va60P : va15P
+vaVah = na(va15H) ? va60H : va15H
+vaVal = na(va15H) ? va60L : va15L'''),
      plots='plot(zeichne and pDir != 0 and flat ? pX : na, "IB-Limit wartet", color = color.new(color.blue, 0), style = plot.style_linebr, linewidth = 2)\nplot(zeichne ? vaVah : na, "Vormonat VAH", color = color.new(color.purple, 40), style = plot.style_linebr)\nplot(zeichne ? vaVal : na, "Vormonat VAL", color = color.new(color.purple, 40), style = plot.style_linebr)',
-     zeile5=("IB-Limit / Vormonat VAL-VAH", '(pDir == 0 ? "kein Limit" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX)) + " / " + (na(vaVah) ? "–" : px(vaVal) + "-" + px(vaVah))'),
+     zeile5=("IB-Limit / Vormonat VAL-VAH", '(pDir == 0 ? "kein Limit" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX)) + " / " + (na(vaVah) ? "–" : px(vaVal) + "-" + px(vaVah) + " (" + vaQuelle + ")")'),
      bots_text='''//  Bots (Backtest je Bot, PF 5 Jahre | 2021-23 | 2024-26):
 //   Asien 20:00  Spanne 20:00-20:30, Ausbruch bis 21:30, Ziel 3R, Trend >= 3, ruhiger Vortag      PF 2,58 | 2,20 | 2,98
 //   Asien 18:00  Spanne 18:00-19:00, Ausbruch bis 20:00, Ziel 3R, Trend >= 3, Vortag unter Schnitt PF 1,77 | 8,92 | 1,31
