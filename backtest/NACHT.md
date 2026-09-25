@@ -504,3 +504,10 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - r65: Paket mit kleineren Zielen fuer alle 14 Ausbruch-Bots (Lucid 5 Jahre): bisher 2R/3R 100 %/0 %, 7.696 $ | min(3R, 1/2 Tages-ATR) 100 %/0 %, 6.571 $ |
   naechstes Niveau ab 0,5R 91 %, 5.762 $ | 1/3 Tages-ATR 97 %, 5.599 $ | 1,5R 80 %, 4.551 $ | 1R 72 %, 2.800 $ | 0,5R 76 %, 2.375 $ (WR 62 %).
   Kleinere Ziele = hoehere Trefferquote, aber PF faellt (1,59 -> 1,35) und Eval dauert laenger. 2R/3R bleibt.
+
+## Runde 66: Ausstieg per Indikator statt Tagesschluss + Stop-Treppe (r66a, r66)
+- 48 Varianten fuer die 13 Ausbruch-Bots: Ziel wie bisher / ohne Ziel x Indikator-Ausstieg (keiner, 5m-EMA20, 15m-EMA20, VWAP, 5m-Supertrend, 60m-EMA20;
+  raus zur naechsten Eroeffnung, wenn der Indikator am Kerzenschluss gegen die Position zeigt) x Treppe (keine, BE ab 1R, BE ab 1R + 1R ab 2R, BE ab 1,5R + 1R ab 2,5R).
+- PF Paket: bester 1,61 (ohne Ziel, BE ab 1,5R, +1R ab 2,5R), bisher 1,59; kurze Indikatoren schlechter (5m-EMA20 1,35-1,38, VWAP 1,39-1,52, 5m-Supertrend 1,40-1,49).
+- Prop Lucid 5 Jahre: bisher 100 %/0 %, 7.699 $, ab 2025 25.367 $ | ohne Ziel + Treppe 1,5/2,5 95 %/4 %, 7.266 $ | 60m-EMA20-Ausstieg 84 %/16 % | Ziel + 60m-EMA20 96 %/0 %, 7.800 $ (ab 2025 nur 19.287 $).
+  -> Kein Ausstieg besser als bisher. Break-even/Treppe nimmt Trades raus, die spaeter noch ins Ziel laufen.

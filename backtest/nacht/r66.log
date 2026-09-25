@@ -1,0 +1,83 @@
+Vorauswahl (PF gesamt / PF 2021-24):
+  ohne Ziel | 60m-EMA20 | keine                                1.59 1.56
+  ohne Ziel | kein Indikator | BE ab 1R                        1.60 1.56
+  Ziel wie bisher | kein Indikator | keine                     1.59 1.55
+  ohne Ziel | kein Indikator | keine                           1.60 1.55
+  ohne Ziel | 60m-EMA20 | BE ab 1R                             1.57 1.55
+  ohne Ziel | kein Indikator | BE ab 1,5R, +1R ab 2,5R         1.61 1.54
+  ohne Ziel | 60m-EMA20 | BE ab 1,5R, +1R ab 2,5R              1.58 1.53
+  Ziel wie bisher | 60m-EMA20 | keine                          1.55 1.52
+  ohne Ziel | 15m-EMA20 | BE ab 1,5R, +1R ab 2,5R              1.54 1.51
+  ohne Ziel | 15m-EMA20 | keine                                1.57 1.51
+  Ziel wie bisher | kein Indikator | BE ab 1R                  1.52 1.51
+  Ziel wie bisher | kein Indikator | BE ab 1,5R, +1R ab 2,5R   1.54 1.51
+  ohne Ziel | kein Indikator | BE ab 1R, +1R ab 2R             1.54 1.50
+  ohne Ziel | 15m-EMA20 | BE ab 1R                             1.53 1.50
+  ohne Ziel | 60m-EMA20 | BE ab 1R, +1R ab 2R                  1.51 1.49
+  Ziel wie bisher | 60m-EMA20 | BE ab 1R                       1.48 1.47
+  ohne Ziel | 15m-EMA20 | BE ab 1R, +1R ab 2R                  1.49 1.47
+  Ziel wie bisher | 60m-EMA20 | BE ab 1,5R, +1R ab 2,5R        1.50 1.47
+  Ziel wie bisher | 15m-EMA20 | keine                          1.51 1.47
+  Ziel wie bisher | kein Indikator | BE ab 1R, +1R ab 2R       1.49 1.46
+  ohne Ziel | 5m-Supertrend | BE ab 1R                         1.48 1.45
+  Ziel wie bisher | 15m-EMA20 | BE ab 1,5R, +1R ab 2,5R        1.48 1.45
+  Ziel wie bisher | 15m-EMA20 | BE ab 1R                       1.44 1.43
+  ohne Ziel | 5m-Supertrend | BE ab 1,5R, +1R ab 2,5R          1.46 1.43
+  ohne Ziel | 5m-Supertrend | keine                            1.49 1.42
+  ohne Ziel | 5m-Supertrend | BE ab 1R, +1R ab 2R              1.43 1.42
+  Ziel wie bisher | 60m-EMA20 | BE ab 1R, +1R ab 2R            1.45 1.42
+  Ziel wie bisher | VWAP | keine                               1.51 1.41
+  Ziel wie bisher | 15m-EMA20 | BE ab 1R, +1R ab 2R            1.43 1.40
+  Ziel wie bisher | 5m-Supertrend | BE ab 1R                   1.42 1.39
+  Ziel wie bisher | 5m-Supertrend | keine                      1.44 1.39
+  Ziel wie bisher | 5m-Supertrend | BE ab 1,5R, +1R ab 2,5R    1.42 1.38
+  Ziel wie bisher | VWAP | BE ab 1R                            1.42 1.38
+  Ziel wie bisher | VWAP | BE ab 1,5R, +1R ab 2,5R             1.45 1.38
+  Ziel wie bisher | 5m-Supertrend | BE ab 1R, +1R ab 2R        1.40 1.37
+  ohne Ziel | VWAP | keine                                     1.52 1.36
+  Ziel wie bisher | VWAP | BE ab 1R, +1R ab 2R                 1.40 1.34
+  ohne Ziel | VWAP | BE ab 1,5R, +1R ab 2,5R                   1.46 1.33
+  ohne Ziel | VWAP | BE ab 1R                                  1.46 1.33
+  Ziel wie bisher | 5m-EMA20 | keine                           1.38 1.31
+  Ziel wie bisher | 5m-EMA20 | BE ab 1R                        1.38 1.31
+  ohne Ziel | VWAP | BE ab 1R, +1R ab 2R                       1.39 1.30
+  Ziel wie bisher | 5m-EMA20 | BE ab 1R, +1R ab 2R             1.37 1.29
+  Ziel wie bisher | 5m-EMA20 | BE ab 1,5R, +1R ab 2,5R         1.36 1.29
+  ohne Ziel | 5m-EMA20 | keine                                 1.36 1.26
+  ohne Ziel | 5m-EMA20 | BE ab 1R                              1.36 1.26
+  ohne Ziel | 5m-EMA20 | BE ab 1R, +1R ab 2R                   1.36 1.26
+  ohne Ziel | 5m-EMA20 | BE ab 1,5R, +1R ab 2,5R               1.35 1.25
+bisher (2R/3R, bis Tagesschluss)
+ohne Ziel | 60m-EMA20 | keine
+ohne Ziel | kein Indikator | BE ab 1R
+Ziel wie bisher | kein Indikator | keine
+ohne Ziel | kein Indikator | keine
+ohne Ziel | 60m-EMA20 | BE ab 1R
+ohne Ziel | kein Indikator | BE ab 1,5R, +1R ab 2,5R
+ohne Ziel | 60m-EMA20 | BE ab 1,5R, +1R ab 2,5R
+Ziel wie bisher | 60m-EMA20 | keine
+ohne Ziel | 15m-EMA20 | BE ab 1,5R, +1R ab 2,5R
+ohne Ziel | 15m-EMA20 | keine
+                                            variante firma  tr_mon   wr   pf  pf_25_26  bestanden  geplatzt  erste_ausz_tag  ausgezahlt_5j  ab25_payouts  ab25_usd
+                    bisher (2R/3R, bis Tagesschluss) Lucid   24.22 0.49 1.59      1.67       1.00      0.00           92.00          7,699            23    25,367
+                    bisher (2R/3R, bis Tagesschluss)  MFFU   24.22 0.49 1.59      1.67       0.96      0.00             166          7,569            33    23,500
+                       ohne Ziel | 60m-EMA20 | keine Lucid   23.78 0.44 1.59      1.65       0.84      0.16           89.00          6,691            17    18,620
+                       ohne Ziel | 60m-EMA20 | keine  MFFU   23.78 0.44 1.59      1.65       0.70      0.18             143          5,343            20    17,679
+               ohne Ziel | kein Indikator | BE ab 1R Lucid   23.85 0.40 1.60      1.68       0.96      0.04             109          6,293            18    18,823
+               ohne Ziel | kein Indikator | BE ab 1R  MFFU   23.85 0.40 1.60      1.68       0.71      0.04             177          5,075            22    17,479
+            Ziel wie bisher | kein Indikator | keine Lucid   24.13 0.48 1.59      1.65       0.99      0.00           92.00          7,765            23    25,415
+            Ziel wie bisher | kein Indikator | keine  MFFU   24.13 0.48 1.59      1.65       0.94      0.00             168          7,357            33    23,114
+                  ohne Ziel | kein Indikator | keine Lucid   23.47 0.46 1.60      1.69       0.84      0.16           87.00          6,850            20    22,832
+                  ohne Ziel | kein Indikator | keine  MFFU   23.47 0.46 1.60      1.69       0.74      0.17             184          5,597            28    21,943
+                    ohne Ziel | 60m-EMA20 | BE ab 1R Lucid   24.13 0.39 1.57      1.61       0.91      0.04             126          5,844            15    12,885
+                    ohne Ziel | 60m-EMA20 | BE ab 1R  MFFU   24.13 0.39 1.57      1.61       0.67      0.04             184          4,520            16    12,925
+ohne Ziel | kein Indikator | BE ab 1,5R, +1R ab 2,5R Lucid   23.70 0.46 1.61      1.72       0.95      0.04             110          7,266            19    21,489
+ohne Ziel | kein Indikator | BE ab 1,5R, +1R ab 2,5R  MFFU   23.70 0.46 1.61      1.72       0.84      0.04             180          5,752            30    21,646
+     ohne Ziel | 60m-EMA20 | BE ab 1,5R, +1R ab 2,5R Lucid   24.00 0.45 1.58      1.66       0.90      0.05             115          6,566            18    18,572
+     ohne Ziel | 60m-EMA20 | BE ab 1,5R, +1R ab 2,5R  MFFU   24.00 0.45 1.58      1.66       0.72      0.05             170          4,740            25    17,697
+                 Ziel wie bisher | 60m-EMA20 | keine Lucid   24.45 0.47 1.55      1.61       0.96      0.00           94.00          7,800            17    19,287
+                 Ziel wie bisher | 60m-EMA20 | keine  MFFU   24.45 0.47 1.55      1.61       0.86      0.00             189          6,391            28    19,368
+     ohne Ziel | 15m-EMA20 | BE ab 1,5R, +1R ab 2,5R Lucid   25.43 0.44 1.54      1.61       0.90      0.05             126          5,003            15    13,787
+     ohne Ziel | 15m-EMA20 | BE ab 1,5R, +1R ab 2,5R  MFFU   25.43 0.44 1.54      1.61       0.77      0.05             234          4,085            20    13,211
+                       ohne Ziel | 15m-EMA20 | keine Lucid   25.38 0.45 1.57      1.70       0.91      0.04             121          6,216            16    15,321
+                       ohne Ziel | 15m-EMA20 | keine  MFFU   25.38 0.45 1.57      1.70       0.75      0.04             240          4,475            22    13,975
