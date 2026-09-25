@@ -1,1 +1,66 @@
 MGC 140
+MNQ 265
+ES 375
+MCL 495
+
+== Haeufigkeit der Tagesablaeufe (London bis 05:00)
+MGC {'London-Manipulation': 0.46, 'sonst': 0.27, 'Asien-Expansion + London-Konsolidierung': 0.15, 'London-Expansion': 0.08, 'Search & Destroy': 0.04}
+MNQ {'London-Manipulation': 0.59, 'sonst': 0.21, 'Asien-Expansion + London-Konsolidierung': 0.08, 'Search & Destroy': 0.07, 'London-Expansion': 0.05}
+ES {'London-Manipulation': 0.59, 'sonst': 0.21, 'Asien-Expansion + London-Konsolidierung': 0.08, 'Search & Destroy': 0.07, 'London-Expansion': 0.06}
+MCL {'London-Manipulation': 0.53, 'sonst': 0.16, 'Search & Destroy': 0.14, 'London-Expansion': 0.11, 'Asien-Expansion + London-Konsolidierung': 0.05}
+
+== 495 Kombis; robust (PF 2021-24 >= 1,2 und 2025/26 >= 1,2, >= 40 Trades):
+47
+  m                                                                                                                  strategie   n  mon   wr   pf  avgR  pf_21_24  pf_25_26
+MNQ                                     Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 08:00-11:00 | - | bis Schluss  45 0.75 0.49 1.88  0.37      2.04      1.76
+MNQ Umkehr nach London-Manipulation, Schluss ueber/unter London-Mitte | London bis 08:00 | NY 08:00-11:00 | T>=2 | bis Schluss 150 2.50 0.33 1.49  0.32      1.55      1.40
+MNQ                                     Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 09:30-11:30 | - | bis Schluss  41 0.68 0.54 1.85  0.30      1.78      1.92
+MNQ                                              Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 09:30-11:30 | - | 3R  41 0.68 0.54 1.82  0.29      1.95      1.71
+ ES                                     Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 08:00-11:00 | - | bis Schluss  55 0.92 0.45 1.55  0.29      1.34      1.73
+MGC                                  Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 08:00-11:00 | T>=3 | bis Schluss  62 1.03 0.55 1.80  0.26      1.36      3.13
+MNQ                                              Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 08:00-11:00 | - | 3R  45 0.75 0.49 1.63  0.26      1.83      1.47
+MGC                                Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 08:00-11:00 | - | Gegenseite Asien  56 0.93 0.54 1.82  0.26      1.32      2.19
+MGC                                              Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 08:00-11:00 | - | 2R  56 0.93 0.54 1.82  0.26      1.32      2.19
+MNQ                                     Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 08:00-11:00 | - | bis Schluss  67 1.12 0.43 1.51  0.25      1.59      1.43
+MGC                                Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 09:30-11:30 | - | Gegenseite Asien  51 0.85 0.59 2.06  0.25      1.45      2.41
+MGC                                              Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 09:30-11:30 | - | 2R  51 0.85 0.59 2.06  0.25      1.45      2.41
+MGC                                           Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 08:00-11:00 | T>=3 | 3R  62 1.03 0.55 1.74  0.24      1.28      3.13
+MGC                                              Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 08:00-11:00 | - | 3R  56 0.93 0.54 1.77  0.24      1.47      1.99
+MNQ                    Umkehr nach London-Manipulation, Markt zum Fensterstart | London bis 08:00 | NY 08:00-11:00 | T>=2 | 3R 176 2.93 0.35 1.37  0.24      1.23      1.61
+MGC                                              Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 09:30-11:30 | - | 3R  51 0.85 0.59 1.97  0.23      1.67      2.15
+MGC                                              Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | - | 3R 106 1.77 0.57 1.88  0.23      1.58      2.20
+MNQ                                              Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 08:00-11:00 | - | 2R  45 0.75 0.49 1.51  0.21      1.68      1.38
+MNQ                                Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 08:00-11:00 | - | Gegenseite Asien  45 0.75 0.49 1.51  0.21      1.68      1.38
+MNQ          Umkehr nach London-Manipulation, Schluss ueber/unter London-Mitte | London bis 08:00 | NY 08:00-11:00 | T>=2 | 3R 150 2.50 0.36 1.33  0.21      1.33      1.35
+MNQ                                              Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 08:00-11:00 | - | 1R  67 1.12 0.58 1.56  0.20      1.91      1.29
+MGC                                  Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | T>=2 | bis Schluss  80 1.33 0.57 1.89  0.20      1.76      1.99
+MGC                                Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | - | Gegenseite Asien 106 1.77 0.57 1.75  0.20      1.47      2.04
+MGC                                              Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | - | 2R 106 1.77 0.57 1.75  0.20      1.47      2.04
+MNQ                                              Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 09:30-11:30 | - | 1R  41 0.68 0.59 1.62  0.19      1.58      1.66
+MGC                                           Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | T>=2 | 3R  80 1.33 0.57 1.83  0.19      1.76      1.89
+MGC                                  Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 08:00-11:00 | T>=2 | bis Schluss  81 1.35 0.51 1.52  0.19      1.42      1.65
+MNQ                                Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 09:30-11:30 | - | Gegenseite Asien  41 0.68 0.54 1.53  0.18      1.62      1.45
+MNQ                                              Fortsetzung nach Asien-Expansion | London bis 08:00 | NY 09:30-11:30 | - | 2R  41 0.68 0.54 1.53  0.18      1.62      1.45
+ ES                                     Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | - | bis Schluss  54 0.90 0.48 1.40  0.18      1.22      1.57
+MGC                                  Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | T>=3 | bis Schluss  58 0.97 0.60 1.92  0.18      1.47      2.52
+MGC                                           Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | T>=3 | 3R  58 0.97 0.60 1.92  0.18      1.47      2.52
+MGC                             Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | T>=3 | Gegenseite Asien  58 0.97 0.60 1.89  0.17      1.43      2.52
+MGC                                           Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | T>=3 | 2R  58 0.97 0.60 1.89  0.17      1.43      2.52
+MGC                                           Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 08:00-11:00 | T>=2 | 3R  81 1.35 0.51 1.47  0.17      1.35      1.65
+MGC                                     Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | - | bis Schluss 106 1.77 0.57 1.65  0.17      1.42      1.89
+MGC                                              Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 08:00-11:00 | - | 3R 115 1.92 0.49 1.42  0.17      1.41      1.44
+MGC                                           Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | T>=2 | 2R  80 1.33 0.57 1.69  0.16      1.69      1.69
+MGC                             Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | T>=2 | Gegenseite Asien  80 1.33 0.57 1.69  0.16      1.69      1.69
+ ES                                              Fortsetzung nach Asien-Expansion | London bis 05:00 | NY 09:30-11:30 | - | 3R  54 0.90 0.50 1.35  0.15      1.46      1.25
+
+== Median-PF je Grundidee
+                                       pf  pf_21_24  pf_25_26
+m   idee                                                     
+ES  Fortsetzung nach Asien-Expansion 1.20      1.21      1.15
+    Umkehr nach London-Manipulation  0.91      0.90      0.96
+MCL Fortsetzung nach Asien-Expansion 0.43      0.48      0.39
+    Umkehr nach London-Manipulation  0.94      0.93      0.94
+MGC Fortsetzung nach Asien-Expansion 1.68      1.25      2.13
+    Umkehr nach London-Manipulation  0.85      0.85      0.90
+MNQ Fortsetzung nach Asien-Expansion 1.51      1.59      1.38
+    Umkehr nach London-Manipulation  1.00      0.95      1.09

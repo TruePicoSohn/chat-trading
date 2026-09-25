@@ -1,3 +1,4 @@
+# Runde 67: (+ ICT-Tagesablauf-Strategien aus r68 und ICT-Filter fuer NY-Einstiege)
 # Runde 67: Ausstiege so anpassen, dass Trades sich nicht gegenseitig blockieren, und daraus automatisch die beste Kombination bauen.
 # Kandidaten: alle Varianten aus dem Pool (C, r48) + alle robusten "bis Schluss"-Kombis (r62), je in 5 Ausstiegs-Varianten:
 #   original | Fensterende (Asien-Einstieg raus 03:00, London-Einstieg raus 08:00) | max. 90 min | max. 180 min | Fensterende + NY raus 12:00
@@ -14,7 +15,14 @@ for (m, nm), g in C.groupby(["m", "name"]):
     K.append((m, "Pool: " + nm, g[["t_ein", "t_aus", "R", "stop"]].reset_index(drop=True)))
 for key, g in pickle.load(open("nacht/r62_tr.pkl", "rb")).items():
     K.append((key[0], "r62: " + " | ".join(key[1:]), g[["t_ein", "t_aus", "R", "stop"]].reset_index(drop=True)))
+R68 = pickle.load(open("nacht/r68_tr.pkl", "rb")); TAGE = R68["TAGE"]
+for key, g in R68["TR"].items(): K.append((key[0], "ICT: " + key[1], g))
 print("Kandidaten (Basis):", len(K), flush=True)
+TAGID = {}
+def tag_von(m, ts):
+    if m not in TAGID:
+        d_ = markt.lade(m).reset_index(drop=True); TAGID[m] = (d_.t.to_numpy(np.int64), d_.tag.to_numpy())
+    t_, g_ = TAGID[m]; return g_[np.clip(np.searchsorted(t_, ts), 0, len(t_) - 1)]
 # Richtung + Einstiegspreis (vektorisiert): aus r38-Tabelle, sonst aus Kerzen geschaetzt
 LK = pd.DataFrame({"m": B38.m, "t_ein": B38.t_ein.astype(np.int64), "dir_": B38.dir.astype(int), "ein_": B38.ein}).drop_duplicates(["m", "t_ein"])
 def richtung(m, g):
@@ -47,6 +55,11 @@ def varianten(m, g):
         k = ta > cut; ix = np.clip(np.searchsorted(t, cut[k]), 0, len(t) - 1)
         aus = o[ix] - d[k] * tick; Rn = R0.copy(); Rn[k] = ((aus - ein[k]) * d[k] * pv - 1.24) / (st[k] * pv)
         out[vn] = (te, np.where(k, cut, ta), Rn)
+    kl = pd.Series(tag_von(m, te)).map(TAGE[(m, 300)]).fillna("sonst").to_numpy()
+    weg = ny_ & np.isin(kl, ["London-Expansion", "Search & Destroy"])
+    if weg.any() and (~weg).sum() >= 30:
+        for vn in ("original", "Fensterende"):
+            te_, ta_, R_ = out[vn]; out[vn + " + ICT-Filter"] = (te_[~weg], ta_[~weg], R_[~weg], ~weg)
     return out
 # ---------------- Kandidaten-Arrays (Tagesindex, $ bei 150 $)
 alle_tage = pd.DatetimeIndex(tage_idx); TAGPOS = {d_: i for i, d_ in enumerate(alle_tage)}
@@ -54,7 +67,8 @@ NT = len(alle_tage); A_END = np.searchsorted(alle_tage, pd.Timestamp("2025-01-01
 CAND = []
 for m, nm, g in K:
     pv = PVx[m]; st = g.stop.to_numpy(); q = np.clip(np.floor(150 / (st * pv)), 1, 10)
-    for vn, (te, ta, R) in varianten(m, g).items():
+    for vn, v_ in varianten(m, g).items():
+        te, ta, R = v_[:3]; st = g.stop.to_numpy()[v_[3]] if len(v_) == 4 else g.stop.to_numpy(); q = np.clip(np.floor(150 / (st * pv)), 1, 10)
         tag = pd.Series(datum(ta)).map(TAGPOS).to_numpy(); ok = ~pd.isna(tag)
         usd = q * R * st * pv
         a = ta < T25
@@ -62,12 +76,14 @@ for m, nm, g in K:
         if n_a < 30 or pf_a < 1.15: continue
         CAND.append(dict(m=m, basis=nm, aus=vn, te=te[ok], ta=ta[ok], R=R[ok], stop=st[ok], usd=usd[ok], tag=tag[ok].astype(np.int64), pf_a=pf_a, pf_b=scalp.pf(R[~a])))
 print("Kandidaten mit Ausstiegs-Varianten (PF 2021-24 >= 1,15):", len(CAND), flush=True)
+pickle.dump(CAND, open("nacht/r67_cand.pkl", "wb"))
 @numba.njit
-def blockiere(te, ta, prio):
-    o_ = np.lexsort((prio, te)); keep = np.zeros(len(te), np.bool_); frei = -1
+def _block(te, ta, o_):
+    keep = np.zeros(len(te), np.bool_); frei = -1
     for k in o_:
         if te[k] >= frei: keep[k] = True; frei = ta[k]
     return keep
+def blockiere(te, ta, prio): return _block(te, ta, np.lexsort((prio, te)))
 def symbol_tag(sel_ids):
     if not sel_ids: return np.zeros(NT)
     te = np.concatenate([CAND[i]["te"] for i in sel_ids]); ta = np.concatenate([CAND[i]["ta"] for i in sel_ids])
