@@ -469,3 +469,11 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
   MES Stretch 2R ruhig, MNQ NYSE 9:30 15m 3R T>=3, Oel London 03:00 15m 2R T>=3, MNQ US 10:00 15m 3R T>=3 unter Schnitt, Oel US 10:00 15m 3R T>=2 ruhig.
 - Prop 2025-09/2026 (dyn. Risiko 15 %/8 %), Lucid: 15 Bots: 1 Eval, 21 Payouts, 23.217 $, 1. Payout Monat 3, Pipeline (1 Konto/Monat, max 5) 17/22 Monate mit Payout.
   15 + 5 neue: 1 Eval, 26 Payouts, 33.678 $, 1. Payout Monat 2, Pipeline 20/22 Monate. Mit 3 IFVG zusaetzlich: mehr geplatzte Konten (MFFU 3 Evals) -> IFVG nicht ins Paket.
+
+## Runde 61: blockieren lange Trades spaetere Signale? (r61.py)
+- Ueber alle 20 Bots enden ~30 % der Trades am Tagesschluss (meist im Gewinn, Ø +0,2 bis +1,5R), 40 % Stop, 27 % Ziel.
+- Varianten (20 Bots, 5 Jahre / 2025-26, Lucid dyn. 15/8 %): wie bisher PF 1,48 / 1,64 | max. 60 min PF 1,24 | 120 min 1,31 | 240 min 1,34 |
+  neues Signal ersetzt alten Trade 1,39 | ersetzen nur im Gewinn 1,41. Mehr Trades, aber weniger Geld und mehr geplatzte Konten -> wie bisher bleibt am besten.
+- WICHTIG: ueber 5 Jahre verschlechtern MES Stretch (Lucid 70 % bestanden / 20 % geplatzt) und Oel London 03:00 (83 % / 17 %) das Paket;
+  MNQ NYSE 15 leicht (96 % / 4 %). Nur MNQ US 10:00 und Oel US 10:00 verbessern es: 15 + 2x US 10:00 = 100 % / 0 %, Ø 7.699 $ (15 Bots: 7.148 $), ab 2025 25.367 $.
+  Empfehlung: 17 Bots (MES Stretch, Oel London, MNQ NYSE 15 aus).
