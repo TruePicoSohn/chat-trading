@@ -610,6 +610,11 @@ void OnTick()
    int cut = (InpFlatNY / 100) * 60 + InpFlatNY % 100;
    // gesperrt ab Tagesschluss 16:10 NY - oder schon vorher, wenn die Handelszeit des Brokers frueher endet (sonst kaeme kein Tick mehr)
    bool gesperrt = (nm >= cut && nm < 18 * 60) || MinutenBisSchluss() <= InpVorSchluss;
+   // ---- Absicherung: Position vom vorigen Handelstag (Tagesschluss verpasst, z. B. keine Ticks nach 16:10) sofort schliessen
+   if(hatPos && PositionSelectByTicket(tk) && TagId((datetime)PositionGetInteger(POSITION_TIME)) != TagId(jetzt))
+   {
+      SchliesseAlle("vom Vortag"); hatPos = false;
+   }
    // ---- Tagesschluss
    if(gesperrt)
    {
