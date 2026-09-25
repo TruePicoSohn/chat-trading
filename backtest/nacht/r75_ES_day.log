@@ -1,12 +1,35 @@
 ES day Einstiege 34 | Richtungsfilter 12 | Filter 10
-ES day ORB Asien 18:00 60m 1122 robust bisher 34
-ES day ORB Asien 20:00 30m 2286 robust bisher 71
-ES day ORB London 03:00 15m 3762 robust bisher 74
-ES day ORB London 03:00 30m 5244 robust bisher 76
-ES day ORB COMEX 08:20 15m 6702 robust bisher 79
-ES day ORB NYSE 09:30 5m 8208 robust bisher 99
-ES day ORB NYSE 09:30 15m 9744 robust bisher 210
-ES day ORB US 10:00 15m 11268 robust bisher 227
-ES day Crabel Vortagesspanne 12726 robust bisher 227
-ES day Stretch 14238 robust bisher 260
-ES day Open-Drive 10:00 15066 robust bisher 260
+ES day ORB Asien 18:00 60m 804 robust bisher 0
+ES day ORB Asien 20:00 30m 1644 robust bisher 0
+ES day ORB London 03:00 15m 3000 robust bisher 3
+ES day ORB London 03:00 30m 4362 robust bisher 5
+ES day ORB COMEX 08:20 15m 5820 robust bisher 8
+ES day ORB NYSE 09:30 5m 7326 robust bisher 28
+ES day ORB NYSE 09:30 15m 8862 robust bisher 139
+ES day ORB US 10:00 15m 10386 robust bisher 156
+ES day Crabel Vortagesspanne 11814 robust bisher 156
+ES day Stretch 13326 robust bisher 189
+ES day Open-Drive 10:00 14154 robust bisher 189
+ES day Open-Drive 10:30 15270 robust bisher 190
+ES day Open-Drive 11:00 16476 robust bisher 228
+ES day IFVG 1m 18509 robust bisher 228
+ES day IFVG 5m 20289 robust bisher 232
+ES day IFVG 15m 21721 robust bisher 232
+ES day Donchian 30 (1m) 24188 robust bisher 236
+ES day VWAP-Ruecksetzer 26336 robust bisher 236
+ES day EMA20-Ruecksetzer 28850 robust bisher 236
+ES day Stop-Run-Fade 30 31094 robust bisher 238
+ES day Innenkerze 5m 33188 robust bisher 239
+ES day BB-Squeeze 15m 34428 robust bisher 244
+ES day BB im Trend 15m 36219 robust bisher 244
+ES day Stochastik 15m 37515 robust bisher 245
+ES day MACD-Kreuz 15m 39339 robust bisher 250
+ES day Little Rizzy 15m 41469 robust bisher 251
+ES day BB-Squeeze 60m 42664 robust bisher 280
+ES day BB im Trend 60m 44005 robust bisher 280
+ES day Stochastik 60m 44676 robust bisher 281
+ES day MACD-Kreuz 60m 45780 robust bisher 285
+ES day Little Rizzy 60m 47382 robust bisher 293
+ES day ICT Umkehr (London-Manip.) 48462 robust bisher 297
+ES day PO3 Midnight Open 49716 robust bisher 332
+fertig ES day 49716 Kombis, robust 332

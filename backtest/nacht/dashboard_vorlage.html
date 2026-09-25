@@ -1,0 +1,163 @@
+<title>Futures Bot-Labor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#F2F4F7; --surface:#FFFFFF; --ink:#18212B; --muted:#5C6878; --line:#DCE1E8; --soft:#EEF1F5;
+  --gold:#A87A1F; --teal:#2B7A80; --good:#2E7D4F; --bad:#B8453A;
+  --display:"Archivo","Arial Narrow",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,-apple-system,sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#11151B; --surface:#1A2029; --ink:#E4E8EE; --muted:#93A0B1; --line:#2A323D; --soft:#212833;
+  --gold:#D4A84C; --teal:#5FB3B8; --good:#5BBF83; --bad:#E0786D; color-scheme:dark; } }
+:root[data-theme="dark"]{
+  --bg:#11151B; --surface:#1A2029; --ink:#E4E8EE; --muted:#93A0B1; --line:#2A323D; --soft:#212833;
+  --gold:#D4A84C; --teal:#5FB3B8; --good:#5BBF83; --bad:#E0786D; color-scheme:dark; }
+body{background:var(--bg); color:var(--ink); font-family:var(--body); font-size:15px; line-height:1.5}
+.wrap{max-width:1080px; margin:0 auto; padding-inline:16px; padding-block:24px 48px; display:grid; gap:28px}
+header{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 24px; border-bottom:2px solid var(--gold); padding-bottom:12px}
+h1{font-family:var(--display); font-size:clamp(26px,5vw,38px); letter-spacing:.01em; margin:0; text-wrap:balance}
+h2{font-family:var(--display); font-size:21px; margin:0 0 4px; text-wrap:balance}
+.sub{color:var(--muted); font-size:13.5px; margin:0}
+.stand{font-family:var(--mono); font-size:12.5px; color:var(--muted)}
+.label{font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+section{background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:18px; display:grid; gap:14px; min-width:0}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse; width:100%; font-size:13.5px}
+th,td{padding:7px 10px; text-align:left; border-bottom:1px solid var(--line); white-space:nowrap}
+th{font-weight:600; color:var(--muted); font-size:12px; letter-spacing:.04em; text-transform:uppercase}
+td.n,th.n{text-align:right; font-family:var(--mono); font-variant-numeric:tabular-nums}
+td.wrap{white-space:normal; min-width:160px}
+.vgl td.neu{color:var(--gold); font-weight:600}
+.pill{display:inline-block; padding:1px 8px; border-radius:999px; font-size:12px; font-weight:600}
+.pill.neu{background:color-mix(in srgb,var(--gold) 18%,transparent); color:var(--gold)}
+.pill.bisher{background:var(--soft); color:var(--muted)}
+.gut{color:var(--good)} .schlecht{color:var(--bad)}
+.legend{display:flex; flex-wrap:wrap; gap:16px; font-size:13px; color:var(--muted)}
+.legend i{display:inline-block; width:18px; height:3px; border-radius:2px; vertical-align:middle; margin-right:6px}
+svg{display:block; width:100%; height:auto}
+svg text{fill:var(--muted); font-family:var(--mono); font-size:11px}
+.grid2{display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; align-items:start}
+.tabs{display:flex; gap:6px; flex-wrap:wrap}
+.tabs button{font:inherit; font-size:13.5px; padding:6px 14px; border-radius:4px; border:1px solid var(--line); background:var(--soft); color:var(--ink); cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--gold); border-color:var(--gold); color:#fff}
+.tabs button:focus-visible{outline:2px solid var(--teal); outline-offset:2px}
+.kpi{display:flex; flex-wrap:wrap; gap:10px 28px}
+.kpi div{display:grid}
+.kpi b{font-family:var(--mono); font-size:22px; font-weight:500}
+p.note{margin:0; color:var(--muted); font-size:13px; max-width:70ch}
+</style>
+
+<div class="wrap">
+  <header>
+    <div><h1>Futures Bot-Labor</h1><p class="sub">Backtests Gold · MES · MNQ · Öl, Prop-Simulation Lucid Flex 50K</p></div>
+    <span class="stand" id="stand"></span>
+  </header>
+
+  <section>
+    <div><h2>Paket-Vergleich</h2><p class="sub">Dynamisches Risiko 15 % im Eval / 8 % funded, 2021–2026</p></div>
+    <div class="tbl"><table class="vgl" id="vgl"></table></div>
+  </section>
+
+  <section>
+    <div><h2>Kapitalkurve</h2><p class="sub">Summe aller Bots, 150 $ Risiko je Trade, Wochenschluss</p></div>
+    <div class="legend" id="leg1"></div>
+    <div id="kurve"></div>
+  </section>
+
+  <section>
+    <div><h2>Auszahlungen je Monat</h2><p class="sub">Ein Lucid-Konto, 26er-Paket; platzt ein Konto, startet das nächste Eval</p></div>
+    <div id="monate"></div>
+    <div class="kpi" id="kpi"></div>
+  </section>
+
+  <section>
+    <div><h2>PF je Jahr</h2><p class="sub">Profitfaktor aller Trades des Pakets</p></div>
+    <div class="tbl"><table id="jahre"></table></div>
+  </section>
+
+  <section>
+    <div><h2>Testrunden</h2><p class="sub">Was geprüft wurde und was herauskam</p></div>
+    <div class="tbl"><table id="runden"></table></div>
+  </section>
+
+  <section>
+    <div><h2>Bots im 26er-Paket</h2><p class="sub">Trades und PF je Bot vor dem Blockieren (1 Trade je Symbol)</p></div>
+    <div class="tbl"><table id="bots"></table></div>
+  </section>
+
+  <section id="grossSec">
+    <div><h2>Alles mit allem</h2><p class="sub">Jeder Einstieg × jeder Filter und jedes Filter-Paar × jeder Ausstieg, rollover-korrigierte Daten</p></div>
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <div class="kpi" id="grossKpi"></div>
+    <div class="tbl"><table id="grossTop"></table></div>
+    <p class="note" id="grossNote"></p>
+  </section>
+</div>
+
+<script>
+const D = /*DATEN*/null;
+const $ = id => document.getElementById(id);
+const fmt = n => n.toLocaleString("de-DE");
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+$("stand").textContent = "Stand " + D.stand;
+const P = D.pakete, namen = Object.keys(P), alt = P[namen[0]], neu = P[namen[1]];
+const zeilen = [["Trades je Monat","tr_mon",""],["Trefferquote","wr"," %"],["Profitfaktor","pf",""],["Evals bestanden","bestanden"," %"],["Konten geplatzt","geplatzt"," %"],
+  ["1. Auszahlung nach","erste"," Handelstagen"],["Ø ausgezahlt je Konto (12 Mon.)","je_konto"," $"],["Ein Konto 2021–2026","ein_konto"," $"]];
+$("vgl").innerHTML = `<tr><th></th><th class="n">${namen[0]}</th><th class="n">${namen[1]}</th></tr>` +
+  zeilen.map(([t,k,u]) => `<tr><td>${t}</td><td class="n">${fmt(alt[k])}${u}</td><td class="n neu">${fmt(neu[k])}${u}</td></tr>`).join("") +
+  `<tr><td>Monate mit Auszahlung</td><td class="n">${alt.monate_mit} / ${alt.monate_ges}</td><td class="n neu">${neu.monate_mit} / ${neu.monate_ges}</td></tr>`;
+
+function linien(el, serien){
+  const W=900,H=300,L=64,R=12,T=12,B=30; const all=serien.flatMap(s=>s.d.map(p=>p[1])); const mx=Math.max(...all), mn=Math.min(0,...all);
+  const n=serien[0].d.length, x=i=>L+(W-L-R)*i/(n-1), y=v=>T+(H-T-B)*(1-(v-mn)/(mx-mn));
+  let g=""; const st=Math.pow(10,Math.floor(Math.log10(mx/4))); const step=Math.ceil(mx/4/st)*st;
+  for(let v=0; v<=mx; v+=step){ g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="${css("--line")}"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${fmt(v)}</text>`; }
+  let lastY=null; serien[0].d.forEach((p,i)=>{ const yr=p[0].slice(0,4); if(yr!==lastY && i>0){ g+=`<text x="${x(i)}" y="${H-10}" text-anchor="middle">${yr}</text>`; } lastY=yr; });
+  serien.forEach(s=>{ const pts=s.d.map((p,i)=>`${x(i).toFixed(1)},${y(p[1]).toFixed(1)}`).join(" ");
+    g+=`<polyline points="${pts}" fill="none" stroke="${s.c}" stroke-width="${s.w}" stroke-linejoin="round"/>`;
+    const lp=s.d[n-1]; g+=`<circle cx="${x(n-1)}" cy="${y(lp[1])}" r="4" fill="${s.c}"/>`; });
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Kapitalkurve">${g}</svg>`;
+}
+function balken(el, d){
+  const W=900,H=220,L=56,R=8,T=10,B=28; const mx=Math.max(...d.map(p=>p[1]),1); const bw=(W-L-R)/d.length;
+  const y=v=>T+(H-T-B)*(1-v/mx); let g="";
+  const st=Math.pow(10,Math.floor(Math.log10(mx/3))); const step=Math.ceil(mx/3/st)*st;
+  for(let v=0; v<=mx; v+=step){ g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="${css("--line")}"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${fmt(v)}</text>`; }
+  d.forEach((p,i)=>{ const h=H-B-y(p[1]); if(p[1]>0) g+=`<rect x="${L+i*bw+1}" y="${y(p[1])}" width="${Math.max(bw-2,1)}" height="${h}" fill="${css("--gold")}"><title>${p[0]}: ${fmt(p[1])} $</title></rect>`;
+    else g+=`<rect x="${L+i*bw+1}" y="${H-B-2}" width="${Math.max(bw-2,1)}" height="2" fill="${css("--bad")}"><title>${p[0]}: keine Auszahlung</title></rect>`;
+    if(p[0].endsWith("-01")) g+=`<text x="${L+i*bw}" y="${H-8}">${p[0].slice(0,4)}</text>`; });
+  el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Auszahlungen je Monat">${g}</svg>`;
+}
+function zeichne(){
+  linien($("kurve"), [{d:alt.kurve,c:css("--teal"),w:1.6},{d:neu.kurve,c:css("--gold"),w:2.4}]);
+  $("leg1").innerHTML = `<span><i style="background:${css("--gold")}"></i>${namen[1]}</span><span><i style="background:${css("--teal")}"></i>${namen[0]}</span>`;
+  balken($("monate"), neu.monate);
+}
+zeichne();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", zeichne);
+new MutationObserver(zeichne).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+const aus = neu.monate.slice(4).map(p=>p[1]).filter(v=>v>0);
+$("kpi").innerHTML = `<div><span class="label">Ø je Monat mit Auszahlung</span><b>${fmt(Math.round(aus.reduce((a,b)=>a+b,0)/aus.length))} $</b></div>
+  <div><span class="label">Monate ohne Auszahlung</span><b>${neu.monate_ges-neu.monate_mit}</b></div><div><span class="label">Gesamt ein Konto</span><b>${fmt(neu.ein_konto)} $</b></div>`;
+const jA = Object.fromEntries(alt.pf_jahr), jN = Object.fromEntries(neu.pf_jahr);
+$("jahre").innerHTML = `<tr><th>Jahr</th><th class="n">17 Bots</th><th class="n">26 Bots</th></tr>` + Object.keys(jN).map(y=>`<tr><td>${y}</td><td class="n">${(jA[y]??0).toFixed(2)}</td><td class="n ${jN[y]>=1?"gut":"schlecht"}">${jN[y].toFixed(2)}</td></tr>`).join("");
+$("runden").innerHTML = `<tr><th>Runde</th><th>Thema</th><th>Ergebnis</th></tr>` + D.runden.map(r=>`<tr><td class="n">${r[0]}</td><td class="wrap">${r[1]}</td><td class="wrap">${r[2]}</td></tr>`).join("");
+const mk = {MGC:"Gold",ES:"MES",MNQ:"MNQ",MCL:"Öl"};
+$("bots").innerHTML = `<tr><th>Markt</th><th>Bot</th><th></th><th class="n">Trades</th><th class="n">PF</th></tr>` +
+  D.bots.sort((a,b)=>a.markt.localeCompare(b.markt)).map(b=>`<tr><td>${mk[b.markt]||b.markt}</td><td class="wrap">${b.bot.replace(/^(r62|Pool|ICT): /,"")}</td><td><span class="pill ${b.status}">${b.status}</span></td><td class="n">${fmt(b.n)}</td><td class="n">${b.pf.toFixed(2)}</td></tr>`).join("");
+const G = D.gross || {}; const modi = Object.keys(G);
+if(!modi.length){ $("grossSec").hidden = true; }
+const tn = {day:"Daytrading", scalp:"Scalping"};
+function zeigeGross(mo){
+  const g = G[mo]; [...$("tabs").children].forEach(b=>b.setAttribute("aria-selected", b.dataset.m===mo));
+  $("grossKpi").innerHTML = `<div><span class="label">Kombinationen</span><b>${fmt(g.kombis)}</b></div><div><span class="label">Median-PF</span><b class="${g.median_pf>=1?"gut":"schlecht"}">${g.median_pf.toFixed(2)}</b></div>
+    <div><span class="label">Robust</span><b>${fmt(g.robust)}</b></div><div><span class="label">Märkte</span><b>${g.maerkte.map(m=>mk[m]||m).join(" ")}</b></div>`;
+  $("grossTop").innerHTML = `<tr><th>Markt</th><th>Einstieg</th><th>Filter</th><th>Ausstieg</th><th class="n">Trades</th><th class="n">Treffer</th><th class="n">PF</th><th class="n">schwächstes Jahr</th></tr>` +
+    g.top.map(r=>`<tr><td>${mk[r[0]]||r[0]}</td><td>${r[1]}</td><td class="wrap">${r[2]}</td><td>${r[3]}</td><td class="n">${fmt(r[4])}</td><td class="n">${r[5]} %</td><td class="n">${r[6].toFixed(2)}</td><td class="n">${r[7].toFixed(2)}</td></tr>`).join("");
+  $("grossNote").textContent = `Robust heißt: PF ≥ ${mo==="day"?"1,3":"1,2"} über alles und in jedem Jahr 2022–2025 mindestens 1,0. Gezeigt: je Markt und Einstieg die beste Kombination.`;
+}
+$("tabs").innerHTML = modi.map(m=>`<button role="tab" data-m="${m}">${tn[m]}</button>`).join("");
+[...$("tabs").children].forEach(b=>b.addEventListener("click",()=>zeigeGross(b.dataset.m)));
+if(modi.length) zeigeGross(modi[0]);
+</script>

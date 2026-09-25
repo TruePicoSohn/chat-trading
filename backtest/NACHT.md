@@ -562,3 +562,17 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 ## Runde 73: ECHTES SCALPING (max. 3/5/10 min, Ziel 4-32 Ticks) - getrennt vom Daytrading (r73)
 - 6.048 Kombis, 12 Einstiege, Kosten 1,24 $ + 1 Tick Schlupf, nur 1-min-Kerzen (Stop zuerst, wenn beides in derselben Minute).
 - Median-PF 0,42, KEINE einzige Kombi mit PF > 1. Kleinere Ziele schlechter (MES 4 Ticks PF 0,20, MNQ 8 Ticks 0,16). Gebuehren + Spread fressen alles.
+
+## Runde 74: Fehlerpruefung
+- Keine Zukunftsdaten im Simulator/Trend/HTF (nur fertige Kerzen, Einstieg naechste Minute, Stop vor Ziel in derselben Kerze, Kosten 1,24 $ + 1 Tick).
+- FEHLER 1 (Daten): Kontraktwechsel um 18:00 NY erzeugten kuenstliche Spruenge (Gold ~24 Pkt, MNQ ~208 Pkt, MES ~48 Pkt, Oel ~0,49 je Wechsel).
+  Behoben: markt.lade passt jetzt rueckwaerts an (ROH=1 = alte Daten). Trendwert gleich in 95-97 % der Minuten; Ausbruch-Bots im Schnitt ~5 % schwaecher
+  (Gold London 1,68 -> 1,39, Oel NYSE 5m 2,26 -> 1,83; andere besser: MNQ London 1,64 -> 1,73). Median-PF aller Varianten unveraendert (1,00 -> 1,01).
+- FEHLER 2 (neue Filter in bib.py, vor dem ersten Ergebnis erkannt): Asien-Richtung / Tagestyp / Midnight Open galten auch vor 02:00 / 05:00 / 00:00 -> jetzt nur ab dann.
+- Richtungs-Schaetzung fuer Zeitausstiege (r67) 98 % richtig. Kleinere Ungenauigkeit: Tageszuordnung einzelner Asien-Trades (Kalendertag statt Handelstag).
+
+## Runde 75/76: ALLES MIT ALLEM (bib.py, r75.py) - Daytrading und Scalping getrennt, rollover-korrigierte Daten
+- 34 Einstiege x 23 Filter (einzeln + alle Paare) + Konfluenz mit jedem anderen Einstieg (auch mit Trend/60m/ICT/ruhig) x Ausstiege.
+- Daytrading: 199.827 Kombis, Median-PF 0,89, 25 % > 1; robust (PF >= 1,3, jedes Jahr 2022-25 >= 1,0) 1.936. Filter heben den Median NICHT (0,90 / 0,88 / 0,89).
+  Beste Einstiege nach Anzahl robuster Kombis: Open-Drive 11:00, ORB Asien 18/20, PO3 Midnight Open, ORB NYSE 15m, BB-Squeeze 60m, ICT Fortsetzung.
+- Scalping (max 5/10 min, Ziel in Ticks): 135.153 Kombis, Median-PF 0,53, nur 0,2 % > 1, robust 8 (alle ~2 Trades/Monat).

@@ -1,12 +1,36 @@
 MGC day Einstiege 34 | Richtungsfilter 12 | Filter 10
-MGC day ORB Asien 18:00 60m 966 robust bisher 76
-MGC day ORB Asien 20:00 30m 2124 robust bisher 162
-MGC day ORB London 03:00 15m 3600 robust bisher 162
-MGC day ORB London 03:00 30m 5088 robust bisher 171
-MGC day ORB COMEX 08:20 15m 6588 robust bisher 179
-MGC day ORB NYSE 09:30 5m 8124 robust bisher 179
-MGC day ORB NYSE 09:30 15m 9654 robust bisher 180
-MGC day ORB US 10:00 15m 11154 robust bisher 180
-MGC day Crabel Vortagesspanne 12594 robust bisher 225
-MGC day Stretch 14118 robust bisher 230
-MGC day Open-Drive 10:00 15318 robust bisher 230
+MGC day ORB Asien 18:00 60m 714 robust bisher 20
+MGC day ORB Asien 20:00 30m 1554 robust bisher 26
+MGC day ORB London 03:00 15m 2910 robust bisher 26
+MGC day ORB London 03:00 30m 4278 robust bisher 35
+MGC day ORB COMEX 08:20 15m 5778 robust bisher 43
+MGC day ORB NYSE 09:30 5m 7314 robust bisher 43
+MGC day ORB NYSE 09:30 15m 8844 robust bisher 44
+MGC day ORB US 10:00 15m 10344 robust bisher 44
+MGC day Crabel Vortagesspanne 11736 robust bisher 88
+MGC day Stretch 13260 robust bisher 93
+MGC day Open-Drive 10:00 14460 robust bisher 93
+MGC day Open-Drive 10:30 15792 robust bisher 101
+MGC day Open-Drive 11:00 17130 robust bisher 105
+MGC day IFVG 1m 19321 robust bisher 107
+MGC day IFVG 5m 21128 robust bisher 107
+MGC day IFVG 15m 22551 robust bisher 150
+MGC day Donchian 30 (1m) 25028 robust bisher 151
+MGC day VWAP-Ruecksetzer 27099 robust bisher 151
+MGC day EMA20-Ruecksetzer 29625 robust bisher 155
+MGC day Stop-Run-Fade 30 31959 robust bisher 155
+MGC day Innenkerze 5m 34129 robust bisher 155
+MGC day BB-Squeeze 15m 35267 robust bisher 155
+MGC day BB im Trend 15m 36946 robust bisher 158
+MGC day Stochastik 15m 38343 robust bisher 160
+MGC day MACD-Kreuz 15m 40077 robust bisher 160
+MGC day Little Rizzy 15m 42230 robust bisher 160
+MGC day BB-Squeeze 60m 43251 robust bisher 160
+MGC day BB im Trend 60m 44434 robust bisher 160
+MGC day Stochastik 60m 45100 robust bisher 161
+MGC day MACD-Kreuz 60m 46138 robust bisher 163
+MGC day Little Rizzy 60m 47799 robust bisher 165
+MGC day ICT Fortsetzung (Asien-Exp.) 48063 robust bisher 291
+MGC day ICT Umkehr (London-Manip.) 48909 robust bisher 311
+MGC day PO3 Midnight Open 50067 robust bisher 332
+fertig MGC day 50067 Kombis, robust 332

@@ -118,6 +118,8 @@ def signale(m):
     lo = w & (lo_since < MO - 2 * tick) & (c > MO) & (pc1 <= MO); sh = w & (hi_since > MO + 2 * tick) & (c < MO) & (pc1 >= MO)
     x = pd.Series(np.flatnonzero(lo | sh)); x = x[~pd.Series(tag[x]).duplicated().to_numpy()].to_numpy(); dr = np.where(lo[x], 1, -1)
     S["PO3 Midnight Open"] = (x, dr, np.where(dr == 1, c[x] - lo_since[x], hi_since[x] - c[x]) + tick)
+    # Nur verwenden, wenn zum Zeitpunkt bekannt: Asien-Richtung ab 02:00, Tagestyp ab 05:00, Midnight Open ab 00:00 (jeweils bis 18:00)
+    ADIR = np.where((nm >= 120) & (nm < 1080), ADIR, 0); KL = np.where((nm >= 300) & (nm < 1080), KL, "unbekannt"); MO = np.where(nm < 1080, MO, np.nan)
     ctx = dict(KL=KL, ADIR=ADIR, vw=vw, MO=MO, atrd=atrd, vH=vH, vL=vL)
     return d, S, ctx
 

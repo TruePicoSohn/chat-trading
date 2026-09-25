@@ -1,0 +1,35 @@
+MCL scalp Einstiege 34 | Richtungsfilter 12 | Filter 10
+MCL scalp ORB Asien 18:00 60m 252 robust bisher 0
+MCL scalp ORB Asien 20:00 30m 788 robust bisher 0
+MCL scalp ORB London 03:00 15m 1692 robust bisher 0
+MCL scalp ORB London 03:00 30m 2616 robust bisher 0
+MCL scalp ORB COMEX 08:20 15m 3596 robust bisher 0
+MCL scalp ORB NYSE 09:30 5m 4624 robust bisher 0
+MCL scalp ORB NYSE 09:30 15m 5652 robust bisher 0
+MCL scalp ORB US 10:00 15m 6660 robust bisher 0
+MCL scalp Crabel Vortagesspanne 7596 robust bisher 0
+MCL scalp Stretch 8616 robust bisher 0
+MCL scalp Open-Drive 10:00 9216 robust bisher 0
+MCL scalp Open-Drive 10:30 9960 robust bisher 0
+MCL scalp Open-Drive 11:00 10772 robust bisher 0
+MCL scalp IFVG 1m 12288 robust bisher 0
+MCL scalp IFVG 5m 13508 robust bisher 1
+MCL scalp IFVG 15m 14468 robust bisher 1
+MCL scalp Donchian 30 (1m) 16140 robust bisher 1
+MCL scalp VWAP-Ruecksetzer 17581 robust bisher 1
+MCL scalp EMA20-Ruecksetzer 19269 robust bisher 1
+MCL scalp Stop-Run-Fade 30 20868 robust bisher 1
+MCL scalp Innenkerze 5m 22351 robust bisher 1
+MCL scalp BB-Squeeze 15m 23067 robust bisher 1
+MCL scalp BB im Trend 15m 24219 robust bisher 1
+MCL scalp Stochastik 15m 25107 robust bisher 1
+MCL scalp MACD-Kreuz 15m 26295 robust bisher 1
+MCL scalp Little Rizzy 15m 27719 robust bisher 1
+MCL scalp BB-Squeeze 60m 28531 robust bisher 1
+MCL scalp BB im Trend 60m 29411 robust bisher 1
+MCL scalp Stochastik 60m 29859 robust bisher 1
+MCL scalp MACD-Kreuz 60m 30559 robust bisher 1
+MCL scalp Little Rizzy 60m 31659 robust bisher 1
+MCL scalp ICT Umkehr (London-Manip.) 32351 robust bisher 1
+MCL scalp PO3 Midnight Open 33067 robust bisher 1
+fertig MCL scalp 33067 Kombis, robust 1
