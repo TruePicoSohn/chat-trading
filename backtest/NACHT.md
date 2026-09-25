@@ -348,3 +348,16 @@ Alle Kombinationen (max. 1 Bot je MGC/ES/MNQ/MCL), gleiches Risiko je Bot 250/35
 | zum Vergleich: Gold 500 + MES 5m 250 + MNQ-IB Wochen-VA 250 (Runde 43) | gemischt | 10,1 | 92 % / 8 % | 71 | 96 | 6.539 $ |
 MFFU: bestes Gold + MES 15m + MNQ Gap-Fill (350 $) 4.175 $.
 Mehr Bots = mehr Trades und ruhigere Kurve (0 % geplatzt moeglich); die 1. Auszahlung kommt trotzdem erst nach ~90-115 Handelstagen (Eval + Auszahlungsregeln).
+
+## Runde 48 - Zeit-Bots (Asien 18-02 / London 02-08 / New York 08-16:10 NY) je Symbol (r48.py)
+13 Bots: Gold Asien 20:00, Gold Asien 18:00 60m, Gold London, Gold Crabel, Gold COMEX, Gold-IB Monats-VA, MES NYSE 5m, MES NYSE 15m,
+MNQ London 30m, MNQ-IB Wochen-VA, MNQ Gap-Fill, Oel Asien 18:00 60m, Oel Crabel. Bots desselben Symbols laufen hintereinander
+(Broker-Netting; 192 Signale blockiert). Keine robusten Kandidaten fuer Gold London (ausser Paket), MES/MNQ Asien, MES London.
+| Variante (Lucid) | Risiko je Bot | Tr/Mon | bestanden / geplatzt | Funded geplatzt | Tage Eval | 1. Ausz. ab Start | Ø ausgezahlt |
+|---|---|---|---|---|---|---|---|
+| **alle 13 Zeit-Bots** | **150** | **21,5** | **100 % / 0 %** | **0 %** | 92 | 118 | **6.324 $** (MFFU 4.444 $) |
+| alle 13 Zeit-Bots | 200 | 21,5 | 89 % / 11 % | 39 % | 64 | 80 | 6.305 $ |
+| Gold 500 + MES 5m 250 + MNQ-IB VA 250 (bisher) | gemischt | 10,1 | 92 % / 8 % | 0 % | 74 | 93 | 6.806 $ |
+| nur Gold, 6 Zeit-Bots | 250 | 6,9 | 84 % / 0 % | 10 % | 97 | 119 | 3.007 $ |
+Viele Bots mit kleinem Risiko: doppelt so viele Trades, 0 % geplatzt, gleich viel Geld; hoeheres Risiko macht es schneller, aber unsicherer.
+Hinweis: bei 150 $ ist oft schon 1 Kontrakt ueber dem Risiko (mind. 1 Kontrakt) - echtes Risiko je Trade teils hoeher.

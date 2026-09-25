@@ -1,0 +1,97 @@
+== robuste Kandidaten je Symbol/Fenster: {('ES', 'New York'): 13, ('MCL', 'Asien'): 1, ('MCL', 'New York'): 6, ('MGC', 'Asien'): 4, ('MGC', 'New York'): 5, ('MNQ', 'London'): 2, ('MNQ', 'New York'): 11}
+
+== bester Bot je Symbol und Zeitfenster
+  m                                                  name  fenster   n  mon   pf  avgR  pf_is  pf_oos  jahre_plus
+ ES                               nyse0930_5 3R T>=3 alle New York 150 2.50 1.55  0.33   1.47    1.64           4
+MCL                               asien18_60 2R T>=3 alle    Asien  57 0.95 1.42  0.24   1.52    1.32           4
+MCL S4 Stretch, Stop Eroeffnung, bis Schluss [ruhig+T>=3] New York  62 1.03 1.89  0.48   2.09    1.61           5
+MGC                      asien18_60 3R T>=3 unter_schnitt    Asien  57 0.95 1.77  0.46   8.92    1.31           4
+MGC                            comex0820_15 3R T>=3 ruhig New York  53 0.88 2.02  0.46   2.26    1.89           4
+MNQ                     london03_30 3R T>=3 unter_schnitt   London 103 1.72 1.64  0.42   1.54    1.70           4
+MNQ                               nyse0930_5 3R T>=3 alle New York 154 2.57 1.50  0.29   1.26    1.77           4
+MCL: 119 Trades in 2 Zeit-Bots, Ueberschneidungen: 0
+MGC: 110 Trades in 2 Zeit-Bots, Ueberschneidungen: 1
+MNQ: 257 Trades in 2 Zeit-Bots, Ueberschneidungen: 12
+
+== Zeit-Bots einzeln
+MGC  Asien   Gold Asien 20:00 (Paket)       39 Tr ( 0.7/Mon) WR 0.49 PF 2.58 | 21-23 2.20 24-26 2.98
+MGC  Asien   Gold Asien 18:00 60m           57 Tr ( 0.9/Mon) WR 0.42 PF 1.77 | 21-23 8.92 24-26 1.31
+MGC  London  Gold London 03:00 (Paket)      43 Tr ( 0.7/Mon) WR 0.40 PF 1.68 | 21-23 1.60 24-26 1.74
+MGC  NY      Gold Crabel (Paket)           105 Tr ( 1.8/Mon) WR 0.66 PF 2.50 | 21-23 2.82 24-26 2.34
+MGC  NY      Gold COMEX (Paket)             53 Tr ( 0.9/Mon) WR 0.57 PF 2.02 | 21-23 2.26 24-26 1.89
+MGC  NY      Gold-IB Monats-VA             220 Tr ( 3.7/Mon) WR 0.58 PF 1.48 | 21-23 1.55 24-26 1.43
+ES   NY      MES NYSE 5m                   150 Tr ( 2.5/Mon) WR 0.41 PF 1.55 | 21-23 1.47 24-26 1.64
+ES   NY      MES NYSE 15m                  105 Tr ( 1.8/Mon) WR 0.51 PF 1.69 | 21-23 1.79 24-26 1.63
+MNQ  London  MNQ London 30m                103 Tr ( 1.7/Mon) WR 0.37 PF 1.64 | 21-23 1.54 24-26 1.70
+MNQ  NY      MNQ-IB Wochen-VA              290 Tr ( 4.8/Mon) WR 0.55 PF 1.53 | 21-23 1.34 24-26 1.71
+MNQ  NY      MNQ Gap-Fill                  173 Tr ( 2.9/Mon) WR 0.46 PF 1.53 | 21-23 1.29 24-26 1.76
+MCL  Asien   Oel Asien 18:00 60m            57 Tr ( 0.9/Mon) WR 0.44 PF 1.42 | 21-23 1.52 24-26 1.32
+MCL  NY      Oel Crabel (Paket)             88 Tr ( 1.5/Mon) WR 0.56 PF 1.23 | 21-23 1.16 24-26 1.30
+
+(Risiko: bei gemischten Paketen Gold = 2x, andere = 1x der Zahl)
+
+== Lucid
+                                    variante  bots  risiko  tr_mon  blockiert   wr  usd_mon  bestanden  geplatzt   tage  erste_ausz_ab_start  funded_platzt  je_konto
+                    Gold Paket (4 Zeit-Bots)     4     150    2.77         74 0.58   268.87       0.24      0.00 208.00               233.00           0.00    486.06
+                    Gold Paket (4 Zeit-Bots)     4     200    2.77         74 0.58   293.54       0.54      0.00 189.00               251.00           0.00    807.08
+                    Gold Paket (4 Zeit-Bots)     4     250    2.77         74 0.58   368.56       0.74      0.00 150.00               200.00           0.00   1343.49
+                    Gold Paket (4 Zeit-Bots)     4     350    2.77         74 0.58   423.13       0.78      0.00 119.00               157.00           0.00   1997.88
+                    Gold Paket (4 Zeit-Bots)     4     500    2.77         74 0.58   591.17       0.79      0.14  98.00               118.00           0.03   3274.06
+                       Gold alle 6 Zeit-Bots     6     150    6.93        101 0.56   363.43       0.66      0.00 161.00               223.00           0.36   1133.22
+                       Gold alle 6 Zeit-Bots     6     200    6.93        101 0.56   420.96       0.81      0.00 128.00               165.50           0.11   1926.11
+                       Gold alle 6 Zeit-Bots     6     250    6.93        101 0.56   523.15       0.84      0.00  97.00               119.00           0.10   3006.76
+                       Gold alle 6 Zeit-Bots     6     350    6.93        101 0.56   634.60       0.72      0.25  72.50                94.00           0.15   3341.52
+                       Gold alle 6 Zeit-Bots     6     500    6.93        101 0.56   908.80       0.64      0.35  53.00                63.00           0.23   3999.46
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     150   10.10         74 0.52   628.02       0.87      0.07 103.50               152.50           0.00   3920.28
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     200   10.10         74 0.52   818.82       0.93      0.07  83.00               110.00           0.00   5484.59
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     250   10.10         74 0.52   967.49       0.92      0.08  74.00                93.00           0.00   6806.15
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     350   10.10         74 0.52  1260.76       0.78      0.22  51.50                62.00           0.57   3717.04
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     500   10.10         74 0.52  1742.17       0.71      0.29  35.00                42.50           0.91   3949.60
+                           alle 13 Zeit-Bots    13     150   21.52        192 0.50   849.63       1.00      0.00  92.00               118.00           0.00   6323.96
+                           alle 13 Zeit-Bots    13     200   21.52        192 0.50  1044.96       0.89      0.11  64.00                80.00           0.39   6304.88
+                           alle 13 Zeit-Bots    13     250   21.52        192 0.50  1310.54       0.85      0.15  46.00                57.00           0.55   5583.06
+                           alle 13 Zeit-Bots    13     350   21.52        192 0.50  1738.22       0.65      0.35  26.00                33.00           0.92   4311.61
+                           alle 13 Zeit-Bots    13     500   21.52        192 0.50  2503.90       0.60      0.40  21.00                26.00           1.00   2708.04
+                       alle ohne Gold-IB/Oel    10     150   15.83        168 0.49   889.51       0.83      0.17  72.00                90.00           0.06   4868.72
+                       alle ohne Gold-IB/Oel    10     200   15.83        168 0.49  1161.01       0.85      0.15  59.00                74.00           0.50   5069.89
+                       alle ohne Gold-IB/Oel    10     250   15.83        168 0.49  1403.73       0.83      0.17  47.00                58.00           0.60   5660.32
+                       alle ohne Gold-IB/Oel    10     350   15.83        168 0.49  1880.50       0.76      0.24  32.00                42.00           0.86   5638.73
+                       alle ohne Gold-IB/Oel    10     500   15.83        168 0.49  2612.04       0.62      0.38  20.50                30.00           1.00   2078.04
+                           alle ohne Gold-IB    12     150   18.10        177 0.49   903.88       0.87      0.13  81.00                97.00           0.14   5471.86
+                           alle ohne Gold-IB    12     200   18.10        177 0.49  1184.88       0.84      0.16  53.00                71.00           0.63   4686.38
+                           alle ohne Gold-IB    12     250   18.10        177 0.49  1448.83       0.78      0.22  39.00                58.00           0.77   4644.35
+                           alle ohne Gold-IB    12     350   18.10        177 0.49  1940.93       0.73      0.27  29.50                38.00           0.93   5076.39
+                           alle ohne Gold-IB    12     500   18.10        177 0.49  2684.29       0.60      0.40  20.00                27.00           1.00   3102.79
+
+== MFFU
+                                    variante  bots  risiko  tr_mon  blockiert   wr  usd_mon  bestanden  geplatzt   tage  erste_ausz_ab_start  funded_platzt  je_konto
+                    Gold Paket (4 Zeit-Bots)     4     150    2.77         74 0.58   268.87       0.24      0.00 208.00               347.00           0.00    155.86
+                    Gold Paket (4 Zeit-Bots)     4     200    2.77         74 0.58   293.54       0.54      0.00 189.00               327.00           0.00     16.68
+                    Gold Paket (4 Zeit-Bots)     4     250    2.77         74 0.58   368.56       0.74      0.00 150.00               279.00           0.00    271.53
+                    Gold Paket (4 Zeit-Bots)     4     350    2.77         74 0.58   423.13       0.76      0.00 129.50               244.50           0.00    553.20
+                    Gold Paket (4 Zeit-Bots)     4     500    2.77         74 0.58   591.17       0.78      0.14 143.00               239.50           0.07   1388.20
+                       Gold alle 6 Zeit-Bots     6     150    6.93        101 0.56   363.43       0.66      0.00 161.00               237.00           0.36    229.45
+                       Gold alle 6 Zeit-Bots     6     200    6.93        101 0.56   420.96       0.81      0.00 128.00               259.00           0.11    690.18
+                       Gold alle 6 Zeit-Bots     6     250    6.93        101 0.56   523.15       0.84      0.00  97.00               221.00           0.09   1511.23
+                       Gold alle 6 Zeit-Bots     6     350    6.93        101 0.56   634.60       0.71      0.25  73.50               148.00           0.14   1932.34
+                       Gold alle 6 Zeit-Bots     6     500    6.93        101 0.56   908.80       0.63      0.35  63.00               121.00           0.23   2473.29
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     150   10.10         74 0.52   628.02       0.86      0.07 104.00               209.50           0.00   2381.38
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     200   10.10         74 0.52   818.82       0.93      0.07  97.00               187.50           0.00   3696.28
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     250   10.10         74 0.52   967.49       0.92      0.08  95.00               176.00           0.00   4657.34
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     350   10.10         74 0.52  1260.76       0.78      0.22  78.50               109.00           0.57   2140.21
+Gold Paket + MES 5m + MNQ-IB (bisher bestes)     6     500   10.10         74 0.52  1742.17       0.69      0.31  71.00                87.50           0.74   2429.07
+                           alle 13 Zeit-Bots    13     150   21.52        192 0.50   849.63       1.00      0.00  92.00               207.00           0.00   4443.96
+                           alle 13 Zeit-Bots    13     200   21.52        192 0.50  1044.96       0.89      0.11  73.00               134.00           0.26   4947.31
+                           alle 13 Zeit-Bots    13     250   21.52        192 0.50  1310.54       0.85      0.15  65.50               102.00           0.56   4314.61
+                           alle 13 Zeit-Bots    13     350   21.52        192 0.50  1738.22       0.63      0.37  45.00                69.00           0.82   3615.25
+                           alle 13 Zeit-Bots    13     500   21.52        192 0.50  2503.90       0.56      0.44  47.00                62.50           1.00   1585.73
+                       alle ohne Gold-IB/Oel    10     150   15.83        168 0.49   889.51       0.83      0.17  80.50               155.50           0.10   3321.05
+                       alle ohne Gold-IB/Oel    10     200   15.83        168 0.49  1161.01       0.85      0.15  77.00               130.50           0.28   4713.13
+                       alle ohne Gold-IB/Oel    10     250   15.83        168 0.49  1403.73       0.83      0.17  76.00               115.50           0.39   5042.11
+                       alle ohne Gold-IB/Oel    10     350   15.83        168 0.49  1880.50       0.71      0.29  58.00                86.50           0.78   4469.86
+                       alle ohne Gold-IB/Oel    10     500   15.83        168 0.49  2612.04       0.56      0.44  54.00                73.50           1.00   1160.66
+                           alle ohne Gold-IB    12     150   18.10        177 0.49   903.88       0.87      0.13  90.00               166.00           0.10   4010.35
+                           alle ohne Gold-IB    12     200   18.10        177 0.49  1184.88       0.84      0.16  79.00               138.00           0.41   4648.78
+                           alle ohne Gold-IB    12     250   18.10        177 0.49  1448.83       0.78      0.22  72.00               101.50           0.62   4308.50
+                           alle ohne Gold-IB    12     350   18.10        177 0.49  1940.93       0.69      0.31  54.00                79.00           0.93   3340.35
+                           alle ohne Gold-IB    12     500   18.10        177 0.49  2684.29       0.55      0.45  53.00                78.00           1.00   1604.57
