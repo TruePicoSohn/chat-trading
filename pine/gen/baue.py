@@ -676,6 +676,7 @@ gfOk = gfAn and gfD != 0 and nurEinMin and ruhig''')]
 q += [orb_bot("n15", 570, 15, 60, 3, "alle", 3.0, "NEU: NYSE 09:30 (15 min, Ziel 3R)"),
       orb_bot("us", 600, 15, 60, 3, "unter", 3.0, "NEU: US 10:00 (15 min, Ziel 3R, Vortag unter Schnitt)")]
 q[2]["kurzname"] = "NYSE15"; q[3]["kurzname"] = "US10"
+q[2]["an"] = False   # Runde 61/80: NYSE 15 verschlechtert das Paket ueber 5 Jahre -> Standard aus
 q[0]["kurzname"] = "London"
 # Gap-Fill-Ziel ist die Luecke (in Stop-Vielfachen: Luecke / Stop)
 q[1]["crv"] = "gfLuecke / gfS"

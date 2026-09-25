@@ -52,7 +52,7 @@ risiko   = modus == "Fest" ? festR : math.max(rMin, math.min(phase == "Eval" ? r
 grpB = "Bots"
 loAn = input.bool(true, "London 03:00 (30 min, Ziel 3R, Vortag unter Schnitt)", group = grpB)
 gfAn = input.bool(true, "Gap-Fill 09:30 (bis Vortagesschluss, ruhiger Vortag, bis 12:00)", group = grpB)
-n15An = input.bool(true, "NEU: NYSE 09:30 (15 min, Ziel 3R)", group = grpB)
+n15An = input.bool(false, "NEU: NYSE 09:30 (15 min, Ziel 3R)", group = grpB)
 usAn = input.bool(true, "NEU: US 10:00 (15 min, Ziel 3R, Vortag unter Schnitt)", group = grpB)
 ibAn = input.bool(true, "Initial Balance NY (Limit, Vorwochen-Value-Area)", group = grpB)
 
@@ -88,6 +88,7 @@ signale60() =>
 
 [golden, zweiMA, kanal50, macdSg, ens] = request.security(syminfo.tickerid, "60", signale60(), lookahead = barmerge.lookahead_on)
 trend4h = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+ema60   = request.security(syminfo.tickerid, "60", math.sign(close - ta.ema(close, 20))[1], lookahead = barmerge.lookahead_on)   // 60m-EMA20-Richtung
 ens4h   = ens == trend4h ? ens : 0.0
 trend   = golden + zweiMA + kanal50 + macdSg + ens4h
 
