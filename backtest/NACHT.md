@@ -164,3 +164,13 @@ Letzte Variante ist jetzt Standard im Skript `pine/gold-ruhetag-1m.pine` (Fibona
 | + Asien 20:00 30m 3R | 2,8 | 58 % | 2,36 | **100 % / 0 % / 6.980 $** (~91 Tage) | 90 % / 78 % |
 | + Asien + NYSE 15m 3R | 3,2 | 57 % | 2,21 | 99 % / 0 % / 6.459 $ (~81 Tage) | **95 % / 92 %** |
 Jedes Jahr positiv (ausser 2021 Q4 ~0).
+
+## Runde 27/28 - Video-Strategie Tim Flossbach (Teil 1 + 2)
+Regeln: Spanne der ersten 4h-Kerze (18-22 bzw. 00-04 NY), NY-Session 09:30-12/16 auf 5m: Ausbruch aus der Spanne, danach 5m-Schluss
+zurueck in der Spanne -> Gegenrichtung. RSI(14, 5m)-Filter aus Teil 2: Long RSI >= 37 (streng 50-60,5), Short RSI <= 60,5 (streng 37-50).
+Liquidations-Heatmap nicht testbar (Krypto-Daten). Stop/Ziel fehlen im Video (Teil 3) -> getestet: Docht(+Puffer), Ziel Gegenseite/Mitte/2R.
+- Ohne RSI: 384 Varianten, 16 % PF > 1 (Median Gold 0,78, Oel 0,87, S&P 0,90, Nasdaq 0,96).
+- Mit RSI: 20 % PF > 1, RSI hebt den Median kaum (0,87 -> 0,89).
+- Einziger Lichtblick **Nasdaq (MNQ)**: RSI streng, Ziel Gegenseite: 277 Trades, WR 60 %, PF 1,28 (IS 1,38 / OOS 1,21);
+  mit ruhigem Vortag, Ziel Mitte: 82 Trades, **WR 82 %**, PF 1,37 (1,25 / 1,44). Passt dazu, dass Aktienindizes intraday eher umkehren.
+- Auf Gold funktioniert die Strategie nicht.
