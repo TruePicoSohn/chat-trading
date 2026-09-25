@@ -1,0 +1,146 @@
+MGC ORB Asien 18:00 60m 360
+MGC ORB Asien 20:00 30m 756
+MGC ORB London 03:00 15m 1188
+MGC ORB London 03:00 30m 1620
+MGC ORB COMEX 08:20 15m 2052
+MGC ORB NYSE 09:30 5m 2484
+MGC ORB NYSE 09:30 15m 2916
+MGC ORB US 10:00 15m 3348
+MGC Crabel Vortagesspanne 3780
+MGC Stretch 4212
+MGC NEU Open-Drive 10:00 4608
+MGC NEU Open-Drive 10:30 5040
+MGC NEU Open-Drive 11:00 5472
+MGC IFVG 15m 5868
+MNQ ORB Asien 18:00 60m 6255
+MNQ ORB Asien 20:00 30m 6642
+MNQ ORB London 03:00 15m 7065
+MNQ ORB London 03:00 30m 7497
+MNQ ORB COMEX 08:20 15m 7893
+MNQ ORB NYSE 09:30 5m 8325
+MNQ ORB NYSE 09:30 15m 8739
+MNQ ORB US 10:00 15m 9171
+MNQ Crabel Vortagesspanne 9603
+MNQ Stretch 10035
+MNQ NEU Open-Drive 10:00 10323
+MNQ NEU Open-Drive 10:30 10710
+MNQ NEU Open-Drive 11:00 11106
+MNQ IFVG 15m 11502
+ES ORB Asien 18:00 60m 11862
+ES ORB Asien 20:00 30m 12249
+ES ORB London 03:00 15m 12645
+ES ORB London 03:00 30m 13059
+ES ORB COMEX 08:20 15m 13491
+ES ORB NYSE 09:30 5m 13923
+ES ORB NYSE 09:30 15m 14355
+ES ORB US 10:00 15m 14787
+ES Crabel Vortagesspanne 15219
+ES Stretch 15651
+ES NEU Open-Drive 10:00 15903
+ES NEU Open-Drive 10:30 16245
+ES NEU Open-Drive 11:00 16605
+ES IFVG 15m 17000
+MCL ORB Asien 18:00 60m 17225
+MCL ORB Asien 20:00 30m 17585
+MCL ORB London 03:00 15m 18017
+MCL ORB London 03:00 30m 18449
+MCL ORB COMEX 08:20 15m 18881
+MCL ORB NYSE 09:30 5m 19313
+MCL ORB NYSE 09:30 15m 19745
+MCL ORB US 10:00 15m 20177
+MCL Crabel Vortagesspanne 20609
+MCL Stretch 21041
+MCL NEU Open-Drive 10:00 21365
+MCL NEU Open-Drive 10:30 21761
+MCL NEU Open-Drive 11:00 22157
+MCL IFVG 15m 22589
+
+22589 Kombis
+
+== Welcher Ausstieg ist im Schnitt am besten? (Median-PF aller Kombis mit >= 60 Trades)
+                                pf  pf_21_24  pf_25_26  avgR
+ausstieg                                                    
+bis Schluss                   1.06      1.08      1.02  0.04
+Trail 2R Abstand ab 2R        1.05      1.08      1.01  0.03
+BE 1R + Trail 1,5R ab 2R      1.02      1.05      0.95  0.01
+3R (bisher)                   1.02      1.05      0.98  0.01
+BE ab 1R, bis Schluss         1.02      1.04      0.94  0.01
+2R                            1.01      1.02      1.00  0.00
+5R + BE ab 1R                 1.00      1.04      0.91  0.00
+BE 1R + Kerzen-Trail 30 ab 2R 0.99      1.02      0.93 -0.00
+BE 1R + Kerzen-Trail 15 ab 2R 0.99      1.01      0.94 -0.01
+
+== Anteil robuster Kombis je Ausstieg (beide Zeitraeume PF >= 1,2)
+ausstieg
+BE 1R + Trail 1,5R ab 2R        0.11
+5R + BE ab 1R                   0.10
+BE ab 1R, bis Schluss           0.10
+bis Schluss                     0.10
+Trail 2R Abstand ab 2R          0.10
+3R (bisher)                     0.09
+BE 1R + Kerzen-Trail 30 ab 2R   0.08
+BE 1R + Kerzen-Trail 15 ab 2R   0.08
+2R                              0.07
+
+== Robust (PF 2021-24 >= 1,3 UND 2025/26 >= 1,3, >= 60 Trades, >= 4 von 5 Jahren plus): 862 - bester Ausstieg je Markt+Strategie
+  m             strategie trend        vortag          filter                      ausstieg   n  mon   wr   pf  avgR  pf_21_24  pf_25_26  n_25_26  jahre_plus
+MCL   ORB Asien 20:00 30m  T>=2         ruhig            VWAP                   bis Schluss  66 1.10 0.29 2.36  1.04      2.90      1.32       22           4
+MCL   ORB Asien 20:00 30m  T>=2         ruhig               -                   bis Schluss  68 1.13 0.28 2.27  0.98      2.72      1.32       22           4
+MGC   ORB Asien 18:00 60m     -         ruhig       60m-EMA20                   bis Schluss  75 1.25 0.36 2.23  0.81      3.56      1.65       52           5
+MGC   ORB Asien 18:00 60m     -         ruhig       60m-EMA20         BE ab 1R, bis Schluss  75 1.25 0.27 3.04  0.77      5.69      1.88       52           4
+MNQ  ORB London 03:00 30m  T>=3 unter Schnitt       60m-EMA20                   bis Schluss 102 1.70 0.28 2.00  0.74      2.06      1.92       41           4
+MNQ  ORB London 03:00 30m  T>=3 unter Schnitt               -                   bis Schluss 103 1.72 0.28 1.97  0.72      2.06      1.86       42           4
+MCL  ORB London 03:00 15m  T>=3 unter Schnitt       60m-EMA20                   bis Schluss 106 1.77 0.27 1.86  0.66      1.95      1.70       41           4
+MCL  ORB London 03:00 15m  T>=3 unter Schnitt Vortagesschluss                   bis Schluss 106 1.77 0.27 1.84  0.64      1.83      1.84       39           4
+MNQ   ORB Asien 18:00 60m  T>=3 unter Schnitt Vortagesschluss        Trail 2R Abstand ab 2R  81 1.35 0.44 2.12  0.64      2.65      1.56       33           4
+MCL  ORB London 03:00 30m  T>=3 unter Schnitt Vortagesschluss                   bis Schluss 101 1.68 0.33 1.89  0.62      1.83      2.01       35           4
+MCL     ORB NYSE 09:30 5m  T>=2         ruhig       60m-EMA20                   bis Schluss  80 1.33 0.39 1.97  0.62      1.65      2.67       26           5
+MCL  ORB London 03:00 30m  T>=3 unter Schnitt            VWAP                   bis Schluss  98 1.63 0.32 1.83  0.59      1.69      2.17       32           4
+MGC   ORB Asien 20:00 30m  T>=2         ruhig       60m-EMA20        Trail 2R Abstand ab 2R  71 1.18 0.45 2.00  0.58      1.51      2.97       28           4
+MNQ  ORB London 03:00 15m  T>=3 unter Schnitt       60m-EMA20         BE ab 1R, bis Schluss 105 1.75 0.16 2.36  0.56      2.67      1.53       38           5
+MNQ  ORB London 03:00 15m  T>=3 unter Schnitt       60m-EMA20                   bis Schluss 105 1.75 0.25 1.71  0.55      1.83      1.51       38           5
+MGC   ORB Asien 20:00 30m  T>=2         ruhig            VWAP         BE ab 1R, bis Schluss  93 1.55 0.17 2.09  0.55      1.71      2.90       34           4
+MCL               Stretch  T>=3         ruhig            VWAP                   bis Schluss  61 1.02 0.43 1.95  0.54      2.15      1.45       18           4
+MCL     ORB NYSE 09:30 5m  T>=2         ruhig            VWAP                   bis Schluss  83 1.38 0.37 1.82  0.54      1.47      2.64       26           4
+MCL               Stretch  T>=3         ruhig               -                   bis Schluss  62 1.03 0.42 1.89  0.52      2.06      1.45       18           4
+ ES  ORB London 03:00 30m  T>=2         ruhig       60m-EMA20                   bis Schluss  76 1.27 0.26 1.65  0.51      1.61      1.72       30           4
+ ES  ORB London 03:00 30m  T>=2           NR4 Vortagesschluss                   bis Schluss 101 1.68 0.24 1.62  0.50      1.43      1.92       40           5
+MNQ   ORB Asien 20:00 30m  T>=3 unter Schnitt Vortagesschluss      BE 1R + Trail 1,5R ab 2R  74 1.23 0.30 1.95  0.46      1.40      2.97       30           4
+MGC   ORB COMEX 08:20 15m  T>=2         ruhig Vortagesschluss                   bis Schluss  79 1.32 0.51 1.93  0.46      1.83      2.07       31           4
+MGC   ORB COMEX 08:20 15m  T>=2         ruhig       60m-EMA20                   bis Schluss  71 1.18 0.52 1.94  0.45      1.99      1.85       29           4
+MNQ   ORB Asien 20:00 30m  T>=3 unter Schnitt Vortagesschluss        Trail 2R Abstand ab 2R  74 1.23 0.35 1.67  0.45      1.31      2.23       30           4
+MCL   ORB COMEX 08:20 15m     -         ruhig            VWAP                   bis Schluss 176 2.93 0.26 1.58  0.45      1.72      1.33       63           4
+MCL    ORB NYSE 09:30 15m  T>=3         ruhig               -                   bis Schluss  61 1.02 0.49 2.02  0.44      2.15      1.78       17           4
+MCL    ORB NYSE 09:30 15m  T>=2         ruhig            VWAP                   bis Schluss  91 1.52 0.46 1.84  0.41      1.89      1.74       24           4
+ ES     ORB NYSE 09:30 5m  T>=3 unter Schnitt Vortagesschluss                 5R + BE ab 1R  96 1.60 0.34 1.83  0.39      1.89      1.68       33           4
+ ES     ORB NYSE 09:30 5m  T>=3 unter Schnitt       60m-EMA20                 5R + BE ab 1R  98 1.63 0.35 1.82  0.39      1.88      1.68       34           4
+MNQ   ORB Asien 18:00 60m  T>=3 unter Schnitt Vortagesschluss      BE 1R + Trail 1,5R ab 2R  81 1.35 0.32 1.81  0.38      2.12      1.43       33           4
+ ES    ORB NYSE 09:30 15m  T>=3 unter Schnitt       60m-EMA20        Trail 2R Abstand ab 2R 104 1.73 0.52 1.80  0.38      1.83      1.72       35           5
+MGC  ORB London 03:00 15m  T>=2           NR4       60m-EMA20                   3R (bisher) 102 1.70 0.37 1.56  0.37      1.46      1.72       42           4
+ ES    ORB NYSE 09:30 15m  T>=3 unter Schnitt Vortagesschluss        Trail 2R Abstand ab 2R 102 1.70 0.51 1.77  0.37      1.80      1.70       34           5
+MNQ     ORB NYSE 09:30 5m  T>=3          alle Vortagesschluss      BE 1R + Trail 1,5R ab 2R 148 2.47 0.34 1.83  0.34      1.78      1.91       56           4
+MGC     ORB NYSE 09:30 5m  T>=3         ruhig Vortagesschluss                   bis Schluss  68 1.13 0.37 1.55  0.34      1.58      1.49       22           4
+MGC  ORB London 03:00 15m  T>=2         ruhig       60m-EMA20 BE 1R + Kerzen-Trail 15 ab 2R  80 1.33 0.34 1.75  0.32      2.03      1.40       33           5
+MGC Crabel Vortagesspanne  T>=3         ruhig            VWAP BE 1R + Kerzen-Trail 15 ab 2R 100 1.67 0.65 2.65  0.31      2.29      3.16       44           5
+MGC Crabel Vortagesspanne  T>=3         ruhig Vortagesschluss BE 1R + Kerzen-Trail 15 ab 2R 100 1.67 0.64 2.58  0.31      2.51      2.66       46           5
+MNQ     ORB NYSE 09:30 5m  T>=3          alle            VWAP      BE 1R + Trail 1,5R ab 2R 154 2.57 0.34 1.73  0.31      1.65      1.87       58           4
+MCL      ORB US 10:00 15m  T>=2         ruhig               -                   bis Schluss 108 1.80 0.44 1.58  0.31      1.50      1.79       34           5
+MNQ      ORB US 10:00 15m  T>=2         ruhig       60m-EMA20      BE 1R + Trail 1,5R ab 2R  75 1.25 0.44 1.75  0.29      1.92      1.48       27           5
+ ES      ORB US 10:00 15m  T>=2         ruhig            VWAP                   3R (bisher)  97 1.62 0.44 1.53  0.28      1.54      1.49       32           4
+MGC     ORB NYSE 09:30 5m  T>=3         ruhig       60m-EMA20                   bis Schluss  71 1.18 0.35 1.44  0.28      1.47      1.38       23           4
+MCL   ORB COMEX 08:20 15m     -         ruhig               -                   bis Schluss 276 4.60 0.26 1.35  0.27      1.35      1.33       99           4
+MGC               Stretch  T>=2         ruhig Vortagesschluss                   bis Schluss  87 1.45 0.38 1.43  0.27      1.50      1.31       30           4
+MNQ      ORB US 10:00 15m  T>=2         ruhig Vortagesschluss                 5R + BE ab 1R  86 1.43 0.40 1.62  0.27      1.61      1.63       31           4
+MGC    ORB NYSE 09:30 15m  T>=2         ruhig       60m-EMA20                 5R + BE ab 1R  91 1.52 0.36 1.62  0.26      1.48      1.94       30           4
+MGC              IFVG 15m  T>=2         ruhig       60m-EMA20                   3R (bisher)  73 1.22 0.40 1.46  0.26      1.40      1.59       23           4
+MGC               Stretch  T>=2         ruhig Vortagesschluss         BE ab 1R, bis Schluss  87 1.45 0.26 1.59  0.26      1.44      1.90       30           4
+MNQ    ORB NYSE 09:30 15m  T>=3 unter Schnitt Vortagesschluss                   3R (bisher) 104 1.73 0.47 1.55  0.25      1.37      1.96       38           4
+MNQ  NEU Open-Drive 11:00     -           NR4 Vortagesschluss         BE ab 1R, bis Schluss 148 2.47 0.56 1.97  0.25      1.94      2.03       42           5
+MNQ  NEU Open-Drive 11:00     -           NR4 Vortagesschluss                   bis Schluss 148 2.47 0.58 1.90  0.25      1.88      1.94       42           5
+MCL      ORB US 10:00 15m  T>=2         ruhig Vortagesschluss                   bis Schluss  94 1.57 0.44 1.46  0.25      1.42      1.60       29           4
+MGC    ORB NYSE 09:30 15m     -         ruhig Vortagesschluss         BE ab 1R, bis Schluss 162 2.70 0.36 1.56  0.25      1.66      1.38       58           4
+ ES      ORB US 10:00 15m  T>=2         ruhig               -                   3R (bisher) 109 1.82 0.42 1.43  0.24      1.43      1.43       35           4
+MNQ    ORB NYSE 09:30 15m  T>=3 unter Schnitt       60m-EMA20                   3R (bisher) 106 1.77 0.47 1.51  0.24      1.36      1.86       38           4
+MCL  NEU Open-Drive 10:30  T>=3 unter Schnitt               -                            2R  61 1.02 0.52 1.50  0.16      1.45      1.73       14           5
+MCL  NEU Open-Drive 10:30  T>=3 unter Schnitt            VWAP                            2R  61 1.02 0.52 1.50  0.16      1.45      1.73       14           5
+MNQ  NEU Open-Drive 10:30  T>=3 unter Schnitt            VWAP                            2R  77 1.28 0.57 1.48  0.15      1.44      1.57       28           4

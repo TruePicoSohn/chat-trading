@@ -477,3 +477,13 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - WICHTIG: ueber 5 Jahre verschlechtern MES Stretch (Lucid 70 % bestanden / 20 % geplatzt) und Oel London 03:00 (83 % / 17 %) das Paket;
   MNQ NYSE 15 leicht (96 % / 4 %). Nur MNQ US 10:00 und Oel US 10:00 verbessern es: 15 + 2x US 10:00 = 100 % / 0 %, Ø 7.699 $ (15 Bots: 7.148 $), ab 2025 25.367 $.
   Empfehlung: 17 Bots (MES Stretch, Oel London, MNQ NYSE 15 aus).
+
+## Runde 62: bis Tagesschluss laufen lassen - alle Einstiege x Filter x Ausstiege (r62, r62b-d)
+- 22.589 Kombis: 16 Einstiege je Markt (8 Eroeffnungsspannen, Crabel, Stretch, NEU Open-Drive 10:00/10:30/11:00, IFVG 15m) x Trend x Vortag x
+  NEU-Filter (60m-EMA20, VWAP, Vortagesschluss) x 9 Ausstiege.
+- Median-PF je Ausstieg: bis Schluss 1,06 | Trail 2R 1,05 | BE+Trail 1,5R 1,02 | 3R (bisher) 1,02 | BE bis Schluss 1,02 | 2R 1,01 | Kerzen-Trail 0,99.
+  -> "bis Schluss" ist im Schnitt der beste Ausstieg; robuste Kombis (beide Zeitraeume PF >= 1,2) je Ausstieg 7-11 %.
+- 862 robuste Kombis (PF 2021-24 und 2025/26 >= 1,3, >= 60 Trades, >= 4/5 Jahre plus). Neue Filter 60m-EMA20 / VWAP / Vortagesschluss oft dabei.
+- Pakete (Lucid, 5 Jahre / ab 2025): A bisher 17 Bots 100 %/0 %, 7.699 $, ab 2025 25.367 $.
+  C = A + 14 neue Zeiten (31 Bots, ~39 Tr/Mon): bei 15/8 % 28 % geplatzt; bei dyn. 6 %/4 % (50-200 $/50-150 $) 100 %/0 %, 9.333 $ (MFFU 100 %/0 %, 8.984 $), ab 2025 31.396 $.
+  D = gleiche Zeiten ersetzt + neue: 6/4 % 100 %/0 %, 10.484 $ (MFFU 94 %/0 %). Schlank (A + 6 staerkste) nicht besser als A.

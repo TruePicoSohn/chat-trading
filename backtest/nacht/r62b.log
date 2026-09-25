@@ -1,0 +1,40 @@
+== gewaehlte Bots (je Markt und Startzeit der beste robuste, nach Ø R)
+  m             strategie trend        vortag          filter                      ausstieg   n  mon   wr   pf  avgR  pf_21_24  pf_25_26  n_25_26  jahre_plus
+MCL   ORB Asien 20:00 30m  T>=2         ruhig            VWAP                   bis Schluss  66 1.10 0.29 2.36  1.04      2.90      1.32       22           4
+MGC   ORB Asien 18:00 60m     -         ruhig       60m-EMA20                   bis Schluss  75 1.25 0.36 2.23  0.81      3.56      1.65       52           5
+MNQ  ORB London 03:00 30m  T>=3 unter Schnitt       60m-EMA20                   bis Schluss 102 1.70 0.28 2.00  0.74      2.06      1.92       41           4
+MCL  ORB London 03:00 15m  T>=3 unter Schnitt       60m-EMA20                   bis Schluss 106 1.77 0.27 1.86  0.66      1.95      1.70       41           4
+MNQ   ORB Asien 18:00 60m  T>=3 unter Schnitt Vortagesschluss        Trail 2R Abstand ab 2R  81 1.35 0.44 2.12  0.64      2.65      1.56       33           4
+MCL     ORB NYSE 09:30 5m  T>=2         ruhig       60m-EMA20                   bis Schluss  80 1.33 0.39 1.97  0.62      1.65      2.67       26           5
+MGC   ORB Asien 20:00 30m  T>=2         ruhig       60m-EMA20        Trail 2R Abstand ab 2R  71 1.18 0.45 2.00  0.58      1.51      2.97       28           4
+MCL               Stretch  T>=3         ruhig            VWAP                   bis Schluss  61 1.02 0.43 1.95  0.54      2.15      1.45       18           4
+ ES  ORB London 03:00 30m  T>=2         ruhig       60m-EMA20                   bis Schluss  76 1.27 0.26 1.65  0.51      1.61      1.72       30           4
+MNQ   ORB Asien 20:00 30m  T>=3 unter Schnitt Vortagesschluss      BE 1R + Trail 1,5R ab 2R  74 1.23 0.30 1.95  0.46      1.40      2.97       30           4
+MGC   ORB COMEX 08:20 15m  T>=2         ruhig Vortagesschluss                   bis Schluss  79 1.32 0.51 1.93  0.46      1.83      2.07       31           4
+MCL   ORB COMEX 08:20 15m     -         ruhig            VWAP                   bis Schluss 176 2.93 0.26 1.58  0.45      1.72      1.33       63           4
+ ES     ORB NYSE 09:30 5m  T>=3 unter Schnitt Vortagesschluss                 5R + BE ab 1R  96 1.60 0.34 1.83  0.39      1.89      1.68       33           4
+MGC  ORB London 03:00 15m  T>=2           NR4       60m-EMA20                   3R (bisher) 102 1.70 0.37 1.56  0.37      1.46      1.72       42           4
+MNQ     ORB NYSE 09:30 5m  T>=3          alle Vortagesschluss      BE 1R + Trail 1,5R ab 2R 148 2.47 0.34 1.83  0.34      1.78      1.91       56           4
+MGC     ORB NYSE 09:30 5m  T>=3         ruhig Vortagesschluss                   bis Schluss  68 1.13 0.37 1.55  0.34      1.58      1.49       22           4
+MGC Crabel Vortagesspanne  T>=3         ruhig            VWAP BE 1R + Kerzen-Trail 15 ab 2R 100 1.67 0.65 2.65  0.31      2.29      3.16       44           5
+MCL      ORB US 10:00 15m  T>=2         ruhig               -                   bis Schluss 108 1.80 0.44 1.58  0.31      1.50      1.79       34           5
+MNQ      ORB US 10:00 15m  T>=2         ruhig       60m-EMA20      BE 1R + Trail 1,5R ab 2R  75 1.25 0.44 1.75  0.29      1.92      1.48       27           5
+ ES      ORB US 10:00 15m  T>=2         ruhig            VWAP                   3R (bisher)  97 1.62 0.44 1.53  0.28      1.54      1.49       32           4
+MGC               Stretch  T>=2         ruhig Vortagesschluss                   bis Schluss  87 1.45 0.38 1.43  0.27      1.50      1.31       30           4
+MGC              IFVG 15m  T>=2         ruhig       60m-EMA20                   3R (bisher)  73 1.22 0.40 1.46  0.26      1.40      1.59       23           4
+MNQ  NEU Open-Drive 11:00     -           NR4 Vortagesschluss         BE ab 1R, bis Schluss 148 2.47 0.56 1.97  0.25      1.94      2.03       42           5
+MCL  NEU Open-Drive 10:30  T>=3 unter Schnitt               -                            2R  61 1.02 0.52 1.50  0.16      1.45      1.73       14           5
+ ES  NEU Open-Drive 11:00     -           NR4       60m-EMA20                            2R 150 2.50 0.54 1.49  0.14      1.33      1.79       55           4
+A bisher: 15 + 2x US 10:00
+B nur neue Tagesschluss-Bots
+C bisher + neue Zeiten dazu
+D bisher, gleiche Zeiten durch neue ersetzt, + neue Zeiten
+                                                     paket  bots firma  tr_mon   pf  bestanden_5j  geplatzt_5j  erste_ausz_tag  ausgezahlt_5j  ab25_evals  ab25_payouts  ab25_usd
+                                A bisher: 15 + 2x US 10:00    17 Lucid   24.22 1.59          1.00         0.00           92.00          7,699           1            23    25,367
+                                A bisher: 15 + 2x US 10:00    17  MFFU   24.22 1.59          0.96         0.00             166          7,569           1            33    23,500
+                              B nur neue Tagesschluss-Bots    25 Lucid   27.37 1.64          0.72         0.28           70.00          6,488           2            14    19,260
+                              B nur neue Tagesschluss-Bots    25  MFFU   27.37 1.64          0.63         0.34             108          4,400           2            16    17,163
+                               C bisher + neue Zeiten dazu    31 Lucid   38.60 1.54          0.72         0.28           62.00          9,163           2            26    37,523
+                               C bisher + neue Zeiten dazu    31  MFFU   38.60 1.54          0.68         0.31             104          7,070           2            35    29,613
+D bisher, gleiche Zeiten durch neue ersetzt, + neue Zeiten    29 Lucid   37.87 1.59          0.68         0.29           64.00          9,977           2            22    33,734
+D bisher, gleiche Zeiten durch neue ersetzt, + neue Zeiten    29  MFFU   37.87 1.59          0.67         0.29             115          8,472           2            36    33,360
