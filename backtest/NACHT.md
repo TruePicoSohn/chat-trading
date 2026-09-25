@@ -189,3 +189,13 @@ Prop (Gold-Risiko X, Oel/MES halbes Risiko, 1 Position je Markt, 250 Tage Eval):
 | Gold locker + Oel2 + MES 5m, 450 $ | 11,5 | 1,61 | 79 % / 21 % / 45 / 4.714 $ |
 | Gold alle Tage + Oel2 + MES, 250 $ | 14,2 | 1,54 | 86 % / 9 % / 85 / 3.900 $ |
 Mehr Trades = schneller bestanden, aber deutlich mehr geplatzte Konten (niedrigerer PF). Kleineres Risiko hilft wenig, weil oft schon 1 Kontrakt ueber dem Risiko liegt.
+
+## Runde 32 - Eval schnell, danach Funded ruhig (r32.py)
+Handelstage (Mo-Fr), 250 Tage Eval, 180 Tage Funded, 201 Starts. "Funded geplatzt" = Anteil der bestandenen Konten, die im Funded-Halbjahr platzen.
+| Variante (Lucid) | bestanden / geplatzt | Tage Eval | 1. Auszahlung ab Start | Funded geplatzt | Ø ausgezahlt |
+|---|---|---|---|---|---|
+| nur ruhig 750 $ | 90 % / 0 % | 95 | 139 | 31 % | 5.503 $ |
+| nur schnell 450 $ | 79 % / 21 % | 45 | **60** | 85 % | 4.714 $ |
+| Eval schnell 450 -> Funded ruhig 750 | 79 % / 21 % | 45 | 85 | **18 %** | 3.850 $ |
+| Eval schnell 450 -> Funded ruhig 500 | 79 % / 21 % | 45 | 82 | 0 % | 2.981 $ |
+MFFU jeweils schwaecher (30-%-Konsistenz, 2.100 $ Puffer): ruhig 1.781 $, schnell 3.030 $, gemischt 2.640 $.
