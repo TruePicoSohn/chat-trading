@@ -1,0 +1,178 @@
+//@version=6
+// ============================================================================
+//  IFVG AUS 3 KERZEN + CISD  (auf jedem Zeitrahmen und Symbol)
+//
+//  Long:  1) Baerische FVG aus genau 3 Kerzen: Hoch Kerze 3 < Tief Kerze 1, Kerze 2 baerisch.
+//            Gestapelte Luecke (4 Kerzen) wird nicht genommen: weder die Kerze davor noch die Kerze danach verlaengert die Luecke.
+//         2) Die erste Kerze, die UEBER die Luecke schliesst (innerhalb "max. Kerzen"), invertiert sie (IFVG).
+//         3) CISD: diese Kerze ist bullisch und schliesst ueber der Eroeffnung (bzw. dem Hoch) der ersten baerischen Kerze des Schubs.
+//         Einstieg zum Kerzenschluss, Stop unter dem Tief des Musters, Ziel 1:1 (einstellbar).
+//  Short: spiegelbildlich (bullische FVG, Schluss darunter, CISD unter Eroeffnung/Tief der ersten bullischen Kerze).
+//  Immer nur 1 Trade; Tagesschluss 16:10 NY.
+//
+//  ACHTUNG Backtest (Sep 2021 - Sep 2026, 1 Tick Schlupf, 1,24 $ Gebuehr): auf Gold, MNQ, MES und Oel, 1m/5m/15m,
+//  PF 0,65-0,95 (Trefferquote 44-51 % bei 1:1) - also Verlust. Nur zum Testen gedacht.
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
+// ============================================================================
+strategy("IFVG 3 Kerzen + CISD", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 0,
+     process_orders_on_close = false,
+     max_boxes_count = 500, max_labels_count = 500, max_bars_back = 500)
+
+// ============================================================ Einstellungen
+grpR = "Risiko"
+risikoUSD = input.float(150, "Risiko je Trade ($)", minval = 10, group = grpR)
+maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
+minStopT  = input.int(4, "Min. Stop-Abstand (Ticks)", minval = 1, group = grpR)
+
+grpS = "Strategie"
+crv      = input.float(1.0, "Ziel (x Stop-Abstand)", minval = 0.1, step = 0.1, group = grpS)
+maxK     = input.int(10, "Max. Kerzen bis zur Inversion", minval = 1, group = grpS)
+cisdArt  = input.string("Eroeffnung", "CISD ueber/unter", options = ["Eroeffnung", "Hoch/Tief"], group = grpS,
+     tooltip = "Worauf die Inversionskerze schliessen muss: Eroeffnung oder Hoch (Long) / Tief (Short) der ersten Kerze des Gegenschubs.")
+longAn   = input.bool(true, "Long", group = grpS)
+shortAn  = input.bool(true, "Short", group = grpS)
+nurNY    = input.bool(false, "Nur 08:00-12:00 New York", group = grpS)
+
+grpT = "Tagesschluss"
+flatHHMM = input.int(1610, "Spaetestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
+grpA = "Anzeige"
+zeichne = input.bool(true, "FVG, TP und SL einzeichnen", group = grpA)
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt)", group = grpW)
+
+tick = syminfo.mintick
+
+// ============================================================ Zeit
+hhmm(int x) => math.floor(x / 100) * 60 + x % 100
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+tfMin    = timeframe.in_seconds() / 60
+cutMin   = hhmm(flatHHMM)
+letzteVorCut = schlussM <= cutMin and schlussM + tfMin > cutMin
+nachCut      = schlussM > cutMin and schlussM < 18 * 60
+gesperrt     = letzteVorCut or nachCut
+zeitOk       = not nurNY or (nyMin >= 480 and nyMin < 720)
+
+// ============================================================ FVGs verwalten
+type Fvg
+    int   dir       // +1 = baerische FVG, Long-Setup | -1 = bullische FVG, Short-Setup
+    float top       // Grenze, die fuer die Inversion durchschlossen werden muss
+    float ref       // CISD-Referenz (Eroeffnung/Hoch bzw. Tief der ersten Kerze des Schubs)
+    int   sIdx      // bar_index der ersten Kerze des Schubs
+    int   cIdx      // bar_index von Kerze 3
+    float bRand     // Tief (Long) bzw. Hoch (Short) von Kerze 2 - Kerze 4 darf die Luecke nicht verlaengern
+    box   bx
+
+var array<Fvg> offen = array.new<Fvg>()
+
+// neue FVG: Kerzen [2] = 1, [1] = 2, [0] = 3
+if bar_index >= 4
+    // baerische FVG -> Long-Setup
+    if longAn and high < low[2] and close[1] < open[1] and not (high[1] < low[3])
+        s = 1
+        while s < 20 and close[s + 1] < open[s + 1]
+            s += 1
+        r = cisdArt == "Eroeffnung" ? open[s] : high[s]
+        b = zeichne ? box.new(bar_index - 2, low[2], bar_index + maxK, high, border_color = color.new(color.red, 60), bgcolor = color.new(color.red, 88)) : na
+        array.push(offen, Fvg.new(1, low[2], r, bar_index - s, bar_index, low[1], b))
+    // bullische FVG -> Short-Setup
+    if shortAn and low > high[2] and close[1] > open[1] and not (low[1] > high[3])
+        s = 1
+        while s < 20 and close[s + 1] > open[s + 1]
+            s += 1
+        r = cisdArt == "Eroeffnung" ? open[s] : low[s]
+        b = zeichne ? box.new(bar_index - 2, low, bar_index + maxK, high[2], border_color = color.new(color.green, 60), bgcolor = color.new(color.green, 88)) : na
+        array.push(offen, Fvg.new(-1, high[2], r, bar_index - s, bar_index, high[1], b))
+
+// Inversion pruefen (nur Kerzen nach Kerze 3)
+sDir = 0
+sAbs = 0.0
+if array.size(offen) > 0
+    for i = array.size(offen) - 1 to 0
+        f = array.get(offen, i)
+        if bar_index <= f.cIdx
+            continue
+        alt = bar_index - f.cIdx
+        weg = false
+        // Kerze 4 verlaengert die Luecke -> 4-Kerzen-FVG, verwerfen
+        if alt == 1 and ((f.dir == 1 and high < f.bRand) or (f.dir == -1 and low > f.bRand))
+            weg := true
+        else if (f.dir == 1 and close > f.top) or (f.dir == -1 and close < f.top)
+            weg := true
+            ok = f.dir == 1 ? (close > open and close > f.ref) : (close < open and close < f.ref)
+            if ok and sDir == 0
+                n   = bar_index - f.sIdx
+                ext = f.dir == 1 ? low : high
+                for k = 0 to n
+                    ext := f.dir == 1 ? math.min(ext, low[k]) : math.max(ext, high[k])
+                d  = f.dir
+                ds = d == 1 ? close - ext + tick : ext - close + tick
+                if ds >= minStopT * tick
+                    sDir := d
+                    sAbs := ds
+        else if alt >= maxK
+            weg := true
+        if weg
+            array.remove(offen, i)
+
+// ============================================================ Webhook
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+menge(float abstand) => int(math.max(1, math.min(maxKt, math.floor(risikoUSD / (abstand * syminfo.pointvalue)))))
+
+// ============================================================ Auftraege
+pos  = strategy.position_size
+flat = pos == 0
+var float planAbs = na
+planAbsAlt = planAbs
+if gesperrt
+    if not flat
+        strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
+else if flat and sDir != 0 and zeitOk
+    q  = menge(sAbs)
+    nm = sDir > 0 ? "IFVG L" : "IFVG S"
+    planAbs := sAbs
+    strategy.entry(nm, sDir > 0 ? strategy.long : strategy.short, qty = q,
+         alert_message = jsonEin(sDir > 0, close - sDir * sAbs, close + sDir * crv * sAbs, q))
+    strategy.exit("x" + nm, from_entry = nm, loss = sAbs / tick, profit = crv * sAbs / tick, alert_message = jsonAus())
+
+// ============================================================ Zeichnen
+nOffen     = strategy.opentrades
+neuerTrade = nOffen > 0 and strategy.opentrades.entry_bar_index(nOffen - 1) == bar_index
+var float aktEin = na
+var float aktSL  = na
+var float aktTP  = na
+if neuerTrade
+    ein = strategy.opentrades.entry_price(nOffen - 1)
+    dr  = pos > 0 ? 1 : -1
+    aktEin := ein
+    aktSL  := ein - dr * planAbsAlt
+    aktTP  := ein + dr * crv * planAbsAlt
+    if zeichne
+        q = int(math.abs(pos))
+        label.new(bar_index, ein, (dr > 0 ? "IFVG Long " : "IFVG Short ") + str.tostring(q) + " Kt\nSL " + px(aktSL) + "\nTP " + px(aktTP),
+             style = dr > 0 ? label.style_label_up : label.style_label_down, color = color.new(dr > 0 ? color.teal : color.maroon, 20),
+             textcolor = color.white, size = size.small)
+if flat and not neuerTrade
+    aktEin := na
+    aktSL  := na
+    aktTP  := na
+plEin = plot(zeichne ? aktEin : na, "Einstieg", color = color.new(color.gray, 20), style = plot.style_linebr, linewidth = 1)
+plSL  = plot(zeichne ? aktSL : na, "SL", color = color.new(color.red, 0), style = plot.style_linebr, linewidth = 2)
+plTP  = plot(zeichne ? aktTP : na, "TP", color = color.new(color.green, 0), style = plot.style_linebr, linewidth = 2)
+fill(plEin, plSL, color = color.new(color.red, 85), title = "Risiko")
+fill(plEin, plTP, color = color.new(color.green, 85), title = "Ziel")
+bgcolor(gesperrt ? color.new(color.gray, 90) : na, title = "Tagesschluss")
