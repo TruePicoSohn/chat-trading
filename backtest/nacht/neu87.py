@@ -25,7 +25,8 @@ def einstiege(d):
         if len(prev):
             fc = prev.c.iloc[-1]; gap = r.o - fc
             if abs(gap) >= 0.005 * fc: L_.append((int(r.i), -int(np.sign(gap)), abs(gap)))
-    L_ = np.array(L_); S["CME-Gap-Fill"] = (L_[:, 0].astype(int), L_[:, 1].astype(int), L_[:, 2])
+    L_ = np.array(L_).reshape(-1, 3)
+    if len(L_): S["CME-Gap-Fill"] = (L_[:, 0].astype(int), L_[:, 1].astype(int), L_[:, 2])
     return S
 
 def filter_(d):
@@ -107,8 +108,8 @@ def profil(d, bin_=25.0):
         rows[tg] = ((p[ip] + 0.5) * bin_, (p[b] + 1) * bin_, p[a] * bin_)
     L = pd.DataFrame.from_dict(rows, orient="index", columns=["poc", "vah", "val"]).sort_index()
     return L.shift(1)   # Werte des Vortags
-def volumenprofil(d, tick):
-    L = profil(d); poc = d.tag.map(L.poc).to_numpy(); vah = d.tag.map(L.vah).to_numpy(); val = d.tag.map(L.val).to_numpy()
+def volumenprofil(d, tick, bin_=25.0):
+    L = profil(d, bin_); poc = d.tag.map(L.poc).to_numpy(); vah = d.tag.map(L.vah).to_numpy(); val = d.tag.map(L.val).to_numpy()
     N = len(d); tcl = d.t.to_numpy() + 60; o1 = d.groupby("tag").o.transform("first").to_numpy()
     k = bib.kerzen(d, 5); c = k.c.to_numpy(); h = k.h.to_numpy(); l = k.l.to_numpy(); nm = k.nymin.to_numpy(); tz = k.tz.to_numpy()
     ik = np.searchsorted(d.t.to_numpy(), k.t.to_numpy()); P, H_, L_, O_ = poc[ik], vah[ik], val[ik], o1[ik]; tag = d.tag.to_numpy()[ik]
