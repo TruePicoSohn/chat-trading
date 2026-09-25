@@ -361,3 +361,16 @@ MNQ London 30m, MNQ-IB Wochen-VA, MNQ Gap-Fill, Oel Asien 18:00 60m, Oel Crabel.
 | nur Gold, 6 Zeit-Bots | 250 | 6,9 | 84 % / 0 % | 10 % | 97 | 119 | 3.007 $ |
 Viele Bots mit kleinem Risiko: doppelt so viele Trades, 0 % geplatzt, gleich viel Geld; hoeheres Risiko macht es schneller, aber unsicherer.
 Hinweis: bei 150 $ ist oft schon 1 Kontrakt ueber dem Risiko (mind. 1 Kontrakt) - echtes Risiko je Trade teils hoeher.
+
+## Runde 49 - schneller zur Auszahlung: Risiko-Regeln mit den 13 Zeit-Bots (r49.py)
+Realistischere Auszahlung: Lucid Flex 5 Gewinntage >= 150 $ je Zyklus, max. 50 % bzw. 2.000 $ je Auszahlung; MFFU Rapid taeglich ueber 2.100 $ Puffer.
+Funded 6 Monate. "Dynamisch x %" = Risiko je Bot = x % des Abstands zur Verlustgrenze (Kontostand minus EOD-Grenze), in Grenzen.
+| Regel (Lucid) | bestanden / geplatzt | Tage Eval | 1. Auszahlung (Handelstag ab Start) | Ø ausgezahlt |
+|---|---|---|---|---|
+| fest 150 $ | 100 % / 0 % | 88 | 134 | 3.439 $ |
+| **dynamisch 15 % Eval / 8 % Funded (100-400 $)** | **100 % / 0 %** | **55** | **97** | **3.536 $** |
+| dynamisch 20 % / 12 % | 85 % / 15 % | 40 | 71 | 3.458 $ |
+| Eval 300 fest -> Funded 150 | 77 % / 23 % | 32 | 71 | 2.367 $ |
+| fest 200 $ | 89 % / 11 % | 61 | 86 | 3.746 $ |
+Tagesstopp 600 $ / Tagesdeckel 1.400 $: praktisch ohne Wirkung. MFFU: dynamisch 15/8 % 100 % / 0 %, 1. Auszahlung Tag 129 (fest 150: 158).
+Erkenntnis: Risiko an den Abstand zur Verlustgrenze koppeln bringt die 1. Auszahlung ~37 Handelstage (~1,7 Monate) frueher, ohne mehr geplatzte Konten.
