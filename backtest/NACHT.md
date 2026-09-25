@@ -615,3 +615,15 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - Ohne Filter mit Measured Move: bestes Dreifachboden 1,02, Steigender Keil 1,00; alle anderen 0,77-0,93.
 - Walk-Forward (Auswahl 2021-23): echt 33 ausgewaehlt, Muenzwurf 32. 2024-26 ungesehen: echt Median-PF 0,96 (39 % > 1), Muenzwurf 0,98 (41 % > 1)
   -> nicht besser als Zufall. Chartformationen bringen keinen Vorteil.
+
+## Runde 81b/c – Chartformationen: Fehlerpruefung und Neutest
+Gefundene Fehler in chart.py / r81.py (alle behoben):
+1. Measured-Move-Ziel nur angenaehert (3 Gruppen mit Median-Verhaeltnis) -> jetzt exakt je Trade (sim2).
+2. Kopf-Schulter mit waagrechter Nackenlinie -> jetzt schraege Linie durch die zwei Taeler.
+3. Dreiecke/Keile ohne Pruefung, ob der Kurs im Muster blieb -> Kurs muss zwischen den Linien bleiben.
+4. Symmetrisches Dreieck: Richtung aus Vortrend -> jetzt tatsaechliche Ausbruchsseite.
+5. Flaggen wurden als Keile einsortiert, Ziel = Musterhoehe -> Flagge zuerst geprueft, Ziel = Fahnenstange.
+6. Ausbruch nach der Dreiecksspitze erlaubt, Tiefs weit vor dem Muster -> Ausbruch vor der Spitze, Tiefs im Muster.
+7. Umkehrmuster (Doppelboden/-top, SKS) ohne Vortrend -> >= 2 ATR Trend in den 20 Kerzen davor noetig.
+Sichtpruefung: nacht/chart_check.png. Ergebnis (r81c): 920 Kombis, Median-PF 0,89 = Muenzwurf 0,89.
+Walk-Forward: 9 echte Auswahlen, 2024-26 Median-PF 0,63 (0 % > 1) vs. Muenzwurf 0,83. Schluss bleibt: kein Vorteil.

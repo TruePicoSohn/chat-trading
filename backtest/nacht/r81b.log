@@ -1,0 +1,61 @@
+MGC 5 378
+MGC 15 672
+MGC 60 816
+MNQ 5 1202
+MNQ 15 1478
+MNQ 60 1646
+ES 5 2018
+ES 15 2299
+ES 60 2461
+MCL 5 2839
+MCL 15 3097
+MCL 60 3255
+
+1627 echte Kombis | Median-PF 0.91 | Muenzwurf Median-PF 0.89
+
+== je Formation (ohne Filter, Measured Move): PF gesamt | Trades
+                                 pf     n   wr
+formation                                     
+Dreifachboden                  1.02   463 0.62
+Symmetrisches Dreieck baerisch 0.94  4244 0.36
+Steigender Keil                0.93  8695 0.34
+Umgekehrte Kopf-Schulter       0.92  7145 0.51
+Baerische Flagge               0.91   965 0.42
+Bullische Flagge               0.90   498 0.43
+Kopf-Schulter                  0.90  5978 0.48
+Doppelboden                    0.89  5292 0.59
+Doppeltop                      0.86  5199 0.59
+Aufsteigendes Dreieck          0.85  5640 0.42
+Fallender Keil                 0.84  3876 0.35
+Absteigendes Dreieck           0.83  4729 0.43
+Symmetrisches Dreieck bullisch 0.80  2999 0.31
+Dreifachtop                    0.73   533 0.54
+
+== WALK-FORWARD: auf 2021-23 ausgewaehlt: echt 28 | Muenzwurf 23
+   2024-26 (ungesehen): echt Median-PF 0.81, Anteil PF > 1: 32% | Muenzwurf Median-PF 1.02, Anteil > 1: 57%
+  m  tf                      formation         filter      ausstieg  n_train  pf_train  n_test  pf_test
+MCL   5 Symmetrisches Dreieck baerisch     Trend >= 2   bis Schluss      134      1.68     125     0.60
+MNQ   5           Absteigendes Dreieck     Trend >= 2   bis Schluss      102      1.68      94     0.63
+ ES  15       Umgekehrte Kopf-Schulter     Trend >= 2 Measured Move       62      1.66     114     0.49
+MNQ  15                    Doppelboden     Trend >= 2            2R       60      1.65      75     0.76
+MCL   5 Symmetrisches Dreieck baerisch      60m-EMA20   bis Schluss      188      1.64     203     0.64
+MGC  15       Umgekehrte Kopf-Schulter     Trend >= 2   bis Schluss       68      1.64     110     0.92
+ ES  15       Umgekehrte Kopf-Schulter      60m-EMA20 Measured Move      114      1.61     160     0.72
+MNQ  15                    Doppelboden     Trend >= 2   bis Schluss       60      1.60      75     1.04
+MNQ  15                    Doppelboden      60m-EMA20   bis Schluss       93      1.58     107     1.25
+MNQ  15                    Doppelboden     ICT-Filter            2R      123      1.54     148     0.81
+MNQ  15                    Doppelboden              -            2R      139      1.53     157     0.81
+MCL  15                    Doppelboden     ICT-Filter   bis Schluss      100      1.52     121     1.11
+MCL  15                    Doppelboden     ICT-Filter            2R      102      1.51     124     0.98
+MNQ  15                    Doppelboden      60m-EMA20            2R       93      1.48     107     1.02
+MCL  15                    Doppelboden              -   bis Schluss      117      1.47     144     1.09
+MCL  15                    Doppelboden              -            2R      119      1.46     147     0.98
+MGC  15       Umgekehrte Kopf-Schulter      60m-EMA20   bis Schluss       97      1.46     144     1.21
+MCL   5           Absteigendes Dreieck     Trend >= 2   bis Schluss      127      1.46     192     0.60
+MGC  15       Umgekehrte Kopf-Schulter     Trend >= 2            2R       69      1.42     110     1.12
+MCL   5 Symmetrisches Dreieck baerisch     ICT-Filter   bis Schluss      287      1.41     319     0.75
+MNQ   5                    Doppelboden ruhiger Vortag            2R       95      1.41      99     0.94
+MNQ  15                    Doppelboden              -   bis Schluss      137      1.40     157     1.07
+MCL   5 Symmetrisches Dreieck baerisch              -   bis Schluss      326      1.38     372     0.74
+MCL  15 Symmetrisches Dreieck baerisch     ICT-Filter Measured Move       76      1.38      84     0.77
+MNQ  15       Umgekehrte Kopf-Schulter     Trend >= 2 Measured Move       74      1.38     101     0.71

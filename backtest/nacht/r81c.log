@@ -1,0 +1,43 @@
+MGC 5 306
+MGC 15 468
+MGC 60 474
+MNQ 5 774
+MNQ 15 936
+MNQ 60 936
+ES 5 1236
+ES 15 1385
+ES 60 1391
+MCL 5 1691
+MCL 15 1829
+MCL 60 1841
+
+920 echte Kombis | Median-PF 0.89 | Muenzwurf Median-PF 0.89
+
+== je Formation (ohne Filter, Measured Move): PF gesamt | Trades
+                                   pf     n   wr
+formation                                       
+Symmetrisches Dreieck (baerisch) 0.99  1894 0.39
+Doppelboden                      0.89  2121 0.59
+Kopf-Schulter                    0.87  2288 0.49
+Umgekehrte Kopf-Schulter         0.86  2545 0.51
+Steigender Keil                  0.85  5136 0.34
+Absteigendes Dreieck             0.85  2946 0.45
+Doppeltop                        0.84  2264 0.58
+Fallender Keil                   0.84  3054 0.33
+Symmetrisches Dreieck (bullisch) 0.82  1474 0.39
+Aufsteigendes Dreieck            0.80  2288 0.44
+Baerische Flagge                 0.78    62 0.37
+Dreifachtop                      0.63    61 0.54
+
+== WALK-FORWARD: auf 2021-23 ausgewaehlt: echt 9 | Muenzwurf 15
+   2024-26 (ungesehen): echt Median-PF 0.63, Anteil PF > 1: 0% | Muenzwurf Median-PF 0.83, Anteil > 1: 47%
+  m  tf                        formation         filter    ausstieg  n_train  pf_train  n_test  pf_test
+MCL   5 Symmetrisches Dreieck (baerisch)     ICT-Filter bis Schluss      158      1.70     148     0.64
+MNQ   5                      Doppelboden      60m-EMA20          2R       65      1.64      69     0.86
+MCL   5 Symmetrisches Dreieck (baerisch)              - bis Schluss      184      1.64     163     0.62
+MCL   5 Symmetrisches Dreieck (baerisch)      60m-EMA20 bis Schluss       87      1.45      86     0.44
+MNQ   5             Absteigendes Dreieck     Trend >= 2          2R       72      1.44      65     0.97
+MCL   5             Absteigendes Dreieck      60m-EMA20 bis Schluss      134      1.36     206     0.56
+ ES   5                  Steigender Keil     Trend >= 2 bis Schluss      148      1.34     154     0.44
+ ES   5             Absteigendes Dreieck ruhiger Vortag          2R       74      1.33      88     0.90
+MCL   5 Symmetrisches Dreieck (baerisch)              -          2R      189      1.30     165     0.63
