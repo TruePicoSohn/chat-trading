@@ -757,3 +757,26 @@ Schluss: Scalping lohnt auf keinem Markt. Best-of-Suchen im Daytrading sind vom 
   Grund: Stop = Tagesextrem seit 09:30, oft > geplantes Risiko bei Mindestgroesse 1 Kontrakt; mehr Trades je Tag.
   Mit Stop-Grenze <= 100 $: ehrliche 9 -> 96 %/2 % (ab 2024), 89 %/1 % (2021-26), Ø 1.601 statt 1.453 $ – aber nachtraeglich gewaehlt.
   Urteil: nicht ins Live-Paket; hoechstens Demo-Beobachtung.
+
+## Runde 98-100 – Kalender- und Uebernacht-Effekte (Literatur)
+- MONATSWENDE (letzter + erste 3 Handelstage, Long Hauptsitzung; Lakonishok/Smidt 1988, McConnell/Xu 2008): ROBUST.
+  MNQ PF 1,13/1,52/1,50 (+48 $/Trade), MES 1,12/1,27/2,07; uebrige Tage 0,79-1,03. Alle Tagesdefinitionen mit Monatsanfang positiv
+  (erste 3 Tage am staerksten: MNQ 1,42/2,07/1,94 bei Stop 0,5x Spanne). Nicht bei MGC/MCL (erwartet: Aktien-Zufluesse).
+  Paket (Stop 0,5x Tagesspanne, Median 301 $/MNQ): ehrliche 9 + TOM MNQ: Ø 2.937 statt 1.453 $ je Konto (2021-26), 86 % bestanden, 7 % geplatzt (vorher 0 %);
+  alle 17 + TOM MNQ: ab 2024 99 %/0 %, Ø 7.905 statt 6.037 $. TOM MNQ+MES zusammen: mehr geplatzt (korreliert). -> bester neuer Kandidat.
+  Regel "Trade auslassen wenn 1 Kontrakt > Risiko" schadet stark (Paket verdient funded auch durch Mindestgroesse 1 Kontrakt).
+- Uebernacht-Drift ES/MNQ (Long 18:01->08:00): 2021-23 PF 0,90-0,96 -> nicht robust. Gold-Nacht Long: 0,89/1,27/1,15 -> nicht robust.
+- Pre-FOMC (38 Faelle): Test 0,14-0,29. Vor-Feiertag (50): nur 2021-23 stark (1,9-2,2), danach 0,64-0,97.
+- Uebernacht-Bewegung faden (Tug of War): ES/MNQ 1,07-1,12 ~ Kontrolle. OPEX-Woche Long: schlechter als Kontrolle; Woche danach ~ Kontrolle.
+
+## Runde 101 – Paket VON GRUND AUF nur mit 2021-23 gebaut (kompletter Walk-Forward des Auswahlverfahrens)  *** WICHTIG ***
+Kandidaten: 51.434 (r91 Auswahl A, alle Einstiege 1m-4h) + Grundpaket-Bots, die 2021-23 bestehen. Gierig nach t-Wert 2021-23:
+- 25 Bots: 2021-23 t 16,7 (+135.546 $) | 2024-26 UNGESEHEN t -1,7 (-19.649 $), Lucid ab 2024: 8 % bestanden, 92 % geplatzt.
+- Nur einfache Regeln (max. 1 Filter, keine Konfluenz; 3.712 Kandidaten): 2021-23 t 13,9 | 2024-26 t -3,2 (-38.855 $), 82 % geplatzt.
+  Schon der erste gewaehlte Bot verliert im Test. -> Grosse Suchen + gierige Auswahl = Ueberanpassung. Nicht so Bots auswaehlen!
+## Runde 102 – Sitzungs-ORB ohne jeden Filter (keine Auswahl): verliert (Paket 2021-23 t -3,4/-2,6), einzeln PF 0,76-1,13.
+## Runde 103 – Grundpaket-Regel als FAMILIE (5 Sitzungen x Trend x Vortag x 2R/3R x 4 Maerkte, keine Auswahl)
+Median-PF / Anteil PF>1: kein Filter 0,92/12 % | Trend>=3 1,02/50 % | Trend>=3 + ruhiger Vortag 1,27/76 % | Trend>=3 + unter Schnitt 1,15/68 %.
+Je Markt mit Trend>=3: MCL 1,28 (79 %), MNQ 1,16 (70 %), MGC 1,14 (67 %), MES 0,95 (43 %).
+-> Die Regel "Sitzungs-Ausbruch nur in Trendrichtung nach ruhigem Tag" ist breit positiv (strukturell), nicht nur Rosinenpicken.
+   Echte Probe folgt auf Dukascopy-Daten 2019-2021 (vor dem Datenzeitraum, von keiner Auswahl gesehen).

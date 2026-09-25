@@ -1,0 +1,33 @@
+MGC 90
+MNQ 180
+ES 270
+MCL 358
+
+== Familie: Median-PF und Anteil PF > 1 je Trendfilter (alle Sitzungen, Vortag-Filter, Ziele)
+                 n  median_pf  anteil_ueber_1   p1   p2   p3
+m   trend                                                   
+ES  -           30       0.87            0.30 0.85 0.96 0.92
+    Trend >= 2  30       0.86            0.23 0.82 1.08 0.75
+    Trend >= 3  30       0.95            0.43 0.82 1.30 0.81
+MCL -           30       0.93            0.23 1.05 0.84 0.86
+    Trend >= 2  30       1.00            0.50 1.06 0.69 0.99
+    Trend >= 3  28       1.28            0.79 1.49 1.03 1.18
+MGC -           30       0.97            0.27 0.94 0.95 0.99
+    Trend >= 2  30       1.11            0.70 1.07 1.16 1.02
+    Trend >= 3  30       1.14            0.67 0.96 1.09 1.31
+MNQ -           30       0.95            0.30 0.91 0.93 1.00
+    Trend >= 2  30       1.00            0.50 1.06 0.93 0.94
+    Trend >= 3  30       1.16            0.70 1.11 1.08 1.12
+
+== Familie je Trend x Vortag (alle Maerkte)
+                          median_pf  anteil_ueber_1   p1   p2   p3
+trend      vortag                                                 
+-          -                   0.92            0.12 0.88 0.92 0.96
+           ruhig               0.99            0.45 1.06 0.94 0.94
+           unter Schnitt       0.94            0.25 0.91 0.92 0.92
+Trend >= 2 -                   0.95            0.35 1.02 0.84 0.94
+           ruhig               1.10            0.62 1.27 1.15 0.83
+           unter Schnitt       0.98            0.47 0.96 1.05 0.97
+Trend >= 3 -                   1.02            0.50 1.08 0.93 1.14
+           ruhig               1.27            0.76 1.12 1.75 1.04
+           unter Schnitt       1.15            0.68 1.07 1.15 1.23

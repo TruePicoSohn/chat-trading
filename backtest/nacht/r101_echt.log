@@ -1,0 +1,31 @@
+echt Kandidaten gesamt: 51434
+Vorauswahl: 600
+   + ('MNQ', 'r91: ORB-Raster 13:00 15m | ICT-Filter (NY nicht an LonExp/S&D) + 15m-BB-Mitte-Seite | BE ', np.float64(4.14), np.float64(-1.27), -3686)
+   + ('MNQ', 'r91: Keltner-Ausbruch 1m | Konfluenz Kerze Harami 15m + Trend >= 2 | 2R max 90 min', np.float64(5.41), np.float64(-2.06), -7351)
+   + ('MNQ', 'r91: Supertrend-Wechsel 5m | Konfluenz Kerze Outside Bar 1m + ruhiger Vortag | Zeit 120 mi', np.float64(6.47), np.float64(-1.74), -8083)
+   + ('MNQ', 'r91: Kerze Inside Bar Ausbruch 30m | Trend >= 2 + nicht Montag/Freitag | 2R', np.float64(7.32), np.float64(-1.42), -7424)
+   + ('MCL', 'r91: Supertrend-Wechsel 15m | Konfluenz Ichimoku TK-Kreuz 1m + 60m-EMA20 | Zeit 120 min', np.float64(8.13), np.float64(-2.15), -11794)
+   + ('MNQ', 'r91: ORB-Raster 21:00 15m | Trend >= 2 + Discount/Premium (gegen Tagesmitte) | 3R', np.float64(8.86), np.float64(-1.27), -7573)
+   + ('MCL', 'r91: Bruch+Ruecktest NY 15m 15m | Konfluenz Kerze Inside Bar Ausbruch 1m | 3R', np.float64(9.6), np.float64(-1.24), -8412)
+   + ('MGC', 'r91: ORB-Raster 10:30 30m | ICT-Filter (NY nicht an LonExp/S&D) + 240m-SMA50 | bis Schluss', np.float64(10.23), np.float64(-0.89), -7082)
+   + ('MCL', 'r91: Keltner-Ausbruch 5m | Konfluenz CCI +-100 Momentum 15m + ruhiger Vortag | Zeit 60 min', np.float64(10.78), np.float64(-1.1), -9030)
+   + ('MCL', 'r91: Kerze Tweezer Bottom / Top 30m | kein NFP-Freitag NY + 15m-BB-Mitte-Seite | 2R', np.float64(11.28), np.float64(-1.07), -9042)
+   + ('MCL', 'r91: Stochastik 60m | Konfluenz Kerze Harami 1m + kein NFP-Freitag NY | bis Schluss', np.float64(11.81), np.float64(-1.27), -11094)
+   + ('MGC', 'r91: Chart Kopf-Schulter 5m | ICT-Filter (NY nicht an LonExp/S&D) + VP Eroeffnung in der V', np.float64(12.29), np.float64(-1.72), -15473)
+   + ('MGC', 'r91: Ichimoku TK-Kreuz 60m | Konfluenz Gegen-Trendlinie 1m | Zeit 120 min', np.float64(12.74), np.float64(-1.83), -16767)
+   + ('ES', 'r91: ORB-Raster 10:00 30m | ICT-Filter (NY nicht an LonExp/S&D) + nahe Vortag-Hoch/Tief/Sc', np.float64(13.17), np.float64(-1.68), -15800)
+   + ('MGC', 'r91: Ichimoku TK-Kreuz 30m | Konfluenz Kerze Morning / Evening Star 1m + kein NFP-Freitag ', np.float64(13.56), np.float64(-1.82), -17381)
+   + ('MCL', 'r91: CCI +-100 Momentum 30m | Konfluenz Kerze Inside Bar Ausbruch 15m + ICT-Filter (NY nic', np.float64(13.91), np.float64(-1.91), -18179)
+   + ('MNQ', 'r91: Kerze Outside Bar 240m | Konfluenz CCI +-100 Momentum 1m + kein NFP-Freitag NY | 1R', np.float64(14.24), np.float64(-1.9), -19104)
+   + ('MCL', 'r91: ORB-Raster 22:00 5m | 60m-EMA20 + VP Eroeffnung in der VA | 3R', np.float64(14.6), np.float64(-2.11), -21663)
+   + ('MCL', 'r91: Keltner-Ausbruch 15m | Konfluenz Little Rizzy 15m + ruhiger Vortag | Zeit 60 min', np.float64(14.96), np.float64(-2.13), -21941)
+   + ('MNQ', 'r91: Donchian 30 (1m) | Konfluenz ORB-Raster 14:30 5m + 60m-EMA20 | Zeit 60 min', np.float64(15.29), np.float64(-2.19), -23151)
+   + ('MCL', 'Bot: Oel NYSE 15m ruhig', np.float64(15.61), np.float64(-2.12), -22471)
+   + ('MCL', 'r91: Gap-Fade Entscheidungskerze 5m | Asien-Richtung | 1R', np.float64(15.92), np.float64(-2.22), -23573)
+   + ('MNQ', 'r91: Ichimoku TK-Kreuz 1m | Konfluenz ORB-Raster 09:00 30m + ruhiger Vortag | 1R', np.float64(16.22), np.float64(-2.3), -24368)
+   + ('MGC', 'r91: Kerze Dragonfly / Gravestone Doji 5m | Konfluenz MFI-Umkehr 20/80 1m + Trend >= 2 | 3', np.float64(16.48), np.float64(-2.21), -23901)
+   + ('MGC', 'r91: CCI +-100 Momentum 30m | Konfluenz Gegen-Trendlinie 5m + Trend >= 2 | 3R', np.float64(16.73), np.float64(-1.72), -19649)
+
+Paket (25 Bots, nur 2021-23 gewaehlt): 2021-23 t 16.73 (135,546 $) | 2024-26 UNGESEHEN t -1.72 (-19,649 $)
+   Lucid ab 2024 (ungesehen): bestanden 8% geplatzt 92% | 1. Ausz. Tag 42 | Ø je Konto 100 $
+   MFFU ab 2024 (ungesehen): bestanden 5% geplatzt 95% | 1. Ausz. Tag 50 | Ø je Konto 30 $

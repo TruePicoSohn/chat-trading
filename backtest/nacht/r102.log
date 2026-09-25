@@ -1,0 +1,40 @@
+MGC  Asien 18:00 60m    2R | n  531 | PF 0.91 | 21-23 0.74 | 24-H1/25 0.76 | Test 1.15
+MGC  Asien 18:00 60m    3R | n  531 | PF 1.00 | 21-23 0.82 | 24-H1/25 0.93 | Test 1.16
+MGC  Asien 20:00 30m    2R | n 1110 | PF 0.92 | 21-23 0.80 | 24-H1/25 0.87 | Test 1.25
+MGC  Asien 20:00 30m    3R | n 1110 | PF 0.96 | 21-23 0.81 | 24-H1/25 0.92 | Test 1.33
+MGC  London 03:00 30m   2R | n 1155 | PF 0.97 | 21-23 0.90 | 24-H1/25 1.04 | Test 0.99
+MGC  London 03:00 30m   3R | n 1155 | PF 0.97 | 21-23 0.90 | 24-H1/25 0.99 | Test 1.05
+MGC  US-Eroeffnung      2R | n 1215 | PF 0.94 | 21-23 0.89 | 24-H1/25 0.97 | Test 0.98
+MGC  US-Eroeffnung      3R | n 1215 | PF 0.91 | 21-23 0.92 | 24-H1/25 0.90 | Test 0.92
+MNQ  Asien 18:00 60m    2R | n  866 | PF 0.99 | 21-23 0.88 | 24-H1/25 1.18 | Test 0.98
+MNQ  Asien 18:00 60m    3R | n  866 | PF 0.95 | 21-23 0.87 | 24-H1/25 1.14 | Test 0.91
+MNQ  Asien 20:00 30m    2R | n 1104 | PF 0.89 | 21-23 0.88 | 24-H1/25 0.79 | Test 1.03
+MNQ  Asien 20:00 30m    3R | n 1104 | PF 0.90 | 21-23 0.81 | 24-H1/25 0.86 | Test 1.13
+MNQ  London 03:00 30m   2R | n 1149 | PF 0.98 | 21-23 0.91 | 24-H1/25 0.91 | Test 1.21
+MNQ  London 03:00 30m   3R | n 1149 | PF 1.03 | 21-23 1.01 | 24-H1/25 0.95 | Test 1.18
+MNQ  US-Eroeffnung      2R | n 1252 | PF 1.13 | 21-23 1.11 | 24-H1/25 1.24 | Test 1.04
+MNQ  US-Eroeffnung      3R | n 1252 | PF 1.12 | 21-23 1.17 | 24-H1/25 1.18 | Test 0.93
+ES   Asien 18:00 60m    2R | n  859 | PF 0.82 | 21-23 0.74 | 24-H1/25 1.07 | Test 0.71
+ES   Asien 18:00 60m    3R | n  859 | PF 0.85 | 21-23 0.73 | 24-H1/25 1.18 | Test 0.75
+ES   Asien 20:00 30m    2R | n 1100 | PF 0.77 | 21-23 0.73 | 24-H1/25 0.68 | Test 0.96
+ES   Asien 20:00 30m    3R | n 1100 | PF 0.77 | 21-23 0.78 | 24-H1/25 0.67 | Test 0.89
+ES   London 03:00 30m   2R | n 1150 | PF 0.91 | 21-23 0.86 | 24-H1/25 0.89 | Test 1.02
+ES   London 03:00 30m   3R | n 1150 | PF 0.95 | 21-23 0.97 | 24-H1/25 0.93 | Test 0.96
+ES   US-Eroeffnung      2R | n 1255 | PF 1.04 | 21-23 1.08 | 24-H1/25 1.06 | Test 0.95
+ES   US-Eroeffnung      3R | n 1255 | PF 1.07 | 21-23 1.13 | 24-H1/25 1.04 | Test 1.00
+MCL  Asien 18:00 60m    2R | n  250 | PF 0.89 | 21-23 0.87 | 24-H1/25 0.94 | Test 0.88
+MCL  Asien 18:00 60m    3R | n  250 | PF 0.91 | 21-23 0.89 | 24-H1/25 1.13 | Test 0.79
+MCL  Asien 20:00 30m    2R | n  983 | PF 0.76 | 21-23 0.67 | 24-H1/25 0.80 | Test 0.89
+MCL  Asien 20:00 30m    3R | n  983 | PF 0.76 | 21-23 0.66 | 24-H1/25 0.81 | Test 0.91
+MCL  London 03:00 30m   2R | n 1203 | PF 0.92 | 21-23 1.01 | 24-H1/25 0.81 | Test 0.90
+MCL  London 03:00 30m   3R | n 1203 | PF 0.96 | 21-23 1.00 | 24-H1/25 0.84 | Test 1.04
+MCL  US-Eroeffnung      2R | n 1252 | PF 0.92 | 21-23 0.92 | 24-H1/25 0.94 | Test 0.90
+MCL  US-Eroeffnung      3R | n 1252 | PF 0.93 | 21-23 0.92 | 24-H1/25 0.95 | Test 0.92
+
+Paket Sitzungs-ORB ohne Auswahl, 2R: 2021-23 t -3.35 (-52,675 $) | 2024-26 t -0.02 (-407 $)
+   Lucid 2021-26: bestanden 11% geplatzt 89% | 1. Ausz. Tag 20 | Ø je Konto 56 $
+   Lucid ab 2024: bestanden 20% geplatzt 80% | 1. Ausz. Tag 20 | Ø je Konto 136 $
+
+Paket Sitzungs-ORB ohne Auswahl, 3R: 2021-23 t -2.59 (-43,843 $) | 2024-26 t 0.14 (3,033 $)
+   Lucid 2021-26: bestanden 12% geplatzt 88% | 1. Ausz. Tag 18 | Ø je Konto 61 $
+   Lucid ab 2024: bestanden 20% geplatzt 80% | 1. Ausz. Tag 18 | Ø je Konto 138 $

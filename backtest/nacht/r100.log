@@ -1,0 +1,41 @@
+ES 9
+MNQ 18
+MGC 27
+MCL 36
+  m                                   strategie    n   wr   pf  pf_21_23  pf_24_H125  pf_test  usd_je_trade
+ ES                           Vor-Feiertag Long   50 0.48 1.18      1.90        0.86     0.64         16.84
+ ES                 KONTROLLE uebrige Tage Long 1189 0.48 1.04      1.13        1.00     0.95          4.54
+ ES  Uebernacht-Bewegung faden (|Nacht| > 0.0%) 1221 0.46 1.07      1.13        1.00     1.08          5.37
+ ES  Uebernacht-Bewegung faden (|Nacht| > 0.3%)  584 0.44 1.08      1.03        1.23     1.00          9.06
+ ES Uebernacht-Bewegung folgen (|Nacht| > 0.0%) 1221 0.44 0.89      0.93        0.86     0.85         -6.70
+ ES Uebernacht-Bewegung folgen (|Nacht| > 0.3%)  584 0.45 0.89      0.92        0.82     0.89         -9.21
+ ES                             OPEX-Woche Long  295 0.45 0.88      1.08        0.77     0.70         -9.23
+ ES                        Woche nach OPEX Long  295 0.51 1.16      1.32        0.98     1.12         15.86
+ ES                KONTROLLE andere Wochen Long  685 0.48 1.08      1.11        1.10     0.99          5.89
+MNQ                           Vor-Feiertag Long   50 0.50 1.44      2.17        0.97     0.89         37.35
+MNQ                 KONTROLLE uebrige Tage Long 1189 0.50 1.13      1.25        1.08     1.00         15.69
+MNQ  Uebernacht-Bewegung faden (|Nacht| > 0.0%) 1230 0.45 1.07      1.08        1.05     1.06          7.90
+MNQ  Uebernacht-Bewegung faden (|Nacht| > 0.3%)  705 0.46 1.12      1.10        1.12     1.15         13.31
+MNQ Uebernacht-Bewegung folgen (|Nacht| > 0.0%) 1230 0.46 1.05      1.09        1.05     0.97          7.34
+MNQ Uebernacht-Bewegung folgen (|Nacht| > 0.3%)  705 0.46 1.00      1.10        0.99     0.86         -0.38
+MNQ                             OPEX-Woche Long  295 0.46 0.91      1.21        0.63     0.75        -22.07
+MNQ                        Woche nach OPEX Long  295 0.50 1.22      1.46        1.10     0.98         29.44
+MNQ                KONTROLLE andere Wochen Long  685 0.50 1.22      1.22        1.28     1.14         26.28
+MGC                           Vor-Feiertag Long   50 0.46 1.00      0.80        1.49     1.00         -0.74
+MGC                 KONTROLLE uebrige Tage Long 1190 0.48 0.97      0.94        0.92     1.12         -4.69
+MGC  Uebernacht-Bewegung faden (|Nacht| > 0.0%) 1229 0.45 0.85      0.95        0.74     0.83        -17.42
+MGC  Uebernacht-Bewegung faden (|Nacht| > 0.3%)  622 0.45 0.83      1.13        0.56     0.83        -24.48
+MGC Uebernacht-Bewegung folgen (|Nacht| > 0.0%) 1229 0.49 1.12      1.02        1.11     1.36         16.10
+MGC Uebernacht-Bewegung folgen (|Nacht| > 0.3%)  622 0.49 1.03      0.79        1.18     1.20         17.01
+MGC                             OPEX-Woche Long  295 0.46 0.94      0.91        0.83     1.14         -2.05
+MGC                        Woche nach OPEX Long  295 0.45 0.73      0.61        0.57     1.33         -9.14
+MGC                KONTROLLE andere Wochen Long  686 0.49 1.09      1.08        1.15     1.04         -2.89
+MCL                           Vor-Feiertag Long   50 0.60 1.56      2.39        1.46     0.78         20.51
+MCL                 KONTROLLE uebrige Tage Long 1190 0.46 0.85      0.80        0.84     0.96         -7.06
+MCL  Uebernacht-Bewegung faden (|Nacht| > 0.0%) 1230 0.45 1.03      1.11        1.04     0.86          1.25
+MCL  Uebernacht-Bewegung faden (|Nacht| > 0.3%) 1089 0.43 0.99      1.12        0.99     0.76          0.08
+MCL Uebernacht-Bewegung folgen (|Nacht| > 0.0%) 1230 0.47 0.87      0.84        0.86     0.92         -6.49
+MCL Uebernacht-Bewegung folgen (|Nacht| > 0.3%) 1089 0.48 0.90      0.85        0.90     1.01         -5.39
+MCL                             OPEX-Woche Long  295 0.51 0.92      0.88        1.05     0.86         -1.99
+MCL                        Woche nach OPEX Long  295 0.51 0.99      0.79        1.07     1.58          3.07
+MCL                KONTROLLE andere Wochen Long  686 0.44 0.83      0.86        0.75     0.88        -10.05

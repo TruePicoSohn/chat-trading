@@ -1,0 +1,31 @@
+echt Kandidaten gesamt: 3712
+Vorauswahl: 569
+   + ('MNQ', 'r91: ORB-Raster 14:30 5m | OBV-Trend 60m | bis Schluss', np.float64(3.59), np.float64(-3.59), -13092)
+   + ('MCL', 'r91: ORB-Raster 04:30 60m | nicht Montag/Freitag | 2R', np.float64(4.76), np.float64(-3.99), -18622)
+   + ('MGC', 'r91: ORB-Raster 08:30 60m | Ichimoku-Wolke 4h | BE 1R + Trail 1,5R ab 2R', np.float64(5.72), np.float64(-3.72), -21786)
+   + ('MNQ', 'r91: ORB-Raster 03:00 60m | OBV-Trend 60m | 3R', np.float64(6.48), np.float64(-3.27), -24063)
+   + ('MCL', 'r91: Gap-Fade Entscheidungskerze 5m | Asien-Richtung | 1R', np.float64(7.08), np.float64(-3.33), -24957)
+   + ('MGC', 'r91: ORB-Raster 22:00 5m | nur Montag (Handelstag) | BE 1R + Trail 1,5R ab 2R', np.float64(7.68), np.float64(-2.38), -19041)
+   + ('MCL', 'r91: ORB-Raster 09:30 60m | Vortag NR4 | 2R', np.float64(8.21), np.float64(-2.24), -18229)
+   + ('MNQ', 'r91: ORB-Raster 13:00 15m | VP Kurs-Seite POC | BE 1R + Trail 1,5R ab 2R', np.float64(8.72), np.float64(-2.46), -20666)
+   + ('MNQ', 'r91: ORB-Raster 21:30 30m | Ichimoku-Wolke 15m | 3R', np.float64(9.25), np.float64(-1.83), -17055)
+   + ('ES', 'r91: ORB-Raster 09:30 15m | Discount/Premium (gegen Tagesmitte) | bis Schluss', np.float64(9.69), np.float64(-1.9), -18269)
+   + ('MNQ', 'r91: ORB-Raster 04:00 5m | Vortag NR4 | Zeit 120 min', np.float64(10.06), np.float64(-1.93), -18815)
+   + ('MCL', 'r91: IFVG 15m | 60m-EMA20 | Zeit 120 min', np.float64(10.42), np.float64(-2.63), -26187)
+   + ('MCL', 'r91: PO3 Midnight Open | OBV-Trend 15m | 3R', np.float64(10.75), np.float64(-2.87), -29548)
+   + ('MNQ', 'r91: ORB-Raster 18:00 30m | Vortag NR4 | Zeit 120 min', np.float64(11.04), np.float64(-3.06), -31508)
+   + ('MNQ', 'r91: Kerze Pin Bar 60m | nur Montag (Handelstag) | 3R', np.float64(11.35), np.float64(-2.88), -29922)
+   + ('MCL', 'r91: Kerze Pin Bar 60m | Killzone NY 08:30-11:00 | 2R', np.float64(11.64), np.float64(-3.05), -32212)
+   + ('MCL', 'Bot: Oel NYSE 5m ruhig', np.float64(11.96), np.float64(-3.05), -32325)
+   + ('MCL', 'r91: ORB-Raster 04:00 60m | nahe Vortag-Hoch/Tief/Schluss (0,1 ATR) | 1R', np.float64(12.24), np.float64(-2.77), -29683)
+   + ('MGC', 'r91: Chart Kopf-Schulter 5m | Vortag unter Schnitt | 3R', np.float64(12.48), np.float64(-3.27), -35683)
+   + ('MGC', 'r91: Kerze Morning / Evening Star 30m | ICT-Filter (NY nicht an LonExp/S&D) | 2R', np.float64(12.71), np.float64(-3.2), -35294)
+   + ('MCL', 'r91: ORB-Raster 12:30 30m | Tagestrend (Vortag ueber/unter 20-Tage-Schnitt) | 2R', np.float64(12.93), np.float64(-3.64), -40687)
+   + ('ES', 'r91: Kerze Inside Bar Ausbruch 60m | VP Eroeffnung in der VA | bis Schluss', np.float64(13.17), np.float64(-3.88), -44780)
+   + ('ES', 'r91: Abend-Long 18:00 | Trend >= 3 | bis Schluss', np.float64(13.52), np.float64(-3.75), -43802)
+   + ('MCL', 'r91: Kerze Marubozu (Fortsetzung) 30m | 240m-SMA50 | 1R', np.float64(13.73), np.float64(-3.74), -43994)
+   + ('MNQ', 'r91: ORB-Raster 07:00 15m | Volumen-Spitze (5 min >= 1,5x Schnitt) | BE 1R + Trail 1,5R ab', np.float64(13.95), np.float64(-3.22), -38855)
+
+Paket (25 Bots, nur 2021-23 gewaehlt): 2021-23 t 13.95 (145,145 $) | 2024-26 UNGESEHEN t -3.22 (-38,855 $)
+   Lucid ab 2024 (ungesehen): bestanden 18% geplatzt 82% | 1. Ausz. Tag 78 | Ø je Konto 8 $
+   MFFU ab 2024 (ungesehen): bestanden 2% geplatzt 98% | 1. Ausz. Tag nan | Ø je Konto 0 $
