@@ -97,35 +97,64 @@ gesperrt     = letzteVorCut or nachCut
 nurEinMin    = timeframe.in_seconds() <= 60
 neuerTag     = timeframe.change("1D")
 
-// ============================================================ Vortag: Spanne 00:00-16:10 NY, "ruhig" (NR7/Innenstab), "unter Schnitt" (< 10-Tage-Mittel)
-var float dH = na
-var float dL = na
-var float vH = na
-var float vL = na
-var float vC = na
-var bool  ruhig = false
-var bool  unterSchnitt = false
-var float atr14 = na
-var array<float> spannen = array.new_float()
-if neuerTag
-    if not na(dH)
-        r = dH - dL
-        array.push(spannen, r)
-        if array.size(spannen) > 14
-            array.shift(spannen)
-        nS    = array.size(spannen)
-        innen = not na(vH) and dH < vH and dL > vL
-        nr7   = nS >= 7 and r <= array.min(array.slice(spannen, nS - 7, nS))
-        ruhig := nr7 or innen
-        unterSchnitt := (nS >= 10 and r < array.avg(array.slice(spannen, nS - 10, nS))) or innen
-        atr14 := nS >= 14 ? array.avg(spannen) : na
-        vH := dH
-        vL := dL
-    dH := na
-    dL := na
-if nyMin < 16 * 60 + 10
-    dH := na(dH) ? high : math.max(dH, high)
-    dL := na(dL) ? low : math.min(dL, low)
+// ============================================================ Vortag (berechnet auf 5-min-Daten: laengere Historie als 1 min)
+// Spanne 00:00-16:10 NY, "ruhig" (NR7/Innenstab), "unter Schnitt" (< 10-Tage-Mittel), ATR 14 Tage, Schluss 16:00, Oel-Stretch 09:00-14:30
+tagesDaten() =>
+    nm5 = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+    var float dH = na
+    var float dL = na
+    var float vH = na
+    var float vL = na
+    var bool  ruhig = false
+    var bool  unterSchnitt = false
+    var float atr14 = na
+    var float schluss16 = na
+    var float vSchluss = na
+    var array<float> spannen = array.new_float()
+    var float rO = na
+    var float rH = na
+    var float rL = na
+    var array<float> stretchA = array.new_float()
+    var float stretch = na
+    if timeframe.change("1D")
+        vSchluss := schluss16
+        if not na(dH)
+            r = dH - dL
+            array.push(spannen, r)
+            if array.size(spannen) > 14
+                array.shift(spannen)
+            nS    = array.size(spannen)
+            innen = not na(vH) and dH < vH and dL > vL
+            nr7   = nS >= 7 and r <= array.min(array.slice(spannen, nS - 7, nS))
+            ruhig := nr7 or innen
+            unterSchnitt := (nS >= 10 and r < array.avg(array.slice(spannen, nS - 10, nS))) or innen
+            atr14 := nS >= 14 ? array.avg(spannen) : na
+            vH := dH
+            vL := dL
+        dH := na
+        dL := na
+    if nm5 < 16 * 60 + 10
+        dH := na(dH) ? high : math.max(dH, high)
+        dL := na(dL) ? low : math.min(dL, low)
+    if nm5 == 15 * 60 + 55
+        schluss16 := close
+    // Stretch (Oel): Eroeffnung 09:00, Hoch/Tief bis 14:30; Tageswert min(H-O, O-L) wird um 14:30 gespeichert
+    if nm5 == 540
+        rO := open
+        rH := high
+        rL := low
+    else if nm5 > 540 and nm5 < 870 and not na(rO)
+        rH := math.max(rH, high)
+        rL := math.min(rL, low)
+    if nm5 == 870 and not na(rO)
+        array.push(stretchA, math.min(rH - rO, rO - rL))
+        if array.size(stretchA) > 10
+            array.shift(stretchA)
+        stretch := array.size(stretchA) == 10 ? array.avg(stretchA) : na
+        rO := na
+    [ruhig[1], unterSchnitt[1], atr14[1], vH[1], vL[1], vSchluss[1], stretch[1]]
+
+[ruhig, unterSchnitt, atr14, vH, vL, vSchluss, stretch] = request.security(syminfo.tickerid, "5", tagesDaten(), lookahead = barmerge.lookahead_on)
 
 // ============================================================ Bausteine
 // Eroeffnungsspanne: Spanne [start, start+len), erster 1m-Schluss ausserhalb im Fenster danach; Stop andere Seite + 2 Ticks
@@ -151,7 +180,7 @@ orb(int start, int len, int fenster) =>
         ds := d > 0 ? close - l + 2 * tick : h - close + 2 * tick
     [d, ds, h, l]
 
-// Volumenprofil der VORPERIODE (Woche "1W" / Monat "1M"): POC, VAH, VAL (70 %)
+// Volumenprofil der VORPERIODE (Woche "1W" / Monat "1M"): POC, VAH, VAL (70 %), wird auf 60-min-Daten berechnet
 vaVor(string tf, float stufeB) =>
     var map<float, float> vp = map.new<float, float>()
     var float poc = na
@@ -188,7 +217,7 @@ vaVor(string tf, float stufeB) =>
         map.clear(vp)
     st = math.round((high + low + close) / 3 / stufeB) * stufeB
     map.put(vp, st, nz(map.get(vp, st)) + nz(volume))
-    [poc, vah, val]
+    [poc[1], vah[1], val[1]]
 
 ok(int d, float ds, int tmin) => d != 0 and nurEinMin and d * trend >= tmin and ds >= MINSTOP
 
@@ -324,7 +353,7 @@ def orb_bot(var, start, ln, fen, tmin, filt, crv, name, be=False, zeit=-1):
 
 IB_BLOCK = '''// Initial Balance 09:30-10:30: erster Schluss ausserhalb bis 15:00, IB 0,3-1,5 % vom Kurs, Limit 25 % zurueck, Stop 60 %, Ziel 75 % der IB.
 // Limit nur aktiv, solange der letzte Schluss ausserhalb der Value Area der {va_name} liegt (in Richtung).
-[vaPoc, vaVah, vaVal] = vaVor("{va_tf}", {va_bin})
+[vaPoc, vaVah, vaVal] = request.security(syminfo.tickerid, "60", vaVor("{va_tf}", {va_bin}), lookahead = barmerge.lookahead_on)   // 60-min-Daten: laengere Historie
 var float ibH = na
 var float ibL = na
 var int   ibN = 0
@@ -445,14 +474,8 @@ baue("mes-zeitbots-1m.pine", "MES", "MES Zeit-Bots 1m", "MES1!", "MES", "MESZ202
 # ---------------- MNQ
 q = [orb_bot("lo", 180, 30, 60, 3, "unter", 3.0, "London 03:00 (30 min, Ziel 3R, Vortag unter Schnitt)"),
      dict(var="gf", name="Gap-Fill 09:30 (bis Vortagesschluss, ruhiger Vortag, bis 12:00)", crv=2.0, be=False, zeit=720, kurzname="GapFill",
-          sig='''// Gap-Fill: Eroeffnungsluecke 09:30 zum Schluss 15:59 des Vortags, 0,1-0,6 Tages-ATR, gegen die Luecke,
+          sig='''// Gap-Fill: Eroeffnungsluecke 09:30 zum Schluss 16:00 des Vortags, 0,1-0,6 Tages-ATR, gegen die Luecke,
 // Stop 0,5 x Luecke + 2 Ticks, Ziel = Luecke (Vortagesschluss), spaetestens 12:00 raus. Nur nach ruhigem Vortag.
-var float schluss1559 = na
-var float vSchluss = na
-if neuerTag
-    vSchluss := schluss1559
-if nyMin == 959
-    schluss1559 := close
 gfD = 0
 gfS = 0.0
 gfLuecke = 0.0
@@ -485,24 +508,10 @@ o = [orb_bot("as", 1080, 60, 60, 3, "alle", 2.0, "Asien 18:00 (60 min, Ziel 2R)"
           sig='''// Crabel "Stretch": Eroeffnung 09:00, Stretch = 10-Tage-Mittel von min(Hoch - Eroeffnung, Eroeffnung - Tief) (09:00-14:30).
 // Erster Schluss ueber Eroeffnung + Stretch / unter Eroeffnung - Stretch bis 13:30, Stop an der Eroeffnung, Ausstieg 14:30.
 var float rO = na
-var float rH = na
-var float rL = na
-var array<float> stretchA = array.new_float()
-var float stretch = na
 var bool  stErl = false
 if nyMin == 540
-    if not na(rO)
-        array.push(stretchA, math.min(rH - rO, rO - rL))
-        if array.size(stretchA) > 10
-            array.shift(stretchA)
-        stretch := array.size(stretchA) == 10 ? array.avg(stretchA) : na
     rO := open
-    rH := high
-    rL := low
     stErl := false
-else if nyMin > 540 and nyMin < 870 and not na(rO)
-    rH := math.max(rH, high)
-    rL := math.min(rL, low)
 stcD = 0
 stcS = 0.0
 if nyMin >= 540 and nyMin < 810 and not stErl and not na(stretch) and not na(rO) and (close > rO + stretch or close < rO - stretch)
