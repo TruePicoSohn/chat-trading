@@ -96,3 +96,9 @@ Gold-Teile nacheinander (Vorrang Crabel > COMEX eng > Fibonacci eng), Oel parall
 | 750 $ | MFFU | 81 % | 9 % | 81 % | 3.353 $ |
 
 Die Empfehlung bleibt: Paket "enger Vortag" bei Lucid, 500-750 $ Risiko-Obergrenze je Trade, max. 10 Kontrakte.
+
+## Runde 15 - Stabilitaet des Pakets (500 $ Risiko, 1 Gold-Position, Oel parallel)
+- 329 Trades in 5 Jahren, **77 % der Monate im Plus**, jedes Jahr positiv:
+  2021 (Q4) +2.066 | 2022 +13.344 | 2023 +6.323 | 2024 +4.017 | 2025 +10.521 | 2026 +7.052 $
+- Laengste Verlustserie 8, laengste Gewinnserie 8. Schlechtester Monat -1.231 $, nur 3 Monate unter -1.000 $.
+- Groesster Rueckgang ueber alles: 2.127 $ (knapp ueber der 2.000-$-Grenze -> Risiko 400-500 $ ist die Obergrenze fuer ein 50K-Konto).
