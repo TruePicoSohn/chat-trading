@@ -1,0 +1,85 @@
+MGC
+MGC
+MGC
+MNQ
+MNQ
+MNQ
+ES
+ES
+ES
+MCL
+MCL
+MCL
+  m  tf  max_kerzen       cisd     zeit     n    mon   wr   pf  pf_21_23  pf_24_26
+MGC  1m           3 Eroeffnung     alle 16455 274.25 0.46 0.70      0.66      0.74
+MGC  1m           3 Eroeffnung NY 08-12  3685  61.42 0.47 0.77      0.69      0.86
+MGC  1m          10 Eroeffnung     alle 25769 429.48 0.46 0.71      0.67      0.75
+MGC  1m          10 Eroeffnung NY 08-12  5581  93.02 0.47 0.78      0.75      0.81
+MGC  1m          10  Hoch/Tief     alle 20388 339.80 0.46 0.70      0.66      0.74
+MGC  1m          10  Hoch/Tief NY 08-12  4086  68.10 0.47 0.78      0.75      0.81
+MGC  5m           3 Eroeffnung     alle  3546  59.10 0.46 0.75      0.64      0.87
+MGC  5m           3 Eroeffnung NY 08-12   662  11.03 0.45 0.75      0.71      0.79
+MGC  5m          10 Eroeffnung     alle  5393  89.88 0.46 0.77      0.68      0.85
+MGC  5m          10 Eroeffnung NY 08-12  1043  17.38 0.44 0.74      0.72      0.75
+MGC  5m          10  Hoch/Tief     alle  3773  62.88 0.45 0.75      0.69      0.82
+MGC  5m          10  Hoch/Tief NY 08-12   674  11.23 0.45 0.76      0.74      0.79
+MGC 15m           3 Eroeffnung     alle  1228  20.47 0.47 0.85      0.81      0.88
+MGC 15m           3 Eroeffnung NY 08-12   254   4.23 0.43 0.73      0.88      0.63
+MGC 15m          10 Eroeffnung     alle  1888  31.47 0.47 0.83      0.78      0.87
+MGC 15m          10 Eroeffnung NY 08-12   420   7.00 0.45 0.79      0.86      0.73
+MGC 15m          10  Hoch/Tief     alle  1303  21.72 0.46 0.83      0.76      0.90
+MGC 15m          10  Hoch/Tief NY 08-12   293   4.88 0.43 0.74      0.83      0.67
+MNQ  1m           3 Eroeffnung     alle 16509 275.15 0.48 0.81      0.78      0.83
+MNQ  1m           3 Eroeffnung NY 08-12  3010  50.17 0.48 0.83      0.80      0.86
+MNQ  1m          10 Eroeffnung     alle 25555 425.92 0.49 0.84      0.81      0.86
+MNQ  1m          10 Eroeffnung NY 08-12  4726  78.77 0.48 0.86      0.84      0.88
+MNQ  1m          10  Hoch/Tief     alle 17313 288.55 0.49 0.85      0.82      0.88
+MNQ  1m          10  Hoch/Tief NY 08-12  3067  51.12 0.49 0.88      0.88      0.88
+MNQ  5m           3 Eroeffnung     alle  3170  52.83 0.49 0.92      0.89      0.94
+MNQ  5m           3 Eroeffnung NY 08-12   656  10.93 0.49 0.92      1.02      0.84
+MNQ  5m          10 Eroeffnung     alle  5037  83.95 0.49 0.92      0.88      0.95
+MNQ  5m          10 Eroeffnung NY 08-12  1113  18.55 0.50 0.95      1.05      0.88
+MNQ  5m          10  Hoch/Tief     alle  3329  55.48 0.49 0.91      0.88      0.94
+MNQ  5m          10  Hoch/Tief NY 08-12   754  12.57 0.48 0.91      0.97      0.86
+MNQ 15m           3 Eroeffnung     alle  1197  19.95 0.49 0.90      0.92      0.89
+MNQ 15m           3 Eroeffnung NY 08-12   302   5.03 0.46 0.78      0.74      0.82
+MNQ 15m          10 Eroeffnung     alle  1908  31.80 0.49 0.93      0.94      0.91
+MNQ 15m          10 Eroeffnung NY 08-12   568   9.47 0.47 0.84      0.81      0.88
+MNQ 15m          10  Hoch/Tief     alle  1263  21.05 0.49 0.92      0.94      0.91
+MNQ 15m          10  Hoch/Tief NY 08-12   417   6.95 0.48 0.87      0.76      0.97
+ ES  1m           3 Eroeffnung     alle 10897 181.62 0.44 0.66      0.67      0.65
+ ES  1m           3 Eroeffnung NY 08-12  2556  42.60 0.45 0.71      0.70      0.72
+ ES  1m          10 Eroeffnung     alle 19131 318.85 0.45 0.68      0.69      0.68
+ ES  1m          10 Eroeffnung NY 08-12  4316  71.93 0.46 0.73      0.73      0.73
+ ES  1m          10  Hoch/Tief     alle 14327 238.78 0.45 0.68      0.68      0.68
+ ES  1m          10  Hoch/Tief NY 08-12  3034  50.57 0.47 0.76      0.72      0.78
+ ES  5m           3 Eroeffnung     alle  3014  50.23 0.47 0.76      0.71      0.80
+ ES  5m           3 Eroeffnung NY 08-12   592   9.87 0.48 0.86      0.94      0.79
+ ES  5m          10 Eroeffnung     alle  4897  81.62 0.46 0.75      0.72      0.78
+ ES  5m          10 Eroeffnung NY 08-12  1017  16.95 0.48 0.85      0.88      0.82
+ ES  5m          10  Hoch/Tief     alle  3390  56.50 0.47 0.77      0.72      0.81
+ ES  5m          10  Hoch/Tief NY 08-12   688  11.47 0.48 0.87      0.87      0.87
+ ES 15m           3 Eroeffnung     alle  1207  20.12 0.45 0.77      0.75      0.78
+ ES 15m           3 Eroeffnung NY 08-12   277   4.62 0.42 0.69      0.65      0.73
+ ES 15m          10 Eroeffnung     alle  1920  32.00 0.47 0.83      0.78      0.87
+ ES 15m          10 Eroeffnung NY 08-12   517   8.62 0.47 0.84      0.82      0.86
+ ES 15m          10  Hoch/Tief     alle  1347  22.45 0.48 0.85      0.81      0.89
+ ES 15m          10  Hoch/Tief NY 08-12   393   6.55 0.49 0.91      0.84      0.97
+MCL  1m           3 Eroeffnung     alle 14049 234.15 0.45 0.65      0.65      0.66
+MCL  1m           3 Eroeffnung NY 08-12  3598  59.97 0.46 0.70      0.73      0.68
+MCL  1m          10 Eroeffnung     alle 22538 375.63 0.45 0.66      0.67      0.65
+MCL  1m          10 Eroeffnung NY 08-12  5722  95.37 0.46 0.72      0.76      0.69
+MCL  1m          10  Hoch/Tief     alle 18756 312.60 0.44 0.65      0.66      0.63
+MCL  1m          10  Hoch/Tief NY 08-12  4427  73.78 0.45 0.70      0.75      0.66
+MCL  5m           3 Eroeffnung     alle  3535  58.92 0.45 0.72      0.68      0.77
+MCL  5m           3 Eroeffnung NY 08-12   707  11.78 0.49 0.87      0.97      0.79
+MCL  5m          10 Eroeffnung     alle  5524  92.07 0.46 0.76      0.74      0.77
+MCL  5m          10 Eroeffnung NY 08-12  1204  20.07 0.49 0.88      0.97      0.80
+MCL  5m          10  Hoch/Tief     alle  4202  70.03 0.46 0.75      0.69      0.80
+MCL  5m          10  Hoch/Tief NY 08-12   830  13.83 0.49 0.89      0.96      0.83
+MCL 15m           3 Eroeffnung     alle  1264  21.07 0.46 0.79      0.86      0.73
+MCL 15m           3 Eroeffnung NY 08-12   274   4.57 0.48 0.89      1.21      0.69
+MCL 15m          10 Eroeffnung     alle  2052  34.20 0.47 0.82      0.89      0.76
+MCL 15m          10 Eroeffnung NY 08-12   482   8.03 0.50 0.98      1.22      0.81
+MCL 15m          10  Hoch/Tief     alle  1480  24.67 0.47 0.83      0.87      0.80
+MCL 15m          10  Hoch/Tief NY 08-12   334   5.57 0.51 1.05      1.05      1.05

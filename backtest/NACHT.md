@@ -422,3 +422,10 @@ TradingView-Abgleich (Gold Zeit-Bots, 14.-25.09.2026): alle 4 Gold-IB-Trades bis
 | 15 min | 1,45 (1,55 / 1,38) | 1,46 (1,21 / 1,71) |
 | 60 min | 1,38 (1,54 / 1,29) | 1,39 (1,21 / 1,56) |
 Pine jetzt: Gold Vormonat aus 15-min-Daten, MNQ Vorwoche aus 1-min-Chartdaten. Der Filter reagiert empfindlich auf Details -> mit Vorsicht behandeln.
+
+## Runde 54 - IFVG aus 3 Kerzen + CISD, Ziel 1:1 (Anfrage "Twotee", r54.py)
+Regeln (Auslegung): Long = baerische FVG aus genau 3 Kerzen (hoch[3] < tief[1], Kerze 2 baerisch; keine gestapelte 4-Kerzen-Luecke),
+erste Kerze, die ueber die Luecke schliesst (innerhalb 3 bzw. 10 Kerzen), muss bullisch sein und ueber der Eroeffnung (bzw. dem Hoch) der ersten
+baerischen Kerze des Schubs schliessen (CISD). Einstieg Schluss, Stop unter dem Tief des Musters, Ziel 1:1. Short gespiegelt.
+Gold, MNQ, MES, Oel auf 1m / 5m / 15m, alle Zeiten und nur NY 08-12: **PF 0,65-0,95 fast ueberall** (Trefferquote 44-51 % bei 1:1, nach Kosten
+negativ); einzige Ausnahme Oel 15m NY mit Hoch/Tief-CISD 1,05 (334 Trades). Verworfen.
