@@ -1,0 +1,74 @@
+MGC Anteil Minuten mit Delta-Daten 0.0
+MGC 1 3 495
+MGC 3 3 918
+MGC 5 3 1283
+MGC 3 2 1758
+MNQ Anteil Minuten mit Delta-Daten 0.0
+MNQ 1 3 2253
+MNQ 3 3 2628
+MNQ 3 2 3028
+MNQ 5 3 3398
+
+=== MGC: Top 25 nach PF 2021-24 (>= 5 Trades/Monat), rechts ungesehen 2025/26
+  m  tf  K cisd  zeit                           filter  crv   n   mon   wr   pf  pf_a  n_b  pf_b  wr_b
+MGC   1  3   Er 08-12 Discount/Premium + Volumen>=1,5x 2.00 166  8.00 0.34 0.94  1.47   83  0.55  0.23
+MGC   3  3   Er 08-12           Tagesopen + Stop<=3ATR 1.00 155  7.47 0.54 1.08  1.42   62  0.72  0.44
+MGC   1  3   Er 08-12     Sweep Vortag + Volumen>=1,5x 2.00 143  6.89 0.36 1.03  1.41   70  0.72  0.27
+MGC   3  3   Er 08-12           EMA200 + Groesse>=1ATR 2.00 170  8.19 0.38 1.10  1.38   66  0.75  0.29
+MGC   3  3   Er 08-12        Tagesopen + Groesse>=1ATR 2.00 152  7.32 0.39 1.15  1.38   59  0.84  0.32
+MGC   3  3   Er 08-12                EMA50 + Tagesopen 2.00 141  6.79 0.38 1.14  1.37   62  0.89  0.32
+MGC   1  3   Er 08-12     Sweep Vortag + Volumen>=1,5x 0.50 144  6.94 0.72 1.14  1.37   70  0.96  0.67
+MGC   3  3   Er 08-12            EMA50 + Groesse>=1ATR 2.00 208 10.02 0.36 1.04  1.36   83  0.65  0.27
+MGC   3  3   Er 08-12           60m-Trend + Stop<=3ATR 0.75 149  7.18 0.58 0.96  1.35   58  0.57  0.45
+MGC   1  3   Er 08-12     Sweep Vortag + Volumen>=1,5x 1.50 143  6.89 0.42 1.02  1.35   70  0.75  0.34
+MGC   1  3   Er 08-12     Sweep Vortag + Volumen>=1,5x 1.00 144  6.94 0.53 1.04  1.34   70  0.80  0.46
+MGC   3  3   Er 08-12           Tagesopen + Stop<=3ATR 2.00 152  7.32 0.39 1.13  1.34   62  0.89  0.34
+MGC   3  3   Er 08-12             VWAP + Groesse>=1ATR 2.00 163  7.85 0.37 1.07  1.33   66  0.75  0.29
+MGC   3  3   Er 08-12            60m-Trend + Tagesopen 1.00 149  7.18 0.50 0.94  1.32   65  0.60  0.38
+MGC   1  3   Er 08-12     Volumen>=1,5x + gegen EMA200 2.00 146  7.03 0.32 0.84  1.30   68  0.45  0.19
+MGC   3  3   Er 08-12        Tagesopen + Groesse>=1ATR 1.50 156  7.51 0.45 1.13  1.30   61  0.90  0.39
+MGC   3  3   Er 08-12                EMA50 + 60m-Trend 0.75 149  7.18 0.60 1.07  1.30   62  0.83  0.53
+MGC   3  3   Er 08-12            60m-Trend + Tagesopen 2.00 145  6.98 0.35 0.95  1.30   63  0.59  0.25
+MGC   3  3   Er 08-12           Tagesopen + Stop<=3ATR 0.75 156  7.51 0.58 0.98  1.29   62  0.66  0.48
+MGC   3  3   Er 08-12        Tagesopen + Groesse>=1ATR 1.00 156  7.51 0.52 1.03  1.29   61  0.72  0.43
+MGC   3  3   Er 08-12              EMA200 + Stop<=3ATR 2.00 170  8.19 0.37 1.05  1.29   65  0.74  0.29
+MGC   3  3   Er 08-12                   EMA50 + EMA200 2.00 179  8.62 0.36 1.04  1.29   71  0.73  0.28
+MGC   3  3   Er 08-12           60m-Trend + Stop<=3ATR 1.00 148  7.13 0.49 0.91  1.28   58  0.53  0.36
+MGC   3  3   Er 08-12           Tagesopen + Stop<=3ATR 1.50 154  7.42 0.44 1.06  1.28   62  0.80  0.37
+MGC   1  3   Er 08-12        Volumen>=1,5x + gegen 60m 2.00 196  9.44 0.35 0.98  1.28   94  0.71  0.28
+--- MGC: in beiden Zeitraeumen PF >= 1,15 (>= 5 Trades/Monat)
+  m  tf  K cisd  zeit                     filter  crv   n  mon   wr   pf  pf_a  n_b  pf_b  wr_b
+MGC   1  3   Er 08-12        VWAP + gegen EMA200 0.50 108 5.20 0.73 1.23  1.16   54  1.29  0.74
+MGC   3  2   Er 08-16 Volumen>=1,5x + Stop<=3ATR 2.00 133 6.41 0.43 1.20  1.21   66  1.19  0.44
+MGC   1  3   Er 08-12        VWAP + gegen EMA200 0.75 107 5.15 0.64 1.20  1.16   53  1.24  0.64
+
+=== MNQ: Top 25 nach PF 2021-24 (>= 5 Trades/Monat), rechts ungesehen 2025/26
+  m  tf  K cisd  zeit                           filter  crv   n   mon   wr   pf  pf_a  n_b  pf_b  wr_b
+MNQ   3  2   Er 08-12 Discount/Premium + Groesse>=1ATR 0.50 105  5.06 0.75 1.49  2.13   44  0.99  0.66
+MNQ   3  2   Er 08-12                 Discount/Premium 0.50 114  5.49 0.75 1.44  2.07   49  0.96  0.65
+MNQ   3  2   Er 08-12                     gegen EMA200 0.50 107  5.15 0.74 1.39  1.99   44  0.90  0.64
+MNQ   3  2   Er 08-12        Groesse>=1ATR + gegen 60m 0.50 122  5.88 0.71 1.22  1.96   50  0.69  0.58
+MNQ   3  2   Er 08-12                        gegen 60m 0.50 135  6.50 0.70 1.16  1.83   57  0.69  0.58
+MNQ   3  2   Er 08-12       Stop<=3ATR + Groesse>=1ATR 0.50 191  9.20 0.73 1.28  1.71   79  0.90  0.65
+MNQ   3  2   Er 08-12                       Stop<=3ATR 0.50 213 10.26 0.72 1.25  1.66   90  0.89  0.64
+MNQ   3  2   Er 08-12              EMA200 + Stop<=3ATR 0.50 128  6.17 0.72 1.21  1.64   56  0.86  0.64
+MNQ   3  2   Er 08-12               EMA50 + Stop<=3ATR 0.50 146  7.03 0.71 1.16  1.61   62  0.79  0.61
+MNQ   3  3   HT 08-12                        gegen 60m 0.50 117  5.64 0.73 1.30  1.59   43  0.93  0.65
+MNQ   1  3   Er 08-12         60m-Trend + Sweep Vortag 1.00 114  5.49 0.56 1.21  1.56   50  0.88  0.48
+MNQ   3  3   HT 08-12        Groesse>=1ATR + gegen 60m 0.50 112  5.39 0.71 1.22  1.51   41  0.86  0.63
+MNQ   3  2   Er 08-12           Tagesopen + Stop<=3ATR 0.50 119  5.73 0.71 1.18  1.49   52  0.90  0.65
+MNQ   1  3   Er 08-12         Tagesopen + Sweep Vortag 1.00 132  6.36 0.54 1.08  1.47   59  0.75  0.44
+MNQ   3  3   HT 08-12                       Stop<=3ATR 0.50 153  7.37 0.72 1.24  1.45   59  0.98  0.66
+MNQ   3  2   Er 08-12                VWAP + Stop<=3ATR 0.50 125  6.02 0.71 1.17  1.44   52  0.90  0.65
+MNQ   3  3   HT 08-12       Stop<=3ATR + Groesse>=1ATR 0.50 145  6.98 0.71 1.19  1.43   56  0.90  0.64
+MNQ   3  2   Er 08-12           60m-Trend + Stop<=3ATR 0.50 111  5.35 0.74 1.33  1.40   47  1.25  0.72
+MNQ   1  3   Er 08-12         60m-Trend + Sweep Vortag 0.75 117  5.64 0.62 1.12  1.40   51  0.86  0.55
+MNQ   1  3   Er 08-12         Tagesopen + Sweep Vortag 0.50 137  6.60 0.69 1.04  1.34   62  0.79  0.63
+MNQ   1  3   Er 08-12              VWAP + Sweep Vortag 1.00 177  8.53 0.54 1.10  1.32   72  0.85  0.47
+MNQ   1  3   Er 08-12         60m-Trend + Sweep Vortag 2.00 110  5.30 0.35 0.99  1.32   49  0.66  0.27
+MNQ   1  3   Er 08-12            EMA200 + Sweep Vortag 2.00 211 10.16 0.36 1.02  1.30   93  0.73  0.28
+MNQ   1  3   Er 08-12         Tagesopen + Sweep Vortag 0.75 135  6.50 0.58 0.96  1.30   60  0.66  0.48
+MNQ   3  2   Er 08-12                    Groesse>=1ATR 0.50 263 12.67 0.69 1.06  1.26  109  0.85  0.63
+--- MNQ: in beiden Zeitraeumen PF >= 1,15 (>= 5 Trades/Monat)
+  m  tf  K cisd  zeit                 filter  crv   n  mon   wr   pf  pf_a  n_b  pf_b  wr_b
+MNQ   3  2   Er 08-12 60m-Trend + Stop<=3ATR 0.50 111 5.35 0.74 1.33  1.40   47  1.25  0.72

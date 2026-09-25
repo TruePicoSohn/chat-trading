@@ -447,3 +447,10 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - r57: 15 eigene Filter (EMA50/200, 60m-Trend, VWAP, Tagesoeffnung, Sweep Asia/London/Vortag, Discount/Premium, Volumen, Stop-Groesse, Kerzengroesse) einzeln und als Paare, Ziel 0,5-2R.
   Mit >= 5 Trades/Monat: keine Kombi in beiden Zeitraeumen PF >= 1,15. Bester Gold-Wert 2021-24 PF 1,00. Delta-Daten fehlen (buy/sell = 0).
 - Fazit: IFVG bleibt verworfen.
+
+## Runde 58: IFVG nur ab 2025 (Auswahl 2025, Pruefung 2026)
+- r56x/r57x mit START=2025-01-01, GRENZE=2026-01-01. Viele Kombis halten 2025 UND 2026 (MGC 37, MNQ 63 mit PF >= 1,15 und >= 5 Trades/Monat).
+- Beste: MNQ 15m, Inversion <= 3 Kerzen, CISD Eroeffnung, alle Zeiten, Koerper >= 1 ATR, nur Short, 0,57R: 2025 PF 1,58 / 2026 PF 1,88, WR 76 %, 6 Trades/Monat.
+  Gold 15m, CISD Hoch/Tief, nur Long, 0,75R: 2025 PF 1,69 / 2026 PF 1,48, WR 67 %, 5 Trades/Monat.
+- ABER: dieselben Einstellungen 2021-24 PF 0,67-0,86 (Verlust). Entweder neues Marktregime oder Zufall.
+- r58 Prop-Kette 2025-26: Paket MNQ-Short + Gold-Long, 300 $ Risiko: 1 Eval, 16 Payouts, 7.853 $ (Lucid) / 12 Payouts, 6.382 $ (MFFU).
