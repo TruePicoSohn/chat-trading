@@ -1,0 +1,17 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+MCL echt 19608
+MCL Zufall 39216
+fertig MCL 39216

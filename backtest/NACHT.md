@@ -732,3 +732,16 @@ Keine Variante schlaegt den festen TP/SL beim Ertrag je Konto; enge Stops haenge
 - Ziel = naechstes Profil-Level (VAH/POC/VAL/PDH/PDL): PF 1,44, 75 %/25 %; Profil-Leiter: PF 1,47, 78-81 %/19-22 %. Schlechter.
 Ehrliches 9er-Paket: Original PF 1,62, 100 %/0 %, Ø 3.016 $ | Trailing 1R ab 95 %: 1,62, 99 %/0 %, 2.953 $ | 1,5R: 1,66, 99 %/0 %, 3.377 $.
 Schluss: Trailing ab 95 % des TP ist etwa gleich gut wie fester TP (kein klarer Vorteil); Profil-Level als Ziel schlechter.
+
+## Runde 94/95 – Beste Daytrading- und Scalping-Strategie je Markt (Mass: schwaechster PF der 3 Zeitraeume 2021-23 | 01/24-06/25 | 07/25-09/26)
+DAYTRADING (aus r84 Futures / r88+r90 BTC, 6 $ BTC-Gebuehr), bester echter vs. bester Muenzwurf:
+- BTC: VP VA-Ausbruch + ruhiger Vortag, bis Schluss: 1,71/1,49/1,54 (schwaechster 1,49) | Muenzwurf-Bester 1,47 -> Zufall
+- MGC: Donchian 30 (1m) + Konfluenz BB im Trend 15m + ruhiger Vortag: 1,78/1,88/1,79 | Muenzwurf 1,74 -> Zufall
+- MNQ: Gap-Fade Entscheidungskerze 5m + ruhiger Vortag, 1R: 2,07/2,20/2,22 | Muenzwurf 1,87 -> einziger klar darueber (auch r84)
+- MES: ORB US 10:00 15m + Konfluenz Little Rizzy 15m + ICT, 3R: 1,65/1,96/1,74 | Muenzwurf 1,94 -> Zufall
+- MCL: Inside-Bar-Ausbruch 5m + Konfluenz Spinning Top 60m + ICT: 1,74/1,71/1,86 | Muenzwurf 1,64 -> knapp
+SCALPING (r94: alle Einstiege 1m/5m + ORB-Raster, Ziel 8-40 Ticks, Stop 1/1,5x, max 5/10/30 min, 5 Filter):
+- Median-PF: BTC 0,17 | MES 0,46 | MCL 0,50 | MGC 0,52 | MNQ 0,57 (= Muenzwurf). Anteil PF > 1: ~0 %.
+- Beste: MNQ ORB 06:00 60m + Trend, 32 Ticks, 30 min: 1,21/1,11/1,11 (+1,25 $/Trade/Kontrakt), Muenzwurf-Bester 1,03;
+  MGC Crabel + ruhiger Vortag, 20 Ticks: 1,10/1,07/1,06 (+0,68 $/Trade); MES/MCL/BTC: bester < 1.
+Schluss: Scalping lohnt auf keinem Markt. Best-of-Suchen im Daytrading sind vom Zufall kaum zu unterscheiden, ausser MNQ Gap-Fade.
