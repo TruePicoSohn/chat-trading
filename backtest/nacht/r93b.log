@@ -1,0 +1,57 @@
+MGC 5 0.5 36
+MGC 5 1.0 72
+MGC 15 0.5 108
+MGC 15 1.0 144
+MNQ 5 0.5 180
+MNQ 5 1.0 216
+MNQ 15 0.5 252
+MNQ 15 1.0 288
+ES 5 0.5 324
+ES 5 1.0 360
+ES 15 0.5 396
+ES 15 1.0 432
+MCL 5 0.5 468
+MCL 5 1.0 504
+MCL 15 0.5 540
+MCL 15 1.0 576
+BTC 5 0.5 612
+BTC 5 1.0 648
+BTC 15 0.5 684
+BTC 15 1.0 720
+
+== Mittlerer PF je Art und Stop-Puffer
+                                  pf  pf_21_23  pf_24_H125  pf_test   wr
+puffer art                                                              
+0.5    Gegenrichtung (Ausbruch) 0.82      0.81        0.82     0.80 0.27
+       Muenzwurf                0.81      0.79        0.80     0.83 0.27
+       Umkehr (Strategie)       0.79      0.78        0.76     0.87 0.27
+1.0    Gegenrichtung (Ausbruch) 0.86      0.88        0.87     0.90 0.32
+       Muenzwurf                0.84      0.82        0.82     0.86 0.32
+       Umkehr (Strategie)       0.82      0.79        0.79     0.89 0.32
+
+== Strategie je Markt (Median ueber Varianten)
+          n   wr   pf  pf_21_23  pf_24_H125  pf_test
+m                                                   
+BTC 1042.50 0.29 0.54      0.43        0.67     0.58
+ES  1348.00 0.29 0.80      0.78        0.80     0.87
+MCL 1331.00 0.30 0.79      0.79        0.72     0.87
+MGC 1141.50 0.31 0.87      0.79        0.82     1.01
+MNQ 1321.50 0.30 0.88      0.90        0.81     0.95
+
+== Varianten mit PF >= 1,2 in ALLEN 3 Zeitraeumen: 0 von 240 (Muenzwurf: 0)
+  m  tf  puffer                levels                      ziel                         filter    n   wr   pf  pf_21_23  pf_24_H125  pf_test
+MNQ  15    1.00 VAH/POC/VAL + PDH/PDL Ziel uebernaechstes Level nur im Profil, NY 08:30-15 Uhr  683 0.39 1.02      1.05        1.01     0.98
+MNQ   5    1.00 VAH/POC/VAL + PDH/PDL      Ziel naechstes Level nur im Profil, NY 08:30-15 Uhr  617 0.37 1.00      1.04        0.82     1.12
+MNQ   5    1.00           VAH/POC/VAL      Ziel naechstes Level nur im Profil, NY 08:30-15 Uhr  606 0.37 0.98      1.05        0.80     1.05
+MNQ  15    1.00           VAH/POC/VAL Ziel uebernaechstes Level nur im Profil, NY 08:30-15 Uhr  570 0.40 0.97      1.03        0.90     0.94
+MNQ  15    0.50 VAH/POC/VAL + PDH/PDL Ziel uebernaechstes Level nur im Profil, NY 08:30-15 Uhr  777 0.34 0.96      0.97        0.89     1.05
+MNQ   5    1.00 VAH/POC/VAL + PDH/PDL Ziel uebernaechstes Level nur im Profil, NY 08:30-15 Uhr  853 0.32 0.96      0.95        0.76     1.23
+MNQ  15    0.50           VAH/POC/VAL Ziel uebernaechstes Level nur im Profil, NY 08:30-15 Uhr  670 0.35 0.96      0.92        0.89     1.14
+MNQ   5    1.00           VAH/POC/VAL Ziel uebernaechstes Level nur im Profil, NY 08:30-15 Uhr  756 0.34 0.96      0.94        0.82     1.15
+MNQ  15    0.50           VAH/POC/VAL      Ziel naechstes Level nur im Profil, NY 08:30-15 Uhr  538 0.37 0.94      0.96        0.79     1.10
+MGC   5    1.00           VAH/POC/VAL      Ziel naechstes Level       nur im Profil, 03-15 Uhr 1306 0.32 0.94      0.90        0.93     1.04
+MGC   5    1.00           VAH/POC/VAL      Ziel naechstes Level            ueberall, 03-15 Uhr 1306 0.32 0.94      0.90        0.93     1.04
+MNQ  15    1.00 VAH/POC/VAL + PDH/PDL Ziel uebernaechstes Level            ueberall, 03-15 Uhr 2084 0.32 0.93      0.93        0.96     0.91
+MNQ  15    0.50 VAH/POC/VAL + PDH/PDL      Ziel naechstes Level nur im Profil, NY 08:30-15 Uhr  546 0.36 0.93      0.93        0.79     1.11
+MGC   5    1.00 VAH/POC/VAL + PDH/PDL      Ziel naechstes Level       nur im Profil, 03-15 Uhr 1321 0.31 0.92      0.88        0.92     1.02
+MGC   5    0.50           VAH/POC/VAL      Ziel naechstes Level            ueberall, 03-15 Uhr 1529 0.28 0.92      0.84        1.02     0.97

@@ -696,3 +696,13 @@ Futures 50k dyn: 99 % bestanden, Ø 3.465 $ je Eval | Futures 150k dyn: 97 %, Ø
   ORB 18:00 30m + Trend >= 2 bis Schluss 1,30/1,28/1,25), Muenzwurf 0. Reale MBT-Kosten: CME 2,50 $ je Seite + Broker -> ~6 $ je Runde.
 - Scalping (Ziel 20/40 Ticks): Median-PF 0,22 (6 $) / 0,49 (2,50 $) = Muenzwurf. Kein Vorteil.
 Schluss: Mit echten Kosten kein robuster BTC-Bot. Beobachtung: ORB 10:00 30m / 18:00 30m + Trend haben Signal, das die Gebuehren auffressen.
+
+## Runde 92 – TP kurz vor Treffer weiter schieben + Stop nachziehen (17er-Paket, je Bot rekonstruiert, Kontrolle 97 % exakt)
+Original PF 1,51, Lucid 94 %/4 %, Ø 7.106 $ | 90 %->TP+1R, Stop TP-1R: 1,46, 86 %/11 %, 5.440 $ | 95 %->TP+2R, Stop TP-1R: 1,50, 81 %/17 %, 5.704 $
+| 80 % bzw. Stop TP-0,5R: 1,36-1,38, 63-78 % bestanden. -> Fester TP ist besser (sicherer 3R-Gewinn wird sonst oft zu 2R).
+
+## Runde 93/93b – Nutzer-Strategie Volumenprofil-Umkehr (SFP an Vortags-VAH/POC/VAL, opt. PDH/PDL, nur im Profil, Ziel naechstes Key-Level)
+5 Maerkte, 1/5/15m, Stop-Puffer 0,1/0,5/1,0 ATR, Ziel T1/T2, Zeitfenster 03-15 / NY 08:30-15.
+- Umkehr Median-PF 0,69 (Puffer 0,1) / 0,79 / 0,82 = Muenzwurf 0,70/0,81/0,84 = Gegenrichtung 0,73/0,82/0,86.
+- Keine Variante in allen 3 Zeitraeumen >= 1,2 (0 von 420). Beste: MNQ 15m NY, Puffer 1 ATR, Ziel uebernaechstes Level: PF 1,05/1,01/0,98.
+Schluss: SFP-Umkehr an Vortags-Profil-Levels hat keinen Vorteil (Trefferquote passt nicht zum Chance/Risiko).
