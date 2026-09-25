@@ -1,0 +1,46 @@
+Kandidaten nach Jahres-Filter: 1675 von 9945
+1 MNQ r62: NEU Open-Drive 11:00 | - | unter Schnitt | Vortagesschluss | bis  original + ICT-Filter 3.66 3639
+2 MNQ Pool: asien18_60 2R T>=2 nr4 original 4.42 893
+3 MCL r62: ORB NYSE 09:30 15m | T>=2 | ruhig | VWAP | BE 1R + Trail 1,5R ab  original 5.02 1459
+4 MGC Pool: london03_15 3R T>=2 ruhig max 180 min 5.51 945
+5 MGC r62: ORB COMEX 08:20 15m | T>=2 | ruhig | - | BE 1R + Kerzen-Trail 15  original 5.98 2533
+6 MNQ Pool: S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne, ohne Mo/Do [ruhig] original + ICT-Filter 6.37 1109
+7 MCL Pool: comex0820_15 2R T>=3 ruhig original 6.63 -270
+8 MNQ r62: ORB London 03:00 15m | T>=3 | unter Schnitt | 60m-EMA20 | 5R + BE original 6.88 2432
+9 MNQ r62: ORB Asien 18:00 60m | T>=3 | unter Schnitt | Vortagesschluss | 3R max 180 min 7.14 2512
+10 MGC r62: ORB Asien 18:00 60m | - | unter Schnitt | Vortagesschluss | 3R (b original 7.32 8775
+11 MGC r62: Crabel Vortagesspanne | T>=3 | ruhig | VWAP | BE 1R + Kerzen-Trai original 7.53 13024
+12 MGC Pool: S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfi Fensterende 7.68 15504
+ schritt   m                                                                              bot              ausstieg  pf_21_24  pf_25_26  t_21_24  usd_21_24  usd_25_26  t_25_26
+       1 MNQ    r62: NEU Open-Drive 11:00 | - | unter Schnitt | Vortagesschluss | bis Schluss original + ICT-Filter      2.40      1.57     3.66  11,258.66   3,638.62     1.25
+       2 MNQ                                                     Pool: asien18_60 2R T>=2 nr4              original      1.69      0.67     4.42  15,418.02     893.44     0.28
+       3 MCL         r62: ORB NYSE 09:30 15m | T>=2 | ruhig | VWAP | BE 1R + Trail 1,5R ab 2R              original      2.37      1.48     5.02  19,281.24   1,459.48     0.44
+       4 MGC                                                  Pool: london03_15 3R T>=2 ruhig           max 180 min      1.97      0.82     5.51  23,354.32     945.24     0.27
+       5 MGC      r62: ORB COMEX 08:20 15m | T>=2 | ruhig | - | BE 1R + Kerzen-Trail 15 ab 2R              original      2.01      1.59     5.98  25,767.68   2,532.88     0.69
+       6 MNQ              Pool: S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne, ohne Mo/Do [ruhig] original + ICT-Filter      2.01      0.69     6.37  28,289.32   1,109.40     0.30
+       7 MCL                                                 Pool: comex0820_15 2R T>=3 ruhig              original      2.38      0.30     6.63  31,183.04    -270.08    -0.07
+       8 MNQ     r62: ORB London 03:00 15m | T>=3 | unter Schnitt | 60m-EMA20 | 5R + BE ab 1R              original      2.17      2.58     6.88  34,846.16   2,431.80     0.59
+       9 MNQ  r62: ORB Asien 18:00 60m | T>=3 | unter Schnitt | Vortagesschluss | 3R (bisher)           max 180 min      2.31      0.80     7.14  36,494.92   2,512.06     0.60
+      10 MGC     r62: ORB Asien 18:00 60m | - | unter Schnitt | Vortagesschluss | 3R (bisher)              original      1.45      1.27     7.32  39,933.76   8,774.70     1.46
+      11 MGC r62: Crabel Vortagesspanne | T>=3 | ruhig | VWAP | BE 1R + Kerzen-Trail 15 ab 2R              original      2.29      3.16     7.53  41,592.16  13,024.18     2.07
+      12 MGC Pool: S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter) [ohn           Fensterende      1.40      1.18     7.68  44,884.26  15,503.77     2.32
+
+Bisheriges 17er-Paket (150 $ je Trade): 2021-24 30,847 $ (t 4.81) | 2025/26 30,144 $ (t 4.87) | Trades/Monat 24.2
+bisher 17 Bots                           15/8 %  Lucid | Tr/Mon  24.2 | bestanden 100% geplatzt 0% 1.Ausz 92 Ø 7,699 $ | ab 2025: 1 Eval, 23 Payouts, 25,367 $
+bisher 17 Bots                           15/8 %  MFFU  | Tr/Mon  24.2 | bestanden 96% geplatzt 0% 1.Ausz 166 Ø 7,569 $ | ab 2025: 1 Eval, 33 Payouts, 23,500 $
+bisher 17 Bots                           10/6 %  Lucid | Tr/Mon  24.2 | bestanden 100% geplatzt 0% 1.Ausz 123 Ø 7,039 $ | ab 2025: 1 Eval, 21 Payouts, 23,682 $
+bisher 17 Bots                           10/6 %  MFFU  | Tr/Mon  24.2 | bestanden 99% geplatzt 0% 1.Ausz 203 Ø 6,694 $ | ab 2025: 1 Eval, 33 Payouts, 22,269 $
+bisher 17 Bots                           6/4 %   Lucid | Tr/Mon  24.2 | bestanden 100% geplatzt 0% 1.Ausz 172 Ø 5,966 $ | ab 2025: 1 Eval, 19 Payouts, 21,544 $
+bisher 17 Bots                           6/4 %   MFFU  | Tr/Mon  24.2 | bestanden 100% geplatzt 0% 1.Ausz 244 Ø 5,441 $ | ab 2025: 1 Eval, 31 Payouts, 21,489 $
+neue Auswahl, 10 Bots                    15/8 %  Lucid | Tr/Mon  19.6 | bestanden 97% geplatzt 3% 1.Ausz 65 Ø 7,840 $ | ab 2025: 4 Eval, 8 Payouts, 5,452 $
+neue Auswahl, 10 Bots                    15/8 %  MFFU  | Tr/Mon  19.6 | bestanden 97% geplatzt 3% 1.Ausz 114 Ø 7,548 $ | ab 2025: 4 Eval, 4 Payouts, 3,275 $
+neue Auswahl, 10 Bots                    10/6 %  Lucid | Tr/Mon  19.6 | bestanden 100% geplatzt 0% 1.Ausz 87 Ø 6,618 $ | ab 2025: 3 Eval, 7 Payouts, 5,096 $
+neue Auswahl, 10 Bots                    10/6 %  MFFU  | Tr/Mon  19.6 | bestanden 100% geplatzt 0% 1.Ausz 134 Ø 6,229 $ | ab 2025: 3 Eval, 5 Payouts, 4,309 $
+neue Auswahl, 10 Bots                    6/4 %   Lucid | Tr/Mon  19.6 | bestanden 100% geplatzt 0% 1.Ausz 121 Ø 5,205 $ | ab 2025: 3 Eval, 6 Payouts, 4,424 $
+neue Auswahl, 10 Bots                    6/4 %   MFFU  | Tr/Mon  19.6 | bestanden 100% geplatzt 0% 1.Ausz 170 Ø 4,721 $ | ab 2025: 3 Eval, 5 Payouts, 4,189 $
+neue Auswahl, 12 Bots                    15/8 %  Lucid | Tr/Mon  29.9 | bestanden 99% geplatzt 1% 1.Ausz 55 Ø 9,121 $ | ab 2025: 3 Eval, 9 Payouts, 7,009 $
+neue Auswahl, 12 Bots                    15/8 %  MFFU  | Tr/Mon  29.9 | bestanden 99% geplatzt 1% 1.Ausz 102 Ø 8,870 $ | ab 2025: 2 Eval, 9 Payouts, 6,299 $
+neue Auswahl, 12 Bots                    10/6 %  Lucid | Tr/Mon  29.9 | bestanden 100% geplatzt 0% 1.Ausz 80 Ø 7,716 $ | ab 2025: 3 Eval, 9 Payouts, 7,260 $
+neue Auswahl, 12 Bots                    10/6 %  MFFU  | Tr/Mon  29.9 | bestanden 100% geplatzt 0% 1.Ausz 117 Ø 7,469 $ | ab 2025: 2 Eval, 10 Payouts, 6,832 $
+neue Auswahl, 12 Bots                    6/4 %   Lucid | Tr/Mon  29.9 | bestanden 100% geplatzt 0% 1.Ausz 113 Ø 6,399 $ | ab 2025: 3 Eval, 9 Payouts, 6,935 $
+neue Auswahl, 12 Bots                    6/4 %   MFFU  | Tr/Mon  29.9 | bestanden 100% geplatzt 0% 1.Ausz 149 Ø 6,128 $ | ab 2025: 2 Eval, 9 Payouts, 5,920 $
