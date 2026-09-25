@@ -258,3 +258,26 @@ Schema A: Auswahl 01/2024-06/2025, Pruefung 07/2025-09/2026. Schema B (umgekehrt
 | Gold ruhig + MNQ T>=3 (Trailing) | 5,3 | 82 % / 15 % / 76 / 93 / 4.655 $ | 75 % / 22 % / 6.263 $ | 3.976 $ |
 | Gold ruhig + MNQ T>=2+Gap (Trailing) | 8,1 | 76 % / 24 % / 66 / 84 / 4.784 $ | 75 % / 25 % / 6.555 $ | 3.914 $ |
 | Gold ruhig + MES T>=3 (3R+BE1) | 5,3 | **93 % / 6 % / 80 / 98 / 5.490 $** | 87 % / 13 % / 6.344 $ | **4.054 $** |
+
+## Runde 38 - Strategien aus Studien und Internet (r38.py)
+Getestet auf Gold, Oel, MES, MNQ (1m, 5 Jahre), je ohne Filter / Trend mit / Trend gegen / ruhiger Vortag:
+S1 Intraday-Momentum (Gao et al.: erste halbe Stunde -> letzte halbe Stunde), S2 Initial-Balance-Ausbruch 9:30-10:30 (tradethatswing, Gold),
+S3 ORB 15m mit 5m-Schluss und Ziel 50 % der Spanne (tradethatswing, NQ), S4 Crabel Stretch, S5 Gap-Fill, S6 Sweep der Nachtspanne (ICT),
+S7 Turtle Soup am Vortageshoch/-tief, S8 VWAP-2-Sigma-Umkehr.
+- Verworfen (PF < 1 fast ueberall): Intraday-Momentum, Sweeps/Turtle Soup, VWAP-Umkehr; ORB 15m mit Ziel 50 % (74 % Treffer laut Quelle, hier Gold 0,92 / MNQ 1,07).
+- **Gold-IB (Limit 25 % zurueck, Stop 60 % IB, Ziel IB-Rand + 50 %, IB 0,3-1,5 % vom Preis):** ohne jeden Filter 648 Trades (10,8/Mon), WR 52 %, PF 1,20,
+  alle 5 Jahre plus (IS 1,26 / OOS 1,16). Robust, aber fuer Prop zu schwankend (allein 45 % bestanden / 49 % geplatzt; mit Gold ruhig: 60 % / 39 %).
+- **MNQ-IB gleiche Regeln + Trend >= 3:** 132 Trades, WR 55 %, PF 1,61 (1,40 / 1,83), alle 5 Jahre plus.
+- MNQ Gap-Fill nach ruhigem Vortag: 173 Tr. PF 1,49-1,53; Oel Stretch ruhig + Trend: 62 Tr. PF 1,89 (zu wenige Trades).
+
+## Runde 39 - Prop mit neuen Bausteinen (r39.py) - NEUES BESTES PAKET
+Gold ruhig (Crabel 2R + COMEX/London/Asien 3R) + MES NYSE-5m (Trend >= 3, 3R, BE ab 1R) + MNQ-IB (Trend >= 3); Index-Teile mit halbem Risiko:
+| Paket, Gold-Risiko | Tr/Mon | Lucid bestanden / geplatzt / Funded geplatzt / Ø ausgezahlt | MFFU bestanden / Ø |
+|---|---|---|---|
+| Gold ruhig + Oel, 750 (bisher) | 4,2 | 90 % / 0 % / 31 % / 5.503 $ | 75 % / 1.781 $ |
+| Gold ruhig + MES, 500 | 5,3 | 93 % / 6 % / 13 % / 5.490 $ | 89 % / 2.943 $ |
+| **Gold ruhig + MES + MNQ-IB, 500** | **7,5** | **97 % / 3 % / 0 % / 5.989 $** | **94 % / 3.644 $** |
+| Gold ruhig + MES + MNQ-IB, 400 | 7,5 | 98 % / 1 % / 0 % / 4.970 $ | 97 % / 2.899 $ |
+| + Oel dazu, 500 | 8,9 | 94 % / 6 % / 0 % / 5.630 $ | 91 % / 3.527 $ |
+Jahre (500 $): 2022 +14,2k | 2023 +6,6k | 2024 +4,2k | 2025 +14,7k | 2026 (bis Sep) +11,0k.
+Mit Gold-IB dazu: mehr Trades (15-18/Mon), aber 26-50 % geplatzt -> nicht empfohlen.

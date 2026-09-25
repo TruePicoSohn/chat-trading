@@ -1,0 +1,124 @@
+MGC fertig
+MCL fertig
+ES fertig
+MNQ fertig
+
+== ohne Filter
+  m                                                                  strat filter    n   mon   wr   pf  avgR  pf_is  pf_oos  jahre_plus
+ ES                               S4 Stretch, Stop Eroeffnung, bis Schluss   ohne 1226 20.43 0.34 1.05  0.04   1.07    1.05           3
+ ES                                   S4 Stretch, Stop Eroeffnung, Ziel 2R   ohne 1226 20.43 0.38 1.04  0.02   1.03    1.05           4
+ ES                          S2 IB Markt beim Ausbruch, Stop 60%, Ziel 50%   ohne  977 16.28 0.56 1.03  0.01   0.96    1.11           4
+ ES                                   S4 Stretch, Stop Eroeffnung, Ziel 1R   ohne 1226 20.43 0.52 1.02  0.01   1.02    1.02           4
+ ES              S2 IB Limit, Ziel 50% IB ab Einstieg (mit Groessenfilter)   ohne  671 11.18 0.54 0.97 -0.01   0.99    0.94           1
+ ES                 S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne, ohne Mo/Do   ohne  752 12.53 0.56 0.97 -0.01   0.92    1.01           3
+ ES             S2 IB Limit, Ziel 50% IB ab Einstieg (ohne Groessenfilter)   ohne  859 14.32 0.54 0.96 -0.02   0.97    0.95           2
+ ES                             S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne   ohne 1247 20.78 0.56 0.96 -0.02   0.98    0.94           2
+ ES  S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter)   ohne  671 11.18 0.46 0.95 -0.02   1.03    0.86           1
+ ES S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (ohne Groessenfilter)   ohne  859 14.32 0.46 0.93 -0.03   1.01    0.86           1
+ ES                  S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne, ohne Mo/Do   ohne  752 12.53 0.71 0.92 -0.02   0.93    0.91           2
+ ES                    S5 Gap-Fill, Ziel Vortagesschluss, Stop 0,5x Luecke   ohne  763 12.72 0.36 0.91 -0.06   0.92    0.90           0
+ ES                              S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne   ohne 1247 20.78 0.70 0.91 -0.03   0.97    0.86           2
+ ES                      S5 Gap-Fill, Ziel Vortagesschluss, Stop 1x Luecke   ohne  763 12.72 0.48 0.90 -0.04   0.94    0.87           0
+ ES                                      S1 Momentum erste+vorletzte 30min   ohne  627 10.45 0.47 0.87 -0.02   0.92    0.83           1
+ ES                                                S1 Momentum erste 30min   ohne 1225 20.42 0.48 0.86 -0.02   0.83    0.88           0
+ ES                                S6 Sweep Nachtspanne, Ziel Spannenmitte   ohne  922 15.37 0.18 0.78 -0.21   0.83    0.74           1
+ ES                                          S6 Sweep Nachtspanne, Ziel 3R   ohne  922 15.37 0.23 0.72 -0.26   0.71    0.73           0
+ ES                                               S8 VWAP 2 Sigma, Ziel 2R   ohne 3340 55.67 0.29 0.69 -0.25   0.68    0.70           0
+ ES                                             S8 VWAP 2 Sigma, Ziel VWAP   ohne 3355 55.92 0.19 0.69 -0.28   0.66    0.72           0
+ ES                                          S6 Sweep Nachtspanne, Ziel 2R   ohne  922 15.37 0.29 0.68 -0.27   0.65    0.70           0
+ ES                                         S7 Turtle Soup Vortag, Ziel 2R   ohne  702 11.70 0.29 0.67 -0.27   0.61    0.72           0
+ ES                                         S7 Turtle Soup Vortag, Ziel 3R   ohne  702 11.70 0.21 0.67 -0.30   0.67    0.67           1
+ ES                               S7 Turtle Soup Vortag, Ziel Spannenmitte   ohne  702 11.70 0.14 0.66 -0.34   0.61    0.71           1
+MCL                               S7 Turtle Soup Vortag, Ziel Spannenmitte   ohne  654 10.90 0.16 0.92 -0.08   1.13    0.77           2
+MCL                                   S4 Stretch, Stop Eroeffnung, Ziel 2R   ohne 1263 21.05 0.36 0.91 -0.06   0.94    0.88           1
+MCL                             S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne   ohne  965 16.08 0.56 0.90 -0.04   0.96    0.87           1
+MCL                               S4 Stretch, Stop Eroeffnung, bis Schluss   ohne 1263 21.05 0.31 0.90 -0.07   0.95    0.85           1
+MCL S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (ohne Groessenfilter)   ohne  877 14.62 0.46 0.90 -0.05   0.97    0.85           1
+MCL  S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter)   ohne  690 11.50 0.45 0.89 -0.06   0.94    0.86           1
+MCL             S2 IB Limit, Ziel 50% IB ab Einstieg (ohne Groessenfilter)   ohne  877 14.62 0.53 0.89 -0.05   0.89    0.88           1
+MCL                 S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne, ohne Mo/Do   ohne  590  9.83 0.55 0.88 -0.05   1.00    0.81           1
+MCL                                   S4 Stretch, Stop Eroeffnung, Ziel 1R   ohne 1263 21.05 0.48 0.88 -0.06   0.86    0.89           0
+MCL              S2 IB Limit, Ziel 50% IB ab Einstieg (mit Groessenfilter)   ohne  690 11.50 0.53 0.87 -0.06   0.87    0.88           1
+MCL                      S5 Gap-Fill, Ziel Vortagesschluss, Stop 1x Luecke   ohne  778 12.97 0.47 0.85 -0.06   0.84    0.86           0
+MCL                          S2 IB Markt beim Ausbruch, Stop 60%, Ziel 50%   ohne  948 15.80 0.52 0.85 -0.07   0.88    0.82           1
+MCL                    S5 Gap-Fill, Ziel Vortagesschluss, Stop 0,5x Luecke   ohne  778 12.97 0.36 0.85 -0.10   0.89    0.81           0
+MCL                              S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne   ohne  965 16.08 0.70 0.82 -0.06   0.84    0.80           1
+MCL                  S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne, ohne Mo/Do   ohne  590  9.83 0.70 0.79 -0.07   0.82    0.78           1
+MCL                                         S7 Turtle Soup Vortag, Ziel 3R   ohne  654 10.90 0.25 0.78 -0.20   0.86    0.71           1
+MCL                 S3 ORB15 9:00 5m-Schluss, Ziel 100% Spanne, ohne Mo/Do   ohne  570  9.50 0.52 0.77 -0.11   0.73    0.80           1
+MCL                  S3 ORB15 9:00 5m-Schluss, Ziel 50% Spanne, ohne Mo/Do   ohne  570  9.50 0.69 0.76 -0.08   0.71    0.79           0
+MCL                             S3 ORB15 9:00 5m-Schluss, Ziel 100% Spanne   ohne  934 15.57 0.50 0.72 -0.14   0.75    0.70           0
+MCL                                             S8 VWAP 2 Sigma, Ziel VWAP   ohne 2332 38.87 0.19 0.69 -0.29   0.68    0.70           0
+MCL                                         S7 Turtle Soup Vortag, Ziel 2R   ohne  654 10.90 0.30 0.69 -0.26   0.82    0.59           0
+MCL                              S3 ORB15 9:00 5m-Schluss, Ziel 50% Spanne   ohne  934 15.57 0.67 0.69 -0.11   0.73    0.66           0
+MCL                                      S1 Momentum erste+vorletzte 30min   ohne  601 10.02 0.42 0.68 -0.04   0.65    0.71           0
+MCL                                                S1 Momentum erste 30min   ohne 1261 21.02 0.42 0.64 -0.04   0.65    0.63           0
+MCL                                               S8 VWAP 2 Sigma, Ziel 2R   ohne 2335 38.92 0.28 0.64 -0.30   0.66    0.61           0
+MCL                                S6 Sweep Nachtspanne, Ziel Spannenmitte   ohne  738 12.30 0.13 0.59 -0.44   0.54    0.63           0
+MCL                                          S6 Sweep Nachtspanne, Ziel 3R   ohne  738 12.30 0.19 0.55 -0.44   0.57    0.54           0
+MCL                                          S6 Sweep Nachtspanne, Ziel 2R   ohne  738 12.30 0.25 0.52 -0.44   0.55    0.49           0
+MGC  S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter)   ohne  648 10.80 0.52 1.20  0.07   1.26    1.16           5
+MGC              S2 IB Limit, Ziel 50% IB ab Einstieg (mit Groessenfilter)   ohne  648 10.80 0.57 1.19  0.06   1.21    1.17           5
+MGC S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (ohne Groessenfilter)   ohne  740 12.33 0.52 1.16  0.06   1.09    1.21           4
+MGC             S2 IB Limit, Ziel 50% IB ab Einstieg (ohne Groessenfilter)   ohne  740 12.33 0.56 1.12  0.04   1.03    1.20           4
+MGC                          S2 IB Markt beim Ausbruch, Stop 60%, Ziel 50%   ohne  994 16.57 0.53 0.98 -0.01   0.98    0.98           2
+MGC                               S4 Stretch, Stop Eroeffnung, bis Schluss   ohne 1244 20.73 0.31 0.94 -0.04   0.99    0.91           2
+MGC                             S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne   ohne 1246 20.77 0.54 0.94 -0.03   0.92    0.95           1
+MGC                 S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne, ohne Mo/Do   ohne  749 12.48 0.54 0.93 -0.03   1.00    0.87           2
+MGC                                   S4 Stretch, Stop Eroeffnung, Ziel 1R   ohne 1244 20.73 0.50 0.92 -0.04   0.93    0.92           1
+MGC                              S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne   ohne 1246 20.77 0.69 0.92 -0.02   0.86    0.97           2
+MGC                                   S4 Stretch, Stop Eroeffnung, Ziel 2R   ohne 1244 20.73 0.36 0.89 -0.07   0.92    0.88           2
+MGC                  S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne, ohne Mo/Do   ohne  749 12.48 0.69 0.89 -0.03   0.91    0.88           0
+MGC                                             S8 VWAP 2 Sigma, Ziel VWAP   ohne 1384 23.07 0.23 0.88 -0.10   0.90    0.87           1
+MGC                    S5 Gap-Fill, Ziel Vortagesschluss, Stop 0,5x Luecke   ohne  756 12.60 0.37 0.86 -0.09   0.96    0.78           1
+MGC                             S3 ORB15 8:20 5m-Schluss, Ziel 100% Spanne   ohne 1221 20.35 0.52 0.85 -0.07   0.80    0.89           0
+MGC                      S5 Gap-Fill, Ziel Vortagesschluss, Stop 1x Luecke   ohne  756 12.60 0.48 0.83 -0.07   0.95    0.74           2
+MGC                 S3 ORB15 8:20 5m-Schluss, Ziel 100% Spanne, ohne Mo/Do   ohne  724 12.07 0.51 0.83 -0.08   0.76    0.89           0
+MGC                                          S6 Sweep Nachtspanne, Ziel 3R   ohne  713 11.88 0.26 0.81 -0.16   0.88    0.74           0
+MGC                                               S8 VWAP 2 Sigma, Ziel 2R   ohne 1387 23.12 0.32 0.79 -0.15   0.76    0.83           1
+MGC                              S3 ORB15 8:20 5m-Schluss, Ziel 50% Spanne   ohne 1221 20.35 0.66 0.78 -0.07   0.71    0.85           0
+MGC                  S3 ORB15 8:20 5m-Schluss, Ziel 50% Spanne, ohne Mo/Do   ohne  724 12.07 0.66 0.77 -0.08   0.67    0.85           0
+MGC                                         S7 Turtle Soup Vortag, Ziel 3R   ohne  617 10.28 0.24 0.76 -0.21   0.66    0.86           0
+MGC                                      S1 Momentum erste+vorletzte 30min   ohne  629 10.48 0.44 0.76 -0.02   0.74    0.77           0
+MGC                                          S6 Sweep Nachtspanne, Ziel 2R   ohne  713 11.88 0.32 0.75 -0.19   0.81    0.70           0
+MGC                                                S1 Momentum erste 30min   ohne 1263 21.05 0.45 0.74 -0.02   0.61    0.87           0
+MGC                                         S7 Turtle Soup Vortag, Ziel 2R   ohne  617 10.28 0.31 0.73 -0.22   0.61    0.85           0
+MGC                                S6 Sweep Nachtspanne, Ziel Spannenmitte   ohne  713 11.88 0.19 0.72 -0.27   0.84    0.60           0
+MGC                               S7 Turtle Soup Vortag, Ziel Spannenmitte   ohne  617 10.28 0.15 0.62 -0.37   0.72    0.53           0
+MNQ  S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter)   ohne  721 12.02 0.51 1.20  0.08   1.27    1.15           5
+MNQ                      S5 Gap-Fill, Ziel Vortagesschluss, Stop 1x Luecke   ohne  757 12.62 0.54 1.17  0.07   1.09    1.25           4
+MNQ              S2 IB Limit, Ziel 50% IB ab Einstieg (mit Groessenfilter)   ohne  721 12.02 0.56 1.16  0.06   1.18    1.14           3
+MNQ                 S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne, ohne Mo/Do   ohne  671 11.18 0.57 1.15  0.06   1.06    1.22           3
+MNQ                               S4 Stretch, Stop Eroeffnung, bis Schluss   ohne 1234 20.57 0.33 1.15  0.10   1.09    1.19           5
+MNQ S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (ohne Groessenfilter)   ohne  822 13.70 0.49 1.14  0.06   1.23    1.07           4
+MNQ             S2 IB Limit, Ziel 50% IB ab Einstieg (ohne Groessenfilter)   ohne  822 13.70 0.56 1.14  0.05   1.17    1.11           3
+MNQ                  S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne, ohne Mo/Do   ohne  671 11.18 0.72 1.13  0.03   1.09    1.17           3
+MNQ                             S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne   ohne 1100 18.33 0.56 1.11  0.04   1.10    1.13           3
+MNQ                          S2 IB Markt beim Ausbruch, Stop 60%, Ziel 50%   ohne 1039 17.32 0.56 1.09  0.03   1.19    1.02           2
+MNQ                              S3 ORB15 9:30 5m-Schluss, Ziel 50% Spanne   ohne 1100 18.33 0.71 1.07  0.02   1.07    1.07           3
+MNQ                                   S4 Stretch, Stop Eroeffnung, Ziel 2R   ohne 1234 20.57 0.38 1.05  0.03   0.97    1.12           4
+MNQ                    S5 Gap-Fill, Ziel Vortagesschluss, Stop 0,5x Luecke   ohne  757 12.62 0.37 1.03  0.02   0.85    1.22           3
+MNQ                                   S4 Stretch, Stop Eroeffnung, Ziel 1R   ohne 1234 20.57 0.51 1.00  0.00   0.96    1.04           4
+MNQ                                         S7 Turtle Soup Vortag, Ziel 3R   ohne  728 12.13 0.26 0.94 -0.05   0.92    0.95           1
+MNQ                                      S1 Momentum erste+vorletzte 30min   ohne  661 11.02 0.48 0.93 -0.01   0.91    0.95           2
+MNQ                               S7 Turtle Soup Vortag, Ziel Spannenmitte   ohne  728 12.13 0.17 0.93 -0.06   0.96    0.90           2
+MNQ                                         S7 Turtle Soup Vortag, Ziel 2R   ohne  728 12.13 0.34 0.93 -0.05   0.94    0.92           2
+MNQ                                                S1 Momentum erste 30min   ohne 1230 20.50 0.49 0.90 -0.01   0.78    1.01           1
+MNQ                                S6 Sweep Nachtspanne, Ziel Spannenmitte   ohne  985 16.42 0.19 0.90 -0.09   0.77    1.00           2
+MNQ                                             S8 VWAP 2 Sigma, Ziel VWAP   ohne 3473 57.88 0.20 0.90 -0.09   0.88    0.91           0
+MNQ                                               S8 VWAP 2 Sigma, Ziel 2R   ohne 3457 57.62 0.32 0.85 -0.11   0.83    0.86           0
+MNQ                                          S6 Sweep Nachtspanne, Ziel 3R   ohne  985 16.42 0.23 0.83 -0.14   0.77    0.87           1
+MNQ                                          S6 Sweep Nachtspanne, Ziel 2R   ohne  985 16.42 0.30 0.78 -0.17   0.75    0.81           1
+
+== stabil (IS und OOS > 1,2, >= 4 von 5 Jahren plus, >= 50 Trades)
+  m                                                                  strat         filter   n  mon   wr   pf  avgR  pf_is  pf_oos  jahre_plus
+MCL                               S4 Stretch, Stop Eroeffnung, bis Schluss ruhig+Trend>=3  62 1.03 0.45 1.89  0.48   2.09    1.61           5
+MCL                                   S4 Stretch, Stop Eroeffnung, Ziel 2R ruhig+Trend>=3  62 1.03 0.50 1.73  0.36   2.05    1.38           5
+MNQ  S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (mit Groessenfilter)   Trend>=3 mit 132 2.20 0.55 1.61  0.20   1.40    1.83           5
+MNQ                    S5 Gap-Fill, Ziel Vortagesschluss, Stop 0,5x Luecke          ruhig 173 2.88 0.46 1.53  0.28   1.29    1.76           4
+MNQ S2 IB Limit, Ziel IB-Rand+50% (=75% ab Einstieg) (ohne Groessenfilter)   Trend>=3 mit 144 2.40 0.53 1.50  0.17   1.34    1.66           5
+MNQ                      S5 Gap-Fill, Ziel Vortagesschluss, Stop 1x Luecke          ruhig 173 2.88 0.62 1.49  0.17   1.64    1.37           5
+MNQ                             S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne   Trend>=3 mit 151 2.52 0.62 1.45  0.15   1.39    1.51           4
+ ES                               S4 Stretch, Stop Eroeffnung, bis Schluss   Trend>=3 mit 173 2.88 0.41 1.37  0.22   1.37    1.38           4
+ ES                                   S4 Stretch, Stop Eroeffnung, Ziel 2R          ruhig 267 4.45 0.44 1.30  0.17   1.40    1.23           4
+ ES                 S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne, ohne Mo/Do          ruhig 172 2.87 0.62 1.28  0.10   1.35    1.24           4
