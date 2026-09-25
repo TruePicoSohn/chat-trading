@@ -594,3 +594,9 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
   -> 47 Tr/Monat, Lucid 97 % / 3 %, Ø 11.460 $, 1. Ausz. Tag 58, 54/57 Monate mit Payout (MFFU 97 %/3 %, 12.481 $).
 - KONTROLLE Muenzwurf-Kandidaten: t-Wert nur 6,62 -> 6,90, Lucid 91 % / 9 % geplatzt, 41/57 Monate -> die echten Ergaenzungen sind deutlich besser als Zufall.
 - Empfehlung: 22er-Paket (17 + 5 strenge) statt 26er; die 4 neuen Gold-Bots im Pine (IFVG, Asien V2, ICT-Umkehr, London V2) nur beobachten.
+
+## Runde 79: Feiertags- und News-Filter (Video "Set Files") auf das 22er-Paket (r79)
+- Trades an Feiertagen (+/- 1 Tag, 24.12.-02.01.): 15 %, PF 1,42 (profitabel!) | an NFP-Freitagen (NY): 3 %, PF 1,01 | nach News-Spitze 08:30/14:00 (> 3x Vormittags-Spanne): 28 %, PF 1,31 | Rest PF 1,65.
+- Lucid: ohne Filter 97 %/3 %, Ø 11.460 $ | + Feiertag 94 %/6 %, 9.746 $ (schlechter) | + NFP 98 %/2 %, 11.865 $ (leicht besser) |
+  + News-Spitze 99 %/1 %, 9.350 $, 1. Ausz. Tag 78 | alle drei 100 %/0 %, 8.109 $, Tag 84.
+- Fazit: NFP-Filter ja (kleiner Gewinn); Feiertags-Filter nein; News-Spitzen-Filter = mehr Sicherheit, weniger Geld (optional, z. B. im Eval).
