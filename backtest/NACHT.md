@@ -634,3 +634,11 @@ Walk-Forward: 9 echte Auswahlen, 2024-26 Median-PF 0,63 (0 % > 1) vs. Muenzwurf 
 - Familien 2024-26 ueber 1: Stretch 1,31, BB-Squeeze 1,16, Open-Drive 1,13, ORB 1,09 (= Zeit-Bots des Grundpakets). Chart 0,64, IFVG 0,74, Kerzen 0,84.
 - Pakettest (r82b, gierig nur mit 2021-23): 17 Bots OOS t 4,99 / 35.481 $ -> +20 Auswahl OOS t 0,22 / 3.015 $; Lucid geplatzt 72 %.
   Schon die erste Aufnahme senkt 2024-26 (t 3,99). Muenzwurf-Kontrolle: +20 -> t -1,16. Schluss: nichts aufnehmen, 17er-Grundpaket bleibt.
+
+## Runde 83 – nur neue Daten: Auswahl 01/2024-06/2025, Test 07/2025-09/2026, rueckwaerts 2021-23
+~460.000 echte + ~470.000 Muenzwurf-Kombis. Ausgewaehlt: echt 2.171 | Muenzwurf 1.887.
+- TEST 07/25-09/26: echt Median-PF 0,96 (43 % > 1) | Muenzwurf 0,95 (43 % > 1). Rueckwaerts 2021-23: echt 0,98 | Muenzwurf 0,93.
+- In allen 3 Zeitraeumen >= 1,2: echt 68 (3,1 %) | Muenzwurf 41 (2,2 %). Stabilster: MNQ Kerze Pin Bar 60m + Trend >= 2, bis Schluss.
+- Pakettest (gierig nur 01/24-06/25): Basis 17 TEST t 2,98 / 15.987 $ -> +20 neue t -0,88 / -8.084 $, Lucid geplatzt 64 %.
+- Nur MNQ Pin Bar 60m dazu: TEST +6.045 $, aber t 2,98 -> 2,75, Lucid bestanden 88 % -> 56 % (mehr Schwankung). Nicht aufnehmen.
+Schluss: auch mit Auswahl nur auf neuen Daten nichts besser als das 17er-Grundpaket.

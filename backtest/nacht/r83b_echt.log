@@ -1,0 +1,27 @@
+echt Kandidaten (Auswahl 01/2024-06/2025): 2171
+   + ('MNQ', 'Kerze Pin Bar 60m | Konfluenz Kerze Engulfing 15m + ICT-Filter (NY nicht an LonExp/S&D) | ', np.float64(5.33), np.float64(2.45), 13733) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Belt Hold 60m | Midnight-Open-Seite | 2R max 90 min', np.float64(6.03), np.float64(2.15), 12722) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Belt Hold 5m | Trend >= 2 + Killzone NY 08:30-11:00 | 2R max 90 min', np.float64(6.63), np.float64(1.9), 11865) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Harami 60m | kein NFP-Freitag NY + RSI60 nicht ueberdehnt | 2R max 90 min', np.float64(7.23), np.float64(1.82), 11772) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'BB im Trend 15m | Trend >= 2 + Asien-Richtung | 2R', np.float64(7.75), np.float64(1.44), 9727) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'ORB Asien 18:00 60m | Vortag unter Schnitt | 2R max 90 min', np.float64(8.16), np.float64(0.97), 6613) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'ORB NYSE 09:30 15m | Vortag unter Schnitt | 2R max 90 min', np.float64(8.55), np.float64(0.04), 295) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'ORB London 03:00 30m | 60m-EMA20 + Vortagesschluss-Seite | 2R max 90 min', np.float64(8.96), np.float64(0.34), 2542) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Tweezer Bottom / Top 60m | ICT-Filter (NY nicht an LonExp/S&D) + Discount/Premium (g', np.float64(9.27), np.float64(0.13), 957) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Little Rizzy 15m | Konfluenz Kerze Three White Soldiers / Black Crows 5m + ICT-Filter (NY ', np.float64(9.6), np.float64(-0.17), -1323) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Belt Hold 15m | 60m-EMA20 + 240m-SMA50 | 2R max 90 min', np.float64(9.88), np.float64(-0.2), -1602) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Kerze Belt Hold 15m | ruhiger Vortag + kein NFP-Freitag NY | 2R max 90 min', np.float64(10.15), np.float64(-0.38), -3044) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Stochastik 15m | Konfluenz Kerze Doji nach Trend 5m + Trend >= 2 | 1R', np.float64(10.42), np.float64(-0.33), -2633) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'IFVG 5m | Konfluenz Kerze Tweezer Bottom / Top 5m + ICT-Filter (NY nicht an LonExp/S&D) | ', np.float64(10.65), np.float64(-0.46), -3745) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Kerze Marubozu (Fortsetzung) 15m | Trend >= 2 + Vortagesschluss-Seite | 2R', np.float64(10.84), np.float64(-0.47), -4006) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Stretch | Konfluenz Kerze Engulfing 5m + kein NFP-Freitag NY | 2R max 90 min', np.float64(11.04), np.float64(-0.47), -4067) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'ORB NYSE 09:30 15m | 60m-EMA20 + Vortag unter Schnitt | 3R', np.float64(11.27), np.float64(-0.68), -6116) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Donchian 30 (1m) | ruhiger Vortag + NY Nachmittag 13:30-15:30 | 2R max 90 min', np.float64(11.47), np.float64(-0.73), -6615) (Auswahl-t, Test-t, Test-$)
+   + ('MCL', 'ORB US 10:00 15m | Vortag NR4 | 2R max 90 min', np.float64(11.66), np.float64(-0.83), -7573) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Kerze Marubozu (Fortsetzung) 5m | Konfluenz Stochastik 15m + ICT-Filter (NY nicht an LonEx', np.float64(11.83), np.float64(-0.88), -8084) (Auswahl-t, Test-t, Test-$)
+Basis 17           Auswahl 01/24-06/25 t 4.19 (19,494 $) | TEST 07/25-09/26 t 2.98 (15,987 $) | rueckwaerts 2021-23 t 4.36 (24,513 $)
+Basis + 20 neue    Auswahl 01/24-06/25 t 11.83 (86,626 $) | TEST 07/25-09/26 t -0.88 (-8,084 $) | rueckwaerts 2021-23 t -0.61 (-5,982 $)
+17 Bots                Lucid TEST 07/25-09/26 | bestanden 88% geplatzt 0% | Ø je Konto (100 Tage funded) 2,710 $ | 1 Konto ab 07/25: 1 Evals, 11,703 $
+17 Bots                MFFU  TEST 07/25-09/26 | bestanden 84% geplatzt 0% | Ø je Konto (100 Tage funded) 1,561 $ | 1 Konto ab 07/25: 1 Evals, 11,207 $
+17 + 20 neue           Lucid TEST 07/25-09/26 | bestanden 36% geplatzt 64% | Ø je Konto (100 Tage funded) 85 $ | 1 Konto ab 07/25: 16 Evals, 1,209 $
+17 + 20 neue           MFFU  TEST 07/25-09/26 | bestanden 12% geplatzt 88% | Ø je Konto (100 Tage funded) 0 $ | 1 Konto ab 07/25: 16 Evals, 0 $
