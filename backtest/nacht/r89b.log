@@ -1,0 +1,19 @@
+                                                  konto                           risiko  vorher_bestanden  bestanden  geplatzt  vorher_auszahlung  auszahlung_je_eval
+                   Futures 50k  (DD 2.000 / Ziel 3.000)                  fest 5 % des DD              1.00       1.00      0.00           2,664.09            2,664.09
+                   Futures 50k  (DD 2.000 / Ziel 3.000)                 fest 10 % des DD              0.83       0.83      0.17           2,901.51            2,901.51
+                   Futures 50k  (DD 2.000 / Ziel 3.000) dynamisch 15 % / 8 % vom Abstand              0.99       0.99      0.00           3,464.90            3,464.90
+                   Futures 50k  (DD 2.000 / Ziel 3.000)      Zinseszins 0,25 % vom Konto              1.00       1.00      0.00           2,652.90            2,652.90
+                   Futures 50k  (DD 2.000 / Ziel 3.000)       Zinseszins 0,5 % vom Konto              0.77       0.77      0.23           3,167.30            3,167.30
+                   Futures 50k  (DD 2.000 / Ziel 3.000)         Zinseszins 1 % vom Konto              0.57       0.57      0.43           3,297.54            3,297.54
+                   Futures 150k (DD 4.500 / Ziel 9.000)                  fest 5 % des DD              0.90       0.90      0.00           2,797.48            2,797.48
+                   Futures 150k (DD 4.500 / Ziel 9.000)                 fest 10 % des DD              0.87       0.87      0.13           4,787.78            4,787.78
+                   Futures 150k (DD 4.500 / Ziel 9.000) dynamisch 15 % / 8 % vom Abstand              0.97       0.97      0.00           5,947.73            5,947.73
+                   Futures 150k (DD 4.500 / Ziel 9.000)      Zinseszins 0,25 % vom Konto              0.97       0.97      0.03           3,633.56            3,633.56
+                   Futures 150k (DD 4.500 / Ziel 9.000)       Zinseszins 0,5 % vom Konto              0.67       0.67      0.33           7,593.83            7,593.83
+                   Futures 150k (DD 4.500 / Ziel 9.000)         Zinseszins 1 % vom Konto              0.56       0.56      0.44           5,257.62            5,257.62
+Forex 2-Phasen 50k (statisch 5.000, Ziel 5.000 + 2.500)                  fest 5 % des DD              1.00       1.00      0.00           2,566.74            2,566.74
+Forex 2-Phasen 50k (statisch 5.000, Ziel 5.000 + 2.500)                 fest 10 % des DD              0.94       0.92      0.08           5,120.10            5,016.20
+Forex 2-Phasen 50k (statisch 5.000, Ziel 5.000 + 2.500) dynamisch 15 % / 8 % vom Abstand              0.77       0.64      0.35          11,167.32            9,544.57
+Forex 2-Phasen 50k (statisch 5.000, Ziel 5.000 + 2.500)      Zinseszins 0,25 % vom Konto              0.51       0.51      0.00           1,225.64            1,225.64
+Forex 2-Phasen 50k (statisch 5.000, Ziel 5.000 + 2.500)       Zinseszins 0,5 % vom Konto              1.00       1.00      0.00           1,993.48            1,993.48
+Forex 2-Phasen 50k (statisch 5.000, Ziel 5.000 + 2.500)         Zinseszins 1 % vom Konto              0.93       0.91      0.09           4,152.53            4,017.34

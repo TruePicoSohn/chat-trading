@@ -706,3 +706,14 @@ Original PF 1,51, Lucid 94 %/4 %, Ø 7.106 $ | 90 %->TP+1R, Stop TP-1R: 1,46, 86
 - Umkehr Median-PF 0,69 (Puffer 0,1) / 0,79 / 0,82 = Muenzwurf 0,70/0,81/0,84 = Gegenrichtung 0,73/0,82/0,86.
 - Keine Variante in allen 3 Zeitraeumen >= 1,2 (0 von 420). Beste: MNQ 15m NY, Puffer 1 ATR, Ziel uebernaechstes Level: PF 1,05/1,01/0,98.
 Schluss: SFP-Umkehr an Vortags-Profil-Levels hat keinen Vorteil (Trefferquote passt nicht zum Chance/Risiko).
+
+## Denkfehler-Pruefung (nach Runde 93)
+1. MESSLATTE: Das 17er-Grundpaket wurde auf 2021-2026 ausgewaehlt (r67d) -> seine 2024-26-Werte sind NICHT ungesehen.
+   Mit Auswahl-Regel nur auf 2021-23 haetten 9 von 17 Bots bestanden (7 streng, 2 locker). "Ehrliches 9er-Paket":
+   2024-26 t 3,38 / 16.723 $ (17er: t 4,99 / 35.481 $). Lucid ab 2024: 76 % bestanden, 0 % geplatzt, 1. Auszahlung Tag 136, Ø 1.463 $/Konto
+   (17er: 99 %, Tag 76, Ø 6.037 $). -> Vorteil ist echt, Prop-Erwartung aber vorsichtiger ansetzen (zwischen beiden).
+   Kandidaten-Urteile (r80-r93) bleiben gueltig: die Kandidaten fielen im Test selbst durch (Median-PF < 1).
+2. r92 TP-Verschieben guenstigster Fall (neuer Stop erst ab naechster Kerze): 95 %->+2R PF 1,56 statt 1,51, aber Lucid 84 %/14 % statt 94 %/4 %. Urteil bleibt.
+3. r89b Forex mit offenem Verlust bis Stop (Tagesgrenze/statischer Boden): fest 10 % DD 94 -> 92 % bestanden, Ø 5.120 -> 5.016 $;
+   dynamisch 15 % 77 -> 64 %. Urteil bleibt (Forex nur mit festem Risiko).
+4. BTC: CME seit 29.05.2026 rund um die Uhr, Daten ohne Wochenende -> betrifft nur letzte 4 Testmonate; kein BTC-Kandidat betroffen.

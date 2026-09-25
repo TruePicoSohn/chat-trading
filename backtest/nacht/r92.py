@@ -11,6 +11,7 @@ DATA = {}
 for m_ in T:
     d = markt.lade(m_).reset_index(drop=True); DATA[m_] = (d.t.to_numpy(np.int64), d.o.to_numpy(), d.h.to_numpy(), d.l.to_numpy(), d.c.to_numpy(), d.nymin.to_numpy())
 FEE = 1.24
+import os; OPT = os.environ.get("OPT") == "1"
 def rekonstruiere(m_, tr):
     tick, pv = markt.SPEC[m_]; t, o, h, l, c, nm = DATA[m_]; rows = []
     for r in tr.itertuples():
@@ -38,6 +39,7 @@ def sim_trade(m_, i0, dr, fill, sd, k, f, e, g, grenze_t):
                 if (dr == 1 and h[m] >= ziel + tick) or (dr == -1 and l[m] <= ziel - tick): return ziel, t[m]
             elif (dr == 1 and ex >= trig) or (dr == -1 and ex <= trig):
                 neu_stop = ziel - dr * g * sd; stop = max(stop, neu_stop) if dr == 1 else min(stop, neu_stop); ziel = ziel + dr * e * sd
+                if OPT: m += 1                                         # guenstig: neuer Stop erst ab naechster Kerze
                 continue                                              # gleiche Kerze erneut pruefen (konservativ: Stop zuerst)
         m += 1
     return c[-1], t[-1]
