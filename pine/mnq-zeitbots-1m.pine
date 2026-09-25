@@ -181,7 +181,7 @@ orb(int start, int len, int fenster) =>
         ds := d > 0 ? close - l + 2 * tick : h - close + 2 * tick
     [d, ds, h, l]
 
-// Volumenprofil der VORPERIODE (Woche "1W" / Monat "1M"): POC, VAH, VAL (70 %), wird auf 60-min-Daten berechnet
+// Volumenprofil der VORPERIODE (Woche "1W" / Monat "1M"): POC, VAH, VAL (70 %)
 vaVor(string tf, float stufeB) =>
     var map<float, float> vp = map.new<float, float>()
     var float poc = na
@@ -254,7 +254,7 @@ if nyMin == 570 and not na(vSchluss) and not na(atr14)
 gfOk = gfAn and gfD != 0 and nurEinMin and ruhig
 // Initial Balance 09:30-10:30: erster Schluss ausserhalb bis 15:00, IB 0,3-1,5 % vom Kurs, Limit 25 % zurueck, Stop 60 %, Ziel 75 % der IB.
 // Limit nur aktiv, solange der letzte Schluss ausserhalb der Value Area der Vorwoche liegt (in Richtung).
-[vaPoc, vaVah, vaVal] = request.security(syminfo.tickerid, "60", vaVor("1W", 5.0), lookahead = barmerge.lookahead_on)   // 60-min-Daten: laengere Historie
+[vaPoc, vaVah, vaVal] = vaVor("1W", 5.0)   // 1-min-Daten des Charts (eine volle Vorwoche ist auch bei Essential vorhanden)
 var float ibH = na
 var float ibL = na
 var int   ibN = 0

@@ -180,7 +180,7 @@ orb(int start, int len, int fenster) =>
         ds := d > 0 ? close - l + 2 * tick : h - close + 2 * tick
     [d, ds, h, l]
 
-// Volumenprofil der VORPERIODE (Woche "1W" / Monat "1M"): POC, VAH, VAL (70 %), wird auf 60-min-Daten berechnet
+// Volumenprofil der VORPERIODE (Woche "1W" / Monat "1M"): POC, VAH, VAL (70 %)
 vaVor(string tf, float stufeB) =>
     var map<float, float> vp = map.new<float, float>()
     var float poc = na
@@ -353,7 +353,7 @@ def orb_bot(var, start, ln, fen, tmin, filt, crv, name, be=False, zeit=-1):
 
 IB_BLOCK = '''// Initial Balance 09:30-10:30: erster Schluss ausserhalb bis 15:00, IB 0,3-1,5 % vom Kurs, Limit 25 % zurueck, Stop 60 %, Ziel 75 % der IB.
 // Limit nur aktiv, solange der letzte Schluss ausserhalb der Value Area der {va_name} liegt (in Richtung).
-[vaPoc, vaVah, vaVal] = request.security(syminfo.tickerid, "60", vaVor("{va_tf}", {va_bin}), lookahead = barmerge.lookahead_on)   // 60-min-Daten: laengere Historie
+{va_zeile}
 var float ibH = na
 var float ibL = na
 var int   ibN = 0
@@ -448,7 +448,7 @@ crOk = crAn and crD != 0 and crD * trend >= 3 and crS >= MINSTOP and ruhig'''),
 for b, k in zip(g, ["Asien20", "Asien18", "London", "Crabel", "COMEX"]): b["kurzname"] = k
 baue("gold-zeitbots-1m.pine", "GOLD", "Gold Zeit-Bots 1m", "MGC1!", "MGC", "MGCZ2026", "1.0", g,
      'ibAn = input.bool(true, "Initial Balance NY (Limit, Vormonats-Value-Area)", group = grpB)', "",
-     ib=dict(va_name="Vormonats", va_tf="1M", va_bin="1.0"),
+     ib=dict(va_name="Vormonats", va_zeile='[vaPoc, vaVah, vaVal] = request.security(syminfo.tickerid, "15", vaVor("1M", 1.0), lookahead = barmerge.lookahead_on)   // 15-min-Daten: 1 min reicht bei Essential nicht fuer einen Monat'),
      plots='plot(zeichne and pDir != 0 and flat ? pX : na, "IB-Limit wartet", color = color.new(color.blue, 0), style = plot.style_linebr, linewidth = 2)\nplot(zeichne ? vaVah : na, "Vormonat VAH", color = color.new(color.purple, 40), style = plot.style_linebr)\nplot(zeichne ? vaVal : na, "Vormonat VAL", color = color.new(color.purple, 40), style = plot.style_linebr)',
      zeile5=("IB-Limit / Vormonat VAL-VAH", '(pDir == 0 ? "kein Limit" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX)) + " / " + (na(vaVah) ? "–" : px(vaVal) + "-" + px(vaVah))'),
      bots_text='''//  Bots (Backtest je Bot, PF 5 Jahre | 2021-23 | 2024-26):
@@ -492,7 +492,7 @@ q[0]["kurzname"] = "London"
 q[1]["crv"] = "gfLuecke / gfS"
 baue("mnq-zeitbots-1m.pine", "MNQ", "MNQ Zeit-Bots 1m", "MNQ1!", "MNQ", "MNQZ2026", "3.5", q,
      'ibAn = input.bool(true, "Initial Balance NY (Limit, Vorwochen-Value-Area)", group = grpB)', "",
-     ib=dict(va_name="Vorwoche", va_tf="1W", va_bin="5.0"),
+     ib=dict(va_name="Vorwoche", va_zeile='[vaPoc, vaVah, vaVal] = vaVor("1W", 5.0)   // 1-min-Daten des Charts (eine volle Vorwoche ist auch bei Essential vorhanden)'),
      plots='plot(zeichne and pDir != 0 and flat ? pX : na, "IB-Limit wartet", color = color.new(color.blue, 0), style = plot.style_linebr, linewidth = 2)\nplot(zeichne ? vaVah : na, "Vorwoche VAH", color = color.new(color.purple, 40), style = plot.style_linebr)\nplot(zeichne ? vaVal : na, "Vorwoche VAL", color = color.new(color.purple, 40), style = plot.style_linebr)',
      zeile5=("IB-Limit / Vorwoche VAL-VAH", '(pDir == 0 ? "kein Limit" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX)) + " / " + (na(vaVah) ? "–" : px(vaVal) + "-" + px(vaVah))'),
      bots_text='''//  Bots (Backtest je Bot, PF 5 Jahre | 2021-23 | 2024-26):

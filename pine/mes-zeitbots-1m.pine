@@ -181,7 +181,7 @@ orb(int start, int len, int fenster) =>
         ds := d > 0 ? close - l + 2 * tick : h - close + 2 * tick
     [d, ds, h, l]
 
-// Volumenprofil der VORPERIODE (Woche "1W" / Monat "1M"): POC, VAH, VAL (70 %), wird auf 60-min-Daten berechnet
+// Volumenprofil der VORPERIODE (Woche "1W" / Monat "1M"): POC, VAH, VAL (70 %)
 vaVor(string tf, float stufeB) =>
     var map<float, float> vp = map.new<float, float>()
     var float poc = na

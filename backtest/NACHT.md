@@ -411,3 +411,14 @@ Lockerer (PF >= 1,8, beide >= 1,3): neue Oel-Bots Oel NYSE 5m ruhig 3R (55 Tr., 
   als eigene Skripte doppelt so grosse Positionen -> 37 % geplatzt. Echte neue Quellen gibt es in den 4 Maerkten nicht.
 - "Eigene Skripte je Bot" ist auf einem Tradovate-Konto nicht moeglich (Verrechnung je Symbol). Die theoretische Obergrenze zeigt aber:
   die blockierten Signale (~4 Tr/Mon) kosten ~3.000 $ je Konto. Mehr Skripte lohnen nur mit weiteren Maerkten (neue Daten noetig).
+
+## Runde 53 - Value-Area-Filter je nach Kerzengroesse des Profils (r53.py)
+TradingView-Abgleich (Gold Zeit-Bots, 14.-25.09.2026): alle 4 Gold-IB-Trades bis 23.09. stimmen auf die Minute (Ein-/Ausstieg) mit dem Backtest ueberein;
+2 Trades zusaetzlich, weil die Vormonats-Value-Area im Skript aus 60-min-Kerzen kam (VAL 4422 / VAH 4743 statt 4363 / 4681 aus 1-min).
+| Profil aus | Gold-IB Vormonat PF (21-23 / 24-26) | MNQ-IB Vorwoche PF (21-23 / 24-26) |
+|---|---|---|
+| 1 min | 1,48 (1,55 / 1,43) | 1,53 (1,34 / 1,71) |
+| 5 min | 1,47 (1,54 / 1,42) | 1,44 (1,37 / 1,50) |
+| 15 min | 1,45 (1,55 / 1,38) | 1,46 (1,21 / 1,71) |
+| 60 min | 1,38 (1,54 / 1,29) | 1,39 (1,21 / 1,56) |
+Pine jetzt: Gold Vormonat aus 15-min-Daten, MNQ Vorwoche aus 1-min-Chartdaten. Der Filter reagiert empfindlich auf Details -> mit Vorsicht behandeln.
