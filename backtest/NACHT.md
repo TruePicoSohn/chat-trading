@@ -511,3 +511,17 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - PF Paket: bester 1,61 (ohne Ziel, BE ab 1,5R, +1R ab 2,5R), bisher 1,59; kurze Indikatoren schlechter (5m-EMA20 1,35-1,38, VWAP 1,39-1,52, 5m-Supertrend 1,40-1,49).
 - Prop Lucid 5 Jahre: bisher 100 %/0 %, 7.699 $, ab 2025 25.367 $ | ohne Ziel + Treppe 1,5/2,5 95 %/4 %, 7.266 $ | 60m-EMA20-Ausstieg 84 %/16 % | Ziel + 60m-EMA20 96 %/0 %, 7.800 $ (ab 2025 nur 19.287 $).
   -> Kein Ausstieg besser als bisher. Break-even/Treppe nimmt Trades raus, die spaeter noch ins Ziel laufen.
+
+## Runde 67-68: Ausstiege gegen Blockieren + automatische Kombination, ICT-Tagesablauf (r67*, r68)
+- r68 ICT (Asien/London/NY): "Asien-Expansion + London-Konsolidierung -> NY-Fortsetzung" funktioniert (Median-PF MGC 1,68, MNQ 1,51, ES 1,20);
+  "London-Manipulation -> NY-Umkehr" meist nicht (Median-PF 0,85-1,00). Haeufigkeit London-Manipulation 46-59 % der Tage.
+- r67: 3.700 Strategien x 5 Ausstiegs-Varianten (original, Fensterende Asien->03:00 / London->08:00, max 90 / 180 min, NY bis 12:00) + ICT-Filter
+  (keine NY-Einstiege an Tagen London-Expansion / Search & Destroy). Gierige Auswahl (t-Statistik des Tagesergebnisses), 1 Trade je Symbol.
+  Auswahl nur auf 2021-24 von null: 2025/26 nur halb so gut wie das bisherige Paket (Ueberanpassung).
+- r67d (Wunsch: ganzer Zeitraum auf einmal, Absicherung: jeder Kandidat PF gesamt >= 1,3 und JEDES Jahr 2022-2025 PF >= 1,0), Start vom 17er-Paket:
+  9 neue Bots -> 26 Bots, ~44 Trades/Monat. Lucid (dyn. 15/8 %) 100 %/0 %, Ø 15.512 $ (bisher 7.699 $), 1. Auszahlung Tag 50 (bisher 92);
+  1 Konto 2021-2026: 82 Payouts, 96.996 $, 53 von 57 Monaten mit Payout, Ø 1.663 $/Monat (bisher 46/57, 890 $). MFFU 100 %/0 %, Ø 14.644 $.
+  Neue Bots: MNQ Open-Drive 11:00 (BE 1R, bis Schluss, ICT-Filter), MGC IFVG 15m 2R (ICT-Filter), MES Stretch 2R max 180 min, MGC Asien 18:00 60m + 60m-EMA20,
+  MES US 10:00 3R (ICT-Filter), MGC ICT-Umkehr 1R max 90 min, MNQ US 10:00 T>=2 NR4 max 90 min, MGC London 03:00 15m + 60m-EMA20, MNQ Asien 20:00 30m BE+Trail.
+  Fensterende-Ausstieg fuer die alten Bots ist schlechter (Asien/London-Trades brauchen die Zeit).
+  ACHTUNG: Auswahl auf allen Daten -> Ergebnis ist geschoent; im Split-Test (r67c) war der Zugewinn 2025/26 kleiner.
