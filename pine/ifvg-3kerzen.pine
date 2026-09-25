@@ -9,6 +9,7 @@
 //         4) Diese Inversionskerze ist mindestens 1,5 x ATR(14) gross (Spanne oder Koerper, einstellbar).
 //         Einstieg zum Kerzenschluss, Stop unter dem Tief des Musters, Ziel 1:1 (einstellbar).
 //  Short: spiegelbildlich (bullische FVG, Schluss darunter, CISD unter Eroeffnung/Tief der ersten bullischen Kerze).
+//  Zeitfenster (deutsche Zeit, je An/Aus): 07-08, 10-11, 16-17 Uhr - Einstieg nur, wenn die Signalkerze darin beginnt.
 //  Immer nur 1 Trade; Tagesschluss 16:10 NY.
 //
 //  ACHTUNG Backtest (Sep 2021 - Sep 2026, 1 Tick Schlupf, 1,24 $ Gebuehr): auf Gold, MNQ, MES und Oel, 1m/5m/15m,
@@ -46,6 +47,13 @@ longAn   = input.bool(true, "Long", group = grpS)
 shortAn  = input.bool(true, "Short", group = grpS)
 nurNY    = input.bool(false, "Nur 08:00-12:00 New York", group = grpS)
 
+grpZ = "Zeitfenster (deutsche Zeit)"
+zeitFilter = input.string("An", "Zeitfilter", options = ["An", "Aus"], group = grpZ,
+     tooltip = "An = nur in den eingeschalteten Fenstern einsteigen. Aus = den ganzen Tag.")
+fen1 = input.string("An", "07:00 - 08:00", options = ["An", "Aus"], group = grpZ)
+fen2 = input.string("An", "10:00 - 11:00", options = ["An", "Aus"], group = grpZ)
+fen3 = input.string("An", "16:00 - 17:00", options = ["An", "Aus"], group = grpZ)
+
 grpT = "Tagesschluss"
 flatHHMM = input.int(1610, "Spaetestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
 grpA = "Anzeige"
@@ -66,7 +74,10 @@ cutMin   = hhmm(flatHHMM)
 letzteVorCut = schlussM <= cutMin and schlussM + tfMin > cutMin
 nachCut      = schlussM > cutMin and schlussM < 18 * 60
 gesperrt     = letzteVorCut or nachCut
-zeitOk       = not nurNY or (nyMin >= 480 and nyMin < 720)
+deMin        = hour(time, "Europe/Berlin") * 60 + minute(time, "Europe/Berlin")
+imFenster    = (fen1 == "An" and deMin >= 420 and deMin < 480) or (fen2 == "An" and deMin >= 600 and deMin < 660) or
+     (fen3 == "An" and deMin >= 960 and deMin < 1020)
+zeitOk       = (not nurNY or (nyMin >= 480 and nyMin < 720)) and (zeitFilter == "Aus" or imFenster)
 
 // ============================================================ FVGs verwalten
 type Fvg
@@ -184,4 +195,4 @@ plSL  = plot(zeichne ? aktSL : na, "SL", color = color.new(color.red, 0), style 
 plTP  = plot(zeichne ? aktTP : na, "TP", color = color.new(color.green, 0), style = plot.style_linebr, linewidth = 2)
 fill(plEin, plSL, color = color.new(color.red, 85), title = "Risiko")
 fill(plEin, plTP, color = color.new(color.green, 85), title = "Ziel")
-bgcolor(gesperrt ? color.new(color.gray, 90) : na, title = "Tagesschluss")
+bgcolor(gesperrt ? color.new(color.gray, 90) : zeitFilter == "An" and imFenster ? color.new(color.blue, 94) : na, title = "Tagesschluss / Zeitfenster")
