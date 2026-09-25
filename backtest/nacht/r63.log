@@ -12,3 +12,96 @@ MGC NEU Open-Drive 10:00 1619
 MGC NEU Open-Drive 10:30 1763
 MGC NEU Open-Drive 11:00 1907
 MGC IFVG 15m 2049
+MNQ ORB Asien 18:00 60m 2191
+MNQ ORB Asien 20:00 30m 2334
+MNQ ORB London 03:00 15m 2490
+MNQ ORB London 03:00 30m 2646
+MNQ ORB COMEX 08:20 15m 2788
+MNQ ORB NYSE 09:30 5m 2941
+MNQ ORB NYSE 09:30 15m 3093
+MNQ ORB US 10:00 15m 3246
+MNQ Crabel Vortagesspanne 3390
+MNQ Stretch 3544
+MNQ NEU Open-Drive 10:00 3641
+MNQ NEU Open-Drive 10:30 3773
+MNQ NEU Open-Drive 11:00 3905
+MNQ IFVG 15m 4047
+ES ORB Asien 18:00 60m 4177
+ES ORB Asien 20:00 30m 4320
+ES ORB London 03:00 15m 4463
+ES ORB London 03:00 30m 4618
+ES ORB COMEX 08:20 15m 4773
+ES ORB NYSE 09:30 5m 4927
+ES ORB NYSE 09:30 15m 5081
+ES ORB US 10:00 15m 5234
+ES Crabel Vortagesspanne 5378
+ES Stretch 5532
+ES NEU Open-Drive 10:00 5616
+ES NEU Open-Drive 10:30 5736
+ES NEU Open-Drive 11:00 5856
+ES IFVG 15m 5998
+MCL ORB Asien 18:00 60m 6088
+MCL ORB Asien 20:00 30m 6218
+MCL ORB London 03:00 15m 6373
+MCL ORB London 03:00 30m 6528
+MCL ORB COMEX 08:20 15m 6683
+MCL ORB NYSE 09:30 5m 6837
+MCL ORB NYSE 09:30 15m 6991
+MCL ORB US 10:00 15m 7144
+MCL Crabel Vortagesspanne 7288
+MCL Stretch 7442
+MCL NEU Open-Drive 10:00 7550
+MCL NEU Open-Drive 10:30 7682
+MCL NEU Open-Drive 11:00 7814
+MCL IFVG 15m 7968
+
+7968 Kombis
+== Median je Ausstieg (Kombis mit >= 60 Trades)
+                                        pf  pf_21_24  pf_25_26   wr  usd150
+ausstieg                                                                   
+Ziel 1 Tages-ATR                      1.07      1.09      1.00 0.34 1099.54
+bis Schluss                           1.06      1.08      1.01 0.34  977.92
+Stop max. 0,3 Tages-ATR, bis Schluss  1.06      1.08      0.99 0.33  906.12
+Ziel 0,75 Tages-ATR                   1.06      1.09      0.99 0.34  795.83
+Ziel Restplatz (mind. 1R)             1.04      1.07      1.00 0.39  687.88
+Ziel Restplatz, nur wenn >= 2R Platz  1.04      1.04      0.99 0.23  748.51
+Ziel 0,5 Tages-ATR                    1.03      1.05      0.98 0.36  369.97
+Ziel Struktur (sonst bis Schluss)     1.01      1.03      0.98 0.37   32.68
+3R (bisher)                           1.01      1.04      0.97 0.36  102.16
+Regime: Trend 5 bis Schluss, sonst 2R 1.01      1.05      0.97 0.38   33.38
+Stop max. 0,3 Tages-ATR, Ziel 3x Stop 1.00      1.04      0.96 0.35   67.29
+2R                                    0.99      1.01      0.98 0.40  -47.04
+Ziel Struktur + BE ab 1R              0.97      0.98      0.91 0.29 -451.00
+
+== Anteil robust (beide Zeitraeume PF >= 1,2)
+ausstieg
+Ziel 0,5 Tages-ATR                      0.10
+Ziel 0,75 Tages-ATR                     0.09
+Ziel Restplatz (mind. 1R)               0.09
+Stop max. 0,3 Tages-ATR, bis Schluss    0.09
+Regime: Trend 5 bis Schluss, sonst 2R   0.09
+bis Schluss                             0.08
+Ziel 1 Tages-ATR                        0.08
+Ziel Restplatz, nur wenn >= 2R Platz    0.08
+Ziel Struktur (sonst bis Schluss)       0.08
+3R (bisher)                             0.07
+Stop max. 0,3 Tages-ATR, Ziel 3x Stop   0.07
+2R                                      0.07
+Ziel Struktur + BE ab 1R                0.06
+
+== Paket-Bots (14 Ausbruch-Bots des bisherigen Pakets): je Ausstieg Median-PF und Summe $ bei 150 $ Risiko
+                                       pf_median  pf_21_24  pf_25_26  usd150_summe  trades
+ausstieg                                                                                  
+Ziel 1 Tages-ATR                            1.86      1.83      1.81      62816.91    1067
+bis Schluss                                 1.74      1.79      1.79      60939.37    1067
+Ziel 0,75 Tages-ATR                         1.75      1.80      1.66      59115.92    1067
+Stop max. 0,3 Tages-ATR, bis Schluss        1.76      1.80      1.77      58080.24    1067
+3R (bisher)                                 1.68      1.68      1.70      53679.12    1067
+Ziel Struktur (sonst bis Schluss)           1.65      1.72      1.51      52649.12    1067
+Ziel 0,5 Tages-ATR                          1.61      1.60      1.48      51637.76    1067
+Stop max. 0,3 Tages-ATR, Ziel 3x Stop       1.69      1.73      1.63      50142.65    1067
+Ziel Restplatz (mind. 1R)                   1.55      1.58      1.46      49249.00    1067
+Regime: Trend 5 bis Schluss, sonst 2R       1.67      1.59      1.72      48993.62    1067
+2R                                          1.49      1.48      1.45      41754.12    1067
+Ziel Struktur + BE ab 1R                    1.67      1.70      1.57      38414.12    1067
+Ziel Restplatz, nur wenn >= 2R Platz        1.80      2.34      1.48      19581.01     291

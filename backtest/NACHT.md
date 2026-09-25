@@ -487,3 +487,12 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - Pakete (Lucid, 5 Jahre / ab 2025): A bisher 17 Bots 100 %/0 %, 7.699 $, ab 2025 25.367 $.
   C = A + 14 neue Zeiten (31 Bots, ~39 Tr/Mon): bei 15/8 % 28 % geplatzt; bei dyn. 6 %/4 % (50-200 $/50-150 $) 100 %/0 %, 9.333 $ (MFFU 100 %/0 %, 8.984 $), ab 2025 31.396 $.
   D = gleiche Zeiten ersetzt + neue: 6/4 % 100 %/0 %, 10.484 $ (MFFU 94 %/0 %). Schlank (A + 6 staerkste) nicht besser als A.
+
+## Runde 63: individuelle SL/TP je Trade aus der Marktlage (r63, r63b-d)
+- 13 Ausstiege je Kombi (7.968 Kombis): Ziel 0,5/0,75/1 Tages-ATR, Restplatz (erwartetes Tageshoch/-tief), Struktur (Vortag H/L/Schluss, Vorwoche H/L, sonst bis Schluss),
+  Regime (Trend 5 -> bis Schluss, sonst 2R), Stop max. 0,3 Tages-ATR, Break-even.
+- Median-PF: Ziel 1 Tages-ATR 1,07 | bis Schluss 1,06 | Stop 0,3 ATR + bis Schluss 1,06 | 0,75 ATR 1,06 | Restplatz 1,04 | Struktur 1,01 | 3R 1,01 | 2R 0,99 | Struktur+BE 0,97.
+- 14 Ausbruch-Bots des Pakets einzeln (150 $ fest): 3R 53.679 $ (PF 1,68) -> Ziel 1 Tages-ATR 62.817 $ (PF 1,86), bis Schluss 60.939 $.
+- ABER im Prop-Konto (17 Bots, dyn. 15/8 %): bisher 100 %/0 %, 7.699 $ | Ziel 1 Tages-ATR 83 %/17 % geplatzt, 7.492 $ | bis Schluss 84 %/16 %, 6.850 $ |
+  je Bot bester (Auswahl 2021-24) 83 %/14 %. Mit weniger Risiko (10/6 %) 93 %/2 %, 7.074 $ - bisher bei 10/6 % 100 %/0 %, 7.039 $.
+  -> Weitere Ziele = seltener Gewinn, laengere Verlustserien -> fuer Prop-Konten bleiben feste Ziele (2R/3R) besser. Kein Wechsel.

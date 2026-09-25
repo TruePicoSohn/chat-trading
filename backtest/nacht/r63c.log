@@ -1,0 +1,17 @@
+je Bot bester Ausstieg (2021-24): {'Gold Asien 18:00 60m': 'Ziel 1 Tages-ATR', 'Gold London 03:00 (Paket)': 'Ziel 1 Tages-ATR', 'Gold Crabel (Paket)': '2R', 'Gold COMEX (Paket)': 'bis Schluss', 'MES NYSE 5m': '3R (bisher)', 'MES NYSE 15m': 'Ziel 1 Tages-ATR', 'MNQ London 30m': 'Ziel 1 Tages-ATR', 'Oel Asien 18:00 60m': 'bis Schluss', 'Oel NYSE 5m ruhig': 'bis Schluss', 'Oel NYSE 15m ruhig': '2R', 'Oel Stretch': 'bis Schluss', 'us1000_15 3R T>=3 unter_schnittMNQ': 'Ziel 1 Tages-ATR', 'us1000_15 3R T>=2 ruhigMCL': 'bis Schluss'}
+bisher (Pool-Trades)
+bisher (neu gerechnet)
+Ausbruch-Bots bis Schluss
+Ausbruch-Bots Ziel 1 Tages-ATR
+je Bot bester Ausstieg (Auswahl 2021-24)
+                                variante firma  tr_mon   pf  pf_25_26  bestanden  geplatzt  erste_ausz_tag  ausgezahlt_5j  ab25_payouts  ab25_usd
+                    bisher (Pool-Trades) Lucid   24.22 1.59      1.67       1.00      0.00           92.00          7,699            23    25,367
+                    bisher (Pool-Trades)  MFFU   24.22 1.59      1.67       0.96      0.00             166          7,569            33    23,500
+                  bisher (neu gerechnet) Lucid   24.13 1.59      1.67       1.00      0.00           92.00          7,696            23    25,317
+                  bisher (neu gerechnet)  MFFU   24.13 1.59      1.67       0.96      0.00             166          7,564            33    23,314
+               Ausbruch-Bots bis Schluss Lucid   23.47 1.60      1.69       0.84      0.16           87.00          6,850            20    22,832
+               Ausbruch-Bots bis Schluss  MFFU   23.47 1.60      1.69       0.74      0.17             184          5,597            28    21,943
+          Ausbruch-Bots Ziel 1 Tages-ATR Lucid   23.68 1.63      1.69       0.83      0.17           85.00          7,492            21    23,567
+          Ausbruch-Bots Ziel 1 Tages-ATR  MFFU   23.68 1.63      1.69       0.75      0.17             146          6,199            26    21,889
+je Bot bester Ausstieg (Auswahl 2021-24) Lucid   23.58 1.63      1.67       0.83      0.14           85.50          7,451            20    22,981
+je Bot bester Ausstieg (Auswahl 2021-24)  MFFU   23.58 1.63      1.67       0.76      0.14             149          6,549            26    21,117
