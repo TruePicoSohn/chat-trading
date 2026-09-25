@@ -38,7 +38,7 @@ def run(m):
             for fn, fv in F.items():
                 msk = pd.Series(tr.tag).map(fv).fillna(False).to_numpy().astype(bool)
                 x = tr[msk]
-                out.append(x.assign(m=m, ses=ses, crv=crv, tmin=tmin, filt=fn)[["t_ein", "t_aus", "R", "stop", "m", "ses", "crv", "tmin", "filt"]])
+                out.append(x.assign(m=m, ses=ses, crv=crv, tmin=tmin, filt=fn)[["t_ein", "t_aus", "R", "stop", "dir", "m", "ses", "crv", "tmin", "filt"]])
     return pd.concat(out)
 if __name__ == "__main__":
     A = pd.concat([run(m) for m in ("MGC", "MCL", "MNQ", "ES")]); A.to_pickle("nacht/r29.pkl")

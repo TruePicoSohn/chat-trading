@@ -16,7 +16,7 @@ def orb_tr(m, s0, n, ex, regel):
     mk = regel(F); j, dr, st = j[mk].astype(np.int64), dr[mk], st[mk]
     arr = (d.t.to_numpy(np.int64), d.o.to_numpy(), d.h.to_numpy(), d.l.to_numpy(), d.c.to_numpy(), d.nymin.to_numpy(np.int64))
     r = sim(*arr, j, dr, st, *map(float, ex[:4]), ex[4], ex[5], tick, pv, 1.24); k = ~np.isnan(r[:, 0])
-    return pd.DataFrame({"t_ein": r[k, 1], "t_aus": r[k, 2], "R": r[k, 0], "stop": st[k]})
+    return pd.DataFrame({"t_ein": r[k, 1], "t_aus": r[k, 2], "R": r[k, 0], "stop": st[k], "dir": dr[k]})
 TRAIL = (5, 1, 2, 1, 0, 0); R3 = (3, 0, 0, 0, 0, 0); R3BE = (3, 1, 0, 0, 0, 0)
 K = {"MNQ NYSE5 T>=3 trail": ("MNQ", 570, 5, TRAIL, lambda F: F["trend"] >= 3),
      "MNQ NYSE5 T>=2+Gap trail": ("MNQ", 570, 5, TRAIL, lambda F: (F["trend"] >= 2) & (F["gap"] > 0)),

@@ -1,0 +1,88 @@
+  wr_24_26=(R[mk & neu] > 0).mean()))
+  ret = ret.dtype.type(ret / rcount)
+Gold ruhig (Paket) 240 Basis PF 2024-26 2.15 2021-23 2.16
+Gold alle Tage T>=2 2018 Basis PF 2024-26 1.1 2021-23 0.93
+MES T>=3 (Paket) 150 Basis PF 2024-26 1.71 2021-23 1.54
+MES alle 1284 Basis PF 2024-26 0.97 2021-23 0.79
+MNQ-IB T>=3 (Paket) 132 Basis PF 2024-26 1.83 2021-23 1.4
+MNQ-IB alle 721 Basis PF 2024-26 1.15 2021-23 1.27
+
+== Gold ruhig (Paket): beste Filter nach 2024-2026 (mind. 30 % der Trades bleiben)
+                                         filter   n  anteil  pf_24_26  basis_24_26  pf_21_23  basis_21_23  wr_24_26  plus_neu  plus_alt
+                                    1h ADX < 20 102    0.42      3.76         2.15      1.75         2.16      0.67      1.61     -0.41
+                    Woche Bollinger in Richtung 130    0.54      3.41         2.15      2.33         2.16      0.66      1.26      0.17
+Profil Monat: ausserhalb Value Area in Richtung 117    0.49      3.25         2.15      2.13         2.16      0.65      1.10     -0.03
+                       Tag EMA20>50 in Richtung 138    0.57      3.11         2.15      2.22         2.16      0.64      0.96      0.06
+                      Tag Bollinger in Richtung 160    0.67      3.03         2.15      1.94         2.16      0.64      0.88     -0.22
+               Woche RSI in Richtung (>50 Long) 137    0.57      2.95         2.15      1.86         2.16      0.64      0.80     -0.30
+                 Woche letzte Kerze in Richtung 166    0.69      2.86         2.15      1.79         2.16      0.63      0.71     -0.37
+                   Tag ueber EMA200 in Richtung 142    0.59      2.79         2.15      1.59         2.16      0.63      0.64     -0.56
+                 Tag RSI in Richtung (>50 Long) 154    0.64      2.75         2.15      1.89         2.16      0.61      0.60     -0.26
+                                   Tag ADX > 25 131    0.55      2.66         2.15      1.67         2.16      0.63      0.51     -0.49
+
+== Gold alle Tage T>=2: beste Filter nach 2024-2026 (mind. 30 % der Trades bleiben)
+                                         filter    n  anteil  pf_24_26  basis_24_26  pf_21_23  basis_21_23  wr_24_26  plus_neu  plus_alt
+                       Tag EMA20>50 in Richtung 1242    0.62      1.24         1.10      0.87         0.93      0.41      0.14     -0.07
+  Profil Tag: ausserhalb Value Area in Richtung 1507    0.75      1.24         1.10      1.04         0.93      0.43      0.14      0.11
+                  Platz bis naechste Marke < 1R 1111    0.55      1.22         1.10      0.93         0.93      0.43      0.12     -0.01
+                    Woche Bollinger in Richtung 1178    0.58      1.22         1.10      0.95         0.93      0.41      0.12      0.02
+                                 Woche ADX > 25 1278    0.63      1.19         1.10      0.87         0.93      0.40      0.09     -0.07
+             4h RSI nicht ueberkauft (<70 Long) 1615    0.80      1.19         1.10      0.95         0.93      0.40      0.09      0.02
+Profil Monat: ausserhalb Value Area in Richtung 1096    0.54      1.17         1.10      0.79         0.93      0.40      0.07     -0.14
+                       15m EMA20>50 in Richtung 1696    0.84      1.16         1.10      0.99         0.93      0.41      0.06      0.05
+               Woche RSI in Richtung (>50 Long) 1253    0.62      1.15         1.10      0.87         0.93      0.40      0.05     -0.06
+                                   15m ADX > 25 1011    0.50      1.15         1.10      0.86         0.93      0.40      0.05     -0.07
+
+== MES T>=3 (Paket): beste Filter nach 2024-2026 (mind. 30 % der Trades bleiben)
+                            filter  n  anteil  pf_24_26  basis_24_26  pf_21_23  basis_21_23  wr_24_26  plus_neu  plus_alt
+    Platz bis naechste Marke >= 2R 71    0.47      2.44         1.71      1.57         1.54      0.35      0.73      0.03
+  Woche RSI in Richtung (>50 Long) 86    0.57      2.36         1.71      0.80         1.54      0.37      0.65     -0.74
+                    Woche ADX > 25 65    0.43      2.35         1.71      1.77         1.54      0.44      0.64      0.23
+                       1h ADX > 25 79    0.53      2.29         1.71      2.24         1.54      0.34      0.58      0.70
+       Woche Bollinger in Richtung 77    0.51      2.22         1.71      0.89         1.54      0.36      0.51     -0.65
+     Platz bis naechste Marke < 1R 55    0.37      2.17         1.71      1.37         1.54      0.34      0.46     -0.17
+                      Tag ADX > 25 75    0.50      2.12         1.71      1.87         1.54      0.34      0.41      0.33
+      Tag ueber EMA200 in Richtung 86    0.57      2.06         1.71      0.96         1.54      0.35      0.35     -0.59
+Profil Jahr: ueber POC in Richtung 86    0.57      2.02         1.71      1.09         1.54      0.36      0.31     -0.45
+          Tag EMA20>50 in Richtung 86    0.57      1.98         1.71      0.78         1.54      0.34      0.27     -0.76
+
+== MES alle: beste Filter nach 2024-2026 (mind. 30 % der Trades bleiben)
+                           filter   n  anteil  pf_24_26  basis_24_26  pf_21_23  basis_21_23  wr_24_26  plus_neu  plus_alt
+      Profil Monat: im Value Area 430    0.33      1.17         0.97      0.86         0.79      0.24      0.20      0.06
+                      1h ADX < 20 417    0.32      1.12         0.97      0.72         0.79      0.24      0.16     -0.08
+    Platz bis naechste Marke < 1R 777    0.61      1.11         0.97      0.77         0.79      0.23      0.14     -0.02
+                     15m ADX > 25 620    0.48      1.07         0.97      0.92         0.79      0.23      0.10      0.13
+      4h letzte Kerze in Richtung 629    0.49      1.05         0.97      0.82         0.79      0.22      0.09      0.03
+                      4h ADX > 25 663    0.52      1.05         0.97      0.77         0.79      0.23      0.09     -0.02
+Profil Tag: ueber POC in Richtung 770    0.60      1.03         0.97      0.79         0.79      0.23      0.07      0.00
+     Tag letzte Kerze in Richtung 688    0.54      1.02         0.97      0.83         0.79      0.22      0.06      0.04
+                   Woche ADX < 20 562    0.44      1.01         0.97      0.64         0.79      0.23      0.05     -0.15
+   15m RSI in Richtung (>50 Long) 650    0.51      1.00         0.97      0.89         0.79      0.22      0.03      0.10
+
+== MNQ-IB T>=3 (Paket): beste Filter nach 2024-2026 (mind. 30 % der Trades bleiben)
+                                         filter   n  anteil  pf_24_26  basis_24_26  pf_21_23  basis_21_23  wr_24_26  plus_neu  plus_alt
+                 Platz bis naechste Marke >= 1R  72    0.55      2.49         1.83      0.99         1.40      0.63      0.66     -0.41
+                 Platz bis naechste Marke >= 2R  53    0.40      2.49         1.83      1.21         1.40      0.58      0.65     -0.19
+                                 Woche ADX > 25  56    0.42      2.24         1.83      1.72         1.40      0.57      0.41      0.32
+               Woche RSI in Richtung (>50 Long)  77    0.58      2.19         1.83      2.85         1.40      0.63      0.36      1.45
+Profil Monat: ausserhalb Value Area in Richtung  72    0.55      2.10         1.83      1.95         1.40      0.60      0.27      0.56
+                                   15m ADX > 25 109    0.83      2.07         1.83      1.38         1.40      0.57      0.24     -0.02
+                       Tag EMA20>50 in Richtung  74    0.56      2.06         1.83      3.98         1.40      0.61      0.23      2.58
+                                 Woche ADX < 20  43    0.33      2.06         1.83      0.41         1.40      0.59      0.22     -0.99
+Profil Woche: ausserhalb Value Area in Richtung 108    0.82      2.05         1.83      1.39         1.40      0.58      0.22     -0.01
+            15m RSI nicht ueberkauft (<70 Long)  94    0.71      2.04         1.83      1.65         1.40      0.62      0.21      0.25
+
+== MNQ-IB alle: beste Filter nach 2024-2026 (mind. 30 % der Trades bleiben)
+                                         filter   n  anteil  pf_24_26  basis_24_26  pf_21_23  basis_21_23  wr_24_26  plus_neu  plus_alt
+Profil Woche: ausserhalb Value Area in Richtung 290    0.40      1.71         1.15      1.34         1.27      0.56      0.56      0.07
+                 Platz bis naechste Marke >= 1R 220    0.31      1.60         1.15      0.99         1.27      0.57      0.45     -0.28
+                        1h EMA20>50 in Richtung 408    0.57      1.53         1.15      1.36         1.27      0.55      0.38      0.10
+Profil Monat: ausserhalb Value Area in Richtung 254    0.35      1.48         1.15      1.36         1.27      0.56      0.33      0.09
+  Profil Tag: ausserhalb Value Area in Richtung 333    0.46      1.47         1.15      1.15         1.27      0.55      0.32     -0.11
+                  4h RSI in Richtung (>50 Long) 417    0.58      1.45         1.15      1.36         1.27      0.54      0.30      0.09
+                       15m EMA20>50 in Richtung 498    0.69      1.42         1.15      1.23         1.27      0.53      0.28     -0.04
+                  1h RSI in Richtung (>50 Long) 531    0.74      1.42         1.15      1.13         1.27      0.53      0.27     -0.14
+                    1h ueber EMA200 in Richtung 427    0.59      1.42         1.15      1.45         1.27      0.53      0.27      0.19
+                       1h Bollinger in Richtung 537    0.74      1.41         1.15      1.28         1.27      0.52      0.26      0.01
+
+Anteil Filter, die 2024-26 helfen UND 2021-23 helfen: 0.24 | nur 2024-26: 0.32

@@ -1,0 +1,80 @@
+Gold ruhig (Paket)
+MES T>=3
+MNQ-IB T>=3
+MNQ-IB alle
+
+== Gold ruhig (Paket)
+                                ausstieg   n   wr   pf  avgR  pf_24_26  pf_21_23  jahre_plus
+                     Basis (festes Ziel) 166 0.58 2.36  0.49      2.24      2.54           5
+                  naechste Marke >= 0.5R 177 0.60 1.99  0.34      2.00      1.99           5
+naechste Marke >= 0.5R, hoechstens Basis 179 0.60 1.98  0.33      2.06      1.86           5
+                  naechste Marke >= 1.0R 167 0.58 2.08  0.38      2.06      2.11           5
+naechste Marke >= 1.0R, hoechstens Basis 169 0.59 2.06  0.37      2.13      1.95           5
+                  naechste Marke >= 1.5R 164 0.57 2.12  0.41      2.12      2.12           5
+naechste Marke >= 1.5R, hoechstens Basis 167 0.58 2.25  0.44      2.16      2.38           5
+                  naechste Marke >= 2.0R 164 0.57 2.16  0.43      2.13      2.19           5
+naechste Marke >= 2.0R, hoechstens Basis 167 0.58 2.28  0.45      2.18      2.43           5
+                  nur Tages-Marken >= 1R 167 0.58 2.25  0.44      2.16      2.37           5
+                 nur Wochen-Marken >= 1R 163 0.58 2.23  0.44      2.17      2.31           5
+                          nur POCs >= 1R 162 0.57 2.27  0.47      2.26      2.30           5
+                       nur VAH/VAL >= 1R 163 0.57 2.14  0.42      2.07      2.25           5
+                     nur Hoch/Tief >= 1R 166 0.58 2.11  0.40      2.08      2.18           5
+        naechste Marke >= 1R, 10 % davor 167 0.59 2.04  0.36      1.96      2.17           5
+           Marke ab 1R, sonst KEIN Trade 142 0.56 1.80  0.31      1.70      1.95           5
+
+== MES T>=3
+                                ausstieg   n   wr   pf  avgR  pf_24_26  pf_21_23  jahre_plus
+                     Basis (festes Ziel) 150 0.41 1.55  0.33      1.64      1.47           4
+                  naechste Marke >= 0.5R 150 0.45 1.30  0.17      1.25      1.36           3
+naechste Marke >= 0.5R, hoechstens Basis 150 0.45 1.33  0.18      1.29      1.37           4
+                  naechste Marke >= 1.0R 150 0.43 1.52  0.31      1.61      1.43           5
+naechste Marke >= 1.0R, hoechstens Basis 150 0.43 1.48  0.28      1.51      1.45           5
+                  naechste Marke >= 1.5R 150 0.42 1.55  0.33      1.64      1.46           4
+naechste Marke >= 1.5R, hoechstens Basis 150 0.42 1.50  0.30      1.52      1.48           5
+                  naechste Marke >= 2.0R 150 0.41 1.54  0.33      1.69      1.40           4
+naechste Marke >= 2.0R, hoechstens Basis 150 0.41 1.49  0.30      1.56      1.41           4
+                  nur Tages-Marken >= 1R 150 0.41 1.54  0.33      1.61      1.47           4
+                 nur Wochen-Marken >= 1R 150 0.43 1.49  0.29      1.47      1.51           5
+                          nur POCs >= 1R 150 0.41 1.54  0.33      1.79      1.30           4
+                       nur VAH/VAL >= 1R 150 0.42 1.59  0.35      1.77      1.41           5
+                     nur Hoch/Tief >= 1R 150 0.43 1.58  0.34      1.66      1.50           5
+        naechste Marke >= 1R, 10 % davor 150 0.43 1.49  0.28      1.60      1.37           5
+           Marke ab 1R, sonst KEIN Trade 122 0.46 1.60  0.34      1.54      1.67           5
+
+== MNQ-IB T>=3
+                                ausstieg   n   wr   pf  avgR  pf_24_26  pf_21_23  jahre_plus
+                     Basis (festes Ziel) 132 0.55 1.61  0.20      1.83      1.40           5
+                  naechste Marke >= 0.5R 132 0.55 1.33  0.11      1.51      1.14           4
+naechste Marke >= 0.5R, hoechstens Basis 132 0.58 1.58  0.18      1.86      1.30           4
+                  naechste Marke >= 1.0R 132 0.52 1.31  0.11      1.35      1.26           4
+naechste Marke >= 1.0R, hoechstens Basis 132 0.55 1.61  0.20      1.85      1.39           5
+                  naechste Marke >= 1.5R 132 0.52 1.37  0.13      1.40      1.33           5
+naechste Marke >= 1.5R, hoechstens Basis 132 0.55 1.61  0.20      1.83      1.40           5
+                  naechste Marke >= 2.0R 132 0.52 1.36  0.13      1.40      1.32           4
+naechste Marke >= 2.0R, hoechstens Basis 132 0.55 1.61  0.20      1.83      1.40           5
+                  nur Tages-Marken >= 1R 132 0.55 1.62  0.20      1.82      1.42           5
+                 nur Wochen-Marken >= 1R 132 0.53 1.52  0.18      1.65      1.39           5
+                          nur POCs >= 1R 132 0.52 1.35  0.12      1.41      1.29           5
+                       nur VAH/VAL >= 1R 132 0.52 1.31  0.11      1.37      1.25           4
+                     nur Hoch/Tief >= 1R 132 0.52 1.34  0.12      1.35      1.32           4
+        naechste Marke >= 1R, 10 % davor 132 0.52 1.34  0.12      1.45      1.23           4
+           Marke ab 1R, sonst KEIN Trade 106 0.47 1.03  0.01      0.98      1.09           2
+
+== MNQ-IB alle
+                                ausstieg   n   wr   pf  avgR  pf_24_26  pf_21_23  jahre_plus
+                     Basis (festes Ziel) 721 0.51 1.20  0.08      1.15      1.27           5
+                  naechste Marke >= 0.5R 721 0.53 1.17  0.06      1.14      1.20           4
+naechste Marke >= 0.5R, hoechstens Basis 721 0.55 1.19  0.07      1.21      1.16           4
+                  naechste Marke >= 1.0R 721 0.48 1.15  0.06      1.07      1.25           5
+naechste Marke >= 1.0R, hoechstens Basis 721 0.51 1.19  0.08      1.16      1.24           5
+                  naechste Marke >= 1.5R 721 0.47 1.15  0.07      1.05      1.28           4
+naechste Marke >= 1.5R, hoechstens Basis 721 0.51 1.20  0.08      1.15      1.27           5
+                  naechste Marke >= 2.0R 721 0.46 1.14  0.06      1.03      1.28           3
+naechste Marke >= 2.0R, hoechstens Basis 721 0.51 1.20  0.08      1.15      1.27           5
+                  nur Tages-Marken >= 1R 721 0.49 1.15  0.06      1.07      1.24           5
+                 nur Wochen-Marken >= 1R 721 0.48 1.15  0.06      1.08      1.23           5
+                          nur POCs >= 1R 721 0.47 1.08  0.04      1.01      1.17           4
+                       nur VAH/VAL >= 1R 721 0.47 1.11  0.05      1.02      1.22           4
+                     nur Hoch/Tief >= 1R 721 0.47 1.16  0.07      1.05      1.29           5
+        naechste Marke >= 1R, 10 % davor 721 0.49 1.15  0.06      1.09      1.22           5
+           Marke ab 1R, sonst KEIN Trade 667 0.47 1.11  0.05      1.00      1.25           4

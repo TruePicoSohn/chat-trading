@@ -281,3 +281,27 @@ Gold ruhig (Crabel 2R + COMEX/London/Asien 3R) + MES NYSE-5m (Trend >= 3, 3R, BE
 | + Oel dazu, 500 | 8,9 | 94 % / 6 % / 0 % / 5.630 $ | 91 % / 3.527 $ |
 Jahre (500 $): 2022 +14,2k | 2023 +6,6k | 2024 +4,2k | 2025 +14,7k | 2026 (bis Sep) +11,0k.
 Mit Gold-IB dazu: mehr Trades (15-18/Mon), aber 26-50 % geplatzt -> nicht empfohlen.
+
+## Runde 40 - Volumenprofile in Bloecken als Einstieg (r40.py)
+Profile (POC, VAH, VAL 70 %, Hoch, Tief) je Tag / Woche / Monat / Jahr, jeweils des VORIGEN Blocks. Erste Beruehrung je Tag 03:00-15:00:
+Abpraller (Beruehrung, Schluss wieder auf alter Seite) und Durchbruch (Schluss durch die Marke), Stop Marke + 0,1 Tages-ATR, Ziel 1/2/3R, 4 Maerkte.
+- Median-PF: Abpraller 0,82-0,97, Durchbruch 0,77-0,92; nur 26 % der Varianten PF > 1, nur 10 % in beiden Zeitraeumen.
+- Nach 2024-2026 ausgewaehlte Bestwerte (PF 2-2,5) waren 2021-2023 fast alle klar negativ (0,3-0,9) bei 20-30 Trades -> Zufall. Verworfen.
+
+## Runde 41 - Indikatoren auf allen Zeitrahmen als Filter (r41.py)
+15m/1h/4h/Tag/Woche: EMA20>50, EMA200, RSI, ADX, Bollinger, letzte Kerze; Profil-Lage Tag/Woche/Monat/Jahr; Platz bis naechste Marke.
+- Nur 24 % der Filter helfen 2024-26 UND 2021-23; 32 % nur 2024-26.
+- Robust: **MNQ-IB ohne Trendfilter + "ausserhalb der Wochen-Value-Area in Richtung"**: 290 Trades, PF 1,53 (21-23 1,34 / 24-26 1,71), jedes Jahr 1,29-2,22.
+  MNQ-IB + "1h ueber EMA200 in Richtung": 427 Tr., PF 1,43 (1,45 / 1,42).
+- Gold ruhig: "Woche Bollinger in Richtung" hebt PF in beiden Perioden (2,33 / 3,41), halbiert aber die Trades.
+
+## Runde 42 - Volumenprofil als Ausstieg (r42.py)
+Ziel = naechste Profil-Marke (alle / nur Tag / nur Woche / nur POC / nur VAH-VAL / nur Hoch-Tief), Mindestabstand 0,5-2R, mit/ohne Obergrenze.
+Gold ruhig: fest 2,36 -> Marken 1,80-2,28 | MES: fest 1,55 -> 1,30-1,60 | MNQ-IB: fest 1,61 -> 1,03-1,62. Festes Ziel bleibt.
+
+## Runde 43 - Prop mit MNQ-IB-Filter "Wochen-Value-Area" (r43.py)
+| Paket Gold ruhig + MES + MNQ-IB, 500 $ | Tr/Mon | Lucid bestanden / geplatzt / Ø | MFFU bestanden / Ø |
+|---|---|---|---|
+| MNQ-IB Trend >= 3 (aktuell) | 7,5 | 97 % / 3 % / 5.989 $ | 94 % / 3.644 $ |
+| MNQ-IB ausserhalb Wochen-VA | 10,1 | 92 % / 8 % / 6.539 $ | 92 % / 4.399 $ |
+| MNQ-IB 1h ueber EMA200 | 12,4 | 89 % / 11 % / 4.878 $ | 89 % / 3.183 $ |
