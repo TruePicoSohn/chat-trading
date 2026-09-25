@@ -1,0 +1,66 @@
+# Runde 82: MISCH-MASCH ALLES. Einstiege = bib (~34) + Chartformationen (korrigiert, 5/15/60m) + Kerzenformationen (5/15/60m).
+# Filter: alle Einzel-Filter inkl. "kein NFP", Paare Kernfilter x alle, Konfluenz mit JEDEM anderen Einstieg (auch Chart/Kerze), Konfluenz x Kernfilter.
+# Nur Walk-Forward: Auswahl mit 2021-2023 (>= 150 Trades, PF >= 1,3, 2022 und 2023 je >= 1,2). ZUFALL=1: Muenzwurf-Kontrolle.
+# Aufruf: python nacht/r82.py MARKT
+import sys, os, itertools, pickle, numpy as np, pandas as pd; sys.path.insert(0, "."); sys.path.insert(0, "nacht")
+import markt, scalp, bib, kerzen, chart
+_s = open("nacht/r34.py").read(); exec(_s[_s.index("@numba.njit"):_s.index("EXITS =")].replace("cache=True", "").replace("@numba.njit", "@__import__('numba').njit"))
+m = sys.argv[1]; ZUFALL = os.environ.get("ZUFALL") == "1"; RNG = np.random.default_rng(7)
+tick, pv = markt.SPEC[m]; minst = 3 * (2 * tick * pv + 1.24) / pv
+d, S, ctx = bib.signale(m); R, B, r60, tt = bib.filter_minute(m, d, S, ctx); N = len(d); tcl = d.t.to_numpy() + 60
+for tfm in (5, 15, 60):
+    k = bib.kerzen(d, tfm); zz = (k.nymin.to_numpy() >= 180) & (k.nymin.to_numpy() < 900); tz = k.tz.to_numpy(); kc = k.c.to_numpy()
+    for pn, (L_, S_, stl, sts) in kerzen.muster(*(k[x].to_numpy() for x in "ohlc"), tick).items():
+        L_ = L_ & zz; S_ = S_ & zz; jj = np.flatnonzero(L_ | S_); dr_ = np.where(L_[jj], 1, -1)
+        st_ = np.where(dr_ == 1, kc[jj] - stl[jj], sts[jj] - kc[jj]) + tick; jm = bib.auf_minute(tcl, tz[jj]); ok = jm < N
+        S[f"Kerze {pn} {tfm}m"] = (jm[ok], dr_[ok], st_[ok])
+    for fn, lst in chart.formationen(*(k[x].to_numpy() for x in "ohlc"), tick).items():
+        a = np.array(lst); jj = a[:, 0].astype(int); ok = zz[jj]; a = a[ok]; jj = jj[ok]
+        jm = bib.auf_minute(tcl, tz[jj]); ok = jm < N
+        S[f"Chart {fn} {tfm}m"] = (jm[ok], a[ok, 1].astype(int), a[ok, 2])
+S = {k_: v_ for k_, v_ in S.items() if len(v_[0]) > 0}; K = bib.konfluenz(S, N)
+# NFP: erster Freitag im Monat ab 08:00 NY
+ny = pd.to_datetime(d.t.to_numpy(), unit="s", utc=True).tz_convert("America/New_York"); nm = d.nymin.to_numpy()
+B["kein NFP-Freitag NY"] = ~((ny.dayofweek == 4) & (ny.day <= 7) & (nm >= 480) & (nm < 1080))
+arr = (d.t.to_numpy(np.int64), d.o.to_numpy(), d.h.to_numpy(), d.l.to_numpy(), d.c.to_numpy(), d.nymin.to_numpy(np.int64))
+print(m, "Einstiege", len(S), "| Richtungsfilter", len(R), "| Filter", len(B), "| Zufall" if ZUFALL else "", flush=True)
+JG = np.array([pd.Timestamp(f"{y}-01-01", tz="UTC").timestamp() for y in range(2021, 2028)])
+EX = {"1R": (1, 0, 0, 0, 0, 0), "2R": (2, 0, 0, 0, 0, 0), "3R": (3, 0, 0, 0, 0, 0), "bis Schluss": (0, 0, 0, 0, 0, 0),
+      "BE 1R + Trail 1,5R ab 2R": (0, 1, 2, 1.5, 0, 0), "2R max 90 min": (2, 0, 0, 0, 0, 90)}
+KERN = ["Trend >= 2", "60m-EMA20", "ICT-Filter (NY nicht an LonExp/S&D)", "ruhiger Vortag", "kein NFP-Freitag NY"]
+rows = []; SPEICHER = {}
+for sn, (j, dr, st) in S.items():
+    j = np.asarray(j, np.int64); dr = np.asarray(dr, np.int64); st = np.asarray(st, float)
+    o_ = np.argsort(j, kind="stable"); j, dr, st = j[o_], dr[o_], st[o_]
+    ok0 = (j < N - 1) & np.isfinite(st) & (st >= minst); j, dr, st = j[ok0], dr[ok0], st[ok0]
+    if ZUFALL: dr = RNG.choice(np.array([-1, 1]), size=len(dr))
+    if len(j) < 150: continue
+    F = {"Trend >= 2": dr * tt[j] >= 2, "Trend >= 3": dr * tt[j] >= 3, "RSI60 nicht ueberdehnt": np.where(dr == 1, r60[j] < 70, r60[j] > 30)}
+    for k_, v_ in R.items():
+        if not k_.startswith("Trend"): F[k_.replace(" (Wert)", "")] = v_[j] == dr
+    for k_, v_ in B.items(): F[k_] = v_[j]
+    KF = {f"Konfluenz {k2}": K[k2][j] == dr for k2 in K if k2 != sn}
+    kombis = [("-",)] + [(a,) for a in F] + [(a, b_) for a in KERN for b_ in F if b_ != a and (b_ not in KERN or KERN.index(b_) > KERN.index(a))] \
+             + [(k,) for k in KF] + [(k, b_) for k in KF for b_ in KERN]
+    FF = {**F, **KF}
+    for kb in kombis:
+        mk = np.ones(len(j), bool)
+        for f in kb:
+            if f != "-": mk &= FF[f]
+        if mk.sum() < 150: continue
+        for en, ex in EX.items():
+            out = sim(*arr, j[mk], dr[mk], st[mk], float(ex[0]), float(ex[1]), float(ex[2]), float(ex[3]), ex[4], ex[5], tick, pv, 1.24)
+            ok = ~np.isnan(out[:, 0]); Rr = out[ok, 0]
+            if len(Rr) < 150: continue
+            y = np.searchsorted(JG, out[ok, 2], side="right") + 2020; tr_ = y <= 2023; Rt = Rr[tr_]
+            p22 = scalp.pf(Rr[y == 2022]) if (y == 2022).sum() >= 5 else 0; p23 = scalp.pf(Rr[y == 2023]) if (y == 2023).sum() >= 5 else 0
+            name = " + ".join(kb)
+            rows.append(dict(m=m, einstieg=sn, filter=name, ausstieg=en, n=len(Rr), pf=scalp.pf(Rr), n_train=len(Rt), pf_train=scalp.pf(Rt), p22=p22, p23=p23,
+                             n_test=int((~tr_).sum()), pf_test=scalp.pf(Rr[~tr_]), R_test=Rr[~tr_].sum()))
+            if len(Rt) >= 150 and scalp.pf(Rt) >= 1.3 and min(p22, p23) >= 1.2:
+                stp = pd.Series(st[mk], index=d.t.to_numpy()[j[mk] + 1]).groupby(level=0).first().reindex(out[ok, 1]).to_numpy()
+                SPEICHER[(m, f"day: {sn} | {name} | {en}")] = pd.DataFrame({"t_ein": out[ok, 1], "t_aus": out[ok, 2], "R": Rr, "stop": stp})
+    print(m, sn, len(rows), "ausgewaehlt (2021-23)", len(SPEICHER), flush=True)
+sfx = "_zufall" if ZUFALL else ""
+pd.DataFrame(rows).to_pickle(f"nacht/r82_{m}{sfx}.pkl"); pickle.dump(SPEICHER, open(f"nacht/r82_{m}{sfx}_tr.pkl", "wb"))
+print("fertig", m, len(rows), "Kombis, ausgewaehlt", len(SPEICHER))
