@@ -174,3 +174,18 @@ Liquidations-Heatmap nicht testbar (Krypto-Daten). Stop/Ziel fehlen im Video (Te
 - Einziger Lichtblick **Nasdaq (MNQ)**: RSI streng, Ziel Gegenseite: 277 Trades, WR 60 %, PF 1,28 (IS 1,38 / OOS 1,21);
   mit ruhigem Vortag, Ziel Mitte: 82 Trades, **WR 82 %**, PF 1,37 (1,25 / 1,44). Passt dazu, dass Aktienindizes intraday eher umkehren.
 - Auf Gold funktioniert die Strategie nicht.
+
+## Runde 29-31 - mehr Trades und schnellere Auszahlung (r29-r31.py)
+Breite Suche: Tagesfilter (ruhig = NR7|Innenstab, NR4|Innenstab, Spanne unter 10-Tage-Schnitt, alle Tage) x Trend >= 2/3 x Sessions x Ziel 1-3R,
+Maerkte Gold, Oel, MNQ, ES (als MES). Stabil (IS und OOS PF > 1,15, mind. 60 Trades) u. a.:
+- Gold Crabel, Trend >= 3: ruhig 105 Tr. PF 2,50 | unter Schnitt 252 Tr. PF 1,79 | alle Tage 419 Tr. PF 1,46 (IS 1,42 / OOS 1,48)
+- Gold COMEX 15m 3R und Asien 30m 3R mit Trend >= 2 (ruhig): PF 1,87 / 1,60
+- MES NYSE 09:30 5-min-Spanne 3R, Trend >= 3, alle Tage: 150 Tr. PF 1,55 (1,47 / 1,64); Oel NYSE 5m 3R NR4: PF 1,79
+Prop (Gold-Risiko X, Oel/MES halbes Risiko, 1 Position je Markt, 250 Tage Eval):
+| Paket | Trades/Mon | PF | Lucid bestanden / geplatzt / Tage / Ø ausgezahlt |
+|---|---|---|---|
+| jetzt (Gold ruhig + Oel), 750 $ | 4,2 | 2,00 | 90 % / 0 % / 95 / 5.503 $ |
+| Gold locker + Oel2 + MES 5m, 500 $ | 11,5 | 1,61 | 73 % / 27 % / 37 / 4.936 $ |
+| Gold locker + Oel2 + MES 5m, 450 $ | 11,5 | 1,61 | 79 % / 21 % / 45 / 4.714 $ |
+| Gold alle Tage + Oel2 + MES, 250 $ | 14,2 | 1,54 | 86 % / 9 % / 85 / 3.900 $ |
+Mehr Trades = schneller bestanden, aber deutlich mehr geplatzte Konten (niedrigerer PF). Kleineres Risiko hilft wenig, weil oft schon 1 Kontrakt ueber dem Risiko liegt.
