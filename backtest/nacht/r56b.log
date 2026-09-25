@@ -1,0 +1,36 @@
+MNQ 3m K3 Hoch/Tief 09:30-11:30 long 0,5R | Trades 181 | WR 0.75 | PF 1.41 | PF je Jahr {2021: np.float64(0.83), 2022: np.float64(1.82), 2023: np.float64(1.45), 2024: np.float64(1.13), 2025: np.float64(1.72), 2026: np.float64(1.22)}
+MNQ 3m K2 Eroeff. 08-12 Koerper>=1ATR long 0,5R | Trades 282 | WR 0.74 | PF 1.32 | PF je Jahr {2021: np.float64(1.84), 2022: np.float64(1.15), 2023: np.float64(1.74), 2024: np.float64(1.27), 2025: np.float64(1.28), 2026: np.float64(1.15)}
+MNQ 3m K1 Eroeff. 08-16 Koerper>=1ATR long 0,5R | Trades 279 | WR 0.72 | PF 1.28 | PF je Jahr {2021: np.float64(4.2), 2022: np.float64(1.43), 2023: np.float64(1.04), 2024: np.float64(1.04), 2025: np.float64(1.31), 2026: np.float64(1.17)}
+Gold 15m K1 Eroeff. alle Zeiten Spanne>=1ATR short 0,5R | Trades 235 | WR 0.7 | PF 1.24 | PF je Jahr {2021: np.float64(0.66), 2022: np.float64(1.35), 2023: np.float64(1.32), 2024: np.float64(1.2), 2025: np.float64(1.43), 2026: np.float64(1.14)}
+Gold 1m K3 08-12 beide 0,57R (deine) | Trades 4142 | WR 0.6 | PF 0.68 | PF je Jahr {2021: np.float64(0.59), 2022: np.float64(0.56), 2023: np.float64(0.6), 2024: np.float64(0.64), 2025: np.float64(0.88), 2026: np.float64(0.98)}
+                                    strategie  risiko firma  bestanden  geplatzt  zeit  tage_bis_best  mit_payout  usd_je_konto  tage_1_payout
+    MNQ 3m K3 Hoch/Tief 09:30-11:30 long 0,5R     150 Lucid       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+    MNQ 3m K3 Hoch/Tief 09:30-11:30 long 0,5R     150  MFFU       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+    MNQ 3m K3 Hoch/Tief 09:30-11:30 long 0,5R     250 Lucid       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+    MNQ 3m K3 Hoch/Tief 09:30-11:30 long 0,5R     250  MFFU       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+    MNQ 3m K3 Hoch/Tief 09:30-11:30 long 0,5R     400 Lucid       0.10      0.00  0.90         221.00        0.06         40.95          74.00
+    MNQ 3m K3 Hoch/Tief 09:30-11:30 long 0,5R     400  MFFU       0.10      0.00  0.90         221.00        0.00          0.00            NaN
+MNQ 3m K2 Eroeff. 08-12 Koerper>=1ATR long 0,     150 Lucid       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+MNQ 3m K2 Eroeff. 08-12 Koerper>=1ATR long 0,     150  MFFU       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+MNQ 3m K2 Eroeff. 08-12 Koerper>=1ATR long 0,     250 Lucid       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+MNQ 3m K2 Eroeff. 08-12 Koerper>=1ATR long 0,     250  MFFU       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+MNQ 3m K2 Eroeff. 08-12 Koerper>=1ATR long 0,     400 Lucid       0.29      0.00  0.71         212.00        0.26        299.42          24.00
+MNQ 3m K2 Eroeff. 08-12 Koerper>=1ATR long 0,     400  MFFU       0.29      0.00  0.71         212.00        0.00          0.00            NaN
+MNQ 3m K1 Eroeff. 08-16 Koerper>=1ATR long 0,     150 Lucid       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+MNQ 3m K1 Eroeff. 08-16 Koerper>=1ATR long 0,     150  MFFU       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+MNQ 3m K1 Eroeff. 08-16 Koerper>=1ATR long 0,     250 Lucid       0.03      0.00  0.97         241.50        0.01          3.01          46.00
+MNQ 3m K1 Eroeff. 08-16 Koerper>=1ATR long 0,     250  MFFU       0.03      0.00  0.97         241.50        0.00          0.00            NaN
+MNQ 3m K1 Eroeff. 08-16 Koerper>=1ATR long 0,     400 Lucid       0.17      0.22  0.61         169.50        0.09        100.28          23.00
+MNQ 3m K1 Eroeff. 08-16 Koerper>=1ATR long 0,     400  MFFU       0.17      0.22  0.61         169.50        0.01          2.62         166.00
+Gold 15m K1 Eroeff. alle Zeiten Spanne>=1ATR      150 Lucid       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+Gold 15m K1 Eroeff. alle Zeiten Spanne>=1ATR      150  MFFU       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+Gold 15m K1 Eroeff. alle Zeiten Spanne>=1ATR      250 Lucid       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+Gold 15m K1 Eroeff. alle Zeiten Spanne>=1ATR      250  MFFU       0.00      0.00  1.00            NaN        0.00          0.00            NaN
+Gold 15m K1 Eroeff. alle Zeiten Spanne>=1ATR      400 Lucid       0.00      0.01  0.99            NaN        0.00          0.00            NaN
+Gold 15m K1 Eroeff. alle Zeiten Spanne>=1ATR      400  MFFU       0.00      0.01  0.99            NaN        0.00          0.00            NaN
+         Gold 1m K3 08-12 beide 0,57R (deine)     150 Lucid       0.00      1.00  0.00            NaN        0.00          0.00            NaN
+         Gold 1m K3 08-12 beide 0,57R (deine)     150  MFFU       0.00      1.00  0.00            NaN        0.00          0.00            NaN
+         Gold 1m K3 08-12 beide 0,57R (deine)     250 Lucid       0.00      1.00  0.00            NaN        0.00          0.00            NaN
+         Gold 1m K3 08-12 beide 0,57R (deine)     250  MFFU       0.00      1.00  0.00            NaN        0.00          0.00            NaN
+         Gold 1m K3 08-12 beide 0,57R (deine)     400 Lucid       0.00      1.00  0.00            NaN        0.00          0.00            NaN
+         Gold 1m K3 08-12 beide 0,57R (deine)     400  MFFU       0.00      1.00  0.00            NaN        0.00          0.00            NaN
