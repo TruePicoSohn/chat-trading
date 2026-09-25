@@ -609,3 +609,9 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - FOLGERUNG: Ergaenzungen aus den grossen Kombinations-Suchen (26er-Paket, 22er-Paket, r75/r77) sind Ueberanpassung und NICHT live-tauglich.
   Das bleibt: das 17er-Grundpaket (15 Zeit-Bots + MNQ/Oel US 10:00). Die 4 neuen Gold-Bots im Pine ausschalten.
 - BTC-Datei des Nutzers (btc-usd-max.csv): nur Tages-Schlusskurse 2013-2026 (kein Hoch/Tief/Minuten) -> fuer Intraday-Bots nicht nutzbar.
+
+## Runde 81: Chartformationen (Bild: Dreiecke, Keile, Flaggen, Doppel/Dreifach, Kopf-Schulter) mit Walk-Forward + Muenzwurf-Kontrolle (chart.py, r81)
+- 14 Formationen x 5m/15m/60m x 4 Maerkte x 5 Filter x 3 Ausstiege (Measured Move, 2R, bis Schluss): 1.640 Kombis, Median-PF 0,91 (Muenzwurf 0,87).
+- Ohne Filter mit Measured Move: bestes Dreifachboden 1,02, Steigender Keil 1,00; alle anderen 0,77-0,93.
+- Walk-Forward (Auswahl 2021-23): echt 33 ausgewaehlt, Muenzwurf 32. 2024-26 ungesehen: echt Median-PF 0,96 (39 % > 1), Muenzwurf 0,98 (41 % > 1)
+  -> nicht besser als Zufall. Chartformationen bringen keinen Vorteil.
