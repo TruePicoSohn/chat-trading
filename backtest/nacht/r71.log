@@ -1,0 +1,237 @@
+MGC Nacht 18:00-09:30    Tage 1276 | Ø +0.028 ATR | positiv 56%
+MGC NY 09:30-16:00       Tage 1234 | Ø +0.007 ATR | positiv 50%
+MGC Asien 18:00-02:00    Tage 1272 | Ø +0.015 ATR | positiv 50%
+MGC London 02:00-08:00   Tage 1275 | Ø +0.016 ATR | positiv 53%
+MGC 5 m Rizzy-Signale 24032
+MGC 15 m Rizzy-Signale 9199
+MGC 60 m Rizzy-Signale 2222
+MNQ Nacht 18:00-09:30    Tage 1275 | Ø +0.016 ATR | positiv 53%
+MNQ NY 09:30-16:00       Tage 1230 | Ø +0.008 ATR | positiv 53%
+MNQ Asien 18:00-02:00    Tage 1276 | Ø +0.011 ATR | positiv 53%
+MNQ London 02:00-08:00   Tage 1277 | Ø +0.008 ATR | positiv 56%
+MNQ 5 m Rizzy-Signale 27196
+MNQ 15 m Rizzy-Signale 9229
+MNQ 60 m Rizzy-Signale 2134
+ES Nacht 18:00-09:30    Tage 1276 | Ø +0.015 ATR | positiv 53%
+ES NY 09:30-16:00       Tage 1230 | Ø +0.006 ATR | positiv 53%
+ES Asien 18:00-02:00    Tage 1276 | Ø +0.009 ATR | positiv 53%
+ES London 02:00-08:00   Tage 1277 | Ø +0.008 ATR | positiv 55%
+ES 5 m Rizzy-Signale 20337
+ES 15 m Rizzy-Signale 8289
+ES 60 m Rizzy-Signale 2126
+MCL Nacht 18:00-09:30    Tage 1274 | Ø +0.004 ATR | positiv 52%
+MCL NY 09:30-16:00       Tage 1234 | Ø -0.008 ATR | positiv 51%
+MCL Asien 18:00-02:00    Tage 1253 | Ø -0.000 ATR | positiv 49%
+MCL London 02:00-08:00   Tage 1274 | Ø -0.002 ATR | positiv 52%
+MCL 5 m Rizzy-Signale 19880
+MCL 15 m Rizzy-Signale 8344
+MCL 60 m Rizzy-Signale 2138
+  m                                                                          strategie     n    mon   wr   pf  avgR  pf_min_jahr
+MNQ               Little Rizzy 60m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel   319   5.32 0.40 1.34  0.19         0.97
+MNQ        Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel   315   5.25 0.40 1.34  0.19         0.97
+MNQ        Little Rizzy 60m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R   321   5.35 0.44 1.31  0.16         0.98
+MNQ Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R   317   5.28 0.44 1.30  0.16         0.98
+MGC                                                Nacht Long 18:05-09:25 | Trend >= 2   551   9.18 0.53 1.26  0.10         0.87
+MGC        Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel   336   5.60 0.37 1.13  0.07         0.87
+MNQ                                                         Nacht Long 18:05-09:25 | -  1278  21.30 0.53 1.12  0.03         0.87
+MGC                                                         Nacht Long 18:05-09:25 | -  1259  20.98 0.51 1.11  0.04         0.77
+MGC               Little Rizzy 60m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel   350   5.83 0.37 1.10  0.05         0.83
+MNQ              Little Rizzy 60m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R   936  15.60 0.35 1.08  0.05         0.88
+MNQ       Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R   931  15.52 0.35 1.08  0.05         0.88
+ ES                                                Nacht Long 18:05-09:25 | Trend >= 2   614  10.23 0.51 1.07  0.02         0.88
+MGC              Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel   888  14.80 0.33 1.07  0.04         0.81
+MGC Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R   337   5.62 0.38 1.07  0.04         0.84
+MGC        Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  1445  24.08 0.36 1.07  0.04         0.79
+MGC Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  1459  24.32 0.38 1.06  0.04         0.78
+MGC                     Little Rizzy 60m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel   916  15.27 0.33 1.06  0.04         0.81
+MGC               Little Rizzy 15m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel  1511  25.18 0.36 1.05  0.03         0.75
+MGC    Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R   818  13.63 0.38 1.05  0.03         0.77
+MGC        Little Rizzy 15m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  1526  25.43 0.37 1.05  0.03         0.74
+MNQ           Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel   712  11.87 0.36 1.05  0.03         0.68
+MGC        Little Rizzy 60m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R   351   5.85 0.37 1.05  0.03         0.82
+MNQ                                                Nacht Long 18:05-09:25 | Trend >= 2   595   9.92 0.52 1.05  0.01         0.85
+MNQ                  Little Rizzy 60m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel   726  12.10 0.36 1.05  0.03         0.67
+ ES                                                         Nacht Long 18:05-09:25 | -  1278  21.30 0.52 1.05  0.01         0.85
+MGC                     Little Rizzy 15m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel  2676  44.60 0.34 1.04  0.03         0.76
+MGC              Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  2607  43.45 0.33 1.04  0.03         0.78
+MGC           Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel   815  13.58 0.36 1.04  0.02         0.79
+MGC           Little Rizzy 60m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R   846  14.10 0.37 1.03  0.02         0.74
+MNQ           Little Rizzy 60m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R   731  12.18 0.38 1.03  0.02         0.83
+MNQ    Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R   717  11.95 0.38 1.03  0.02         0.81
+MGC                 Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel  1545  25.75 0.32 1.02  0.01         0.86
+MGC                  Little Rizzy 60m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel   843  14.05 0.36 1.02  0.01         0.77
+MNQ                 Little Rizzy 60m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R  1522  25.37 0.34 1.02  0.01         0.86
+MGC       Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  2673  44.55 0.36 1.02  0.01         0.80
+MNQ          Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  1508  25.13 0.34 1.02  0.01         0.86
+MGC              Little Rizzy 15m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  2748  45.80 0.36 1.01  0.01         0.78
+MNQ                     Little Rizzy 60m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel   920  15.33 0.28 1.01  0.01         0.80
+MNQ              Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel   915  15.25 0.27 1.01  0.01         0.80
+MNQ                 Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel  1479  24.65 0.28 1.01  0.01         0.87
+MGC                        Little Rizzy 60m | Band egal | alle Zeiten | - | Rizzy-Ziel  1588  26.47 0.32 1.01  0.01         0.86
+MNQ                        Little Rizzy 60m | Band egal | alle Zeiten | - | Rizzy-Ziel  1492  24.87 0.28 1.01  0.01         0.86
+MGC       Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R   906  15.10 0.35 1.00  0.00         0.65
+MGC              Little Rizzy 60m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R   936  15.60 0.35 1.00 -0.00         0.65
+ ES           Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel   728  12.13 0.36 0.99 -0.01         0.75
+ ES               Little Rizzy 60m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel   314   5.23 0.36 0.99 -0.01         0.74
+ ES                  Little Rizzy 60m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel   741  12.35 0.35 0.99 -0.01         0.72
+ ES        Little Rizzy 60m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R   317   5.28 0.38 0.99 -0.01         0.63
+ ES              Little Rizzy 60m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R   910  15.17 0.34 0.98 -0.01         0.66
+ ES        Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel   306   5.10 0.36 0.97 -0.02         0.76
+ ES       Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R   900  15.00 0.33 0.97 -0.02         0.66
+MNQ              Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  2678  44.63 0.28 0.97 -0.02         0.88
+ ES Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R   309   5.15 0.38 0.97 -0.02         0.65
+MNQ                     Little Rizzy 15m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel  2705  45.08 0.28 0.97 -0.02         0.88
+ ES    Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R   732  12.20 0.37 0.97 -0.02         0.78
+ ES           Little Rizzy 60m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R   745  12.42 0.37 0.97 -0.02         0.75
+MNQ       Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  2799  46.65 0.32 0.96 -0.02         0.92
+MNQ              Little Rizzy 15m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  2827  47.12 0.32 0.96 -0.02         0.94
+MGC          Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  1578  26.30 0.34 0.96 -0.02         0.73
+ ES          Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  1494  24.90 0.34 0.96 -0.03         0.78
+ ES                 Little Rizzy 60m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R  1509  25.15 0.34 0.96 -0.03         0.78
+MGC                 Little Rizzy 60m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R  1623  27.05 0.34 0.96 -0.03         0.73
+ ES                 Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel  1464  24.40 0.29 0.96 -0.03         0.81
+ ES                        Little Rizzy 60m | Band egal | alle Zeiten | - | Rizzy-Ziel  1479  24.65 0.29 0.95 -0.03         0.80
+MNQ Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  1455  24.25 0.34 0.95 -0.03         0.70
+ ES                     Little Rizzy 60m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel   890  14.83 0.28 0.95 -0.03         0.75
+MNQ           Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel  2934  48.90 0.31 0.95 -0.04         0.83
+ ES              Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel   880  14.67 0.28 0.95 -0.04         0.75
+MNQ                 Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel  5126  85.43 0.27 0.95 -0.04         0.93
+MNQ        Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  1431  23.85 0.31 0.95 -0.04         0.69
+MNQ        Little Rizzy 15m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  1477  24.62 0.33 0.94 -0.04         0.72
+MCL                                                         Nacht Long 18:05-09:25 | -  1268  21.13 0.48 0.94 -0.02         0.93
+MNQ                  Little Rizzy 15m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel  2989  49.82 0.31 0.94 -0.04         0.84
+MNQ                        Little Rizzy 15m | Band egal | alle Zeiten | - | Rizzy-Ziel  5185  86.42 0.27 0.94 -0.04         0.91
+MCL                                                Nacht Long 18:05-09:25 | Trend >= 2   545   9.08 0.48 0.94 -0.02         0.98
+MGC                Little Rizzy 5m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel  3854  64.23 0.33 0.94 -0.04         0.86
+MNQ               Little Rizzy 15m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel  1453  24.22 0.31 0.94 -0.04         0.70
+MGC         Little Rizzy 5m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  3915  65.25 0.35 0.94 -0.04         0.87
+MNQ    Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  2993  49.88 0.33 0.93 -0.04         0.83
+MGC         Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  3704  61.73 0.33 0.93 -0.05         0.87
+MNQ          Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  5420  90.33 0.31 0.93 -0.05         0.88
+MGC  Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  3760  62.67 0.35 0.93 -0.05         0.88
+MNQ                 Little Rizzy 15m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R  5484  91.40 0.31 0.93 -0.05         0.88
+MNQ           Little Rizzy 15m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R  3050  50.83 0.33 0.93 -0.05         0.83
+MGC           Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel  3064  51.07 0.33 0.92 -0.05         0.79
+MGC                 Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel  5171  86.18 0.31 0.92 -0.05         0.77
+MGC                        Little Rizzy 15m | Band egal | alle Zeiten | - | Rizzy-Ziel  5271  87.85 0.31 0.92 -0.06         0.76
+MNQ                Little Rizzy 5m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel  4311  71.85 0.30 0.92 -0.06         0.84
+MGC                  Little Rizzy 15m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel  3163  52.72 0.33 0.91 -0.06         0.76
+MNQ         Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  4188  69.80 0.30 0.91 -0.07         0.84
+MCL                                                        Nacht Short 18:05-09:25 | -  1268  21.13 0.45 0.91 -0.03         0.75
+MGC    Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  3097  51.62 0.35 0.91 -0.06         0.75
+MNQ         Little Rizzy 5m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  4390  73.17 0.33 0.90 -0.07         0.81
+MNQ  Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  4263  71.05 0.32 0.90 -0.07         0.81
+MCL                                               Nacht Short 18:05-09:25 | Trend >= 2   473   7.88 0.43 0.90 -0.04         0.84
+MGC           Little Rizzy 15m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R  3199  53.32 0.34 0.90 -0.07         0.73
+MGC          Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  5371  89.52 0.33 0.90 -0.07         0.76
+MNQ               Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  6784 113.07 0.28 0.90 -0.08         0.77
+MGC        Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  6009 100.15 0.33 0.90 -0.08         0.81
+MGC               Little Rizzy 5m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  6210 103.50 0.33 0.90 -0.08         0.80
+MCL               Little Rizzy 60m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel   323   5.38 0.32 0.89 -0.06         0.41
+MGC                 Little Rizzy 15m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R  5483  91.38 0.33 0.89 -0.07         0.76
+MGC                      Little Rizzy 5m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel  5988  99.80 0.30 0.89 -0.08         0.77
+MNQ                                                        Nacht Short 18:05-09:25 | -  1278  21.30 0.44 0.89 -0.03         0.81
+MNQ        Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  7097 118.28 0.31 0.89 -0.08         0.83
+MNQ                      Little Rizzy 5m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel  6942 115.70 0.28 0.89 -0.09         0.78
+MGC               Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  5801  96.68 0.30 0.89 -0.08         0.77
+MNQ               Little Rizzy 5m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  7264 121.07 0.31 0.88 -0.09         0.83
+MNQ            Little Rizzy 5m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R  8871 147.85 0.32 0.88 -0.09         0.80
+MCL        Little Rizzy 60m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R   325   5.42 0.33 0.88 -0.07         0.47
+MCL        Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel   306   5.10 0.31 0.88 -0.07         0.42
+MNQ                   Little Rizzy 5m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel  8599 143.32 0.29 0.87 -0.10         0.78
+MNQ     Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  8629 143.82 0.31 0.86 -0.10         0.79
+MNQ                  Little Rizzy 5m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R 15168 252.80 0.30 0.86 -0.10         0.80
+MCL Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R   308   5.13 0.32 0.86 -0.08         0.47
+MNQ           Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R 14843 247.38 0.30 0.86 -0.11         0.80
+MCL                  Little Rizzy 15m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel  2993  49.88 0.33 0.86 -0.10         0.74
+MNQ                         Little Rizzy 5m | Band egal | alle Zeiten | - | Rizzy-Ziel 14206 236.77 0.26 0.86 -0.11         0.77
+MNQ            Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel  8366 139.43 0.29 0.86 -0.11         0.77
+MCL           Little Rizzy 15m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R  3027  50.45 0.34 0.85 -0.10         0.77
+MGC            Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel  7507 125.12 0.31 0.85 -0.11         0.75
+MNQ                  Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel 13906 231.77 0.26 0.85 -0.12         0.77
+MCL    Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  2910  48.50 0.34 0.85 -0.10         0.78
+MCL         Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  3084  51.40 0.33 0.85 -0.11         0.74
+MCL           Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel  2878  47.97 0.33 0.85 -0.10         0.75
+MCL  Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  3119  51.98 0.34 0.85 -0.11         0.72
+MCL                  Little Rizzy 60m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel   771  12.85 0.31 0.85 -0.09         0.49
+MGC     Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  7701 128.35 0.33 0.85 -0.11         0.76
+MGC                   Little Rizzy 5m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel  7736 128.93 0.31 0.84 -0.12         0.74
+MGC            Little Rizzy 5m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R  7946 132.43 0.33 0.84 -0.12         0.75
+MCL         Little Rizzy 5m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  3276  54.60 0.34 0.84 -0.11         0.71
+MCL                Little Rizzy 5m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel  3235  53.92 0.33 0.84 -0.12         0.73
+MCL           Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel   751  12.52 0.31 0.84 -0.10         0.48
+MCL           Little Rizzy 60m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R   777  12.95 0.33 0.84 -0.10         0.49
+MGC                                               Nacht Short 18:05-09:25 | Trend >= 2   443   7.38 0.41 0.83 -0.07         0.57
+MCL    Little Rizzy 60m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R   757  12.62 0.32 0.83 -0.10         0.49
+ ES                                                        Nacht Short 18:05-09:25 | -  1278  21.30 0.43 0.82 -0.06         0.78
+MCL Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  1298  21.63 0.34 0.82 -0.12         0.67
+MGC           Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R 12715 211.92 0.31 0.81 -0.14         0.72
+MCL               Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  4916  81.93 0.31 0.81 -0.14         0.64
+MCL        Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  5064  84.40 0.32 0.81 -0.14         0.65
+ ES Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  1318  21.97 0.33 0.81 -0.13         0.62
+MCL        Little Rizzy 15m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  1361  22.68 0.34 0.81 -0.13         0.64
+ ES        Little Rizzy 15m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  1355  22.58 0.33 0.81 -0.13         0.63
+MCL               Little Rizzy 5m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  5310  88.50 0.32 0.81 -0.14         0.65
+MGC                                                        Nacht Short 18:05-09:25 | -  1259  20.98 0.40 0.81 -0.08         0.66
+MCL                 Little Rizzy 15m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R  5184  86.40 0.32 0.80 -0.14         0.72
+ ES               Little Rizzy 15m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel  1347  22.45 0.31 0.80 -0.14         0.64
+MGC                  Little Rizzy 5m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R 13079 217.98 0.30 0.80 -0.15         0.71
+ ES        Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  1310  21.83 0.31 0.80 -0.14         0.63
+MGC                  Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel 11999 199.98 0.28 0.80 -0.15         0.72
+MCL        Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  1291  21.52 0.33 0.80 -0.13         0.62
+MCL                      Little Rizzy 5m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel  5139  85.65 0.30 0.80 -0.15         0.63
+MCL          Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  5044  84.07 0.32 0.80 -0.14         0.71
+MCL               Little Rizzy 15m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel  1353  22.55 0.33 0.80 -0.14         0.59
+MGC                         Little Rizzy 5m | Band egal | alle Zeiten | - | Rizzy-Ziel 12333 205.55 0.28 0.80 -0.16         0.71
+MCL       Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  2446  40.77 0.32 0.80 -0.14         0.66
+MCL              Little Rizzy 15m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  2530  42.17 0.32 0.80 -0.14         0.65
+MCL                        Little Rizzy 15m | Band egal | alle Zeiten | - | Rizzy-Ziel  5033  83.88 0.30 0.79 -0.15         0.67
+ ES           Little Rizzy 15m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R  2854  47.57 0.32 0.78 -0.15         0.67
+MCL                 Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel  4901  81.68 0.30 0.78 -0.16         0.68
+MCL              Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  2386  39.77 0.30 0.78 -0.16         0.67
+MCL                     Little Rizzy 15m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel  2465  41.08 0.30 0.78 -0.16         0.65
+MCL                   Little Rizzy 5m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel  6884 114.73 0.31 0.77 -0.17         0.67
+ ES    Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  2773  46.22 0.31 0.77 -0.16         0.66
+MCL            Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel  6582 109.70 0.31 0.77 -0.17         0.67
+ ES       Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  2503  41.72 0.30 0.77 -0.17         0.71
+ ES                  Little Rizzy 15m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel  2827  47.12 0.30 0.77 -0.17         0.67
+ ES              Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  2447  40.78 0.28 0.77 -0.18         0.71
+ ES                Little Rizzy 5m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel  3411  56.85 0.31 0.77 -0.18         0.60
+ ES              Little Rizzy 15m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  2558  42.63 0.30 0.77 -0.17         0.69
+MCL     Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  6730 112.17 0.32 0.77 -0.17         0.66
+ ES         Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  3281  54.68 0.31 0.77 -0.18         0.62
+MCL            Little Rizzy 5m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R  7047 117.45 0.32 0.77 -0.17         0.65
+MCL                        Little Rizzy 60m | Band egal | alle Zeiten | - | Rizzy-Ziel  1557  25.95 0.27 0.76 -0.16         0.55
+MNQ                                               Nacht Short 18:05-09:25 | Trend >= 2   445   7.42 0.41 0.76 -0.09         0.66
+ ES                     Little Rizzy 15m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel  2502  41.70 0.28 0.76 -0.18         0.69
+ ES           Little Rizzy 15m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel  2746  45.77 0.30 0.76 -0.18         0.66
+MCL                 Little Rizzy 60m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R  1597  26.62 0.30 0.76 -0.16         0.60
+ ES  Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  3312  55.20 0.32 0.76 -0.18         0.63
+ ES         Little Rizzy 5m | Band oben/unten | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  3441  57.35 0.32 0.76 -0.18         0.61
+MCL                         Little Rizzy 5m | Band egal | alle Zeiten | - | Rizzy-Ziel 10986 183.10 0.29 0.76 -0.19         0.67
+ ES                 Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel  4777  79.62 0.27 0.76 -0.19         0.62
+MCL                  Little Rizzy 5m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R 11513 191.88 0.30 0.76 -0.18         0.65
+ ES                 Little Rizzy 15m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R  5040  84.00 0.30 0.76 -0.18         0.63
+ ES                        Little Rizzy 15m | Band egal | alle Zeiten | - | Rizzy-Ziel  4886  81.43 0.27 0.75 -0.19         0.62
+ ES          Little Rizzy 15m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  4929  82.15 0.30 0.75 -0.18         0.63
+MCL                  Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel 10554 175.90 0.29 0.75 -0.19         0.66
+MCL                 Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel  1521  25.35 0.26 0.75 -0.17         0.54
+MCL           Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R 11025 183.75 0.31 0.75 -0.19         0.65
+ ES                                               Nacht Short 18:05-09:25 | Trend >= 2   426   7.10 0.40 0.75 -0.10         0.75
+ ES               Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel  5227  87.12 0.29 0.75 -0.20         0.67
+ ES                      Little Rizzy 5m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel  5404  90.07 0.29 0.75 -0.20         0.65
+MCL          Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  1557  25.95 0.29 0.75 -0.17         0.59
+ ES        Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R  5351  89.18 0.31 0.75 -0.19         0.64
+ ES               Little Rizzy 5m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R  5534  92.23 0.31 0.74 -0.20         0.63
+ ES            Little Rizzy 5m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel max 3R  7142 119.03 0.31 0.73 -0.20         0.64
+ ES                   Little Rizzy 5m | Band oben/unten | alle Zeiten | - | Rizzy-Ziel  7040 117.33 0.30 0.73 -0.21         0.63
+ ES                  Little Rizzy 5m | Band egal | alle Zeiten | - | Rizzy-Ziel max 3R 11687 194.78 0.29 0.73 -0.21         0.67
+ ES                         Little Rizzy 5m | Band egal | alle Zeiten | - | Rizzy-Ziel 11264 187.73 0.28 0.73 -0.22         0.67
+ ES           Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R 11305 188.42 0.29 0.73 -0.21         0.67
+ ES     Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel max 3R  6881 114.68 0.31 0.73 -0.21         0.65
+ ES                  Little Rizzy 5m | Band egal | ohne NY-Eroeffnung | - | Rizzy-Ziel 10902 181.70 0.28 0.72 -0.23         0.67
+ ES            Little Rizzy 5m | Band oben/unten | ohne NY-Eroeffnung | - | Rizzy-Ziel  6785 113.08 0.30 0.72 -0.22         0.63
+MCL              Little Rizzy 60m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel max 3R   899  14.98 0.28 0.69 -0.21         0.61
+MCL                     Little Rizzy 60m | Band egal | alle Zeiten | T>=2 | Rizzy-Ziel   884  14.73 0.25 0.68 -0.23         0.51
+MCL       Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel max 3R   867  14.45 0.27 0.68 -0.22         0.59
+MCL              Little Rizzy 60m | Band egal | ohne NY-Eroeffnung | T>=2 | Rizzy-Ziel   854  14.23 0.24 0.66 -0.24         0.52

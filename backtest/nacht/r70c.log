@@ -1,0 +1,20 @@
+(1, 'MNQ', 'Scalp ORB asien20_30 | T>=2 | alle | Vortagesschluss | alle Zeiten | 0,5R', np.float64(2.85), 3792)
+(2, 'MNQ', 'Scalp ORB us1000_15 | - | ruhig | 60m-EMA20 | NY 08:30-11:00 | 1R + BE ab 0,5R', np.float64(3.88), 7217)
+(3, 'ES', 'Scalp ORB nyse0930_5 | T>=3 | alle | ICT-Filter | alle Zeiten | 2R', np.float64(4.35), 12336)
+(4, 'MGC', 'Scalp Donchian30 | T>=3 | ruhig | 60m-EMA20 | NY 08:30-11:00 | 1R', np.float64(4.95), 17549)
+(5, 'ES', 'Scalp ORB nyse0930_15 | - | ruhig | - | alle Zeiten | 2R', np.float64(5.29), 23156)
+(6, 'MNQ', 'Scalp Innenkerze5m | - | ruhig | Vortagesschluss | London 02-05 | 1,5R max 30 min', np.float64(5.67), 27155)
+(7, 'MGC', 'Scalp ORB london03_15 | T>=2 | ruhig | - | alle Zeiten | 2R', np.float64(5.88), 29422)
+(8, 'MNQ', 'Scalp ORB asien20_30 | - | ruhig | - | alle Zeiten | 0,5R', np.float64(6.06), 30955)
+(9, 'MNQ', 'Scalp ORB us1000_15 | T>=3 | alle | ICT-Filter | NY 08:30-11:00 | 0,5R', np.float64(6.18), 32789)
+Scalping-Paket 9 Scalps, dyn 15/8 % Lucid | Tr/Mon 27.0 | bestanden 100% geplatzt 0% | 1. Ausz. Tag 130 | Ø je Konto 3,787 $ | 1 Konto 2021-26 26,726 $, Monate mit Payout 28/57
+Scalping-Paket 9 Scalps, dyn 15/8 % MFFU  | Tr/Mon 27.0 | bestanden 99% geplatzt 0% | 1. Ausz. Tag 198 | Ø je Konto 2,956 $ | 1 Konto 2021-26 27,000 $, Monate mit Payout 28/57
+Scalping-Paket 9 Scalps, dyn 20/10 % Lucid | Tr/Mon 27.0 | bestanden 98% geplatzt 2% | 1. Ausz. Tag 108 | Ø je Konto 4,318 $ | 1 Konto 2021-26 31,134 $, Monate mit Payout 31/57
+Scalping-Paket 9 Scalps, dyn 20/10 % MFFU  | Tr/Mon 27.0 | bestanden 98% geplatzt 2% | 1. Ausz. Tag 177 | Ø je Konto 3,705 $ | 1 Konto 2021-26 32,616 $, Monate mit Payout 32/57
+Scalping-Paket 9 Scalps, dyn 25/12 % Lucid | Tr/Mon 27.0 | bestanden 96% geplatzt 4% | 1. Ausz. Tag 85 | Ø je Konto 5,458 $ | 1 Konto 2021-26 43,565 $, Monate mit Payout 34/57
+Scalping-Paket 9 Scalps, dyn 25/12 % MFFU  | Tr/Mon 27.0 | bestanden 95% geplatzt 5% | 1. Ausz. Tag 172 | Ø je Konto 4,565 $ | 1 Konto 2021-26 36,063 $, Monate mit Payout 28/57
+Scalping-Paket 9 Scalps, fest 200 Lucid | Tr/Mon 27.0 | bestanden 100% geplatzt 0% | 1. Ausz. Tag 128 | Ø je Konto 5,290 $ | 1 Konto 2021-26 31,397 $, Monate mit Payout 32/57
+Scalping-Paket 9 Scalps, fest 200 MFFU  | Tr/Mon 27.0 | bestanden 100% geplatzt 0% | 1. Ausz. Tag 195 | Ø je Konto 4,229 $ | 1 Konto 2021-26 30,029 $, Monate mit Payout 31/57
+Scalping-Paket 9 Scalps, fest 300 Lucid | Tr/Mon 27.0 | bestanden 94% geplatzt 6% | 1. Ausz. Tag 79 | Ø je Konto 7,679 $ | 1 Konto 2021-26 46,302 $, Monate mit Payout 29/57
+Scalping-Paket 9 Scalps, fest 300 MFFU  | Tr/Mon 27.0 | bestanden 94% geplatzt 6% | 1. Ausz. Tag 113 | Ø je Konto 6,916 $ | 1 Konto 2021-26 43,031 $, Monate mit Payout 27/57
+Scalping-Paket: Trades 1618 | je Monat 27.0 | Trefferquote 0.59 | PF 1.43 | Ø Haltedauer min 39.0

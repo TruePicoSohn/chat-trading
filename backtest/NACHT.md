@@ -541,3 +541,15 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - Median-PF 0,76; Filter aendern den Median nicht (0,75-0,76); kleine Ziele / BE / Zeitlimit schlechter (0,5R 0,68, 1R+BE 0,67) als 2R (0,83).
 - 109 robuste (PF >= 1,25, jedes Jahr >= 1,0) - fast alle Eroeffnungsspannen-Varianten wie im Paket. Bester neuer: MNQ US 10:00 ruhig 1,5R max 30 min PF 1,65.
 - Zum 26er-Paket dazu (gierig): nur 1 Scalp verbessert (MNQ Innenkerze 5m London, Vortagesschluss, 1,5R max 30 min): +4.764 $ ueber 5 Jahre, dafuer 1 % geplatzt. Nicht aufnehmen.
+
+## Runde 70c: eigenes Scalping-Paket (separat, z. B. fuer ein 2. Konto)
+- Gierig aus 109 robusten Scalps: 9 Scalps (MNQ Asien 20:00 0,5R, MNQ US 10:00 1R+BE / 0,5R, MES NYSE 5m/15m 2R, MGC Donchian 1R, MNQ Innenkerze London,
+  MGC London 03:00 2R, MNQ Asien 0,5R ruhig). 27 Trades/Monat, WR 59 %, PF 1,43, Haltedauer Median 39 min.
+- Lucid: dyn 15/8 % 100 %/0 %, Ø 3.787 $, 1. Ausz. Tag 130 | fest 200 $ 100 %/0 %, 5.290 $ | fest 300 $ 94 %/6 %, 7.679 $, Tag 79. (26er-Paket: 15.512 $, Tag 50.)
+
+## Runde 71: Podcast Massi Safi - "Little Rizzy" + Bollinger + Tageszeit (r71, r71b)
+- Little Rizzy mechanisch (2 fallende Pivot-Hochs = Trendlinie, D = Trendlinie - tiefstes Tief, Ziel = Tief - D, Einstieg Schluss unter BB-Mitte, Stop ueber Hoch):
+  5m/15m ~PF 1,0; bestes MNQ 60m, Muster am Band, Trend >= 2: PF 1,34, 5 Trades/Monat, schlechtestes Jahr 0,97. ES/Oel <= 1,0.
+- Ihre Saisonalitaet "NY-Sitzung negativ, Nacht positiv" in 2021-26 NICHT bestaetigt (NY Ø +0,006 bis +0,008 ATR bei MES/MNQ/Gold); Nacht leicht besser (Gold 56 % positive Naechte).
+  Nacht-Long 18:05-09:25: Gold mit Trend PF 1,26 (schlechtestes Jahr 0,87), MNQ 1,12, MES 1,05.
+- Zum 26er-Paket: keine Verbesserung (gierig 0 Aufnahmen).
