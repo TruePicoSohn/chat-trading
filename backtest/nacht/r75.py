@@ -7,6 +7,7 @@ import markt, scalp
 import bib
 _s = open("nacht/r34.py").read(); exec(_s[_s.index("@numba.njit"):_s.index("EXITS =")].replace("cache=True", ""))
 m, modus = sys.argv[1], sys.argv[2]
+import os; ZUFALL = os.environ.get("ZUFALL") == "1"; RNG = np.random.default_rng(7)   # Kontrolltest: Richtung per Muenzwurf
 tick, pv = markt.SPEC[m]; minst = 3 * (2 * tick * pv + 1.24) / pv
 d, S, ctx = bib.signale(m); R, B, r60, tt = bib.filter_minute(m, d, S, ctx); N = len(d); K = bib.konfluenz(S, N)
 arr = (d.t.to_numpy(np.int64), d.o.to_numpy(), d.h.to_numpy(), d.l.to_numpy(), d.c.to_numpy(), d.nymin.to_numpy(np.int64))
@@ -27,6 +28,7 @@ for sn, (j, dr, st) in S.items():
     o_ = np.argsort(j, kind="stable"); j, dr, st = j[o_], dr[o_], st[o_]
     ok0 = (j < N - 1) & np.isfinite(st) & (st >= minst) if modus == "day" else (j < N - 1)
     j, dr, st = j[ok0], dr[ok0], st[ok0]
+    if ZUFALL: dr = RNG.choice(np.array([-1, 1]), size=len(dr))
     if len(j) < 100: continue
     F = {"Trend >= 2": dr * tt[j] >= 2, "Trend >= 3": dr * tt[j] >= 3, "RSI60 nicht ueberdehnt": np.where(dr == 1, r60[j] < 70, r60[j] > 30)}
     for k_, v_ in R.items():
@@ -61,5 +63,5 @@ for sn, (j, dr, st) in S.items():
                 stp = pd.Series(sd_, index=d.t.to_numpy()[j[mk] + 1]).groupby(level=0).first().reindex(out[ok, 1]).to_numpy()
                 SPEICHER[(m, f"{modus}: {sn} | {name} | {en}")] = pd.DataFrame({"t_ein": out[ok, 1], "t_aus": out[ok, 2], "R": Rr, "stop": stp})
     print(m, modus, sn, len(rows), "robust bisher", len(SPEICHER), flush=True)
-e = pd.DataFrame(rows); e.to_pickle(f"nacht/r75_{m}_{modus}.pkl"); pickle.dump(SPEICHER, open(f"nacht/r75_{m}_{modus}_tr.pkl", "wb"))
+e = pd.DataFrame(rows); e.to_pickle(f"nacht/r75_{m}_{modus}{'_zufall' if ZUFALL else ''}.pkl"); pickle.dump(SPEICHER, open(f"nacht/r75_{m}_{modus}{'_zufall' if ZUFALL else ''}_tr.pkl", "wb"))
 print("fertig", m, modus, len(e), "Kombis, robust", len(SPEICHER))
