@@ -221,3 +221,14 @@ Woechentliche Auszahlung ist mit keinem Paket realistisch: selbst das schnellste
 | nur Gold | 81 % / 15 % / 84 / 4.749 $ | 74 % / 2.142 $ |
 PF je Jahr 2022-2026: MES 5m 2,46/0,92/1,50/2,01/1,41 | MNQ 5m 1,37/0,88/1,79/1,44/2,16 | Oel Crabel (Seiten-Stop) 1,17/0,97/1,53/0,97/1,26.
 MNQ schwankt staerker als MES (gleiche Richtung, Korrelation 0,95) -> wenn Aktienindex, dann MES statt MNQ.
+
+## Runde 34 - neue 1m-Scalps und mitgezogener Stop (r34.py)
+Signale: Eroeffnungsspannen (6 Sessions), Donchian-30-Ausbruch (Stop 15-Kerzen-Extrem), VWAP-Ruecksetzer, 5m-Innenkerzen-Ausbruch;
+Maerkte Gold, Oel, MES, MNQ; Filter Trend >= 3 / ohne, ruhiger Vortag / alle Tage.
+15 Ausstiege: festes Ziel 1/2/3R, Break-even ab 0,5/1R, R-Trailing (ab 0,5/1R, Abstand 0,5-1R), Kerzen-Trailing (3/5/10 Kerzen), Zeitlimit.
+- **Mitziehen hilft im Median nicht:** Median-PF festes 3R 0,94 / 2R 0,92, alle Trailing-/Break-even-Varianten 0,78-0,87.
+  Trailing erhoeht die Trefferquote (Gold COMEX ruhig: 3R 57 % -> Kerzen-3-Trailing 72 %), halbiert aber den Ertrag je Trade (0,46R -> 0,19R).
+- **Neue Signale scheitern:** Donchian, VWAP-Ruecksetzer, Innenkerze: Median-PF 0,69-0,94, keine stabile Variante (bestes Gold Donchian ruhig 3R PF 1,21, IS 1,06).
+- Einzige Ausnahme, wo Mitziehen hilft: Aktienindex nach NYSE-Eroeffnung (5-min-Spanne, Trend >= 3):
+  MNQ Ziel 5R + BE ab 1R + Trailing ab 2R (Abstand 1R): PF 1,68 (IS 1,28 / OOS 2,13), alle 5 Jahre plus (festes 3R: 1,50);
+  MES 3R + BE ab 1R: PF 1,63, alle 5 Jahre plus (festes 3R: 1,55).

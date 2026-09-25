@@ -1,0 +1,54 @@
+MGC fertig
+MCL fertig
+ES fertig
+MNQ fertig
+
+== Median-PF je Ausstieg (alle Signale/Maerkte)
+exit
+kerzen3 ab 0.5R          0.78
+trail 0.5R/0.75R         0.79
+2R zeit30                0.80
+3R+BE0.5                 0.82
+trail 1R/0.5R            0.85
+kerzen10 ab 1R           0.85
+kerzen5 ab 1R            0.85
+1R                       0.87
+trail 1R/1R              0.87
+3R+BE1+kerzen5 ab 1.5R   0.87
+3R+BE1                   0.87
+5R+BE1+trail2/1          0.87
+2R+BE1                   0.87
+2R                       0.92
+3R                       0.94
+
+== Median-PF je Signal
+filt             alle      ruhig
+tmin                0    3     3
+sig                             
+Donchian30       0.80 0.85  0.94
+Innenkerze5m     0.75 0.78  0.83
+ORB asien20_30   0.79 0.88  1.00
+ORB comex0820_15 0.86 0.79  1.10
+ORB london03_15  0.78 0.90  1.36
+ORB nyse0930_15  0.91 0.85  1.19
+ORB nyse0930_5   0.85 0.96  1.23
+ORB us1000_15    0.90 0.82  1.01
+VWAP-Ruecksetzer 0.71 0.69  0.77
+
+== stabil (IS/OOS > 1,2, >= 80 Trades, >= 4 von 5 Jahren plus)
+  m             sig  tmin filt                   exit   n  mon   wr   pf  avgR  pf_is  pf_oos  jahre_plus
+ ES  ORB nyse0930_5     3 alle                     3R 150 2.50 0.41 1.55  0.33   1.47    1.64           4
+MNQ  ORB nyse0930_5     3 alle                     3R 154 2.57 0.41 1.50  0.29   1.26    1.77           4
+MNQ  ORB nyse0930_5     3 alle        5R+BE1+trail2/1 154 2.57 0.34 1.68  0.29   1.28    2.13           5
+ ES  ORB nyse0930_5     3 alle                 3R+BE1 150 2.50 0.31 1.63  0.29   1.54    1.71           5
+ ES  ORB nyse0930_5     3 alle                     2R 150 2.50 0.46 1.50  0.28   1.56    1.45           5
+MNQ  ORB nyse0930_5     3 alle            trail 1R/1R 154 2.57 0.56 1.62  0.26   1.24    2.05           5
+ ES  ORB nyse0930_5     3 alle                 2R+BE1 150 2.50 0.36 1.47  0.22   1.46    1.49           5
+ ES  ORB nyse0930_5     3 alle        5R+BE1+trail2/1 150 2.50 0.36 1.41  0.19   1.30    1.52           5
+ ES ORB nyse0930_15     3 alle                     3R 170 2.83 0.46 1.33  0.18   1.21    1.42           5
+MCL ORB london03_15     3 alle          kerzen5 ab 1R 170 2.83 0.57 1.35  0.16   1.20    1.49           4
+MCL ORB london03_15     3 alle 3R+BE1+kerzen5 ab 1.5R 170 2.83 0.39 1.33  0.15   1.21    1.44           4
+MNQ  ORB nyse0930_5     3 alle       trail 0.5R/0.75R 154 2.57 0.55 1.46  0.15   1.21    1.74           5
+ ES  ORB nyse0930_5     3 alle               3R+BE0.5 150 2.50 0.21 1.40  0.15   1.31    1.49           5
+MNQ  ORB nyse0930_5     3 alle              2R zeit30 154 2.57 0.55 1.35  0.12   1.28    1.41           4
+MNQ ORB nyse0930_15     3 alle                     1R 166 2.77 0.57 1.30  0.12   1.26    1.35           4
