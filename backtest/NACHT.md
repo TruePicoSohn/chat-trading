@@ -579,3 +579,18 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - r75b (Rollover-korrigierte Daten): Basis 26 Bots jetzt Lucid 93 % bestanden / 7 % geplatzt, Ø 12.967 $ (vorher roh 100 %/0 %, 15.512 $) -
   Ursache: Wochen-/Monats-Value-Area der IB-Bots war an Kontraktwechseln verfaelscht. + 15 Kombis aus r75 (gierig, ganzer Zeitraum): 79 Trades/Monat,
   Lucid 98 %/2 %, Ø 27.456 $, 1. Auszahlung Tag 31, 57/57 Monate mit Payout - Auswahl aus 200.000 Kombis auf allen Daten -> stark geschoent.
+
+## Runde 77: Kerzenformationen (PDF Trading.de, 20 Muster, r77 + kerzen.py)
+- Daytrading 5m/15m/60m: 260.192 Kombis, Median-PF 0,83; jedes Muster ohne Filter < 1 (0,74-0,95), Hammer/Shooting Star/Doji am schlechtesten (0,76-0,78).
+- Scalping 1m/5m: 190.915 Kombis, Median-PF 0,51, 0,08 % > 1.
+
+## Runde 78: Zufalls-Kontrolltest (Muenzwurf-Richtungen, gleiche Suche) und sauberer Paketaufbau
+- r75 mit ZUFALL=1: 1.304 "robuste" Kombis aus reinem Zufall (echt 1.936) -> lockere Regel (PF >= 1,3, jedes Jahr >= 1,0) ~2/3 Zufall. Oel: Zufall 187 > echt 69.
+- Strenge Regel PF >= 1,3, JEDES Jahr >= 1,2, >= 300 Trades: echt 77 vs. Zufall 10 (~13 %).
+- Alle 9 neuen Bots des 26er-Pakets erfuellen die strenge Regel NICHT (meist < 300 Trades, teils schwaches Jahr 1,06-1,14).
+- Grundpaket 17 Bots (rollover-korrigiert): Lucid 96 % / 2 %, Ø 7.069 $, 1. Ausz. Tag 85, 44/57 Monate.
+- 17 + 5 strenge (gierig, t-Wert 6,62 -> 8,57): MNQ Open-Drive 11:00 (60m-EMA20, nur London-Manipulation, 1R), MNQ Inside Bar 15m (unter Schnitt, NY-Killzone, 2R max 90 min),
+  MGC ORB London 30m (Midnight-Open-Seite, volatil, 2R max 90 min), MNQ Little Rizzy 60m (60m-EMA20, NY-Killzone, 1R), MNQ Crabel (15m-EMA20, Asien-Richtung, 2R max 90 min)
+  -> 47 Tr/Monat, Lucid 97 % / 3 %, Ø 11.460 $, 1. Ausz. Tag 58, 54/57 Monate mit Payout (MFFU 97 %/3 %, 12.481 $).
+- KONTROLLE Muenzwurf-Kandidaten: t-Wert nur 6,62 -> 6,90, Lucid 91 % / 9 % geplatzt, 41/57 Monate -> die echten Ergaenzungen sind deutlich besser als Zufall.
+- Empfehlung: 22er-Paket (17 + 5 strenge) statt 26er; die 4 neuen Gold-Bots im Pine (IFVG, Asien V2, ICT-Umkehr, London V2) nur beobachten.
