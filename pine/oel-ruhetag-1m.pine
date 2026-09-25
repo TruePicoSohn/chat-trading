@@ -1,0 +1,197 @@
+//@version=6
+// ============================================================================
+//  ROHOEL "RUHIGER VORTAG" - Crabel-Ausbruch (1-Minuten-Chart MCL1!, Sitzung ETH)
+//
+//  Nach einem ruhigen Tag (NR7 = kleinste Spanne der letzten 7 Tage, oder Innenstab; Tagesspanne 00:00-16:10 NY)
+//  der erste 1m-Schluss ueber dem Vortageshoch bzw. unter dem Vortagestief zwischen 08:00 und 12:00 New York,
+//  nur in Richtung des 60m-Trends (5 Trendsignale, mind. +3 bzw. -3).
+//  Stop = Mitte der Vortagesspanne +2 Ticks, Ziel 2R. Nur der erste Ausbruch des Tages. Tagesschluss 16:10 NY.
+//
+//  Backtest Sep 2021 - Sep 2026 (1m, 1 Tick Schlupf, 1,24 $ Gebuehr): 108 Trades (~1,8/Monat), WR 56 %, PF 1,98
+//  (bis 2023: 2,12 / ab 2024: 1,81). Gedacht zusammen mit "Gold Ruhetag 1m".
+//  Oel ist der schwaechere Teil: nur das Fenster 08-12 Uhr war stark.
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
+//    Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker). Zuerst im Paper-Konto pruefen.
+// ============================================================================
+strategy("Oel Ruhetag 1m", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 0,
+     process_orders_on_close = false,
+     max_labels_count = 500)
+
+grpR = "Risiko"
+risikoUSD = input.float(500, "Risiko je Trade ($)", minval = 10, group = grpR,
+     tooltip = "Kontrakte = Risiko / (Stop-Abstand x 100 $), mind. 1, max. unten.")
+maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
+minStop   = input.float(0.10, "Min. Stop-Abstand (Punkte)", minval = 0.01, step = 0.01, group = grpR)
+
+grpT = "Tagesschluss (sonst schliesst der Broker)"
+flatHHMM = input.int(1610, "Spaetestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
+
+grpA = "Anzeige"
+zeichne = input.bool(true, "Vortagesspanne, TP und SL einzeichnen", group = grpA)
+
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MCLX2026)", group = grpW)
+
+TREND_MIN = 3
+VON       = 8 * 60
+BIS       = 12 * 60
+CRV       = 2.0
+TAG_ENDE  = 16 * 60 + 10
+tick      = syminfo.mintick
+
+// ============================================================ 60m-Trend (letzte fertige Kerze)
+donch(int T, float vorher) =>
+    hi = ta.highest(close, T)[1]
+    lo = ta.lowest(close, T)[1]
+    close <= lo ? -1.0 : close >= hi ? 1.0 : vorher
+
+signale60() =>
+    s50 = ta.sma(close, 50)
+    g   = math.sign(s50 - ta.sma(close, 200))
+    z   = math.sign(ta.sma(close, 10) - s50)
+    var float k50 = 0.0
+    k50 := donch(50, k50)
+    var float k20 = 0.0
+    k20 := donch(20, k20)
+    mL  = ta.ema(close, 12) - ta.ema(close, 26)
+    ms  = math.sign(mL - ta.ema(mL, 9))
+    st  = math.sign(close - s50) + ms + k20 + math.sign(close / close[16] - 1) + math.sign(ta.ema(close, 5) - ta.ema(close, 13))
+    e   = st >= 4 ? 1.0 : st <= -4 ? -1.0 : 0.0
+    [nz(g[1]), nz(z[1]), nz(k50[1]), nz(ms[1]), nz(e[1])]
+
+[golden, zweiMA, kanal50, macdSg, ens] = request.security(syminfo.tickerid, "60", signale60(), lookahead = barmerge.lookahead_on)
+trend4h = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+ens4h   = ens == trend4h ? ens : 0.0
+trend   = golden + zweiMA + kanal50 + macdSg + ens4h
+
+// ============================================================ Zeit
+hhmm(int x) => math.floor(x / 100) * 60 + x % 100
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+tfMin    = timeframe.in_seconds() / 60
+cutMin   = hhmm(flatHHMM)
+letzteVorCut = schlussM <= cutMin and schlussM + tfMin > cutMin
+nachCut      = schlussM > cutMin and schlussM < 18 * 60
+gesperrt     = letzteVorCut or nachCut
+
+// ============================================================ Tagesspanne und "ruhiger Vortag"
+var float dH = na
+var float dL = na
+var float vH = na
+var float vL = na
+var bool  vRuhig = false
+var array<float> spannen = array.new_float()
+var bool  erledigt = false
+if timeframe.change("1D")
+    if not na(dH)
+        r = dH - dL
+        array.push(spannen, r)
+        if array.size(spannen) > 7
+            array.shift(spannen)
+        nr7    = array.size(spannen) == 7 and r <= array.min(spannen)
+        innen  = not na(vH) and dH < vH and dL > vL
+        vRuhig := nr7 or innen
+        vH := dH
+        vL := dL
+    dH := na
+    dL := na
+    erledigt := false
+if nyMin < TAG_ENDE
+    dH := na(dH) ? high : math.max(dH, high)
+    dL := na(dL) ? low : math.min(dL, low)
+
+// ============================================================ Signal
+sDir = 0
+sAbs = 0.0
+if nyMin >= VON and nyMin < BIS and not erledigt and vRuhig and not na(vH) and (close > vH or close < vL)
+    erledigt := true                          // nur der erste Ausbruch des Tages zaehlt
+    d  = close > vH ? 1 : -1
+    ds = math.abs(close - (vH + vL) / 2) + 2 * tick
+    if d * trend >= TREND_MIN and ds >= minStop
+        sDir := d
+        sAbs := ds
+
+// ============================================================ Webhook
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+// ============================================================ Auftraege
+pos  = strategy.position_size
+flat = pos == 0
+var float planAbs = na
+planAbsAlt = planAbs
+if gesperrt
+    if not flat
+        strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
+else if flat and sDir != 0
+    q  = int(math.max(1, math.min(maxKt, math.floor(risikoUSD / (sAbs * syminfo.pointvalue)))))
+    nm = sDir > 0 ? "Crabel L" : "Crabel S"
+    planAbs := sAbs
+    strategy.entry(nm, sDir > 0 ? strategy.long : strategy.short, qty = q,
+         alert_message = jsonEin(sDir > 0, close - sDir * sAbs, close + sDir * CRV * sAbs, q))
+    strategy.exit("x" + nm, from_entry = nm, loss = sAbs / tick, profit = CRV * sAbs / tick, alert_message = jsonAus())
+
+// ============================================================ Zeichnen
+nOffen     = strategy.opentrades
+neuerTrade = nOffen > 0 and strategy.opentrades.entry_bar_index(nOffen - 1) == bar_index
+var float aktEin = na
+var float aktSL  = na
+var float aktTP  = na
+if neuerTrade
+    ein = strategy.opentrades.entry_price(nOffen - 1)
+    dr  = pos > 0 ? 1 : -1
+    aktEin := ein
+    aktSL  := ein - dr * planAbsAlt
+    aktTP  := ein + dr * CRV * planAbsAlt
+    if zeichne
+        q   = int(math.abs(pos))
+        txt = "Crabel" + (dr > 0 ? " Long " : " Short ") + str.tostring(q) + " Kt\nSL " + px(aktSL) + "  -" +
+             str.tostring(math.abs(ein - aktSL) * syminfo.pointvalue * q, "#,##0") + " $\nTP " + px(aktTP) + "  +" +
+             str.tostring(math.abs(aktTP - ein) * syminfo.pointvalue * q, "#,##0") + " $"
+        label.new(bar_index, ein, txt, style = dr > 0 ? label.style_label_up : label.style_label_down,
+             color = color.new(dr > 0 ? color.teal : color.maroon, 20), textcolor = color.white, size = size.small)
+if flat
+    aktEin := na
+    aktSL  := na
+    aktTP  := na
+
+plEin = plot(zeichne ? aktEin : na, "Einstieg", color = color.new(color.gray, 20), style = plot.style_linebr, linewidth = 1)
+plSL  = plot(zeichne ? aktSL : na, "SL", color = color.new(color.red, 0), style = plot.style_linebr, linewidth = 2)
+plTP  = plot(zeichne ? aktTP : na, "TP", color = color.new(color.green, 0), style = plot.style_linebr, linewidth = 2)
+fill(plEin, plSL, color = color.new(color.red, 85), title = "Risiko")
+fill(plEin, plTP, color = color.new(color.green, 85), title = "Ziel")
+plot(zeichne and vRuhig ? vH : na, "Vortageshoch (ruhiger Tag)", color = color.new(color.orange, 20), style = plot.style_linebr, linewidth = 1)
+plot(zeichne and vRuhig ? vL : na, "Vortagestief (ruhiger Tag)", color = color.new(color.orange, 20), style = plot.style_linebr, linewidth = 1)
+
+// ============================================================ Anzeige
+bgcolor(gesperrt ? color.new(color.gray, 90) : na, title = "Tagesschluss")
+bgcolor(vRuhig and nyMin >= VON and nyMin < BIS ? color.new(color.orange, 93) : na, title = "Einstiegsfenster nach ruhigem Tag")
+
+f(x) => (x > 0 ? "▲" : x < 0 ? "▼" : "–")
+var table t = table.new(position.bottom_right, 2, 6, bgcolor = color.new(color.black, 78), border_width = 1, border_color = color.new(color.gray, 60))
+if barstate.islast
+    table.cell(t, 0, 0, "OEL RUHETAG", text_color = color.yellow, text_size = size.small)
+    table.cell(t, 1, 0, "Trend " + str.tostring(trend, "#") + " / 5", text_color = color.yellow, text_size = size.small)
+    table.cell(t, 0, 1, "Trend 60m (GC, MA, Donch, MACD, Abst.)", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 1, f(golden) + " " + f(zweiMA) + " " + f(kanal50) + " " + f(macdSg) + " " + f(ens4h), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 2, "Vortag ruhig (NR7/Innenstab)", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 2, vRuhig ? "JA" : "nein", text_color = vRuhig ? color.orange : color.white, text_size = size.small)
+    table.cell(t, 0, 3, "Vortagesspanne", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 3, na(vH) ? "–" : px(vL) + " – " + px(vH) + (erledigt ? " (erledigt)" : ""), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 4, "Position (Kt)", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 4, str.tostring(pos), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 5, timeframe.period == "1" ? "Webhook-Symbol" : "ACHTUNG", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)
+    table.cell(t, 1, 5, timeframe.period == "1" ? symB : "1-Minuten-Chart nutzen", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)

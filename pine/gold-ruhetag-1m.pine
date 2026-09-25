@@ -1,0 +1,369 @@
+//@version=6
+// ============================================================================
+//  GOLD "RUHIGER VORTAG" (1-Minuten-Chart MGC1!, Sitzung ETH)
+//
+//  Idee: Nach einem ruhigen Tag (NR7 = kleinste Spanne der letzten 7 Tage, oder Innenstab)
+//  folgt oft eine starke Bewegung. Gehandelt wird nur in Richtung des 60m-Trends
+//  (5 Trendsignale, symmetrisch -5 ... +5, mind. +3 bzw. -3). Immer nur EIN Trade.
+//  Tagesspanne = 00:00-16:10 New York.
+//
+//   1) Crabel (Vorrang): nach ruhigem Vortag der erste 1m-Schluss ueber dem Vortageshoch bzw. unter dem
+//      Vortagestief (00:00-14:00 NY). Stop andere Seite der Vortagesspanne +2 Ticks, Ziel 2R.
+//   2) COMEX-Ausbruch: nach ruhigem Vortag, Spanne 08:20-08:50, erster Schluss ausserhalb bis 10:50,
+//      Stop andere Spannenseite +2 Ticks, Ziel 3R.
+//   3) Fibonacci 30m: nach ruhigem Vortag, Impuls >= 2 ATR (Signal 08-12 NY), Limit 61,8 %, 4h-Trend
+//      (EMA 50), Stop-Abstand bis 100 % +3 Ticks, Ziel 2R. Nur wenn flat; neues Setup ersetzt das alte.
+//  Jeweils nur der erste Ausbruch des Tages zaehlt. Tagesschluss 16:10 NY, bis 18:00 kein Einstieg.
+//
+//  Backtest Sep 2021 - Sep 2026 (1m, 1 Tick Schlupf, 1,24 $ Gebuehr), nur 1 Trade gleichzeitig:
+//    221 Trades (~3,7/Monat), PF 1,89. Crabel allein: WR 66 %, PF 2,50.
+//    Zusammen mit dem Oel-Skript (Crabel MCL), 500 $ Risiko, ganze Kontrakte (max. 10):
+//    ~5,5 Trades/Monat, WR 57 %, jedes Jahr +, 77 % der Monate +, laengste Verlustserie 8,
+//    Prop-Simulation Lucid 50K: 95 % bestanden, 5 % geplatzt. Groesster Rueckgang 2.127 $ -> max. ~500 $ Risiko.
+//  Aus vielen Tests ausgewaehlt, echte Zahlen vermutlich schlechter.
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
+//    Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker). Zuerst im Paper-Konto pruefen.
+// ============================================================================
+strategy("Gold Ruhetag 1m", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 0,
+     process_orders_on_close = false,
+     max_boxes_count = 500, max_labels_count = 500)
+
+// ============================================================ Einstellungen
+grpR = "Risiko"
+risikoUSD = input.float(500, "Risiko je Trade ($)", minval = 10, group = grpR,
+     tooltip = "Kontrakte = Risiko / (Stop-Abstand x 10 $), mind. 1, max. unten. Getestet: 500 $ bei 50K-Konto (groesster Rueckgang ~2.100 $).")
+maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
+minStop   = input.float(1.0, "Min. Stop-Abstand (Punkte)", minval = 0.1, step = 0.1, group = grpR)
+
+grpS = "Strategien"
+crabelAn = input.bool(true, "1) Crabel-Ausbruch", group = grpS)
+comexAn  = input.bool(true, "2) COMEX-Ausbruch", group = grpS)
+fibAn    = input.bool(true, "3) Fibonacci 30m", group = grpS)
+
+grpT = "Tagesschluss (sonst schliesst der Broker)"
+flatHHMM = input.int(1610, "Spaetestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
+
+grpA = "Anzeige"
+zeichne = input.bool(true, "Vortagesspanne, Fibonacci-Limit, TP und SL einzeichnen", group = grpA)
+
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MGCZ2026)", group = grpW)
+
+TREND_MIN = 3
+CRABEL_BIS = 14 * 60
+CRABEL_CRV = 2.0
+ORB_START  = 8 * 60 + 20
+ORB_LEN    = 30
+ORB_FENST  = 120
+ORB_CRV    = 3.0
+FIB_TIEFE  = 0.618
+FIB_CRV    = 2.0
+TAG_ENDE   = 16 * 60 + 10
+tick       = syminfo.mintick
+
+// ============================================================ 60m-Trend (letzte fertige Kerze)
+donch(int T, float vorher) =>
+    hi = ta.highest(close, T)[1]
+    lo = ta.lowest(close, T)[1]
+    close <= lo ? -1.0 : close >= hi ? 1.0 : vorher
+
+signale60() =>
+    s50 = ta.sma(close, 50)
+    g   = math.sign(s50 - ta.sma(close, 200))
+    z   = math.sign(ta.sma(close, 10) - s50)
+    var float k50 = 0.0
+    k50 := donch(50, k50)
+    var float k20 = 0.0
+    k20 := donch(20, k20)
+    mL  = ta.ema(close, 12) - ta.ema(close, 26)
+    ms  = math.sign(mL - ta.ema(mL, 9))
+    st  = math.sign(close - s50) + ms + k20 + math.sign(close / close[16] - 1) + math.sign(ta.ema(close, 5) - ta.ema(close, 13))
+    e   = st >= 4 ? 1.0 : st <= -4 ? -1.0 : 0.0
+    [nz(g[1]), nz(z[1]), nz(k50[1]), nz(ms[1]), nz(e[1])]
+
+[golden, zweiMA, kanal50, macdSg, ens] = request.security(syminfo.tickerid, "60", signale60(), lookahead = barmerge.lookahead_on)
+trend4h  = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+trend4hE = request.security(syminfo.tickerid, "240", (close > ta.ema(close, 50) ? 1 : -1)[1], lookahead = barmerge.lookahead_on)
+ens4h    = ens == trend4h ? ens : 0.0
+trend    = golden + zweiMA + kanal50 + macdSg + ens4h
+
+// ============================================================ Fibonacci 30m (letzte fertige Kerze)
+fib30(float puf) =>
+    n  = 3
+    a  = ta.sma(ta.tr(true), 14)
+    ph = high[n] == ta.highest(high, 2 * n + 1)
+    pl = low[n] == ta.lowest(low, 2 * n + 1)
+    tagJ = time("D")
+    tagP = tagJ[n]
+    j  = bar_index - n
+    var float lLow = na
+    var int   lBar = na
+    var int   lTag = na
+    var float hHigh = na
+    var int   hBar = na
+    var int   hTag = na
+    if pl
+        lLow := low[n]
+        lBar := j
+        lTag := tagP
+    if ph
+        hHigh := high[n]
+        hBar := j
+        hTag := tagP
+    nymS = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+    imNY = nymS >= 8 * 60 and nymS < 12 * 60
+    sigL = false
+    eL   = 0.0
+    spL  = 0.0
+    sigS = false
+    eS   = 0.0
+    spS  = 0.0
+    if ph and not na(lBar) and lBar < j and imNY and not na(a)
+        rng = high[n] - lLow
+        if rng >= 2 * a and lTag == tagJ
+            sigL := true
+            eL   := high[n] - FIB_TIEFE * rng
+            spL  := lLow - puf
+    if pl and not na(hBar) and hBar < j and imNY and not na(a)
+        rng = hHigh - low[n]
+        if rng >= 2 * a and hTag == tagJ
+            sigS := true
+            eS   := low[n] + FIB_TIEFE * rng
+            spS  := hHigh + puf
+    [sigL[1], eL[1], spL[1], sigS[1], eS[1], spS[1], time[1]]
+
+[fSigL, fEinL, fSpL, fSigS, fEinS, fSpS, fT] = request.security(syminfo.tickerid, "30", fib30(3 * syminfo.mintick), lookahead = barmerge.lookahead_on)
+
+// ============================================================ Zeit
+hhmm(int x) => math.floor(x / 100) * 60 + x % 100
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+tfMin    = timeframe.in_seconds() / 60
+cutMin   = hhmm(flatHHMM)
+letzteVorCut = schlussM <= cutMin and schlussM + tfMin > cutMin
+nachCut      = schlussM > cutMin and schlussM < 18 * 60
+gesperrt     = letzteVorCut or nachCut
+
+// ============================================================ Tagesspanne und "ruhiger Vortag"
+var float dH = na
+var float dL = na
+var float vH = na
+var float vL = na
+var bool  vRuhig = false
+var array<float> spannen = array.new_float()
+var bool  crabelErledigt = false
+var float orH = na
+var float orL = na
+var int   orN = 0
+var bool  orErledigt = false
+var box   orBox = na
+if timeframe.change("1D")
+    if not na(dH)
+        r = dH - dL
+        array.push(spannen, r)
+        if array.size(spannen) > 7
+            array.shift(spannen)
+        nr7    = array.size(spannen) == 7 and r <= array.min(spannen)
+        innen  = not na(vH) and dH < vH and dL > vL
+        vRuhig := nr7 or innen
+        vH := dH
+        vL := dL
+    dH := na
+    dL := na
+    crabelErledigt := false
+    orH := na
+    orL := na
+    orN := 0
+    orErledigt := false
+    orBox := na
+if nyMin < TAG_ENDE
+    dH := na(dH) ? high : math.max(dH, high)
+    dL := na(dL) ? low : math.min(dL, low)
+
+// ============================================================ Signale
+// 1) Crabel
+crDir = 0
+crAbs = 0.0
+if nyMin < CRABEL_BIS and not crabelErledigt and vRuhig and not na(vH) and (close > vH or close < vL)
+    crabelErledigt := true                   // nur der erste Ausbruch des Tages zaehlt
+    d  = close > vH ? 1 : -1
+    ds = d > 0 ? close - vL + 2 * tick : vH - close + 2 * tick
+    if crabelAn and d * trend >= TREND_MIN and ds >= minStop
+        crDir := d
+        crAbs := ds
+
+// 2) COMEX-Ausbruch
+inOR      = nyMin >= ORB_START and nyMin < ORB_START + ORB_LEN
+inFenster = nyMin >= ORB_START + ORB_LEN and nyMin < ORB_START + ORB_LEN + ORB_FENST
+if inOR
+    orH := na(orH) ? high : math.max(orH, high)
+    orL := na(orL) ? low : math.min(orL, low)
+    orN += 1
+orDir = 0
+orAbs = 0.0
+if inFenster and orN >= ORB_LEN - 1 and not na(orH) and not orErledigt and (close > orH or close < orL)
+    orErledigt := true
+    d  = close > orH ? 1 : -1
+    ds = d > 0 ? close - orL + 2 * tick : orH - close + 2 * tick
+    if comexAn and vRuhig and d * trend >= TREND_MIN and ds >= minStop
+        orDir := d
+        orAbs := ds
+
+// ============================================================ Webhook
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+menge(float abstand) =>
+    int(math.max(1, math.min(maxKt, math.floor(risikoUSD / (abstand * syminfo.pointvalue)))))
+
+// ============================================================ Fibonacci-Setup (nur das neueste wartet)
+pos    = strategy.position_size
+flat   = pos == 0
+idOffen = strategy.opentrades > 0 ? strategy.opentrades.entry_id(0) : ""
+var int   pDir = 0
+var float pX   = na
+var float pAbs = na
+if fibAn and fT != fT[1] and vRuhig
+    kd = fSigS and trend4hE == -1 ? -1 : fSigL and trend4hE == 1 ? 1 : 0
+    kX  = kd > 0 ? fEinL : fEinS
+    kSP = kd > 0 ? fSpL : fSpS
+    if kd != 0 and math.abs(kX - kSP) >= minStop and not str.startswith(idOffen, "Fib")
+        pDir := kd
+        pX   := kX
+        pAbs := math.abs(kX - kSP)
+// verbraucht, sobald ein Fibonacci-Trade eroeffnet wurde (auch wenn er in derselben Kerze schon zu ist)
+nZu = strategy.closedtrades
+fibGefuellt = str.startswith(idOffen, "Fib")
+if nZu > nz(nZu[1])
+    for i = nz(nZu[1]) to nZu - 1
+        if str.startswith(strategy.closedtrades.entry_id(i), "Fib")
+            fibGefuellt := true
+if fibGefuellt
+    pDir := 0
+
+// ============================================================ Auftraege (immer nur 1 Trade)
+var float planAbs  = na
+var float planZiel = na
+var float fibAbsPlan = na
+planAbsAlt  = planAbs
+planZielAlt = planZiel
+marktEin = false
+if gesperrt
+    if not flat
+        strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
+    strategy.cancel("Fib L")
+    strategy.cancel("Fib S")
+    pDir := 0
+else
+    mDir = crDir != 0 ? crDir : orDir
+    mAbs = crDir != 0 ? crAbs : orAbs
+    mCrv = crDir != 0 ? CRABEL_CRV : ORB_CRV
+    if flat and mDir != 0
+        q  = menge(mAbs)
+        nm = (crDir != 0 ? "Crabel" : "COMEX") + (mDir > 0 ? " L" : " S")
+        planAbs  := mAbs
+        planZiel := mCrv * mAbs
+        strategy.entry(nm, mDir > 0 ? strategy.long : strategy.short, qty = q,
+             alert_message = jsonEin(mDir > 0, close - mDir * mAbs, close + mDir * mCrv * mAbs, q))
+        strategy.exit("x" + nm, from_entry = nm, loss = mAbs / tick, profit = mCrv * mAbs / tick, alert_message = jsonAus())
+        marktEin := true
+    // Fibonacci-Limit nur, wenn flat und in dieser Kerze kein anderer Einstieg
+    if pDir != 0 and flat and not marktEin
+        q  = menge(pAbs)
+        nm = pDir > 0 ? "Fib L" : "Fib S"
+        strategy.cancel(pDir > 0 ? "Fib S" : "Fib L")
+        strategy.entry(nm, pDir > 0 ? strategy.long : strategy.short, qty = q, limit = pX,
+             alert_message = jsonEin(pDir > 0, pX - pDir * pAbs, pX + pDir * FIB_CRV * pAbs, q))
+        fibAbsPlan := pAbs
+        strategy.exit("xFib", from_entry = nm, loss = pAbs / tick, profit = FIB_CRV * pAbs / tick, alert_message = jsonAus())
+    else
+        strategy.cancel("Fib L")
+        strategy.cancel("Fib S")
+        // blockiert (anderer Trade offen): Setup verfaellt, wenn der Preis es erreicht (wie im Backtest)
+        if pDir != 0 and not flat and ((pDir > 0 and low <= pX - tick) or (pDir < 0 and high >= pX + tick))
+            pDir := 0
+
+// ============================================================ Zeichnen (Linien bleiben beim Scrollen stabil)
+nOffen     = strategy.opentrades
+neuerTrade = nOffen > 0 and strategy.opentrades.entry_bar_index(nOffen - 1) == bar_index
+var float aktEin = na
+var float aktSL  = na
+var float aktTP  = na
+if neuerTrade
+    idN  = strategy.opentrades.entry_id(nOffen - 1)
+    istF = str.startswith(idN, "Fib")
+    ein  = strategy.opentrades.entry_price(nOffen - 1)
+    dr   = pos > 0 ? 1 : -1
+    ab   = istF ? fibAbsPlan : planAbsAlt
+    zl   = istF ? FIB_CRV * fibAbsPlan : planZielAlt
+    aktEin := ein
+    aktSL  := ein - dr * ab
+    aktTP  := ein + dr * zl
+    if zeichne
+        q   = int(math.abs(pos))
+        txt = str.substring(idN, 0, str.length(idN) - 2) + (dr > 0 ? " Long " : " Short ") + str.tostring(q) + " Kt\nSL " + px(aktSL) + "  -" +
+             str.tostring(math.abs(ein - aktSL) * syminfo.pointvalue * q, "#,##0") + " $\nTP " + px(aktTP) + "  +" +
+             str.tostring(math.abs(aktTP - ein) * syminfo.pointvalue * q, "#,##0") + " $"
+        label.new(bar_index, ein, txt, style = dr > 0 ? label.style_label_up : label.style_label_down,
+             color = color.new(dr > 0 ? color.teal : color.maroon, 20), textcolor = color.white, size = size.small)
+if flat
+    aktEin := na
+    aktSL  := na
+    aktTP  := na
+
+plEin = plot(zeichne ? aktEin : na, "Einstieg", color = color.new(color.gray, 20), style = plot.style_linebr, linewidth = 1)
+plSL  = plot(zeichne ? aktSL : na, "SL", color = color.new(color.red, 0), style = plot.style_linebr, linewidth = 2)
+plTP  = plot(zeichne ? aktTP : na, "TP", color = color.new(color.green, 0), style = plot.style_linebr, linewidth = 2)
+fill(plEin, plSL, color = color.new(color.red, 85), title = "Risiko")
+fill(plEin, plTP, color = color.new(color.green, 85), title = "Ziel")
+plot(zeichne and pDir != 0 ? pX : na, "Fibonacci-Limit", color = color.new(color.blue, 0), style = plot.style_linebr, linewidth = 2)
+plot(zeichne and vRuhig ? vH : na, "Vortageshoch (ruhiger Tag)", color = color.new(color.orange, 20), style = plot.style_linebr, linewidth = 1)
+plot(zeichne and vRuhig ? vL : na, "Vortagestief (ruhiger Tag)", color = color.new(color.orange, 20), style = plot.style_linebr, linewidth = 1)
+
+if zeichne and vRuhig
+    if inOR and not na(orH)
+        if na(orBox)
+            orBox := box.new(bar_index, orH, bar_index + 1, orL, border_color = color.new(color.orange, 30), bgcolor = color.new(color.orange, 88))
+        box.set_top(orBox, orH)
+        box.set_bottom(orBox, orL)
+        box.set_right(orBox, bar_index + 1)
+    else if inFenster and not na(orBox)
+        box.set_right(orBox, bar_index + 1)
+
+// ============================================================ Anzeige
+bgcolor(gesperrt ? color.new(color.gray, 90) : na, title = "Tagesschluss")
+bgcolor(vRuhig and not gesperrt ? color.new(color.orange, 95) : na, title = "Ruhiger Vortag")
+
+f(x) => (x > 0 ? "▲" : x < 0 ? "▼" : "–")
+var table t = table.new(position.bottom_right, 2, 8, bgcolor = color.new(color.black, 78), border_width = 1, border_color = color.new(color.gray, 60))
+if barstate.islast
+    idA = nOffen > 0 ? strategy.opentrades.entry_id(nOffen - 1) : "keiner"
+    table.cell(t, 0, 0, "GOLD RUHETAG", text_color = color.yellow, text_size = size.small)
+    table.cell(t, 1, 0, "Trend " + str.tostring(trend, "#") + " / 5", text_color = color.yellow, text_size = size.small)
+    table.cell(t, 0, 1, "Trend 60m (GC, MA, Donch, MACD, Abst.)", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 1, f(golden) + " " + f(zweiMA) + " " + f(kanal50) + " " + f(macdSg) + " " + f(ens4h), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 2, "Vortag ruhig (NR7/Innenstab)", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 2, vRuhig ? "JA" : "nein", text_color = vRuhig ? color.orange : color.white, text_size = size.small)
+    table.cell(t, 0, 3, "Vortagesspanne", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 3, na(vH) ? "–" : px(vL) + " – " + px(vH) + (crabelErledigt ? " (erledigt)" : ""), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 4, "COMEX-Spanne heute", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 4, na(orH) ? "–" : px(orL) + " – " + px(orH) + (orErledigt ? " (erledigt)" : ""), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 5, "Fibonacci-Limit wartet", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 5, pDir == 0 ? "nein" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 6, "Aktueller Trade / Kontrakte", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 6, idA + " / " + str.tostring(pos), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 7, timeframe.period == "1" ? "Webhook-Symbol" : "ACHTUNG", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)
+    table.cell(t, 1, 7, timeframe.period == "1" ? symB : "1-Minuten-Chart nutzen", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)
