@@ -7,7 +7,17 @@ def lade(m):
     d = pd.read_parquet(lib.HIER + f"m1_{m}.parquet")
     ny = pd.to_datetime(d["t"].to_numpy(), unit="s", utc=True).tz_convert("America/New_York")
     d["nymin"] = ny.hour * 60 + ny.minute; d["buy"] = 0; d["sell"] = 0
-    return d.reset_index(drop=True)
+    d = d.reset_index(drop=True)
+    # Rueckwaerts-Anpassung an Kontraktwechseln (Standard seit Runde 74; ROH=1 = unangepasste Daten wie bis Runde 73):
+    # Sprung zwischen letztem Schluss des alten und erster Eroeffnung des neuen Kontrakts wird auf alle frueheren Preise addiert.
+    import os
+    if os.environ.get("ROH") != "1":
+        tick = SPEC[m][0]; s = d["sym"].to_numpy(); w = np.flatnonzero(s[1:] != s[:-1]) + 1
+        spr = np.round((d["o"].to_numpy()[w] - d["c"].to_numpy()[w - 1]) / tick) * tick
+        adj = np.zeros(len(d))
+        for i, x in zip(w, spr): adj[:i] += x
+        for c in ("o", "h", "l", "c"): d[c] = d[c] + adj
+    return d
 def kandidaten(K, A, TR, tick):
     puf = 3 * tick; ms = 5 * tick
     C = {}

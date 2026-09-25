@@ -1,0 +1,22 @@
+== Paket-Bots: roh vs. angepasst
+                                       n_roh  pf_roh  sumR_roh  n_angepasst  pf_angepasst  sumR_angepasst
+m   name                                                                                                 
+MGC asien20_30 3R T>=3 ruhig              39    2.58     32.64           39          2.58           32.64
+    asien18_60 3R T>=3 unter_schnitt      57    1.77     26.44           58          1.85           29.46
+    london03_15 3R T>=3 ruhig             43    1.68     18.70           46          1.39           12.34
+    crabel 2R T>=3 ruhig                 105    2.50     31.59          108          2.23           29.20
+    comex0820_15 3R T>=3 ruhig            53    2.02     24.29           52          2.11           25.32
+ES  nyse0930_5 3R T>=3 alle              150    1.55     50.22          152          1.53           49.14
+    nyse0930_15 3R T>=3 unter_schnitt    105    1.69     34.95          102          1.73           36.11
+MNQ london03_30 3R T>=3 unter_schnitt    103    1.64     42.94          100          1.73           46.06
+    us1000_15 3R T>=3 unter_schnitt      114    1.43     23.24          113          1.45           24.25
+MCL asien18_60 2R T>=3 alle               57    1.42     13.59           59          1.43           14.53
+    nyse0930_5 3R T>=3 ruhig              55    2.26     36.19           60          1.83           28.61
+    nyse0930_15 2R T>=3 ruhig             61    1.93     23.81           61          1.78           20.81
+    us1000_15 3R T>=2 ruhig              108    1.36     20.25          107          1.28           15.99
+MGC asien18_60 3R T>=2 unter_schnitt     129    1.36     31.47          134          1.29           26.29
+    london03_15 3R T>=2 ruhig            107    1.35     26.26          112          1.26           20.96
+ES  us1000_15 3R T>=2 ruhig              109    1.43     25.99          108          1.41           24.72
+MNQ us1000_15 3R T>=2 nr4                145    1.24     18.71          142          1.22           17.00
+
+== alle 1.000+ Varianten: Median PF roh 1.001 | angepasst 1.011 | Korrelation 0.97
