@@ -2,3 +2,51 @@ MGC HTF 5
 MGC HTF 15
 MGC HTF 60
 MGC HTF 240
+MGC 1 False 7467
+MGC 1 True 13053
+MGC 3 False 23371
+MGC 3 True 32091
+
+=== MGC 1m: 32091 Kombis, Anteil PF>1: 0.10
+-- ohne HTF-Filter (Basis):
+Empty DataFrame
+Columns: [m, K, cisd, zeit, filter, rich, crv, n, mon, wr, pf, pf_a, wr_a, n_b, pf_b, wr_b]
+Index: []
+-- Top 30 nach PF 2025 (>= 8 Trades/Monat), rechts 2026:
+  m  K cisd           zeit                                filter  rich  crv   n   mon   wr   pf  pf_a  wr_a  n_b  pf_b  wr_b
+MGC  3   Er NY 09:30-11:30              EMA50 60m + Stop 1-3 ATR beide 0.50 253 12.16 0.73 1.20  1.50  0.77  111  0.93  0.67
+MGC  3   Er NY 09:30-11:30                 EMA20 15m + EMA50 60m beide 0.50 174  8.37 0.72 1.15  1.43  0.77   76  0.89  0.66
+MGC  3   Er NY 09:30-11:30                 EMA50 15m + EMA50 60m beide 0.50 201  9.66 0.72 1.17  1.40  0.76   88  0.94  0.67
+MGC  3   HT NY 09:30-11:30                RSI60 nicht ueberdehnt short 0.50 184  8.85 0.73 1.25  1.37  0.75   78  1.12  0.71
+MGC  3   HT NY 09:30-11:30                                     - short 0.50 189  9.09 0.73 1.23  1.37  0.75   79  1.08  0.70
+MGC  3   Er NY 09:30-11:30              EMA50 15m + Stop 1-3 ATR beide 0.50 247 11.88 0.71 1.12  1.36  0.76  112  0.90  0.66
+MGC  3   Er NY 09:30-11:30                 EMA20 15m + EMA20 60m beide 0.50 189  9.09 0.70 1.08  1.35  0.75   88  0.86  0.65
+MGC  3   Er NY 09:30-11:30              EMA20 15m + Stop 1-3 ATR beide 0.50 243 11.68 0.72 1.14  1.34  0.75  109  0.94  0.67
+MGC  3   HT NY 09:30-11:30                          Stop 1-3 ATR short 0.50 168  8.08 0.74 1.28  1.33  0.75   68  1.21  0.72
+MGC  3   Er NY 09:30-11:30    EMA50 60m + RSI60 nicht ueberdehnt beide 0.50 223 10.72 0.72 1.14  1.33  0.75  106  0.99  0.68
+MGC  3   Er NY 09:30-11:30                 EMA50 15m + EMA20 60m beide 0.50 221 10.62 0.71 1.09  1.31  0.75  102  0.89  0.66
+MGC  3   Er NY 09:30-11:30    EMA50 15m + RSI60 nicht ueberdehnt beide 0.50 220 10.58 0.71 1.10  1.31  0.75  109  0.94  0.67
+MGC  3   Er NY 09:30-11:30              EMA20 60m + Stop 1-3 ATR beide 0.50 245 11.78 0.70 1.04  1.30  0.75  110  0.81  0.64
+MGC  3   Er NY 09:30-11:30                             EMA50 60m beide 0.50 262 12.60 0.72 1.14  1.30  0.75  115  0.98  0.68
+MGC  3   HT       NY 08-12                 EMA50 15m + EMA50 60m  long 0.50 172  8.27 0.70 1.02  1.30  0.75   75  0.76  0.63
+MGC  3   Er NY 09:30-11:30 EMA50 60m + Tag ueber Vortagesschluss beide 0.50 214 10.29 0.72 1.19  1.30  0.75   92  1.07  0.70
+MGC  3   Er NY 09:30-11:30                  EMA50 5m + EMA50 60m beide 0.50 167  8.03 0.70 1.05  1.30  0.75   72  0.82  0.64
+MGC  3   Er NY 09:30-11:30                 EMA20 15m + EMA50 15m beide 0.50 226 10.87 0.71 1.10  1.30  0.75  104  0.92  0.66
+MGC  3   Er NY 09:30-11:30 EMA50 60m + Tag ueber Vortagesschluss beide 1.00 204  9.81 0.57 1.22  1.29  0.59   88  1.13  0.55
+MGC  3   Er NY 09:30-11:30               EMA50 5m + Stop 1-3 ATR beide 0.50 237 11.39 0.70 1.05  1.29  0.75  103  0.83  0.64
+MGC  3   Er NY 09:30-11:30                             EMA50 15m beide 0.50 259 12.45 0.71 1.11  1.29  0.74  118  0.94  0.67
+MGC  3   Er NY 09:30-11:30     EMA50 5m + RSI60 nicht ueberdehnt beide 0.50 215 10.34 0.70 1.07  1.29  0.75  101  0.88  0.65
+MGC  3   Er NY 09:30-11:30                             EMA20 15m beide 0.50 257 12.36 0.72 1.14  1.29  0.74  116  0.99  0.68
+MGC  3   Er NY 09:30-11:30                 EMA20 15m + EMA50 60m beide 1.00 167  8.03 0.54 1.08  1.28  0.59   73  0.86  0.48
+MGC  3   HT       NY 08-12                 EMA50 15m + EMA20 60m  long 0.50 186  8.94 0.70 1.03  1.28  0.75   83  0.80  0.64
+MGC  3   Er NY 09:30-11:30    EMA20 15m + RSI60 nicht ueberdehnt beide 0.50 221 10.62 0.71 1.13  1.28  0.74  108  1.01  0.69
+MGC  3   Er NY 09:30-11:30                 EMA50 15m + EMA50 60m beide 1.00 193  9.28 0.55 1.15  1.27  0.58   85  1.01  0.52
+MGC  3   Er NY 09:30-11:30                EMA50 60m + EMA20 240m beide 0.50 223 10.72 0.71 1.12  1.27  0.74   94  0.95  0.67
+MGC  3   Er NY 09:30-11:30             EMA50 60m + Tagesoeffnung beide 0.50 208 10.00 0.72 1.17  1.27  0.74   88  1.05  0.69
+MGC  3   Er NY 09:30-11:30 EMA20 15m + Tag ueber Vortagesschluss beide 1.00 181  8.70 0.54 1.10  1.26  0.58   81  0.92  0.49
+-- 2025 UND 2026 PF >= 1,2 (>= 8 Trades/Monat):
+1
+  m  K cisd           zeit       filter  rich  crv   n  mon   wr   pf  pf_a  wr_a  n_b  pf_b  wr_b
+MGC  3   HT NY 09:30-11:30 Stop 1-3 ATR short 0.50 168 8.08 0.74 1.28  1.33  0.75   68  1.21  0.72
+-- welche Filter tauchen in den robusten Kombis am haeufigsten auf:
+Stop 1-3 ATR    1

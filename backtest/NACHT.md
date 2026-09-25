@@ -454,3 +454,11 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
   Gold 15m, CISD Hoch/Tief, nur Long, 0,75R: 2025 PF 1,69 / 2026 PF 1,48, WR 67 %, 5 Trades/Monat.
 - ABER: dieselben Einstellungen 2021-24 PF 0,67-0,86 (Verlust). Entweder neues Marktregime oder Zufall.
 - r58 Prop-Kette 2025-26: Paket MNQ-Short + Gold-Long, 300 $ Risiko: 1 Eval, 16 Payouts, 7.853 $ (Lucid) / 12 Payouts, 6.382 $ (MFFU).
+
+## Runde 59: 1m-IFVG mit Filtern aus hoeheren Zeitrahmen (Auswahl 2025, Pruefung 2026)
+- HTF-Filter: EMA20/50 auf 5m/15m/60m/240m, Vortagesschluss, Tagesoeffnung, IFVG-Richtung 15m/60m, offene 15m/60m-FVG, RSI 60m, Sweep, Discount/Premium, Stop 1-3 ATR (~62.000 Kombis).
+- Gold 1m: nur 1 Kombi haelt 2025 UND 2026 (PF >= 1,2, >= 8 Trades/Monat) - HTF-Filter helfen auf Gold nicht.
+- MNQ 1m: 37 Kombis halten, fast alle ein Cluster: London 03-08 NY, nur Long, CISD Hoch/Tief, Ziel 2R, Trendfilter 15m/60m EMA20.
+  Mit 60m-EMA20: 2025 PF 1,26 / 2026 PF 1,57, ca. 10 Trades/Monat, WR 43 %. Ohne Filter 2025 1,03 / 2026 1,26 -> Filter hebt PF um ~0,25.
+  Aber 2021-24 auch mit Filter PF 0,73-1,03.
+- Haeufigste Filter in robusten Kombis: EMA20 60m, EMA20 15m, EMA50 5m, RSI60 nicht ueberdehnt, in 60m-FVG.
