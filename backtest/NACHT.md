@@ -399,3 +399,15 @@ Lockerer (PF >= 1,8, beide >= 1,3): neue Oel-Bots Oel NYSE 5m ruhig 3R (55 Tr., 
 | + Oel NYSE 5m ruhig + Oel Stretch | 15 | 22,5 | 100 % / 0 % | **99** | **7.282 $** | 177 / 6.761 $ |
 | Oel neu (NYSE 5m, Stretch, NYSE 15m, Asien; ohne Oel Crabel) | 15 | 21,9 | 100 % / 0 % | **92** | 7.148 $ | 160 / 6.792 $ |
 | ohne Oel | 11 | 19,3 | 100 % / 0 % | 111 | 6.201 $ | 206 / 5.762 $ |
+
+## Runde 52 - 20 Skripte? (r52.py)
+| Variante (dyn. 15 %/8 %) | Bots | Tr/Mon | Lucid bestanden / geplatzt | 1. Auszahlung | Ø ausgezahlt 12 Mon. |
+|---|---|---|---|---|---|
+| 15 Bots in 4 Skripten (je Symbol hintereinander) | 15 | 21,9 | 100 % / 0 % | Tag 92 | 7.148 $ |
+| 15 Bots als 15 eigene Skripte (theoretisch, jeder Bot eigene Position) | 15 | 26,2 | 96 % / 4 % | Tag 80 | 10.278 $ |
+| 20 Bots in 4 Skripten | 20 | 22,6 | 100 % / 0 % | Tag 103 | 6.963 $ |
+| 20 Bots als 20 eigene Skripte (theoretisch) | 20 | 31,3 | 62 % / 37 % | Tag 60 | 6.702 $ |
+- Die 5 zusaetzlichen robusten Kandidaten sind Varianten vorhandener Bots (gleiche Session, anderer Tagesfilter) -> doppelte Trades,
+  als eigene Skripte doppelt so grosse Positionen -> 37 % geplatzt. Echte neue Quellen gibt es in den 4 Maerkten nicht.
+- "Eigene Skripte je Bot" ist auf einem Tradovate-Konto nicht moeglich (Verrechnung je Symbol). Die theoretische Obergrenze zeigt aber:
+  die blockierten Signale (~4 Tr/Mon) kosten ~3.000 $ je Konto. Mehr Skripte lohnen nur mit weiteren Maerkten (neue Daten noetig).
