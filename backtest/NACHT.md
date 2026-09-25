@@ -243,3 +243,18 @@ Gap zum Vortagesschluss, Vortagesrichtung, Lage zur Vortagesspanne, Abstand zum 
   Trend >= 1 und EMA200 steigt in Richtung 326 Tr. PF 1,29 (1,31 / 1,27) | Trend >= 2: 479 Tr. PF 1,25.
 - MES NYSE 5m: nur Trend >= 3 funktioniert (PF 1,63); jede Lockerung faellt auf PF ~1,0.
 Ergebnis: mehr Trades UND hoeherer PF gleichzeitig nicht gefunden; mehr Trades kosten immer PF.
+
+## Runde 36 - Filtersuche nur auf neueren Daten (r36.py)
+Schema A: Auswahl 01/2024-06/2025, Pruefung 07/2025-09/2026. Schema B (umgekehrt): Auswahl 2024-2026, Pruefung 2021-2023.
+- A: Median-Pruef-PF der gewaehlten Regeln 0,90 (ohne Filter 1,08); nur 41 % halten. B: 0,92 (ohne 0,97); 52 % halten.
+- Auch auf neueren Daten gewaehlte Filter sind meist Zufall. Kandidaten mit Pruef-PF >= 1,3 ueber alle Jahre (r37.py):
+  Gold 10:00 15m, Gap in Richtung + Ausbruch ab 3. Minute, 3R: 416 Tr. PF 1,17 (2022 0,62 / 2025 1,93) -> nur neuere Jahre gut, verworfen;
+  MNQ Asien 20:00 30m, Nacht in Richtung: 573 Tr. PF 1,15 (2021-23 unter 1) -> verworfen.
+
+## Runde 37 - Prop: Gold ruhig + MNQ (r37.py)
+| Paket | Trades/Mon | Lucid 500 $: bestanden / geplatzt / Tage / 1. Ausz. ab Start / Ø | Lucid 750 $: bestanden / geplatzt / Ø | MFFU 750 $ Ø |
+|---|---|---|---|---|
+| Gold ruhig + Oel | 4,2 | 83 % / 0 % / 102 / 121 / 3.760 $ | 90 % / 0 % / 5.503 $ | 1.781 $ |
+| Gold ruhig + MNQ T>=3 (Trailing) | 5,3 | 82 % / 15 % / 76 / 93 / 4.655 $ | 75 % / 22 % / 6.263 $ | 3.976 $ |
+| Gold ruhig + MNQ T>=2+Gap (Trailing) | 8,1 | 76 % / 24 % / 66 / 84 / 4.784 $ | 75 % / 25 % / 6.555 $ | 3.914 $ |
+| Gold ruhig + MES T>=3 (3R+BE1) | 5,3 | **93 % / 6 % / 80 / 98 / 5.490 $** | 87 % / 13 % / 6.344 $ | **4.054 $** |

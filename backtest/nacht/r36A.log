@@ -1,0 +1,27 @@
+  m         ses            exit  basis_n_train  basis_pf_is  basis_pf_oos                                       regel  n_train  n_test  mon  pf_is  pf_oos   wr  jahre_plus
+MGC nyse0930_15          3R+BE1             70         0.49          0.93          T>=0 & relvol<=0.931 & vwap<=0.254       95      67 5.28   1.55    1.81 0.33           4
+MGC nyse0930_15          3R+BE1             70         0.49          0.93          T>=0 & relvol<=1.113 & vwap<=0.254      121      78 6.72   1.48    1.75 0.35           4
+MGC   us1000_15          3R+BE1             63         0.51          1.03                  T>=0 & gap>0 & minute>=3.0       95      86 5.28   1.46    1.72 0.36           4
+MGC   us1000_15          3R+BE1             63         0.51          1.03            T>=0 & minute>=3.0 & gap>=-0.021       97      90 5.39   1.46    1.68 0.36           4
+MGC   us1000_15 5R+BE1+trail2/1             63         0.58          1.11          T>=0 & vwap<=0.274 & nacht>=-0.263       88      82 4.89   1.40    1.60 0.36           3
+MGC   us1000_15              3R             63         0.74          0.97                  T>=0 & gap>0 & minute>=3.0       95      86 5.28   1.57    1.59 0.44           4
+MGC   us1000_15              3R             63         0.74          0.97            T>=0 & minute>=3.0 & gap>=-0.021       97      90 5.39   1.57    1.56 0.44           4
+MGC   us1000_15 5R+BE1+trail2/1             63         0.58          1.11                  T>=0 & gap>0 & minute>=3.0       95      86 5.28   1.40    1.54 0.38           4
+MNQ  asien20_30 5R+BE1+trail2/1             83         1.26          1.11      T>=0 & ueber_vortag>=0 & nacht>=-0.008      116      89 6.44   1.79    1.54 0.31           4
+MGC   us1000_15 5R+BE1+trail2/1             63         0.58          1.11            T>=0 & minute>=3.0 & gap>=-0.021       97      90 5.39   1.40    1.51 0.38           4
+MNQ  asien20_30          3R+BE1             83         1.11          1.18      T>=0 & ueber_vortag>=0 & nacht>=-0.008      116      89 6.44   1.58    1.50 0.21           4
+MNQ  asien20_30 5R+BE1+trail2/1             83         1.26          1.11               T>=0 & vwap>0 & nacht>=-0.008      115      90 6.39   1.79    1.50 0.31           4
+MNQ  asien20_30 5R+BE1+trail2/1             83         1.26          1.11                        T>=0 & nacht>=-0.008      116      90 6.44   1.79    1.50 0.31           4
+MGC nyse0930_15 5R+BE1+trail2/1             70         0.49          1.00          T>=0 & relvol<=1.113 & vwap<=0.254      121      78 6.72   1.32    1.47 0.36           4
+MGC nyse0930_15          3R+BE1             70         0.49          0.93       T>=0 & kerze_vol<=2.392 & vwap<=0.254      107      71 5.94   1.49    1.47 0.35           4
+MNQ  asien20_30          3R+BE1             83         1.11          1.18                        T>=0 & nacht>=-0.008      116      90 6.44   1.58    1.47 0.20           4
+MNQ  asien20_30          3R+BE1             83         1.11          1.18               T>=0 & vwap>0 & nacht>=-0.008      115      90 6.39   1.58    1.47 0.20           4
+MGC   us1000_15              3R             63         0.74          0.97                T>=0 & nacht>0 & minute>=3.0       94      84 5.22   1.56    1.45 0.44           4
+MGC   us1000_15          3R+BE1             63         0.51          1.03          T>=0 & relvol<=1.123 & minute>=3.0       94      94 5.22   1.44    1.43 0.31           3
+MGC nyse0930_15 5R+BE1+trail2/1             70         0.49          1.00          T>=0 & vwap<=0.254 & nacht>=-0.219       98      72 5.44   1.32    1.40 0.34           4
+MGC nyse0930_15              3R             70         0.59          1.15          T>=0 & relvol<=1.113 & vwap<=0.254      121      78 6.72   1.32    1.34 0.42           4
+MGC   us1000_15              2R             63         0.84          0.99                  T>=0 & gap>0 & minute>=3.0       95      86 5.28   1.67    1.33 0.45           4
+MGC   us1000_15              2R             63         0.84          0.99            T>=0 & minute>=3.0 & gap>=-0.021       97      90 5.39   1.67    1.32 0.45           4
+ ES   us1000_15 5R+BE1+trail2/1             61         0.93          1.05 T>=0 & spanne_atr>=0.156 & kerze_vol<=1.072       80      73 4.44   1.32    1.30 0.37           4
+
+Anteil Regeln, deren OOS-PF >= Basis-OOS-PF: 0.41 | OOS-PF > 1: 0.41 | Median OOS-PF 0.9 Basis 1.08
