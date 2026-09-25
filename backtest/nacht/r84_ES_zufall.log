@@ -1,0 +1,112 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+ES Einstiege 140 | Richtungsfilter 13 | Filter 13 | Zufall
+ES ORB Asien 18:00 60m 606 ausgewaehlt (2024-H1/25) 0
+ES ORB Asien 20:00 30m 1278 ausgewaehlt (2024-H1/25) 0
+ES ORB London 03:00 15m 2448 ausgewaehlt (2024-H1/25) 1
+ES ORB London 03:00 30m 3714 ausgewaehlt (2024-H1/25) 7
+ES ORB COMEX 08:20 15m 4974 ausgewaehlt (2024-H1/25) 20
+ES ORB NYSE 09:30 5m 6336 ausgewaehlt (2024-H1/25) 21
+ES ORB NYSE 09:30 15m 7746 ausgewaehlt (2024-H1/25) 22
+ES ORB US 10:00 15m 9126 ausgewaehlt (2024-H1/25) 22
+ES Crabel Vortagesspanne 10086 ausgewaehlt (2024-H1/25) 25
+ES Stretch 11466 ausgewaehlt (2024-H1/25) 25
+ES Open-Drive 10:00 12024 ausgewaehlt (2024-H1/25) 25
+ES Open-Drive 10:30 12732 ausgewaehlt (2024-H1/25) 25
+ES Open-Drive 11:00 13488 ausgewaehlt (2024-H1/25) 25
+ES IFVG 1m 16032 ausgewaehlt (2024-H1/25) 28
+ES IFVG 5m 17616 ausgewaehlt (2024-H1/25) 44
+ES IFVG 15m 18710 ausgewaehlt (2024-H1/25) 59
+ES Donchian 30 (1m) 22781 ausgewaehlt (2024-H1/25) 61
+ES VWAP-Ruecksetzer 25358 ausgewaehlt (2024-H1/25) 64
+ES EMA20-Ruecksetzer 29448 ausgewaehlt (2024-H1/25) 73
+ES Stop-Run-Fade 30 33047 ausgewaehlt (2024-H1/25) 78
+ES Innenkerze 5m 35628 ausgewaehlt (2024-H1/25) 81
+ES BB-Squeeze 15m 36529 ausgewaehlt (2024-H1/25) 81
+ES BB im Trend 15m 38351 ausgewaehlt (2024-H1/25) 83
+ES Stochastik 15m 40330 ausgewaehlt (2024-H1/25) 105
+ES MACD-Kreuz 15m 42280 ausgewaehlt (2024-H1/25) 106
+ES Little Rizzy 15m 44845 ausgewaehlt (2024-H1/25) 110
+ES BB-Squeeze 60m 45642 ausgewaehlt (2024-H1/25) 110
+ES BB im Trend 60m 46549 ausgewaehlt (2024-H1/25) 111
+ES Stochastik 60m 47730 ausgewaehlt (2024-H1/25) 111
+ES MACD-Kreuz 60m 48714 ausgewaehlt (2024-H1/25) 111
+ES Little Rizzy 60m 50154 ausgewaehlt (2024-H1/25) 111
+ES ICT Umkehr (London-Manip.) 50976 ausgewaehlt (2024-H1/25) 111
+ES PO3 Midnight Open 51852 ausgewaehlt (2024-H1/25) 111
+ES Kerze Hammer / Hanging Man 5m 53178 ausgewaehlt (2024-H1/25) 111
+ES Kerze Inverted Hammer / Shooting Star 5m 54416 ausgewaehlt (2024-H1/25) 111
+ES Kerze Dragonfly / Gravestone Doji 5m 55394 ausgewaehlt (2024-H1/25) 111
+ES Kerze Doji nach Trend 5m 58035 ausgewaehlt (2024-H1/25) 111
+ES Kerze Spinning Top nach Trend 5m 60839 ausgewaehlt (2024-H1/25) 111
+ES Kerze Marubozu (Fortsetzung) 5m 63051 ausgewaehlt (2024-H1/25) 130
+ES Kerze Pin Bar 5m 66323 ausgewaehlt (2024-H1/25) 135
+ES Kerze Engulfing 5m 69794 ausgewaehlt (2024-H1/25) 138
+ES Kerze Harami 5m 71539 ausgewaehlt (2024-H1/25) 138
+ES Kerze Tweezer Bottom / Top 5m 73856 ausgewaehlt (2024-H1/25) 138
+ES Kerze Belt Hold 5m 76120 ausgewaehlt (2024-H1/25) 141
+ES Kerze Inside Bar Ausbruch 5m 78484 ausgewaehlt (2024-H1/25) 145
+ES Kerze Outside Bar 5m 81095 ausgewaehlt (2024-H1/25) 145
+ES Kerze Morning / Evening Star 5m 82702 ausgewaehlt (2024-H1/25) 145
+ES Kerze Three White Soldiers / Black Crows 5m 84556 ausgewaehlt (2024-H1/25) 157
+ES Kerze Mat Hold 5m 84808 ausgewaehlt (2024-H1/25) 157
+ES Chart Doppelboden 5m 85497 ausgewaehlt (2024-H1/25) 157
+ES Chart Doppeltop 5m 86158 ausgewaehlt (2024-H1/25) 169
+ES Chart Kopf-Schulter 5m 86763 ausgewaehlt (2024-H1/25) 169
+ES Chart Umgekehrte Kopf-Schulter 5m 87424 ausgewaehlt (2024-H1/25) 169
+ES Chart Symmetrisches Dreieck (baerisch) 5m 87945 ausgewaehlt (2024-H1/25) 169
+ES Chart Steigender Keil 5m 89035 ausgewaehlt (2024-H1/25) 169
+ES Chart Absteigendes Dreieck 5m 89976 ausgewaehlt (2024-H1/25) 169
+ES Chart Fallender Keil 5m 90704 ausgewaehlt (2024-H1/25) 169
+ES Chart Symmetrisches Dreieck (bullisch) 5m 91085 ausgewaehlt (2024-H1/25) 169
+ES Chart Aufsteigendes Dreieck 5m 91833 ausgewaehlt (2024-H1/25) 169
+ES Kerze Hammer / Hanging Man 15m 92646 ausgewaehlt (2024-H1/25) 169
+ES Kerze Inverted Hammer / Shooting Star 15m 93370 ausgewaehlt (2024-H1/25) 169
+ES Kerze Dragonfly / Gravestone Doji 15m 93910 ausgewaehlt (2024-H1/25) 169
+ES Kerze Doji nach Trend 15m 95993 ausgewaehlt (2024-H1/25) 169
+ES Kerze Spinning Top nach Trend 15m 98184 ausgewaehlt (2024-H1/25) 169
+ES Kerze Marubozu (Fortsetzung) 15m 99684 ausgewaehlt (2024-H1/25) 169
+ES Kerze Pin Bar 15m 102243 ausgewaehlt (2024-H1/25) 173
+ES Kerze Engulfing 15m 104870 ausgewaehlt (2024-H1/25) 184
+ES Kerze Harami 15m 106214 ausgewaehlt (2024-H1/25) 184
+ES Kerze Tweezer Bottom / Top 15m 108034 ausgewaehlt (2024-H1/25) 191
+ES Kerze Belt Hold 15m 109735 ausgewaehlt (2024-H1/25) 194
+ES Kerze Inside Bar Ausbruch 15m 111371 ausgewaehlt (2024-H1/25) 194
+ES Kerze Outside Bar 15m 113325 ausgewaehlt (2024-H1/25) 199
+ES Kerze Morning / Evening Star 15m 114342 ausgewaehlt (2024-H1/25) 199
+ES Kerze Three White Soldiers / Black Crows 15m 115392 ausgewaehlt (2024-H1/25) 215
+ES Chart Doppelboden 15m 115434 ausgewaehlt (2024-H1/25) 215
+ES Chart Doppeltop 15m 115476 ausgewaehlt (2024-H1/25) 215
+ES Chart Kopf-Schulter 15m 115518 ausgewaehlt (2024-H1/25) 215
+ES Chart Umgekehrte Kopf-Schulter 15m 115560 ausgewaehlt (2024-H1/25) 215
+ES Chart Absteigendes Dreieck 15m 115620 ausgewaehlt (2024-H1/25) 215
+ES Chart Fallender Keil 15m 115662 ausgewaehlt (2024-H1/25) 215
+ES Chart Aufsteigendes Dreieck 15m 115704 ausgewaehlt (2024-H1/25) 215
+ES Chart Steigender Keil 15m 116116 ausgewaehlt (2024-H1/25) 215
+ES Chart Symmetrisches Dreieck (baerisch) 15m 116158 ausgewaehlt (2024-H1/25) 215
+ES Kerze Hammer / Hanging Man 60m 116293 ausgewaehlt (2024-H1/25) 215
+ES Kerze Inverted Hammer / Shooting Star 60m 116335 ausgewaehlt (2024-H1/25) 215
+ES Kerze Doji nach Trend 60m 117768 ausgewaehlt (2024-H1/25) 215
+ES Kerze Spinning Top nach Trend 60m 119306 ausgewaehlt (2024-H1/25) 215
+ES Kerze Marubozu (Fortsetzung) 60m 119912 ausgewaehlt (2024-H1/25) 215
+ES Kerze Pin Bar 60m 121527 ausgewaehlt (2024-H1/25) 224
+ES Kerze Engulfing 60m 123159 ausgewaehlt (2024-H1/25) 236
+ES Kerze Harami 60m 123717 ausgewaehlt (2024-H1/25) 236
+ES Kerze Tweezer Bottom / Top 60m 124545 ausgewaehlt (2024-H1/25) 237
+ES Kerze Belt Hold 60m 125403 ausgewaehlt (2024-H1/25) 237
+ES Kerze Inside Bar Ausbruch 60m 126200 ausgewaehlt (2024-H1/25) 237
+ES Kerze Outside Bar 60m 127598 ausgewaehlt (2024-H1/25) 237
+ES Kerze Morning / Evening Star 60m 127688 ausgewaehlt (2024-H1/25) 237
+ES Kerze Three White Soldiers / Black Crows 60m 127924 ausgewaehlt (2024-H1/25) 237
+ES Bruch+Ruecktest Vortag 5m 128824 ausgewaehlt (2024-H1/25) 237
+ES Bruch+Ruecktest Asien 5m 129682 ausgewaehlt (2024-H1/25) 237
+ES Bruch+Ruecktest NY 15m 5m 130990 ausgewaehlt (2024-H1/25) 247
+ES Gegen-Trendlinie 5m 133140 ausgewaehlt (2024-H1/25) 247
+ES EMA9/50-Kreuz + StochRSI 5m 134512 ausgewaehlt (2024-H1/25) 247
+ES Bruch+Ruecktest Vortag 15m 135436 ausgewaehlt (2024-H1/25) 247
+ES Bruch+Ruecktest Asien 15m 136642 ausgewaehlt (2024-H1/25) 247
+ES Bruch+Ruecktest NY 15m 15m 137776 ausgewaehlt (2024-H1/25) 247
+ES Gegen-Trendlinie 15m 139309 ausgewaehlt (2024-H1/25) 286
+ES EMA9/50-Kreuz + StochRSI 15m 140001 ausgewaehlt (2024-H1/25) 286
+ES Gap-Fade Entscheidungskerze 5m 141021 ausgewaehlt (2024-H1/25) 303
+fertig ES 141021 Kombis, ausgewaehlt 303

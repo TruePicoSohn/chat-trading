@@ -1,0 +1,27 @@
+zufall Kandidaten (Auswahl 01/2024-06/2025): 2351
+   + ('MGC', 'EMA9/50-Kreuz + StochRSI 5m | ICT-Filter (NY nicht an LonExp/S&D) + Vortagesschluss-Seite ', np.float64(5.0), np.float64(3.61), 22592) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Stochastik 15m | ruhiger Vortag + Midnight-Open-Seite | 2R max 90 min', np.float64(5.71), np.float64(3.36), 21505) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Outside Bar 5m | Konfluenz Kerze Doji nach Trend 15m + Trend >= 2 | 1R', np.float64(6.27), np.float64(3.0), 20100) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Gap-Fade Entscheidungskerze 5m | ICT-Filter (NY nicht an LonExp/S&D) + Vortag unter Schnit', np.float64(6.8), np.float64(2.52), 17283) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Doji nach Trend 60m | Konfluenz Kerze Pin Bar 5m + ICT-Filter (NY nicht an LonExp/S&', np.float64(7.38), np.float64(2.56), 17907) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'MACD-Kreuz 15m | kein NFP-Freitag NY + NY Nachmittag 13:30-15:30 | 1R', np.float64(7.92), np.float64(2.35), 16520) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Stochastik 60m | Asien-Richtung | 1R', np.float64(8.43), np.float64(1.51), 10943) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Gegen-Trendlinie 5m | ruhiger Vortag + Tagestrend (Vortag ueber/unter 20-Tage-Schnitt) | 2', np.float64(8.88), np.float64(1.19), 8994) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'IFVG 15m | Trend >= 2 + ICT-Filter (NY nicht an LonExp/S&D) | 1R', np.float64(9.22), np.float64(1.24), 9512) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Marubozu (Fortsetzung) 5m | Konfluenz VWAP-Ruecksetzer + ICT-Filter (NY nicht an Lon', np.float64(9.56), np.float64(0.73), 5744) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Hammer / Hanging Man 15m | Vortag unter Schnitt | 2R', np.float64(9.89), np.float64(0.5), 4024) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'BB im Trend 60m | nur Tage London-Manipulation | 3R', np.float64(10.24), np.float64(0.27), 2273) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Little Rizzy 60m | 60m-EMA20 + nur Tage London-Manipulation | 2R max 90 min', np.float64(10.57), np.float64(0.28), 2336) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'BB im Trend 15m | Konfluenz EMA20-Ruecksetzer + 60m-EMA20 | 1R', np.float64(10.89), np.float64(0.3), 2554) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Bruch+Ruecktest NY 15m 15m | kein NFP-Freitag NY + nur Tage London-Manipulation | BE 1R + ', np.float64(11.17), np.float64(0.11), 961) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'IFVG 5m | Konfluenz IFVG 1m + ICT-Filter (NY nicht an LonExp/S&D) | BE 1R + Trail 1,5R ab ', np.float64(11.44), np.float64(0.48), 4187) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'ORB London 03:00 15m | Konfluenz EMA20-Ruecksetzer + 60m-EMA20 | BE 1R + Trail 1,5R ab 2R', np.float64(11.83), np.float64(0.5), 4493) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Donchian 30 (1m) | Konfluenz Kerze Tweezer Bottom / Top 60m | BE 1R + Trail 1,5R ab 2R', np.float64(12.12), np.float64(0.27), 2451) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Stretch | 60m-EMA20 + Asien-Richtung | 3R', np.float64(12.42), np.float64(0.11), 993) (Auswahl-t, Test-t, Test-$)
+   + ('MCL', 'Crabel Vortagesspanne | kein NFP-Freitag NY + Asien-Richtung | 1R', np.float64(12.71), np.float64(0.39), 3615) (Auswahl-t, Test-t, Test-$)
+Basis 17           Auswahl 01/24-06/25 t 4.19 (19,494 $) | TEST 07/25-09/26 t 2.98 (15,987 $) | rueckwaerts 2021-23 t 4.36 (24,513 $)
+Basis + 20 neue    Auswahl 01/24-06/25 t 12.71 (95,086 $) | TEST 07/25-09/26 t 0.39 (3,615 $) | rueckwaerts 2021-23 t -0.14 (-1,369 $)
+17 Bots                Lucid TEST 07/25-09/26 | bestanden 88% geplatzt 0% | Ø je Konto (100 Tage funded) 2,710 $ | 1 Konto ab 07/25: 1 Evals, 11,703 $
+17 Bots                MFFU  TEST 07/25-09/26 | bestanden 84% geplatzt 0% | Ø je Konto (100 Tage funded) 1,561 $ | 1 Konto ab 07/25: 1 Evals, 11,207 $
+17 + 20 neue           Lucid TEST 07/25-09/26 | bestanden 28% geplatzt 72% | Ø je Konto (100 Tage funded) 0 $ | 1 Konto ab 07/25: 13 Evals, 495 $
+17 + 20 neue           MFFU  TEST 07/25-09/26 | bestanden 0% geplatzt 100% | Ø je Konto (100 Tage funded) 0 $ | 1 Konto ab 07/25: 8 Evals, 0 $

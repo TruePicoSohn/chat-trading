@@ -1,0 +1,114 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+MGC Einstiege 141 | Richtungsfilter 13 | Filter 13 
+MGC ORB Asien 18:00 60m 570 ausgewaehlt (2024-H1/25) 0
+MGC ORB Asien 20:00 30m 1242 ausgewaehlt (2024-H1/25) 6
+MGC ORB London 03:00 15m 2442 ausgewaehlt (2024-H1/25) 6
+MGC ORB London 03:00 30m 3708 ausgewaehlt (2024-H1/25) 40
+MGC ORB COMEX 08:20 15m 5088 ausgewaehlt (2024-H1/25) 45
+MGC ORB NYSE 09:30 5m 6492 ausgewaehlt (2024-H1/25) 46
+MGC ORB NYSE 09:30 15m 7908 ausgewaehlt (2024-H1/25) 48
+MGC ORB US 10:00 15m 9282 ausgewaehlt (2024-H1/25) 48
+MGC Crabel Vortagesspanne 10284 ausgewaehlt (2024-H1/25) 135
+MGC Stretch 11694 ausgewaehlt (2024-H1/25) 154
+MGC Open-Drive 10:00 12492 ausgewaehlt (2024-H1/25) 154
+MGC Open-Drive 10:30 13482 ausgewaehlt (2024-H1/25) 154
+MGC Open-Drive 11:00 14478 ausgewaehlt (2024-H1/25) 154
+MGC IFVG 1m 17474 ausgewaehlt (2024-H1/25) 154
+MGC IFVG 5m 19155 ausgewaehlt (2024-H1/25) 156
+MGC IFVG 15m 20374 ausgewaehlt (2024-H1/25) 163
+MGC Donchian 30 (1m) 24418 ausgewaehlt (2024-H1/25) 176
+MGC VWAP-Ruecksetzer 26869 ausgewaehlt (2024-H1/25) 178
+MGC EMA20-Ruecksetzer 31185 ausgewaehlt (2024-H1/25) 181
+MGC Stop-Run-Fade 30 34634 ausgewaehlt (2024-H1/25) 182
+MGC Innenkerze 5m 37487 ausgewaehlt (2024-H1/25) 184
+MGC BB-Squeeze 15m 38408 ausgewaehlt (2024-H1/25) 209
+MGC BB im Trend 15m 40220 ausgewaehlt (2024-H1/25) 233
+MGC Stochastik 15m 41916 ausgewaehlt (2024-H1/25) 233
+MGC MACD-Kreuz 15m 43998 ausgewaehlt (2024-H1/25) 233
+MGC Little Rizzy 15m 46964 ausgewaehlt (2024-H1/25) 239
+MGC BB-Squeeze 60m 47638 ausgewaehlt (2024-H1/25) 239
+MGC BB im Trend 60m 48520 ausgewaehlt (2024-H1/25) 239
+MGC Stochastik 60m 49343 ausgewaehlt (2024-H1/25) 239
+MGC MACD-Kreuz 60m 50201 ausgewaehlt (2024-H1/25) 239
+MGC Little Rizzy 60m 51748 ausgewaehlt (2024-H1/25) 239
+MGC ICT Fortsetzung (Asien-Exp.) 51946 ausgewaehlt (2024-H1/25) 239
+MGC ICT Umkehr (London-Manip.) 52534 ausgewaehlt (2024-H1/25) 239
+MGC PO3 Midnight Open 53422 ausgewaehlt (2024-H1/25) 239
+MGC Kerze Hammer / Hanging Man 5m 54826 ausgewaehlt (2024-H1/25) 239
+MGC Kerze Inverted Hammer / Shooting Star 5m 56145 ausgewaehlt (2024-H1/25) 239
+MGC Kerze Dragonfly / Gravestone Doji 5m 57289 ausgewaehlt (2024-H1/25) 240
+MGC Kerze Doji nach Trend 5m 59443 ausgewaehlt (2024-H1/25) 241
+MGC Kerze Spinning Top nach Trend 5m 61759 ausgewaehlt (2024-H1/25) 242
+MGC Kerze Marubozu (Fortsetzung) 5m 64163 ausgewaehlt (2024-H1/25) 254
+MGC Kerze Pin Bar 5m 67555 ausgewaehlt (2024-H1/25) 255
+MGC Kerze Engulfing 5m 70416 ausgewaehlt (2024-H1/25) 260
+MGC Kerze Harami 5m 72234 ausgewaehlt (2024-H1/25) 260
+MGC Kerze Tweezer Bottom / Top 5m 74255 ausgewaehlt (2024-H1/25) 265
+MGC Kerze Belt Hold 5m 76523 ausgewaehlt (2024-H1/25) 265
+MGC Kerze Inside Bar Ausbruch 5m 79202 ausgewaehlt (2024-H1/25) 271
+MGC Kerze Outside Bar 5m 81865 ausgewaehlt (2024-H1/25) 272
+MGC Kerze Morning / Evening Star 5m 83447 ausgewaehlt (2024-H1/25) 286
+MGC Kerze Three White Soldiers / Black Crows 5m 85325 ausgewaehlt (2024-H1/25) 295
+MGC Kerze Mat Hold 5m 85685 ausgewaehlt (2024-H1/25) 295
+MGC Kerze Rising / Falling Window 5m 86660 ausgewaehlt (2024-H1/25) 295
+MGC Chart Doppelboden 5m 87237 ausgewaehlt (2024-H1/25) 295
+MGC Chart Doppeltop 5m 87826 ausgewaehlt (2024-H1/25) 295
+MGC Chart Kopf-Schulter 5m 88427 ausgewaehlt (2024-H1/25) 295
+MGC Chart Umgekehrte Kopf-Schulter 5m 89090 ausgewaehlt (2024-H1/25) 297
+MGC Chart Fallender Keil 5m 89978 ausgewaehlt (2024-H1/25) 297
+MGC Chart Aufsteigendes Dreieck 5m 90786 ausgewaehlt (2024-H1/25) 304
+MGC Chart Steigender Keil 5m 92005 ausgewaehlt (2024-H1/25) 304
+MGC Chart Absteigendes Dreieck 5m 92985 ausgewaehlt (2024-H1/25) 306
+MGC Chart Symmetrisches Dreieck (baerisch) 5m 93593 ausgewaehlt (2024-H1/25) 306
+MGC Chart Symmetrisches Dreieck (bullisch) 5m 94151 ausgewaehlt (2024-H1/25) 306
+MGC Kerze Hammer / Hanging Man 15m 95034 ausgewaehlt (2024-H1/25) 306
+MGC Kerze Inverted Hammer / Shooting Star 15m 95919 ausgewaehlt (2024-H1/25) 309
+MGC Kerze Dragonfly / Gravestone Doji 15m 96445 ausgewaehlt (2024-H1/25) 309
+MGC Kerze Doji nach Trend 15m 98451 ausgewaehlt (2024-H1/25) 321
+MGC Kerze Spinning Top nach Trend 15m 100498 ausgewaehlt (2024-H1/25) 328
+MGC Kerze Marubozu (Fortsetzung) 15m 102016 ausgewaehlt (2024-H1/25) 354
+MGC Kerze Pin Bar 15m 104526 ausgewaehlt (2024-H1/25) 356
+MGC Kerze Engulfing 15m 106980 ausgewaehlt (2024-H1/25) 359
+MGC Kerze Harami 15m 108374 ausgewaehlt (2024-H1/25) 359
+MGC Kerze Tweezer Bottom / Top 15m 110177 ausgewaehlt (2024-H1/25) 359
+MGC Kerze Belt Hold 15m 112008 ausgewaehlt (2024-H1/25) 360
+MGC Kerze Inside Bar Ausbruch 15m 113933 ausgewaehlt (2024-H1/25) 364
+MGC Kerze Outside Bar 15m 115937 ausgewaehlt (2024-H1/25) 376
+MGC Kerze Morning / Evening Star 15m 116918 ausgewaehlt (2024-H1/25) 377
+MGC Kerze Three White Soldiers / Black Crows 15m 117825 ausgewaehlt (2024-H1/25) 377
+MGC Chart Doppelboden 15m 117921 ausgewaehlt (2024-H1/25) 377
+MGC Chart Doppeltop 15m 118029 ausgewaehlt (2024-H1/25) 377
+MGC Chart Kopf-Schulter 15m 118143 ausgewaehlt (2024-H1/25) 377
+MGC Chart Umgekehrte Kopf-Schulter 15m 118269 ausgewaehlt (2024-H1/25) 377
+MGC Chart Steigender Keil 15m 118527 ausgewaehlt (2024-H1/25) 377
+MGC Chart Fallender Keil 15m 118689 ausgewaehlt (2024-H1/25) 377
+MGC Chart Absteigendes Dreieck 15m 118941 ausgewaehlt (2024-H1/25) 377
+MGC Chart Symmetrisches Dreieck (baerisch) 15m 118947 ausgewaehlt (2024-H1/25) 377
+MGC Chart Aufsteigendes Dreieck 15m 119073 ausgewaehlt (2024-H1/25) 377
+MGC Kerze Hammer / Hanging Man 60m 119193 ausgewaehlt (2024-H1/25) 377
+MGC Kerze Inverted Hammer / Shooting Star 60m 119253 ausgewaehlt (2024-H1/25) 377
+MGC Kerze Doji nach Trend 60m 120496 ausgewaehlt (2024-H1/25) 379
+MGC Kerze Spinning Top nach Trend 60m 121872 ausgewaehlt (2024-H1/25) 379
+MGC Kerze Marubozu (Fortsetzung) 60m 122343 ausgewaehlt (2024-H1/25) 379
+MGC Kerze Pin Bar 60m 124113 ausgewaehlt (2024-H1/25) 382
+MGC Kerze Engulfing 60m 125637 ausgewaehlt (2024-H1/25) 406
+MGC Kerze Harami 60m 126132 ausgewaehlt (2024-H1/25) 406
+MGC Kerze Tweezer Bottom / Top 60m 127001 ausgewaehlt (2024-H1/25) 406
+MGC Kerze Belt Hold 60m 127743 ausgewaehlt (2024-H1/25) 406
+MGC Kerze Inside Bar Ausbruch 60m 128670 ausgewaehlt (2024-H1/25) 406
+MGC Kerze Outside Bar 60m 130106 ausgewaehlt (2024-H1/25) 406
+MGC Kerze Morning / Evening Star 60m 130245 ausgewaehlt (2024-H1/25) 406
+MGC Kerze Three White Soldiers / Black Crows 60m 130479 ausgewaehlt (2024-H1/25) 406
+MGC Bruch+Ruecktest Vortag 5m 131547 ausgewaehlt (2024-H1/25) 411
+MGC Bruch+Ruecktest Asien 5m 132585 ausgewaehlt (2024-H1/25) 411
+MGC Bruch+Ruecktest NY 15m 5m 133959 ausgewaehlt (2024-H1/25) 411
+MGC Gegen-Trendlinie 5m 136370 ausgewaehlt (2024-H1/25) 415
+MGC EMA9/50-Kreuz + StochRSI 5m 137780 ausgewaehlt (2024-H1/25) 415
+MGC Bruch+Ruecktest Vortag 15m 138938 ausgewaehlt (2024-H1/25) 415
+MGC Bruch+Ruecktest Asien 15m 140216 ausgewaehlt (2024-H1/25) 419
+MGC Bruch+Ruecktest NY 15m 15m 141488 ausgewaehlt (2024-H1/25) 419
+MGC Gegen-Trendlinie 15m 143318 ausgewaehlt (2024-H1/25) 449
+MGC EMA9/50-Kreuz + StochRSI 15m 144000 ausgewaehlt (2024-H1/25) 449
+MGC Gap-Fade Entscheidungskerze 5m 144780 ausgewaehlt (2024-H1/25) 449
+fertig MGC 144780 Kombis, ausgewaehlt 449

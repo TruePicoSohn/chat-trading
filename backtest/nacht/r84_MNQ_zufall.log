@@ -1,0 +1,112 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+MNQ Einstiege 141 | Richtungsfilter 13 | Filter 13 | Zufall
+MNQ ORB Asien 18:00 60m 606 ausgewaehlt (2024-H1/25) 0
+MNQ ORB Asien 20:00 30m 1278 ausgewaehlt (2024-H1/25) 3
+MNQ ORB London 03:00 15m 2460 ausgewaehlt (2024-H1/25) 4
+MNQ ORB London 03:00 30m 3744 ausgewaehlt (2024-H1/25) 21
+MNQ ORB COMEX 08:20 15m 5034 ausgewaehlt (2024-H1/25) 69
+MNQ ORB NYSE 09:30 5m 6438 ausgewaehlt (2024-H1/25) 97
+MNQ ORB NYSE 09:30 15m 7860 ausgewaehlt (2024-H1/25) 98
+MNQ ORB US 10:00 15m 9270 ausgewaehlt (2024-H1/25) 108
+MNQ Crabel Vortagesspanne 10260 ausgewaehlt (2024-H1/25) 108
+MNQ Stretch 11670 ausgewaehlt (2024-H1/25) 145
+MNQ Open-Drive 10:00 12348 ausgewaehlt (2024-H1/25) 145
+MNQ Open-Drive 10:30 13176 ausgewaehlt (2024-H1/25) 145
+MNQ Open-Drive 11:00 14010 ausgewaehlt (2024-H1/25) 150
+MNQ IFVG 1m 16902 ausgewaehlt (2024-H1/25) 159
+MNQ IFVG 5m 18506 ausgewaehlt (2024-H1/25) 169
+MNQ IFVG 15m 19636 ausgewaehlt (2024-H1/25) 228
+MNQ Donchian 30 (1m) 23686 ausgewaehlt (2024-H1/25) 297
+MNQ VWAP-Ruecksetzer 26672 ausgewaehlt (2024-H1/25) 312
+MNQ EMA20-Ruecksetzer 30978 ausgewaehlt (2024-H1/25) 324
+MNQ Stop-Run-Fade 30 35271 ausgewaehlt (2024-H1/25) 337
+MNQ Innenkerze 5m 38127 ausgewaehlt (2024-H1/25) 350
+MNQ BB-Squeeze 15m 39113 ausgewaehlt (2024-H1/25) 373
+MNQ BB im Trend 15m 41104 ausgewaehlt (2024-H1/25) 398
+MNQ Stochastik 15m 43065 ausgewaehlt (2024-H1/25) 506
+MNQ MACD-Kreuz 15m 45068 ausgewaehlt (2024-H1/25) 519
+MNQ Little Rizzy 15m 47629 ausgewaehlt (2024-H1/25) 527
+MNQ BB-Squeeze 60m 48437 ausgewaehlt (2024-H1/25) 527
+MNQ BB im Trend 60m 49408 ausgewaehlt (2024-H1/25) 621
+MNQ Stochastik 60m 50527 ausgewaehlt (2024-H1/25) 680
+MNQ MACD-Kreuz 60m 51532 ausgewaehlt (2024-H1/25) 730
+MNQ Little Rizzy 60m 52965 ausgewaehlt (2024-H1/25) 823
+MNQ ICT Umkehr (London-Manip.) 53847 ausgewaehlt (2024-H1/25) 823
+MNQ PO3 Midnight Open 54795 ausgewaehlt (2024-H1/25) 825
+MNQ Kerze Hammer / Hanging Man 5m 56337 ausgewaehlt (2024-H1/25) 875
+MNQ Kerze Inverted Hammer / Shooting Star 5m 57753 ausgewaehlt (2024-H1/25) 878
+MNQ Kerze Dragonfly / Gravestone Doji 5m 58723 ausgewaehlt (2024-H1/25) 890
+MNQ Kerze Doji nach Trend 5m 62136 ausgewaehlt (2024-H1/25) 901
+MNQ Kerze Spinning Top nach Trend 5m 65695 ausgewaehlt (2024-H1/25) 928
+MNQ Kerze Marubozu (Fortsetzung) 5m 67735 ausgewaehlt (2024-H1/25) 958
+MNQ Kerze Pin Bar 5m 71212 ausgewaehlt (2024-H1/25) 975
+MNQ Kerze Engulfing 5m 74581 ausgewaehlt (2024-H1/25) 995
+MNQ Kerze Harami 5m 77039 ausgewaehlt (2024-H1/25) 1010
+MNQ Kerze Tweezer Bottom / Top 5m 79887 ausgewaehlt (2024-H1/25) 1010
+MNQ Kerze Belt Hold 5m 82191 ausgewaehlt (2024-H1/25) 1015
+MNQ Kerze Inside Bar Ausbruch 5m 84837 ausgewaehlt (2024-H1/25) 1018
+MNQ Kerze Outside Bar 5m 87721 ausgewaehlt (2024-H1/25) 1030
+MNQ Kerze Morning / Evening Star 5m 89371 ausgewaehlt (2024-H1/25) 1032
+MNQ Kerze Three White Soldiers / Black Crows 5m 91023 ausgewaehlt (2024-H1/25) 1045
+MNQ Kerze Mat Hold 5m 91065 ausgewaehlt (2024-H1/25) 1045
+MNQ Chart Doppelboden 5m 91649 ausgewaehlt (2024-H1/25) 1045
+MNQ Chart Doppeltop 5m 92321 ausgewaehlt (2024-H1/25) 1058
+MNQ Chart Kopf-Schulter 5m 93029 ausgewaehlt (2024-H1/25) 1058
+MNQ Chart Umgekehrte Kopf-Schulter 5m 93689 ausgewaehlt (2024-H1/25) 1058
+MNQ Chart Symmetrisches Dreieck (baerisch) 5m 94306 ausgewaehlt (2024-H1/25) 1058
+MNQ Chart Steigender Keil 5m 95518 ausgewaehlt (2024-H1/25) 1058
+MNQ Chart Fallender Keil 5m 96289 ausgewaehlt (2024-H1/25) 1058
+MNQ Chart Symmetrisches Dreieck (bullisch) 5m 96768 ausgewaehlt (2024-H1/25) 1058
+MNQ Chart Aufsteigendes Dreieck 5m 97353 ausgewaehlt (2024-H1/25) 1063
+MNQ Chart Absteigendes Dreieck 5m 97990 ausgewaehlt (2024-H1/25) 1067
+MNQ Kerze Hammer / Hanging Man 15m 98934 ausgewaehlt (2024-H1/25) 1068
+MNQ Kerze Inverted Hammer / Shooting Star 15m 99732 ausgewaehlt (2024-H1/25) 1068
+MNQ Kerze Dragonfly / Gravestone Doji 15m 100188 ausgewaehlt (2024-H1/25) 1068
+MNQ Kerze Doji nach Trend 15m 102541 ausgewaehlt (2024-H1/25) 1081
+MNQ Kerze Spinning Top nach Trend 15m 105153 ausgewaehlt (2024-H1/25) 1104
+MNQ Kerze Marubozu (Fortsetzung) 15m 106613 ausgewaehlt (2024-H1/25) 1104
+MNQ Kerze Pin Bar 15m 109122 ausgewaehlt (2024-H1/25) 1117
+MNQ Kerze Engulfing 15m 111523 ausgewaehlt (2024-H1/25) 1128
+MNQ Kerze Harami 15m 113302 ausgewaehlt (2024-H1/25) 1146
+MNQ Kerze Tweezer Bottom / Top 15m 115208 ausgewaehlt (2024-H1/25) 1172
+MNQ Kerze Belt Hold 15m 116878 ausgewaehlt (2024-H1/25) 1180
+MNQ Kerze Inside Bar Ausbruch 15m 118664 ausgewaehlt (2024-H1/25) 1184
+MNQ Kerze Outside Bar 15m 120763 ausgewaehlt (2024-H1/25) 1195
+MNQ Kerze Morning / Evening Star 15m 121737 ausgewaehlt (2024-H1/25) 1213
+MNQ Kerze Three White Soldiers / Black Crows 15m 122609 ausgewaehlt (2024-H1/25) 1213
+MNQ Chart Doppelboden 15m 122651 ausgewaehlt (2024-H1/25) 1213
+MNQ Chart Doppeltop 15m 122693 ausgewaehlt (2024-H1/25) 1213
+MNQ Chart Kopf-Schulter 15m 122735 ausgewaehlt (2024-H1/25) 1213
+MNQ Chart Umgekehrte Kopf-Schulter 15m 122777 ausgewaehlt (2024-H1/25) 1213
+MNQ Chart Steigender Keil 15m 123209 ausgewaehlt (2024-H1/25) 1213
+MNQ Chart Fallender Keil 15m 123253 ausgewaehlt (2024-H1/25) 1213
+MNQ Chart Absteigendes Dreieck 15m 123264 ausgewaehlt (2024-H1/25) 1213
+MNQ Chart Aufsteigendes Dreieck 15m 123306 ausgewaehlt (2024-H1/25) 1213
+MNQ Chart Symmetrisches Dreieck (baerisch) 15m 123312 ausgewaehlt (2024-H1/25) 1213
+MNQ Kerze Hammer / Hanging Man 60m 123700 ausgewaehlt (2024-H1/25) 1213
+MNQ Kerze Inverted Hammer / Shooting Star 60m 123742 ausgewaehlt (2024-H1/25) 1213
+MNQ Kerze Doji nach Trend 60m 125326 ausgewaehlt (2024-H1/25) 1232
+MNQ Kerze Spinning Top nach Trend 60m 126909 ausgewaehlt (2024-H1/25) 1248
+MNQ Kerze Marubozu (Fortsetzung) 60m 127416 ausgewaehlt (2024-H1/25) 1248
+MNQ Kerze Pin Bar 60m 129017 ausgewaehlt (2024-H1/25) 1272
+MNQ Kerze Engulfing 60m 130515 ausgewaehlt (2024-H1/25) 1274
+MNQ Kerze Harami 60m 131312 ausgewaehlt (2024-H1/25) 1274
+MNQ Kerze Tweezer Bottom / Top 60m 132111 ausgewaehlt (2024-H1/25) 1280
+MNQ Kerze Belt Hold 60m 132848 ausgewaehlt (2024-H1/25) 1280
+MNQ Kerze Inside Bar Ausbruch 60m 133731 ausgewaehlt (2024-H1/25) 1282
+MNQ Kerze Outside Bar 60m 135241 ausgewaehlt (2024-H1/25) 1282
+MNQ Kerze Morning / Evening Star 60m 135366 ausgewaehlt (2024-H1/25) 1282
+MNQ Kerze Three White Soldiers / Black Crows 60m 135420 ausgewaehlt (2024-H1/25) 1282
+MNQ Bruch+Ruecktest Vortag 5m 136464 ausgewaehlt (2024-H1/25) 1282
+MNQ Bruch+Ruecktest Asien 5m 137574 ausgewaehlt (2024-H1/25) 1282
+MNQ Bruch+Ruecktest NY 15m 5m 138966 ausgewaehlt (2024-H1/25) 1287
+MNQ Gegen-Trendlinie 5m 141100 ausgewaehlt (2024-H1/25) 1304
+MNQ EMA9/50-Kreuz + StochRSI 5m 142487 ausgewaehlt (2024-H1/25) 1331
+MNQ Bruch+Ruecktest Vortag 15m 143429 ausgewaehlt (2024-H1/25) 1331
+MNQ Bruch+Ruecktest Asien 15m 144647 ausgewaehlt (2024-H1/25) 1331
+MNQ Bruch+Ruecktest NY 15m 15m 145745 ausgewaehlt (2024-H1/25) 1331
+MNQ Gegen-Trendlinie 15m 147329 ausgewaehlt (2024-H1/25) 1354
+MNQ EMA9/50-Kreuz + StochRSI 15m 148044 ausgewaehlt (2024-H1/25) 1354
+MNQ Gap-Fade Entscheidungskerze 5m 149052 ausgewaehlt (2024-H1/25) 1443
+fertig MNQ 149052 Kombis, ausgewaehlt 1443

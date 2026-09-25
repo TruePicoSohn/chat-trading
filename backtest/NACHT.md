@@ -642,3 +642,12 @@ Walk-Forward: 9 echte Auswahlen, 2024-26 Median-PF 0,63 (0 % > 1) vs. Muenzwurf 
 - Pakettest (gierig nur 01/24-06/25): Basis 17 TEST t 2,98 / 15.987 $ -> +20 neue t -0,88 / -8.084 $, Lucid geplatzt 64 %.
 - Nur MNQ Pin Bar 60m dazu: TEST +6.045 $, aber t 2,98 -> 2,75, Lucid bestanden 88 % -> 56 % (mehr Schwankung). Nicht aufnehmen.
 Schluss: auch mit Auswahl nur auf neuen Daten nichts besser als das 17er-Grundpaket.
+
+## Runde 84 – PDF "Ultimate Day Trading Checklist" (Market Traders 2025): neue Einstiege/Filter (nacht/neu84.py)
+Neu: Bruch+Ruecktest (Vortag, Asien, NY 15m; 5m/15m), Gegen-Trendlinien-Bruch im Trend (5m/15m), EMA9/50-Kreuz + StochRSI, Gap-Fade mit
+Entscheidungskerze (5m); Filter Volumen-Spitze, nahe Vortag-Level (0,1 ATR), Tagestrend (20-Tage-Schnitt). Gemischt mit allem (wie r83).
+- Ohne Filter alle neuen Einstiege PF 0,7-1,04 (Bruch+Ruecktest am schlechtesten, 0,7-0,9).
+- Ausgewaehlte neue Einstiege: TEST 07/25-09/26 Median-PF 1,19 (73 % > 1) vs Muenzwurf 1,03 (53 %). Fast nur MNQ Gap-Fade (124 Varianten, Test 1,26, Muenzwurf 0,84).
+- Pakettest gierig (20 neue): TEST t 2,98 -> -0,43, Lucid geplatzt 56 %. Nicht aufnehmen.
+- Einzeln: MNQ Gap-Fade | kein NFP + Volumen-Spitze | 2R max 90 min: TEST t 2,98 -> 3,09 (+2.588 $), 2021-23 t 4,36 -> 4,24 (+896 $),
+  Lucid TEST 88 % -> 84 % bestanden (Ø 2.710 -> 3.300 $), 2021-23 73 %/3 % -> 76 %/0 %. Knapper Beobachtungskandidat, 1 von 129 Varianten.

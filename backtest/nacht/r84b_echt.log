@@ -1,0 +1,27 @@
+echt Kandidaten (Auswahl 01/2024-06/2025): 2597
+   + ('MNQ', 'Gap-Fade Entscheidungskerze 5m | kein NFP-Freitag NY + Volumen-Spitze (5 min >= 1,5x Schni', np.float64(5.42), np.float64(2.97), 18263) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Pin Bar 60m | Konfluenz Kerze Engulfing 15m + kein NFP-Freitag NY | 2R max 90 min', np.float64(6.25), np.float64(2.56), 16019) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Belt Hold 60m | Midnight-Open-Seite | 2R max 90 min', np.float64(6.87), np.float64(2.38), 15211) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Harami 60m | kein NFP-Freitag NY | 2R max 90 min', np.float64(7.53), np.float64(2.25), 14964) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Kerze Inside Bar Ausbruch 15m | kein NFP-Freitag NY + Killzone NY 08:30-11:00 | 1R', np.float64(8.02), np.float64(1.9), 13048) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Belt Hold 5m | Konfluenz Gegen-Trendlinie 5m + ICT-Filter (NY nicht an LonExp/S&D) |', np.float64(8.49), np.float64(1.94), 13722) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Stretch | kein NFP-Freitag NY + Asien-Richtung | 3R', np.float64(8.94), np.float64(1.62), 12714) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Bruch+Ruecktest Vortag 5m | nicht Montag/Freitag | 2R max 90 min', np.float64(9.45), np.float64(1.61), 13178) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'ORB London 03:00 30m | 60m-EMA20 + Vortagesschluss-Seite | 2R max 90 min', np.float64(9.79), np.float64(1.89), 15485) (Auswahl-t, Test-t, Test-$)
+   + ('MCL', 'Gegen-Trendlinie 15m | kein NFP-Freitag NY + Vortag NR4 | 1R', np.float64(10.1), np.float64(1.51), 12377) (Auswahl-t, Test-t, Test-$)
+   + ('MCL', 'MACD-Kreuz 15m | ICT-Filter (NY nicht an LonExp/S&D) + ruhiger Vortag | 2R max 90 min', np.float64(10.39), np.float64(1.36), 11577) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'ORB Asien 18:00 60m | Vortag unter Schnitt | 2R max 90 min', np.float64(10.67), np.float64(0.99), 8464) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Donchian 30 (1m) | Konfluenz BB im Trend 15m + Trend >= 2 | BE 1R + Trail 1,5R ab 2R', np.float64(10.94), np.float64(1.05), 9124) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'ORB NYSE 09:30 15m | 60m-EMA20 + Vortag unter Schnitt | bis Schluss', np.float64(11.33), np.float64(0.77), 6886) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Kerze Morning / Evening Star 15m | ICT-Filter (NY nicht an LonExp/S&D) + Vortagesschluss-S', np.float64(11.65), np.float64(0.81), 7200) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'IFVG 5m | Konfluenz Kerze Tweezer Bottom / Top 5m + ICT-Filter (NY nicht an LonExp/S&D) | ', np.float64(11.92), np.float64(0.59), 5251) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'BB im Trend 15m | Trend >= 2 + Killzone NY 08:30-11:00 | 3R', np.float64(12.24), np.float64(0.15), 1379) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'Kerze Three White Soldiers / Black Crows 5m | Konfluenz Kerze Engulfing 5m + 60m-EMA20 | 1', np.float64(12.46), np.float64(-0.01), -74) (Auswahl-t, Test-t, Test-$)
+   + ('MNQ', 'ORB NYSE 09:30 5m | Konfluenz Kerze Spinning Top nach Trend 5m + ICT-Filter (NY nicht an L', np.float64(12.63), np.float64(-0.26), -2375) (Auswahl-t, Test-t, Test-$)
+   + ('MGC', 'Chart Aufsteigendes Dreieck 5m | ICT-Filter (NY nicht an LonExp/S&D) + Vortag unter Schnit', np.float64(12.8), np.float64(-0.43), -3920) (Auswahl-t, Test-t, Test-$)
+Basis 17           Auswahl 01/24-06/25 t 4.19 (19,494 $) | TEST 07/25-09/26 t 2.98 (15,987 $) | rueckwaerts 2021-23 t 4.36 (24,513 $)
+Basis + 20 neue    Auswahl 01/24-06/25 t 12.80 (98,270 $) | TEST 07/25-09/26 t -0.43 (-3,920 $) | rueckwaerts 2021-23 t 0.95 (10,090 $)
+17 Bots                Lucid TEST 07/25-09/26 | bestanden 88% geplatzt 0% | Ø je Konto (100 Tage funded) 2,710 $ | 1 Konto ab 07/25: 1 Evals, 11,703 $
+17 Bots                MFFU  TEST 07/25-09/26 | bestanden 84% geplatzt 0% | Ø je Konto (100 Tage funded) 1,561 $ | 1 Konto ab 07/25: 1 Evals, 11,207 $
+17 + 20 neue           Lucid TEST 07/25-09/26 | bestanden 44% geplatzt 56% | Ø je Konto (100 Tage funded) 105 $ | 1 Konto ab 07/25: 15 Evals, 1,358 $
+17 + 20 neue           MFFU  TEST 07/25-09/26 | bestanden 24% geplatzt 76% | Ø je Konto (100 Tage funded) 0 $ | 1 Konto ab 07/25: 14 Evals, 1,447 $

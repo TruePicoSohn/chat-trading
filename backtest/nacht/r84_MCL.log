@@ -1,0 +1,113 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+MCL Einstiege 140 | Richtungsfilter 13 | Filter 13 
+MCL ORB Asien 18:00 60m 324 ausgewaehlt (2024-H1/25) 0
+MCL ORB Asien 20:00 30m 960 ausgewaehlt (2024-H1/25) 0
+MCL ORB London 03:00 15m 2172 ausgewaehlt (2024-H1/25) 0
+MCL ORB London 03:00 30m 3546 ausgewaehlt (2024-H1/25) 0
+MCL ORB COMEX 08:20 15m 4854 ausgewaehlt (2024-H1/25) 0
+MCL ORB NYSE 09:30 5m 6246 ausgewaehlt (2024-H1/25) 0
+MCL ORB NYSE 09:30 15m 7662 ausgewaehlt (2024-H1/25) 0
+MCL ORB US 10:00 15m 9036 ausgewaehlt (2024-H1/25) 5
+MCL Crabel Vortagesspanne 10104 ausgewaehlt (2024-H1/25) 5
+MCL Stretch 11484 ausgewaehlt (2024-H1/25) 5
+MCL Open-Drive 10:00 12072 ausgewaehlt (2024-H1/25) 5
+MCL Open-Drive 10:30 12810 ausgewaehlt (2024-H1/25) 5
+MCL Open-Drive 11:00 13668 ausgewaehlt (2024-H1/25) 5
+MCL IFVG 1m 16626 ausgewaehlt (2024-H1/25) 5
+MCL IFVG 5m 18326 ausgewaehlt (2024-H1/25) 5
+MCL IFVG 15m 19606 ausgewaehlt (2024-H1/25) 5
+MCL Donchian 30 (1m) 23624 ausgewaehlt (2024-H1/25) 5
+MCL VWAP-Ruecksetzer 26071 ausgewaehlt (2024-H1/25) 5
+MCL EMA20-Ruecksetzer 30176 ausgewaehlt (2024-H1/25) 5
+MCL Stop-Run-Fade 30 33218 ausgewaehlt (2024-H1/25) 7
+MCL Innenkerze 5m 36113 ausgewaehlt (2024-H1/25) 7
+MCL BB-Squeeze 15m 36789 ausgewaehlt (2024-H1/25) 7
+MCL BB im Trend 15m 38616 ausgewaehlt (2024-H1/25) 9
+MCL Stochastik 15m 40294 ausgewaehlt (2024-H1/25) 10
+MCL MACD-Kreuz 15m 42418 ausgewaehlt (2024-H1/25) 13
+MCL Little Rizzy 15m 45280 ausgewaehlt (2024-H1/25) 21
+MCL BB-Squeeze 60m 46188 ausgewaehlt (2024-H1/25) 21
+MCL BB im Trend 60m 47232 ausgewaehlt (2024-H1/25) 21
+MCL Stochastik 60m 48054 ausgewaehlt (2024-H1/25) 21
+MCL MACD-Kreuz 60m 48858 ausgewaehlt (2024-H1/25) 22
+MCL Little Rizzy 60m 50383 ausgewaehlt (2024-H1/25) 22
+MCL ICT Umkehr (London-Manip.) 51163 ausgewaehlt (2024-H1/25) 22
+MCL PO3 Midnight Open 51997 ausgewaehlt (2024-H1/25) 22
+MCL Kerze Hammer / Hanging Man 5m 53266 ausgewaehlt (2024-H1/25) 22
+MCL Kerze Inverted Hammer / Shooting Star 5m 54506 ausgewaehlt (2024-H1/25) 22
+MCL Kerze Dragonfly / Gravestone Doji 5m 55549 ausgewaehlt (2024-H1/25) 22
+MCL Kerze Doji nach Trend 5m 57457 ausgewaehlt (2024-H1/25) 22
+MCL Kerze Spinning Top nach Trend 5m 59403 ausgewaehlt (2024-H1/25) 22
+MCL Kerze Marubozu (Fortsetzung) 5m 61812 ausgewaehlt (2024-H1/25) 22
+MCL Kerze Pin Bar 5m 65103 ausgewaehlt (2024-H1/25) 23
+MCL Kerze Engulfing 5m 67874 ausgewaehlt (2024-H1/25) 23
+MCL Kerze Harami 5m 69591 ausgewaehlt (2024-H1/25) 25
+MCL Kerze Tweezer Bottom / Top 5m 71463 ausgewaehlt (2024-H1/25) 25
+MCL Kerze Belt Hold 5m 73766 ausgewaehlt (2024-H1/25) 26
+MCL Kerze Inside Bar Ausbruch 5m 76539 ausgewaehlt (2024-H1/25) 30
+MCL Kerze Outside Bar 5m 79244 ausgewaehlt (2024-H1/25) 33
+MCL Kerze Morning / Evening Star 5m 80780 ausgewaehlt (2024-H1/25) 33
+MCL Kerze Three White Soldiers / Black Crows 5m 82645 ausgewaehlt (2024-H1/25) 33
+MCL Kerze Mat Hold 5m 83031 ausgewaehlt (2024-H1/25) 33
+MCL Kerze Rising / Falling Window 5m 83817 ausgewaehlt (2024-H1/25) 33
+MCL Chart Doppelboden 5m 84366 ausgewaehlt (2024-H1/25) 33
+MCL Chart Doppeltop 5m 84904 ausgewaehlt (2024-H1/25) 33
+MCL Chart Kopf-Schulter 5m 85360 ausgewaehlt (2024-H1/25) 33
+MCL Chart Umgekehrte Kopf-Schulter 5m 85894 ausgewaehlt (2024-H1/25) 33
+MCL Chart Aufsteigendes Dreieck 5m 86676 ausgewaehlt (2024-H1/25) 33
+MCL Chart Absteigendes Dreieck 5m 87636 ausgewaehlt (2024-H1/25) 33
+MCL Chart Fallender Keil 5m 88468 ausgewaehlt (2024-H1/25) 33
+MCL Chart Symmetrisches Dreieck (baerisch) 5m 89007 ausgewaehlt (2024-H1/25) 33
+MCL Chart Steigender Keil 5m 90138 ausgewaehlt (2024-H1/25) 33
+MCL Chart Symmetrisches Dreieck (bullisch) 5m 90650 ausgewaehlt (2024-H1/25) 33
+MCL Kerze Hammer / Hanging Man 15m 91478 ausgewaehlt (2024-H1/25) 33
+MCL Kerze Inverted Hammer / Shooting Star 15m 92151 ausgewaehlt (2024-H1/25) 33
+MCL Kerze Dragonfly / Gravestone Doji 15m 92529 ausgewaehlt (2024-H1/25) 33
+MCL Kerze Doji nach Trend 15m 94429 ausgewaehlt (2024-H1/25) 36
+MCL Kerze Spinning Top nach Trend 15m 96447 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Marubozu (Fortsetzung) 15m 98052 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Pin Bar 15m 100514 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Engulfing 15m 102948 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Harami 15m 104322 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Tweezer Bottom / Top 15m 106102 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Belt Hold 15m 108076 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Inside Bar Ausbruch 15m 110056 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Outside Bar 15m 112088 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Morning / Evening Star 15m 113143 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Three White Soldiers / Black Crows 15m 114171 ausgewaehlt (2024-H1/25) 37
+MCL Chart Doppelboden 15m 114195 ausgewaehlt (2024-H1/25) 37
+MCL Chart Doppeltop 15m 114285 ausgewaehlt (2024-H1/25) 37
+MCL Chart Kopf-Schulter 15m 114309 ausgewaehlt (2024-H1/25) 37
+MCL Chart Umgekehrte Kopf-Schulter 15m 114387 ausgewaehlt (2024-H1/25) 37
+MCL Chart Symmetrisches Dreieck (baerisch) 15m 114393 ausgewaehlt (2024-H1/25) 37
+MCL Chart Aufsteigendes Dreieck 15m 114439 ausgewaehlt (2024-H1/25) 37
+MCL Chart Steigender Keil 15m 114759 ausgewaehlt (2024-H1/25) 37
+MCL Chart Fallender Keil 15m 114849 ausgewaehlt (2024-H1/25) 37
+MCL Chart Absteigendes Dreieck 15m 115053 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Hammer / Hanging Man 60m 115107 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Inverted Hammer / Shooting Star 60m 115141 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Doji nach Trend 60m 116348 ausgewaehlt (2024-H1/25) 37
+MCL Kerze Spinning Top nach Trend 60m 117726 ausgewaehlt (2024-H1/25) 40
+MCL Kerze Marubozu (Fortsetzung) 60m 118453 ausgewaehlt (2024-H1/25) 40
+MCL Kerze Pin Bar 60m 120143 ausgewaehlt (2024-H1/25) 50
+MCL Kerze Engulfing 60m 121696 ausgewaehlt (2024-H1/25) 52
+MCL Kerze Harami 60m 122124 ausgewaehlt (2024-H1/25) 52
+MCL Kerze Tweezer Bottom / Top 60m 122839 ausgewaehlt (2024-H1/25) 52
+MCL Kerze Belt Hold 60m 123777 ausgewaehlt (2024-H1/25) 52
+MCL Kerze Inside Bar Ausbruch 60m 124653 ausgewaehlt (2024-H1/25) 52
+MCL Kerze Outside Bar 60m 126167 ausgewaehlt (2024-H1/25) 52
+MCL Kerze Morning / Evening Star 60m 126407 ausgewaehlt (2024-H1/25) 52
+MCL Kerze Three White Soldiers / Black Crows 60m 126688 ausgewaehlt (2024-H1/25) 52
+MCL Bruch+Ruecktest Vortag 5m 127810 ausgewaehlt (2024-H1/25) 52
+MCL Bruch+Ruecktest Asien 5m 128812 ausgewaehlt (2024-H1/25) 52
+MCL Bruch+Ruecktest NY 15m 5m 130168 ausgewaehlt (2024-H1/25) 52
+MCL Gegen-Trendlinie 5m 132457 ausgewaehlt (2024-H1/25) 52
+MCL EMA9/50-Kreuz + StochRSI 5m 133844 ausgewaehlt (2024-H1/25) 52
+MCL Bruch+Ruecktest Vortag 15m 135038 ausgewaehlt (2024-H1/25) 52
+MCL Bruch+Ruecktest Asien 15m 136304 ausgewaehlt (2024-H1/25) 52
+MCL Bruch+Ruecktest NY 15m 15m 137576 ausgewaehlt (2024-H1/25) 52
+MCL Gegen-Trendlinie 15m 139270 ausgewaehlt (2024-H1/25) 59
+MCL EMA9/50-Kreuz + StochRSI 15m 140082 ausgewaehlt (2024-H1/25) 59
+MCL Gap-Fade Entscheidungskerze 5m 140844 ausgewaehlt (2024-H1/25) 59
+fertig MCL 140844 Kombis, ausgewaehlt 59
