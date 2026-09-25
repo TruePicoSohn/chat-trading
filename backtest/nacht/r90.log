@@ -1,0 +1,29 @@
+Zeit-Raster Einstiege: 178
+Raster fertig: Gebuehr 6.0 Zufall False 4008
+Raster fertig: Gebuehr 6.0 Zufall True 8016
+Raster fertig: Gebuehr 2.5 Zufall False 12168
+Raster fertig: Gebuehr 2.5 Zufall True 16320
+Scalping fertig: Gebuehr 6.0 Zufall False 16456
+Scalping fertig: Gebuehr 6.0 Zufall True 16592
+Scalping fertig: Gebuehr 2.5 Zufall False 16728
+Scalping fertig: Gebuehr 2.5 Zufall True 16864
+
+######## ZEIT-RASTER
+Gebuehr 2.50 echt      | Kombis  4152, Median-PF gesamt-Test 0.83 | WF-A (2021-23 -> 2024-26):  23 ausgewaehlt, Median-PF danach 1.02 (> 1: 57%) | WF-B (24-H1/25 -> Test): 107, Test 0.94 (> 1: 37%), rueckwaerts 0.81
+Gebuehr 2.50 MUENZWURF | Kombis  4152, Median-PF gesamt-Test 0.81 | WF-A (2021-23 -> 2024-26):   2 ausgewaehlt, Median-PF danach 0.93 (> 1: 50%) | WF-B (24-H1/25 -> Test):  31, Test 0.93 (> 1: 39%), rueckwaerts 0.79
+Gebuehr 6.00 echt      | Kombis  4008, Median-PF gesamt-Test 0.74 | WF-A (2021-23 -> 2024-26):   5 ausgewaehlt, Median-PF danach 0.95 (> 1: 0%) | WF-B (24-H1/25 -> Test):  14, Test 0.83 (> 1: 36%), rueckwaerts 1.03
+Gebuehr 6.00 MUENZWURF | Kombis  4008, Median-PF gesamt-Test 0.71 | WF-A (2021-23 -> 2024-26):   0 ausgewaehlt, Median-PF danach nan (> 1: nan%) | WF-B (24-H1/25 -> Test):   6, Test 0.74 (> 1: 0%), rueckwaerts 0.75
+Gebuehr 2,50 echt, in ALLEN 3 Zeitraeumen PF >= 1,2: 2
+     einstieg     filter    ausstieg   n  pf_alt  pf_aus  pf_test
+ORB 10:00 30m Trend >= 2 bis Schluss 459    1.28    1.24     1.42
+ORB 18:00 30m Trend >= 2 bis Schluss 389    1.30    1.28     1.25
+
+######## SCALPING
+Gebuehr 2.50 echt      | Kombis   136, Median-PF gesamt-Test 0.49 | WF-A (2021-23 -> 2024-26):   0 ausgewaehlt, Median-PF danach nan (> 1: nan%) | WF-B (24-H1/25 -> Test):   0, Test nan (> 1: nan%), rueckwaerts nan
+Gebuehr 2.50 MUENZWURF | Kombis   136, Median-PF gesamt-Test 0.48 | WF-A (2021-23 -> 2024-26):   0 ausgewaehlt, Median-PF danach nan (> 1: nan%) | WF-B (24-H1/25 -> Test):   0, Test nan (> 1: nan%), rueckwaerts nan
+Gebuehr 6.00 echt      | Kombis   136, Median-PF gesamt-Test 0.22 | WF-A (2021-23 -> 2024-26):   0 ausgewaehlt, Median-PF danach nan (> 1: nan%) | WF-B (24-H1/25 -> Test):   0, Test nan (> 1: nan%), rueckwaerts nan
+Gebuehr 6.00 MUENZWURF | Kombis   136, Median-PF gesamt-Test 0.21 | WF-A (2021-23 -> 2024-26):   0 ausgewaehlt, Median-PF danach nan (> 1: nan%) | WF-B (24-H1/25 -> Test):   0, Test nan (> 1: nan%), rueckwaerts nan
+Gebuehr 2,50 echt, in ALLEN 3 Zeitraeumen PF >= 1,2: 0
+Empty DataFrame
+Columns: [einstieg, filter, ausstieg, n, pf_alt, pf_aus, pf_test]
+Index: []

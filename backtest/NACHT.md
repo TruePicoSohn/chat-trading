@@ -686,3 +686,13 @@ Schluss: BTC bleibt ohne robusten Bot (Kosten + Regimewechsel).
 ## Runde 89 – Kontenvergleich (17er-Paket)
 Futures 50k dyn: 99 % bestanden, Ø 3.465 $ je Eval | Futures 150k dyn: 97 %, Ø 5.948 $ | Forex 2-Phasen 50k statisch, fest 10 % DD: 94 %, Ø 5.120 $
 (dyn 15 %: 77 %/23 % geplatzt, Ø 11.167 $). Zinseszins (% vom Konto) schlechter: 0,5-1 % -> 23-44 % geplatzt.
+
+## Runde 90 – BTC Nachholen (was bei MGC gemacht wurde)
+- WF-A (Auswahl 2021-23 auf r88): 40 Kombis, danach 01/24-06/25 Median-PF 0,99, 07/25-09/26 0,74 (2 % > 1). Muenzwurf 0,69/0,63.
+- Datenpruefung BTC: keine Doppel-Minuten, 1.380 min/Tag, 2 Boersen-Ausfaelle, Spruenge > 3 % nur an Wochenend-Luecken.
+- Kraken-Gegenpruefung (9 Kern-Einstiege): gleiche PF-Muster wie Binance (z. B. Crabel 0,79/1,14/1,11 vs 0,78/1,18/1,23).
+- Zeit-Raster (178 Eroeffnungsspannen, Start alle 30 min, 5-60 min) x Filter x Ausstiege, Gebuehr 6 $ und 2,50 $:
+  6 $: keine Kombi in allen 3 Zeitraeumen >= 1,2 (Muenzwurf 0). 2,50 $: 2 (ORB 10:00 30m + Trend >= 2 bis Schluss 1,28/1,24/1,42;
+  ORB 18:00 30m + Trend >= 2 bis Schluss 1,30/1,28/1,25), Muenzwurf 0. Reale MBT-Kosten: CME 2,50 $ je Seite + Broker -> ~6 $ je Runde.
+- Scalping (Ziel 20/40 Ticks): Median-PF 0,22 (6 $) / 0,49 (2,50 $) = Muenzwurf. Kein Vorteil.
+Schluss: Mit echten Kosten kein robuster BTC-Bot. Beobachtung: ORB 10:00 30m / 18:00 30m + Trend haben Signal, das die Gebuehren auffressen.
