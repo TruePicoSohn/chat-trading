@@ -4,14 +4,15 @@
 //
 //  Long:  1) Baerische FVG aus genau 3 Kerzen: Hoch Kerze 3 < Tief Kerze 1, Kerze 2 baerisch.
 //            Gestapelte Luecke (4 Kerzen) wird nicht genommen: weder die Kerze davor noch die Kerze danach verlaengert die Luecke.
-//         2) Die erste Kerze, die UEBER die Luecke schliesst (innerhalb "max. Kerzen"), invertiert sie (IFVG).
+//         2) Die erste Kerze, die UEBER die Luecke schliesst, invertiert sie (IFVG) - nur wenn das spaetestens die 3. Kerze nach der FVG ist.
 //         3) CISD: diese Kerze ist bullisch und schliesst ueber der Eroeffnung (bzw. dem Hoch) der ersten baerischen Kerze des Schubs.
 //         Einstieg zum Kerzenschluss, Stop unter dem Tief des Musters, Ziel 1:1 (einstellbar).
 //  Short: spiegelbildlich (bullische FVG, Schluss darunter, CISD unter Eroeffnung/Tief der ersten bullischen Kerze).
 //  Immer nur 1 Trade; Tagesschluss 16:10 NY.
 //
 //  ACHTUNG Backtest (Sep 2021 - Sep 2026, 1 Tick Schlupf, 1,24 $ Gebuehr): auf Gold, MNQ, MES und Oel, 1m/5m/15m,
-//  PF 0,65-0,95 (Trefferquote 44-51 % bei 1:1) - also Verlust. Nur zum Testen gedacht.
+//  PF 0,65-0,95 (Trefferquote 44-51 % bei 1:1) - also Verlust. Inversion nach 1, 2 oder 3 Kerzen: Median-PF 0,79-0,80.
+//  Nur zum Testen gedacht.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
 // ============================================================================
@@ -32,7 +33,8 @@ minStopT  = input.int(4, "Min. Stop-Abstand (Ticks)", minval = 1, group = grpR)
 
 grpS = "Strategie"
 crv      = input.float(1.0, "Ziel (x Stop-Abstand)", minval = 0.1, step = 0.1, group = grpS)
-maxK     = input.int(10, "Max. Kerzen bis zur Inversion", minval = 1, group = grpS)
+maxK     = input.int(3, "Inversion spaetestens nach ... Kerzen (max. 3)", minval = 1, maxval = 3, group = grpS,
+     tooltip = "Nur IFVGs, bei denen die Inversion innerhalb von hoechstens 3 Kerzen nach der FVG kommt - spaeter wird die FVG verworfen.")
 cisdArt  = input.string("Eroeffnung", "CISD ueber/unter", options = ["Eroeffnung", "Hoch/Tief"], group = grpS,
      tooltip = "Worauf die Inversionskerze schliessen muss: Eroeffnung oder Hoch (Long) / Tief (Short) der ersten Kerze des Gegenschubs.")
 longAn   = input.bool(true, "Long", group = grpS)

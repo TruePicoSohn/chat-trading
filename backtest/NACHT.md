@@ -429,3 +429,5 @@ erste Kerze, die ueber die Luecke schliesst (innerhalb 3 bzw. 10 Kerzen), muss b
 baerischen Kerze des Schubs schliessen (CISD). Einstieg Schluss, Stop unter dem Tief des Musters, Ziel 1:1. Short gespiegelt.
 Gold, MNQ, MES, Oel auf 1m / 5m / 15m, alle Zeiten und nur NY 08-12: **PF 0,65-0,95 fast ueberall** (Trefferquote 44-51 % bei 1:1, nach Kosten
 negativ); einzige Ausnahme Oel 15m NY mit Hoch/Tief-CISD 1,05 (334 Trades). Verworfen.
+Nachtest (r54b.log): Inversion spaetestens nach 1 / 2 / 3 Kerzen, Ziel 1:1 und 2:1, alle Zeiten / NY 08-12: Median-PF 0,80 / 0,79 / 0,79,
+nur 4 % der Varianten ueber 1 (bestes Oel 15m NY 2:1 PF 1,07, 2024-26 aber 0,85). Pine-Skript pine/ifvg-3kerzen.pine: Inversion max. 3 Kerzen.
