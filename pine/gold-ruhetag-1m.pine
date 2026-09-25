@@ -449,7 +449,7 @@ bgcolor(vRuhig and not gesperrt ? color.new(color.orange, 95) : na, title = "Ruh
 
 f(x) => (x > 0 ? "▲" : x < 0 ? "▼" : "–")
 var table t = table.new(position.bottom_right, 2, 8, bgcolor = color.new(color.black, 78), border_width = 1, border_color = color.new(color.gray, 60))
-if barstate.islast
+if barstate.islastconfirmedhistory or barstate.isrealtime
     idA = nOffen > 0 ? strategy.opentrades.entry_id(nOffen - 1) : "keiner"
     table.cell(t, 0, 0, "GOLD RUHETAG", text_color = color.yellow, text_size = size.small)
     table.cell(t, 1, 0, "Trend " + str.tostring(trend, "#") + " / 5", text_color = color.yellow, text_size = size.small)

@@ -238,7 +238,7 @@ plot(pdAn ? pdl : na, "Vortagestief", color = color.new(color.maroon, 30), style
 f(x) => (x > 0 ? "▲" : x < 0 ? "▼" : "–")
 var table t = table.new(position.bottom_right, 2, 10, bgcolor = color.new(color.black, 78), border_width = 1,
      border_color = color.new(color.gray, 60))
-if barstate.islast
+if barstate.islastconfirmedhistory or barstate.isrealtime
     table.cell(t, 0, 0, "GOLD COMEX-AUSBRUCH", text_color = color.yellow, text_size = size.small)
     table.cell(t, 1, 0, "Trend " + str.tostring(trend, "#") + " / 5", text_color = color.yellow, text_size = size.small)
     table.cell(t, 0, 1, "Golden Cross 50/200", text_color = color.white, text_size = size.small)

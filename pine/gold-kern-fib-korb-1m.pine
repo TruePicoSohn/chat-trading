@@ -477,7 +477,7 @@ bgcolor(netto >= KORB_AB ? color.new(color.green, 94) : trend <= -ORB_TREND ? co
 
 f(x) => (x > 0 ? "▲" : x < 0 ? "▼" : "–")
 var table t = table.new(position.bottom_right, 2, 10, bgcolor = color.new(color.black, 78), border_width = 1, border_color = color.new(color.gray, 60))
-if barstate.islast
+if barstate.islastconfirmedhistory or barstate.isrealtime
     tName = curPrio == 1 ? "COMEX" : curPrio == 2 ? "News" : curPrio == 3 ? "FOMC" : curPrio == 4 ? "Fibonacci" : curPrio == 5 ? "Korb" : "keiner"
     table.cell(t, 0, 0, "GOLD KERN+FIB+KORB", text_color = color.yellow, text_size = size.small)
     table.cell(t, 1, 0, "Netto " + str.tostring(netto, "#") + "/10 | Trend " + str.tostring(trend, "#") + "/5", text_color = color.yellow, text_size = size.small)

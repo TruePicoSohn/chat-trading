@@ -293,7 +293,7 @@ bgcolor(netto >= KORB_AB ? color.new(color.green, 94) : na, title = "Korb Long")
 
 f(x) => (x > 0 ? "▲" : x < 0 ? "▼" : "–")
 var table t = table.new(position.bottom_right, 2, 7, bgcolor = color.new(color.black, 78), border_width = 1, border_color = color.new(color.gray, 60))
-if barstate.islast
+if barstate.islastconfirmedhistory or barstate.isrealtime
     tName = curTyp == 1 ? "Fibonacci" : curTyp == 2 ? "Korb" : curTyp == 3 ? "Rest" : "keiner"
     table.cell(t, 0, 0, "GOLD FIB+KORB 30m", text_color = color.yellow, text_size = size.small)
     table.cell(t, 1, 0, "Netto " + str.tostring(netto, "#") + "/10", text_color = color.yellow, text_size = size.small)
