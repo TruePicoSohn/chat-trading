@@ -232,3 +232,14 @@ Maerkte Gold, Oel, MES, MNQ; Filter Trend >= 3 / ohne, ruhiger Vortag / alle Tag
 - Einzige Ausnahme, wo Mitziehen hilft: Aktienindex nach NYSE-Eroeffnung (5-min-Spanne, Trend >= 3):
   MNQ Ziel 5R + BE ab 1R + Trailing ab 2R (Abstand 1R): PF 1,68 (IS 1,28 / OOS 2,13), alle 5 Jahre plus (festes 3R: 1,50);
   MES 3R + BE ab 1R: PF 1,63, alle 5 Jahre plus (festes 3R: 1,55).
+
+## Runde 35 - neue Filter fuer Eroeffnungs-Scalps (r35.py, r35b.py, r35c.py)
+14 Merkmale je Ausbruch: Trendwert, ruhiger Vortag, Spannenhoehe/ATR, Stop/ATR, relatives Volumen der Spanne, Bewegung seit 18:00,
+Gap zum Vortagesschluss, Vortagesrichtung, Lage zur Vortagesspanne, Abstand zum VWAP, EMA200 und deren Steigung, Ausbruchskerze
+(Schlusslage, Volumen), Minute nach Spannenende, Wochentag. 6 Sessions x 4 Maerkte x 4 Ausstiege.
+- Automatische Filtersuche (Auswahl nur 2021-23, Pruefung 2024-26): Median-OOS-PF der gewaehlten Regeln 0,93 < ohne Filter 1,04 -> Ueberanpassung.
+- Gepoolt ueber alle Maerkte/Sessions wirkt nur **ruhiger Vortag** in beiden Perioden (hebt den PF in 88 % der Gruppen). Alle anderen Merkmale: kein stabiler Effekt.
+- MNQ NYSE 5m (5R + BE 1R + Trailing): Trend >= 3 154 Tr. PF 1,68 | Trend >= 2 und Gap in Ausbruchsrichtung 320 Tr. (5,3/Mon) PF 1,34 (IS 1,26 / OOS 1,41), jedes Jahr > 1 |
+  Trend >= 1 und EMA200 steigt in Richtung 326 Tr. PF 1,29 (1,31 / 1,27) | Trend >= 2: 479 Tr. PF 1,25.
+- MES NYSE 5m: nur Trend >= 3 funktioniert (PF 1,63); jede Lockerung faellt auf PF ~1,0.
+Ergebnis: mehr Trades UND hoeherer PF gleichzeitig nicht gefunden; mehr Trades kosten immer PF.

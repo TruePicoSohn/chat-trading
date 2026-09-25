@@ -1,0 +1,5 @@
+Empty DataFrame
+Columns: [m, ses, exit, basis_n, basis_pf_is, basis_pf_oos, regel, n, mon, pf_is, pf_oos, wr, jahre_plus]
+Index: []
+
+Anteil Regeln, deren OOS-PF >= Basis-OOS-PF: 0.38 | OOS-PF > 1: 0.37 | Median OOS-PF 0.93 Basis 1.04
