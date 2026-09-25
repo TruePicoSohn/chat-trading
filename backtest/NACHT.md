@@ -717,3 +717,10 @@ Schluss: SFP-Umkehr an Vortags-Profil-Levels hat keinen Vorteil (Trefferquote pa
 3. r89b Forex mit offenem Verlust bis Stop (Tagesgrenze/statischer Boden): fest 10 % DD 94 -> 92 % bestanden, Ø 5.120 -> 5.016 $;
    dynamisch 15 % 77 -> 64 %. Urteil bleibt (Forex nur mit festem Risiko).
 4. BTC: CME seit 29.05.2026 rund um die Uhr, Daten ohne Wochenende -> betrifft nur letzte 4 Testmonate; kein BTC-Kandidat betroffen.
+
+## Runde 92c – TP verschieben + Stop eng nachziehen / nur Stop nachziehen (TP fest), ungünstig | günstig (Same-Bar)
+Original: PF 1,51, Lucid 94 %/4 %, Ø 7.106 $.
+- 95 %->TP+1R, Stop TP-0,25R: 1,38 | 1,50; Lucid 66 %/32 % | 96 %/0 %; Ø 3.552 | 6.943 $.
+- nur Stop, bei 1R auf Einstand: 1,40 | 1,43; 92-93 % bestanden, 6-7 % geplatzt, Ø 4.370 | 4.659 $.
+- nur Stop, bei 2R auf +1R: 1,44 | 1,46; 93-94 %, 0 % geplatzt, Ø 5.803 | 6.087 $.
+Keine Variante schlaegt den festen TP/SL beim Ertrag je Konto; enge Stops haengen stark vom Ablauf innerhalb der Minute ab (unsicher).

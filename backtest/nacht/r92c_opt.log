@@ -1,0 +1,13 @@
+Kontrolle: Original-R Summe 531.4 | nachsimuliert 521.7 | gleich (+-0,05R) 97%
+Original (Kontrolle)                 | PF 1.51 (2021-23 1.61, 2024-26 1.45) | Summe R   393.0 | $ bei 150 $/Trade 58,226 | Lucid bestanden 94% geplatzt 4% Ø je Konto 7,106 $
+95 % -> TP +1R, Stop auf TP-0,25R    | PF 1.50 (2021-23 1.60, 2024-26 1.43) | Summe R   378.8 | $ bei 150 $/Trade 56,264 | Lucid bestanden 96% geplatzt 0% Ø je Konto 6,943 $
+90 % -> TP +1R, Stop auf TP-0,25R    | PF 1.47 (2021-23 1.56, 2024-26 1.40) | Summe R   356.7 | $ bei 150 $/Trade 53,376 | Lucid bestanden 91% geplatzt 4% Ø je Konto 6,423 $
+95 % -> TP +2R, Stop auf TP-0,25R    | PF 1.51 (2021-23 1.62, 2024-26 1.43) | Summe R   386.4 | $ bei 150 $/Trade 56,751 | Lucid bestanden 94% geplatzt 0% Ø je Konto 6,619 $
+nur Stop: bei 1R auf Einstand, TP fest | PF 1.43 (2021-23 1.59, 2024-26 1.31) | Summe R   284.8 | $ bei 150 $/Trade 44,003 | Lucid bestanden 93% geplatzt 6% Ø je Konto 4,659 $
+nur Stop: bei 2R auf +1R, TP fest    | PF 1.46 (2021-23 1.55, 2024-26 1.40) | Summe R   345.3 | $ bei 150 $/Trade 51,628 | Lucid bestanden 94% geplatzt 0% Ø je Konto 6,087 $
+nur Stop: bei 90 % auf TP-1R, TP fest | PF 1.46 (2021-23 1.56, 2024-26 1.39) | Summe R   348.8 | $ bei 150 $/Trade 52,477 | Lucid bestanden 87% geplatzt 8% Ø je Konto 6,107 $
+90 % -> TP +1R, Stop auf TP-1R       | PF 1.51 (2021-23 1.60, 2024-26 1.45) | Summe R   387.8 | $ bei 150 $/Trade 57,089 | Lucid bestanden 94% geplatzt 1% Ø je Konto 6,800 $
+90 % -> TP +1R, Stop auf TP-0,5R     | PF 1.46 (2021-23 1.54, 2024-26 1.41) | Summe R   354.2 | $ bei 150 $/Trade 52,391 | Lucid bestanden 91% geplatzt 6% Ø je Konto 6,189 $
+80 % -> TP +1R, Stop auf TP-1R       | PF 1.48 (2021-23 1.58, 2024-26 1.41) | Summe R   358.3 | $ bei 150 $/Trade 53,552 | Lucid bestanden 99% geplatzt 0% Ø je Konto 6,819 $
+90 % -> TP +0,5R, Stop auf TP-0,5R   | PF 1.47 (2021-23 1.56, 2024-26 1.41) | Summe R   359.2 | $ bei 150 $/Trade 53,497 | Lucid bestanden 90% geplatzt 7% Ø je Konto 6,563 $
+95 % -> TP +2R, Stop auf TP-1R       | PF 1.56 (2021-23 1.65, 2024-26 1.50) | Summe R   421.8 | $ bei 150 $/Trade 61,247 | Lucid bestanden 84% geplatzt 14% Ø je Konto 6,638 $
