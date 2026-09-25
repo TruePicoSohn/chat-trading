@@ -19,4 +19,6 @@ for m, von, bis, stopart in (("MGC", 0, 14*60, "seite"), ("MCL", 8*60, 12*60, "m
         a = pd.DataFrame({"t": x.t_close.to_numpy(np.int64), "dir": x.dir.to_numpy(), "typ": 0, "px": 0.0, "stop": st, "ziel": 2 * st, "bis": 0})[ok]
         a = a[a.stop >= 3 * (2 * tick * pv + 1.24) / pv]
         tr = lib.backtest(SA, a, tick=tick, pv=pv, fee=1.24); y = tr.t_ein < GR
+        yy = pd.to_datetime(tr.t_ein, unit="s").dt.year; z = tr[yy >= 2025]
+        print(f"   ab 2025: n={len(z)} WR={(z.R>0).mean():.2f} PF={scalp.pf(z.R):.2f} | je Jahr " + " ".join(f"{j}:{scalp.pf(tr.R[yy==j]):.2f}" for j in range(2021,2027)))
         print(f"{m} Signal auf {n:2d}m: n={len(tr)} WR={(tr.R>0).mean():.2f} PF={scalp.pf(tr.R):.2f} IS={scalp.pf(tr.R[y]):.2f} OOS={scalp.pf(tr.R[~y]):.2f}", flush=True)

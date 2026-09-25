@@ -113,3 +113,10 @@ Zusaetzlicher Schlupf je Seite (zu 1 Tick im Backtest), Paket 500 $:
 | +3 Ticks | 1,65 / 1,74 | 81 % / 9 % / 76 % | 61 % / 46 % |
 
 Das Paket bleibt auch bei deutlich schlechterer Ausfuehrung profitabel.
+
+## Nachtrag 25.09. - TradingView-Gegenprobe und Oel
+- TradingView Gold 30m (Jan 2025 - Sep 2026): 69 Trades, WR 69,6 %, PF 3,03, +14.157 $, max. DD 896 $ -> bestaetigt den Backtest.
+- TradingView Oel MCL 30m (gleicher Zeitraum): 26 Trades, WR 46 %, PF 1,15. Backtest ab 2025 (30m): PF 0,99 -> Oel ist seit 2025 schwach
+  (je Jahr 1m: 2022 2,05 | 2023 1,72 | 2024 2,43 | 2025 2,24 | 2026 0,73).
+- Prop (Lucid): nur Gold-Paket 500 $ -> 66 % bestanden, 14 % geplatzt, 20 % Zeitablauf (zu wenige Trades);
+  Gold 750 $ + Oel mit halbem Risiko -> 91 % bestanden, 9 % geplatzt, 83 % Auszahlung. Oel bringt vor allem Handelsfrequenz.
