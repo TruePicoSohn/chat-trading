@@ -1,0 +1,19 @@
+dynamisch 15 % / 8 % Lucid 1
+dynamisch 15 % / 8 % Lucid 2
+dynamisch 15 % / 8 % MFFU 1
+dynamisch 15 % / 8 % MFFU 2
+dynamisch 20 % / 12 % Lucid 1
+dynamisch 20 % / 12 % Lucid 2
+dynamisch 20 % / 12 % MFFU 1
+dynamisch 20 % / 12 % MFFU 2
+                regel firma  neue_konten_je_monat  bestanden  monate_mit_auszahlung  auszahlung_je_monat  netto_je_monat  schlechtester_monat_netto  median_monat
+ dynamisch 15 % / 8 % Lucid                     1       1.00                   0.84              7055.03         6915.03                    -140.00       3372.36
+ dynamisch 15 % / 8 % Lucid                     2       1.00                   0.84             14110.07        13830.07                    -280.00       6744.72
+ dynamisch 15 % / 8 %  MFFU                     1       1.00                   0.55              6015.62         5865.62                    -150.00       1433.96
+ dynamisch 15 % / 8 %  MFFU                     2       1.00                   0.55             12031.25        11731.25                    -300.00       2867.92
+dynamisch 20 % / 12 % Lucid                     1       0.84                   0.86              7076.72         6936.72                    -140.00       4844.18
+dynamisch 20 % / 12 % Lucid                     2       0.84                   0.86             14153.43        13873.43                    -280.00       9688.37
+dynamisch 20 % / 12 %  MFFU                     1       0.84                   0.52              6309.69         6159.69                    -150.00       2711.63
+dynamisch 20 % / 12 %  MFFU                     2       0.84                   0.52             12619.38        12319.38                    -300.00       5423.27
+Lucid Abstand zwischen Auszahlungen eines Funded-Kontos (Handelstage): Median 24.0 | 75 %: 36.0
+MFFU Abstand zwischen Auszahlungen eines Funded-Kontos (Handelstage): Median 6.0 | 75 %: 13.0

@@ -374,3 +374,17 @@ Funded 6 Monate. "Dynamisch x %" = Risiko je Bot = x % des Abstands zur Verlustg
 | fest 200 $ | 89 % / 11 % | 61 | 86 | 3.746 $ |
 Tagesstopp 600 $ / Tagesdeckel 1.400 $: praktisch ohne Wirkung. MFFU: dynamisch 15/8 % 100 % / 0 %, 1. Auszahlung Tag 129 (fest 150: 158).
 Erkenntnis: Risiko an den Abstand zur Verlustgrenze koppeln bringt die 1. Auszahlung ~37 Handelstage (~1,7 Monate) frueher, ohne mehr geplatzte Konten.
+
+## Runde 50 - monatliche Auszahlung: Konten-Pipeline (r50.py)
+13 Zeit-Bots, dynamisches Risiko 15 % / 8 %, realistische Auszahlungsregeln, Funded bis 12 Monate.
+- EIN Lucid-Funded-Konto zahlt nach der 1. Auszahlung im Median alle 24 Handelstage aus (~monatlich; 75 %: 36 Tage). MFFU: Median 6 Tage (taeglich moeglich), aber erst nach 2.100 $ Puffer.
+- Pipeline: jeden Monat ein neues Konto starten (Obergrenze gleichzeitiger Konten), nach Anlaufzeit:
+| Firma | max. gleichzeitige Konten | Monate mit Auszahlung | Ø je Monat | Median je Monat |
+|---|---|---|---|---|
+| Lucid | 3 | 62 % | 1.455 $ | 899 $ |
+| Lucid | 5 | 71 % | 2.510 $ | 1.747 $ |
+| Lucid | 10 | 83 % | 4.862 $ | 2.582 $ |
+| MFFU | 5 | 33 % | 2.125 $ | 0 $ |
+| MFFU | 10 | 50 % | 3.911 $ | 458 $ |
+Ohne Obergrenze (1 neues Konto/Monat, ~14 gleichzeitig): Lucid 84 % der Monate, Ø 7.055 $ (Eval-Gebuehr 140 $ angenommen).
+Die allererste Auszahlung bleibt bei ~Monat 4-5 (Eval + 5 Gewinntage); danach ist monatliche Auszahlung realistisch.
