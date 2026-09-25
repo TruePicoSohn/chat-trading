@@ -6,13 +6,13 @@ import numpy as np, pandas as pd, bib, chart
 def _atr(h, l, c, n=14):
     pc = np.r_[c[0], c[:-1]]; return pd.Series(np.maximum(h - l, np.maximum(abs(h - pc), abs(l - pc)))).rolling(n).mean().to_numpy()
 
-def einstiege(d, tick):
+def einstiege(d, tick, tfs=(5, 15)):
     S = {}; N = len(d); tcl = d.t.to_numpy() + 60; nm1 = d.nymin.to_numpy()
     tg = d[nm1 < 970].groupby("tag").agg(H=("h", "max"), L=("l", "min")); vor = tg.shift()
     asia = d[(nm1 >= 1080) | (nm1 < 120)].groupby("tag").agg(H=("h", "max"), L=("l", "min"))
     ny = d[(nm1 >= 570) & (nm1 < 585)].groupby("tag").agg(H=("h", "max"), L=("l", "min"))
-    for tfm in (5, 15):
-        k = bib.kerzen(d, tfm); o, h, l, c = (k[x].to_numpy() for x in "ohlc"); nm = k.nymin.to_numpy(); tz = k.tz.to_numpy(); n = len(k)
+    for tfm in tfs:
+        k = d.assign(tz=d.t + 60) if tfm == 1 else bib.kerzen(d, tfm); o, h, l, c = (k[x].to_numpy() for x in "ohlc"); nm = k.nymin.to_numpy(); tz = k.tz.to_numpy(); n = len(k)
         tag = d.tag.to_numpy()[np.searchsorted(d.t.to_numpy(), k.t.to_numpy())]; A = _atr(h, l, c)
         def emit(name, jj, dr, st):
             jj = np.array(jj, int); dr = np.array(dr, int); st = np.array(st, float)
