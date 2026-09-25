@@ -1,0 +1,31 @@
+('ES', 'ORB NYSE 09:30 15m', '-', 'NR4')
+('MCL', 'ORB COMEX 08:20 15m', '-', 'ruhig')
+('MCL', 'ORB London 03:00 15m', 'T>=3', 'unter Schnitt')
+('MCL', 'ORB London 03:00 30m', 'T>=3', 'unter Schnitt')
+('MGC', 'Crabel Vortagesspanne', 'T>=3', 'unter Schnitt')
+('MGC', 'ORB Asien 18:00 60m', '-', 'unter Schnitt')
+('MNQ', 'NEU Open-Drive 10:00', '-', 'alle')
+('MNQ', 'NEU Open-Drive 11:00', '-', 'unter Schnitt')
+('MNQ', 'ORB London 03:00 15m', 'T>=3', 'unter Schnitt')
+('MNQ', 'ORB London 03:00 30m', 'T>=3', 'unter Schnitt')
+                                   strategie                              ausstieg  tr_mon   wr   pf      risiko  bestanden  geplatzt  zeit  erste_ausz_tag  ausgezahlt  ab25_evals  ab25_usd
+                 ES ORB NYSE 09:30 15m - NR4                           3R (bisher)    6.37 0.45 1.36    fest 300       0.69      0.31  0.00             159       1,027           2      0.00
+                 ES ORB NYSE 09:30 15m - NR4                    Ziel 0,5 Tages-ATR    6.37 0.47 1.38    fest 300       0.61      0.39  0.00             162       1,116           2      0.00
+             MCL ORB COMEX 08:20 15m - ruhig                                    2R    4.57 0.37 1.04    fest 500       0.19      0.81  0.00             114       30.24           5       672
+             MCL ORB COMEX 08:20 15m - ruhig  Stop max. 0,3 Tages-ATR, bis Schluss    4.57 0.25 1.32    fest 500       0.20      0.78  0.02             106         201           6     2,513
+ MCL ORB London 03:00 15m T>=3 unter Schnitt                           3R (bisher)    1.83 0.35 1.50    fest 500       0.25      0.48  0.27             168         382           3      0.00
+ MCL ORB London 03:00 15m T>=3 unter Schnitt  Stop max. 0,3 Tages-ATR, bis Schluss    1.83 0.26 1.83    fest 500       0.15      0.47  0.38             220       89.44           2      0.00
+ MCL ORB London 03:00 30m T>=3 unter Schnitt                           3R (bisher)    1.75 0.36 1.45    fest 500       0.34      0.31  0.35             200         180           1      0.00
+ MCL ORB London 03:00 30m T>=3 unter Schnitt  Stop max. 0,3 Tages-ATR, bis Schluss    1.75 0.30 1.76    fest 500       0.20      0.39  0.41             292         101           2      0.00
+MGC Crabel Vortagesspanne T>=3 unter Schnitt                                    2R    4.17 0.59 1.79    fest 500       0.59      0.24  0.17             254       1,249           1     8,488
+MGC Crabel Vortagesspanne T>=3 unter Schnitt Stop max. 0,3 Tages-ATR, Ziel 3x Stop    4.17 0.44 1.50    fest 500       0.52      0.48  0.00             110       1,462           1     9,480
+     MGC ORB Asien 18:00 60m - unter Schnitt                           3R (bisher)    5.00 0.33 1.23 dyn 20/12 %       0.57      0.21  0.22             348         289           4     3,702
+     MGC ORB Asien 18:00 60m - unter Schnitt                      Ziel 1 Tages-ATR    5.00 0.25 1.25 dyn 30/15 %       0.12      0.28  0.60             313         104           6     2,008
+             MNQ NEU Open-Drive 10:00 - alle                           3R (bisher)    6.70 0.47 1.25    fest 300       0.64      0.00  0.36             285       1,171           3     2,766
+             MNQ NEU Open-Drive 10:00 - alle Stop max. 0,3 Tages-ATR, Ziel 3x Stop    6.70 0.43 1.27    fest 300       0.67      0.08  0.25             246       1,333           3       491
+    MNQ NEU Open-Drive 11:00 - unter Schnitt                           3R (bisher)    5.77 0.55 1.40    fest 500       0.82      0.14  0.04             180       1,963           2      0.00
+    MNQ NEU Open-Drive 11:00 - unter Schnitt  Stop max. 0,3 Tages-ATR, bis Schluss    5.77 0.50 1.33    fest 500       0.66      0.34  0.00             135         828           2      0.00
+ MNQ ORB London 03:00 15m T>=3 unter Schnitt                           3R (bisher)    1.80 0.32 1.32    fest 500       0.29      0.64  0.07             210       38.64           2       904
+ MNQ ORB London 03:00 15m T>=3 unter Schnitt                    Ziel 0,5 Tages-ATR    1.80 0.30 1.94    fest 200       0.53      0.09  0.38             339         210           1      0.00
+ MNQ ORB London 03:00 30m T>=3 unter Schnitt                           3R (bisher)    1.72 0.37 1.64    fest 500       0.52      0.44  0.04             274         421           3      0.00
+ MNQ ORB London 03:00 30m T>=3 unter Schnitt                    Ziel 0,5 Tages-ATR    1.72 0.35 2.10    fest 500       0.60      0.30  0.09             278         905           4      0.00

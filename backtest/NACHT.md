@@ -496,3 +496,11 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - ABER im Prop-Konto (17 Bots, dyn. 15/8 %): bisher 100 %/0 %, 7.699 $ | Ziel 1 Tages-ATR 83 %/17 % geplatzt, 7.492 $ | bis Schluss 84 %/16 %, 6.850 $ |
   je Bot bester (Auswahl 2021-24) 83 %/14 %. Mit weniger Risiko (10/6 %) 93 %/2 %, 7.074 $ - bisher bei 10/6 % 100 %/0 %, 7.039 $.
   -> Weitere Ziele = seltener Gewinn, laengere Verlustserien -> fuer Prop-Konten bleiben feste Ziele (2R/3R) besser. Kein Wechsel.
+
+## Runde 64-65: eine Strategie allein / kleinere Ziele (r64, r65)
+- r64: 10 beste Einzelstrategien (r63) allein im Lucid-Konto, feste vs. individuelle Ziele, Risiko fest 200-500 $ / dyn. 20-30 %:
+  bestes Ergebnis Gold Crabel 2R, 500 $: 59 % bestanden / 24 % geplatzt, Ø 1.249 $, 1. Auszahlung Tag 254. Einzelstrategien haben zu wenig Trades (2-6/Monat);
+  individuelle Ziele aendern daran nichts (mal besser, mal schlechter). Paket (7.699 $, 100 %/0 %) ist weit besser.
+- r65: Paket mit kleineren Zielen fuer alle 14 Ausbruch-Bots (Lucid 5 Jahre): bisher 2R/3R 100 %/0 %, 7.696 $ | min(3R, 1/2 Tages-ATR) 100 %/0 %, 6.571 $ |
+  naechstes Niveau ab 0,5R 91 %, 5.762 $ | 1/3 Tages-ATR 97 %, 5.599 $ | 1,5R 80 %, 4.551 $ | 1R 72 %, 2.800 $ | 0,5R 76 %, 2.375 $ (WR 62 %).
+  Kleinere Ziele = hoehere Trefferquote, aber PF faellt (1,59 -> 1,35) und Eval dauert laenger. 2R/3R bleibt.
