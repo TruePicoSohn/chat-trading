@@ -17,3 +17,119 @@ MNQ ORB comex0820_15 7557
 MNQ ORB nyse0930_5 7909
 MNQ ORB nyse0930_15 8229
 MNQ ORB us1000_15 8557
+MNQ Donchian30 9277
+MNQ VWAP-Ruecksetzer 9937
+MNQ Innenkerze5m 10571
+MNQ IFVG 1m 11211
+MNQ EMA20-Ruecksetzer 11931
+MNQ Stop-Run-Fade 30 12651
+MNQ Stop-Run-Fade 60 13371
+ES ORB asien20_30 13531
+ES ORB london03_15 13883
+ES ORB comex0820_15 14203
+ES ORB nyse0930_5 14523
+ES ORB nyse0930_15 14859
+ES ORB us1000_15 15195
+ES Donchian30 15915
+ES VWAP-Ruecksetzer 16521
+ES Innenkerze5m 17121
+ES IFVG 1m 17737
+ES EMA20-Ruecksetzer 18457
+ES Stop-Run-Fade 30 19113
+ES Stop-Run-Fade 60 19737
+MCL ORB asien20_30 19897
+MCL ORB london03_15 20249
+MCL ORB comex0820_15 20569
+MCL ORB nyse0930_5 20905
+MCL ORB nyse0930_15 21241
+MCL ORB us1000_15 21577
+MCL Donchian30 22297
+MCL VWAP-Ruecksetzer 22901
+MCL Innenkerze5m 23522
+MCL IFVG 1m 24162
+MCL EMA20-Ruecksetzer 24882
+MCL Stop-Run-Fade 30 25554
+MCL Stop-Run-Fade 60 26202
+
+26202 Kombis | Median-PF gesamt 0.76
+
+== Median-PF je Signal
+signal
+ORB nyse0930_5      0.90
+ORB nyse0930_15     0.90
+ORB us1000_15       0.90
+Donchian30          0.85
+ORB london03_15     0.84
+ORB comex0820_15    0.82
+Innenkerze5m        0.81
+ORB asien20_30      0.78
+IFVG 1m             0.76
+VWAP-Ruecksetzer    0.72
+EMA20-Ruecksetzer   0.71
+Stop-Run-Fade 60    0.65
+Stop-Run-Fade 30    0.65
+
+== Median-PF je Filter
+filter
+VWAP-Seite        0.76
+Vortagesschluss   0.76
+-                 0.76
+60m-EMA20         0.76
+ICT-Filter        0.75
+
+== Median-PF je Zeitfenster
+zeit
+NY 08:30-11:00   0.78
+alle Zeiten      0.76
+London 02-05     0.72
+
+== Median-PF je Ausstieg
+ausstieg
+2R                0.83
+1,5R              0.81
+2R max 60 min     0.80
+1R                0.77
+1,5R max 30 min   0.75
+1R max 15 min     0.69
+0,5R              0.68
+1R + BE ab 0,5R   0.67
+
+== robust (PF >= 1,25, jedes Jahr 2022-25 PF >= 1,0, >= 100 Trades): 109
+  m           signal trend vortag          filter           zeit        ausstieg   n  mon   wr   pf  avgR  pf_min_jahr
+MNQ  ORB nyse0930_15  T>=2   alle Vortagesschluss    alle Zeiten              2R 383 6.38 0.46 1.30  0.14         1.09
+MNQ  ORB nyse0930_15  T>=2   alle Vortagesschluss NY 08:30-11:00              2R 383 6.38 0.46 1.30  0.14         1.09
+MNQ   ORB asien20_30  T>=2   alle Vortagesschluss    alle Zeiten            0,5R 285 4.75 0.75 1.42  0.11         1.21
+MNQ   ORB asien20_30  T>=2   alle Vortagesschluss    alle Zeiten 1R + BE ab 0,5R 285 4.75 0.35 1.29  0.08         1.07
+MNQ    ORB us1000_15     -  ruhig               -    alle Zeiten 1R + BE ab 0,5R 282 4.70 0.41 1.56  0.14         1.41
+MNQ    ORB us1000_15     -  ruhig               -    alle Zeiten            0,5R 282 4.70 0.73 1.42  0.10         1.56
+MNQ    ORB us1000_15     -  ruhig               -    alle Zeiten 1,5R max 30 min 282 4.70 0.60 1.65  0.14         1.32
+ ES  ORB nyse0930_15     -  ruhig               - NY 08:30-11:00              2R 280 4.67 0.49 1.34  0.17         1.06
+ ES  ORB nyse0930_15     -  ruhig               -    alle Zeiten              2R 280 4.67 0.49 1.34  0.17         1.06
+MGC       Donchian30  T>=3  ruhig               - NY 08:30-11:00 1R + BE ab 0,5R 275 4.58 0.38 1.26  0.07         1.01
+MGC       Donchian30  T>=3  ruhig Vortagesschluss NY 08:30-11:00 1,5R max 30 min 273 4.55 0.52 1.34  0.10         1.04
+MGC       Donchian30  T>=3  ruhig      VWAP-Seite NY 08:30-11:00 1R + BE ab 0,5R 270 4.50 0.39 1.27  0.08         1.06
+ ES  ORB nyse0930_15     -  ruhig      VWAP-Seite NY 08:30-11:00              2R 251 4.18 0.49 1.32  0.16         1.07
+MNQ   ORB nyse0930_5     -  ruhig      ICT-Filter    alle Zeiten   2R max 60 min 249 4.15 0.46 1.29  0.13         1.05
+MNQ   ORB nyse0930_5     -  ruhig      ICT-Filter NY 08:30-11:00   2R max 60 min 249 4.15 0.46 1.29  0.13         1.05
+MNQ   ORB asien20_30  T>=3   alle      VWAP-Seite    alle Zeiten            0,5R 235 3.92 0.74 1.34  0.09         1.13
+MNQ     Innenkerze5m     -  ruhig       60m-EMA20   London 02-05 1,5R max 30 min 200 3.33 0.53 1.31  0.12         1.02
+MNQ     Innenkerze5m     -  ruhig Vortagesschluss   London 02-05 1,5R max 30 min 194 3.23 0.55 1.44  0.16         1.21
+MNQ     Innenkerze5m     -  ruhig Vortagesschluss   London 02-05 1R + BE ab 0,5R 192 3.20 0.40 1.37  0.10         1.03
+MGC     Innenkerze5m  T>=2  ruhig      ICT-Filter NY 08:30-11:00              2R 151 2.52 0.44 1.26  0.15         1.25
+ ES   ORB nyse0930_5  T>=3   alle               - NY 08:30-11:00              2R 150 2.50 0.46 1.50  0.28         1.32
+ ES   ORB nyse0930_5  T>=3   alle               -    alle Zeiten              2R 150 2.50 0.46 1.50  0.28         1.32
+MNQ   ORB nyse0930_5  T>=3   alle Vortagesschluss NY 08:30-11:00   2R max 60 min 148 2.47 0.53 1.50  0.20         1.14
+MNQ  ORB london03_15     -  ruhig       60m-EMA20   London 02-05   1R max 15 min 148 2.47 0.57 1.33  0.07         1.08
+MNQ  ORB london03_15     -  ruhig       60m-EMA20    alle Zeiten   1R max 15 min 148 2.47 0.57 1.33  0.07         1.08
+ ES   ORB nyse0930_5  T>=3   alle       60m-EMA20    alle Zeiten              2R 147 2.45 0.46 1.48  0.27         1.32
+MNQ  ORB nyse0930_15     -  ruhig       60m-EMA20 NY 08:30-11:00              2R 132 2.20 0.44 1.25  0.12         1.15
+MGC ORB comex0820_15     -  ruhig       60m-EMA20 NY 08:30-11:00 1,5R max 30 min 124 2.07 0.57 1.48  0.11         1.06
+MGC ORB comex0820_15     -  ruhig       60m-EMA20    alle Zeiten 1,5R max 30 min 124 2.07 0.57 1.48  0.11         1.06
+MGC  ORB nyse0930_15  T>=2  ruhig               -    alle Zeiten 1,5R max 30 min 109 1.82 0.56 1.49  0.11         1.11
+ ES    ORB us1000_15  T>=2  ruhig               -    alle Zeiten              2R 109 1.82 0.44 1.29  0.16         1.03
+MGC  ORB nyse0930_15  T>=2  ruhig               - NY 08:30-11:00 1,5R max 30 min 109 1.82 0.56 1.49  0.11         1.11
+ ES    ORB us1000_15  T>=2  ruhig               - NY 08:30-11:00              2R 108 1.80 0.44 1.28  0.16         1.03
+MGC  ORB london03_15  T>=2  ruhig      ICT-Filter    alle Zeiten              2R 107 1.78 0.41 1.27  0.17         1.17
+MGC  ORB london03_15  T>=2  ruhig      ICT-Filter   London 02-05              2R 107 1.78 0.41 1.27  0.17         1.17
+MGC  ORB london03_15  T>=2  ruhig               -    alle Zeiten              2R 107 1.78 0.41 1.27  0.17         1.17
+MGC  ORB nyse0930_15  T>=2  ruhig      VWAP-Seite    alle Zeiten 1,5R max 30 min 101 1.68 0.57 1.52  0.12         1.04

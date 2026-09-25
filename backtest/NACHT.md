@@ -534,3 +534,10 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
   Gold London-PM-Fix 10:00 ausblenden, First Presented FVG 09:30.
 - Ergebnis: KEINE Kombi robust (PF >= 1,3 und jedes Jahr 2022-25 >= 1,0). Median-PF meist 0,6-1,0. Am besten: MNQ Intraday-Momentum 15:00 (PF 1,20-1,27),
   MNQ PO3 Midnight Open (bis 1,27), Oel Silver Bullet 14-15 (bis 1,24) - aber nicht in jedem Jahr. Nichts davon ins Paket.
+
+## Runde 70: Scalping mit neuen Filtern (r70, r70b)
+- 26.202 Kombis: 13 Einstiege (Eroeffnungsspannen, Donchian, VWAP-/EMA20-Ruecksetzer, Innenkerze 5m, IFVG 1m, Stop-Run-Fade) x Trend x Vortag x
+  Filter (60m-EMA20, Vortagesschluss, VWAP-Seite, ICT) x Zeit (alle, London 02-05, NY 08:30-11) x 8 kleine Ziele/Zeitlimits.
+- Median-PF 0,76; Filter aendern den Median nicht (0,75-0,76); kleine Ziele / BE / Zeitlimit schlechter (0,5R 0,68, 1R+BE 0,67) als 2R (0,83).
+- 109 robuste (PF >= 1,25, jedes Jahr >= 1,0) - fast alle Eroeffnungsspannen-Varianten wie im Paket. Bester neuer: MNQ US 10:00 ruhig 1,5R max 30 min PF 1,65.
+- Zum 26er-Paket dazu (gierig): nur 1 Scalp verbessert (MNQ Innenkerze 5m London, Vortagesschluss, 1,5R max 30 min): +4.764 $ ueber 5 Jahre, dafuer 1 % geplatzt. Nicht aufnehmen.
