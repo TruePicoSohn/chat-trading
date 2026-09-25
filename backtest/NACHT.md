@@ -439,3 +439,11 @@ Einstieg beim ersten Balken mit allen Bedingungen, Ausstieg bei Supertrend-Wechs
 Gold 60m PF 1,24 (373 Tr., WR 38 %, 21-23 1,09 / 24-26 1,30) | Gold 15m mit Tagesschluss 1,14 | Gold 5m 0,96-0,98 | Gold 4h 1,08
 MNQ 5m-60m 1,02-1,09, 4h 0,73 | MES 0,90-0,99, 4h 0,75. Schwacher Trendfolger, nur Gold 15m/60m leicht positiv.
 Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertrend-Linie, Risiko-Kontrakte, Webhook).
+
+## Runde 56-57: IFVG optimieren und eigene Filter
+- r56: ~39.000 Einstellungen (Zeitrahmen 1/3/5/15m, Inversion nach 1-3 Kerzen, CISD, ATR-Filter, Ziel 0,3-2R, 7 Zeitfenster, Richtung) auf Gold und MNQ.
+  Auswahl 2021-24, Pruefung 2025/26. Gold: nur 15 von 18.881 Kombis in beiden Zeitraeumen PF > 1,05 (Zufallsniveau). MNQ: Cluster "3m, nur Long, NY-Morgen, Ziel 0,5R" PF 1,3-1,4, WR 74 %, aber nur 3-5 Trades/Monat.
+- r56b: Prop-Simulation dieser Kandidaten: zu wenig Trades - bei 150-250 $ Risiko kein Eval in 250 Tagen bestanden; bei 400 $ max. 29 % bestanden, ~300 $ je Konto.
+- r57: 15 eigene Filter (EMA50/200, 60m-Trend, VWAP, Tagesoeffnung, Sweep Asia/London/Vortag, Discount/Premium, Volumen, Stop-Groesse, Kerzengroesse) einzeln und als Paare, Ziel 0,5-2R.
+  Mit >= 5 Trades/Monat: keine Kombi in beiden Zeitraeumen PF >= 1,15. Bester Gold-Wert 2021-24 PF 1,00. Delta-Daten fehlen (buy/sell = 0).
+- Fazit: IFVG bleibt verworfen.
