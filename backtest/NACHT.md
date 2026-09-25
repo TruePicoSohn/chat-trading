@@ -320,3 +320,17 @@ Filter "Kurs ausserhalb der Value Area (Vortag / Vorwoche / Vormonat) in Trade-R
 - Treffer mit beiden PF > 1,2: u. a. Gold Asien 20:00 T>=3 unter Schnitt + Tages-VA (81 Tr., 2,04 / 1,69), Gold Crabel T>=2 NR4 + Monats-VA (96 Tr., 1,44 / 2,33),
   MNQ-IB + Wochen-VA (290 Tr., 1,34 / 1,71), Gold-IB + Monats-VA (220 Tr., 1,55 / 1,43).
 - Vorsicht: bei so vielen Kombinationen sind einzelne Treffer auch durch Zufall zu erwarten.
+
+## Runde 46 - Strategien hintereinander (1 Trade im ganzen Konto) vs. parallel (r46.py)
+Hintereinander: alle Strategien aller Maerkte in einer Kette, nur 1 offene Position; nach Ausstieg naechstes Signal. Jeder Trade volles Risiko.
+Parallel: 1 Position je Markt, Index/Oel halbes Risiko.
+| Paket (Lucid) | Modus, Risiko | Tr/Mon | bestanden / geplatzt | Funded geplatzt | Ø ausgezahlt |
+|---|---|---|---|---|---|
+| Gold ruhig + MES + MNQ-IB(T3) | parallel 500 | 7,5 | 97 % / 3 % | 0 % | 5.989 $ |
+| Gold ruhig + MES + MNQ-IB(T3) | hintereinander 300 | 6,5 | 89 % / 8 % | 0 % | 3.762 $ |
+| Gold ruhig + MES + MNQ-IB(T3) | hintereinander 500 | 6,5 | 79 % / 21 % | 49 % | 5.513 $ |
+| Gold ruhig + MES + MNQ-IB(VA) | parallel 500 | 10,1 | 92 % / 8 % | 0 % | **6.539 $** |
+| Gold ruhig + MES + MNQ-IB(VA) | hintereinander 300 | 9,1 | 92 % / 8 % | 0 % | 4.811 $ |
+| + Oel + Gold-IB + MNQ-IB(VA) | hintereinander 300 | 18,0 | 87 % / 13 % | 27 % | 4.463 $ |
+Hintereinander verliert 10-15 % der Trades (Signal waehrend offener Position) und bringt kein besseres Ergebnis; mehr Strategien in der Kette
+(Gold-IB, Oel) erhoehen die Trades auf 16-18/Mon, aber auch die geplatzten Konten. Parallel mit halbem Index-Risiko bleibt am besten.

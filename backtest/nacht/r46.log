@@ -1,0 +1,106 @@
+Gold ruhig + MES + MNQ-IB(T3)
+Gold ruhig + MES + MNQ-IB(VA)
++ Oel
++ Oel + Gold-IB
++ Oel + Gold-IB + MNQ-IB(VA)
+                        paket          modus  risiko firma  tr_mon   wr  usd_mon  bestanden  geplatzt   tage  erste_ausz_ab_start  funded_platzt  je_konto  schlechtestes_jahr
+Gold ruhig + MES + MNQ-IB(T3)       parallel     300 Lucid    7.47 0.48   531.38       0.87      0.00 121.50               156.00           0.00   3148.75             2473.00
+Gold ruhig + MES + MNQ-IB(T3)       parallel     300  MFFU    7.47 0.48   531.38       0.87      0.00 121.50               218.00           0.00   1591.71             2473.00
+Gold ruhig + MES + MNQ-IB(T3)       parallel     400 Lucid    7.47 0.48   711.28       0.98      0.01  91.50               117.00           0.00   4970.14             3910.84
+Gold ruhig + MES + MNQ-IB(T3)       parallel     400  MFFU    7.47 0.48   711.28       0.97      0.01 105.00               196.00           0.00   2899.30             3910.84
+Gold ruhig + MES + MNQ-IB(T3)       parallel     500 Lucid    7.47 0.48   840.90       0.97      0.03  80.00               105.00           0.00   5988.50             4153.36
+Gold ruhig + MES + MNQ-IB(T3)       parallel     500  MFFU    7.47 0.48   840.90       0.94      0.03 102.00               171.00           0.00   3643.66             4153.36
+Gold ruhig + MES + MNQ-IB(T3)       parallel     600 Lucid    7.47 0.48   937.94       0.89      0.11  70.00                86.50           0.18   5597.54             4319.43
+Gold ruhig + MES + MNQ-IB(T3)       parallel     600  MFFU    7.47 0.48   937.94       0.83      0.11  98.00               170.00           0.17   3636.33             4319.43
+Gold ruhig + MES + MNQ-IB(T3) hintereinander     300 Lucid    6.50 0.46   580.51       0.89      0.08  91.00               113.00           0.00   3762.17             4060.00
+Gold ruhig + MES + MNQ-IB(T3) hintereinander     300  MFFU    6.50 0.46   580.51       0.89      0.08  91.00               171.50           0.00   2237.64             4060.00
+Gold ruhig + MES + MNQ-IB(T3) hintereinander     400 Lucid    6.50 0.46   767.67       0.80      0.20  60.50                86.50           0.45   4716.47             4702.20
+Gold ruhig + MES + MNQ-IB(T3) hintereinander     400  MFFU    6.50 0.46   767.67       0.80      0.20  83.00               138.00           0.42   3416.96             4702.20
+Gold ruhig + MES + MNQ-IB(T3) hintereinander     500 Lucid    6.50 0.46   893.32       0.79      0.21  51.00                68.00           0.49   5512.97             5325.52
+Gold ruhig + MES + MNQ-IB(T3) hintereinander     500  MFFU    6.50 0.46   893.32       0.79      0.21  83.00               133.50           0.45   3995.87             5325.52
+Gold ruhig + MES + MNQ-IB(T3) hintereinander     600 Lucid    6.50 0.46   987.70       0.76      0.24  50.00                64.00           0.65   5076.59             5634.56
+Gold ruhig + MES + MNQ-IB(T3) hintereinander     600  MFFU    6.50 0.46   987.70       0.75      0.24  89.00               129.00           0.78   3312.71             5634.56
+Gold ruhig + MES + MNQ-IB(VA)       parallel     300 Lucid   10.10 0.50   605.14       0.89      0.07 110.00               145.00           0.00   3721.25             2169.56
+Gold ruhig + MES + MNQ-IB(VA)       parallel     300  MFFU   10.10 0.50   605.14       0.89      0.07 110.00               211.00           0.00   2152.91             2169.56
+Gold ruhig + MES + MNQ-IB(VA)       parallel     400 Lucid   10.10 0.50   799.53       0.93      0.07  81.50               108.50           0.00   5208.02             4100.77
+Gold ruhig + MES + MNQ-IB(VA)       parallel     400  MFFU   10.10 0.50   799.53       0.93      0.07  94.00               191.00           0.00   3408.17             4100.77
+Gold ruhig + MES + MNQ-IB(VA)       parallel     500 Lucid   10.10 0.50   943.24       0.92      0.08  71.00                96.00           0.00   6539.00             4431.93
+Gold ruhig + MES + MNQ-IB(VA)       parallel     500  MFFU   10.10 0.50   943.24       0.92      0.08  89.00               175.50           0.00   4399.16             4431.93
+Gold ruhig + MES + MNQ-IB(VA)       parallel     600 Lucid   10.10 0.50  1048.72       0.89      0.11  65.50                81.50           0.22   4973.38             4687.70
+Gold ruhig + MES + MNQ-IB(VA)       parallel     600  MFFU   10.10 0.50  1048.72       0.89      0.11  82.00               168.00           0.17   3431.77             4687.70
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     300 Lucid    9.08 0.49   693.24       0.92      0.08  86.00               106.00           0.00   4811.24             5621.55
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     300  MFFU    9.08 0.49   693.24       0.92      0.08  86.00               171.00           0.00   3089.74             5621.55
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     400 Lucid    9.08 0.49   915.57       0.86      0.14  66.50                82.00           0.45   4245.22             7234.36
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     400  MFFU    9.08 0.49   915.57       0.86      0.14  81.00               129.50           0.29   3202.80             7234.36
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     500 Lucid    9.08 0.49  1105.64       0.82      0.18  43.50                59.00           0.69   4049.09             8870.15
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     500  MFFU    9.08 0.49  1105.64       0.82      0.18  77.00               107.00           0.68   2665.13             8870.15
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     600 Lucid    9.08 0.49  1241.91       0.75      0.25  41.00                56.00           0.89   2822.98             9645.34
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     600  MFFU    9.08 0.49  1241.91       0.74      0.26  77.00                98.50           0.88   1970.81             9645.34
+                        + Oel       parallel     300 Lucid    8.93 0.49   544.78       0.91      0.00 116.00               150.50           0.00   3455.33             3027.68
+                        + Oel       parallel     300  MFFU    8.93 0.49   544.78       0.89      0.00 121.00               226.00           0.00   1726.34             3027.68
+                        + Oel       parallel     400 Lucid    8.93 0.49   721.91       0.99      0.00  84.00               115.00           0.00   4903.20             4385.04
+                        + Oel       parallel     400  MFFU    8.93 0.49   721.91       0.97      0.00 112.00               205.00           0.00   2906.42             4385.04
+                        + Oel       parallel     500 Lucid    8.93 0.49   849.76       0.94      0.06  71.00               100.00           0.00   5630.47             4580.36
+                        + Oel       parallel     500  MFFU    8.93 0.49   849.76       0.91      0.06 114.50               196.00           0.00   3527.28             4580.36
+                        + Oel       parallel     600 Lucid    8.93 0.49   946.28       0.89      0.11  69.00                88.00           0.18   5498.62             5031.99
+                        + Oel       parallel     600  MFFU    8.93 0.49   946.28       0.83      0.11 106.00               181.50           0.23   3600.09             5031.99
+                        + Oel hintereinander     300 Lucid    7.53 0.47   522.74       0.88      0.10  95.00               120.50           0.31   3534.28             4235.26
+                        + Oel hintereinander     300  MFFU    7.53 0.47   522.74       0.88      0.10  96.00               174.00           0.27   1995.22             4235.26
+                        + Oel hintereinander     400 Lucid    7.53 0.47   704.28       0.80      0.20  59.00                84.50           0.42   4545.20             5390.98
+                        + Oel hintereinander     400  MFFU    7.53 0.47   704.28       0.79      0.20  85.00               150.00           0.36   3140.43             5390.98
+                        + Oel hintereinander     500 Lucid    7.53 0.47   804.49       0.74      0.26  51.00                66.00           0.81   2980.99             5676.58
+                        + Oel hintereinander     500  MFFU    7.53 0.47   804.49       0.74      0.26  86.50               139.00           0.69   2113.72             5676.58
+                        + Oel hintereinander     600 Lucid    7.53 0.47   908.81       0.66      0.34  43.00                56.00           1.00   2458.65             6166.40
+                        + Oel hintereinander     600  MFFU    7.53 0.47   908.81       0.66      0.34  84.00               145.50           0.95   1310.77             6166.40
+              + Oel + Gold-IB       parallel     300 Lucid   19.08 0.51   738.90       0.90      0.10  87.00               105.00           0.20   4407.52             3659.27
+              + Oel + Gold-IB       parallel     300  MFFU   19.08 0.51   738.90       0.90      0.10  94.00               170.00           0.20   2739.04             3659.27
+              + Oel + Gold-IB       parallel     400 Lucid   19.08 0.51   965.48       0.74      0.26  55.00                72.00           0.65   3810.59             4785.60
+              + Oel + Gold-IB       parallel     400  MFFU   19.08 0.51   965.48       0.73      0.27  66.00               106.00           0.48   2953.51             4785.60
+              + Oel + Gold-IB       parallel     500 Lucid   19.08 0.51  1160.55       0.69      0.31  42.00                50.00           0.74   4150.44             5236.66
+              + Oel + Gold-IB       parallel     500  MFFU   19.08 0.51  1160.55       0.67      0.33  55.00                92.50           0.71   2769.45             5236.66
+              + Oel + Gold-IB       parallel     600 Lucid   19.08 0.51  1274.88       0.54      0.46  30.00                32.00           1.00   2630.05             6365.51
+              + Oel + Gold-IB       parallel     600  MFFU   19.08 0.51  1274.88       0.51      0.49  42.00                80.50           0.80   2050.20             6365.51
+              + Oel + Gold-IB hintereinander     300 Lucid   16.35 0.50   698.96       0.86      0.14  76.00                98.00           0.23   4358.95             5387.65
+              + Oel + Gold-IB hintereinander     300  MFFU   16.35 0.50   698.96       0.86      0.14  76.00               151.00           0.20   2857.16             5387.65
+              + Oel + Gold-IB hintereinander     400 Lucid   16.35 0.50   902.11       0.69      0.31  48.00                59.50           0.80   3230.63             7161.09
+              + Oel + Gold-IB hintereinander     400  MFFU   16.35 0.50   902.11       0.69      0.31  62.50               102.00           0.75   2158.64             7161.09
+              + Oel + Gold-IB hintereinander     500 Lucid   16.35 0.50  1070.37       0.68      0.32  37.00                49.00           0.99   3030.45             9229.13
+              + Oel + Gold-IB hintereinander     500  MFFU   16.35 0.50  1070.37       0.67      0.33  65.50                89.50           1.00   1774.02             9229.13
+              + Oel + Gold-IB hintereinander     600 Lucid   16.35 0.50  1191.33       0.55      0.45  32.00                44.50           1.00   2250.15            11187.43
+              + Oel + Gold-IB hintereinander     600  MFFU   16.35 0.50  1191.33       0.53      0.47  60.00                86.00           1.00   1392.43            11187.43
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     300 Lucid   22.12 0.52   815.90       0.91      0.09  83.00                99.50           0.21   4723.81             3239.23
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     300  MFFU   22.12 0.52   815.90       0.91      0.09  89.00               138.00           0.09   3030.43             3239.23
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     400 Lucid   22.12 0.52  1058.98       0.71      0.29  50.50                62.00           0.73   3298.71             4858.93
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     400  MFFU   22.12 0.52  1058.98       0.71      0.29  58.00               101.00           0.54   2878.68             4858.93
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     500 Lucid   22.12 0.52  1266.80       0.66      0.34  38.00                46.00           0.78   3696.94             5398.64
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     500  MFFU   22.12 0.52  1266.80       0.63      0.37  48.00                82.50           0.77   2452.07             5398.64
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     600 Lucid   22.12 0.52  1391.39       0.51      0.49  29.50                36.00           1.00   2508.79             6617.19
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     600  MFFU   22.12 0.52  1391.39       0.49      0.51  41.00                68.00           0.97   1724.74             6617.19
+ + Oel + Gold-IB + MNQ-IB(VA) hintereinander     300 Lucid   17.97 0.50   762.14       0.87      0.13  74.00                89.00           0.27   4462.68             5913.38
+ + Oel + Gold-IB + MNQ-IB(VA) hintereinander     300  MFFU   17.97 0.50   762.14       0.87      0.13  76.00               141.00           0.08   3085.16             5913.38
+ + Oel + Gold-IB + MNQ-IB(VA) hintereinander     400 Lucid   17.97 0.50  1001.41       0.69      0.31  48.00                62.00           0.83   2736.06             8397.08
+ + Oel + Gold-IB + MNQ-IB(VA) hintereinander     400  MFFU   17.97 0.50  1001.41       0.69      0.31  59.00               103.50           0.77   2197.89             8397.08
+ + Oel + Gold-IB + MNQ-IB(VA) hintereinander     500 Lucid   17.97 0.50  1201.69       0.58      0.42  36.00                45.00           1.00   1662.59            11154.67
+ + Oel + Gold-IB + MNQ-IB(VA) hintereinander     500  MFFU   17.97 0.50  1201.69       0.58      0.42  58.00                81.00           1.00   1049.01            11154.67
+ + Oel + Gold-IB + MNQ-IB(VA) hintereinander     600 Lucid   17.97 0.50  1348.51       0.49      0.51  27.00                33.00           1.00   1071.46            12779.39
+ + Oel + Gold-IB + MNQ-IB(VA) hintereinander     600  MFFU   17.97 0.50  1348.51       0.49      0.51  57.00                74.00           1.00    558.63            12779.39
+
+== beste je Firma nach Ø ausgezahlt (geplatzt <= 10 %)
+                        paket          modus  risiko firma  tr_mon   wr  usd_mon  bestanden  geplatzt  tage  erste_ausz_ab_start  funded_platzt  je_konto  schlechtestes_jahr
+Gold ruhig + MES + MNQ-IB(VA)       parallel     500 Lucid   10.10 0.50   943.24       0.92      0.08 71.00                96.00           0.00   6539.00             4431.93
+Gold ruhig + MES + MNQ-IB(T3)       parallel     500 Lucid    7.47 0.48   840.90       0.97      0.03 80.00               105.00           0.00   5988.50             4153.36
+                        + Oel       parallel     500 Lucid    8.93 0.49   849.76       0.94      0.06 71.00               100.00           0.00   5630.47             4580.36
+Gold ruhig + MES + MNQ-IB(VA)       parallel     400 Lucid   10.10 0.50   799.53       0.93      0.07 81.50               108.50           0.00   5208.02             4100.77
+Gold ruhig + MES + MNQ-IB(T3)       parallel     400 Lucid    7.47 0.48   711.28       0.98      0.01 91.50               117.00           0.00   4970.14             3910.84
+                        + Oel       parallel     400 Lucid    8.93 0.49   721.91       0.99      0.00 84.00               115.00           0.00   4903.20             4385.04
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     300 Lucid    9.08 0.49   693.24       0.92      0.08 86.00               106.00           0.00   4811.24             5621.55
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     300 Lucid   22.12 0.52   815.90       0.91      0.09 83.00                99.50           0.21   4723.81             3239.23
+                        paket          modus  risiko firma  tr_mon   wr  usd_mon  bestanden  geplatzt   tage  erste_ausz_ab_start  funded_platzt  je_konto  schlechtestes_jahr
+Gold ruhig + MES + MNQ-IB(VA)       parallel     500  MFFU   10.10 0.50   943.24       0.92      0.08  89.00               175.50           0.00   4399.16             4431.93
+Gold ruhig + MES + MNQ-IB(T3)       parallel     500  MFFU    7.47 0.48   840.90       0.94      0.03 102.00               171.00           0.00   3643.66             4153.36
+                        + Oel       parallel     500  MFFU    8.93 0.49   849.76       0.91      0.06 114.50               196.00           0.00   3527.28             4580.36
+Gold ruhig + MES + MNQ-IB(VA)       parallel     400  MFFU   10.10 0.50   799.53       0.93      0.07  94.00               191.00           0.00   3408.17             4100.77
+Gold ruhig + MES + MNQ-IB(VA) hintereinander     300  MFFU    9.08 0.49   693.24       0.92      0.08  86.00               171.00           0.00   3089.74             5621.55
+ + Oel + Gold-IB + MNQ-IB(VA)       parallel     300  MFFU   22.12 0.52   815.90       0.91      0.09  89.00               138.00           0.09   3030.43             3239.23
+                        + Oel       parallel     400  MFFU    8.93 0.49   721.91       0.97      0.00 112.00               205.00           0.00   2906.42             4385.04
+Gold ruhig + MES + MNQ-IB(T3)       parallel     400  MFFU    7.47 0.48   711.28       0.97      0.01 105.00               196.00           0.00   2899.30             3910.84
