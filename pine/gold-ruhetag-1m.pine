@@ -24,6 +24,10 @@
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
 //    Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker). Zuerst im Paper-Konto pruefen.
+//
+//  ZEITRAHMEN: live 1 Minute (alle drei Teile). Fuer lange Backtests in TradingView auch 5/15/30 Minuten:
+//  Crabel und Fibonacci funktionieren dort gleich (Crabel-Test: 1m PF 2,50 | 5m 2,44 | 15m 2,36 | 30m 2,39),
+//  der COMEX-Teil schaltet sich oberhalb von 1 Minute automatisch ab. Symbol: MGC1! (Micro), nicht GC1!.
 // ============================================================================
 strategy("Gold Ruhetag 1m", overlay = true,
      initial_capital = 50000, currency = currency.USD,
@@ -39,6 +43,8 @@ grpR = "Risiko"
 risikoUSD = input.float(500, "Risiko je Trade ($)", minval = 10, group = grpR,
      tooltip = "Kontrakte = Risiko / (Stop-Abstand x 10 $), mind. 1, max. unten. Getestet: 500 $ bei 50K-Konto (groesster Rueckgang ~2.100 $).")
 maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
+schutz    = input.bool(true, "Trade auslassen, wenn 1 Kontrakt mehr als 2x Risiko", group = grpR,
+     tooltip = "Schutz z. B. bei falschem Symbol (GC statt MGC): dann waere schon 1 Kontrakt viel zu gross.")
 minStop   = input.float(1.0, "Min. Stop-Abstand (Punkte)", minval = 0.1, step = 0.1, group = grpR)
 
 grpS = "Strategien"
@@ -198,7 +204,8 @@ if nyMin < CRABEL_BIS and not crabelErledigt and vRuhig and not na(vH) and (clos
         crDir := d
         crAbs := ds
 
-// 2) COMEX-Ausbruch
+// 2) COMEX-Ausbruch (braucht 1-Minuten-Kerzen, auf hoeheren Zeitrahmen automatisch aus)
+nurEinMin = timeframe.in_seconds() <= 60
 inOR      = nyMin >= ORB_START and nyMin < ORB_START + ORB_LEN
 inFenster = nyMin >= ORB_START + ORB_LEN and nyMin < ORB_START + ORB_LEN + ORB_FENST
 if inOR
@@ -211,7 +218,7 @@ if inFenster and orN >= ORB_LEN - 1 and not na(orH) and not orErledigt and (clos
     orErledigt := true
     d  = close > orH ? 1 : -1
     ds = d > 0 ? close - orL + 2 * tick : orH - close + 2 * tick
-    if comexAn and vRuhig and d * trend >= TREND_MIN and ds >= minStop
+    if comexAn and nurEinMin and vRuhig and d * trend >= TREND_MIN and ds >= minStop
         orDir := d
         orAbs := ds
 
@@ -227,7 +234,8 @@ jsonEin(bool lang, float sl, float tp, int q) =>
 jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
 
 menge(float abstand) =>
-    int(math.max(1, math.min(maxKt, math.floor(risikoUSD / (abstand * syminfo.pointvalue)))))
+    roh = math.floor(risikoUSD / (abstand * syminfo.pointvalue))
+    schutz and abstand * syminfo.pointvalue > 2 * risikoUSD ? 0 : int(math.max(1, math.min(maxKt, roh)))
 
 // ============================================================ Fibonacci-Setup (nur das neueste wartet)
 pos    = strategy.position_size
@@ -271,8 +279,9 @@ else
     mDir = crDir != 0 ? crDir : orDir
     mAbs = crDir != 0 ? crAbs : orAbs
     mCrv = crDir != 0 ? CRABEL_CRV : ORB_CRV
-    if flat and mDir != 0
-        q  = menge(mAbs)
+    q0 = mDir != 0 ? menge(mAbs) : 0
+    if flat and mDir != 0 and q0 > 0
+        q  = q0
         nm = (crDir != 0 ? "Crabel" : "COMEX") + (mDir > 0 ? " L" : " S")
         planAbs  := mAbs
         planZiel := mCrv * mAbs
@@ -281,7 +290,7 @@ else
         strategy.exit("x" + nm, from_entry = nm, loss = mAbs / tick, profit = mCrv * mAbs / tick, alert_message = jsonAus())
         marktEin := true
     // Fibonacci-Limit nur, wenn flat und in dieser Kerze kein anderer Einstieg
-    if pDir != 0 and flat and not marktEin
+    if pDir != 0 and flat and not marktEin and menge(pAbs) > 0
         q  = menge(pAbs)
         nm = pDir > 0 ? "Fib L" : "Fib S"
         strategy.cancel(pDir > 0 ? "Fib S" : "Fib L")
@@ -365,5 +374,7 @@ if barstate.islast
     table.cell(t, 1, 5, pDir == 0 ? "nein" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX), text_color = color.white, text_size = size.small)
     table.cell(t, 0, 6, "Aktueller Trade / Kontrakte", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 6, idA + " / " + str.tostring(pos), text_color = color.white, text_size = size.small)
-    table.cell(t, 0, 7, timeframe.period == "1" ? "Webhook-Symbol" : "ACHTUNG", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)
-    table.cell(t, 1, 7, timeframe.period == "1" ? symB : "1-Minuten-Chart nutzen", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)
+    okTF = timeframe.in_seconds() <= 1800 and syminfo.root == "MGC"
+    table.cell(t, 0, 7, okTF ? "Webhook-Symbol" : "ACHTUNG", text_color = okTF ? color.white : color.red, text_size = size.small)
+    table.cell(t, 1, 7, syminfo.root != "MGC" ? "Symbol MGC1! nutzen" : timeframe.in_seconds() > 1800 ? "max. 30-Minuten-Chart" : symB + (nurEinMin ? "" : " (COMEX-Teil nur auf 1m)"),
+         text_color = okTF ? color.white : color.red, text_size = size.small)

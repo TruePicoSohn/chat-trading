@@ -13,6 +13,9 @@
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
 //    Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker). Zuerst im Paper-Konto pruefen.
+//
+//  ZEITRAHMEN: live 1 Minute; fuer lange Backtests auch 5/15/30 Minuten (Test: 1m PF 1,98 | 5m 2,11 | 15m 2,07 | 30m 2,15).
+//  Symbol: MCL1! (Micro, 100 $/Punkt), NICHT CL1! (1.000 $/Punkt).
 // ============================================================================
 strategy("Oel Ruhetag 1m", overlay = true,
      initial_capital = 50000, currency = currency.USD,
@@ -27,6 +30,8 @@ grpR = "Risiko"
 risikoUSD = input.float(500, "Risiko je Trade ($)", minval = 10, group = grpR,
      tooltip = "Kontrakte = Risiko / (Stop-Abstand x 100 $), mind. 1, max. unten.")
 maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
+schutz    = input.bool(true, "Trade auslassen, wenn 1 Kontrakt mehr als 2x Risiko", group = grpR,
+     tooltip = "Schutz z. B. bei falschem Symbol (CL statt MCL = 10-fache Groesse).")
 minStop   = input.float(0.10, "Min. Stop-Abstand (Punkte)", minval = 0.01, step = 0.01, group = grpR)
 
 grpT = "Tagesschluss (sonst schliesst der Broker)"
@@ -136,7 +141,7 @@ planAbsAlt = planAbs
 if gesperrt
     if not flat
         strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
-else if flat and sDir != 0
+else if flat and sDir != 0 and not (schutz and sAbs * syminfo.pointvalue > 2 * risikoUSD)
     q  = int(math.max(1, math.min(maxKt, math.floor(risikoUSD / (sAbs * syminfo.pointvalue)))))
     nm = sDir > 0 ? "Crabel L" : "Crabel S"
     planAbs := sAbs
@@ -193,5 +198,7 @@ if barstate.islast
     table.cell(t, 1, 3, na(vH) ? "–" : px(vL) + " – " + px(vH) + (erledigt ? " (erledigt)" : ""), text_color = color.white, text_size = size.small)
     table.cell(t, 0, 4, "Position (Kt)", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 4, str.tostring(pos), text_color = color.white, text_size = size.small)
-    table.cell(t, 0, 5, timeframe.period == "1" ? "Webhook-Symbol" : "ACHTUNG", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)
-    table.cell(t, 1, 5, timeframe.period == "1" ? symB : "1-Minuten-Chart nutzen", text_color = timeframe.period == "1" ? color.white : color.red, text_size = size.small)
+    okTF = timeframe.in_seconds() <= 1800 and syminfo.root == "MCL"
+    table.cell(t, 0, 5, okTF ? "Webhook-Symbol" : "ACHTUNG", text_color = okTF ? color.white : color.red, text_size = size.small)
+    table.cell(t, 1, 5, syminfo.root != "MCL" ? "Symbol MCL1! nutzen (nicht CL1!)" : timeframe.in_seconds() > 1800 ? "max. 30-Minuten-Chart" : symB,
+         text_color = okTF ? color.white : color.red, text_size = size.small)
