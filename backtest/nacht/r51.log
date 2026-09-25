@@ -1,0 +1,17 @@
+== seltene Strategien mit hohem PF (PF >= 2, beide Zeitraeume >= 1,5, >= 4 von 5 Jahren plus)
+  m                   name   n  mon   wr   pf  avgR  pf_is  pf_oos  n_is  n_oos  jahre_plus
+MGC asien20_30 3R T>=3 nr4  48 0.80 0.46 2.28  0.73   1.57    3.16    22     26           5
+MGC     crabel 2R T>=3 nr4 136 2.27 0.60 2.10  0.24   2.17    2.06    50     86           5
+extra 0
+extra 2
+extra 4
+extra 2
+ extra_bots  bots  tr_mon firma  bestanden  geplatzt  erste_ausz_tag  ausgezahlt_12m
+          0    13   21.52 Lucid       1.00      0.00          111.00         6850.91
+          0    13   21.52  MFFU       1.00      0.00          214.00         6251.86
+          2    15   22.07 Lucid       0.91      0.09          114.00         5790.73
+          2    15   22.07  MFFU       0.91      0.09          209.00         5357.36
+          4    15   22.07 Lucid       0.91      0.09          114.00         5790.73
+          4    15   22.07  MFFU       0.91      0.09          209.00         5357.36
+          2    15   22.07 Lucid       0.91      0.09          114.00         5790.73
+          2    15   22.07  MFFU       0.91      0.09          209.00         5357.36

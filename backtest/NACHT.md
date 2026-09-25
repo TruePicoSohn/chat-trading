@@ -388,3 +388,14 @@ Erkenntnis: Risiko an den Abstand zur Verlustgrenze koppeln bringt die 1. Auszah
 | MFFU | 10 | 50 % | 3.911 $ | 458 $ |
 Ohne Obergrenze (1 neues Konto/Monat, ~14 gleichzeitig): Lucid 84 % der Monate, Ø 7.055 $ (Eval-Gebuehr 140 $ angenommen).
 Die allererste Auszahlung bleibt bei ~Monat 4-5 (Eval + 5 Gewinntage); danach ist monatliche Auszahlung realistisch.
+
+## Runde 51 - seltene Strategien mit sehr hohem PF zusaetzlich (bis 20 Bots) (r51.py)
+Streng (PF >= 2, beide Zeitraeume >= 1,5): nur Gold Asien NR4 (48 Tr., PF 2,28) und Gold Crabel NR4 (136 Tr., PF 2,10) - Varianten schon vorhandener
+Gold-Bots, zusaetzlich eingebaut schlechter (9 % geplatzt statt 0 %, gleiche Zeiten -> doppelte/blockierte Signale).
+Lockerer (PF >= 1,8, beide >= 1,3): neue Oel-Bots Oel NYSE 5m ruhig 3R (55 Tr., PF 2,26), Oel Stretch ruhig+T>=3 (62 Tr., PF 1,89), Oel NYSE 15m ruhig 2R (61 Tr., PF 1,93).
+| Variante (dyn. 15 %/8 %) | Bots | Tr/Mon | Lucid bestanden / geplatzt | 1. Auszahlung (Tag) | Ø ausgezahlt 12 Mon. | MFFU 1. Ausz. / Ø |
+|---|---|---|---|---|---|---|
+| 13 Zeit-Bots | 13 | 21,5 | 100 % / 0 % | 111 | 6.851 $ | 214 / 6.252 $ |
+| + Oel NYSE 5m ruhig + Oel Stretch | 15 | 22,5 | 100 % / 0 % | **99** | **7.282 $** | 177 / 6.761 $ |
+| Oel neu (NYSE 5m, Stretch, NYSE 15m, Asien; ohne Oel Crabel) | 15 | 21,9 | 100 % / 0 % | **92** | 7.148 $ | 160 / 6.792 $ |
+| ohne Oel | 11 | 19,3 | 100 % / 0 % | 111 | 6.201 $ | 206 / 5.762 $ |
