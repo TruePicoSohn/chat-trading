@@ -433,3 +433,9 @@ Nachtest (r54b.log): Inversion spaetestens nach 1 / 2 / 3 Kerzen, Ziel 1:1 und 2
 nur 4 % der Varianten ueber 1 (bestes Oel 15m NY 2:1 PF 1,07, 2024-26 aber 0,85). Pine-Skript pine/ifvg-3kerzen.pine: Inversion max. 3 Kerzen.
 Nachtest 2 (r54c.log): Inversionskerze mind. 1 / 1,5 / 2 x ATR(14) (Spanne oder Koerper): Median-PF 0,79 -> 0,79-0,83, praktisch ohne Wirkung.
 Beste: Oel 15m NY 2:1 mit Spanne >= 2 ATR PF 1,26 (158 Tr.), aber 2021-23 1,90 / 2024-26 0,80 -> nicht stabil.
+
+## Runde 55 - "Golden Vector Trend Orchestrator" (Supertrend 14/3,5 + EMA200 + ADX>=25 + DI) (r55.py)
+Einstieg beim ersten Balken mit allen Bedingungen, Ausstieg bei Supertrend-Wechsel (ohne festen Stop/Ziel), 1 Kontrakt:
+Gold 60m PF 1,24 (373 Tr., WR 38 %, 21-23 1,09 / 24-26 1,30) | Gold 15m mit Tagesschluss 1,14 | Gold 5m 0,96-0,98 | Gold 4h 1,08
+MNQ 5m-60m 1,02-1,09, 4h 0,73 | MES 0,90-0,99, 4h 0,75. Schwacher Trendfolger, nur Gold 15m/60m leicht positiv.
+Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertrend-Linie, Risiko-Kontrakte, Webhook).
