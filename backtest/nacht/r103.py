@@ -6,7 +6,7 @@ import sys, itertools, numpy as np, pandas as pd; sys.path.insert(0, "."); sys.p
 import markt, scalp, bib
 _s = open("nacht/r34.py").read(); exec(_s[_s.index("@numba.njit"):_s.index("EXITS =")].replace("cache=True", "").replace("@numba.njit", "@__import__('numba').njit"))
 MAERKTE = sys.argv[1:] or ["MGC", "MNQ", "ES", "MCL"]
-GRENZEN = {"": ("2024-01-01", "2025-07-01"), "D": ("2018-01-01", "2020-01-01")}     # Dukascopy: 2016-17 | 2018-19 | 2020-21
+GRENZEN = {"": ("2024-01-01", "2025-07-01"), "D": ("2018-01-01", "2020-01-01")}     # HistData: 2016-17 | 2018-19 | 2020-21 (bis 09)
 US = {"MGC": (500, 15), "MCL": (540, 15), "ES": (570, 15), "MNQ": (570, 15)}; rows = []
 for m in MAERKTE:
     basis = m.rstrip("D") if m.endswith("D") and m != "D" else m; suf = "D" if m != basis else ""
@@ -14,7 +14,7 @@ for m in MAERKTE:
     tick, pv = markt.SPEC[m]; d, S0, ctx = bib.signale(m); R, B, r60, tt = bib.filter_minute(m, d, S0, ctx); d["t_close"] = d.t + 60; N = len(d); tcl = d.t.to_numpy() + 60
     arr = (d.t.to_numpy(np.int64), d.o.to_numpy(), d.h.to_numpy(), d.l.to_numpy(), d.c.to_numpy(), d.nymin.to_numpy(np.int64))
     minst = 3 * (2 * tick * pv + 1.24) / pv
-    for sn, (s0, n) in {"Asien 18:00 60m": (1080, 60), "Asien 20:00 30m": (1200, 30), "London 03:00 15m": (180, 15), "London 03:00 30m": (180, 30), "US-Eroeffnung 15m": US[basis]}.items():
+    for sn, (s0, n) in {"Asien 18:00 60m": (1080, 60), "Asien 20:00 30m": (1200, 30), "London 03:00 15m": (180, 15), "London 03:00 30m": (180, 30), "US-Eroeffnung 15m": US[basis], "US-Eroeffnung 5m": (US[basis][0], 5), **({"NYSE 09:30 15m": (570, 15), "NYSE 09:30 5m": (570, 5)} if basis == "MCL" else {})}.items():
         a = scalp.orb(d, tick, s0, n, 1, fenster=60); j = bib.auf_minute(tcl, a.t.to_numpy()); dr = a.dir.to_numpy().astype(np.int64); st = a.stop.to_numpy()
         o_ = np.argsort(j, kind="stable"); j, dr, st = j[o_].astype(np.int64), dr[o_], st[o_]; ok = (j < N - 1) & np.isfinite(st) & (st >= minst); j, dr, st = j[ok], dr[ok], st[ok]
         for (tn, tm), (vn, vm), k in itertools.product((("-", None), ("Trend >= 2", 2), ("Trend >= 3", 3)), (("-", None), ("ruhig", "ruhiger Vortag"), ("unter Schnitt", "Vortag unter Schnitt")), (2, 3)):

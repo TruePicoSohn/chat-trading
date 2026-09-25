@@ -1,0 +1,33 @@
+MGCD 108
+MNQD 216
+ESD 318
+MCLD 456
+
+== Familie: Median-PF und Anteil PF > 1 je Trendfilter (alle Sitzungen, Vortag-Filter, Ziele)
+                  n  median_pf  anteil_ueber_1   p1   p2   p3
+m    trend                                                   
+ESD  -           36       0.87            0.11 0.69 0.81 1.03
+     Trend >= 2  34       0.88            0.18 0.73 0.83 0.97
+     Trend >= 3  32       0.87            0.16 0.73 0.98 0.97
+MCLD -           48       0.83            0.02 0.75 0.86 0.88
+     Trend >= 2  46       0.79            0.09 0.74 0.72 0.86
+     Trend >= 3  44       0.84            0.16 0.82 0.72 1.02
+MGCD -           36       0.89            0.22 0.86 0.88 0.95
+     Trend >= 2  36       0.86            0.17 0.90 0.82 0.89
+     Trend >= 3  36       0.81            0.11 1.05 0.63 0.81
+MNQD -           36       0.97            0.36 0.79 1.03 1.08
+     Trend >= 2  36       1.03            0.67 0.81 1.31 1.23
+     Trend >= 3  36       1.19            0.83 0.88 1.56 1.15
+
+== Familie je Trend x Vortag (alle Maerkte)
+                          median_pf  anteil_ueber_1   p1   p2   p3
+trend      vortag                                                 
+-          -                   0.84            0.02 0.75 0.86 0.95
+           ruhig               0.91            0.29 0.78 0.90 1.05
+           unter Schnitt       0.88            0.19 0.77 0.88 0.97
+Trend >= 2 -                   0.87            0.13 0.80 0.86 0.93
+           ruhig               0.96            0.38 0.81 0.95 1.09
+           unter Schnitt       0.89            0.29 0.79 0.92 0.99
+Trend >= 3 -                   0.87            0.29 0.87 0.82 0.98
+           ruhig               0.87            0.33 0.83 0.82 1.06
+           unter Schnitt       0.87            0.32 0.92 0.89 1.02

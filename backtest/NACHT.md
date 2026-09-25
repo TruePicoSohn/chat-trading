@@ -780,3 +780,15 @@ Median-PF / Anteil PF>1: kein Filter 0,92/12 % | Trend>=3 1,02/50 % | Trend>=3 +
 Je Markt mit Trend>=3: MCL 1,28 (79 %), MNQ 1,16 (70 %), MGC 1,14 (67 %), MES 0,95 (43 %).
 -> Die Regel "Sitzungs-Ausbruch nur in Trendrichtung nach ruhigem Tag" ist breit positiv (strukturell), nicht nur Rosinenpicken.
    Echte Probe folgt auf Dukascopy-Daten 2019-2021 (vor dem Datenzeitraum, von keiner Auswahl gesehen).
+
+## Runde 104/105 – ECHTER Out-of-Sample-Test 2016-01 .. 2021-09 (HistData-CFD-1m, vor dem Futures-Zeitraum)  *** SEHR WICHTIG ***
+Daten: HistData.com (Gold XAUUSD, S&P SPXUSD, Nasdaq NSXUSD, WTI) 2016-2021, 1m, kein Volumen. Zeitzone: entgegen Doku NY-Ortszeit MIT
+Sommerzeit (geprueft: Korrelation zu Futures Okt-Dez 2021 0,79-0,996 nur mit DST-Umrechnung). Umgewandelt auf CME-Zeiten/Futures-Ticks (MGCD usw.).
+Trendwert ist rein kursbasiert (kein Volumen noetig). Ueberlappungs-Check Okt-Dez 2021: gleiche Einstiegsminute -> 100 % gleiches Vorzeichen;
+Gold-CFD erzeugt mehr Signale (Futures haben duenne Minuten -> ORB-Tag wird uebersprungen) -> Gold-Ergebnis leicht verzerrt.
+- Familie (r103, Trend>=3 + ruhig, alle Sitzungen): 2021-26 Median-PF 1,19 (78 % > 1) | 2016-21 0,87 (33 %). Nur MNQ haelt (Trend>=3: 1,19, 83 %).
+- Konkrete Bots 2021-26 -> 2016-21: Gold Asien 20:00 2,58 -> 0,51 | Gold COMEX 2,11 -> 0,67 | Gold Asien 18:00 1,85 -> 0,79 | Gold London 1,39 -> 1,06
+  | MNQ London 30m 1,73 -> 1,08 | MNQ NYSE 15m 1,47 -> 1,24 | MES NYSE 15m 1,73 -> 1,13 | MES NYSE 5m 1,53 -> 0,92 | Oel NYSE 5m/15m 1,78-1,83 -> 0,77-0,92.
+- Paket der 13 nachbildbaren Bots: 2021-26 PF 1,72, +36.593 $, Lucid 82 %/0 % | 2016-21 PF 0,93, -4.234 $, Lucid 21 % bestanden / 47 % geplatzt.
+SCHLUSS: Der Vorteil des Grundpakets ist REGIME-ABHAENGIG (Gold-Trendphase seit 2022). Vor 2021 haette das Paket verloren. Live-Erwartung
+deutlich vorsichtiger; Demo/kleines Risiko; Gold-Bots bei Seitwaertsphasen gefaehrdet. Am stabilsten: MNQ/MES-NYSE-Eroeffnung (PF 1,1-1,2).

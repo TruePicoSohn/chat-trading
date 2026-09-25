@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0, "/tmp/claude-0/-home-user-chat-trading/753563d0-4c33-5f8a-8539-feba54a2882c/scratchpad/mgc")
 import numpy as np, pandas as pd, itertools, lib, strat2
-SPEC = {"MGC": (0.1, 10.0), "MNQ": (0.25, 2.0), "ES": (0.25, 5.0), "MCL": (0.01, 100.0), "BTC": (5.0, 0.1), "BTCK": (5.0, 0.1)}   # ES gehandelt als MES
+SPEC = {"MGC": (0.1, 10.0), "MNQ": (0.25, 2.0), "ES": (0.25, 5.0), "MCL": (0.01, 100.0), "BTC": (5.0, 0.1), "BTCK": (5.0, 0.1), "MGCD": (0.1, 10.0), "MNQD": (0.25, 2.0), "ESD": (0.25, 5.0), "MCLD": (0.01, 100.0), "MGCX": (0.1, 10.0), "MNQX": (0.25, 2.0), "ESX": (0.25, 5.0), "MCLX": (0.01, 100.0)}   # ES gehandelt als MES
 FEE = 1.24
 def pf(r): return r[r > 0].sum() / -r[r < 0].sum() if (r < 0).any() else np.inf
 def lade(m):
