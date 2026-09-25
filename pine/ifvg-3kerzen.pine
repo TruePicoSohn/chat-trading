@@ -12,6 +12,10 @@
 //  Zeitfenster (deutsche Zeit, je An/Aus): 07-08, 10-11, 16-17 Uhr - Einstieg nur, wenn die Signalkerze darin beginnt.
 //  Immer nur 1 Trade; Tagesschluss 16:10 NY.
 //
+//  VOREINSTELLUNGEN (Backtest 2025-09/2026, Auswahl auf 2025, Pruefung auf 2026, 1 Tick Schlupf, 1,24 $ Gebuehr), Chart 15 Minuten, ganzer Tag bis 16:10 NY:
+//    MNQ 15m Short: CISD Eroeffnung, Koerper >= 1 ATR, Ziel 0,57R - 2025 PF 1,58 / 2026 PF 1,88, WR 76 %, ca. 6 Trades/Monat
+//    Gold 15m Long: CISD Hoch/Tief, ohne ATR-Filter, Ziel 0,75R - 2025 PF 1,69 / 2026 PF 1,48, WR 67 %, ca. 5 Trades/Monat
+//    ABER: dieselben Einstellungen 2021-2024 PF 0,67-0,84 (Verlust) - erst auf Demo testen, bei Live-PF < 1 stoppen.
 //  ACHTUNG Backtest (Sep 2021 - Sep 2026, 1 Tick Schlupf, 1,24 $ Gebuehr): auf Gold, MNQ, MES und Oel, 1m/5m/15m,
 //  PF 0,65-0,95 (Trefferquote 44-51 % bei 1:1) - also Verlust. Inversion nach 1, 2 oder 3 Kerzen: Median-PF 0,79-0,80.
 //  Nur zum Testen gedacht.
@@ -34,21 +38,24 @@ maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
 minStopT  = input.int(4, "Min. Stop-Abstand (Ticks)", minval = 1, group = grpR)
 
 grpS = "Strategie"
-crv      = input.float(1.0, "Ziel (x Stop-Abstand)", minval = 0.1, step = 0.1, group = grpS)
-maxK     = input.int(3, "Inversion spaetestens nach ... Kerzen (max. 3)", minval = 1, maxval = 3, group = grpS,
+vorein = input.string("Eigene Einstellungen", "Voreinstellung",
+     options = ["Eigene Einstellungen", "MNQ 15m Short (2025+)", "Gold 15m Long (2025+)"], group = grpS,
+     tooltip = "Setzt Ziel, Inversion, CISD, ATR-Filter, Richtung und Zeit wie im Backtest ab 2025. Chart auf 15 Minuten stellen! Bei 'Eigene Einstellungen' gelten die Felder darunter.")
+crvIn    = input.float(1.0, "Ziel (x Stop-Abstand)", minval = 0.1, step = 0.1, group = grpS)
+maxKIn   = input.int(3, "Inversion spaetestens nach ... Kerzen (max. 3)", minval = 1, maxval = 3, group = grpS,
      tooltip = "Nur IFVGs, bei denen die Inversion innerhalb von hoechstens 3 Kerzen nach der FVG kommt - spaeter wird die FVG verworfen.")
-cisdArt  = input.string("Eroeffnung", "CISD ueber/unter", options = ["Eroeffnung", "Hoch/Tief"], group = grpS,
+cisdIn   = input.string("Eroeffnung", "CISD ueber/unter", options = ["Eroeffnung", "Hoch/Tief"], group = grpS,
      tooltip = "Worauf die Inversionskerze schliessen muss: Eroeffnung oder Hoch (Long) / Tief (Short) der ersten Kerze des Gegenschubs.")
-atrMult  = input.float(1.5, "Inversionskerze mind. x ATR(14)", minval = 0, step = 0.1, group = grpS,
+atrMIn   = input.float(1.5, "Inversionskerze mind. x ATR(14)", minval = 0, step = 0.1, group = grpS,
      tooltip = "Die Kerze, die die IFVG macht, muss mindestens so gross sein (ATR der 14 Kerzen davor). 0 = aus.")
-atrArt   = input.string("Spanne", "Groesse gemessen als", options = ["Spanne", "Koerper"], group = grpS,
+atrArtIn = input.string("Spanne", "Groesse gemessen als", options = ["Spanne", "Koerper"], group = grpS,
      tooltip = "Spanne = Hoch - Tief, Koerper = |Schluss - Eroeffnung|")
-longAn   = input.bool(true, "Long", group = grpS)
-shortAn  = input.bool(true, "Short", group = grpS)
-nurNY    = input.bool(false, "Nur 08:00-12:00 New York", group = grpS)
+longIn   = input.bool(true, "Long", group = grpS)
+shortIn  = input.bool(true, "Short", group = grpS)
+nurNYIn  = input.bool(false, "Nur 08:00-12:00 New York", group = grpS)
 
 grpZ = "Zeitfenster (deutsche Zeit)"
-zeitFilter = input.string("An", "Zeitfilter", options = ["An", "Aus"], group = grpZ,
+zeitIn = input.string("An", "Zeitfilter", options = ["An", "Aus"], group = grpZ,
      tooltip = "An = nur in den eingeschalteten Fenstern einsteigen. Aus = den ganzen Tag.")
 fen1 = input.string("An", "07:00 - 08:00", options = ["An", "Aus"], group = grpZ)
 fen2 = input.string("An", "10:00 - 11:00", options = ["An", "Aus"], group = grpZ)
@@ -60,6 +67,20 @@ grpA = "Anzeige"
 zeichne = input.bool(true, "FVG, TP und SL einzeichnen", group = grpA)
 grpW = "Automatisierung (TradersPost)"
 whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt)", group = grpW)
+
+// Voreinstellungen aus dem Backtest 2025-2026 (Auswahl 2025, Pruefung 2026)
+vMNQ = vorein == "MNQ 15m Short (2025+)"
+vGLD = vorein == "Gold 15m Long (2025+)"
+eigen = not vMNQ and not vGLD
+crv        = vMNQ ? 0.57 : vGLD ? 0.75 : crvIn
+maxK       = eigen ? maxKIn : 3
+cisdArt    = vMNQ ? "Eroeffnung" : vGLD ? "Hoch/Tief" : cisdIn
+atrMult    = vMNQ ? 1.0 : vGLD ? 0.0 : atrMIn
+atrArt     = vMNQ ? "Koerper" : atrArtIn
+longAn     = vMNQ ? false : vGLD ? true : longIn
+shortAn    = vMNQ ? true : vGLD ? false : shortIn
+nurNY      = eigen ? nurNYIn : false
+zeitFilter = eigen ? zeitIn : "Aus"
 
 tick = syminfo.mintick
 atrVor = ta.atr(14)[1]
