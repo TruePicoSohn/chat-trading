@@ -136,3 +136,18 @@ Das Paket bleibt auch bei deutlich schlechterer Ausfuehrung profitabel.
 | mit Scalps + Fibonacci | 61 % | 1,86 | 80 % / 20 % | 71 % / 20 % |
 | **Crabel, COMEX-Scalp 15m 1R, London-Scalp 15m 1R** | **67 %** | **2,32** | **100 % / 0 %** | 80 % / 0 % |
 Letzte Variante ist jetzt Standard im Skript `pine/gold-ruhetag-1m.pine` (Fibonacci optional, aus). Nachteil: ~2,3 Gold-Trades/Monat, Eval ~128 Tage.
+
+## Runde 21-24 (25.09., tagsueber)
+- **Swing-Fibonacci 1m (Einstieg 0,79, Stop 0,88, Ziel 0):** 4 Maerkte, 144 Varianten (Pivot 3/5/10, Mindestgroesse 4/8/15 ATR, Zeitfenster, Trend):
+  nur 3 % PF > 1, Trefferquote ~11-12 % (Stop sehr eng, Ziel 8,8R entfernt), Median-PF 0,72-0,86. **Verworfen.**
+- **Gold gegen Oel:** nicht gegenlaeufig. Korrelation 5/60 min ~0,01-0,02; Tagesrenditen je Jahr +0,04 / +0,40 / +0,05 / +0,23 / +0,11 / -0,26 (nur 2026 gegenlaeufig).
+  Gold laeuft leicht mit Aktien (+0,18), Nasdaq/S&P fast identisch (0,95). **Hypothese verworfen.**
+- **Vorlauf/Nachlauf:** kein Markt sagt einen anderen handelbar voraus (grosse 60-min-Bewegung in A -> B naechste Stunde: alle Varianten nach Kosten ~0 oder negativ).
+- **Scalp-Management (dynamisches TP/SL), Gold nach ruhigem Vortag:** groesseres Ziel ist besser, Nachziehen/Break-even nicht.
+  COMEX 15m: Ziel 1R avgR 0,20 (WR 66 %) -> Ziel 3R avgR 0,45 (WR 57 %, PF 2,00, IS 2,25 / OOS 1,87).
+  Oel-Scalps London/COMEX ab 2024 unter 1 -> nur NYSE 15m bei Oel stabil.
+- **Prop-Simulation Gold-Paket mit groesseren Scalp-Zielen** (Crabel + COMEX 15m + London 15m, Oel halbes Risiko, 750 $):
+  | Ziele COMEX/London | Gold-WR | PF | Lucid bestanden / geplatzt / Ø ausgezahlt | MFFU bestanden |
+  |---|---|---|---|---|
+  | 1R / 1R (aktuelles Skript) | 67 % | 2,32 | 100 % / 0 % / 3.890 $ | 80 % |
+  | **3R / 3R** | 64 % | **2,46** | 99 % / 0 % / **4.820 $** (Eval ~104 statt 128 Tage) | **89 %** |
