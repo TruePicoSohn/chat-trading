@@ -1,0 +1,110 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+BTC Einstiege 139 | Richtungsfilter 13 | Filter 13 
+BTC ORB Asien 18:00 60m 624 ausgewaehlt (2024-H1/25) 14
+BTC ORB Asien 20:00 30m 1248 ausgewaehlt (2024-H1/25) 14
+BTC ORB London 03:00 15m 2064 ausgewaehlt (2024-H1/25) 14
+BTC ORB London 03:00 30m 3108 ausgewaehlt (2024-H1/25) 15
+BTC ORB COMEX 08:20 15m 4080 ausgewaehlt (2024-H1/25) 15
+BTC ORB NYSE 09:30 5m 5208 ausgewaehlt (2024-H1/25) 19
+BTC ORB NYSE 09:30 15m 6522 ausgewaehlt (2024-H1/25) 22
+BTC ORB US 10:00 15m 7782 ausgewaehlt (2024-H1/25) 26
+BTC Crabel Vortagesspanne 8790 ausgewaehlt (2024-H1/25) 75
+BTC Stretch 10110 ausgewaehlt (2024-H1/25) 75
+BTC Open-Drive 10:00 10452 ausgewaehlt (2024-H1/25) 75
+BTC Open-Drive 10:30 11058 ausgewaehlt (2024-H1/25) 75
+BTC Open-Drive 11:00 11736 ausgewaehlt (2024-H1/25) 93
+BTC IFVG 1m 13214 ausgewaehlt (2024-H1/25) 96
+BTC IFVG 5m 14743 ausgewaehlt (2024-H1/25) 96
+BTC IFVG 15m 15814 ausgewaehlt (2024-H1/25) 97
+BTC Donchian 30 (1m) 19447 ausgewaehlt (2024-H1/25) 98
+BTC VWAP-Ruecksetzer 20280 ausgewaehlt (2024-H1/25) 98
+BTC EMA20-Ruecksetzer 22615 ausgewaehlt (2024-H1/25) 103
+BTC Stop-Run-Fade 30 23740 ausgewaehlt (2024-H1/25) 103
+BTC Innenkerze 5m 25829 ausgewaehlt (2024-H1/25) 106
+BTC BB-Squeeze 15m 26495 ausgewaehlt (2024-H1/25) 106
+BTC BB im Trend 15m 27753 ausgewaehlt (2024-H1/25) 106
+BTC Stochastik 15m 28960 ausgewaehlt (2024-H1/25) 106
+BTC MACD-Kreuz 15m 30319 ausgewaehlt (2024-H1/25) 106
+BTC Little Rizzy 15m 32724 ausgewaehlt (2024-H1/25) 108
+BTC BB-Squeeze 60m 33240 ausgewaehlt (2024-H1/25) 108
+BTC BB im Trend 60m 33811 ausgewaehlt (2024-H1/25) 108
+BTC Stochastik 60m 34589 ausgewaehlt (2024-H1/25) 108
+BTC MACD-Kreuz 60m 35322 ausgewaehlt (2024-H1/25) 108
+BTC Little Rizzy 60m 36905 ausgewaehlt (2024-H1/25) 108
+BTC ICT Fortsetzung (Asien-Exp.) 37181 ausgewaehlt (2024-H1/25) 108
+BTC ICT Umkehr (London-Manip.) 37589 ausgewaehlt (2024-H1/25) 108
+BTC PO3 Midnight Open 38453 ausgewaehlt (2024-H1/25) 116
+BTC Kerze Hammer / Hanging Man 5m 38861 ausgewaehlt (2024-H1/25) 116
+BTC Kerze Inverted Hammer / Shooting Star 5m 39088 ausgewaehlt (2024-H1/25) 116
+BTC Kerze Dragonfly / Gravestone Doji 5m 39215 ausgewaehlt (2024-H1/25) 116
+BTC Kerze Doji nach Trend 5m 39946 ausgewaehlt (2024-H1/25) 116
+BTC Kerze Spinning Top nach Trend 5m 40299 ausgewaehlt (2024-H1/25) 116
+BTC Kerze Marubozu (Fortsetzung) 5m 42215 ausgewaehlt (2024-H1/25) 116
+BTC Kerze Pin Bar 5m 43717 ausgewaehlt (2024-H1/25) 127
+BTC Kerze Engulfing 5m 45782 ausgewaehlt (2024-H1/25) 127
+BTC Kerze Tweezer Bottom / Top 5m 46902 ausgewaehlt (2024-H1/25) 127
+BTC Kerze Belt Hold 5m 48565 ausgewaehlt (2024-H1/25) 127
+BTC Kerze Inside Bar Ausbruch 5m 50682 ausgewaehlt (2024-H1/25) 128
+BTC Kerze Outside Bar 5m 52388 ausgewaehlt (2024-H1/25) 132
+BTC Kerze Morning / Evening Star 5m 53370 ausgewaehlt (2024-H1/25) 133
+BTC Kerze Three White Soldiers / Black Crows 5m 55431 ausgewaehlt (2024-H1/25) 134
+BTC Kerze Mat Hold 5m 55647 ausgewaehlt (2024-H1/25) 134
+BTC Chart Doppelboden 5m 55929 ausgewaehlt (2024-H1/25) 134
+BTC Chart Doppeltop 5m 56246 ausgewaehlt (2024-H1/25) 134
+BTC Chart Kopf-Schulter 5m 56588 ausgewaehlt (2024-H1/25) 134
+BTC Chart Umgekehrte Kopf-Schulter 5m 56930 ausgewaehlt (2024-H1/25) 134
+BTC Chart Fallender Keil 5m 57312 ausgewaehlt (2024-H1/25) 134
+BTC Chart Absteigendes Dreieck 5m 58055 ausgewaehlt (2024-H1/25) 134
+BTC Chart Steigender Keil 5m 58573 ausgewaehlt (2024-H1/25) 134
+BTC Chart Symmetrisches Dreieck (baerisch) 5m 58937 ausgewaehlt (2024-H1/25) 134
+BTC Chart Aufsteigendes Dreieck 5m 59266 ausgewaehlt (2024-H1/25) 134
+BTC Chart Symmetrisches Dreieck (bullisch) 5m 59320 ausgewaehlt (2024-H1/25) 134
+BTC Kerze Hammer / Hanging Man 15m 59560 ausgewaehlt (2024-H1/25) 134
+BTC Kerze Inverted Hammer / Shooting Star 15m 59764 ausgewaehlt (2024-H1/25) 134
+BTC Kerze Dragonfly / Gravestone Doji 15m 59842 ausgewaehlt (2024-H1/25) 134
+BTC Kerze Doji nach Trend 15m 60756 ausgewaehlt (2024-H1/25) 134
+BTC Kerze Spinning Top nach Trend 15m 61546 ausgewaehlt (2024-H1/25) 134
+BTC Kerze Marubozu (Fortsetzung) 15m 63015 ausgewaehlt (2024-H1/25) 138
+BTC Kerze Pin Bar 15m 64625 ausgewaehlt (2024-H1/25) 138
+BTC Kerze Engulfing 15m 66995 ausgewaehlt (2024-H1/25) 141
+BTC Kerze Tweezer Bottom / Top 15m 68153 ausgewaehlt (2024-H1/25) 141
+BTC Kerze Belt Hold 15m 69773 ausgewaehlt (2024-H1/25) 142
+BTC Kerze Inside Bar Ausbruch 15m 71631 ausgewaehlt (2024-H1/25) 142
+BTC Kerze Outside Bar 15m 73425 ausgewaehlt (2024-H1/25) 143
+BTC Kerze Morning / Evening Star 15m 74220 ausgewaehlt (2024-H1/25) 143
+BTC Kerze Three White Soldiers / Black Crows 15m 75445 ausgewaehlt (2024-H1/25) 145
+BTC Chart Doppelboden 15m 75535 ausgewaehlt (2024-H1/25) 145
+BTC Chart Doppeltop 15m 75601 ausgewaehlt (2024-H1/25) 145
+BTC Chart Kopf-Schulter 15m 75697 ausgewaehlt (2024-H1/25) 145
+BTC Chart Umgekehrte Kopf-Schulter 15m 75811 ausgewaehlt (2024-H1/25) 145
+BTC Chart Steigender Keil 15m 75973 ausgewaehlt (2024-H1/25) 145
+BTC Chart Fallender Keil 15m 76073 ausgewaehlt (2024-H1/25) 145
+BTC Chart Symmetrisches Dreieck (baerisch) 15m 76093 ausgewaehlt (2024-H1/25) 145
+BTC Chart Aufsteigendes Dreieck 15m 76093 ausgewaehlt (2024-H1/25) 145
+BTC Chart Absteigendes Dreieck 15m 76329 ausgewaehlt (2024-H1/25) 145
+BTC Kerze Hammer / Hanging Man 60m 76335 ausgewaehlt (2024-H1/25) 145
+BTC Kerze Inverted Hammer / Shooting Star 60m 76377 ausgewaehlt (2024-H1/25) 145
+BTC Kerze Doji nach Trend 60m 77127 ausgewaehlt (2024-H1/25) 145
+BTC Kerze Spinning Top nach Trend 60m 77921 ausgewaehlt (2024-H1/25) 145
+BTC Kerze Marubozu (Fortsetzung) 60m 78443 ausgewaehlt (2024-H1/25) 145
+BTC Kerze Pin Bar 60m 79912 ausgewaehlt (2024-H1/25) 145
+BTC Kerze Engulfing 60m 81958 ausgewaehlt (2024-H1/25) 147
+BTC Kerze Tweezer Bottom / Top 60m 82570 ausgewaehlt (2024-H1/25) 147
+BTC Kerze Belt Hold 60m 83344 ausgewaehlt (2024-H1/25) 147
+BTC Kerze Inside Bar Ausbruch 60m 84437 ausgewaehlt (2024-H1/25) 147
+BTC Kerze Outside Bar 60m 85807 ausgewaehlt (2024-H1/25) 147
+BTC Kerze Morning / Evening Star 60m 85921 ausgewaehlt (2024-H1/25) 147
+BTC Kerze Three White Soldiers / Black Crows 60m 86241 ausgewaehlt (2024-H1/25) 147
+BTC Bruch+Ruecktest Vortag 5m 86601 ausgewaehlt (2024-H1/25) 147
+BTC Bruch+Ruecktest Asien 5m 87063 ausgewaehlt (2024-H1/25) 147
+BTC Bruch+Ruecktest NY 15m 5m 87693 ausgewaehlt (2024-H1/25) 147
+BTC Gegen-Trendlinie 5m 89571 ausgewaehlt (2024-H1/25) 147
+BTC EMA9/50-Kreuz + StochRSI 5m 90663 ausgewaehlt (2024-H1/25) 147
+BTC Bruch+Ruecktest Vortag 15m 91221 ausgewaehlt (2024-H1/25) 147
+BTC Bruch+Ruecktest Asien 15m 91899 ausgewaehlt (2024-H1/25) 147
+BTC Bruch+Ruecktest NY 15m 15m 92835 ausgewaehlt (2024-H1/25) 150
+BTC Gegen-Trendlinie 15m 94564 ausgewaehlt (2024-H1/25) 153
+BTC EMA9/50-Kreuz + StochRSI 15m 95155 ausgewaehlt (2024-H1/25) 153
+BTC Gap-Fade Entscheidungskerze 5m 95809 ausgewaehlt (2024-H1/25) 153
+fertig BTC 95809 Kombis, ausgewaehlt 153

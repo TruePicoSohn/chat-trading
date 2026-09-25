@@ -651,3 +651,12 @@ Entscheidungskerze (5m); Filter Volumen-Spitze, nahe Vortag-Level (0,1 ATR), Tag
 - Pakettest gierig (20 neue): TEST t 2,98 -> -0,43, Lucid geplatzt 56 %. Nicht aufnehmen.
 - Einzeln: MNQ Gap-Fade | kein NFP + Volumen-Spitze | 2R max 90 min: TEST t 2,98 -> 3,09 (+2.588 $), 2021-23 t 4,36 -> 4,24 (+896 $),
   Lucid TEST 88 % -> 84 % bestanden (Ø 2.710 -> 3.300 $), 2021-23 73 %/3 % -> 76 %/0 %. Knapper Beobachtungskandidat, 1 von 129 Varianten.
+
+## Runde 85 – BTC (Micro-Bitcoin-Future nachgebildet)
+Daten: Binance BTCUSDT 1m (data.binance.vision, oeffentlich) 09/2021-09/2026, auf CME-Zeiten (So 18:00 - Fr 17:00, Pause 17-18) gekuerzt,
+auf 5-$-Tick gerundet; 0,1 BTC je Kontrakt, Gebuehr 6 $ je Runde. Kraken-Dateien des Nutzers (Releases in TruePicoSohn/BTC2, part00-03):
+part04 mit ZIP-Verzeichnis fehlt, XBTUSD wird per Range-Download direkt im ZIP gesucht.
+- Alles-mit-allem wie r84: 95.809 Kombis, Median-PF (Test) 0,76 (Gebuehren).
+- Auswahl 01/24-06/25: 153 | TEST 07/25-09/26 Median-PF 1,12 (69 % > 1) vs Muenzwurf 0,76 (15 %); rueckwaerts 2021-23 nur 0,85 (25 % > 1).
+- In allen 3 Zeitraeumen >= 1,2: 0. Stabil >= 1,1 in allen 3: nur ORB Asien 18:00 60m + 60m-EMA20 bis Schluss (PF 1,18/1,13/1,19, ~130 Trades/Zeitraum)
+  und PO3 Midnight Open + 60m-EMA20 / Trend (PF ~1,15-1,37, nur 40-65 Trades). Zu schwach fuer einen Bot.

@@ -30,7 +30,7 @@ def signale(m):
     vH = d.tag.map(vor.H).to_numpy(); vL = d.tag.map(vor.L).to_numpy(); atrd = d.tag.map((tg.H - tg.L).rolling(14).mean().shift()).to_numpy()
     x = d[(nm < 840) & ((d.c > vH) | (d.c < vL))].groupby("tag").head(1); j = x.index.to_numpy(); dr = np.where(c[j] > vH[j], 1, -1)
     S["Crabel Vortagesspanne"] = (j, dr, np.where(dr == 1, c[j] - vL[j], vH[j] - c[j]) + 2 * tick)
-    s0, s1 = {"MGC": (500, 810), "MCL": (540, 870), "ES": (570, 960), "MNQ": (570, 960)}[m]
+    s0, s1 = {"MGC": (500, 810), "MCL": (540, 870), "ES": (570, 960), "MNQ": (570, 960), "BTC": (570, 960)}[m]
     rth = d[(nm >= s0) & (nm < s1)]; g = rth.groupby("tag").agg(O=("o", "first"), H=("h", "max"), L=("l", "min"))
     O = d.tag.map(g.O).to_numpy(); SS = d.tag.map(np.minimum(g.H - g.O, g.O - g.L).rolling(10).mean().shift()).to_numpy()
     x = d[(nm >= s0) & (nm < s1 - 60) & ((d.c > O + SS) | (d.c < O - SS))].groupby("tag").head(1); j = x.index.to_numpy(); dr = np.where(c[j] > O[j], 1, -1)
