@@ -151,3 +151,16 @@ Letzte Variante ist jetzt Standard im Skript `pine/gold-ruhetag-1m.pine` (Fibona
   |---|---|---|---|---|
   | 1R / 1R (aktuelles Skript) | 67 % | 2,32 | 100 % / 0 % / 3.890 $ | 80 % |
   | **3R / 3R** | 64 % | **2,46** | 99 % / 0 % / **4.820 $** (Eval ~104 statt 128 Tage) | **89 %** |
+
+## Runde 25/26 - breite Scalp-Suche Gold und erweitertes Paket
+- Eroeffnungsspannen (Asien 20:00, London 03:00, COMEX 08:20, NYSE 09:30, 10:00) x 5/10/15/30 min x Ziel 1-3R x Trend 3/5:
+  **in jeder Session ist "ruhiger Vortag" besser** (Median-PF ruhig 1,09-1,36 vs. alle Tage 0,86-1,00).
+- Neu: **Asien 20:00 NY, 30-min-Spanne, Ziel 3R, Trend >= 3, ruhiger Vortag:** 39 Trades, PF 2,58 (IS 2,20 / OOS 2,98).
+- Paket (1 Gold-Position, Oel 375 $, Gold 750 $):
+
+| Gold-Teile | Trades/Monat | WR | PF | Lucid bestanden / geplatzt / Ø ausgezahlt | MFFU bestanden / Auszahlung |
+|---|---|---|---|---|---|
+| Crabel + COMEX 15m 3R + London 15m 3R | 2,3 | 64 % | 2,46 | 99 % / 0 % / 4.820 $ | 89 % / 76 % |
+| + Asien 20:00 30m 3R | 2,8 | 58 % | 2,36 | **100 % / 0 % / 6.980 $** (~91 Tage) | 90 % / 78 % |
+| + Asien + NYSE 15m 3R | 3,2 | 57 % | 2,21 | 99 % / 0 % / 6.459 $ (~81 Tage) | **95 % / 92 %** |
+Jedes Jahr positiv (ausser 2021 Q4 ~0).
