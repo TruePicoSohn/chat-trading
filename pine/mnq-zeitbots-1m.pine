@@ -11,12 +11,15 @@
 //   London 03:00 Spanne 03:00-03:30, Ausbruch bis 04:30, Ziel 3R, Trend >= 3, Vortag unter Schnitt   PF 1,64 | 1,54 | 1,70
 //   Gap-Fill     Luecke 09:30 zum Vortagesschluss (0,1-0,6 ATR), gegen die Luecke, ruhiger Vortag    PF 1,53 | 1,29 | 1,76
 //   Initial Balance 09:30-10:30, Limit 25 % zurueck, Stop 60 %, Ziel 75 %, Vorwochen-Value-Area       PF 1,53 | 1,34 | 1,71
+//   NEU NYSE 15  Spanne 09:30-09:45, Ausbruch bis 10:45, Ziel 3R, Trend >= 3                  PF 2021-24 1,19 | 2025 1,82 | 2026 2,50
+//   NEU US 10:00 Spanne 10:00-10:15, Ausbruch bis 11:15, Ziel 3R, Trend >= 3, unter Schnitt   PF 2021-24 1,27 | 2025 1,76 | 2026 1,61
 //
 //  RISIKO (dynamisch, Standard): Risiko je Trade = 15 % (Eval) bzw. 8 % (Funded) vom "Abstand zur Verlustgrenze",
 //  Grenzen 100-400 $ (Eval) bzw. 100-300 $ (Funded). Den Abstand (Kontostand minus Verlustgrenze) jeden Morgen aus
 //  Tradovate eintragen - in ALLEN vier Skripten gleich. Alternativ fester Betrag.
-//  Backtest-Paket (Gold + MES + MNQ + Oel, 15 Bots, Sep 2021 - Sep 2026): ~22 Trades/Monat, Lucid 50K 100 % bestanden,
-//  0 % geplatzt, 1. Auszahlung im Median nach ~92-99 Handelstagen. Aus vielen Tests ausgewaehlt, echt vermutlich schlechter.
+//  Backtest-Paket (Gold + MES + MNQ + Oel, 20 Bots, dyn. Risiko 15 %/8 %), 2025-09/2026: ~34 Trades/Monat, Lucid 50K: 1 Eval,
+//  26 Auszahlungen (Ø 1.295 $), 1. Auszahlung im 2. Monat, 19 von 20 Monaten mit Auszahlung. 5 Jahre (15 Bots): ~22 Trades/Monat,
+//  100 % bestanden, 0 % geplatzt. Aus vielen Tests ausgewaehlt, echt vermutlich schlechter.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
 //    Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker); Zeit-Ausstiege und Tagesschluss senden "exit".
@@ -49,6 +52,8 @@ risiko   = modus == "Fest" ? festR : math.max(rMin, math.min(phase == "Eval" ? r
 grpB = "Bots"
 loAn = input.bool(true, "London 03:00 (30 min, Ziel 3R, Vortag unter Schnitt)", group = grpB)
 gfAn = input.bool(true, "Gap-Fill 09:30 (bis Vortagesschluss, ruhiger Vortag, bis 12:00)", group = grpB)
+n15An = input.bool(true, "NEU: NYSE 09:30 (15 min, Ziel 3R)", group = grpB)
+usAn = input.bool(true, "NEU: US 10:00 (15 min, Ziel 3R, Vortag unter Schnitt)", group = grpB)
 ibAn = input.bool(true, "Initial Balance NY (Limit, Vorwochen-Value-Area)", group = grpB)
 
 grpT = "Tagesschluss (sonst schliesst der Broker)"
@@ -99,8 +104,8 @@ nurEinMin    = timeframe.in_seconds() <= 60
 neuerTag     = timeframe.change("1D")
 
 // ============================================================ Vortag (berechnet auf 5-min-Daten: laengere Historie als 1 min)
-// Spanne 00:00-16:10 NY, "ruhig" (NR7/Innenstab), "unter Schnitt" (< 10-Tage-Mittel), ATR 14 Tage, Schluss 16:00, Oel-Stretch 09:00-14:30
-tagesDaten() =>
+// Spanne 00:00-16:10 NY, "ruhig" (NR7/Innenstab), "unter Schnitt" (< 10-Tage-Mittel), ATR 14 Tage, Schluss 16:00, Stretch (Eroeffnung s0 bis s1)
+tagesDaten(int s0, int s1) =>
     nm5 = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
     var float dH = na
     var float dL = na
@@ -139,15 +144,15 @@ tagesDaten() =>
         dL := na(dL) ? low : math.min(dL, low)
     if nm5 == 15 * 60 + 55
         schluss16 := close
-    // Stretch (Oel): Eroeffnung 09:00, Hoch/Tief bis 14:30; Tageswert min(H-O, O-L) wird um 14:30 gespeichert
-    if nm5 == 540
+    // Stretch: Eroeffnung s0, Hoch/Tief bis s1; Tageswert min(H-O, O-L) wird um s1 gespeichert
+    if nm5 == s0
         rO := open
         rH := high
         rL := low
-    else if nm5 > 540 and nm5 < 870 and not na(rO)
+    else if nm5 > s0 and nm5 < s1 and not na(rO)
         rH := math.max(rH, high)
         rL := math.min(rL, low)
-    if nm5 == 870 and not na(rO)
+    if nm5 == s1 and not na(rO)
         array.push(stretchA, math.min(rH - rO, rO - rL))
         if array.size(stretchA) > 10
             array.shift(stretchA)
@@ -155,7 +160,7 @@ tagesDaten() =>
         rO := na
     [ruhig[1], unterSchnitt[1], atr14[1], vH[1], vL[1], vSchluss[1], stretch[1]]
 
-[ruhig, unterSchnitt, atr14, vH, vL, vSchluss, stretch] = request.security(syminfo.tickerid, "5", tagesDaten(), lookahead = barmerge.lookahead_on)
+[ruhig, unterSchnitt, atr14, vH, vL, vSchluss, stretch] = request.security(syminfo.tickerid, "5", tagesDaten(540, 870), lookahead = barmerge.lookahead_on)
 
 // ============================================================ Bausteine
 // Eroeffnungsspanne: Spanne [start, start+len), erster 1m-Schluss ausserhalb im Fenster danach; Stop andere Seite + 2 Ticks
@@ -252,6 +257,10 @@ if nyMin == 570 and not na(vSchluss) and not na(atr14)
         gfLuecke := math.abs(gap)
         gfS := 0.5 * gfLuecke + 2 * tick
 gfOk = gfAn and gfD != 0 and nurEinMin and ruhig
+[n15D, n15S, n15H, n15L] = orb(570, 15, 60)
+n15Ok = n15An and ok(n15D, n15S, 3)
+[usD, usS, usH, usL] = orb(600, 15, 60)
+usOk = usAn and ok(usD, usS, 3) and unterSchnitt
 // Initial Balance 09:30-10:30: erster Schluss ausserhalb bis 15:00, IB 0,3-1,5 % vom Kurs, Limit 25 % zurueck, Stop 60 %, Ziel 75 % der IB.
 // Limit nur aktiv, solange der letzte Schluss ausserhalb der Value Area der Vorwoche liegt (in Richtung).
 [vaPoc, vaVah, vaVal] = vaVor("1W", 5.0)   // 1-min-Daten des Charts (eine volle Vorwoche ist auch bei Essential vorhanden)
@@ -318,6 +327,20 @@ else if gfOk
     sZiel := gfLuecke / gfS
     sName := "GapFill"
     sZeit := 720
+    sBE   := false
+else if n15Ok
+    sDir  := n15D
+    sAbs  := n15S
+    sZiel := 3.0
+    sName := "NYSE15"
+    sZeit := -1
+    sBE   := false
+else if usOk
+    sDir  := usD
+    sAbs  := usS
+    sZiel := 3.0
+    sName := "US10"
+    sZeit := -1
     sBE   := false
 if gesperrt
     if not flat

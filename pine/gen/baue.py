@@ -16,8 +16,9 @@ KOPF = '''//@version=6
 //  RISIKO (dynamisch, Standard): Risiko je Trade = 15 % (Eval) bzw. 8 % (Funded) vom "Abstand zur Verlustgrenze",
 //  Grenzen 100-400 $ (Eval) bzw. 100-300 $ (Funded). Den Abstand (Kontostand minus Verlustgrenze) jeden Morgen aus
 //  Tradovate eintragen - in ALLEN vier Skripten gleich. Alternativ fester Betrag.
-//  Backtest-Paket (Gold + MES + MNQ + Oel, 15 Bots, Sep 2021 - Sep 2026): ~22 Trades/Monat, Lucid 50K 100 % bestanden,
-//  0 % geplatzt, 1. Auszahlung im Median nach ~92-99 Handelstagen. Aus vielen Tests ausgewaehlt, echt vermutlich schlechter.
+//  Backtest-Paket (Gold + MES + MNQ + Oel, 20 Bots, dyn. Risiko 15 %/8 %), 2025-09/2026: ~34 Trades/Monat, Lucid 50K: 1 Eval,
+//  26 Auszahlungen (Ø 1.295 $), 1. Auszahlung im 2. Monat, 19 von 20 Monaten mit Auszahlung. 5 Jahre (15 Bots): ~22 Trades/Monat,
+//  100 % bestanden, 0 % geplatzt. Aus vielen Tests ausgewaehlt, echt vermutlich schlechter.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{{{strategy.order.alert_message}}}}
 //    Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker); Zeit-Ausstiege und Tagesschluss senden "exit".
@@ -98,8 +99,8 @@ nurEinMin    = timeframe.in_seconds() <= 60
 neuerTag     = timeframe.change("1D")
 
 // ============================================================ Vortag (berechnet auf 5-min-Daten: laengere Historie als 1 min)
-// Spanne 00:00-16:10 NY, "ruhig" (NR7/Innenstab), "unter Schnitt" (< 10-Tage-Mittel), ATR 14 Tage, Schluss 16:00, Oel-Stretch 09:00-14:30
-tagesDaten() =>
+// Spanne 00:00-16:10 NY, "ruhig" (NR7/Innenstab), "unter Schnitt" (< 10-Tage-Mittel), ATR 14 Tage, Schluss 16:00, Stretch (Eroeffnung s0 bis s1)
+tagesDaten(int s0, int s1) =>
     nm5 = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
     var float dH = na
     var float dL = na
@@ -138,15 +139,15 @@ tagesDaten() =>
         dL := na(dL) ? low : math.min(dL, low)
     if nm5 == 15 * 60 + 55
         schluss16 := close
-    // Stretch (Oel): Eroeffnung 09:00, Hoch/Tief bis 14:30; Tageswert min(H-O, O-L) wird um 14:30 gespeichert
-    if nm5 == 540
+    // Stretch: Eroeffnung s0, Hoch/Tief bis s1; Tageswert min(H-O, O-L) wird um s1 gespeichert
+    if nm5 == s0
         rO := open
         rH := high
         rL := low
-    else if nm5 > 540 and nm5 < 870 and not na(rO)
+    else if nm5 > s0 and nm5 < s1 and not na(rO)
         rH := math.max(rH, high)
         rL := math.min(rL, low)
-    if nm5 == 870 and not na(rO)
+    if nm5 == s1 and not na(rO)
         array.push(stretchA, math.min(rH - rO, rO - rL))
         if array.size(stretchA) > 10
             array.shift(stretchA)
@@ -154,7 +155,7 @@ tagesDaten() =>
         rO := na
     [ruhig[1], unterSchnitt[1], atr14[1], vH[1], vL[1], vSchluss[1], stretch[1]]
 
-[ruhig, unterSchnitt, atr14, vH, vL, vSchluss, stretch] = request.security(syminfo.tickerid, "5", tagesDaten(), lookahead = barmerge.lookahead_on)
+[ruhig, unterSchnitt, atr14, vH, vL, vSchluss, stretch] = request.security(syminfo.tickerid, "5", tagesDaten({str0}, {str1}), lookahead = barmerge.lookahead_on)
 
 // ============================================================ Bausteine
 // Eroeffnungsspanne: Spanne [start, start+len), erster 1m-Schluss ausserhalb im Fenster danach; Stop andere Seite + 2 Ticks
@@ -411,7 +412,7 @@ NEU_PLAN_IB = '''    istIB = str.startswith(idAkt, "IB")
 NEU_PLAN = '''    aktAbs := planAbsAlt
     zl = planZielAlt'''
 
-def baue(dat, titel, kurz, chart, root, bsp, minstop, bots, extra_inputs, extra_sig, ib=None, plots="", zeile5=("", '""'), bots_text=""):
+def baue(dat, titel, kurz, chart, root, bsp, minstop, bots, extra_inputs, extra_sig, ib=None, plots="", zeile5=("", '""'), bots_text="", stretch=(540, 870)):
     inputs = "\n".join(f'{b["var"]}An = input.bool({str(b.get("an", True)).lower()}, "{b["name"]}", group = grpB)' for b in bots) + ("\n" + extra_inputs if extra_inputs else "")
     sig = "\n".join(b["sig"] for b in bots) + ("\n" + extra_sig if extra_sig else "")
     if ib:
@@ -425,7 +426,7 @@ def baue(dat, titel, kurz, chart, root, bsp, minstop, bots, extra_inputs, extra_
     auswahl = "\n".join(zeilen)
     txt = KOPF.format(titel=titel, kurz=kurz, kurz_gross=kurz.upper(), chart=chart, root=root, bsp=bsp, minstop=minstop, bot_inputs=inputs, signale=sig,
                       auswahl=auswahl, limits=LIMITS if ib else "", abbruch_limits=ABBRUCH if ib else "",
-                      neu_trade_plan=NEU_PLAN_IB if ib else NEU_PLAN, plots=plots, zeile5_titel=zeile5[0], zeile5_wert=zeile5[1], bots_text=bots_text)
+                      neu_trade_plan=NEU_PLAN_IB if ib else NEU_PLAN, plots=plots, str0=stretch[0], str1=stretch[1], zeile5_titel=zeile5[0], zeile5_wert=zeile5[1], bots_text=bots_text)
     open(os.path.join(HIER, "..", dat), "w").write(txt)
 
 # ---------------- GOLD
@@ -467,15 +468,32 @@ vaVal = na(va15H) ? va60L : va15L'''),
 
 # ---------------- MES
 m = [orb_bot("n5", 570, 5, 60, 3, "alle", 3.0, "NYSE 09:30 (5 min, Ziel 3R, Break-even ab 1R)", be="beAn5"),
-     orb_bot("n15", 570, 15, 60, 3, "unter", 3.0, "NYSE 09:30 (15 min, Ziel 3R, Vortag unter Schnitt)")]
+     orb_bot("n15", 570, 15, 60, 3, "unter", 3.0, "NYSE 09:30 (15 min, Ziel 3R, Vortag unter Schnitt)"),
+     dict(var="stc", name="NEU: Stretch 09:30 (Ziel 2R, bis 16:00, ruhiger Vortag)", crv=2.0, be=False, zeit=960, kurzname="Stretch",
+          sig='''// NEU - Crabel "Stretch": Eroeffnung 09:30, Stretch = 10-Tage-Mittel von min(Hoch - Eroeffnung, Eroeffnung - Tief) (09:30-16:00).
+// Erster Schluss ueber Eroeffnung + Stretch / unter Eroeffnung - Stretch bis 15:00, Stop an der Eroeffnung + 2 Ticks, Ziel 2R, sonst raus 16:00.
+var float rO = na
+var bool  stErl = false
+if nyMin == 570
+    rO := open
+    stErl := false
+stcD = 0
+stcS = 0.0
+if nyMin >= 570 and nyMin < 900 and not stErl and not na(stretch) and not na(rO) and (close > rO + stretch or close < rO - stretch)
+    stErl := true
+    stcD := close > rO ? 1 : -1
+    stcS := math.abs(close - rO) + 2 * tick
+stcOk = stcAn and stcD != 0 and nurEinMin and ruhig''')]
 m[0]["kurzname"] = "NYSE5"; m[1]["kurzname"] = "NYSE15"
 baue("mes-zeitbots-1m.pine", "MES", "MES Zeit-Bots 1m", "MES1!", "MES", "MESZ2026", "2.25", m,
      'beAn5 = input.bool(true, "   NYSE 5 min: Break-even ab 1R", group = grpB)', "",
-     zeile5=("Spanne 5 / 15 min", '(na(n5H) ? "–" : px(n5L) + "-" + px(n5H)) + " / " + (na(n15H) ? "–" : px(n15L) + "-" + px(n15H))'),
+     zeile5=("Spanne 5 / 15 min / Stretch", '(na(n5H) ? "–" : px(n5L) + "-" + px(n5H)) + " / " + (na(n15H) ? "–" : px(n15L) + "-" + px(n15H)) + " / " + (na(stretch) ? "–" : px(stretch))'), stretch=(570, 960),
      bots_text='''//  Bots (Backtest je Bot, PF 5 Jahre | 2021-23 | 2024-26):
 //   NYSE 5 min   Spanne 09:30-09:35, Ausbruch bis 10:35, Ziel 3R, Trend >= 3 (+ Break-even ab 1R)  PF 1,63 | 1,54 | 1,71
 //   NYSE 15 min  Spanne 09:30-09:45, Ausbruch bis 10:45, Ziel 3R, Trend >= 3, Vortag unter Schnitt  PF 1,69 | 1,79 | 1,63
-//   Beide Bots haben dieselbe Startzeit - der 5-min-Bot hat Vorrang (1 Trade je Symbol).''')
+//   NEU Stretch  Eroeffnung 09:30 +/- Stretch bis 15:00, Stop Eroeffnung, Ziel 2R, bis 16:00, ruhiger Vortag
+//                PF 2021-24 1,20 | 2025 1,55 | 2026 1,50
+//   Gleiche Startzeit: Vorrang in dieser Reihenfolge (1 Trade je Symbol).''')
 
 # ---------------- MNQ
 q = [orb_bot("lo", 180, 30, 60, 3, "unter", 3.0, "London 03:00 (30 min, Ziel 3R, Vortag unter Schnitt)"),
@@ -493,6 +511,9 @@ if nyMin == 570 and not na(vSchluss) and not na(atr14)
         gfLuecke := math.abs(gap)
         gfS := 0.5 * gfLuecke + 2 * tick
 gfOk = gfAn and gfD != 0 and nurEinMin and ruhig''')]
+q += [orb_bot("n15", 570, 15, 60, 3, "alle", 3.0, "NEU: NYSE 09:30 (15 min, Ziel 3R)"),
+      orb_bot("us", 600, 15, 60, 3, "unter", 3.0, "NEU: US 10:00 (15 min, Ziel 3R, Vortag unter Schnitt)")]
+q[2]["kurzname"] = "NYSE15"; q[3]["kurzname"] = "US10"
 q[0]["kurzname"] = "London"
 # Gap-Fill-Ziel ist die Luecke (in Stop-Vielfachen: Luecke / Stop)
 q[1]["crv"] = "gfLuecke / gfS"
@@ -504,7 +525,9 @@ baue("mnq-zeitbots-1m.pine", "MNQ", "MNQ Zeit-Bots 1m", "MNQ1!", "MNQ", "MNQZ202
      bots_text='''//  Bots (Backtest je Bot, PF 5 Jahre | 2021-23 | 2024-26):
 //   London 03:00 Spanne 03:00-03:30, Ausbruch bis 04:30, Ziel 3R, Trend >= 3, Vortag unter Schnitt   PF 1,64 | 1,54 | 1,70
 //   Gap-Fill     Luecke 09:30 zum Vortagesschluss (0,1-0,6 ATR), gegen die Luecke, ruhiger Vortag    PF 1,53 | 1,29 | 1,76
-//   Initial Balance 09:30-10:30, Limit 25 % zurueck, Stop 60 %, Ziel 75 %, Vorwochen-Value-Area       PF 1,53 | 1,34 | 1,71''')
+//   Initial Balance 09:30-10:30, Limit 25 % zurueck, Stop 60 %, Ziel 75 %, Vorwochen-Value-Area       PF 1,53 | 1,34 | 1,71
+//   NEU NYSE 15  Spanne 09:30-09:45, Ausbruch bis 10:45, Ziel 3R, Trend >= 3                  PF 2021-24 1,19 | 2025 1,82 | 2026 2,50
+//   NEU US 10:00 Spanne 10:00-10:15, Ausbruch bis 11:15, Ziel 3R, Trend >= 3, unter Schnitt   PF 2021-24 1,27 | 2025 1,76 | 2026 1,61''')
 
 # ---------------- OEL
 o = [orb_bot("as", 1080, 60, 60, 3, "alle", 2.0, "Asien 18:00 (60 min, Ziel 2R)"),
@@ -537,6 +560,9 @@ if nyMin >= 480 and nyMin < 720 and not crErl and not na(vH) and (close > vH or 
     crD := close > vH ? 1 : -1
     crS := math.abs(close - (vH + vL) / 2) + 2 * tick
 crOk = crAn and crD != 0 and crD * trend >= 3 and crS >= MINSTOP and ruhig''')]
+o[4:4] = [orb_bot("lo", 180, 15, 60, 3, "alle", 2.0, "NEU: London 03:00 (15 min, Ziel 2R)"),
+          orb_bot("us", 600, 15, 60, 2, "ruhig", 3.0, "NEU: US 10:00 (15 min, Ziel 3R, Trend >= 2, ruhiger Vortag)")]
+o[4]["kurzname"] = "London"; o[5]["kurzname"] = "US10"
 for b, k in zip(o[:3], ["Asien18", "NYSE5", "NYSE15"]): b["kurzname"] = k
 baue("oel-zeitbots-1m.pine", "ROHOEL", "Oel Zeit-Bots 1m", "MCL1!", "MCL", "MCLZ2026", "0.10", o, "", "",
      zeile5=("Stretch / Eroeffnung 09:00", '(na(stretch) ? "–" : px(stretch)) + " / " + (na(rO) ? "–" : px(rO))'),
@@ -545,5 +571,7 @@ baue("oel-zeitbots-1m.pine", "ROHOEL", "Oel Zeit-Bots 1m", "MCL1!", "MCL", "MCLZ
 //   NYSE 5 min   Spanne 09:30-09:35, Ausbruch bis 10:35, Ziel 3R, Trend >= 3, ruhiger Vortag         PF 2,26 | 3,23 | 1,47
 //   NYSE 15 min  Spanne 09:30-09:45, Ausbruch bis 10:45, Ziel 2R, Trend >= 3, ruhiger Vortag         PF 1,93 | 2,65 | 1,34
 //   Stretch      Eroeffnung 09:00 +/- Stretch, Stop Eroeffnung, Ausstieg 14:30, Trend >= 3, ruhig    PF 1,89 | 2,09 | 1,61
+//   NEU London   Spanne 03:00-03:15, Ausbruch bis 04:15, Ziel 2R, Trend >= 3               PF 2021-24 1,11 | 2025 1,53 | 2026 1,40
+//   NEU US 10:00 Spanne 10:00-10:15, Ausbruch bis 11:15, Ziel 3R, Trend >= 2, ruhig        PF 2021-24 1,29 | 2025 1,56 | 2026 1,48
 //   Crabel (Standard aus) Vortagesspanne 08:00-12:00, Stop Mitte, Ziel 2R                          PF 1,23 | 1,16 | 1,30''')
 print("fertig")

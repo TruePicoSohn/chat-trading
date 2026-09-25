@@ -10,13 +10,16 @@
 //  Bots (Backtest je Bot, PF 5 Jahre | 2021-23 | 2024-26):
 //   NYSE 5 min   Spanne 09:30-09:35, Ausbruch bis 10:35, Ziel 3R, Trend >= 3 (+ Break-even ab 1R)  PF 1,63 | 1,54 | 1,71
 //   NYSE 15 min  Spanne 09:30-09:45, Ausbruch bis 10:45, Ziel 3R, Trend >= 3, Vortag unter Schnitt  PF 1,69 | 1,79 | 1,63
-//   Beide Bots haben dieselbe Startzeit - der 5-min-Bot hat Vorrang (1 Trade je Symbol).
+//   NEU Stretch  Eroeffnung 09:30 +/- Stretch bis 15:00, Stop Eroeffnung, Ziel 2R, bis 16:00, ruhiger Vortag
+//                PF 2021-24 1,20 | 2025 1,55 | 2026 1,50
+//   Gleiche Startzeit: Vorrang in dieser Reihenfolge (1 Trade je Symbol).
 //
 //  RISIKO (dynamisch, Standard): Risiko je Trade = 15 % (Eval) bzw. 8 % (Funded) vom "Abstand zur Verlustgrenze",
 //  Grenzen 100-400 $ (Eval) bzw. 100-300 $ (Funded). Den Abstand (Kontostand minus Verlustgrenze) jeden Morgen aus
 //  Tradovate eintragen - in ALLEN vier Skripten gleich. Alternativ fester Betrag.
-//  Backtest-Paket (Gold + MES + MNQ + Oel, 15 Bots, Sep 2021 - Sep 2026): ~22 Trades/Monat, Lucid 50K 100 % bestanden,
-//  0 % geplatzt, 1. Auszahlung im Median nach ~92-99 Handelstagen. Aus vielen Tests ausgewaehlt, echt vermutlich schlechter.
+//  Backtest-Paket (Gold + MES + MNQ + Oel, 20 Bots, dyn. Risiko 15 %/8 %), 2025-09/2026: ~34 Trades/Monat, Lucid 50K: 1 Eval,
+//  26 Auszahlungen (Ø 1.295 $), 1. Auszahlung im 2. Monat, 19 von 20 Monaten mit Auszahlung. 5 Jahre (15 Bots): ~22 Trades/Monat,
+//  100 % bestanden, 0 % geplatzt. Aus vielen Tests ausgewaehlt, echt vermutlich schlechter.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
 //    Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker); Zeit-Ausstiege und Tagesschluss senden "exit".
@@ -49,6 +52,7 @@ risiko   = modus == "Fest" ? festR : math.max(rMin, math.min(phase == "Eval" ? r
 grpB = "Bots"
 n5An = input.bool(true, "NYSE 09:30 (5 min, Ziel 3R, Break-even ab 1R)", group = grpB)
 n15An = input.bool(true, "NYSE 09:30 (15 min, Ziel 3R, Vortag unter Schnitt)", group = grpB)
+stcAn = input.bool(true, "NEU: Stretch 09:30 (Ziel 2R, bis 16:00, ruhiger Vortag)", group = grpB)
 beAn5 = input.bool(true, "   NYSE 5 min: Break-even ab 1R", group = grpB)
 
 grpT = "Tagesschluss (sonst schliesst der Broker)"
@@ -99,8 +103,8 @@ nurEinMin    = timeframe.in_seconds() <= 60
 neuerTag     = timeframe.change("1D")
 
 // ============================================================ Vortag (berechnet auf 5-min-Daten: laengere Historie als 1 min)
-// Spanne 00:00-16:10 NY, "ruhig" (NR7/Innenstab), "unter Schnitt" (< 10-Tage-Mittel), ATR 14 Tage, Schluss 16:00, Oel-Stretch 09:00-14:30
-tagesDaten() =>
+// Spanne 00:00-16:10 NY, "ruhig" (NR7/Innenstab), "unter Schnitt" (< 10-Tage-Mittel), ATR 14 Tage, Schluss 16:00, Stretch (Eroeffnung s0 bis s1)
+tagesDaten(int s0, int s1) =>
     nm5 = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
     var float dH = na
     var float dL = na
@@ -139,15 +143,15 @@ tagesDaten() =>
         dL := na(dL) ? low : math.min(dL, low)
     if nm5 == 15 * 60 + 55
         schluss16 := close
-    // Stretch (Oel): Eroeffnung 09:00, Hoch/Tief bis 14:30; Tageswert min(H-O, O-L) wird um 14:30 gespeichert
-    if nm5 == 540
+    // Stretch: Eroeffnung s0, Hoch/Tief bis s1; Tageswert min(H-O, O-L) wird um s1 gespeichert
+    if nm5 == s0
         rO := open
         rH := high
         rL := low
-    else if nm5 > 540 and nm5 < 870 and not na(rO)
+    else if nm5 > s0 and nm5 < s1 and not na(rO)
         rH := math.max(rH, high)
         rL := math.min(rL, low)
-    if nm5 == 870 and not na(rO)
+    if nm5 == s1 and not na(rO)
         array.push(stretchA, math.min(rH - rO, rO - rL))
         if array.size(stretchA) > 10
             array.shift(stretchA)
@@ -155,7 +159,7 @@ tagesDaten() =>
         rO := na
     [ruhig[1], unterSchnitt[1], atr14[1], vH[1], vL[1], vSchluss[1], stretch[1]]
 
-[ruhig, unterSchnitt, atr14, vH, vL, vSchluss, stretch] = request.security(syminfo.tickerid, "5", tagesDaten(), lookahead = barmerge.lookahead_on)
+[ruhig, unterSchnitt, atr14, vH, vL, vSchluss, stretch] = request.security(syminfo.tickerid, "5", tagesDaten(570, 960), lookahead = barmerge.lookahead_on)
 
 // ============================================================ Bausteine
 // Eroeffnungsspanne: Spanne [start, start+len), erster 1m-Schluss ausserhalb im Fenster danach; Stop andere Seite + 2 Ticks
@@ -241,6 +245,20 @@ menge(float abstandP) =>
 n5Ok = n5An and ok(n5D, n5S, 3)
 [n15D, n15S, n15H, n15L] = orb(570, 15, 60)
 n15Ok = n15An and ok(n15D, n15S, 3) and unterSchnitt
+// NEU - Crabel "Stretch": Eroeffnung 09:30, Stretch = 10-Tage-Mittel von min(Hoch - Eroeffnung, Eroeffnung - Tief) (09:30-16:00).
+// Erster Schluss ueber Eroeffnung + Stretch / unter Eroeffnung - Stretch bis 15:00, Stop an der Eroeffnung + 2 Ticks, Ziel 2R, sonst raus 16:00.
+var float rO = na
+var bool  stErl = false
+if nyMin == 570
+    rO := open
+    stErl := false
+stcD = 0
+stcS = 0.0
+if nyMin >= 570 and nyMin < 900 and not stErl and not na(stretch) and not na(rO) and (close > rO + stretch or close < rO - stretch)
+    stErl := true
+    stcD := close > rO ? 1 : -1
+    stcS := math.abs(close - rO) + 2 * tick
+stcOk = stcAn and stcD != 0 and nurEinMin and ruhig
 
 // ============================================================ Auftraege (1 Trade je Symbol)
 pos  = strategy.position_size
@@ -271,6 +289,13 @@ else if n15Ok
     sZiel := 3.0
     sName := "NYSE15"
     sZeit := -1
+    sBE   := false
+else if stcOk
+    sDir  := stcD
+    sAbs  := stcS
+    sZiel := 2.0
+    sName := "Stretch"
+    sZeit := 960
     sBE   := false
 if gesperrt
     if not flat
@@ -357,8 +382,8 @@ if barstate.islastconfirmedhistory or barstate.isrealtime
     table.cell(t, 1, 3, str.tostring(risiko, "#,##0") + " $  (" + modus + ", " + phase + ")", text_color = color.white, text_size = size.small)
     table.cell(t, 0, 4, "Aktueller Trade / Kontrakte", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 4, (nOffen > 0 ? strategy.opentrades.entry_id(nOffen - 1) : "keiner") + " / " + str.tostring(pos), text_color = color.white, text_size = size.small)
-    table.cell(t, 0, 5, "Spanne 5 / 15 min", text_color = color.white, text_size = size.small)
-    table.cell(t, 1, 5, (na(n5H) ? "–" : px(n5L) + "-" + px(n5H)) + " / " + (na(n15H) ? "–" : px(n15L) + "-" + px(n15H)), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 5, "Spanne 5 / 15 min / Stretch", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 5, (na(n5H) ? "–" : px(n5L) + "-" + px(n5H)) + " / " + (na(n15H) ? "–" : px(n15L) + "-" + px(n15H)) + " / " + (na(stretch) ? "–" : px(stretch)), text_color = color.white, text_size = size.small)
     okS = nurEinMin and richtigesSymbol
     table.cell(t, 0, 6, okS ? "Webhook-Symbol" : "ACHTUNG", text_color = okS ? color.white : color.red, text_size = size.small)
     table.cell(t, 1, 6, not richtigesSymbol ? "Symbol MES1! nutzen" : not nurEinMin ? "nur 1-Minuten-Chart" : symB, text_color = okS ? color.white : color.red, text_size = size.small)
