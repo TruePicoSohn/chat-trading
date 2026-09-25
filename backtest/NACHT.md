@@ -120,3 +120,11 @@ Das Paket bleibt auch bei deutlich schlechterer Ausfuehrung profitabel.
   (je Jahr 1m: 2022 2,05 | 2023 1,72 | 2024 2,43 | 2025 2,24 | 2026 0,73).
 - Prop (Lucid): nur Gold-Paket 500 $ -> 66 % bestanden, 14 % geplatzt, 20 % Zeitablauf (zu wenige Trades);
   Gold 750 $ + Oel mit halbem Risiko -> 91 % bestanden, 9 % geplatzt, 83 % Auszahlung. Oel bringt vor allem Handelsfrequenz.
+
+## Runde 19 - Scalping nach ruhigem Vortag (r19.py)
+1m-Scalps (EMA20-Ruecksetzer, Impulskerzen, kurze Eroeffnungsausbrueche 5/15 min, Ziel 1-2R), nur in Trendrichtung:
+- Median-PF nach ruhigem Vortag: Gold 1,17 / Oel 1,30 - an anderen Tagen: 0,79 / 0,75.
+- Nur kurze Eroeffnungsausbrueche funktionieren; Ruecksetzer und Impulskerzen bleiben unter 1.
+- Beste Gold-Scalps (nach ruhigem Vortag, Trend >= 3): COMEX 15m-Spanne Ziel 1R: 53 Trades, WR 66 %, PF 1,62 (IS 1,70 / OOS 1,57), Haltedauer ~38 min;
+  London (03:00) 15m-Spanne Ziel 1R: 43 Trades, WR 65 %, PF 1,67 (1,51 / 1,78), ~51 min.
+- Oel: London 5m-Spanne Ziel 1R: WR 67 %, PF 1,75 (2,11 / 1,42), ~29 min.
