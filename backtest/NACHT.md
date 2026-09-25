@@ -211,3 +211,13 @@ Funded-Simulation 26 Wochen, MFFU: jeden Freitag alles ueber 2.100 $ abheben (we
 | schnell 750 | 52 % | 37 % | 14 % | 3,6 | 81 % | 4.429 $ |
 | alle Tage 750 | 54 % | 38 % | 14 % | 3,8 | 78 % | 4.365 $ |
 Woechentliche Auszahlung ist mit keinem Paket realistisch: selbst das schnellste zahlt nur in ~15 % der Wochen aus (etwa alle 6-7 Wochen).
+
+## Nachtrag - Zweitmarkt neben Gold: Oel, MES oder MNQ? (Gold ruhig 750 $, Zweitmarkt halbes Risiko)
+| Paket | Lucid bestanden / geplatzt / Tage / Ø ausgezahlt | MFFU bestanden / Ø ausgezahlt |
+|---|---|---|
+| Gold + Oel (Crabel) | 90 % / 0 % / 95 / 5.503 $ | 75 % / 1.781 $ |
+| Gold + MES NYSE 5m 3R | 86 % / 14 % / 60 / 6.762 $ | 84 % / 4.555 $ |
+| Gold + MNQ NYSE 5m 3R | 63 % / 37 % / 50 / 4.175 $ | 59 % / 2.472 $ |
+| nur Gold | 81 % / 15 % / 84 / 4.749 $ | 74 % / 2.142 $ |
+PF je Jahr 2022-2026: MES 5m 2,46/0,92/1,50/2,01/1,41 | MNQ 5m 1,37/0,88/1,79/1,44/2,16 | Oel Crabel (Seiten-Stop) 1,17/0,97/1,53/0,97/1,26.
+MNQ schwankt staerker als MES (gleiche Richtung, Korrelation 0,95) -> wenn Aktienindex, dann MES statt MNQ.
