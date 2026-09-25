@@ -66,6 +66,7 @@ input group "Zeit (New York wird aus der Serverzeit berechnet)"
 input int    InpZeitModus  = 1;        // 0 = automatisch (nur live), 1 = Broker GMT+2/+3 mit US-Sommerzeit, 2 = fester Offset
 input int    InpGMTOffset  = 2;        // fester Offset der Serverzeit zu GMT (nur Modus 2)
 input int    InpFlatNY     = 1610;     // Tagesschluss (HHMM New York)
+input int    InpVorSchluss = 5;        // Minuten vor Ende der Broker-Handelszeit flat (falls vor 16:10 NY)
 
 input group "Sonstiges"
 input ulong  InpMagic      = 20260926; // Magic Number (je Chart verschieden, falls mehrere EAs auf einem Symbol)
@@ -177,6 +178,27 @@ int NyMin(datetime server) { long n = (long)NY(server); return (int)((n % 86400)
 int TagId(datetime server) { return (int)(((long)NY(server) + 6 * 3600) / 86400); }   // Handelstag beginnt 18:00 NY
 long MonatKey(int tag) { MqlDateTime d; TimeToStruct((datetime)((long)tag * 86400), d); return (long)d.year * 12 + d.mon; }
 long WochenKey(int tag) { return (long)MathFloor((tag - 2) / 7.0); }                       // Wochen Sa-Fr (Handelstage Mo-Fr)
+
+// Minuten bis zum Ende der aktuellen Handelssitzung des Brokers (9999 = laeuft ueber Mitternacht weiter / unbekannt)
+int MinutenBisSchluss()
+{
+   datetime jetzt = TimeCurrent();
+   MqlDateTime d; TimeToStruct(jetzt, d);
+   int sek = d.hour * 3600 + d.min * 60 + d.sec;
+   datetime von, bis;
+   for(int i = 0; SymbolInfoSessionTrade(_Symbol, (ENUM_DAY_OF_WEEK)d.day_of_week, i, von, bis); i++)
+   {
+      int f = (int)von, t = (int)bis;
+      if(sek < f || sek >= t) continue;
+      if(t >= 86400)                                   // Sitzung bis Mitternacht: geht sie am Folgetag ab 00:00 weiter?
+      {
+         datetime v2, b2;
+         if(SymbolInfoSessionTrade(_Symbol, (ENUM_DAY_OF_WEEK)((d.day_of_week + 1) % 7), 0, v2, b2) && (int)v2 == 0) return 9999;
+      }
+      return (t - sek) / 60;
+   }
+   return 9999;
+}
 
 //+------------------------------------------------------------------+ Hilfen
 double Sgn(double x) { return x > 0 ? 1.0 : (x < 0 ? -1.0 : 0.0); }
@@ -586,7 +608,8 @@ void OnTick()
    bool hatPos = MeinePosition(tk, richt, offen, sl, tp);
    int nm  = NyMin(jetzt);
    int cut = (InpFlatNY / 100) * 60 + InpFlatNY % 100;
-   bool gesperrt = nm >= cut && nm < 18 * 60;
+   // gesperrt ab Tagesschluss 16:10 NY - oder schon vorher, wenn die Handelszeit des Brokers frueher endet (sonst kaeme kein Tick mehr)
+   bool gesperrt = (nm >= cut && nm < 18 * 60) || MinutenBisSchluss() <= InpVorSchluss;
    // ---- Tagesschluss
    if(gesperrt)
    {
