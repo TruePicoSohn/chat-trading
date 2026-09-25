@@ -1,0 +1,71 @@
+== 1) 15-Bot-Paket: jeder Bot 2025 / 2026 (und 2021-24 zum Vergleich)
+                      bot   m  n25  pf25  n26  pf26  R_25_26  pf_21_24
+ Gold Asien 20:00 (Paket) MGC   12  4.28    5  3.38    20.09      1.89
+     Gold Asien 18:00 60m MGC   27  1.64    9  0.45     6.73      2.84
+Gold London 03:00 (Paket) MGC   16  2.44    5  0.73    10.76      1.53
+      Gold Crabel (Paket) MGC   29  2.07   19  5.22    16.21      2.28
+       Gold COMEX (Paket) MGC   12  1.31   10  6.81    13.67      1.68
+        Gold-IB Monats-VA MGC   60  1.48   29  1.27    11.14      1.53
+              MES NYSE 5m  ES   28  2.01   24  1.41    20.73      1.48
+             MES NYSE 15m  ES   19  1.45   17  1.83    10.28      1.74
+           MNQ London 30m MNQ   27  1.15   15  3.36    19.74      1.58
+         MNQ-IB Wochen-VA MNQ   60  1.96   45  2.22    30.66      1.32
+             MNQ Gap-Fill MNQ   41  1.48   20  3.09    24.62      1.37
+      Oel Asien 18:00 60m MCL   10  2.28   14  1.03     5.72      1.40
+        Oel NYSE 5m ruhig MCL    9  4.16    8  0.91     9.79      2.37
+              Oel Stretch MCL   10  1.70    8  1.32     4.17      2.00
+       Oel NYSE 15m ruhig MCL   11  1.84    6  0.70     3.45      2.21
+
+== 2) Pool: 1183 Varianten; 2025 PF >= 1,5 UND 2026 PF >= 1,3: 47
+  m                                                           name  n25  pf25  n26  pf26  R_25_26  pf_21_24       basis
+MNQ                         S7 Turtle Soup Vortag, Ziel 2R [ruhig]   42  2.02   20  1.88    31.04      0.95          S7
+ ES                   S4 Stretch, Stop Eroeffnung, Ziel 2R [ruhig]   58  1.55   39  1.50    25.04      1.20          S4
+ ES                               asien20_30 2R T>=3 unter_schnitt   28  2.12   12  2.60    24.08      0.74  asien20_30
+MNQ                                       nyse0930_15 3R T>=3 alle   32  1.82   29  2.50    23.47      1.19 nyse0930_15
+MGC                                        nyse0930_15 3R T>=2 nr4   32  1.81   17  1.72    17.60      0.89 nyse0930_15
+MGC S3 ORB15 8:20 5m-Schluss, Ziel 100% Spanne, ohne Mo/Do [ruhig]   29  3.03   25  1.50    16.52      0.82          S3
+MCL                                       london03_15 2R T>=3 alle   21  1.53   35  1.40    14.91      1.11 london03_15
+MNQ                                us1000_15 3R T>=3 unter_schnitt   25  1.76   19  1.61    13.84      1.27   us1000_15
+MNQ                              london03_15 1R T>=3 unter_schnitt   26  1.71   14  2.43    12.38      1.13 london03_15
+MNQ              S3 ORB15 9:30 5m-Schluss, Ziel 100% Spanne [T>=3]   32  1.94   24  1.59    11.50      1.31          S3
+MGC                                        london03_30 3R T>=3 nr4   17  1.59   10  1.54     9.95      0.73 london03_30
+MCL                                        us1000_15 3R T>=2 ruhig   22  1.56   12  1.48     8.55      1.29   us1000_15
+
+== 3) IFVG-Varianten
+                              bot  n25  pf25  n26  pf26  R_25_26  pf_21_24
+               IFVG MNQ 15m Short   71  1.58   60  1.88    22.29      0.84
+               IFVG Gold 15m Long   61  1.69   51  1.48    19.45      0.67
+IFVG MNQ 1m London Long 60m-Trend  134  1.26   94  1.57    52.25      0.85
+15 Zeit-Bots
+15 Zeit-Bots + 3 IFVG
+15 Zeit-Bots + neue 2025
+15 Zeit-Bots + 3 IFVG + neue 2025
+nur 3 IFVG
+nur neue 2025
+
+== 4) Pakete 2025-09/2026 (Kette = 1 Konto nach dem anderen; Pipeline = jeden Monat 1 neues Konto, max. 5)
+                            paket  tr_mon     risiko firma  kette_evals  kette_payouts  kette_usd  erste_payout_monat  pipe_konten  pipe_usd pipe_monate_mit_payout
+                     15 Zeit-Bots    24.3  5 % / 8 % Lucid            1             21     23,217                   3            5    96,169                  17/22
+                     15 Zeit-Bots    24.3  5 % / 8 %  MFFU            1             34     23,309                   3            5    97,665                  16/22
+                     15 Zeit-Bots    24.3 0 % / 12 % Lucid            1             24     32,263                   3            5   119,997                  19/22
+                     15 Zeit-Bots    24.3 0 % / 12 %  MFFU            1             34     26,464                   3            5   109,871                  15/22
+            15 Zeit-Bots + 3 IFVG    44.7  5 % / 8 % Lucid            1             28     31,276                   4            5   144,767                  19/22
+            15 Zeit-Bots + 3 IFVG    44.7  5 % / 8 %  MFFU            1             47     33,274                   4            5   154,431                  15/22
+            15 Zeit-Bots + 3 IFVG    44.7 0 % / 12 % Lucid            2             28     39,983                   4           10   163,860                  16/22
+            15 Zeit-Bots + 3 IFVG    44.7 0 % / 12 %  MFFU            2             37     30,592                   4           10   116,620                  13/22
+         15 Zeit-Bots + neue 2025    35.7  5 % / 8 % Lucid            1             26     33,770                   2            5   134,682                  21/22
+         15 Zeit-Bots + neue 2025    35.7  5 % / 8 %  MFFU            1             40     31,785                   3            5   129,443                  16/22
+         15 Zeit-Bots + neue 2025    35.7 0 % / 12 % Lucid            1             32     53,820                   2            5   168,042                  21/22
+         15 Zeit-Bots + neue 2025    35.7 0 % / 12 %  MFFU            1             39     37,021                   3            5   140,556                  17/22
+15 Zeit-Bots + 3 IFVG + neue 2025    55.7  5 % / 8 % Lucid            1             32     39,727                   3            5   183,217                  20/22
+15 Zeit-Bots + 3 IFVG + neue 2025    55.7  5 % / 8 %  MFFU            1             54     41,495                   3            5   181,493                  19/22
+15 Zeit-Bots + 3 IFVG + neue 2025    55.7 0 % / 12 % Lucid            1             40     69,948                   3            5   245,281                  20/22
+15 Zeit-Bots + 3 IFVG + neue 2025    55.7 0 % / 12 %  MFFU            2             50     45,699                   3           10   170,219                  16/22
+                       nur 3 IFVG    22.3  5 % / 8 % Lucid            1             12      9,246                   7            5    49,029                  14/22
+                       nur 3 IFVG    22.3  5 % / 8 %  MFFU            1             14      8,673                   9            5    45,409                   9/22
+                       nur 3 IFVG    22.3 0 % / 12 % Lucid            1             13     11,626                   7            5    63,775                  14/22
+                       nur 3 IFVG    22.3 0 % / 12 %  MFFU            1             17     10,792                   9            5    58,808                  10/22
+                    nur neue 2025    17.1  5 % / 8 % Lucid            1             15     14,542                   3            5    54,611                  17/22
+                    nur neue 2025    17.1  5 % / 8 %  MFFU            1             23     14,285                   4            5    55,411                  15/22
+                    nur neue 2025    17.1 0 % / 12 % Lucid            1             19     18,894                   3            5    79,264                  18/22
+                    nur neue 2025    17.1 0 % / 12 %  MFFU            1             26     19,190                   4            5    78,769                  15/22

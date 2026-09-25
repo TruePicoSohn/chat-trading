@@ -462,3 +462,10 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
   Mit 60m-EMA20: 2025 PF 1,26 / 2026 PF 1,57, ca. 10 Trades/Monat, WR 43 %. Ohne Filter 2025 1,03 / 2026 1,26 -> Filter hebt PF um ~0,25.
   Aber 2021-24 auch mit Filter PF 0,73-1,03.
 - Haeufigste Filter in robusten Kombis: EMA20 60m, EMA20 15m, EMA50 5m, RSI60 nicht ueberdehnt, in 60m-FVG.
+
+## Runde 60: neue Daten 2025-09/2026 - Paket, neue Bots, IFVG (r60.py, r60b.py)
+- 15-Zeit-Bot-Paket haelt auf neuen Daten: 12 von 15 Bots 2025 UND 2026 PF > 1 (schwach 2026: Gold Asien 18:00 60m 0,45, Gold London 0,73, Oel NYSE 15m 0,70, Oel NYSE 5m 0,91).
+- Pool (1.183 Varianten), 2025 PF >= 1,5 und 2026 PF >= 1,3, Session noch nicht im Paket, dazu 2021-24 PF >= 1,1 (nicht nur neues Regime):
+  MES Stretch 2R ruhig, MNQ NYSE 9:30 15m 3R T>=3, Oel London 03:00 15m 2R T>=3, MNQ US 10:00 15m 3R T>=3 unter Schnitt, Oel US 10:00 15m 3R T>=2 ruhig.
+- Prop 2025-09/2026 (dyn. Risiko 15 %/8 %), Lucid: 15 Bots: 1 Eval, 21 Payouts, 23.217 $, 1. Payout Monat 3, Pipeline (1 Konto/Monat, max 5) 17/22 Monate mit Payout.
+  15 + 5 neue: 1 Eval, 26 Payouts, 33.678 $, 1. Payout Monat 2, Pipeline 20/22 Monate. Mit 3 IFVG zusaetzlich: mehr geplatzte Konten (MFFU 3 Evals) -> IFVG nicht ins Paket.

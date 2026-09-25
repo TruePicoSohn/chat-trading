@@ -4,6 +4,8 @@ import sys, io, contextlib, numpy as np, pandas as pd; sys.path.insert(0, "."); 
 import scalp
 src = open("nacht/r52.py").read(); src = src[:src.index("pol = POL")]
 with contextlib.redirect_stdout(io.StringIO()): exec(src)
+import markt, lib
+src = open("nacht/r54.py").read(); exec(src[src.index("def signale"):src.index("rows = []")])
 src = open("nacht/r56b.py").read(); exec(src[src.index("def trades"):src.index("KAND = ")])
 T25 = pd.Timestamp("2025-01-01", tz="UTC").timestamp(); T26 = pd.Timestamp("2026-01-01", tz="UTC").timestamp()
 pd.set_option("display.width", 250); pd.set_option("display.max_colwidth", 60); pd.set_option("display.max_rows", 200); F = lambda v: f"{v:.2f}"
@@ -19,7 +21,10 @@ P = pd.DataFrame(rows); P["basis"] = P.name.str.split(" ").str[0]
 im_paket = {k[2] for k in B15}
 N = P[(P.n25 >= 12) & (P.pf25 >= 1.5) & (P.n26 >= 8) & (P.pf26 >= 1.3)].sort_values("R_25_26", ascending=False)
 print(f"\n== 2) Pool: {len(P)} Varianten; 2025 PF >= 1,5 UND 2026 PF >= 1,3: {len(N)}")
-N1 = N.groupby(["m", "basis"]).head(1)
+BELEGT = {("MGC", "asien20_30"), ("MGC", "asien18_60"), ("MGC", "london03_15"), ("MGC", "crabel"), ("MGC", "comex0820_15"), ("MGC", "gold-ib"),
+          ("ES", "nyse0930_5"), ("ES", "nyse0930_15"), ("MNQ", "london03_30"), ("MNQ", "MNQ-IB"), ("MNQ", "S5"),
+          ("MCL", "asien18_60"), ("MCL", "nyse0930_5"), ("MCL", "S4"), ("MCL", "nyse0930_15")}
+N1 = N[~N.apply(lambda r: (r.m, r.basis) in BELEGT, axis=1)].groupby(["m", "basis"]).head(1)   # nur Sessions, die das Paket noch nicht handelt
 print(N1.head(20).to_string(index=False, float_format=F))
 # ---- 3) IFVG ab 2025
 IF = {("MNQ", "IFVG", "IFVG MNQ 15m Short"): ("MNQ", 15, 3, False, 0, 1440, 1.0, "K", -1, 0.57),
