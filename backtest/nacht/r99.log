@@ -1,0 +1,39 @@
+== Robustheit (PF 2021-23 | 01/24-06/25 | Test)
+  MNQ erste 3 + letzte 1 Tage, Stop 0.5x Spanne: n 235 | PF 1.51 | 1.46 | 1.53 | 1.59
+  MNQ erste 3 + letzte 1 Tage, Stop 1x Spanne: n 235 | PF 1.37 | 1.34 | 1.42 | 1.37
+  MNQ erste 2 + letzte 1 Tage, Stop 0.5x Spanne: n 177 | PF 1.42 | 1.53 | 1.17 | 1.61
+  MNQ erste 2 + letzte 1 Tage, Stop 1x Spanne: n 177 | PF 1.29 | 1.36 | 1.12 | 1.43
+  MNQ erste 4 + letzte 1 Tage, Stop 0.5x Spanne: n 294 | PF 1.36 | 1.25 | 1.26 | 1.72
+  MNQ erste 4 + letzte 1 Tage, Stop 1x Spanne: n 294 | PF 1.25 | 1.19 | 1.15 | 1.48
+  MNQ erste 3 + letzte 0 Tage, Stop 0.5x Spanne: n 176 | PF 1.73 | 1.42 | 2.07 | 1.94
+  MNQ erste 3 + letzte 0 Tage, Stop 1x Spanne: n 176 | PF 1.53 | 1.31 | 1.85 | 1.56
+  MNQ erste 0 + letzte 1 Tage, Stop 0.5x Spanne: n 59 | PF 1.04 | 1.58 | 0.65 | 0.85
+  MNQ erste 0 + letzte 1 Tage, Stop 1x Spanne: n 59 | PF 1.01 | 1.41 | 0.67 | 0.88
+  MNQ erste 3 + letzte 2 Tage, Stop 0.5x Spanne: n 295 | PF 1.34 | 1.55 | 1.13 | 1.29
+  MNQ erste 3 + letzte 2 Tage, Stop 1x Spanne: n 295 | PF 1.20 | 1.41 | 1.00 | 1.15
+  ES erste 3 + letzte 1 Tage, Stop 0.5x Spanne: n 235 | PF 1.45 | 1.54 | 1.36 | 1.40
+  ES erste 3 + letzte 1 Tage, Stop 1x Spanne: n 235 | PF 1.35 | 1.32 | 1.15 | 1.79
+  ES erste 2 + letzte 1 Tage, Stop 0.5x Spanne: n 177 | PF 1.37 | 1.60 | 1.14 | 1.33
+  ES erste 2 + letzte 1 Tage, Stop 1x Spanne: n 177 | PF 1.37 | 1.44 | 0.98 | 2.06
+  ES erste 4 + letzte 1 Tage, Stop 0.5x Spanne: n 294 | PF 1.22 | 1.28 | 1.04 | 1.37
+  ES erste 4 + letzte 1 Tage, Stop 1x Spanne: n 294 | PF 1.18 | 1.13 | 0.96 | 1.70
+  ES erste 3 + letzte 0 Tage, Stop 0.5x Spanne: n 176 | PF 1.63 | 1.48 | 1.70 | 1.83
+  ES erste 3 + letzte 0 Tage, Stop 1x Spanne: n 176 | PF 1.48 | 1.30 | 1.40 | 2.01
+  ES erste 0 + letzte 1 Tage, Stop 0.5x Spanne: n 59 | PF 1.05 | 1.70 | 0.77 | 0.65
+  ES erste 0 + letzte 1 Tage, Stop 1x Spanne: n 59 | PF 1.07 | 1.39 | 0.70 | 1.23
+  ES erste 3 + letzte 2 Tage, Stop 0.5x Spanne: n 295 | PF 1.30 | 1.50 | 1.16 | 1.16
+  ES erste 3 + letzte 2 Tage, Stop 1x Spanne: n 295 | PF 1.23 | 1.44 | 0.96 | 1.27
+
+== Paket-Test
+ehrliche 9                                   ab 2024  | t 21-23 3.96 24-26 3.38 | Lucid 76% bestanden, 0% geplatzt, 1. Ausz. Tag 136, Ø 1,463 $
+ehrliche 9                                   2021-26  | t 21-23 3.96 24-26 3.38 | Lucid 80% bestanden, 0% geplatzt, 1. Ausz. Tag 116, Ø 1,453 $
+ehrliche 9 + TOM MNQ                         ab 2024  | t 21-23 3.42 24-26 3.59 | Lucid 71% bestanden, 18% geplatzt, 1. Ausz. Tag 97, Ø 2,786 $
+ehrliche 9 + TOM MNQ                         2021-26  | t 21-23 3.42 24-26 3.59 | Lucid 74% bestanden, 19% geplatzt, 1. Ausz. Tag 87, Ø 1,995 $
+ehrliche 9 + TOM MNQ + MES                   ab 2024  | t 21-23 2.95 24-26 3.47 | Lucid 45% bestanden, 55% geplatzt, 1. Ausz. Tag 86, Ø 1,926 $
+ehrliche 9 + TOM MNQ + MES                   2021-26  | t 21-23 2.95 24-26 3.47 | Lucid 59% bestanden, 41% geplatzt, 1. Ausz. Tag 62, Ø 1,517 $
+alle 17                                      ab 2024  | t 21-23 4.36 24-26 4.99 | Lucid 99% bestanden, 0% geplatzt, 1. Ausz. Tag 76, Ø 6,037 $
+alle 17                                      2021-26  | t 21-23 4.36 24-26 4.99 | Lucid 89% bestanden, 2% geplatzt, 1. Ausz. Tag 78, Ø 3,920 $
+alle 17 + TOM MNQ                            ab 2024  | t 21-23 4.03 24-26 4.97 | Lucid 95% bestanden, 5% geplatzt, 1. Ausz. Tag 75, Ø 7,556 $
+alle 17 + TOM MNQ                            2021-26  | t 21-23 4.03 24-26 4.97 | Lucid 90% bestanden, 10% geplatzt, 1. Ausz. Tag 68, Ø 4,566 $
+alle 17 + TOM MNQ + MES                      ab 2024  | t 21-23 3.70 24-26 4.72 | Lucid 67% bestanden, 33% geplatzt, 1. Ausz. Tag 50, Ø 5,919 $
+alle 17 + TOM MNQ + MES                      2021-26  | t 21-23 3.70 24-26 4.72 | Lucid 70% bestanden, 30% geplatzt, 1. Ausz. Tag 50, Ø 3,249 $

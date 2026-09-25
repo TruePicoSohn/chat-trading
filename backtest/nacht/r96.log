@@ -1,0 +1,37 @@
+ES 6
+MNQ 12
+MGC 22
+MCL 32
+  m                                  strategie    n   wr   pf  pf_21_23  pf_24_H125  pf_test  schwaechster  usd_je_trade  usd_gesamt
+ ES                        Noise-Area-Momentum 1229 0.38 1.06      1.24        1.10     0.77          0.77          1.87     2292.29
+ ES               Noise-Area-Momentum (Zufall) 1838 0.41 0.94      1.07        0.94     0.75          0.75         -1.85    -3407.87
+ ES          Intraday-Momentum (Schwelle 0.0%) 1243 0.47 0.82      0.78        0.83     0.89          0.78         -4.35    -5410.07
+ ES          Intraday-Momentum (Schwelle 0.2%)  796 0.46 0.73      0.68        0.70     0.87          0.68         -7.42    -5903.29
+ ES Intraday-Momentum (Schwelle 0.0%) (Zufall) 1243 0.47 0.87      0.78        1.00     0.89          0.78         -3.07    -3821.32
+ ES Intraday-Momentum (Schwelle 0.2%) (Zufall)  796 0.47 0.78      0.70        0.75     1.03          0.70         -5.85    -4653.29
+MNQ                        Noise-Area-Momentum 1178 0.42 1.27      1.37        1.46     1.02          1.02         16.00    18853.78
+MNQ               Noise-Area-Momentum (Zufall) 1745 0.46 1.26      1.33        1.25     1.19          1.19         12.43    21690.70
+MNQ          Intraday-Momentum (Schwelle 0.0%) 1243 0.48 0.89      0.75        0.85     1.20          0.75         -4.27    -5308.32
+MNQ          Intraday-Momentum (Schwelle 0.2%)  936 0.47 0.85      0.75        0.76     1.19          0.75         -6.00    -5616.64
+MNQ Intraday-Momentum (Schwelle 0.0%) (Zufall) 1243 0.49 0.85      0.86        0.85     0.83          0.83         -6.09    -7565.32
+MNQ Intraday-Momentum (Schwelle 0.2%) (Zufall)  936 0.49 0.95      0.71        1.27     1.02          0.71         -2.05    -1919.64
+MGC                        Noise-Area-Momentum 1159 0.34 0.85      0.91        0.84     0.83          0.83         -6.10    -7065.16
+MGC               Noise-Area-Momentum (Zufall) 1605 0.42 0.96      1.12        0.83     0.97          0.83         -1.26    -2020.20
+MGC          Intraday-Momentum (Schwelle 0.0%) 1279 0.45 0.81      0.66        0.95     0.82          0.66         -3.13    -4004.96
+MGC          Intraday-Momentum (Schwelle 0.2%)  945 0.44 0.82      0.60        0.95     0.86          0.60         -3.25    -3068.80
+MGC Intraday-Momentum (Schwelle 0.0%) (Zufall) 1279 0.44 0.94      0.61        0.86     1.24          0.61         -0.98    -1250.96
+MGC Intraday-Momentum (Schwelle 0.2%) (Zufall)  945 0.47 0.98      0.66        0.84     1.23          0.66         -0.28     -266.80
+MGC London-Fix: 9:30-10:00 folgen, 10:00-10:30 1276 0.49 1.11      0.96        0.96     1.29          0.96          2.89     3684.76
+MGC  London-Fix: 9:30-10:00 faden, 10:00-10:30 1276 0.45 0.72      0.71        0.80     0.68          0.68         -9.37   -11953.24
+MGC London-Fix: 9:30-10:00 folgen, 10:00-11:00 1276 0.46 1.01      0.93        0.92     1.10          0.92          0.24      303.76
+MGC  London-Fix: 9:30-10:00 faden, 10:00-11:00 1276 0.49 0.83      0.79        0.89     0.83          0.79         -6.72    -8572.24
+MCL                        Noise-Area-Momentum 1144 0.34 0.88      0.98        0.77     0.76          0.76         -2.99    -3423.56
+MCL               Noise-Area-Momentum (Zufall) 1638 0.40 0.87      0.97        0.68     0.86          0.68         -2.69    -4414.12
+MCL          Intraday-Momentum (Schwelle 0.0%) 1279 0.43 0.70      0.74        0.72     0.59          0.59         -4.98    -6370.96
+MCL          Intraday-Momentum (Schwelle 0.2%) 1201 0.43 0.70      0.74        0.78     0.57          0.57         -5.04    -6055.24
+MCL Intraday-Momentum (Schwelle 0.0%) (Zufall) 1279 0.45 0.81      0.88        0.78     0.67          0.67         -2.99    -3826.96
+MCL Intraday-Momentum (Schwelle 0.2%) (Zufall) 1201 0.45 0.77      0.87        0.78     0.59          0.59         -3.64    -4367.24
+MCL            EIA: 10:30-11:00 -> 14:00-14:30  258 0.46 0.75      1.16        0.43     0.41          0.41         -3.74     -965.92
+MCL   EIA: 10:30-11:00 -> 14:00-14:30 (Zufall)  258 0.46 0.95      1.08        1.04     0.66          0.66         -0.69     -178.92
+MCL    EIA-Spike 10:30-10:35 folgen, bis 11:00  253 0.46 0.83      0.76        0.68     1.38          0.68         -3.11     -787.72
+MCL     EIA-Spike 10:30-10:35 faden, bis 11:00  253 0.49 0.82      0.98        0.88     0.44          0.44         -3.37     -851.72

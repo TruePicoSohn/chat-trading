@@ -745,3 +745,15 @@ SCALPING (r94: alle Einstiege 1m/5m + ORB-Raster, Ziel 8-40 Ticks, Stop 1/1,5x, 
 - Beste: MNQ ORB 06:00 60m + Trend, 32 Ticks, 30 min: 1,21/1,11/1,11 (+1,25 $/Trade/Kontrakt), Muenzwurf-Bester 1,03;
   MGC Crabel + ruhiger Vortag, 20 Ticks: 1,10/1,07/1,06 (+0,68 $/Trade); MES/MCL/BTC: bester < 1.
 Schluss: Scalping lohnt auf keinem Markt. Best-of-Suchen im Daytrading sind vom Zufall kaum zu unterscheiden, ausser MNQ Gap-Fade.
+
+## Runde 96 – Studien-Strategien auf Futures (Kosten 1,24 $ + 1 Tick je Seite)
+- Noise-Area-Momentum (Zarattini/Aziz/Barbon 2024): MNQ PF 1,37/1,46/1,02, aber Zufallsrichtung 1,33/1,25/1,19 (Trailing erzeugt Gewinn, nicht die Richtung);
+  MES 1,24/1,10/0,77, MGC 0,85, MCL 0,88 -> kein Richtungsvorteil.
+- Intraday-Momentum (Gao/Han/Li/Zhou, JFE 2018, Vortagesschluss->10:00 => letzte halbe Stunde): PF 0,70-0,89 auf allen 4 (Kosten > Bewegung).
+- MCL EIA-Mittwoch (10:30-11:00 -> 14:00-14:30; Spike folgen/faden): PF 0,75-0,83. MGC London-Fix folgen 10:00-10:30: 0,96/0,96/1,29.
+## Runde 97 – MNQ Gap-Fade gruendlich
+- Parameter-Raster (276 Varianten): 98 % PF > 1, Median 1,20 (Muenzwurf 1,05, 62 %). MES: Median 1,07 (Muenzwurf 0,97). Echter, kleiner Vorteil.
+- Paket (Lucid, dyn. 15 %): Gap-Fade erhoeht Gewinn und bringt fruehere Auszahlung (Tag ~56 statt 76), aber 12-37 % geplatzt statt 0-2 %.
+  Grund: Stop = Tagesextrem seit 09:30, oft > geplantes Risiko bei Mindestgroesse 1 Kontrakt; mehr Trades je Tag.
+  Mit Stop-Grenze <= 100 $: ehrliche 9 -> 96 %/2 % (ab 2024), 89 %/1 % (2021-26), Ø 1.601 statt 1.453 $ – aber nachtraeglich gewaehlt.
+  Urteil: nicht ins Live-Paket; hoechstens Demo-Beobachtung.

@@ -1,0 +1,65 @@
+ES 22
+MNQ 44
+MGC 56
+MCL 60
+  m                                                         strategie    n   wr   pf  pf_21_23  pf_24_H125  pf_test  usd_je_trade
+ ES                          Uebernacht Long 18:01->03:00 (ohne Stop) 1293 0.52 0.96      0.83        1.05     1.07         -1.12
+ ES                         Uebernacht Short 18:01->03:00 (ohne Stop) 1293 0.45 0.82      0.91        0.74     0.78         -6.36
+ ES                          Uebernacht Long 18:01->08:00 (ohne Stop) 1293 0.53 1.05      0.90        1.14     1.19          2.05
+ ES                         Uebernacht Short 18:01->08:00 (ohne Stop) 1293 0.44 0.80      0.92        0.73     0.72         -9.53
+ ES                          Uebernacht Long 18:01->09:29 (ohne Stop) 1293 0.53 1.01      0.84        1.13     1.20          0.61
+ ES                         Uebernacht Short 18:01->09:29 (ohne Stop) 1293 0.45 0.85      1.02        0.77     0.73         -8.09
+ ES                        Tagessitzung Long 09:30->15:59 (ohne Stop) 1289 0.52 1.01      1.02        1.03     0.97          0.62
+ ES                         Monatswende Long Hauptsitzung (ohne Stop)  242 0.58 1.34      1.12        1.27     2.07         24.31
+ ES              KONTROLLE uebrige Tage Long Hauptsitzung (ohne Stop) 1047 0.50 0.94      0.99        0.97     0.81         -4.85
+ ES                            Pre-FOMC Long 09:30->13:59 (ohne Stop)   38 0.45 1.06      2.84        0.96     0.14          1.39
+ ES                KONTROLLE Nicht-FOMC Long 09:30->13:59 (ohne Stop) 1251 0.52 1.01      0.96        1.05     1.06          0.88
+ ES             Uebernacht Long 18:01->03:00 (Notstop 1x Tagesspanne) 1293 0.52 0.96      0.85        1.03     1.05         -1.22
+ ES            Uebernacht Short 18:01->03:00 (Notstop 1x Tagesspanne) 1293 0.45 0.82      0.91        0.75     0.78         -6.21
+ ES             Uebernacht Long 18:01->08:00 (Notstop 1x Tagesspanne) 1293 0.53 1.03      0.91        1.16     1.09          1.21
+ ES            Uebernacht Short 18:01->08:00 (Notstop 1x Tagesspanne) 1293 0.44 0.80      0.92        0.73     0.72         -9.63
+ ES             Uebernacht Long 18:01->09:29 (Notstop 1x Tagesspanne) 1293 0.53 1.00      0.84        1.14     1.15          0.20
+ ES            Uebernacht Short 18:01->09:29 (Notstop 1x Tagesspanne) 1293 0.45 0.86      1.04        0.77     0.73         -7.53
+ ES           Tagessitzung Long 09:30->15:59 (Notstop 1x Tagesspanne) 1289 0.51 1.02      1.03        1.06     0.95          1.16
+ ES            Monatswende Long Hauptsitzung (Notstop 1x Tagesspanne)  242 0.57 1.38      1.21        1.23     2.02         26.06
+ ES KONTROLLE uebrige Tage Long Hauptsitzung (Notstop 1x Tagesspanne) 1047 0.50 0.94      0.99        1.01     0.79         -4.60
+ ES               Pre-FOMC Long 09:30->13:59 (Notstop 1x Tagesspanne)   38 0.45 1.06      2.84        0.96     0.14          1.39
+ ES   KONTROLLE Nicht-FOMC Long 09:30->13:59 (Notstop 1x Tagesspanne) 1251 0.52 1.00      0.96        1.01     1.05         -0.23
+MNQ                          Uebernacht Long 18:01->03:00 (ohne Stop) 1293 0.53 1.10      0.94        1.22     1.18          6.09
+MNQ                         Uebernacht Short 18:01->03:00 (ohne Stop) 1293 0.46 0.84      0.96        0.76     0.81        -10.57
+MNQ                          Uebernacht Long 18:01->08:00 (ohne Stop) 1293 0.55 1.12      0.96        1.25     1.20          9.56
+MNQ                         Uebernacht Short 18:01->08:00 (ohne Stop) 1293 0.44 0.85      0.98        0.75     0.80        -14.04
+MNQ                          Uebernacht Long 18:01->09:29 (ohne Stop) 1293 0.53 1.06      0.86        1.22     1.17          5.62
+MNQ                         Uebernacht Short 18:01->09:29 (ohne Stop) 1293 0.46 0.90      1.10        0.79     0.83        -10.10
+MNQ                        Tagessitzung Long 09:30->15:59 (ohne Stop) 1289 0.53 1.02      1.05        1.01     1.00          3.66
+MNQ                         Monatswende Long Hauptsitzung (ohne Stop)  242 0.60 1.34      1.13        1.52     1.50         47.72
+MNQ              KONTROLLE uebrige Tage Long Hauptsitzung (ohne Stop) 1047 0.51 0.96      1.03        0.92     0.90         -6.52
+MNQ                            Pre-FOMC Long 09:30->13:59 (ohne Stop)   38 0.50 1.22      2.26        1.17     0.29         11.34
+MNQ                KONTROLLE Nicht-FOMC Long 09:30->13:59 (ohne Stop) 1251 0.52 1.04      0.99        1.07     1.08          5.06
+MNQ             Uebernacht Long 18:01->03:00 (Notstop 1x Tagesspanne) 1293 0.53 1.10      0.94        1.23     1.17          5.99
+MNQ            Uebernacht Short 18:01->03:00 (Notstop 1x Tagesspanne) 1293 0.46 0.84      0.96        0.76     0.79        -10.98
+MNQ             Uebernacht Long 18:01->08:00 (Notstop 1x Tagesspanne) 1293 0.55 1.11      0.95        1.29     1.15          8.91
+MNQ            Uebernacht Short 18:01->08:00 (Notstop 1x Tagesspanne) 1293 0.44 0.84      0.98        0.74     0.80        -14.60
+MNQ             Uebernacht Long 18:01->09:29 (Notstop 1x Tagesspanne) 1293 0.53 1.06      0.85        1.24     1.16          5.69
+MNQ            Uebernacht Short 18:01->09:29 (Notstop 1x Tagesspanne) 1293 0.46 0.91      1.13        0.78     0.83         -9.66
+MNQ           Tagessitzung Long 09:30->15:59 (Notstop 1x Tagesspanne) 1289 0.52 1.03      1.06        1.07     0.96          4.71
+MNQ            Monatswende Long Hauptsitzung (Notstop 1x Tagesspanne)  242 0.60 1.39      1.19        1.57     1.54         53.26
+MNQ KONTROLLE uebrige Tage Long Hauptsitzung (Notstop 1x Tagesspanne) 1047 0.51 0.96      1.03        0.97     0.85         -6.51
+MNQ               Pre-FOMC Long 09:30->13:59 (Notstop 1x Tagesspanne)   38 0.50 1.22      2.26        1.17     0.29         11.34
+MNQ   KONTROLLE Nicht-FOMC Long 09:30->13:59 (Notstop 1x Tagesspanne) 1251 0.52 1.04      0.99        1.04     1.09          4.64
+MGC                          Gold Nacht Long 18:01->08:19 (ohne Stop) 1291 0.54 1.12      0.89        1.27     1.15          9.34
+MGC                     Gold US-Sitzung Long 08:20->13:29 (ohne Stop) 1290 0.50 0.89      0.92        0.88     0.87         -8.90
+MGC                         Gold Nacht Short 18:01->08:19 (ohne Stop) 1291 0.43 0.82      0.93        0.72     0.84        -15.82
+MGC                    Gold US-Sitzung Short 08:20->13:29 (ohne Stop) 1290 0.48 1.03      0.94        1.03     1.10          2.42
+MGC                         Monatswende Long Hauptsitzung (ohne Stop)  243 0.49 0.80      0.85        1.30     0.63        -19.91
+MGC              KONTROLLE uebrige Tage Long Hauptsitzung (ohne Stop) 1047 0.50 0.91      0.94        0.81     0.97         -6.34
+MGC             Gold Nacht Long 18:01->08:19 (Notstop 1x Tagesspanne) 1291 0.54 1.14      0.90        1.25     1.19         10.41
+MGC        Gold US-Sitzung Long 08:20->13:29 (Notstop 1x Tagesspanne) 1290 0.50 0.91      0.94        0.89     0.91         -6.54
+MGC            Gold Nacht Short 18:01->08:19 (Notstop 1x Tagesspanne) 1291 0.43 0.83      0.92        0.71     0.86        -14.90
+MGC       Gold US-Sitzung Short 08:20->13:29 (Notstop 1x Tagesspanne) 1290 0.48 1.05      0.96        0.98     1.14          3.34
+MGC            Monatswende Long Hauptsitzung (Notstop 1x Tagesspanne)  243 0.48 0.83      0.98        1.16     0.65        -16.15
+MGC KONTROLLE uebrige Tage Long Hauptsitzung (Notstop 1x Tagesspanne) 1047 0.50 0.94      0.93        0.83     1.02         -4.30
+MCL                         Monatswende Long Hauptsitzung (ohne Stop)  243 0.43 0.56      0.51        0.45     0.89        -32.80
+MCL              KONTROLLE uebrige Tage Long Hauptsitzung (ohne Stop) 1047 0.52 0.97      0.91        0.98     1.12         -1.49
+MCL            Monatswende Long Hauptsitzung (Notstop 1x Tagesspanne)  243 0.43 0.57      0.54        0.47     0.87        -30.34
+MCL KONTROLLE uebrige Tage Long Hauptsitzung (Notstop 1x Tagesspanne) 1047 0.52 0.98      0.93        0.96     1.14         -0.85
