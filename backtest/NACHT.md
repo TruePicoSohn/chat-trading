@@ -334,3 +334,17 @@ Parallel: 1 Position je Markt, Index/Oel halbes Risiko.
 | + Oel + Gold-IB + MNQ-IB(VA) | hintereinander 300 | 18,0 | 87 % / 13 % | 27 % | 4.463 $ |
 Hintereinander verliert 10-15 % der Trades (Signal waehrend offener Position) und bringt kein besseres Ergebnis; mehr Strategien in der Kette
 (Gold-IB, Oel) erhoehen die Trades auf 16-18/Mon, aber auch die geplatzten Konten. Parallel mit halbem Index-Risiko bleibt am besten.
+
+## Runde 47 - Bots parallel (je Strategie ein Bot, ein Bot je Symbol, ein Prop-Konto) (r47.py)
+Bots (5 Jahre): Gold ruhig 2,8/Mon PF 2,36 | Gold-IB Monats-VA 3,7 PF 1,48 | MES NYSE 5m 2,5 PF 1,63 | MES NYSE 15m (T3, Spanne unter Schnitt) 1,8 PF 1,69 |
+MNQ-IB Wochen-VA 4,8 PF 1,53 | MNQ-IB Trend 2,2 PF 1,61 | MNQ Gap-Fill ruhig 2,9 PF 1,53 | MNQ London 30m 1,7 PF 1,64 | Oel Crabel 1,5 PF 1,23.
+Alle Kombinationen (max. 1 Bot je MGC/ES/MNQ/MCL), gleiches Risiko je Bot 250/350/500 $. Beste (Lucid, geplatzt <= 10 %):
+| Bots | Risiko je Bot | Tr/Mon | bestanden / geplatzt | Tage Eval | 1. Auszahlung ab Start | Ø ausgezahlt |
+|---|---|---|---|---|---|---|
+| Gold ruhig + MES 15m + MNQ Gap-Fill | 350 | 7,4 | 97 % / 2 % | 76 | 91 | 5.962 $ |
+| Gold ruhig + MES 5m + MNQ London 30m + Oel | 250 | 8,5 | 100 % / 0 % | 79 | 103 | 5.204 $ |
+| Gold ruhig + MES 15m + MNQ-IB Trend + Oel | 350 | 8,2 | 100 % / 0 % | 82 | 103 | 4.925 $ |
+| Gold ruhig + MES 5m + MNQ-IB Wochen-VA | 250 | 10,1 | 92 % / 8 % | 87 | 114 | 4.759 $ |
+| zum Vergleich: Gold 500 + MES 5m 250 + MNQ-IB Wochen-VA 250 (Runde 43) | gemischt | 10,1 | 92 % / 8 % | 71 | 96 | 6.539 $ |
+MFFU: bestes Gold + MES 15m + MNQ Gap-Fill (350 $) 4.175 $.
+Mehr Bots = mehr Trades und ruhigere Kurve (0 % geplatzt moeglich); die 1. Auszahlung kommt trotzdem erst nach ~90-115 Handelstagen (Eval + Auszahlungsregeln).
