@@ -305,3 +305,11 @@ Gold ruhig: fest 2,36 -> Marken 1,80-2,28 | MES: fest 1,55 -> 1,30-1,60 | MNQ-IB
 | MNQ-IB Trend >= 3 (aktuell) | 7,5 | 97 % / 3 % / 5.989 $ | 94 % / 3.644 $ |
 | MNQ-IB ausserhalb Wochen-VA | 10,1 | 92 % / 8 % / 6.539 $ | 92 % / 4.399 $ |
 | MNQ-IB 1h ueber EMA200 | 12,4 | 89 % / 11 % / 4.878 $ | 89 % / 3.183 $ |
+
+## Runde 44 - nur 2024-2026 (r44.py)
+1.307 Kandidaten (Eroeffnungsspannen/Crabel aller Maerkte/Filter/Ziele + Strategien aus Studien/Internet mit Filtern).
+Auswahl auf 01/2024-06/2025 (A), Kontrolle auf 07/2025-09/2026 (B):
+- 224 Kandidaten mit PF >= 1,3 in A; davon nur 47 % in B PF > 1, Median-PF in B 0,98. Rangkorrelation A -> B: 0,12 (fast Zufall).
+- **Top-20 nach A: PF A 2,50 -> B 0,78 (verliert Geld).**
+- **Aktuelles Paket (5 Jahre robust ausgewaehlt): PF A 1,88 -> B 1,98 (haelt).** Gold Crabel ruhig: A 2,14 / B 2,57; MES: A 2,05 / B 1,27.
+Fazit: Was nur in den letzten 1-2 Jahren gut war, sagt die naechsten Monate nicht voraus. Das Paket ist auch 2024-2026 das beste.
