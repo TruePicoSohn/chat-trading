@@ -83,6 +83,7 @@ signale60() =>
 
 [golden, zweiMA, kanal50, macdSg, ens] = request.security(syminfo.tickerid, "60", signale60(), lookahead = barmerge.lookahead_on)
 trend4h = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+ema60   = request.security(syminfo.tickerid, "60", math.sign(close - ta.ema(close, 20))[1], lookahead = barmerge.lookahead_on)   // 60m-EMA20-Richtung
 ens4h   = ens == trend4h ? ens : 0.0
 trend   = golden + zweiMA + kanal50 + macdSg + ens4h
 
@@ -447,6 +448,162 @@ if nyMin < 14 * 60 and not crErl and not na(vH) and (close > vH or close < vL)
 crOk = crAn and crD != 0 and crD * trend >= 3 and crS >= MINSTOP and ruhig'''),
      orb_bot("cx", 500, 15, 60, 3, "ruhig", 3.0, "COMEX 08:20 (15 min, Ziel 3R, ruhiger Vortag)")]
 for b, k in zip(g, ["Asien20", "Asien18", "London", "Crabel", "COMEX"]): b["kurzname"] = k
+# ---------------- GOLD: 4 neue Bots aus dem 26er-Paket (Runde 67d)
+TAGESTYP = """// ---- ICT-Tagesablauf: Asien-Spanne 18:00-02:00, London 02:00-05:00 -> Tagestyp ab 05:00
+var float aO = na
+var float aC = na
+var float aH = na
+var float aL = na
+var float lH = na
+var float lL = na
+var float lC = na
+var string klasse = "sonst"
+var bool klFertig = false
+if neuerTag
+    aO := open
+    aH := high
+    aL := low
+    aC := close
+    lH := na
+    lL := na
+    lC := na
+    klasse := "sonst"
+    klFertig := false
+else if nyMin >= 1080 or nyMin < 120
+    aH := na(aH) ? high : math.max(aH, high)
+    aL := na(aL) ? low : math.min(aL, low)
+    aC := close
+if nyMin >= 120 and nyMin < 300
+    lH := na(lH) ? high : math.max(lH, high)
+    lL := na(lL) ? low : math.min(lL, low)
+    lC := close
+if nyMin >= 300 and nyMin < 1080 and not klFertig and not na(aH) and not na(lH) and not na(atr14)
+    klFertig := true
+    ar = aH - aL
+    lr = lH - lL
+    oben = lH > aH
+    unten = lL < aL
+    expA = ar >= 0.4 * atr14 and math.abs(aC - aO) >= 0.6 * ar
+    if expA and lr <= 0.6 * ar
+        klasse := "Asien-Expansion"
+    if not expA and oben != unten
+        klasse := "London-Manipulation"
+        if (oben ? lC - aH : aL - lC) >= 0.2 * atr14
+            klasse := "London-Expansion"
+    if oben and unten
+        klasse := "Search & Destroy"
+ictSperre = nyMin >= 480 and nyMin < 1080 and (klasse == "London-Expansion" or klasse == "Search & Destroy")
+"""
+IFVG15 = """// ---- NEU IFVG 15m: 15-min-Kerzen aus dem 1m-Chart, FVG aus genau 3 Kerzen, Inversion spaetestens nach 3 Kerzen mit CISD (Schluss ueber/unter
+// der Eroeffnung der ersten Kerze des Gegenschubs). Einstieg zur naechsten Minute, Stop hinter dem Extrem des Musters, Ziel 2R.
+// Filter: Trend >= 2, nur in Richtung Vortagesschluss, keine NY-Einstiege an ICT-Tagen London-Expansion / Search & Destroy.
+type Fvg15
+    int   dir
+    float top
+    float ref
+    int   sIdx
+    int   cIdx
+    float bRand
+var array<float> q_o = array.new_float()
+var array<float> q_h = array.new_float()
+var array<float> q_l = array.new_float()
+var array<float> q_c = array.new_float()
+var int   n15 = 0
+var array<Fvg15> fv15 = array.new<Fvg15>()
+var float b_o = na
+var float b_h = na
+var float b_l = na
+blk15 = math.floor(time / 900000)
+if blk15 != blk15[1] or na(b_o)
+    b_o := open
+    b_h := high
+    b_l := low
+else
+    b_h := math.max(b_h, high)
+    b_l := math.min(b_l, low)
+ifvD = 0
+ifvS = 0.0
+if time_close % 900000 == 0
+    array.push(q_o, b_o)
+    array.push(q_h, b_h)
+    array.push(q_l, b_l)
+    array.push(q_c, close)
+    n15 += 1
+    if array.size(q_o) > 80
+        array.shift(q_o)
+        array.shift(q_h)
+        array.shift(q_l)
+        array.shift(q_c)
+    base = n15 - array.size(q_o)
+    i = n15 - 1
+    ci = close
+    oi = b_o
+    // 1) offene FVGs: Inversion in dieser 15m-Kerze?
+    if array.size(fv15) > 0
+        for x = array.size(fv15) - 1 to 0
+            f = array.get(fv15, x)
+            alt = i - f.cIdx
+            weg = false
+            if alt == 1 and ((f.dir == 1 and b_h < f.bRand) or (f.dir == -1 and b_l > f.bRand))
+                weg := true
+            else if (f.dir == 1 and ci > f.top) or (f.dir == -1 and ci < f.top)
+                weg := true
+                okC = f.dir == 1 ? (ci > oi and ci > f.ref) : (ci < oi and ci < f.ref)
+                if okC and ifvD == 0 and f.sIdx >= base
+                    ext = f.dir == 1 ? b_l : b_h
+                    for q = f.sIdx - base to i - base
+                        ext := f.dir == 1 ? math.min(ext, array.get(q_l, q)) : math.max(ext, array.get(q_h, q))
+                    ifvD := f.dir
+                    ifvS := math.abs(ci - ext) + tick
+            else if alt >= 3
+                weg := true
+            if weg
+                array.remove(fv15, x)
+    // 2) neue FVG mit Kerze 3 = diese Kerze
+    if array.size(q_o) >= 4
+        k = array.size(q_o) - 1
+        hA = array.get(q_h, k - 2)
+        lA = array.get(q_l, k - 2)
+        oB = array.get(q_o, k - 1)
+        cB = array.get(q_c, k - 1)
+        hB = array.get(q_h, k - 1)
+        lB = array.get(q_l, k - 1)
+        if b_h < lA and cB < oB and not (hB < array.get(q_l, k - 3))
+            sp = k - 1
+            while sp - 1 >= 0 and array.get(q_c, sp - 1) < array.get(q_o, sp - 1) and (k - 1) - sp < 20
+                sp -= 1
+            array.push(fv15, Fvg15.new(1, lA, array.get(q_o, sp), sp + base, i, lB))
+        if b_l > hA and cB > oB and not (lB > array.get(q_h, k - 3))
+            sp = k - 1
+            while sp - 1 >= 0 and array.get(q_c, sp - 1) > array.get(q_o, sp - 1) and (k - 1) - sp < 20
+                sp -= 1
+            array.push(fv15, Fvg15.new(-1, hA, array.get(q_o, sp), sp + base, i, hB))
+ifvOk = ifvAn and ok(ifvD, ifvS, 2) and ifvD * (close - vSchluss) > 0 and not (ictSperre and schlussM >= 480 and schlussM < 1080)
+"""
+ICTUMK = """// ---- NEU ICT-Umkehr: London (02-05) nimmt genau eine Seite der Asien-Spanne (Tagestyp London-Manipulation). 09:30-11:30: erster 1m-Schluss ueber
+// (bzw. unter) der London-Mitte -> in die Gegenrichtung der genommenen Seite. Stop hinter dem London-Extrem + 2 Ticks, Ziel 1R, spaetestens nach 90 min raus.
+var bool ictErl = false
+if neuerTag
+    ictErl := false
+ictD = 0
+ictS = 0.0
+if klasse == "London-Manipulation" and nyMin >= 570 and nyMin < 690 and not ictErl and not na(lH)
+    dRev = lL < aL ? 1 : -1
+    lMid = (lH + lL) / 2
+    if (dRev == 1 and close > lMid) or (dRev == -1 and close < lMid)
+        ictErl := true
+        ictD := dRev
+        ictS := math.abs(close - (dRev == 1 ? lL : lH)) + 2 * tick
+ictOk = ictAn and ok(ictD, ictS, 2)
+ictZeit = schlussM + 90
+"""
+g += [dict(var="ifv", name="NEU: IFVG 15m (Trend >= 2, Vortagesschluss, ICT-Filter, Ziel 2R)", crv=2.0, be=False, zeit=-1, kurzname="IFVG15", sig=TAGESTYP + IFVG15),
+      dict(var="a18b", name="NEU: Asien 18:00 Var. 2 (Trend >= 2, unter Schnitt, 60m-EMA20, Ziel 3R)", crv=3.0, be=False, zeit=-1, kurzname="Asien18b", dvar="a18D", svar="a18S",
+           sig="a18bOk = a18bAn and ok(a18D, a18S, 2) and unterSchnitt and ema60 == a18D"),
+      dict(var="ict", name="NEU: ICT-Umkehr nach London-Manipulation (09:30-11:30, Ziel 1R, max 90 min)", crv=1.0, be=False, zeit="ictZeit", kurzname="ICT", sig=ICTUMK),
+      dict(var="lo2", name="NEU: London 03:00 Var. 2 (Trend >= 2, ruhig, 60m-EMA20, Ziel 3R)", crv=3.0, be=False, zeit=-1, kurzname="London2", dvar="loD", svar="loS",
+           sig="lo2Ok = lo2An and ok(loD, loS, 2) and ruhig and ema60 == loD")]
+
 baue("gold-zeitbots-1m.pine", "GOLD", "Gold Zeit-Bots 1m", "MGC1!", "MGC", "MGCZ2026", "1.0", g,
      'ibAn = input.bool(true, "Initial Balance NY (Limit, Vormonats-Value-Area)", group = grpB)', "",
      ib=dict(va_name="Vormonats", va_zeile='''// Vormonats-Profil aus 15-min-Daten (naeher am Backtest); falls TradingView dafuer zu wenig Historie liefert, aus 60-min-Daten
@@ -464,7 +621,12 @@ vaVal = na(va15H) ? va60L : va15L'''),
 //   London 03:00 Spanne 03:00-03:15, Ausbruch bis 04:15, Ziel 3R, Trend >= 3, ruhiger Vortag      PF 1,68 | 1,60 | 1,74
 //   Crabel       Ausbruch Vortagesspanne bis 14:00, Ziel 2R, Trend >= 3, ruhiger Vortag           PF 2,50 | 2,82 | 2,34
 //   COMEX 08:20  Spanne 08:20-08:35, Ausbruch bis 09:35, Ziel 3R, Trend >= 3, ruhiger Vortag      PF 2,02 | 2,26 | 1,89
-//   Initial Balance 09:30-10:30, Limit 25 % zurueck, Stop 60 %, Ziel 75 % der IB, Vormonats-VA   PF 1,48 | 1,55 | 1,43''')
+//   Initial Balance 09:30-10:30, Limit 25 % zurueck, Stop 60 %, Ziel 75 % der IB, Vormonats-VA   PF 1,48 | 1,55 | 1,43
+//  NEU (26er-Paket, Backtest 2021-2026, jedes Jahr 2022-25 PF >= 1):
+//   IFVG 15m     FVG 3 Kerzen + Inversion <= 3 Kerzen + CISD, Trend >= 2, Richtung Vortagesschluss, ICT-Filter, 2R   PF 1,31 (312 Tr.)
+//   Asien 18 V2  wie Asien 18:00, aber Trend >= 2 + 60m-EMA20 in Richtung, Vortag unter Schnitt, 3R        PF 1,60 (107 Tr.)
+//   ICT-Umkehr   London nimmt eine Seite der Asien-Spanne, 09:30-11:30 zurueck ueber/unter London-Mitte, 1R, max 90 min  PF 1,50 (115 Tr.)
+//   London 03 V2 wie London 03:00, aber Trend >= 2 + 60m-EMA20 in Richtung, ruhiger Vortag, 3R             PF 1,69 (80 Tr.)''')
 
 # ---------------- MES
 m = [orb_bot("n5", 570, 5, 60, 3, "alle", 3.0, "NYSE 09:30 (5 min, Ziel 3R, Break-even ab 1R)", be="beAn5"),
