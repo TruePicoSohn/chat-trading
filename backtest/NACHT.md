@@ -199,3 +199,15 @@ Handelstage (Mo-Fr), 250 Tage Eval, 180 Tage Funded, 201 Starts. "Funded geplatz
 | Eval schnell 450 -> Funded ruhig 750 | 79 % / 21 % | 45 | 85 | **18 %** | 3.850 $ |
 | Eval schnell 450 -> Funded ruhig 500 | 79 % / 21 % | 45 | 82 | 0 % | 2.981 $ |
 MFFU jeweils schwaecher (30-%-Konsistenz, 2.100 $ Puffer): ruhig 1.781 $, schnell 3.030 $, gemischt 2.640 $.
+
+## Runde 33 - woechentliche Auszahlung (r33.py)
+Regeln (Stand 09/2026, laut Anbieter-Hilfeseiten/Vergleichsseiten): MFFU Rapid Auszahlung taeglich moeglich, sobald Kontostand > 2.100 $ Puffer, min. 500 $;
+Lucid Flex: je Zyklus 5 Gewinntage >= 150 $ (50K), max. 50 % / 2.000 $ je Auszahlung, min. 500 $.
+Funded-Simulation 26 Wochen, MFFU: jeden Freitag alles ueber 2.100 $ abheben (wenn >= 500 $).
+| Paket, Risiko | Wochen im Plus | Wochen >= 500 $ | Wochen MIT Auszahlung (MFFU) | Auszahlungen in 6 Mon. | Funded geplatzt | Ø ausgezahlt 6 Mon. |
+|---|---|---|---|---|---|---|
+| ruhig 750 | 37 % | 18 % | 9 % | 2,3 | 15 % | 2.599 $ |
+| schnell 450 | 53 % | 31 % | 15 % | 3,9 | 43 % | 3.593 $ |
+| schnell 750 | 52 % | 37 % | 14 % | 3,6 | 81 % | 4.429 $ |
+| alle Tage 750 | 54 % | 38 % | 14 % | 3,8 | 78 % | 4.365 $ |
+Woechentliche Auszahlung ist mit keinem Paket realistisch: selbst das schnellste zahlt nur in ~15 % der Wochen aus (etwa alle 6-7 Wochen).
