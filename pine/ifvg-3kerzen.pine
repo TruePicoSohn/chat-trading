@@ -6,6 +6,7 @@
 //            Gestapelte Luecke (4 Kerzen) wird nicht genommen: weder die Kerze davor noch die Kerze danach verlaengert die Luecke.
 //         2) Die erste Kerze, die UEBER die Luecke schliesst, invertiert sie (IFVG) - nur wenn das spaetestens die 3. Kerze nach der FVG ist.
 //         3) CISD: diese Kerze ist bullisch und schliesst ueber der Eroeffnung (bzw. dem Hoch) der ersten baerischen Kerze des Schubs.
+//         4) Diese Inversionskerze ist mindestens 1,5 x ATR(14) gross (Spanne oder Koerper, einstellbar).
 //         Einstieg zum Kerzenschluss, Stop unter dem Tief des Musters, Ziel 1:1 (einstellbar).
 //  Short: spiegelbildlich (bullische FVG, Schluss darunter, CISD unter Eroeffnung/Tief der ersten bullischen Kerze).
 //  Immer nur 1 Trade; Tagesschluss 16:10 NY.
@@ -37,6 +38,10 @@ maxK     = input.int(3, "Inversion spaetestens nach ... Kerzen (max. 3)", minval
      tooltip = "Nur IFVGs, bei denen die Inversion innerhalb von hoechstens 3 Kerzen nach der FVG kommt - spaeter wird die FVG verworfen.")
 cisdArt  = input.string("Eroeffnung", "CISD ueber/unter", options = ["Eroeffnung", "Hoch/Tief"], group = grpS,
      tooltip = "Worauf die Inversionskerze schliessen muss: Eroeffnung oder Hoch (Long) / Tief (Short) der ersten Kerze des Gegenschubs.")
+atrMult  = input.float(1.5, "Inversionskerze mind. x ATR(14)", minval = 0, step = 0.1, group = grpS,
+     tooltip = "Die Kerze, die die IFVG macht, muss mindestens so gross sein (ATR der 14 Kerzen davor). 0 = aus.")
+atrArt   = input.string("Spanne", "Groesse gemessen als", options = ["Spanne", "Koerper"], group = grpS,
+     tooltip = "Spanne = Hoch - Tief, Koerper = |Schluss - Eroeffnung|")
 longAn   = input.bool(true, "Long", group = grpS)
 shortAn  = input.bool(true, "Short", group = grpS)
 nurNY    = input.bool(false, "Nur 08:00-12:00 New York", group = grpS)
@@ -49,6 +54,8 @@ grpW = "Automatisierung (TradersPost)"
 whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt)", group = grpW)
 
 tick = syminfo.mintick
+atrVor = ta.atr(14)[1]
+groesseOk = atrMult <= 0 or (atrArt == "Spanne" ? high - low : math.abs(close - open)) >= atrMult * atrVor
 
 // ============================================================ Zeit
 hhmm(int x) => math.floor(x / 100) * 60 + x % 100
@@ -107,7 +114,7 @@ if array.size(offen) > 0
             weg := true
         else if (f.dir == 1 and close > f.top) or (f.dir == -1 and close < f.top)
             weg := true
-            ok = f.dir == 1 ? (close > open and close > f.ref) : (close < open and close < f.ref)
+            ok = groesseOk and (f.dir == 1 ? (close > open and close > f.ref) : (close < open and close < f.ref))
             if ok and sDir == 0
                 n   = bar_index - f.sIdx
                 ext = f.dir == 1 ? low : high
