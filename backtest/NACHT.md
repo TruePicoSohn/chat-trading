@@ -525,3 +525,5 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
   MES US 10:00 3R (ICT-Filter), MGC ICT-Umkehr 1R max 90 min, MNQ US 10:00 T>=2 NR4 max 90 min, MGC London 03:00 15m + 60m-EMA20, MNQ Asien 20:00 30m BE+Trail.
   Fensterende-Ausstieg fuer die alten Bots ist schlechter (Asien/London-Trades brauchen die Zeit).
   ACHTUNG: Auswahl auf allen Daten -> Ergebnis ist geschoent; im Split-Test (r67c) war der Zugewinn 2025/26 kleiner.
+- r67f Risiko fuer 26 Bots (Lucid): dyn 15/8 % 100 %/0 %, Ø 15.512 $, 1. Ausz. Tag 50 | dyn 20/10 % 93 %/7 %, 17.386 $, Tag 44 |
+  dyn 25/12 % 85 %/15 %, 18.163 $, Tag 38, 57/57 Monate mit Payout | dyn 30/15 % 70 %/30 % | fest 300 81 %/19 %. Empfehlung: dyn 15/8 % (oder 20/10 %).
