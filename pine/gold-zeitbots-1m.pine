@@ -14,7 +14,7 @@
 //   Crabel       Ausbruch Vortagesspanne bis 14:00, Ziel 2R, Trend >= 3, ruhiger Vortag           PF 2,50 | 2,82 | 2,34
 //   COMEX 08:20  Spanne 08:20-08:35, Ausbruch bis 09:35, Ziel 3R, Trend >= 3, ruhiger Vortag      PF 2,02 | 2,26 | 1,89
 //   Initial Balance 09:30-10:30, Limit 25 % zurueck, Stop 60 %, Ziel 75 % der IB, Vormonats-VA   PF 1,48 | 1,55 | 1,43
-//  NEU (26er-Paket, Backtest 2021-2026, jedes Jahr 2022-25 PF >= 1):
+//  NEU (26er-Paket) - STANDARD AUS: im Walk-Forward-Test (Runde 80) nicht bestaetigt, nur zum Beobachten:
 //   IFVG 15m     FVG 3 Kerzen + Inversion <= 3 Kerzen + CISD, Trend >= 2, Richtung Vortagesschluss, ICT-Filter, 2R   PF 1,31 (312 Tr.)
 //   Asien 18 V2  wie Asien 18:00, aber Trend >= 2 + 60m-EMA20 in Richtung, Vortag unter Schnitt, 3R        PF 1,60 (107 Tr.)
 //   ICT-Umkehr   London nimmt eine Seite der Asien-Spanne, 09:30-11:30 zurueck ueber/unter London-Mitte, 1R, max 90 min  PF 1,50 (115 Tr.)
@@ -61,10 +61,10 @@ a18An = input.bool(true, "Asien 18:00 (60 min, Ziel 3R, Vortag unter Schnitt)", 
 loAn = input.bool(true, "London 03:00 (15 min, Ziel 3R, ruhiger Vortag)", group = grpB)
 crAn = input.bool(true, "Crabel (Vortagesspanne, Ziel 2R, ruhiger Vortag)", group = grpB)
 cxAn = input.bool(true, "COMEX 08:20 (15 min, Ziel 3R, ruhiger Vortag)", group = grpB)
-ifvAn = input.bool(true, "NEU: IFVG 15m (Trend >= 2, Vortagesschluss, ICT-Filter, Ziel 2R)", group = grpB)
-a18bAn = input.bool(true, "NEU: Asien 18:00 Var. 2 (Trend >= 2, unter Schnitt, 60m-EMA20, Ziel 3R)", group = grpB)
-ictAn = input.bool(true, "NEU: ICT-Umkehr nach London-Manipulation (09:30-11:30, Ziel 1R, max 90 min)", group = grpB)
-lo2An = input.bool(true, "NEU: London 03:00 Var. 2 (Trend >= 2, ruhig, 60m-EMA20, Ziel 3R)", group = grpB)
+ifvAn = input.bool(false, "NEU: IFVG 15m (Trend >= 2, Vortagesschluss, ICT-Filter, Ziel 2R)", group = grpB)
+a18bAn = input.bool(false, "NEU: Asien 18:00 Var. 2 (Trend >= 2, unter Schnitt, 60m-EMA20, Ziel 3R)", group = grpB)
+ictAn = input.bool(false, "NEU: ICT-Umkehr nach London-Manipulation (09:30-11:30, Ziel 1R, max 90 min)", group = grpB)
+lo2An = input.bool(false, "NEU: London 03:00 Var. 2 (Trend >= 2, ruhig, 60m-EMA20, Ziel 3R)", group = grpB)
 ibAn = input.bool(true, "Initial Balance NY (Limit, Vormonats-Value-Area)", group = grpB)
 
 grpT = "Tagesschluss (sonst schliesst der Broker)"

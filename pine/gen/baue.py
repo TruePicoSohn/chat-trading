@@ -597,11 +597,11 @@ if klasse == "London-Manipulation" and nyMin >= 570 and nyMin < 690 and not ictE
 ictOk = ictAn and ok(ictD, ictS, 2)
 ictZeit = schlussM + 90
 """
-g += [dict(var="ifv", name="NEU: IFVG 15m (Trend >= 2, Vortagesschluss, ICT-Filter, Ziel 2R)", crv=2.0, be=False, zeit=-1, kurzname="IFVG15", sig=TAGESTYP + IFVG15),
-      dict(var="a18b", name="NEU: Asien 18:00 Var. 2 (Trend >= 2, unter Schnitt, 60m-EMA20, Ziel 3R)", crv=3.0, be=False, zeit=-1, kurzname="Asien18b", dvar="a18D", svar="a18S",
+g += [dict(var="ifv", an=False, name="NEU: IFVG 15m (Trend >= 2, Vortagesschluss, ICT-Filter, Ziel 2R)", crv=2.0, be=False, zeit=-1, kurzname="IFVG15", sig=TAGESTYP + IFVG15),
+      dict(var="a18b", an=False, name="NEU: Asien 18:00 Var. 2 (Trend >= 2, unter Schnitt, 60m-EMA20, Ziel 3R)", crv=3.0, be=False, zeit=-1, kurzname="Asien18b", dvar="a18D", svar="a18S",
            sig="a18bOk = a18bAn and ok(a18D, a18S, 2) and unterSchnitt and ema60 == a18D"),
-      dict(var="ict", name="NEU: ICT-Umkehr nach London-Manipulation (09:30-11:30, Ziel 1R, max 90 min)", crv=1.0, be=False, zeit="ictZeit", kurzname="ICT", sig=ICTUMK),
-      dict(var="lo2", name="NEU: London 03:00 Var. 2 (Trend >= 2, ruhig, 60m-EMA20, Ziel 3R)", crv=3.0, be=False, zeit=-1, kurzname="London2", dvar="loD", svar="loS",
+      dict(var="ict", an=False, name="NEU: ICT-Umkehr nach London-Manipulation (09:30-11:30, Ziel 1R, max 90 min)", crv=1.0, be=False, zeit="ictZeit", kurzname="ICT", sig=ICTUMK),
+      dict(var="lo2", an=False, name="NEU: London 03:00 Var. 2 (Trend >= 2, ruhig, 60m-EMA20, Ziel 3R)", crv=3.0, be=False, zeit=-1, kurzname="London2", dvar="loD", svar="loS",
            sig="lo2Ok = lo2An and ok(loD, loS, 2) and ruhig and ema60 == loD")]
 
 baue("gold-zeitbots-1m.pine", "GOLD", "Gold Zeit-Bots 1m", "MGC1!", "MGC", "MGCZ2026", "1.0", g,
@@ -622,7 +622,7 @@ vaVal = na(va15H) ? va60L : va15L'''),
 //   Crabel       Ausbruch Vortagesspanne bis 14:00, Ziel 2R, Trend >= 3, ruhiger Vortag           PF 2,50 | 2,82 | 2,34
 //   COMEX 08:20  Spanne 08:20-08:35, Ausbruch bis 09:35, Ziel 3R, Trend >= 3, ruhiger Vortag      PF 2,02 | 2,26 | 1,89
 //   Initial Balance 09:30-10:30, Limit 25 % zurueck, Stop 60 %, Ziel 75 % der IB, Vormonats-VA   PF 1,48 | 1,55 | 1,43
-//  NEU (26er-Paket, Backtest 2021-2026, jedes Jahr 2022-25 PF >= 1):
+//  NEU (26er-Paket) - STANDARD AUS: im Walk-Forward-Test (Runde 80) nicht bestaetigt, nur zum Beobachten:
 //   IFVG 15m     FVG 3 Kerzen + Inversion <= 3 Kerzen + CISD, Trend >= 2, Richtung Vortagesschluss, ICT-Filter, 2R   PF 1,31 (312 Tr.)
 //   Asien 18 V2  wie Asien 18:00, aber Trend >= 2 + 60m-EMA20 in Richtung, Vortag unter Schnitt, 3R        PF 1,60 (107 Tr.)
 //   ICT-Umkehr   London nimmt eine Seite der Asien-Spanne, 09:30-11:30 zurueck ueber/unter London-Mitte, 1R, max 90 min  PF 1,50 (115 Tr.)
