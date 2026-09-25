@@ -1,0 +1,202 @@
+//@version=6
+// ============================================================================
+//  BTC 4H KONFLUENZ (Chart: 4 Stunden, z. B. BTCUSD / BTCUSDT / MBT1!)
+//
+//  Grundsatz: nur handeln, wenn ALLE Zeitrahmen zusammenpassen - sonst warten (Qualitaet vor Anzahl).
+//  CRV fest 1 : 2,5. Stop = 1 x ATR(14) auf 4h (einstellbar).
+//
+//  LONG (mit dem Tagestrend):
+//   1) Tag: EMA 20 > 50 > 100 > 200 (Aufwaertstrend), Schluss ueber EMA 200        (letzte fertige Tageskerze)
+//   2) 4h:  Schluss kreuzt ueber EMA 9 UND EMA 20 (vorher darunter)
+//   3) 4h:  Stoch RSI (5,3,14,14) war in den letzten 3 Kerzen unter 20 und K kreuzt ueber D / steigt
+//   4) 4h:  RSI 14 > 45
+//   5) 1h:  EMA 9 > EMA 21 (Bestaetigung)                                          (letzte fertige 1h-Kerze)
+//   6) optional: ein Short-Liquidations-Level liegt zwischen 1,5R und 3R ueber dem Einstieg (Magnet fuer das Ziel)
+//  SHORT spiegelbildlich (Tag: EMA 20 < 50 < 100 < 200, Stoch RSI von ueber 80, RSI < 55, 1h EMA 9 < 21,
+//  optional Long-Liquidations-Level zwischen 1,5R und 3R darunter).
+//
+//  Status in der Tabelle: SIGNAL / BEOBACHTEN (Setup baut sich auf - naechste 4h-Kerzen verfolgen) / WARTEN.
+//
+//  Hinweis: 70 % Trefferquote bei 1:2,5 entspricht einem Profitfaktor von fast 6 - das ist auf Dauer nicht realistisch.
+//  Die Trefferquote im Strategietester zeigt, was diese Regeln auf BTC wirklich liefern. Nicht mit BTC-Daten vorgetestet.
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
+// ============================================================================
+strategy("BTC 4h Konfluenz (CRV 1:2,5)", shorttitle = "BTC4h", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.percent, commission_value = 0.05,
+     slippage = 2, pyramiding = 0, process_orders_on_close = false)
+
+// ============================================================ Einstellungen
+grpR = "Risiko"
+risikoUSD = input.float(500, "Risiko je Trade ($)", minval = 1, group = grpR)
+ganze     = input.bool(false, "Nur ganze Kontrakte (Futures, z. B. MBT)", group = grpR)
+maxMenge  = input.float(100, "Max. Menge", minval = 0.0001, group = grpR)
+crv       = input.float(2.5, "CRV (Ziel = x Stop)", minval = 0.5, step = 0.1, group = grpR)
+slATR     = input.float(1.0, "Stop = x ATR(14) 4h", minval = 0.2, step = 0.1, group = grpR)
+
+grpF = "Filter"
+longAn    = input.bool(true, "Long", group = grpF)
+shortAn   = input.bool(true, "Short", group = grpF)
+rsiLong   = input.float(45, "4h RSI mind. (Long)", group = grpF)
+rsiShort  = input.float(55, "4h RSI hoechstens (Short)", group = grpF)
+stochUnt  = input.float(20, "Stoch RSI ueberverkauft unter", group = grpF)
+stochUeb  = input.float(80, "Stoch RSI ueberkauft ueber", group = grpF)
+h1An      = input.bool(true, "1h-Bestaetigung (EMA 9/21)", group = grpF)
+liqFilter = input.bool(false, "Nur wenn Liquidations-Level nahe am Ziel (1,5R - 3R)", group = grpF)
+
+grpL = "Liquidations-Level (von Hand, Komma-getrennt)"
+liqShortTxt = input.string("109000,109500,110500,111000,111500,114000", "Short-Liquidationen (ueber dem Kurs)", group = grpL)
+liqLongTxt  = input.string("", "Long-Liquidationen (unter dem Kurs)", group = grpL)
+
+grpA = "Anzeige"
+zeichne  = input.bool(true, "EMAs, Liquidations-Level, TP/SL zeichnen", group = grpA)
+whTicker = input.string("", "Symbol fuer den Broker (leer = Chart-Symbol)", group = "Automatisierung (TradersPost)")
+
+// ============================================================ Berechnung 4h (Chart)
+ema9   = ta.ema(close, 9)
+ema20  = ta.ema(close, 20)
+ema21  = ta.ema(close, 21)
+ema50  = ta.ema(close, 50)
+ema200 = ta.ema(close, 200)
+rsi    = ta.rsi(close, 14)
+atr    = ta.atr(14)
+stochRsi(int kLen, int dLen, int rsiLen, int stLen) =>
+    r = ta.rsi(close, rsiLen)
+    k = ta.sma(ta.stoch(r, r, r, stLen), kLen)
+    d = ta.sma(k, dLen)
+    [k, d]
+[stK, stD] = stochRsi(5, 3, 14, 14)
+
+// ============================================================ Tag und 1h (letzte fertige Kerze)
+tagWerte() =>
+    [ta.ema(close, 20)[1], ta.ema(close, 50)[1], ta.ema(close, 100)[1], ta.ema(close, 200)[1], close[1]]
+[d20, d50, d100, d200, dC] = request.security(syminfo.tickerid, "D", tagWerte(), lookahead = barmerge.lookahead_on)
+[h9, h21] = request.security(syminfo.tickerid, "60", [ta.ema(close, 9)[1], ta.ema(close, 21)[1]], lookahead = barmerge.lookahead_on)
+tagBull = d20 > d50 and d50 > d100 and d100 > d200 and dC > d200
+tagBear = d20 < d50 and d50 < d100 and d100 < d200 and dC < d200
+h1Bull  = not h1An or h9 > h21
+h1Bear  = not h1An or h9 < h21
+
+// ============================================================ Liquidations-Level
+level(string txt) =>
+    a = array.new_float()
+    if str.length(txt) > 0
+        for s in str.split(txt, ",")
+            v = str.tonumber(str.trim(s))
+            if not na(v)
+                array.push(a, v)
+    a
+var array<float> liqS = level(liqShortTxt)
+var array<float> liqL = level(liqLongTxt)
+liqNahe(array<float> a, float von, float bis) =>
+    ok = false
+    for v in a
+        if v >= math.min(von, bis) and v <= math.max(von, bis)
+            ok := true
+    ok
+
+// ============================================================ Signale
+abst      = slATR * atr
+warUnten  = ta.lowest(stK, 3) < stochUnt
+warOben   = ta.highest(stK, 3) > stochUeb
+kreuzHoch = close > ema9 and close > ema20 and not (close[1] > ema9[1] and close[1] > ema20[1])
+kreuzTief = close < ema9 and close < ema20 and not (close[1] < ema9[1] and close[1] < ema20[1])
+longSig  = longAn and tagBull and kreuzHoch and warUnten and stK > stD and rsi > rsiLong and h1Bull and
+     (not liqFilter or liqNahe(liqS, close + 1.5 * abst, close + 3 * abst))
+shortSig = shortAn and tagBear and kreuzTief and warOben and stK < stD and rsi < rsiShort and h1Bear and
+     (not liqFilter or liqNahe(liqL, close - 1.5 * abst, close - 3 * abst))
+// Beobachten: Tagestrend passt und 4h ist in der Umkehrzone (Stoch RSI extrem bzw. Kurs nahe EMA 20), Ausloeser fehlt noch
+beobLong  = longAn and tagBull and (stK < stochUnt or math.abs(close - ema20) < 0.5 * atr) and not longSig
+beobShort = shortAn and tagBear and (stK > stochUeb or math.abs(close - ema20) < 0.5 * atr) and not shortSig
+
+// ============================================================ Auftraege
+symB = whTicker != "" ? whTicker : syminfo.ticker
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, float tp, float q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+menge(float a) =>
+    roh = risikoUSD / (a * syminfo.pointvalue)
+    math.min(maxMenge, ganze ? math.max(1, math.floor(roh)) : math.round(roh, 4))
+
+pos = strategy.position_size
+var float planAbs = na
+if pos == 0 and (longSig or shortSig) and atr > 0
+    lang = longSig
+    q = menge(abst)
+    planAbs := abst
+    nm = lang ? "Long" : "Short"
+    strategy.entry(nm, lang ? strategy.long : strategy.short, qty = q,
+         alert_message = jsonEin(lang, close - (lang ? 1 : -1) * abst, close + (lang ? 1 : -1) * crv * abst, q))
+    strategy.exit("x" + nm, from_entry = nm, loss = abst / syminfo.mintick, profit = crv * abst / syminfo.mintick, alert_message = jsonAus())
+
+// ============================================================ Zeichnen
+nOffen     = strategy.opentrades
+neuerTrade = nOffen > 0 and strategy.opentrades.entry_bar_index(nOffen - 1) == bar_index
+var float aktEin = na
+var float aktSL  = na
+var float aktTP  = na
+if neuerTrade
+    ein = strategy.opentrades.entry_price(nOffen - 1)
+    dr  = pos > 0 ? 1 : -1
+    aktEin := ein
+    aktSL  := ein - dr * planAbs
+    aktTP  := ein + dr * crv * planAbs
+    if zeichne
+        label.new(bar_index, ein, (dr > 0 ? "LONG" : "SHORT") + "\nSL " + px(aktSL) + "\nTP " + px(aktTP) + "  (1:" + str.tostring(crv) + ")",
+             style = dr > 0 ? label.style_label_up : label.style_label_down, color = color.new(dr > 0 ? color.teal : color.maroon, 20),
+             textcolor = color.white, size = size.small)
+if pos == 0 and not neuerTrade
+    aktEin := na
+    aktSL  := na
+    aktTP  := na
+plEin = plot(zeichne ? aktEin : na, "Einstieg", color = color.new(color.gray, 20), style = plot.style_linebr)
+plSL  = plot(zeichne ? aktSL : na, "SL", color = color.new(color.red, 0), style = plot.style_linebr, linewidth = 2)
+plTP  = plot(zeichne ? aktTP : na, "TP", color = color.new(color.green, 0), style = plot.style_linebr, linewidth = 2)
+fill(plEin, plSL, color = color.new(color.red, 85), title = "Risiko")
+fill(plEin, plTP, color = color.new(color.green, 85), title = "Ziel")
+plot(zeichne ? ema9 : na, "EMA 9", color = color.new(color.aqua, 30))
+plot(zeichne ? ema20 : na, "EMA 20", color = color.new(color.yellow, 20))
+plot(zeichne ? ema50 : na, "EMA 50", color = color.new(color.orange, 30))
+plot(zeichne ? ema200 : na, "EMA 200", color = color.new(color.purple, 20), linewidth = 2)
+bgcolor(beobLong ? color.new(color.green, 94) : beobShort ? color.new(color.red, 94) : na, title = "Beobachten")
+plotshape(longSig and pos == 0, "Long-Signal", shape.labelup, location.belowbar, color.green, text = "LONG", textcolor = color.white, size = size.small)
+plotshape(shortSig and pos == 0, "Short-Signal", shape.labeldown, location.abovebar, color.red, text = "SHORT", textcolor = color.white, size = size.small)
+
+// Liquidations-Level als Linien (letzte Kerze)
+var array<line> lvLinien = array.new<line>()
+if zeichne and barstate.islast
+    for l in lvLinien
+        line.delete(l)
+    array.clear(lvLinien)
+    for v in liqS
+        array.push(lvLinien, line.new(bar_index - 50, v, bar_index + 10, v, color = color.new(color.red, 40), style = line.style_dotted))
+    for v in liqL
+        array.push(lvLinien, line.new(bar_index - 50, v, bar_index + 10, v, color = color.new(color.green, 40), style = line.style_dotted))
+
+// ============================================================ Tabelle
+f(bool b) => b ? "✔" : "✘"
+var table t = table.new(position.top_right, 2, 8, bgcolor = color.new(color.black, 75), border_width = 1, border_color = color.new(color.gray, 60))
+if barstate.islastconfirmedhistory or barstate.isrealtime
+    status = longSig or shortSig ? "SIGNAL" : beobLong ? "BEOBACHTEN (Long)" : beobShort ? "BEOBACHTEN (Short)" : "WARTEN"
+    farbe  = longSig or shortSig ? color.lime : beobLong or beobShort ? color.orange : color.gray
+    table.cell(t, 0, 0, "BTC 4h KONFLUENZ", text_color = color.yellow, text_size = size.small)
+    table.cell(t, 1, 0, status, text_color = color.black, bgcolor = farbe, text_size = size.small)
+    table.cell(t, 0, 1, "Tag: Trend (EMA 20/50/100/200)", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 1, tagBull ? "AUFWAERTS" : tagBear ? "ABWAERTS" : "gemischt", text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 2, "4h: ueber EMA 9 & 20", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 2, f(close > ema9 and close > ema20) + "  (EMA20 " + px(ema20) + ")", text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 3, "4h: Stoch RSI K / D", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 3, str.tostring(stK, "#.0") + " / " + str.tostring(stD, "#.0"), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 4, "4h: RSI 14", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 4, str.tostring(rsi, "#.0"), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 5, "1h: EMA 9 > 21", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 5, f(h9 > h21), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 6, "Stop / Ziel (Punkte)", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 6, px(abst) + " / " + px(crv * abst), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 7, "Naechster Check", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 7, "Schluss der 4h-Kerze um " + str.format_time(time_close, "HH:mm", syminfo.timezone), text_color = color.white, text_size = size.small)
