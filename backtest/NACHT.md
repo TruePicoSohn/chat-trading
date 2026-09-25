@@ -102,3 +102,14 @@ Die Empfehlung bleibt: Paket "enger Vortag" bei Lucid, 500-750 $ Risiko-Obergren
   2021 (Q4) +2.066 | 2022 +13.344 | 2023 +6.323 | 2024 +4.017 | 2025 +10.521 | 2026 +7.052 $
 - Laengste Verlustserie 8, laengste Gewinnserie 8. Schlechtester Monat -1.231 $, nur 3 Monate unter -1.000 $.
 - Groesster Rueckgang ueber alles: 2.127 $ (knapp ueber der 2.000-$-Grenze -> Risiko 400-500 $ ist die Obergrenze fuer ein 50K-Konto).
+
+## Runde 16 - Stresstest Ausfuehrung (r16.py)
+Zusaetzlicher Schlupf je Seite (zu 1 Tick im Backtest), Paket 500 $:
+
+| Extra-Schlupf | PF Gold / Oel | Lucid bestanden / geplatzt / Auszahlung | MFFU bestanden / Auszahlung |
+|---|---|---|---|
+| 0 | 1,89 / 1,98 | 95 % / 5 % / 91 % | 87 % / 80 % |
+| +1 Tick | 1,81 / 1,89 | 89 % / 8 % / 85 % | 78 % / 68 % |
+| +3 Ticks | 1,65 / 1,74 | 81 % / 9 % / 76 % | 61 % / 46 % |
+
+Das Paket bleibt auch bei deutlich schlechterer Ausfuehrung profitabel.
