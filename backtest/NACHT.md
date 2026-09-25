@@ -671,3 +671,18 @@ PF 2021-23 | 01/24-06/25 | 07/25-09/26:
 - MAX10-Ausbruch Long: 0,59 | 1,14-1,41 | 1,15-1,73 (nur 44 Trades im Test); MIN10 Short/Long: verlieren oder instabil.
 - CME-Gap-Fill (>= 0,5 %): 0,29-0,32 | 0,46-0,52 | 0,55-0,62 (schlechter als Muenzwurf).
 Schluss: keine BTC-Strategie besteht alle 3 Zeitraeume; MBT-Kosten (~20 bp je Runde) zu hoch fuer kurze Haltedauer.
+
+## Runde 87/88 – BTC Misch-Masch ALLES (nacht/r88.py, neu87.py)
+Einstiege 321: bib, Kerzen- und Chartmuster, Checkliste (neu84), Internet-Strategien, Indikatoren (Supertrend, Ichimoku, MFI, CCI, Keltner,
+Fibonacci 61,8 %) je 1m/5m/15m/30m/60m/4h, Volumenprofil (Vortags-POC/VAH/VAL aus 1m: 80-%-Regel, VA-Ausbruch, POC-Abpraller),
+Footprint-Naeherung aus Binance-Taker-Kaufvolumen (Delta-Divergenz, Absorption, 3x Ungleichgewicht, Ausbruch + Delta). Filter 46 inkl. ADX/OBV/
+Ichimoku-Wolke/Supertrend je 15m/60m/4h, CVD-Trend, Delta 5 min, VP-Eroeffnungslage, Montag, Bullenphase. Ausstiege + Zeit 60/120 min. MBT 6 $/Runde.
+Kraken XBTUSD_1 aus den Nutzer-Releases (BTC2, part03, per Range-Download entpackt; bis 30.06.2026) passt zu Binance (Median-Abweichung 0,04 %).
+- 679.052 Kombis. Auswahl 01/24-06/25: 537 | TEST Median-PF 0,94 (41 % > 1) vs Muenzwurf 0,77 | rueckwaerts 2021-23: 0,76 (15 % > 1) vs 0,69.
+- Alle 3 Zeitraeume >= 1,2: 1 Kombi (Keltner 1m + Kerzen-Konfluenz + ruhiger Vortag, nur 29 Trades 2021-23) -> Zufall.
+- Ohne Filter: Footprint 0,58/0,67/0,70, Volumenprofil 0,66/0,80/0,96; nur Monday-Asia-Open, MAX10, PO3, Crabel im Test > 1, aber 2021-23 < 0,8.
+Schluss: BTC bleibt ohne robusten Bot (Kosten + Regimewechsel).
+
+## Runde 89 – Kontenvergleich (17er-Paket)
+Futures 50k dyn: 99 % bestanden, Ø 3.465 $ je Eval | Futures 150k dyn: 97 %, Ø 5.948 $ | Forex 2-Phasen 50k statisch, fest 10 % DD: 94 %, Ø 5.120 $
+(dyn 15 %: 77 %/23 % geplatzt, Ø 11.167 $). Zinseszins (% vom Konto) schlechter: 0,5-1 % -> 23-44 % geplatzt.
