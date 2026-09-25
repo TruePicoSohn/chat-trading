@@ -128,3 +128,11 @@ Das Paket bleibt auch bei deutlich schlechterer Ausfuehrung profitabel.
 - Beste Gold-Scalps (nach ruhigem Vortag, Trend >= 3): COMEX 15m-Spanne Ziel 1R: 53 Trades, WR 66 %, PF 1,62 (IS 1,70 / OOS 1,57), Haltedauer ~38 min;
   London (03:00) 15m-Spanne Ziel 1R: 43 Trades, WR 65 %, PF 1,67 (1,51 / 1,78), ~51 min.
 - Oel: London 5m-Spanne Ziel 1R: WR 67 %, PF 1,75 (2,11 / 1,42), ~29 min.
+
+## Runde 20 - Gold-Paket mit Scalps (r20.py), Oel mit halbem Risiko
+| Gold-Teil | Gold-WR | PF | Lucid 750 $: bestanden / geplatzt | MFFU 750 $ |
+|---|---|---|---|---|
+| bisher: Crabel, COMEX 30m 3R, Fibonacci | 58 % | 1,89 | 91 % / 9 % | 67 % / 10 % |
+| mit Scalps + Fibonacci | 61 % | 1,86 | 80 % / 20 % | 71 % / 20 % |
+| **Crabel, COMEX-Scalp 15m 1R, London-Scalp 15m 1R** | **67 %** | **2,32** | **100 % / 0 %** | 80 % / 0 % |
+Letzte Variante ist jetzt Standard im Skript `pine/gold-ruhetag-1m.pine` (Fibonacci optional, aus). Nachteil: ~2,3 Gold-Trades/Monat, Eval ~128 Tage.

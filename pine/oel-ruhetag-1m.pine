@@ -27,8 +27,8 @@ strategy("Oel Ruhetag 1m", overlay = true,
      max_labels_count = 500)
 
 grpR = "Risiko"
-risikoUSD = input.float(500, "Risiko je Trade ($)", minval = 10, group = grpR,
-     tooltip = "Kontrakte = Risiko / (Stop-Abstand x 100 $), mind. 1, max. unten.")
+risikoUSD = input.float(375, "Risiko je Trade ($)", minval = 10, group = grpR,
+     tooltip = "Kontrakte = Risiko / (Stop-Abstand x 100 $), mind. 1, max. unten. Empfohlen: halbes Gold-Risiko (Oel seit 2025 schwaecher).")
 maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
 schutz    = input.bool(true, "Trade auslassen, wenn 1 Kontrakt mehr als 2x Risiko", group = grpR,
      tooltip = "Schutz z. B. bei falschem Symbol (CL statt MCL = 10-fache Groesse).")

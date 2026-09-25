@@ -2,24 +2,22 @@
 // ============================================================================
 //  GOLD "RUHIGER VORTAG" (1-Minuten-Chart MGC1!, Sitzung ETH)
 //
-//  Idee: Nach einem ruhigen Tag (NR7 = kleinste Spanne der letzten 7 Tage, oder Innenstab)
-//  folgt oft eine starke Bewegung. Gehandelt wird nur in Richtung des 60m-Trends
-//  (5 Trendsignale, symmetrisch -5 ... +5, mind. +3 bzw. -3). Immer nur EIN Trade.
-//  Tagesspanne = 00:00-16:10 New York.
+//  Idee: Nach einem ruhigen Tag (NR7 = kleinste Spanne der letzten 7 Tage, oder Innenstab) folgt oft eine starke
+//  Bewegung. Gehandelt wird nur in Richtung des 60m-Trends (5 Trendsignale, mind. +3 bzw. -3). Immer nur EIN Trade.
+//  Tagesspanne = 00:00-16:10 New York. Jeweils nur der erste Ausbruch zaehlt.
 //
-//   1) Crabel (Vorrang): nach ruhigem Vortag der erste 1m-Schluss ueber dem Vortageshoch bzw. unter dem
-//      Vortagestief (00:00-14:00 NY). Stop andere Seite der Vortagesspanne +2 Ticks, Ziel 2R.
-//   2) COMEX-Ausbruch: nach ruhigem Vortag, Spanne 08:20-08:50, erster Schluss ausserhalb bis 10:50,
-//      Stop andere Spannenseite +2 Ticks, Ziel 3R.
-//   3) Fibonacci 30m: nach ruhigem Vortag, Impuls >= 2 ATR (Signal 08-12 NY), Limit 61,8 %, 4h-Trend
-//      (EMA 50), Stop-Abstand bis 100 % +3 Ticks, Ziel 2R. Nur wenn flat; neues Setup ersetzt das alte.
-//  Jeweils nur der erste Ausbruch des Tages zaehlt. Tagesschluss 16:10 NY, bis 18:00 kein Einstieg.
+//   1) Crabel (Vorrang): erster 1m-Schluss ueber Vortageshoch / unter Vortagestief (00:00-14:00 NY).
+//      Stop andere Seite der Vortagesspanne +2 Ticks, Ziel 2R.
+//   2) COMEX-Scalp: Spanne 08:20-08:35, erster Schluss ausserhalb bis 09:35, Stop andere Seite +2 Ticks, Ziel 1R.
+//      (wahlweise alte Variante: Spanne 08:20-08:50, bis 10:50, Ziel 3R)
+//   3) London-Scalp: Spanne 03:00-03:15, erster Schluss ausserhalb bis 04:15, Stop andere Seite +2 Ticks, Ziel 1R.
+//   4) Fibonacci 30m (Standard AUS): Limit 61,8 %, 4h-Trend, Ziel 2R, nur wenn flat.
+//  Tagesschluss 16:10 NY, bis 18:00 kein Einstieg.
 //
-//  Backtest Sep 2021 - Sep 2026 (1m, 1 Tick Schlupf, 1,24 $ Gebuehr), nur 1 Trade gleichzeitig:
-//    221 Trades (~3,7/Monat), PF 1,89. Crabel allein: WR 66 %, PF 2,50.
-//    Zusammen mit dem Oel-Skript (Crabel MCL), 500 $ Risiko, ganze Kontrakte (max. 10):
-//    ~5,5 Trades/Monat, WR 57 %, jedes Jahr +, 77 % der Monate +, laengste Verlustserie 8,
-//    Prop-Simulation Lucid 50K: 95 % bestanden, 5 % geplatzt. Groesster Rueckgang 2.127 $ -> max. ~500 $ Risiko.
+//  Backtest Sep 2021 - Sep 2026 (1m, 1 Tick Schlupf, 1,24 $ Gebuehr), Standard (1-3), nur 1 Trade gleichzeitig:
+//    138 Trades (~2,3/Monat), Trefferquote 67 %, PF 2,32. Scalps halten im Median 40-50 Minuten.
+//    Mit "Oel Ruhetag" (halbes Risiko), 750 $ Risiko, ganze Kontrakte (max. 10), Prop-Simulation Lucid 50K:
+//    100 % bestanden, 0 % geplatzt, Eval dauert im Median ~128 Handelstage (wenige Trades).
 //  Aus vielen Tests ausgewaehlt, echte Zahlen vermutlich schlechter.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
@@ -27,7 +25,7 @@
 //
 //  ZEITRAHMEN: live 1 Minute (alle drei Teile). Fuer lange Backtests in TradingView auch 5/15/30 Minuten:
 //  Crabel und Fibonacci funktionieren dort gleich (Crabel-Test: 1m PF 2,50 | 5m 2,44 | 15m 2,36 | 30m 2,39),
-//  der COMEX-Teil schaltet sich oberhalb von 1 Minute automatisch ab. Symbol: MGC1! (Micro), nicht GC1!.
+//  die Scalps (COMEX, London) schalten sich oberhalb von 1 Minute automatisch ab. Symbol: MGC1! (Micro), nicht GC1!.
 // ============================================================================
 strategy("Gold Ruhetag 1m", overlay = true,
      initial_capital = 50000, currency = currency.USD,
@@ -40,8 +38,8 @@ strategy("Gold Ruhetag 1m", overlay = true,
 
 // ============================================================ Einstellungen
 grpR = "Risiko"
-risikoUSD = input.float(500, "Risiko je Trade ($)", minval = 10, group = grpR,
-     tooltip = "Kontrakte = Risiko / (Stop-Abstand x 10 $), mind. 1, max. unten. Getestet: 500 $ bei 50K-Konto (groesster Rueckgang ~2.100 $).")
+risikoUSD = input.float(750, "Risiko je Trade ($)", minval = 10, group = grpR,
+     tooltip = "Kontrakte = Risiko / (Stop-Abstand x 10 $), mind. 1, max. unten. Getestet: 750 $ bei 50K-Konto (echtes Risiko durch max. Kontrakte oft kleiner).")
 maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
 schutz    = input.bool(true, "Trade auslassen, wenn 1 Kontrakt mehr als 2x Risiko", group = grpR,
      tooltip = "Schutz z. B. bei falschem Symbol (GC statt MGC): dann waere schon 1 Kontrakt viel zu gross.")
@@ -49,8 +47,11 @@ minStop   = input.float(1.0, "Min. Stop-Abstand (Punkte)", minval = 0.1, step = 
 
 grpS = "Strategien"
 crabelAn = input.bool(true, "1) Crabel-Ausbruch", group = grpS)
-comexAn  = input.bool(true, "2) COMEX-Ausbruch", group = grpS)
-fibAn    = input.bool(true, "3) Fibonacci 30m", group = grpS)
+comexAn  = input.bool(true, "2) COMEX-Scalp", group = grpS)
+comexAlt = input.bool(false, "   COMEX alte Variante (30 min, Ziel 3R)", group = grpS)
+londonAn = input.bool(true, "3) London-Scalp", group = grpS)
+fibAn    = input.bool(false, "4) Fibonacci 30m", group = grpS,
+     tooltip = "Im Test mit Scalps schlechter fuer Prop-Konten (mehr geplatzte Konten). Standard aus.")
 
 grpT = "Tagesschluss (sonst schliesst der Broker)"
 flatHHMM = input.int(1610, "Spaetestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
@@ -65,9 +66,13 @@ TREND_MIN = 3
 CRABEL_BIS = 14 * 60
 CRABEL_CRV = 2.0
 ORB_START  = 8 * 60 + 20
-ORB_LEN    = 30
-ORB_FENST  = 120
-ORB_CRV    = 3.0
+ORB_LEN    = comexAlt ? 30 : 15
+ORB_FENST  = comexAlt ? 120 : 60
+ORB_CRV    = comexAlt ? 3.0 : 1.0
+LON_START  = 3 * 60
+LON_LEN    = 15
+LON_FENST  = 60
+LON_CRV    = 1.0
 FIB_TIEFE  = 0.618
 FIB_CRV    = 2.0
 TAG_ENDE   = 16 * 60 + 10
@@ -169,6 +174,10 @@ var float orL = na
 var int   orN = 0
 var bool  orErledigt = false
 var box   orBox = na
+var float loH = na
+var float loL = na
+var int   loN = 0
+var bool  loErledigt = false
 if timeframe.change("1D")
     if not na(dH)
         r = dH - dL
@@ -188,6 +197,10 @@ if timeframe.change("1D")
     orN := 0
     orErledigt := false
     orBox := na
+    loH := na
+    loL := na
+    loN := 0
+    loErledigt := false
 if nyMin < TAG_ENDE
     dH := na(dH) ? high : math.max(dH, high)
     dL := na(dL) ? low : math.min(dL, low)
@@ -221,6 +234,23 @@ if inFenster and orN >= ORB_LEN - 1 and not na(orH) and not orErledigt and (clos
     if comexAn and nurEinMin and vRuhig and d * trend >= TREND_MIN and ds >= minStop
         orDir := d
         orAbs := ds
+
+// 3) London-Scalp
+inLO   = nyMin >= LON_START and nyMin < LON_START + LON_LEN
+inLOF  = nyMin >= LON_START + LON_LEN and nyMin < LON_START + LON_LEN + LON_FENST
+if inLO
+    loH := na(loH) ? high : math.max(loH, high)
+    loL := na(loL) ? low : math.min(loL, low)
+    loN += 1
+loDir = 0
+loAbs = 0.0
+if inLOF and loN >= LON_LEN - 1 and not na(loH) and not loErledigt and (close > loH or close < loL)
+    loErledigt := true
+    d  = close > loH ? 1 : -1
+    ds = d > 0 ? close - loL + 2 * tick : loH - close + 2 * tick
+    if londonAn and nurEinMin and vRuhig and d * trend >= TREND_MIN and ds >= minStop
+        loDir := d
+        loAbs := ds
 
 // ============================================================ Webhook
 kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
@@ -276,13 +306,13 @@ if gesperrt
     strategy.cancel("Fib S")
     pDir := 0
 else
-    mDir = crDir != 0 ? crDir : orDir
-    mAbs = crDir != 0 ? crAbs : orAbs
-    mCrv = crDir != 0 ? CRABEL_CRV : ORB_CRV
+    mDir = crDir != 0 ? crDir : orDir != 0 ? orDir : loDir
+    mAbs = crDir != 0 ? crAbs : orDir != 0 ? orAbs : loAbs
+    mCrv = crDir != 0 ? CRABEL_CRV : orDir != 0 ? ORB_CRV : LON_CRV
     q0 = mDir != 0 ? menge(mAbs) : 0
     if flat and mDir != 0 and q0 > 0
         q  = q0
-        nm = (crDir != 0 ? "Crabel" : "COMEX") + (mDir > 0 ? " L" : " S")
+        nm = (crDir != 0 ? "Crabel" : orDir != 0 ? "COMEX" : "London") + (mDir > 0 ? " L" : " S")
         planAbs  := mAbs
         planZiel := mCrv * mAbs
         strategy.entry(nm, mDir > 0 ? strategy.long : strategy.short, qty = q,
@@ -368,13 +398,13 @@ if barstate.islast
     table.cell(t, 1, 2, vRuhig ? "JA" : "nein", text_color = vRuhig ? color.orange : color.white, text_size = size.small)
     table.cell(t, 0, 3, "Vortagesspanne", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 3, na(vH) ? "–" : px(vL) + " – " + px(vH) + (crabelErledigt ? " (erledigt)" : ""), text_color = color.white, text_size = size.small)
-    table.cell(t, 0, 4, "COMEX-Spanne heute", text_color = color.white, text_size = size.small)
-    table.cell(t, 1, 4, na(orH) ? "–" : px(orL) + " – " + px(orH) + (orErledigt ? " (erledigt)" : ""), text_color = color.white, text_size = size.small)
+    table.cell(t, 0, 4, "London / COMEX-Spanne heute", text_color = color.white, text_size = size.small)
+    table.cell(t, 1, 4, (na(loH) ? "–" : px(loL) + "–" + px(loH)) + " / " + (na(orH) ? "–" : px(orL) + "–" + px(orH)), text_color = color.white, text_size = size.small)
     table.cell(t, 0, 5, "Fibonacci-Limit wartet", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 5, pDir == 0 ? "nein" : (pDir > 0 ? "Long @ " : "Short @ ") + px(pX), text_color = color.white, text_size = size.small)
     table.cell(t, 0, 6, "Aktueller Trade / Kontrakte", text_color = color.white, text_size = size.small)
     table.cell(t, 1, 6, idA + " / " + str.tostring(pos), text_color = color.white, text_size = size.small)
     okTF = timeframe.in_seconds() <= 1800 and syminfo.root == "MGC"
     table.cell(t, 0, 7, okTF ? "Webhook-Symbol" : "ACHTUNG", text_color = okTF ? color.white : color.red, text_size = size.small)
-    table.cell(t, 1, 7, syminfo.root != "MGC" ? "Symbol MGC1! nutzen" : timeframe.in_seconds() > 1800 ? "max. 30-Minuten-Chart" : symB + (nurEinMin ? "" : " (COMEX-Teil nur auf 1m)"),
+    table.cell(t, 1, 7, syminfo.root != "MGC" ? "Symbol MGC1! nutzen" : timeframe.in_seconds() > 1800 ? "max. 30-Minuten-Chart" : symB + (nurEinMin ? "" : " (Scalps nur auf 1m)"),
          text_color = okTF ? color.white : color.red, text_size = size.small)
