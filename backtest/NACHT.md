@@ -627,3 +627,10 @@ Gefundene Fehler in chart.py / r81.py (alle behoben):
 7. Umkehrmuster (Doppelboden/-top, SKS) ohne Vortrend -> >= 2 ATR Trend in den 20 Kerzen davor noetig.
 Sichtpruefung: nacht/chart_check.png. Ergebnis (r81c): 920 Kombis, Median-PF 0,89 = Muenzwurf 0,89.
 Walk-Forward: 9 echte Auswahlen, 2024-26 Median-PF 0,63 (0 % > 1) vs. Muenzwurf 0,83. Schluss bleibt: kein Vorteil.
+
+## Runde 82 – Misch-Masch ALLES (bib + Chartformationen korrigiert + Kerzen + NFP-Filter), nur Walk-Forward
+~378.000 echte Kombis (4 Maerkte), dazu ~381.000 Muenzwurf-Kombis. Auswahl nur auf 2021-23 (>= 150 Trades, PF >= 1,3, 2022/2023 je >= 1,2).
+- Ausgewaehlt: echt 1.666 | Muenzwurf 961. 2024-26 ungesehen: echt Median-PF 0,96 (44 % > 1) | Muenzwurf 0,91 (29 % > 1).
+- Familien 2024-26 ueber 1: Stretch 1,31, BB-Squeeze 1,16, Open-Drive 1,13, ORB 1,09 (= Zeit-Bots des Grundpakets). Chart 0,64, IFVG 0,74, Kerzen 0,84.
+- Pakettest (r82b, gierig nur mit 2021-23): 17 Bots OOS t 4,99 / 35.481 $ -> +20 Auswahl OOS t 0,22 / 3.015 $; Lucid geplatzt 72 %.
+  Schon die erste Aufnahme senkt 2024-26 (t 3,99). Muenzwurf-Kontrolle: +20 -> t -1,16. Schluss: nichts aufnehmen, 17er-Grundpaket bleibt.

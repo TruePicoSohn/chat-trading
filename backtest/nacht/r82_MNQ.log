@@ -1,0 +1,91 @@
+MNQ Einstiege 130 | Richtungsfilter 12 | Filter 11 
+MNQ ORB Asien 18:00 60m 492 ausgewaehlt (2021-23) 0
+MNQ ORB Asien 20:00 30m 1008 ausgewaehlt (2021-23) 1
+MNQ ORB London 03:00 15m 1944 ausgewaehlt (2021-23) 5
+MNQ ORB London 03:00 30m 2898 ausgewaehlt (2021-23) 5
+MNQ ORB COMEX 08:20 15m 3840 ausgewaehlt (2021-23) 13
+MNQ ORB NYSE 09:30 5m 4890 ausgewaehlt (2021-23) 59
+MNQ ORB NYSE 09:30 15m 6006 ausgewaehlt (2021-23) 104
+MNQ ORB US 10:00 15m 7008 ausgewaehlt (2021-23) 138
+MNQ Crabel Vortagesspanne 7818 ausgewaehlt (2021-23) 175
+MNQ Stretch 8910 ausgewaehlt (2021-23) 178
+MNQ Open-Drive 10:00 9498 ausgewaehlt (2021-23) 209
+MNQ Open-Drive 10:30 10116 ausgewaehlt (2021-23) 214
+MNQ Open-Drive 11:00 10710 ausgewaehlt (2021-23) 426
+MNQ IFVG 1m 12827 ausgewaehlt (2021-23) 437
+MNQ IFVG 5m 14162 ausgewaehlt (2021-23) 449
+MNQ IFVG 15m 15062 ausgewaehlt (2021-23) 449
+MNQ Donchian 30 (1m) 18383 ausgewaehlt (2021-23) 470
+MNQ VWAP-Ruecksetzer 20706 ausgewaehlt (2021-23) 474
+MNQ EMA20-Ruecksetzer 24386 ausgewaehlt (2021-23) 479
+MNQ Stop-Run-Fade 30 27673 ausgewaehlt (2021-23) 490
+MNQ Innenkerze 5m 29840 ausgewaehlt (2021-23) 494
+MNQ BB-Squeeze 15m 30525 ausgewaehlt (2021-23) 505
+MNQ BB im Trend 15m 32156 ausgewaehlt (2021-23) 514
+MNQ Stochastik 15m 33512 ausgewaehlt (2021-23) 515
+MNQ MACD-Kreuz 15m 35054 ausgewaehlt (2021-23) 515
+MNQ Little Rizzy 15m 37170 ausgewaehlt (2021-23) 543
+MNQ BB-Squeeze 60m 37779 ausgewaehlt (2021-23) 626
+MNQ BB im Trend 60m 38515 ausgewaehlt (2021-23) 626
+MNQ Stochastik 60m 39056 ausgewaehlt (2021-23) 626
+MNQ MACD-Kreuz 60m 39668 ausgewaehlt (2021-23) 636
+MNQ Little Rizzy 60m 40787 ausgewaehlt (2021-23) 678
+MNQ ICT Umkehr (London-Manip.) 41309 ausgewaehlt (2021-23) 678
+MNQ PO3 Midnight Open 41987 ausgewaehlt (2021-23) 683
+MNQ Kerze Hammer / Hanging Man 5m 43139 ausgewaehlt (2021-23) 683
+MNQ Kerze Inverted Hammer / Shooting Star 5m 44146 ausgewaehlt (2021-23) 683
+MNQ Kerze Dragonfly / Gravestone Doji 5m 44822 ausgewaehlt (2021-23) 683
+MNQ Kerze Doji nach Trend 5m 46882 ausgewaehlt (2021-23) 687
+MNQ Kerze Spinning Top nach Trend 5m 49054 ausgewaehlt (2021-23) 693
+MNQ Kerze Marubozu (Fortsetzung) 5m 50760 ausgewaehlt (2021-23) 703
+MNQ Kerze Pin Bar 5m 53465 ausgewaehlt (2021-23) 706
+MNQ Kerze Engulfing 5m 55631 ausgewaehlt (2021-23) 716
+MNQ Kerze Harami 5m 57298 ausgewaehlt (2021-23) 718
+MNQ Kerze Tweezer Bottom / Top 5m 59118 ausgewaehlt (2021-23) 718
+MNQ Kerze Belt Hold 5m 60818 ausgewaehlt (2021-23) 728
+MNQ Kerze Inside Bar Ausbruch 5m 62918 ausgewaehlt (2021-23) 742
+MNQ Kerze Outside Bar 5m 65100 ausgewaehlt (2021-23) 749
+MNQ Kerze Morning / Evening Star 5m 66400 ausgewaehlt (2021-23) 762
+MNQ Kerze Three White Soldiers / Black Crows 5m 67782 ausgewaehlt (2021-23) 786
+MNQ Kerze Mat Hold 5m 67806 ausgewaehlt (2021-23) 786
+MNQ Chart Doppelboden 5m 68095 ausgewaehlt (2021-23) 786
+MNQ Chart Doppeltop 5m 68344 ausgewaehlt (2021-23) 786
+MNQ Chart Kopf-Schulter 5m 68655 ausgewaehlt (2021-23) 786
+MNQ Chart Umgekehrte Kopf-Schulter 5m 68997 ausgewaehlt (2021-23) 786
+MNQ Chart Symmetrisches Dreieck (baerisch) 5m 69368 ausgewaehlt (2021-23) 786
+MNQ Chart Steigender Keil 5m 70202 ausgewaehlt (2021-23) 792
+MNQ Chart Fallender Keil 5m 70671 ausgewaehlt (2021-23) 792
+MNQ Chart Symmetrisches Dreieck (bullisch) 5m 70975 ausgewaehlt (2021-23) 792
+MNQ Chart Aufsteigendes Dreieck 5m 71408 ausgewaehlt (2021-23) 792
+MNQ Chart Absteigendes Dreieck 5m 71769 ausgewaehlt (2021-23) 792
+MNQ Kerze Hammer / Hanging Man 15m 72391 ausgewaehlt (2021-23) 792
+MNQ Kerze Inverted Hammer / Shooting Star 15m 72829 ausgewaehlt (2021-23) 792
+MNQ Kerze Dragonfly / Gravestone Doji 15m 72989 ausgewaehlt (2021-23) 792
+MNQ Kerze Doji nach Trend 15m 74739 ausgewaehlt (2021-23) 796
+MNQ Kerze Spinning Top nach Trend 15m 76533 ausgewaehlt (2021-23) 800
+MNQ Kerze Marubozu (Fortsetzung) 15m 77643 ausgewaehlt (2021-23) 806
+MNQ Kerze Pin Bar 15m 79573 ausgewaehlt (2021-23) 806
+MNQ Kerze Engulfing 15m 81542 ausgewaehlt (2021-23) 819
+MNQ Kerze Harami 15m 82757 ausgewaehlt (2021-23) 820
+MNQ Kerze Tweezer Bottom / Top 15m 84263 ausgewaehlt (2021-23) 821
+MNQ Kerze Belt Hold 15m 85704 ausgewaehlt (2021-23) 830
+MNQ Kerze Inside Bar Ausbruch 15m 87194 ausgewaehlt (2021-23) 858
+MNQ Kerze Outside Bar 15m 88950 ausgewaehlt (2021-23) 898
+MNQ Kerze Morning / Evening Star 15m 89683 ausgewaehlt (2021-23) 898
+MNQ Kerze Three White Soldiers / Black Crows 15m 90345 ausgewaehlt (2021-23) 898
+MNQ Chart Steigender Keil 15m 90495 ausgewaehlt (2021-23) 898
+MNQ Chart Fallender Keil 15m 90519 ausgewaehlt (2021-23) 898
+MNQ Kerze Hammer / Hanging Man 60m 90579 ausgewaehlt (2021-23) 898
+MNQ Kerze Doji nach Trend 60m 91599 ausgewaehlt (2021-23) 909
+MNQ Kerze Spinning Top nach Trend 60m 92673 ausgewaehlt (2021-23) 909
+MNQ Kerze Marubozu (Fortsetzung) 60m 93045 ausgewaehlt (2021-23) 909
+MNQ Kerze Pin Bar 60m 94406 ausgewaehlt (2021-23) 909
+MNQ Kerze Engulfing 60m 95486 ausgewaehlt (2021-23) 914
+MNQ Kerze Harami 60m 95774 ausgewaehlt (2021-23) 914
+MNQ Kerze Tweezer Bottom / Top 60m 96196 ausgewaehlt (2021-23) 914
+MNQ Kerze Belt Hold 60m 96672 ausgewaehlt (2021-23) 914
+MNQ Kerze Inside Bar Ausbruch 60m 97243 ausgewaehlt (2021-23) 914
+MNQ Kerze Outside Bar 60m 98391 ausgewaehlt (2021-23) 967
+MNQ Kerze Morning / Evening Star 60m 98445 ausgewaehlt (2021-23) 967
+MNQ Kerze Three White Soldiers / Black Crows 60m 98522 ausgewaehlt (2021-23) 967
+fertig MNQ 98522 Kombis, ausgewaehlt 967

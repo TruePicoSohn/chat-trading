@@ -1,0 +1,93 @@
+MCL Einstiege 129 | Richtungsfilter 12 | Filter 11 | Zufall
+MCL ORB Asien 18:00 60m 42 ausgewaehlt (2021-23) 0
+MCL ORB Asien 20:00 30m 534 ausgewaehlt (2021-23) 3
+MCL ORB London 03:00 15m 1380 ausgewaehlt (2021-23) 8
+MCL ORB London 03:00 30m 2280 ausgewaehlt (2021-23) 38
+MCL ORB COMEX 08:20 15m 3138 ausgewaehlt (2021-23) 39
+MCL ORB NYSE 09:30 5m 4044 ausgewaehlt (2021-23) 41
+MCL ORB NYSE 09:30 15m 4944 ausgewaehlt (2021-23) 41
+MCL ORB US 10:00 15m 5832 ausgewaehlt (2021-23) 42
+MCL Crabel Vortagesspanne 6522 ausgewaehlt (2021-23) 42
+MCL Stretch 7422 ausgewaehlt (2021-23) 46
+MCL Open-Drive 10:00 7692 ausgewaehlt (2021-23) 46
+MCL Open-Drive 10:30 8100 ausgewaehlt (2021-23) 46
+MCL Open-Drive 11:00 8598 ausgewaehlt (2021-23) 46
+MCL IFVG 1m 10848 ausgewaehlt (2021-23) 46
+MCL IFVG 5m 12213 ausgewaehlt (2021-23) 47
+MCL IFVG 15m 12943 ausgewaehlt (2021-23) 60
+MCL Donchian 30 (1m) 16268 ausgewaehlt (2021-23) 66
+MCL VWAP-Ruecksetzer 18193 ausgewaehlt (2021-23) 77
+MCL EMA20-Ruecksetzer 21482 ausgewaehlt (2021-23) 78
+MCL Stop-Run-Fade 30 24185 ausgewaehlt (2021-23) 87
+MCL Innenkerze 5m 26297 ausgewaehlt (2021-23) 87
+MCL BB-Squeeze 15m 26669 ausgewaehlt (2021-23) 87
+MCL BB im Trend 15m 27911 ausgewaehlt (2021-23) 87
+MCL Stochastik 15m 29471 ausgewaehlt (2021-23) 90
+MCL MACD-Kreuz 15m 31055 ausgewaehlt (2021-23) 92
+MCL Little Rizzy 15m 32965 ausgewaehlt (2021-23) 95
+MCL BB-Squeeze 60m 33531 ausgewaehlt (2021-23) 95
+MCL BB im Trend 60m 34147 ausgewaehlt (2021-23) 95
+MCL Stochastik 60m 34966 ausgewaehlt (2021-23) 95
+MCL MACD-Kreuz 60m 35621 ausgewaehlt (2021-23) 95
+MCL Little Rizzy 60m 36712 ausgewaehlt (2021-23) 95
+MCL ICT Umkehr (London-Manip.) 37108 ausgewaehlt (2021-23) 95
+MCL PO3 Midnight Open 37600 ausgewaehlt (2021-23) 95
+MCL Kerze Hammer / Hanging Man 5m 38593 ausgewaehlt (2021-23) 96
+MCL Kerze Inverted Hammer / Shooting Star 5m 39538 ausgewaehlt (2021-23) 96
+MCL Kerze Dragonfly / Gravestone Doji 5m 40310 ausgewaehlt (2021-23) 96
+MCL Kerze Doji nach Trend 5m 42181 ausgewaehlt (2021-23) 96
+MCL Kerze Spinning Top nach Trend 5m 44081 ausgewaehlt (2021-23) 96
+MCL Kerze Marubozu (Fortsetzung) 5m 45791 ausgewaehlt (2021-23) 107
+MCL Kerze Pin Bar 5m 48303 ausgewaehlt (2021-23) 107
+MCL Kerze Engulfing 5m 50748 ausgewaehlt (2021-23) 109
+MCL Kerze Harami 5m 52311 ausgewaehlt (2021-23) 113
+MCL Kerze Tweezer Bottom / Top 5m 53988 ausgewaehlt (2021-23) 131
+MCL Kerze Belt Hold 5m 55898 ausgewaehlt (2021-23) 133
+MCL Kerze Inside Bar Ausbruch 5m 57855 ausgewaehlt (2021-23) 137
+MCL Kerze Outside Bar 5m 59877 ausgewaehlt (2021-23) 137
+MCL Kerze Morning / Evening Star 5m 61079 ausgewaehlt (2021-23) 137
+MCL Kerze Three White Soldiers / Black Crows 5m 62459 ausgewaehlt (2021-23) 139
+MCL Kerze Mat Hold 5m 62526 ausgewaehlt (2021-23) 139
+MCL Kerze Rising / Falling Window 5m 62954 ausgewaehlt (2021-23) 139
+MCL Chart Doppelboden 5m 63323 ausgewaehlt (2021-23) 139
+MCL Chart Doppeltop 5m 63695 ausgewaehlt (2021-23) 139
+MCL Chart Kopf-Schulter 5m 64066 ausgewaehlt (2021-23) 139
+MCL Chart Umgekehrte Kopf-Schulter 5m 64452 ausgewaehlt (2021-23) 139
+MCL Chart Aufsteigendes Dreieck 5m 64874 ausgewaehlt (2021-23) 143
+MCL Chart Absteigendes Dreieck 5m 65463 ausgewaehlt (2021-23) 143
+MCL Chart Fallender Keil 5m 66015 ausgewaehlt (2021-23) 143
+MCL Chart Symmetrisches Dreieck (baerisch) 5m 66338 ausgewaehlt (2021-23) 143
+MCL Chart Steigender Keil 5m 67043 ausgewaehlt (2021-23) 143
+MCL Chart Symmetrisches Dreieck (bullisch) 5m 67166 ausgewaehlt (2021-23) 143
+MCL Kerze Hammer / Hanging Man 15m 67706 ausgewaehlt (2021-23) 143
+MCL Kerze Inverted Hammer / Shooting Star 15m 68177 ausgewaehlt (2021-23) 143
+MCL Kerze Dragonfly / Gravestone Doji 15m 68302 ausgewaehlt (2021-23) 143
+MCL Kerze Doji nach Trend 15m 69895 ausgewaehlt (2021-23) 144
+MCL Kerze Spinning Top nach Trend 15m 71624 ausgewaehlt (2021-23) 154
+MCL Kerze Marubozu (Fortsetzung) 15m 72681 ausgewaehlt (2021-23) 154
+MCL Kerze Pin Bar 15m 74600 ausgewaehlt (2021-23) 154
+MCL Kerze Engulfing 15m 76470 ausgewaehlt (2021-23) 154
+MCL Kerze Harami 15m 77699 ausgewaehlt (2021-23) 158
+MCL Kerze Tweezer Bottom / Top 15m 79124 ausgewaehlt (2021-23) 163
+MCL Kerze Belt Hold 15m 80560 ausgewaehlt (2021-23) 168
+MCL Kerze Inside Bar Ausbruch 15m 81967 ausgewaehlt (2021-23) 170
+MCL Kerze Outside Bar 15m 83455 ausgewaehlt (2021-23) 170
+MCL Kerze Morning / Evening Star 15m 84091 ausgewaehlt (2021-23) 172
+MCL Kerze Three White Soldiers / Black Crows 15m 84673 ausgewaehlt (2021-23) 181
+MCL Chart Steigender Keil 15m 84873 ausgewaehlt (2021-23) 181
+MCL Chart Fallender Keil 15m 84897 ausgewaehlt (2021-23) 181
+MCL Chart Absteigendes Dreieck 15m 84899 ausgewaehlt (2021-23) 181
+MCL Kerze Hammer / Hanging Man 60m 84917 ausgewaehlt (2021-23) 181
+MCL Kerze Doji nach Trend 60m 86020 ausgewaehlt (2021-23) 181
+MCL Kerze Spinning Top nach Trend 60m 87217 ausgewaehlt (2021-23) 181
+MCL Kerze Marubozu (Fortsetzung) 60m 87598 ausgewaehlt (2021-23) 181
+MCL Kerze Pin Bar 60m 88727 ausgewaehlt (2021-23) 181
+MCL Kerze Engulfing 60m 89836 ausgewaehlt (2021-23) 181
+MCL Kerze Harami 60m 90250 ausgewaehlt (2021-23) 181
+MCL Kerze Tweezer Bottom / Top 60m 90742 ausgewaehlt (2021-23) 181
+MCL Kerze Belt Hold 60m 91286 ausgewaehlt (2021-23) 181
+MCL Kerze Inside Bar Ausbruch 60m 91828 ausgewaehlt (2021-23) 181
+MCL Kerze Outside Bar 60m 92605 ausgewaehlt (2021-23) 185
+MCL Kerze Morning / Evening Star 60m 92647 ausgewaehlt (2021-23) 185
+MCL Kerze Three White Soldiers / Black Crows 60m 92659 ausgewaehlt (2021-23) 185
+fertig MCL 92659 Kombis, ausgewaehlt 185

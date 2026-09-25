@@ -1,0 +1,29 @@
+== Kandidaten: zufall nacht/r82_*_zufall_tr.pkl
+WF-Kandidaten (strenge Regel nur auf 2021-2023): 961
+   + ('MNQ', 'Stretch | kein NFP-Freitag NY + Vortag unter Schnitt | bis Schluss', np.float64(5.18), np.float64(3.12), 28389)
+   + ('MNQ', 'Kerze Outside Bar 15m | Konfluenz Kerze Outside Bar 5m + 60m-EMA20 | BE 1R + Trail 1,5R ab', np.float64(5.76), np.float64(2.48), 23802)
+   + ('MNQ', 'Kerze Marubozu (Fortsetzung) 5m | Konfluenz Little Rizzy 15m + 60m-EMA20 | 3R', np.float64(6.31), np.float64(2.42), 24290)
+   + ('MCL', 'ORB London 03:00 30m | Vortag unter Schnitt | 2R', np.float64(6.8), np.float64(1.39), 14880)
+   + ('ES', 'ORB Asien 18:00 60m | 240m-SMA50 | 2R', np.float64(7.23), np.float64(0.92), 10164)
+   + ('MCL', 'Little Rizzy 15m | Konfluenz Kerze Spinning Top nach Trend 15m + kein NFP-Freitag NY | BE ', np.float64(7.66), np.float64(0.31), 3658)
+   + ('MGC', 'Kerze Three White Soldiers / Black Crows 5m | Trend >= 2 + Discount/Premium (gegen Tagesmi', np.float64(8.03), np.float64(0.34), 4085)
+   + ('MNQ', 'Kerze Pin Bar 15m | Konfluenz VWAP-Ruecksetzer + 60m-EMA20 | BE 1R + Trail 1,5R ab 2R', np.float64(8.37), np.float64(0.16), 1922)
+   + ('MCL', 'Kerze Inside Bar Ausbruch 5m | Konfluenz Kerze Tweezer Bottom / Top 15m + ICT-Filter (NY n', np.float64(8.68), np.float64(-0.01), -108)
+   + ('MCL', 'Kerze Three White Soldiers / Black Crows 15m | Vortag unter Schnitt | 2R max 90 min', np.float64(8.99), np.float64(-0.18), -2296)
+   + ('MNQ', 'Kerze Inside Bar Ausbruch 5m | Konfluenz VWAP-Ruecksetzer + Trend >= 2 | 1R', np.float64(9.26), np.float64(-0.24), -3043)
+   + ('MNQ', 'Kerze Engulfing 60m | Trend >= 2 + nicht Montag/Freitag | 2R', np.float64(9.57), np.float64(-0.37), -4753)
+   + ('MNQ', 'Kerze Engulfing 15m | Konfluenz Kerze Outside Bar 5m + kein NFP-Freitag NY | 3R', np.float64(9.85), np.float64(-0.5), -6679)
+   + ('MNQ', 'Donchian 30 (1m) | Konfluenz MACD-Kreuz 15m + ruhiger Vortag | BE 1R + Trail 1,5R ab 2R', np.float64(10.18), np.float64(-0.53), -7266)
+   + ('MNQ', 'Kerze Outside Bar 60m | Trend >= 2 + ICT-Filter (NY nicht an LonExp/S&D) | 1R', np.float64(10.51), np.float64(-0.82), -11201)
+   + ('MNQ', 'MACD-Kreuz 15m | Konfluenz Kerze Harami 5m + kein NFP-Freitag NY | BE 1R + Trail 1,5R ab 2', np.float64(10.77), np.float64(-0.84), -11570)
+   + ('MNQ', 'ORB London 03:00 30m | Trend >= 2 + RSI60 nicht ueberdehnt | 1R', np.float64(10.97), np.float64(-0.97), -13523)
+   + ('MNQ', 'Kerze Belt Hold 15m | Konfluenz Kerze Engulfing 5m + ICT-Filter (NY nicht an LonExp/S&D) |', np.float64(11.2), np.float64(-1.08), -15225)
+   + ('MCL', 'Kerze Marubozu (Fortsetzung) 5m | Konfluenz Donchian 30 (1m) + ruhiger Vortag | BE 1R + Tr', np.float64(11.41), np.float64(-1.09), -15460)
+   + ('MCL', 'Kerze Belt Hold 15m | Konfluenz IFVG 1m + ICT-Filter (NY nicht an LonExp/S&D) | 2R max 90 ', np.float64(11.55), np.float64(-1.16), -16564)
+
+Basis 17:        2021-23 t 4.36 (24,513 $) | 2024-26 UNGESEHEN t 4.99 (35,481 $)
+Basis + WF (20): 2021-23 t 11.55 (129,341 $) | 2024-26 UNGESEHEN t -1.16 (-16,564 $)
+17 Bots                      Lucid 2024-26 | bestanden 99% geplatzt 0% | 1. Ausz. Tag 76 | Ø je Konto (bis 7 Mon. funded) 6,037 $ | 1 Konto ab 2024: 1 Evals, 26,271 $
+17 Bots                      MFFU  2024-26 | bestanden 92% geplatzt 0% | 1. Ausz. Tag 115 | Ø je Konto (bis 7 Mon. funded) 5,792 $ | 1 Konto ab 2024: 1 Evals, 26,572 $
+17 + 20 WF-Auswahl           Lucid 2024-26 | bestanden 18% geplatzt 82% | 1. Ausz. Tag 17 | Ø je Konto (bis 7 Mon. funded) 184 $ | 1 Konto ab 2024: 38 Evals, 6,219 $
+17 + 20 WF-Auswahl           MFFU  2024-26 | bestanden 8% geplatzt 92% | 1. Ausz. Tag 12 | Ø je Konto (bis 7 Mon. funded) 42 $ | 1 Konto ab 2024: 24 Evals, 0 $
