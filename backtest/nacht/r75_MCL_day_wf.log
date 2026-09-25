@@ -1,0 +1,35 @@
+MCL day Einstiege 34 | Richtungsfilter 12 | Filter 10
+MCL day ORB Asien 18:00 60m 378 robust bisher 0
+MCL day ORB Asien 20:00 30m 1182 robust bisher 0
+MCL day ORB London 03:00 15m 2538 robust bisher 0
+MCL day ORB London 03:00 30m 3924 robust bisher 14
+MCL day ORB COMEX 08:20 15m 5394 robust bisher 19
+MCL day ORB NYSE 09:30 5m 6936 robust bisher 20
+MCL day ORB NYSE 09:30 15m 8478 robust bisher 20
+MCL day ORB US 10:00 15m 9990 robust bisher 22
+MCL day Crabel Vortagesspanne 11394 robust bisher 23
+MCL day Stretch 12924 robust bisher 23
+MCL day Open-Drive 10:00 13824 robust bisher 23
+MCL day Open-Drive 10:30 14940 robust bisher 23
+MCL day Open-Drive 11:00 16158 robust bisher 39
+MCL day IFVG 1m 18351 robust bisher 39
+MCL day IFVG 5m 20161 robust bisher 41
+MCL day IFVG 15m 21582 robust bisher 103
+MCL day Donchian 30 (1m) 24048 robust bisher 113
+MCL day VWAP-Ruecksetzer 26094 robust bisher 124
+MCL day EMA20-Ruecksetzer 28585 robust bisher 125
+MCL day Stop-Run-Fade 30 30807 robust bisher 125
+MCL day Innenkerze 5m 32982 robust bisher 126
+MCL day BB-Squeeze 15m 33901 robust bisher 126
+MCL day BB im Trend 15m 35592 robust bisher 126
+MCL day Stochastik 15m 36888 robust bisher 126
+MCL day MACD-Kreuz 15m 38664 robust bisher 128
+MCL day Little Rizzy 15m 40800 robust bisher 130
+MCL day BB-Squeeze 60m 41987 robust bisher 130
+MCL day BB im Trend 60m 43257 robust bisher 133
+MCL day Stochastik 60m 43924 robust bisher 133
+MCL day MACD-Kreuz 60m 44974 robust bisher 134
+MCL day Little Rizzy 60m 46607 robust bisher 146
+MCL day ICT Umkehr (London-Manip.) 47645 robust bisher 146
+MCL day PO3 Midnight Open 48719 robust bisher 155
+fertig MCL day 48719 Kombis, robust 155

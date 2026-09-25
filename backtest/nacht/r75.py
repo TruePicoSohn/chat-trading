@@ -7,7 +7,7 @@ import markt, scalp
 import bib
 _s = open("nacht/r34.py").read(); exec(_s[_s.index("@numba.njit"):_s.index("EXITS =")].replace("cache=True", ""))
 m, modus = sys.argv[1], sys.argv[2]
-import os; ZUFALL = os.environ.get("ZUFALL") == "1"; RNG = np.random.default_rng(7)   # Kontrolltest: Richtung per Muenzwurf
+import os; ZUFALL = os.environ.get("ZUFALL") == "1"; WF = os.environ.get("WF") == "1"   # WF: Auswahl nur mit 2021-2023 (Walk-Forward); RNG = np.random.default_rng(7)   # Kontrolltest: Richtung per Muenzwurf
 tick, pv = markt.SPEC[m]; minst = 3 * (2 * tick * pv + 1.24) / pv
 d, S, ctx = bib.signale(m); R, B, r60, tt = bib.filter_minute(m, d, S, ctx); N = len(d); K = bib.konfluenz(S, N)
 arr = (d.t.to_numpy(np.int64), d.o.to_numpy(), d.h.to_numpy(), d.l.to_numpy(), d.c.to_numpy(), d.nymin.to_numpy(np.int64))
@@ -59,9 +59,14 @@ for sn, (j, dr, st) in S.items():
             name = " + ".join(kb)
             rows.append(dict(m=m, modus=modus, einstieg=sn, filter=name, n_filter=0 if kb == ("-",) else len(kb), ausstieg=en, n=len(Rr), mon=len(Rr) / 60, wr=(Rr > 0).mean(),
                              pf=pf, avgR=Rr.mean(), pf_min_jahr=pmin, halte_min=np.median((out[ok, 2] - out[ok, 1]) / 60)))
-            if pf >= PFMIN and pmin >= 1.0:
+            if WF:
+                tr_ = y <= 2023; Rt = Rr[tr_]; p22 = scalp.pf(Rt[y[tr_] == 2022]) if (y[tr_] == 2022).sum() >= 5 else 0; p23 = scalp.pf(Rt[y[tr_] == 2023]) if (y[tr_] == 2023).sum() >= 5 else 0
+                rows[-1].update(pf_train=scalp.pf(Rt), n_train=len(Rt), pf_test=scalp.pf(Rr[~tr_]), n_test=int((~tr_).sum()))
+                auswahl = len(Rt) >= 150 and scalp.pf(Rt) >= 1.3 and min(p22, p23) >= 1.2
+            else: auswahl = pf >= PFMIN and pmin >= 1.0
+            if auswahl:
                 stp = pd.Series(sd_, index=d.t.to_numpy()[j[mk] + 1]).groupby(level=0).first().reindex(out[ok, 1]).to_numpy()
                 SPEICHER[(m, f"{modus}: {sn} | {name} | {en}")] = pd.DataFrame({"t_ein": out[ok, 1], "t_aus": out[ok, 2], "R": Rr, "stop": stp})
     print(m, modus, sn, len(rows), "robust bisher", len(SPEICHER), flush=True)
-e = pd.DataFrame(rows); e.to_pickle(f"nacht/r75_{m}_{modus}{'_zufall' if ZUFALL else ''}.pkl"); pickle.dump(SPEICHER, open(f"nacht/r75_{m}_{modus}{'_zufall' if ZUFALL else ''}_tr.pkl", "wb"))
+e = pd.DataFrame(rows); e.to_pickle(f"nacht/r75_{m}_{modus}{'_zufall' if ZUFALL else ''}{'_wf' if WF else ''}.pkl"); pickle.dump(SPEICHER, open(f"nacht/r75_{m}_{modus}{'_zufall' if ZUFALL else ''}{'_wf' if WF else ''}_tr.pkl", "wb"))
 print("fertig", m, modus, len(e), "Kombis, robust", len(SPEICHER))

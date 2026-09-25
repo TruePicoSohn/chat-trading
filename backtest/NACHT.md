@@ -600,3 +600,12 @@ Pine v6: pine/gvto-v6.pine (Original-Logik + Tagesschluss, Stop an der Supertren
 - Lucid: ohne Filter 97 %/3 %, Ø 11.460 $ | + Feiertag 94 %/6 %, 9.746 $ (schlechter) | + NFP 98 %/2 %, 11.865 $ (leicht besser) |
   + News-Spitze 99 %/1 %, 9.350 $, 1. Ausz. Tag 78 | alle drei 100 %/0 %, 8.109 $, Tag 84.
 - Fazit: NFP-Filter ja (kleiner Gewinn); Feiertags-Filter nein; News-Spitzen-Filter = mehr Sicherheit, weniger Geld (optional, z. B. im Eval).
+
+## Runde 80: WALK-FORWARD (Fehlersuche 3) - die wichtigste Pruefung bisher
+- Gesamter Auswahlprozess nur auf 2021-2023 (r75 WF=1: strenge Regel auf 2022/23, gierige Aufnahme nach t-Wert bis 2023), Bewertung NUR auf 2024-09/2026.
+- Basis 17 Bots: 2021-23 t 4,36 | 2024-26 UNGESEHEN t 4,99 (35.481 $ bei 150 $/Trade) -> die Basis haelt ausserhalb der Stichprobe.
+- Basis + 15 WF-Auswahl: 2021-23 t 9,83 (97.323 $) | 2024-26 UNGESEHEN t 0,15 (1.839 $) -> Totalausfall. Schon die 1. Aufnahme senkt den OOS-t-Wert (4,99 -> 4,08).
+  Prop ab 2024: 17 Bots Lucid 99 %/0 %, 1 Konto 26.271 $ | 17 + WF-Auswahl 23 %/77 % geplatzt, 24 Evals verbrannt.
+- FOLGERUNG: Ergaenzungen aus den grossen Kombinations-Suchen (26er-Paket, 22er-Paket, r75/r77) sind Ueberanpassung und NICHT live-tauglich.
+  Das bleibt: das 17er-Grundpaket (15 Zeit-Bots + MNQ/Oel US 10:00). Die 4 neuen Gold-Bots im Pine ausschalten.
+- BTC-Datei des Nutzers (btc-usd-max.csv): nur Tages-Schlusskurse 2013-2026 (kein Hoch/Tief/Minuten) -> fuer Intraday-Bots nicht nutzbar.

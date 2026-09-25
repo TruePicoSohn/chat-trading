@@ -1,0 +1,23 @@
+WF-Kandidaten (strenge Regel nur auf 2021-2023): 1396
+   + ('MNQ', 'ORB US 10:00 15m | Vortag unter Schnitt + ICT-Filter (NY nicht an LonExp/S&D) | 3R', np.float64(5.19), np.float64(4.08), 32111)
+   + ('MCL', 'PO3 Midnight Open | Konfluenz EMA20-Ruecksetzer | 3R', np.float64(5.83), np.float64(3.42), 27517)
+   + ('MNQ', 'Innenkerze 5m | VWAP-Seite + NY Nachmittag 13:30-15:30 | 3R', np.float64(6.34), np.float64(2.48), 21640)
+   + ('MCL', 'IFVG 15m | 60m-EMA20 + 240m-SMA50 | 3R', np.float64(6.83), np.float64(1.8), 16288)
+   + ('MNQ', 'BB-Squeeze 15m | Vortagesschluss-Seite + Midnight-Open-Seite | 2R max 90 min', np.float64(7.25), np.float64(1.58), 14898)
+   + ('MNQ', 'BB-Squeeze 60m | 240m-SMA50 + Vortagesschluss-Seite | 1R', np.float64(7.63), np.float64(1.5), 14224)
+   + ('MNQ', 'ORB COMEX 08:20 15m | 240m-SMA50 + Vortag unter Schnitt | BE 1R + Trail 1,5R ab 2R', np.float64(8.05), np.float64(1.07), 10484)
+   + ('MNQ', 'ORB London 03:00 30m | Midnight-Open-Seite + Volatil (ATR > 60-Tage-Median) | 3R', np.float64(8.47), np.float64(0.99), 10110)
+   + ('MNQ', 'IFVG 1m | Trend >= 2 + NY Nachmittag 13:30-15:30 | 1R', np.float64(8.7), np.float64(0.91), 9286)
+   + ('MNQ', 'Crabel Vortagesspanne | Tagesoeffnung-18:00-Seite + nicht Montag/Freitag | 2R max 90 min', np.float64(8.95), np.float64(0.84), 8882)
+   + ('ES', 'ORB NYSE 09:30 15m | Vortag unter Schnitt + Vortag NR4 | 2R', np.float64(9.17), np.float64(0.95), 10298)
+   + ('MNQ', 'Stochastik 15m | 60m-EMA20 + Discount/Premium (gegen Tagesmitte) | 1R', np.float64(9.35), np.float64(0.88), 9679)
+   + ('ES', 'Innenkerze 5m | Midnight-Open-Seite + Discount/Premium (gegen Tagesmitte) | 3R', np.float64(9.52), np.float64(0.28), 3235)
+   + ('MCL', 'ORB London 03:00 30m | VWAP-Seite + Vortag NR4 | 3R', np.float64(9.67), np.float64(-0.04), -471)
+   + ('MGC', 'ORB London 03:00 30m | Konfluenz ORB London 03:00 15m + 60m-EMA20 | BE 1R + Trail 1,5R ab ', np.float64(9.83), np.float64(0.15), 1839)
+
+Basis 17:        2021-23 t 4.36 (24,513 $) | 2024-26 UNGESEHEN t 4.99 (35,481 $)
+Basis + WF (15): 2021-23 t 9.83 (97,323 $) | 2024-26 UNGESEHEN t 0.15 (1,839 $)
+17 Bots                      Lucid 2024-26 | bestanden 99% geplatzt 0% | 1. Ausz. Tag 76 | Ø je Konto (bis 7 Mon. funded) 6,037 $ | 1 Konto ab 2024: 1 Evals, 26,271 $
+17 Bots                      MFFU  2024-26 | bestanden 92% geplatzt 0% | 1. Ausz. Tag 115 | Ø je Konto (bis 7 Mon. funded) 5,792 $ | 1 Konto ab 2024: 1 Evals, 26,572 $
+17 + 15 WF-Auswahl           Lucid 2024-26 | bestanden 23% geplatzt 77% | 1. Ausz. Tag 22 | Ø je Konto (bis 7 Mon. funded) 285 $ | 1 Konto ab 2024: 24 Evals, 7,672 $
+17 + 15 WF-Auswahl           MFFU  2024-26 | bestanden 12% geplatzt 88% | 1. Ausz. Tag 30 | Ø je Konto (bis 7 Mon. funded) 133 $ | 1 Konto ab 2024: 25 Evals, 4,612 $
