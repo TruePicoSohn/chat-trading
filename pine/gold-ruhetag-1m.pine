@@ -19,6 +19,8 @@
 //    166 Trades (~2,8/Monat), Trefferquote 58 %, PF 2,36, jedes volle Jahr positiv.
 //    Mit "Oel Ruhetag" (375 $), Gold 750 $, ganze Kontrakte (max. 10), Prop-Simulation:
 //    Lucid 50K 100 % bestanden, 0 % geplatzt (Eval ~91 Handelstage); MFFU 90 % (mit NYSE-Scalp 95 %).
+//    NEU (bestes Paket): Gold 500 $ + "MES NYSE-Ausbruch" 250 $ + "MNQ Initial Balance" 250 $:
+//    Lucid 50K 97 % bestanden, 3 % geplatzt, Funded 0 % geplatzt; MFFU 94 % bestanden.
 //  Aus vielen Tests ausgewaehlt, echte Zahlen vermutlich schlechter.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
@@ -39,8 +41,8 @@ strategy("Gold Ruhetag 1m", overlay = true,
 
 // ============================================================ Einstellungen
 grpR = "Risiko"
-risikoUSD = input.float(750, "Risiko je Trade ($)", minval = 10, group = grpR,
-     tooltip = "Kontrakte = Risiko / (Stop-Abstand x 10 $), mind. 1, max. unten. Getestet: 750 $ bei 50K-Konto (echtes Risiko durch max. Kontrakte oft kleiner).")
+risikoUSD = input.float(500, "Risiko je Trade ($)", minval = 10, group = grpR,
+     tooltip = "Kontrakte = Risiko / (Stop-Abstand x 10 $), mind. 1, max. unten. Getestet: 500 $ im Paket mit MES/MNQ (je 250 $), 750 $ im Paket mit Oel (375 $), jeweils 50K-Konto.")
 maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
 schutz    = input.bool(true, "Trade auslassen, wenn 1 Kontrakt mehr als 2x Risiko", group = grpR,
      tooltip = "Schutz z. B. bei falschem Symbol (GC statt MGC): dann waere schon 1 Kontrakt viel zu gross.")
