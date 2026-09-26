@@ -823,3 +823,14 @@ Kreuzprobe (Auswahl PF >= 1,3 in einer Epoche -> Median-PF in der anderen): MNQ 
 MES 1,02 / 0,91 (Muenzwurf 0,85 / 0,73) -> besser als Zufall, aber knapp; MGC 0,99 / 0,88 (= Muenzwurf 0,98 / 0,84); MCL 0,89 / 0,81 (= Muenzwurf).
 SCHLUSS: Ein ueber 10 Jahre belegbarer Vorteil existiert nur fuer Ausbrueche in Trendrichtung (Trend >= 3) auf MNQ (schwaecher MES).
 Gold- und Oel-Zeitbots: im 10-Jahres-Test nicht vom Zufall zu unterscheiden (ihr Erfolg 2021-26 = Regime/Glueck).
+
+## Runde 114 – Index-Paket (5 MNQ + 3 MES) mit echter Kreuzprobe ueber Epochen
+- Auswahl 2016-21 -> Test 2021-26: PF 1,14 (Jahre 0,76-1,30), Lucid 14 % bestanden, 0 % geplatzt, 86 % Zeit.
+- Auswahl 2021-26 -> Test 2016-21: PF 0,96, Lucid 2 % bestanden.
+-> Der MNQ-Vorteil ist real, aber klein (PF ~1,1) -> fuer schnelle Prop-Auszahlungen zu schwach.
+
+# ===== ENDSTAND DER NACHT =====
+Belegbar ueber 10 Jahre (2016-2026, zwei Epochen, Muenzwurf-Kontrolle, Kreuzprobe): nur ein kleiner Vorteil bei Ausbruechen in
+Trendrichtung auf MNQ (schwaecher MES). Alles andere (Gold-/Oel-Zeitbots, Gap-Fade, Monatswende, Studien-Strategien, alle Suchen)
+haelt entweder nicht vor 2021 oder ist vom Zufall nicht zu unterscheiden. Die starken Zahlen des Grundpakets 2021-26 sind
+ueberwiegend Regime (Gold-Trend 2022-2026) + Auswahl mit Kenntnis dieser Jahre.
