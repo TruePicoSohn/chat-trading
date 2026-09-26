@@ -7,15 +7,16 @@
 //   2) Erster Bruch: die erste 15-Minuten-Kerze (einstellbar), die UEBER dem Range-Hoch (Long-Setup) bzw. UNTER dem Range-Tief (Short-Setup) schliesst.
 //      Nur der erste Bruch des Tages zaehlt.
 //   3) Danach muss der Kurs das CE (Mitte der Range, 50 %) brechen oder mit einem Docht beruehren.
-//   4) Dann liegt eine Stop-Order am CE (+1 Tick) in Richtung des ersten Bruchs: Einstieg, sobald der Kurs das CE zurueckerobert.
+//   4) Einstieg (einstellbar): "Limit am CE" (Standard) = sofort nach dem ersten Bruch Limit-Order am CE in Bruchrichtung,
+//      oder "Stop nach CE-Bruch" = erst CE brechen/beruehren, dann Stop-Order am CE (+1 Tick), Einstieg bei Rueckeroberung.
 //      Kein Abbruch, wenn der Kurs vorher die andere Seite der Range holt (einstellbar).
 //   5) Stop-Loss 1 Tick hinter dem anderen Range-Ende, Ziel = CRV x Risiko (Standard 1:4, einstellbar). Max. 1 Trade je Tag, flat 16:10.
 //   Hinweis: Das Skript rechnet auf Kerzenschluss. Beruehrt ein Docht das CE und schliesst die Kerze wieder darueber, wird erst in der
 //   naechsten Minute (zum Eroeffnungskurs) eingestiegen, nicht schon im Docht.
 //
-//  Backtest MNQ (Python, 1m-Daten fuer die echte Reihenfolge, 1 Tick Schlupf, 1,24 $ Gebuehr), Bruch per 15m-Schluss, Einstieg bis 15:00, 1:4:
-//   2021-26: 856 Trades (66 % der Tage), Treffer 20 %, PF 0,83 | 2016-21: PF 0,65
-//   Bestmoeglich (schon im Docht am CE gefuellt): 2021-26 PF 1,12 (2025: 0,86, 2026: 0,87) | 2016-21 PF 0,78
+//  Backtest MNQ (Python, 1m-Daten fuer die echte Reihenfolge, 1,24 $ Gebuehr), Bruch per 15m-Schluss, Einstieg bis 15:00, 1:4:
+//   Limit am CE (gefuellt, wenn 1 Tick durch): 2021-26: 871 Trades (68 % der Tage), Treffer 22 %, PF 0,94 (2025: 0,85, 2026: 0,75) | 2016-21: PF 0,70
+//   Stop nach CE-Bruch (Einstieg naechste Minute): 2021-26 PF 0,83 | 2016-21: PF 0,65
 //   Also nicht live handeln, bevor der Strategie-Tester in TradingView (1m-Chart) etwas anderes zeigt.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
@@ -33,6 +34,8 @@ strategy("ORB 09:15 CE-Retest", overlay = true,
 
 // ============================================================ Einstellungen
 grpS = "Strategie"
+einArt    = input.string("Limit am CE", "Einstieg", options = ["Limit am CE", "Stop nach CE-Bruch"], group = "Strategie",
+     tooltip = "Limit am CE: nach dem ersten Bruch liegt sofort eine Limit-Order am CE (Long: Buy-Limit).\nStop nach CE-Bruch: erst muss das CE gebrochen/beruehrt werden, dann Buy-Stop am CE (+1 Tick).")
 crv       = input.float(4.0, "CRV (Ziel = CRV x Risiko)", minval = 0.5, step = 0.5, group = grpS)
 rangeVon  = input.int(915, "Range von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 rangeBis  = input.int(930, "Range bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
@@ -135,7 +138,8 @@ flat = pos == 0
 nZu = strategy.closedtrades
 if nZu > nz(nZu[1])
     phase := 3                               // Trade erledigt: nur 1 Trade je Tag
-einX = math.round_to_mintick(ce + sDir * tick)
+istLimit = einArt == "Limit am CE"
+einX = math.round_to_mintick(istLimit ? ce : ce + sDir * tick)
 slX  = math.round_to_mintick(sDir > 0 ? rL - slTicks * tick : rH + slTicks * tick)
 abst = math.abs(einX - slX)
 tpX  = math.round_to_mintick(einX + sDir * crv * abst)
@@ -146,12 +150,16 @@ if gesperrt
     strategy.cancel("ORB S")
     if phase < 3
         phase := 3
-else if flat and phase == 2
+else if flat and (phase == 2 or (istLimit and phase == 1))
     q  = menge(abst)
     nm = sDir > 0 ? "ORB L" : "ORB S"
     if q > 0
-        strategy.entry(nm, sDir > 0 ? strategy.long : strategy.short, qty = q, stop = einX,
-             alert_message = jsonEin(sDir > 0, slX, tpX, q))
+        if istLimit
+            strategy.entry(nm, sDir > 0 ? strategy.long : strategy.short, qty = q, limit = einX,
+                 alert_message = jsonEin(sDir > 0, slX, tpX, q))
+        else
+            strategy.entry(nm, sDir > 0 ? strategy.long : strategy.short, qty = q, stop = einX,
+                 alert_message = jsonEin(sDir > 0, slX, tpX, q))
         strategy.exit("x" + nm, from_entry = nm, stop = slX, limit = tpX, alert_message = jsonAus())
 else if flat
     strategy.cancel("ORB L")
