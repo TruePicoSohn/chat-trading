@@ -6,12 +6,14 @@
 //  Regeln (Bester Kandidat aus dem Test auf ECHTEN MNQ-Ticks, Jan-Sep 2026):
 //   1) Box = Hoch/Tief 09:15-09:30 New York.
 //   2) Signal: erster Schluss einer 3-Minuten-Kerze ueber dem Box-Hoch (Long) bzw. unter dem Box-Tief (Short).
-//   3) Trendfilter: nur in Richtung des 60m-Trends (5 Trendsignale, mind. +3 bzw. -3).
+//   3) Trendfilter (Standard "Staerke"): nur an Tagen mit starkem 60m-Trend (|Trend| >= 3 von 5), Ausbruch in beide Richtungen.
+//      Alternative "Richtung": nur in Trendrichtung (war ueber 10 Jahre schwaecher).
 //   4) Einstieg Market zur naechsten Minute. Max. 1 Trade je Tag (einstellbar).
 //   5) Stop 1 Tick hinter der anderen Box-Seite. Trailing: ab 20 Punkten Gewinn, 10 Punkte hinter dem besten Kurs.
 //      Optionales festes Ziel (CRV, 0 = aus). Schluss um 12:00 NY (Einstellung).
-//  Beste Einstellung (echte MNQ-Ticks Jan-Sep 2026, 1 MNQ): 43 Trades, 91 % Treffer, PF 2,74, +854 $, max. Rueckgang -205 $,
-//  PF Jan-Apr 3,03 / ab Mai 2,51, 8 von 9 Monaten im Plus. Mit 8 MNQ ca. +6.800 $, max. Rueckgang ca. -1.640 $.
+//  10 Jahre 2016-2026 (1m-Kerzen): |Trend|>=3 + Trail 20/10: 693 Trades, PF 1,28, nur 2 von 11 Jahren unter 1; 2021-26 PF 1,37.
+//  Echte MNQ-Ticks 2026: 46 Trades, 87 % Treffer, PF 1,65, +560 $ je Kontrakt, max. Rueckgang -311 $.
+//  Ohne Trailing (Trailing 0): 10 Jahre PF 1,49, aber groessere Rueckgaenge (echte Ticks 2026 -1.066 $ je Kontrakt).
 //  TradingView: Script execution nur "On bar close" (On order fill / On realtime bar tick AUS).
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}.
@@ -32,6 +34,8 @@ boxVon    = input.int(915, "Box von (HHMM, New York)", minval = 0, maxval = 2359
 boxBis    = input.int(930, "Box bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 sigTF     = input.int(3, "Signal-Kerze (Minuten, Schluss ausserhalb der Box)", minval = 1, group = grpS)
 trendMin  = input.int(3, "Trendfilter: mind. Trend (0 = aus)", minval = 0, maxval = 5, group = grpS)
+trendArt  = input.string("Staerke (beide Richtungen)", "Trendfilter-Art", options = ["Staerke (beide Richtungen)", "Richtung (nur mit dem Trend)"], group = grpS,
+     tooltip = "Staerke: nur an Tagen mit starkem Trend (|Trend| >= Wert), Ausbruch in BEIDE Richtungen. 10 Jahre 2016-26: PF 1,28 (Richtung: 1,10), echte Ticks 2026 PF 1,65.")
 trailAb   = input.float(20.0, "Trailing startet ab Gewinn (Punkte, 0 = aus)", minval = 0, step = 0.25, group = grpS)
 trailAbst = input.float(10.0, "Trailing-Abstand (Punkte)", minval = 0.25, step = 0.25, group = grpS)
 crv       = input.float(0.0, "Festes Ziel als CRV (0 = kein Ziel)", minval = 0, step = 0.5, group = grpS)
@@ -115,7 +119,8 @@ nachBox = nyMin >= bBis and nyMin < hhmm(einBis)
 sDir = 0
 if nachBox and not na(bH) and heuteTrades < maxTrades and sigKerze and strategy.position_size == 0 and not gesperrt
     d = close > bH ? 1 : close < bL ? -1 : 0
-    if d != 0 and (trendMin == 0 or d * trend >= trendMin)
+    trendOk = trendMin == 0 or (trendArt == "Richtung (nur mit dem Trend)" ? d * trend >= trendMin : math.abs(trend) >= trendMin)
+    if d != 0 and trendOk
         sDir := d
 
 // ============================================================ Webhook
