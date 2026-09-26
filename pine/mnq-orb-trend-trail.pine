@@ -17,6 +17,7 @@
 //
 //  VOREINSTELLUNG "B" (Alles-Test r147, 1m-Kerzen 2021-2026, 3 Zeitraeume): Box 09:30-09:45, erster 1m-Schluss ausserhalb bis 10:45,
 //   Staerke >= 3, Ziel 3R, sonst flat 16:10: PF 1,68 (2021-23) / 1,41 (2024-25) / 1,89 (2026, ungesehen). "C" = ohne Ziel bis 16:10: 1,76 / 1,38 / 1,88.
+//   B/C: nur der ERSTE 1m-Schluss ausserhalb der Box zaehlt - scheitert er am Trendfilter, kein Trade an dem Tag (wie getestet).
 //   Alle Nachbar-Einstellungen (Box 5-30 Min, 09:00-10:00, 1R-3R) ebenfalls meist > 1 -> robust, nicht nur ein Zufallstreffer.
 //  TradingView: Script execution nur "On bar close" (On order fill / On realtime bar tick AUS).
 //
@@ -49,6 +50,8 @@ crv0      = input.float(0.0, "Festes Ziel als CRV (0 = kein Ziel)", minval = 0, 
 maxTrades = input.int(1, "Max. Trades pro Tag", minval = 1, group = grpS,
      tooltip = "Nach einem Ausstieg neuer Einstieg beim naechsten 3m-Schluss ausserhalb der Box (in Trendrichtung).")
 einBis0   = input.int(1130, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+nurErst0  = input.bool(false, "Nur der ERSTE Ausbruch des Tages zaehlt", group = grpS,
+     tooltip = "An: faellt der erste Schluss ausserhalb der Box durch den Trendfilter, gibt es an diesem Tag keinen Trade (so wurde B/C getestet).")
 
 grpR = "Risiko"
 modus     = input.string("Feste Kontrakte", "Positionsgroesse", options = ["Feste Kontrakte", "Risiko in $"], group = grpR)
@@ -81,6 +84,7 @@ trailAbst = pA ? 10.0 : trailAbst0
 crv       = pA ? 0.0 : pB ? 3.0 : pC ? 0.0 : crv0
 flatHHMM  = pA ? 1200 : pBC ? 1610 : flatHHMM0
 maxBox    = pA ? 120.0 : pBC ? 150.0 : maxBox0
+nurErst   = pBC ? true : pA ? false : nurErst0
 
 tick = syminfo.mintick
 
@@ -127,10 +131,12 @@ sigKerze = tfMin >= sigTF or (time_close / 60000) % sigTF == 0
 var float bH = na
 var float bL = na
 var int   heuteTrades = 0
+var bool  ausbruchGesehen = false
 if timeframe.change("1D")
     bH := na
     bL := na
     heuteTrades := 0
+    ausbruchGesehen := false
 inBox = nyMin >= bVon and nyMin < bBis
 if inBox
     bH := na(bH) ? high : math.max(bH, high)
@@ -141,8 +147,11 @@ sDir = 0
 if nachBox and not na(bH) and heuteTrades < maxTrades and sigKerze and strategy.position_size == 0 and not gesperrt
     d = close > bH ? 1 : close < bL ? -1 : 0
     trendOk = trendMin == 0 or (trendArt == "Richtung (nur mit dem Trend)" ? d * trend >= trendMin : math.abs(trend) >= trendMin)
-    if d != 0 and trendOk
+    erstOk  = not nurErst or not ausbruchGesehen
+    if d != 0 and trendOk and erstOk
         sDir := d
+    if d != 0
+        ausbruchGesehen := true
 
 // ============================================================ Webhook
 kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
