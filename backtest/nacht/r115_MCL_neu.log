@@ -1,0 +1,399 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+MCL neu Einstiege 418 | Richtungsfilter 18 | Filter 17 
+MCL ORB Asien 18:00 60m 210
+MCL ORB Asien 20:00 30m 444
+MCL ORB London 03:00 15m 702
+MCL ORB London 03:00 30m 960
+MCL ORB COMEX 08:20 15m 1224
+MCL ORB NYSE 09:30 5m 1488
+MCL ORB NYSE 09:30 15m 1752
+MCL ORB US 10:00 15m 2016
+MCL Crabel Vortagesspanne 2286
+MCL Stretch 2550
+MCL Open-Drive 10:00 2796
+MCL Open-Drive 10:30 3048
+MCL Open-Drive 11:00 3300
+MCL IFVG 1m 3576
+MCL IFVG 5m 3852
+MCL IFVG 15m 4128
+MCL Donchian 30 (1m) 4404
+MCL EMA20-Ruecksetzer 4680
+MCL Stop-Run-Fade 30 4956
+MCL Innenkerze 5m 5232
+MCL BB-Squeeze 15m 5478
+MCL BB im Trend 15m 5754
+MCL Stochastik 15m 6024
+MCL MACD-Kreuz 15m 6270
+MCL Little Rizzy 15m 6546
+MCL BB-Squeeze 60m 6810
+MCL BB im Trend 60m 7056
+MCL Stochastik 60m 7242
+MCL MACD-Kreuz 60m 7464
+MCL Little Rizzy 60m 7740
+MCL ICT Fortsetzung (Asien-Exp.) 7782
+MCL ICT Umkehr (London-Manip.) 8034
+MCL PO3 Midnight Open 8256
+MCL Kerze Hammer / Hanging Man 5m 8532
+MCL Kerze Inverted Hammer / Shooting Star 5m 8808
+MCL Kerze Dragonfly / Gravestone Doji 5m 9078
+MCL Kerze Doji nach Trend 5m 9354
+MCL Kerze Spinning Top nach Trend 5m 9630
+MCL Kerze Marubozu (Fortsetzung) 5m 9906
+MCL Kerze Pin Bar 5m 10182
+MCL Kerze Engulfing 5m 10458
+MCL Kerze Harami 5m 10734
+MCL Kerze Tweezer Bottom / Top 5m 11010
+MCL Kerze Belt Hold 5m 11286
+MCL Kerze Inside Bar Ausbruch 5m 11562
+MCL Kerze Outside Bar 5m 11838
+MCL Kerze Morning / Evening Star 5m 12114
+MCL Kerze Three White Soldiers / Black Crows 5m 12390
+MCL Kerze Mat Hold 5m 12636
+MCL Kerze Rising / Falling Window 5m 12900
+MCL Chart Doppelboden 5m 13146
+MCL Chart Doppeltop 5m 13377
+MCL Chart Dreifachtop 5m 13395
+MCL Chart Kopf-Schulter 5m 13629
+MCL Chart Umgekehrte Kopf-Schulter 5m 13863
+MCL Chart Aufsteigendes Dreieck 5m 14133
+MCL Chart Absteigendes Dreieck 5m 14402
+MCL Chart Fallender Keil 5m 14672
+MCL Chart Symmetrisches Dreieck (baerisch) 5m 14930
+MCL Chart Steigender Keil 5m 15206
+MCL Chart Symmetrisches Dreieck (bullisch) 5m 15464
+MCL Chart Baerische Flagge 5m 15542
+MCL Chart Bullische Flagge 5m 15542
+MCL Kerze Hammer / Hanging Man 15m 15812
+MCL Kerze Inverted Hammer / Shooting Star 15m 16070
+MCL Kerze Dragonfly / Gravestone Doji 15m 16298
+MCL Kerze Doji nach Trend 15m 16574
+MCL Kerze Spinning Top nach Trend 15m 16850
+MCL Kerze Marubozu (Fortsetzung) 15m 17126
+MCL Kerze Pin Bar 15m 17402
+MCL Kerze Engulfing 15m 17678
+MCL Kerze Harami 15m 17954
+MCL Kerze Tweezer Bottom / Top 15m 18230
+MCL Kerze Belt Hold 15m 18506
+MCL Kerze Inside Bar Ausbruch 15m 18782
+MCL Kerze Outside Bar 15m 19058
+MCL Kerze Morning / Evening Star 15m 19328
+MCL Kerze Three White Soldiers / Black Crows 15m 19598
+MCL Kerze Mat Hold 15m 19693
+MCL Chart Doppelboden 15m 19825
+MCL Chart Doppeltop 15m 19999
+MCL Chart Kopf-Schulter 15m 20119
+MCL Chart Umgekehrte Kopf-Schulter 15m 20269
+MCL Chart Symmetrisches Dreieck (baerisch) 15m 20395
+MCL Chart Aufsteigendes Dreieck 15m 20545
+MCL Chart Steigender Keil 15m 20767
+MCL Chart Fallender Keil 15m 20935
+MCL Chart Absteigendes Dreieck 15m 21115
+MCL Chart Symmetrisches Dreieck (bullisch) 15m 21145
+MCL Kerze Hammer / Hanging Man 60m 21307
+MCL Kerze Inverted Hammer / Shooting Star 60m 21415
+MCL Kerze Dragonfly / Gravestone Doji 60m 21457
+MCL Kerze Doji nach Trend 60m 21715
+MCL Kerze Spinning Top nach Trend 60m 21985
+MCL Kerze Marubozu (Fortsetzung) 60m 22249
+MCL Kerze Pin Bar 60m 22525
+MCL Kerze Engulfing 60m 22795
+MCL Kerze Harami 60m 23023
+MCL Kerze Tweezer Bottom / Top 60m 23257
+MCL Kerze Belt Hold 60m 23497
+MCL Kerze Inside Bar Ausbruch 60m 23773
+MCL Kerze Outside Bar 60m 24049
+MCL Kerze Morning / Evening Star 60m 24262
+MCL Kerze Three White Soldiers / Black Crows 60m 24474
+MCL Chart Doppelboden 60m 24540
+MCL Chart Doppeltop 60m 24606
+MCL Chart Kopf-Schulter 60m 24672
+MCL Chart Umgekehrte Kopf-Schulter 60m 24738
+MCL Chart Steigender Keil 60m 24798
+MCL Kerze Hammer / Hanging Man 240m 24816
+MCL Kerze Doji nach Trend 240m 25026
+MCL Kerze Spinning Top nach Trend 240m 25248
+MCL Kerze Marubozu (Fortsetzung) 240m 25435
+MCL Kerze Pin Bar 240m 25675
+MCL Kerze Engulfing 240m 25897
+MCL Kerze Harami 240m 26017
+MCL Kerze Tweezer Bottom / Top 240m 26180
+MCL Kerze Belt Hold 240m 26354
+MCL Kerze Inside Bar Ausbruch 240m 26546
+MCL Kerze Outside Bar 240m 26798
+MCL Kerze Morning / Evening Star 240m 26840
+MCL Kerze Three White Soldiers / Black Crows 240m 26966
+MCL Bruch+Ruecktest Vortag 5m 27236
+MCL Bruch+Ruecktest Asien 5m 27500
+MCL Bruch+Ruecktest NY 15m 5m 27764
+MCL Gegen-Trendlinie 5m 28040
+MCL EMA9/50-Kreuz + StochRSI 5m 28316
+MCL Bruch+Ruecktest Vortag 15m 28592
+MCL Bruch+Ruecktest Asien 15m 28856
+MCL Bruch+Ruecktest NY 15m 15m 29126
+MCL Gegen-Trendlinie 15m 29402
+MCL EMA9/50-Kreuz + StochRSI 15m 29636
+MCL Gap-Fade Entscheidungskerze 5m 29828
+MCL Abend-Long 18:00 30068
+MCL Monday-Asia-Open Long 30284
+MCL Intraday-Momentum 09:30-10:00 30548
+MCL Intraday-Momentum Tag 30812
+MCL MAX10 Ausbruch 31070
+MCL MIN10 Bruch Short 31310
+MCL MIN10 Bruch Long 31418
+MCL CME-Gap-Fill 31532
+MCL Supertrend-Wechsel 5m 31808
+MCL Ichimoku TK-Kreuz 5m 32084
+MCL CCI +-100 Momentum 5m 32360
+MCL Keltner-Ausbruch 5m 32636
+MCL Fibonacci 61,8 % 5m 32912
+MCL Supertrend-Wechsel 15m 33182
+MCL Ichimoku TK-Kreuz 15m 33458
+MCL CCI +-100 Momentum 15m 33734
+MCL Keltner-Ausbruch 15m 34004
+MCL Fibonacci 61,8 % 15m 34280
+MCL Supertrend-Wechsel 60m 34538
+MCL Ichimoku TK-Kreuz 60m 34808
+MCL CCI +-100 Momentum 60m 35078
+MCL Keltner-Ausbruch 60m 35348
+MCL Fibonacci 61,8 % 60m 35582
+MCL Supertrend-Wechsel 240m 35810
+MCL Ichimoku TK-Kreuz 240m 36016
+MCL CCI +-100 Momentum 240m 36280
+MCL Keltner-Ausbruch 240m 36532
+MCL Fibonacci 61,8 % 240m 36626
+MCL Turtle 20 5m 36902
+MCL Turtle 55 5m 37178
+MCL Williams %R Umkehr 5m 37454
+MCL Parabolic SAR Wechsel 5m 37730
+MCL Heikin-Ashi Wechsel 5m 38006
+MCL TTM-Squeeze Ausloesung 5m 38282
+MCL Hull-MA 20 Wechsel 5m 38558
+MCL KAMA 10 Kreuz 5m 38834
+MCL Aroon 25 Kreuz 5m 39110
+MCL Vortex 14 Kreuz 5m 39386
+MCL ROC 10 mit EMA50-Trend 5m 39662
+MCL Turtle 20 15m 39938
+MCL Turtle 55 15m 40208
+MCL Williams %R Umkehr 15m 40484
+MCL Parabolic SAR Wechsel 15m 40760
+MCL Heikin-Ashi Wechsel 15m 41036
+MCL TTM-Squeeze Ausloesung 15m 41312
+MCL Hull-MA 20 Wechsel 15m 41588
+MCL KAMA 10 Kreuz 15m 41864
+MCL Aroon 25 Kreuz 15m 42140
+MCL Vortex 14 Kreuz 15m 42416
+MCL ROC 10 mit EMA50-Trend 15m 42692
+MCL Turtle 20 60m 42962
+MCL Turtle 55 60m 43232
+MCL Williams %R Umkehr 60m 43478
+MCL Parabolic SAR Wechsel 60m 43748
+MCL Heikin-Ashi Wechsel 60m 44012
+MCL TTM-Squeeze Ausloesung 60m 44276
+MCL Hull-MA 20 Wechsel 60m 44540
+MCL KAMA 10 Kreuz 60m 44810
+MCL Aroon 25 Kreuz 60m 45080
+MCL Vortex 14 Kreuz 60m 45344
+MCL ROC 10 mit EMA50-Trend 60m 45608
+MCL Turtle 20 4h 45872
+MCL Turtle 55 4h 46118
+MCL Williams %R Umkehr 4h 46328
+MCL Parabolic SAR Wechsel 4h 46592
+MCL Heikin-Ashi Wechsel 4h 46844
+MCL TTM-Squeeze Ausloesung 4h 47030
+MCL Hull-MA 20 Wechsel 4h 47294
+MCL KAMA 10 Kreuz 4h 47552
+MCL Aroon 25 Kreuz 4h 47792
+MCL Vortex 14 Kreuz 4h 48056
+MCL ROC 10 mit EMA50-Trend 4h 48314
+MCL ORB-Raster 00:00 5m 48554
+MCL ORB-Raster 00:00 15m 48794
+MCL ORB-Raster 00:00 30m 49034
+MCL ORB-Raster 00:00 60m 49268
+MCL ORB-Raster 00:30 5m 49508
+MCL ORB-Raster 00:30 15m 49748
+MCL ORB-Raster 00:30 30m 49988
+MCL ORB-Raster 00:30 60m 50240
+MCL ORB-Raster 01:00 5m 50480
+MCL ORB-Raster 01:00 15m 50720
+MCL ORB-Raster 01:00 30m 50972
+MCL ORB-Raster 01:00 60m 51224
+MCL ORB-Raster 01:30 5m 51470
+MCL ORB-Raster 01:30 15m 51722
+MCL ORB-Raster 01:30 30m 51974
+MCL ORB-Raster 01:30 60m 52226
+MCL ORB-Raster 02:00 5m 52478
+MCL ORB-Raster 02:00 15m 52730
+MCL ORB-Raster 02:00 30m 52982
+MCL ORB-Raster 02:00 60m 53240
+MCL ORB-Raster 02:30 5m 53492
+MCL ORB-Raster 02:30 15m 53744
+MCL ORB-Raster 02:30 30m 54002
+MCL ORB-Raster 02:30 60m 54260
+MCL ORB-Raster 03:00 5m 54518
+MCL ORB-Raster 03:00 15m 54776
+MCL ORB-Raster 03:00 30m 55034
+MCL ORB-Raster 03:00 60m 55292
+MCL ORB-Raster 03:30 5m 55550
+MCL ORB-Raster 03:30 15m 55808
+MCL ORB-Raster 03:30 30m 56066
+MCL ORB-Raster 03:30 60m 56324
+MCL ORB-Raster 04:00 5m 56582
+MCL ORB-Raster 04:00 15m 56840
+MCL ORB-Raster 04:00 30m 57098
+MCL ORB-Raster 04:00 60m 57356
+MCL ORB-Raster 04:30 5m 57614
+MCL ORB-Raster 04:30 15m 57878
+MCL ORB-Raster 04:30 30m 58136
+MCL ORB-Raster 04:30 60m 58394
+MCL ORB-Raster 05:00 5m 58652
+MCL ORB-Raster 05:00 15m 58910
+MCL ORB-Raster 05:00 30m 59168
+MCL ORB-Raster 05:00 60m 59426
+MCL ORB-Raster 05:30 5m 59684
+MCL ORB-Raster 05:30 15m 59942
+MCL ORB-Raster 05:30 30m 60200
+MCL ORB-Raster 05:30 60m 60458
+MCL ORB-Raster 06:00 5m 60716
+MCL ORB-Raster 06:00 15m 60974
+MCL ORB-Raster 06:00 30m 61232
+MCL ORB-Raster 06:00 60m 61490
+MCL ORB-Raster 06:30 5m 61748
+MCL ORB-Raster 06:30 15m 62006
+MCL ORB-Raster 06:30 30m 62264
+MCL ORB-Raster 06:30 60m 62522
+MCL ORB-Raster 07:00 5m 62780
+MCL ORB-Raster 07:00 15m 63038
+MCL ORB-Raster 07:00 30m 63290
+MCL ORB-Raster 07:00 60m 63554
+MCL ORB-Raster 07:30 5m 63812
+MCL ORB-Raster 07:30 15m 64070
+MCL ORB-Raster 07:30 30m 64334
+MCL ORB-Raster 07:30 60m 64598
+MCL ORB-Raster 08:00 5m 64862
+MCL ORB-Raster 08:00 15m 65126
+MCL ORB-Raster 08:00 30m 65390
+MCL ORB-Raster 08:00 60m 65654
+MCL ORB-Raster 08:30 5m 65918
+MCL ORB-Raster 08:30 15m 66182
+MCL ORB-Raster 08:30 30m 66446
+MCL ORB-Raster 08:30 60m 66710
+MCL ORB-Raster 09:00 5m 66974
+MCL ORB-Raster 09:00 15m 67238
+MCL ORB-Raster 09:00 30m 67502
+MCL ORB-Raster 09:00 60m 67766
+MCL ORB-Raster 09:30 5m 68030
+MCL ORB-Raster 09:30 15m 68294
+MCL ORB-Raster 09:30 30m 68558
+MCL ORB-Raster 09:30 60m 68822
+MCL ORB-Raster 10:00 5m 69086
+MCL ORB-Raster 10:00 15m 69350
+MCL ORB-Raster 10:00 30m 69614
+MCL ORB-Raster 10:00 60m 69872
+MCL ORB-Raster 10:30 5m 70136
+MCL ORB-Raster 10:30 15m 70400
+MCL ORB-Raster 10:30 30m 70658
+MCL ORB-Raster 10:30 60m 70916
+MCL ORB-Raster 11:00 5m 71174
+MCL ORB-Raster 11:00 15m 71432
+MCL ORB-Raster 11:00 30m 71690
+MCL ORB-Raster 11:00 60m 71948
+MCL ORB-Raster 11:30 5m 72206
+MCL ORB-Raster 11:30 15m 72464
+MCL ORB-Raster 11:30 30m 72722
+MCL ORB-Raster 11:30 60m 72980
+MCL ORB-Raster 12:00 5m 73238
+MCL ORB-Raster 12:00 15m 73496
+MCL ORB-Raster 12:00 30m 73754
+MCL ORB-Raster 12:00 60m 74018
+MCL ORB-Raster 12:30 5m 74276
+MCL ORB-Raster 12:30 15m 74534
+MCL ORB-Raster 12:30 30m 74798
+MCL ORB-Raster 12:30 60m 75062
+MCL ORB-Raster 13:00 5m 75326
+MCL ORB-Raster 13:00 15m 75590
+MCL ORB-Raster 13:00 30m 75854
+MCL ORB-Raster 13:00 60m 76118
+MCL ORB-Raster 13:30 5m 76382
+MCL ORB-Raster 13:30 15m 76646
+MCL ORB-Raster 13:30 30m 76910
+MCL ORB-Raster 13:30 60m 77174
+MCL ORB-Raster 14:00 5m 77438
+MCL ORB-Raster 14:00 15m 77702
+MCL ORB-Raster 14:00 30m 77966
+MCL ORB-Raster 14:00 60m 78230
+MCL ORB-Raster 14:30 5m 78494
+MCL ORB-Raster 14:30 15m 78758
+MCL ORB-Raster 14:30 30m 79022
+MCL ORB-Raster 14:30 60m 79274
+MCL ORB-Raster 15:00 5m 79538
+MCL ORB-Raster 15:00 15m 79802
+MCL ORB-Raster 15:00 30m 80060
+MCL ORB-Raster 15:00 60m 80300
+MCL ORB-Raster 15:30 5m 80558
+MCL ORB-Raster 15:30 15m 80816
+MCL ORB-Raster 15:30 30m 81068
+MCL ORB-Raster 15:30 60m 81068
+MCL ORB-Raster 16:00 5m 81308
+MCL ORB-Raster 16:00 15m 81308
+MCL ORB-Raster 16:00 30m 81308
+MCL ORB-Raster 16:30 5m 81308
+MCL ORB-Raster 16:30 15m 81308
+MCL ORB-Raster 18:00 5m 81536
+MCL ORB-Raster 18:00 15m 81764
+MCL ORB-Raster 18:00 30m 81992
+MCL ORB-Raster 18:00 60m 82202
+MCL ORB-Raster 18:30 5m 82436
+MCL ORB-Raster 18:30 15m 82670
+MCL ORB-Raster 18:30 30m 82904
+MCL ORB-Raster 18:30 60m 83132
+MCL ORB-Raster 19:00 5m 83366
+MCL ORB-Raster 19:00 15m 83600
+MCL ORB-Raster 19:00 30m 83834
+MCL ORB-Raster 19:00 60m 84062
+MCL ORB-Raster 19:30 5m 84290
+MCL ORB-Raster 19:30 15m 84524
+MCL ORB-Raster 19:30 30m 84758
+MCL ORB-Raster 19:30 60m 84980
+MCL ORB-Raster 20:00 5m 85214
+MCL ORB-Raster 20:00 15m 85448
+MCL ORB-Raster 20:00 30m 85682
+MCL ORB-Raster 20:00 60m 85910
+MCL ORB-Raster 20:30 5m 86144
+MCL ORB-Raster 20:30 15m 86378
+MCL ORB-Raster 20:30 30m 86612
+MCL ORB-Raster 20:30 60m 86846
+MCL ORB-Raster 21:00 5m 87080
+MCL ORB-Raster 21:00 15m 87314
+MCL ORB-Raster 21:00 30m 87548
+MCL ORB-Raster 21:00 60m 87782
+MCL ORB-Raster 21:30 5m 88016
+MCL ORB-Raster 21:30 15m 88250
+MCL ORB-Raster 21:30 30m 88484
+MCL ORB-Raster 21:30 60m 88718
+MCL ORB-Raster 22:00 5m 88952
+MCL ORB-Raster 22:00 15m 89192
+MCL ORB-Raster 22:00 30m 89426
+MCL ORB-Raster 22:00 60m 89660
+MCL ORB-Raster 22:30 5m 89894
+MCL ORB-Raster 22:30 15m 90128
+MCL ORB-Raster 22:30 30m 90362
+MCL ORB-Raster 22:30 60m 90578
+MCL ORB-Raster 23:00 5m 90812
+MCL ORB-Raster 23:00 15m 91046
+MCL ORB-Raster 23:00 30m 91280
+MCL ORB-Raster 23:30 5m 91514
+MCL ORB-Raster 23:30 15m 91748
+fertig MCL neu 91748

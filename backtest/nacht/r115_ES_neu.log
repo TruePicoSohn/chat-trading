@@ -1,0 +1,397 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+ES neu Einstiege 420 | Richtungsfilter 18 | Filter 17 
+ES ORB Asien 18:00 60m 228
+ES ORB Asien 20:00 30m 462
+ES ORB London 03:00 15m 714
+ES ORB London 03:00 30m 966
+ES ORB COMEX 08:20 15m 1230
+ES ORB NYSE 09:30 5m 1494
+ES ORB NYSE 09:30 15m 1758
+ES ORB US 10:00 15m 2022
+ES Crabel Vortagesspanne 2292
+ES Stretch 2556
+ES Open-Drive 10:00 2796
+ES Open-Drive 10:30 3048
+ES Open-Drive 11:00 3300
+ES IFVG 1m 3576
+ES IFVG 5m 3852
+ES IFVG 15m 4122
+ES Donchian 30 (1m) 4398
+ES EMA20-Ruecksetzer 4674
+ES Stop-Run-Fade 30 4950
+ES Innenkerze 5m 5226
+ES BB-Squeeze 15m 5484
+ES BB im Trend 15m 5760
+ES Stochastik 15m 6030
+ES MACD-Kreuz 15m 6276
+ES Little Rizzy 15m 6552
+ES BB-Squeeze 60m 6810
+ES BB im Trend 60m 7050
+ES Stochastik 60m 7248
+ES MACD-Kreuz 60m 7470
+ES Little Rizzy 60m 7746
+ES ICT Fortsetzung (Asien-Exp.) 7824
+ES ICT Umkehr (London-Manip.) 8052
+ES PO3 Midnight Open 8286
+ES Kerze Hammer / Hanging Man 5m 8562
+ES Kerze Inverted Hammer / Shooting Star 5m 8832
+ES Kerze Dragonfly / Gravestone Doji 5m 9102
+ES Kerze Doji nach Trend 5m 9378
+ES Kerze Spinning Top nach Trend 5m 9654
+ES Kerze Marubozu (Fortsetzung) 5m 9930
+ES Kerze Pin Bar 5m 10206
+ES Kerze Engulfing 5m 10482
+ES Kerze Harami 5m 10758
+ES Kerze Tweezer Bottom / Top 5m 11034
+ES Kerze Belt Hold 5m 11310
+ES Kerze Inside Bar Ausbruch 5m 11586
+ES Kerze Outside Bar 5m 11862
+ES Kerze Morning / Evening Star 5m 12138
+ES Kerze Three White Soldiers / Black Crows 5m 12414
+ES Kerze Mat Hold 5m 12642
+ES Kerze Rising / Falling Window 5m 12666
+ES Chart Doppelboden 5m 12924
+ES Chart Dreifachboden 5m 12924
+ES Chart Doppeltop 5m 13158
+ES Chart Dreifachtop 5m 13182
+ES Chart Kopf-Schulter 5m 13416
+ES Chart Umgekehrte Kopf-Schulter 5m 13656
+ES Chart Symmetrisches Dreieck (baerisch) 5m 13898
+ES Chart Steigender Keil 5m 14168
+ES Chart Absteigendes Dreieck 5m 14432
+ES Chart Fallender Keil 5m 14702
+ES Chart Symmetrisches Dreieck (bullisch) 5m 14941
+ES Chart Aufsteigendes Dreieck 5m 15211
+ES Chart Bullische Flagge 5m 15241
+ES Kerze Hammer / Hanging Man 15m 15511
+ES Kerze Inverted Hammer / Shooting Star 15m 15775
+ES Kerze Dragonfly / Gravestone Doji 15m 16003
+ES Kerze Doji nach Trend 15m 16279
+ES Kerze Spinning Top nach Trend 15m 16555
+ES Kerze Marubozu (Fortsetzung) 15m 16827
+ES Kerze Pin Bar 15m 17103
+ES Kerze Engulfing 15m 17379
+ES Kerze Harami 15m 17655
+ES Kerze Tweezer Bottom / Top 15m 17931
+ES Kerze Belt Hold 15m 18207
+ES Kerze Inside Bar Ausbruch 15m 18483
+ES Kerze Outside Bar 15m 18759
+ES Kerze Morning / Evening Star 15m 19029
+ES Kerze Three White Soldiers / Black Crows 15m 19299
+ES Kerze Mat Hold 15m 19390
+ES Chart Doppelboden 15m 19552
+ES Chart Doppeltop 15m 19720
+ES Chart Kopf-Schulter 15m 19858
+ES Chart Umgekehrte Kopf-Schulter 15m 20014
+ES Chart Absteigendes Dreieck 15m 20208
+ES Chart Fallender Keil 15m 20382
+ES Chart Symmetrisches Dreieck (bullisch) 15m 20496
+ES Chart Aufsteigendes Dreieck 15m 20682
+ES Chart Steigender Keil 15m 20892
+ES Chart Symmetrisches Dreieck (baerisch) 15m 21054
+ES Kerze Hammer / Hanging Man 60m 21252
+ES Kerze Inverted Hammer / Shooting Star 60m 21396
+ES Kerze Dragonfly / Gravestone Doji 60m 21444
+ES Kerze Doji nach Trend 60m 21708
+ES Kerze Spinning Top nach Trend 60m 21978
+ES Kerze Marubozu (Fortsetzung) 60m 22230
+ES Kerze Pin Bar 60m 22506
+ES Kerze Engulfing 60m 22770
+ES Kerze Harami 60m 22998
+ES Kerze Tweezer Bottom / Top 60m 23244
+ES Kerze Belt Hold 60m 23484
+ES Kerze Inside Bar Ausbruch 60m 23748
+ES Kerze Outside Bar 60m 24018
+ES Kerze Morning / Evening Star 60m 24234
+ES Kerze Three White Soldiers / Black Crows 60m 24486
+ES Chart Doppeltop 60m 24486
+ES Chart Kopf-Schulter 60m 24546
+ES Chart Umgekehrte Kopf-Schulter 60m 24618
+ES Chart Steigender Keil 60m 24672
+ES Kerze Hammer / Hanging Man 240m 24684
+ES Kerze Doji nach Trend 240m 24888
+ES Kerze Spinning Top nach Trend 240m 25110
+ES Kerze Marubozu (Fortsetzung) 240m 25296
+ES Kerze Pin Bar 240m 25530
+ES Kerze Engulfing 240m 25782
+ES Kerze Harami 240m 25860
+ES Kerze Tweezer Bottom / Top 240m 26053
+ES Kerze Belt Hold 240m 26239
+ES Kerze Inside Bar Ausbruch 240m 26413
+ES Kerze Outside Bar 240m 26665
+ES Kerze Morning / Evening Star 240m 26791
+ES Kerze Three White Soldiers / Black Crows 240m 26875
+ES Bruch+Ruecktest Vortag 5m 27151
+ES Bruch+Ruecktest Asien 5m 27409
+ES Bruch+Ruecktest NY 15m 5m 27667
+ES Gegen-Trendlinie 5m 27943
+ES EMA9/50-Kreuz + StochRSI 5m 28213
+ES Bruch+Ruecktest Vortag 15m 28489
+ES Bruch+Ruecktest Asien 15m 28753
+ES Bruch+Ruecktest NY 15m 15m 29023
+ES Gegen-Trendlinie 15m 29299
+ES EMA9/50-Kreuz + StochRSI 15m 29539
+ES Gap-Fade Entscheidungskerze 5m 29737
+ES Abend-Long 18:00 29977
+ES Monday-Asia-Open Long 30187
+ES Intraday-Momentum 09:30-10:00 30451
+ES Intraday-Momentum Tag 30715
+ES MAX10 Ausbruch 30973
+ES MIN10 Bruch Short 31195
+ES MIN10 Bruch Long 31291
+ES Supertrend-Wechsel 5m 31567
+ES Ichimoku TK-Kreuz 5m 31843
+ES CCI +-100 Momentum 5m 32119
+ES Keltner-Ausbruch 5m 32395
+ES Fibonacci 61,8 % 5m 32671
+ES Supertrend-Wechsel 15m 32941
+ES Ichimoku TK-Kreuz 15m 33217
+ES CCI +-100 Momentum 15m 33493
+ES Keltner-Ausbruch 15m 33763
+ES Fibonacci 61,8 % 15m 34039
+ES Supertrend-Wechsel 60m 34291
+ES Ichimoku TK-Kreuz 60m 34561
+ES CCI +-100 Momentum 60m 34831
+ES Keltner-Ausbruch 60m 35101
+ES Fibonacci 61,8 % 60m 35335
+ES Supertrend-Wechsel 240m 35539
+ES Ichimoku TK-Kreuz 240m 35755
+ES CCI +-100 Momentum 240m 36019
+ES Keltner-Ausbruch 240m 36271
+ES Fibonacci 61,8 % 240m 36423
+ES Turtle 20 5m 36699
+ES Turtle 55 5m 36975
+ES Williams %R Umkehr 5m 37251
+ES Parabolic SAR Wechsel 5m 37527
+ES Heikin-Ashi Wechsel 5m 37803
+ES TTM-Squeeze Ausloesung 5m 38079
+ES Hull-MA 20 Wechsel 5m 38355
+ES KAMA 10 Kreuz 5m 38631
+ES Aroon 25 Kreuz 5m 38907
+ES Vortex 14 Kreuz 5m 39183
+ES ROC 10 mit EMA50-Trend 5m 39459
+ES Turtle 20 15m 39735
+ES Turtle 55 15m 40005
+ES Williams %R Umkehr 15m 40281
+ES Parabolic SAR Wechsel 15m 40557
+ES Heikin-Ashi Wechsel 15m 40833
+ES TTM-Squeeze Ausloesung 15m 41109
+ES Hull-MA 20 Wechsel 15m 41385
+ES KAMA 10 Kreuz 15m 41661
+ES Aroon 25 Kreuz 15m 41931
+ES Vortex 14 Kreuz 15m 42207
+ES ROC 10 mit EMA50-Trend 15m 42483
+ES Turtle 20 60m 42753
+ES Turtle 55 60m 43023
+ES Williams %R Umkehr 60m 43269
+ES Parabolic SAR Wechsel 60m 43534
+ES Heikin-Ashi Wechsel 60m 43798
+ES TTM-Squeeze Ausloesung 60m 44062
+ES Hull-MA 20 Wechsel 60m 44332
+ES KAMA 10 Kreuz 60m 44602
+ES Aroon 25 Kreuz 60m 44872
+ES Vortex 14 Kreuz 60m 45136
+ES ROC 10 mit EMA50-Trend 60m 45400
+ES Turtle 20 4h 45664
+ES Turtle 55 4h 45910
+ES Williams %R Umkehr 4h 46120
+ES Parabolic SAR Wechsel 4h 46385
+ES Heikin-Ashi Wechsel 4h 46619
+ES TTM-Squeeze Ausloesung 4h 46763
+ES Hull-MA 20 Wechsel 4h 47027
+ES KAMA 10 Kreuz 4h 47291
+ES Aroon 25 Kreuz 4h 47525
+ES Vortex 14 Kreuz 4h 47789
+ES ROC 10 mit EMA50-Trend 4h 48047
+ES ORB-Raster 00:00 5m 48287
+ES ORB-Raster 00:00 15m 48527
+ES ORB-Raster 00:00 30m 48773
+ES ORB-Raster 00:00 60m 49013
+ES ORB-Raster 00:30 5m 49253
+ES ORB-Raster 00:30 15m 49493
+ES ORB-Raster 00:30 30m 49733
+ES ORB-Raster 00:30 60m 49985
+ES ORB-Raster 01:00 5m 50225
+ES ORB-Raster 01:00 15m 50471
+ES ORB-Raster 01:00 30m 50723
+ES ORB-Raster 01:00 60m 50975
+ES ORB-Raster 01:30 5m 51215
+ES ORB-Raster 01:30 15m 51467
+ES ORB-Raster 01:30 30m 51725
+ES ORB-Raster 01:30 60m 51983
+ES ORB-Raster 02:00 5m 52241
+ES ORB-Raster 02:00 15m 52499
+ES ORB-Raster 02:00 30m 52751
+ES ORB-Raster 02:00 60m 53003
+ES ORB-Raster 02:30 5m 53255
+ES ORB-Raster 02:30 15m 53507
+ES ORB-Raster 02:30 30m 53759
+ES ORB-Raster 02:30 60m 54011
+ES ORB-Raster 03:00 5m 54263
+ES ORB-Raster 03:00 15m 54515
+ES ORB-Raster 03:00 30m 54767
+ES ORB-Raster 03:00 60m 55025
+ES ORB-Raster 03:30 5m 55277
+ES ORB-Raster 03:30 15m 55529
+ES ORB-Raster 03:30 30m 55787
+ES ORB-Raster 03:30 60m 56045
+ES ORB-Raster 04:00 5m 56297
+ES ORB-Raster 04:00 15m 56555
+ES ORB-Raster 04:00 30m 56813
+ES ORB-Raster 04:00 60m 57065
+ES ORB-Raster 04:30 5m 57317
+ES ORB-Raster 04:30 15m 57581
+ES ORB-Raster 04:30 30m 57839
+ES ORB-Raster 04:30 60m 58091
+ES ORB-Raster 05:00 5m 58343
+ES ORB-Raster 05:00 15m 58601
+ES ORB-Raster 05:00 30m 58859
+ES ORB-Raster 05:00 60m 59111
+ES ORB-Raster 05:30 5m 59363
+ES ORB-Raster 05:30 15m 59621
+ES ORB-Raster 05:30 30m 59879
+ES ORB-Raster 05:30 60m 60131
+ES ORB-Raster 06:00 5m 60383
+ES ORB-Raster 06:00 15m 60635
+ES ORB-Raster 06:00 30m 60887
+ES ORB-Raster 06:00 60m 61139
+ES ORB-Raster 06:30 5m 61391
+ES ORB-Raster 06:30 15m 61643
+ES ORB-Raster 06:30 30m 61895
+ES ORB-Raster 06:30 60m 62147
+ES ORB-Raster 07:00 5m 62405
+ES ORB-Raster 07:00 15m 62657
+ES ORB-Raster 07:00 30m 62909
+ES ORB-Raster 07:00 60m 63173
+ES ORB-Raster 07:30 5m 63425
+ES ORB-Raster 07:30 15m 63677
+ES ORB-Raster 07:30 30m 63941
+ES ORB-Raster 07:30 60m 64199
+ES ORB-Raster 08:00 5m 64457
+ES ORB-Raster 08:00 15m 64721
+ES ORB-Raster 08:00 30m 64985
+ES ORB-Raster 08:00 60m 65249
+ES ORB-Raster 08:30 5m 65513
+ES ORB-Raster 08:30 15m 65777
+ES ORB-Raster 08:30 30m 66041
+ES ORB-Raster 08:30 60m 66299
+ES ORB-Raster 09:00 5m 66563
+ES ORB-Raster 09:00 15m 66827
+ES ORB-Raster 09:00 30m 67085
+ES ORB-Raster 09:00 60m 67349
+ES ORB-Raster 09:30 5m 67613
+ES ORB-Raster 09:30 15m 67877
+ES ORB-Raster 09:30 30m 68141
+ES ORB-Raster 09:30 60m 68399
+ES ORB-Raster 10:00 5m 68663
+ES ORB-Raster 10:00 15m 68927
+ES ORB-Raster 10:00 30m 69185
+ES ORB-Raster 10:00 60m 69443
+ES ORB-Raster 10:30 5m 69707
+ES ORB-Raster 10:30 15m 69971
+ES ORB-Raster 10:30 30m 70229
+ES ORB-Raster 10:30 60m 70487
+ES ORB-Raster 11:00 5m 70745
+ES ORB-Raster 11:00 15m 71003
+ES ORB-Raster 11:00 30m 71261
+ES ORB-Raster 11:00 60m 71519
+ES ORB-Raster 11:30 5m 71777
+ES ORB-Raster 11:30 15m 72035
+ES ORB-Raster 11:30 30m 72293
+ES ORB-Raster 11:30 60m 72551
+ES ORB-Raster 12:00 5m 72809
+ES ORB-Raster 12:00 15m 73067
+ES ORB-Raster 12:00 30m 73325
+ES ORB-Raster 12:00 60m 73589
+ES ORB-Raster 12:30 5m 73847
+ES ORB-Raster 12:30 15m 74105
+ES ORB-Raster 12:30 30m 74369
+ES ORB-Raster 12:30 60m 74633
+ES ORB-Raster 13:00 5m 74897
+ES ORB-Raster 13:00 15m 75161
+ES ORB-Raster 13:00 30m 75425
+ES ORB-Raster 13:00 60m 75689
+ES ORB-Raster 13:30 5m 75953
+ES ORB-Raster 13:30 15m 76217
+ES ORB-Raster 13:30 30m 76481
+ES ORB-Raster 13:30 60m 76745
+ES ORB-Raster 14:00 5m 77009
+ES ORB-Raster 14:00 15m 77273
+ES ORB-Raster 14:00 30m 77537
+ES ORB-Raster 14:00 60m 77801
+ES ORB-Raster 14:30 5m 78065
+ES ORB-Raster 14:30 15m 78329
+ES ORB-Raster 14:30 30m 78593
+ES ORB-Raster 14:30 60m 78851
+ES ORB-Raster 15:00 5m 79115
+ES ORB-Raster 15:00 15m 79379
+ES ORB-Raster 15:00 30m 79637
+ES ORB-Raster 15:00 60m 79883
+ES ORB-Raster 15:30 5m 80141
+ES ORB-Raster 15:30 15m 80399
+ES ORB-Raster 15:30 30m 80651
+ES ORB-Raster 15:30 60m 80651
+ES ORB-Raster 16:00 5m 80903
+ES ORB-Raster 16:00 15m 80903
+ES ORB-Raster 16:00 30m 80903
+ES ORB-Raster 16:30 5m 80903
+ES ORB-Raster 16:30 15m 80903
+ES ORB-Raster 18:00 5m 81131
+ES ORB-Raster 18:00 15m 81359
+ES ORB-Raster 18:00 30m 81587
+ES ORB-Raster 18:00 60m 81815
+ES ORB-Raster 18:30 5m 82049
+ES ORB-Raster 18:30 15m 82283
+ES ORB-Raster 18:30 30m 82517
+ES ORB-Raster 18:30 60m 82751
+ES ORB-Raster 19:00 5m 82985
+ES ORB-Raster 19:00 15m 83219
+ES ORB-Raster 19:00 30m 83453
+ES ORB-Raster 19:00 60m 83687
+ES ORB-Raster 19:30 5m 83921
+ES ORB-Raster 19:30 15m 84155
+ES ORB-Raster 19:30 30m 84389
+ES ORB-Raster 19:30 60m 84623
+ES ORB-Raster 20:00 5m 84857
+ES ORB-Raster 20:00 15m 85091
+ES ORB-Raster 20:00 30m 85325
+ES ORB-Raster 20:00 60m 85559
+ES ORB-Raster 20:30 5m 85793
+ES ORB-Raster 20:30 15m 86027
+ES ORB-Raster 20:30 30m 86267
+ES ORB-Raster 20:30 60m 86501
+ES ORB-Raster 21:00 5m 86735
+ES ORB-Raster 21:00 15m 86969
+ES ORB-Raster 21:00 30m 87209
+ES ORB-Raster 21:00 60m 87443
+ES ORB-Raster 21:30 5m 87677
+ES ORB-Raster 21:30 15m 87911
+ES ORB-Raster 21:30 30m 88145
+ES ORB-Raster 21:30 60m 88379
+ES ORB-Raster 22:00 5m 88613
+ES ORB-Raster 22:00 15m 88847
+ES ORB-Raster 22:00 30m 89081
+ES ORB-Raster 22:00 60m 89315
+ES ORB-Raster 22:30 5m 89549
+ES ORB-Raster 22:30 15m 89783
+ES ORB-Raster 22:30 30m 90017
+ES ORB-Raster 22:30 60m 90251
+ES ORB-Raster 23:00 5m 90485
+ES ORB-Raster 23:00 15m 90719
+ES ORB-Raster 23:00 30m 90953
+ES ORB-Raster 23:30 5m 91187
+ES ORB-Raster 23:30 15m 91421
+fertig ES neu 91421

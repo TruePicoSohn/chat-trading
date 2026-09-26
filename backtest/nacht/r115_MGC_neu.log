@@ -1,0 +1,402 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+MGC neu Einstiege 419 | Richtungsfilter 18 | Filter 17 
+MGC ORB Asien 18:00 60m 228
+MGC ORB Asien 20:00 30m 462
+MGC ORB London 03:00 15m 720
+MGC ORB London 03:00 30m 978
+MGC ORB COMEX 08:20 15m 1242
+MGC ORB NYSE 09:30 5m 1506
+MGC ORB NYSE 09:30 15m 1770
+MGC ORB US 10:00 15m 2034
+MGC Crabel Vortagesspanne 2304
+MGC Stretch 2568
+MGC Open-Drive 10:00 2820
+MGC Open-Drive 10:30 3078
+MGC Open-Drive 11:00 3336
+MGC IFVG 1m 3612
+MGC IFVG 5m 3888
+MGC IFVG 15m 4164
+MGC Donchian 30 (1m) 4440
+MGC EMA20-Ruecksetzer 4716
+MGC Stop-Run-Fade 30 4992
+MGC Innenkerze 5m 5268
+MGC BB-Squeeze 15m 5532
+MGC BB im Trend 15m 5808
+MGC Stochastik 15m 6078
+MGC MACD-Kreuz 15m 6324
+MGC Little Rizzy 15m 6600
+MGC BB-Squeeze 60m 6856
+MGC BB im Trend 60m 7096
+MGC Stochastik 60m 7288
+MGC MACD-Kreuz 60m 7510
+MGC Little Rizzy 60m 7786
+MGC ICT Fortsetzung (Asien-Exp.) 7990
+MGC ICT Umkehr (London-Manip.) 8218
+MGC PO3 Midnight Open 8446
+MGC Kerze Hammer / Hanging Man 5m 8722
+MGC Kerze Inverted Hammer / Shooting Star 5m 8998
+MGC Kerze Dragonfly / Gravestone Doji 5m 9274
+MGC Kerze Doji nach Trend 5m 9550
+MGC Kerze Spinning Top nach Trend 5m 9826
+MGC Kerze Marubozu (Fortsetzung) 5m 10102
+MGC Kerze Pin Bar 5m 10378
+MGC Kerze Engulfing 5m 10654
+MGC Kerze Harami 5m 10930
+MGC Kerze Tweezer Bottom / Top 5m 11206
+MGC Kerze Belt Hold 5m 11482
+MGC Kerze Inside Bar Ausbruch 5m 11758
+MGC Kerze Outside Bar 5m 12034
+MGC Kerze Morning / Evening Star 5m 12310
+MGC Kerze Three White Soldiers / Black Crows 5m 12586
+MGC Kerze Tri Star 5m 12604
+MGC Kerze Mat Hold 5m 12850
+MGC Kerze Rising / Falling Window 5m 13120
+MGC Chart Doppelboden 5m 13372
+MGC Chart Dreifachboden 5m 13384
+MGC Chart Doppeltop 5m 13636
+MGC Chart Dreifachtop 5m 13654
+MGC Chart Kopf-Schulter 5m 13911
+MGC Chart Umgekehrte Kopf-Schulter 5m 14163
+MGC Chart Fallender Keil 5m 14427
+MGC Chart Aufsteigendes Dreieck 5m 14697
+MGC Chart Steigender Keil 5m 14973
+MGC Chart Absteigendes Dreieck 5m 15243
+MGC Chart Baerische Flagge 5m 15333
+MGC Chart Symmetrisches Dreieck (baerisch) 5m 15597
+MGC Chart Bullische Flagge 5m 15663
+MGC Chart Symmetrisches Dreieck (bullisch) 5m 15921
+MGC Kerze Hammer / Hanging Man 15m 16191
+MGC Kerze Inverted Hammer / Shooting Star 15m 16461
+MGC Kerze Dragonfly / Gravestone Doji 15m 16707
+MGC Kerze Doji nach Trend 15m 16983
+MGC Kerze Spinning Top nach Trend 15m 17259
+MGC Kerze Marubozu (Fortsetzung) 15m 17535
+MGC Kerze Pin Bar 15m 17811
+MGC Kerze Engulfing 15m 18087
+MGC Kerze Harami 15m 18363
+MGC Kerze Tweezer Bottom / Top 15m 18639
+MGC Kerze Belt Hold 15m 18915
+MGC Kerze Inside Bar Ausbruch 15m 19191
+MGC Kerze Outside Bar 15m 19467
+MGC Kerze Morning / Evening Star 15m 19737
+MGC Kerze Three White Soldiers / Black Crows 15m 20007
+MGC Kerze Mat Hold 15m 20097
+MGC Kerze Rising / Falling Window 15m 20130
+MGC Chart Doppelboden 15m 20292
+MGC Chart Doppeltop 15m 20454
+MGC Chart Kopf-Schulter 15m 20610
+MGC Chart Umgekehrte Kopf-Schulter 15m 20778
+MGC Chart Steigender Keil 15m 20988
+MGC Chart Fallender Keil 15m 21192
+MGC Chart Absteigendes Dreieck 15m 21408
+MGC Chart Symmetrisches Dreieck (baerisch) 15m 21564
+MGC Chart Aufsteigendes Dreieck 15m 21738
+MGC Chart Symmetrisches Dreieck (bullisch) 15m 21876
+MGC Kerze Hammer / Hanging Man 60m 22038
+MGC Kerze Inverted Hammer / Shooting Star 60m 22155
+MGC Kerze Dragonfly / Gravestone Doji 60m 22197
+MGC Kerze Doji nach Trend 60m 22467
+MGC Kerze Spinning Top nach Trend 60m 22737
+MGC Kerze Marubozu (Fortsetzung) 60m 22983
+MGC Kerze Pin Bar 60m 23259
+MGC Kerze Engulfing 60m 23529
+MGC Kerze Harami 60m 23763
+MGC Kerze Tweezer Bottom / Top 60m 24027
+MGC Kerze Belt Hold 60m 24261
+MGC Kerze Inside Bar Ausbruch 60m 24537
+MGC Kerze Outside Bar 60m 24813
+MGC Kerze Morning / Evening Star 60m 25011
+MGC Kerze Three White Soldiers / Black Crows 60m 25221
+MGC Chart Doppeltop 60m 25287
+MGC Chart Kopf-Schulter 60m 25359
+MGC Chart Umgekehrte Kopf-Schulter 60m 25425
+MGC Chart Steigender Keil 60m 25461
+MGC Chart Absteigendes Dreieck 60m 25527
+MGC Kerze Hammer / Hanging Man 240m 25545
+MGC Kerze Inverted Hammer / Shooting Star 240m 25557
+MGC Kerze Doji nach Trend 240m 25773
+MGC Kerze Spinning Top nach Trend 240m 25998
+MGC Kerze Marubozu (Fortsetzung) 240m 26148
+MGC Kerze Pin Bar 240m 26400
+MGC Kerze Engulfing 240m 26628
+MGC Kerze Harami 240m 26736
+MGC Kerze Tweezer Bottom / Top 240m 26922
+MGC Kerze Belt Hold 240m 27102
+MGC Kerze Inside Bar Ausbruch 240m 27306
+MGC Kerze Outside Bar 240m 27558
+MGC Kerze Morning / Evening Star 240m 27612
+MGC Kerze Three White Soldiers / Black Crows 240m 27716
+MGC Bruch+Ruecktest Vortag 5m 27986
+MGC Bruch+Ruecktest Asien 5m 28250
+MGC Bruch+Ruecktest NY 15m 5m 28514
+MGC Gegen-Trendlinie 5m 28790
+MGC EMA9/50-Kreuz + StochRSI 5m 29066
+MGC Bruch+Ruecktest Vortag 15m 29336
+MGC Bruch+Ruecktest Asien 15m 29600
+MGC Bruch+Ruecktest NY 15m 15m 29870
+MGC Gegen-Trendlinie 15m 30146
+MGC EMA9/50-Kreuz + StochRSI 15m 30380
+MGC Gap-Fade Entscheidungskerze 5m 30572
+MGC Abend-Long 18:00 30806
+MGC Monday-Asia-Open Long 31016
+MGC Intraday-Momentum 09:30-10:00 31280
+MGC Intraday-Momentum Tag 31544
+MGC MAX10 Ausbruch 31802
+MGC MIN10 Bruch Short 32024
+MGC MIN10 Bruch Long 32120
+MGC Supertrend-Wechsel 5m 32396
+MGC Ichimoku TK-Kreuz 5m 32672
+MGC CCI +-100 Momentum 5m 32948
+MGC Keltner-Ausbruch 5m 33224
+MGC Fibonacci 61,8 % 5m 33500
+MGC Supertrend-Wechsel 15m 33770
+MGC Ichimoku TK-Kreuz 15m 34046
+MGC CCI +-100 Momentum 15m 34322
+MGC Keltner-Ausbruch 15m 34592
+MGC Fibonacci 61,8 % 15m 34868
+MGC Supertrend-Wechsel 60m 35126
+MGC Ichimoku TK-Kreuz 60m 35396
+MGC CCI +-100 Momentum 60m 35666
+MGC Keltner-Ausbruch 60m 35936
+MGC Fibonacci 61,8 % 60m 36188
+MGC Supertrend-Wechsel 240m 36410
+MGC Ichimoku TK-Kreuz 240m 36650
+MGC CCI +-100 Momentum 240m 36914
+MGC Keltner-Ausbruch 240m 37166
+MGC Fibonacci 61,8 % 240m 37305
+MGC Turtle 20 5m 37581
+MGC Turtle 55 5m 37857
+MGC Williams %R Umkehr 5m 38133
+MGC Parabolic SAR Wechsel 5m 38409
+MGC Heikin-Ashi Wechsel 5m 38685
+MGC TTM-Squeeze Ausloesung 5m 38961
+MGC Hull-MA 20 Wechsel 5m 39237
+MGC KAMA 10 Kreuz 5m 39513
+MGC Aroon 25 Kreuz 5m 39789
+MGC Vortex 14 Kreuz 5m 40065
+MGC ROC 10 mit EMA50-Trend 5m 40341
+MGC Turtle 20 15m 40617
+MGC Turtle 55 15m 40887
+MGC Williams %R Umkehr 15m 41163
+MGC Parabolic SAR Wechsel 15m 41439
+MGC Heikin-Ashi Wechsel 15m 41715
+MGC TTM-Squeeze Ausloesung 15m 41991
+MGC Hull-MA 20 Wechsel 15m 42267
+MGC KAMA 10 Kreuz 15m 42543
+MGC Aroon 25 Kreuz 15m 42819
+MGC Vortex 14 Kreuz 15m 43095
+MGC ROC 10 mit EMA50-Trend 15m 43371
+MGC Turtle 20 60m 43641
+MGC Turtle 55 60m 43911
+MGC Williams %R Umkehr 60m 44157
+MGC Parabolic SAR Wechsel 60m 44427
+MGC Heikin-Ashi Wechsel 60m 44697
+MGC TTM-Squeeze Ausloesung 60m 44967
+MGC Hull-MA 20 Wechsel 60m 45237
+MGC KAMA 10 Kreuz 60m 45507
+MGC Aroon 25 Kreuz 60m 45777
+MGC Vortex 14 Kreuz 60m 46041
+MGC ROC 10 mit EMA50-Trend 60m 46306
+MGC Turtle 20 4h 46558
+MGC Turtle 55 4h 46804
+MGC Williams %R Umkehr 4h 47014
+MGC Parabolic SAR Wechsel 4h 47272
+MGC Heikin-Ashi Wechsel 4h 47506
+MGC TTM-Squeeze Ausloesung 4h 47704
+MGC Hull-MA 20 Wechsel 4h 47968
+MGC KAMA 10 Kreuz 4h 48232
+MGC Aroon 25 Kreuz 4h 48466
+MGC Vortex 14 Kreuz 4h 48730
+MGC ROC 10 mit EMA50-Trend 4h 48988
+MGC ORB-Raster 00:00 5m 49234
+MGC ORB-Raster 00:00 15m 49480
+MGC ORB-Raster 00:00 30m 49726
+MGC ORB-Raster 00:00 60m 49972
+MGC ORB-Raster 00:30 5m 50218
+MGC ORB-Raster 00:30 15m 50464
+MGC ORB-Raster 00:30 30m 50710
+MGC ORB-Raster 00:30 60m 50962
+MGC ORB-Raster 01:00 5m 51208
+MGC ORB-Raster 01:00 15m 51454
+MGC ORB-Raster 01:00 30m 51712
+MGC ORB-Raster 01:00 60m 51964
+MGC ORB-Raster 01:30 5m 52216
+MGC ORB-Raster 01:30 15m 52474
+MGC ORB-Raster 01:30 30m 52732
+MGC ORB-Raster 01:30 60m 52990
+MGC ORB-Raster 02:00 5m 53248
+MGC ORB-Raster 02:00 15m 53506
+MGC ORB-Raster 02:00 30m 53764
+MGC ORB-Raster 02:00 60m 54022
+MGC ORB-Raster 02:30 5m 54280
+MGC ORB-Raster 02:30 15m 54538
+MGC ORB-Raster 02:30 30m 54796
+MGC ORB-Raster 02:30 60m 55054
+MGC ORB-Raster 03:00 5m 55312
+MGC ORB-Raster 03:00 15m 55570
+MGC ORB-Raster 03:00 30m 55828
+MGC ORB-Raster 03:00 60m 56086
+MGC ORB-Raster 03:30 5m 56344
+MGC ORB-Raster 03:30 15m 56602
+MGC ORB-Raster 03:30 30m 56860
+MGC ORB-Raster 03:30 60m 57124
+MGC ORB-Raster 04:00 5m 57382
+MGC ORB-Raster 04:00 15m 57640
+MGC ORB-Raster 04:00 30m 57904
+MGC ORB-Raster 04:00 60m 58162
+MGC ORB-Raster 04:30 5m 58420
+MGC ORB-Raster 04:30 15m 58684
+MGC ORB-Raster 04:30 30m 58942
+MGC ORB-Raster 04:30 60m 59200
+MGC ORB-Raster 05:00 5m 59458
+MGC ORB-Raster 05:00 15m 59716
+MGC ORB-Raster 05:00 30m 59974
+MGC ORB-Raster 05:00 60m 60232
+MGC ORB-Raster 05:30 5m 60490
+MGC ORB-Raster 05:30 15m 60748
+MGC ORB-Raster 05:30 30m 61006
+MGC ORB-Raster 05:30 60m 61264
+MGC ORB-Raster 06:00 5m 61522
+MGC ORB-Raster 06:00 15m 61780
+MGC ORB-Raster 06:00 30m 62038
+MGC ORB-Raster 06:00 60m 62296
+MGC ORB-Raster 06:30 5m 62554
+MGC ORB-Raster 06:30 15m 62812
+MGC ORB-Raster 06:30 30m 63070
+MGC ORB-Raster 06:30 60m 63328
+MGC ORB-Raster 07:00 5m 63586
+MGC ORB-Raster 07:00 15m 63844
+MGC ORB-Raster 07:00 30m 64102
+MGC ORB-Raster 07:00 60m 64366
+MGC ORB-Raster 07:30 5m 64624
+MGC ORB-Raster 07:30 15m 64882
+MGC ORB-Raster 07:30 30m 65146
+MGC ORB-Raster 07:30 60m 65410
+MGC ORB-Raster 08:00 5m 65668
+MGC ORB-Raster 08:00 15m 65932
+MGC ORB-Raster 08:00 30m 66196
+MGC ORB-Raster 08:00 60m 66460
+MGC ORB-Raster 08:30 5m 66724
+MGC ORB-Raster 08:30 15m 66988
+MGC ORB-Raster 08:30 30m 67252
+MGC ORB-Raster 08:30 60m 67516
+MGC ORB-Raster 09:00 5m 67780
+MGC ORB-Raster 09:00 15m 68044
+MGC ORB-Raster 09:00 30m 68308
+MGC ORB-Raster 09:00 60m 68572
+MGC ORB-Raster 09:30 5m 68836
+MGC ORB-Raster 09:30 15m 69100
+MGC ORB-Raster 09:30 30m 69364
+MGC ORB-Raster 09:30 60m 69628
+MGC ORB-Raster 10:00 5m 69892
+MGC ORB-Raster 10:00 15m 70156
+MGC ORB-Raster 10:00 30m 70420
+MGC ORB-Raster 10:00 60m 70678
+MGC ORB-Raster 10:30 5m 70942
+MGC ORB-Raster 10:30 15m 71206
+MGC ORB-Raster 10:30 30m 71464
+MGC ORB-Raster 10:30 60m 71722
+MGC ORB-Raster 11:00 5m 71980
+MGC ORB-Raster 11:00 15m 72238
+MGC ORB-Raster 11:00 30m 72496
+MGC ORB-Raster 11:00 60m 72754
+MGC ORB-Raster 11:30 5m 73012
+MGC ORB-Raster 11:30 15m 73270
+MGC ORB-Raster 11:30 30m 73528
+MGC ORB-Raster 11:30 60m 73786
+MGC ORB-Raster 12:00 5m 74044
+MGC ORB-Raster 12:00 15m 74302
+MGC ORB-Raster 12:00 30m 74560
+MGC ORB-Raster 12:00 60m 74824
+MGC ORB-Raster 12:30 5m 75082
+MGC ORB-Raster 12:30 15m 75340
+MGC ORB-Raster 12:30 30m 75604
+MGC ORB-Raster 12:30 60m 75868
+MGC ORB-Raster 13:00 5m 76132
+MGC ORB-Raster 13:00 15m 76396
+MGC ORB-Raster 13:00 30m 76660
+MGC ORB-Raster 13:00 60m 76924
+MGC ORB-Raster 13:30 5m 77188
+MGC ORB-Raster 13:30 15m 77452
+MGC ORB-Raster 13:30 30m 77716
+MGC ORB-Raster 13:30 60m 77980
+MGC ORB-Raster 14:00 5m 78244
+MGC ORB-Raster 14:00 15m 78508
+MGC ORB-Raster 14:00 30m 78772
+MGC ORB-Raster 14:00 60m 79036
+MGC ORB-Raster 14:30 5m 79300
+MGC ORB-Raster 14:30 15m 79564
+MGC ORB-Raster 14:30 30m 79828
+MGC ORB-Raster 14:30 60m 80086
+MGC ORB-Raster 15:00 5m 80350
+MGC ORB-Raster 15:00 15m 80614
+MGC ORB-Raster 15:00 30m 80872
+MGC ORB-Raster 15:00 60m 81100
+MGC ORB-Raster 15:30 5m 81358
+MGC ORB-Raster 15:30 15m 81616
+MGC ORB-Raster 15:30 30m 81862
+MGC ORB-Raster 15:30 60m 81862
+MGC ORB-Raster 16:00 5m 82114
+MGC ORB-Raster 16:00 15m 82114
+MGC ORB-Raster 16:00 30m 82114
+MGC ORB-Raster 16:30 5m 82114
+MGC ORB-Raster 16:30 15m 82114
+MGC ORB-Raster 18:00 5m 82342
+MGC ORB-Raster 18:00 15m 82570
+MGC ORB-Raster 18:00 30m 82798
+MGC ORB-Raster 18:00 60m 83026
+MGC ORB-Raster 18:30 5m 83260
+MGC ORB-Raster 18:30 15m 83494
+MGC ORB-Raster 18:30 30m 83728
+MGC ORB-Raster 18:30 60m 83956
+MGC ORB-Raster 19:00 5m 84190
+MGC ORB-Raster 19:00 15m 84430
+MGC ORB-Raster 19:00 30m 84664
+MGC ORB-Raster 19:00 60m 84892
+MGC ORB-Raster 19:30 5m 85126
+MGC ORB-Raster 19:30 15m 85360
+MGC ORB-Raster 19:30 30m 85594
+MGC ORB-Raster 19:30 60m 85828
+MGC ORB-Raster 20:00 5m 86062
+MGC ORB-Raster 20:00 15m 86296
+MGC ORB-Raster 20:00 30m 86530
+MGC ORB-Raster 20:00 60m 86764
+MGC ORB-Raster 20:30 5m 86998
+MGC ORB-Raster 20:30 15m 87238
+MGC ORB-Raster 20:30 30m 87472
+MGC ORB-Raster 20:30 60m 87706
+MGC ORB-Raster 21:00 5m 87940
+MGC ORB-Raster 21:00 15m 88180
+MGC ORB-Raster 21:00 30m 88414
+MGC ORB-Raster 21:00 60m 88654
+MGC ORB-Raster 21:30 5m 88888
+MGC ORB-Raster 21:30 15m 89128
+MGC ORB-Raster 21:30 30m 89368
+MGC ORB-Raster 21:30 60m 89602
+MGC ORB-Raster 22:00 5m 89842
+MGC ORB-Raster 22:00 15m 90082
+MGC ORB-Raster 22:00 30m 90316
+MGC ORB-Raster 22:00 60m 90550
+MGC ORB-Raster 22:30 5m 90784
+MGC ORB-Raster 22:30 15m 91024
+MGC ORB-Raster 22:30 30m 91264
+MGC ORB-Raster 22:30 60m 91498
+MGC ORB-Raster 23:00 5m 91738
+MGC ORB-Raster 23:00 15m 91972
+MGC ORB-Raster 23:00 30m 92206
+MGC ORB-Raster 23:30 5m 92440
+MGC ORB-Raster 23:30 15m 92674
+fertig MGC neu 92674

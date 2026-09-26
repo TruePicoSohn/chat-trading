@@ -1,0 +1,397 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu115.py:51: RuntimeWarning: invalid value encountered in divide
+  er = np.abs(c - np.r_[np.full(10, np.nan), c[:-10]]) / pd.Series(np.abs(np.diff(c, prepend=c[0]))).rolling(10).sum().to_numpy()
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+ESD alt Einstiege 417 | Richtungsfilter 18 | Filter 17 
+ESD ORB Asien 18:00 60m 192
+ESD ORB Asien 20:00 30m 426
+ESD ORB London 03:00 15m 684
+ESD ORB London 03:00 30m 936
+ESD ORB COMEX 08:20 15m 1200
+ESD ORB NYSE 09:30 5m 1464
+ESD ORB NYSE 09:30 15m 1728
+ESD ORB US 10:00 15m 1992
+ESD Crabel Vortagesspanne 2262
+ESD Stretch 2526
+ESD Open-Drive 10:00 2766
+ESD Open-Drive 10:30 3018
+ESD Open-Drive 11:00 3270
+ESD IFVG 1m 3546
+ESD IFVG 5m 3822
+ESD IFVG 15m 4098
+ESD Donchian 30 (1m) 4374
+ESD EMA20-Ruecksetzer 4650
+ESD Stop-Run-Fade 30 4926
+ESD Innenkerze 5m 5202
+ESD BB-Squeeze 15m 5460
+ESD BB im Trend 15m 5736
+ESD Stochastik 15m 6000
+ESD MACD-Kreuz 15m 6246
+ESD Little Rizzy 15m 6522
+ESD BB-Squeeze 60m 6780
+ESD BB im Trend 60m 7020
+ESD Stochastik 60m 7218
+ESD MACD-Kreuz 60m 7440
+ESD Little Rizzy 60m 7716
+ESD ICT Fortsetzung (Asien-Exp.) 7884
+ESD ICT Umkehr (London-Manip.) 8130
+ESD PO3 Midnight Open 8358
+ESD Kerze Hammer / Hanging Man 5m 8628
+ESD Kerze Inverted Hammer / Shooting Star 5m 8886
+ESD Kerze Dragonfly / Gravestone Doji 5m 9138
+ESD Kerze Doji nach Trend 5m 9414
+ESD Kerze Spinning Top nach Trend 5m 9690
+ESD Kerze Marubozu (Fortsetzung) 5m 9966
+ESD Kerze Pin Bar 5m 10242
+ESD Kerze Engulfing 5m 10518
+ESD Kerze Harami 5m 10794
+ESD Kerze Tweezer Bottom / Top 5m 11070
+ESD Kerze Belt Hold 5m 11346
+ESD Kerze Inside Bar Ausbruch 5m 11622
+ESD Kerze Outside Bar 5m 11898
+ESD Kerze Morning / Evening Star 5m 12174
+ESD Kerze Three White Soldiers / Black Crows 5m 12450
+ESD Kerze Mat Hold 5m 12684
+ESD Kerze Rising / Falling Window 5m 12960
+ESD Chart Doppelboden 5m 13212
+ESD Chart Doppeltop 5m 13458
+ESD Chart Kopf-Schulter 5m 13686
+ESD Chart Umgekehrte Kopf-Schulter 5m 13926
+ESD Chart Symmetrisches Dreieck (baerisch) 5m 14172
+ESD Chart Fallender Keil 5m 14436
+ESD Chart Absteigendes Dreieck 5m 14706
+ESD Chart Steigender Keil 5m 14969
+ESD Chart Aufsteigendes Dreieck 5m 15245
+ESD Chart Symmetrisches Dreieck (bullisch) 5m 15467
+ESD Kerze Hammer / Hanging Man 15m 15743
+ESD Kerze Inverted Hammer / Shooting Star 15m 15989
+ESD Kerze Dragonfly / Gravestone Doji 15m 16241
+ESD Kerze Doji nach Trend 15m 16517
+ESD Kerze Spinning Top nach Trend 15m 16793
+ESD Kerze Marubozu (Fortsetzung) 15m 17069
+ESD Kerze Pin Bar 15m 17345
+ESD Kerze Engulfing 15m 17621
+ESD Kerze Harami 15m 17891
+ESD Kerze Tweezer Bottom / Top 15m 18167
+ESD Kerze Belt Hold 15m 18443
+ESD Kerze Inside Bar Ausbruch 15m 18719
+ESD Kerze Outside Bar 15m 18995
+ESD Kerze Morning / Evening Star 15m 19265
+ESD Kerze Three White Soldiers / Black Crows 15m 19535
+ESD Kerze Mat Hold 15m 19715
+ESD Kerze Rising / Falling Window 15m 19967
+ESD Chart Doppelboden 15m 20135
+ESD Chart Doppeltop 15m 20279
+ESD Chart Kopf-Schulter 15m 20423
+ESD Chart Umgekehrte Kopf-Schulter 15m 20585
+ESD Chart Absteigendes Dreieck 15m 20802
+ESD Chart Symmetrisches Dreieck (baerisch) 15m 20946
+ESD Chart Symmetrisches Dreieck (bullisch) 15m 21096
+ESD Chart Steigender Keil 15m 21300
+ESD Chart Aufsteigendes Dreieck 15m 21534
+ESD Chart Fallender Keil 15m 21708
+ESD Kerze Hammer / Hanging Man 60m 21894
+ESD Kerze Inverted Hammer / Shooting Star 60m 22014
+ESD Kerze Dragonfly / Gravestone Doji 60m 22098
+ESD Kerze Doji nach Trend 60m 22368
+ESD Kerze Spinning Top nach Trend 60m 22637
+ESD Kerze Marubozu (Fortsetzung) 60m 22907
+ESD Kerze Pin Bar 60m 23183
+ESD Kerze Engulfing 60m 23453
+ESD Kerze Harami 60m 23681
+ESD Kerze Tweezer Bottom / Top 60m 23933
+ESD Kerze Belt Hold 60m 24179
+ESD Kerze Inside Bar Ausbruch 60m 24449
+ESD Kerze Outside Bar 60m 24722
+ESD Kerze Morning / Evening Star 60m 24932
+ESD Kerze Three White Soldiers / Black Crows 60m 25173
+ESD Chart Doppelboden 60m 25209
+ESD Chart Doppeltop 60m 25275
+ESD Chart Kopf-Schulter 60m 25359
+ESD Chart Umgekehrte Kopf-Schulter 60m 25431
+ESD Chart Absteigendes Dreieck 60m 25522
+ESD Chart Steigender Keil 60m 25570
+ESD Kerze Hammer / Hanging Man 240m 25612
+ESD Kerze Doji nach Trend 240m 25817
+ESD Kerze Spinning Top nach Trend 240m 26033
+ESD Kerze Marubozu (Fortsetzung) 240m 26237
+ESD Kerze Pin Bar 240m 26495
+ESD Kerze Engulfing 240m 26729
+ESD Kerze Harami 240m 26837
+ESD Kerze Tweezer Bottom / Top 240m 27041
+ESD Kerze Belt Hold 240m 27227
+ESD Kerze Inside Bar Ausbruch 240m 27437
+ESD Kerze Outside Bar 240m 27689
+ESD Kerze Morning / Evening Star 240m 27749
+ESD Kerze Three White Soldiers / Black Crows 240m 27845
+ESD Bruch+Ruecktest Vortag 5m 28109
+ESD Bruch+Ruecktest Asien 5m 28361
+ESD Bruch+Ruecktest NY 15m 5m 28619
+ESD Gegen-Trendlinie 5m 28895
+ESD EMA9/50-Kreuz + StochRSI 5m 29171
+ESD Bruch+Ruecktest Vortag 15m 29441
+ESD Bruch+Ruecktest Asien 15m 29705
+ESD Bruch+Ruecktest NY 15m 15m 29969
+ESD Gegen-Trendlinie 15m 30245
+ESD EMA9/50-Kreuz + StochRSI 15m 30485
+ESD Gap-Fade Entscheidungskerze 5m 30683
+ESD Abend-Long 18:00 30923
+ESD Monday-Asia-Open Long 31139
+ESD Intraday-Momentum 09:30-10:00 31403
+ESD Intraday-Momentum Tag 31667
+ESD MAX10 Ausbruch 31931
+ESD MIN10 Bruch Short 32135
+ESD MIN10 Bruch Long 32231
+ESD Supertrend-Wechsel 5m 32507
+ESD Ichimoku TK-Kreuz 5m 32783
+ESD CCI +-100 Momentum 5m 33059
+ESD Keltner-Ausbruch 5m 33335
+ESD Fibonacci 61,8 % 5m 33611
+ESD Supertrend-Wechsel 15m 33881
+ESD Ichimoku TK-Kreuz 15m 34157
+ESD CCI +-100 Momentum 15m 34433
+ESD Keltner-Ausbruch 15m 34703
+ESD Fibonacci 61,8 % 15m 34979
+ESD Supertrend-Wechsel 60m 35243
+ESD Ichimoku TK-Kreuz 60m 35513
+ESD CCI +-100 Momentum 60m 35783
+ESD Keltner-Ausbruch 60m 36053
+ESD Fibonacci 61,8 % 60m 36293
+ESD Supertrend-Wechsel 240m 36497
+ESD Ichimoku TK-Kreuz 240m 36731
+ESD CCI +-100 Momentum 240m 36995
+ESD Keltner-Ausbruch 240m 37247
+ESD Fibonacci 61,8 % 240m 37428
+ESD Turtle 20 5m 37704
+ESD Turtle 55 5m 37980
+ESD Williams %R Umkehr 5m 38256
+ESD Parabolic SAR Wechsel 5m 38532
+ESD Heikin-Ashi Wechsel 5m 38808
+ESD TTM-Squeeze Ausloesung 5m 39084
+ESD Hull-MA 20 Wechsel 5m 39360
+ESD KAMA 10 Kreuz 5m 39636
+ESD Aroon 25 Kreuz 5m 39912
+ESD Vortex 14 Kreuz 5m 40188
+ESD ROC 10 mit EMA50-Trend 5m 40464
+ESD Turtle 20 15m 40740
+ESD Turtle 55 15m 41010
+ESD Williams %R Umkehr 15m 41286
+ESD Parabolic SAR Wechsel 15m 41562
+ESD Heikin-Ashi Wechsel 15m 41838
+ESD TTM-Squeeze Ausloesung 15m 42114
+ESD Hull-MA 20 Wechsel 15m 42390
+ESD KAMA 10 Kreuz 15m 42666
+ESD Aroon 25 Kreuz 15m 42942
+ESD Vortex 14 Kreuz 15m 43218
+ESD ROC 10 mit EMA50-Trend 15m 43494
+ESD Turtle 20 60m 43764
+ESD Turtle 55 60m 44034
+ESD Williams %R Umkehr 60m 44280
+ESD Parabolic SAR Wechsel 60m 44550
+ESD Heikin-Ashi Wechsel 60m 44820
+ESD TTM-Squeeze Ausloesung 60m 45090
+ESD Hull-MA 20 Wechsel 60m 45360
+ESD KAMA 10 Kreuz 60m 45630
+ESD Aroon 25 Kreuz 60m 45900
+ESD Vortex 14 Kreuz 60m 46170
+ESD ROC 10 mit EMA50-Trend 60m 46440
+ESD Turtle 20 4h 46704
+ESD Turtle 55 4h 46962
+ESD Williams %R Umkehr 4h 47178
+ESD Parabolic SAR Wechsel 4h 47448
+ESD Heikin-Ashi Wechsel 4h 47694
+ESD TTM-Squeeze Ausloesung 4h 47886
+ESD Hull-MA 20 Wechsel 4h 48150
+ESD KAMA 10 Kreuz 4h 48408
+ESD Aroon 25 Kreuz 4h 48654
+ESD Vortex 14 Kreuz 4h 48912
+ESD ROC 10 mit EMA50-Trend 4h 49182
+ESD ORB-Raster 00:00 5m 49404
+ESD ORB-Raster 00:00 15m 49644
+ESD ORB-Raster 00:00 30m 49878
+ESD ORB-Raster 00:00 60m 50100
+ESD ORB-Raster 00:30 5m 50322
+ESD ORB-Raster 00:30 15m 50550
+ESD ORB-Raster 00:30 30m 50772
+ESD ORB-Raster 00:30 60m 51006
+ESD ORB-Raster 01:00 5m 51246
+ESD ORB-Raster 01:00 15m 51486
+ESD ORB-Raster 01:00 30m 51738
+ESD ORB-Raster 01:00 60m 51978
+ESD ORB-Raster 01:30 5m 52206
+ESD ORB-Raster 01:30 15m 52458
+ESD ORB-Raster 01:30 30m 52704
+ESD ORB-Raster 01:30 60m 52944
+ESD ORB-Raster 02:00 5m 53196
+ESD ORB-Raster 02:00 15m 53448
+ESD ORB-Raster 02:00 30m 53700
+ESD ORB-Raster 02:00 60m 53952
+ESD ORB-Raster 02:30 5m 54198
+ESD ORB-Raster 02:30 15m 54450
+ESD ORB-Raster 02:30 30m 54702
+ESD ORB-Raster 02:30 60m 54954
+ESD ORB-Raster 03:00 5m 55206
+ESD ORB-Raster 03:00 15m 55464
+ESD ORB-Raster 03:00 30m 55716
+ESD ORB-Raster 03:00 60m 55968
+ESD ORB-Raster 03:30 5m 56220
+ESD ORB-Raster 03:30 15m 56472
+ESD ORB-Raster 03:30 30m 56724
+ESD ORB-Raster 03:30 60m 56982
+ESD ORB-Raster 04:00 5m 57234
+ESD ORB-Raster 04:00 15m 57486
+ESD ORB-Raster 04:00 30m 57744
+ESD ORB-Raster 04:00 60m 57996
+ESD ORB-Raster 04:30 5m 58248
+ESD ORB-Raster 04:30 15m 58506
+ESD ORB-Raster 04:30 30m 58758
+ESD ORB-Raster 04:30 60m 59010
+ESD ORB-Raster 05:00 5m 59262
+ESD ORB-Raster 05:00 15m 59514
+ESD ORB-Raster 05:00 30m 59766
+ESD ORB-Raster 05:00 60m 60018
+ESD ORB-Raster 05:30 5m 60270
+ESD ORB-Raster 05:30 15m 60522
+ESD ORB-Raster 05:30 30m 60774
+ESD ORB-Raster 05:30 60m 61014
+ESD ORB-Raster 06:00 5m 61266
+ESD ORB-Raster 06:00 15m 61518
+ESD ORB-Raster 06:00 30m 61770
+ESD ORB-Raster 06:00 60m 62016
+ESD ORB-Raster 06:30 5m 62268
+ESD ORB-Raster 06:30 15m 62520
+ESD ORB-Raster 06:30 30m 62772
+ESD ORB-Raster 06:30 60m 63018
+ESD ORB-Raster 07:00 5m 63270
+ESD ORB-Raster 07:00 15m 63522
+ESD ORB-Raster 07:00 30m 63774
+ESD ORB-Raster 07:00 60m 64032
+ESD ORB-Raster 07:30 5m 64284
+ESD ORB-Raster 07:30 15m 64536
+ESD ORB-Raster 07:30 30m 64794
+ESD ORB-Raster 07:30 60m 65046
+ESD ORB-Raster 08:00 5m 65304
+ESD ORB-Raster 08:00 15m 65562
+ESD ORB-Raster 08:00 30m 65820
+ESD ORB-Raster 08:00 60m 66078
+ESD ORB-Raster 08:30 5m 66342
+ESD ORB-Raster 08:30 15m 66606
+ESD ORB-Raster 08:30 30m 66870
+ESD ORB-Raster 08:30 60m 67128
+ESD ORB-Raster 09:00 5m 67386
+ESD ORB-Raster 09:00 15m 67644
+ESD ORB-Raster 09:00 30m 67902
+ESD ORB-Raster 09:00 60m 68160
+ESD ORB-Raster 09:30 5m 68424
+ESD ORB-Raster 09:30 15m 68688
+ESD ORB-Raster 09:30 30m 68952
+ESD ORB-Raster 09:30 60m 69216
+ESD ORB-Raster 10:00 5m 69480
+ESD ORB-Raster 10:00 15m 69744
+ESD ORB-Raster 10:00 30m 70008
+ESD ORB-Raster 10:00 60m 70266
+ESD ORB-Raster 10:30 5m 70530
+ESD ORB-Raster 10:30 15m 70794
+ESD ORB-Raster 10:30 30m 71052
+ESD ORB-Raster 10:30 60m 71310
+ESD ORB-Raster 11:00 5m 71568
+ESD ORB-Raster 11:00 15m 71826
+ESD ORB-Raster 11:00 30m 72084
+ESD ORB-Raster 11:00 60m 72342
+ESD ORB-Raster 11:30 5m 72600
+ESD ORB-Raster 11:30 15m 72858
+ESD ORB-Raster 11:30 30m 73116
+ESD ORB-Raster 11:30 60m 73374
+ESD ORB-Raster 12:00 5m 73632
+ESD ORB-Raster 12:00 15m 73890
+ESD ORB-Raster 12:00 30m 74148
+ESD ORB-Raster 12:00 60m 74412
+ESD ORB-Raster 12:30 5m 74670
+ESD ORB-Raster 12:30 15m 74928
+ESD ORB-Raster 12:30 30m 75192
+ESD ORB-Raster 12:30 60m 75450
+ESD ORB-Raster 13:00 5m 75708
+ESD ORB-Raster 13:00 15m 75972
+ESD ORB-Raster 13:00 30m 76230
+ESD ORB-Raster 13:00 60m 76494
+ESD ORB-Raster 13:30 5m 76758
+ESD ORB-Raster 13:30 15m 77022
+ESD ORB-Raster 13:30 30m 77286
+ESD ORB-Raster 13:30 60m 77550
+ESD ORB-Raster 14:00 5m 77814
+ESD ORB-Raster 14:00 15m 78078
+ESD ORB-Raster 14:00 30m 78342
+ESD ORB-Raster 14:00 60m 78606
+ESD ORB-Raster 14:30 5m 78870
+ESD ORB-Raster 14:30 15m 79134
+ESD ORB-Raster 14:30 30m 79398
+ESD ORB-Raster 14:30 60m 79650
+ESD ORB-Raster 15:00 5m 79914
+ESD ORB-Raster 15:00 15m 80178
+ESD ORB-Raster 15:00 30m 80436
+ESD ORB-Raster 15:00 60m 80682
+ESD ORB-Raster 15:30 5m 80940
+ESD ORB-Raster 15:30 15m 81198
+ESD ORB-Raster 15:30 30m 81450
+ESD ORB-Raster 16:00 5m 81690
+ESD ORB-Raster 16:00 15m 81690
+ESD ORB-Raster 16:30 5m 81690
+ESD ORB-Raster 16:30 15m 81690
+ESD ORB-Raster 18:00 5m 81918
+ESD ORB-Raster 18:00 15m 82146
+ESD ORB-Raster 18:00 30m 82362
+ESD ORB-Raster 18:00 60m 82554
+ESD ORB-Raster 18:30 5m 82776
+ESD ORB-Raster 18:30 15m 82992
+ESD ORB-Raster 18:30 30m 83202
+ESD ORB-Raster 18:30 60m 83412
+ESD ORB-Raster 19:00 5m 83640
+ESD ORB-Raster 19:00 15m 83874
+ESD ORB-Raster 19:00 30m 84108
+ESD ORB-Raster 19:00 60m 84324
+ESD ORB-Raster 19:30 5m 84558
+ESD ORB-Raster 19:30 15m 84792
+ESD ORB-Raster 19:30 30m 85026
+ESD ORB-Raster 19:30 60m 85242
+ESD ORB-Raster 20:00 5m 85476
+ESD ORB-Raster 20:00 15m 85710
+ESD ORB-Raster 20:00 30m 85944
+ESD ORB-Raster 20:00 60m 86166
+ESD ORB-Raster 20:30 5m 86400
+ESD ORB-Raster 20:30 15m 86634
+ESD ORB-Raster 20:30 30m 86868
+ESD ORB-Raster 20:30 60m 87102
+ESD ORB-Raster 21:00 5m 87336
+ESD ORB-Raster 21:00 15m 87570
+ESD ORB-Raster 21:00 30m 87804
+ESD ORB-Raster 21:00 60m 88038
+ESD ORB-Raster 21:30 5m 88272
+ESD ORB-Raster 21:30 15m 88506
+ESD ORB-Raster 21:30 30m 88740
+ESD ORB-Raster 21:30 60m 88962
+ESD ORB-Raster 22:00 5m 89196
+ESD ORB-Raster 22:00 15m 89430
+ESD ORB-Raster 22:00 30m 89664
+ESD ORB-Raster 22:00 60m 89880
+ESD ORB-Raster 22:30 5m 90102
+ESD ORB-Raster 22:30 15m 90336
+ESD ORB-Raster 22:30 30m 90564
+ESD ORB-Raster 22:30 60m 90774
+ESD ORB-Raster 23:00 5m 90996
+ESD ORB-Raster 23:00 15m 91230
+ESD ORB-Raster 23:00 30m 91446
+ESD ORB-Raster 23:30 5m 91662
+ESD ORB-Raster 23:30 15m 91884
+fertig ESD alt 91884

@@ -1,0 +1,403 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+MGCD alt Einstiege 420 | Richtungsfilter 18 | Filter 17 
+MGCD ORB Asien 18:00 60m 228
+MGCD ORB Asien 20:00 30m 468
+MGCD ORB London 03:00 15m 726
+MGCD ORB London 03:00 30m 984
+MGCD ORB COMEX 08:20 15m 1248
+MGCD ORB NYSE 09:30 5m 1512
+MGCD ORB NYSE 09:30 15m 1776
+MGCD ORB US 10:00 15m 2040
+MGCD Crabel Vortagesspanne 2310
+MGCD Stretch 2574
+MGCD Open-Drive 10:00 2832
+MGCD Open-Drive 10:30 3090
+MGCD Open-Drive 11:00 3348
+MGCD IFVG 1m 3624
+MGCD IFVG 5m 3900
+MGCD IFVG 15m 4176
+MGCD Donchian 30 (1m) 4452
+MGCD EMA20-Ruecksetzer 4728
+MGCD Stop-Run-Fade 30 5004
+MGCD Innenkerze 5m 5280
+MGCD BB-Squeeze 15m 5537
+MGCD BB im Trend 15m 5813
+MGCD Stochastik 15m 6083
+MGCD MACD-Kreuz 15m 6329
+MGCD Little Rizzy 15m 6605
+MGCD BB-Squeeze 60m 6863
+MGCD BB im Trend 60m 7109
+MGCD Stochastik 60m 7295
+MGCD MACD-Kreuz 60m 7517
+MGCD Little Rizzy 60m 7793
+MGCD ICT Fortsetzung (Asien-Exp.) 8003
+MGCD ICT Umkehr (London-Manip.) 8249
+MGCD PO3 Midnight Open 8477
+MGCD Kerze Hammer / Hanging Man 5m 8747
+MGCD Kerze Inverted Hammer / Shooting Star 5m 9017
+MGCD Kerze Dragonfly / Gravestone Doji 5m 9287
+MGCD Kerze Doji nach Trend 5m 9563
+MGCD Kerze Spinning Top nach Trend 5m 9839
+MGCD Kerze Marubozu (Fortsetzung) 5m 10115
+MGCD Kerze Pin Bar 5m 10391
+MGCD Kerze Engulfing 5m 10667
+MGCD Kerze Harami 5m 10943
+MGCD Kerze Tweezer Bottom / Top 5m 11219
+MGCD Kerze Belt Hold 5m 11495
+MGCD Kerze Inside Bar Ausbruch 5m 11771
+MGCD Kerze Outside Bar 5m 12047
+MGCD Kerze Morning / Evening Star 5m 12323
+MGCD Kerze Three White Soldiers / Black Crows 5m 12599
+MGCD Kerze Mat Hold 5m 12857
+MGCD Kerze Rising / Falling Window 5m 13045
+MGCD Chart Doppelboden 5m 13297
+MGCD Chart Dreifachboden 5m 13315
+MGCD Chart Doppeltop 5m 13567
+MGCD Chart Dreifachtop 5m 13591
+MGCD Chart Kopf-Schulter 5m 13837
+MGCD Chart Umgekehrte Kopf-Schulter 5m 14089
+MGCD Chart Steigender Keil 5m 14365
+MGCD Chart Fallender Keil 5m 14635
+MGCD Chart Symmetrisches Dreieck (baerisch) 5m 14905
+MGCD Chart Absteigendes Dreieck 5m 15181
+MGCD Chart Aufsteigendes Dreieck 5m 15451
+MGCD Chart Symmetrisches Dreieck (bullisch) 5m 15703
+MGCD Chart Baerische Flagge 5m 15835
+MGCD Chart Bullische Flagge 5m 15901
+MGCD Kerze Hammer / Hanging Man 15m 16171
+MGCD Kerze Inverted Hammer / Shooting Star 15m 16435
+MGCD Kerze Dragonfly / Gravestone Doji 15m 16687
+MGCD Kerze Doji nach Trend 15m 16963
+MGCD Kerze Spinning Top nach Trend 15m 17239
+MGCD Kerze Marubozu (Fortsetzung) 15m 17515
+MGCD Kerze Pin Bar 15m 17791
+MGCD Kerze Engulfing 15m 18067
+MGCD Kerze Harami 15m 18337
+MGCD Kerze Tweezer Bottom / Top 15m 18613
+MGCD Kerze Belt Hold 15m 18889
+MGCD Kerze Inside Bar Ausbruch 15m 19165
+MGCD Kerze Outside Bar 15m 19441
+MGCD Kerze Morning / Evening Star 15m 19711
+MGCD Kerze Three White Soldiers / Black Crows 15m 19987
+MGCD Kerze Mat Hold 15m 20173
+MGCD Chart Doppelboden 15m 20336
+MGCD Chart Doppeltop 15m 20492
+MGCD Chart Kopf-Schulter 15m 20678
+MGCD Chart Umgekehrte Kopf-Schulter 15m 20870
+MGCD Chart Fallender Keil 15m 21068
+MGCD Chart Symmetrisches Dreieck (bullisch) 15m 21242
+MGCD Chart Steigender Keil 15m 21470
+MGCD Chart Absteigendes Dreieck 15m 21698
+MGCD Chart Symmetrisches Dreieck (baerisch) 15m 21854
+MGCD Chart Aufsteigendes Dreieck 15m 22046
+MGCD Kerze Hammer / Hanging Man 60m 22250
+MGCD Kerze Inverted Hammer / Shooting Star 60m 22412
+MGCD Kerze Dragonfly / Gravestone Doji 60m 22508
+MGCD Kerze Doji nach Trend 60m 22772
+MGCD Kerze Spinning Top nach Trend 60m 23042
+MGCD Kerze Marubozu (Fortsetzung) 60m 23312
+MGCD Kerze Pin Bar 60m 23588
+MGCD Kerze Engulfing 60m 23858
+MGCD Kerze Harami 60m 24044
+MGCD Kerze Tweezer Bottom / Top 60m 24278
+MGCD Kerze Belt Hold 60m 24518
+MGCD Kerze Inside Bar Ausbruch 60m 24788
+MGCD Kerze Outside Bar 60m 25064
+MGCD Kerze Morning / Evening Star 60m 25268
+MGCD Kerze Three White Soldiers / Black Crows 60m 25502
+MGCD Chart Doppelboden 60m 25550
+MGCD Chart Doppeltop 60m 25622
+MGCD Chart Kopf-Schulter 60m 25694
+MGCD Chart Umgekehrte Kopf-Schulter 60m 25700
+MGCD Chart Steigender Keil 60m 25754
+MGCD Chart Fallender Keil 60m 25790
+MGCD Chart Absteigendes Dreieck 60m 25886
+MGCD Chart Symmetrisches Dreieck (baerisch) 60m 25922
+MGCD Kerze Hammer / Hanging Man 240m 25923
+MGCD Kerze Inverted Hammer / Shooting Star 240m 25935
+MGCD Kerze Doji nach Trend 240m 26152
+MGCD Kerze Spinning Top nach Trend 240m 26380
+MGCD Kerze Marubozu (Fortsetzung) 240m 26548
+MGCD Kerze Pin Bar 240m 26800
+MGCD Kerze Engulfing 240m 27052
+MGCD Kerze Harami 240m 27106
+MGCD Kerze Tweezer Bottom / Top 240m 27310
+MGCD Kerze Belt Hold 240m 27515
+MGCD Kerze Inside Bar Ausbruch 240m 27743
+MGCD Kerze Outside Bar 240m 27989
+MGCD Kerze Morning / Evening Star 240m 28053
+MGCD Kerze Three White Soldiers / Black Crows 240m 28224
+MGCD Bruch+Ruecktest Vortag 5m 28494
+MGCD Bruch+Ruecktest Asien 5m 28752
+MGCD Bruch+Ruecktest NY 15m 5m 29016
+MGCD Gegen-Trendlinie 5m 29292
+MGCD EMA9/50-Kreuz + StochRSI 5m 29568
+MGCD Bruch+Ruecktest Vortag 15m 29838
+MGCD Bruch+Ruecktest Asien 15m 30102
+MGCD Bruch+Ruecktest NY 15m 15m 30372
+MGCD Gegen-Trendlinie 15m 30648
+MGCD EMA9/50-Kreuz + StochRSI 15m 30882
+MGCD Gap-Fade Entscheidungskerze 5m 31074
+MGCD Abend-Long 18:00 31308
+MGCD Monday-Asia-Open Long 31518
+MGCD Intraday-Momentum 09:30-10:00 31782
+MGCD Intraday-Momentum Tag 32046
+MGCD MAX10 Ausbruch 32304
+MGCD MIN10 Bruch Short 32556
+MGCD MIN10 Bruch Long 32670
+MGCD Supertrend-Wechsel 5m 32946
+MGCD Ichimoku TK-Kreuz 5m 33222
+MGCD CCI +-100 Momentum 5m 33498
+MGCD Keltner-Ausbruch 5m 33774
+MGCD Fibonacci 61,8 % 5m 34050
+MGCD Supertrend-Wechsel 15m 34320
+MGCD Ichimoku TK-Kreuz 15m 34596
+MGCD CCI +-100 Momentum 15m 34872
+MGCD Keltner-Ausbruch 15m 35142
+MGCD Fibonacci 61,8 % 15m 35418
+MGCD Supertrend-Wechsel 60m 35682
+MGCD Ichimoku TK-Kreuz 60m 35958
+MGCD CCI +-100 Momentum 60m 36228
+MGCD Keltner-Ausbruch 60m 36498
+MGCD Fibonacci 61,8 % 60m 36762
+MGCD Supertrend-Wechsel 240m 36996
+MGCD Ichimoku TK-Kreuz 240m 37242
+MGCD CCI +-100 Momentum 240m 37506
+MGCD Keltner-Ausbruch 240m 37758
+MGCD Fibonacci 61,8 % 240m 37916
+MGCD Turtle 20 5m 38192
+MGCD Turtle 55 5m 38468
+MGCD Williams %R Umkehr 5m 38744
+MGCD Parabolic SAR Wechsel 5m 39020
+MGCD Heikin-Ashi Wechsel 5m 39296
+MGCD TTM-Squeeze Ausloesung 5m 39572
+MGCD Hull-MA 20 Wechsel 5m 39848
+MGCD KAMA 10 Kreuz 5m 40124
+MGCD Aroon 25 Kreuz 5m 40400
+MGCD Vortex 14 Kreuz 5m 40676
+MGCD ROC 10 mit EMA50-Trend 5m 40952
+MGCD Turtle 20 15m 41228
+MGCD Turtle 55 15m 41498
+MGCD Williams %R Umkehr 15m 41774
+MGCD Parabolic SAR Wechsel 15m 42050
+MGCD Heikin-Ashi Wechsel 15m 42326
+MGCD TTM-Squeeze Ausloesung 15m 42602
+MGCD Hull-MA 20 Wechsel 15m 42878
+MGCD KAMA 10 Kreuz 15m 43154
+MGCD Aroon 25 Kreuz 15m 43430
+MGCD Vortex 14 Kreuz 15m 43706
+MGCD ROC 10 mit EMA50-Trend 15m 43982
+MGCD Turtle 20 60m 44252
+MGCD Turtle 55 60m 44522
+MGCD Williams %R Umkehr 60m 44768
+MGCD Parabolic SAR Wechsel 60m 45038
+MGCD Heikin-Ashi Wechsel 60m 45308
+MGCD TTM-Squeeze Ausloesung 60m 45578
+MGCD Hull-MA 20 Wechsel 60m 45848
+MGCD KAMA 10 Kreuz 60m 46118
+MGCD Aroon 25 Kreuz 60m 46394
+MGCD Vortex 14 Kreuz 60m 46664
+MGCD ROC 10 mit EMA50-Trend 60m 46934
+MGCD Turtle 20 4h 47186
+MGCD Turtle 55 4h 47438
+MGCD Williams %R Umkehr 4h 47648
+MGCD Parabolic SAR Wechsel 4h 47918
+MGCD Heikin-Ashi Wechsel 4h 48152
+MGCD TTM-Squeeze Ausloesung 4h 48362
+MGCD Hull-MA 20 Wechsel 4h 48626
+MGCD KAMA 10 Kreuz 4h 48890
+MGCD Aroon 25 Kreuz 4h 49130
+MGCD Vortex 14 Kreuz 4h 49400
+MGCD ROC 10 mit EMA50-Trend 4h 49664
+MGCD ORB-Raster 00:00 5m 49904
+MGCD ORB-Raster 00:00 15m 50144
+MGCD ORB-Raster 00:00 30m 50390
+MGCD ORB-Raster 00:00 60m 50636
+MGCD ORB-Raster 00:30 5m 50876
+MGCD ORB-Raster 00:30 15m 51116
+MGCD ORB-Raster 00:30 30m 51362
+MGCD ORB-Raster 00:30 60m 51620
+MGCD ORB-Raster 01:00 5m 51860
+MGCD ORB-Raster 01:00 15m 52112
+MGCD ORB-Raster 01:00 30m 52370
+MGCD ORB-Raster 01:00 60m 52628
+MGCD ORB-Raster 01:30 5m 52874
+MGCD ORB-Raster 01:30 15m 53132
+MGCD ORB-Raster 01:30 30m 53390
+MGCD ORB-Raster 01:30 60m 53648
+MGCD ORB-Raster 02:00 5m 53900
+MGCD ORB-Raster 02:00 15m 54158
+MGCD ORB-Raster 02:00 30m 54416
+MGCD ORB-Raster 02:00 60m 54674
+MGCD ORB-Raster 02:30 5m 54926
+MGCD ORB-Raster 02:30 15m 55184
+MGCD ORB-Raster 02:30 30m 55442
+MGCD ORB-Raster 02:30 60m 55700
+MGCD ORB-Raster 03:00 5m 55958
+MGCD ORB-Raster 03:00 15m 56216
+MGCD ORB-Raster 03:00 30m 56474
+MGCD ORB-Raster 03:00 60m 56732
+MGCD ORB-Raster 03:30 5m 56990
+MGCD ORB-Raster 03:30 15m 57248
+MGCD ORB-Raster 03:30 30m 57506
+MGCD ORB-Raster 03:30 60m 57770
+MGCD ORB-Raster 04:00 5m 58028
+MGCD ORB-Raster 04:00 15m 58286
+MGCD ORB-Raster 04:00 30m 58550
+MGCD ORB-Raster 04:00 60m 58808
+MGCD ORB-Raster 04:30 5m 59060
+MGCD ORB-Raster 04:30 15m 59324
+MGCD ORB-Raster 04:30 30m 59582
+MGCD ORB-Raster 04:30 60m 59840
+MGCD ORB-Raster 05:00 5m 60098
+MGCD ORB-Raster 05:00 15m 60356
+MGCD ORB-Raster 05:00 30m 60614
+MGCD ORB-Raster 05:00 60m 60872
+MGCD ORB-Raster 05:30 5m 61130
+MGCD ORB-Raster 05:30 15m 61388
+MGCD ORB-Raster 05:30 30m 61646
+MGCD ORB-Raster 05:30 60m 61904
+MGCD ORB-Raster 06:00 5m 62156
+MGCD ORB-Raster 06:00 15m 62414
+MGCD ORB-Raster 06:00 30m 62672
+MGCD ORB-Raster 06:00 60m 62930
+MGCD ORB-Raster 06:30 5m 63188
+MGCD ORB-Raster 06:30 15m 63446
+MGCD ORB-Raster 06:30 30m 63704
+MGCD ORB-Raster 06:30 60m 63962
+MGCD ORB-Raster 07:00 5m 64220
+MGCD ORB-Raster 07:00 15m 64478
+MGCD ORB-Raster 07:00 30m 64736
+MGCD ORB-Raster 07:00 60m 65000
+MGCD ORB-Raster 07:30 5m 65258
+MGCD ORB-Raster 07:30 15m 65516
+MGCD ORB-Raster 07:30 30m 65780
+MGCD ORB-Raster 07:30 60m 66044
+MGCD ORB-Raster 08:00 5m 66302
+MGCD ORB-Raster 08:00 15m 66566
+MGCD ORB-Raster 08:00 30m 66830
+MGCD ORB-Raster 08:00 60m 67094
+MGCD ORB-Raster 08:30 5m 67358
+MGCD ORB-Raster 08:30 15m 67622
+MGCD ORB-Raster 08:30 30m 67886
+MGCD ORB-Raster 08:30 60m 68150
+MGCD ORB-Raster 09:00 5m 68414
+MGCD ORB-Raster 09:00 15m 68678
+MGCD ORB-Raster 09:00 30m 68942
+MGCD ORB-Raster 09:00 60m 69206
+MGCD ORB-Raster 09:30 5m 69470
+MGCD ORB-Raster 09:30 15m 69734
+MGCD ORB-Raster 09:30 30m 69998
+MGCD ORB-Raster 09:30 60m 70262
+MGCD ORB-Raster 10:00 5m 70526
+MGCD ORB-Raster 10:00 15m 70790
+MGCD ORB-Raster 10:00 30m 71054
+MGCD ORB-Raster 10:00 60m 71312
+MGCD ORB-Raster 10:30 5m 71576
+MGCD ORB-Raster 10:30 15m 71840
+MGCD ORB-Raster 10:30 30m 72098
+MGCD ORB-Raster 10:30 60m 72356
+MGCD ORB-Raster 11:00 5m 72614
+MGCD ORB-Raster 11:00 15m 72872
+MGCD ORB-Raster 11:00 30m 73130
+MGCD ORB-Raster 11:00 60m 73388
+MGCD ORB-Raster 11:30 5m 73646
+MGCD ORB-Raster 11:30 15m 73904
+MGCD ORB-Raster 11:30 30m 74162
+MGCD ORB-Raster 11:30 60m 74420
+MGCD ORB-Raster 12:00 5m 74678
+MGCD ORB-Raster 12:00 15m 74936
+MGCD ORB-Raster 12:00 30m 75194
+MGCD ORB-Raster 12:00 60m 75458
+MGCD ORB-Raster 12:30 5m 75716
+MGCD ORB-Raster 12:30 15m 75974
+MGCD ORB-Raster 12:30 30m 76238
+MGCD ORB-Raster 12:30 60m 76502
+MGCD ORB-Raster 13:00 5m 76766
+MGCD ORB-Raster 13:00 15m 77030
+MGCD ORB-Raster 13:00 30m 77294
+MGCD ORB-Raster 13:00 60m 77558
+MGCD ORB-Raster 13:30 5m 77822
+MGCD ORB-Raster 13:30 15m 78086
+MGCD ORB-Raster 13:30 30m 78350
+MGCD ORB-Raster 13:30 60m 78614
+MGCD ORB-Raster 14:00 5m 78878
+MGCD ORB-Raster 14:00 15m 79142
+MGCD ORB-Raster 14:00 30m 79406
+MGCD ORB-Raster 14:00 60m 79670
+MGCD ORB-Raster 14:30 5m 79934
+MGCD ORB-Raster 14:30 15m 80198
+MGCD ORB-Raster 14:30 30m 80462
+MGCD ORB-Raster 14:30 60m 80720
+MGCD ORB-Raster 15:00 5m 80984
+MGCD ORB-Raster 15:00 15m 81248
+MGCD ORB-Raster 15:00 30m 81506
+MGCD ORB-Raster 15:00 60m 81716
+MGCD ORB-Raster 15:30 5m 81974
+MGCD ORB-Raster 15:30 15m 82232
+MGCD ORB-Raster 15:30 30m 82478
+MGCD ORB-Raster 15:30 60m 82478
+MGCD ORB-Raster 16:00 5m 82712
+MGCD ORB-Raster 16:00 15m 82712
+MGCD ORB-Raster 16:00 30m 82712
+MGCD ORB-Raster 16:30 5m 82712
+MGCD ORB-Raster 16:30 15m 82712
+MGCD ORB-Raster 18:00 5m 82940
+MGCD ORB-Raster 18:00 15m 83168
+MGCD ORB-Raster 18:00 30m 83396
+MGCD ORB-Raster 18:00 60m 83624
+MGCD ORB-Raster 18:30 5m 83858
+MGCD ORB-Raster 18:30 15m 84092
+MGCD ORB-Raster 18:30 30m 84332
+MGCD ORB-Raster 18:30 60m 84560
+MGCD ORB-Raster 19:00 5m 84794
+MGCD ORB-Raster 19:00 15m 85028
+MGCD ORB-Raster 19:00 30m 85262
+MGCD ORB-Raster 19:00 60m 85490
+MGCD ORB-Raster 19:30 5m 85724
+MGCD ORB-Raster 19:30 15m 85958
+MGCD ORB-Raster 19:30 30m 86192
+MGCD ORB-Raster 19:30 60m 86432
+MGCD ORB-Raster 20:00 5m 86666
+MGCD ORB-Raster 20:00 15m 86900
+MGCD ORB-Raster 20:00 30m 87140
+MGCD ORB-Raster 20:00 60m 87380
+MGCD ORB-Raster 20:30 5m 87614
+MGCD ORB-Raster 20:30 15m 87848
+MGCD ORB-Raster 20:30 30m 88088
+MGCD ORB-Raster 20:30 60m 88322
+MGCD ORB-Raster 21:00 5m 88556
+MGCD ORB-Raster 21:00 15m 88790
+MGCD ORB-Raster 21:00 30m 89024
+MGCD ORB-Raster 21:00 60m 89258
+MGCD ORB-Raster 21:30 5m 89492
+MGCD ORB-Raster 21:30 15m 89726
+MGCD ORB-Raster 21:30 30m 89960
+MGCD ORB-Raster 21:30 60m 90194
+MGCD ORB-Raster 22:00 5m 90428
+MGCD ORB-Raster 22:00 15m 90668
+MGCD ORB-Raster 22:00 30m 90902
+MGCD ORB-Raster 22:00 60m 91136
+MGCD ORB-Raster 22:30 5m 91370
+MGCD ORB-Raster 22:30 15m 91604
+MGCD ORB-Raster 22:30 30m 91844
+MGCD ORB-Raster 22:30 60m 92078
+MGCD ORB-Raster 23:00 5m 92312
+MGCD ORB-Raster 23:00 15m 92546
+MGCD ORB-Raster 23:00 30m 92780
+MGCD ORB-Raster 23:30 5m 93008
+MGCD ORB-Raster 23:30 15m 93236
+fertig MGCD alt 93236

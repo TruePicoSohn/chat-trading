@@ -1,0 +1,401 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+MNQD alt Einstiege 419 | Richtungsfilter 18 | Filter 17 | Zufall
+MNQD ORB Asien 18:00 60m 234
+MNQD ORB Asien 20:00 30m 474
+MNQD ORB London 03:00 15m 732
+MNQD ORB London 03:00 30m 990
+MNQD ORB COMEX 08:20 15m 1254
+MNQD ORB NYSE 09:30 5m 1518
+MNQD ORB NYSE 09:30 15m 1782
+MNQD ORB US 10:00 15m 2046
+MNQD Crabel Vortagesspanne 2316
+MNQD Stretch 2580
+MNQD Open-Drive 10:00 2838
+MNQD Open-Drive 10:30 3096
+MNQD Open-Drive 11:00 3354
+MNQD IFVG 1m 3630
+MNQD IFVG 5m 3906
+MNQD IFVG 15m 4182
+MNQD Donchian 30 (1m) 4458
+MNQD EMA20-Ruecksetzer 4734
+MNQD Stop-Run-Fade 30 5010
+MNQD Innenkerze 5m 5286
+MNQD BB-Squeeze 15m 5550
+MNQD BB im Trend 15m 5826
+MNQD Stochastik 15m 6102
+MNQD MACD-Kreuz 15m 6378
+MNQD Little Rizzy 15m 6654
+MNQD BB-Squeeze 60m 6918
+MNQD BB im Trend 60m 7158
+MNQD Stochastik 60m 7434
+MNQD MACD-Kreuz 60m 7710
+MNQD Little Rizzy 60m 7986
+MNQD ICT Fortsetzung (Asien-Exp.) 8076
+MNQD ICT Umkehr (London-Manip.) 8334
+MNQD PO3 Midnight Open 8592
+MNQD Kerze Hammer / Hanging Man 5m 8868
+MNQD Kerze Inverted Hammer / Shooting Star 5m 9144
+MNQD Kerze Dragonfly / Gravestone Doji 5m 9414
+MNQD Kerze Doji nach Trend 5m 9690
+MNQD Kerze Spinning Top nach Trend 5m 9966
+MNQD Kerze Marubozu (Fortsetzung) 5m 10242
+MNQD Kerze Pin Bar 5m 10518
+MNQD Kerze Engulfing 5m 10794
+MNQD Kerze Harami 5m 11070
+MNQD Kerze Tweezer Bottom / Top 5m 11346
+MNQD Kerze Belt Hold 5m 11622
+MNQD Kerze Inside Bar Ausbruch 5m 11898
+MNQD Kerze Outside Bar 5m 12174
+MNQD Kerze Morning / Evening Star 5m 12450
+MNQD Kerze Three White Soldiers / Black Crows 5m 12726
+MNQD Kerze Tri Star 5m 12732
+MNQD Kerze Mat Hold 5m 12960
+MNQD Kerze Rising / Falling Window 5m 13224
+MNQD Chart Doppelboden 5m 13488
+MNQD Chart Dreifachboden 5m 13506
+MNQD Chart Doppeltop 5m 13776
+MNQD Chart Dreifachtop 5m 13788
+MNQD Chart Kopf-Schulter 5m 14058
+MNQD Chart Umgekehrte Kopf-Schulter 5m 14328
+MNQD Chart Baerische Flagge 5m 14358
+MNQD Chart Fallender Keil 5m 14628
+MNQD Chart Absteigendes Dreieck 5m 14898
+MNQD Chart Steigender Keil 5m 15168
+MNQD Chart Symmetrisches Dreieck (bullisch) 5m 15420
+MNQD Chart Aufsteigendes Dreieck 5m 15690
+MNQD Chart Symmetrisches Dreieck (baerisch) 5m 15960
+MNQD Chart Bullische Flagge 5m 15984
+MNQD Kerze Hammer / Hanging Man 15m 16254
+MNQD Kerze Inverted Hammer / Shooting Star 15m 16524
+MNQD Kerze Dragonfly / Gravestone Doji 15m 16782
+MNQD Kerze Doji nach Trend 15m 17058
+MNQD Kerze Spinning Top nach Trend 15m 17334
+MNQD Kerze Marubozu (Fortsetzung) 15m 17610
+MNQD Kerze Pin Bar 15m 17886
+MNQD Kerze Engulfing 15m 18162
+MNQD Kerze Harami 15m 18438
+MNQD Kerze Tweezer Bottom / Top 15m 18714
+MNQD Kerze Belt Hold 15m 18990
+MNQD Kerze Inside Bar Ausbruch 15m 19266
+MNQD Kerze Outside Bar 15m 19542
+MNQD Kerze Morning / Evening Star 15m 19813
+MNQD Kerze Three White Soldiers / Black Crows 15m 20089
+MNQD Kerze Mat Hold 15m 20239
+MNQD Kerze Rising / Falling Window 15m 20281
+MNQD Chart Doppelboden 15m 20461
+MNQD Chart Doppeltop 15m 20653
+MNQD Chart Kopf-Schulter 15m 20839
+MNQD Chart Umgekehrte Kopf-Schulter 15m 21029
+MNQD Chart Steigender Keil 15m 21275
+MNQD Chart Symmetrisches Dreieck (baerisch) 15m 21443
+MNQD Chart Absteigendes Dreieck 15m 21653
+MNQD Chart Symmetrisches Dreieck (bullisch) 15m 21779
+MNQD Chart Aufsteigendes Dreieck 15m 21958
+MNQD Chart Fallender Keil 15m 22162
+MNQD Kerze Hammer / Hanging Man 60m 22384
+MNQD Kerze Inverted Hammer / Shooting Star 60m 22576
+MNQD Kerze Dragonfly / Gravestone Doji 60m 22708
+MNQD Kerze Doji nach Trend 60m 22984
+MNQD Kerze Spinning Top nach Trend 60m 23260
+MNQD Kerze Marubozu (Fortsetzung) 60m 23524
+MNQD Kerze Pin Bar 60m 23800
+MNQD Kerze Engulfing 60m 24076
+MNQD Kerze Harami 60m 24346
+MNQD Kerze Tweezer Bottom / Top 60m 24616
+MNQD Kerze Belt Hold 60m 24886
+MNQD Kerze Inside Bar Ausbruch 60m 25162
+MNQD Kerze Outside Bar 60m 25438
+MNQD Kerze Morning / Evening Star 60m 25678
+MNQD Kerze Three White Soldiers / Black Crows 60m 25930
+MNQD Chart Doppelboden 60m 25954
+MNQD Chart Kopf-Schulter 60m 25996
+MNQD Chart Umgekehrte Kopf-Schulter 60m 26014
+MNQD Chart Steigender Keil 60m 26050
+MNQD Chart Aufsteigendes Dreieck 60m 26050
+MNQD Kerze Hammer / Hanging Man 240m 26108
+MNQD Kerze Inverted Hammer / Shooting Star 240m 26120
+MNQD Kerze Doji nach Trend 240m 26384
+MNQD Kerze Spinning Top nach Trend 240m 26648
+MNQD Kerze Marubozu (Fortsetzung) 240m 26822
+MNQD Kerze Pin Bar 240m 27086
+MNQD Kerze Engulfing 240m 27338
+MNQD Kerze Harami 240m 27518
+MNQD Kerze Tweezer Bottom / Top 240m 27722
+MNQD Kerze Belt Hold 240m 27908
+MNQD Kerze Inside Bar Ausbruch 240m 28124
+MNQD Kerze Outside Bar 240m 28382
+MNQD Kerze Morning / Evening Star 240m 28460
+MNQD Kerze Three White Soldiers / Black Crows 240m 28484
+MNQD Bruch+Ruecktest Vortag 5m 28748
+MNQD Bruch+Ruecktest Asien 5m 29012
+MNQD Bruch+Ruecktest NY 15m 5m 29276
+MNQD Gegen-Trendlinie 5m 29552
+MNQD EMA9/50-Kreuz + StochRSI 5m 29828
+MNQD Bruch+Ruecktest Vortag 15m 30098
+MNQD Bruch+Ruecktest Asien 15m 30368
+MNQD Bruch+Ruecktest NY 15m 15m 30638
+MNQD Gegen-Trendlinie 15m 30914
+MNQD EMA9/50-Kreuz + StochRSI 15m 31160
+MNQD Gap-Fade Entscheidungskerze 5m 31424
+MNQD Abend-Long 18:00 31664
+MNQD Monday-Asia-Open Long 31874
+MNQD Intraday-Momentum 09:30-10:00 32138
+MNQD Intraday-Momentum Tag 32402
+MNQD MAX10 Ausbruch 32666
+MNQD MIN10 Bruch Short 32864
+MNQD MIN10 Bruch Long 33062
+MNQD CME-Gap-Fill 33086
+MNQD Supertrend-Wechsel 5m 33362
+MNQD Ichimoku TK-Kreuz 5m 33638
+MNQD CCI +-100 Momentum 5m 33914
+MNQD Keltner-Ausbruch 5m 34190
+MNQD Fibonacci 61,8 % 5m 34466
+MNQD Supertrend-Wechsel 15m 34742
+MNQD Ichimoku TK-Kreuz 15m 35018
+MNQD CCI +-100 Momentum 15m 35294
+MNQD Keltner-Ausbruch 15m 35570
+MNQD Fibonacci 61,8 % 15m 35846
+MNQD Supertrend-Wechsel 60m 36116
+MNQD Ichimoku TK-Kreuz 60m 36386
+MNQD CCI +-100 Momentum 60m 36662
+MNQD Keltner-Ausbruch 60m 36938
+MNQD Fibonacci 61,8 % 60m 37172
+MNQD Supertrend-Wechsel 240m 37376
+MNQD Ichimoku TK-Kreuz 240m 37581
+MNQD CCI +-100 Momentum 240m 37851
+MNQD Keltner-Ausbruch 240m 38109
+MNQD Fibonacci 61,8 % 240m 38272
+MNQD Turtle 20 5m 38548
+MNQD Turtle 55 5m 38824
+MNQD Williams %R Umkehr 5m 39100
+MNQD Parabolic SAR Wechsel 5m 39376
+MNQD Heikin-Ashi Wechsel 5m 39652
+MNQD TTM-Squeeze Ausloesung 5m 39928
+MNQD Hull-MA 20 Wechsel 5m 40204
+MNQD KAMA 10 Kreuz 5m 40480
+MNQD Aroon 25 Kreuz 5m 40756
+MNQD Vortex 14 Kreuz 5m 41032
+MNQD ROC 10 mit EMA50-Trend 5m 41308
+MNQD Turtle 20 15m 41584
+MNQD Turtle 55 15m 41860
+MNQD Williams %R Umkehr 15m 42136
+MNQD Parabolic SAR Wechsel 15m 42412
+MNQD Heikin-Ashi Wechsel 15m 42688
+MNQD TTM-Squeeze Ausloesung 15m 42964
+MNQD Hull-MA 20 Wechsel 15m 43240
+MNQD KAMA 10 Kreuz 15m 43516
+MNQD Aroon 25 Kreuz 15m 43792
+MNQD Vortex 14 Kreuz 15m 44068
+MNQD ROC 10 mit EMA50-Trend 15m 44344
+MNQD Turtle 20 60m 44620
+MNQD Turtle 55 60m 44896
+MNQD Williams %R Umkehr 60m 45172
+MNQD Parabolic SAR Wechsel 60m 45448
+MNQD Heikin-Ashi Wechsel 60m 45724
+MNQD TTM-Squeeze Ausloesung 60m 45988
+MNQD Hull-MA 20 Wechsel 60m 46264
+MNQD KAMA 10 Kreuz 60m 46540
+MNQD Aroon 25 Kreuz 60m 46810
+MNQD Vortex 14 Kreuz 60m 47080
+MNQD ROC 10 mit EMA50-Trend 60m 47350
+MNQD Turtle 20 4h 47620
+MNQD Turtle 55 4h 47878
+MNQD Williams %R Umkehr 4h 48142
+MNQD Parabolic SAR Wechsel 4h 48406
+MNQD Heikin-Ashi Wechsel 4h 48646
+MNQD TTM-Squeeze Ausloesung 4h 48752
+MNQD Hull-MA 20 Wechsel 4h 49016
+MNQD KAMA 10 Kreuz 4h 49268
+MNQD Aroon 25 Kreuz 4h 49485
+MNQD Vortex 14 Kreuz 4h 49743
+MNQD ROC 10 mit EMA50-Trend 4h 50007
+MNQD ORB-Raster 00:00 5m 50247
+MNQD ORB-Raster 00:00 15m 50493
+MNQD ORB-Raster 00:00 30m 50739
+MNQD ORB-Raster 00:00 60m 50979
+MNQD ORB-Raster 00:30 5m 51219
+MNQD ORB-Raster 00:30 15m 51459
+MNQD ORB-Raster 00:30 30m 51705
+MNQD ORB-Raster 00:30 60m 51957
+MNQD ORB-Raster 01:00 5m 52197
+MNQD ORB-Raster 01:00 15m 52455
+MNQD ORB-Raster 01:00 30m 52713
+MNQD ORB-Raster 01:00 60m 52971
+MNQD ORB-Raster 01:30 5m 53211
+MNQD ORB-Raster 01:30 15m 53469
+MNQD ORB-Raster 01:30 30m 53727
+MNQD ORB-Raster 01:30 60m 53979
+MNQD ORB-Raster 02:00 5m 54231
+MNQD ORB-Raster 02:00 15m 54489
+MNQD ORB-Raster 02:00 30m 54747
+MNQD ORB-Raster 02:00 60m 55005
+MNQD ORB-Raster 02:30 5m 55257
+MNQD ORB-Raster 02:30 15m 55515
+MNQD ORB-Raster 02:30 30m 55773
+MNQD ORB-Raster 02:30 60m 56025
+MNQD ORB-Raster 03:00 5m 56283
+MNQD ORB-Raster 03:00 15m 56541
+MNQD ORB-Raster 03:00 30m 56799
+MNQD ORB-Raster 03:00 60m 57051
+MNQD ORB-Raster 03:30 5m 57309
+MNQD ORB-Raster 03:30 15m 57567
+MNQD ORB-Raster 03:30 30m 57825
+MNQD ORB-Raster 03:30 60m 58089
+MNQD ORB-Raster 04:00 5m 58347
+MNQD ORB-Raster 04:00 15m 58605
+MNQD ORB-Raster 04:00 30m 58869
+MNQD ORB-Raster 04:00 60m 59127
+MNQD ORB-Raster 04:30 5m 59385
+MNQD ORB-Raster 04:30 15m 59649
+MNQD ORB-Raster 04:30 30m 59907
+MNQD ORB-Raster 04:30 60m 60165
+MNQD ORB-Raster 05:00 5m 60423
+MNQD ORB-Raster 05:00 15m 60681
+MNQD ORB-Raster 05:00 30m 60939
+MNQD ORB-Raster 05:00 60m 61197
+MNQD ORB-Raster 05:30 5m 61455
+MNQD ORB-Raster 05:30 15m 61713
+MNQD ORB-Raster 05:30 30m 61971
+MNQD ORB-Raster 05:30 60m 62229
+MNQD ORB-Raster 06:00 5m 62487
+MNQD ORB-Raster 06:00 15m 62745
+MNQD ORB-Raster 06:00 30m 63003
+MNQD ORB-Raster 06:00 60m 63261
+MNQD ORB-Raster 06:30 5m 63513
+MNQD ORB-Raster 06:30 15m 63771
+MNQD ORB-Raster 06:30 30m 64029
+MNQD ORB-Raster 06:30 60m 64287
+MNQD ORB-Raster 07:00 5m 64545
+MNQD ORB-Raster 07:00 15m 64803
+MNQD ORB-Raster 07:00 30m 65061
+MNQD ORB-Raster 07:00 60m 65325
+MNQD ORB-Raster 07:30 5m 65577
+MNQD ORB-Raster 07:30 15m 65835
+MNQD ORB-Raster 07:30 30m 66099
+MNQD ORB-Raster 07:30 60m 66363
+MNQD ORB-Raster 08:00 5m 66627
+MNQD ORB-Raster 08:00 15m 66891
+MNQD ORB-Raster 08:00 30m 67155
+MNQD ORB-Raster 08:00 60m 67419
+MNQD ORB-Raster 08:30 5m 67683
+MNQD ORB-Raster 08:30 15m 67947
+MNQD ORB-Raster 08:30 30m 68211
+MNQD ORB-Raster 08:30 60m 68475
+MNQD ORB-Raster 09:00 5m 68739
+MNQD ORB-Raster 09:00 15m 69003
+MNQD ORB-Raster 09:00 30m 69267
+MNQD ORB-Raster 09:00 60m 69531
+MNQD ORB-Raster 09:30 5m 69795
+MNQD ORB-Raster 09:30 15m 70059
+MNQD ORB-Raster 09:30 30m 70323
+MNQD ORB-Raster 09:30 60m 70587
+MNQD ORB-Raster 10:00 5m 70851
+MNQD ORB-Raster 10:00 15m 71115
+MNQD ORB-Raster 10:00 30m 71379
+MNQD ORB-Raster 10:00 60m 71637
+MNQD ORB-Raster 10:30 5m 71901
+MNQD ORB-Raster 10:30 15m 72165
+MNQD ORB-Raster 10:30 30m 72423
+MNQD ORB-Raster 10:30 60m 72681
+MNQD ORB-Raster 11:00 5m 72939
+MNQD ORB-Raster 11:00 15m 73197
+MNQD ORB-Raster 11:00 30m 73455
+MNQD ORB-Raster 11:00 60m 73713
+MNQD ORB-Raster 11:30 5m 73971
+MNQD ORB-Raster 11:30 15m 74229
+MNQD ORB-Raster 11:30 30m 74487
+MNQD ORB-Raster 11:30 60m 74745
+MNQD ORB-Raster 12:00 5m 75003
+MNQD ORB-Raster 12:00 15m 75261
+MNQD ORB-Raster 12:00 30m 75519
+MNQD ORB-Raster 12:00 60m 75783
+MNQD ORB-Raster 12:30 5m 76041
+MNQD ORB-Raster 12:30 15m 76299
+MNQD ORB-Raster 12:30 30m 76563
+MNQD ORB-Raster 12:30 60m 76827
+MNQD ORB-Raster 13:00 5m 77085
+MNQD ORB-Raster 13:00 15m 77349
+MNQD ORB-Raster 13:00 30m 77613
+MNQD ORB-Raster 13:00 60m 77877
+MNQD ORB-Raster 13:30 5m 78141
+MNQD ORB-Raster 13:30 15m 78405
+MNQD ORB-Raster 13:30 30m 78669
+MNQD ORB-Raster 13:30 60m 78933
+MNQD ORB-Raster 14:00 5m 79197
+MNQD ORB-Raster 14:00 15m 79461
+MNQD ORB-Raster 14:00 30m 79725
+MNQD ORB-Raster 14:00 60m 79989
+MNQD ORB-Raster 14:30 5m 80253
+MNQD ORB-Raster 14:30 15m 80517
+MNQD ORB-Raster 14:30 30m 80781
+MNQD ORB-Raster 14:30 60m 81039
+MNQD ORB-Raster 15:00 5m 81303
+MNQD ORB-Raster 15:00 15m 81567
+MNQD ORB-Raster 15:00 30m 81825
+MNQD ORB-Raster 15:00 60m 82083
+MNQD ORB-Raster 15:30 5m 82341
+MNQD ORB-Raster 15:30 15m 82599
+MNQD ORB-Raster 15:30 30m 82857
+MNQD ORB-Raster 16:00 5m 83109
+MNQD ORB-Raster 16:00 15m 83109
+MNQD ORB-Raster 16:30 5m 83109
+MNQD ORB-Raster 16:30 15m 83109
+MNQD ORB-Raster 18:00 5m 83343
+MNQD ORB-Raster 18:00 15m 83577
+MNQD ORB-Raster 18:00 30m 83811
+MNQD ORB-Raster 18:00 60m 84045
+MNQD ORB-Raster 18:30 5m 84279
+MNQD ORB-Raster 18:30 15m 84513
+MNQD ORB-Raster 18:30 30m 84747
+MNQD ORB-Raster 18:30 60m 84981
+MNQD ORB-Raster 19:00 5m 85215
+MNQD ORB-Raster 19:00 15m 85455
+MNQD ORB-Raster 19:00 30m 85695
+MNQD ORB-Raster 19:00 60m 85929
+MNQD ORB-Raster 19:30 5m 86163
+MNQD ORB-Raster 19:30 15m 86397
+MNQD ORB-Raster 19:30 30m 86637
+MNQD ORB-Raster 19:30 60m 86871
+MNQD ORB-Raster 20:00 5m 87111
+MNQD ORB-Raster 20:00 15m 87351
+MNQD ORB-Raster 20:00 30m 87591
+MNQD ORB-Raster 20:00 60m 87825
+MNQD ORB-Raster 20:30 5m 88059
+MNQD ORB-Raster 20:30 15m 88293
+MNQD ORB-Raster 20:30 30m 88533
+MNQD ORB-Raster 20:30 60m 88773
+MNQD ORB-Raster 21:00 5m 89013
+MNQD ORB-Raster 21:00 15m 89253
+MNQD ORB-Raster 21:00 30m 89493
+MNQD ORB-Raster 21:00 60m 89727
+MNQD ORB-Raster 21:30 5m 89967
+MNQD ORB-Raster 21:30 15m 90207
+MNQD ORB-Raster 21:30 30m 90447
+MNQD ORB-Raster 21:30 60m 90681
+MNQD ORB-Raster 22:00 5m 90915
+MNQD ORB-Raster 22:00 15m 91155
+MNQD ORB-Raster 22:00 30m 91389
+MNQD ORB-Raster 22:00 60m 91623
+MNQD ORB-Raster 22:30 5m 91857
+MNQD ORB-Raster 22:30 15m 92097
+MNQD ORB-Raster 22:30 30m 92331
+MNQD ORB-Raster 22:30 60m 92565
+MNQD ORB-Raster 23:00 5m 92799
+MNQD ORB-Raster 23:00 15m 93033
+MNQD ORB-Raster 23:00 30m 93267
+MNQD ORB-Raster 23:30 5m 93501
+MNQD ORB-Raster 23:30 15m 93735
+fertig MNQD alt 93735

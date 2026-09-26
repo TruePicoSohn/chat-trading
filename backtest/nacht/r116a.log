@@ -1,0 +1,7 @@
+== (a) Ueberlappung 2021-09-24..2021-12-31: HistData-CFD gegen Futures, gleiche Bots
+MNQ 09:30 15m T>=3 Vortag unter Schnitt 3R | Trades CFD 6 Fut 5 gemeinsam 5 | Richtung gleich 100% | R-Korr 1.00 | Stop CFD/Fut 64.25/63.25 | PF CFD 1.84 Fut 3.05
+MNQ 09:30 15m T>=0 - 2R | Trades CFD 64 Fut 65 gemeinsam 64 | Richtung gleich 98% | R-Korr 0.90 | Stop CFD/Fut 75.00/78.25 | PF CFD 1.40 Fut 1.48
+MGC 08:00 30m T>=3 ruhiger Vortag 2R | Trades CFD 4 Fut 2 gemeinsam 2 | Richtung gleich 100% | R-Korr 1.00 | Stop CFD/Fut 7.65/8.25 | PF CFD 0.00 Fut 0.00
+ES 09:30 15m T>=0 - 2R | Trades CFD 67 Fut 66 gemeinsam 66 | Richtung gleich 100% | R-Korr 0.97 | Stop CFD/Fut 15.50/15.50 | PF CFD 1.01 Fut 1.19
+MGC 09:30 15m T>=0 - 2R | Trades CFD 66 Fut 66 gemeinsam 66 | Richtung gleich 92% | R-Korr 0.89 | Stop CFD/Fut 5.05/5.35 | PF CFD 0.70 Fut 0.63
+MCL 09:00 15m T>=0 - 2R | Trades CFD 68 Fut 69 gemeinsam 68 | Richtung gleich 97% | R-Korr 0.82 | Stop CFD/Fut 0.54/0.57 | PF CFD 0.71 Fut 0.59

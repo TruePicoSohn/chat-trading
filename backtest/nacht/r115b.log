@@ -1,0 +1,84 @@
+MGC echt      | Kombis  91996 | stabil 2016-21:  1032 -> 2021-26 Median-PF 1.01 (51% > 1) | stabil 2021-26:  1633 -> 2016-21 0.93 (41% > 1) | in BEIDEN stabil: 123
+MGC MUENZWURF | Kombis  92241 | stabil 2016-21:  1059 -> 2021-26 Median-PF 0.91 (34% > 1) | stabil 2021-26:  1495 -> 2016-21 0.85 (30% > 1) | in BEIDEN stabil: 39
+MNQ echt      | Kombis  91487 | stabil 2016-21:  1754 -> 2021-26 Median-PF 1.14 (68% > 1) | stabil 2021-26:  2987 -> 2016-21 1.01 (52% > 1) | in BEIDEN stabil: 321
+MNQ MUENZWURF | Kombis  91918 | stabil 2016-21:   824 -> 2021-26 Median-PF 1.00 (51% > 1) | stabil 2021-26:  2103 -> 2016-21 0.94 (39% > 1) | in BEIDEN stabil: 57
+ES  echt      | Kombis  90132 | stabil 2016-21:   332 -> 2021-26 Median-PF 1.04 (56% > 1) | stabil 2021-26:  1146 -> 2016-21 0.81 (23% > 1) | in BEIDEN stabil: 39
+ES  MUENZWURF | Kombis  90657 | stabil 2016-21:   225 -> 2021-26 Median-PF 0.96 (38% > 1) | stabil 2021-26:   843 -> 2016-21 0.76 (19% > 1) | in BEIDEN stabil: 8
+MCL echt      | Kombis  90383 | stabil 2016-21:   715 -> 2021-26 Median-PF 0.90 (33% > 1) | stabil 2021-26:  1184 -> 2016-21 0.86 (29% > 1) | in BEIDEN stabil: 31
+MCL MUENZWURF | Kombis  90708 | stabil 2016-21:   820 -> 2021-26 Median-PF 0.93 (40% > 1) | stabil 2021-26:   907 -> 2016-21 0.86 (26% > 1) | in BEIDEN stabil: 14
+
+== In BEIDEN Epochen stabil (echt): 514 | Muenzwurf: 118
+  m                     einstieg                              filter                 ausstieg  n_alt  pf_alt  n_neu  pf_neu
+MNQ                      Stretch   Trend >= 3 + Vortag unter Schnitt BE 1R + Trail 1,5R ab 2R    156    2.45    109    1.69
+MNQ        Monday-Asia-Open Long                          Trend >= 2 BE 1R + Trail 1,5R ab 2R    155    2.41    113    1.86
+MNQ        Monday-Asia-Open Long                          Trend >= 2                       2R    155    2.41    113    1.86
+MNQ        Monday-Asia-Open Long                          Trend >= 2                       3R    155    2.41    113    1.86
+MNQ        Monday-Asia-Open Long                          Trend >= 2              bis Schluss    155    2.41    113    1.86
+MNQ        Monday-Asia-Open Long                          Trend >= 2                       1R    155    2.40    113    1.86
+MNQ         ORB-Raster 00:30 15m             nur Montag (Handelstag)              bis Schluss    185    2.28    251    1.75
+MNQ        Monday-Asia-Open Long              Trend >= 2 + 60m-EMA20 BE 1R + Trail 1,5R ab 2R    125    2.25     90    1.61
+MNQ        Monday-Asia-Open Long              Trend >= 2 + 60m-EMA20              bis Schluss    125    2.25     90    1.61
+MNQ        Monday-Asia-Open Long              Trend >= 2 + 60m-EMA20                       2R    125    2.25     90    1.61
+MNQ        Monday-Asia-Open Long              Trend >= 2 + 60m-EMA20                       3R    125    2.25     90    1.61
+MNQ ICT Fortsetzung (Asien-Exp.)                           15m-EMA20 BE 1R + Trail 1,5R ab 2R     72    2.24     60    1.95
+MNQ        Monday-Asia-Open Long              Trend >= 2 + 60m-EMA20                       1R    125    2.24     90    1.62
+MGC         ORB-Raster 21:30 60m         Trend >= 2 + ruhiger Vortag              bis Schluss     65    2.23     73    2.22
+MNQ  EMA9/50-Kreuz + StochRSI 5m   Trend >= 3 + Vortag unter Schnitt              bis Schluss     96    2.18     84    1.42
+MNQ        Monday-Asia-Open Long                          Trend >= 3                       3R     96    2.17     65    1.34
+MNQ        Monday-Asia-Open Long                          Trend >= 3                       2R     96    2.17     65    1.34
+MNQ        Monday-Asia-Open Long             Trend >= 2 + Trend >= 3                       3R     96    2.17     65    1.34
+MNQ        Monday-Asia-Open Long             Trend >= 2 + Trend >= 3                       2R     96    2.17     65    1.34
+MNQ        Monday-Asia-Open Long             Trend >= 2 + Trend >= 3              bis Schluss     96    2.17     65    1.34
+MNQ        Monday-Asia-Open Long                          Trend >= 3              bis Schluss     96    2.17     65    1.34
+MNQ        Monday-Asia-Open Long                          Trend >= 3 BE 1R + Trail 1,5R ab 2R     96    2.17     65    1.34
+MNQ        Monday-Asia-Open Long             Trend >= 2 + Trend >= 3 BE 1R + Trail 1,5R ab 2R     96    2.17     65    1.34
+MNQ ICT Fortsetzung (Asien-Exp.)                 Midnight-Open-Seite BE 1R + Trail 1,5R ab 2R     80    2.16     66    1.95
+MNQ         ORB-Raster 09:00 30m         Trend >= 2 + ruhiger Vortag BE 1R + Trail 1,5R ab 2R    130    2.16    106    1.53
+MNQ        Monday-Asia-Open Long                          Trend >= 3                       1R     96    2.15     65    1.35
+MNQ        Monday-Asia-Open Long             Trend >= 2 + Trend >= 3                       1R     96    2.15     65    1.35
+MNQ    ROC 10 mit EMA50-Trend 4h         ADX 15m >= 25 (Trend stark)                       3R    234    2.09    211    1.45
+MNQ ICT Fortsetzung (Asien-Exp.)               Vortagesschluss-Seite BE 1R + Trail 1,5R ab 2R     83    2.08     63    1.94
+MNQ ICT Fortsetzung (Asien-Exp.)                           60m-EMA20 BE 1R + Trail 1,5R ab 2R     83    2.08     61    2.00
+MNQ    ROC 10 mit EMA50-Trend 4h         ADX 15m >= 25 (Trend stark)              bis Schluss    234    2.08    211    1.49
+MCL           Vortex 14 Kreuz 4h      Volatil (ATR > 60-Tage-Median)              bis Schluss    137    2.06    104    2.58
+MNQ        Monday-Asia-Open Long   Trend >= 2 + Vortag unter Schnitt BE 1R + Trail 1,5R ab 2R    104    2.04     73    2.06
+MNQ        Monday-Asia-Open Long   Trend >= 2 + Vortag unter Schnitt              bis Schluss    104    2.04     73    2.06
+MNQ        Monday-Asia-Open Long   Trend >= 2 + Vortag unter Schnitt                       2R    104    2.04     73    2.06
+MNQ        Monday-Asia-Open Long   Trend >= 2 + Vortag unter Schnitt                       3R    104    2.04     73    2.06
+MNQ        Monday-Asia-Open Long   Trend >= 2 + Vortag unter Schnitt                       1R    104    2.03     73    2.08
+MNQ ICT Fortsetzung (Asien-Exp.) ICT-Filter (NY nicht an LonExp/S&D) BE 1R + Trail 1,5R ab 2R     87    2.02     67    1.97
+MNQ ICT Fortsetzung (Asien-Exp.)           Tagesoeffnung-18:00-Seite BE 1R + Trail 1,5R ab 2R     87    2.02     67    1.97
+MNQ ICT Fortsetzung (Asien-Exp.)                                   - BE 1R + Trail 1,5R ab 2R     87    2.02     67    1.97
+
+== Familien (echt, ohne Filter-Auswahl): Median-PF je Epoche und Anteil Kombis mit PF > 1 in BEIDEN Epochen, gegen Muenzwurf
+  m                      familie  zufall  kombis  pf_alt  pf_neu  beide_ueber_1  beide_ueber_1_zufall  vorsprung
+MNQ ICT Fortsetzung (Asien-Exp.)   False   96.00    1.76    1.38           1.00                  0.00       1.00
+ ES ICT Fortsetzung (Asien-Exp.)   False   78.00    1.41    1.39           0.97                  0.04       0.93
+MNQ             Open-Drive 10:00   False  240.00    1.17    1.21           0.82                  0.04       0.77
+MGC             Abend-Long 18:00   False  234.00    1.07    1.14           0.75                  0.00       0.75
+MNQ            Chart Dreifachtop   False   12.00    1.09    1.17           0.75                  0.00       0.75
+ ES             MIN10 Bruch Long   False   90.00    1.28    1.23           0.72                  0.07       0.65
+ ES        Monday-Asia-Open Long   False  210.00    1.25    1.44           0.80                  0.15       0.65
+MNQ  Gap-Fade Entscheidungskerze   False  198.00    1.06    1.19           0.67                  0.05       0.62
+MNQ        Monday-Asia-Open Long   False  210.00    1.48    1.50           0.80                  0.20       0.60
+MNQ                      Stretch   False  264.00    1.09    1.11           0.68                  0.08       0.60
+MNQ             Abend-Long 18:00   False  240.00    1.12    1.02           0.55                  0.01       0.54
+MNQ             MIN10 Bruch Long   False   84.00    1.15    1.23           0.69                  0.19       0.50
+MNQ             Open-Drive 10:30   False  252.00    1.00    1.15           0.48                  0.11       0.37
+ ES             Abend-Long 18:00   False  240.00    1.07    0.97           0.35                  0.00       0.35
+MGC ICT Fortsetzung (Asien-Exp.)   False  204.00    1.49    1.32           0.93                  0.60       0.34
+MGC        Monday-Asia-Open Long   False  210.00    1.15    1.02           0.47                  0.14       0.32
+MNQ             Open-Drive 11:00   False  252.00    0.96    1.21           0.35                  0.03       0.31
+MNQ             ORB-Raster 10:30   False 1044.00    1.06    0.98           0.39                  0.12       0.27
+MNQ             ORB-Raster 10:00   False 1050.00    0.99    1.09           0.41                  0.15       0.26
+MCL             Open-Drive 10:00   False  240.00    1.13    0.99           0.41                  0.15       0.26
+MNQ              ORB Asien 18:00   False  228.00    1.06    1.01           0.40                  0.14       0.26
+MNQ             ORB-Raster 11:00   False 1032.00    1.05    0.98           0.35                  0.10       0.25
+MNQ Kerze Morning / Evening Star   False  848.00    0.78    0.99           0.23                  0.01       0.22
+MNQ                   MACD-Kreuz   False  468.00    0.91    0.94           0.22                  0.01       0.21
+MNQ                KAMA 10 Kreuz   False 1086.00    0.91    1.04           0.26                  0.06       0.20
+ ES             ORB-Raster 10:30   False 1044.00    0.99    0.97           0.19                  0.00       0.19
+MCL            MIN10 Bruch Short   False  222.00    1.58    0.85           0.22                  0.03       0.19
+MNQ Kerze Marubozu (Fortsetzung)   False  990.00    0.91    1.01           0.22                  0.04       0.19
+MCL  Chart Aufsteigendes Dreieck   False  420.00    0.88    0.79           0.20                  0.02       0.18
+MCL        Crabel Vortagesspanne   False  270.00    0.97    0.95           0.19                  0.01       0.18
