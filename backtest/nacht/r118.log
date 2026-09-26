@@ -1,0 +1,60 @@
+== Trichter MNQ (Tage):
+ergebnis
+anderes Range-Ende vor Einstieg    456
+CE nicht bis                       434
+SL                                 318
+TP 1:4                              76
+16:10 Schluss                        2
+Schluss                              2
+Order bis 12:00 nicht gefuellt       1
+
+== je Jahr: Tage, Trades, Trefferquote, PF
+2021 70 11 18% 0.50
+2022 258 62 23% 1.06
+2023 257 82 23% 1.03
+2024 259 76 22% 1.00
+2025 257 85 15% 0.57
+2026 188 82 18% 0.84
+
+== letzte 40 Handelstage einzeln:
+         datum        H        L       CE  bruch bruch_zeit ce_zeit ein_zeit      ein       sl       tp                        ergebnis     R
+2026-07-30 Thu 28184.50 28132.00 28158.25   hoch      09:39                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-07-31 Fri 28885.00 28829.00 28857.00   hoch      09:34                       NaN      NaN      NaN anderes Range-Ende vor Einstieg   NaN
+2026-08-03 Mon 28797.25 28696.75 28747.00 runter      09:34   09:35    09:36 28746.50 28797.50 28542.50                        SL 09:37 -1.03
+2026-08-04 Tue 29584.75 29518.75 29551.75   hoch      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-08-05 Wed 30279.00 30196.50 30237.75   hoch      09:34   09:36    09:37 30238.25 30196.25 30406.25                        SL 10:30 -1.04
+2026-08-06 Thu 29668.00 29628.25 29648.12   hoch      09:39                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-08-07 Fri 30046.25 29986.75 30016.50   hoch      09:34                       NaN      NaN      NaN anderes Range-Ende vor Einstieg   NaN
+2026-08-10 Mon 30124.25 30089.75 30107.00 runter      09:34   09:47    09:48 30106.50 30124.50 30034.50                        SL 09:49 -1.08
+2026-08-11 Tue 30146.75 30113.75 30130.25 runter      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-08-12 Wed 30293.00 30236.50 30264.75 runter      09:34   09:48    09:49 30264.25 30293.25 30148.25                    TP 1:4 10:31  3.96
+2026-08-13 Thu 30220.75 30200.50 30210.62   hoch      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-08-14 Fri 30562.75 30536.00 30549.38 runter      09:34                       NaN      NaN      NaN anderes Range-Ende vor Einstieg   NaN
+2026-08-17 Mon 30539.00 30506.00 30522.50 runter      09:34   09:35    09:36 30522.00 30539.25 30453.00                        SL 09:37 -1.09
+2026-08-18 Tue 30010.00 29975.75 29992.88   hoch      09:39   09:44    09:45 29993.38 29975.50 30064.88                        SL 09:46 -1.08
+2026-08-19 Wed 30049.00 29996.00 30022.50 runter      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-08-20 Thu 29670.25 29624.75 29647.50   hoch      09:34                       NaN      NaN      NaN anderes Range-Ende vor Einstieg   NaN
+2026-08-21 Fri 29786.00 29718.00 29752.00 runter      09:34   11:40    11:43 29751.50 29786.25 29612.50                        SL 11:53 -1.04
+2026-08-24 Mon 29538.25 29496.75 29517.50 runter      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-08-25 Tue 29642.75 29595.50 29619.12   hoch      09:34   09:39    09:40 29619.62 29595.25 29717.12                        SL 09:58 -1.06
+2026-08-26 Wed 29475.00 29453.75 29464.38   hoch      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-08-27 Thu 29871.75 29824.25 29848.00 runter      09:34                       NaN      NaN      NaN anderes Range-Ende vor Einstieg   NaN
+2026-08-28 Fri 29963.75 29923.00 29943.38 runter      09:34   09:38    09:39 29942.88 29964.00 29858.38                        SL 09:40 -1.07
+2026-08-31 Mon 29743.75 29709.00 29726.38   hoch      09:34   09:35    09:36 29726.88 29708.75 29799.38                        SL 09:37 -1.08
+2026-09-01 Tue 29423.75 29383.50 29403.62 runter      09:39                       NaN      NaN      NaN anderes Range-Ende vor Einstieg   NaN
+2026-09-02 Wed 29416.25 29363.50 29389.88 runter      09:49   10:06    10:08 29389.38 29416.50 29280.88                        SL 10:10 -1.05
+2026-09-03 Thu 29555.00 29501.00 29528.00   hoch      09:39                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-09-04 Fri 29892.50 29847.75 29870.12   hoch      09:34   10:30    10:31 29870.62 29847.50 29963.12                        SL 10:42 -1.06
+2026-09-07 Mon 29932.00 29897.25 29914.62 runter      10:59                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-09-08 Tue 29969.00 29933.75 29951.38 runter      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-09-09 Wed 29758.50 29699.25 29728.88   hoch      09:34                       NaN      NaN      NaN anderes Range-Ende vor Einstieg   NaN
+2026-09-10 Thu 29391.00 29345.75 29368.38   hoch      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-09-11 Fri 29753.25 29716.00 29734.62 runter      09:39   09:44    09:45 29734.12 29753.50 29656.62                        SL 09:46 -1.08
+2026-09-14 Mon 29224.50 29177.75 29201.12   hoch      09:44                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-09-15 Tue 29439.00 29409.50 29424.25 runter      09:34   09:38    09:39 29423.75 29439.25 29361.75                        SL 09:40 -1.10
+2026-09-16 Wed 29414.75 29383.75 29399.25   hoch      09:49                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-09-17 Thu 29742.25 29709.50 29725.88 runter      09:34   10:26    10:27 29725.38 29742.50 29656.88                        SL 10:38 -1.09
+2026-09-18 Fri 29819.50 29744.50 29782.00   hoch      09:39   09:56    09:57 29782.50 29744.25 29935.50                        SL 10:02 -1.04
+2026-09-21 Mon 30233.00 30202.25 30217.62   hoch      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-09-22 Tue 30777.75 30750.75 30764.25   hoch      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
+2026-09-23 Wed 31007.00 30961.25 30984.12 runter      09:34                       NaN      NaN      NaN              CE nicht bis 12:00   NaN
