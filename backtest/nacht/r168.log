@@ -1,0 +1,15 @@
+                    firma      mix  faktor  micros  lern_netto_mon  lern_evals  24-25_netto_mon  24-25_ausz  24-25_evals  2026_netto_mon  2026_ausz  2026_evals
+   Alpha Futures Adv 150K r153-Mix     6.0   126.0         14220.0          23           6169.0    162736.0           54          7941.0    75279.0          14
+Tradeify Select Flex 150K   gleich     8.0    48.0          4787.0           3           2023.0     51862.0           15          3426.0    31500.0           3
+  Take Profit Trader 150K ohne A/Q     6.0    24.0          1389.0          16           1726.0     49631.0           16          -403.0        0.0           6
+            Apex EOD 150K   gleich     6.0    36.0          1637.0           7           1417.0     36000.0           10          1289.0    12000.0           2
+          Lucid Flex 150K r153-Mix     2.0    32.0          1203.0          13           1018.0     28511.0           11          1377.0    13500.0           3
+           Lucid Flex 50K   gleich     3.0    18.0           653.0          18            892.0     23722.0           17           932.0     8798.0           3
+
+== Robustheit: Netto $/Monat 2024-2026 je Faktor (Mix wie gewaehlt) - wie empfindlich ist das Ergebnis auf die Groesse?
+  Lucid Flex 50K              [gleich]: k1: +391 (6 Evals) | k2: +783 (12 Evals) | k3: +866 (21 Evals) | k4: +896 (20 Evals) | k6: +415 (45 Evals)
+  Lucid Flex 150K             [r153-Mix]: k1: +1,062 (7 Evals) | k2: +1,036 (23 Evals) | k3: +810 (40 Evals) | k4: +760 (49 Evals)
+  Tradeify Select Flex 150K   [gleich]: k1: +241 (2 Evals) | k2: +660 (5 Evals) | k3: +804 (9 Evals) | k4: +1,348 (9 Evals) | k6: +1,928 (15 Evals) | k8: +2,222 (16 Evals) | k10: +2,521 (20 Evals)
+  Alpha Futures Adv 150K      [r153-Mix]: k1: +1,449 (6 Evals) | k2: +3,233 (14 Evals) | k3: +6,034 (29 Evals) | k4: +6,291 (42 Evals) | k6: +6,660 (67 Evals)
+  Apex EOD 150K               [gleich]: k1: +186 (2 Evals) | k2: +685 (4 Evals) | k3: +1,171 (5 Evals) | k4: +1,406 (8 Evals) | k6: +1,570 (11 Evals) | k8: +1,461 (14 Evals) | k10: +1,182 (30 Evals)
+  Take Profit Trader 150K     [ohne A/Q]: k1: +91 (1 Evals) | k2: +617 (4 Evals) | k3: +1,327 (6 Evals) | k4: +1,193 (11 Evals) | k6: +1,423 (21 Evals) | k8: +1,136 (38 Evals) | k10: +896 (44 Evals)
