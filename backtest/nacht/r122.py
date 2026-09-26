@@ -7,7 +7,7 @@
 # Mehrere Trades je Tag: nach Ausstieg neuer Einstieg beim naechsten Kerzenschluss ausserhalb der ORB (auch in derselben Kerze).
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "nacht")
 import numpy as np, pandas as pd, markt
-def lauf(d, orb=(570, 585), handel=(585, 960), ein_je_tag=False, K=8, tp=20.0, sl=20.0, akt=1.5, off=1.0, slip=2, fee=1.20, trail=True):
+def lauf(d, orb=(570, 585), handel=(585, 960), ein_je_tag=False, K=8, tp=20.0, sl=20.0, akt=1.5, off=1.0, slip=2, fee=1.20, trail=True, pfad="tv", sig_tf=1):
     tick, pv = 0.25, 2.0
     ny = pd.to_datetime(d.t.to_numpy(), unit="s", utc=True).tz_convert("America/New_York")
     nm = (ny.hour * 60 + ny.minute).to_numpy(); tagny = ny.strftime("%Y-%m-%d").to_numpy()
@@ -18,7 +18,7 @@ def lauf(d, orb=(570, 585), handel=(585, 960), ein_je_tag=False, K=8, tp=20.0, s
         in_orb = orb[0] <= nm[i] < orb[1]; in_tr = handel[0] <= nm[i] < handel[1]
         # 1) offene Position innerhalb der Kerze abwickeln
         if pos:
-            weg = [o[i], h[i], l[i], c[i]] if abs(o[i] - h[i]) < abs(o[i] - l[i]) else [o[i], l[i], h[i], c[i]]
+            weg = ([o[i], h[i], l[i], c[i]] if abs(o[i] - h[i]) < abs(o[i] - l[i]) else [o[i], l[i], h[i], c[i]]) if pfad == "tv" else ([o[i], l[i], h[i], c[i]] if pos == 1 else [o[i], h[i], l[i], c[i]]) if pfad == "schlecht" else ([o[i], h[i], l[i], c[i]] if pos == 1 else [o[i], l[i], h[i], c[i]])
             aus = None; p0 = weg[0]
             # Luecke zur Eroeffnung
             stp = max(e - sl, best - off) if (aktiv and pos == 1) else (e - sl if pos == 1 else (min(e + sl, best + off) if aktiv else e + sl))
@@ -40,7 +40,7 @@ def lauf(d, orb=(570, 585), handel=(585, 960), ein_je_tag=False, K=8, tp=20.0, s
         # 2) Script bei Kerzenschluss
         if in_orb: oH = h[i] if np.isnan(oH) else max(oH, h[i]); oL = l[i] if np.isnan(oL) else min(oL, l[i])
         if (not in_orb) and prev_in_orb and not np.isnan(oH): locked = True
-        if locked and in_tr and pos == 0 and not (ein_je_tag and done):
+        if locked and in_tr and pos == 0 and not (ein_je_tag and done) and nm[i] % sig_tf == sig_tf - 1:
             if c[i] > oH: pos = 1
             elif c[i] < oL: pos = -1
             if pos: e = c[i] + pos * slip * tick; best = e; aktiv = False; t_ein = d.t.iat[i]; done = True
