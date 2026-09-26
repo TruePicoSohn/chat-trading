@@ -4,6 +4,7 @@
 #   Variante B: Buy-Stop am Range-Hoch (+1 Tick), Einstieg bei erneutem Ausbruch
 # Stop = anderes Range-Ende (unter Tief bzw. ueber Hoch) - 1 Tick, Ziel fest k R (Nutzer: 1:4). Ungueltig, wenn vorher das andere Range-Ende
 # gerissen wird oder bis zum Ende des Fensters kein Einstieg. Flat 16:10. Kosten 1 Tick Schlupf je Seite + 1,24 $ je Kontrakt und Seite.
+#   Variante C: wie A, aber das CE muss per 1m-SCHLUSS gebrochen sein (Buy-Stop liegt dann ueber dem Markt, woertliche Nutzer-Regel)
 # Kontrolle "gespiegelt": gleicher Ablauf, aber Einstieg GEGEN den ersten Bruch (Sell-Stop am CE, Stop ueber Hoch).
 import sys, numpy as np, pandas as pd; sys.path.insert(0, "."); sys.path.insert(0, "nacht")
 import markt, scalp, bib
@@ -26,13 +27,13 @@ def trades(m, var, k, spiegel=False, bis_min=720, tmin=0):
                     elif c[i] < L: dr = -1; phase = 1
                 continue
             if phase == 1:  # zurueck zum CE
-                if (dr == 1 and l[i] <= CE) or (dr == -1 and h[i] >= CE):
+                if (var != "C" and ((dr == 1 and l[i] <= CE) or (dr == -1 and h[i] >= CE))) or (var == "C" and ((dr == 1 and c[i] < CE) or (dr == -1 and c[i] > CE))):
                     phase = 2
                     if (dr == 1 and l[i] <= L) or (dr == -1 and h[i] >= H): break
                 continue
             if phase == 2:
                 d2 = -dr if spiegel else dr
-                lvl = (CE if var == "A" else (H if dr == 1 else L)) + d2 * tick
+                lvl = (CE if var in ("A", "C") else (H if dr == 1 else L)) + d2 * tick
                 if spiegel: lvl = CE + d2 * tick
                 sl = (L - tick) if d2 == 1 else (H + tick)
                 if (dr == 1 and l[i] < L) or (dr == -1 and h[i] > H):
@@ -54,8 +55,8 @@ def trades(m, var, k, spiegel=False, bis_min=720, tmin=0):
                     out.append((t[i], tag[i], d2, ((res - fill) * d2 * pv - 2 * 1.24) / (risk * pv))); break
     return pd.DataFrame(out, columns=["t", "tag", "dir", "R"])
 if __name__ == "__main__":
-    for m0 in sys.argv[1:]:
-        for var in ("A", "B"):
+    for m0 in [sys.argv[1]]:
+        for var in (sys.argv[2].split(",") if len(sys.argv) > 2 and "," in sys.argv[-1] else ("A", "B")):
             for tmin in (0, 3):
                 for k in (4, 2, 3, 0):
                     z = []

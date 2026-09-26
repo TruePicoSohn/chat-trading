@@ -1,0 +1,185 @@
+//@version=6
+// ============================================================================
+//  ORB 09:15-09:30 NY mit CE-Retest (eigene ORB-Version), 1-Minuten-Chart (MNQ1!, MES1!, MGC1!, ...), Sitzung ETH
+//
+//  Regeln:
+//   1) Range = Hoch/Tief von 09:15 bis 09:30 New York (die 15-Minuten-Kerze).
+//   2) Erster Bruch: eine 5-Minuten-Kerze SCHLIESST ueber dem Range-Hoch (Long-Setup) bzw. unter dem Range-Tief (Short-Setup).
+//      Nur der erste Bruch des Tages zaehlt.
+//   3) Danach muss der Kurs zurueck zum CE (Mitte der Range, 50 %) und das CE brechen
+//      (Einstellung: 1m-Schluss hinter dem CE oder nur Beruehrung).
+//   4) Dann liegt eine Stop-Order in Richtung des ersten Bruchs am CE (+1 Tick):
+//      Long-Setup -> Buy-Stop ueber dem CE, Short-Setup -> Sell-Stop unter dem CE.
+//   5) Stop-Loss unter dem Range-Tief (Long) bzw. ueber dem Range-Hoch (Short), Ziel = CRV x Risiko (Standard 1:4, einstellbar).
+//   Ungueltig (Order wird geloescht), wenn der Kurs vor der Fuellung das andere Range-Ende erreicht oder die Einstiegs-Frist ablaeuft.
+//   Max. 1 Trade je Tag. Tagesschluss 16:10 NY.
+//
+//  Backtest (Python, 1m, 1 Tick Schlupf, 1,24 $ Gebuehr), Variante "Beruehrung", Ziel 1:4:
+//   MNQ 2021-26 PF 1,14 | 2016-21 PF 0,80. ES, MGC, MCL in beiden Zeitraeumen unter 1. Also nicht blind live handeln.
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
+//    Die Stop-Order wartet in TradingView; bei Fuellung kommt der Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker).
+//    Zuerst im Paper-Konto pruefen. Symbol: Micro (MNQ1!, MES1!, MGC1!), nicht NQ1!/ES1!/GC1!.
+// ============================================================================
+strategy("ORB 09:15 CE-Retest", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 0,
+     process_orders_on_close = false,
+     max_boxes_count = 500, max_lines_count = 500, max_labels_count = 500)
+
+// ============================================================ Einstellungen
+grpS = "Strategie"
+crv       = input.float(4.0, "CRV (Ziel = CRV x Risiko)", minval = 0.5, step = 0.5, group = grpS)
+rangeVon  = input.int(915, "Range von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+rangeBis  = input.int(930, "Range bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+bruchTF   = input.int(5, "Erster Bruch: Kerzenschluss auf (Minuten)", minval = 1, group = grpS,
+     tooltip = "5 = eine 5-Minuten-Kerze muss ausserhalb der Range schliessen. Der Chart sollte 1m sein (oder ein Teiler davon).")
+ceArt     = input.string("1m-Schluss hinter CE", "CE gebrochen, wenn", options = ["1m-Schluss hinter CE", "Beruehrung reicht"], group = grpS,
+     tooltip = "1m-Schluss: eine Kerze muss hinter dem CE schliessen, dann liegt die Stop-Order sicher auf der richtigen Seite des Kurses.\nBeruehrung: schon ein Docht am CE reicht.")
+einBis    = input.int(1200, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+slTicks   = input.int(1, "Stop-Abstand hinter der Range (Ticks)", minval = 0, group = grpS)
+
+grpR = "Risiko"
+risikoUSD = input.float(250, "Risiko je Trade ($)", minval = 10, group = grpR,
+     tooltip = "Kontrakte = Risiko / (Stop-Abstand x Punktwert), mind. 1, max. unten.")
+maxKt     = input.int(10, "Max. Kontrakte", minval = 1, group = grpR)
+schutz    = input.bool(true, "Trade auslassen, wenn 1 Kontrakt mehr als 2x Risiko", group = grpR)
+
+grpT = "Tagesschluss (sonst schliesst der Broker)"
+flatHHMM = input.int(1610, "Spaetestens flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT)
+
+grpA = "Anzeige"
+zeichne = input.bool(true, "Range, CE, Einstieg, TP und SL einzeichnen", group = grpA)
+
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MNQZ2026)", group = grpW)
+
+tick = syminfo.mintick
+
+// ============================================================ Zeit
+hhmm(int x) => math.floor(x / 100) * 60 + x % 100
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+tfMin    = timeframe.in_seconds() / 60
+cutMin   = hhmm(flatHHMM)
+rVon     = hhmm(rangeVon)
+rBis     = hhmm(rangeBis)
+eBis     = hhmm(einBis)
+letzteVorCut = schlussM <= cutMin and schlussM + tfMin > cutMin
+nachCut      = schlussM > cutMin and schlussM < 18 * 60
+gesperrt     = letzteVorCut or nachCut
+// letzte Chart-Kerze eines 5m-Blocks (bzw. jede Kerze, wenn der Chart groesser ist)
+bruchKerze = tfMin >= bruchTF or (time_close / 60000) % bruchTF == 0
+
+// ============================================================ Range, erster Bruch, CE
+var float rH = na
+var float rL = na
+var int   phase = 0      // 0 = Range/warten auf Bruch, 1 = Bruch da -> warten auf CE, 2 = CE gebrochen -> Stop-Order aktiv, 3 = erledigt
+var int   sDir  = 0
+if timeframe.change("1D")
+    rH := na
+    rL := na
+    phase := 0
+    sDir := 0
+inRange = nyMin >= rVon and nyMin < rBis
+nachRange = nyMin >= rBis and nyMin < 17 * 60
+if inRange
+    rH := na(rH) ? high : math.max(rH, high)
+    rL := na(rL) ? low : math.min(rL, low)
+ce = (rH + rL) / 2
+
+if nachRange and not na(rH) and phase == 0 and nyMin < eBis and bruchKerze
+    if close > rH
+        sDir := 1
+        phase := 1
+    else if close < rL
+        sDir := -1
+        phase := 1
+else if phase == 1
+    // Setup ungueltig, wenn schon das andere Range-Ende erreicht wird
+    if (sDir > 0 and low <= rL) or (sDir < 0 and high >= rH)
+        phase := 3
+    else
+        ceGebr = ceArt == "Beruehrung reicht" ? (sDir > 0 ? low <= ce : high >= ce) : (sDir > 0 ? close < ce : close > ce)
+        if ceGebr
+            phase := 2
+else if phase == 2
+    if (sDir > 0 and low <= rL) or (sDir < 0 and high >= rH)
+        phase := 3
+if phase >= 1 and phase <= 2 and nyMin >= eBis and strategy.position_size == 0
+    phase := 3
+
+// ============================================================ Webhook
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+menge(float abstand) =>
+    roh = math.floor(risikoUSD / (abstand * syminfo.pointvalue))
+    schutz and abstand * syminfo.pointvalue > 2 * risikoUSD ? 0 : int(math.max(1, math.min(maxKt, roh)))
+
+// ============================================================ Auftraege
+pos  = strategy.position_size
+flat = pos == 0
+nZu = strategy.closedtrades
+if nZu > nz(nZu[1])
+    phase := 3                               // Trade erledigt: nur 1 Trade je Tag
+einX = math.round_to_mintick(ce + sDir * tick)
+slX  = math.round_to_mintick(sDir > 0 ? rL - slTicks * tick : rH + slTicks * tick)
+abst = math.abs(einX - slX)
+tpX  = math.round_to_mintick(einX + sDir * crv * abst)
+if gesperrt
+    if not flat
+        strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
+    strategy.cancel("ORB L")
+    strategy.cancel("ORB S")
+    if phase < 3
+        phase := 3
+else if flat and phase == 2
+    q  = menge(abst)
+    nm = sDir > 0 ? "ORB L" : "ORB S"
+    if q > 0
+        strategy.entry(nm, sDir > 0 ? strategy.long : strategy.short, qty = q, stop = einX,
+             alert_message = jsonEin(sDir > 0, slX, tpX, q))
+        strategy.exit("x" + nm, from_entry = nm, stop = slX, limit = tpX, alert_message = jsonAus())
+else if flat
+    strategy.cancel("ORB L")
+    strategy.cancel("ORB S")
+// nach Fuellung: Ziel ab echtem Einstiegspreis (bei Luecke) nachziehen, SL bleibt hinter der Range
+if not flat and not gesperrt
+    ein = strategy.position_avg_price
+    dr  = pos > 0 ? 1 : -1
+    nm  = dr > 0 ? "ORB L" : "ORB S"
+    strategy.exit("x" + nm, from_entry = nm, stop = slX, limit = math.round_to_mintick(ein + dr * crv * math.abs(ein - slX)), alert_message = jsonAus())
+
+// ============================================================ Zeichnen
+var box   rBox  = na
+var line  ceLn  = na
+if zeichne and nyMin == rBis and not na(rH)
+    rBox := box.new(bar_index - int(math.round((rBis - rVon) / math.max(1, tfMin))), rH, bar_index, rL, border_color = color.new(color.blue, 30), bgcolor = color.new(color.blue, 85))
+    ceLn := line.new(bar_index, ce, bar_index + 1, ce, color = color.orange, style = line.style_dashed, width = 1)
+if zeichne and not na(ceLn) and nyMin > rBis and nyMin <= cutMin
+    line.set_x2(ceLn, bar_index)
+plot(zeichne and nachRange and nyMin <= cutMin ? rH : na, "Range-Hoch", color.new(color.blue, 40), 1, plot.style_linebr)
+plot(zeichne and nachRange and nyMin <= cutMin ? rL : na, "Range-Tief", color.new(color.blue, 40), 1, plot.style_linebr)
+plotshape(zeichne and phase == 1 and phase[1] == 0, "Erster Bruch", sDir > 0 ? shape.triangleup : shape.triangledown,
+     sDir > 0 ? location.belowbar : location.abovebar, sDir > 0 ? color.teal : color.red, size = size.tiny)
+plotshape(zeichne and phase == 2 and phase[1] == 1, "CE gebrochen", shape.circle, sDir > 0 ? location.belowbar : location.abovebar, color.orange, size = size.tiny)
+nOffen = strategy.opentrades
+if zeichne and nOffen > 0 and strategy.opentrades.entry_bar_index(nOffen - 1) == bar_index
+    e  = strategy.opentrades.entry_price(nOffen - 1)
+    dr = pos > 0 ? 1 : -1
+    tp = e + dr * crv * math.abs(e - slX)
+    label.new(bar_index, dr > 0 ? low : high, "ORB" + (dr > 0 ? " Long " : " Short ") + str.tostring(math.abs(pos)) + " Kt\nSL " + px(slX) + "  TP " + px(tp),
+         style = dr > 0 ? label.style_label_up : label.style_label_down, color = dr > 0 ? color.teal : color.red, textcolor = color.white, size = size.small)
+    line.new(bar_index, tp, bar_index + 30, tp, color = color.green, width = 2)
+    line.new(bar_index, slX, bar_index + 30, slX, color = color.red, width = 2)
