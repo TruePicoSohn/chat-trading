@@ -1,0 +1,30 @@
+
+== ORB NYSE 09:30 15m (2026, 3R): alle 93 Tr PF 0.75 -2,899 $ | mit Staerke 26 Tr PF 1.89
+   Box-Delta in Ausbruchsrichtung                      :  57 Tr, Treffer 33%, PF 0.80, -1,488 $
+   Box-Delta in Ausbruchsrichtung + Staerke            :  16 Tr, Treffer 56%, PF 2.45, +2,045 $
+   Box-Delta GEGEN Ausbruch                            :  36 Tr, Treffer 42%, PF 0.67, -1,410 $
+   Box-Delta GEGEN Ausbruch + Staerke                  :  10 Tr, Treffer 60%, PF 1.08, +83 $
+   Ausbruchsminute Delta mit Richtung > 10 %           :  78 Tr, Treffer 36%, PF 0.73, -2,712 $
+   Ausbruchsminute Delta mit Richtung > 10 % + Staerke :  18 Tr, Treffer 61%, PF 2.20, +1,884 $
+   Ausbruchsminute Delta schwach/gegen                 :  15 Tr, Treffer 40%, PF 0.90, -187 $
+   Ausbruchsminute Delta schwach/gegen + Staerke       :   8 Tr, Treffer 50%, PF 1.30, +243 $
+
+== ORB NYSE 09:30 5m (2026, 3R): alle 156 Tr PF 1.04 +795 $ | mit Staerke 40 Tr PF 1.64
+   Box-Delta in Ausbruchsrichtung                      : 122 Tr, Treffer 39%, PF 1.32, +4,335 $
+   Box-Delta in Ausbruchsrichtung + Staerke            :  32 Tr, Treffer 53%, PF 2.23, +3,378 $
+   Box-Delta GEGEN Ausbruch                            :  34 Tr, Treffer 21%, PF 0.32, -3,540 $
+   Box-Delta GEGEN Ausbruch + Staerke                  :   8 Tr, Treffer 25%, PF 0.47, -738 $
+   Ausbruchsminute Delta mit Richtung > 10 %           :  96 Tr, Treffer 36%, PF 1.12, +1,223 $
+   Ausbruchsminute Delta mit Richtung > 10 % + Staerke :  26 Tr, Treffer 46%, PF 1.61, +1,659 $
+   Ausbruchsminute Delta schwach/gegen                 :  60 Tr, Treffer 33%, PF 0.95, -428 $
+   Ausbruchsminute Delta schwach/gegen + Staerke       :  14 Tr, Treffer 50%, PF 1.70, +982 $
+
+== ORB US 10:00 15m (2026, 3R): alle 141 Tr PF 1.26 +3,319 $ | mit Staerke 40 Tr PF 1.26
+   Box-Delta in Ausbruchsrichtung                      :  72 Tr, Treffer 44%, PF 1.37, +2,390 $
+   Box-Delta in Ausbruchsrichtung + Staerke            :  18 Tr, Treffer 44%, PF 2.32, +1,527 $
+   Box-Delta GEGEN Ausbruch                            :  69 Tr, Treffer 43%, PF 1.14, +929 $
+   Box-Delta GEGEN Ausbruch + Staerke                  :  22 Tr, Treffer 41%, PF 0.77, -570 $
+   Ausbruchsminute Delta mit Richtung > 10 %           : 105 Tr, Treffer 43%, PF 1.10, +952 $
+   Ausbruchsminute Delta mit Richtung > 10 % + Staerke :  29 Tr, Treffer 45%, PF 1.35, +820 $
+   Ausbruchsminute Delta schwach/gegen                 :  36 Tr, Treffer 47%, PF 1.78, +2,368 $
+   Ausbruchsminute Delta schwach/gegen + Staerke       :  11 Tr, Treffer 36%, PF 1.11, +137 $

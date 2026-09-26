@@ -1,0 +1,23 @@
+== (1) Nacht-Bewegung anderer Maerkte -> MNQ-Tagesrichtung (Long wenn Nacht positiv), 09:35-15:59:
+  BTC  mit  : 1270 Tr PF 0.98 | 21-23 1.03 24-25 0.82 2026 1.24
+  BTC  gegen: 1270 Tr PF 1.06 | 21-23 1.08 24-25 1.20 2026 0.80
+  MGC  mit  : 1232 Tr PF 1.02 | 21-23 1.03 24-25 0.94 2026 1.21
+  MGC  gegen: 1232 Tr PF 1.02 | 21-23 1.08 24-25 1.06 2026 0.83
+  ES   mit  : 1221 Tr PF 1.01 | 21-23 1.03 24-25 0.88 2026 1.25
+  ES   gegen: 1221 Tr PF 1.03 | 21-23 1.07 24-25 1.13 2026 0.79
+  MNQ  mit  : 1230 Tr PF 1.06 | 21-23 1.11 24-25 0.88 2026 1.37
+  MNQ  gegen: 1230 Tr PF 0.99 | 21-23 1.01 24-25 1.13 2026 0.71
+
+== (2) Volatilitaets-Steuerung, Paket je 1 MNQ:
+  fest 1 Kontrakt je Strategie              : Ø Monat +915 $ | Monate im Plus 70% (seit 2024 67%) | schlechtester Monat -1,911 | max. Rueckgang -3,250 | Rendite/Rueckgang 17.2
+  Kontrakte ~ 1/ATR (0,5x-2x)               : Ø Monat +811 $ | Monate im Plus 70% (seit 2024 67%) | schlechtester Monat -2,082 | max. Rueckgang -3,437 | Rendite/Rueckgang 14.4
+  nur verkleinern bei hoher Vola            : Ø Monat +761 $ | Monate im Plus 70% (seit 2024 67%) | schlechtester Monat -1,911 | max. Rueckgang -2,988 | Rendite/Rueckgang 15.5
+
+== (3) Equity-Filter je Strategie (Pause, wenn Summe der letzten 20 Trades < 0):
+  A: ohne Filter +2,875 $ | mit Filter +2,278 $ | pausierte Trades 131
+  B: ohne Filter +12,362 $ | mit Filter +9,527 $ | pausierte Trades 71
+  M: ohne Filter +11,383 $ | mit Filter +8,213 $ | pausierte Trades 40
+  C: ohne Filter +9,238 $ | mit Filter +8,909 $ | pausierte Trades 83
+  P: ohne Filter +13,732 $ | mit Filter +9,681 $ | pausierte Trades 47
+  Q: ohne Filter +6,239 $ | mit Filter +4,100 $ | pausierte Trades 30
+  Paket mit Equity-Filter                   : Ø Monat +700 $ | Monate im Plus 66% (seit 2024 61%) | schlechtester Monat -1,201 | max. Rueckgang -2,686 | Rendite/Rueckgang 15.9
