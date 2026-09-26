@@ -1,0 +1,30 @@
+== Ticks 2026: 250 erste Beruehrungen. Rendite 30 Min danach in Richtung Durchbruch (Bp, Kosten nicht abgezogen, ca. 0,7 Bp):
+  druck   Jan-Mai: stark (>0.07) Ø  -1.4 (n=60) | schwach Ø  -1.1 (n=61)
+  druck   Jun-Sep: stark (>0.07) Ø  +4.3 (n=38) | schwach Ø  -2.5 (n=91)
+  gross   Jan-Mai: stark (>0.02) Ø  -0.7 (n=60) | schwach Ø  -1.7 (n=61)
+  gross   Jun-Sep: stark (>0.02) Ø  +1.1 (n=53) | schwach Ø  -1.6 (n=76)
+  sweeps  Jan-Mai: stark (>21.00) Ø  -4.3 (n=58) | schwach Ø  +1.6 (n=63)
+  sweeps  Jun-Sep: stark (>21.00) Ø  +2.4 (n=46) | schwach Ø  -2.1 (n=83)
+  Schluss jenseits der Marke Jan-Mai: Ø -2.0 (n=76) | zurueck Ø +0.0 (n=45)
+  Schluss jenseits der Marke Jun-Sep: Ø -1.2 (n=68) | zurueck Ø +0.3 (n=61)
+
+== je Marke (Ticks 2026, beide Zeitraeume zusammen): Ø Rendite in Durchbruchsrichtung nach Druck stark/schwach
+  Box-Hoch     : stark  +0.9 (n=47) | schwach  +1.5 (n=63)
+  Box-Tief     : stark  +2.0 (n=43) | schwach  -4.4 (n=67)
+  Nachthoch    : stark -30.4 (n=2) | schwach +15.4 (n=2)
+  Nachttief    : stark +14.3 (n=2) | schwach  -2.2 (n=8)
+  Vortageshoch : stark  +3.6 (n=1) | schwach  +4.0 (n=2)
+  Vortagestief : stark  -5.5 (n=3) | schwach -11.6 (n=10)
+
+== Preis-Version auf 5 Jahren MNQ-Kerzen (2021-10 bis 2025): Schluss der Beruehrungsminute jenseits vs. zurueck -> 30 Min danach
+  2021: jenseits Ø  -4.1 (n=78) | zurueck Ø  -1.5 (n=63)
+  2022: jenseits Ø  -8.0 (n=295) | zurueck Ø  +2.6 (n=237)
+  2023: jenseits Ø  -0.6 (n=302) | zurueck Ø  -0.0 (n=244)
+  2024: jenseits Ø  -1.1 (n=268) | zurueck Ø  +4.9 (n=280)
+  2025: jenseits Ø  -1.1 (n=265) | zurueck Ø  +5.1 (n=281)
+  Box-Hoch     : jenseits Ø  -0.9 (n=344) | zurueck Ø  +1.7 (n=288)
+  Box-Tief     : jenseits Ø  -3.6 (n=357) | zurueck Ø  +2.6 (n=295)
+  Nachthoch    : jenseits Ø  -1.9 (n=171) | zurueck Ø  +3.8 (n=159)
+  Nachttief    : jenseits Ø  -4.7 (n=158) | zurueck Ø  +5.7 (n=164)
+  Vortageshoch : jenseits Ø  -7.4 (n=84) | zurueck Ø  +4.4 (n=106)
+  Vortagestief : jenseits Ø  -1.9 (n=94) | zurueck Ø  +0.3 (n=93)

@@ -1,0 +1,52 @@
+Tage mit Ticks: 188 (lernen 105, pruefen 83)
+== Rang-Korrelation Merkmal -> Rendite ab 09:45 (Ticks 2026):
+            merkmal   ziel  ic_lern  ic_pruef  gleich
+       Delta-Anteil z_1045    0.067    -0.033   False
+       Delta-Anteil z_1159    0.090    -0.037   False
+       Delta-Anteil z_1559    0.051     0.083    True
+       Sweeps netto z_1045    0.028     0.124    True
+       Sweeps netto z_1159    0.030     0.038    True
+       Sweeps netto z_1559   -0.025     0.043   False
+Grosse Orders netto z_1045    0.030     0.053    True
+Grosse Orders netto z_1159    0.077     0.021    True
+Grosse Orders netto z_1559    0.017     0.191    True
+              Tempo z_1045   -0.102    -0.138    True
+              Tempo z_1159   -0.125    -0.200    True
+              Tempo z_1559   -0.083    -0.109    True
+        Rendite 15m z_1045    0.099    -0.064   False
+        Rendite 15m z_1159    0.205    -0.092   False
+        Rendite 15m z_1559    0.110     0.061    True
+         Spanne rel z_1045   -0.072     0.146   False
+         Spanne rel z_1159    0.103     0.153    True
+         Spanne rel z_1559    0.047     0.214    True
+        Volumen rel z_1045   -0.050    -0.068    True
+        Volumen rel z_1159    0.055    -0.117   False
+        Volumen rel z_1559    0.119    -0.147   False
+        Nachtluecke z_1045   -0.042    -0.167    True
+        Nachtluecke z_1159   -0.111    -0.047    True
+        Nachtluecke z_1559   -0.002     0.148   False
+     Lage im Vortag z_1045   -0.015    -0.209    True
+     Lage im Vortag z_1159   -0.036    -0.092    True
+     Lage im Vortag z_1559    0.002     0.128    True
+
+== Preis/Volumen-Merkmale auf 5 Jahren (ungesehen 2021-2025), MNQ und ES: Rang-Korrelation je Jahr
+  MNQ Rendite 15m      -> z_1159: 2021:+0.07 2022:+0.06 2023:+0.01 2024:+0.03 2025:+0.10 | gesamt +0.058
+  MNQ Rendite 15m      -> z_1559: 2021:-0.02 2022:+0.06 2023:+0.03 2024:+0.05 2025:+0.17 | gesamt +0.081
+  MNQ Spanne rel       -> z_1159: 2021:-0.02 2022:+0.02 2023:+0.06 2024:-0.04 2025:+0.03 | gesamt +0.015
+  MNQ Spanne rel       -> z_1559: 2021:-0.01 2022:+0.04 2023:+0.03 2024:-0.10 2025:+0.06 | gesamt +0.009
+  MNQ Volumen rel      -> z_1159: 2021:-0.06 2022:-0.00 2023:+0.06 2024:-0.03 2025:-0.02 | gesamt -0.004
+  MNQ Volumen rel      -> z_1559: 2021:+0.17 2022:+0.04 2023:-0.03 2024:-0.03 2025:+0.01 | gesamt +0.007
+  MNQ Nachtluecke      -> z_1159: 2021:+0.18 2022:+0.04 2023:-0.01 2024:+0.04 2025:-0.05 | gesamt +0.021
+  MNQ Nachtluecke      -> z_1559: 2021:+0.03 2022:+0.06 2023:-0.04 2024:+0.08 2025:-0.13 | gesamt +0.010
+  MNQ Lage im Vortag   -> z_1159: 2021:+0.08 2022:+0.05 2023:-0.03 2024:+0.01 2025:-0.11 | gesamt -0.010
+  MNQ Lage im Vortag   -> z_1559: 2021:+0.01 2022:+0.06 2023:-0.02 2024:+0.06 2025:-0.17 | gesamt -0.002
+  ES  Rendite 15m      -> z_1159: 2021:+0.09 2022:+0.07 2023:-0.05 2024:-0.11 2025:+0.08 | gesamt +0.015
+  ES  Rendite 15m      -> z_1559: 2021:+0.02 2022:+0.04 2023:+0.00 2024:-0.09 2025:+0.16 | gesamt +0.037
+  ES  Spanne rel       -> z_1159: 2021:-0.06 2022:+0.00 2023:+0.03 2024:+0.02 2025:-0.01 | gesamt +0.008
+  ES  Spanne rel       -> z_1559: 2021:-0.22 2022:+0.01 2023:+0.02 2024:-0.04 2025:+0.04 | gesamt -0.000
+  ES  Volumen rel      -> z_1159: 2021:-0.05 2022:-0.00 2023:-0.04 2024:-0.06 2025:-0.00 | gesamt -0.028
+  ES  Volumen rel      -> z_1559: 2021:-0.18 2022:+0.03 2023:-0.03 2024:-0.06 2025:+0.02 | gesamt -0.020
+  ES  Nachtluecke      -> z_1159: 2021:+0.26 2022:+0.06 2023:-0.05 2024:-0.01 2025:-0.07 | gesamt +0.005
+  ES  Nachtluecke      -> z_1559: 2021:+0.10 2022:+0.03 2023:-0.06 2024:+0.04 2025:-0.13 | gesamt -0.013
+  ES  Lage im Vortag   -> z_1159: 2021:+0.11 2022:+0.05 2023:-0.05 2024:-0.02 2025:-0.13 | gesamt -0.022
+  ES  Lage im Vortag   -> z_1559: 2021:+0.06 2022:+0.04 2023:-0.02 2024:+0.03 2025:-0.17 | gesamt -0.012

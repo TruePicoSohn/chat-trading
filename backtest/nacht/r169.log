@@ -1,0 +1,39 @@
+ECHT: 3000 Regeln | beide t>2: 0 | beste min(Bp) +9.6 | Auswahl t_lern>3 -> Ø Pruef +0.5 Bp
+  Null 0: beide t>2: 0 | beste min +14.0 | Auswahl -> -0.2
+  Null 1: beide t>2: 0 | beste min +9.3 | Auswahl -> +0.2
+  Null 2: beide t>2: 0 | beste min +11.1 | Auswahl -> -0.0
+  Null 3: beide t>2: 0 | beste min +7.8 | Auswahl -> -3.0
+  Null 4: beide t>2: 1 | beste min +13.9 | Auswahl -> -4.8
+  Null 5: beide t>2: 2 | beste min +18.2 | Auswahl -> -1.2
+  Null 6: beide t>2: 0 | beste min +8.4 | Auswahl -> +7.0
+  Null 7: beide t>2: 0 | beste min +9.2 | Auswahl -> -2.9
+  Null 8: beide t>2: 0 | beste min +7.6 | Auswahl -> -0.8
+  Null 9: beide t>2: 1 | beste min +10.3 | Auswahl -> +nan
+  Null 10: beide t>2: 0 | beste min +10.5 | Auswahl -> -2.7
+  Null 11: beide t>2: 0 | beste min +10.5 | Auswahl -> +4.1
+  Null 12: beide t>2: 2 | beste min +11.3 | Auswahl -> +9.4
+  Null 13: beide t>2: 0 | beste min +8.1 | Auswahl -> -2.8
+  Null 14: beide t>2: 0 | beste min +10.6 | Auswahl -> +nan
+  Null 15: beide t>2: 0 | beste min +7.7 | Auswahl -> +nan
+  Null 16: beide t>2: 3 | beste min +10.0 | Auswahl -> +2.0
+  Null 17: beide t>2: 0 | beste min +13.9 | Auswahl -> +1.4
+  Null 18: beide t>2: 1 | beste min +10.3 | Auswahl -> -1.0
+  Null 19: beide t>2: 0 | beste min +13.4 | Auswahl -> -1.7
+  Null 20: beide t>2: 0 | beste min +10.6 | Auswahl -> -2.1
+  Null 21: beide t>2: 0 | beste min +12.9 | Auswahl -> -1.8
+  Null 22: beide t>2: 0 | beste min +9.2 | Auswahl -> -0.1
+  Null 23: beide t>2: 0 | beste min +10.1 | Auswahl -> -5.9
+  Null 24: beide t>2: 0 | beste min +9.4 | Auswahl -> +0.0
+  Null 25: beide t>2: 0 | beste min +9.9 | Auswahl -> -0.0
+  Null 26: beide t>2: 1 | beste min +10.7 | Auswahl -> -5.8
+  Null 27: beide t>2: 2 | beste min +12.9 | Auswahl -> +4.1
+  Null 28: beide t>2: 0 | beste min +12.6 | Auswahl -> +1.4
+  Null 29: beide t>2: 0 | beste min +9.0 | Auswahl -> -6.1
+
+NULL: beide t>2 Median 0 / 95% 2 | beste min Median +10.4 / 95% +13.9
+ECHT: beide t>2 ueber 0% der Null-Laeufe, beste min ueber 33%
+
+== Regeln mit t>2 in beiden Zeitraeumen:
+Empty DataFrame
+Columns: [merkmal, q, extrem, block, H, richtung, n_lern, bp_lern, t_lern, n_pruef, bp_pruef, t_pruef]
+Index: []
