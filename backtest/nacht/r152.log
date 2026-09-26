@@ -1,0 +1,166 @@
+
+######## MNQ
+
+== H11 Vor Feiertag
+             hyp   var  n_A  pf_A  n_B  pf_B  n_C  pf_C   usd_C   avg
+H11 Vor Feiertag  Long    7  1.49    7  0.50    1   NaN  839.02 40.36
+H11 Vor Feiertag Short    7  1.19    7  2.43    1   0.0 -376.75 23.25
+
+== H12 Verfallstag (3. Fr)
+                    hyp   var  n_A  pf_A  n_B  pf_B  n_C  pf_C    usd_C   avg
+H12 Verfallstag (3. Fr)  Long   26  0.94   23  1.00    9  1.48   467.29  4.40
+H12 Verfallstag (3. Fr) Short   26  1.31   23  1.44    9  0.47 -1043.87 15.35
+
+== H13 Wochentag
+          hyp      var  n_A  pf_A  n_B  pf_B  n_C  pf_C    usd_C    avg
+H13 Wochentag  Mo Long  112  1.16  104  1.19   38  1.59  2787.46  25.61
+H13 Wochentag  Di Long  115  0.95  105  1.31   38  1.03   192.28  11.91
+H13 Wochentag  Mi Long  115  1.17  103  1.20   38  0.54 -4008.65   3.52
+H13 Wochentag  Do Long  116  1.16  102  0.56   37  1.24  1657.60  -8.64
+H13 Wochentag  Fr Long  113  1.16  102  1.11   37  1.31  1475.20  19.96
+H13 Wochentag Mo Short  112  0.70  104  0.73   38  0.66 -2052.42 -37.06
+H13 Wochentag Di Short  115  1.07  105  0.88   38  0.78 -1382.56  -8.48
+H13 Wochentag Mi Short  115  0.87  103  0.66   38  1.34  1915.30 -19.68
+H13 Wochentag Do Short  116  1.22  102  1.61   37  0.90  -735.42  37.13
+H13 Wochentag Fr Short  113  1.10  102  1.00   37  0.99   -86.69   4.98
+
+== H9x Monatswechsel: 90 Varianten | PF>1 in A 61%, B 61%, C 100% | Median PF A 1.06 B 1.13 C 1.83
+              hyp                                          var  n_A  pf_A  n_B  pf_B  n_C  pf_C   usd_C   avg
+H9x Monatswechsel letzte 2+erste 2 ein 931 Stop 0.8 raus 15:59  108  1.53   96  0.90   36  1.91 5298.23 40.79
+H9x Monatswechsel letzte 2+erste 2 ein 931 Stop 0.5 raus 15:59  108  1.51   96  1.00   36  1.66 3822.17 38.64
+H9x Monatswechsel letzte 2+erste 2 ein 959 Stop 0.5 raus 15:59  108  1.51   96  1.02   36  1.18 1051.52 25.90
+H9x Monatswechsel  letzter+erste 2 ein 934 Stop 0.5 raus 15:59   81  1.50   72  1.34   27  2.58 4590.93 63.24
+H9x Monatswechsel letzte 2+erste 2 ein 934 Stop 0.5 raus 15:59  108  1.50   96  0.92   36  1.95 4595.72 36.66
+H9x Monatswechsel   letzter+erster ein 934 Stop 0.3 raus 15:59   54  1.49   48  0.80   18  3.14 3015.56 34.87
+H9x Monatswechsel letzte 2+erste 2 ein 934 Stop 0.3 raus 15:59  108  1.49   96  0.94   36  2.51 5317.09 37.92
+H9x Monatswechsel letzte 2+erste 2 ein 931 Stop 0.3 raus 15:59  108  1.48   96  0.94   36  1.91 3979.32 31.92
+
+######## ES
+
+== H11 Vor Feiertag
+             hyp   var  n_A  pf_A  n_B  pf_B  n_C  pf_C   usd_C   avg
+H11 Vor Feiertag  Long    7  1.12    7  1.17    1   NaN  426.27 35.10
+H11 Vor Feiertag Short    7  1.07    7  1.36    1   0.0 -222.12 -4.81
+
+== H12 Verfallstag (3. Fr)
+                    hyp   var  n_A  pf_A  n_B  pf_B  n_C  pf_C   usd_C   avg
+H12 Verfallstag (3. Fr)  Long   26  0.80   23  1.33    9  1.21  111.16  2.06
+H12 Verfallstag (3. Fr) Short   26  1.43   23  0.94    9  0.46 -480.45 -0.75
+
+== H13 Wochentag
+          hyp      var  n_A  pf_A  n_B  pf_B  n_C  pf_C    usd_C    avg
+H13 Wochentag  Mo Long  112  0.96  104  0.98   38  1.22   520.58   0.53
+H13 Wochentag  Di Long  115  0.85  105  1.11   38  0.90  -309.95  -3.20
+H13 Wochentag  Mi Long  115  0.83  103  1.21   38  0.59 -1473.35  -5.30
+H13 Wochentag  Do Long  116  1.26  102  0.56   37  1.32   935.25  -2.27
+H13 Wochentag  Fr Long  113  1.21  102  1.14   37  0.93  -183.90   9.01
+H13 Wochentag Mo Short  112  0.71  104  0.75   38  0.62 -1190.89 -18.84
+H13 Wochentag Di Short  115  1.02  105  0.89   38  0.60 -1361.25  -7.69
+H13 Wochentag Mi Short  115  0.77  103  0.64   38  1.42   985.00 -15.04
+H13 Wochentag Do Short  116  0.97  102  1.41   37  1.07   199.71  10.40
+H13 Wochentag Fr Short  113  1.00  102  0.93   37  0.81  -593.68  -4.36
+
+== H9x Monatswechsel: 90 Varianten | PF>1 in A 72%, B 54%, C 100% | Median PF A 1.14 B 1.02 C 1.79
+              hyp                                          var  n_A  pf_A  n_B  pf_B  n_C  pf_C   usd_C   avg
+H9x Monatswechsel letzte 2+erste 2 ein 934 Stop 0.8 raus 15:59  108  1.60   96  0.94   36  1.54 1575.90 20.30
+H9x Monatswechsel  letzter+erste 2 ein 931 Stop 0.5 raus 15:59   81  1.53   72  1.14   27  2.38 2122.41 29.07
+H9x Monatswechsel  letzter+erste 2 ein 931 Stop 0.3 raus 15:59   81  1.53   72  0.93   27  3.24 2332.74 22.58
+H9x Monatswechsel letzte 2+erste 2 ein 931 Stop 0.8 raus 15:59  108  1.51   96  0.93   36  1.38 1209.47 17.11
+H9x Monatswechsel  letzter+erste 3 ein 931 Stop 0.5 raus 15:59  108  1.51   96  1.22   36  2.14 2351.30 28.14
+H9x Monatswechsel letzte 2+erste 2 ein 931 Stop 0.5 raus 15:59  108  1.50   96  0.84   36  1.69 1722.68 15.50
+H9x Monatswechsel  letzter+erste 2 ein 934 Stop 0.8 raus 15:59   81  1.48   72  1.16   27  2.08 1976.18 28.79
+H9x Monatswechsel letzte 2+erste 2 ein 931 Stop 0.3 raus 15:59  108  1.47   96  0.72   36  2.23 2166.57 13.05
+A: 444 Trades, PF 1.28, Summe je Kontrakt +2,875 $
+B: 255 Trades, PF 1.59, Summe je Kontrakt +12,362 $
+M: 180 Trades, PF 1.59, Summe je Kontrakt +11,383 $
+
+== Monate je 1 Kontrakt (A, B, M, Summe):
+             A       B       M   A+B+M
+2021-09   21.0   315.0     0.0   336.0
+2021-10 -257.0  -337.0   815.0   221.0
+2021-11  -60.0   100.0    40.0    80.0
+2021-12   73.0  -138.0  -272.0  -337.0
+2022-01  219.0  -394.0   222.0    46.0
+2022-02  149.0    96.0   446.0   691.0
+2022-03   41.0  1015.0  -262.0   793.0
+2022-04 -133.0   715.0  -199.0   382.0
+2022-05   41.0   164.0   700.0   905.0
+2022-06 -175.0  1034.0   161.0  1021.0
+2022-07  235.0     0.0   641.0   876.0
+2022-08  222.0   802.0   -56.0   967.0
+2022-09  175.0   431.0  -736.0  -131.0
+2022-10 -278.0  1210.0   453.0  1385.0
+2022-11  -27.0   333.0   284.0   590.0
+2022-12   29.0   688.0   167.0   884.0
+2023-01 -282.0    23.0    -3.0  -262.0
+2023-02  211.0   189.0   921.0  1320.0
+2023-03 -288.0   110.0   542.0   363.0
+2023-04  -86.0  -249.0   146.0  -190.0
+2023-05 -208.0   -56.0  -313.0  -577.0
+2023-06   -4.0   281.0   350.0   626.0
+2023-07  -85.0  -266.0   -76.0  -428.0
+2023-08  171.0  -155.0  -112.0   -96.0
+2023-09 -114.0   718.0  -518.0    86.0
+2023-10   16.0    65.0   164.0   245.0
+2023-11  248.0   137.0   431.0   816.0
+2023-12   21.0  -309.0   -34.0  -323.0
+2024-01   65.0  -599.0  -507.0 -1041.0
+2024-02  -82.0   -17.0   467.0   368.0
+2024-03 -106.0  -110.0   332.0   115.0
+2024-04   86.0    -1.0  -325.0  -241.0
+2024-05  256.0  -198.0  -528.0  -470.0
+2024-06   45.0   -98.0  -153.0  -206.0
+2024-07  393.0   983.0   645.0  2022.0
+2024-08  -80.0  1112.0  -614.0   418.0
+2024-09  110.0   334.0  -502.0   -59.0
+2024-10  475.0  -771.0  -347.0  -644.0
+2024-11   37.0   461.0   448.0   945.0
+2024-12  203.0   233.0    89.0   525.0
+2025-01  144.0  -121.0  -249.0  -226.0
+2025-02   87.0   475.0  1779.0  2341.0
+2025-03  168.0  2054.0   204.0  2426.0
+2025-04 -179.0   659.0  1962.0  2442.0
+2025-05  159.0   -42.0  -220.0  -102.0
+2025-06   78.0  -162.0   265.0   181.0
+2025-07 -221.0   496.0   -64.0   210.0
+2025-08  223.0  -864.0  -110.0  -751.0
+2025-09  -31.0   261.0   759.0   989.0
+2025-10  142.0   200.0  -116.0   226.0
+2025-11  395.0  -265.0  -365.0  -235.0
+2025-12 -163.0  -300.0    41.0  -422.0
+2026-01  -13.0   483.0  -597.0  -127.0
+2026-02  138.0  1004.0   332.0  1474.0
+2026-03   60.0   752.0  1765.0  2577.0
+2026-04   90.0   191.0   633.0   913.0
+2026-05  225.0   104.0   -82.0   247.0
+2026-06 -135.0     0.0  1585.0  1450.0
+2026-07  -18.0     0.0 -1070.0 -1088.0
+2026-08  262.0  -527.0  2095.0  1830.0
+2026-09  192.0   122.0   -71.0   243.0
+
+Monate im Plus: A 62% B 59% M 52% Paket 66%
+Korrelation der Tages-Ergebnisse:
+       A     B     M
+A  1.00 -0.01 -0.00
+B -0.01  1.00 -0.01
+M -0.00 -0.01  1.00
+
+== Kontraktmix gewaehlt NUR auf 2021-2023 (ein Lucid-Konto, bei Platzen neue Eval):
+ A  B  M  ausz   summe  evals  netto_je_monat
+ 4  4  2    18 29722.0      4          1041.0
+ 0  4  4    14 23552.0      6           811.0
+ 0  4  3    14 23309.0      5           807.0
+ 0  3  4    14 22742.0      4           792.0
+ 2  3  4    14 22725.0      5           787.0
+ 2  4  2    14 22280.0      5           771.0
+ 2  4  3    13 22341.0      7           763.0
+ 2  4  4    13 21857.0      8           741.0
+ 0  4  2    12 20591.0      5           710.0
+ 8  4  3    14 21440.0     12           706.0
+
+== Die 5 besten Mixe aus 2021-23 in den spaeteren Zeitraeumen:
+A4 B4 M2: 2024-2025: 9 Ausz. 13,718 $, Evals 9, netto/Monat +519 $ | 2026-: 4 Ausz. 7,200 $, Evals 1, netto/Monat +784 $
+A0 B4 M4: 2024-2025: 7 Ausz. 12,600 $, Evals 12, netto/Monat +455 $ | 2026-: 4 Ausz. 7,200 $, Evals 1, netto/Monat +784 $
+A0 B4 M3: 2024-2025: 6 Ausz. 10,772 $, Evals 10, netto/Monat +390 $ | 2026-: 4 Ausz. 7,200 $, Evals 1, netto/Monat +784 $
+A0 B3 M4: 2024-2025: 6 Ausz. 10,800 $, Evals 9, netto/Monat +398 $ | 2026-: 4 Ausz. 7,200 $, Evals 1, netto/Monat +784 $
+A2 B3 M4: 2024-2025: 9 Ausz. 14,371 $, Evals 9, netto/Monat +546 $ | 2026-: 4 Ausz. 7,200 $, Evals 1, netto/Monat +784 $

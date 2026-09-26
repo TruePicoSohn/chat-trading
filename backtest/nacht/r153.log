@@ -1,0 +1,27 @@
+C ORB-Raster 10:00 30m / B:Staerke |Trend|>=3: 301 Tr PF 1.46 | 21-23 1.69 24-25 1.21 2026 1.52 | Summe +9,238 $
+P PO3 Midnight Open / R:Wochen-POC-Seite: 293 Tr PF 1.59 | 21-23 1.66 24-25 1.61 2026 1.31 | Summe +13,732 $
+Q BB-Squeeze 60m / R:240m-SMA50: 288 Tr PF 1.44 | 21-23 1.56 24-25 1.38 2026 1.31 | Summe +6,257 $
+
+Korrelation Tagesergebnisse:
+       A     B     M     C     P     Q
+A  1.00 -0.01 -0.00 -0.01  0.03  0.04
+B -0.01  1.00 -0.00  0.32  0.05 -0.01
+M -0.00 -0.00  1.00  0.03  0.07  0.15
+C -0.01  0.32  0.03  1.00  0.01  0.13
+P  0.03  0.05  0.07  0.01  1.00  0.13
+Q  0.04 -0.01  0.15  0.13  0.13  1.00
+ABM    : Monate im Plus 66% | Ø Monat +436 $ | schlechtester Monat -1,088 $ | Ø 2024-26 +495 $
+ABMC   : Monate im Plus 67% | Ø Monat +588 $ | schlechtester Monat -1,958 $ | Ø 2024-26 +593 $
+ABMP   : Monate im Plus 72% | Ø Monat +661 $ | schlechtester Monat -1,406 $ | Ø 2024-26 +691 $
+ABMQ   : Monate im Plus 66% | Ø Monat +539 $ | schlechtester Monat -1,332 $ | Ø 2024-26 +578 $
+ABMCPQ : Monate im Plus 70% | Ø Monat +915 $ | schlechtester Monat -1,911 $ | Ø 2024-26 +872 $
+
+== Top 8 Mixe nach 2021-23 (netto/Monat), dann 2024-25 und 2026:
+A0 B3 M2 C4 P4 Q2 | 21-23: 32 Ausz., Evals 4, +1,990 $/Monat | 24-25: 20 Ausz., Evals 5, +1,471 $/Monat | 2026: 6 Ausz., Evals 2, +1,149 $/Monat
+A4 B2 M4 C4 P4 Q2 | 21-23: 32 Ausz., Evals 4, +1,990 $/Monat | 24-25: 22 Ausz., Evals 5, +1,621 $/Monat | 2026: 7 Ausz., Evals 3, +1,227 $/Monat
+A0 B2 M4 C4 P4 Q2 | 21-23: 32 Ausz., Evals 4, +1,988 $/Monat | 24-25: 19 Ausz., Evals 7, +1,310 $/Monat | 2026: 6 Ausz., Evals 3, +1,098 $/Monat
+A0 B3 M4 C4 P4 Q2 | 21-23: 32 Ausz., Evals 5, +1,987 $/Monat | 24-25: 20 Ausz., Evals 6, +1,465 $/Monat | 2026: 6 Ausz., Evals 3, +1,033 $/Monat
+A4 B2 M4 C4 P4 Q4 | 21-23: 32 Ausz., Evals 4, +1,985 $/Monat | 24-25: 22 Ausz., Evals 5, +1,621 $/Monat | 2026: 7 Ausz., Evals 3, +1,227 $/Monat
+A4 B3 M4 C4 P4 Q2 | 21-23: 32 Ausz., Evals 4, +1,978 $/Monat | 24-25: 22 Ausz., Evals 5, +1,621 $/Monat | 2026: 7 Ausz., Evals 2, +1,357 $/Monat
+A2 B3 M4 C4 P4 Q2 | 21-23: 32 Ausz., Evals 4, +1,973 $/Monat | 24-25: 21 Ausz., Evals 6, +1,540 $/Monat | 2026: 6 Ausz., Evals 2, +1,154 $/Monat
+A2 B2 M4 C4 P4 Q2 | 21-23: 32 Ausz., Evals 4, +1,972 $/Monat | 24-25: 22 Ausz., Evals 5, +1,621 $/Monat | 2026: 6 Ausz., Evals 3, +1,101 $/Monat
