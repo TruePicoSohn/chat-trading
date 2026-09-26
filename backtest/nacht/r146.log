@@ -1,0 +1,144 @@
+  MBT TICK Woche: 368 Signale
+  MBT TICK Tag: 6574 Signale
+  MBT HL Woche: 368 Signale
+  MBT HL Tag: 6673 Signale
+  MNQ HL Woche: 9539 Signale
+  MNQ HL Tag: 26854 Signale
+  MGC HL Woche: 8282 Signale
+  MGC HL Tag: 26487 Signale
+  ES HL Woche: 10173 Signale
+  ES HL Tag: 30320 Signale
+  BTC-Binance HL Woche: 9442 Signale
+  BTC-Binance HL Tag: 24077 Signale
+
+== Gesamt: Anteil Kombis mit PF>1 in Lern- UND Pruefzeit (echt vs. Muenzwurf)
+BTC-Binance  echt  359 Kombis: beide>1 7% | Muenzwurf  365: 4%
+ES           echt  366 Kombis: beide>1 8% | Muenzwurf  376: 2%
+MBT          echt  261 Kombis: beide>1 7% | Muenzwurf  292: 8%
+MGC          echt  345 Kombis: beide>1 4% | Muenzwurf  346: 3%
+MNQ          echt  369 Kombis: beide>1 16% | Muenzwurf  379: 10%
+
+== Nutzer-Strategie (Wochenprofil, SweepMSS, Ziel Gegenseite, ohne Filter):
+      markt profil periode    strat level       ziel filter    fenster  n_a  pf_a    usd_a  n_b  pf_b    usd_b  n_25  pf_25
+        MBT   TICK   Woche SweepMSS   POC Gegenseite      -        RTH    1   inf    15.93   14  0.95   -12.92    15   1.01
+        MBT   TICK   Woche SweepMSS   POC Gegenseite      - ganzer Tag    1   inf    15.93   25  1.56   273.35    26   1.59
+        MBT   TICK   Woche SweepMSS   VAH Gegenseite      - ganzer Tag    1  0.00   -45.50   11  4.03   425.77    12   3.04
+        MBT     HL   Woche SweepMSS   POC Gegenseite      -        RTH    1   inf    18.02   14  0.93   -21.06    15   0.99
+        MBT     HL   Woche SweepMSS   POC Gegenseite      - ganzer Tag    1   inf    18.02   26  1.02    11.09    27   1.06
+        MBT     HL   Woche SweepMSS   VAL Gegenseite      - ganzer Tag    3  0.42  -172.98   12  4.28   435.67    15   1.61
+        MNQ     HL   Woche SweepMSS   POC Gegenseite      -        RTH  147  1.03   251.59  180  0.91 -1207.51   107   0.92
+        MNQ     HL   Woche SweepMSS   POC Gegenseite      - ganzer Tag  328  1.13  1996.78  399  0.89 -2875.14   244   0.96
+        MNQ     HL   Woche SweepMSS   VAH Gegenseite      -        RTH   75  1.60  2716.28   98  0.80 -1534.14    61   0.68
+        MNQ     HL   Woche SweepMSS   VAH Gegenseite      - ganzer Tag  158  1.25  2188.58  219  0.88 -1991.00   148   0.72
+        MNQ     HL   Woche SweepMSS   VAL Gegenseite      -        RTH   77  1.10   574.34   68  1.13   721.79    43   1.04
+        MNQ     HL   Woche SweepMSS   VAL Gegenseite      - ganzer Tag  155  1.03   303.35  188  0.96  -564.59   110   0.80
+        MGC     HL   Woche SweepMSS   POC Gegenseite      -        RTH   87  0.45 -1491.25  105  0.80 -1078.34    59   0.90
+        MGC     HL   Woche SweepMSS   POC Gegenseite      - ganzer Tag  304  0.68 -2370.36  339  0.73 -4973.36   196   0.71
+        MGC     HL   Woche SweepMSS   VAH Gegenseite      -        RTH   39  0.50  -563.81   56  1.24   608.74    33   1.72
+        MGC     HL   Woche SweepMSS   VAH Gegenseite      - ganzer Tag  129  0.64 -1282.83  150  1.40  3205.52    87   1.71
+        MGC     HL   Woche SweepMSS   VAL Gegenseite      -        RTH   44  0.73  -320.86   52  0.32 -2359.92    34   0.31
+        MGC     HL   Woche SweepMSS   VAL Gegenseite      - ganzer Tag  129  0.58 -1669.32  175  0.57 -5320.04   105   0.67
+         ES     HL   Woche SweepMSS   POC Gegenseite      -        RTH  171  0.87  -844.64  217  0.88 -1087.73   140   0.91
+         ES     HL   Woche SweepMSS   POC Gegenseite      - ganzer Tag  342  0.73 -3175.55  496  0.66 -6422.19   339   0.65
+         ES     HL   Woche SweepMSS   VAH Gegenseite      -        RTH   83  0.92  -310.45   97  1.08   366.85    67   0.91
+         ES     HL   Woche SweepMSS   VAH Gegenseite      - ganzer Tag  165  0.88  -794.02  222  0.92  -731.53   157   0.84
+         ES     HL   Woche SweepMSS   VAL Gegenseite      -        RTH   62  1.43   999.38   95  0.73 -1265.93    59   0.71
+         ES     HL   Woche SweepMSS   VAL Gegenseite      - ganzer Tag  146  0.95  -289.34  198  0.62 -3824.64   130   0.53
+BTC-Binance     HL   Woche SweepMSS   POC Gegenseite      -        RTH   95  0.98   -23.65  177  0.71 -1558.15   115   0.62
+BTC-Binance     HL   Woche SweepMSS   POC Gegenseite      - ganzer Tag  250  0.83  -694.97  418  0.81 -2288.99   280   0.72
+BTC-Binance     HL   Woche SweepMSS   VAH Gegenseite      -        RTH   53  1.28   208.49   83  1.17   439.29    52   1.20
+BTC-Binance     HL   Woche SweepMSS   VAH Gegenseite      - ganzer Tag  133  0.90  -244.86  190  0.88  -868.95   110   0.99
+BTC-Binance     HL   Woche SweepMSS   VAL Gegenseite      -        RTH   47  0.64  -328.42   76  0.60 -1099.17    51   0.76
+BTC-Binance     HL   Woche SweepMSS   VAL Gegenseite      - ganzer Tag  130  0.71  -780.74  196  0.81 -1269.37   139   0.88
+
+== Familien (Strategie x Periode) je Markt: Anteil beide>1 echt vs. Muenzwurf
+                               echt  muenz  vorsprung
+markt       periode strat                            
+ES          Tag     80%-Regel  0.42   0.00       0.42
+MNQ         Woche   SweepMSS   0.38   0.03       0.34
+MBT         Tag     Akzeptanz  0.22   0.00       0.22
+BTC-Binance Woche   Akzeptanz  0.27   0.06       0.21
+ES          Woche   Akzeptanz  0.27   0.08       0.18
+MNQ         Tag     Akzeptanz  0.28   0.11       0.17
+ES          Woche   80%-Regel  0.12   0.00       0.12
+MGC         Tag     SweepMSS   0.11   0.02       0.09
+                    Akzeptanz  0.08   0.00       0.08
+BTC-Binance Tag     80%-Regel  0.08   0.00       0.08
+                    Akzeptanz  0.15   0.08       0.07
+ES          Tag     Akzeptanz  0.06   0.00       0.06
+BTC-Binance Woche   SweepMSS   0.05   0.00       0.05
+                    Sweep      0.06   0.02       0.05
+MGC         Woche   Akzeptanz  0.03   0.00       0.03
+ES          Woche   Sweep      0.06   0.03       0.03
+MNQ         Tag     SweepMSS   0.11   0.08       0.03
+MGC         Tag     Sweep      0.03   0.00       0.03
+ES          Woche   SweepMSS   0.05   0.03       0.02
+MNQ         Woche   Sweep      0.15   0.14       0.02
+BTC-Binance Tag     Sweep      0.03   0.02       0.02
+ES          Tag     SweepMSS   0.00   0.00       0.00
+MNQ         Woche   80%-Regel  0.00   0.00       0.00
+            Tag     80%-Regel  0.08   0.08       0.00
+MGC         Woche   80%-Regel  0.00   0.00       0.00
+ES          Tag     Sweep      0.00   0.00       0.00
+MGC         Tag     80%-Regel  0.00   0.00       0.00
+MBT         Tag     Sweep      0.02   0.02      -0.01
+MGC         Woche   Sweep      0.00   0.03      -0.03
+MNQ         Tag     Sweep      0.03   0.06      -0.03
+BTC-Binance Tag     SweepMSS   0.00   0.05      -0.05
+MBT         Tag     SweepMSS   0.06   0.13      -0.07
+MGC         Woche   SweepMSS   0.00   0.12      -0.12
+MNQ         Woche   Akzeptanz  0.13   0.33      -0.20
+BTC-Binance Woche   80%-Regel  0.00   0.25      -0.25
+MBT         Tag     80%-Regel  0.00   1.00      -1.00
+
+== Top 30 stabil (schlechterer PF aus Lern-/Pruefzeit), nur echt:
+      markt profil periode     strat level       ziel      filter    fenster  n_a  pf_a   usd_a  n_b  pf_b   usd_b  n_25  pf_25  min_pf
+        MNQ     HL   Woche  SweepMSS   VAH        POC gegen Trend        RTH   30  1.50  942.05   34  1.45  861.68    20   1.40    1.45
+         ES     HL   Woche Akzeptanz   VAH         3R   mit Trend        RTH   70  1.41  817.65   81  1.44 1012.87    56   1.19    1.41
+BTC-Binance     HL     Tag Akzeptanz   VAL         3R   mit Trend        RTH   93  1.38  479.50  158  1.64 2579.50   107   1.97    1.38
+        MNQ     HL   Woche  SweepMSS   VAH        POC gegen Trend ganzer Tag   70  1.42 1486.89  103  1.37 1970.34    68   1.20    1.37
+        MNQ     HL   Woche  SweepMSS   VAL        POC gegen Trend ganzer Tag   62  1.43 1127.27   83  1.34 1600.58    47   1.11    1.34
+         ES     HL   Woche Akzeptanz   VAH         2R   mit Trend        RTH   70  1.33  658.90   81  1.34  769.12    56   1.11    1.33
+        MNQ     HL   Woche  SweepMSS   VAL         1R gegen Trend        RTH   30  1.32  607.10   25  1.33  490.50    14   1.37    1.32
+BTC-Binance     HL   Woche Akzeptanz   VAH         3R   mit Trend        RTH   45  2.12  640.50   54  1.29  443.00    31   1.38    1.29
+        MBT   TICK     Tag Akzeptanz   VAL         2R   mit Trend ganzer Tag  120  1.25 1026.00   77  1.31  563.00   197   1.27    1.25
+         ES     HL     Tag 80%-Regel    VA         2R gegen Trend ganzer Tag   66  1.32 1043.82   73  1.24  868.96    45   1.22    1.24
+         ES     HL     Tag 80%-Regel    VA         2R gegen Trend        RTH   66  1.32 1043.82   73  1.24  868.96    45   1.22    1.24
+        MNQ     HL   Woche  SweepMSS   VAL         1R gegen Trend ganzer Tag   73  1.31  985.46   86  1.23 1126.22    49   1.16    1.23
+         ES     HL   Woche Akzeptanz   VAL         3R gegen Trend ganzer Tag   55  1.26  512.35   77  1.23  830.29    55   1.38    1.23
+        MBT   TICK     Tag Akzeptanz   VAL         2R           - ganzer Tag  127  1.22  948.50   79  1.25  482.00   206   1.23    1.22
+BTC-Binance     HL   Woche  SweepMSS   VAH        POC           -        RTH   48  1.21  130.46   79  1.23  492.75    47   1.20    1.21
+        MNQ     HL   Woche  SweepMSS   VAL         2R gegen Trend ganzer Tag   67  1.38 1403.84   83  1.21 1075.66    48   0.96    1.21
+        MGC     HL     Tag     Sweep   VAH         2R   mit Trend        RTH   74  1.21  292.48  110  1.20  980.20    73   1.45    1.20
+         ES     HL   Woche Akzeptanz   VAH         1R   mit Trend        RTH   70  1.40  685.15   81  1.19  381.62    56   1.03    1.19
+        MGC     HL     Tag     Sweep   VAH         1R   mit Trend        RTH   77  1.23  266.04  125  1.19  857.00    84   1.34    1.19
+        MNQ     HL   Woche     Sweep   VAH         1R gegen Trend        RTH  106  1.48 1753.12  177  1.18 1247.54   124   1.20    1.18
+        MNQ     HL   Woche  SweepMSS   POC         1R gegen Trend        RTH   57  1.40 1096.64   76  1.18  916.52    41   1.26    1.18
+         ES     HL   Woche Akzeptanz   VAH         3R           -        RTH   97  1.17  526.94  123  1.21  786.21    89   0.95    1.17
+BTC-Binance     HL   Woche  SweepMSS   VAH Gegenseite           -        RTH   53  1.28  208.49   83  1.17  439.29    52   1.20    1.17
+        MNQ     HL   Woche  SweepMSS   VAH         1R gegen Trend        RTH   34  1.17  401.68   42  1.58 1407.84    24   1.38    1.17
+BTC-Binance     HL   Woche Akzeptanz   VAH         3R           -        RTH   62  1.42  396.50   81  1.17  427.00    45   1.05    1.17
+         ES     HL   Woche  SweepMSS   VAH        POC gegen Trend        RTH   31  1.33  293.88   31  1.17  135.85    14   2.16    1.17
+        MNQ     HL   Woche  SweepMSS   VAL         2R gegen Trend        RTH   30  1.21  487.60   23  1.17  258.46    14   0.78    1.17
+        MNQ     HL   Woche  SweepMSS   VAH        POC           - ganzer Tag  153  1.16 1205.99  207  1.20 2206.09   142   1.14    1.16
+        MNQ     HL     Tag  SweepMSS   VAH         2R gegen Trend        RTH  109  1.16 1346.68  125  1.58 6107.00    74   1.80    1.16
+         ES     HL   Woche  SweepMSS   VAH Gegenseite gegen Trend        RTH   36  1.16  267.27   39  1.16  277.83    20   1.15    1.16
+
+== Muenzwurf-Top 5 zum Vergleich (so hoch kommt reiner Zufall):
+markt profil periode     strat level       ziel    filter    fenster  n_a  pf_a  usd_a  n_b  pf_b   usd_b  n_25  pf_25  min_pf
+  MBT     HL     Tag  SweepMSS   VAL         2R mit Trend ganzer Tag   68  1.55 996.50   60  1.86 1227.50   128   1.69    1.55
+  MBT     HL     Tag 80%-Regel    VA Gegenseite         - ganzer Tag   43  1.45 638.43   26  1.59  196.43    69   1.48    1.45
+  MBT     HL     Tag 80%-Regel    VA Gegenseite         -        RTH   43  1.45 638.43   26  1.59  196.43    69   1.48    1.45
+  MBT     HL     Tag 80%-Regel    VA         1R         -        RTH   43  1.38 513.50   26  1.92  327.50    69   1.50    1.38
+  MBT     HL     Tag 80%-Regel    VA         1R         - ganzer Tag   43  1.38 513.50   26  1.92  327.50    69   1.50    1.38
+
+== MBT: TICK-Profil vs. HL-Profil (gleiche Regeln), Median PF 2026:
+profil               HL  TICK
+periode strat                
+Tag     80%-Regel  0.41  0.68
+        Akzeptanz  0.91  0.74
+        Sweep      0.66  0.68
+        SweepMSS   0.64  0.80
+Woche   Akzeptanz  0.31  0.97
+        Sweep      0.87  0.75
+        SweepMSS   0.97  1.32
