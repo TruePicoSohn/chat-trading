@@ -1,6 +1,6 @@
 # Laedt echte MNQ-Ticks (Databento GLBX.MDP3, Schema "tbbo" = jeder Trade mit bestem Bid/Ask davor), nur 08:30-16:15 NY je Handelstag.
 # Schluessel NUR aus der Umgebungsvariable DBK (nie im Repo speichern). Erst Kostenschaetzung, Download nur mit "laden".
-# Schema ueber Umgebungsvariable DBSCHEMA (Standard tbbo, z. B. ohlcv-1s).
+# Zeitfenster NY ueber DBVON/DBBIS (Standard 08:30-16:15). Schema ueber Umgebungsvariable DBSCHEMA (Standard tbbo, z. B. ohlcv-1s).
 # Aufruf: python nacht/dbn_ticks.py kosten [von] [bis]   |   python nacht/dbn_ticks.py laden [von] [bis]
 import os, sys, pandas as pd, databento as db
 key = os.environ.get("DBK")
@@ -10,7 +10,7 @@ Z = f"daten/ticks_MNQ/{SCH}/"; os.makedirs(Z, exist_ok=True)
 c = db.Historical(key)
 tage = [t for t in pd.bdate_range(von, bis)]
 def fenster(t):
-    a = pd.Timestamp(f"{t.date()} 08:30", tz="America/New_York"); b = pd.Timestamp(f"{t.date()} 16:15", tz="America/New_York")
+    a = pd.Timestamp(f"{t.date()} {os.environ.get('DBVON', '08:30')}", tz="America/New_York"); b = pd.Timestamp(f"{t.date()} {os.environ.get('DBBIS', '16:15')}", tz="America/New_York")
     return a.tz_convert("UTC").isoformat(), b.tz_convert("UTC").isoformat()
 if modus == "kosten":
     stich = tage[:: max(1, len(tage) // 10)]
