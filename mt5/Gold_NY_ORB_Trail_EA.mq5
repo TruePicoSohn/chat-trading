@@ -9,8 +9,8 @@
 //|     Trailing ab 0,6 $ Gewinn mit 0,4 $ Abstand                    |
 //|   - mehrere Trades je Tag (einstellbar), immer nur 1 Position     |
 //|   - Schluss aller Positionen um 16:00 NY                          |
-//|  Lots: 8 MGC (je 10 Unzen) = 80 Unzen = 0,80 Lot XAUUSD, wenn     |
-//|  1 Lot = 100 Unzen (beim Broker pruefen!). Verlierer ca. 240 $.   |
+//|  Lots: 3 MGC (je 10 Unzen) = 30 Unzen = 0,30 Lot XAUUSD, wenn     |
+//|  1 Lot = 100 Unzen (beim Broker pruefen!). Verlierer ca. 90 $.    |
 //|  TIPP: Strategietester "Jeder Tick basierend auf echten Ticks".   |
 //|  ACHTUNG: Backtest 2026 auf 1m-Kerzen PF 1,16-1,20, ohne Trailing |
 //|  PF 0,56-0,70 -> Gewinn nur aus dem engen Trailing. Nur Demokonto.|
@@ -32,7 +32,7 @@ input bool    InpSchluss    = true;    // Ausbruch nur per Kerzenschluss (false 
 input bool    InpEinProTag  = false;   // Max. 1 Trade pro Tag
 input bool    InpLong       = true;    // Long erlauben
 input bool    InpShort      = true;    // Short erlauben
-input double  InpLots       = 0.80;    // Feste Lots (XAUUSD 1 Lot = 100 Unzen: 0,80 = 8 MGC; MGC-Future: 8)
+input double  InpLots       = 0.30;    // Feste Lots = 3 Kontrakte MGC (XAUUSD 1 Lot = 100 Unzen: 0,30 = 3 MGC; MGC-Future direkt: 3)
 
 input group "Risiko (in $ Goldpreis, z. B. 3.0 = 3 $ je Unze)"
 input double  InpTP         = 3.0;     // Take Profit
