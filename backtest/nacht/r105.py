@@ -30,7 +30,7 @@ def paket(suf):
         for k in S.k.unique():
             pass
         out = np.vstack([sim(*arr, S.j.to_numpy()[i:i + 1].astype(np.int64), S.dr.to_numpy()[i:i + 1].astype(np.int64), S.st.to_numpy()[i:i + 1], S.k.to_numpy()[i], 0.0, 0.0, 0.0, 0, 0, tick, pv, 1.24) for i in range(len(S))])
-        x = pd.DataFrame({"t_ein": out[:, 1], "t_aus": out[:, 2], "R": out[:, 0], "stop": S.st.to_numpy(), "m": m0}).dropna().sort_values("t_ein")
+        x = pd.DataFrame({"t_ein": out[:, 1], "t_aus": out[:, 2], "R": out[:, 0], "stop": S.st.to_numpy(), "dr": S.dr.to_numpy(), "m": m0}).dropna().sort_values("t_ein")
         frei = 0; keep = []
         for t0, t1 in zip(x.t_ein.to_numpy(), x.t_aus.to_numpy()): keep.append(t0 >= frei); frei = t1 if t0 >= frei else frei
         TR.append(x[np.array(keep)]); print(m, "Trades", int(np.sum(keep)), flush=True)

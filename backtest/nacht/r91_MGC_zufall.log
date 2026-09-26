@@ -1,0 +1,423 @@
+/home/user/chat-trading/backtest/nacht/neu84.py:97: RuntimeWarning: All-NaN slice encountered
+  B["nahe Vortag-Hoch/Tief/Schluss (0,1 ATR)"] = np.nanmin(np.abs(np.vstack([c - vh, c - vl, c - vc])), axis=0) <= 0.1 * ad
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+MGC Einstiege 479 | Richtungsfilter 24 | Filter 19 | Zufall
+MGC ORB Asien 18:00 60m 1592 ausgewaehlt B 45 A 0
+MGC ORB Asien 20:00 30m 3568 ausgewaehlt B 47 A 0
+MGC ORB London 03:00 15m 7192 ausgewaehlt B 81 A 3
+MGC ORB London 03:00 30m 11096 ausgewaehlt B 110 A 3
+MGC ORB COMEX 08:20 15m 15128 ausgewaehlt B 112 A 47
+MGC ORB NYSE 09:30 5m 19136 ausgewaehlt B 112 A 48
+MGC ORB NYSE 09:30 15m 23144 ausgewaehlt B 117 A 49
+MGC ORB US 10:00 15m 27096 ausgewaehlt B 117 A 55
+MGC Crabel Vortagesspanne 29888 ausgewaehlt B 238 A 76
+MGC Stretch 34080 ausgewaehlt B 239 A 92
+MGC Open-Drive 10:00 36376 ausgewaehlt B 239 A 92
+MGC Open-Drive 10:30 38968 ausgewaehlt B 239 A 133
+MGC Open-Drive 11:00 41552 ausgewaehlt B 239 A 160
+MGC IFVG 1m 54273 ausgewaehlt B 250 A 167
+MGC IFVG 5m 58853 ausgewaehlt B 271 A 169
+MGC IFVG 15m 61925 ausgewaehlt B 383 A 170
+MGC Donchian 30 (1m) 77432 ausgewaehlt B 453 A 217
+MGC VWAP-Ruecksetzer 84957 ausgewaehlt B 460 A 218
+MGC EMA20-Ruecksetzer 100623 ausgewaehlt B 469 A 255
+MGC Stop-Run-Fade 30 114987 ausgewaehlt B 502 A 259
+MGC Innenkerze 5m 125238 ausgewaehlt B 502 A 301
+MGC BB-Squeeze 15m 127794 ausgewaehlt B 502 A 301
+MGC BB im Trend 15m 132261 ausgewaehlt B 502 A 314
+MGC Stochastik 15m 137801 ausgewaehlt B 506 A 315
+MGC MACD-Kreuz 15m 143225 ausgewaehlt B 509 A 317
+MGC Little Rizzy 15m 152065 ausgewaehlt B 523 A 323
+MGC BB-Squeeze 60m 154093 ausgewaehlt B 523 A 324
+MGC BB im Trend 60m 156481 ausgewaehlt B 523 A 340
+MGC Stochastik 60m 159802 ausgewaehlt B 565 A 354
+MGC MACD-Kreuz 60m 162580 ausgewaehlt B 565 A 473
+MGC Little Rizzy 60m 166979 ausgewaehlt B 570 A 521
+MGC ICT Fortsetzung (Asien-Exp.) 167027 ausgewaehlt B 570 A 521
+MGC ICT Umkehr (London-Manip.) 168827 ausgewaehlt B 570 A 568
+MGC PO3 Midnight Open 171523 ausgewaehlt B 570 A 573
+MGC Kerze Hammer / Hanging Man 1m 177675 ausgewaehlt B 572 A 573
+MGC Kerze Inverted Hammer / Shooting Star 1m 183599 ausgewaehlt B 572 A 575
+MGC Kerze Dragonfly / Gravestone Doji 1m 188409 ausgewaehlt B 574 A 575
+MGC Kerze Doji nach Trend 1m 200459 ausgewaehlt B 584 A 587
+MGC Kerze Spinning Top nach Trend 1m 212234 ausgewaehlt B 618 A 587
+MGC Kerze Marubozu (Fortsetzung) 1m 226306 ausgewaehlt B 630 A 621
+MGC Kerze Pin Bar 1m 241183 ausgewaehlt B 640 A 639
+MGC Kerze Engulfing 1m 256118 ausgewaehlt B 660 A 665
+MGC Kerze Harami 1m 267422 ausgewaehlt B 664 A 677
+MGC Kerze Tweezer Bottom / Top 1m 278965 ausgewaehlt B 684 A 699
+MGC Kerze Belt Hold 1m 292615 ausgewaehlt B 730 A 718
+MGC Kerze Inside Bar Ausbruch 1m 306401 ausgewaehlt B 746 A 742
+MGC Kerze Outside Bar 1m 320394 ausgewaehlt B 763 A 773
+MGC Kerze Morning / Evening Star 1m 328549 ausgewaehlt B 765 A 795
+MGC Kerze Three White Soldiers / Black Crows 1m 341097 ausgewaehlt B 826 A 802
+MGC Kerze Mat Hold 1m 344835 ausgewaehlt B 844 A 804
+MGC Kerze Rising / Falling Window 1m 356039 ausgewaehlt B 850 A 812
+MGC Chart Doppelboden 1m 360301 ausgewaehlt B 855 A 813
+MGC Chart Dreifachboden 1m 360519 ausgewaehlt B 855 A 813
+MGC Chart Doppeltop 1m 364752 ausgewaehlt B 855 A 813
+MGC Chart Dreifachtop 1m 365424 ausgewaehlt B 855 A 813
+MGC Chart Kopf-Schulter 1m 369734 ausgewaehlt B 861 A 816
+MGC Chart Umgekehrte Kopf-Schulter 1m 374043 ausgewaehlt B 862 A 816
+MGC Chart Symmetrisches Dreieck (baerisch) 1m 378137 ausgewaehlt B 864 A 817
+MGC Chart Steigender Keil 1m 383416 ausgewaehlt B 871 A 819
+MGC Chart Aufsteigendes Dreieck 1m 387942 ausgewaehlt B 871 A 834
+MGC Chart Absteigendes Dreieck 1m 393482 ausgewaehlt B 888 A 835
+MGC Chart Fallender Keil 1m 398077 ausgewaehlt B 893 A 836
+MGC Chart Symmetrisches Dreieck (bullisch) 1m 401715 ausgewaehlt B 893 A 839
+MGC Chart Baerische Flagge 1m 402498 ausgewaehlt B 893 A 839
+MGC Chart Bullische Flagge 1m 402832 ausgewaehlt B 893 A 839
+MGC Kerze Hammer / Hanging Man 5m 407127 ausgewaehlt B 902 A 839
+MGC Kerze Inverted Hammer / Shooting Star 5m 411108 ausgewaehlt B 903 A 844
+MGC Kerze Dragonfly / Gravestone Doji 5m 414598 ausgewaehlt B 909 A 853
+MGC Kerze Doji nach Trend 5m 424619 ausgewaehlt B 909 A 885
+MGC Kerze Spinning Top nach Trend 5m 435000 ausgewaehlt B 914 A 885
+MGC Kerze Marubozu (Fortsetzung) 5m 442552 ausgewaehlt B 947 A 886
+MGC Kerze Pin Bar 5m 455070 ausgewaehlt B 967 A 916
+MGC Kerze Engulfing 5m 467102 ausgewaehlt B 979 A 932
+MGC Kerze Harami 5m 473331 ausgewaehlt B 979 A 936
+MGC Kerze Tweezer Bottom / Top 5m 480604 ausgewaehlt B 983 A 957
+MGC Kerze Belt Hold 5m 488693 ausgewaehlt B 987 A 958
+MGC Kerze Inside Bar Ausbruch 5m 497770 ausgewaehlt B 998 A 973
+MGC Kerze Outside Bar 5m 507174 ausgewaehlt B 1005 A 977
+MGC Kerze Morning / Evening Star 5m 511728 ausgewaehlt B 1011 A 999
+MGC Kerze Three White Soldiers / Black Crows 5m 516506 ausgewaehlt B 1026 A 1020
+MGC Kerze Mat Hold 5m 517319 ausgewaehlt B 1026 A 1020
+MGC Kerze Rising / Falling Window 5m 520135 ausgewaehlt B 1026 A 1039
+MGC Chart Doppelboden 5m 521973 ausgewaehlt B 1026 A 1039
+MGC Chart Doppeltop 5m 523975 ausgewaehlt B 1026 A 1040
+MGC Chart Kopf-Schulter 5m 526066 ausgewaehlt B 1026 A 1040
+MGC Chart Umgekehrte Kopf-Schulter 5m 528316 ausgewaehlt B 1030 A 1040
+MGC Chart Fallender Keil 5m 530706 ausgewaehlt B 1041 A 1040
+MGC Chart Aufsteigendes Dreieck 5m 533006 ausgewaehlt B 1041 A 1040
+MGC Chart Steigender Keil 5m 536385 ausgewaehlt B 1041 A 1051
+MGC Chart Absteigendes Dreieck 5m 539085 ausgewaehlt B 1043 A 1066
+MGC Chart Symmetrisches Dreieck (baerisch) 5m 540922 ausgewaehlt B 1043 A 1066
+MGC Chart Symmetrisches Dreieck (bullisch) 5m 542519 ausgewaehlt B 1043 A 1066
+MGC Kerze Hammer / Hanging Man 15m 545201 ausgewaehlt B 1043 A 1081
+MGC Kerze Inverted Hammer / Shooting Star 15m 547744 ausgewaehlt B 1043 A 1081
+MGC Kerze Dragonfly / Gravestone Doji 15m 549462 ausgewaehlt B 1043 A 1081
+MGC Kerze Doji nach Trend 15m 555500 ausgewaehlt B 1051 A 1088
+MGC Kerze Spinning Top nach Trend 15m 562632 ausgewaehlt B 1060 A 1088
+MGC Kerze Marubozu (Fortsetzung) 15m 566389 ausgewaehlt B 1234 A 1088
+MGC Kerze Pin Bar 15m 575274 ausgewaehlt B 1234 A 1096
+MGC Kerze Engulfing 15m 583117 ausgewaehlt B 1236 A 1107
+MGC Kerze Harami 15m 587442 ausgewaehlt B 1236 A 1118
+MGC Kerze Tweezer Bottom / Top 15m 592517 ausgewaehlt B 1238 A 1119
+MGC Kerze Belt Hold 15m 597144 ausgewaehlt B 1260 A 1135
+MGC Kerze Inside Bar Ausbruch 15m 602096 ausgewaehlt B 1260 A 1160
+MGC Kerze Outside Bar 15m 607399 ausgewaehlt B 1271 A 1177
+MGC Kerze Morning / Evening Star 15m 610088 ausgewaehlt B 1271 A 1180
+MGC Kerze Three White Soldiers / Black Crows 15m 612538 ausgewaehlt B 1277 A 1194
+MGC Chart Doppelboden 15m 612594 ausgewaehlt B 1277 A 1194
+MGC Chart Doppeltop 15m 612650 ausgewaehlt B 1277 A 1194
+MGC Chart Kopf-Schulter 15m 612730 ausgewaehlt B 1277 A 1194
+MGC Chart Umgekehrte Kopf-Schulter 15m 612786 ausgewaehlt B 1277 A 1194
+MGC Chart Steigender Keil 15m 613902 ausgewaehlt B 1277 A 1194
+MGC Chart Fallender Keil 15m 614526 ausgewaehlt B 1277 A 1194
+MGC Chart Absteigendes Dreieck 15m 614630 ausgewaehlt B 1277 A 1194
+MGC Chart Symmetrisches Dreieck (baerisch) 15m 614638 ausgewaehlt B 1277 A 1194
+MGC Chart Aufsteigendes Dreieck 15m 614694 ausgewaehlt B 1277 A 1194
+MGC Kerze Hammer / Hanging Man 30m 616310 ausgewaehlt B 1277 A 1194
+MGC Kerze Inverted Hammer / Shooting Star 30m 617721 ausgewaehlt B 1277 A 1194
+MGC Kerze Dragonfly / Gravestone Doji 30m 617817 ausgewaehlt B 1277 A 1194
+MGC Kerze Doji nach Trend 30m 622967 ausgewaehlt B 1278 A 1238
+MGC Kerze Spinning Top nach Trend 30m 628401 ausgewaehlt B 1284 A 1238
+MGC Kerze Marubozu (Fortsetzung) 30m 630793 ausgewaehlt B 1284 A 1241
+MGC Kerze Pin Bar 30m 636303 ausgewaehlt B 1287 A 1248
+MGC Kerze Engulfing 30m 641631 ausgewaehlt B 1313 A 1248
+MGC Kerze Harami 30m 644835 ausgewaehlt B 1314 A 1249
+MGC Kerze Tweezer Bottom / Top 30m 648827 ausgewaehlt B 1316 A 1249
+MGC Kerze Belt Hold 30m 652220 ausgewaehlt B 1381 A 1253
+MGC Kerze Inside Bar Ausbruch 30m 656151 ausgewaehlt B 1440 A 1384
+MGC Kerze Outside Bar 30m 660640 ausgewaehlt B 1446 A 1447
+MGC Kerze Morning / Evening Star 30m 662117 ausgewaehlt B 1446 A 1447
+MGC Kerze Three White Soldiers / Black Crows 30m 663456 ausgewaehlt B 1446 A 1447
+MGC Chart Steigender Keil 30m 663512 ausgewaehlt B 1446 A 1447
+MGC Kerze Hammer / Hanging Man 60m 663777 ausgewaehlt B 1446 A 1447
+MGC Kerze Inverted Hammer / Shooting Star 60m 663848 ausgewaehlt B 1446 A 1447
+MGC Kerze Doji nach Trend 60m 667924 ausgewaehlt B 1450 A 1447
+MGC Kerze Spinning Top nach Trend 60m 672278 ausgewaehlt B 1453 A 1447
+MGC Kerze Marubozu (Fortsetzung) 60m 673349 ausgewaehlt B 1453 A 1447
+MGC Kerze Pin Bar 60m 677643 ausgewaehlt B 1453 A 1465
+MGC Kerze Engulfing 60m 681703 ausgewaehlt B 1467 A 1487
+MGC Kerze Harami 60m 683711 ausgewaehlt B 1467 A 1489
+MGC Kerze Tweezer Bottom / Top 60m 686419 ausgewaehlt B 1467 A 1490
+MGC Kerze Belt Hold 60m 688614 ausgewaehlt B 1489 A 1519
+MGC Kerze Inside Bar Ausbruch 60m 691173 ausgewaehlt B 1506 A 1531
+MGC Kerze Outside Bar 60m 694897 ausgewaehlt B 1507 A 1541
+MGC Kerze Morning / Evening Star 60m 695006 ausgewaehlt B 1507 A 1541
+MGC Kerze Three White Soldiers / Black Crows 60m 695105 ausgewaehlt B 1507 A 1541
+MGC Kerze Doji nach Trend 240m 696783 ausgewaehlt B 1507 A 1541
+MGC Kerze Spinning Top nach Trend 240m 698743 ausgewaehlt B 1507 A 1541
+MGC Kerze Pin Bar 240m 700357 ausgewaehlt B 1507 A 1541
+MGC Kerze Engulfing 240m 701749 ausgewaehlt B 1507 A 1544
+MGC Kerze Harami 240m 701797 ausgewaehlt B 1507 A 1544
+MGC Kerze Tweezer Bottom / Top 240m 701893 ausgewaehlt B 1507 A 1544
+MGC Kerze Belt Hold 240m 701989 ausgewaehlt B 1507 A 1544
+MGC Kerze Inside Bar Ausbruch 240m 702069 ausgewaehlt B 1507 A 1544
+MGC Kerze Outside Bar 240m 703725 ausgewaehlt B 1507 A 1544
+MGC Bruch+Ruecktest Vortag 1m 705829 ausgewaehlt B 1507 A 1544
+MGC Bruch+Ruecktest Asien 1m 707861 ausgewaehlt B 1507 A 1546
+MGC Bruch+Ruecktest NY 15m 1m 710909 ausgewaehlt B 1508 A 1561
+MGC Gegen-Trendlinie 1m 724651 ausgewaehlt B 1550 A 1628
+MGC EMA9/50-Kreuz + StochRSI 1m 730676 ausgewaehlt B 1550 A 1637
+MGC Bruch+Ruecktest Vortag 5m 733324 ausgewaehlt B 1557 A 1644
+MGC Bruch+Ruecktest Asien 5m 736212 ausgewaehlt B 1557 A 1646
+MGC Bruch+Ruecktest NY 15m 5m 739908 ausgewaehlt B 1560 A 1651
+MGC Gegen-Trendlinie 5m 747410 ausgewaehlt B 1584 A 1658
+MGC EMA9/50-Kreuz + StochRSI 5m 750913 ausgewaehlt B 1619 A 1658
+MGC Bruch+Ruecktest Vortag 15m 753553 ausgewaehlt B 1626 A 1658
+MGC Bruch+Ruecktest Asien 15m 756785 ausgewaehlt B 1627 A 1658
+MGC Bruch+Ruecktest NY 15m 15m 760153 ausgewaehlt B 1627 A 1658
+MGC Gegen-Trendlinie 15m 764794 ausgewaehlt B 1693 A 1696
+MGC EMA9/50-Kreuz + StochRSI 15m 766553 ausgewaehlt B 1693 A 1696
+MGC Bruch+Ruecktest Vortag 30m 768865 ausgewaehlt B 1693 A 1696
+MGC Bruch+Ruecktest Asien 30m 772161 ausgewaehlt B 1694 A 1696
+MGC Bruch+Ruecktest NY 15m 30m 774889 ausgewaehlt B 1694 A 1707
+MGC Gegen-Trendlinie 30m 777892 ausgewaehlt B 1699 A 1718
+MGC EMA9/50-Kreuz + StochRSI 30m 778358 ausgewaehlt B 1699 A 1718
+MGC Bruch+Ruecktest Vortag 60m 780406 ausgewaehlt B 1699 A 1758
+MGC Bruch+Ruecktest Asien 60m 783182 ausgewaehlt B 1699 A 1761
+MGC Bruch+Ruecktest NY 15m 60m 785278 ausgewaehlt B 1699 A 1761
+MGC Gegen-Trendlinie 60m 786904 ausgewaehlt B 1699 A 1761
+MGC EMA9/50-Kreuz + StochRSI 60m 786942 ausgewaehlt B 1699 A 1761
+MGC Bruch+Ruecktest Vortag 240m 787278 ausgewaehlt B 1699 A 1761
+MGC Bruch+Ruecktest Asien 240m 788638 ausgewaehlt B 1699 A 1761
+MGC Gap-Fade Entscheidungskerze 5m 791934 ausgewaehlt B 1710 A 1847
+MGC Abend-Long 18:00 793902 ausgewaehlt B 1716 A 1854
+MGC Monday-Asia-Open Long 794734 ausgewaehlt B 1716 A 1854
+MGC Intraday-Momentum 09:30-10:00 796918 ausgewaehlt B 1716 A 1854
+MGC Intraday-Momentum Tag 799102 ausgewaehlt B 1716 A 1854
+MGC MAX10 Ausbruch 800230 ausgewaehlt B 1716 A 1854
+MGC MIN10 Bruch Short 800326 ausgewaehlt B 1716 A 1854
+MGC MIN10 Bruch Long 800422 ausgewaehlt B 1716 A 1854
+MGC Supertrend-Wechsel 1m 814344 ausgewaehlt B 1778 A 1880
+MGC Ichimoku TK-Kreuz 1m 828471 ausgewaehlt B 1820 A 1902
+MGC MFI-Umkehr 20/80 1m 841759 ausgewaehlt B 1879 A 1911
+MGC CCI +-100 Momentum 1m 858117 ausgewaehlt B 1883 A 1920
+MGC Keltner-Ausbruch 1m 873315 ausgewaehlt B 1899 A 1926
+MGC Fibonacci 61,8 % 1m 883334 ausgewaehlt B 1910 A 1956
+MGC Supertrend-Wechsel 5m 890849 ausgewaehlt B 1970 A 1964
+MGC Ichimoku TK-Kreuz 5m 900330 ausgewaehlt B 1972 A 1990
+MGC MFI-Umkehr 20/80 5m 906579 ausgewaehlt B 1997 A 1994
+MGC CCI +-100 Momentum 5m 919546 ausgewaehlt B 2050 A 2048
+MGC Keltner-Ausbruch 5m 929553 ausgewaehlt B 2052 A 2075
+MGC Fibonacci 61,8 % 5m 934699 ausgewaehlt B 2052 A 2077
+MGC Supertrend-Wechsel 15m 939114 ausgewaehlt B 2503 A 2347
+MGC Ichimoku TK-Kreuz 15m 944556 ausgewaehlt B 2517 A 2351
+MGC MFI-Umkehr 20/80 15m 948750 ausgewaehlt B 2540 A 2364
+MGC CCI +-100 Momentum 15m 957352 ausgewaehlt B 2599 A 2375
+MGC Keltner-Ausbruch 15m 963215 ausgewaehlt B 2599 A 2407
+MGC Fibonacci 61,8 % 15m 967005 ausgewaehlt B 2599 A 2407
+MGC Supertrend-Wechsel 30m 970454 ausgewaehlt B 2681 A 2439
+MGC Ichimoku TK-Kreuz 30m 974791 ausgewaehlt B 2681 A 2460
+MGC MFI-Umkehr 20/80 30m 977875 ausgewaehlt B 2681 A 2464
+MGC CCI +-100 Momentum 30m 983780 ausgewaehlt B 2737 A 2481
+MGC Keltner-Ausbruch 30m 988273 ausgewaehlt B 2793 A 2543
+MGC Fibonacci 61,8 % 30m 990703 ausgewaehlt B 2793 A 2566
+MGC Supertrend-Wechsel 60m 992923 ausgewaehlt B 2793 A 2686
+MGC Ichimoku TK-Kreuz 60m 995528 ausgewaehlt B 2800 A 2687
+MGC MFI-Umkehr 20/80 60m 997745 ausgewaehlt B 2800 A 2687
+MGC CCI +-100 Momentum 60m 1002362 ausgewaehlt B 2865 A 2721
+MGC Keltner-Ausbruch 60m 1005589 ausgewaehlt B 2865 A 2764
+MGC Fibonacci 61,8 % 60m 1006735 ausgewaehlt B 2865 A 2767
+MGC Supertrend-Wechsel 240m 1006847 ausgewaehlt B 2865 A 2767
+MGC Ichimoku TK-Kreuz 240m 1006978 ausgewaehlt B 2865 A 2767
+MGC MFI-Umkehr 20/80 240m 1007098 ausgewaehlt B 2865 A 2767
+MGC CCI +-100 Momentum 240m 1008936 ausgewaehlt B 2865 A 2767
+MGC Keltner-Ausbruch 240m 1010112 ausgewaehlt B 2865 A 2767
+MGC VP 80%-Regel von oben 1010192 ausgewaehlt B 2865 A 2767
+MGC VP 80%-Regel von unten 1010320 ausgewaehlt B 2865 A 2767
+MGC VP VA-Ausbruch 1012976 ausgewaehlt B 2866 A 2861
+MGC VP POC-Abpraller 1015408 ausgewaehlt B 2869 A 2866
+MGC ORB-Raster 00:00 5m 1017280 ausgewaehlt B 2872 A 2866
+MGC ORB-Raster 00:00 15m 1019136 ausgewaehlt B 2926 A 2866
+MGC ORB-Raster 00:00 30m 1020984 ausgewaehlt B 2941 A 2866
+MGC ORB-Raster 00:00 60m 1022712 ausgewaehlt B 2944 A 2866
+MGC ORB-Raster 00:30 5m 1024576 ausgewaehlt B 2949 A 2866
+MGC ORB-Raster 00:30 15m 1026456 ausgewaehlt B 2949 A 2866
+MGC ORB-Raster 00:30 30m 1028384 ausgewaehlt B 2958 A 2866
+MGC ORB-Raster 00:30 60m 1030280 ausgewaehlt B 3067 A 2866
+MGC ORB-Raster 01:00 5m 1032192 ausgewaehlt B 3068 A 2866
+MGC ORB-Raster 01:00 15m 1034160 ausgewaehlt B 3079 A 2868
+MGC ORB-Raster 01:00 30m 1036152 ausgewaehlt B 3079 A 2868
+MGC ORB-Raster 01:00 60m 1038112 ausgewaehlt B 3082 A 2898
+MGC ORB-Raster 01:30 5m 1040080 ausgewaehlt B 3096 A 2898
+MGC ORB-Raster 01:30 15m 1042112 ausgewaehlt B 3110 A 2898
+MGC ORB-Raster 01:30 30m 1044176 ausgewaehlt B 3137 A 2917
+MGC ORB-Raster 01:30 60m 1046248 ausgewaehlt B 3137 A 2939
+MGC ORB-Raster 02:00 5m 1048320 ausgewaehlt B 3154 A 2939
+MGC ORB-Raster 02:00 15m 1050416 ausgewaehlt B 3209 A 2939
+MGC ORB-Raster 02:00 30m 1052632 ausgewaehlt B 3209 A 2939
+MGC ORB-Raster 02:00 60m 1055648 ausgewaehlt B 3242 A 2950
+MGC ORB-Raster 02:30 5m 1057680 ausgewaehlt B 3242 A 2950
+MGC ORB-Raster 02:30 15m 1059800 ausgewaehlt B 3243 A 2952
+MGC ORB-Raster 02:30 30m 1062832 ausgewaehlt B 3258 A 2961
+MGC ORB-Raster 02:30 60m 1066504 ausgewaehlt B 3268 A 2978
+MGC ORB-Raster 03:00 5m 1069544 ausgewaehlt B 3268 A 2978
+MGC ORB-Raster 03:00 15m 1073192 ausgewaehlt B 3285 A 2992
+MGC ORB-Raster 03:00 30m 1077160 ausgewaehlt B 3374 A 2994
+MGC ORB-Raster 03:00 60m 1080696 ausgewaehlt B 3423 A 3023
+MGC ORB-Raster 03:30 5m 1084656 ausgewaehlt B 3442 A 3023
+MGC ORB-Raster 03:30 15m 1088640 ausgewaehlt B 3449 A 3023
+MGC ORB-Raster 03:30 30m 1092432 ausgewaehlt B 3506 A 3024
+MGC ORB-Raster 03:30 60m 1095808 ausgewaehlt B 3564 A 3024
+MGC ORB-Raster 04:00 5m 1099744 ausgewaehlt B 3571 A 3024
+MGC ORB-Raster 04:00 15m 1103624 ausgewaehlt B 3573 A 3034
+MGC ORB-Raster 04:00 30m 1107288 ausgewaehlt B 3574 A 3034
+MGC ORB-Raster 04:00 60m 1110416 ausgewaehlt B 3574 A 3034
+MGC ORB-Raster 04:30 5m 1114248 ausgewaehlt B 3574 A 3047
+MGC ORB-Raster 04:30 15m 1118032 ausgewaehlt B 3578 A 3053
+MGC ORB-Raster 04:30 30m 1121672 ausgewaehlt B 3585 A 3060
+MGC ORB-Raster 04:30 60m 1125136 ausgewaehlt B 3592 A 3060
+MGC ORB-Raster 05:00 5m 1128856 ausgewaehlt B 3595 A 3066
+MGC ORB-Raster 05:00 15m 1132552 ausgewaehlt B 3598 A 3071
+MGC ORB-Raster 05:00 30m 1136352 ausgewaehlt B 3601 A 3072
+MGC ORB-Raster 05:00 60m 1139808 ausgewaehlt B 3604 A 3076
+MGC ORB-Raster 05:30 5m 1143680 ausgewaehlt B 3614 A 3076
+MGC ORB-Raster 05:30 15m 1147496 ausgewaehlt B 3614 A 3076
+MGC ORB-Raster 05:30 30m 1151240 ausgewaehlt B 3614 A 3085
+MGC ORB-Raster 05:30 60m 1154968 ausgewaehlt B 3619 A 3085
+MGC ORB-Raster 06:00 5m 1158760 ausgewaehlt B 3620 A 3085
+MGC ORB-Raster 06:00 15m 1162608 ausgewaehlt B 3626 A 3085
+MGC ORB-Raster 06:00 30m 1166400 ausgewaehlt B 3635 A 3085
+MGC ORB-Raster 06:00 60m 1170000 ausgewaehlt B 3667 A 3121
+MGC ORB-Raster 06:30 5m 1173776 ausgewaehlt B 3685 A 3121
+MGC ORB-Raster 06:30 15m 1177632 ausgewaehlt B 3685 A 3121
+MGC ORB-Raster 06:30 30m 1181408 ausgewaehlt B 3685 A 3121
+MGC ORB-Raster 06:30 60m 1185224 ausgewaehlt B 3685 A 3121
+MGC ORB-Raster 07:00 5m 1189120 ausgewaehlt B 3685 A 3121
+MGC ORB-Raster 07:00 15m 1193016 ausgewaehlt B 3687 A 3121
+MGC ORB-Raster 07:00 30m 1196864 ausgewaehlt B 3689 A 3137
+MGC ORB-Raster 07:00 60m 1200784 ausgewaehlt B 3689 A 3137
+MGC ORB-Raster 07:30 5m 1204704 ausgewaehlt B 3708 A 3137
+MGC ORB-Raster 07:30 15m 1208632 ausgewaehlt B 3711 A 3137
+MGC ORB-Raster 07:30 30m 1212552 ausgewaehlt B 3715 A 3138
+MGC ORB-Raster 07:30 60m 1216480 ausgewaehlt B 3723 A 3155
+MGC ORB-Raster 08:00 5m 1220464 ausgewaehlt B 3723 A 3156
+MGC ORB-Raster 08:00 15m 1224416 ausgewaehlt B 3725 A 3209
+MGC ORB-Raster 08:00 30m 1228440 ausgewaehlt B 3725 A 3257
+MGC ORB-Raster 08:00 60m 1232304 ausgewaehlt B 3766 A 3293
+MGC ORB-Raster 08:30 5m 1236408 ausgewaehlt B 3778 A 3383
+MGC ORB-Raster 08:30 15m 1240376 ausgewaehlt B 3786 A 3513
+MGC ORB-Raster 08:30 30m 1244280 ausgewaehlt B 3786 A 3533
+MGC ORB-Raster 08:30 60m 1248168 ausgewaehlt B 3786 A 3868
+MGC ORB-Raster 09:00 5m 1252240 ausgewaehlt B 3786 A 3891
+MGC ORB-Raster 09:00 15m 1256168 ausgewaehlt B 3871 A 3932
+MGC ORB-Raster 09:00 30m 1260112 ausgewaehlt B 3879 A 4137
+MGC ORB-Raster 09:00 60m 1263672 ausgewaehlt B 3879 A 4229
+MGC ORB-Raster 09:30 5m 1267616 ausgewaehlt B 3880 A 4254
+MGC ORB-Raster 09:30 15m 1271584 ausgewaehlt B 3882 A 4254
+MGC ORB-Raster 09:30 30m 1275504 ausgewaehlt B 3885 A 4272
+MGC ORB-Raster 09:30 60m 1278688 ausgewaehlt B 3903 A 4272
+MGC ORB-Raster 10:00 5m 1282856 ausgewaehlt B 3907 A 4323
+MGC ORB-Raster 10:00 15m 1286776 ausgewaehlt B 3907 A 4351
+MGC ORB-Raster 10:00 30m 1290456 ausgewaehlt B 3925 A 4351
+MGC ORB-Raster 10:00 60m 1293480 ausgewaehlt B 3933 A 4564
+MGC ORB-Raster 10:30 5m 1297368 ausgewaehlt B 3949 A 4565
+MGC ORB-Raster 10:30 15m 1301080 ausgewaehlt B 3968 A 4569
+MGC ORB-Raster 10:30 30m 1304616 ausgewaehlt B 4122 A 4574
+MGC ORB-Raster 10:30 60m 1307736 ausgewaehlt B 4122 A 4574
+MGC ORB-Raster 11:00 5m 1311488 ausgewaehlt B 4128 A 4584
+MGC ORB-Raster 11:00 15m 1315168 ausgewaehlt B 4132 A 4588
+MGC ORB-Raster 11:00 30m 1318680 ausgewaehlt B 4132 A 4588
+MGC ORB-Raster 11:00 60m 1321624 ausgewaehlt B 4132 A 4612
+MGC ORB-Raster 11:30 5m 1325296 ausgewaehlt B 4132 A 4620
+MGC ORB-Raster 11:30 15m 1328904 ausgewaehlt B 4132 A 4622
+MGC ORB-Raster 11:30 30m 1332496 ausgewaehlt B 4135 A 4622
+MGC ORB-Raster 11:30 60m 1335712 ausgewaehlt B 4135 A 4631
+MGC ORB-Raster 12:00 5m 1339384 ausgewaehlt B 4135 A 4634
+MGC ORB-Raster 12:00 15m 1343024 ausgewaehlt B 4139 A 4643
+MGC ORB-Raster 12:00 30m 1346696 ausgewaehlt B 4149 A 4652
+MGC ORB-Raster 12:00 60m 1350128 ausgewaehlt B 4149 A 4718
+MGC ORB-Raster 12:30 5m 1353784 ausgewaehlt B 4149 A 4718
+MGC ORB-Raster 12:30 15m 1357480 ausgewaehlt B 4149 A 4721
+MGC ORB-Raster 12:30 30m 1361264 ausgewaehlt B 4149 A 4721
+MGC ORB-Raster 12:30 60m 1364576 ausgewaehlt B 4149 A 4721
+MGC ORB-Raster 13:00 5m 1368312 ausgewaehlt B 4149 A 4721
+MGC ORB-Raster 13:00 15m 1372112 ausgewaehlt B 4149 A 4721
+MGC ORB-Raster 13:00 30m 1375808 ausgewaehlt B 4177 A 4721
+MGC ORB-Raster 13:00 60m 1378960 ausgewaehlt B 4177 A 4721
+MGC ORB-Raster 13:30 5m 1382680 ausgewaehlt B 4177 A 4721
+MGC ORB-Raster 13:30 15m 1386424 ausgewaehlt B 4177 A 4726
+MGC ORB-Raster 13:30 30m 1390048 ausgewaehlt B 4177 A 4726
+MGC ORB-Raster 13:30 60m 1393216 ausgewaehlt B 4177 A 4726
+MGC ORB-Raster 14:00 5m 1396888 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 14:00 15m 1400592 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 14:00 30m 1404120 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 14:00 60m 1406928 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 14:30 5m 1410432 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 14:30 15m 1413984 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 14:30 30m 1417184 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 14:30 60m 1418992 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 15:00 5m 1422280 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 15:00 15m 1425008 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 15:00 30m 1426888 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 15:00 60m 1427016 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 15:30 5m 1429040 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 15:30 15m 1431048 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 15:30 30m 1432256 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 15:30 60m 1432256 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 16:00 5m 1433664 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 16:00 15m 1433664 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 16:00 30m 1433664 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 16:30 5m 1433664 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 16:30 15m 1433664 ausgewaehlt B 4177 A 4731
+MGC ORB-Raster 18:00 5m 1435464 ausgewaehlt B 4191 A 4731
+MGC ORB-Raster 18:00 15m 1437152 ausgewaehlt B 4196 A 4735
+MGC ORB-Raster 18:00 30m 1438736 ausgewaehlt B 4202 A 4735
+MGC ORB-Raster 18:00 60m 1440328 ausgewaehlt B 4223 A 4735
+MGC ORB-Raster 18:30 5m 1441888 ausgewaehlt B 4223 A 4760
+MGC ORB-Raster 18:30 15m 1443640 ausgewaehlt B 4224 A 4763
+MGC ORB-Raster 18:30 30m 1445312 ausgewaehlt B 4234 A 4763
+MGC ORB-Raster 18:30 60m 1447000 ausgewaehlt B 4237 A 4763
+MGC ORB-Raster 19:00 5m 1448744 ausgewaehlt B 4243 A 4763
+MGC ORB-Raster 19:00 15m 1450608 ausgewaehlt B 4261 A 4763
+MGC ORB-Raster 19:00 30m 1452456 ausgewaehlt B 4265 A 4763
+MGC ORB-Raster 19:00 60m 1454160 ausgewaehlt B 4265 A 4763
+MGC ORB-Raster 19:30 5m 1455848 ausgewaehlt B 4265 A 4763
+MGC ORB-Raster 19:30 15m 1457664 ausgewaehlt B 4272 A 4763
+MGC ORB-Raster 19:30 30m 1459496 ausgewaehlt B 4280 A 4763
+MGC ORB-Raster 19:30 60m 1461256 ausgewaehlt B 4297 A 4763
+MGC ORB-Raster 20:00 5m 1463200 ausgewaehlt B 4312 A 4763
+MGC ORB-Raster 20:00 15m 1465128 ausgewaehlt B 4313 A 4763
+MGC ORB-Raster 20:00 30m 1467104 ausgewaehlt B 4313 A 4763
+MGC ORB-Raster 20:00 60m 1468912 ausgewaehlt B 4345 A 4763
+MGC ORB-Raster 20:30 5m 1470792 ausgewaehlt B 4360 A 4769
+MGC ORB-Raster 20:30 15m 1472712 ausgewaehlt B 4404 A 4775
+MGC ORB-Raster 20:30 30m 1474664 ausgewaehlt B 4559 A 4775
+MGC ORB-Raster 20:30 60m 1476416 ausgewaehlt B 4599 A 4778
+MGC ORB-Raster 21:00 5m 1478400 ausgewaehlt B 4614 A 4778
+MGC ORB-Raster 21:00 15m 1480344 ausgewaehlt B 5140 A 4778
+MGC ORB-Raster 21:00 30m 1482264 ausgewaehlt B 5182 A 4778
+MGC ORB-Raster 21:00 60m 1484056 ausgewaehlt B 5219 A 4778
+MGC ORB-Raster 21:30 5m 1485920 ausgewaehlt B 5300 A 4779
+MGC ORB-Raster 21:30 15m 1487768 ausgewaehlt B 5307 A 4798
+MGC ORB-Raster 21:30 30m 1489664 ausgewaehlt B 5313 A 4802
+MGC ORB-Raster 21:30 60m 1491408 ausgewaehlt B 5322 A 4830
+MGC ORB-Raster 22:00 5m 1493280 ausgewaehlt B 5388 A 4830
+MGC ORB-Raster 22:00 15m 1495152 ausgewaehlt B 5400 A 4831
+MGC ORB-Raster 22:00 30m 1497056 ausgewaehlt B 5422 A 4831
+MGC ORB-Raster 22:00 60m 1498728 ausgewaehlt B 5445 A 4862
+MGC ORB-Raster 22:30 5m 1500544 ausgewaehlt B 5456 A 4862
+MGC ORB-Raster 22:30 15m 1502464 ausgewaehlt B 5456 A 4864
+MGC ORB-Raster 22:30 30m 1504328 ausgewaehlt B 5561 A 4889
+MGC ORB-Raster 22:30 60m 1505736 ausgewaehlt B 5634 A 4892
+MGC ORB-Raster 23:00 5m 1507584 ausgewaehlt B 5637 A 4892
+MGC ORB-Raster 23:00 15m 1509488 ausgewaehlt B 5643 A 4893
+MGC ORB-Raster 23:00 30m 1511128 ausgewaehlt B 5649 A 4893
+MGC ORB-Raster 23:30 5m 1512864 ausgewaehlt B 5649 A 4893
+MGC ORB-Raster 23:30 15m 1514424 ausgewaehlt B 5649 A 4893
+fertig MGC 1514424 Kombis, ausgewaehlt B 5649 A 4893

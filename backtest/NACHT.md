@@ -792,3 +792,25 @@ Gold-CFD erzeugt mehr Signale (Futures haben duenne Minuten -> ORB-Tag wird uebe
 - Paket der 13 nachbildbaren Bots: 2021-26 PF 1,72, +36.593 $, Lucid 82 %/0 % | 2016-21 PF 0,93, -4.234 $, Lucid 21 % bestanden / 47 % geplatzt.
 SCHLUSS: Der Vorteil des Grundpakets ist REGIME-ABHAENGIG (Gold-Trendphase seit 2022). Vor 2021 haette das Paket verloren. Live-Erwartung
 deutlich vorsichtiger; Demo/kleines Risiko; Gold-Bots bei Seitwaertsphasen gefaehrdet. Am stabilsten: MNQ/MES-NYSE-Eroeffnung (PF 1,1-1,2).
+
+## Runde 106-111 (Nacht, Fortsetzung)
+- r106: Monatswende auf 2016-21: MNQ 0,70/1,07/1,65, MES 0,66/0,81/1,52 -> erst seit 2020 wirksam, nicht robust.
+  Gap-Fade 2016-21: MNQ Median 1,02 (62 % > 1, Muenzwurf 0,97), MES 0,84 -> schwach.
+- r107: Regime-Filter (SMA200-Seite, Vola steigt, ADX>25, |60 Tage|>5 %) retten Gold 2016-21 nicht (PF 0,77-0,86).
+- r108: 10 Jahre, 456 Zellen der Grundregel: nur 4 in allen 6 Teilzeitraeumen > 1 (0,9 %, Zufall ~1,6 %).
+  Robusteste Zelle: MNQ NYSE 15m + Trend>=3 + Vortag unter Schnitt, 3R: 1,19/1,99/1,47 | 1,12/2,33/1,20.
+- r109: diese Zelle allein: 2016-21 PF 1,51 (jedes Jahr > 1), 2021-26 PF 1,54 (nur 2023 0,73). Zu wenige Trades fuer ein Eval allein.
+- r110: Grundpaket-Kern + MNQ NYSE 15 wieder an: MNQ 2016-21 1,08 -> 1,22; Paket 2016-21 weiter negativ (Gold).
+- r91 Auswertung (1m-4h, 1,5 Mio. Kombis je Markt): echt = Muenzwurf auf allen Maerkten (A: 0,80-0,98 vs 0,82-0,96).
+- r111: "10-Jahres-Paket" (MNQ London 30m, MNQ NYSE 15m/5m, MES NYSE 15m, Gold London 15m): PF 1,34, 8/11 Jahre > 1;
+  Lucid 2016-26: 46 % bestanden, 22 % geplatzt, 32 % Zeit (zu wenige Trades). Auswahl kennt alle 10 Jahre (nur Hinweis).
+
+# ===== MORGEN-ZUSAMMENFASSUNG (Nacht 25./26.09.2026) =====
+1. Grosse Suchen (Hunderttausende Kombis, alle Zeiteinheiten, Indikatoren, Muster, Volumenprofil) finden nichts, was den Muenzwurf
+   schlaegt. Ein Paket, das nur mit 2021-23 gebaut wird, verliert 2024-26 (92 % geplatzt) -> Suchen + Auswahl = Ueberanpassung.
+2. ECHTER Test auf 2016-2021 (neue Daten, HistData): Der Kern des Grundpakets (Gold-Bots!) haette damals VERLOREN (PF 0,93,
+   Lucid 47 % geplatzt). Der Vorteil 2021-26 ist regimeabhaengig (Gold-Trendphase). Kein Regime-Filter rettet das.
+3. Am stabilsten ueber 10 Jahre: MNQ-Eroeffnungs-Ausbruch mit Trendfilter (NYSE 15m/5m, London 30m), PF ~1,2-1,5 in beiden Epochen.
+4. Neue Ideen der Nacht (Studien, Kalender, Gap-Fade, Monatswende, Trailing, TP-Verschieben): nichts robust ueber 10 Jahre.
+EMPFEHLUNG: Erwartung stark senken; auf Demo/1 Konto testen; MNQ NYSE 15 wieder einschalten; Gold-Bots nur mit kleinem Risiko,
+da sie vor 2021 nicht funktionierten; weitere Suchen nur noch mit 2016-2026-Daten (zwei Epochen) und Muenzwurf-Kontrolle.

@@ -1,0 +1,18 @@
+Zellen gesamt: 456 | in allen 6 Teilzeitraeumen PF > 1: 4 (0.9%)
+Erwartung bei reinem Zufall (jede Periode 50 %): 1,6 %
+  m           sitzung      trend        vortag ziel  n_alt  n_neu  pf1_alt  pf2_alt  pf3_alt  pf1_neu  pf2_neu  pf3_neu  schwaechster
+MNQ US-Eroeffnung 15m Trend >= 3 unter Schnitt   3R    145    107     1.19     1.99     1.47     1.12     2.33     1.20          1.12
+MCL   Asien 18:00 60m Trend >= 3             -   2R     27     59      NaN      NaN     1.43     1.55     1.58     1.12          1.12
+MGC   Asien 18:00 60m Trend >= 2         ruhig   3R     88     49     1.13     1.80     1.21     2.10     1.96     1.10          1.10
+MCL   Asien 20:00 30m Trend >= 2         ruhig   3R     56     69      NaN     1.15     1.09     1.08     1.11     1.36          1.08
+MCL   Asien 20:00 30m Trend >= 3         ruhig   2R     31     26      NaN     1.49     1.04     1.31      NaN     1.25          1.04
+MNQ  US-Eroeffnung 5m Trend >= 3 unter Schnitt   3R    154     95     1.41     1.73     1.29     1.13     2.41     1.03          1.03
+MGC   Asien 18:00 60m          -         ruhig   3R    213    108     1.24     1.33     1.02     1.56     1.86     1.37          1.02
+MGC   Asien 18:00 60m          -         ruhig   2R    213    108     1.16     1.13     0.97     1.40     1.51     1.31          0.97
+MNQ   Asien 18:00 60m Trend >= 3 unter Schnitt   2R     85     99     1.29     1.76     0.99     1.40     1.05     0.97          0.97
+MNQ   Asien 18:00 60m Trend >= 3 unter Schnitt   3R     85     99     1.05     2.00     1.05     0.95     1.08     1.16          0.95
+MGC   Asien 18:00 60m Trend >= 2         ruhig   2R     88     49     1.12     1.42     0.94     1.39     2.08     0.99          0.94
+MNQ  US-Eroeffnung 5m Trend >= 2             -   3R    558    477     0.96     1.31     0.94     1.24     1.29     1.01          0.94
+MNQ   Asien 18:00 60m Trend >= 2             -   3R    313    385     1.00     1.03     1.09     1.07     1.01     0.93          0.93
+MNQ  US-Eroeffnung 5m Trend >= 3             -   3R    205    153     1.11     1.86     0.92     1.27     2.19     1.56          0.92
+MGC  London 03:00 30m          - unter Schnitt   2R    727    674     0.92     0.96     1.06     0.92     1.14     0.94          0.92

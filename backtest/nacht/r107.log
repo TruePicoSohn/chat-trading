@@ -1,0 +1,40 @@
+   ohne               MGC : n  214 | PF 2.05 | Summe R   +96.4
+   ohne               MNQ : n  100 | PF 1.73 | Summe R   +46.1
+   ohne               ES  : n  186 | PF 1.56 | Summe R   +62.7
+   ohne               MCL : n  140 | PF 1.58 | Summe R   +45.1
+   ohne               alle: n  640 | PF 1.72 | Summe R  +250.3
+   R1 SMA200-Seite    MGC : n  112 | PF 2.83 | Summe R   +77.8
+   R1 SMA200-Seite    MNQ : n   60 | PF 1.45 | Summe R   +18.5
+   R1 SMA200-Seite    ES  : n   86 | PF 1.69 | Summe R   +34.9
+   R1 SMA200-Seite    MCL : n   52 | PF 1.76 | Summe R   +19.7
+   R1 SMA200-Seite    alle: n  310 | PF 1.94 | Summe R  +151.0
+   R2 Vola steigt     MGC : n  116 | PF 2.12 | Summe R   +55.5
+   R2 Vola steigt     MNQ : n   44 | PF 1.36 | Summe R   +11.2
+   R2 Vola steigt     ES  : n   73 | PF 1.49 | Summe R   +21.8
+   R2 Vola steigt     MCL : n   52 | PF 1.40 | Summe R   +12.3
+   R2 Vola steigt     alle: n  285 | PF 1.64 | Summe R  +100.7
+   R4 |60-Tage| > 5 % MGC : n  111 | PF 2.43 | Summe R   +62.8
+   R4 |60-Tage| > 5 % MNQ : n   59 | PF 2.10 | Summe R   +38.3
+   R4 |60-Tage| > 5 % ES  : n   86 | PF 1.62 | Summe R   +31.8
+   R4 |60-Tage| > 5 % MCL : n  104 | PF 1.34 | Summe R   +21.1
+   R4 |60-Tage| > 5 % alle: n  360 | PF 1.80 | Summe R  +153.9
+   ohne               MGC : n  279 | PF 0.82 | Summe R   -32.1
+   ohne               MNQ : n   97 | PF 1.08 | Summe R    +5.8
+   ohne               ES  : n  253 | PF 0.96 | Summe R    -6.5
+   ohne               MCL : n  118 | PF 0.99 | Summe R    -0.7
+   ohne               alle: n  747 | PF 0.93 | Summe R   -33.6
+   R1 SMA200-Seite    MGC : n  132 | PF 0.77 | Summe R   -19.1
+   R1 SMA200-Seite    MNQ : n   60 | PF 1.32 | Summe R   +13.3
+   R1 SMA200-Seite    ES  : n  144 | PF 1.04 | Summe R    +3.9
+   R1 SMA200-Seite    MCL : n   68 | PF 0.68 | Summe R   -17.6
+   R1 SMA200-Seite    alle: n  404 | PF 0.93 | Summe R   -19.6
+   R2 Vola steigt     MGC : n  100 | PF 0.79 | Summe R   -13.8
+   R2 Vola steigt     MNQ : n   41 | PF 1.26 | Summe R    +7.4
+   R2 Vola steigt     ES  : n   93 | PF 0.96 | Summe R    -2.6
+   R2 Vola steigt     MCL : n   54 | PF 0.89 | Summe R    -4.1
+   R2 Vola steigt     alle: n  288 | PF 0.93 | Summe R   -13.0
+   R4 |60-Tage| > 5 % MGC : n  122 | PF 0.86 | Summe R   -11.3
+   R4 |60-Tage| > 5 % MNQ : n   59 | PF 1.09 | Summe R    +4.0
+   R4 |60-Tage| > 5 % ES  : n  129 | PF 1.19 | Summe R   +15.4
+   R4 |60-Tage| > 5 % MCL : n   86 | PF 1.18 | Summe R   +10.1
+   R4 |60-Tage| > 5 % alle: n  396 | PF 1.07 | Summe R   +18.3

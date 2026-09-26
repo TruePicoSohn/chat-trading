@@ -1,0 +1,38 @@
+== Monatswende Long Hauptsitzung (erste 3 + letzter Tag), 2016-01 .. 2021-09
+  MNQD  Stop 0.5x: n 268 | PF 1.05 | 2016-17 0.70 | 2018-19 1.07 | 2020-21 1.65 | Summe R +5.9
+  MNQD  Stop 1x: n 268 | PF 0.98 | 2016-17 0.67 | 2018-19 0.99 | 2020-21 1.49 | Summe R -1.1
+  ESD   Stop 0.5x: n 268 | PF 0.90 | 2016-17 0.66 | 2018-19 0.81 | 2020-21 1.52 | Summe R -12.1
+  ESD   Stop 1x: n 268 | PF 0.91 | 2016-17 0.60 | 2018-19 0.80 | 2020-21 1.77 | Summe R -5.8
+  MGCD  Stop 0.5x: n 270 | PF 1.11 | 2016-17 1.38 | 2018-19 1.15 | 2020-21 0.81 | Summe R +9.9
+  MGCD  Stop 1x: n 270 | PF 1.06 | 2016-17 1.50 | 2018-19 1.02 | 2020-21 0.75 | Summe R +3.1
+  MCLD  Stop 0.5x: n 270 | PF 0.81 | 2016-17 0.77 | 2018-19 0.80 | 2020-21 0.88 | Summe R -22.6
+  MCLD  Stop 1x: n 270 | PF 0.74 | 2016-17 0.68 | 2018-19 0.73 | 2020-21 0.83 | Summe R -17.6
+== Gap-Fade Raster auf 2016-2021 (HistData, ungesehen)
+MNQD 576
+ESD 1152
+
+ESD echt: 288 Varianten | Median-PF 0.84 | Anteil PF > 1: 6% | Anteil alle 6 Jahre > 1: 0%
+ luecke  koerper   bis         filter    ausstieg  n   pf  pf2016  pf2017  pf2018  pf2019  pf2020  pf2021
+   0.30     0.70 10:30 ruhiger Vortag bis Schluss 78 1.07     NaN     NaN     NaN     NaN     NaN    1.90
+   0.30     0.70 11:00 ruhiger Vortag bis Schluss 90 0.95     NaN     NaN     NaN     NaN     NaN    1.73
+   0.30     0.60 10:30 ruhiger Vortag bis Schluss 90 0.76     NaN     NaN     NaN     NaN     NaN    1.55
+   0.30     0.60 11:00 ruhiger Vortag bis Schluss 96 0.87     NaN     NaN     NaN     NaN     NaN    1.55
+   0.30     0.50 11:00 ruhiger Vortag bis Schluss 98 1.11     NaN     NaN     NaN     NaN     NaN    1.52
+   0.30     0.50 10:30 ruhiger Vortag bis Schluss 97 1.13     NaN     NaN     NaN     NaN     NaN    1.52
+   0.30     0.70 12:00 ruhiger Vortag bis Schluss 98 0.95     NaN     NaN     NaN     NaN     NaN    1.44
+   0.30     0.60 12:00 ruhiger Vortag bis Schluss 99 0.87     NaN     NaN     NaN     NaN     NaN    1.43
+
+ESD MUENZWURF: 288 Varianten | Median-PF 0.77 | Anteil PF > 1: 5% | Anteil alle 6 Jahre > 1: 0%
+
+MNQD echt: 288 Varianten | Median-PF 1.02 | Anteil PF > 1: 62% | Anteil alle 6 Jahre > 1: 0%
+ luecke  koerper   bis         filter    ausstieg   n   pf  pf2016  pf2017  pf2018  pf2019  pf2020  pf2021
+   0.15     0.70 10:30 ruhiger Vortag bis Schluss  98 1.35     NaN     NaN     NaN     NaN     NaN    1.98
+   0.15     0.60 10:30 ruhiger Vortag bis Schluss 120 1.41     NaN     NaN     NaN     NaN     NaN    1.93
+   0.15     0.70 11:00 ruhiger Vortag bis Schluss 121 1.15     NaN     NaN     NaN     NaN     NaN    1.83
+   0.15     0.60 11:00 ruhiger Vortag bis Schluss 138 1.20     NaN     NaN     NaN     NaN     NaN    1.79
+   0.15     0.70 12:00 ruhiger Vortag bis Schluss 134 1.11     NaN     NaN     NaN     NaN     NaN    1.73
+   0.20     0.70 12:00 ruhiger Vortag          1R 120 1.01     NaN     NaN     NaN     NaN     NaN    1.67
+   0.10     0.70 10:30 ruhiger Vortag bis Schluss 112 1.18     NaN     NaN     NaN     NaN     NaN    1.55
+   0.15     0.60 12:00 ruhiger Vortag bis Schluss 144 1.14     NaN     NaN     NaN     NaN     NaN    1.55
+
+MNQD MUENZWURF: 288 Varianten | Median-PF 0.97 | Anteil PF > 1: 45% | Anteil alle 6 Jahre > 1: 0%
