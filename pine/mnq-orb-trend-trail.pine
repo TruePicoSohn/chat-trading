@@ -35,7 +35,7 @@ strategy("MNQ ORB Trend Trail", overlay = true,
 
 // ============================================================ Einstellungen
 grpV = "Voreinstellung"
-preset = input.string("Eigene Einstellungen", "Voreinstellung", options = ["Eigene Einstellungen", "A: Box 09:15-09:30, Trail 20/10, flat 12:00", "B: Box 09:30-09:45, Ziel 3R, flat 16:10", "C: Box 09:30-09:45, ohne Ziel, flat 16:10"], group = grpV,
+preset = input.string("B: Box 09:30-09:45, Ziel 3R, flat 16:10", "Voreinstellung", options = ["Eigene Einstellungen", "A: Box 09:15-09:30, Trail 20/10, flat 12:00", "B: Box 09:30-09:45, Ziel 3R, flat 16:10", "C: Box 09:30-09:45, ohne Ziel, flat 16:10"], group = grpV,
      tooltip = "A/B/C ueberschreiben Box, Signal-Kerze, Einstieg-bis, Trailing, Ziel, Flat-Zeit und Max-Stop. Trendfilter, Kontrakte und Webhook bleiben wie unten eingestellt. 'Eigene' = Werte unten.")
 grpS = "Strategie"
 boxVon0   = input.int(915, "Box von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
