@@ -7,10 +7,10 @@
 //   1) Box = Hoch/Tief 09:15-09:30 New York.
 //   2) Signal: erster Schluss einer 3-Minuten-Kerze ueber dem Box-Hoch (Long) bzw. unter dem Box-Tief (Short).
 //   3) Trendfilter: nur in Richtung des 60m-Trends (5 Trendsignale, mind. +3 bzw. -3).
-//   4) Einstieg Market zur naechsten Minute. Max. 1 Trade je Tag.
+//   4) Einstieg Market zur naechsten Minute. Max. Trades je Tag einstellbar (Standard 3), immer nur 1 Position.
 //   5) Stop 1 Tick hinter der anderen Box-Seite. Trailing: ab 20 Punkten Gewinn, 10 Punkte hinter dem besten Kurs.
 //      Optionales festes Ziel (CRV, 0 = aus). Schluss um 12:00 NY (Einstellung).
-//  Echte Ticks Jan-Apr 2026: 39 Trades, 90 % Treffer, PF 3,26 (+911 $ je Kontrakt). Nur 39 Trades -> noch unsicher!
+//  Echte Ticks Jan-Mai 2026 (1 MNQ): 1 Trade/Tag 45 Trades PF 1,90 (+713 $) | max. 3/Tag 120 Trades PF 1,30 (+775 $). Noch unsicher!
 //  Ungesehene Pruefung (Jun-Sep) steht noch aus. Verluste koennen gross sein (ganze Box, oft 40-100 Punkte).
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}.
@@ -34,6 +34,8 @@ trendMin  = input.int(3, "Trendfilter: mind. Trend (0 = aus)", minval = 0, maxva
 trailAb   = input.float(20.0, "Trailing startet ab Gewinn (Punkte, 0 = aus)", minval = 0, step = 0.25, group = grpS)
 trailAbst = input.float(10.0, "Trailing-Abstand (Punkte)", minval = 0.25, step = 0.25, group = grpS)
 crv       = input.float(0.0, "Festes Ziel als CRV (0 = kein Ziel)", minval = 0, step = 0.5, group = grpS)
+maxTrades = input.int(3, "Max. Trades pro Tag", minval = 1, group = grpS,
+     tooltip = "Nach einem Ausstieg neuer Einstieg beim naechsten 3m-Schluss ausserhalb der Box (in Trendrichtung). Echte Ticks Jan-Mai 2026: 1/Tag PF 1,90 (45 Trades) | 3/Tag PF 1,30 (120) | 5/Tag PF 1,26 (170).")
 einBis    = input.int(1130, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 
 grpR = "Risiko"
@@ -98,11 +100,11 @@ sigKerze = tfMin >= sigTF or (time_close / 60000) % sigTF == 0
 // ============================================================ Box und Signal
 var float bH = na
 var float bL = na
-var bool  heuteGehandelt = false
+var int   heuteTrades = 0
 if timeframe.change("1D")
     bH := na
     bL := na
-    heuteGehandelt := false
+    heuteTrades := 0
 inBox = nyMin >= bVon and nyMin < bBis
 if inBox
     bH := na(bH) ? high : math.max(bH, high)
@@ -110,7 +112,7 @@ if inBox
 nachBox = nyMin >= bBis and nyMin < hhmm(einBis)
 
 sDir = 0
-if nachBox and not na(bH) and not heuteGehandelt and sigKerze and strategy.position_size == 0 and not gesperrt
+if nachBox and not na(bH) and heuteTrades < maxTrades and sigKerze and strategy.position_size == 0 and not gesperrt
     d = close > bH ? 1 : close < bL ? -1 : 0
     if d != 0 and (trendMin == 0 or d * trend >= trendMin)
         sDir := d
@@ -144,7 +146,7 @@ if sDir != 0
         q  = menge(abst)
         nm = sDir > 0 ? "ORB L" : "ORB S"
         strategy.entry(nm, sDir > 0 ? strategy.long : strategy.short, qty = q, alert_message = jsonEin(sDir > 0, slX, tpX, q))
-        heuteGehandelt := true
+        heuteTrades += 1
 // Ausstiege (jede Kerze erneuern): Stop hinter der Box, Trailing, optional Ziel
 if not flat or sDir != 0
     nmL = "ORB L"
