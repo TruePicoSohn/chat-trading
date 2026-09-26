@@ -1,0 +1,49 @@
+== Merkmale mit GLEICHER Richtung 2025 und 2026, sortiert nach kleinerem Zehntel-Abstand (Bp, oberstes minus unterstes Zehntel):
+                            ic_2025  ic_2026  spread_2025  spread_2026  gleich  min_abs_spread
+merkmal                 h                                                                     
+Divergenz 60m           60   -0.008   -0.014       -2.994       -4.557    True           2.994
+Rendite 60m             60   -0.018   -0.036       -2.672       -4.030    True           2.672
+Trades rel. 60m         60    0.007    0.037        2.429       10.452    True           2.429
+Rendite 5m              60   -0.021   -0.024       -1.866       -3.273    True           1.866
+Sweeps netto 5m         60   -0.012   -0.020       -1.772       -2.002    True           1.772
+Volumen rel. 60m        60    0.009    0.037        1.589       10.163    True           1.589
+Rendite 5m              5    -0.039   -0.055       -1.473       -2.048    True           1.473
+                        15   -0.031   -0.041       -1.390       -2.300    True           1.390
+Trades rel. 15m         60    0.003    0.032        1.349        9.717    True           1.349
+Sweeps netto 1m         60   -0.009   -0.013       -2.495       -1.324    True           1.324
+Rendite 1m              60   -0.015   -0.015       -1.323       -2.027    True           1.323
+Trades rel. 5m          60    0.001    0.033        1.298        9.248    True           1.298
+Rendite 15m             60   -0.021   -0.027       -1.275       -3.020    True           1.275
+Rendite 1m              15   -0.023   -0.028       -1.263       -1.699    True           1.263
+Delta-Anteil 1m         5    -0.027   -0.036       -1.192       -1.575    True           1.192
+Rendite 1m              5    -0.031   -0.044       -1.152       -1.674    True           1.152
+Delta-Anteil 1m         15   -0.017   -0.021       -1.146       -1.510    True           1.146
+Rendite 60m             15   -0.024   -0.036       -1.144       -1.888    True           1.144
+Delta-Anteil 5m         15   -0.017   -0.020       -1.059       -1.001    True           1.001
+Sweeps netto 1m         15   -0.016   -0.018       -1.197       -0.960    True           0.960
+Volumen rel. 15m        60    0.004    0.032        0.958        9.357    True           0.958
+Delta-Anteil 1m         60   -0.014   -0.008       -1.836       -0.896    True           0.896
+Sweeps netto 1m         5    -0.020   -0.021       -0.915       -0.847    True           0.847
+Rendite 60m             5    -0.023   -0.034       -0.735       -0.797    True           0.735
+Sweeps netto 5m         5    -0.025   -0.024       -0.718       -0.804    True           0.718
+Grosse Orders Delta 1m  60   -0.005   -0.006       -1.057       -0.709    True           0.709
+Delta-Anteil 5m         5    -0.020   -0.029       -0.701       -1.167    True           0.701
+Rendite 15m             15   -0.030   -0.039       -0.659       -0.835    True           0.659
+Volumen rel. 5m         60    0.002    0.032        0.653        9.006    True           0.653
+Rendite 15m             5    -0.030   -0.046       -0.624       -1.095    True           0.624
+Absorption 1m           5    -0.022   -0.028       -0.614       -0.683    True           0.614
+Divergenz 15m           60   -0.002   -0.016        0.597       -3.433    True           0.597
+Grosse Orders Delta 15m 60   -0.002   -0.003       -1.032       -0.585    True           0.585
+Delta-Anteil 5m         60   -0.012   -0.006       -1.911       -0.543    True           0.543
+Divergenz 5m            60   -0.004   -0.006       -0.540       -0.891    True           0.540
+Absorption 1m           15   -0.013   -0.017       -0.509       -0.599    True           0.509
+Sweeps netto 15m        60   -0.009   -0.024       -0.477       -3.145    True           0.477
+Trades rel. 60m         15    0.001    0.019        0.470        2.798    True           0.470
+Grosse Orders Delta 1m  5    -0.009   -0.014       -0.466       -0.498    True           0.466
+Sweeps netto 5m         15   -0.021   -0.026       -0.453       -1.325    True           0.453
+
+== Tageszeit (NY): Ø Rendite der naechsten 60 Min je Stunde (Bp), 2025 / 2026:
+h      0    1    2    3    4    5    6    7    8    9    10   11   12   13   14   15   16   17   18   19   20   21   22   23
+j                                                                                                                           
+2025  1.1  1.2  0.6  3.4  2.1  1.1 -2.3 -0.0 -2.6 -4.4 -3.9 -1.3  0.8 -0.5 -1.2  0.7  3.3  7.0 -5.6 -1.6  2.0  0.0 -4.0 -2.2
+2026  1.1 -0.1 -0.6  4.7  0.3 -3.9  1.2 -1.9 -4.4  1.4  8.4 -0.7 -2.0 -0.1 -1.9  7.4  2.2 -7.3 -5.1  7.0 -3.2 -8.2 -0.6  0.5

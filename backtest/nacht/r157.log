@@ -1,0 +1,19 @@
+== (a) Kombi-Signal (60 Min), geschaetzt 2025:
+  2025 (Lernen): IC 0.020
+     oberste 10.0%: Ø +5.6 Bp (n=33151) | unterste: Ø -1.5 Bp | Long-Short netto nach 5 Bp: -1.4 Bp
+     oberste 1.0%: Ø +23.5 Bp (n=3316) | unterste: Ø -5.5 Bp | Long-Short netto nach 5 Bp: +9.5 Bp
+     oberste 0.1%: Ø +32.1 Bp (n=332) | unterste: Ø -44.3 Bp | Long-Short netto nach 5 Bp: +33.2 Bp
+  2026 (Pruefen): IC 0.024
+     oberste 10.0%: Ø +4.4 Bp (n=25077) | unterste: Ø +0.5 Bp | Long-Short netto nach 5 Bp: -3.0 Bp
+     oberste 1.0%: Ø +14.2 Bp (n=2508) | unterste: Ø +12.4 Bp | Long-Short netto nach 5 Bp: -4.1 Bp
+     oberste 0.1%: Ø +2.3 Bp (n=251) | unterste: Ø +6.6 Bp | Long-Short netto nach 5 Bp: -7.2 Bp
+
+== (b) Ereignisse: 60-Min-Rendite extrem + Volumen (Rendite danach in Bp, Ø und Anteil positiv):
+  2025 Abverkauf unterstes 1 %          n= 144 -> 15m: +1.4 (57%) | 60m: +12.3 (54%) | 240m: +6.0 (51%)
+  2025 Abverkauf 1 % + Volumen > 2x     n= 120 -> 15m: +6.4 (56%) | 60m: +18.6 (56%) | 240m: +13.3 (52%)
+  2025 Anstieg oberstes 1 %             n= 144 -> 15m: +5.3 (50%) | 60m: -0.3 (47%) | 240m: +4.4 (53%)
+  2025 Anstieg 1 % + Volumen > 2x       n= 108 -> 15m: +14.1 (60%) | 60m: +3.9 (46%) | 240m: +3.2 (52%)
+  2026 Abverkauf unterstes 1 %          n= 131 -> 15m: +3.3 (58%) | 60m: +10.3 (56%) | 240m: +2.7 (60%)
+  2026 Abverkauf 1 % + Volumen > 2x     n=  86 -> 15m: +1.9 (59%) | 60m: +11.0 (53%) | 240m: +8.1 (59%)
+  2026 Anstieg oberstes 1 %             n= 119 -> 15m: -12.2 (38%) | 60m: -8.8 (40%) | 240m: -10.3 (44%)
+  2026 Anstieg 1 % + Volumen > 2x       n=  95 -> 15m: -14.8 (37%) | 60m: -4.5 (38%) | 240m: -16.9 (42%)

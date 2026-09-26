@@ -1,0 +1,26 @@
+Binance: 2019-01-01 00:00:00 bis 2026-08-31 23:59:00
+
+== Binance: Lernzeit 2019-2023 (Top 12 nach Ø netto Bp, mind. 60 Trades) und Pruefung 2024-2026:
+  Z   V   H  stop  n_lern  avg_lern  pf_lern  n_pruef  avg_pruef  pf_pruef
+3.5 3.0 240     0     349     19.86     1.32      222      -8.87      0.85
+4.0 3.0 240     0     281     17.90     1.27      184     -10.96      0.83
+2.5 3.0 240     0     507     15.41     1.25      305     -10.96      0.82
+3.0 3.0 240     0     421     15.28     1.24      262     -13.26      0.78
+3.5 1.5  60     0     686     10.23     1.20      401       7.26      1.20
+3.5 1.5 120     0     623     10.15     1.16      363       5.96      1.13
+3.5 1.5 240     0     584     10.04     1.14      338      -0.23      1.00
+3.5 2.0 240     0     509      9.76     1.14      308      -0.13      1.00
+2.5 1.5 120     0    1233      9.70     1.18      738      -1.20      0.97
+3.0 1.5 120     0     891      8.86     1.15      520       1.55      1.03
+3.5 0.0 120     0     668      8.26     1.13      390       6.60      1.14
+3.5 2.0 120     0     538      8.09     1.13      326       1.81      1.04
+
+   Anteil aller 128 Varianten mit Ø>0 in Lernzeit 41%, in Pruefzeit 32%, in beiden 15%
+
+== GEWAEHLT (nur nach Lernzeit): Z 3.5 V 3.0 H 240 Stop 0.0
+  Binance          Kapitulation Long               : 2019: n=88 Ø +7.8 Bp PF 1.13 | 2020: n=67 Ø +11.3 Bp PF 1.18 | 2021: n=59 Ø +122.0 Bp PF 3.14 | 2022: n=65 Ø -34.1 Bp PF 0.61 | 2023: n=70 Ø +7.2 Bp PF 1.17 | 2024: n=86 Ø -0.9 Bp PF 0.98 | 2025: n=88 Ø -39.6 Bp PF 0.46 | 2026: n=48 Ø +33.2 Bp PF 1.72 || gesamt Ø +8.7 Bp, Treffer 51%
+  Binance          gespiegelt: Short nach Anstieg  : 2019: n=73 Ø -38.6 Bp PF 0.62 | 2020: n=59 Ø -1.0 Bp PF 0.98 | 2021: n=50 Ø -100.6 Bp PF 0.25 | 2022: n=50 Ø +14.9 Bp PF 1.18 | 2023: n=82 Ø -8.5 Bp PF 0.84 | 2024: n=69 Ø -36.9 Bp PF 0.52 | 2025: n=80 Ø +6.5 Bp PF 1.13 | 2026: n=45 Ø -17.9 Bp PF 0.65 || gesamt Ø -21.1 Bp, Treffer 45%
+  Binance          Zufall gleiche Anzahl           : 2019: n=1028 Ø +nan Bp PF 1.00 | 2020: n=1019 Ø +nan Bp PF 1.13 | 2021: n=1020 Ø +nan Bp PF 0.96 | 2022: n=998 Ø -15.2 Bp PF 0.71 | 2023: n=1033 Ø +0.4 Bp PF 1.02 | 2024: n=1015 Ø -2.9 Bp PF 0.92 | 2025: n=1031 Ø -3.3 Bp PF 0.89 | 2026: n=671 Ø +0.7 Bp PF 1.02 || gesamt Ø +nan Bp, Treffer 48%
+  CME MBT (Ticks)  Kapitulation Long               : 2025: n=96 Ø -11.6 Bp PF 0.80 | 2026: n=56 Ø +27.7 Bp PF 1.83 || gesamt Ø +2.9 Bp, Treffer 53%
+  CME MBT (Ticks)  gespiegelt: Short nach Anstieg  : 2025: n=78 Ø +1.6 Bp PF 1.03 | 2026: n=59 Ø -19.9 Bp PF 0.66 || gesamt Ø -7.7 Bp, Treffer 48%
+  CME MBT (Ticks)  Zufall gleiche Anzahl           : 2025: n=1135 Ø -8.5 Bp PF 0.73 | 2026: n=843 Ø -6.7 Bp PF 0.77 || gesamt Ø -7.7 Bp, Treffer 31%
