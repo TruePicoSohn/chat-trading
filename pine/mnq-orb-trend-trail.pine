@@ -36,7 +36,7 @@ strategy("MNQ ORB Trend Trail", overlay = true,
 // ============================================================ Einstellungen
 grpV = "Voreinstellung"
 preset = input.string("B: Box 09:30-09:45, Ziel 3R, flat 16:10", "Voreinstellung", options = ["Eigene Einstellungen", "A: Box 09:15-09:30, Trail 20/10, flat 12:00", "B: Box 09:30-09:45, Ziel 3R, flat 16:10", "C: Box 09:30-09:45, ohne Ziel, flat 16:10"], group = grpV,
-     tooltip = "A/B/C ueberschreiben Box, Signal-Kerze, Einstieg-bis, Trailing, Ziel, Flat-Zeit und Max-Stop. Trendfilter, Kontrakte und Webhook bleiben wie unten eingestellt. 'Eigene' = Werte unten.")
+     tooltip = "A/B/C ueberschreiben Box, Signal-Kerze, Einstieg-bis, Trailing, Ziel und Flat-Zeit. Trendfilter, Max-Stop, Kontrakte und Webhook bleiben wie unten eingestellt. 'Eigene' = Werte unten.")
 grpS = "Strategie"
 boxVon0   = input.int(915, "Box von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 boxBis0   = input.int(930, "Box bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
@@ -58,7 +58,7 @@ modus     = input.string("Feste Kontrakte", "Positionsgroesse", options = ["Fest
 festKt    = input.int(8, "Feste Kontrakte", minval = 1, group = grpR)
 risikoUSD = input.float(300, "Risiko je Trade ($) bei 'Risiko in $'", minval = 10, group = grpR)
 maxKt     = input.int(5, "Max. Kontrakte", minval = 1, group = grpR)
-maxBox0   = input.float(120, "Trade auslassen, wenn Stop weiter als (Punkte)", minval = 1, group = grpR,
+maxBox0   = input.float(150, "Trade auslassen, wenn Stop weiter als (Punkte)", minval = 1, group = grpR,
      tooltip = "Schutz: bei sehr grosser Box waere der Verlust sonst zu gross.")
 
 grpT = "Tagesschluss"
@@ -83,7 +83,7 @@ trailAb   = pA ? 20.0 : pBC ? 0.0 : trailAb0
 trailAbst = pA ? 10.0 : trailAbst0
 crv       = pA ? 0.0 : pB ? 3.0 : pC ? 0.0 : crv0
 flatHHMM  = pA ? 1200 : pBC ? 1610 : flatHHMM0
-maxBox    = pA ? 120.0 : pBC ? 150.0 : maxBox0
+maxBox    = maxBox0
 nurErst   = pBC ? true : pA ? false : nurErst0
 
 tick = syminfo.mintick
