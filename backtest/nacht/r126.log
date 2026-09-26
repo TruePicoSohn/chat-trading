@@ -1,0 +1,16 @@
+Tage mit Handel: 83 | Zeitraum 2026-06-01 - 2026-09-23
+
+== 0.1 Lot (= 1 MGC): Netto 13,481 $ | schlechtester Tag -697 $ | max. Rueckgang -1,871 $
+   Start am ersten Tag (1. Juni): {'start': datetime.date(2026, 6, 1), 'status': 'bestanden', 'eval_tage': 9, 'auszahlungen': 5, 'summe': 6161.163750000001}
+   alle Starttage: {'bestanden': 62, 'laeuft': 21} | Ø Tage bis bestanden 23.8
+   Auszahlungen bis 24.09. bei Start Juni (erste 20 Starttage): Ø 3.2 Stueck, Ø 4,052 $
+
+== 0.2 Lot (= 2 MGC): Netto 26,963 $ | schlechtester Tag -1,395 $ | max. Rueckgang -3,741 $
+   Start am ersten Tag (1. Juni): {'start': datetime.date(2026, 6, 1), 'status': 'bestanden / funded geplatzt', 'eval_tage': 8, 'auszahlungen': 2, 'summe': 3600.0}
+   alle Starttage: {'bestanden': 41, 'geplatzt': 22, 'laeuft': 12, 'bestanden / funded geplatzt': 8} | Ø Tage bis bestanden 11.7
+   Auszahlungen bis 24.09. bei Start Juni (erste 20 Starttage): Ø 1.7 Stueck, Ø 2,878 $
+
+== 0.3 Lot (= 3 MGC): Netto 40,444 $ | schlechtester Tag -2,092 $ | max. Rueckgang -5,612 $
+   Start am ersten Tag (1. Juni): {'start': datetime.date(2026, 6, 1), 'status': 'bestanden', 'eval_tage': 7, 'auszahlungen': 8, 'summe': 14400.0}
+   alle Starttage: {'bestanden': 38, 'geplatzt': 29, 'laeuft': 12, 'bestanden / funded geplatzt': 4} | Ø Tage bis bestanden 10.0
+   Auszahlungen bis 24.09. bei Start Juni (erste 20 Starttage): Ø 3.0 Stueck, Ø 5,247 $
