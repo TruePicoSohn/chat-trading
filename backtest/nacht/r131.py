@@ -7,7 +7,7 @@ sys.path.insert(0, "."); sys.path.insert(0, "nacht"); import r129
 TICK, PV, FEE = 0.25, 2.0, 1.24
 
 @numba.njit(cache=True)
-def tag_sim(tm, px, box_a, box_b, ein_ende, ende, max_n, koerper, crv, min_risk):
+def tag_sim(tm, px, box_a, box_b, ein_ende, ende, max_n, koerper, crv, min_risk, sl_ticks):
     n = len(tm); res = []
     H = -1e18; L = 1e18; hat = False
     for i in range(n):
@@ -39,17 +39,17 @@ def tag_sim(tm, px, box_a, box_b, ein_ende, ende, max_n, koerper, crv, min_risk)
                     if c > H: d = 1
                     elif c < L: d = -1
                 if d != 0:
-                    e = px[i + 1] + d * TICK; sl = CE; risk = d * (e - sl)
+                    e = px[i + 1] + d * TICK; sl = CE - d * sl_ticks * TICK; risk = d * (e - sl)
                     if risk >= min_risk:
                         tp = e + d * crv * risk; pos = d; t_e = tm[i + 1]; anz += 1
             m_open = px[i + 1]
         i += 1
     return res
 
-def lauf(tage, max_n=1, koerper=True, crv=2.0, ein=720, min_risk=2.0, box=(554, 555)):
+def lauf(tage, max_n=1, koerper=True, crv=2.0, ein=720, min_risk=2.0, box=(554, 555), sl_ticks=0):
     rows = []
     for tag, tm, px, _, _ in tage:
-        for r in tag_sim(tm, px, box[0] * 60000, box[1] * 60000, ein * 60000, 719 * 60000, max_n, koerper, crv, min_risk):
+        for r in tag_sim(tm, px, box[0] * 60000, box[1] * 60000, ein * 60000, 719 * 60000, max_n, koerper, crv, min_risk, sl_ticks):
             rows.append((tag,) + tuple(r))
     T = pd.DataFrame(rows, columns=["tag", "t_ein", "t_aus", "dir", "ein", "aus", "risk"])
     T["pkt"] = (T.aus - T.ein) * T.dir; T["R"] = T.pkt / T.risk; T["usd"] = T.pkt * PV - 2 * FEE; return T
