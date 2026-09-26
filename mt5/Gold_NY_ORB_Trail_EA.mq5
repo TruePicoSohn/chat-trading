@@ -2,8 +2,8 @@
 //|  Gold_NY_ORB_Trail_EA.mq5                                         |
 //|  Gleiche Regeln wie das Pine-Skript "MGC Gold NY Open ORB"        |
 //|  (ChatGPT-ORB auf Gold uebertragen, Logik 1:1):                   |
-//|   - ORB = Hoch/Tief 09:30-09:45 New York (einstellbar)            |
-//|   - Handel 09:45-16:00 NY: Kerzenschluss (Chart-Zeitrahmen) ueber |
+//|   - ORB = Hoch/Tief 09:15-09:30 New York (einstellbar)            |
+//|   - Handel 09:15-16:00 NY (Einstieg erst nach fertiger ORB): Kerzenschluss (Chart-Zeitrahmen) ueber |
 //|     ORB-Hoch -> Kauf, unter ORB-Tief -> Verkauf, Market           |
 //|   - feste Lots, Stop-Loss 3,0 $ und Take-Profit 3,0 $ Goldpreis,  |
 //|     Trailing ab 0,6 $ Gewinn mit 0,4 $ Abstand                    |
@@ -22,8 +22,9 @@
 #include <Trade/Trade.mqh>
 
 input group "Zeiten (New York)"
-input int     InpOrbVon     = 930;     // ORB von (HHMM NY)
-input int     InpOrbBis     = 945;     // ORB bis (HHMM NY) = Handelsbeginn
+input int     InpOrbVon     = 915;     // ORB von (HHMM NY)
+input int     InpOrbBis     = 930;     // ORB bis (HHMM NY)
+input int     InpHandelVon  = 915;     // Handel ab (HHMM NY) - Einstiege erst, wenn die ORB fertig ist
 input int     InpHandelBis  = 1600;    // Handel bis / Schluss aller Positionen (HHMM NY)
 
 input group "Strategie"
@@ -189,7 +190,7 @@ void OnTick()
    int tag = NYTag(k.time), m = MinTag(NY(k.time));
    if(tag != tagNY) { tagNY = tag; orbDa = false; orbFertig = false; heuteGehandelt = false; }
    bool inOrb = m >= HHMM(InpOrbVon) && m < HHMM(InpOrbBis);
-   bool inHandel = m >= HHMM(InpOrbBis) && m < HHMM(InpHandelBis);
+   bool inHandel = m >= HHMM(InpHandelVon) && m < HHMM(InpHandelBis);
    if(inOrb) { orbH = orbDa ? MathMax(orbH, k.high) : k.high; orbL = orbDa ? MathMin(orbL, k.low) : k.low; orbDa = true; }
    else if(orbDa && !orbFertig && m >= HHMM(InpOrbBis))
    {

@@ -28,8 +28,8 @@ strategy("MGC Gold NY Open ORB Strategy",
 
 // === INPUTS ===
 string tz = input.string("America/New_York", "Zeitzone")
-string orbSession = input.session("0930-0945", "ORB Session")
-string tradeSession = input.session("0945-1600", "Trade Session")
+string orbSession = input.session("0915-0930", "ORB Session")
+string tradeSession = input.session("0915-1600", "Trade Session")
 
 bool useCloseBreak = input.bool(true, "Breakout nur per Kerzenschluss")
 bool oneTradePerDay = input.bool(false, "Max. 1 Trade pro Tag")
