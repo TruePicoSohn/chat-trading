@@ -814,3 +814,4 @@ deutlich vorsichtiger; Demo/kleines Risiko; Gold-Bots bei Seitwaertsphasen gefae
 4. Neue Ideen der Nacht (Studien, Kalender, Gap-Fade, Monatswende, Trailing, TP-Verschieben): nichts robust ueber 10 Jahre.
 EMPFEHLUNG: Erwartung stark senken; auf Demo/1 Konto testen; MNQ NYSE 15 wieder einschalten; Gold-Bots nur mit kleinem Risiko,
 da sie vor 2021 nicht funktionierten; weitere Suchen nur noch mit 2016-2026-Daten (zwei Epochen) und Muenzwurf-Kontrolle.
+- r112: MNQ Gap-Fill (Nachbildung, 115 statt 173 Trades) 2021-26 PF 1,23 -> 2016-21 0,69 | Oel Stretch 1,00 -> 0,86. Auch diese halten vor 2021 nicht.
