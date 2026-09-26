@@ -1,0 +1,82 @@
+Einstiege: 264
+ECHT     : Kombis 3843 | PF>1 2025 15% | PF>1 2026 23% | beide >1,2: 19 | 2025 PF>=1,3 -> 2026 Median 0.69 (20% > 1)
+MUENZWURF: Kombis 3882 | PF>1 2025 17% | PF>1 2026 25% | beide >1,2: 28 | 2025 PF>=1,3 -> 2026 Median 0.79 (23% > 1)
+
+== Top 25 in der Lernzeit 2025 und ihr Ergebnis 2026:
+                                    einstieg     filter        exit  n_25  pf_25  usd_25  n_26  pf_26   usd_26
+Kerze Three White Soldiers / Black Crows 60m   Trend>=2          1R    41   2.80 1934.50    28   1.16   181.50
+Kerze Three White Soldiers / Black Crows 60m   Trend>=2 Trail 1R/1R    41   1.99 1060.50    25   1.61   544.00
+                        ORB-Raster 02:00 15m Staerke>=3 bis Schluss    80   1.89 2111.50    53   0.70  -394.00
+  Chart Symmetrisches Dreieck (bullisch) 15m          -          3R    40   1.75  956.00    31   0.54  -457.00
+  Chart Symmetrisches Dreieck (bullisch) 15m          - bis Schluss    40   1.74  956.00    31   0.36  -666.00
+   Kerze Inverted Hammer / Shooting Star 15m   Trend>=3 Trail 1R/1R    44   1.73  360.50    33   0.77  -118.00
+                        ORB-Raster 01:00 15m   Trend>=3 Trail 1R/1R    45   1.72  421.50    31   0.40  -345.00
+  Chart Symmetrisches Dreieck (bullisch) 15m          -          2R    40   1.65  748.00    31   0.76  -210.00
+                        ORB-Raster 01:00 15m   Trend>=2 Trail 1R/1R    95   1.63  784.50    67   0.65  -365.00
+Kerze Three White Soldiers / Black Crows 60m   Trend>=2          2R    40   1.62  940.00    25   1.62   586.00
+                        ORB-Raster 23:00 30m Staerke>=3 bis Schluss    49   1.61 1103.00    30   0.80  -191.50
+                        ORB-Raster 02:00 30m Staerke>=3 bis Schluss    79   1.61 1804.50    52   1.42   611.50
+                        ORB-Raster 00:00 30m Staerke>=3 bis Schluss    81   1.61 1714.00    59   0.77  -433.00
+                         Vortex 14 Kreuz 60m   Trend>=2          1R    85   1.59 1780.00    67   0.42 -1872.50
+  Chart Symmetrisches Dreieck (bullisch) 15m          -          1R    41   1.58  557.50    32   0.83  -115.00
+Kerze Three White Soldiers / Black Crows 60m   Trend>=2          3R    40   1.58  885.00    25   1.51   482.50
+Kerze Three White Soldiers / Black Crows 60m   Trend>=2 bis Schluss    40   1.57  875.00    25   1.55   521.00
+                        ORB-Raster 01:00 15m   Trend>=3          1R    45   1.56  324.00    31   0.43  -324.00
+                        ORB-Raster 01:00 15m          - Trail 1R/1R   230   1.55 1739.00   173   0.55 -1279.50
+                         Vortex 14 Kreuz 60m   Trend>=2 Trail 1R/1R    84   1.55 1659.00    67   0.37 -2007.00
+                        ORB-Raster 01:00 15m Staerke>=3 Trail 1R/1R    80   1.55  704.50    56   0.31  -776.00
+                        ORB-Raster 04:00 60m   Trend>=2          1R    77   1.55  986.50    70   1.23   363.00
+                        ORB-Raster 00:00 30m Staerke>=3 Trail 1R/1R    81   1.54  805.50    59   0.68  -385.50
+                        ORB-Raster 00:00 30m   Trend>=2 Trail 1R/1R    82   1.53 1000.50    60   0.62  -472.00
+                   ROC 10 mit EMA50-Trend 4h          -          2R    54   1.53  998.50    36   0.90  -128.00
+
+== Top 25 stabil in BEIDEN Jahren (schlechterer PF):
+                                    einstieg     filter        exit  n_25  pf_25  usd_25  n_26  pf_26  usd_26
+Kerze Three White Soldiers / Black Crows 60m   Trend>=2          2R    40   1.62  940.00    25   1.62  586.00
+Kerze Three White Soldiers / Black Crows 60m   Trend>=2 Trail 1R/1R    41   1.99 1060.50    25   1.61  544.00
+Kerze Three White Soldiers / Black Crows 60m   Trend>=2 bis Schluss    40   1.57  875.00    25   1.55  521.00
+Kerze Three White Soldiers / Black Crows 60m   Trend>=2          3R    40   1.58  885.00    25   1.51  482.50
+                        ORB-Raster 02:00 30m Staerke>=3 bis Schluss    79   1.61 1804.50    52   1.42  611.50
+            Kerze Marubozu (Fortsetzung) 60m   Trend>=2          2R    44   1.41  840.00    31   1.76  947.00
+                        ORB-Raster 22:00 60m   Trend>=2          1R    53   1.45  609.00    37   1.33  254.50
+                        ORB-Raster 23:00 15m Staerke>=3 bis Schluss    59   1.41  803.50    38   1.30  313.00
+                    Chart Fallender Keil 15m          - bis Schluss    76   1.27  739.00    52   1.34  425.00
+                        ORB-Raster 22:00 60m   Trend>=2 bis Schluss    53   1.42  969.00    37   1.26  347.50
+                        ORB-Raster 04:00 60m Staerke>=3          1R    69   1.25  482.50    49   1.31  334.00
+                    Chart Fallender Keil 15m          -          3R    76   1.24  622.50    52   1.35  426.00
+                      Williams %R Umkehr 60m   Trend>=2 Trail 1R/1R    83   1.23  648.50    70   1.43  621.00
+                        ORB-Raster 04:00 60m   Trend>=2          1R    77   1.55  986.50    70   1.23  363.00
+            Kerze Marubozu (Fortsetzung) 60m   Trend>=2          3R    43   1.23  435.50    31   1.51  644.50
+                        ORB-Raster 04:00 30m   Trend>=2          2R    86   1.30  777.50    83   1.22  431.50
+                      Williams %R Umkehr 60m   Trend>=2 bis Schluss    81   1.21  795.00    70   1.25  526.50
+                           Kerze Mat Hold 5m          - bis Schluss    81   1.21  488.50    86   1.30  606.00
+           Kerze Rising / Falling Window 15m          - bis Schluss    47   1.20  468.50    32   1.28  327.00
+                        ORB-Raster 02:00 60m Staerke>=3 bis Schluss    73   1.36 1176.50    49   1.20  346.50
+   Kerze Inverted Hammer / Shooting Star 15m   Trend>=3          3R    44   1.20  172.00    32   1.54  269.00
+                        ORB-Raster 05:00 30m Staerke>=3 bis Schluss    76   1.33  873.50    56   1.20  318.00
+                         ORB Asien 18:00 60m   Trend>=2 bis Schluss    58   1.25  661.00    34   1.19  223.50
+            Kerze Marubozu (Fortsetzung) 60m   Trend>=2 Trail 1R/1R    43   1.17  285.50    30   1.83  873.00
+            Kerze Marubozu (Fortsetzung) 60m          -          2R   101   1.16  729.50    59   1.76 1656.50
+
+== Familien mit dem groessten Vorsprung vor dem Muenzwurf (Anteil Kombis mit PF>1 in beiden Jahren):
+                      familie  kombis  pf25  pf26  beide>1  beide>1_zufall  vorsprung
+        Crabel Vortagesspanne   20.00  1.09  1.18     0.75            0.00       0.75
+         Chart Fallender Keil   20.00  0.88  0.85     0.30            0.00       0.30
+Kerze Rising / Falling Window   10.00  1.06  0.85     0.20            0.00       0.20
+             ORB-Raster 23:00   30.00  0.95  0.93     0.13            0.00       0.13
+ Kerze Marubozu (Fortsetzung)   50.00  0.79  0.98     0.22            0.09       0.13
+             ORB-Raster 04:00   55.00  0.86  1.08     0.13            0.04       0.09
+                  BB im Trend   25.00  0.70  0.99     0.08            0.00       0.08
+  Chart Aufsteigendes Dreieck   15.00  0.84  0.70     0.07            0.00       0.07
+              ORB Asien 18:00   15.00  1.15  0.69     0.07            0.00       0.07
+             Keltner-Ausbruch   60.00  0.83  0.93     0.13            0.07       0.06
+           Williams %R Umkehr   60.00  0.78  0.81     0.08            0.03       0.05
+                 Little Rizzy   40.00  0.84  1.08     0.05            0.00       0.05
+             ORB-Raster 22:00   45.00  1.05  0.68     0.09            0.04       0.04
+              Kerze Belt Hold   55.00  0.77  0.81     0.04            0.00       0.04
+                   Stochastik   30.00  0.81  0.80     0.03            0.00       0.03
+                Kerze Pin Bar   70.00  0.71  0.64     0.03            0.00       0.03
+             MFI-Umkehr 20/80   45.00  0.85  0.71     0.04            0.02       0.02
+             ORB-Raster 01:00   55.00  0.96  0.76     0.02            0.00       0.02
+                         IFVG   60.00  0.72  0.67     0.02            0.00       0.02
+                 ORB US 10:00   15.00  0.97  0.87     0.07            0.05       0.02
