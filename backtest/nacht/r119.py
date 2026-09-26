@@ -6,14 +6,14 @@
 #  Einstieg bis 'bis' (NY-Minuten), flat 16:10. Max. 1 Trade je Tag.
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "nacht")
 import numpy as np, pandas as pd, bib, markt, scalp
-def tage(m, k=4.0, bis=720, stopfirst=True, gleiche=False):
+def tage(m, k=4.0, bis=720, stopfirst=True, gleiche=False, rs=555):
     d, S, ctx = bib.signale(m); tick, pv = markt.SPEC[m]; minst = 3 * (2 * tick * pv + 1.24) / pv
     t = d.t.to_numpy(); o = d.o.to_numpy(); h = d.h.to_numpy(); l = d.l.to_numpy(); c = d.c.to_numpy(); nm = d.nymin.to_numpy(); tag = d.tag.to_numpy()
     g = np.flatnonzero(np.r_[True, tag[1:] != tag[:-1], True]); rows = []
     for a0, a1 in zip(g[:-1], g[1:]):
-        n_ = nm[a0:a1]; rg = (n_ >= 555) & (n_ < 570)
+        n_ = nm[a0:a1]; rg = (n_ >= rs) & (n_ < rs + 15)
         if rg.sum() < 14: continue
-        H = h[a0:a1][rg].max(); L = l[a0:a1][rg].min(); CE = (H + L) / 2; nach = np.flatnonzero((n_ >= 570) & (n_ < 1020))
+        H = h[a0:a1][rg].max(); L = l[a0:a1][rg].min(); CE = (H + L) / 2; nach = np.flatnonzero((n_ >= rs + 15) & (n_ < 1020))
         if not len(nach): continue
         datum = pd.Timestamp(t[a0 + nach[0]], unit="s", tz="UTC").tz_convert("America/New_York").strftime("%Y-%m-%d %a")
         r = dict(datum=datum, H=H, L=L, CE=CE, bruch="-", bruch_zeit="", ce_zeit="", ein_zeit="", ein=np.nan, sl=np.nan, tp=np.nan, ergebnis="kein Bruch", R=np.nan)
