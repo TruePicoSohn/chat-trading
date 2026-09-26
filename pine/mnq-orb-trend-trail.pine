@@ -14,6 +14,10 @@
 //  10 Jahre 2016-2026 (1m-Kerzen): |Trend|>=3 + Trail 20/10: 693 Trades, PF 1,28, nur 2 von 11 Jahren unter 1; 2021-26 PF 1,37.
 //  Echte MNQ-Ticks 2026: 46 Trades, 87 % Treffer, PF 1,65, +560 $ je Kontrakt, max. Rueckgang -311 $.
 //  Ohne Trailing (Trailing 0): 10 Jahre PF 1,49, aber groessere Rueckgaenge (echte Ticks 2026 -1.066 $ je Kontrakt).
+//
+//  VOREINSTELLUNG "B" (Alles-Test r147, 1m-Kerzen 2021-2026, 3 Zeitraeume): Box 09:30-09:45, erster 1m-Schluss ausserhalb bis 10:45,
+//   Staerke >= 3, Ziel 3R, sonst flat 16:10: PF 1,68 (2021-23) / 1,41 (2024-25) / 1,89 (2026, ungesehen). "C" = ohne Ziel bis 16:10: 1,76 / 1,38 / 1,88.
+//   Alle Nachbar-Einstellungen (Box 5-30 Min, 09:00-10:00, 1R-3R) ebenfalls meist > 1 -> robust, nicht nur ein Zufallstreffer.
 //  TradingView: Script execution nur "On bar close" (On order fill / On realtime bar tick AUS).
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}.
@@ -29,30 +33,33 @@ strategy("MNQ ORB Trend Trail", overlay = true,
      max_boxes_count = 500, max_lines_count = 500, max_labels_count = 500)
 
 // ============================================================ Einstellungen
+grpV = "Voreinstellung"
+preset = input.string("Eigene Einstellungen", "Voreinstellung", options = ["Eigene Einstellungen", "A: Box 09:15-09:30, Trail 20/10, flat 12:00", "B: Box 09:30-09:45, Ziel 3R, flat 16:10", "C: Box 09:30-09:45, ohne Ziel, flat 16:10"], group = grpV,
+     tooltip = "A/B/C ueberschreiben Box, Signal-Kerze, Einstieg-bis, Trailing, Ziel, Flat-Zeit und Max-Stop. Trendfilter, Kontrakte und Webhook bleiben wie unten eingestellt. 'Eigene' = Werte unten.")
 grpS = "Strategie"
-boxVon    = input.int(915, "Box von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
-boxBis    = input.int(930, "Box bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
-sigTF     = input.int(3, "Signal-Kerze (Minuten, Schluss ausserhalb der Box)", minval = 1, group = grpS)
+boxVon0   = input.int(915, "Box von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+boxBis0   = input.int(930, "Box bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+sigTF0    = input.int(3, "Signal-Kerze (Minuten, Schluss ausserhalb der Box)", minval = 1, group = grpS)
 trendMin  = input.int(3, "Trendfilter: mind. Trend (0 = aus)", minval = 0, maxval = 5, group = grpS)
 trendArt  = input.string("Staerke (beide Richtungen)", "Trendfilter-Art", options = ["Staerke (beide Richtungen)", "Richtung (nur mit dem Trend)"], group = grpS,
      tooltip = "Staerke: nur an Tagen mit starkem Trend (|Trend| >= Wert), Ausbruch in BEIDE Richtungen. 10 Jahre 2016-26: PF 1,28 (Richtung: 1,10), echte Ticks 2026 PF 1,65.")
-trailAb   = input.float(20.0, "Trailing startet ab Gewinn (Punkte, 0 = aus)", minval = 0, step = 0.25, group = grpS)
-trailAbst = input.float(10.0, "Trailing-Abstand (Punkte)", minval = 0.25, step = 0.25, group = grpS)
-crv       = input.float(0.0, "Festes Ziel als CRV (0 = kein Ziel)", minval = 0, step = 0.5, group = grpS)
+trailAb0  = input.float(20.0, "Trailing startet ab Gewinn (Punkte, 0 = aus)", minval = 0, step = 0.25, group = grpS)
+trailAbst0 = input.float(10.0, "Trailing-Abstand (Punkte)", minval = 0.25, step = 0.25, group = grpS)
+crv0      = input.float(0.0, "Festes Ziel als CRV (0 = kein Ziel)", minval = 0, step = 0.5, group = grpS)
 maxTrades = input.int(1, "Max. Trades pro Tag", minval = 1, group = grpS,
      tooltip = "Nach einem Ausstieg neuer Einstieg beim naechsten 3m-Schluss ausserhalb der Box (in Trendrichtung).")
-einBis    = input.int(1130, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+einBis0   = input.int(1130, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 
 grpR = "Risiko"
 modus     = input.string("Feste Kontrakte", "Positionsgroesse", options = ["Feste Kontrakte", "Risiko in $"], group = grpR)
 festKt    = input.int(8, "Feste Kontrakte", minval = 1, group = grpR)
 risikoUSD = input.float(300, "Risiko je Trade ($) bei 'Risiko in $'", minval = 10, group = grpR)
 maxKt     = input.int(5, "Max. Kontrakte", minval = 1, group = grpR)
-maxBox    = input.float(120, "Trade auslassen, wenn Stop weiter als (Punkte)", minval = 1, group = grpR,
+maxBox0   = input.float(120, "Trade auslassen, wenn Stop weiter als (Punkte)", minval = 1, group = grpR,
      tooltip = "Schutz: bei sehr grosser Box waere der Verlust sonst zu gross.")
 
 grpT = "Tagesschluss"
-flatHHMM = input.int(1200, "Flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT,
+flatHHMM0 = input.int(1200, "Flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT,
      tooltip = "Getestet bis 12:00 NY (Tick-Daten nur bis 12:00). Spaetestens 16:10 fuer Prop Firms.")
 
 grpA = "Anzeige"
@@ -60,6 +67,20 @@ zeichne = input.bool(true, "Box, SL und Einstiege einzeichnen", group = grpA)
 
 grpW = "Automatisierung (TradersPost)"
 whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MNQZ2026)", group = grpW)
+
+pA = str.startswith(preset, "A")
+pB = str.startswith(preset, "B")
+pC = str.startswith(preset, "C")
+pBC = pB or pC
+boxVon    = pA ? 915 : pBC ? 930 : boxVon0
+boxBis    = pA ? 930 : pBC ? 945 : boxBis0
+sigTF     = pA ? 3 : pBC ? 1 : sigTF0
+einBis    = pA ? 1130 : pBC ? 1045 : einBis0
+trailAb   = pA ? 20.0 : pBC ? 0.0 : trailAb0
+trailAbst = pA ? 10.0 : trailAbst0
+crv       = pA ? 0.0 : pB ? 3.0 : pC ? 0.0 : crv0
+flatHHMM  = pA ? 1200 : pBC ? 1610 : flatHHMM0
+maxBox    = pA ? 120.0 : pBC ? 150.0 : maxBox0
 
 tick = syminfo.mintick
 
