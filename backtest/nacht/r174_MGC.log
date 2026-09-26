@@ -1,0 +1,12 @@
+MGC: 1234 Tage, 1,332,336 Regeln getestet | UEBERLEBENDE (Lern t>3 und Validierung t>2): 0
+  Null 0: 0
+  Null 1: 0
+  Null 2: 1
+  Null 3: 0
+  Null 4: 0
+  Null 5: 0
+  Null 6: 0
+  Null 7: 0
+  Null 8: 0
+  Null 9: 1
+NULL Ueberlebende: Median 0, 95% 1, Max 1 | echt 0 -> besser als 0% der Zufallslaeufe

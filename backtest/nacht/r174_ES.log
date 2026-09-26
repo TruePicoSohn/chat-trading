@@ -1,0 +1,18 @@
+ES: 1244 Tage, 1,332,336 Regeln getestet | UEBERLEBENDE (Lern t>3 und Validierung t>2): 1
+  Null 0: 0
+  Null 1: 0
+  Null 2: 2
+  Null 3: 0
+  Null 4: 0
+  Null 5: 0
+  Null 6: 0
+  Null 7: 0
+  Null 8: 0
+  Null 9: 1
+NULL Ueberlebende: Median 0, 95% 2, Max 2 | echt 1 -> besser als 80% der Zufallslaeufe
+
+== Ueberlebende (sortiert nach Validierung), mit 2026 und ES:
+ zeit         H richtung                                                              regel  n_lern  bp_lern  t_lern  n_val  bp_val  t_val  n_2026  bp_2026  t_2026  n_ES  bp_ES_alle
+12:00 bis 15:59     Long Rendite 60 Min=hoch & Lage im Tagesbereich=hoch & Volumen rel=tief      41    20.89    3.63     34   11.04   2.08      16    -0.11   -0.02    88        6.84
+
+2026 (ungesehen): Anteil Ueberlebende im Plus 0%, Ø -0.1 Bp | Gegenmarkt gleiche Regel im Plus 100%

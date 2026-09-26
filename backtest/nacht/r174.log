@@ -1,0 +1,47 @@
+MNQ: 1244 Tage, 1,332,336 Regeln getestet | UEBERLEBENDE (Lern t>3 und Validierung t>2): 20
+  Null 0: 0
+  Null 1: 1
+  Null 2: 0
+  Null 3: 5
+  Null 4: 1
+  Null 5: 0
+  Null 6: 0
+  Null 7: 0
+  Null 8: 4
+  Null 9: 0
+  Null 10: 0
+  Null 11: 3
+  Null 12: 7
+  Null 13: 1
+  Null 14: 7
+  Null 15: 1
+  Null 16: 6
+  Null 17: 2
+  Null 18: 2
+  Null 19: 1
+NULL Ueberlebende: Median 1, 95% 7, Max 7 | echt 20 -> besser als 100% der Zufallslaeufe
+
+== Ueberlebende (sortiert nach Validierung), mit 2026 und ES:
+ zeit         H richtung                                                                          regel  n_lern  bp_lern  t_lern  n_val  bp_val  t_val  n_2026  bp_2026  t_2026  n_ES  bp_ES_alle
+14:00        60     Long                  Nachtluecke=mittel & VWAP-Abstand=mittel & Monatswechsel=nein      51    11.28    3.09     43    7.27   2.79       9    15.55    1.14   135       -1.73
+14:00        60     Long        Abstand Nachthoch=hoch & Abstand Vortageshoch=hoch & Spanne bisher=tief      40     8.54    3.59     36    9.34   2.74      10   -10.96   -1.72   101        2.06
+14:30        60    Short               Vortag Rendite=mittel & Abstand Nachthoch=tief & Wochentag=Di-Do      41    14.02    3.58     46   12.71   2.64      18     0.23    0.04    92        6.01
+11:00        60     Long             Nachtluecke=mittel & Abstand Vortagestief=mittel & Wochentag=Di-Do      46    12.69    3.07     36    8.03   2.59       9     2.38    0.19   115       -1.89
+14:00 bis 15:59     Long    Abstand Nachthoch=hoch & Abstand Nachttief=hoch & Abstand Vortageshoch=hoch     113    12.28    3.15     99    6.92   2.48      50    -3.61   -0.95   258        1.28
+14:30        60    Short            Vortag Rendite=mittel & Abstand Vortagestief=tief & Wochentag=Di-Do      44    11.62    3.10     43   12.65   2.47      17     2.50    0.43   103        5.80
+14:30        30     Long               Vortag Rendite=mittel & VWAP-Abstand=mittel & Monatswechsel=nein      51     8.13    3.12     62    3.57   2.47      24    -7.63   -1.80   121       -3.80
+14:00 bis 15:59     Long     Rendite 60 Min=mittel & Abstand Nachthoch=hoch & Abstand Vortageshoch=hoch      53    15.19    3.32     52    6.24   2.40      27    -7.55   -1.30   139        0.94
+14:00        60     Long                  Nachtluecke=mittel & VWAP-Abstand=mittel & Spanne bisher=tief      43    15.42    3.19     38    7.44   2.30       3     5.08    0.95   111        1.52
+14:30        30     Long      Vortag Rendite=mittel & Lage im Tagesbereich=mittel & VWAP-Abstand=mittel      46     8.94    3.21     54    3.79   2.29      21    -5.83   -1.29   103       -2.85
+14:00        60     Long                                       Nachtluecke=mittel & VWAP-Abstand=mittel      65    11.92    3.25     49    5.96   2.25      13     9.44    0.96   161       -0.99
+13:30 bis 15:59     Long                             Abstand Nachthoch=hoch & Abstand Vortageshoch=hoch     134    11.43    3.34    118    9.84   2.23      48    -2.12   -0.52   306        0.67
+13:30 bis 15:59     Long             Abstand Nachthoch=hoch & Abstand Nachttief=hoch & Volumen rel=tief      70    16.72    4.31     57    6.03   2.23      30    -6.01   -0.79   132        3.83
+14:00 bis 15:59     Long Abstand Nachthoch=hoch & Abstand Vortageshoch=hoch & Abstand Vortagestief=hoch     122    12.65    3.84     94    6.38   2.22      44    -4.67   -1.13   267        1.58
+14:00 bis 15:59     Long   Rendite seit 09:30=hoch & Abstand Nachthoch=hoch & Abstand Vortageshoch=hoch     105    12.38    3.33     86    6.54   2.12      45    -3.07   -0.75   249        1.94
+13:30       120     Long          Nachtluecke=hoch & Abstand Nachthoch=hoch & Abstand Vortageshoch=hoch      67    13.52    3.13     76    6.37   2.12      26    -2.05   -0.34   169        2.55
+13:30 bis 15:59     Long    Abstand Nachthoch=hoch & Abstand Nachttief=hoch & Abstand Vortageshoch=hoch     110    14.18    4.22     97   10.70   2.10      47    -2.23   -0.53   260        0.45
+14:30        30     Long                                    Vortag Rendite=mittel & VWAP-Abstand=mittel      60     8.47    3.56     70    2.95   2.08      26    -7.96   -2.03   138       -3.14
+13:30       120     Long        Abstand Nachthoch=hoch & Abstand Vortageshoch=hoch & Monatswechsel=nein     118    12.54    3.89    100    9.35   2.05      40    -5.62   -1.15   260        0.57
+14:00 bis 15:59     Long              Rendite 60 Min=mittel & Abstand Nachttief=hoch & Volumen rel=tief      40    20.70    3.58     38    6.31   2.02      19   -13.10   -2.50    86        4.82
+
+2026 (ungesehen): Anteil Ueberlebende im Plus 30%, Ø -2.4 Bp | ES gleiche Regel im Plus 70%

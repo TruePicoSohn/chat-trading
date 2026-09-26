@@ -1,0 +1,23 @@
+BTC: 1303 Tage, 1,332,336 Regeln getestet | UEBERLEBENDE (Lern t>3 und Validierung t>2): 6
+  Null 0: 0
+  Null 1: 0
+  Null 2: 0
+  Null 3: 1
+  Null 4: 0
+  Null 5: 0
+  Null 6: 0
+  Null 7: 0
+  Null 8: 0
+  Null 9: 1
+NULL Ueberlebende: Median 0, 95% 1, Max 1 | echt 6 -> besser als 100% der Zufallslaeufe
+
+== Ueberlebende (sortiert nach Validierung), mit 2026 und ES:
+ zeit         H richtung                                                                     regel  n_lern  bp_lern  t_lern  n_val  bp_val  t_val  n_2026  bp_2026  t_2026  n_ES  bp_ES_alle
+11:00 bis 15:59    Short         Rendite 60 Min=tief & Abstand Nachttief=tief & Spanne bisher=hoch      59    69.10    3.25     64   38.62   2.57      21    21.12    0.68   151        8.22
+11:00 bis 15:59    Short   Lage im Tagesbereich=tief & Abstand Nachttief=tief & Spanne bisher=hoch      56    70.41    3.22     67   35.42   2.29      22    17.43    0.56   147       10.06
+10:30 bis 15:59    Short Rendite seit 09:30=tief & Rendite 60 Min=tief & Abstand Vortagestief=tief      85    67.38    3.54     96   34.79   2.23      39    -4.17   -0.20   215        5.38
+10:30 bis 15:59    Short                       Rendite seit 09:30=tief & Abstand Vortagestief=tief      88    64.74    3.51     99   33.80   2.20      41    -6.87   -0.34   228        6.43
+12:00 bis 15:59    Short  Rendite seit 09:30=tief & Abstand Vortagestief=tief & Monatswechsel=nein      77    54.49    3.10     92   29.11   2.13      37     3.84    0.16   216        2.26
+12:00 bis 15:59    Short                       Rendite seit 09:30=tief & Abstand Vortagestief=tief      91    51.15    3.27    115   23.81   2.03      43    -1.72   -0.08   259        0.84
+
+2026 (ungesehen): Anteil Ueberlebende im Plus 50%, Ø +4.9 Bp | Gegenmarkt gleiche Regel im Plus 100%
