@@ -3,3 +3,4 @@ __pycache__/
 backtest/daten/ticks_MNQ/
 backtest/daten/ticks_*/
 backtest/daten/binance_1m/
+backtest/daten/binance_1m_*/
