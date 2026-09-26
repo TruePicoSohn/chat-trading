@@ -1,0 +1,63 @@
+A (echte Ticks, bis 2026-09-21): 61 Trades, Treffer 87%, PF 1.75, Netto je Kontrakt +801 $
+B (1m-Kerzen): 27 Trades, Treffer 56%, PF 1.71, Netto je Kontrakt +1,873 $
+Tage mit Trade: A 61, B 27, beide am selben Tag 25
+
+== Einzeln
+A allein, 2 MNQ                   : 0 Auszahlungen =      0 $ | Evals 1 (140 $) | netto    -140 $ | Ende: eval
+      
+A allein, 4 MNQ                   : 0 Auszahlungen =      0 $ | Evals 1 (140 $) | netto    -140 $ | Ende: funded
+      09-14 bestanden
+A allein, 6 MNQ                   : 1 Auszahlungen =    497 $ | Evals 1 (140 $) | netto    +357 $ | Ende: funded
+      06-02 bestanden | 09-10 AUSZAHLUNG 497
+A allein, 8 MNQ                   : 1 Auszahlungen =    612 $ | Evals 2 (280 $) | netto    +332 $ | Ende: funded
+      05-13 bestanden | 06-05 Funded geplatzt | 08-24 bestanden | 09-14 AUSZAHLUNG 612
+B allein, 2 MNQ                   : 1 Auszahlungen =    924 $ | Evals 1 (140 $) | netto    +784 $ | Ende: funded
+      03-19 bestanden | 05-05 AUSZAHLUNG 924
+B allein, 3 MNQ                   : 1 Auszahlungen =  1,516 $ | Evals 2 (280 $) | netto  +1,236 $ | Ende: eval
+      02-27 bestanden | 04-22 AUSZAHLUNG 1,516 | 09-01 Funded geplatzt
+B allein, 4 MNQ                   : 1 Auszahlungen =  1,800 $ | Evals 2 (280 $) | netto  +1,520 $ | Ende: eval
+      02-27 bestanden | 04-22 AUSZAHLUNG 1,800 | 09-01 Funded geplatzt
+
+== Zwei getrennte Konten (A-Konto + B-Konto)
+-- A 4 MNQ + B 2 MNQ:
+   Konto A                        : 0 Auszahlungen =      0 $ | Evals 1 (140 $) | netto    -140 $ | Ende: funded
+      09-14 bestanden
+   Konto B                        : 1 Auszahlungen =    924 $ | Evals 1 (140 $) | netto    +784 $ | Ende: funded
+      03-19 bestanden | 05-05 AUSZAHLUNG 924
+   SUMME netto +644 $
+-- A 6 MNQ + B 2 MNQ:
+   Konto A                        : 1 Auszahlungen =    497 $ | Evals 1 (140 $) | netto    +357 $ | Ende: funded
+      06-02 bestanden | 09-10 AUSZAHLUNG 497
+   Konto B                        : 1 Auszahlungen =    924 $ | Evals 1 (140 $) | netto    +784 $ | Ende: funded
+      03-19 bestanden | 05-05 AUSZAHLUNG 924
+   SUMME netto +1,141 $
+-- A 8 MNQ + B 2 MNQ:
+   Konto A                        : 1 Auszahlungen =    612 $ | Evals 2 (280 $) | netto    +332 $ | Ende: funded
+      05-13 bestanden | 06-05 Funded geplatzt | 08-24 bestanden | 09-14 AUSZAHLUNG 612
+   Konto B                        : 1 Auszahlungen =    924 $ | Evals 1 (140 $) | netto    +784 $ | Ende: funded
+      03-19 bestanden | 05-05 AUSZAHLUNG 924
+   SUMME netto +1,117 $
+-- A 6 MNQ + B 3 MNQ:
+   Konto A                        : 1 Auszahlungen =    497 $ | Evals 1 (140 $) | netto    +357 $ | Ende: funded
+      06-02 bestanden | 09-10 AUSZAHLUNG 497
+   Konto B                        : 1 Auszahlungen =  1,516 $ | Evals 2 (280 $) | netto  +1,236 $ | Ende: eval
+      02-27 bestanden | 04-22 AUSZAHLUNG 1,516 | 09-01 Funded geplatzt
+   SUMME netto +1,593 $
+-- A 8 MNQ + B 4 MNQ:
+   Konto A                        : 1 Auszahlungen =    612 $ | Evals 2 (280 $) | netto    +332 $ | Ende: funded
+      05-13 bestanden | 06-05 Funded geplatzt | 08-24 bestanden | 09-14 AUSZAHLUNG 612
+   Konto B                        : 1 Auszahlungen =  1,800 $ | Evals 2 (280 $) | netto  +1,520 $ | Ende: eval
+      02-27 bestanden | 04-22 AUSZAHLUNG 1,800 | 09-01 Funded geplatzt
+   SUMME netto +1,852 $
+
+== Paket auf EINEM Konto (braucht kombiniertes Skript)
+Paket A 4 + B 2 MNQ               : 2 Auszahlungen =  1,954 $ | Evals 1 (140 $) | netto  +1,814 $ | Ende: funded
+      03-03 bestanden | 04-17 AUSZAHLUNG 788 | 05-27 AUSZAHLUNG 1,166
+Paket A 6 + B 2 MNQ               : 4 Auszahlungen =  2,932 $ | Evals 1 (140 $) | netto  +2,792 $ | Ende: funded
+      03-03 bestanden | 04-10 AUSZAHLUNG 571 | 05-06 AUSZAHLUNG 1,113 | 06-22 AUSZAHLUNG 603 | 08-20 AUSZAHLUNG 645
+Paket A 6 + B 3 MNQ               : 4 Auszahlungen =  3,970 $ | Evals 1 (140 $) | netto  +3,830 $ | Ende: funded
+      03-03 bestanden | 04-10 AUSZAHLUNG 786 | 05-05 AUSZAHLUNG 1,392 | 05-27 AUSZAHLUNG 1,250 | 08-24 AUSZAHLUNG 541
+Paket A 8 + B 2 MNQ               : 3 Auszahlungen =  3,176 $ | Evals 2 (280 $) | netto  +2,896 $ | Ende: funded
+      03-03 bestanden | 04-10 AUSZAHLUNG 617 | 05-06 AUSZAHLUNG 1,242 | 06-02 AUSZAHLUNG 1,318 | 06-05 Funded geplatzt | 09-14 bestanden
+Paket A 8 + B 4 MNQ               : 3 Auszahlungen =  4,543 $ | Evals 2 (280 $) | netto  +4,263 $ | Ende: eval
+      03-03 bestanden | 04-10 AUSZAHLUNG 1,048 | 05-05 AUSZAHLUNG 1,800 | 05-27 AUSZAHLUNG 1,695 | 06-05 Funded geplatzt
