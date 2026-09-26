@@ -1,0 +1,138 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// ============================================================================
+//  GOLD (MGC) NY Open ORB - Code von ChatGPT (MNQ), auf Gold uebertragen, Logik 1:1 + Webhook fuer TradersPost
+//  Chart: MGC1! (Micro Gold), 1m. Werte in "Punkten" wie im Original: 10 Punkte = 1 Preis-Punkt = 1 $ Goldpreis.
+//   TP/SL 30 = 3,0 $ Goldpreis (= 30 Ticks, 30 $ je MGC; skaliert nach der typischen ORB-Spanne Gold/MNQ)
+//   Trailing ab 6 = 0,6 $ (6 Ticks), Abstand 4 = 0,4 $ (4 Ticks) = gleiche Tick-Zahl wie beim MNQ-Original
+//   8 MGC: Verlierer = 8 x 3,0 x 10 $ = 240 $ + Gebuehren. ACHTUNG: GC1! waere 10x so gross!
+//  Backtest 2026 (1m-Kerzen, TradingView-Logik): mehrere Trades PF 1,16 / 1 Trade je Tag PF 1,20;
+//  OHNE Trailing PF 0,70 / 0,56 -> Gewinn kommt nur aus dem engen Trailing (Kerzen-Annahme). Erst im Demokonto testen.
+//  WEBHOOK: Alarm auf diese Strategie, "Order fills only", Nachricht {{strategy.order.alert_message}}, Webhook-URL von TradersPost.
+// ============================================================================
+strategy("MGC Gold NY Open ORB Strategy",
+     overlay = true,
+     initial_capital = 25000,
+     currency = currency.USD,
+     default_qty_type = strategy.fixed,
+     default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract,
+     commission_value = 1.20,
+     slippage = 2,
+     pyramiding = 0,
+     calc_on_every_tick = false,
+     calc_on_order_fills = false,
+     process_orders_on_close = true,
+     margin_long = 1,
+     margin_short = 1)
+
+// === INPUTS ===
+string tz = input.string("America/New_York", "Zeitzone")
+string orbSession = input.session("0930-0945", "ORB Session")
+string tradeSession = input.session("0945-1600", "Trade Session")
+
+bool useCloseBreak = input.bool(true, "Breakout nur per Kerzenschluss")
+bool oneTradePerDay = input.bool(false, "Max. 1 Trade pro Tag")
+bool allowLong = input.bool(true, "Long erlauben")
+bool allowShort = input.bool(true, "Short erlauben")
+bool closeEod = input.bool(true, "Position zum Session-Ende schliessen")
+
+string whFormat = input.string("TradersPost", "Webhook-Format", options = ["TradersPost", "Original (GPT-JSON)"])
+string whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MGCZ2026)")
+
+// ✅ FIXE CONTRACTS (Prop Firm Style)
+int fixedContracts = input.int(8, "Feste Kontraktanzahl", minval = 1)
+
+// === RISK PARAMETER ===
+float pointsPerPricePoint = input.float(10.0, "Umrechnung: 10 Punkte = 1 Preis-Punkt", minval = 1.0)
+float takeProfitPts = input.float(30.0, "Take Profit in Punkten", minval = 1.0)
+float stopLossPts = input.float(30.0, "Stop Loss in Punkten", minval = 1.0)
+float trailStopPts = input.float(4.0, "Trailing Stop Loss in Punkten", minval = 1.0)
+float trailActivationPts = input.float(6.0, "Profit vor Trailing-Aktivierung", minval = 1.0)
+
+// === BERECHNUNGEN ===
+float takeProfitDistance = takeProfitPts / pointsPerPricePoint
+float stopLossDistance = stopLossPts / pointsPerPricePoint
+float trailStopDistance = trailStopPts / pointsPerPricePoint
+float trailActivationDistance = trailActivationPts / pointsPerPricePoint
+
+int takeProfitTicks = int(math.max(1, math.round(takeProfitDistance / syminfo.mintick)))
+int stopLossTicks = int(math.max(1, math.round(stopLossDistance / syminfo.mintick)))
+int trailStopTicks = int(math.max(1, math.round(trailStopDistance / syminfo.mintick)))
+int trailActivationTicks = int(math.max(1, math.round(trailActivationDistance / syminfo.mintick)))
+
+float autoTrailFrequency = syminfo.mintick
+
+// === ALERTS ===
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+string symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+bool tp = whFormat == "TradersPost"
+
+tpEin(bool lang) =>
+    float sl = lang ? close - stopLossDistance : close + stopLossDistance
+    float zi = lang ? close + takeProfitDistance : close - takeProfitDistance
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(fixedContracts) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(zi) + '}}'
+string tpAus = '{"ticker":"' + symB + '","action":"exit"}'
+
+string exitAlertMsg = tp ? tpAus : '{"event":"backtest_exit","ignore":true}'
+
+string longAlertMsg = '{"event":"entry","broker":"tradovate","strategy":"MGC_NY_ORB","symbol":"' + symB + '","action":"Buy","qty":' + str.tostring(fixedContracts) + ',"orderType":"Market","takeProfitPoints":' + str.tostring(takeProfitDistance, format.mintick) + ',"stopLossPoints":' + str.tostring(stopLossDistance, format.mintick) + ',"autoTrail":{"triggerPoints":' + str.tostring(trailActivationDistance, format.mintick) + ',"stopLossPoints":' + str.tostring(trailStopDistance, format.mintick) + ',"frequencyPoints":' + str.tostring(autoTrailFrequency, format.mintick) + '}}'
+
+string shortAlertMsg = '{"event":"entry","broker":"tradovate","strategy":"MGC_NY_ORB","symbol":"' + symB + '","action":"Sell","qty":' + str.tostring(fixedContracts) + ',"orderType":"Market","takeProfitPoints":' + str.tostring(takeProfitDistance, format.mintick) + ',"stopLossPoints":' + str.tostring(stopLossDistance, format.mintick) + ',"autoTrail":{"triggerPoints":' + str.tostring(trailActivationDistance, format.mintick) + ',"stopLossPoints":' + str.tostring(trailStopDistance, format.mintick) + ',"frequencyPoints":' + str.tostring(autoTrailFrequency, format.mintick) + '}}'
+
+// === SESSION LOGIK ===
+bool inOrb = not na(time(timeframe.period, orbSession, tz))
+bool inTradeSession = not na(time(timeframe.period, tradeSession, tz))
+bool newNyDay = ta.change(time("D", "0000-2359", tz)) != 0
+
+var float orbHigh = na
+var float orbLow = na
+var bool orbLocked = false
+var bool tradedToday = false
+
+if newNyDay
+    orbHigh := na
+    orbLow := na
+    orbLocked := false
+    tradedToday := false
+
+if inOrb
+    orbHigh := na(orbHigh) ? high : math.max(orbHigh, high)
+    orbLow := na(orbLow) ? low : math.min(orbLow, low)
+
+if not inOrb and inOrb[1] and not na(orbHigh) and not na(orbLow)
+    orbLocked := true
+
+bool confirmedBar = barstate.isconfirmed
+bool canTrade = confirmedBar and orbLocked and inTradeSession and strategy.position_size == 0 and (not oneTradePerDay or not tradedToday)
+
+bool longBreak = useCloseBreak ? close > orbHigh : high > orbHigh
+bool shortBreak = useCloseBreak ? close < orbLow : low < orbLow
+
+// === ENTRIES + EXITS (zusammen, kein doppelter Block) ===
+if canTrade and allowLong and longBreak
+    strategy.entry("ORB Long", strategy.long, qty = fixedContracts, alert_message = tp ? tpEin(true) : longAlertMsg)
+    strategy.exit("L Exit", "ORB Long", profit = takeProfitTicks, loss = stopLossTicks, trail_points = trailActivationTicks, trail_offset = trailStopTicks, alert_message = exitAlertMsg)
+    tradedToday := true
+
+else if canTrade and allowShort and shortBreak
+    strategy.entry("ORB Short", strategy.short, qty = fixedContracts, alert_message = tp ? tpEin(false) : shortAlertMsg)
+    strategy.exit("S Exit", "ORB Short", profit = takeProfitTicks, loss = stopLossTicks, trail_points = trailActivationTicks, trail_offset = trailStopTicks, alert_message = exitAlertMsg)
+    tradedToday := true
+
+// === EOD CLOSE ===
+if closeEod and not inTradeSession and inTradeSession[1]
+    strategy.close_all("NY Session Close", alert_message = exitAlertMsg)
+
+// === PLOTS ===
+plot(orbHigh, "ORB High", color = color.new(color.lime, 0), linewidth = 2, style = plot.style_linebr)
+plot(orbLow, "ORB Low", color = color.new(color.red, 0), linewidth = 2, style = plot.style_linebr)
+
+bgcolor(inOrb ? color.new(color.yellow, 85) : na)
+
+plotshape(canTrade and allowLong and longBreak, title = "Long", style = shape.triangleup, location = location.belowbar, color = color.lime, size = size.tiny)
+plotshape(canTrade and allowShort and shortBreak, title = "Short", style = shape.triangledown, location = location.abovebar, color = color.red, size = size.tiny)

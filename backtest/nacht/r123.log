@@ -1,0 +1,17 @@
+MNQ Kurs 30753.5 | Median ORB 09:30-09:45 136.12 | 08:20-08:35 52.75 | Tick (0.25, 2.0)
+MGC Kurs 4323.8 | Median ORB 09:30-09:45 18.3 | 08:20-08:35 14.9 | Tick (0.1, 10.0)
+Faktor MGC/MNQ 0.1344
+Gold-Werte: TP/SL 2.7 Trail ab 0.2 Abstand 0.1
+MGC ORB 09:30-09:45 (wie MNQ)          mehrere mit Trailing :  38011 Trades Treffer 68% Netto     +936,325 $ PF 1.58
+MGC ORB 09:30-09:45 (wie MNQ)          mehrere OHNE Trailing:  19145 Trades Treffer 45% Netto     -900,432 $ PF 0.66
+MGC ORB 09:30-09:45 (wie MNQ)          1/Tag mit Trailing :    188 Trades Treffer 74% Netto       +9,110 $ PF 2.30
+MGC ORB 09:30-09:45 (wie MNQ)          1/Tag OHNE Trailing:    188 Trades Treffer 39% Netto      -14,074 $ PF 0.51
+MGC ORB 08:20-08:35 (COMEX-Eroeffnung) mehrere mit Trailing :  48009 Trades Treffer 68% Netto   +1,263,179 $ PF 1.61
+MGC ORB 08:20-08:35 (COMEX-Eroeffnung) mehrere OHNE Trailing:  24949 Trades Treffer 45% Netto   -1,214,597 $ PF 0.65
+MGC ORB 08:20-08:35 (COMEX-Eroeffnung) 1/Tag mit Trailing :    186 Trades Treffer 63% Netto       +1,669 $ PF 1.16
+MGC ORB 08:20-08:35 (COMEX-Eroeffnung) 1/Tag OHNE Trailing:    186 Trades Treffer 41% Netto      -12,227 $ PF 0.55
+== Gold-Standardwerte: TP/SL 3,0 | Trailing ab 0,6 (6 Ticks) Abstand 0,4 (4 Ticks) = gleiche Tick-Zahl wie MNQ, 8 MGC
+MGC ORB 09:30-09:45 mehrere mit Trailing :  30546 Trades Treffer 66% Netto     +307,541 $ PF 1.16
+MGC ORB 09:30-09:45 mehrere OHNE Trailing:  17013 Trades Treffer 47% Netto     -739,810 $ PF 0.70
+MGC ORB 09:30-09:45 1/Tag mit Trailing :    188 Trades Treffer 67% Netto       +2,622 $ PF 1.20
+MGC ORB 09:30-09:45 1/Tag OHNE Trailing:    188 Trades Treffer 41% Netto      -13,546 $ PF 0.56
