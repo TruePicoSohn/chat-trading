@@ -1,0 +1,13 @@
+== (a) MBT tick-genau: 148 Trades | Ø +8.14 $ je Kontrakt (+16.3 Bp brutto nach Schlupf) | Treffer 53% | PF 1.32 | Summe +1,205 $
+     2025: 95 Trades, PF 1.27, Summe +806 $
+     2026: 53 Trades, PF 1.51, Summe +400 $
+
+== (b) gleiche Regel auf anderen Futures (1m-Kerzen, Einstieg naechste Eroeffnung, 60 Min):
+  MNQ  Z 3.5: 1146 Trades, Ø -12.0 $ je Kontrakt, Treffer 48%, PF 0.83 | 2021:0.70 2022:0.81 2023:0.83 2024:0.80 2025:0.91 2026:0.82
+  MNQ  Z 4.0: 830 Trades, Ø -10.0 $ je Kontrakt, Treffer 48%, PF 0.86 | 2021:0.61 2022:0.78 2023:0.92 2024:0.79 2025:0.90 2026:1.02
+  ES   Z 3.5: 1082 Trades, Ø -6.1 $ je Kontrakt, Treffer 49%, PF 0.83 | 2021:0.38 2022:0.80 2023:0.75 2024:0.69 2025:1.01 2026:1.09
+  ES   Z 4.0: 782 Trades, Ø -7.7 $ je Kontrakt, Treffer 48%, PF 0.80 | 2021:0.52 2022:0.82 2023:0.66 2024:0.63 2025:0.94 2026:1.08
+  MGC  Z 3.5: 872 Trades, Ø -5.1 $ je Kontrakt, Treffer 52%, PF 0.90 | 2021:1.00 2022:0.93 2023:0.71 2024:0.67 2025:1.13 2026:0.90
+  MGC  Z 4.0: 603 Trades, Ø -0.7 $ je Kontrakt, Treffer 53%, PF 0.99 | 2021:0.80 2022:0.89 2023:0.85 2024:0.60 2025:1.39 2026:1.03
+  MCL  Z 3.5: 891 Trades, Ø -6.4 $ je Kontrakt, Treffer 48%, PF 0.79 | 2021:0.49 2022:0.81 2023:0.96 2024:0.49 2025:0.65 2026:0.99
+  MCL  Z 4.0: 578 Trades, Ø -5.5 $ je Kontrakt, Treffer 47%, PF 0.83 | 2021:0.96 2022:0.75 2023:1.11 2024:0.54 2025:0.65 2026:0.98

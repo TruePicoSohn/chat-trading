@@ -1,0 +1,49 @@
+ECHT: 7008 Regeln | beide Jahre t>2: 0 | Auswahl t25>3 -> 2026 im Plus nan%, Ø +nan Bp | beste min(Bp25,Bp26) +22.6
+  Null  0: beide t>2:    0 | Auswahl -> 2026 im Plus 0% Ø -20.2 | beste min +17.7
+  Null  1: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +27.1
+  Null  2: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +21.2
+  Null  3: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +15.5
+  Null  4: beide t>2:    0 | Auswahl -> 2026 im Plus 0% Ø -0.1 | beste min +12.7
+  Null  5: beide t>2:    0 | Auswahl -> 2026 im Plus 100% Ø +10.3 | beste min +21.2
+  Null  6: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +20.9
+  Null  7: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +21.1
+  Null  8: beide t>2:    0 | Auswahl -> 2026 im Plus 0% Ø -3.7 | beste min +19.3
+  Null  9: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +25.6
+  Null 10: beide t>2:    0 | Auswahl -> 2026 im Plus 0% Ø -10.2 | beste min +9.3
+  Null 11: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +20.5
+  Null 12: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +25.4
+  Null 13: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +16.3
+  Null 14: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +17.6
+  Null 15: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +11.2
+  Null 16: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +16.5
+  Null 17: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +28.3
+  Null 18: beide t>2:    1 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +21.0
+  Null 19: beide t>2:    0 | Auswahl -> 2026 im Plus 0% Ø -12.5 | beste min +13.1
+  Null 20: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +22.7
+  Null 21: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +24.7
+  Null 22: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +24.0
+  Null 23: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +26.4
+  Null 24: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +16.5
+  Null 25: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +23.4
+  Null 26: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +20.0
+  Null 27: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +20.5
+  Null 28: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +20.4
+  Null 29: beide t>2:    0 | Auswahl -> 2026 im Plus 100% Ø +8.6 | beste min +24.4
+  Null 30: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +20.4
+  Null 31: beide t>2:    0 | Auswahl -> 2026 im Plus 0% Ø -10.0 | beste min +12.8
+  Null 32: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +25.8
+  Null 33: beide t>2:    0 | Auswahl -> 2026 im Plus 0% Ø -2.6 | beste min +13.8
+  Null 34: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +17.4
+  Null 35: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +18.0
+  Null 36: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +18.2
+  Null 37: beide t>2:    1 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +19.9
+  Null 38: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +23.1
+  Null 39: beide t>2:    0 | Auswahl -> 2026 im Plus nan% Ø +nan | beste min +32.7
+
+NULL (40 Laeufe): 'beide t>2' Median 0, 95%-Wert 0 | beste min Median +20.5, 95% +27.1
+ECHT liegt bei 'beide t>2' ueber 0% der Null-Laeufe, bei 'beste min' ueber 68%
+
+== Regeln mit t>2 in BEIDEN Jahren (echt):
+Empty DataFrame
+Columns: [merkmal, T, extrem, sitzung, richtung, H, n25, bp25, t25, n26, bp26, t26]
+Index: []

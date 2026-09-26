@@ -1,0 +1,18 @@
+== MNQ-Vormittag: Merkmale mit gleicher Richtung Jan-Mai und Jun-Sep (Zehntel-Abstand in Bp; Kosten ca. 0,6 Bp je Runde):
+          merkmal  h  ic_lern  spread_lern  ic_pruef  spread_pruef  gleich  min_spread
+       Sweeps 15m 30    0.004        5.594     0.087        14.786    True       5.594
+        Tempo 15m 30   -0.010       -5.017    -0.016        -6.062    True       5.017
+         Tempo 1m 30   -0.001       -4.035    -0.006        -3.233    True       3.233
+         Tempo 5m 30   -0.004       -3.808    -0.008        -2.973    True       2.973
+Grosse Orders 15m 30    0.008        1.085     0.016         6.009    True       1.085
+         Tempo 1m 15    0.021       -0.761     0.003        -1.698    True       0.761
+         Tempo 5m  5    0.017        0.885     0.014        -0.707    True       0.707
+        Sweeps 5m  5   -0.029       -1.510    -0.012        -0.671    True       0.671
+        Sweeps 1m  5   -0.012       -1.463    -0.009        -0.577    True       0.577
+ Grosse Orders 1m  5    0.001        0.551     0.008         0.656    True       0.551
+  Delta-Anteil 1m  5   -0.000       -0.586    -0.007        -0.483    True       0.483
+ Grosse Orders 5m  5    0.005        1.141     0.013         0.435    True       0.435
+         Tempo 1m  5    0.010        0.404     0.006        -1.236    True       0.404
+        Tempo 15m  5    0.016        0.215     0.010        -0.770    True       0.215
+         Tempo 5m 15    0.021        0.072     0.004        -0.900    True       0.072
+       Rendite 5m  5   -0.002       -0.817    -0.011        -0.045    True       0.045
