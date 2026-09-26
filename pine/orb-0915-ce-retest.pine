@@ -2,22 +2,21 @@
 // ============================================================================
 //  ORB 09:15-09:30 NY mit CE-Retest (eigene ORB-Version), 1-Minuten-Chart (MNQ1!, MES1!, MGC1!, ...), Sitzung ETH
 //
-//  Regeln:
+//  Regeln (MNQ):
 //   1) Range = Hoch/Tief von 09:15 bis 09:30 New York (die 15-Minuten-Kerze).
-//   2) Erster Bruch: eine 5-Minuten-Kerze SCHLIESST ueber dem Range-Hoch (Long-Setup) bzw. unter dem Range-Tief (Short-Setup).
+//   2) Erster Bruch: die erste 1-Minuten-Kerze, die UEBER dem Range-Hoch (Long-Setup) bzw. UNTER dem Range-Tief (Short-Setup) schliesst.
 //      Nur der erste Bruch des Tages zaehlt.
-//   3) Danach muss der Kurs zurueck zum CE (Mitte der Range, 50 %) und das CE brechen
-//      (Einstellung: 1m-Schluss hinter dem CE oder nur Beruehrung).
-//   4) Dann liegt eine Stop-Order in Richtung des ersten Bruchs am CE (+1 Tick):
-//      Long-Setup -> Buy-Stop ueber dem CE, Short-Setup -> Sell-Stop unter dem CE.
-//   5) Stop-Loss unter dem Range-Tief (Long) bzw. ueber dem Range-Hoch (Short), Ziel = CRV x Risiko (Standard 1:4, einstellbar).
-//   Ungueltig (Order wird geloescht), wenn der Kurs vor der Fuellung das andere Range-Ende erreicht oder die Einstiegs-Frist ablaeuft.
-//   Max. 1 Trade je Tag. Tagesschluss 16:10 NY.
+//   3) Danach muss der Kurs das CE (Mitte der Range, 50 %) brechen oder mit einem Docht beruehren.
+//   4) Dann liegt eine Stop-Order am CE (+1 Tick) in Richtung des ersten Bruchs: Einstieg, sobald der Kurs das CE zurueckerobert.
+//      Kein Abbruch, wenn der Kurs vorher die andere Seite der Range holt (einstellbar).
+//   5) Stop-Loss 1 Tick hinter dem anderen Range-Ende, Ziel = CRV x Risiko (Standard 1:4, einstellbar). Max. 1 Trade je Tag, flat 16:10.
+//   Hinweis: Das Skript rechnet auf Kerzenschluss. Beruehrt ein Docht das CE und schliesst die Kerze wieder darueber, wird erst in der
+//   naechsten Minute (zum Eroeffnungskurs) eingestiegen, nicht schon im Docht.
 //
-//  Backtest (Python, 1m, 1 Tick Schlupf, 1,24 $ Gebuehr), Ziel 1:4, PF 2021-26 | 2016-21:
-//   "1m-Schluss hinter CE" (Standard): MNQ 1,15 | 0,86   ES 1,02 | 0,77   MGC 0,94 | 0,74   MCL 0,73 | 0,80
-//   "Beruehrung reicht":               MNQ 1,14 | 0,80   ES 0,92 | 0,69   MGC 0,94 | 0,78   MCL 0,76 | 0,78
-//   Nur MNQ 2021-26 leicht im Plus, 2016-21 ueberall im Minus. Nicht blind live handeln.
+//  Backtest MNQ (Python, 1m, 1 Tick Schlupf, 1,24 $ Gebuehr), Einstieg bis 12:00, Ziel 1:4:
+//   2021-26: 1018 Trades (79 % der Tage), Treffer 19 %, PF 0,79 | 2016-21: 858 Trades, PF 0,67
+//   Selbst wenn schon im Docht zum CE-Preis gefuellt wird (bestmoeglich): 2021-26 PF 0,98, 2016-21 PF 0,75.
+//   Also nicht live handeln, bevor der Strategie-Tester in TradingView etwas anderes zeigt.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
 //    Die Stop-Order wartet in TradingView; bei Fuellung kommt der Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker).
@@ -37,10 +36,11 @@ grpS = "Strategie"
 crv       = input.float(4.0, "CRV (Ziel = CRV x Risiko)", minval = 0.5, step = 0.5, group = grpS)
 rangeVon  = input.int(915, "Range von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 rangeBis  = input.int(930, "Range bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
-bruchTF   = input.int(5, "Erster Bruch: Kerzenschluss auf (Minuten)", minval = 1, group = grpS,
-     tooltip = "5 = eine 5-Minuten-Kerze muss ausserhalb der Range schliessen. Der Chart sollte 1m sein (oder ein Teiler davon).")
-ceArt     = input.string("1m-Schluss hinter CE", "CE gebrochen, wenn", options = ["1m-Schluss hinter CE", "Beruehrung reicht"], group = grpS,
+bruchTF   = input.int(1, "Erster Bruch: Kerzenschluss auf (Minuten)", minval = 1, group = grpS,
+     tooltip = "1 = die erste 1-Minuten-Kerze, die ausserhalb der Range schliesst. 5 = eine 5-Minuten-Kerze. Der Chart sollte 1m sein.")
+ceArt     = input.string("Beruehrung reicht", "CE gebrochen, wenn", options = ["Beruehrung reicht", "1m-Schluss hinter CE"], group = grpS,
      tooltip = "1m-Schluss: eine Kerze muss hinter dem CE schliessen, dann liegt die Stop-Order sicher auf der richtigen Seite des Kurses.\nBeruehrung: schon ein Docht am CE reicht.")
+abbruch   = input.bool(false, "Abbrechen, wenn der Kurs vor dem Einstieg das andere Range-Ende holt", group = grpS)
 einBis    = input.int(1200, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 slTicks   = input.int(1, "Stop-Abstand hinter der Range (Ticks)", minval = 0, group = grpS)
 
@@ -102,14 +102,14 @@ if nachRange and not na(rH) and phase == 0 and nyMin < eBis and bruchKerze
         phase := 1
 else if phase == 1
     // Setup ungueltig, wenn schon das andere Range-Ende erreicht wird
-    if (sDir > 0 and low <= rL) or (sDir < 0 and high >= rH)
+    if abbruch and ((sDir > 0 and low <= rL) or (sDir < 0 and high >= rH))
         phase := 3
     else
         ceGebr = ceArt == "Beruehrung reicht" ? (sDir > 0 ? low <= ce : high >= ce) : (sDir > 0 ? close < ce : close > ce)
         if ceGebr
             phase := 2
-else if phase == 2
-    if (sDir > 0 and low <= rL) or (sDir < 0 and high >= rH)
+else if phase == 2 and strategy.position_size == 0
+    if abbruch and ((sDir > 0 and low <= rL) or (sDir < 0 and high >= rH))
         phase := 3
 if phase >= 1 and phase <= 2 and nyMin >= eBis and strategy.position_size == 0
     phase := 3
