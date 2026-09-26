@@ -1,0 +1,82 @@
+Einstiege: 95
+ECHT     : Kombis 944 | PF>1 Jan-Mai 41% | PF>1 Jun-Sep 46% | beide >1,2: 64 | Jan-Mai PF>=1,3 -> Jun-Sep Median 1.02 (53% > 1)
+MUENZWURF: Kombis 921 | PF>1 Jan-Mai 35% | PF>1 Jun-Sep 44% | beide >1,2: 41 | Jan-Mai PF>=1,3 -> Jun-Sep Median 0.99 (48% > 1)
+
+== Top 25 in der Lernzeit Jan-Mai und ihr Ergebnis Jun-Sep:
+                         einstieg     filter        exit  n_25  pf_25  usd_25  n_26  pf_26  usd_26
+          Heikin-Ashi Wechsel 15m Staerke>=3 bis Schluss    28   2.61 2445.56    15   2.72 1509.80
+          Heikin-Ashi Wechsel 15m Staerke>=3          3R    28   2.58 2398.06    15   2.66 1459.30
+             Kerze Outside Bar 5m   Trend>=3 Trail 1R/1R    21   2.48 1095.92    20   0.85 -230.60
+                Aroon 25 Kreuz 5m Staerke>=3          1R    20   2.41 1141.90    16   1.47  407.32
+            CCI +-100 Momentum 5m   Trend>=3 Trail 1R/1R    25   2.34 1337.50    15   2.98 1046.80
+Kerze Spinning Top nach Trend 15m Staerke>=3          1R    32   2.32  857.14    30   0.90 -149.40
+              Kerze Engulfing 15m   Trend>=2          3R    21   2.31 1703.42    15   0.93  -90.20
+             Kerze Outside Bar 5m   Trend>=3          3R    20   2.31 1269.90    18   0.96  -74.64
+             Kerze Outside Bar 5m   Trend>=3          1R    23   2.24 1027.96    22   1.12  212.94
+        Kerze Doji nach Trend 15m Staerke>=3          1R    26   2.23  689.52    22   0.51 -540.06
+              Kerze Engulfing 15m   Trend>=2 bis Schluss    21   2.18 1530.42    15   0.51 -728.70
+               Vortex 14 Kreuz 5m Staerke>=3 Trail 1R/1R    35   2.16 1991.70    25   1.23  410.00
+          Heikin-Ashi Wechsel 15m Staerke>=3          2R    28   2.16 1761.06    16   1.92  988.82
+            CCI +-100 Momentum 5m   Trend>=3          1R    27   2.16 1160.54    16   3.43 1284.82
+                 VWAP-Ruecksetzer Staerke>=3 Trail 1R/1R    68   2.11 1793.36    28   0.61 -355.94
+              Kerze Engulfing 15m   Trend>=2          2R    21   2.09 1416.92    15   1.22  260.30
+              Kerze Engulfing 15m   Trend>=2 Trail 1R/1R    21   2.08 1405.92    15   1.69  633.30
+             Kerze Outside Bar 5m   Trend>=3          2R    21   2.08 1042.92    18   1.15  258.86
+          Heikin-Ashi Wechsel 15m Staerke>=3          1R    28   2.06 1374.06    16   1.51  551.82
+            CCI +-100 Momentum 5m   Trend>=3 bis Schluss    24   2.06 1243.48    15   2.10 1007.80
+                 VWAP-Ruecksetzer Staerke>=3          3R    48   1.96 2110.96    23   0.43 -831.04
+            CCI +-100 Momentum 5m   Trend>=3          2R    26   1.95 1115.52    16   1.69  629.82
+            CCI +-100 Momentum 5m   Trend>=3          3R    24   1.95 1112.48    15   2.09 1005.80
+            CCI +-100 Momentum 5m Staerke>=3 Trail 1R/1R    39   1.90 1832.78    24   1.32  495.98
+                 VWAP-Ruecksetzer Staerke>=3          1R    70   1.89 1530.40    24   0.87 -125.52
+
+== Top 25 stabil in BEIDEN Jahren (schlechterer PF):
+                  einstieg     filter        exit  n_25  pf_25  usd_25  n_26  pf_26  usd_26
+   Heikin-Ashi Wechsel 15m Staerke>=3 bis Schluss    28   2.61 2445.56    15   2.72 1509.80
+   Heikin-Ashi Wechsel 15m Staerke>=3          3R    28   2.58 2398.06    15   2.66 1459.30
+     CCI +-100 Momentum 5m   Trend>=3 Trail 1R/1R    25   2.34 1337.50    15   2.98 1046.80
+     CCI +-100 Momentum 5m   Trend>=3          1R    27   2.16 1160.54    16   3.43 1284.82
+     CCI +-100 Momentum 5m   Trend>=3 bis Schluss    24   2.06 1243.48    15   2.10 1007.80
+     CCI +-100 Momentum 5m   Trend>=3          3R    24   1.95 1112.48    15   2.09 1005.80
+   Heikin-Ashi Wechsel 15m Staerke>=3          2R    28   2.16 1761.06    16   1.92  988.82
+      ORB-Raster 10:00 60m          -          1R    22   1.75  553.94    16   2.05  592.82
+      ORB-Raster 10:00 60m          - bis Schluss    22   1.72  526.94    16   2.01  567.32
+      ORB-Raster 10:00 60m          -          3R    22   1.72  526.94    16   2.01  567.32
+      ORB-Raster 10:00 60m          -          2R    22   1.72  526.94    16   2.01  567.32
+      ORB-Raster 10:00 60m          - Trail 1R/1R    22   1.72  526.94    16   2.01  567.32
+         Aroon 25 Kreuz 5m Staerke>=3 bis Schluss    20   1.72  847.90    16   1.88  923.82
+       Kerze Engulfing 15m   Trend>=2 Trail 1R/1R    21   2.08 1405.92    15   1.69  633.30
+     CCI +-100 Momentum 5m   Trend>=3          2R    26   1.95 1115.52    16   1.69  629.82
+         Aroon 25 Kreuz 5m Staerke>=3 Trail 1R/1R    20   1.66  534.40    16   2.37 1200.82
+   Heikin-Ashi Wechsel 15m Staerke>=3 Trail 1R/1R    28   1.83 1076.56    16   1.66  707.82
+     CCI +-100 Momentum 5m Staerke>=3          1R    42   1.71 1451.34    25   1.60  931.00
+Bruch+Ruecktest NY 15m 15m   Trend>=2          1R    20   1.57  500.71    15   1.58  477.16
+   Heikin-Ashi Wechsel 15m Staerke>=3          1R    28   2.06 1374.06    16   1.51  551.82
+   Heikin-Ashi Wechsel 15m   Trend>=2 Trail 1R/1R    30   1.50 1042.10    20   2.46 1259.90
+          ORB US 10:00 15m          -          2R    83   1.48 2468.66    58   1.47 1914.16
+      ORB-Raster 10:00 15m          - Trail 1R/1R    84   1.66 2985.18    58   1.47 1783.66
+          ORB US 10:00 15m          - Trail 1R/1R    83   1.75 3210.66    58   1.47 1783.66
+         Aroon 25 Kreuz 5m Staerke>=3          1R    20   2.41 1141.90    16   1.47  407.32
+
+== Familien mit dem groessten Vorsprung vor dem Muenzwurf (Anteil Kombis mit PF>1 in beiden Jahren):
+                     familie  kombis  pf25  pf26  beide>1  beide>1_zufall  vorsprung
+Kerze Marubozu (Fortsetzung)   10.00  1.28  1.06     0.70            0.00       0.70
+                ORB US 10:00   15.00  1.28  1.26     0.93            0.27       0.67
+            ORB-Raster 10:00   30.00  1.25  1.24     0.90            0.24       0.66
+             Kerze Belt Hold   12.00  1.32  0.82     0.42            0.00       0.42
+         Heikin-Ashi Wechsel   35.00  1.02  1.20     0.43            0.06       0.37
+          CCI +-100 Momentum   25.00  1.21  1.29     0.56            0.20       0.36
+            Keltner-Ausbruch   20.00  1.02  1.10     0.35            0.00       0.35
+ Gap-Fade Entscheidungskerze   10.00  1.01  0.83     0.20            0.00       0.20
+      Bruch+Ruecktest NY 15m   25.00  0.90  1.44     0.20            0.00       0.20
+            Fibonacci 61,8 %   10.00  1.13  0.74     0.20            0.00       0.20
+              Aroon 25 Kreuz   15.00  1.18  1.38     0.60            0.43       0.17
+               KAMA 10 Kreuz   30.00  1.00  0.88     0.17            0.00       0.17
+             Vortex 14 Kreuz   20.00  0.89  0.81     0.25            0.10       0.15
+                   Turtle 20   35.00  1.02  0.95     0.29            0.14       0.14
+           Kerze Outside Bar   24.00  1.09  0.85     0.25            0.12       0.13
+             Kerze Engulfing   30.00  0.75  0.99     0.20            0.10       0.10
+            Donchian 30 (1m)   20.00  0.99  0.80     0.10            0.00       0.10
+            Stop-Run-Fade 30   20.00  0.95  0.91     0.10            0.00       0.10
+                     Stretch   15.00  0.99  1.04     0.07            0.00       0.07
+            VWAP-Ruecksetzer   20.00  1.22  0.67     0.05            0.00       0.05
