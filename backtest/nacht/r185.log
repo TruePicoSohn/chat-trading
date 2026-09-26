@@ -1,0 +1,17 @@
+A (echte Ticks 2026, aus r149): A (echte Ticks, bis 2026-09-21): 61 Trades, Treffer 87%, PF 1.75, Netto je Kontrakt +801 $
+== Teil 1: Kennzahlen je Baustein auf ECHTEN TICKS 2026 (je 1 MNQ, 9 Monate):
+               Baustein  Trades Treffer   PF  Summe  Je_Trade  Max_Rueckgang  Trades_je_Monat
+  B ORB 09:30-09:45, 3R      25     60% 1.99   2248      89.9          -1010              2.8
+  C ORB 10:00-10:30, 2R      30     47% 1.62   1584      52.8           -781              3.3
+    E Eroeffnungs-Schub     120     56% 1.18   3405      28.4          -3664             13.3
+   M Monatswechsel Long      27     63% 2.58   4589     169.9          -1070              3.0
+P PO3 Midnight Open, 3R      26     35% 1.33   1024      39.4          -1046              2.9
+Q BB-Squeeze 60m, Trail      41     56% 1.44   1349      32.9          -1107              4.6
+
+== Teil 2: Prop-Firmen, Eval-Start an jedem Monatsanfang 10/2021-03/2026 (Minutenpfad, Intraday-Pruefung), Tage = Handelstage:
+                    Firma                 Groesse  Starts Bestanden Eval_geplatzt  Median_Tage_bis_bestanden  Median_Tage_bis_1_Auszahlung  Auszahlungen_in_6_Monaten Funded_spaeter_geplatzt
+           Lucid Flex 50K   gleich x2 (12 Micros)      54       67%           33%                       16.0                          24.0                        0.9                     56%
+          Lucid Flex 150K r153-Mix x1 (21 Micros)      54       65%           35%                       33.0                          41.5                        1.1                     37%
+            Apex EOD 150K   gleich x3 (18 Micros)      54       70%           30%                       37.5                          54.0                        1.1                     26%
+Tradeify Select Flex 150K   gleich x4 (24 Micros)      54       69%           31%                       33.0                          46.0                        0.9                     50%
+   Alpha Futures Adv 150K r153-Mix x2 (42 Micros)      54       46%           54%                       13.0                          21.0                        0.8                     39%
