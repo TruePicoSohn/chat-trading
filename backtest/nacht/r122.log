@@ -1,0 +1,17 @@
+Daten: 2026-01-01 18:00:00-05:00 bis 2026-09-23 19:59:00-04:00
+
+== Nutzer-Pine 1:1, MEHRERE Trades je Tag (ORB 09:30-09:45): 37367 Trades an 188 Tagen (Ø 198.8/Tag) | Treffer 80% | Netto +2,386,710 $ | PF 2.97 | max. Drawdown -2,313 $ | Ø Gewinner +121 $ Ø Verlierer -160 $
+   Ausstiege: Trail 29707, TP 4014, SL 3339, SL/Trail Luecke 292, 16:00 Schluss 14, TP Luecke 1
+   Monate: 2026-01: 3643 Tr +162,750 $ | 2026-02: 4217 Tr +273,302 $ | 2026-03: 4991 Tr +311,917 $ | 2026-04: 3859 Tr +178,203 $ | 2026-05: 4330 Tr +250,504 $ | 2026-06: 5318 Tr +500,810 $ | 2026-07: 5258 Tr +440,562 $ | 2026-08: 3239 Tr +173,147 $ | 2026-09: 2512 Tr +95,514 $
+
+== Vergleich: nur 1 Trade je Tag (Original-Einstellung): 188 Trades an 188 Tagen (Ø 1.0/Tag) | Treffer 82% | Netto +19,238 $ | PF 3.37 | max. Drawdown -859 $ | Ø Gewinner +178 $ Ø Verlierer -238 $
+   Ausstiege: Trail 118, TP 47, SL 23
+   Monate: 2026-01: 21 Tr +1,005 $ | 2026-02: 20 Tr +2,108 $ | 2026-03: 22 Tr +1,362 $ | 2026-04: 21 Tr +585 $ | 2026-05: 21 Tr +2,861 $ | 2026-06: 22 Tr +2,158 $ | 2026-07: 23 Tr +3,490 $ | 2026-08: 21 Tr +2,925 $ | 2026-09: 17 Tr +2,746 $
+
+== Vergleich: mehrere Trades, OHNE Trailing (nur TP/SL 20): 13394 Trades an 188 Tagen (Ø 71.2/Tag) | Treffer 48% | Netto -489,741 $ | PF 0.80 | max. Drawdown -493,870 $ | Ø Gewinner +300 $ Ø Verlierer -345 $
+   Ausstiege: SL 6924, TP 6380, 16:00 Schluss 87, SL/Trail Luecke 2, TP Luecke 1
+   Monate: 2026-01: 1017 Tr -34,802 $ | 2026-02: 1540 Tr -47,628 $ | 2026-03: 1833 Tr -79,842 $ | 2026-04: 1058 Tr -31,878 $ | 2026-05: 1368 Tr -56,498 $ | 2026-06: 2720 Tr -101,484 $ | 2026-07: 2296 Tr -85,767 $ | 2026-08: 945 Tr -32,056 $ | 2026-09: 617 Tr -19,786 $
+
+== Vergleich: mehrere Trades, Box 09:15-09:30: 49041 Trades an 188 Tagen (Ø 260.9/Tag) | Treffer 80% | Netto +3,366,513 $ | PF 3.12 | max. Drawdown -2,910 $ | Ø Gewinner +126 $ Ø Verlierer -164 $
+   Ausstiege: Trail 38324, TP 5945, SL 4388, SL/Trail Luecke 366, 16:00 Schluss 17, TP Luecke 1
+   Monate: 2026-01: 4772 Tr +239,978 $ | 2026-02: 5535 Tr +398,872 $ | 2026-03: 6035 Tr +400,520 $ | 2026-04: 4994 Tr +251,151 $ | 2026-05: 5743 Tr +364,762 $ | 2026-06: 6665 Tr +651,268 $ | 2026-07: 6656 Tr +590,413 $ | 2026-08: 5220 Tr +310,824 $ | 2026-09: 3421 Tr +158,725 $
