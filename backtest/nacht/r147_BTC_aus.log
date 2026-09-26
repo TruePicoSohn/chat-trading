@@ -1,0 +1,158 @@
+== BTC: Kombis mit genug Trades: echt 44151, Muenzwurf 43989
+ECHT     : PF>1 in A und B: 3.2%
+   A und B >= 1.2:   168 Kombis -> 2026 (ungesehen): Median PF 0.77, 34% im Plus, Summe -36,555 $
+   A und B >= 1.3:    62 Kombis -> 2026 (ungesehen): Median PF 0.77, 35% im Plus, Summe -8,892 $
+   A und B >= 1.5:    19 Kombis -> 2026 (ungesehen): Median PF 0.69, 5% im Plus, Summe -5,972 $
+MUENZWURF: PF>1 in A und B: 1.4%
+   A und B >= 1.2:    73 Kombis -> 2026 (ungesehen): Median PF 0.67, 22% im Plus, Summe -18,975 $
+   A und B >= 1.3:    31 Kombis -> 2026 (ungesehen): Median PF 0.67, 26% im Plus, Summe -6,827 $
+   A und B >= 1.5:     2 Kombis -> 2026 (ungesehen): Median PF 0.87, 50% im Plus, Summe -162 $
+
+== Top 30 stabil (schlechterer PF aus A/B) und ihr 2026:
+                   einstieg    fenster                      filter        exit  n_A  pf_A  n_B  pf_B  n_C  pf_C   usd_C
+          PO3 Midnight Open ganzer Tag            B:ruhiger Vortag Trail 1R/1R   67  2.35   56  2.02   17  0.39 -374.00
+          PO3 Midnight Open ganzer Tag B:niedriges Volumen (<0,7x) Trail 1R/1R  101  1.91  113  1.76   39  1.07   79.00
+EMA9/50-Kreuz + StochRSI 3m        RTH            B:ruhiger Vortag   bis 16:10   79  1.74   59  2.50   22  0.25 -509.50
+          PO3 Midnight Open ganzer Tag            B:ruhiger Vortag   bis 16:10   67  2.15   56  1.71   17  0.24 -597.00
+          PO3 Midnight Open ganzer Tag            B:ruhiger Vortag          2R   67  1.70   56  1.79   17  0.28 -563.00
+          PO3 Midnight Open ganzer Tag            B:ruhiger Vortag          3R   67  2.13   56  1.68   17  0.24 -597.00
+          PO3 Midnight Open ganzer Tag B:niedriges Volumen (<0,7x)   bis 16:10  101  1.87  113  1.63   39  0.81 -247.00
+          PO3 Midnight Open ganzer Tag B:niedriges Volumen (<0,7x)          3R  101  1.77  113  1.63   39  0.82 -228.50
+          PO3 Midnight Open ganzer Tag     B:Vormittag 09:30-11:30   bis 16:10   76  2.41  120  1.61   30  0.69 -329.50
+          PO3 Midnight Open        RTH                           -   bis 16:10   76  2.41  120  1.61   30  0.69 -329.50
+          PO3 Midnight Open        RTH     B:Vormittag 09:30-11:30   bis 16:10   76  2.41  120  1.61   30  0.69 -329.50
+          PO3 Midnight Open ganzer Tag     B:Vormittag 09:30-11:30          2R   76  1.84  120  1.55   30  0.84 -170.00
+          PO3 Midnight Open        RTH     B:Vormittag 09:30-11:30          2R   76  1.84  120  1.55   30  0.84 -170.00
+          PO3 Midnight Open        RTH                           -          2R   76  1.84  120  1.55   30  0.84 -170.00
+    Chart Fallender Keil 5m        RTH                R:VWAP-Seite   bis 16:10   71  1.53   47  1.62   19  0.52 -146.50
+          PO3 Midnight Open        RTH     B:Vormittag 09:30-11:30          3R   76  2.14  120  1.51   30  0.69 -329.50
+          PO3 Midnight Open        RTH                           -          3R   76  2.14  120  1.51   30  0.69 -329.50
+          PO3 Midnight Open ganzer Tag     B:Vormittag 09:30-11:30          3R   76  2.14  120  1.51   30  0.69 -329.50
+          PO3 Midnight Open ganzer Tag B:niedriges Volumen (<0,7x)          2R  101  1.71  113  1.51   39  0.77 -302.00
+          PO3 Midnight Open        RTH     B:Vormittag 09:30-11:30 Trail 1R/1R   76  2.03  120  1.49   30  0.77 -232.50
+          PO3 Midnight Open ganzer Tag     B:Vormittag 09:30-11:30 Trail 1R/1R   76  2.03  120  1.49   30  0.77 -232.50
+          PO3 Midnight Open        RTH                           - Trail 1R/1R   76  2.03  120  1.49   30  0.77 -232.50
+         VP Woche Sweep VAH        RTH                 R:15m-EMA20   bis 16:10   67  1.48   67  1.57   16  1.02    7.50
+       Kerze Engulfing 240m ganzer Tag         R:Trend >= 2 (Wert)   bis 16:10   65  1.46   55  1.65   29  1.98  930.00
+          PO3 Midnight Open ganzer Tag            B:ruhiger Vortag          1R   67  1.45   56  1.62   17  0.72 -170.00
+       Kerze Engulfing 240m ganzer Tag         R:Trend >= 2 (Wert)          2R   65  1.45   56  1.83   29  1.68  643.00
+EMA9/50-Kreuz + StochRSI 3m        RTH        B:Staerke |Trend|>=3   bis 16:10  112  1.44   93  1.64   35  0.37 -576.50
+       ORB-Raster 09:00 60m        RTH            B:ruhiger Vortag   bis 16:10  131  1.42  101  1.59   44  0.77 -341.00
+       ORB-Raster 09:00 60m ganzer Tag            B:ruhiger Vortag   bis 16:10  131  1.42  101  1.59   44  0.77 -341.00
+     Kerze Outside Bar 240m ganzer Tag                R:240m-SMA50 Trail 1R/1R   63  1.42   90  1.64   36  0.92  -99.50
+
+== Top 30 mit mind. 150 Trades in A (haeufige Strategien):
+                                   einstieg    fenster                      filter        exit  n_A  pf_A  n_B  pf_B  n_C  pf_C    usd_C
+                        VP Tag SweepMSS POC        RTH                R:VWAP-Seite   bis 16:10  229  1.28  217  1.33   85  0.42 -1591.00
+                     CCI +-100 Momentum 15m        RTH     B:hohes Volumen (>1,5x)          3R  177  1.27  149  1.38   65  0.43 -1535.50
+                     CCI +-100 Momentum 15m        RTH     B:hohes Volumen (>1,5x)   bis 16:10  177  1.27  147  1.36   65  0.38 -1682.00
+                EMA9/50-Kreuz + StochRSI 3m        RTH                 R:15m-EMA20   bis 16:10  193  1.25  147  1.67   46  0.53  -474.50
+                     CCI +-100 Momentum 15m        RTH            B:ruhiger Vortag   bis 16:10  167  1.25  136  1.44   58  0.70  -541.50
+                              Turtle 20 15m        RTH            B:ruhiger Vortag   bis 16:10  156  1.24  142  1.26   70  0.58  -995.01
+                       ORB-Raster 11:00 60m        RTH B:niedriges Volumen (<0,7x)   bis 16:10  188  1.23  207  1.40   61  0.46  -903.00
+                       ORB-Raster 11:00 60m ganzer Tag B:niedriges Volumen (<0,7x)   bis 16:10  188  1.23  207  1.40   61  0.46  -903.00
+Kerze Three White Soldiers / Black Crows 5m        RTH     B:Vormittag 09:30-11:30   bis 16:10  214  1.23  257  1.25   73  1.72  1231.00
+Kerze Three White Soldiers / Black Crows 5m ganzer Tag     B:Vormittag 09:30-11:30   bis 16:10  214  1.23  257  1.25   73  1.72  1231.00
+                        VP Tag SweepMSS VAH ganzer Tag          R:Wochen-POC-Seite   bis 16:10  181  1.23  139  1.81   52  0.60  -622.50
+                       ORB-Raster 11:00 60m ganzer Tag B:niedriges Volumen (<0,7x)          3R  188  1.22  207  1.35   61  0.46  -903.00
+                       ORB-Raster 11:00 60m        RTH B:niedriges Volumen (<0,7x)          3R  188  1.22  207  1.35   61  0.46  -903.00
+                        VP Tag SweepMSS POC        RTH          R:Wochen-POC-Seite   bis 16:10  167  1.32  162  1.22   51  0.40  -937.50
+                       ORB-Raster 10:00 30m        RTH     R:Vortagesschluss-Seite          3R  319  1.22  292  1.24  113  0.76  -881.50
+                       ORB-Raster 10:00 30m ganzer Tag     R:Vortagesschluss-Seite          3R  319  1.22  292  1.24  113  0.76  -881.50
+                             BB-Squeeze 60m ganzer Tag                           - Trail 1R/1R  150  1.28  140  1.22   46  0.77  -233.79
+                             BB-Squeeze 60m ganzer Tag                 R:15m-EMA20 Trail 1R/1R  150  1.28  140  1.22   46  0.77  -233.79
+                             BB-Squeeze 60m ganzer Tag                R:VWAP-Seite Trail 1R/1R  150  1.28  140  1.22   46  0.77  -233.79
+                             BB-Squeeze 60m ganzer Tag                 R:60m-EMA20 Trail 1R/1R  150  1.28  140  1.22   46  0.77  -233.79
+                       ORB-Raster 09:00 60m ganzer Tag       B:innerhalb Wochen-VA Trail 1R/1R  175  1.21  133  1.27   69  0.70  -716.50
+                       ORB-Raster 09:00 60m        RTH       B:innerhalb Wochen-VA Trail 1R/1R  175  1.21  133  1.27   69  0.70  -716.50
+                       ORB-Raster 09:00 30m        RTH            B:ruhiger Vortag   bis 16:10  160  1.20  123  1.53   53  0.84  -269.00
+                       ORB-Raster 09:00 30m ganzer Tag            B:ruhiger Vortag   bis 16:10  160  1.20  123  1.53   53  0.84  -269.00
+                        Kerze Engulfing 60m ganzer Tag     B:hohes Volumen (>1,5x) Trail 1R/1R  170  1.19  178  1.40   61  1.18   280.50
+                       ORB-Raster 10:00 30m ganzer Tag     R:Vortagesschluss-Seite          2R  319  1.19  292  1.30  113  0.76  -878.00
+                       ORB-Raster 10:00 30m        RTH     R:Vortagesschluss-Seite          2R  319  1.19  292  1.30  113  0.76  -878.00
+                     VP Woche Akzeptanz VAL ganzer Tag                 R:15m-EMA20          3R  150  1.19  108  1.45   71  0.56  -858.00
+                                   IFVG 15m ganzer Tag       B:innerhalb Wochen-VA   bis 16:10  175  1.19  139  1.47   63  0.84  -294.50
+                       ORB-Raster 10:00 30m ganzer Tag     R:Vortagesschluss-Seite   bis 16:10  319  1.38  292  1.19  113  0.72 -1028.00
+
+== Familien: Anteil Kombis mit PF>1,1 in A und B (echt vs. Muenzwurf) + deren Median-PF 2026:
+                                        echt  muenz  vorsprung  pf_C_median(A,B>1,1)     n
+familie                                                                                   
+PO3 Midnight Open                       0.60   0.06       0.54                  0.76    85
+Open-Drive 11:00                        0.30   0.00       0.30                  1.00    80
+VP Tag Akzeptanz VAL                    0.11   0.00       0.11                  1.20   140
+VP Woche Sweep VAH                      0.07   0.01       0.06                  1.02    73
+CCI +-100 Momentum                      0.05   0.00       0.05                  1.27   860
+EMA9/50-Kreuz + StochRSI                0.04   0.00       0.04                  0.31   570
+Bruch+Ruecktest Asien                   0.04   0.01       0.03                  0.53   535
+ORB US 10:00                            0.02   0.00       0.02                  0.67   160
+VP Tag Sweep VAH                        0.02   0.00       0.02                  0.90   165
+Chart Fallender Keil                    0.02   0.00       0.02                  0.52   215
+Supertrend-Wechsel                      0.03   0.01       0.02                  0.57   705
+Kerze Belt Hold                         0.02   0.00       0.02                  0.78   805
+ORB COMEX 08:20                         0.01   0.00       0.01                  0.91    75
+Kerze Marubozu (Fortsetzung)            0.01   0.00       0.01                  1.55   740
+Bruch+Ruecktest NY 15m                  0.01   0.00       0.01                  0.93   680
+Vortex 14 Kreuz                         0.01   0.00       0.01                  1.32   870
+Fibonacci 61,8 %                        0.01   0.00       0.01                  1.15   745
+MACD-Kreuz                              0.01   0.00       0.01                  0.62   290
+Chart Steigender Keil                   0.01   0.00       0.01                  0.49   195
+Chart Symmetrisches Dreieck (baerisch)  0.01   0.00       0.01                  0.75   130
+Kerze Outside Bar                       0.02   0.01       0.01                  0.99   895
+ORB-Raster                              0.01   0.01       0.01                  0.70  7010
+Turtle 20                               0.01   0.00       0.01                  1.02   866
+ORB NYSE 09:30                          0.01   0.00       0.01                  0.90   320
+Keltner-Ausbruch                        0.01   0.00       0.01                  0.74   790
+Kerze Inverted Hammer / Shooting Star   0.00   0.00       0.00                  0.96   735
+Kerze Engulfing                         0.01   0.00       0.00                  1.68   980
+KAMA 10 Kreuz                           0.00   0.00       0.00                  0.86   885
+Kerze Pin Bar                           0.00   0.00       0.00                  0.88   960
+VP Tag SweepMSS VAH                     0.01   0.01       0.00                  0.60   120
+
+== Welche Filter helfen? (Median PF A/B/C ueber alle Einstiege, echt)
+                              pf_A   pf_B   pf_C
+filter                                          
+B:Vormittag 09:30-11:30      0.672  0.912  0.743
+B:ruhiger Vortag             0.579  0.896  0.694
+R:Vortagesschluss-Seite      0.642  0.870  0.741
+R:VWAP-Seite                 0.650  0.868  0.688
+R:15m-EMA20                  0.653  0.852  0.690
+R:60m-EMA20                  0.639  0.845  0.724
+R:Wochen-POC-Seite           0.640  0.831  0.722
+-                            0.623  0.826  0.696
+B:ausserhalb Wochen-VA       0.608  0.826  0.674
+R:Trend >= 2 (Wert)          0.616  0.823  0.782
+R:240m-SMA50                 0.599  0.823  0.724
+B:Volatil (ATR>Median)       0.550  0.811  0.696
+B:hohes Volumen (>1,5x)      0.601  0.806  0.713
+R:Trend >= 3 (Wert)          0.593  0.792  0.764
+B:innerhalb Wochen-VA        0.582  0.783  0.703
+B:niedriges Volumen (<0,7x)  0.541  0.772  0.635
+B:Staerke |Trend|>=3         0.588  0.727  0.661
+B:Nachmittag 13:00-15:45     0.498  0.716  0.523
+
+== Einstiegs-Zeitebene: Anteil PF>1,1 in A und B (echt / Muenzwurf)
+      echt  muenz
+tf               
+-    0.034  0.012
+1    0.000  0.001
+15   0.011  0.006
+240  0.043  0.023
+3    0.002  0.000
+30   0.012  0.005
+5    0.004  0.001
+60   0.026  0.015
+
+== Ausstiege (Median PF, echt):
+              pf_A   pf_B   pf_C
+exit                            
+1R           0.522  0.754  0.661
+2R           0.618  0.824  0.713
+3R           0.650  0.850  0.720
+Trail 1R/1R  0.529  0.782  0.657
+bis 16:10    0.707  0.879  0.742
+
+== Fenster (Median PF, echt):
+             pf_A   pf_B   pf_C
+fenster                        
+RTH         0.636  0.839  0.651
+ganzer Tag  0.589  0.808  0.742

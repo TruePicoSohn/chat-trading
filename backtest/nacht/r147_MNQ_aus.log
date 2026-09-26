@@ -1,0 +1,158 @@
+== MNQ: Kombis mit genug Trades: echt 41768, Muenzwurf 41880
+ECHT     : PF>1 in A und B: 13.9%
+   A und B >= 1.2:   775 Kombis -> 2026 (ungesehen): Median PF 1.05, 54% im Plus, Summe +148,475 $
+   A und B >= 1.3:   245 Kombis -> 2026 (ungesehen): Median PF 1.04, 52% im Plus, Summe +27,476 $
+   A und B >= 1.5:    38 Kombis -> 2026 (ungesehen): Median PF 0.96, 37% im Plus, Summe +33 $
+MUENZWURF: PF>1 in A und B: 9.2%
+   A und B >= 1.2:   308 Kombis -> 2026 (ungesehen): Median PF 1.02, 52% im Plus, Summe +26,274 $
+   A und B >= 1.3:   102 Kombis -> 2026 (ungesehen): Median PF 0.98, 48% im Plus, Summe -11,007 $
+   A und B >= 1.5:    11 Kombis -> 2026 (ungesehen): Median PF 1.38, 82% im Plus, Summe +8,068 $
+
+== Top 30 stabil (schlechterer PF aus A/B) und ihr 2026:
+                                   einstieg    fenster                      filter        exit  n_A  pf_A  n_B  pf_B  n_C  pf_C    usd_C
+             Gap-Fade Entscheidungskerze 5m ganzer Tag            B:ruhiger Vortag Trail 1R/1R   72  2.68   69  2.69   20  0.69  -578.60
+             Gap-Fade Entscheidungskerze 5m        RTH            B:ruhiger Vortag Trail 1R/1R   72  2.68   69  2.69   20  0.69  -578.60
+             Gap-Fade Entscheidungskerze 5m ganzer Tag            B:ruhiger Vortag          1R   72  2.36   69  2.49   20  0.95   -96.10
+             Gap-Fade Entscheidungskerze 5m        RTH            B:ruhiger Vortag          1R   72  2.36   69  2.49   20  0.95   -96.10
+Kerze Three White Soldiers / Black Crows 3m        RTH            B:ruhiger Vortag   bis 16:10  120  2.37  110  2.23   34  1.02    58.18
+             Gap-Fade Entscheidungskerze 5m        RTH            B:ruhiger Vortag          3R   72  2.23   69  2.51   20  0.93  -186.60
+             Gap-Fade Entscheidungskerze 5m ganzer Tag            B:ruhiger Vortag          3R   72  2.23   69  2.51   20  0.93  -186.60
+             Gap-Fade Entscheidungskerze 5m ganzer Tag            B:ruhiger Vortag          2R   72  2.02   69  2.04   20  0.64  -909.10
+             Gap-Fade Entscheidungskerze 5m        RTH            B:ruhiger Vortag          2R   72  2.02   69  2.04   20  0.64  -909.10
+             Gap-Fade Entscheidungskerze 5m        RTH            B:ruhiger Vortag   bis 16:10   72  2.53   69  1.97   20  0.32 -1836.10
+             Gap-Fade Entscheidungskerze 5m ganzer Tag            B:ruhiger Vortag   bis 16:10   72  2.53   69  1.97   20  0.32 -1836.10
+Kerze Three White Soldiers / Black Crows 3m        RTH            B:ruhiger Vortag          3R  130  2.27  120  1.93   35  0.99   -38.80
+Kerze Three White Soldiers / Black Crows 3m        RTH            B:ruhiger Vortag          2R  141  1.98  132  1.90   35  1.05   147.20
+Kerze Three White Soldiers / Black Crows 3m        RTH            B:ruhiger Vortag Trail 1R/1R  145  1.78  134  1.93   38  0.98   -49.74
+                       ORB-Raster 10:00 30m        RTH         R:Trend >= 3 (Wert)          1R   73  1.68   67  1.70   23  1.79  1066.46
+                       ORB-Raster 10:00 30m ganzer Tag         R:Trend >= 3 (Wert)          1R   73  1.68   67  1.70   23  1.79  1066.46
+Kerze Three White Soldiers / Black Crows 3m        RTH            B:ruhiger Vortag          1R  161  1.67  149  1.71   40  1.28   725.80
+   Kerze Inverted Hammer / Shooting Star 5m        RTH            B:ruhiger Vortag   bis 16:10   76  1.67   64  1.79   20  0.29  -628.10
+                          PO3 Midnight Open ganzer Tag          R:Wochen-POC-Seite          3R  145  1.66  120  1.61   28  1.31   982.56
+                          PO3 Midnight Open ganzer Tag          R:Wochen-POC-Seite   bis 16:10  145  1.75  120  1.61   28  1.25   779.56
+                          PO3 Midnight Open ganzer Tag B:niedriges Volumen (<0,7x)   bis 16:10   62  1.60   61  1.60   15  3.27  2154.30
+                                    Stretch        RTH            B:ruhiger Vortag   bis 16:10  121  1.72  119  1.59   29  0.50 -1852.42
+                                    Stretch ganzer Tag            B:ruhiger Vortag   bis 16:10  121  1.72  119  1.59   29  0.50 -1852.42
+                  Bruch+Ruecktest NY 15m 1m        RTH            B:ruhiger Vortag   bis 16:10  112  2.45  112  1.59   34  0.89  -175.77
+                  Bruch+Ruecktest NY 15m 1m ganzer Tag            B:ruhiger Vortag   bis 16:10  112  2.45  112  1.59   34  0.89  -175.77
+                       ORB-Raster 07:00 30m ganzer Tag         R:Trend >= 3 (Wert)          2R   71  1.57   52  1.66   24  0.45 -1435.02
+                          PO3 Midnight Open ganzer Tag          R:Wochen-POC-Seite          2R  145  1.59  120  1.56   28  1.22   635.56
+                          Aroon 25 Kreuz 3m        RTH            B:ruhiger Vortag   bis 16:10  228  1.55  219  1.65   71  0.66 -2443.58
+                        Kerze Belt Hold 60m ganzer Tag       B:innerhalb Wochen-VA   bis 16:10   95  1.54   88  1.59   24  1.96  1985.48
+                           ORB US 10:00 15m        RTH            B:ruhiger Vortag          3R  123  1.79  113  1.53   24  0.96  -104.02
+
+== Top 30 mit mind. 150 Trades in A (haeufige Strategien):
+                                   einstieg    fenster                 filter        exit  n_A  pf_A  n_B  pf_B  n_C  pf_C    usd_C
+Kerze Three White Soldiers / Black Crows 3m        RTH       B:ruhiger Vortag          1R  161  1.67  149  1.71   40  1.28   725.80
+                          Aroon 25 Kreuz 3m        RTH       B:ruhiger Vortag   bis 16:10  228  1.55  219  1.65   71  0.66 -2443.58
+                           Little Rizzy 15m        RTH       B:ruhiger Vortag   bis 16:10  159  1.52  150  1.86   39  1.01    38.28
+                        Gegen-Trendlinie 1m        RTH       B:ruhiger Vortag   bis 16:10  375  1.42  356  1.56  101  0.83 -1344.98
+                           Donchian 30 (1m)        RTH       B:ruhiger Vortag   bis 16:10  293  1.42  299  1.46   92  0.59 -4369.66
+                     Williams %R Umkehr 60m ganzer Tag       B:ruhiger Vortag   bis 16:10  188  1.41  169  1.44   44  0.73 -1398.12
+                        Keltner-Ausbruch 1m        RTH       B:ruhiger Vortag   bis 16:10  404  1.52  381  1.41  114  0.77 -2212.92
+                      Supertrend-Wechsel 3m        RTH       B:ruhiger Vortag   bis 16:10  186  1.53  167  1.40   44  0.37 -3454.41
+                       ORB-Raster 09:00 60m ganzer Tag     R:Wochen-POC-Seite          1R  249  1.39  188  1.40   17  0.89  -198.66
+                       ORB-Raster 09:00 60m        RTH     R:Wochen-POC-Seite          1R  249  1.39  188  1.40   17  0.89  -198.66
+                             BB-Squeeze 60m ganzer Tag           R:240m-SMA50 Trail 1R/1R  159  1.56   96  1.38   33  1.31   855.64
+                  TTM-Squeeze Ausloesung 3m        RTH       B:ruhiger Vortag Trail 1R/1R  228  1.37  218  1.53   68  0.47 -3777.64
+                     VP Woche Akzeptanz VAH ganzer Tag            R:15m-EMA20   bis 16:10  164  1.48  166  1.36   61  0.58 -2266.28
+                       Ichimoku TK-Kreuz 3m        RTH       B:ruhiger Vortag   bis 16:10  321  1.41  314  1.35   94  0.38 -4571.60
+           Kerze Marubozu (Fortsetzung) 15m ganzer Tag  B:innerhalb Wochen-VA          3R  237  1.35  218  1.43   81  0.61 -3139.88
+                         ORB NYSE 09:30 15m        RTH     R:Wochen-POC-Seite Trail 1R/1R  304  1.35  240  1.43   39  0.88  -481.72
+                         ORB NYSE 09:30 15m ganzer Tag     R:Wochen-POC-Seite Trail 1R/1R  304  1.35  240  1.43   39  0.88  -481.72
+                       ORB-Raster 09:00 60m ganzer Tag           R:240m-SMA50          1R  216  1.36  166  1.35   16  1.45   558.82
+                       ORB-Raster 09:00 60m        RTH           R:240m-SMA50          1R  216  1.36  166  1.35   16  1.45   558.82
+                   Parabolic SAR Wechsel 3m        RTH       B:ruhiger Vortag   bis 16:10  326  1.35  330  1.34  115  0.50 -6317.20
+                       ORB-Raster 09:00 60m ganzer Tag     R:Wochen-POC-Seite Trail 1R/1R  249  1.34  188  1.43   17  0.92  -147.66
+                       ORB-Raster 09:00 60m        RTH     R:Wochen-POC-Seite Trail 1R/1R  249  1.34  188  1.43   17  0.92  -147.66
+Kerze Three White Soldiers / Black Crows 3m        RTH   B:Staerke |Trend|>=3   bis 16:10  231  1.49  171  1.34   68  1.16   775.36
+                      VP Woche SweepMSS VAH ganzer Tag  B:innerhalb Wochen-VA Trail 1R/1R  167  1.34  175  1.34   53  1.15   402.06
+                               Turtle 55 1m        RTH       B:ruhiger Vortag   bis 16:10  440  1.45  439  1.33  140  0.69 -3089.34
+                      Supertrend-Wechsel 3m        RTH       B:ruhiger Vortag Trail 1R/1R  231  1.35  213  1.33   52  0.52 -2678.80
+                       ORB-Raster 09:00 60m ganzer Tag B:ausserhalb Wochen-VA          1R  278  1.39  213  1.33   25  1.29   580.50
+                       ORB-Raster 09:00 60m        RTH B:ausserhalb Wochen-VA          1R  278  1.39  213  1.33   25  1.29   580.50
+                  Parabolic SAR Wechsel 15m        RTH       B:ruhiger Vortag Trail 1R/1R  178  1.33  181  1.37   36  0.78  -784.28
+                      CCI +-100 Momentum 5m        RTH       B:ruhiger Vortag          3R  243  1.33  238  1.33   61  0.41 -4880.28
+
+== Familien: Anteil Kombis mit PF>1,1 in A und B (echt vs. Muenzwurf) + deren Median-PF 2026:
+                                          echt  muenz  vorsprung  pf_C_median(A,B>1,1)    n
+familie                                                                                    
+Open-Drive 10:00                          0.72   0.00       0.72                  1.04   50
+Gap-Fade Entscheidungskerze               0.64   0.00       0.64                  0.88  110
+PO3 Midnight Open                         0.55   0.17       0.38                  1.89   60
+ORB NYSE 09:30                            0.43   0.12       0.31                  1.01  290
+ORB US 10:00                              0.30   0.01       0.29                  1.26  160
+BB-Squeeze                                0.29   0.04       0.26                  1.31  171
+Chart Doppelboden                         0.23   0.00       0.23                  0.79   90
+Stretch                                   0.23   0.01       0.21                  1.09  150
+ICT Umkehr (London-Manip.)                0.11   0.00       0.11                  1.72   90
+VP Woche Sweep POC                        0.12   0.01       0.11                  0.71  150
+Open-Drive 10:30                          0.10   0.00       0.10                  1.59   80
+Kerze Three White Soldiers / Black Crows  0.10   0.00       0.10                  1.13  610
+Chart Absteigendes Dreieck                0.09   0.00       0.09                  0.80  100
+Bruch+Ruecktest NY 15m                    0.10   0.01       0.09                  0.89  600
+VP Tag Akzeptanz VAL                      0.07   0.00       0.07                  0.74  125
+VP Woche SweepMSS POC                     0.15   0.09       0.06                  0.77  120
+Little Rizzy                              0.09   0.03       0.06                  1.36  300
+Turtle 20                                 0.06   0.00       0.06                  1.04  816
+MACD-Kreuz                                0.07   0.01       0.06                  0.79  280
+Ichimoku TK-Kreuz                         0.05   0.00       0.05                  1.07  805
+CCI +-100 Momentum                        0.06   0.02       0.04                  1.20  760
+Kerze Marubozu (Fortsetzung)              0.06   0.01       0.04                  1.38  741
+VP Woche Akzeptanz VAH                    0.33   0.29       0.04                  0.63   90
+Turtle 55                                 0.06   0.02       0.04                  1.08  765
+Kerze Belt Hold                           0.04   0.01       0.04                  1.13  770
+Aroon 25 Kreuz                            0.05   0.01       0.04                  0.94  675
+Keltner-Ausbruch                          0.06   0.02       0.04                  1.33  705
+ORB Asien 20:00                           0.04   0.00       0.04                  0.58   80
+ROC 10 mit EMA50-Trend                    0.04   0.01       0.04                  1.26  785
+Kerze Engulfing                           0.04   0.01       0.04                  1.23  915
+
+== Welche Filter helfen? (Median PF A/B/C ueber alle Einstiege, echt)
+                              pf_A   pf_B   pf_C
+filter                                          
+B:ruhiger Vortag             0.969  0.981  0.800
+B:Vormittag 09:30-11:30      0.955  0.960  0.922
+B:Staerke |Trend|>=3         0.929  0.946  0.919
+R:15m-EMA20                  0.935  0.938  0.909
+R:Trend >= 3 (Wert)          0.952  0.938  1.012
+R:Wochen-POC-Seite           0.973  0.936  0.961
+B:innerhalb Wochen-VA        0.921  0.935  0.819
+R:VWAP-Seite                 0.930  0.926  0.956
+-                            0.916  0.926  0.914
+R:60m-EMA20                  0.949  0.917  0.970
+R:240m-SMA50                 0.951  0.916  0.940
+B:Volatil (ATR>Median)       0.906  0.912  0.889
+B:hohes Volumen (>1,5x)      0.861  0.911  0.876
+B:ausserhalb Wochen-VA       0.903  0.906  0.964
+R:Vortagesschluss-Seite      0.906  0.893  0.977
+R:Trend >= 2 (Wert)          0.948  0.888  0.994
+B:Nachmittag 13:00-15:45     0.903  0.841  0.875
+B:niedriges Volumen (<0,7x)  0.891  0.808  0.844
+
+== Einstiegs-Zeitebene: Anteil PF>1,1 in A und B (echt / Muenzwurf)
+      echt  muenz
+tf               
+-    0.089  0.045
+1    0.006  0.003
+15   0.065  0.032
+240  0.059  0.023
+3    0.023  0.011
+30   0.076  0.034
+5    0.041  0.023
+60   0.089  0.040
+
+== Ausstiege (Median PF, echt):
+              pf_A   pf_B   pf_C
+exit                            
+1R           0.895  0.901  0.910
+2R           0.924  0.919  0.926
+3R           0.942  0.921  0.936
+Trail 1R/1R  0.903  0.895  0.878
+bis 16:10    0.980  0.944  0.973
+
+== Fenster (Median PF, echt):
+             pf_A   pf_B   pf_C
+fenster                        
+RTH         0.958  0.915  0.918
+ganzer Tag  0.909  0.916  0.929
