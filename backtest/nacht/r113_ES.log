@@ -1,0 +1,20 @@
+ESD 5524
+ES 11498
+ES echt     : Zellen 2762 | beide Epochen PF > 1,15: 31 (1.1%) | Korrelation PF alt/neu 0.85
+ES MUENZWURF: Zellen 2740 | beide Epochen PF > 1,15: 5 (0.2%) | Korrelation PF alt/neu 0.83
+start  laenge trend vortag  ziel  n_alt  pf_alt  n_neu  pf_neu
+11:00      15  T>=3  ruhig     3     63    1.60     49    1.28
+09:00      60  T>=3  unter     3     84    1.57    106    1.46
+08:30      60  T>=3  unter     3     65    1.49    105    1.48
+09:00      60  T>=3  unter     2     84    1.46    106    1.40
+11:00      15  T>=2  ruhig     3    125    1.45    101    1.27
+09:30      30  T>=3  unter     3    166    1.41    108    1.29
+11:00      30  T>=3  ruhig     2     62    1.37     57    1.30
+11:00      15  T>=3  ruhig     2     63    1.37     49    1.45
+08:30      60  T>=3  unter     2     65    1.36    105    1.34
+09:30      30  T>=3  unter     2    166    1.31    108    1.25
+11:00      15  T>=3  unter     2    155    1.31    116    1.18
+11:00      15  T>=2  ruhig     2    125    1.31    101    1.35
+21:00      60  T>=3  unter     3     47    1.30     92    1.36
+08:00      60  T>=3  unter     3     69    1.27    111    1.25
+08:30      60  T>=3      -     3    102    1.25    171    1.41

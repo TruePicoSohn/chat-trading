@@ -815,3 +815,11 @@ deutlich vorsichtiger; Demo/kleines Risiko; Gold-Bots bei Seitwaertsphasen gefae
 EMPFEHLUNG: Erwartung stark senken; auf Demo/1 Konto testen; MNQ NYSE 15 wieder einschalten; Gold-Bots nur mit kleinem Risiko,
 da sie vor 2021 nicht funktionierten; weitere Suchen nur noch mit 2016-2026-Daten (zwei Epochen) und Muenzwurf-Kontrolle.
 - r112: MNQ Gap-Fill (Nachbildung, 115 statt 173 Trades) 2021-26 PF 1,23 -> 2016-21 0,69 | Oel Stretch 1,00 -> 0,86. Auch diese halten vor 2021 nicht.
+
+## Runde 113 – Zeit-Raster ueber BEIDE Epochen (2016-21 HistData, 2021-26 Futures), mit Muenzwurf  *** Kernbefund ***
+~3.000 Zellen je Markt (178 Spannen x Trend x Vortag x 2R/3R). Beide Epochen PF > 1,15 (je >= 40 Trades): echt vs Muenzwurf
+MNQ 185 vs 82 (6,2 % vs 2,8 %) | MES 31 vs 5 | MGC 60 vs 43 | MCL 16 vs 10.
+Kreuzprobe (Auswahl PF >= 1,3 in einer Epoche -> Median-PF in der anderen): MNQ 1,13 / 1,10 (Muenzwurf 1,03 / 0,97) -> ECHT in beide Richtungen;
+MES 1,02 / 0,91 (Muenzwurf 0,85 / 0,73) -> besser als Zufall, aber knapp; MGC 0,99 / 0,88 (= Muenzwurf 0,98 / 0,84); MCL 0,89 / 0,81 (= Muenzwurf).
+SCHLUSS: Ein ueber 10 Jahre belegbarer Vorteil existiert nur fuer Ausbrueche in Trendrichtung (Trend >= 3) auf MNQ (schwaecher MES).
+Gold- und Oel-Zeitbots: im 10-Jahres-Test nicht vom Zufall zu unterscheiden (ihr Erfolg 2021-26 = Regime/Glueck).
