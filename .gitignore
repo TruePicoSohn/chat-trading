@@ -6,3 +6,4 @@ backtest/daten/binance_1m/
 backtest/daten/binance_1m_*/
 backtest/nacht/dl_*.log
 backtest/nacht/r179_sek.npz
+backtest/nacht/r184_trades.parquet
