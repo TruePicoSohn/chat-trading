@@ -4,7 +4,7 @@
 //
 //  Regeln (MNQ):
 //   1) Range = Hoch/Tief von 09:15 bis 09:30 New York (die 15-Minuten-Kerze).
-//   2) Erster Bruch: die erste 1-Minuten-Kerze, die UEBER dem Range-Hoch (Long-Setup) bzw. UNTER dem Range-Tief (Short-Setup) schliesst.
+//   2) Erster Bruch: die erste 15-Minuten-Kerze (einstellbar), die UEBER dem Range-Hoch (Long-Setup) bzw. UNTER dem Range-Tief (Short-Setup) schliesst.
 //      Nur der erste Bruch des Tages zaehlt.
 //   3) Danach muss der Kurs das CE (Mitte der Range, 50 %) brechen oder mit einem Docht beruehren.
 //   4) Dann liegt eine Stop-Order am CE (+1 Tick) in Richtung des ersten Bruchs: Einstieg, sobald der Kurs das CE zurueckerobert.
@@ -13,10 +13,10 @@
 //   Hinweis: Das Skript rechnet auf Kerzenschluss. Beruehrt ein Docht das CE und schliesst die Kerze wieder darueber, wird erst in der
 //   naechsten Minute (zum Eroeffnungskurs) eingestiegen, nicht schon im Docht.
 //
-//  Backtest MNQ (Python, 1m, 1 Tick Schlupf, 1,24 $ Gebuehr), Einstieg bis 12:00, Ziel 1:4:
-//   2021-26: 1018 Trades (79 % der Tage), Treffer 19 %, PF 0,79 | 2016-21: 858 Trades, PF 0,67
-//   Selbst wenn schon im Docht zum CE-Preis gefuellt wird (bestmoeglich): 2021-26 PF 0,98, 2016-21 PF 0,75.
-//   Also nicht live handeln, bevor der Strategie-Tester in TradingView etwas anderes zeigt.
+//  Backtest MNQ (Python, 1m-Daten fuer die echte Reihenfolge, 1 Tick Schlupf, 1,24 $ Gebuehr), Bruch per 15m-Schluss, Einstieg bis 15:00, 1:4:
+//   2021-26: 856 Trades (66 % der Tage), Treffer 20 %, PF 0,83 | 2016-21: PF 0,65
+//   Bestmoeglich (schon im Docht am CE gefuellt): 2021-26 PF 1,12 (2025: 0,86, 2026: 0,87) | 2016-21 PF 0,78
+//   Also nicht live handeln, bevor der Strategie-Tester in TradingView (1m-Chart) etwas anderes zeigt.
 //
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}
 //    Die Stop-Order wartet in TradingView; bei Fuellung kommt der Einstieg mit Stop-Loss und Take-Profit (liegen beim Broker).
@@ -36,12 +36,12 @@ grpS = "Strategie"
 crv       = input.float(4.0, "CRV (Ziel = CRV x Risiko)", minval = 0.5, step = 0.5, group = grpS)
 rangeVon  = input.int(915, "Range von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 rangeBis  = input.int(930, "Range bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
-bruchTF   = input.int(1, "Erster Bruch: Kerzenschluss auf (Minuten)", minval = 1, group = grpS,
-     tooltip = "1 = die erste 1-Minuten-Kerze, die ausserhalb der Range schliesst. 5 = eine 5-Minuten-Kerze. Der Chart sollte 1m sein.")
+bruchTF   = input.int(15, "Erster Bruch: Kerzenschluss auf (Minuten)", minval = 1, group = grpS,
+     tooltip = "15 = die erste 15-Minuten-Kerze, die ausserhalb der Range schliesst (wie im 15m-Chart). 1 = schon eine 1-Minuten-Kerze. Skript auf dem 1m-Chart laufen lassen: dann stimmt die Reihenfolge von Einstieg, SL und TP innerhalb der 15 Minuten.")
 ceArt     = input.string("Beruehrung reicht", "CE gebrochen, wenn", options = ["Beruehrung reicht", "1m-Schluss hinter CE"], group = grpS,
      tooltip = "1m-Schluss: eine Kerze muss hinter dem CE schliessen, dann liegt die Stop-Order sicher auf der richtigen Seite des Kurses.\nBeruehrung: schon ein Docht am CE reicht.")
 abbruch   = input.bool(false, "Abbrechen, wenn der Kurs vor dem Einstieg das andere Range-Ende holt", group = grpS)
-einBis    = input.int(1200, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+einBis    = input.int(1500, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 slTicks   = input.int(1, "Stop-Abstand hinter der Range (Ticks)", minval = 0, group = grpS)
 
 grpR = "Risiko"

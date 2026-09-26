@@ -6,7 +6,7 @@
 #  Einstieg bis 'bis' (NY-Minuten), flat 16:10. Max. 1 Trade je Tag.
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "nacht")
 import numpy as np, pandas as pd, bib, markt, scalp
-def tage(m, k=4.0, bis=720, stopfirst=True, gleiche=False, rs=555):
+def tage(m, k=4.0, bis=720, stopfirst=True, gleiche=False, rs=555, btf=1):
     d, S, ctx = bib.signale(m); tick, pv = markt.SPEC[m]; minst = 3 * (2 * tick * pv + 1.24) / pv
     t = d.t.to_numpy(); o = d.o.to_numpy(); h = d.h.to_numpy(); l = d.l.to_numpy(); c = d.c.to_numpy(); nm = d.nymin.to_numpy(); tag = d.tag.to_numpy()
     g = np.flatnonzero(np.r_[True, tag[1:] != tag[:-1], True]); rows = []
@@ -22,7 +22,7 @@ def tage(m, k=4.0, bis=720, stopfirst=True, gleiche=False, rs=555):
             if nm[i] >= 970 or (ph < 3 and nm[i] >= bis):
                 r["ergebnis"] = {0: "kein Bruch", 1: "CE nicht erreicht", 2: "CE nicht zurueckerobert"}[ph] + f" bis {bis // 60:02d}:{bis % 60:02d}"; break
             if ph == 0:
-                if c[i] > H or c[i] < L:
+                if nm[i] % btf == btf - 1 and (c[i] > H or c[i] < L):
                     dr = 1 if c[i] > H else -1; ph = 1; r.update(bruch="hoch" if dr == 1 else "runter", bruch_zeit=zt(i))
                 continue
             if ph == 1:
