@@ -6,7 +6,7 @@ import os, sys, pandas as pd, databento as db
 key = os.environ.get("DBK")
 if not key: sys.exit("DBK nicht gesetzt - Schluessel als Umgebungsvariable DBK in den Umgebungs-Einstellungen hinterlegen, neue Session starten.")
 modus = sys.argv[1] if len(sys.argv) > 1 else "kosten"; SCH = os.environ.get("DBSCHEMA", "tbbo"); von = sys.argv[2] if len(sys.argv) > 2 else "2025-01-01"; bis = sys.argv[3] if len(sys.argv) > 3 else "2026-09-24"
-SYM = os.environ.get("DBSYM", "MNQ.v.0"); Z = f"daten/ticks_{SYM.split('.')[0]}/{SCH}/"; os.makedirs(Z, exist_ok=True)
+SYM = os.environ.get("DBSYM", "MNQ.v.0"); Z = f"daten/ticks_{SYM.split('.')[0]}/{SCH}{os.environ.get('DBZUSATZ', '')}/"; os.makedirs(Z, exist_ok=True)
 c = db.Historical(key)
 tage = [t for t in pd.bdate_range(von, bis)]
 def fenster(t):
