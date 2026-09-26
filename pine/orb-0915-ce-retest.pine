@@ -171,9 +171,12 @@ if zeichne and not na(ceLn) and nyMin > rBis and nyMin <= cutMin
     line.set_x2(ceLn, bar_index)
 plot(zeichne and nachRange and nyMin <= cutMin ? rH : na, "Range-Hoch", color.new(color.blue, 40), 1, plot.style_linebr)
 plot(zeichne and nachRange and nyMin <= cutMin ? rL : na, "Range-Tief", color.new(color.blue, 40), 1, plot.style_linebr)
-plotshape(zeichne and phase == 1 and phase[1] == 0, "Erster Bruch", sDir > 0 ? shape.triangleup : shape.triangledown,
-     sDir > 0 ? location.belowbar : location.abovebar, sDir > 0 ? color.teal : color.red, size = size.tiny)
-plotshape(zeichne and phase == 2 and phase[1] == 1, "CE gebrochen", shape.circle, sDir > 0 ? location.belowbar : location.abovebar, color.orange, size = size.tiny)
+neuBruch = zeichne and phase == 1 and phase[1] == 0
+neuCE    = zeichne and phase == 2 and phase[1] == 1
+plotshape(neuBruch and sDir > 0, "Erster Bruch hoch", shape.triangleup, location.belowbar, color.teal, size = size.tiny)
+plotshape(neuBruch and sDir < 0, "Erster Bruch runter", shape.triangledown, location.abovebar, color.red, size = size.tiny)
+plotshape(neuCE and sDir > 0, "CE gebrochen (Long-Setup)", shape.circle, location.belowbar, color.orange, size = size.tiny)
+plotshape(neuCE and sDir < 0, "CE gebrochen (Short-Setup)", shape.circle, location.abovebar, color.orange, size = size.tiny)
 nOffen = strategy.opentrades
 if zeichne and nOffen > 0 and strategy.opentrades.entry_bar_index(nOffen - 1) == bar_index
     e  = strategy.opentrades.entry_price(nOffen - 1)
