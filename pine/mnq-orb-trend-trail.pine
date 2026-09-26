@@ -1,0 +1,163 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// ============================================================================
+//  MNQ ORB + Trend + weites Trailing (1-Minuten-Chart MNQ1!, Sitzung ETH)
+//
+//  Regeln (Bester Kandidat aus dem Test auf ECHTEN MNQ-Ticks, Jan-Mai 2026):
+//   1) Box = Hoch/Tief 09:15-09:30 New York.
+//   2) Signal: erster Schluss einer 3-Minuten-Kerze ueber dem Box-Hoch (Long) bzw. unter dem Box-Tief (Short).
+//   3) Trendfilter: nur in Richtung des 60m-Trends (5 Trendsignale, mind. +3 bzw. -3).
+//   4) Einstieg Market zur naechsten Minute. Max. 1 Trade je Tag.
+//   5) Stop 1 Tick hinter der anderen Box-Seite. Trailing: ab 20 Punkten Gewinn, 10 Punkte hinter dem besten Kurs.
+//      Optionales festes Ziel (CRV, 0 = aus). Schluss um 12:00 NY (Einstellung).
+//  Echte Ticks Jan-Apr 2026: 39 Trades, 90 % Treffer, PF 3,26 (+911 $ je Kontrakt). Nur 39 Trades -> noch unsicher!
+//  Ungesehene Pruefung (Jun-Sep) steht noch aus. Verluste koennen gross sein (ganze Box, oft 40-100 Punkte).
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}.
+//   Einstieg mit Stop-Loss beim Broker; Trailing-Ausstieg und 12:00-Schluss kommen als "exit"-Alarm von TradingView.
+// ============================================================================
+strategy("MNQ ORB Trend Trail", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 0,
+     process_orders_on_close = false,
+     max_boxes_count = 500, max_lines_count = 500, max_labels_count = 500)
+
+// ============================================================ Einstellungen
+grpS = "Strategie"
+boxVon    = input.int(915, "Box von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+boxBis    = input.int(930, "Box bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+sigTF     = input.int(3, "Signal-Kerze (Minuten, Schluss ausserhalb der Box)", minval = 1, group = grpS)
+trendMin  = input.int(3, "Trendfilter: mind. Trend (0 = aus)", minval = 0, maxval = 5, group = grpS)
+trailAb   = input.float(20.0, "Trailing startet ab Gewinn (Punkte, 0 = aus)", minval = 0, step = 0.25, group = grpS)
+trailAbst = input.float(10.0, "Trailing-Abstand (Punkte)", minval = 0.25, step = 0.25, group = grpS)
+crv       = input.float(0.0, "Festes Ziel als CRV (0 = kein Ziel)", minval = 0, step = 0.5, group = grpS)
+einBis    = input.int(1130, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+
+grpR = "Risiko"
+modus     = input.string("Feste Kontrakte", "Positionsgroesse", options = ["Feste Kontrakte", "Risiko in $"], group = grpR)
+festKt    = input.int(1, "Feste Kontrakte", minval = 1, group = grpR)
+risikoUSD = input.float(300, "Risiko je Trade ($) bei 'Risiko in $'", minval = 10, group = grpR)
+maxKt     = input.int(5, "Max. Kontrakte", minval = 1, group = grpR)
+maxBox    = input.float(120, "Trade auslassen, wenn Stop weiter als (Punkte)", minval = 1, group = grpR,
+     tooltip = "Schutz: bei sehr grosser Box waere der Verlust sonst zu gross.")
+
+grpT = "Tagesschluss"
+flatHHMM = input.int(1200, "Flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpT,
+     tooltip = "Getestet bis 12:00 NY (Tick-Daten nur bis 12:00). Spaetestens 16:10 fuer Prop Firms.")
+
+grpA = "Anzeige"
+zeichne = input.bool(true, "Box, SL und Einstiege einzeichnen", group = grpA)
+
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MNQZ2026)", group = grpW)
+
+tick = syminfo.mintick
+
+// ============================================================ 60m-Trend (letzte fertige Kerze)
+donch(int T, float vorher) =>
+    hi = ta.highest(close, T)[1]
+    lo = ta.lowest(close, T)[1]
+    close <= lo ? -1.0 : close >= hi ? 1.0 : vorher
+
+signale60() =>
+    s50 = ta.sma(close, 50)
+    g   = math.sign(s50 - ta.sma(close, 200))
+    z   = math.sign(ta.sma(close, 10) - s50)
+    var float k50 = 0.0
+    k50 := donch(50, k50)
+    var float k20 = 0.0
+    k20 := donch(20, k20)
+    mL  = ta.ema(close, 12) - ta.ema(close, 26)
+    ms  = math.sign(mL - ta.ema(mL, 9))
+    st  = math.sign(close - s50) + ms + k20 + math.sign(close / close[16] - 1) + math.sign(ta.ema(close, 5) - ta.ema(close, 13))
+    e   = st >= 4 ? 1.0 : st <= -4 ? -1.0 : 0.0
+    [nz(g[1]), nz(z[1]), nz(k50[1]), nz(ms[1]), nz(e[1])]
+
+[golden, zweiMA, kanal50, macdSg, ens] = request.security(syminfo.tickerid, "60", signale60(), lookahead = barmerge.lookahead_on)
+trend4h = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+ens4h   = ens == trend4h ? ens : 0.0
+trend   = golden + zweiMA + kanal50 + macdSg + ens4h
+
+// ============================================================ Zeit
+hhmm(int x) => math.floor(x / 100) * 60 + x % 100
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+tfMin    = timeframe.in_seconds() / 60
+cutMin   = hhmm(flatHHMM)
+letzteVorCut = schlussM <= cutMin and schlussM + tfMin > cutMin
+nachCut      = schlussM > cutMin and schlussM < 18 * 60
+gesperrt     = letzteVorCut or nachCut
+bVon = hhmm(boxVon)
+bBis = hhmm(boxBis)
+// letzte Chart-Kerze eines Signal-Blocks (z. B. 3 Minuten) -> dort ist der 3m-Schluss bekannt
+sigKerze = tfMin >= sigTF or (time_close / 60000) % sigTF == 0
+
+// ============================================================ Box und Signal
+var float bH = na
+var float bL = na
+var bool  heuteGehandelt = false
+if timeframe.change("1D")
+    bH := na
+    bL := na
+    heuteGehandelt := false
+inBox = nyMin >= bVon and nyMin < bBis
+if inBox
+    bH := na(bH) ? high : math.max(bH, high)
+    bL := na(bL) ? low : math.min(bL, low)
+nachBox = nyMin >= bBis and nyMin < hhmm(einBis)
+
+sDir = 0
+if nachBox and not na(bH) and not heuteGehandelt and sigKerze and strategy.position_size == 0 and not gesperrt
+    d = close > bH ? 1 : close < bL ? -1 : 0
+    if d != 0 and (trendMin == 0 or d * trend >= trendMin)
+        sDir := d
+
+// ============================================================ Webhook
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '}' + (na(tp) ? '' : ',"takeProfit":{"limitPrice":' + px(tp) + '}') + '}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+menge(float abstand) =>
+    modus == "Feste Kontrakte" ? festKt : int(math.max(1, math.min(maxKt, math.floor(risikoUSD / (abstand * syminfo.pointvalue)))))
+
+// ============================================================ Auftraege
+var float slX = na
+var float tpX = na
+pos  = strategy.position_size
+flat = pos == 0
+if gesperrt and not flat
+    strategy.close_all(comment = "Tagesschluss", alert_message = jsonAus())
+if sDir != 0
+    slX := math.round_to_mintick(sDir > 0 ? bL - tick : bH + tick)
+    abst = math.abs(close - slX)
+    if abst <= maxBox
+        tpX := crv > 0 ? math.round_to_mintick(close + sDir * crv * abst) : na
+        q  = menge(abst)
+        nm = sDir > 0 ? "ORB L" : "ORB S"
+        strategy.entry(nm, sDir > 0 ? strategy.long : strategy.short, qty = q, alert_message = jsonEin(sDir > 0, slX, tpX, q))
+        heuteGehandelt := true
+// Ausstiege (jede Kerze erneuern): Stop hinter der Box, Trailing, optional Ziel
+if not flat or sDir != 0
+    nmL = "ORB L"
+    nmS = "ORB S"
+    tpt = trailAb > 0 ? int(math.round(trailAb / tick)) : na
+    tof = trailAb > 0 ? int(math.round(trailAbst / tick)) : na
+    strategy.exit("x" + nmL, from_entry = nmL, stop = slX, limit = tpX, trail_points = tpt, trail_offset = tof, alert_message = jsonAus())
+    strategy.exit("x" + nmS, from_entry = nmS, stop = slX, limit = tpX, trail_points = tpt, trail_offset = tof, alert_message = jsonAus())
+
+// ============================================================ Zeichnen
+plot(zeichne and nyMin >= bBis and nyMin <= cutMin ? bH : na, "Box-Hoch", color.new(color.blue, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= bBis and nyMin <= cutMin ? bL : na, "Box-Tief", color.new(color.blue, 30), 1, plot.style_linebr)
+plot(zeichne and not flat ? slX : na, "Stop", color.red, 2, plot.style_linebr)
+plotshape(zeichne and sDir > 0, "Long", shape.triangleup, location.belowbar, color.teal, size = size.small)
+plotshape(zeichne and sDir < 0, "Short", shape.triangledown, location.abovebar, color.red, size = size.small)
+bgcolor(zeichne and inBox ? color.new(color.yellow, 88) : na)
