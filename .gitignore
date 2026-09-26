@@ -4,3 +4,4 @@ backtest/daten/ticks_MNQ/
 backtest/daten/ticks_*/
 backtest/daten/binance_1m/
 backtest/daten/binance_1m_*/
+backtest/nacht/dl_*.log
