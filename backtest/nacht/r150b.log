@@ -1,0 +1,26 @@
+
+===== MGC: AUSWAHL NUR NACH A (beste Variante je Hypothese, n_A>=40) -> B -> C
+H1 Intraday-Momentum       ein 1530 Nacht+erste30 schw 0.0          A 0.59 (551) -> B 0.73 (498) -> C 1.76 (182, +3,528 $)
+H10 VWAP-Dehnung           >0.7 halbe ATR                           A 0.85 (194) -> B 1.05 (178) -> C 1.42 (62, +2,079 $)
+H2 Nacht-Range-Ausbruch    ab 1000 Stop Mitte Ziel 2.0R             A 1.01 (306) -> B 0.96 (263) -> C 0.91 (93, -1,071 $)
+H3 Gap-Fade                Luecke 0.1-1.0 ATR Stop 0.5xLuecke       A 0.80 (386) -> B 0.96 (368) -> C 0.81 (119, -2,760 $)
+H4 Gap-and-Go              Luecke >=0.3 ATR Ziel 0.0R               A 0.90 (174) -> B 0.87 (184) -> C 0.75 (74, -2,199 $)
+H5 Nachmittag              >0.5 ATR Fortsetzung                     A 0.77 (200) -> B 1.02 (175) -> C 1.18 (58, +732 $)
+H6 Vortages-Schlusslage    Rand 0.1 Fortsetzung                     A 1.10 (128) -> B 0.71 (92) -> C 0.92 (37, -408 $)
+H8 Enge erste Stunde       <0.4 ATR Ziel 2.0R                       A 1.09 (100) -> B 1.35 (107) -> C 0.65 (49, -1,975 $)
+H9 Monatswechsel           letzter + erste 2 Tage                   A 0.88 (79) -> B 0.72 (72) -> C 1.13 (27, +485 $)
+  Ueberlebende A>1,15 und B>1,15 - echt: 0 von 44
+  Ueberlebende A>1,15 und B>1,15 - Muenzwurf: 0 von 44
+
+===== BTC: AUSWAHL NUR NACH A (beste Variante je Hypothese, n_A>=40) -> B -> C
+H1 Intraday-Momentum       ein 1500 erste30 schw 0.0                A 0.60 (563) -> B 0.64 (522) -> C 0.59 (188, -1,004 $)
+H10 VWAP-Dehnung           >0.7 halbe ATR                           A 0.59 (171) -> B 0.71 (183) -> C 1.00 (64, -1 $)
+H2 Nacht-Range-Ausbruch    ab 945 Stop Mitte Ziel 0.0R              A 1.02 (320) -> B 1.06 (368) -> C 0.85 (125, -712 $)
+H3 Gap-Fade                Luecke 0.2-1.0 ATR Stop 1.0xLuecke       A 0.85 (324) -> B 0.88 (312) -> C 0.52 (108, -2,256 $)
+H4 Gap-and-Go              Luecke >=0.3 ATR Ziel 0.0R               A 0.91 (159) -> B 0.82 (179) -> C 1.63 (69, +1,176 $)
+H5 Nachmittag              >0.8 ATR Fortsetzung                     A 1.18 (96) -> B 0.82 (89) -> C 0.79 (29, -114 $)
+H6 Vortages-Schlusslage    Rand 0.2 Umkehr                          A 1.00 (194) -> B 1.04 (228) -> C 0.82 (58, -378 $)
+H8 Enge erste Stunde       <0.4 ATR Ziel 0.0R                       A 1.15 (296) -> B 0.80 (179) -> C 0.75 (51, -368 $)
+H9 Monatswechsel           letzter + erste 3 Tage                   A 0.52 (105) -> B 0.99 (96) -> C 1.77 (36, +869 $)
+  Ueberlebende A>1,15 und B>1,15 - echt: 0 von 44
+  Ueberlebende A>1,15 und B>1,15 - Muenzwurf: 0 von 44
