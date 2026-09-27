@@ -1,0 +1,51 @@
+== Tagesziel-Bot +150 $: Top 20 nach Lucid-Auszahlung (12 Monate, Funded mit 3.000 $ Puffer), dazu die Tageskennzahlen:
+ kontrakte  stop  max_trades  tagesverlust_grenze tage_mit_trade tage_ueber_150  tages_pf  avg_tag  schlimmster_tag  max_rueckgang  lucid_ausz_12M lucid_geplatzt  lucid_anzahl_ausz
+         2    40          10                 1000           100%            77%      0.97     -3.2            -1162         -10227            2609            92%                2.6
+         2    40           5                  600           100%            75%      0.96     -4.4             -664         -11819            2599            86%                2.7
+         2    40          10                  600           100%            75%      0.96     -4.4             -664         -11819            2599            86%                2.7
+         2    30           1                  300           100%            44%      0.98     -1.3             -178          -5674            2577            76%                3.0
+         2    30           1                  600           100%            44%      0.98     -1.3             -178          -5674            2577            76%                3.0
+         2    30           1                 1000           100%            44%      0.98     -1.3             -178          -5674            2577            76%                3.0
+         2    40           3                 1000           100%            73%      0.99     -1.1             -498         -10875            2569            88%                2.7
+         2    40           3                  600           100%            73%      0.99     -1.1             -498         -10875            2569            88%                2.7
+         2    40           5                 1000           100%            76%      0.95     -6.3             -830         -12466            2561            90%                2.6
+         2    40           1                  600           100%            51%      0.97     -2.7             -178          -6991            2534            88%                2.9
+         2    40           1                  300           100%            51%      0.97     -2.7             -178          -6991            2534            88%                2.9
+         2    40           1                 1000           100%            51%      0.97     -2.7             -178          -6991            2534            88%                2.9
+         2    40          10                  300           100%            66%      0.94     -5.9             -344          -9310            2450            94%                2.7
+         2    40           5                  300           100%            66%      0.94     -5.9             -344          -9310            2450            94%                2.7
+         2    40           3                  300           100%            66%      0.94     -5.9             -344          -9310            2450            94%                2.7
+         2    20           1                  300           100%            34%      0.93     -3.8              -86          -7358            2443            82%                2.9
+         2    20           1                  600           100%            34%      0.93     -3.8              -86          -7358            2443            82%                2.9
+         2    20           1                 1000           100%            34%      0.93     -3.8              -86          -7358            2443            82%                2.9
+         4    40           1                 1000           100%            66%      0.91    -10.4             -332         -15488            2419            92%                2.7
+         4    40           3                  300           100%            66%      0.91    -10.4             -332         -15488            2419            92%                2.7
+
+== Hoechster Anteil Tage mit >= +150 $:
+ kontrakte  stop  max_trades  tagesverlust_grenze tage_mit_trade tage_ueber_150  tages_pf  avg_tag  schlimmster_tag  max_rueckgang  lucid_ausz_12M lucid_geplatzt  lucid_anzahl_ausz
+         6    40           3                 1000           100%            87%      0.79    -35.5            -1494         -48546            2274            96%                2.2
+         6    40           5                 1000           100%            87%      0.79    -35.5            -1494         -48546            2274            96%                2.2
+         6    40          10                 1000           100%            87%      0.79    -35.5            -1494         -48546            2274            96%                2.2
+         4    40           5                 1000           100%            85%      0.85    -23.2            -1328         -31762            2239            98%                2.1
+         4    40          10                 1000           100%            85%      0.85    -23.2            -1328         -31762            2239            98%                2.1
+         6    30           3                 1000           100%            84%      0.79    -35.4            -1134         -48206            2078            96%                2.0
+         6    30           5                 1000           100%            84%      0.79    -35.4            -1134         -48206            2078            96%                2.0
+         6    30          10                 1000           100%            84%      0.79    -35.4            -1134         -48206            2078            96%                2.0
+         4    40           3                 1000           100%            83%      0.86    -20.5             -996         -28005            2233            96%                2.2
+         6    40           3                  600           100%            83%      0.82    -28.6             -996         -40570            2224            98%                2.2
+
+== Vergleich ORB Pro normal (1 Trade, kein Ziel, Stop 30) im gleichen Funded-Test:
+Traceback (most recent call last):
+  File "<stdin>", line 3, in <module>
+  File "<string>", line 12, in <module>
+  File "/usr/local/lib/python3.11/dist-packages/numba/core/decorators.py", line 227, in wrapper
+    disp.enable_caching()
+  File "/usr/local/lib/python3.11/dist-packages/numba/core/dispatcher.py", line 809, in enable_caching
+    self._cache = FunctionCache(self.py_func)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/numba/core/caching.py", line 687, in __init__
+    self._impl = self._impl_class(py_func)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/numba/core/caching.py", line 423, in __init__
+    raise RuntimeError("cannot cache function %r: no locator available "
+RuntimeError: cannot cache function 'tag_sim': no locator available for file '<string>'
