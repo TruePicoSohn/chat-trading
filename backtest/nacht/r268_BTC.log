@@ -1,0 +1,81 @@
+BTC: Daten 4s
+  TF 1m fertig 40s
+  TF 5m fertig 49s
+  TF 15m fertig 53s
+  TF 60m fertig 55s
+
+##### BTC: 11127 FVG-Varianten je Modus
+        bestanden  robust  Median_PF  Median_PF_brutto  Trades_Median
+Modus                                                                
+Muenze      0.003      11      0.702             0.999         1055.0
+Regel       0.002      10      0.703             1.010         1059.0
+gegen       0.008      33      0.701             0.990         1058.0
+
+=== nach TF
+Modus  Muenze  Regel  gegen  PF_brutto_Regel
+TF                                          
+1       0.000  0.000  0.000            1.040
+5       0.001  0.000  0.006            1.009
+15      0.003  0.001  0.009            1.013
+60      0.007  0.008  0.018            0.970
+
+=== nach Art
+Modus       Muenze  Regel  gegen  PF_brutto_Regel
+Art                                              
+FVG          0.001  0.000  0.012            1.000
+FVG+Impuls   0.003  0.000  0.007            0.977
+IFVG         0.004  0.006  0.003            1.053
+
+=== nach Einstieg
+Modus          Muenze  Regel  gegen  PF_brutto_Regel
+Einstieg                                            
+Beruehrung+1m   0.002  0.002  0.014            1.071
+Limit Kante     0.004  0.003  0.006            0.988
+Limit Mitte     0.001  0.002  0.004            0.956
+
+=== nach Stop
+Modus                    Muenze  Regel  gegen  PF_brutto_Regel
+Stop                                                          
+hinter Kerze 1 / Extrem   0.003  0.004  0.011            1.026
+hinter Luecke             0.002  0.000  0.005            0.991
+
+=== nach Fenster
+Modus         Muenze  Regel  gegen  PF_brutto_Regel
+Fenster                                            
+24h            0.001  0.005  0.003            1.017
+NY-Vormittag   0.004  0.001  0.016            0.998
+RTH            0.002  0.000  0.005            1.012
+
+=== nach Filter
+Modus     Muenze  Regel  gegen  PF_brutto_Regel
+Filter                                         
+4h-Trend   0.005  0.000  0.001            1.046
+Score3     0.002  0.006  0.011            0.999
+keiner     0.001  0.000  0.011            0.992
+
+=== nach Ziel
+Modus  Muenze  Regel  gegen  PF_brutto_Regel
+Ziel                                        
+16:00   0.002  0.002  0.005            1.071
+2R      0.003  0.002  0.009            0.972
+3R      0.003  0.002  0.009            0.989
+
+=== nach Luecke_ATR
+Modus       Muenze  Regel  gegen  PF_brutto_Regel
+Luecke_ATR                                       
+0.25         0.001  0.003  0.004            1.032
+0.50         0.003  0.003  0.005            1.022
+1.00         0.003  0.000  0.015            0.967
+
+=== Robuste Regel-Varianten: 10
+ TF  Luecke_ATR  Art                    Stop Fenster         Alter      Einstieg Filter  Ziel   N  Zonen_je_Tag  PF_L  PF_P  PF_T  N_T
+ 60        0.25 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en)   Limit Mitte Score3 16:00 218           1.2  1.12  2.02  1.11   32
+ 60        0.50 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en)   Limit Mitte Score3    3R 138           1.1  1.23  1.72  1.83   15
+ 60        0.25 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en)   Limit Mitte Score3    3R 219           1.2  1.18  1.92  1.11   32
+ 60        0.25 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en)   Limit Mitte Score3    2R 222           1.2  1.12  1.92  1.11   32
+ 60        0.50 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en)   Limit Mitte Score3 16:00 137           1.1  1.15  1.72  1.83   15
+ 60        0.50 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en)   Limit Mitte Score3    2R 138           1.1  1.20  1.68  1.83   15
+ 60        0.25 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en)   Limit Kante Score3    2R 250           1.2  1.15  1.56  1.01   37
+ 60        0.25 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en)   Limit Kante Score3    3R 247           1.2  1.11  1.51  1.01   37
+ 60        0.25 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en) Beruehrung+1m Score3    2R 222           1.2  1.15  1.33  1.22   32
+ 60        0.25 IFVG hinter Kerze 1 / Extrem     24h 3 Sitzung(en) Beruehrung+1m Score3    3R 220           1.2  1.11  1.32  1.22   32

@@ -1,0 +1,23 @@
+  60m fertig (14 Zonenarten), 6s
+  240m fertig (14 Zonenarten), 8s
+  1440m fertig (14 Zonenarten), 9s
+
+##### BTC: 1029 Varianten je Richtung | bestanden mit 2.1% | gegen 1.8%
+Richtung                              gegen    mit  Median_PF_mit
+Zone                                                             
+Breaker (inv. OB k1.5)                0.000  0.100           0.93
+Breaker (inv. OB k1.0+FVG)            0.000  0.076           1.01
+Breaker (inv. OB k1.0)                0.000  0.067           0.93
+Breaker (inv. OB k1.0+Strukturbruch)  0.000  0.032           0.92
+S/R-Flip tol0.5                       0.000  0.022           0.88
+OB k1.5                               0.018  0.018           0.80
+IFVG                                  0.000  0.011           0.84
+FVG                                   0.000  0.000           0.77
+OB k1.0+FVG                           0.000  0.000           0.78
+OB k1.0                               0.000  0.000           0.70
+OB k1.0+Strukturbruch                 0.015  0.000           0.79
+S/R-Flip tol0.25                      0.000  0.000           0.82
+Support/Resistance tol0.25            0.080  0.000           0.67
+Support/Resistance tol0.5             0.131  0.000           0.70
+  Auswahl-Test mit: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.83, Anteil > 1: 30%
+  Auswahl-Test gegen: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.77, Anteil > 1: 30%

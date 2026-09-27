@@ -1,0 +1,76 @@
+MCL: Daten 3s
+  TF 1m fertig 34s
+  TF 5m fertig 42s
+  TF 15m fertig 46s
+  TF 60m fertig 48s
+
+##### MCL: 11046 FVG-Varianten je Modus
+        bestanden  robust  Median_PF  Median_PF_brutto  Trades_Median
+Modus                                                                
+Muenze      0.006      15      0.703             0.980          966.5
+Regel       0.002       5      0.693             0.981          967.5
+gegen       0.009      44      0.725             1.001          967.0
+
+=== nach TF
+Modus  Muenze  Regel  gegen  PF_brutto_Regel
+TF                                          
+1       0.000  0.000  0.000            0.964
+5       0.001  0.000  0.001            1.002
+15      0.005  0.000  0.022            0.983
+60      0.019  0.008  0.012            0.999
+
+=== nach Art
+Modus       Muenze  Regel  gegen  PF_brutto_Regel
+Art                                              
+FVG          0.005  0.002  0.012            0.974
+FVG+Impuls   0.008  0.003  0.010            0.981
+IFVG         0.005  0.000  0.004            0.990
+
+=== nach Einstieg
+Modus          Muenze  Regel  gegen  PF_brutto_Regel
+Einstieg                                            
+Beruehrung+1m   0.009  0.002  0.013            0.999
+Limit Kante     0.005  0.001  0.008            0.968
+Limit Mitte     0.003  0.002  0.005            0.970
+
+=== nach Stop
+Modus                    Muenze  Regel  gegen  PF_brutto_Regel
+Stop                                                          
+hinter Kerze 1 / Extrem   0.008  0.003  0.012            0.980
+hinter Luecke             0.003  0.000  0.005            0.983
+
+=== nach Fenster
+Modus         Muenze  Regel  gegen  PF_brutto_Regel
+Fenster                                            
+24h            0.007  0.003  0.018            0.969
+NY-Vormittag   0.004  0.002  0.005            0.996
+RTH            0.006  0.000  0.003            0.984
+
+=== nach Filter
+Modus     Muenze  Regel  gegen  PF_brutto_Regel
+Filter                                         
+4h-Trend   0.004  0.004  0.005            0.986
+Score3     0.013  0.001  0.021            0.939
+keiner     0.002  0.000  0.001            1.004
+
+=== nach Ziel
+Modus  Muenze  Regel  gegen  PF_brutto_Regel
+Ziel                                        
+16:00   0.007  0.002  0.012            0.974
+2R      0.005  0.002  0.006            0.987
+3R      0.005  0.001  0.007            0.983
+
+=== nach Luecke_ATR
+Modus       Muenze  Regel  gegen  PF_brutto_Regel
+Luecke_ATR                                       
+0.25         0.003  0.000  0.003            0.976
+0.50         0.007  0.002  0.004            0.996
+1.00         0.007  0.003  0.020            0.968
+
+=== Robuste Regel-Varianten: 5
+ TF  Luecke_ATR        Art                    Stop Fenster         Alter    Einstieg   Filter Ziel   N  Zonen_je_Tag  PF_L  PF_P  PF_T  N_T
+ 60         1.0        FVG hinter Kerze 1 / Extrem     24h 1 Sitzung(en) Limit Mitte 4h-Trend   3R 122           1.0  1.16  1.55  1.49   16
+ 60         1.0 FVG+Impuls hinter Kerze 1 / Extrem     24h 1 Sitzung(en) Limit Mitte 4h-Trend   3R 122           1.0  1.16  1.55  1.49   16
+ 60         1.0        FVG hinter Kerze 1 / Extrem     24h 1 Sitzung(en) Limit Mitte 4h-Trend   2R 122           1.0  1.29  1.36  1.31   16
+ 60         1.0 FVG+Impuls hinter Kerze 1 / Extrem     24h 1 Sitzung(en) Limit Mitte 4h-Trend   2R 122           1.0  1.29  1.36  1.31   16
+ 60         0.5       IFVG           hinter Luecke     RTH 3 Sitzung(en) Limit Kante   Score3   2R  70           1.1  1.26  1.38  1.31   12

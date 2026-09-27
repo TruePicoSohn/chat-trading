@@ -1,0 +1,23 @@
+  60m fertig (14 Zonenarten), 6s
+  240m fertig (14 Zonenarten), 8s
+  1440m fertig (14 Zonenarten), 8s
+
+##### MCL: 1071 Varianten je Richtung | bestanden mit 0.1% | gegen 0.6%
+Richtung                              gegen    mit  Median_PF_mit
+Zone                                                             
+Support/Resistance tol0.5             0.012  0.012           0.77
+Breaker (inv. OB k1.0)                0.000  0.000           0.72
+Breaker (inv. OB k1.0+Strukturbruch)  0.000  0.000           0.68
+Breaker (inv. OB k1.5)                0.000  0.000           0.71
+FVG                                   0.000  0.000           0.82
+Breaker (inv. OB k1.0+FVG)            0.000  0.000           0.70
+IFVG                                  0.000  0.000           0.89
+OB k1.0                               0.026  0.000           0.82
+OB k1.0+Strukturbruch                 0.015  0.000           0.76
+OB k1.0+FVG                           0.000  0.000           0.78
+OB k1.5                               0.018  0.000           0.82
+S/R-Flip tol0.25                      0.000  0.000           0.95
+S/R-Flip tol0.5                       0.000  0.000           0.93
+Support/Resistance tol0.25            0.012  0.000           0.86
+  Auswahl-Test mit: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.79, Anteil > 1: 35%
+  Auswahl-Test gegen: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.62, Anteil > 1: 5%

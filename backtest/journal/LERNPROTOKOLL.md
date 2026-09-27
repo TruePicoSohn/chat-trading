@@ -293,3 +293,10 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - **Gold-Bot + S/R-Flip:** 856 Trades, PF 1,62, +16.900 $ (1 Mikro je Baustein), max. Rückgang −1.369 $, **jedes Jahr im Plus** (2023 1,04 → 1,45; 2024 1,16 → 1,20), 2026 +6.329 $.
   DSR 0,11 → 0,26 (100.000 Versuche) bzw. 0,03 → 0,11 (1 Mio.) – besser, aber weiter nicht gesichert.
   → **Lektion 29: Gold ist das Spiegelbild von MNQ – bei Gold scheitern Ausbrüche (Fehlausbruch ausfaden), bei MNQ laufen sie. Der Gold-Bot wird robuster, bleibt aber ein Papier-Kandidat.**
+
+---
+# Runde 280: Neue Erkenntnisse (viele OB/FVG je Tag, HTF-Zonen, Brüche/Breaker, S/R-Fehlausbruch) auf Öl (MCL) und BTC
+- MCL: Order Blocks 0 %, FVG 0,2 % (Münze 0,6 %), HTF-Zonen 0,1 % (gegen 0,6 %); Auswahl-Test 0,79 / 0,62 → **nichts**.
+- BTC: Order Blocks 0,1 %, FVG 0,2 %, HTF-Zonen 2,1 % (Breaker 7–10 % mit vs. 0 % gegen), aber Auswahl-Test 0,83 / 0,77 → **nichts Belastbares**.
+- Gold-Pine Baustein S gegen Backtest geprüft (r279): 197 von 197 Signalen identisch.
+  → **Lektion 30: Die Zonen-Erkenntnisse übertragen sich nicht. MNQ (Brüche laufen) und Gold (Fehlausbrüche kehren um) haben je eine eigene Struktur; Öl und BTC zeigen keine.**

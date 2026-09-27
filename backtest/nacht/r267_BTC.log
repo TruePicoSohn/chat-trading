@@ -1,0 +1,72 @@
+BTC: Daten 3s
+  TF 1m fertig 36s
+  TF 5m fertig 44s
+  TF 15m fertig 48s
+  TF 60m fertig 50s
+
+##### BTC: 11031 OB-Varianten je Modus
+        bestanden  robust  Median_PF  Median_PF_brutto  Trades_Median
+Modus                                                                
+Muenze      0.001       8      0.565             0.947          849.0
+Regel       0.001       1      0.571             0.970          854.0
+gegen       0.004      15      0.566             0.939          846.0
+
+=== nach TF
+Modus  Muenze  Regel  gegen  PF_brutto_Regel
+TF                                          
+1       0.000  0.000  0.000            0.962
+5       0.000  0.000  0.000            0.979
+15      0.000  0.000  0.000            0.956
+60      0.005  0.004  0.017            0.987
+
+=== nach Art
+Modus           Muenze  Regel  gegen  PF_brutto_Regel
+Art                                                  
++FVG             0.001  0.000  0.002            0.974
++Strukturbruch   0.001  0.001  0.005            0.962
+Impuls           0.001  0.002  0.003            0.974
+
+=== nach Einstieg
+Modus          Muenze  Regel  gegen  PF_brutto_Regel
+Einstieg                                            
+Beruehrung+1m   0.002  0.002  0.008            1.061
+Limit Kante     0.001  0.001  0.003            0.934
+Limit Mitte     0.000  0.000  0.000            0.902
+
+=== nach Zone
+Modus        Muenze  Regel  gegen  PF_brutto_Regel
+Zone                                              
+Koerper       0.001  0.002  0.001            0.966
+ganze Kerze   0.001  0.000  0.007            0.975
+
+=== nach Fenster
+Modus         Muenze  Regel  gegen  PF_brutto_Regel
+Fenster                                            
+24h            0.001  0.001  0.002            0.950
+NY-Vormittag   0.001  0.002  0.003            0.955
+RTH            0.001  0.001  0.006            1.004
+
+=== nach Filter
+Modus     Muenze  Regel  gegen  PF_brutto_Regel
+Filter                                         
+4h-Trend   0.001  0.001  0.002            0.995
+Score3     0.001  0.000  0.004            0.955
+keiner     0.001  0.001  0.005            0.965
+
+=== nach Ziel
+Modus  Muenze  Regel  gegen  PF_brutto_Regel
+Ziel                                        
+16:00   0.002  0.002  0.004            1.037
+2R      0.001  0.000  0.004            0.918
+3R      0.001  0.000  0.003            0.947
+
+=== nach Impuls
+Modus   Muenze  Regel  gegen  PF_brutto_Regel
+Impuls                                       
+1.0      0.001  0.000  0.002            0.984
+1.5      0.001  0.002  0.004            0.975
+2.0      0.001  0.001  0.004            0.945
+
+=== Robuste Regel-Varianten: 1
+ TF  Impuls    Art    Zone Fenster         Alter      Einstieg Filter  Ziel   N  Zonen_je_Tag  PF_L  PF_P  PF_T  N_T
+ 60     1.5 Impuls Koerper     RTH 1 Sitzung(en) Beruehrung+1m keiner 16:00 264           1.1  1.23   1.1  1.05   38
