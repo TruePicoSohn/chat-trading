@@ -1,0 +1,20 @@
+Teil A - Anteil, in dem das Kerzen-Ende (Tief bei Long-Kerze / Hoch bei Short-Kerze) wieder erreicht wird:
+                 4h         12h         24h          5T      
+dochtlos      False True  False True  False True  False True 
+abst_klasse                                                  
+Abstand klein  0.53  0.46  0.80  0.70  0.86  0.75  0.93  0.90
+mittel         0.38  0.23  0.62  0.58  0.74  0.74  0.87  0.85
+gross          0.23  0.07  0.44  0.52  0.61  0.67  0.79  0.74
+sehr gross     0.13  0.05  0.24  0.18  0.41  0.25  0.66  0.55
+
+Anzahl dochtlose Kerzen: 191 von 7649 | gesamt ohne Abstands-Einteilung:
+            4h   12h   24h    5T
+dochtlos                        
+False     0.32  0.52  0.65  0.81
+True      0.25  0.52  0.62  0.78
+
+Teil B - Strategie (5m-MSS, Ziel = Kerzen-Ende, Stop ueber Extrem seit Schluss, max 24h), je 1 Kontrakt:
+  MIT Docht (Kontrolle)  mit  : 21-23 N 3057 PF 0.86 | 24-25 N 2711 PF 0.91 | 2026 N 1005 PF 0.79 | Treffer 35% Summe -48,953 $
+  MIT Docht (Kontrolle)  gegen: 21-23 N 3057 PF 0.90 | 24-25 N 2711 PF 1.00 | 2026 N 1005 PF 0.94 | Treffer 37% Summe -17,608 $
+  OHNE Docht (Reel)      mit  : 21-23 N 92 PF 1.37 | 24-25 N 71 PF 0.59 | 2026 N 15 PF 2.85 | Treffer 35% Summe +1,026 $
+  OHNE Docht (Reel)      gegen: 21-23 N 92 PF 0.66 | 24-25 N 71 PF 1.10 | 2026 N 15 PF 1.61 | Treffer 34% Summe -162 $
