@@ -1,0 +1,19 @@
+Einheit (L1 P1 C1): 5J +49,771 $, max. Rueckgang -3,061 $, schlechtester Tag -423 $
+
+(a) MNQ ganze Kontrakte (1 Einheit = je 1 Kontrakt L, P, C):
+  Start   100 $, 1 Einheit je 3000 $: RUIN 84.0% | Konto nach 24 M: Median          0 $ | x10 erreicht 18.4% (Median 0 Mon.)
+  Start   100 $, 1 Einheit je 6000 $: RUIN 84.0% | Konto nach 24 M: Median          0 $ | x10 erreicht 18.4% (Median 0 Mon.)
+  Start   500 $, 1 Einheit je 3000 $: RUIN 41.7% | Konto nach 24 M: Median     29,203 $ | x10 erreicht 58.4% (Median 4 Mon.)
+  Start   500 $, 1 Einheit je 6000 $: RUIN 41.7% | Konto nach 24 M: Median     15,755 $ | x10 erreicht 58.4% (Median 4 Mon.)
+  Start  1000 $, 1 Einheit je 3000 $: RUIN 24.8% | Konto nach 24 M: Median     82,005 $ | x10 erreicht 74.3% (Median 8 Mon.)
+  Start  1000 $, 1 Einheit je 6000 $: RUIN 24.8% | Konto nach 24 M: Median     24,644 $ | x10 erreicht 74.2% (Median 9 Mon.)
+  Start  2000 $, 1 Einheit je 3000 $: RUIN  5.8% | Konto nach 24 M: Median    168,069 $ | x10 erreicht 89.8% (Median 10 Mon.)
+  Start  2000 $, 1 Einheit je 6000 $: RUIN  5.8% | Konto nach 24 M: Median     35,342 $ | x10 erreicht 78.1% (Median 15 Mon.)
+  Start  5000 $, 1 Einheit je 3000 $: RUIN  0.1% | Konto nach 24 M: Median    362,459 $ | x10 erreicht 91.7% (Median 12 Mon.)
+  Start  5000 $, 1 Einheit je 6000 $: RUIN  0.1% | Konto nach 24 M: Median     54,115 $ | x10 erreicht 58.1% (Median 18 Mon.)
+
+(b) teilbar (CFD/Mikro), Risiko je Tag-Einheit r % (Einheit-Stop ~190 $):
+  r 0.5 %: Faktor nach 24 M Median x1.66 (5 % schlechteste x1.28) | max. Rueckgang Median -6% | -80 % erreicht 0.0%
+  r 1.0 %: Faktor nach 24 M Median x2.67 (5 % schlechteste x1.61) | max. Rueckgang Median -12% | -80 % erreicht 0.0%
+  r 2.0 %: Faktor nach 24 M Median x6.47 (5 % schlechteste x2.40) | max. Rueckgang Median -22% | -80 % erreicht 0.0%
+  r 4.0 %: Faktor nach 24 M Median x28.83 (5 % schlechteste x4.26) | max. Rueckgang Median -40% | -80 % erreicht 0.0%
