@@ -90,7 +90,7 @@ var float cL = na
 var bool lFertig = false
 var bool pFertig = false
 var bool cFertig = false
-neuerTag = ta.change(heute) != 0
+neuerTag = timeframe.change("1D")                  // neue Sitzung (18:00 NY)
 if neuerTag
     lH := na
     lL := na
