@@ -141,6 +141,10 @@ if dP != 0 and dB != 0 and dB != dP
     dB := 0
 if dC != 0 and ((dP != 0 and dC != dP) or (dB != 0 and dC != dB))
     dC := 0
+if nurEine and dP != 0
+    dB := 0
+if nurEine and (dP != 0 or dB != 0)
+    dC := 0
 
 // ============================================================ Webhook
 kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
