@@ -1,0 +1,367 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// ============================================================================
+//  MGC GOLD-BOT  (1-Minuten-Chart MGC1!, Sitzung ETH / "Extended")  -  KANDIDAT FUER PAPIER-/DEMO-TEST (Runden 255-257)
+//
+//  Eigene Forschung fuer Gold (Gesamt-Maschine, 3 Runden, Auswahl NUR mit 2021-2025, ehrlicher Test 2026):
+//   5 Jahre +13.900 $ (1 Mikro je Baustein), PF 1,68, max. Rueckgang -1.215 $; TEST 2026 +5.684 $ (PF 1,81), besser als 94 % der
+//   Zufallsrichtungen auf denselben Einstiegen. SCHWACH 2023/2024 (PF 1,04 / 1,16). Erst 2-3 Monate auf Papier laufen lassen!
+//
+//  Gold-Handelszeit 08:20-13:30 New York. Alle Trades spaetestens 13:30 flat. Je Baustein 1 Mikro-Kontrakt, je Baustein nur ein Trade gleichzeitig.
+//  Gleiche Richtung = aufstocken, Gegenposition offen = neues Signal auslassen (wartende Orders in Gegenrichtung werden geloescht).
+//   F  ORB-Fehlausbruch : Box 08:20-08:50 (1m). Erste 5m-Kerze (Schluss 08:50-13:20), die ueber das Box-Hoch sticht und darunter schliesst -> SHORT
+//                         (bzw. unter das Tief und darueber -> LONG), nur wenn der 60m-Trend-Score >= 3 in dieselbe Richtung zeigt.
+//                         Limit-Einstieg an der Kerzenmitte (60 Min gueltig), Stop 2 x ATR14(5m), kein Ziel.
+//   R  Range-Ausbruch 60m: 60m-Schluss ueber dem Hoch (unter dem Tief) der 8 Kerzen davor UND Volumen >= 2 x Durchschnitt derselben Stunde
+//                         (letzte 20 Tage). Einstieg 11:00/12:00/13:00 sofort, Stop 1 x ATR14(60m), Ziel 1,5R.
+//   V  VWAP-Kreuz 60m   : 60m-Schluss kreuzt den Sitzungs-VWAP (ab 18:00), Volumen >= Durchschnitt, nur mit 4h-Trend (Steigung EMA50 der
+//                         letzten fertigen 4h-Kerze, UTC-Raster). Einstieg 11:00-13:00 sofort, Stop 2 x ATR14(5m), Ziel 3R.
+//   A  Asien-Range      : 5m-Schluss kreuzt Hoch/Tief der Asien-Spanne (18:00-02:00), Trend-Score >= 3 in dieselbe Richtung, Einstieg 10:55-13:30,
+//                         Limit an der Kerzenmitte, Stop 2 x ATR14(5m), Ziel 3R.
+//   M  MACD-Kreuz 60m   : MACD-Histogramm (12/26/9, 60m) kreuzt die Null, nur mit 4h-Trend; Einstieg 09:00/10:00 per Stop-Order 1 Tick ueber/unter
+//                         der Signalkerze (60 Min gueltig), Stop 1 x ATR14(60m), Ziel 1,5R.
+//   P  Pinbar 15m       : Docht >= 60 % der Kerze am 10-Kerzen-Tief (-Hoch), Trend-Score >= 3 in dieselbe Richtung, Einstieg 08:30-10:45 sofort,
+//                         Stop 2 x ATR14(1m), kein Ziel.
+//
+//  TradingView: 1-Minuten-Chart MGC1!, ETH, normale Kerzen, Script "On bar close". Feiertage/Halbtage in der Liste sperren.
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}; 13:30 schickt "exit".
+// ============================================================================
+strategy("MGC Gold-Bot", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 1.24,
+     slippage = 1, pyramiding = 6, close_entries_rule = "ANY", process_orders_on_close = false, max_bars_back = 500)
+
+// ============================================================ Einstellungen
+grpK = "Kontrakte je Baustein (0 = aus)"
+kF = input.int(1, "F  ORB-Fehlausbruch 08:20", minval = 0, group = grpK)
+kR = input.int(1, "R  Range-Ausbruch 60m + Volumen", minval = 0, group = grpK)
+kV = input.int(1, "V  VWAP-Kreuz 60m", minval = 0, group = grpK)
+kA = input.int(1, "A  Asien-Range-Ausbruch 5m", minval = 0, group = grpK)
+kM = input.int(1, "M  MACD-Kreuz 60m", minval = 0, group = grpK)
+kP = input.int(1, "P  Pinbar 15m", minval = 0, group = grpK)
+feiertage = input.string("2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24",
+     "Feiertage/Halbtage JJJJ-MM-TT (kein neuer Trade)", group = "Kalender")
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MGCZ2026)", group = "Automatisierung (TradersPost)")
+zeichne  = input.bool(true, "Boxen und Einstiege einzeichnen", group = "Anzeige")
+
+tick = syminfo.mintick
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+heute    = str.format_time(time, "yyyy-MM-dd", "America/New_York")
+feiertag = str.contains(feiertage, heute)
+neuerTag = timeframe.change("1D")
+RTH0 = 500                      // 08:20
+RTHM = 655                      // 10:55 (Mitte)
+RTH1 = 810                      // 13:30
+flat = schlussM >= RTH1 and schlussM < 18 * 60
+
+// ============================================================ 60m-Trend-Score (wie Backtest)
+donch(int T, float vorher) =>
+    hi = ta.highest(close, T)[1]
+    lo = ta.lowest(close, T)[1]
+    close <= lo ? -1.0 : close >= hi ? 1.0 : vorher
+signale60() =>
+    s50 = ta.sma(close, 50)
+    g   = math.sign(s50 - ta.sma(close, 200))
+    z   = math.sign(ta.sma(close, 10) - s50)
+    var float k50 = 0.0
+    k50 := donch(50, k50)
+    var float k20 = 0.0
+    k20 := donch(20, k20)
+    mL  = ta.ema(close, 12) - ta.ema(close, 26)
+    ms  = math.sign(mL - ta.ema(mL, 9))
+    st  = math.sign(close - s50) + ms + k20 + math.sign(close / close[16] - 1) + math.sign(ta.ema(close, 5) - ta.ema(close, 13))
+    e   = st >= 4 ? 1.0 : st <= -4 ? -1.0 : 0.0
+    [nz(g[1]), nz(z[1]), nz(k50[1]), nz(ms[1]), nz(e[1])]
+[golden, zweiMA, kanal50, macdSg, ens] = request.security(syminfo.tickerid, "60", signale60(), lookahead = barmerge.lookahead_on)
+trend4h = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+trend   = golden + zweiMA + kanal50 + macdSg + (ens == trend4h ? ens : 0.0)
+score3(int d) => d != 0 and math.sign(trend) == d and math.abs(trend) >= 3
+
+// ============================================================ Kerzen hoeherer Zeitebene aus 1m-Kerzen (Raster wie im Backtest)
+type Tf
+    int n
+    float o
+    float h
+    float l
+    float v
+    array<float> ao
+    array<float> ah
+    array<float> al
+    array<float> ac
+    array<float> av
+    array<float> tr
+neuTf(int n) => Tf.new(n, na, na, na, 0.0, array.new_float(), array.new_float(), array.new_float(), array.new_float(), array.new_float(), array.new_float())
+method schritt(Tf t) =>
+    if (time / 60000) % t.n == 0 or na(t.o)
+        t.o := open
+        t.h := high
+        t.l := low
+        t.v := volume
+    else
+        t.h := math.max(t.h, high)
+        t.l := math.min(t.l, low)
+        t.v += volume
+    fertig = (time_close / 60000) % t.n == 0
+    if fertig
+        pc = t.ac.size() > 0 ? t.ac.last() : na
+        trw = na(pc) ? t.h - t.l : math.max(t.h - t.l, math.max(math.abs(t.h - pc), math.abs(t.l - pc)))
+        t.ao.push(t.o)
+        t.ah.push(t.h)
+        t.al.push(t.l)
+        t.ac.push(close)
+        t.av.push(t.v)
+        t.tr.push(trw)
+        if t.ao.size() > 40
+            t.ao.shift()
+            t.ah.shift()
+            t.al.shift()
+            t.ac.shift()
+            t.av.shift()
+            t.tr.shift()
+        t.o := na
+    fertig
+method atr14(Tf t) =>
+    n = t.tr.size()
+    float s = na
+    if n >= 14
+        s := 0.0
+        for i = n - 14 to n - 1
+            s += t.tr.get(i)
+        s := s / 14
+    s
+method bk(Tf t, int k) => t.ac.size() > k ? t.ac.get(t.ac.size() - 1 - k) : na
+
+var Tf k5  = neuTf(5)
+var Tf k15 = neuTf(15)
+var Tf k60 = neuTf(60)
+f5  = k5.schritt()
+f15 = k15.schritt()
+f60 = k60.schritt()
+atr1 = ta.sma(ta.tr(true), 14)
+
+// Volumen-Durchschnitt derselben Stunde (letzte 20 Tage, mind. 10)
+type Hist
+    array<float> v
+var map<int, Hist> slotV = map.new<int, Hist>()
+float rvol60 = na
+if f60
+    slot = schlussM
+    if not slotV.contains(slot)
+        slotV.put(slot, Hist.new(array.new_float()))
+    hs = slotV.get(slot)
+    if hs.v.size() >= 10
+        rvol60 := k60.av.last() / math.max(hs.v.avg(), 1e-9)
+    hs.v.push(k60.av.last())
+    if hs.v.size() > 20
+        hs.v.shift()
+
+// Sitzungs-VWAP (ab 18:00)
+var float pv = 0.0
+var float vv = 0.0
+if neuerTag
+    pv := 0.0
+    vv := 0.0
+pv += (high + low + close) / 3 * volume
+vv += volume
+vwap = vv > 0 ? pv / vv : close
+var float vw60prev = na
+var float c60prev = na
+
+// 4h-Trend (UTC-Raster wie Backtest): Steigung der EMA50 der letzten fertigen 4h-Kerze
+var int b4 = na
+var float c4 = na
+var float e4 = na
+var float tr4 = 0.0
+bNeu = int(math.floor(time / 14400000))
+if na(b4)
+    b4 := bNeu
+if bNeu != b4
+    eNeu = na(e4) ? c4 : e4 + 2.0 / 51.0 * (c4 - e4)
+    tr4 := na(e4) ? 0.0 : math.sign(eNeu - e4)
+    e4 := eNeu
+    b4 := bNeu
+c4 := close
+
+// MACD-Histogramm 60m (EMA ohne Anpassung, Start mit erstem Wert)
+var float m12 = na
+var float m26 = na
+var float msig = na
+var float mhPrev = na
+float mh = na
+if f60
+    c = close
+    m12 := na(m12) ? c : m12 + 2.0 / 13.0 * (c - m12)
+    m26 := na(m26) ? c : m26 + 2.0 / 27.0 * (c - m26)
+    md = m12 - m26
+    msig := na(msig) ? md : msig + 2.0 / 10.0 * (md - msig)
+    mh := md - msig
+
+// Boxen
+var float fH = na
+var float fL = na
+var float aH = na
+var float aL = na
+var bool fFertig = false
+if neuerTag
+    fH := na
+    fL := na
+    aH := na
+    aL := na
+    fFertig := false
+if nyMin >= 500 and nyMin < 530
+    fH := na(fH) ? high : math.max(fH, high)
+    fL := na(fL) ? low : math.min(fL, low)
+if nyMin >= 1080 or nyMin < 120
+    aH := na(aH) ? high : math.max(aH, high)
+    aL := na(aL) ? low : math.min(aL, low)
+
+// ============================================================ Signale (Schlussminute der Signalkerze = Einstiegsminute)
+dF = 0
+dR = 0
+dV = 0
+dA = 0
+dM = 0
+dP = 0
+if f5 and not fFertig and not na(fH) and schlussM >= 530 and schlussM < 800
+    h5 = k5.ah.last()
+    l5 = k5.al.last()
+    c5 = k5.ac.last()
+    roh = (h5 > fH and c5 < fH) ? -1 : (l5 < fL and c5 > fL) ? 1 : 0
+    if roh != 0
+        fFertig := true
+        dF := score3(roh) and schlussM >= RTH0 and schlussM < RTH1 ? roh : 0
+if f60
+    c6 = k60.ac.last()
+    n6 = k60.ac.size()
+    if n6 >= 9 and not na(rvol60) and rvol60 >= 2.0 and schlussM >= RTHM and schlussM < RTH1
+        hh = k60.ah.slice(n6 - 9, n6 - 1).max()
+        ll = k60.al.slice(n6 - 9, n6 - 1).min()
+        dR := c6 > hh ? 1 : c6 < ll ? -1 : 0
+    if not na(rvol60) and rvol60 >= 1.0 and not na(c60prev) and schlussM >= RTHM and schlussM < RTH1
+        roh = (c6 > vwap and c60prev <= vw60prev) ? 1 : (c6 < vwap and c60prev >= vw60prev) ? -1 : 0
+        dV := roh != 0 and roh == tr4 ? roh : 0
+    if not na(mh) and not na(mhPrev) and schlussM >= RTH0 and schlussM < RTHM
+        roh = (mh > 0 and mhPrev <= 0) ? 1 : (mh < 0 and mhPrev >= 0) ? -1 : 0
+        dM := roh != 0 and roh == tr4 ? roh : 0
+    vw60prev := vwap
+    c60prev := c6
+    mhPrev := mh
+if f5 and k5.ac.size() >= 2 and not na(aH) and schlussM >= RTHM and schlussM < RTH1
+    c5 = k5.ac.last()
+    cp5 = k5.bk(1)
+    roh = (c5 > aH and cp5 <= aH) ? 1 : (c5 < aL and cp5 >= aL) ? -1 : 0
+    dA := score3(roh) ? roh : 0
+if f15 and k15.ac.size() >= 10 and schlussM >= RTH0 and schlussM < RTHM
+    n15 = k15.ac.size()
+    o_ = k15.ao.last()
+    h_ = k15.ah.last()
+    l_ = k15.al.last()
+    c_ = k15.ac.last()
+    rg = math.max(h_ - l_, tick)
+    lw = (math.min(o_, c_) - l_) / rg
+    uw = (h_ - math.max(o_, c_)) / rg
+    roh = (lw >= 0.6 and l_ <= k15.al.slice(n15 - 10, n15).min()) ? 1 : (uw >= 0.6 and h_ >= k15.ah.slice(n15 - 10, n15).max()) ? -1 : 0
+    dP := score3(roh) ? roh : 0
+
+// ============================================================ Netting / Hilfen
+pos = strategy.position_size
+offen(string wurzel) =>
+    ist = false
+    for i = 0 to strategy.opentrades - 1
+        if str.startswith(strategy.opentrades.entry_id(i), wurzel)
+            ist := true
+    ist
+var int richt = 0
+richt := pos != 0 ? int(math.sign(pos)) : 0
+nimm(int d, string w) =>
+    d != 0 and not feiertag and not flat and (richt == 0 or richt == d) and not offen(w)
+
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(int d, float ref, float dist, float zielR, int q) =>
+    sl = ref - d * dist
+    '{"ticker":"' + symB + '","action":"' + (d > 0 ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (d > 0 ? "bullish" : "bearish") + '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '}' +
+      (zielR > 0 ? ',"takeProfit":{"limitPrice":' + px(ref + d * zielR * dist) + '}' : '') + '}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+// Einstieg: art 0 = sofort, 1 = Stop-Order, 2 = Limit; Stop/Ziel in Ticks ab tatsaechlichem Fuellkurs
+var int wartF = 0
+var int wartA = 0
+var int wartM = 0
+var int bisF = 0
+var int bisA = 0
+var int bisM = 0
+eintritt(string w, int d, int q, int art, float lvl, float dist, float zielR) =>
+    idd = w + (d > 0 ? " L" : " S")
+    dst = math.max(dist, 8 * tick)
+    ref = art == 0 ? close : lvl
+    msg = jsonEin(d, ref, dst, zielR, q)
+    if art == 0
+        strategy.entry(idd, d > 0 ? strategy.long : strategy.short, qty = q, alert_message = msg)
+    else if art == 1
+        strategy.entry(idd, d > 0 ? strategy.long : strategy.short, qty = q, stop = lvl, alert_message = msg)
+    else
+        strategy.entry(idd, d > 0 ? strategy.long : strategy.short, qty = q, limit = lvl, alert_message = msg)
+    strategy.exit("x" + idd, from_entry = idd, loss = dst / tick, profit = zielR > 0 ? zielR * dst / tick : na, alert_message = "")
+
+if flat and pos != 0
+    strategy.close_all(comment = "13:30 Schluss", alert_message = jsonAus())
+if flat
+    strategy.cancel_all()
+// wartende Orders: nach 60 Min oder bei Gegenposition loeschen
+if wartF != 0 and (bar_index >= bisF or (pos != 0 and math.sign(pos) != wartF) or offen("F"))
+    strategy.cancel("F L")
+    strategy.cancel("F S")
+    wartF := 0
+if wartA != 0 and (bar_index >= bisA or (pos != 0 and math.sign(pos) != wartA) or offen("A"))
+    strategy.cancel("A L")
+    strategy.cancel("A S")
+    wartA := 0
+if wartM != 0 and (bar_index >= bisM or (pos != 0 and math.sign(pos) != wartM) or offen("M"))
+    strategy.cancel("M L")
+    strategy.cancel("M S")
+    wartM := 0
+
+if kF > 0 and nimm(dF, "F")
+    eintritt("F", dF, kF, 2, (k5.ah.last() + k5.al.last()) / 2, 2 * k5.atr14(), 0.0)
+    wartF := dF
+    bisF := bar_index + 60
+    richt := dF
+if kR > 0 and nimm(dR, "R")
+    eintritt("R", dR, kR, 0, na, k60.atr14(), 1.5)
+    richt := dR
+if kV > 0 and nimm(dV, "V")
+    eintritt("V", dV, kV, 0, na, 2 * k5.atr14(), 3.0)
+    richt := dV
+if kA > 0 and nimm(dA, "A")
+    eintritt("A", dA, kA, 2, (k5.ah.last() + k5.al.last()) / 2, 2 * k5.atr14(), 3.0)
+    wartA := dA
+    bisA := bar_index + 60
+    richt := dA
+if kM > 0 and nimm(dM, "M")
+    eintritt("M", dM, kM, 1, dM > 0 ? k60.ah.last() + tick : k60.al.last() - tick, k60.atr14(), 1.5)
+    wartM := dM
+    bisM := bar_index + 60
+    richt := dM
+if kP > 0 and nimm(dP, "P")
+    eintritt("P", dP, kP, 0, na, 2 * atr1, 0.0)
+    richt := dP
+
+// ============================================================ Zeichnen
+plot(zeichne and nyMin >= 530 and nyMin < RTH1 ? fH : na, "Box-Hoch 08:20-08:50", color.new(color.orange, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 530 and nyMin < RTH1 ? fL : na, "Box-Tief 08:20-08:50", color.new(color.orange, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 120 and nyMin < RTH1 ? aH : na, "Asien-Hoch", color.new(color.gray, 40), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 120 and nyMin < RTH1 ? aL : na, "Asien-Tief", color.new(color.gray, 40), 1, plot.style_linebr)
+plot(zeichne ? vwap : na, "Sitzungs-VWAP", color.new(color.purple, 50))
+plotshape(zeichne and dF != 0, "F", shape.diamond, location.abovebar, color.orange, text = "F", size = size.tiny)
+plotshape(zeichne and dR != 0, "R", shape.triangleup, location.belowbar, color.green, text = "R", size = size.tiny)
+plotshape(zeichne and dV != 0, "V", shape.triangleup, location.belowbar, color.purple, text = "V", size = size.tiny)
+plotshape(zeichne and dA != 0, "A", shape.triangleup, location.belowbar, color.gray, text = "A", size = size.tiny)
+plotshape(zeichne and dM != 0, "M", shape.triangleup, location.belowbar, color.blue, text = "M", size = size.tiny)
+plotshape(zeichne and dP != 0, "P", shape.triangledown, location.abovebar, color.maroon, text = "P", size = size.tiny)
