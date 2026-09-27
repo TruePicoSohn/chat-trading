@@ -1,0 +1,38 @@
+
+######## P  ORB Pro 09:15: 1269 Trades
+                   Nachkauf  PF_Lernen21-23  Summe_Lernen21-23  PF_Pruefen24-25  Summe_Pruefen24-25  PF_Test2026  Summe_Test2026  MaxDD_alle  Summe_alle  besser_lern  besser_pruef
+     +2 ab +20 Pkt (gleich)            1.45              33300             1.44               29115         1.63           15962       -5558       78378         True          True
+     +2 ab +30 Pkt (gleich)            1.46              32429             1.48               30048         1.66           16257       -5197       78734         True          True
+     +2 ab +45 Pkt (gleich)            1.49              31529             1.47               27645         1.84           17786       -5046       76960         True          True
+     +2 ab +60 Pkt (gleich)            1.46              28588             1.45               24683         1.97           18240       -4457       71511         True          True
++2 ab +90 Pkt (Nachkauf-30)            1.99              25011             1.89               21345         1.03             270       -3180       46626         True          True
+         +2 ab +90 Pkt (BE)            1.49              24608             1.40               18261         1.71           13039       -5185       55908         True          True
+         +2 ab +60 Pkt (BE)            1.48              24391             1.38               17291         2.02           16599       -4397       58281         True          True
+        +2 ab +120 Pkt (BE)            1.53              23205             1.36               15273         1.56           10221       -6455       48698         True          True
+     +1 ab +20 Pkt (gleich)            1.45              22651             1.41               18998         1.61           10640       -3833       52290         True          True
+     +2 ab +90 Pkt (gleich)            1.40              22397             1.35               18183         1.67           13398       -6340       53978         True          True
+     +1 ab +30 Pkt (gleich)            1.45              22216             1.44               19465         1.63           10787       -3652       52468         True          True
+    +2 ab +120 Pkt (gleich)            1.47              21808             1.35               15853         1.65           11781       -7224       49442         True          True
+     +1 ab +45 Pkt (gleich)            1.47              21766             1.44               18263         1.75           11552       -3577       51581         True          True
+     +1 ab +60 Pkt (gleich)            1.46              20295             1.42               16782         1.83           11779       -3282       48856         True          True
+Basis: {'Nachkauf': 'OHNE (Basis)', 'PF_Lernen21-23': 1.44, 'Summe_Lernen21-23': 12002, 'PF_Pruefen24-25': 1.35, 'Summe_Pruefen24-25': 8882, 'PF_Test2026': 1.55, 'Summe_Test2026': 5318, 'MaxDD_alle': -2107, 'Summe_alle': 26202}
+Nachkauf-Varianten besser als Basis in Lernen UND Pruefen: 24 von 36; davon auch 2026 besser: 21
+
+######## L  London-ORB 03:00: 374 Trades
+                    Nachkauf  PF_Lernen21-23  Summe_Lernen21-23  PF_Pruefen24-25  Summe_Pruefen24-25  PF_Test2026  Summe_Test2026  MaxDD_alle  Summe_alle  besser_lern  besser_pruef
+      +2 ab +20 Pkt (gleich)            1.60              12149             1.55               12395         2.63           14258       -3878       38802         True          True
+      +2 ab +45 Pkt (gleich)            1.64              11464             1.76               13993         2.52           13259       -3322       38716         True          True
+      +2 ab +30 Pkt (gleich)            1.56              11311             1.66               13494         2.70           14121       -4242       38926         True          True
+      +2 ab +60 Pkt (gleich)            1.62              10438             1.77               13251         2.65           13204       -3239       36893         True          True
+          +2 ab +60 Pkt (BE)            1.63               8943             2.00               13570         2.66           10389       -2911       32902         True          True
+      +2 ab +90 Pkt (gleich)            1.52               8256             1.73               11828         2.23           11171       -3234       31255         True          True
+      +1 ab +20 Pkt (gleich)            1.58               8095             1.54                8256         2.53            9361       -2580       25712         True          True
+      +1 ab +45 Pkt (gleich)            1.61               7752             1.68                9055         2.46            8862       -2302       25669         True          True
+      +1 ab +30 Pkt (gleich)            1.55               7676             1.62                8806         2.58            9293       -2762       25775         True          True
+      +1 ab +60 Pkt (gleich)            1.59               7240             1.68                8684         2.54            8834       -2260       24758         True          True
+ +2 ab +90 Pkt (Nachkauf-30)            1.95               6673             1.34                2551         3.20            6488       -3328       15712         True         False
++2 ab +120 Pkt (Nachkauf-30)            1.92               6529             1.37                2741         3.38            7097       -3115       16367         True         False
+          +2 ab +90 Pkt (BE)            1.42               6376             1.79               11020         2.55           11416       -3527       28812         True          True
+          +2 ab +45 Pkt (BE)            1.46               6286             2.03               13633         1.92            5897       -4151       25816         True          True
+Basis: {'Nachkauf': 'OHNE (Basis)', 'PF_Lernen21-23': 1.53, 'Summe_Lernen21-23': 4041, 'PF_Pruefen24-25': 1.5, 'Summe_Pruefen24-25': 4118, 'PF_Test2026': 2.29, 'Summe_Test2026': 4464, 'MaxDD_alle': -1440, 'Summe_alle': 12623}
+Nachkauf-Varianten besser als Basis in Lernen UND Pruefen: 23 von 36; davon auch 2026 besser: 21
