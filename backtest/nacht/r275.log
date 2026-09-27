@@ -1,0 +1,34 @@
+2902 Plan-Trades
+
+=== Kontext 5 Min vor dem Einstieg
+                        N                             Mittel $                                   PF                        
+per          Lernen 21-23 Pruefen 24-25 Test 2026 Lernen 21-23 Pruefen 24-25 Test 2026 Lernen 21-23 Pruefen 24-25 Test 2026
+k5                                                                                                                         
+Impuls gegen           31            35        16        16.51         35.87     -6.13         1.24          1.55      0.94
+Impuls mit            366           303       115        32.20         34.07     93.73         1.34          1.35      1.95
+ruhig                 921           831       284        44.67         33.61     70.95         1.70          1.45      1.87
+
+=== Kontext 15 Min vor dem Einstieg
+                        N                             Mittel $                                   PF                        
+per          Lernen 21-23 Pruefen 24-25 Test 2026 Lernen 21-23 Pruefen 24-25 Test 2026 Lernen 21-23 Pruefen 24-25 Test 2026
+k15                                                                                                                        
+Impuls gegen           83            77        29        33.14          3.26    304.20         1.44          1.04      4.34
+Impuls mit            475           385       145        36.88         29.85     66.39         1.40          1.31      1.66
+ruhig                 760           707       241        43.64         39.27     51.38         1.72          1.55      1.66
+
+=== Kontext 30 Min vor dem Einstieg
+                        N                             Mittel $                                   PF                        
+per          Lernen 21-23 Pruefen 24-25 Test 2026 Lernen 21-23 Pruefen 24-25 Test 2026 Lernen 21-23 Pruefen 24-25 Test 2026
+k30                                                                                                                        
+Impuls gegen          148           144        50        25.91         27.44    175.97         1.36          1.39      3.09
+Impuls mit            578           458       177        39.53         32.32     53.21         1.45          1.34      1.54
+ruhig                 592           567       188        45.19         36.61     67.10         1.78          1.52      1.87
+
+Anteil Trades mit Impuls (15 Min, in Richtung): 35%
+Aufstellung | Auszahlungsmonate | geplatzt/Jahr | Netto/Jahr Median (5 % schlechteste) | PF | 2026
+  normal (x1)                    |   4 |  3.6 |    5,018 $ (     973 $) | 1.81 | +34,844 $
+  Impuls x2                      |   4 |  6.5 |    5,975 $ (    -392 $) | 1.73 | +46,125 $
+  Impuls x3                      |   1 | 14.6 |   -1,783 $ (  -3,000 $) | 1.68 | +57,405 $
+  gleichmaessig wie Impuls x2    |   4 |  6.4 |    5,496 $ (  -1,800 $) | 1.81 | +46,911 $
+  gleichmaessig wie Impuls x3    |   4 |  9.5 |    6,841 $ (  -2,250 $) | 1.81 | +58,978 $
+  ruhig x2 (Gegenprobe)          |   4 |  7.0 |    7,500 $ (   1,798 $) | 1.86 | +49,440 $

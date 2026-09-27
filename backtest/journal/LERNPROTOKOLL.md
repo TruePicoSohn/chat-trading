@@ -267,3 +267,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Mit 5/10/20/40 Kontrakten (2-ATR-Impuls, 3 Min): 5 Jahre −71k / −142k / −283k / −566k $; Tage mit Zwischenverlust über der Lucid-Grenze 2 / 36 / 213 / 631.
   → **Lektion 26: Hebel vergrößert nur, was da ist. Ist die Erwartung negativ, macht mehr Hebel den Verlust schneller – ohne Stopp platzt ein 50K-Konto bei 10+ Kontrakten regelmäßig.
   Und: jede Limit-Füllung braucht die Regel „Ziel erst ab der nächsten Kerze“.**
+
+---
+# Runde 275: „Mehr Hebel in Impulsphasen“ (mit SL/TP, Plan-Trades exakt)
+- 2.902 Plan-Trades nach Kontext vor dem Einstieg eingeteilt (starke 1m-Kerze >= 2 ATR in den 5/15/30 Min davor, in bzw. gegen Trade-Richtung, oder ruhig).
+- **Trades nach einem Impuls in Richtung sind SCHLECHTER als nach ruhiger Phase:** PF (15 Min) Impuls mit 1,40 / 1,31 / 1,66 vs. ruhig 1,72 / 1,55 / 1,66 (Lernen/Prüfen/Test).
+- Lucid 50K: Impuls x2 → geplatzt 3,6 → 6,5/Jahr, PF 1,81 → 1,73, 5 % schlechteste Jahre −392 $; **Impuls x3 → Netto −1.783 $/Jahr, 14,6 Konten geplatzt/Jahr.**
+  Gegenprobe „ruhig x2“: PF 1,86, Netto 7.500 $ (5 % schlechteste +1.798 $) – besser als normal, aber nur eine Beobachtung (Lucid-Werte 2021–25) → erst vorwärts prüfen.
+  → **Lektion 27: Nach einem Impuls ist der Einstieg spät, die Bewegung ist schon gelaufen. Größe gehört eher dahin, wo es ruhig war (Ausbruch aus Ruhe), nicht in die Hektik.**
