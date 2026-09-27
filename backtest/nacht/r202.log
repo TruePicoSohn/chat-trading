@@ -1,0 +1,34 @@
+Ticks 2026: 181 Tage | Kerzen: 1095 Tage 2021-10-01..2025-12-31
+
+=== Standard wie im Video (10:00-Kerze, Bias = vorherige 4H-Kerze, 15m->5m-FVG, Stop 4H-Tief, raus 14:00):
+Ziel 0.5R | Ticks 2026 N   82 Treffer  72% PF 1.04 Summe     +134 $ Schnitt   +1.6
+         | 5J Kerzen  N  474 Treffer  67% PF 0.89 Summe   -1,504 $ Schnitt   -3.2 | 2021:1.48 2022:0.67 2023:0.98 2024:0.75 2025:1.23
+Ziel   1R | Ticks 2026 N   82 Treffer  59% PF 1.14 Summe     +682 $ Schnitt   +8.3
+         | 5J Kerzen  N  474 Treffer  50% PF 0.90 Summe   -2,065 $ Schnitt   -4.4 | 2021:1.25 2022:0.80 2023:1.11 2024:0.69 2025:1.04
+Ziel   2R | Ticks 2026 N   82 Treffer  50% PF 1.35 Summe   +2,026 $ Schnitt  +24.7
+         | 5J Kerzen  N  474 Treffer  37% PF 0.97 Summe     -751 $ Schnitt   -1.6 | 2021:1.16 2022:0.84 2023:0.95 2024:0.80 2025:1.29
+Ziel Akk   | Ticks 2026 N   82 Treffer  52% PF 0.98 Summe     -122 $ Schnitt   -1.5
+         | 5J Kerzen  N  474 Treffer  44% PF 0.85 Summe   -3,064 $ Schnitt   -6.5 | 2021:1.35 2022:0.86 2023:0.89 2024:0.59 2025:1.01
+
+=== Varianten (Ziel 1R):
+Bias beide Richtungen                         | Ticks 2026 N  108 Treffer  53% PF 0.90 Summe     -703 $ Schnitt   -6.5
+                                              | 5J Kerzen  N  622 Treffer  50% PF 0.92 Summe   -2,164 $ Schnitt   -3.5 | 2021:1.38 2022:0.95 2023:0.95 2024:0.79 2025:0.93
+Bias GEGEN (Kontrolle)                        | Ticks 2026 N   26 Treffer  35% PF 0.37 Summe   -1,385 $ Schnitt  -53.3
+                                              | 5J Kerzen  N  148 Treffer  53% PF 0.99 Summe      -99 $ Schnitt   -0.7 | 2021:1.61 2022:1.62 2023:0.53 2024:1.22 2025:0.72
+nur 15m-FVG (kein 5m)                         | Ticks 2026 N   59 Treffer  59% PF 1.29 Summe     +907 $ Schnitt  +15.4
+                                              | 5J Kerzen  N  349 Treffer  50% PF 0.86 Summe   -2,026 $ Schnitt   -5.8 | 2021:1.83 2022:0.80 2023:1.18 2024:0.69 2025:0.87
+Abbruch bei Schluss unter FVG                 | Ticks 2026 N   44 Treffer  61% PF 1.38 Summe     +817 $ Schnitt  +18.6
+                                              | 5J Kerzen  N  226 Treffer  50% PF 0.81 Summe   -1,992 $ Schnitt   -8.8 | 2021:0.53 2022:0.94 2023:0.99 2024:0.66 2025:0.74
+Einstieg bis 11:00                            | Ticks 2026 N   56 Treffer  61% PF 1.19 Summe     +678 $ Schnitt  +12.1
+                                              | 5J Kerzen  N  352 Treffer  51% PF 0.91 Summe   -1,390 $ Schnitt   -4.0 | 2021:1.14 2022:0.81 2023:1.08 2024:0.74 2025:1.03
+Einstieg bis 13:30                            | Ticks 2026 N   92 Treffer  57% PF 1.03 Summe     +177 $ Schnitt   +1.9
+                                              | 5J Kerzen  N  531 Treffer  49% PF 0.89 Summe   -2,563 $ Schnitt   -4.8 | 2021:1.25 2022:0.74 2023:1.13 2024:0.72 2025:1.00
+raus 16:00                                    | Ticks 2026 N   82 Treffer  59% PF 1.21 Summe     +978 $ Schnitt  +11.9
+                                              | 5J Kerzen  N  474 Treffer  49% PF 0.86 Summe   -2,871 $ Schnitt   -6.1 | 2021:1.35 2022:0.75 2023:1.14 2024:0.66 2025:0.96
+14:00-Kerze (Einstieg bis 15:30, raus 16:00)  | Ticks 2026 N   51 Treffer  53% PF 1.32 Summe     +563 $ Schnitt  +11.0
+                                              | 5J Kerzen  N  336 Treffer  50% PF 0.84 Summe   -1,850 $ Schnitt   -5.5 | 2021:1.74 2022:1.44 2023:0.65 2024:0.54 2025:0.59
+
+=== Gewinntag-Quote vs. Erwartungswert (5J Kerzen, je Kontrakt):
+Ziel 0.5R: Gewinn-Trades 67% | Ø Gewinn +39 $ | Ø Verlust -89 $ | Ø je Trade -3.2 $
+Ziel 1R: Gewinn-Trades 50% | Ø Gewinn +77 $ | Ø Verlust -85 $ | Ø je Trade -4.4 $
+Ziel 2R: Gewinn-Trades 37% | Ø Gewinn +132 $ | Ø Verlust -81 $ | Ø je Trade -1.6 $
