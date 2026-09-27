@@ -1,0 +1,199 @@
+Daten geladen 15s, 4,027,911 Minuten, 2801 RTH-Profile
+TF 5m fertig 144s
+TF 15m fertig 215s
+TF 30m fertig 261s
+TF 60m fertig 291s
+
+90720 Varianten je Modus. Bestanden = PF > 1 in Lernen, Pruefen UND Test (je >= 15 Trades).
+
+=== GESAMT
+        Median_PF  Median_PF_brutto  besteht
+Modus                                       
+Muenze      0.602             0.976    0.000
+Regel       0.601             0.977    0.001
+gegen       0.593             0.963    0.001
+
+=== nach Familie (Anteil bestanden)
+Modus                       Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Familie                                                                     
+Vol-Ausbruch                 0.000  0.008  0.000             0.73      0.008
+Profil-Ausbruch VAH/VAL      0.002  0.008  0.000             0.69      0.006
+Range-Ausbruch+Vol           0.000  0.006  0.000             0.73      0.006
+Supertrend-Wechsel           0.000  0.007  0.002             0.61      0.005
+Vortag Ausbruch              0.000  0.002  0.000             0.70      0.002
+Ruhe->Ausbruch               0.000  0.002  0.000             0.63      0.002
+VWAP-Kreuz                   0.000  0.003  0.001             0.68      0.002
+Bollinger Fade               0.000  0.002  0.000             0.54      0.002
+FVG Rueckkehr                0.000  0.001  0.000             0.63      0.001
+Camarilla H3/L3 Fade         0.000  0.000  0.000             0.60      0.000
+3 Soldaten Fade              0.000  0.000  0.000             0.56      0.000
+Asien-Range Sweep            0.000  0.000  0.000             0.52      0.000
+3 Soldaten mitgehen          0.000  0.000  0.000             0.63      0.000
+Ausbruch ohne Vol Fade       0.000  0.000  0.000             0.53      0.000
+Bollinger Squeeze-Ausbruch   0.000  0.003  0.003             0.54      0.000
+CVD-Ausbruch                 0.000  0.000  0.000             0.63      0.000
+Asien-Range Ausbruch         0.000  0.000  0.000             0.59      0.000
+Vol-Klimax-Umkehr            0.001  0.002  0.002             0.66      0.000
+Engulfing                    0.000  0.000  0.000             0.60      0.000
+EMA 9/21 Kreuz               0.000  0.000  0.000             0.61      0.000
+EMA20-Ruecksetzer            0.000  0.000  0.000             0.61      0.000
+Delta-Ausbruch               0.000  0.000  0.000             0.70      0.000
+Donchian20 Ausbruch          0.000  0.000  0.000             0.66      0.000
+Camarilla H4/L4 Ausbruch     0.000  0.000  0.000             0.75      0.000
+Heikin-Ashi Farbwechsel      0.000  0.000  0.000             0.62      0.000
+Pivot R1/S1 Abpraller        0.000  0.000  0.000             0.57      0.000
+IFVG                         0.000  0.000  0.000             0.58      0.000
+MACD-Kreuz                   0.000  0.000  0.000             0.61      0.000
+OBV-Divergenz                0.000  0.000  0.000             0.55      0.000
+ORB NY                       0.000  0.000  0.000             0.56      0.000
+ORB London                   0.000  0.000  0.000             0.00      0.000
+ORB-Fehlausbruch London      0.000  0.000  0.000             0.00      0.000
+ORB-Fehlausbruch Asien       0.000  0.000  0.000             0.00      0.000
+Pivot R1/S1 Ausbruch         0.000  0.000  0.000             0.73      0.000
+Vol-Absorption               0.002  0.002  0.001             0.73      0.000
+Vortag Sweep                 0.000  0.000  0.000             0.57      0.000
+RSI2 10/90 Fade              0.000  0.000  0.000             0.57      0.000
+Stochastik 20/80 Fade        0.000  0.000  0.001             0.53     -0.001
+ORB Asien                    0.000  0.000  0.001             0.00     -0.001
+Inside-Bar Ausbruch          0.001  0.000  0.000             0.59     -0.001
+POC-Abpraller                0.000  0.000  0.001             0.57     -0.001
+ORB-Fehlausbruch NY          0.002  0.000  0.002             0.54     -0.002
+RSI-Divergenz                0.002  0.000  0.002             0.48     -0.002
+Pinbar                       0.000  0.000  0.003             0.54     -0.003
+Delta-Divergenz              0.002  0.000  0.005             0.65     -0.005
+Order Block                  0.002  0.000  0.005             0.59     -0.005
+VWAP-Band-Fade               0.000  0.000  0.010             0.53     -0.010
+Profil-Abpraller VAH/VAL     0.001  0.000  0.011             0.63     -0.011
+RSI14 30/70 Fade             0.000  0.000  0.018             0.52     -0.018
+
+=== nach Sitzung (Anteil bestanden)
+Modus          Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Sitzung                                                        
+NY-Vormittag    0.000  0.003  0.002             0.59      0.001
+Asien           0.000  0.001  0.001             0.60      0.000
+RTH             0.001  0.002  0.002             0.63      0.000
+London          0.000  0.000  0.000             0.55      0.000
+24h             0.000  0.000  0.001             0.67     -0.001
+NY-Nachmittag   0.001  0.000  0.002             0.57     -0.002
+
+=== nach TF (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+TF                                                     
+60      0.001  0.003  0.002             0.62      0.001
+30      0.001  0.001  0.001             0.62      0.000
+15      0.000  0.000  0.001             0.60     -0.001
+5       0.000  0.000  0.001             0.57     -0.001
+
+=== nach Filter (Anteil bestanden)
+Modus    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Filter                                                   
+ohne      0.000  0.002  0.001              0.6      0.001
+4hTrend   0.001  0.001  0.002              0.6     -0.001
+
+=== nach Einstieg (Anteil bestanden)
+Modus     Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Einstieg                                                  
+sofort     0.000  0.002  0.001             0.62      0.001
+Stop       0.001  0.001  0.001             0.57      0.000
+Limit      0.000  0.001  0.002             0.60     -0.001
+
+=== nach Stop (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Stop                                                   
+1m      0.000  0.000  0.000             0.49      0.000
+TF      0.001  0.002  0.002             0.63      0.000
+5m      0.001  0.002  0.003             0.66     -0.001
+
+=== nach Ziel (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Ziel                                                   
+0.0     0.001  0.002  0.002             0.64        0.0
+1.5     0.000  0.001  0.001             0.55        0.0
+3.0     0.000  0.001  0.001             0.61        0.0
+
+=== Familie x Sitzung: Top 20 nach Vorsprung gegen die Kontrollen
+Modus                                     Muenze  Regel  gegen  Vorsprung
+Familie                    Sitzung                                       
+Profil-Ausbruch VAH/VAL    NY-Vormittag    0.000  0.042  0.000      0.042
+Vol-Ausbruch               NY-Vormittag    0.000  0.023  0.000      0.023
+Range-Ausbruch+Vol         RTH             0.000  0.021  0.000      0.021
+Vol-Ausbruch               RTH             0.002  0.022  0.000      0.020
+Supertrend-Wechsel         RTH             0.000  0.019  0.000      0.019
+                           NY-Vormittag    0.000  0.023  0.005      0.019
+Bollinger Squeeze-Ausbruch RTH             0.000  0.014  0.000      0.014
+Range-Ausbruch+Vol         NY-Vormittag    0.000  0.014  0.000      0.014
+Vortag Ausbruch            NY-Vormittag    0.000  0.009  0.000      0.009
+VWAP-Kreuz                 Asien           0.000  0.009  0.000      0.009
+Ruhe->Ausbruch             Asien           0.000  0.009  0.000      0.009
+Vol-Absorption             Asien           0.000  0.009  0.000      0.009
+Bollinger Fade             NY-Vormittag    0.000  0.009  0.000      0.009
+Vol-Klimax-Umkehr          Asien           0.002  0.009  0.000      0.008
+Profil-Ausbruch VAH/VAL    NY-Nachmittag   0.000  0.007  0.000      0.007
+VWAP-Kreuz                 NY-Vormittag    0.000  0.007  0.000      0.007
+FVG Rueckkehr              NY-Vormittag    0.000  0.005  0.000      0.005
+Bollinger Squeeze-Ausbruch London          0.000  0.005  0.000      0.005
+Vol-Ausbruch               NY-Nachmittag   0.000  0.003  0.000      0.003
+POC-Abpraller              RTH             0.000  0.002  0.000      0.002
+
+=== Top 15 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten)
+                      Signal  TF       Sitzung Einstieg Stop  Ziel  N         PF_L  PF_P  PF_T  N_T  Summe%
+Vol-Absorption|r3.0 +4hTrend  60           RTH   sofort   1m   3.0  3 6.944357e+09   0.0   0.0    0    6.94
+         Vol-Absorption|r3.0  15  NY-Vormittag     Stop   1m   3.0  4 6.701552e+09   0.0   0.0    0    5.55
+         Vol-Absorption|r3.0  60 NY-Nachmittag    Limit   TF   0.0  2 5.450056e+09   0.0   0.0    0    5.45
+         Vol-Absorption|r3.0  60 NY-Nachmittag    Limit   TF   3.0  2 5.450056e+09   0.0   0.0    0    5.45
+         Vol-Absorption|r3.0  60 NY-Nachmittag    Limit   TF   1.5  2 5.450056e+09   0.0   0.0    0    5.45
+Vol-Absorption|r3.0 +4hTrend  60 NY-Nachmittag   sofort   1m   3.0  2 5.281578e+09   0.0   0.0    0    5.28
+Vol-Absorption|r3.0 +4hTrend  60           RTH    Limit   1m   3.0  2 3.334983e+09   0.0   0.0    0    3.33
+Vol-Absorption|r3.0 +4hTrend  60           RTH   sofort   1m   1.5  3 3.292178e+09   0.0   0.0    0    3.29
+         Vol-Absorption|r1.5  60  NY-Vormittag   sofort   5m   3.0  6 3.209165e+09   0.4   0.0    0    2.31
+         Vol-Absorption|r1.5  60  NY-Vormittag    Limit   5m   3.0  6 3.209165e+09   0.4   0.0    0    2.31
+Vol-Absorption|r3.0 +4hTrend  60 NY-Nachmittag    Limit   5m   1.5  1 2.844174e+09   0.0   0.0    0    2.84
+         Vol-Absorption|r2.0  30  NY-Vormittag     Stop   1m   3.0  6 2.703389e+09   0.0   0.0    2    2.04
+         Vol-Absorption|r2.0  60  NY-Vormittag    Limit   5m   3.0  2 2.577923e+09   0.0   0.0    0    2.58
+         Vol-Absorption|r2.0  60  NY-Vormittag   sofort   5m   3.0  2 2.577923e+09   0.0   0.0    0    2.58
+Vol-Absorption|r3.0 +4hTrend  60 NY-Nachmittag   sofort   1m   1.5  2 2.520789e+09   0.0   0.0    0    2.52
+
+=== Robuste Kandidaten (alle 3 > 1, Lernen und Pruefen > 1,1): 51
+                               Signal  TF      Sitzung Einstieg Stop  Ziel   N  PF_L  PF_P  PF_T  N_T  Summe%  PF_brutto
+      Vol-Klimax-Umkehr|r3.0 +4hTrend  30        Asien     Stop   TF   1.5 108  1.63  1.25  1.53   20   27.23       1.91
+         Vol-Absorption|r2.0 +4hTrend  60          24h   sofort   1m   0.0  83  1.69  1.25  1.32   32   15.43       2.22
+                    Vol-Ausbruch|r3.0  60 NY-Vormittag   sofort   5m   3.0  72  1.66  1.62  1.12   19   16.35       1.92
+                    Vol-Ausbruch|r3.0  30 NY-Vormittag   sofort   5m   1.5 193  1.59  1.63  1.14   42   40.12       1.93
+         Vol-Absorption|r2.0 +4hTrend  30        Asien    Limit   5m   3.0  81  1.80  1.12  1.22   23   14.98       1.95
+                    Vol-Ausbruch|r3.0  30 NY-Vormittag   sofort   5m   0.0 172  1.46  1.84  1.16   38   35.59       1.87
+           Vol-Ausbruch|r3.0 +4hTrend  30 NY-Vormittag   sofort   5m   1.5  96  1.67  1.27  1.17   23   17.72       1.90
+Bollinger Squeeze-Ausbruch|1 +4hTrend  60          RTH    Limit   TF   0.0  94  1.52  1.54  1.33   32   12.21       2.16
+         Profil-Ausbruch VAH/VAL|r1.5  60 NY-Vormittag   sofort   TF   3.0 139  1.20  2.06  1.33   32   20.22       1.96
+                  Ruhe->Ausbruch|r1.5  30        Asien     Stop   TF   0.0 104  1.23  1.41  2.75   20   15.77       1.97
+         Profil-Ausbruch VAH/VAL|r1.5  60 NY-Vormittag   sofort   TF   0.0 139  1.28  1.56  1.52   32   18.91       1.91
+         Profil-Ausbruch VAH/VAL|r1.5  60 NY-Vormittag   sofort   5m   3.0 139  1.14  1.99  1.43   32   19.69       1.88
+        Supertrend-Wechsel|1 +4hTrend  60 NY-Vormittag   sofort   1m   0.0  76  1.41  1.24  1.53   18    7.76       2.19
+              Range-Ausbruch+Vol|r2.0  60 NY-Vormittag   sofort   5m   3.0 251  1.52  1.26  1.22   65   34.37       1.85
+              Range-Ausbruch+Vol|r2.0  60 NY-Vormittag   sofort   TF   0.0 246  1.47  1.26  1.29   64   32.73       1.87
+                    Vol-Ausbruch|r3.0  30 NY-Vormittag   sofort   1m   0.0 174  1.31  1.77  1.10   39   25.54       1.81
+                    Vol-Ausbruch|r2.0  60 NY-Vormittag   sofort   TF   0.0 204  1.51  1.47  1.01   55   28.22       1.82
+              Range-Ausbruch+Vol|r2.0  60 NY-Vormittag   sofort   TF   1.5 259  1.52  1.25  1.15   69   29.46       1.87
+                    Vol-Ausbruch|r3.0  60          RTH   sofort   5m   3.0 208  1.29  1.45  1.38   51   38.36       1.65
+         Profil-Ausbruch VAH/VAL|r1.5  60 NY-Vormittag     Stop   5m   0.0  89  1.27  1.38  1.48   22   10.72       1.82
+              Range-Ausbruch+Vol|r2.0  60 NY-Vormittag   sofort   TF   3.0 250  1.41  1.50  1.07   65   29.87       1.83
+                    Vol-Ausbruch|r3.0  30 NY-Vormittag   sofort   TF   0.0 172  1.17  1.93  1.22   38   26.27       1.70
+                    Vol-Ausbruch|r3.0  60          RTH     Stop   TF   3.0 142  1.23  1.64  1.25   39   23.94       1.66
+         Profil-Ausbruch VAH/VAL|r1.5  60 NY-Vormittag   sofort   5m   1.5 139  1.29  1.54  1.10   32   14.76       1.80
+         Profil-Ausbruch VAH/VAL|r1.5  60 NY-Vormittag   sofort   5m   0.0 139  1.19  1.51  1.42   32   15.79       1.77
+         Profil-Ausbruch VAH/VAL|r1.5  30 NY-Vormittag   sofort   5m   0.0 207  1.36  1.44  1.03   50   24.49       1.75
+         Profil-Ausbruch VAH/VAL|r1.5  30 NY-Vormittag     Stop   TF   3.0 135  1.39  1.12  1.35   33   15.05       1.77
+         Profil-Ausbruch VAH/VAL|r1.5  60 NY-Vormittag     Stop   5m   3.0  89  1.22  1.31  1.48   22    9.45       1.77
+         Profil-Ausbruch VAH/VAL|r1.5  60 NY-Vormittag     Stop   TF   0.0  89  1.14  1.47  1.48   22    9.37       1.76
+                    Vol-Ausbruch|r3.0  60          RTH     Stop   TF   0.0 139  1.18  1.77  1.05   38   20.56       1.60
+                      VWAP-Kreuz|r2.0  60 NY-Vormittag   sofort   5m   3.0  92  1.15  1.48  1.26   20   10.09       1.70
+                    Vol-Ausbruch|r2.0  60 NY-Vormittag   sofort   5m   0.0 204  1.45  1.25  1.00   55   21.98       1.68
+         Profil-Ausbruch VAH/VAL|r1.5  60 NY-Vormittag     Stop   1m   0.0  89  1.26  1.19  1.37   22    7.29       1.88
+             VWAP-Kreuz|r2.0 +4hTrend  15        Asien     Stop   TF   3.0 286  1.39  1.15  1.01   77   31.99       1.66
+         Bollinger Squeeze-Ausbruch|1  60          RTH    Limit   TF   0.0 160  1.34  1.18  1.18   45   12.49       1.82
+                      VWAP-Kreuz|r2.0  60 NY-Vormittag   sofort   TF   0.0  93  1.11  1.53  1.10   20    8.77       1.65
+         Vol-Absorption|r3.0 +4hTrend  15        Asien    Limit   TF   1.5  69  1.26  1.32  1.15   31    7.68       1.57
+                      VWAP-Kreuz|r2.0  60 NY-Vormittag   sofort   5m   0.0  92  1.11  1.36  1.28   20    8.29       1.64
+                    Vol-Ausbruch|r3.0  60          RTH   sofort   5m   1.5 221  1.31  1.11  1.15   56   25.79       1.51
+                    Vol-Ausbruch|r3.0  30 NY-Vormittag   sofort   1m   1.5 200  1.18  1.42  1.05   46   14.08       1.71
+
+Laufzeit 299s
