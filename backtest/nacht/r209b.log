@@ -1,0 +1,5 @@
+L 2026 echte Ticks (Sekunden): N 64 Treffer 11% PF 1.54 Summe +1,937 $
+L 2026 1m-Kerzen aus denselben Ticks:  N 64 Treffer 11% PF 1.54 Summe +1,937 $
+Monate (Ticks): Jan:-378 Feb:-252 Mar:+360 Apr:+336 May:+938 Jun:-441 Jul:+135 Aug:+230 Sep:+1,010
+
+FEHLER in r209b: Box-Zeit falsch (hm(300)-2h = 01:00 statt 03:00). Korrigierte Pruefung siehe r209c: Ticks = Kerzen, PF 2,29, +4.453 $ (65 Trades).

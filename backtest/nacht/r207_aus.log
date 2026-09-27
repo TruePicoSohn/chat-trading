@@ -4,3 +4,122 @@ Filter fertig: R:Trend >= 2 (Wert)
 Filter fertig: R:15m-EMA20
 Filter fertig: R:60m-EMA20
 Filter fertig: R:240m-SMA50
+Filter fertig: R:VWAP-Seite
+Filter fertig: R:Vortagesschluss-Seite
+Filter fertig: R:Trend >= 3 (Wert)
+Filter fertig: R:Wochen-POC-Seite
+Filter fertig: B:Staerke |Trend|>=3
+Filter fertig: B:ausserhalb Wochen-VA
+Filter fertig: B:innerhalb Wochen-VA
+Filter fertig: B:hohes Volumen (>1,5x)
+Filter fertig: B:niedriges Volumen (<0,7x)
+Filter fertig: B:Volatil (ATR>Median)
+Filter fertig: B:ruhiger Vortag
+Filter fertig: B:Vormittag 09:30-11:30
+Filter fertig: B:Nachmittag 13:00-15:45
+
+Kombinationen (>=60 Lern-/40 Pruef-Trades): 452,235
+  gegen  :  150,745 | Lernen PF>=1,2:  7,419 (4.92%) | +Pruefen >=1,15: 1,905 | +Test 2026 >=1,1:   593 | Anteil der Lern-Besten, die spaeter bestehen: 8.0%
+  mit    :  150,745 | Lernen PF>=1,2: 16,126 (10.70%) | +Pruefen >=1,15: 3,570 | +Test 2026 >=1,1: 1,158 | Anteil der Lern-Besten, die spaeter bestehen: 7.2%
+  zufall :  150,745 | Lernen PF>=1,2:  8,442 (5.60%) | +Pruefen >=1,15: 1,905 | +Test 2026 >=1,1:   579 | Anteil der Lern-Besten, die spaeter bestehen: 6.9%
+
+== Familien: Anteil Kombis, die ALLE DREI Zeitraeume bestehen - echte Richtung vs. Muenzwurf (Top 30):
+richtung                                  gegen    mit  zufall  vorsprung_mit  vorsprung_gegen      n
+familie                                                                                              
+PO3 Midnight Open                         0.000  0.170   0.050          0.120           -0.050    259
+ORB US 10:00                              0.018  0.107   0.009          0.098            0.009    336
+BB-Squeeze                                0.000  0.087   0.000          0.087            0.000    462
+Stretch                                   0.000  0.070   0.000          0.070            0.000    315
+ORB NYSE 09:30                            0.000  0.057   0.000          0.057            0.000    630
+Kerze Three White Soldiers / Black Crows  0.006  0.031   0.005          0.026            0.001   2723
+VP Tag Akzeptanz VAH                      0.006  0.024   0.000          0.024            0.006    504
+VP Woche Sweep POC                        0.000  0.021   0.002          0.020           -0.002    609
+VP Tag Sweep VAL                          0.011  0.015   0.000          0.015            0.011    651
+Gap-Fade Entscheidungskerze               0.000  0.013   0.000          0.013            0.000    231
+Open-Drive 11:00                          0.000  0.119   0.107          0.012           -0.107    252
+ICT Umkehr (London-Manip.)                0.000  0.012   0.000          0.012            0.000    252
+VP Woche Sweep VAH                        0.003  0.011   0.000          0.011            0.003    350
+Aroon 25 Kreuz                            0.008  0.013   0.002          0.011            0.006   2723
+Open-Drive 10:30                          0.000  0.011   0.000          0.011            0.000    273
+ORB-Raster                                0.012  0.015   0.004          0.011            0.007  17108
+ORB London 03:00                          0.000  0.010   0.000          0.010            0.000    420
+Chart Absteigendes Dreieck                0.040  0.009   0.000          0.009            0.040    329
+Keltner-Ausbruch                          0.001  0.009   0.000          0.009            0.000   3143
+ROC 10 mit EMA50-Trend                    0.001  0.008   0.000          0.007            0.001   3234
+CCI +-100 Momentum                        0.000  0.006   0.000          0.006           -0.000   3297
+Stochastik                                0.007  0.006   0.000          0.006            0.007    700
+Turtle 55                                 0.002  0.006   0.001          0.006            0.001   3234
+Ichimoku TK-Kreuz                         0.001  0.009   0.003          0.005           -0.002   2912
+MFI-Umkehr 20/80                          0.005  0.006   0.002          0.004            0.004   2772
+Donchian 30                               0.000  0.004   0.000          0.004            0.000    714
+Gegen-Trendlinie                          0.002  0.005   0.001          0.004            0.001   2632
+Chart Kopf-Schulter                       0.012  0.012   0.008          0.004            0.004    259
+Chart Umgekehrte Kopf-Schulter            0.000  0.004   0.000          0.004            0.000    280
+BB im Trend                               0.002  0.004   0.000          0.004            0.002    847
+
+== Familien, bei denen UMGEDREHT (gegen) besser ist (Top 10):
+richtung                     gegen    mit  zufall  vorsprung_mit  vorsprung_gegen      n
+familie                                                                                 
+Chart Absteigendes Dreieck   0.040  0.009   0.000          0.009            0.040    329
+Chart Aufsteigendes Dreieck  0.044  0.000   0.007         -0.007            0.037    273
+ORB COMEX 08:20              0.033  0.000   0.000          0.000            0.033    210
+VP Woche Sweep VAL           0.021  0.000   0.003         -0.003            0.018    336
+VP Tag Sweep VAL             0.011  0.015   0.000          0.015            0.011    651
+ORB Asien 20:00              0.009  0.000   0.000          0.000            0.009    224
+ORB US 10:00                 0.018  0.107   0.009          0.098            0.009    336
+Bruch+Ruecktest Vortag       0.013  0.000   0.005         -0.005            0.008   1330
+ORB-Raster                   0.012  0.015   0.004          0.011            0.007  17108
+Stochastik                   0.007  0.006   0.000          0.006            0.007    700
+
+== Familien OHNE Vorsprung (mit <= Zufall) - Anzahl: 37 von 83
+
+== Top 40 (echt) nach min(PF Lernen, PF Pruefen), mind. 100/60 Trades, dazu Test 2026:
+                                   einstieg                      filter       sitzung              exit richtung    nA  pfA    nB  pfB    nC  pfC    usdC
+                       ORB-Raster 16:00 60m     R:Vortagesschluss-Seite    ganzer Tag                1R    gegen 131.0 2.32 114.0 2.42  30.0 1.35  857.10
+                       ORB-Raster 16:00 60m     R:Vortagesschluss-Seite         Asien                1R    gegen 131.0 2.32 114.0 2.42  30.0 1.35  857.10
+                       ORB-Raster 16:00 15m     R:Vortagesschluss-Seite    ganzer Tag                1R    gegen 136.0 2.25 118.0 2.76  28.0 1.40  853.06
+                       ORB-Raster 16:00 15m     R:Vortagesschluss-Seite         Asien                1R    gegen 136.0 2.25 118.0 2.76  28.0 1.40  853.06
+                       ORB-Raster 16:00 30m     R:Vortagesschluss-Seite    ganzer Tag                1R    gegen 131.0 2.22 117.0 2.61  28.0 1.31  704.06
+                       ORB-Raster 16:00 30m     R:Vortagesschluss-Seite         Asien                1R    gegen 131.0 2.22 117.0 2.61  28.0 1.31  704.06
+                       ORB-Raster 16:00 60m                           -    ganzer Tag                1R    gegen 255.0 2.14 211.0 2.21  46.0 1.43 1496.92
+                       ORB-Raster 16:00 60m                           -         Asien                1R    gegen 255.0 2.14 211.0 2.21  46.0 1.43 1496.92
+                       ORB-Raster 16:00 30m                           -         Asien                1R    gegen 256.0 2.08 213.0 2.31  45.0 1.32 1108.90
+                       ORB-Raster 16:00 30m                           -    ganzer Tag                1R    gegen 256.0 2.08 213.0 2.31  45.0 1.32 1108.90
+Kerze Three White Soldiers / Black Crows 1m         R:Trend >= 3 (Wert)     Vorboerse         bis 16:10    gegen 101.0 2.08  86.0 2.18  30.0 1.04   72.60
+                     Williams %R Umkehr 15m B:niedriges Volumen (<0,7x)     Vorboerse         bis 16:10      mit 175.0 2.05 151.0 2.14  45.0 1.60 1626.90
+Kerze Three White Soldiers / Black Crows 3m            B:ruhiger Vortag           RTH         bis 16:10      mit 203.0 2.24 210.0 2.05  53.0 0.99  -40.44
+                       ORB-Raster 16:00 15m                           -         Asien                1R    gegen 265.0 2.04 220.0 2.45  45.0 1.43 1371.90
+                       ORB-Raster 16:00 15m                           -    ganzer Tag                1R    gegen 265.0 2.04 220.0 2.45  45.0 1.43 1371.90
+                       ORB-Raster 16:00 15m     R:Vortagesschluss-Seite    ganzer Tag                2R    gegen 136.0 2.03 118.0 2.90  28.0 1.36  960.06
+                       ORB-Raster 16:00 15m     R:Vortagesschluss-Seite         Asien                2R    gegen 136.0 2.03 118.0 2.90  28.0 1.36  960.06
+Kerze Three White Soldiers / Black Crows 3m            B:ruhiger Vortag  NY-Vormittag         bis 16:10      mit 100.0 2.47  96.0 2.03  22.0 0.79 -531.06
+           Kerze Spinning Top nach Trend 1m B:niedriges Volumen (<0,7x)     Vorboerse         bis 16:10    gegen 182.0 2.04 277.0 1.98 207.0 0.91 -268.36
+Kerze Three White Soldiers / Black Crows 3m            B:ruhiger Vortag  NY-Vormittag                3R      mit 100.0 2.33  96.0 1.96  22.0 0.70 -747.56
+Kerze Three White Soldiers / Black Crows 3m            B:ruhiger Vortag  NY-Vormittag                2R      mit 100.0 2.03  96.0 1.96  22.0 0.70 -714.06
+                       ORB-Raster 16:00 60m                R:VWAP-Seite    ganzer Tag                1R    gegen 132.0 1.96 121.0 2.59  28.0 3.14 2604.06
+                       ORB-Raster 16:00 60m                R:VWAP-Seite         Asien                1R    gegen 132.0 1.96 121.0 2.59  28.0 3.14 2604.06
+                       ORB-Raster 16:00 60m     R:Vortagesschluss-Seite    ganzer Tag                2R    gegen 131.0 1.95 114.0 2.56  30.0 0.81 -673.40
+                       ORB-Raster 16:00 60m     R:Vortagesschluss-Seite         Asien                2R    gegen 131.0 1.95 114.0 2.56  30.0 0.81 -673.40
+Kerze Three White Soldiers / Black Crows 3m            B:ruhiger Vortag NY-Nachmittag         bis 16:10      mit 103.0 1.95 114.0 2.08  31.0 1.28  490.62
+Kerze Three White Soldiers / Black Crows 3m            B:ruhiger Vortag NY-Nachmittag  bis Sitzungsende      mit 103.0 1.95 114.0 2.08  31.0 1.28  490.62
+                       ORB-Raster 16:00 60m        B:Staerke |Trend|>=3         Asien                1R    gegen 125.0 1.95  94.0 2.81  26.0 2.65 2132.52
+                       ORB-Raster 16:00 60m        B:Staerke |Trend|>=3    ganzer Tag                1R    gegen 125.0 1.95  94.0 2.81  26.0 2.65 2132.52
+Kerze Three White Soldiers / Black Crows 3m            B:ruhiger Vortag           RTH  bis Sitzungsende      mit 203.0 1.95 210.0 2.09  53.0 1.54 1715.56
+Kerze Three White Soldiers / Black Crows 3m            B:ruhiger Vortag           RTH                3R      mit 203.0 2.10 210.0 1.95  53.0 1.01   28.06
+                       ORB-Raster 16:00 30m                R:240m-SMA50    ganzer Tag                1R    gegen 139.0 2.15 109.0 1.94  22.0 1.19  363.44
+                       ORB-Raster 16:00 30m                R:240m-SMA50         Asien                1R    gegen 139.0 2.15 109.0 1.94  22.0 1.19  363.44
+Kerze Three White Soldiers / Black Crows 3m            B:ruhiger Vortag  NY-Vormittag  bis Sitzungsende      mit 100.0 1.94  96.0 2.11  22.0 1.86 1224.94
+                       ORB-Raster 16:00 15m     R:Vortagesschluss-Seite         Asien BE ab 1R, Ziel 2R    gegen 136.0 1.93 118.0 2.78  28.0 0.85 -319.94
+                       ORB-Raster 16:00 15m     R:Vortagesschluss-Seite    ganzer Tag BE ab 1R, Ziel 2R    gegen 136.0 1.93 118.0 2.78  28.0 0.85 -319.94
+                       ORB-Raster 16:00 15m                R:240m-SMA50    ganzer Tag                1R    gegen 144.0 1.93 115.0 2.11  22.0 1.38  654.44
+                       ORB-Raster 16:00 15m                R:240m-SMA50         Asien                1R    gegen 144.0 1.93 115.0 2.11  22.0 1.38  654.44
+                       ORB-Raster 16:00 30m        B:Staerke |Trend|>=3         Asien                1R    gegen 126.0 1.93  93.0 2.96  25.0 2.60 2023.00
+                       ORB-Raster 16:00 30m        B:Staerke |Trend|>=3    ganzer Tag                1R    gegen 126.0 1.93  93.0 2.96  25.0 2.60 2023.00
+
+== Zum Vergleich Top 5 Muenzwurf:
+                        einstieg                      filter   sitzung      exit richtung    nA  pfA    nB  pfB    nC  pfC     usdC
+Kerze Spinning Top nach Trend 1m B:niedriges Volumen (<0,7x) Vorboerse bis 16:10   zufall 182.0 2.09 277.0 2.34 207.0 1.20   584.64
+          Williams %R Umkehr 15m            B:ruhiger Vortag Vorboerse bis 16:10   zufall 117.0 2.21 123.0 2.07  38.0 1.50  1524.26
+                Little Rizzy 60m B:niedriges Volumen (<0,7x)    London bis 16:10   zufall 100.0 1.91  84.0 1.92  33.0 1.50  1471.16
+                 Kerze Harami 3m B:niedriges Volumen (<0,7x) Vorboerse bis 16:10   zufall 148.0 2.71 123.0 1.80  50.0 0.98   -16.50
+            MFI-Umkehr 20/80 15m                R:240m-SMA50    London bis 16:10   zufall 135.0 1.92  99.0 1.75  31.0 0.34 -1883.38
