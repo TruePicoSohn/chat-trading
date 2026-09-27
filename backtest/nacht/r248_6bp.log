@@ -1,3 +1,174 @@
 Daten geladen 16s, 4,027,911 Minuten, 2801 RTH-Profile
 TF 60m fertig 51s
 TF 240m fertig 76s
+TF 1440m fertig 90s
+
+27702 Varianten je Modus. Bestanden = PF > 1 in Lernen, Pruefen UND Test (je >= 15 Trades).
+
+=== GESAMT
+        Median_PF  Median_PF_brutto  besteht
+Modus                                       
+Muenze      0.968             1.020    0.086
+Regel       1.055             1.109    0.169
+gegen       0.866             0.913    0.029
+
+=== nach Familie (Anteil bestanden)
+Modus                               Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Familie                                                                             
+RSI14 30/70 Fade UMGEDREHT           0.176  0.407  0.000             1.21      0.231
+CVD-Ausbruch                         0.093  0.316  0.010             1.08      0.223
+Range-Ausbruch+Vol                   0.112  0.331  0.000             1.15      0.219
+Vol-Ausbruch                         0.074  0.263  0.000             1.12      0.189
+Donchian20 Ausbruch                  0.071  0.203  0.000             1.08      0.132
+Profil-Abpraller VAH/VAL UMGEDREHT   0.086  0.201  0.015             1.05      0.115
+ORB NY                               0.104  0.205  0.023             1.00      0.101
+Pinbar UMGEDREHT                     0.092  0.191  0.007             1.17      0.099
+RSI-Divergenz UMGEDREHT              0.080  0.171  0.062             1.27      0.091
+Bollinger Fade UMGEDREHT             0.230  0.317  0.008             1.17      0.087
+RSI2 10/90 Fade UMGEDREHT            0.136  0.215  0.026             1.06      0.079
+FVG Rueckkehr                        0.066  0.193  0.119             1.00      0.074
+MACD-Kreuz                           0.067  0.140  0.052             1.02      0.073
+VWAP-Band-Fade UMGEDREHT             0.086  0.155  0.016             1.05      0.069
+3 Soldaten mitgehen                  0.165  0.233  0.049             1.08      0.068
+Delta-Ausbruch                       0.032  0.098  0.001             0.95      0.066
+Profil-Ausbruch VAH/VAL              0.053  0.112  0.010             0.96      0.059
+POC-Abpraller UMGEDREHT              0.095  0.151  0.040             1.11      0.056
+EMA 9/21 Kreuz                       0.062  0.117  0.058             1.05      0.055
+Stochastik 20/80 Fade UMGEDREHT      0.069  0.089  0.053             1.18      0.020
+Delta-Divergenz UMGEDREHT            0.028  0.047  0.001             0.99      0.019
+Pivot R1/S1 Ausbruch                 0.096  0.110  0.055             1.02      0.014
+Bollinger Squeeze-Ausbruch           0.045  0.049  0.011             0.91      0.004
+Camarilla H4/L4 Ausbruch             0.067  0.063  0.008             1.02     -0.004
+Vortag Sweep UMGEDREHT               0.070  0.074  0.082             0.92     -0.008
+Vortag Ausbruch                      0.123  0.064  0.027             0.98     -0.059
+Order Block UMGEDREHT                0.060  0.041  0.130             0.83     -0.089
+Supertrend-Wechsel                   0.099  0.036  0.126             1.03     -0.090
+
+=== nach Sitzung (Anteil bestanden)
+Modus    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Sitzung                                                  
+10 Tage   0.122  0.225  0.035             1.12      0.103
+3 Tage    0.086  0.162  0.027             1.06      0.076
+1 Tag     0.051  0.121  0.025             1.01      0.070
+
+=== nach TF (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+TF                                                     
+60      0.101  0.229  0.024             1.05      0.128
+240     0.097  0.200  0.034             1.08      0.103
+1440    0.061  0.077  0.029             1.04      0.016
+
+=== nach Filter (Anteil bestanden)
+Modus     Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Filter                                                    
+TagTrend   0.092  0.231  0.025             1.10      0.139
+4hTrend    0.085  0.169  0.026             1.06      0.084
+ohne       0.082  0.107  0.036             1.02      0.025
+
+=== nach Einstieg (Anteil bestanden)
+Modus     Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Einstieg                                                  
+sofort     0.093  0.200  0.024             1.06      0.107
+Limit      0.059  0.143  0.026             1.05      0.084
+Stop       0.108  0.164  0.037             1.05      0.056
+
+=== nach Stop (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Stop                                                   
+2xATR   0.095  0.194  0.034             1.07      0.099
+3xATR   0.100  0.190  0.031             1.08      0.090
+1xATR   0.064  0.124  0.023             1.01      0.060
+
+=== nach Ziel (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Ziel                                                   
+3.0     0.078  0.174  0.027             1.05      0.096
+0.0     0.133  0.216  0.038             1.12      0.083
+1.5     0.048  0.117  0.022             1.01      0.069
+
+=== Familie x Sitzung: Top 20 nach Vorsprung gegen die Kontrollen
+Modus                                       Muenze  Regel  gegen  Vorsprung
+Familie                            Sitzung                                 
+CVD-Ausbruch                       3 Tage    0.082  0.424  0.008      0.342
+Range-Ausbruch+Vol                 10 Tage   0.175  0.455  0.000      0.280
+RSI14 30/70 Fade UMGEDREHT         10 Tage   0.263  0.539  0.000      0.276
+Vol-Ausbruch                       10 Tage   0.126  0.366  0.000      0.240
+Donchian20 Ausbruch                10 Tage   0.091  0.325  0.000      0.235
+Range-Ausbruch+Vol                 3 Tage    0.103  0.335  0.000      0.233
+RSI14 30/70 Fade UMGEDREHT         3 Tage    0.148  0.370  0.000      0.222
+Vol-Ausbruch                       3 Tage    0.063  0.277  0.000      0.214
+CVD-Ausbruch                       10 Tage   0.160  0.362  0.021      0.202
+RSI14 30/70 Fade UMGEDREHT         1 Tag     0.115  0.313  0.000      0.198
+Profil-Abpraller VAH/VAL UMGEDREHT 10 Tage   0.128  0.311  0.025      0.183
+Bollinger Fade UMGEDREHT           1 Tag     0.177  0.333  0.004      0.156
+Pinbar UMGEDREHT                   1 Tag     0.037  0.181  0.000      0.144
+Range-Ausbruch+Vol                 1 Tag     0.060  0.204  0.000      0.144
+Profil-Ausbruch VAH/VAL            10 Tage   0.095  0.218  0.002      0.123
+Pinbar UMGEDREHT                   10 Tage   0.132  0.255  0.021      0.123
+CVD-Ausbruch                       1 Tag     0.037  0.160  0.000      0.123
+RSI2 10/90 Fade UMGEDREHT          10 Tage   0.193  0.313  0.078      0.119
+MACD-Kreuz                         3 Tage    0.066  0.181  0.021      0.115
+RSI-Divergenz UMGEDREHT            10 Tage   0.107  0.222  0.004      0.115
+
+=== Top 15 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten)
+                     Signal   TF Sitzung Einstieg  Stop  Ziel  N         PF_L  PF_P  PF_T  N_T  Summe%
+Vol-Ausbruch|r2.0 +TagTrend 1440 10 Tage    Limit 2xATR   1.5 11 1.021189e+11  1.39  0.00    2   96.47
+ Vol-Ausbruch|r2.0 +4hTrend 1440 10 Tage    Limit 2xATR   1.5 14 1.021189e+11  0.45  0.84    3   91.17
+          Vol-Ausbruch|r2.0 1440 10 Tage    Limit 2xATR   1.5 14 1.021189e+11  0.45  0.84    3   91.17
+ Vol-Ausbruch|r2.0 +4hTrend 1440  3 Tage    Limit 3xATR   1.5 14 9.674670e+10  0.62  2.54    3   97.92
+Vol-Ausbruch|r2.0 +TagTrend 1440  3 Tage    Limit 3xATR   1.5 11 9.674670e+10  1.18  0.00    2   95.07
+          Vol-Ausbruch|r2.0 1440  3 Tage    Limit 3xATR   1.5 14 9.674670e+10  0.62  2.54    3   97.92
+Vol-Ausbruch|r2.0 +TagTrend 1440  3 Tage    Limit 2xATR   1.5 11 9.002688e+10  1.18  0.00    2   88.35
+          Vol-Ausbruch|r2.0 1440  3 Tage    Limit 2xATR   1.5 14 9.002688e+10  0.62  2.54    3   91.20
+ Vol-Ausbruch|r2.0 +4hTrend 1440  3 Tage    Limit 2xATR   1.5 14 9.002688e+10  0.62  2.54    3   91.20
+Vol-Ausbruch|r2.0 +TagTrend 1440  3 Tage    Limit 2xATR   0.0 11 6.586577e+10  1.18  0.00    2   64.19
+          Vol-Ausbruch|r2.0 1440  3 Tage    Limit 3xATR   0.0 14 6.586577e+10  0.62  2.54    3   67.04
+          Vol-Ausbruch|r2.0 1440  3 Tage    Limit 3xATR   3.0 14 6.586577e+10  0.62  2.54    3   67.04
+          Vol-Ausbruch|r2.0 1440  3 Tage    Limit 2xATR   3.0 14 6.586577e+10  0.62  2.54    3   67.04
+Vol-Ausbruch|r2.0 +TagTrend 1440  3 Tage    Limit 3xATR   3.0 11 6.586577e+10  1.18  0.00    2   64.19
+Vol-Ausbruch|r2.0 +TagTrend 1440  3 Tage    Limit 3xATR   0.0 11 6.586577e+10  1.18  0.00    2   64.19
+
+=== Robuste Kandidaten (alle 3 > 1, Lernen und Pruefen > 1,1): 2822
+                                 Signal   TF Sitzung Einstieg  Stop  Ziel   N  PF_L  PF_P  PF_T  N_T  Summe%  PF_brutto
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage   sofort 3xATR   0.0  78  4.20  1.84  2.22   19  182.39       3.10
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage    Limit 3xATR   0.0  70  4.85  1.51  2.61   18  149.28       3.09
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage   sofort 3xATR   3.0  78  4.11  1.84  2.22   19  178.52       3.05
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage    Limit 3xATR   3.0  70  4.71  1.51  2.61   18  145.40       3.04
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage   sofort 3xATR   1.5  78  3.53  1.75  2.93   19  164.11       2.89
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage    Limit 3xATR   1.5  70  3.95  1.42  3.52   18  132.28       2.86
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage   sofort 2xATR   0.0  79  4.62  1.32  2.24   19  173.95       2.83
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage   sofort 1xATR   0.0  80  3.27  2.21  1.67   20  168.99       2.71
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage   sofort 2xATR   3.0  79  4.16  1.31  2.24   19  155.85       2.64
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440 10 Tage   sofort 3xATR   3.0  70  3.82  1.30  1.51   16  276.27       2.60
+    RSI-Divergenz UMGEDREHT|1 +TagTrend   60 10 Tage     Stop 1xATR   0.0 152  2.81  3.00  1.02   35  215.31       2.69
+      Range-Ausbruch+Vol|r2.0 +TagTrend  240 10 Tage     Stop 2xATR   0.0 101  2.94  2.38  1.72   26  294.11       2.57
+    RSI-Divergenz UMGEDREHT|1 +TagTrend   60 10 Tage    Limit 2xATR   0.0 144  2.70  2.23  2.10   26  320.91       2.58
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440 10 Tage    Limit 3xATR   3.0  64  3.82  1.16  1.76   15  244.97       2.53
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440 10 Tage   sofort 1xATR   0.0  71  3.13  1.75  1.36   17  233.93       2.48
+      Range-Ausbruch+Vol|r1.5 +TagTrend 1440 10 Tage   sofort 1xATR   0.0  77  3.23  2.08  1.26   20  228.08       2.41
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440 10 Tage   sofort 3xATR   0.0  68  3.47  1.25  1.32   16  235.84       2.37
+    RSI-Divergenz UMGEDREHT|1 +TagTrend   60 10 Tage    Limit 3xATR   0.0 136  2.86  1.74  1.49   26  329.59       2.38
+    RSI-Divergenz UMGEDREHT|1 +TagTrend   60 10 Tage    Limit 1xATR   0.0 156  2.23  2.38  2.45   28  198.39       2.43
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440 10 Tage    Limit 3xATR   0.0  62  3.53  1.10  1.48   15  211.11       2.32
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440 10 Tage    Limit 1xATR   0.0  65  2.94  1.59  1.33   15  201.14       2.32
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage    Limit 1xATR   0.0  71  2.88  1.60  1.74   18  123.08       2.32
+       Range-Ausbruch+Vol|r1.5 +4hTrend 1440 10 Tage    Limit 3xATR   3.0  66  2.95  1.70  1.22   16  208.07       2.29
+                Range-Ausbruch+Vol|r1.5 1440 10 Tage    Limit 3xATR   3.0  66  2.95  1.70  1.22   16  208.07       2.29
+  POC-Abpraller UMGEDREHT|r1.5 +4hTrend 1440 10 Tage    Limit 3xATR   3.0  73  3.58  1.39  1.08   18  221.06       2.26
+                Range-Ausbruch+Vol|r1.5 1440 10 Tage   sofort 3xATR   0.0  90  3.01  1.61  1.49   22  251.44       2.25
+       Range-Ausbruch+Vol|r1.5 +4hTrend 1440 10 Tage   sofort 3xATR   0.0  90  3.01  1.61  1.49   22  251.44       2.25
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage   sofort 2xATR   1.5  82  2.84  1.23  2.66   20  134.11       2.25
+            Vol-Ausbruch|r3.0 +TagTrend   60 10 Tage    Limit 2xATR   0.0 124  2.33  1.89  2.17   28  235.26       2.25
+      Range-Ausbruch+Vol|r1.5 +TagTrend 1440 10 Tage   sofort 3xATR   0.0  72  2.68  1.86  1.52   19  218.20       2.21
+            Vol-Ausbruch|r2.0 +TagTrend  240 10 Tage     Stop 2xATR   0.0  95  2.70  1.85  1.67   26  234.40       2.22
+       Range-Ausbruch+Vol|r1.5 +4hTrend 1440 10 Tage    Limit 3xATR   0.0  64  2.81  1.66  1.22   16  188.93       2.19
+                Range-Ausbruch+Vol|r1.5 1440 10 Tage    Limit 3xATR   0.0  64  2.81  1.66  1.22   16  188.93       2.19
+ POC-Abpraller UMGEDREHT|r1.5 +TagTrend 1440  3 Tage   sofort 1xATR   3.0  83  2.40  2.05  1.73   21  132.03       2.22
+      Range-Ausbruch+Vol|r2.0 +TagTrend  240 10 Tage   sofort 1xATR   0.0 197  2.24  2.58  1.51   50  310.83       2.24
+                Range-Ausbruch+Vol|r1.5 1440 10 Tage   sofort 3xATR   3.0  93  2.67  1.70  1.49   22  263.76       2.18
+       Range-Ausbruch+Vol|r1.5 +4hTrend 1440 10 Tage   sofort 3xATR   3.0  93  2.67  1.70  1.49   22  263.76       2.18
+              RSI-Divergenz UMGEDREHT|1   60 10 Tage    Limit 1xATR   0.0 224  2.16  2.26  1.88   43  255.19       2.27
+VWAP-Band-Fade UMGEDREHT|r0.0 +TagTrend 1440 10 Tage   sofort 2xATR   3.0  58  3.47  1.37  1.25   18  138.19       2.17
+           Pinbar UMGEDREHT|1 +TagTrend  240  3 Tage     Stop 2xATR   3.0  77  2.76  2.19  1.14   23  119.75       2.17
+
+Laufzeit 93s
