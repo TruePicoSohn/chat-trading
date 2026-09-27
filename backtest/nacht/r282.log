@@ -1,0 +1,54 @@
+MNQ 5min 11s
+MNQ 15min 14s
+MNQ 60min 16s
+MGC 5min 23s
+MGC 15min 26s
+MGC 60min 27s
+                      Varianten  bestanden  Median_PF_L  Median_PF_P  Median_PF_T
+Markt Modus                                                                      
+MGC   Chart-Illusion         72       1.00        12.95         9.91        13.66
+      gegen                  72       0.00         0.60         0.83         0.86
+      mit                    72       0.00         0.71         0.78         0.90
+MNQ   Chart-Illusion         72       1.00         9.88        11.76        17.74
+      gegen                  72       0.00         0.78         0.79         0.90
+      mit                    72       0.04         0.95         0.94         0.90
+
+Original-Einstellung (Pivot 4, minMatch 3, RR 2, 24h):
+Markt    TF          Modus  Muster    N  PF_L     $L  PF_P     $P  PF_T     $T  besteht
+  MNQ  5min            mit    5478 4849  0.88  -4572  0.78  -9676  0.83  -4062    False
+  MNQ  5min          gegen    5478 4850  0.74 -11310  0.88  -4802  0.93  -1632    False
+  MNQ  5min Chart-Illusion    5478 4849  7.28 108245  6.75 108077  7.90  68676     True
+  MNQ 15min            mit    1603 1429  0.75  -6812  0.99   -149  0.92  -1090    False
+  MNQ 15min          gegen    1603 1428  1.06   1442  0.84  -4942  0.92  -1030    False
+  MNQ 15min Chart-Illusion    1603 1429  4.51  53966  5.28  65429  7.86  38136     True
+  MNQ 60min            mit     365  330  1.90   8082  1.41   3268  0.37  -7620    False
+  MNQ 60min          gegen     365  330  0.48  -9269  0.64  -4237  2.51   6996    False
+  MNQ 60min Chart-Illusion     365  330 10.27  41158  9.76  39131  2.91  11004     True
+  MGC  5min            mit    5382 4826  0.62  -7848  0.69 -10899  0.95  -1444    False
+  MGC  5min          gegen    5382 4826  0.52 -10780  0.81  -6291  0.83  -5361    False
+  MGC  5min Chart-Illusion    5382 4826  6.34  43209  5.80  74676  6.74  80663     True
+  MGC 15min            mit    1739 1594  0.78  -2606  0.85  -3048  1.40   6530    False
+  MGC 15min          gegen    1739 1593  0.68  -3939  0.84  -3085  0.60 -10002    False
+  MGC 15min Chart-Illusion    1739 1594  7.27  29662  6.54  49645 11.23  69126     True
+  MGC 60min            mit     460  435  0.80  -1101  0.59  -5508  1.01    106    False
+  MGC 60min          gegen     460  435  0.89   -568  1.42   3566  0.92   -673    False
+  MGC 60min Chart-Illusion     460  435  9.25  17371  5.32  26693 10.92  35025     True
+Auswahl-Test MNQ mit: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.79 (25% > 1)
+Auswahl-Test MNQ gegen: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.86 (15% > 1)
+Auswahl-Test MGC mit: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.84 (35% > 1)
+Auswahl-Test MGC gegen: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.97 (50% > 1)
+
+Beste 'mit' nach min(PF_L,PF_P):
+Markt    TF  Pivot  minMatch  Lucid  RR Modus  Muster   N  PF_L   $L  PF_P   $P  PF_T    $T  besteht    s
+  MNQ 60min      4         3   True 3.0   mit     365 120  2.30 2069  3.03 2543  1.01    11     True 2.30
+  MNQ 60min      4         3   True 2.0   mit     365 120  1.97 1645  2.29 1562  1.06    58     True 1.97
+  MNQ 60min      4         3   True 1.0   mit     365 120  1.93 1559  2.11 1289  2.08   713     True 1.93
+  MNQ 60min      4         3  False 2.0   mit     365 330  1.90 8082  1.41 3268  0.37 -7620    False 1.41
+  MNQ 15min     10         3  False 2.0   mit     622 571  1.36 5695  1.88 8761  0.88  -700    False 1.36
+  MNQ 60min      4         3  False 3.0   mit     365 318  1.72 8038  1.27 2598  0.39 -6833    False 1.27
+  MNQ 60min      4         3  False 1.0   mit     365 348  1.79 5401  1.26 1683  0.97  -109    False 1.26
+  MNQ 60min      6         3   True 2.0   mit     279  39  1.24  267  1.58  394  0.70  -129    False 1.24
+  MNQ 15min     10         3  False 3.0   mit     622 559  1.23 4490  1.48 7462  0.77 -1788    False 1.23
+  MNQ 60min      6         3   True 3.0   mit     279  39  1.19  211  1.23  182  0.70  -129    False 1.19
+  MNQ 60min      6         3   True 1.0   mit     279  39  1.16  180  1.20  150  0.32  -286    False 1.16
+  MNQ 15min     10         3   True 2.0   mit     622 244  1.14  490  1.15  505  0.42 -2078    False 1.14
