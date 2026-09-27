@@ -49,3 +49,6 @@ Traceback (most recent call last):
   File "/usr/local/lib/python3.11/dist-packages/numba/core/caching.py", line 423, in __init__
     raise RuntimeError("cannot cache function %r: no locator available "
 RuntimeError: cannot cache function 'tag_sim': no locator available for file '<string>'
+ORB Pro normal 2 Kontrakte: Tage >= +150: 18% | Tages-PF 1.41 | Lucid-Auszahlung 12M 4,355 $, geplatzt 73%, Auszahlungen 3.0
+ORB Pro normal 3 Kontrakte: Tage >= +150: 19% | Tages-PF 1.41 | Lucid-Auszahlung 12M 4,267 $, geplatzt 73%, Auszahlungen 2.6
+ORB Pro normal 4 Kontrakte: Tage >= +150: 19% | Tages-PF 1.41 | Lucid-Auszahlung 12M 4,007 $, geplatzt 71%, Auszahlungen 2.3
