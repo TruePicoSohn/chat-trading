@@ -1,1 +1,78 @@
 ES: Daten 3s
+  TF 1m fertig 25s
+  TF 5m fertig 32s
+  TF 15m fertig 36s
+  TF 60m fertig 38s
+
+##### ES: 11154 OB-Varianten je Modus
+        bestanden  robust  Median_PF  Median_PF_brutto  Trades_Median
+Modus                                                                
+Muenze      0.003      14      0.618             0.895          761.0
+Regel       0.003       7      0.636             0.933          761.0
+gegen       0.009      49      0.596             0.867          758.0
+
+=== nach TF
+Modus  Muenze  Regel  gegen  PF_brutto_Regel
+TF                                          
+1       0.000  0.000  0.000            0.906
+5       0.001  0.000  0.000            0.948
+15      0.002  0.000  0.021            0.906
+60      0.008  0.011  0.017            0.986
+
+=== nach Art
+Modus           Muenze  Regel  gegen  PF_brutto_Regel
+Art                                                  
++FVG             0.002  0.001  0.009            0.935
++Strukturbruch   0.001  0.005  0.009            0.931
+Impuls           0.004  0.002  0.010            0.934
+
+=== nach Einstieg
+Modus          Muenze  Regel  gegen  PF_brutto_Regel
+Einstieg                                            
+Beruehrung+1m   0.005  0.005  0.024            0.973
+Limit Kante     0.001  0.002  0.004            0.905
+Limit Mitte     0.001  0.001  0.000            0.923
+
+=== nach Zone
+Modus        Muenze  Regel  gegen  PF_brutto_Regel
+Zone                                              
+Koerper       0.001  0.001  0.004            0.932
+ganze Kerze   0.004  0.004  0.014            0.934
+
+=== nach Fenster
+Modus         Muenze  Regel  gegen  PF_brutto_Regel
+Fenster                                            
+24h            0.002  0.003  0.000            0.938
+NY-Vormittag   0.003  0.001  0.018            0.929
+RTH            0.002  0.004  0.010            0.934
+
+=== nach Filter
+Modus     Muenze  Regel  gegen  PF_brutto_Regel
+Filter                                         
+4h-Trend   0.003  0.003  0.012            0.945
+Score3     0.004  0.005  0.012            0.910
+keiner     0.001  0.000  0.004            0.936
+
+=== nach Ziel
+Modus  Muenze  Regel  gegen  PF_brutto_Regel
+Ziel                                        
+16:00   0.005  0.002  0.013            0.963
+2R      0.001  0.003  0.004            0.920
+3R      0.002  0.003  0.010            0.922
+
+=== nach Impuls
+Modus   Muenze  Regel  gegen  PF_brutto_Regel
+Impuls                                       
+1.0      0.001  0.000  0.006            0.939
+1.5      0.003  0.006  0.011            0.949
+2.0      0.003  0.002  0.010            0.909
+
+=== Robuste Regel-Varianten: 7
+ TF  Impuls            Art        Zone      Fenster         Alter      Einstieg   Filter  Ziel   N  Zonen_je_Tag  PF_L  PF_P  PF_T  N_T
+ 60     1.5 +Strukturbruch ganze Kerze          24h 1 Sitzung(en)   Limit Kante   Score3 16:00  76           1.1  2.09  1.18  1.85   13
+ 60     1.5 +Strukturbruch ganze Kerze          24h 1 Sitzung(en)   Limit Kante   Score3    3R  76           1.1  1.51  1.13  2.74   13
+ 60     1.5 +Strukturbruch ganze Kerze          24h 1 Sitzung(en)   Limit Kante   Score3    2R  77           1.1  1.40  1.22  1.88   13
+ 60     1.5 +Strukturbruch ganze Kerze          RTH 3 Sitzung(en) Beruehrung+1m   Score3    3R  71           1.1  1.43  1.21  1.49   13
+ 60     1.5 +Strukturbruch ganze Kerze          RTH 3 Sitzung(en) Beruehrung+1m   Score3 16:00  71           1.1  1.56  1.16  1.17   13
+ 60     1.5 +Strukturbruch ganze Kerze          RTH 3 Sitzung(en) Beruehrung+1m   Score3    2R  71           1.1  1.34  1.15  1.08   13
+ 60     1.5 +Strukturbruch     Koerper NY-Vormittag 1 Sitzung(en)   Limit Mitte 4h-Trend    2R 113           1.0  1.14  1.30  1.21   15
