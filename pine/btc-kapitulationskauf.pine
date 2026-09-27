@@ -1,0 +1,68 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// ============================================================================
+//  KAPITULATIONS-KAUF (Bitcoin / Krypto)  - 1-Minuten-Chart (z. B. BINANCE:BTCUSDT, BINANCE:ETHUSDT, BINANCE:SOLUSDT oder CME:MBT1!)
+//
+//  Regel (r158/r159, auf Tick-Daten entwickelt, auf 7 Jahren Binance und CME MBT geprueft):
+//   1) Fall der letzten 60 Minuten (Log-Rendite) geteilt durch die normale 60-Min-Schwankung
+//      (Standardabweichung der 1-Min-Renditen der letzten 7 Tage x Wurzel(60), OHNE die aktuelle Minute)  <=  -Z  (Standard 4,0).
+//   2) Kauf zur naechsten Minute (Market), GENAU 60 Minuten halten, KEIN Stop (Stops haben im Test immer geschadet).
+//   3) Danach 60 Minuten Sperre (keine ueberlappenden Trades).
+//  Test (netto nach ca. 5 Bp Kosten):  BTC Binance 2019-26: 817 Trades, Ø +11 Bp, PF 1,23 | ETH: PF 1,26 | SOL: PF 2,09
+//                                      CME MBT 2025-26 tick-genau: PF 1,32 (mit Duenn-Markt-Filter 1,53 - der Filter braucht
+//                                      Kaeufer/Verkaeufer-Volumen, das TradingView nicht liefert -> hier NICHT enthalten).
+//  RISIKO: kein Stop -> der schlimmste Trade im Test war -13 bis -18 % in einer Stunde (Crash). Positionsgroesse KLEIN halten.
+//  Optionaler Notfall-Stop (Standard aus) - kostete im Test Rendite.
+//  Nicht fuer Prop-Firmen mit Flat-Pflicht gedacht: Signale kommen rund um die Uhr, auch am Wochenende (Binance).
+//
+//  WEBHOOK: Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}.
+// ============================================================================
+strategy("Kapitulations-Kauf", overlay = true, initial_capital = 10000, currency = currency.USD,
+     default_qty_type = strategy.percent_of_equity, default_qty_value = 10,
+     commission_type = strategy.commission.percent, commission_value = 0.03, slippage = 1,
+     pyramiding = 0, process_orders_on_close = false, max_bars_back = 10200)
+
+grpS = "Regel"
+zSchwelle = input.float(4.0, "Absturz-Schwelle Z (Vielfaches der normalen 60-Min-Schwankung)", minval = 2.0, step = 0.5, group = grpS,
+     tooltip = "Getestet: 3,5 und 4,0. Hoeher = seltener, aber staerkere Erholung.")
+fenster   = input.int(60, "Absturz-Fenster (Minuten)", minval = 5, group = grpS)
+halten    = input.int(60, "Haltedauer (Minuten)", minval = 1, group = grpS)
+tageVola  = input.int(7, "Schwankung aus den letzten ... Tagen", minval = 1, maxval = 7, group = grpS)
+notStopPc = input.float(0.0, "Notfall-Stop in % (0 = aus)", minval = 0.0, step = 0.5, group = grpS,
+     tooltip = "Im Test verschlechterte jeder Stop das Ergebnis. Nur als Schutz gegen Crash-Stunden gedacht, z. B. 8 %.")
+
+grpW = "Automatisierung"
+whTicker = input.string("", "Symbol fuer den Broker (leer = Chart-Symbol)", group = grpW)
+zeichne  = input.bool(true, "Signale einzeichnen", group = "Anzeige")
+
+// ============================================================ Signal
+r1   = math.log(close / close[1])
+nVol = tageVola * 1440
+sig1 = ta.stdev(r1, nVol)[1]                                // normale 1-Min-Schwankung, ohne aktuelle Minute
+sig  = sig1 * math.sqrt(fenster)
+rF   = math.log(close / close[fenster])
+z    = sig > 0 ? rF / sig : na
+
+var int sperreBis = 0
+var int einBar = na
+signal = not na(z) and z <= -zSchwelle and bar_index > sperreBis and strategy.position_size == 0
+
+// ============================================================ Webhook
+symB = whTicker != "" ? whTicker : syminfo.ticker
+jsonKauf() => '{"ticker":"' + symB + '","action":"buy","orderType":"market","sentiment":"bullish"}'
+jsonAus()  => '{"ticker":"' + symB + '","action":"exit"}'
+
+// ============================================================ Auftraege
+if signal
+    strategy.entry("Kapitulation", strategy.long, alert_message = jsonKauf())
+    einBar := bar_index + 1
+    sperreBis := bar_index + halten
+if strategy.position_size > 0 and not na(einBar) and bar_index >= einBar + halten - 1
+    strategy.close("Kapitulation", comment = "60 Min um", alert_message = jsonAus())
+    einBar := na
+if strategy.position_size > 0 and notStopPc > 0
+    strategy.exit("Notfall", from_entry = "Kapitulation", stop = strategy.position_avg_price * (1 - notStopPc / 100), alert_message = jsonAus())
+
+// ============================================================ Anzeige
+plotshape(zeichne and signal, "Kapitulation", shape.triangleup, location.belowbar, color.teal, size = size.small)
+plot(z, "Z (Absturz-Staerke)", color.new(color.orange, 100), display = display.data_window)
