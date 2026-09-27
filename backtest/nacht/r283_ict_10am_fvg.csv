@@ -1,0 +1,65 @@
+Markt,TF,Start,Fuellung,Modus,Trades,Treffer,RR_Median,PF_L,$L,PF_P,$P,PF_T,$T
+MNQ,1min,9,"wie TV (0 Kosten, Beruehrung)",mit,1256,0.34,1.71,1.07,298,0.83,-818,0.74,-728
+MNQ,1min,9,"wie TV (0 Kosten, Beruehrung)",gegen,1256,0.59,1.71,0.72,-1525,0.91,-402,1.09,201
+MNQ,1min,9,"ehrlich (Kosten, Durchhandeln)",mit,1254,0.32,1.73,0.72,-1581,0.59,-2426,0.57,-1392
+MNQ,1min,9,"ehrlich (Kosten, Durchhandeln)",gegen,1254,0.59,1.73,0.53,-2786,0.64,-2004,0.9,-241
+MNQ,1min,10,"wie TV (0 Kosten, Beruehrung)",mit,1197,0.36,1.68,0.89,-1124,0.78,-2399,1.3,1417
+MNQ,1min,10,"wie TV (0 Kosten, Beruehrung)",gegen,1197,0.59,1.68,1.01,129,1.06,602,0.58,-2984
+MNQ,1min,10,"ehrlich (Kosten, Durchhandeln)",mit,1196,0.35,1.68,0.74,-2870,0.68,-3894,1.15,743
+MNQ,1min,10,"ehrlich (Kosten, Durchhandeln)",gegen,1196,0.59,1.68,0.87,-1382,0.93,-736,0.54,-3313
+MNQ,1min,11,"wie TV (0 Kosten, Beruehrung)",mit,1195,0.37,1.77,1.15,986,1.05,325,1.4,1217
+MNQ,1min,11,"wie TV (0 Kosten, Beruehrung)",gegen,1195,0.57,1.77,0.74,-2192,0.79,-1654,0.52,-2356
+MNQ,1min,11,"ehrlich (Kosten, Durchhandeln)",mit,1192,0.35,1.79,0.88,-925,0.84,-1286,1.21,703
+MNQ,1min,11,"ehrlich (Kosten, Durchhandeln)",gegen,1192,0.57,1.79,0.59,-3720,0.66,-2956,0.49,-2563
+MNQ,1min,13,"wie TV (0 Kosten, Beruehrung)",mit,1162,0.37,1.75,1.08,411,1.18,932,1.12,314
+MNQ,1min,13,"wie TV (0 Kosten, Beruehrung)",gegen,1162,0.58,1.75,0.81,-1173,0.75,-1628,0.84,-484
+MNQ,1min,13,"ehrlich (Kosten, Durchhandeln)",mit,1157,0.35,1.77,0.77,-1462,0.89,-681,0.9,-299
+MNQ,1min,13,"ehrlich (Kosten, Durchhandeln)",gegen,1157,0.59,1.77,0.66,-2229,0.62,-2736,0.73,-871
+MNQ,5min,9,"wie TV (0 Kosten, Beruehrung)",mit,1164,0.33,1.61,0.78,-3206,0.81,-2366,0.95,-347
+MNQ,5min,9,"wie TV (0 Kosten, Beruehrung)",gegen,1164,0.45,1.61,0.67,-5424,0.65,-5247,0.49,-4950
+MNQ,5min,9,"ehrlich (Kosten, Durchhandeln)",mit,1162,0.32,1.62,0.71,-4423,0.71,-3895,0.87,-892
+MNQ,5min,9,"ehrlich (Kosten, Durchhandeln)",gegen,1162,0.46,1.62,0.59,-7301,0.6,-6259,0.46,-5382
+MNQ,5min,10,"wie TV (0 Kosten, Beruehrung)",mit,1103,0.42,1.48,1.09,1447,0.84,-2926,1.1,766
+MNQ,5min,10,"wie TV (0 Kosten, Beruehrung)",gegen,1103,0.53,1.48,0.75,-4704,0.98,-332,0.7,-2860
+MNQ,5min,10,"ehrlich (Kosten, Durchhandeln)",mit,1103,0.42,1.48,0.99,-102,0.78,-4193,1.04,334
+MNQ,5min,10,"ehrlich (Kosten, Durchhandeln)",gegen,1103,0.53,1.48,0.7,-5947,0.91,-1508,0.66,-3288
+MNQ,5min,11,"wie TV (0 Kosten, Beruehrung)",mit,1123,0.41,1.5,1.13,1642,1.07,844,1.3,1671
+MNQ,5min,11,"wie TV (0 Kosten, Beruehrung)",gegen,1123,0.54,1.5,0.73,-4106,0.83,-2338,0.68,-2445
+MNQ,5min,11,"ehrlich (Kosten, Durchhandeln)",mit,1120,0.4,1.51,1.0,-9,0.95,-588,1.18,1096
+MNQ,5min,11,"ehrlich (Kosten, Durchhandeln)",gegen,1120,0.55,1.51,0.67,-5307,0.75,-3462,0.65,-2789
+MNQ,5min,13,"wie TV (0 Kosten, Beruehrung)",mit,1036,0.4,1.58,1.24,1986,0.86,-1440,1.09,401
+MNQ,5min,13,"wie TV (0 Kosten, Beruehrung)",gegen,1036,0.52,1.58,0.62,-4500,0.83,-1858,0.71,-1568
+MNQ,5min,13,"ehrlich (Kosten, Durchhandeln)",mit,1033,0.39,1.59,1.06,545,0.72,-3184,0.98,-107
+MNQ,5min,13,"ehrlich (Kosten, Durchhandeln)",gegen,1033,0.53,1.59,0.54,-5734,0.77,-2537,0.65,-1974
+MGC,1min,9,"wie TV (0 Kosten, Beruehrung)",mit,1234,0.37,1.56,0.91,-277,1.13,591,0.84,-747
+MGC,1min,9,"wie TV (0 Kosten, Beruehrung)",gegen,1234,0.56,1.56,0.89,-317,0.67,-1951,1.07,314
+MGC,1min,9,"ehrlich (Kosten, Durchhandeln)",mit,1221,0.31,1.6,0.41,-2677,0.7,-1822,0.63,-1952
+MGC,1min,9,"ehrlich (Kosten, Durchhandeln)",gegen,1221,0.57,1.6,0.56,-1589,0.55,-2881,1.06,245
+MGC,1min,10,"wie TV (0 Kosten, Beruehrung)",mit,1202,0.41,1.49,1.03,124,0.9,-601,1.06,297
+MGC,1min,10,"wie TV (0 Kosten, Beruehrung)",gegen,1202,0.53,1.49,0.81,-806,0.92,-487,0.81,-1044
+MGC,1min,10,"ehrlich (Kosten, Durchhandeln)",mit,1194,0.36,1.52,0.57,-2295,0.63,-2697,0.92,-450
+MGC,1min,10,"ehrlich (Kosten, Durchhandeln)",gegen,1194,0.55,1.52,0.57,-2109,0.79,-1310,0.75,-1478
+MGC,1min,11,"wie TV (0 Kosten, Beruehrung)",mit,1209,0.36,1.5,1.0,-1,0.84,-698,0.93,-250
+MGC,1min,11,"wie TV (0 Kosten, Beruehrung)",gegen,1209,0.57,1.5,0.77,-617,1.0,12,0.86,-532
+MGC,1min,11,"ehrlich (Kosten, Durchhandeln)",mit,1194,0.3,1.6,0.43,-2184,0.48,-3144,0.82,-741
+MGC,1min,11,"ehrlich (Kosten, Durchhandeln)",gegen,1194,0.57,1.6,0.43,-1911,0.81,-831,0.71,-1240
+MGC,1min,13,"wie TV (0 Kosten, Beruehrung)",mit,1205,0.36,1.58,1.03,38,0.95,-146,0.75,-679
+MGC,1min,13,"wie TV (0 Kosten, Beruehrung)",gegen,1205,0.55,1.58,0.72,-503,0.83,-509,0.95,-121
+MGC,1min,13,"ehrlich (Kosten, Durchhandeln)",mit,1188,0.26,1.67,0.28,-2218,0.52,-2054,0.51,-1669
+MGC,1min,13,"ehrlich (Kosten, Durchhandeln)",gegen,1188,0.5,1.67,0.27,-1835,0.48,-1996,0.86,-364
+MGC,5min,9,"wie TV (0 Kosten, Beruehrung)",mit,1135,0.38,1.58,0.75,-1469,1.09,742,1.46,3101
+MGC,5min,9,"wie TV (0 Kosten, Beruehrung)",gegen,1135,0.54,1.58,0.94,-333,0.72,-3034,0.51,-5523
+MGC,5min,9,"ehrlich (Kosten, Durchhandeln)",mit,1127,0.36,1.61,0.53,-3386,0.86,-1401,1.39,2750
+MGC,5min,9,"ehrlich (Kosten, Durchhandeln)",gegen,1127,0.54,1.61,0.69,-2000,0.65,-3935,0.46,-6317
+MGC,5min,10,"wie TV (0 Kosten, Beruehrung)",mit,1099,0.41,1.5,1.1,500,1.16,1212,0.97,-259
+MGC,5min,10,"wie TV (0 Kosten, Beruehrung)",gegen,1099,0.54,1.5,0.79,-1278,0.68,-3235,0.81,-1820
+MGC,5min,10,"ehrlich (Kosten, Durchhandeln)",mit,1089,0.38,1.52,0.76,-1558,0.91,-796,0.9,-922
+MGC,5min,10,"ehrlich (Kosten, Durchhandeln)",gegen,1089,0.54,1.52,0.61,-2689,0.61,-4177,0.77,-2179
+MGC,5min,11,"wie TV (0 Kosten, Beruehrung)",mit,1114,0.42,1.47,1.05,186,0.94,-447,1.41,2070
+MGC,5min,11,"wie TV (0 Kosten, Beruehrung)",gegen,1114,0.52,1.47,0.77,-1071,0.85,-1104,0.67,-2401
+MGC,5min,11,"ehrlich (Kosten, Durchhandeln)",mit,1101,0.39,1.5,0.61,-1997,0.74,-2087,1.18,1000
+MGC,5min,11,"ehrlich (Kosten, Durchhandeln)",gegen,1101,0.53,1.5,0.58,-2138,0.71,-2342,0.61,-2900
+MGC,5min,13,"wie TV (0 Kosten, Beruehrung)",mit,1114,0.39,1.57,1.09,253,0.85,-735,0.71,-1412
+MGC,5min,13,"wie TV (0 Kosten, Beruehrung)",gegen,1114,0.52,1.57,0.67,-1192,0.83,-884,1.03,114
+MGC,5min,13,"ehrlich (Kosten, Durchhandeln)",mit,1088,0.33,1.58,0.51,-2062,0.56,-2609,0.62,-2020
+MGC,5min,13,"ehrlich (Kosten, Durchhandeln)",gegen,1088,0.52,1.58,0.43,-2446,0.67,-1798,0.95,-234
