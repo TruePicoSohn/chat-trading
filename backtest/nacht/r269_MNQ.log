@@ -1,0 +1,23 @@
+  60m fertig (14 Zonenarten), 6s
+  240m fertig (14 Zonenarten), 8s
+  1440m fertig (14 Zonenarten), 9s
+
+##### MNQ: 1101 Varianten je Richtung | bestanden mit 12.4% | gegen 7.3%
+Richtung                              gegen    mit  Median_PF_mit
+Zone                                                             
+IFVG                                  0.011  0.356           1.18
+Breaker (inv. OB k1.0)                0.000  0.298           1.04
+Breaker (inv. OB k1.0+Strukturbruch)  0.000  0.275           1.07
+Breaker (inv. OB k1.5)                0.000  0.267           1.19
+Breaker (inv. OB k1.0+FVG)            0.014  0.236           1.20
+FVG                                   0.067  0.100           0.95
+OB k1.0                               0.090  0.064           0.99
+Support/Resistance tol0.25            0.238  0.060           1.09
+S/R-Flip tol0.5                       0.000  0.033           1.08
+OB k1.5                               0.079  0.032           0.93
+S/R-Flip tol0.25                      0.011  0.022           1.10
+Support/Resistance tol0.5             0.253  0.011           0.97
+OB k1.0+Strukturbruch                 0.111  0.000           1.01
+OB k1.0+FVG                           0.125  0.000           0.99
+  Auswahl-Test mit: Top-20 nach Lernen+Pruefen -> PF 2026 Median 1.46, Anteil > 1: 65%
+  Auswahl-Test gegen: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.89, Anteil > 1: 40%

@@ -1,0 +1,23 @@
+  60m fertig (14 Zonenarten), 6s
+  240m fertig (14 Zonenarten), 7s
+  1440m fertig (14 Zonenarten), 8s
+
+##### MGC: 1062 Varianten je Richtung | bestanden mit 0.3% | gegen 1.4%
+Richtung                              gegen    mit  Median_PF_mit
+Zone                                                             
+Breaker (inv. OB k1.0+FVG)            0.000  0.014           0.83
+FVG                                   0.048  0.012           0.80
+IFVG                                  0.000  0.011           0.87
+Breaker (inv. OB k1.0)                0.000  0.000           0.88
+Breaker (inv. OB k1.5)                0.000  0.000           0.95
+Breaker (inv. OB k1.0+Strukturbruch)  0.000  0.000           0.86
+OB k1.0                               0.000  0.000           0.82
+OB k1.0+FVG                           0.000  0.000           0.78
+OB k1.0+Strukturbruch                 0.000  0.000           0.75
+OB k1.5                               0.033  0.000           0.79
+S/R-Flip tol0.25                      0.036  0.000           0.73
+S/R-Flip tol0.5                       0.033  0.000           0.72
+Support/Resistance tol0.25            0.028  0.000           0.79
+Support/Resistance tol0.5             0.012  0.000           0.75
+  Auswahl-Test mit: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.53, Anteil > 1: 15%
+  Auswahl-Test gegen: Top-20 nach Lernen+Pruefen -> PF 2026 Median 1.47, Anteil > 1: 75%

@@ -1,0 +1,16 @@
+  60m fertig, 10142 Zonen (20% heiss), 4s
+  240m fertig, 2631 Zonen (20% heiss), 5s
+Richtung                       gegen    mit
+Zone  Fall                                 
+heiss Durchbruch (invertiert)  0.117  0.000
+      Reaktion (Zone haelt)    0.017  0.000
+kalt  Durchbruch (invertiert)  0.000  0.417
+      Reaktion (Zone haelt)    0.117  0.050
+  Auswahl-Test heiss / Durchbruch (invertiert) / mit: Top-10 -> PF 2026 Median 0.73 (0% > 1)
+  Auswahl-Test heiss / Durchbruch (invertiert) / gegen: Top-10 -> PF 2026 Median 1.11 (70% > 1)
+  Auswahl-Test heiss / Reaktion (Zone haelt) / mit: Top-10 -> PF 2026 Median 0.82 (40% > 1)
+  Auswahl-Test heiss / Reaktion (Zone haelt) / gegen: Top-10 -> PF 2026 Median 1.32 (70% > 1)
+  Auswahl-Test kalt / Durchbruch (invertiert) / mit: Top-10 -> PF 2026 Median 1.04 (60% > 1)
+  Auswahl-Test kalt / Durchbruch (invertiert) / gegen: Top-10 -> PF 2026 Median 0.74 (10% > 1)
+  Auswahl-Test kalt / Reaktion (Zone haelt) / mit: Top-10 -> PF 2026 Median 1.09 (90% > 1)
+  Auswahl-Test kalt / Reaktion (Zone haelt) / gegen: Top-10 -> PF 2026 Median 1.36 (70% > 1)

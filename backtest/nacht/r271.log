@@ -1,0 +1,70 @@
+Pools fertig 12s
+  TF 1m fertig 22s
+  TF 5m fertig 23s
+
+##### Liquidity Sweep MNQ: 1912 Varianten je Modus
+                     bestanden  robust  Median_PF  Median_PF_brutto
+Modus                                                              
+Muenze                   0.025      26      0.850             0.978
+Regel (Umkehr)           0.021      24      0.865             0.991
+gegen (Fortsetzung)      0.021      11      0.847             0.969
+
+=== nach Pool
+Modus                Muenze  Regel (Umkehr)  gegen (Fortsetzung)
+Pool                                                            
+Asien                 0.044           0.056                0.012
+Gleiche Hochs/Tiefs   0.026           0.035                0.033
+London                0.021           0.000                0.007
+Vorsitzung            0.021           0.003                0.024
+Vortag RTH            0.010           0.003                0.028
+
+=== nach Einstieg
+Modus      Muenze  Regel (Umkehr)  gegen (Fortsetzung)
+Einstieg                                              
+FVG-Limit   0.027           0.017                0.030
+MSS         0.038           0.035                0.033
+sofort      0.012           0.013                0.003
+
+=== nach Fenster
+Modus         Muenze  Regel (Umkehr)  gegen (Fortsetzung)
+Fenster                                                  
+London 02-05   0.042           0.025                0.006
+NY-Vormittag   0.021           0.024                0.025
+RTH            0.018           0.017                0.028
+
+=== nach Ziel
+Modus       Muenze  Regel (Umkehr)  gegen (Fortsetzung)
+Ziel                                                   
+16:00        0.036           0.036                0.023
+2R           0.023           0.010                0.031
+3R           0.017           0.000                0.027
+Gegen-Pool   0.025           0.040                0.004
+
+=== nach TF
+Modus  Muenze  Regel (Umkehr)  gegen (Fortsetzung)
+TF                                                
+1       0.021           0.018                0.004
+5       0.029           0.025                0.038
+
+=== nach Zurueck_in
+Modus       Muenze  Regel (Umkehr)  gegen (Fortsetzung)
+Zurueck_in                                             
+1            0.017           0.020                0.030
+3            0.030           0.023                0.020
+6            0.027           0.021                0.015
+Auswahl-Test Regel (Umkehr): Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.83, Anteil > 1: 40%
+Auswahl-Test gegen (Fortsetzung): Top-20 nach Lernen+Pruefen -> PF 2026 Median 1.18, Anteil > 1: 60%
+Auswahl-Test Muenze: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.54, Anteil > 1: 30%
+
+Robuste Umkehr-Varianten: 24
+               Pool  TF Durchstich  Zurueck_in  Einstieg      Fenster  Ziel   N  PF_L  PF_P  PF_T  N_T
+              Asien   1     1 Tick           1 FVG-Limit NY-Vormittag 16:00  92  1.68  3.20  1.11   17
+              Asien   1    0,1 ATR           1 FVG-Limit NY-Vormittag 16:00  93  1.30  3.62  1.13   16
+Gleiche Hochs/Tiefs   1     1 Tick           6       MSS London 02-05 16:00 177  2.12  2.04  1.20   20
+              Asien   1    0,1 ATR           1 FVG-Limit          RTH 16:00 104  1.20  3.24  1.13   16
+              Asien   1     1 Tick           1 FVG-Limit          RTH 16:00 103  1.39  2.79  1.11   17
+Gleiche Hochs/Tiefs   1     1 Tick           3       MSS London 02-05 16:00 137  1.67  1.95  1.57   15
+Gleiche Hochs/Tiefs   1    0,1 ATR           6       MSS London 02-05 16:00 178  2.15  1.41  1.23   20
+Gleiche Hochs/Tiefs   1     1 Tick           3 FVG-Limit London 02-05 16:00 173  1.46  1.69  1.65   19
+Gleiche Hochs/Tiefs   5     1 Tick           3       MSS London 02-05 16:00 177  1.36  2.10  1.17   22
+Gleiche Hochs/Tiefs   5    0,1 ATR           3       MSS London 02-05 16:00 172  1.67  1.62  1.15   21

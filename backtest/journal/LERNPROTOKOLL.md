@@ -243,3 +243,16 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Lucid: kein Halten über Nacht (flat 16:45 ET) → Swing-Bots nur für eigenes/Live-Konto. MNQ + Gold x3 auf einem Lucid-Konto: 8.463 $/Jahr statt 5.018 $ (Gold in-sample!), 2026: MNQ +34.844 $, Gold +5.836 $, Korrelation −0,03.
   → **Lektion 24: Nach allen Prüfungen ist nur MNQ wirklich belastbar. MES-Swing (Rücksetzer kaufen) ist der beste Zweitkandidat (eigenes Konto). Gold und Öl bestehen den Zufallstest 2026,
   aber nicht die Mehrfachtest-Korrektur → nur Papier-/Vorwärtstest. Einzelne gute Testjahre reichen nicht; die DSR entscheidet mit.**
+
+---
+# Runden 267–272: Zonen wie im Retail-Trading (viele OB/FVG je Tag, HTF-Konfluenz, Liquidity Sweep, Heatmap-Zonen) – ab jetzt nur MNQ (Tickdaten)
+- **Viele Order Blocks je Tag (r267, ~11.000 Varianten):** MNQ 1,7 % vs. Münze 2,0 %; MES/Gold ebenso nichts. Vor Kosten PF 1,01 – die engen Stops/vielen Trades fressen alles.
+  Kleine Tasche 5m-OB + Trend-Score, aber Auswahl-Test 2026: 0,90 vs. Münze 1,03 → nichts.
+- **Viele FVG je Tag (r268):** MNQ/MES nichts; Gold 2,6 % vs. 0,7 % (Auswahl-Test 1,03 vs. 0,75 – schwach).
+- **HTF-Zone → LTF-Einstieg (r269, MNQ):** Zonen selbst (OB, FVG, Support) versagen; ihre **Brüche** tragen: IFVG 35,6 %, **Breaker (gebrochener OB) 24–30 %** vs. Gegenrichtung 0–1,4 %;
+  Auswahl-Test 1,46 vs. 0,89. Neu: 4h-Breaker → 5m-MSS (PF 1,80). Im Plan (r270): PF 1,81 → 1,84, Auszahlungstempo unverändert → optional.
+- **Liquidity Sweep ICT-Modell (r271):** Umkehr 2,1 % vs. Münze 2,5 %; Auswahl-Test Umkehr 0,83, Fortsetzung 1,18 → nichts.
+- **Heatmap-Zonen (r272, Reel tradeaxis):** „heiße“ Zonen (viel Volumen) liefern NICHTS (Reaktion 0 %, Durchbruch 0 %); die Bruch-Kante steckt nur in **„kalten“ Zonen
+  (schnelle, volumenarme Bewegung)**: Durchbruch 41,7 % vs. 0 %.
+  → **Lektion 25: Bei MNQ wird nicht die Zone gehandelt, sondern ihr Scheitern. Volumenarme Impulszonen, die gebrochen werden (IFVG/Breaker), tragen; volumenreiche „Hot Zones“,
+  Order Blocks, FVGs, Support und Sweeps als Umkehr-Signal tragen nicht.**
