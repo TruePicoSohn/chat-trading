@@ -209,3 +209,12 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - **Deflated Sharpe:** Sharpe 2,6/Jahr; bei 100.000 unterstellten Versuchen DSR 0,96, bei 1.000.000 Versuchen 0,86. Vorzeichen-Permutation: p < 0,0001.
   → **Lektion 21: Fehlerfreiheit lässt sich nie beweisen, nur prüfen. Der Plan besteht alle Prüfungen; das Restrisiko ist die Auswahl aus sehr vielen Varianten (DSR 0,86–0,96) und die Zukunft.
   Die Maschinen-Kontrollen haben einen kleinen konservativen Knick (Münzwurf brutto PF ~0,97 statt 1,00: Stop vor Ziel, Limit nur bei Durchhandeln).**
+
+---
+# Runde 254: Sitzungsplan auf anderen Märkten (ohne Neu-Optimierung, feste Punkte nach Tagesspanne skaliert)
+- MNQ (Kontrolle, gleiche Engine): +130.700 $, PF je Jahr 1,47–2,30 – reproduziert.
+- **MES: −7.200 $** (P und W verlieren; nur C/B/L/N leicht positiv, Test 2026 < 1). **MGC: −22.300 $** (auch mit Gold-Eröffnungszeiten −32.300 $).
+  **MCL: −11.900 $** (Öl-Zeiten −9.800 $). **MBT (CME-BTC): +2.500 $, PF ~1,0.** Korrelation der Tagesergebnisse mit MNQ: ES 0,54, Rest 0,04–0,18.
+  → **Lektion 22: Die Kante ist MNQ-spezifisch (Nasdaq-Intraday-Momentum). Die Regeln lassen sich nicht auf andere Märkte übertragen – dort handeln = Geld verlieren.
+  Mehr Geld kommt über mehr MNQ-Konten; andere Märkte bräuchten eigene Forschung mit eigenen Kontrollen. Ehrlicher Nebenbefund: dass der Plan auf ES nicht trägt,
+  dämpft das Vertrauen etwas – die Kante hängt an einer Markteigenschaft von MNQ, die sich ändern kann. Deshalb Journal/Vorwärtstest weiterführen.**
