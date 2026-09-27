@@ -1,0 +1,1621 @@
+Level,Kette,MittelTF,Fenster,Stop,Ziel,Richtung,N 21-23,PF 21-23,$ 21-23,N 24-25,PF 24-25,$ 24-25,N 2026,PF 2026,$ 2026
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,1R,mit,132,1.56,2421,78,0.72,-1328,31,0.74,-536
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,1R,gegen,132,0.54,-3314,78,1.22,822,31,1.21,334
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,1R,zufall,132,1.17,868,78,1.17,646,31,0.82,-347
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,2R,mit,132,1.56,3340,78,0.72,-1578,31,0.59,-919
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,2R,gegen,132,0.62,-3134,78,1.54,2305,31,1.25,547
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,2R,zufall,132,1.15,1042,78,1.17,820,31,1.11,238
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,3R,mit,132,1.89,5325,78,0.59,-2582,31,0.66,-786
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,3R,gegen,132,0.68,-2758,78,1.4,1922,31,0.88,-325
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,3R,zufall,132,1.31,2198,78,0.82,-1058,31,0.82,-471
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,Gegenlevel,mit,128,1.9,5405,73,0.7,-1632,30,0.81,-436
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,Gegenlevel,gegen,128,0.79,-1789,73,1.27,1219,30,0.68,-912
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,Gegenlevel,zufall,128,1.52,3440,73,0.95,-241,30,1.01,24
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,16:00,mit,132,1.96,6235,78,0.78,-1427,31,0.4,-1557
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,16:00,gegen,132,0.66,-3066,78,0.91,-502,31,0.75,-724
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,16:00,zufall,132,1.4,2882,78,0.91,-507,31,0.88,-345
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,1R,mit,116,0.62,-1244,76,0.83,-435,30,0.5,-947
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,1R,gegen,116,1.17,403,76,0.98,-56,30,1.73,754
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,1R,zufall,116,1.06,146,76,0.75,-663,30,0.76,-380
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,2R,mit,116,0.69,-1244,76,0.99,-40,30,0.3,-1725
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,2R,gegen,116,0.84,-564,76,1.29,846,30,1.41,647
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,2R,zufall,116,0.84,-592,76,0.86,-473,30,0.67,-698
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,3R,mit,116,0.71,-1248,76,1.1,330,30,0.2,-2076
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,3R,gegen,116,0.73,-1069,76,1.39,1223,30,0.85,-314
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,3R,zufall,116,0.92,-299,76,0.85,-525,30,0.41,-1450
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,Gegenlevel,mit,114,1.06,258,73,0.87,-446,30,0.39,-1620
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,114,0.76,-1002,73,1.46,1435,30,0.95,-108
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,114,1.06,232,73,1.1,323,30,0.66,-896
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,16:00,mit,116,1.23,1016,76,0.73,-1123,30,0.05,-2602
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,16:00,gegen,116,0.55,-2038,76,1.19,684,30,0.95,-108
+Vortag RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,16:00,zufall,116,0.96,-183,76,0.77,-893,30,0.51,-1329
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,1R,mit,148,1.39,1426,105,1.06,221,50,0.74,-795
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,1R,gegen,148,0.56,-2478,105,0.79,-899,50,1.2,472
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,1R,zufall,148,1.23,917,105,0.7,-1335,50,0.9,-289
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,2R,mit,148,1.35,1895,105,1.36,1607,50,0.41,-2374
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,2R,gegen,148,0.68,-2174,105,1.03,143,50,0.99,-29
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,2R,zufall,148,1.23,1302,105,0.88,-661,50,0.68,-1222
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,3R,mit,148,1.35,2108,105,1.21,1096,50,0.39,-2622
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,3R,gegen,148,0.71,-2123,105,0.77,-1371,50,0.9,-420
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,3R,zufall,148,1.27,1650,105,0.82,-1090,50,0.52,-2086
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,Gegenlevel,mit,147,1.21,1343,103,1.29,1499,49,0.78,-979
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,Gegenlevel,gegen,147,0.84,-1236,103,0.84,-972,49,0.92,-378
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,Gegenlevel,zufall,147,1.28,1901,103,0.72,-1694,49,0.61,-1795
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,16:00,mit,148,1.22,1491,105,1.29,1617,50,0.57,-2010
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,16:00,gegen,148,0.68,-2639,105,0.6,-2637,50,0.81,-905
+Vortag RTH,Umkehr nach Sweep,3m,London,Struktur,16:00,zufall,148,1.27,1879,105,0.59,-2791,50,0.59,-1940
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,1R,mit,118,0.74,-565,85,1.31,526,47,0.68,-606
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,1R,gegen,118,0.85,-309,85,0.58,-1099,47,1.18,265
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,1R,zufall,118,0.74,-567,85,0.93,-138,47,0.81,-336
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,2R,mit,118,0.95,-143,85,1.4,958,47,0.42,-1549
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,2R,gegen,118,0.67,-1015,85,0.77,-682,47,1.75,1295
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,2R,zufall,118,0.7,-882,85,1.57,1311,47,1.14,289
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,3R,mit,118,0.82,-569,85,1.49,1343,47,0.41,-1681
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,3R,gegen,118,0.72,-920,85,0.79,-716,47,1.3,672
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,3R,zufall,118,0.67,-1120,85,1.63,1700,47,0.71,-774
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,Gegenlevel,mit,117,0.9,-330,84,1.44,1427,47,0.72,-894
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,Gegenlevel,gegen,117,1.19,728,84,0.46,-2058,47,1.12,330
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,Gegenlevel,zufall,117,1.11,406,84,1.38,1196,47,1.51,1475
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,16:00,mit,118,1.17,580,85,1.05,200,47,0.37,-2042
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,16:00,gegen,118,1.0,-4,85,0.28,-2732,47,0.89,-309
+Vortag RTH,Umkehr nach Sweep,3m,London,FVG-Zone,16:00,zufall,118,1.19,729,85,0.65,-1230,47,1.04,121
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,1R,mit,167,1.13,1220,120,0.99,-108,29,1.05,86
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,1R,gegen,167,0.76,-2683,120,0.92,-676,29,0.78,-486
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,1R,zufall,167,1.04,359,120,1.36,2397,29,1.62,908
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,2R,mit,167,1.1,1114,120,0.99,-101,29,0.81,-412
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,2R,gegen,167,0.77,-2903,120,0.97,-309,29,1.31,705
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,2R,zufall,167,1.24,2555,120,1.44,3472,29,2.51,2291
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,3R,mit,167,1.14,1633,120,0.96,-405,29,0.6,-975
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,3R,gegen,167,0.8,-2607,120,0.84,-1589,29,1.06,142
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,3R,zufall,167,1.24,2670,120,1.41,3375,29,1.71,1387
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,Gegenlevel,mit,153,0.93,-798,105,0.82,-1441,28,0.61,-947
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,Gegenlevel,gegen,153,0.89,-1252,105,0.82,-1569,28,0.81,-473
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,Gegenlevel,zufall,153,1.18,1788,105,1.24,1710,28,1.38,756
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,16:00,mit,167,1.1,1098,120,1.04,374,29,0.6,-990
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,16:00,gegen,167,0.82,-2346,120,0.9,-996,29,0.92,-209
+Vortag RTH,Umkehr nach Sweep,3m,RTH,Struktur,16:00,zufall,167,1.25,2799,120,1.65,5278,29,1.51,1020
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,1R,mit,174,0.8,-1394,124,0.88,-678,38,0.37,-1729
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,1R,gegen,174,1.03,171,124,0.97,-154,38,2.13,1320
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,1R,zufall,174,0.94,-407,124,1.15,699,38,0.41,-1562
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,2R,mit,174,1.01,53,124,1.05,317,38,0.24,-2389
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,2R,gegen,174,0.98,-165,124,1.2,1196,38,1.22,482
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,2R,zufall,174,1.17,1315,124,1.31,1820,38,0.22,-2491
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,3R,mit,174,0.89,-976,124,1.19,1240,38,0.18,-2693
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,3R,gegen,174,0.86,-1240,124,1.23,1474,38,1.25,593
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,3R,zufall,174,1.02,207,124,1.28,1738,38,0.13,-2895
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,Gegenlevel,mit,165,0.82,-1540,115,0.78,-1450,38,0.05,-3278
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,Gegenlevel,gegen,165,0.86,-1064,115,1.15,867,38,1.17,411
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,Gegenlevel,zufall,165,0.96,-316,115,0.74,-1704,38,0.12,-2939
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,16:00,mit,174,1.01,78,124,1.13,938,38,0.05,-3278
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,16:00,gegen,174,0.85,-1383,124,1.12,875,38,1.26,639
+Vortag RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,16:00,zufall,174,1.06,569,124,1.0,8,38,0.12,-2939
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,1R,mit,123,0.79,-1273,86,0.75,-1299,22,0.34,-1312
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,1R,gegen,123,1.08,436,86,1.18,739,22,2.62,1169
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,1R,zufall,123,0.9,-586,86,0.99,-55,22,1.26,306
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,2R,mit,123,0.8,-1512,86,0.87,-725,22,0.32,-1500
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,2R,gegen,123,0.93,-439,86,1.4,1933,22,1.73,1013
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,2R,zufall,123,0.83,-1214,86,1.19,932,22,0.85,-271
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,3R,mit,123,0.88,-922,86,0.85,-909,22,0.44,-1235
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,3R,gegen,123,1.05,317,86,1.34,1820,22,2.25,1748
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,3R,zufall,123,0.97,-209,86,1.1,526,22,1.16,289
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,Gegenlevel,mit,117,1.08,565,81,0.9,-609,21,0.7,-612
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,Gegenlevel,gegen,117,1.11,682,81,1.42,2098,21,1.92,1367
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,Gegenlevel,zufall,117,0.92,-588,81,0.98,-128,21,1.08,157
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,16:00,mit,123,1.01,42,86,1.02,138,22,0.41,-1404
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,16:00,gegen,123,1.09,666,86,0.86,-852,22,2.49,2226
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,16:00,zufall,123,1.01,71,86,0.77,-1336,22,1.16,324
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,1R,mit,108,0.47,-2148,82,0.81,-479,21,0.31,-923
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,1R,gegen,108,1.57,1260,82,0.91,-227,21,2.39,690
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,1R,zufall,108,0.7,-1037,82,0.86,-344,21,0.71,-290
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,2R,mit,108,0.49,-2407,82,0.81,-626,21,0.17,-1345
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,2R,gegen,108,1.36,1182,82,0.98,-58,21,3.28,1489
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,2R,zufall,108,0.75,-1032,82,0.98,-68,21,1.45,454
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,3R,mit,108,0.46,-2659,82,0.78,-769,21,0.26,-1203
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,3R,gegen,108,1.1,353,82,1.33,1000,21,3.27,1787
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,3R,zufall,108,0.62,-1703,82,1.08,271,21,1.84,870
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,Gegenlevel,mit,106,0.51,-2330,80,1.28,973,21,0.29,-1228
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,106,1.3,1135,80,1.47,1516,21,1.66,666
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,106,0.58,-1880,80,1.59,1898,21,1.33,419
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,16:00,mit,108,0.64,-1823,82,1.14,565,21,0.0,-1771
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,16:00,gegen,108,1.09,383,82,0.95,-164,21,2.45,1456
+Vortag RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,16:00,zufall,108,0.59,-1963,82,0.83,-659,21,1.17,225
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,1R,mit,139,0.98,-106,120,1.0,-23,41,0.43,-1732
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,1R,gegen,139,0.82,-917,120,0.83,-853,41,2.04,1466
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,1R,zufall,139,1.04,174,120,0.91,-442,41,3.2,2233
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,2R,mit,139,0.96,-241,120,1.34,1852,41,0.44,-1978
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,2R,gegen,139,0.82,-1101,120,0.82,-1173,41,1.03,94
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,2R,zufall,139,1.06,376,120,0.95,-332,41,1.49,1208
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,3R,mit,139,0.99,-81,120,1.27,1731,41,0.53,-1716
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,3R,gegen,139,0.96,-234,120,0.68,-2342,41,1.19,562
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,3R,zufall,139,1.16,1000,120,0.87,-892,41,1.56,1521
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,Gegenlevel,mit,135,1.04,308,118,1.23,1494,40,0.66,-1255
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,Gegenlevel,gegen,135,1.13,821,118,0.96,-287,40,0.95,-167
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,Gegenlevel,zufall,135,1.14,970,118,0.96,-302,40,1.21,628
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,16:00,mit,139,1.05,379,120,1.47,3169,41,0.55,-1834
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,16:00,gegen,139,0.91,-639,120,0.81,-1522,41,1.25,823
+Vortag RTH,Umkehr nach Sweep,5m,London,Struktur,16:00,zufall,139,0.95,-408,120,1.03,235,41,1.6,1831
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,1R,mit,113,0.56,-1363,107,1.05,103,39,0.44,-1010
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,1R,gegen,113,1.2,424,107,0.69,-835,39,1.65,632
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,1R,zufall,113,0.79,-555,107,1.07,148,39,1.05,63
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,2R,mit,113,0.55,-1698,107,1.17,499,39,0.47,-1126
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,2R,gegen,113,1.17,502,107,0.61,-1384,39,2.79,1966
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,2R,zufall,113,0.69,-1166,107,1.17,504,39,1.34,535
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,3R,mit,113,0.56,-1799,107,1.24,777,39,0.51,-1109
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,3R,gegen,113,1.05,186,107,0.51,-1940,39,2.11,1749
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,3R,zufall,113,0.54,-1929,107,1.06,205,39,1.22,406
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,Gegenlevel,mit,112,0.69,-1273,107,1.27,1053,39,0.43,-1451
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,Gegenlevel,gegen,112,1.66,2446,107,0.67,-1467,39,1.32,602
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,Gegenlevel,zufall,112,0.93,-311,107,1.34,1304,39,0.99,-19
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,16:00,mit,113,0.85,-617,107,1.17,715,39,0.22,-2008
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,16:00,gegen,113,1.11,468,107,0.73,-1188,39,1.72,1360
+Vortag RTH,Umkehr nach Sweep,5m,London,FVG-Zone,16:00,zufall,113,0.71,-1334,107,1.3,1227,39,1.22,422
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,1R,mit,142,1.09,752,100,1.0,-33,32,0.57,-1357
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,1R,gegen,142,0.83,-1683,100,0.91,-623,32,1.6,1147
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,1R,zufall,142,1.2,1591,100,1.23,1412,32,1.15,341
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,2R,mit,142,1.07,626,100,1.05,382,32,0.42,-2033
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,2R,gegen,142,0.82,-1920,100,1.14,1001,32,2.35,2902
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,2R,zufall,142,1.3,2681,100,1.41,2581,32,1.24,655
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,3R,mit,142,1.06,587,100,0.92,-597,32,0.41,-2047
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,3R,gegen,142,0.8,-2127,100,1.2,1485,32,1.97,2227
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,3R,zufall,142,1.28,2559,100,1.25,1644,32,1.12,345
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,Gegenlevel,mit,132,1.01,92,87,0.92,-548,32,0.39,-2190
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,Gegenlevel,gegen,132,0.74,-2552,87,1.0,29,32,2.04,2400
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,Gegenlevel,zufall,132,1.2,1619,87,1.19,1051,32,1.12,361
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,16:00,mit,142,0.98,-234,100,0.89,-811,32,0.39,-2190
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,16:00,gegen,142,0.77,-2465,100,1.19,1425,32,2.09,2497
+Vortag RTH,Umkehr nach Sweep,5m,RTH,Struktur,16:00,zufall,142,1.17,1574,100,1.31,2021,32,1.15,472
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,1R,mit,140,0.83,-954,109,0.8,-999,37,0.62,-727
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,1R,gegen,140,0.99,-35,109,1.02,73,37,1.35,444
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,1R,zufall,140,0.69,-1829,109,0.94,-261,37,0.92,-129
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,2R,mit,140,0.92,-539,109,0.88,-690,37,0.59,-933
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,2R,gegen,140,1.06,405,109,1.27,1312,37,1.3,528
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,2R,zufall,140,0.81,-1327,109,1.21,1113,37,1.03,59
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,3R,mit,140,0.9,-718,109,0.88,-741,37,0.48,-1238
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,3R,gegen,140,0.92,-582,109,1.32,1692,37,1.55,1031
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,3R,zufall,140,0.9,-708,109,1.24,1374,37,1.22,464
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,Gegenlevel,mit,132,0.7,-2050,103,0.74,-1508,37,0.2,-2044
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,Gegenlevel,gegen,132,0.61,-2598,103,1.07,364,37,1.54,1082
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,Gegenlevel,zufall,132,0.8,-1451,103,1.01,40,37,1.01,23
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,16:00,mit,140,0.73,-2047,109,0.65,-2329,37,0.2,-2044
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,16:00,gegen,140,0.86,-1028,109,1.18,1027,37,1.67,1343
+Vortag RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,16:00,zufall,140,0.91,-685,109,1.05,304,37,1.13,297
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,1R,mit,124,0.99,-75,87,0.73,-1396,26,0.47,-1381
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,1R,gegen,124,0.84,-931,87,1.19,810,26,1.92,1211
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,1R,zufall,124,1.23,1130,87,0.99,-49,26,1.28,469
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,2R,mit,124,1.15,941,87,0.71,-1797,26,0.26,-2505
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,2R,gegen,124,0.78,-1515,87,1.26,1279,26,1.84,1390
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,2R,zufall,124,1.28,1633,87,1.01,31,26,1.1,215
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,3R,mit,124,0.99,-77,87,0.7,-1925,26,0.37,-2113
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,3R,gegen,124,0.87,-917,87,1.24,1210,26,1.89,1474
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,3R,zufall,124,1.25,1527,87,0.96,-196,26,1.2,426
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,Gegenlevel,mit,118,0.85,-1035,79,0.5,-2994,26,0.53,-1512
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,Gegenlevel,gegen,118,0.89,-724,79,1.33,1349,26,2.3,2161
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,Gegenlevel,zufall,118,1.18,1088,79,1.14,615,26,1.53,1147
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,16:00,mit,124,1.09,681,87,0.89,-750,26,0.27,-2590
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,16:00,gegen,124,0.87,-979,87,1.0,-17,26,2.11,1845
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,16:00,zufall,124,1.32,2027,87,1.03,155,26,1.46,994
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,1R,mit,113,0.53,-1915,90,0.64,-1129,34,0.6,-752
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,1R,gegen,113,1.44,1073,90,1.2,458,34,1.43,532
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,1R,zufall,113,0.86,-466,90,0.55,-1517,34,1.13,185
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,2R,mit,113,0.71,-1290,90,0.78,-809,34,0.48,-1258
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,2R,gegen,113,1.08,284,90,1.2,590,34,1.78,1157
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,2R,zufall,113,1.02,76,90,0.79,-764,34,1.05,97
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,3R,mit,113,0.85,-655,90,0.83,-665,34,0.27,-2021
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,3R,gegen,113,1.17,675,90,1.03,101,34,1.54,929
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,3R,zufall,113,1.27,1075,90,0.9,-395,34,0.72,-581
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,Gegenlevel,mit,108,0.53,-2155,89,0.63,-1524,33,0.5,-1252
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,108,1.21,779,89,1.35,1165,33,1.46,819
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,108,1.07,283,89,0.96,-154,33,0.83,-332
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,16:00,mit,113,0.93,-349,90,1.17,735,34,0.22,-2228
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,16:00,gegen,113,1.33,1407,90,1.19,642,34,1.32,618
+Vortag RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,16:00,zufall,113,1.47,2017,90,1.14,602,34,0.86,-287
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,1R,mit,138,1.23,1336,112,0.91,-577,35,1.07,192
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,1R,gegen,138,0.68,-2423,112,0.93,-422,35,0.86,-418
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,1R,zufall,138,0.91,-585,112,0.85,-965,35,0.81,-576
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,2R,mit,138,1.32,2382,112,0.96,-293,35,0.76,-943
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,2R,gegen,138,0.72,-2609,112,0.71,-2295,35,1.18,599
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,2R,zufall,138,0.97,-276,112,0.83,-1291,35,0.72,-1096
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,3R,mit,138,0.99,-128,112,1.08,657,35,1.15,582
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,3R,gegen,138,0.86,-1380,112,0.73,-2255,35,0.82,-729
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,3R,zufall,138,0.92,-759,112,0.82,-1452,35,0.47,-2373
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,Gegenlevel,mit,134,0.83,-1601,106,0.97,-250,35,0.99,-50
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,Gegenlevel,gegen,134,1.05,449,106,0.8,-1488,35,1.04,147
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,Gegenlevel,zufall,134,0.86,-1263,106,0.8,-1483,35,0.54,-2160
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,16:00,mit,138,0.99,-60,112,1.25,2242,35,0.72,-1328
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,16:00,gegen,138,0.88,-1209,112,0.74,-2205,35,0.98,-63
+Vortag RTH,Umkehr nach Sweep,15m,London,Struktur,16:00,zufall,138,0.82,-1856,112,0.84,-1426,35,0.46,-2536
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,1R,mit,124,0.58,-1672,109,0.73,-838,44,0.61,-901
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,1R,gegen,124,1.29,789,109,0.99,-16,44,1.4,616
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,1R,zufall,124,1.14,406,109,1.05,123,44,1.06,114
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,2R,mit,124,0.71,-1269,109,0.84,-587,44,0.72,-784
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,2R,gegen,124,0.76,-1098,109,0.9,-363,44,2.06,1847
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,2R,zufall,124,0.86,-586,109,1.04,149,44,1.67,1289
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,3R,mit,124,0.75,-1133,109,0.68,-1435,44,0.56,-1419
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,3R,gegen,124,0.8,-1009,109,0.86,-581,44,1.12,291
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,3R,zufall,124,0.9,-474,109,0.84,-671,44,1.02,62
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,Gegenlevel,mit,120,0.73,-1319,109,0.85,-702,43,0.59,-1317
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,Gegenlevel,gegen,120,0.85,-720,109,0.72,-1258,43,1.29,750
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,Gegenlevel,zufall,120,0.87,-592,109,0.98,-98,43,1.0,-10
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,16:00,mit,124,0.78,-1123,109,1.18,903,44,0.27,-2562
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,16:00,gegen,124,0.8,-1105,109,0.53,-2204,44,1.16,430
+Vortag RTH,Umkehr nach Sweep,15m,London,FVG-Zone,16:00,zufall,124,0.87,-678,109,1.15,690,44,0.63,-1096
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,1R,mit,133,0.96,-317,97,0.77,-1348,31,0.38,-1941
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,1R,gegen,133,0.92,-597,97,1.15,699,31,2.34,1725
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,1R,zufall,133,1.04,285,97,0.68,-1944,31,0.81,-448
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,2R,mit,133,1.02,175,97,0.81,-1195,31,0.45,-1721
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,2R,gegen,133,1.05,426,97,1.28,1418,31,2.95,2511
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,2R,zufall,133,1.07,560,97,0.74,-1646,31,1.01,36
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,3R,mit,133,1.02,171,97,0.79,-1348,31,0.49,-1596
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,3R,gegen,133,1.1,801,97,1.12,608,31,2.78,2286
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,3R,zufall,133,1.08,615,97,0.62,-2428,31,1.05,120
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,Gegenlevel,mit,118,0.91,-673,86,0.82,-998,30,0.67,-936
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,Gegenlevel,gegen,118,1.13,859,86,1.22,987,30,2.51,1940
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,Gegenlevel,zufall,118,0.83,-1270,86,0.74,-1479,30,1.27,566
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,16:00,mit,133,1.0,10,97,0.82,-1118,31,0.49,-1594
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,16:00,gegen,133,1.04,318,97,1.11,579,31,2.78,2286
+Vortag RTH,Umkehr nach Sweep,15m,RTH,Struktur,16:00,zufall,133,1.03,242,97,0.62,-2428,31,1.05,113
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,1R,mit,148,1.0,23,117,0.59,-1974,54,0.44,-1706
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,1R,gegen,148,0.77,-1263,117,1.3,996,54,1.9,1358
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,1R,zufall,148,0.92,-409,117,0.72,-1280,54,0.78,-540
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,2R,mit,148,0.91,-570,117,0.64,-2104,54,0.57,-1440
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,2R,gegen,148,0.85,-958,117,1.41,1671,54,1.5,1082
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,2R,zufall,148,0.89,-720,117,0.77,-1209,54,0.94,-162
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,3R,mit,148,1.02,163,117,0.6,-2386,54,0.41,-2156
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,3R,gegen,148,0.92,-526,117,1.36,1560,54,1.4,916
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,3R,zufall,148,0.97,-163,117,0.67,-1795,54,0.93,-199
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,Gegenlevel,mit,138,0.71,-1810,113,0.6,-2343,53,0.5,-1785
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,Gegenlevel,gegen,138,0.94,-377,113,1.44,1905,53,1.19,454
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,Gegenlevel,zufall,138,0.81,-1147,113,0.51,-2757,53,0.93,-213
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,16:00,mit,148,0.92,-537,117,0.52,-3067,54,0.36,-2419
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,16:00,gegen,148,0.96,-307,117,1.44,2033,54,1.17,428
+Vortag RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,16:00,zufall,148,0.9,-701,117,0.53,-2753,54,0.82,-565
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,1R,mit,107,0.65,-1760,80,1.17,639,33,1.0,5
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,1R,gegen,107,1.29,1041,80,0.75,-1162,33,0.9,-220
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,1R,zufall,107,1.01,24,80,0.89,-455,33,2.18,1585
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,2R,mit,107,0.78,-1277,80,1.62,2453,33,0.88,-339
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,2R,gegen,107,0.95,-263,80,0.69,-1699,33,0.96,-106
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,2R,zufall,107,0.86,-753,80,0.97,-147,33,1.98,1897
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,3R,mit,107,0.7,-1827,80,1.72,2888,33,1.0,-12
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,3R,gegen,107,1.22,1134,80,0.75,-1483,33,0.83,-518
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,3R,zufall,107,0.9,-575,80,0.96,-208,33,1.71,1597
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,Gegenlevel,mit,4,0.09,-121,6,1.01,3,0,,0
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,Gegenlevel,gegen,4,3.58,85,6,1.34,47,0,,0
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,Gegenlevel,zufall,4,9.3,116,6,1.3,52,0,,0
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,16:00,mit,107,0.74,-1591,80,1.66,2816,33,0.5,-1575
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,16:00,gegen,107,1.67,3712,80,1.27,1596,33,0.95,-175
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,16:00,zufall,107,1.17,993,80,1.29,1532,33,1.78,1881
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,1R,mit,90,1.23,445,80,0.91,-239,34,1.26,320
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,1R,gegen,90,0.58,-1173,80,0.87,-360,34,0.65,-571
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,1R,zufall,90,1.02,45,80,0.79,-640,34,1.97,879
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,2R,mit,90,0.92,-231,80,1.27,884,34,1.34,510
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,2R,gegen,90,0.7,-989,80,1.08,242,34,0.83,-330
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,2R,zufall,90,1.03,93,80,1.2,648,34,1.59,804
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,3R,mit,90,1.08,224,80,1.32,1115,34,1.11,175
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,3R,gegen,90,0.76,-839,80,0.65,-1411,34,0.67,-720
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,3R,zufall,90,1.16,467,80,0.89,-455,34,1.17,283
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,Gegenlevel,mit,3,0.0,-95,10,0.0,-259,3,0.0,-121
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,3,0.0,-98,10,0.73,-50,3,9.45,165
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,3,0.0,-97,10,0.0,-264,3,9.96,166
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,16:00,mit,90,1.2,612,80,1.23,804,34,0.99,-13
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,16:00,gegen,90,1.34,1254,80,1.14,599,34,0.42,-1486
+Vortag RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,16:00,zufall,90,1.57,1839,80,1.05,214,34,0.62,-782
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,1R,mit,115,0.59,-1595,117,1.14,444,44,0.86,-339
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,1R,gegen,115,1.31,830,117,0.71,-1200,44,1.02,54
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,1R,zufall,115,1.0,2,117,0.62,-1636,44,1.1,206
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,2R,mit,115,0.72,-1288,117,1.36,1499,44,1.09,277
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,2R,gegen,115,1.67,2303,117,0.59,-2225,44,1.15,427
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,2R,zufall,115,1.38,1410,117,0.66,-1850,44,1.44,1177
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,3R,mit,115,0.59,-2091,117,1.44,1991,44,1.45,1377
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,3R,gegen,115,1.82,3193,117,0.77,-1287,44,0.95,-161
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,3R,zufall,115,1.24,1038,117,0.81,-1097,44,1.37,1127
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,Gegenlevel,mit,6,0.91,-4,7,0.13,-219,1,79520000000.0,80
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,Gegenlevel,gegen,6,0.7,-21,7,2.3,113,1,0.0,-43
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,Gegenlevel,zufall,6,1.27,14,7,0.21,-188,1,0.0,-43
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,16:00,mit,115,0.49,-2839,117,1.88,4597,44,1.02,70
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,16:00,gegen,115,1.4,1957,117,1.15,919,44,1.16,579
+Vortag RTH,Fortsetzung nach Bruch,3m,London,Struktur,16:00,zufall,115,1.06,325,117,1.56,3477,44,1.23,810
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,1R,mit,85,0.74,-407,87,0.97,-49,43,1.32,339
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,1R,gegen,85,0.85,-230,87,0.72,-565,43,0.58,-648
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,1R,zufall,85,1.29,349,87,1.09,151,43,1.06,74
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,2R,mit,85,0.75,-515,87,0.9,-238,43,1.14,225
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,2R,gegen,85,1.14,259,87,0.74,-677,43,0.72,-518
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,2R,zufall,85,1.15,268,87,1.17,360,43,1.05,82
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,3R,mit,85,0.73,-613,87,1.11,270,43,1.31,530
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,3R,gegen,85,1.43,859,87,0.72,-818,43,0.53,-1020
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,3R,zufall,85,1.24,476,87,1.2,473,43,0.72,-549
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,Gegenlevel,mit,1,0.0,-11,3,0.0,-87,3,0.82,-17
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,Gegenlevel,gegen,1,0.0,-12,3,0.35,-47,3,3.34,74
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,Gegenlevel,zufall,1,0.0,-12,3,0.0,-88,3,9.47,165
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,16:00,mit,85,0.95,-131,87,1.37,1119,43,1.85,1639
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,16:00,gegen,85,1.52,1337,87,1.05,175,43,0.46,-1350
+Vortag RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,16:00,zufall,85,1.36,905,87,1.77,2197,43,1.08,182
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,1R,mit,138,0.88,-977,110,0.96,-319,29,1.24,524
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,1R,gegen,138,1.01,75,110,0.95,-402,29,0.75,-713
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,1R,zufall,138,0.95,-407,110,1.31,1946,29,1.35,739
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,2R,mit,138,0.99,-121,110,1.12,926,29,1.17,439
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,2R,gegen,138,0.82,-1721,110,0.94,-539,29,1.18,530
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,2R,zufall,138,1.0,-28,110,1.49,3397,29,2.03,2150
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,3R,mit,138,0.9,-964,110,1.19,1521,29,1.38,966
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,3R,gegen,138,0.89,-1062,110,0.92,-741,29,1.29,838
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,3R,zufall,138,0.91,-820,110,1.3,2152,29,2.23,2581
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,Gegenlevel,mit,5,1.12,37,4,1.62,85,1,0.0,-196
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,Gegenlevel,gegen,5,1.33,94,4,1.11,13,1,569520000000.0,570
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,Gegenlevel,zufall,5,0.42,-224,4,1.11,17,1,0.0,-196
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,16:00,mit,138,0.9,-988,110,1.09,757,29,0.66,-945
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,16:00,gegen,138,1.0,11,110,1.15,1335,29,1.01,44
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,16:00,zufall,138,1.06,570,110,1.27,2033,29,1.27,691
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,1R,mit,138,1.11,509,116,1.26,1030,41,1.73,1188
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,1R,gegen,138,0.71,-1644,116,0.66,-1889,41,0.48,-1588
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,1R,zufall,138,1.07,305,116,0.73,-1391,41,0.62,-1058
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,2R,mit,138,0.98,-123,116,1.38,1919,41,1.59,1177
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,2R,gegen,138,0.81,-1219,116,0.74,-1650,41,0.46,-1852
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,2R,zufall,138,1.12,721,116,0.84,-998,41,0.55,-1471
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,3R,mit,138,1.09,551,116,1.37,2021,41,1.31,652
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,3R,gegen,138,0.93,-488,116,0.56,-3130,41,0.57,-1459
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,3R,zufall,138,1.25,1521,116,0.71,-2033,41,0.46,-1799
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,Gegenlevel,mit,13,0.84,-71,8,0.0,-207,2,0.0,-109
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,Gegenlevel,gegen,13,0.21,-456,8,0.74,-39,2,648540000000.0,649
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,Gegenlevel,zufall,13,0.41,-292,8,0.0,-211,2,22.8,545
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,16:00,mit,138,1.09,624,116,1.33,1797,41,1.14,314
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,16:00,gegen,138,0.84,-1138,116,0.57,-3128,41,0.66,-1186
+Vortag RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,16:00,zufall,138,1.22,1371,116,0.83,-1229,41,0.51,-1705
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,1R,mit,112,0.74,-1396,81,1.66,1979,39,0.98,-44
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,1R,gegen,112,1.15,663,81,0.53,-2509,39,0.92,-210
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,1R,zufall,112,0.98,-82,81,0.77,-1060,39,0.74,-779
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,2R,mit,112,0.82,-1062,81,1.9,3126,39,1.01,21
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,2R,gegen,112,1.03,160,81,0.49,-2998,39,0.66,-1241
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,2R,zufall,112,1.02,96,81,0.89,-556,39,0.7,-1090
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,3R,mit,112,0.74,-1609,81,1.94,3359,39,1.1,303
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,3R,gegen,112,0.87,-815,81,0.46,-3255,39,0.6,-1513
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,3R,zufall,112,0.85,-936,81,0.94,-292,39,0.53,-1779
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,Gegenlevel,mit,7,0.39,-194,4,2.1,116,2,441540000000.0,442
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,Gegenlevel,gegen,7,1.84,134,4,1.25,38,2,0.0,-375
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,Gegenlevel,zufall,7,0.65,-96,4,3.43,207,2,0.25,-221
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,16:00,mit,112,0.72,-1796,81,1.57,2267,39,0.73,-884
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,16:00,gegen,112,1.03,180,81,0.72,-1719,39,0.68,-1239
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,16:00,zufall,112,0.96,-263,81,1.06,329,39,0.33,-2656
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,1R,mit,101,0.94,-157,78,1.26,543,44,0.94,-121
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,1R,gegen,101,0.77,-665,78,0.59,-1200,44,0.87,-273
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,1R,zufall,101,0.86,-366,78,0.67,-903,44,1.7,1012
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,2R,mit,101,0.95,-179,78,1.49,1296,44,1.26,562
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,2R,gegen,101,0.93,-250,78,0.51,-1819,44,1.05,126
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,2R,zufall,101,1.08,258,78,0.78,-729,44,1.92,1706
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,3R,mit,101,0.88,-411,78,1.69,1967,44,1.04,90
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,3R,gegen,101,1.01,24,78,0.6,-1585,44,1.11,289
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,3R,zufall,101,1.08,270,78,1.04,124,44,1.82,1669
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,Gegenlevel,mit,10,0.44,-103,11,0.6,-114,4,21.53,503
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,10,0.5,-84,11,1.26,54,4,0.2,-304
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,10,0.99,-2,11,0.07,-314,4,27.11,509
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,16:00,mit,101,0.82,-691,78,1.64,1884,44,1.1,244
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,16:00,gegen,101,0.87,-519,78,0.69,-1278,44,0.52,-1456
+Vortag RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,16:00,zufall,101,1.0,13,78,0.81,-730,44,1.44,959
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,1R,mit,116,0.63,-1776,103,1.04,130,45,1.24,504
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,1R,gegen,116,1.29,973,103,0.81,-796,45,0.72,-795
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,1R,zufall,116,0.79,-925,103,0.97,-111,45,0.99,-34
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,2R,mit,116,0.7,-1703,103,1.28,1252,45,1.21,594
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,2R,gegen,116,1.49,2178,103,0.59,-2365,45,0.75,-885
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,2R,zufall,116,0.81,-1057,103,0.85,-769,45,1.05,147
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,3R,mit,116,0.7,-1801,103,1.09,458,45,1.38,1168
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,3R,gegen,116,1.36,1899,103,0.77,-1351,45,0.67,-1248
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,3R,zufall,116,0.87,-771,103,0.88,-684,45,1.1,354
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,Gegenlevel,mit,7,6.95,339,4,0.0,-98,1,75520000000.0,76
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,Gegenlevel,gegen,7,0.0,-343,4,2.05,65,1,0.0,-78
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,Gegenlevel,zufall,7,0.9,-17,4,2.12,67,1,75520000000.0,76
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,16:00,mit,116,0.44,-3833,103,1.26,1523,45,0.87,-489
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,16:00,gegen,116,1.16,1022,103,1.76,4738,45,1.42,1576
+Vortag RTH,Fortsetzung nach Bruch,5m,London,Struktur,16:00,zufall,116,0.86,-973,103,1.21,1301,45,1.18,722
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,1R,mit,101,0.97,-68,90,1.35,570,42,0.93,-88
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,1R,gegen,101,0.74,-607,90,0.5,-1307,42,0.85,-210
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,1R,zufall,101,0.78,-512,90,1.58,859,42,0.88,-160
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,2R,mit,101,1.01,40,90,1.08,213,42,1.32,506
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,2R,gegen,101,0.83,-493,90,0.7,-893,42,1.26,424
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,2R,zufall,101,0.68,-929,90,1.19,458,42,1.49,743
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,3R,mit,101,0.79,-691,90,1.18,496,42,0.98,-50
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,3R,gegen,101,0.92,-245,90,0.8,-614,42,0.97,-55
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,3R,zufall,101,0.67,-1053,90,1.53,1365,42,1.17,329
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,Gegenlevel,mit,5,0.29,-78,3,0.0,-151,2,147040000000.0,147
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,Gegenlevel,gegen,5,0.0,-132,3,250560000000.0,251,2,0.0,-64
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,Gegenlevel,zufall,5,0.0,-129,3,6.37,118,2,3.67,52
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,16:00,mit,101,0.67,-1190,90,1.41,1344,42,0.7,-708
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,16:00,gegen,101,0.9,-346,90,0.94,-230,42,0.81,-416
+Vortag RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,16:00,zufall,101,0.55,-1651,90,1.18,587,42,1.04,86
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,1R,mit,149,0.73,-2651,121,1.53,3260,30,1.17,400
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,1R,gegen,149,1.16,1234,121,0.59,-4058,30,0.79,-596
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,1R,zufall,149,1.08,615,121,0.71,-2609,30,0.58,-1345
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,2R,mit,149,0.83,-1778,121,1.53,3622,30,1.59,1404
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,2R,gegen,149,0.99,-126,121,0.65,-3734,30,0.98,-60
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,2R,zufall,149,0.98,-217,121,0.72,-2794,30,0.76,-779
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,3R,mit,149,0.85,-1594,121,1.57,3922,30,1.66,1568
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,3R,gegen,149,0.94,-603,121,0.61,-4288,30,1.21,628
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,3R,zufall,149,0.91,-945,121,0.66,-3338,30,0.96,-135
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,Gegenlevel,mit,6,0.88,-41,10,0.74,-163,2,5.38,298
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,Gegenlevel,gegen,6,1.55,134,10,1.87,397,2,0.52,-142
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,Gegenlevel,zufall,6,1.92,195,10,1.69,335,2,5.38,298
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,16:00,mit,149,0.89,-1197,121,1.56,3839,30,1.17,406
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,16:00,gegen,149,0.93,-667,121,0.57,-4753,30,1.27,796
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,16:00,zufall,149,0.92,-831,121,0.66,-3333,30,0.85,-497
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,1R,mit,150,0.98,-77,128,1.43,1698,51,1.61,1292
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,1R,gegen,150,0.79,-1109,128,0.56,-2695,51,0.48,-1938
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,1R,zufall,150,1.06,297,128,0.72,-1582,51,0.78,-699
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,2R,mit,150,0.9,-629,128,1.33,1716,51,1.32,878
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,2R,gegen,150,0.75,-1672,128,0.51,-3767,51,0.44,-2551
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,2R,zufall,150,0.78,-1354,128,0.7,-2009,51,0.59,-1626
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,3R,mit,150,0.87,-803,128,1.4,2160,51,1.37,1030
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,3R,gegen,150,0.81,-1320,128,0.63,-2936,51,0.53,-2120
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,3R,zufall,150,0.84,-1047,128,0.69,-2219,51,0.69,-1263
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,Gegenlevel,mit,15,0.46,-219,17,0.49,-265,3,18.45,427
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,Gegenlevel,gegen,15,0.75,-80,17,1.09,41,3,0.21,-285
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,Gegenlevel,zufall,15,0.74,-93,17,1.75,270,3,0.0,-386
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,16:00,mit,150,1.01,48,128,1.48,2651,51,1.45,1271
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,16:00,gegen,150,0.74,-1862,128,0.65,-2821,51,0.46,-2449
+Vortag RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,16:00,zufall,150,0.82,-1234,128,0.71,-2091,51,0.79,-849
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,1R,mit,115,0.65,-2622,73,0.93,-258,28,0.63,-878
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,1R,gegen,115,1.28,1527,73,0.94,-225,28,1.44,696
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,1R,zufall,115,1.3,1625,73,0.96,-139,28,1.1,186
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,2R,mit,115,0.6,-3251,73,1.12,469,28,0.93,-174
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,2R,gegen,115,1.1,728,73,0.88,-509,28,0.69,-781
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,2R,zufall,115,1.12,795,73,1.05,198,28,0.58,-1186
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,3R,mit,115,0.6,-3333,73,1.12,485,28,0.88,-341
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,3R,gegen,115,1.08,606,73,1.05,227,28,0.83,-442
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,3R,zufall,115,1.22,1528,73,1.22,868,28,0.62,-1123
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,Gegenlevel,mit,7,0.55,-137,8,0.49,-179,0,,0
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,Gegenlevel,gegen,7,0.9,-30,8,1.48,120,0,,0
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,Gegenlevel,zufall,7,0.38,-213,8,1.52,127,0,,0
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,16:00,mit,115,0.59,-3437,73,1.33,1358,28,0.82,-524
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,16:00,gegen,115,1.2,1510,73,0.86,-607,28,0.69,-841
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,16:00,zufall,115,1.15,1062,73,1.12,516,28,0.69,-909
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,1R,mit,106,0.72,-901,77,1.07,145,39,0.54,-839
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,1R,gegen,106,0.99,-37,77,0.74,-661,39,1.5,553
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,1R,zufall,106,0.83,-502,77,0.7,-779,39,0.48,-987
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,2R,mit,106,0.88,-430,77,1.32,808,39,0.71,-568
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,2R,gegen,106,0.9,-372,77,0.67,-1007,39,1.72,984
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,2R,zufall,106,0.8,-779,77,0.82,-519,39,0.8,-374
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,3R,mit,106,0.95,-188,77,1.4,1050,39,0.78,-452
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,3R,gegen,106,0.85,-632,77,0.59,-1380,39,1.65,991
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,3R,zufall,106,0.74,-1109,77,0.73,-850,39,0.88,-236
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,Gegenlevel,mit,9,0.82,-60,12,0.39,-216,7,2.62,192
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,9,2.47,312,12,1.43,96,7,0.68,-71
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,9,3.37,452,12,1.27,61,7,1.21,39
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,16:00,mit,106,0.88,-514,77,0.97,-90,39,0.7,-670
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,16:00,gegen,106,0.84,-724,77,0.95,-169,39,0.83,-297
+Vortag RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,16:00,zufall,106,0.86,-663,77,0.64,-1216,39,0.44,-1234
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,1R,mit,130,0.67,-2648,99,0.77,-1248,35,0.73,-887
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,1R,gegen,130,1.28,1679,99,1.13,605,35,1.27,661
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,1R,zufall,130,1.02,139,99,1.22,968,35,1.04,109
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,2R,mit,130,0.73,-2590,99,0.82,-1222,35,1.05,163
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,2R,gegen,130,1.13,1083,99,1.24,1421,35,0.84,-584
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,2R,zufall,130,1.2,1612,99,1.35,1978,35,1.0,-13
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,3R,mit,130,0.68,-3249,99,0.88,-921,35,1.01,34
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,3R,gegen,130,1.04,337,99,1.52,3231,35,0.83,-685
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,3R,zufall,130,0.98,-223,99,1.34,2185,35,1.03,109
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,Gegenlevel,mit,11,1.89,283,6,0.21,-221,2,1.3,50
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,Gegenlevel,gegen,11,0.75,-110,6,2.38,161,2,0.05,-184
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,Gegenlevel,zufall,11,2.82,451,6,0.29,-176,2,222540000000.0,223
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,16:00,mit,130,0.67,-3488,99,0.93,-536,35,1.18,708
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,16:00,gegen,130,0.97,-271,99,1.73,4867,35,0.84,-653
+Vortag RTH,Fortsetzung nach Bruch,15m,London,Struktur,16:00,zufall,130,0.9,-957,99,1.53,3614,35,1.2,727
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,1R,mit,111,0.67,-1036,87,0.83,-380,44,1.0,-6
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,1R,gegen,111,1.07,176,87,0.89,-238,44,0.85,-295
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,1R,zufall,111,0.88,-340,87,0.87,-274,44,1.59,797
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,2R,mit,111,0.86,-520,87,0.69,-954,44,0.65,-897
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,2R,gegen,111,0.97,-105,87,0.88,-331,44,0.97,-71
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,2R,zufall,111,1.08,257,87,0.73,-813,44,1.39,747
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,3R,mit,111,0.76,-991,87,0.78,-749,44,0.87,-347
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,3R,gegen,111,1.11,413,87,0.74,-820,44,0.83,-418
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,3R,zufall,111,1.15,567,87,0.65,-1204,44,1.2,450
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,Gegenlevel,mit,13,0.76,-73,10,0.72,-66,5,1.17,30
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,Gegenlevel,gegen,13,0.69,-79,10,0.4,-160,5,1.62,69
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,Gegenlevel,zufall,13,1.14,38,10,0.5,-121,5,12.48,361
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,16:00,mit,111,0.69,-1407,87,0.59,-1541,44,1.31,838
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,16:00,gegen,111,0.88,-520,87,2.05,3569,44,0.38,-1717
+Vortag RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,16:00,zufall,111,1.02,65,87,1.2,744,44,1.17,435
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,1R,mit,139,1.06,444,98,1.51,2098,19,0.56,-646
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,1R,gegen,139,0.82,-1646,98,0.58,-2755,19,1.6,518
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,1R,zufall,139,1.05,411,98,1.38,1648,19,1.34,324
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,2R,mit,139,1.05,438,98,1.35,1704,19,0.88,-174
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,2R,gegen,139,0.82,-1759,98,0.59,-2877,19,1.5,427
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,2R,zufall,139,1.05,395,98,1.25,1227,19,1.6,577
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,3R,mit,139,1.08,670,98,1.23,1143,19,0.85,-225
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,3R,gegen,139,0.81,-1915,98,0.63,-2603,19,1.66,564
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,3R,zufall,139,1.01,55,98,1.13,670,19,1.75,724
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,Gegenlevel,mit,10,0.41,-559,9,1.09,31,3,0.46,-96
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,Gegenlevel,gegen,10,2.13,476,9,0.52,-224,3,1.86,76
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,Gegenlevel,zufall,10,0.08,-1039,9,1.68,186,3,244560000000.0,245
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,16:00,mit,139,1.12,1011,98,1.52,2567,19,0.85,-225
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,16:00,gegen,139,0.81,-1909,98,0.62,-2676,19,1.72,616
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,16:00,zufall,139,1.02,192,98,1.38,1967,19,1.81,776
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,1R,mit,152,0.87,-683,130,1.12,469,48,0.8,-450
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,1R,gegen,152,0.89,-530,130,0.72,-1350,48,1.07,137
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,1R,zufall,152,1.13,578,130,0.77,-1116,48,1.27,473
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,2R,mit,152,0.92,-491,130,1.55,2407,48,1.04,92
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,2R,gegen,152,0.88,-730,130,0.56,-2668,48,1.31,617
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,2R,zufall,152,1.03,154,130,0.86,-775,48,1.32,643
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,3R,mit,152,1.02,102,130,1.16,813,48,1.05,131
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,3R,gegen,152,0.87,-895,130,0.63,-2267,48,1.29,605
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,3R,zufall,152,1.06,360,130,0.83,-988,48,1.22,459
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,Gegenlevel,mit,25,0.43,-556,22,1.03,20,8,0.99,-5
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,Gegenlevel,gegen,25,3.01,897,22,0.56,-300,8,1.17,39
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,Gegenlevel,zufall,25,2.56,707,22,0.31,-564,8,0.65,-103
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,16:00,mit,152,1.08,499,130,0.95,-258,48,0.95,-126
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,16:00,gegen,152,0.81,-1405,130,0.66,-2186,48,0.86,-310
+Vortag RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,16:00,zufall,152,1.02,145,130,0.81,-1134,48,0.91,-194
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,1R,mit,99,1.09,327,70,0.92,-304,18,3.55,1058
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,1R,gegen,99,0.77,-1006,70,0.96,-152,18,0.24,-1176
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,1R,zufall,99,0.81,-836,70,0.97,-108,18,0.63,-437
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,2R,mit,99,1.35,1589,70,1.15,606,18,3.17,1324
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,2R,gegen,99,0.76,-1308,70,1.13,556,18,0.28,-1225
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,2R,zufall,99,1.0,13,70,1.19,757,18,1.15,175
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,3R,mit,99,1.71,3226,70,1.01,43,18,3.23,1532
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,3R,gegen,99,0.79,-1221,70,1.07,310,18,0.13,-1618
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,3R,zufall,99,1.28,1453,70,0.98,-109,18,1.19,237
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,Gegenlevel,mit,98,1.59,2804,68,1.11,524,18,3.47,1905
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,Gegenlevel,gegen,98,0.87,-777,68,0.88,-528,18,0.48,-963
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,Gegenlevel,zufall,98,1.29,1553,68,0.96,-177,18,1.86,1085
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,16:00,mit,99,1.65,3227,70,1.19,910,18,2.51,1303
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,16:00,gegen,99,0.83,-1024,70,0.68,-1519,18,0.48,-963
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,Struktur,16:00,zufall,99,1.48,2624,70,1.07,325,18,1.86,1085
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,1R,mit,82,0.58,-1048,65,0.67,-705,16,0.53,-412
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,1R,gegen,82,1.3,498,65,1.16,268,16,1.61,309
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,1R,zufall,82,0.96,-71,65,0.69,-653,16,1.71,349
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,2R,mit,82,0.65,-1071,65,0.99,-18,16,0.36,-743
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,2R,gegen,82,0.92,-201,65,1.26,592,16,1.29,208
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,2R,zufall,82,0.74,-711,65,0.91,-230,16,0.48,-502
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,3R,mit,82,0.7,-971,65,1.22,543,16,0.45,-639
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,3R,gegen,82,0.77,-670,65,1.56,1323,16,0.79,-185
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,3R,zufall,82,0.69,-959,65,1.12,321,16,0.26,-792
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,Gegenlevel,mit,79,1.18,531,63,1.36,943,16,0.98,-23
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,79,0.62,-1172,63,1.33,834,16,1.57,523
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,79,1.04,134,63,0.9,-283,16,0.64,-387
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,16:00,mit,82,1.38,1225,65,1.37,1082,16,0.53,-572
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,16:00,gegen,82,0.62,-1222,65,1.31,820,16,1.57,523
+Vortag Globex,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,16:00,zufall,82,1.24,737,65,0.72,-857,16,0.16,-936
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,1R,mit,101,1.11,317,80,1.0,-5,27,1.4,482
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,1R,gegen,101,0.71,-1064,80,0.84,-512,27,0.63,-656
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,1R,zufall,101,1.65,1498,80,1.41,975,27,1.23,293
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,2R,mit,101,1.42,1557,80,1.32,1097,27,0.83,-338
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,2R,gegen,101,0.67,-1553,80,1.01,45,27,0.81,-393
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,2R,zufall,101,1.58,2055,80,1.51,1664,27,0.83,-329
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,3R,mit,101,1.45,1849,80,1.09,365,27,0.73,-564
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,3R,gegen,101,0.8,-1039,80,0.81,-857,27,0.61,-953
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,3R,zufall,101,1.75,2940,80,1.18,718,27,1.04,75
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,Gegenlevel,mit,101,1.31,1466,79,1.43,1734,27,0.91,-216
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,Gegenlevel,gegen,101,1.05,246,79,0.66,-1606,27,1.38,940
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,Gegenlevel,zufall,101,1.86,3822,79,1.43,1728,27,1.77,1694
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,16:00,mit,101,1.39,1841,80,1.22,973,27,0.5,-1229
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,16:00,gegen,101,0.96,-202,80,0.52,-2367,27,1.1,253
+Vortag Globex,Umkehr nach Sweep,3m,London,Struktur,16:00,zufall,101,1.76,3460,80,0.9,-465,27,1.25,595
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,1R,mit,78,0.78,-355,66,0.83,-274,25,0.7,-316
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,1R,gegen,78,0.85,-230,66,0.88,-193,25,1.15,119
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,1R,zufall,78,0.52,-918,66,1.64,706,25,1.38,279
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,2R,mit,78,1.0,2,66,0.88,-247,25,0.26,-1175
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,2R,gegen,78,0.74,-568,66,1.04,74,25,1.78,732
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,2R,zufall,78,0.53,-1121,66,1.32,582,25,1.43,450
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,3R,mit,78,1.17,349,66,0.95,-103,25,0.35,-1047
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,3R,gegen,78,0.69,-780,66,1.08,186,25,1.38,450
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,3R,zufall,78,0.52,-1256,66,1.17,383,25,1.53,607
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,Gegenlevel,mit,77,1.29,683,65,1.12,307,25,0.29,-1265
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,Gegenlevel,gegen,77,1.33,911,65,0.4,-1573,25,1.93,1231
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,Gegenlevel,zufall,77,0.83,-489,65,0.72,-687,25,1.95,1242
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,16:00,mit,78,1.76,1758,66,0.81,-527,25,0.0,-1814
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,16:00,gegen,78,1.23,639,66,0.31,-1812,25,1.42,592
+Vortag Globex,Umkehr nach Sweep,3m,London,FVG-Zone,16:00,zufall,78,0.86,-406,66,0.41,-1626,25,1.43,603
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,1R,mit,120,0.95,-369,89,0.96,-224,20,1.42,491
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,1R,gegen,120,0.89,-788,89,0.94,-360,20,0.64,-623
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,1R,zufall,120,0.72,-2351,89,0.8,-1236,20,0.99,-17
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,2R,mit,120,0.85,-1261,89,1.02,109,20,1.41,563
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,2R,gegen,120,0.9,-837,89,1.05,307,20,1.1,166
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,2R,zufall,120,0.76,-2255,89,0.94,-409,20,1.08,137
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,3R,mit,120,0.92,-670,89,1.03,198,20,1.07,115
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,3R,gegen,120,0.93,-606,89,0.89,-814,20,0.93,-137
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,3R,zufall,120,0.77,-2218,89,0.95,-341,20,0.96,-77
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,Gegenlevel,mit,111,0.81,-1541,81,0.8,-1316,19,1.58,924
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,Gegenlevel,gegen,111,0.97,-268,81,0.9,-646,19,0.8,-373
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,Gegenlevel,zufall,111,0.77,-2017,81,0.74,-1687,19,1.2,344
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,16:00,mit,120,0.88,-1096,89,0.99,-98,20,1.53,881
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,16:00,gegen,120,0.95,-401,89,1.0,-33,20,0.93,-137
+Vortag Globex,Umkehr nach Sweep,3m,RTH,Struktur,16:00,zufall,120,0.76,-2366,89,1.07,533,20,1.22,381
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,1R,mit,125,0.72,-1565,92,0.77,-990,26,0.55,-768
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,1R,gegen,125,1.16,717,92,1.1,364,26,1.41,437
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,1R,zufall,125,0.96,-221,92,1.55,1626,26,2.06,895
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,2R,mit,125,0.89,-754,92,0.92,-389,26,0.41,-1182
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,2R,gegen,125,1.04,244,92,1.36,1496,26,0.96,-63
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,2R,zufall,125,1.1,610,92,1.59,2146,26,1.02,29
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,3R,mit,125,0.75,-1806,92,0.97,-132,26,0.32,-1460
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,3R,gegen,125,0.92,-549,92,1.52,2298,26,0.91,-154
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,3R,zufall,125,0.94,-411,92,1.64,2511,26,0.72,-486
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,Gegenlevel,mit,116,0.79,-1358,85,0.76,-1204,25,0.41,-1246
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,Gegenlevel,gegen,116,0.82,-1032,85,1.33,1373,25,0.68,-566
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,Gegenlevel,zufall,116,1.03,168,85,1.17,682,25,0.98,-32
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,16:00,mit,125,0.81,-1373,92,1.01,74,26,0.39,-1390
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,16:00,gegen,125,0.88,-810,92,1.48,2410,26,0.85,-267
+Vortag Globex,Umkehr nach Sweep,3m,RTH,FVG-Zone,16:00,zufall,125,1.03,210,92,1.53,2332,26,1.15,267
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,1R,mit,101,0.74,-1367,73,1.3,1011,22,0.83,-226
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,1R,gegen,101,1.16,674,73,0.68,-1487,22,1.07,81
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,1R,zufall,101,0.96,-189,73,0.75,-1116,22,0.77,-313
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,2R,mit,101,0.78,-1363,73,1.52,2002,22,0.98,-29
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,2R,gegen,101,1.07,359,73,0.73,-1410,22,1.15,228
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,2R,zufall,101,1.03,178,73,1.02,80,22,0.96,-60
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,3R,mit,101,0.87,-830,73,1.47,1994,22,1.41,619
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,3R,gegen,101,1.1,537,73,0.82,-953,22,1.63,962
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,3R,zufall,101,1.1,583,73,1.07,335,22,1.34,545
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,Gegenlevel,mit,97,1.07,443,70,1.32,1384,22,1.74,1243
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,Gegenlevel,gegen,97,1.18,982,70,0.7,-1524,22,1.53,843
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,Gegenlevel,zufall,97,1.3,1669,70,0.85,-747,22,1.52,865
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,16:00,mit,101,0.97,-205,73,1.45,2009,22,1.35,615
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,16:00,gegen,101,1.32,1784,73,0.52,-2780,22,1.81,1307
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,Struktur,16:00,zufall,101,1.21,1284,73,0.71,-1575,22,1.34,607
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,1R,mit,88,0.47,-1833,65,0.94,-114,22,0.49,-579
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,1R,gegen,88,1.58,1113,65,0.81,-380,22,1.66,414
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,1R,zufall,88,0.95,-138,65,1.02,44,22,2.3,651
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,2R,mit,88,0.38,-2637,65,0.91,-224,22,0.3,-1026
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,2R,gegen,88,1.05,154,65,0.88,-319,22,2.42,1093
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,2R,zufall,88,0.74,-933,65,0.92,-204,22,2.13,920
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,3R,mit,88,0.42,-2501,65,1.11,275,22,0.36,-950
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,3R,gegen,88,0.93,-251,65,1.08,209,22,2.46,1300
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,3R,zufall,88,0.7,-1117,65,1.13,330,22,1.97,939
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,Gegenlevel,mit,86,0.48,-2254,65,1.16,450,22,0.69,-490
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,86,1.2,723,65,0.9,-274,22,2.17,1108
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,86,0.88,-456,65,0.96,-126,22,1.82,871
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,16:00,mit,88,0.64,-1591,65,1.21,584,22,0.31,-1124
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,16:00,gegen,88,1.25,923,65,0.69,-904,22,2.78,1690
+Vortag Globex,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,16:00,zufall,88,1.03,116,65,0.91,-265,22,1.55,607
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,1R,mit,101,0.91,-329,83,1.12,391,27,0.57,-856
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,1R,gegen,101,0.88,-448,83,0.73,-1028,27,1.56,682
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,1R,zufall,101,1.04,127,83,0.92,-293,27,2.39,1262
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,2R,mit,101,0.89,-531,83,1.72,2487,27,0.59,-967
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,2R,gegen,101,0.85,-734,83,0.77,-1125,27,0.89,-238
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,2R,zufall,101,0.97,-127,83,1.29,1144,27,1.02,39
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,3R,mit,101,0.94,-304,83,1.55,2288,27,0.88,-282
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,3R,gegen,101,0.91,-480,83,0.63,-1910,27,1.01,32
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,3R,zufall,101,0.98,-111,83,1.1,439,27,1.17,373
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,Gegenlevel,mit,99,1.17,966,81,1.47,2086,27,1.24,613
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,Gegenlevel,gegen,99,1.1,526,81,0.95,-272,27,0.9,-245
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,Gegenlevel,zufall,99,1.22,1131,81,1.21,953,27,1.47,1082
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,16:00,mit,101,1.09,574,83,1.61,2792,27,0.95,-122
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,16:00,gegen,101,1.17,880,83,0.83,-912,27,1.14,337
+Vortag Globex,Umkehr nach Sweep,5m,London,Struktur,16:00,zufall,101,1.16,851,83,1.27,1337,27,1.53,1227
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,1R,mit,83,0.58,-1134,74,0.84,-256,27,0.34,-1048
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,1R,gegen,83,1.23,428,74,0.85,-246,27,2.28,823
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,1R,zufall,83,0.83,-388,74,0.93,-99,27,0.51,-688
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,2R,mit,83,0.45,-1886,74,0.87,-263,27,0.39,-1094
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,2R,gegen,83,0.91,-260,74,0.78,-490,27,2.99,1708
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,2R,zufall,83,0.7,-919,74,0.64,-833,27,0.63,-605
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,3R,mit,83,0.5,-1772,74,1.02,48,27,0.42,-1087
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,3R,gegen,83,0.85,-492,74,0.56,-1128,27,2.22,1527
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,3R,zufall,83,0.7,-999,74,0.77,-555,27,0.62,-681
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,Gegenlevel,mit,82,0.8,-732,74,0.83,-464,27,0.62,-768
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,Gegenlevel,gegen,82,1.3,1022,74,0.87,-371,27,1.68,935
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,Gegenlevel,zufall,82,1.37,1291,74,0.68,-893,27,0.5,-956
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,16:00,mit,83,0.96,-146,74,0.82,-502,27,0.27,-1509
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,16:00,gegen,83,1.34,1200,74,0.92,-234,27,2.1,1517
+Vortag Globex,Umkehr nach Sweep,5m,London,FVG-Zone,16:00,zufall,83,1.51,1792,74,0.63,-1058,27,0.5,-956
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,1R,mit,105,0.86,-943,73,1.43,1685,22,0.37,-1580
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,1R,gegen,105,1.04,255,73,0.63,-2165,22,2.5,1435
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,1R,zufall,105,0.79,-1473,73,0.81,-1035,22,0.74,-510
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,2R,mit,105,0.84,-1175,73,1.59,2591,22,0.43,-1557
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,2R,gegen,105,0.98,-155,73,0.81,-1151,22,4.42,3279
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,2R,zufall,105,0.81,-1492,73,0.85,-846,22,0.9,-209
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,3R,mit,105,0.83,-1296,73,1.42,1941,22,0.45,-1505
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,3R,gegen,105,1.0,9,73,0.92,-471,22,3.22,2449
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,3R,zufall,105,0.79,-1731,73,0.91,-491,22,0.78,-495
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,Gegenlevel,mit,98,0.83,-1219,68,1.41,1750,22,0.56,-1221
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,Gegenlevel,gegen,98,0.92,-538,68,0.75,-1421,22,3.34,2588
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,Gegenlevel,zufall,98,0.81,-1372,68,0.85,-761,22,0.96,-99
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,16:00,mit,105,0.72,-2206,73,1.44,2029,22,0.53,-1312
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,16:00,gegen,105,0.99,-54,73,0.93,-452,22,3.46,2719
+Vortag Globex,Umkehr nach Sweep,5m,RTH,Struktur,16:00,zufall,105,0.71,-2364,73,0.77,-1281,22,0.94,-141
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,1R,mit,104,0.8,-884,78,0.84,-551,27,0.68,-480
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,1R,gegen,104,1.03,128,78,0.98,-71,27,1.25,281
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,1R,zufall,104,1.45,1451,78,0.5,-2045,27,2.22,946
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,2R,mit,104,0.8,-1081,78,0.87,-527,27,0.63,-672
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,2R,gegen,104,0.99,-40,78,1.2,722,27,1.52,724
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,2R,zufall,104,1.27,1207,78,0.58,-1945,27,2.55,1628
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,3R,mit,104,0.77,-1272,78,0.91,-363,27,0.47,-1042
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,3R,gegen,104,0.81,-1062,78,1.1,419,27,1.55,817
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,3R,zufall,104,1.15,747,78,0.6,-1938,27,2.29,1571
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,Gegenlevel,mit,100,0.59,-2255,76,0.8,-823,26,0.49,-997
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,Gegenlevel,gegen,100,0.75,-1331,76,0.82,-775,26,1.37,567
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,Gegenlevel,zufall,100,0.87,-687,76,0.47,-2656,26,2.57,1791
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,16:00,mit,104,0.6,-2299,78,0.75,-1135,27,0.41,-1235
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,16:00,gegen,104,0.88,-661,78,0.99,-38,27,1.57,869
+Vortag Globex,Umkehr nach Sweep,5m,RTH,FVG-Zone,16:00,zufall,104,1.04,232,78,0.47,-2696,27,2.36,1753
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,1R,mit,106,0.99,-66,68,0.83,-659,19,0.62,-734
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,1R,gegen,106,0.84,-822,68,1.03,108,19,1.49,607
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,1R,zufall,106,1.05,221,68,1.11,372,19,0.17,-2257
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,2R,mit,106,1.27,1419,68,0.77,-1133,19,0.37,-1631
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,2R,gegen,106,0.78,-1294,68,1.2,797,19,1.67,832
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,2R,zufall,106,1.14,765,68,1.2,825,19,0.1,-2449
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,3R,mit,106,1.16,934,68,0.63,-1960,19,0.48,-1358
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,3R,gegen,106,0.87,-751,68,1.13,541,19,1.99,1244
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,3R,zufall,106,1.06,379,68,1.04,163,19,0.1,-2449
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,Gegenlevel,mit,100,1.04,260,63,0.54,-2194,19,0.97,-75
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,Gegenlevel,gegen,100,0.79,-1184,63,0.8,-753,19,2.38,1730
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,Gegenlevel,zufall,100,1.14,808,63,1.01,25,19,0.1,-2449
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,16:00,mit,106,1.18,1174,68,0.46,-2944,19,0.59,-1073
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,16:00,gegen,106,0.82,-1095,68,0.85,-658,19,2.18,1472
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,Struktur,16:00,zufall,106,1.17,1061,68,0.89,-497,19,0.1,-2449
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,1R,mit,97,0.48,-1734,72,0.97,-58,27,0.49,-964
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,1R,gegen,97,1.42,824,72,0.8,-471,27,1.79,790
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,1R,zufall,97,0.8,-548,72,1.12,240,27,0.71,-472
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,2R,mit,97,0.53,-1753,72,1.04,108,27,0.44,-1273
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,2R,gegen,97,1.02,49,72,0.81,-540,27,1.84,1087
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,2R,zufall,97,0.78,-727,72,1.28,695,27,0.57,-851
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,3R,mit,97,0.66,-1290,72,0.78,-696,27,0.22,-2020
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,3R,gegen,97,1.05,154,72,0.72,-840,27,1.31,490
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,3R,zufall,97,0.91,-317,72,1.01,25,27,0.59,-819
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,Gegenlevel,mit,94,0.6,-1595,72,0.5,-1694,26,0.68,-744
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,94,0.93,-258,72,0.74,-828,26,1.77,1105
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,94,0.79,-756,72,0.74,-753,26,0.69,-584
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,16:00,mit,97,0.73,-1085,72,0.51,-1753,27,0.34,-1729
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,16:00,gegen,97,1.2,695,72,0.85,-477,27,1.44,698
+Vortag Globex,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,16:00,zufall,97,1.02,77,72,0.82,-545,27,0.67,-669
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,1R,mit,105,1.25,1028,73,0.9,-454,21,1.58,801
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,1R,gegen,105,0.66,-1902,73,0.93,-292,21,0.59,-937
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,1R,zufall,105,1.59,2102,73,1.27,973,21,1.39,586
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,2R,mit,105,1.39,2051,73,1.04,232,21,0.76,-612
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,2R,gegen,105,0.68,-2100,73,0.9,-523,21,1.01,28
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,2R,zufall,105,1.73,3363,73,1.5,2119,21,0.91,-222
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,3R,mit,105,1.1,602,73,1.0,17,21,1.06,152
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,3R,gegen,105,0.9,-656,73,0.98,-114,21,0.32,-2091
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,3R,zufall,105,1.52,2812,73,1.32,1536,21,0.54,-1382
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,Gegenlevel,mit,103,0.74,-1801,69,1.17,919,21,1.58,1403
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,Gegenlevel,gegen,103,0.88,-843,69,0.73,-1337,21,0.51,-1524
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,Gegenlevel,zufall,103,0.98,-113,69,1.24,1039,21,0.8,-565
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,16:00,mit,105,0.9,-701,73,0.99,-55,21,1.07,191
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,16:00,gegen,105,0.9,-720,73,0.92,-447,21,0.51,-1524
+Vortag Globex,Umkehr nach Sweep,15m,London,Struktur,16:00,zufall,105,1.19,1126,73,1.22,1105,21,0.61,-1176
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,1R,mit,94,0.66,-955,73,0.63,-820,29,0.64,-606
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,1R,gegen,94,1.13,267,73,1.1,175,29,1.36,419
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,1R,zufall,94,1.28,561,73,0.9,-184,29,0.54,-839
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,2R,mit,94,0.69,-1009,73,0.61,-1095,29,0.78,-441
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,2R,gegen,94,0.66,-1175,73,0.91,-227,29,1.68,930
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,2R,zufall,94,1.22,577,73,0.89,-268,29,0.42,-1241
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,3R,mit,94,0.73,-924,73,0.53,-1466,29,0.5,-1210
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,3R,gegen,94,0.72,-1043,73,0.87,-350,29,0.51,-1003
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,3R,zufall,94,1.24,708,73,0.8,-531,29,0.08,-2311
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,Gegenlevel,mit,93,0.63,-1353,72,0.86,-437,28,0.57,-932
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,Gegenlevel,gegen,93,0.6,-1619,72,0.3,-2100,28,0.66,-693
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,Gegenlevel,zufall,93,0.83,-559,72,0.71,-867,28,0.0,-2438
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,16:00,mit,94,0.78,-814,73,0.68,-1100,29,0.39,-1520
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,16:00,gegen,94,0.86,-582,73,0.59,-1251,29,0.61,-843
+Vortag Globex,Umkehr nach Sweep,15m,London,FVG-Zone,16:00,zufall,94,1.07,246,73,0.88,-366,29,0.0,-2586
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,1R,mit,98,0.82,-1020,67,0.73,-1189,25,0.25,-2121
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,1R,gegen,98,1.07,368,67,1.22,741,25,3.55,1952
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,1R,zufall,98,1.2,921,67,0.98,-73,25,0.76,-490
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,2R,mit,98,0.81,-1200,67,0.8,-942,25,0.37,-1781
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,2R,gegen,98,1.16,835,67,1.2,797,25,4.53,2698
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,2R,zufall,98,1.18,878,67,1.21,837,25,0.92,-152
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,3R,mit,98,0.72,-1780,67,0.75,-1181,25,0.43,-1629
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,3R,gegen,98,1.22,1125,67,1.01,36,25,4.24,2473
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,3R,zufall,98,1.21,1027,67,1.02,73,25,0.99,-27
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,Gegenlevel,mit,85,0.68,-1823,60,0.75,-1089,25,0.57,-1231
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,Gegenlevel,gegen,85,1.18,880,60,1.02,61,25,4.38,2582
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,Gegenlevel,zufall,85,1.14,634,60,1.27,899,25,1.18,362
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,16:00,mit,98,0.67,-2095,67,0.82,-844,25,0.43,-1628
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,16:00,gegen,98,1.17,915,67,0.98,-67,25,4.24,2473
+Vortag Globex,Umkehr nach Sweep,15m,RTH,Struktur,16:00,zufall,98,1.15,732,67,1.08,306,25,0.98,-34
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,1R,mit,110,1.17,568,87,0.62,-1392,42,0.4,-1488
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,1R,gegen,110,0.64,-1578,87,1.25,657,42,2.09,1217
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,1R,zufall,110,0.93,-248,87,0.76,-802,42,1.18,285
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,2R,mit,110,0.91,-404,87,0.84,-684,42,0.44,-1586
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,2R,gegen,110,0.68,-1585,87,1.26,841,42,1.59,1041
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,2R,zufall,110,0.83,-793,87,0.99,-47,42,1.15,298
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,3R,mit,110,1.0,-13,87,0.72,-1234,42,0.35,-2006
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,3R,gegen,110,0.71,-1495,87,1.22,754,42,1.54,989
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,3R,zufall,110,0.86,-696,87,0.85,-598,42,0.92,-172
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,Gegenlevel,mit,102,0.63,-1721,84,0.73,-1225,41,0.53,-1414
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,Gegenlevel,gegen,102,0.8,-931,84,1.18,634,41,1.69,1231
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,Gegenlevel,zufall,102,0.85,-679,84,0.96,-155,41,0.75,-527
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,16:00,mit,110,0.76,-1203,87,0.62,-1839,42,0.38,-1959
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,16:00,gegen,110,0.72,-1493,87,1.44,1609,42,1.48,923
+Vortag Globex,Umkehr nach Sweep,15m,RTH,FVG-Zone,16:00,zufall,110,0.84,-825,87,0.93,-275,42,0.7,-676
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,1R,mit,97,1.04,185,64,0.9,-310,22,0.7,-523
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,1R,gegen,97,0.82,-837,64,0.94,-183,22,1.3,381
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,1R,zufall,97,1.16,620,64,0.65,-1290,22,0.71,-507
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,2R,mit,97,1.07,356,64,1.11,383,22,0.78,-458
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,2R,gegen,97,0.8,-1202,64,0.82,-711,22,1.77,1125
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,2R,zufall,97,1.11,516,64,0.68,-1407,22,0.79,-417
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,3R,mit,97,0.86,-739,64,1.1,346,22,0.96,-92
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,3R,gegen,97,1.01,57,64,0.97,-135,22,1.24,405
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,3R,zufall,97,1.17,869,64,0.72,-1208,22,1.01,28
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,Gegenlevel,mit,1,0.0,-13,5,0.59,-69,0,,0
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,Gegenlevel,gegen,1,9020000000.0,9,5,1.45,41,0,,0
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,Gegenlevel,zufall,1,0.0,-13,5,0.3,-123,0,,0
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,16:00,mit,97,0.94,-328,64,1.39,1451,22,0.45,-1306
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,16:00,gegen,97,1.23,1448,64,1.34,1394,22,1.24,438
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,16:00,zufall,97,1.12,639,64,1.02,75,22,1.2,397
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,1R,mit,89,1.9,1461,60,0.86,-275,26,1.51,468
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,1R,gegen,89,0.4,-2055,60,0.93,-130,26,0.49,-784
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,1R,zufall,89,1.04,94,60,0.37,-1754,26,1.36,360
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,2R,mit,89,1.37,931,60,1.1,232,26,1.47,566
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,2R,gegen,89,0.59,-1531,60,1.02,38,26,0.65,-625
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,2R,zufall,89,0.83,-531,60,0.4,-1841,26,1.66,762
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,3R,mit,89,1.56,1466,60,1.09,232,26,1.44,534
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,3R,gegen,89,0.68,-1263,60,0.69,-939,26,0.35,-1329
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,3R,zufall,89,1.06,188,60,0.37,-2001,26,0.93,-88
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,Gegenlevel,mit,2,0.0,-64,8,0.0,-217,1,0.0,-18
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,2,0.0,-66,8,1.04,6,1,0.0,-19
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,2,0.0,-64,8,0.0,-220,1,0.0,-19
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,16:00,mit,89,1.56,1683,60,0.99,-14,26,1.15,198
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,16:00,gegen,89,1.12,501,60,1.12,387,26,0.16,-1870
+Vortag Globex,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,16:00,zufall,89,1.1,348,60,0.73,-881,26,0.99,-9
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,1R,mit,90,0.55,-1571,77,0.94,-150,23,0.6,-647
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,1R,gegen,90,1.44,967,77,0.86,-347,23,1.48,498
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,1R,zufall,90,1.77,1486,77,1.58,1025,23,0.9,-138
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,2R,mit,90,0.61,-1628,77,1.15,448,23,0.78,-412
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,2R,gegen,90,1.99,2716,77,0.75,-820,23,2.42,1676
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,2R,zufall,90,2.02,2720,77,1.54,1359,23,1.2,333
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,3R,mit,90,0.43,-2683,77,1.31,985,23,1.1,190
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,3R,gegen,90,2.41,4191,77,1.02,83,23,2.27,1650
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,3R,zufall,90,2.08,3333,77,1.92,2342,23,1.68,1144
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,Gegenlevel,mit,2,1.23,3,4,0.4,-51,0,,0
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,Gegenlevel,gegen,2,0.5,-9,4,0.82,-11,0,,0
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,Gegenlevel,zufall,2,25540000000.0,26,4,0.39,-52,0,,0
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,16:00,mit,90,0.48,-2607,77,2.17,4098,23,0.63,-790
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,16:00,gegen,90,1.65,2545,77,1.31,1194,23,2.88,2706
+Vortag Globex,Fortsetzung nach Bruch,3m,London,Struktur,16:00,zufall,90,1.74,2821,77,2.74,5396,23,1.51,961
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,1R,mit,70,0.85,-195,58,0.58,-598,22,1.12,80
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,1R,gegen,70,0.77,-313,58,1.2,196,22,0.69,-254
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,1R,zufall,70,1.64,574,58,0.95,-59,22,0.65,-300
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,2R,mit,70,0.82,-313,58,0.69,-531,22,0.68,-340
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,2R,gegen,70,1.12,187,58,0.89,-161,22,0.99,-14
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,2R,zufall,70,1.63,857,58,0.88,-187,22,0.85,-153
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,3R,mit,70,0.8,-395,58,0.75,-450,22,1.03,28
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,3R,gegen,70,1.41,708,58,0.97,-43,22,0.42,-741
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,3R,zufall,70,1.75,1198,58,0.84,-264,22,0.38,-793
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,Gegenlevel,mit,0,,0,2,0.0,-37,1,0.0,-18
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,Gegenlevel,gegen,0,,0,2,1.16,4,1,0.0,-19
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,Gegenlevel,zufall,0,,0,2,1.16,4,1,0.0,-18
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,16:00,mit,70,0.83,-399,58,1.23,471,22,0.99,-9
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,16:00,gegen,70,1.61,1316,58,1.53,1012,22,0.8,-260
+Vortag Globex,Fortsetzung nach Bruch,3m,London,FVG-Zone,16:00,zufall,70,2.21,2418,58,1.87,1624,22,0.3,-939
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,1R,mit,104,1.09,546,70,0.99,-41,19,1.02,30
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,1R,gegen,104,0.82,-1226,70,0.9,-493,19,0.92,-153
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,1R,zufall,104,0.89,-694,70,0.93,-332,19,0.88,-225
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,2R,mit,104,1.08,544,70,1.11,545,19,1.22,390
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,2R,gegen,104,0.65,-2768,70,0.78,-1305,19,1.58,1053
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,2R,zufall,104,0.96,-285,70,1.04,188,19,1.25,480
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,3R,mit,104,0.99,-73,70,1.11,523,19,1.16,315
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,3R,gegen,104,0.68,-2542,70,0.85,-859,19,1.66,1209
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,3R,zufall,104,0.93,-503,70,1.11,575,19,1.14,275
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,Gegenlevel,mit,3,2.4,196,3,0.74,-36,2,0.87,-25
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,Gegenlevel,gegen,3,0.92,-23,3,1.89,61,2,4.69,448
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,Gegenlevel,zufall,3,3.06,298,3,229060000000.0,229,2,0.0,-318
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,16:00,mit,104,1.0,3,70,1.05,283,19,0.69,-601
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,16:00,gegen,104,0.79,-1654,70,0.89,-649,19,1.24,466
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,Struktur,16:00,zufall,104,1.01,87,70,0.97,-164,19,0.88,-251
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,1R,mit,107,1.4,1269,73,1.84,1677,33,1.69,1044
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,1R,gegen,107,0.58,-2049,73,0.45,-2167,33,0.46,-1509
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,1R,zufall,107,0.75,-1107,73,0.78,-718,33,0.49,-1417
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,2R,mit,107,1.19,809,73,1.71,2033,33,1.75,1346
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,2R,gegen,107,0.74,-1412,73,0.48,-2422,33,0.31,-2317
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,2R,zufall,107,0.69,-1693,73,0.92,-295,33,0.49,-1493
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,3R,mit,107,1.23,1043,73,1.64,1998,33,1.72,1288
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,3R,gegen,107,0.84,-918,73,0.4,-3082,33,0.35,-2163
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,3R,zufall,107,0.67,-1878,73,0.8,-832,33,0.64,-1054
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,Gegenlevel,mit,7,2.29,203,6,0.0,-179,2,0.0,-111
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,Gegenlevel,gegen,7,0.1,-288,6,1.02,3,2,20.72,542
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,Gegenlevel,zufall,7,0.08,-277,6,0.0,-183,2,0.0,-112
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,16:00,mit,107,1.15,754,73,1.5,1584,33,1.45,854
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,16:00,gegen,107,0.64,-2145,73,0.42,-3028,33,0.47,-1835
+Vortag Globex,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,16:00,zufall,107,0.48,-3196,73,0.85,-643,33,0.48,-1589
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,1R,mit,95,1.01,61,65,1.53,1377,30,1.06,115
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,1R,gegen,95,0.86,-682,65,0.54,-1988,30,0.85,-309
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,1R,zufall,95,0.75,-1274,65,1.24,698,30,0.58,-995
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,2R,mit,95,1.17,804,65,1.9,2445,30,1.06,152
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,2R,gegen,95,0.85,-878,65,0.57,-2079,30,0.76,-625
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,2R,zufall,95,0.83,-989,65,1.51,1596,30,0.67,-908
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,3R,mit,95,0.92,-437,65,1.89,2526,30,1.21,529
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,3R,gegen,95,0.75,-1581,65,0.57,-2125,30,0.68,-892
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,3R,zufall,95,0.62,-2484,65,1.58,1893,30,0.63,-1045
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,Gegenlevel,mit,2,0.0,-71,2,1.2,17,2,441540000000.0,442
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,Gegenlevel,gegen,2,2.18,27,2,1.18,13,2,0.0,-375
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,Gegenlevel,zufall,2,0.0,-71,2,1.2,17,2,0.25,-221
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,16:00,mit,95,0.92,-449,65,1.42,1267,30,0.86,-379
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,16:00,gegen,95,0.8,-1375,65,0.49,-2563,30,0.79,-596
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,16:00,zufall,95,0.71,-1950,65,1.44,1523,30,0.9,-286
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,1R,mit,89,1.44,788,58,1.3,467,35,1.23,294
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,1R,gegen,89,0.54,-1366,58,0.58,-950,35,0.64,-630
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,1R,zufall,89,0.79,-508,58,0.62,-854,35,0.44,-1132
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,2R,mit,89,1.51,1231,58,1.57,1028,35,1.43,615
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,2R,gegen,89,0.89,-337,58,0.6,-1115,35,1.03,63
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,2R,zufall,89,1.31,824,58,0.72,-705,35,0.62,-809
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,3R,mit,89,1.57,1507,58,1.52,1047,35,1.92,1322
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,3R,gegen,89,1.19,608,58,0.68,-922,35,1.08,174
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,3R,zufall,89,1.41,1192,58,0.84,-439,35,0.82,-395
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,Gegenlevel,mit,6,0.59,-55,9,0.34,-227,4,614580000000.0,615
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,6,0.39,-91,9,0.78,-59,4,0.0,-429
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,6,0.98,-2,9,0.78,-56,4,0.0,-429
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,16:00,mit,89,1.33,990,58,1.35,746,35,1.57,927
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,16:00,gegen,89,1.13,463,58,0.69,-950,35,0.4,-1365
+Vortag Globex,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,16:00,zufall,89,1.34,1180,58,0.48,-1478,35,0.53,-1063
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,1R,mit,86,0.65,-1328,68,0.91,-236,29,0.74,-425
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,1R,gegen,86,1.26,720,68,0.93,-204,29,1.18,238
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,1R,zufall,86,0.81,-652,68,1.16,392,29,0.9,-147
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,2R,mit,86,0.69,-1440,68,1.1,358,29,0.95,-97
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,2R,gegen,86,1.32,1180,68,0.96,-155,29,1.23,417
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,2R,zufall,86,1.1,414,68,1.2,688,29,1.11,193
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,3R,mit,86,0.52,-2416,68,1.12,459,29,1.05,107
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,3R,gegen,86,1.47,1945,68,1.03,94,29,0.97,-69
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,3R,zufall,86,1.25,1098,68,1.5,1747,29,1.11,214
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,Gegenlevel,mit,2,3.34,52,0,,0,2,156040000000.0,156
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,Gegenlevel,gegen,2,0.0,-93,0,,0,2,0.0,-136
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,Gegenlevel,zufall,2,0.0,-92,0,,0,2,1.29,17
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,16:00,mit,86,0.31,-3873,68,1.39,1612,29,0.96,-97
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,16:00,gegen,86,1.06,298,68,2.21,4875,29,1.53,1175
+Vortag Globex,Fortsetzung nach Bruch,5m,London,Struktur,16:00,zufall,86,0.94,-317,68,2.89,7279,29,1.99,2137
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,1R,mit,73,1.26,347,58,1.1,125,27,0.85,-130
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,1R,gegen,73,0.57,-841,58,0.63,-583,27,0.95,-44
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,1R,zufall,73,0.84,-273,58,0.9,-138,27,0.45,-615
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,2R,mit,73,1.29,541,58,0.9,-187,27,0.69,-367
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,2R,gegen,73,0.82,-391,58,0.91,-164,27,1.45,431
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,2R,zufall,73,1.33,615,58,0.91,-162,27,0.47,-707
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,3R,mit,73,1.13,283,58,1.02,46,27,1.05,62
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,3R,gegen,73,0.93,-179,58,1.22,401,27,1.43,480
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,3R,zufall,73,1.17,392,58,1.18,326,27,0.71,-384
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,Gegenlevel,mit,2,2.33,19,1,0.0,-118,3,9.5,132
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,Gegenlevel,gegen,2,0.0,-33,1,132520000000.0,133,3,0.0,-81
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,Gegenlevel,zufall,2,2.17,18,1,132520000000.0,133,3,0.0,-81
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,16:00,mit,73,0.52,-1272,58,1.48,1048,27,0.64,-496
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,16:00,gegen,73,1.28,764,58,1.26,548,27,1.17,209
+Vortag Globex,Fortsetzung nach Bruch,5m,London,FVG-Zone,16:00,zufall,73,1.48,1242,58,0.77,-499,27,1.1,144
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,1R,mit,114,1.03,218,84,1.45,1949,17,1.34,483
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,1R,gegen,114,0.8,-1407,84,0.6,-2689,17,0.69,-595
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,1R,zufall,114,0.57,-3590,84,0.77,-1385,17,1.75,893
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,2R,mit,114,1.26,1720,84,1.42,2025,17,1.47,754
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,2R,gegen,114,0.7,-2429,84,0.74,-1883,17,0.97,-53
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,2R,zufall,114,0.59,-3499,84,0.82,-1177,17,1.87,1224
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,3R,mit,114,1.24,1642,84,1.42,2030,17,1.76,1227
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,3R,gegen,114,0.66,-2800,84,0.67,-2428,17,1.22,426
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,3R,zufall,114,0.61,-3395,84,0.81,-1224,17,2.32,1862
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,Gegenlevel,mit,3,1.76,107,5,0.23,-330,1,366020000000.0,366
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,Gegenlevel,gegen,3,0.67,-65,5,7.68,454,1,0.0,-297
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,Gegenlevel,zufall,3,2.98,189,5,0.78,-65,1,366020000000.0,366
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,16:00,mit,114,1.25,1716,84,1.33,1617,17,1.1,154
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,16:00,gegen,114,0.65,-2916,84,0.62,-2764,17,1.12,243
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,Struktur,16:00,zufall,114,0.61,-3338,84,0.81,-1206,17,1.62,877
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,1R,mit,120,1.5,1450,91,1.41,1216,34,1.98,1211
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,1R,gegen,120,0.53,-2275,91,0.58,-1954,34,0.42,-1510
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,1R,zufall,120,1.09,302,91,0.67,-1449,34,0.53,-1143
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,2R,mit,120,1.32,1275,91,1.22,855,34,1.48,817
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,2R,gegen,120,0.56,-2468,91,0.49,-2877,34,0.33,-2119
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,2R,zufall,120,1.03,129,91,0.53,-2513,34,0.39,-1751
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,3R,mit,120,1.3,1262,91,1.17,687,34,1.66,1119
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,3R,gegen,120,0.61,-2276,91,0.6,-2316,34,0.43,-1822
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,3R,zufall,120,1.02,91,91,0.64,-1923,34,0.48,-1506
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,Gegenlevel,mit,10,0.89,-30,11,0.28,-296,4,5.39,439
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,Gegenlevel,gegen,10,0.33,-199,11,0.65,-133,4,0.31,-282
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,Gegenlevel,zufall,10,1.18,44,11,0.05,-437,4,0.19,-374
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,16:00,mit,120,1.61,2689,91,1.12,508,34,1.48,872
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,16:00,gegen,120,0.5,-3055,91,0.68,-1940,34,0.39,-1936
+Vortag Globex,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,16:00,zufall,120,1.19,963,91,0.79,-1169,34,0.41,-1731
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,1R,mit,98,0.79,-1238,73,0.89,-430,23,1.53,672
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,1R,gegen,98,1.05,253,73,0.99,-52,23,0.59,-824
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,1R,zufall,98,0.71,-1792,73,0.99,-35,23,0.94,-94
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,2R,mit,98,0.71,-1892,73,1.06,247,23,2.24,1808
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,2R,gegen,98,0.93,-464,73,1.24,955,23,0.45,-1402
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,2R,zufall,98,0.74,-1828,73,1.13,548,23,1.13,252
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,3R,mit,98,0.75,-1713,73,0.99,-22,23,2.0,1779
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,3R,gegen,98,0.84,-1116,73,1.44,1874,23,0.19,-2167
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,3R,zufall,98,0.87,-920,73,1.01,37,23,1.15,303
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,Gegenlevel,mit,5,0.04,-338,10,0.39,-273,1,285020000000.0,285
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,Gegenlevel,gegen,5,3.64,272,10,2.01,252,1,0.0,-177
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,Gegenlevel,zufall,5,4.75,307,10,0.85,-52,1,285020000000.0,285
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,16:00,mit,98,0.82,-1201,73,1.06,271,23,1.28,577
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,16:00,gegen,98,1.05,324,73,1.22,1007,23,0.21,-2088
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,16:00,zufall,98,0.99,-62,73,0.85,-715,23,0.62,-924
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,1R,mit,89,0.72,-692,71,0.72,-651,32,0.83,-224
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,1R,gegen,89,1.0,9,71,1.09,173,32,0.99,-17
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,1R,zufall,89,0.74,-635,71,0.57,-1095,32,0.28,-1356
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,2R,mit,89,0.85,-448,71,0.95,-125,32,0.91,-130
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,2R,gegen,89,1.08,227,71,1.02,47,32,0.78,-337
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,2R,zufall,89,0.84,-462,71,0.74,-733,32,0.29,-1412
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,3R,mit,89,0.96,-131,71,1.12,329,32,1.26,385
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,3R,gegen,89,0.91,-288,71,0.94,-156,32,0.57,-724
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,3R,zufall,89,0.93,-219,71,0.85,-456,32,0.4,-1196
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,Gegenlevel,mit,9,1.06,14,14,0.68,-121,8,3.56,410
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,9,1.11,28,14,0.85,-55,8,0.68,-90
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,9,9.13,451,14,0.8,-76,8,0.81,-65
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,16:00,mit,89,0.84,-541,71,0.72,-818,32,0.98,-39
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,16:00,gegen,89,1.03,118,71,1.6,1641,32,0.27,-1326
+Vortag Globex,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,16:00,zufall,89,0.65,-1243,71,0.87,-430,32,0.07,-2064
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,1R,mit,87,0.71,-1417,71,0.45,-2583,19,0.5,-954
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,1R,gegen,87,1.13,523,71,1.92,2122,19,1.84,830
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,1R,zufall,87,1.23,847,71,1.03,99,19,1.08,109
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,2R,mit,87,0.69,-1848,71,0.68,-1625,19,0.72,-574
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,2R,gegen,87,0.96,-233,71,2.09,3472,19,1.47,745
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,2R,zufall,87,1.11,524,71,1.37,1449,19,1.37,583
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,3R,mit,87,0.73,-1684,71,0.71,-1617,19,0.62,-869
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,3R,gegen,87,0.72,-1660,71,2.05,3940,19,0.95,-107
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,3R,zufall,87,1.07,393,71,1.25,1126,19,1.31,552
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,Gegenlevel,mit,9,0.3,-391,4,0.0,-261,0,,0
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,Gegenlevel,gegen,9,1.94,264,4,4.34,210,0,,0
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,Gegenlevel,zufall,9,2.02,289,4,0.14,-198,0,,0
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,16:00,mit,87,0.82,-1194,71,0.74,-1492,19,0.71,-671
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,16:00,gegen,87,0.65,-2087,71,2.63,6470,19,0.87,-296
+Vortag Globex,Fortsetzung nach Bruch,15m,London,Struktur,16:00,zufall,87,1.24,1333,71,1.45,2182,19,1.03,64
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,1R,mit,73,0.87,-232,64,0.46,-1063,24,0.68,-414
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,1R,gegen,73,0.85,-261,64,1.55,612,24,1.25,242
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,1R,zufall,73,0.51,-1060,64,1.4,474,24,1.44,388
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,2R,mit,73,1.05,115,64,0.42,-1431,24,0.42,-916
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,2R,gegen,73,0.88,-266,64,1.29,476,24,0.72,-383
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,2R,zufall,73,0.72,-673,64,0.84,-307,24,0.69,-466
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,3R,mit,73,0.93,-165,64,0.52,-1222,24,0.54,-728
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,3R,gegen,73,0.79,-519,64,1.26,476,24,0.41,-924
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,3R,zufall,73,0.79,-537,64,0.77,-488,24,0.59,-657
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,Gegenlevel,mit,10,0.31,-159,7,0.48,-108,2,0.0,-95
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,Gegenlevel,gegen,10,0.71,-56,7,0.64,-59,2,9.06,97
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,Gegenlevel,zufall,10,0.2,-200,7,1.06,8,2,9.06,97
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,16:00,mit,73,0.76,-687,64,0.11,-2515,24,0.47,-883
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,16:00,gegen,73,0.4,-1658,64,3.55,4947,24,0.16,-1398
+Vortag Globex,Fortsetzung nach Bruch,15m,London,FVG-Zone,16:00,zufall,73,0.47,-1616,64,1.77,1754,24,0.5,-837
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,1R,mit,106,1.26,1418,76,1.87,2573,11,0.8,-143
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,1R,gegen,106,0.7,-2200,76,0.47,-3082,11,1.11,69
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,1R,zufall,106,0.97,-157,76,1.12,479,11,0.51,-422
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,2R,mit,106,1.36,2019,76,1.68,2308,11,1.14,100
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,2R,gegen,106,0.62,-2963,76,0.58,-2481,11,1.34,203
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,2R,zufall,106,0.88,-784,76,1.06,266,11,0.48,-448
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,3R,mit,106,1.38,2131,76,1.62,2104,11,1.06,40
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,3R,gegen,106,0.55,-3646,76,0.62,-2275,11,0.74,-168
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,3R,zufall,106,0.92,-553,76,1.01,55,11,0.48,-448
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,Gegenlevel,mit,5,0.03,-460,10,1.97,326,1,0.0,-144
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,Gegenlevel,gegen,5,4.82,296,10,0.33,-488,1,137020000000.0,137
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,Gegenlevel,zufall,5,0.21,-326,10,2.07,348,1,0.0,-144
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,16:00,mit,106,1.41,2254,76,2.04,3527,11,1.06,40
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,16:00,gegen,106,0.55,-3646,76,0.6,-2342,11,0.74,-168
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,Struktur,16:00,zufall,106,0.92,-512,76,1.32,1364,11,0.48,-448
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,1R,mit,119,0.89,-438,95,1.15,431,36,0.84,-288
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,1R,gegen,119,0.87,-517,95,0.71,-1066,36,1.03,54
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,1R,zufall,119,0.73,-1158,95,0.98,-72,36,0.54,-974
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,2R,mit,119,0.92,-395,95,1.56,1775,36,1.08,159
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,2R,gegen,119,0.82,-867,95,0.57,-1997,36,0.96,-69
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,2R,zufall,119,0.7,-1495,95,1.07,281,36,0.49,-1128
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,3R,mit,119,0.98,-99,95,1.32,1143,36,1.11,220
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,3R,gegen,119,0.72,-1458,95,0.58,-2011,36,0.86,-259
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,3R,zufall,119,0.67,-1715,95,0.99,-53,36,0.52,-1049
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,Gegenlevel,mit,19,0.73,-162,18,1.69,306,5,0.73,-79
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,Gegenlevel,gegen,19,1.96,395,18,0.42,-356,5,1.4,71
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,Gegenlevel,zufall,19,0.63,-233,18,0.92,-41,5,0.53,-122
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,16:00,mit,119,1.08,378,95,1.05,202,36,1.0,-7
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,16:00,gegen,119,0.52,-2635,95,0.65,-1732,36,0.56,-848
+Vortag Globex,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,16:00,zufall,119,0.52,-2643,95,0.83,-737,36,0.42,-1322
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,1R,mit,37,1.55,647,27,0.61,-554,14,0.84,-164
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,1R,gegen,37,0.54,-887,27,1.4,378,14,1.08,73
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,1R,zufall,37,0.38,-1368,27,1.57,503,14,0.92,-73
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,2R,mit,37,1.36,552,27,0.47,-877,14,1.03,33
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,2R,gegen,37,0.62,-886,27,0.84,-250,14,1.27,313
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,2R,zufall,37,0.5,-1218,27,1.15,197,14,1.42,433
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,3R,mit,37,1.45,698,27,0.27,-1325,14,0.67,-408
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,3R,gegen,37,0.92,-179,27,1.09,135,14,1.52,600
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,3R,zufall,37,0.7,-739,27,1.13,195,14,1.11,127
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,Gegenlevel,mit,37,1.84,1394,27,0.26,-1347,14,0.53,-612
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,Gegenlevel,gegen,37,0.73,-674,27,1.58,943,14,0.94,-76
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,Gegenlevel,zufall,37,0.47,-1389,27,1.53,792,14,0.67,-416
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,16:00,mit,37,1.9,1479,27,0.26,-1347,14,0.53,-612
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,16:00,gegen,37,0.73,-674,27,1.58,943,14,0.94,-76
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,Struktur,16:00,zufall,37,0.47,-1389,27,1.53,792,14,0.67,-416
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,1R,mit,36,0.54,-591,27,0.5,-523,15,0.6,-359
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,1R,gegen,36,1.45,358,27,1.51,313,15,1.45,262
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,1R,zufall,36,0.7,-342,27,1.65,374,15,0.58,-382
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,2R,mit,36,0.65,-524,27,0.6,-454,15,0.43,-681
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,2R,gegen,36,1.15,162,27,1.15,139,15,0.71,-317
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,2R,zufall,36,0.7,-427,27,1.61,439,15,0.09,-1284
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,3R,mit,36,0.51,-773,27,0.66,-389,15,0.65,-415
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,3R,gegen,36,1.09,119,27,1.16,166,15,0.43,-733
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,3R,zufall,36,0.49,-781,27,1.41,343,15,0.14,-1217
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,Gegenlevel,mit,36,0.84,-259,27,0.28,-931,15,0.46,-680
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,36,0.44,-878,27,2.5,1633,15,0.56,-581
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,36,0.49,-843,27,0.88,-123,15,0.17,-1197
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,16:00,mit,36,0.89,-174,27,0.28,-931,15,0.46,-680
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,16:00,gegen,36,0.44,-878,27,2.67,1824,15,0.56,-581
+Vorwoche RTH,Umkehr nach Sweep,3m,ganzer Tag,FVG-Zone,16:00,zufall,36,0.54,-758,27,0.88,-123,15,0.17,-1197
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,1R,mit,115,1.08,242,99,0.63,-1180,33,0.96,-56
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,1R,gegen,115,0.73,-985,99,1.16,392,33,0.9,-157
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,1R,zufall,115,0.88,-409,99,0.92,-210,33,0.92,-128
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,2R,mit,115,0.98,-108,99,0.78,-848,33,0.65,-774
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,2R,gegen,115,0.72,-1326,99,1.02,85,33,0.89,-223
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,2R,zufall,115,0.72,-1326,99,0.96,-156,33,0.34,-1719
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,3R,mit,115,0.98,-110,99,0.69,-1351,33,0.55,-1096
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,3R,gegen,115,0.83,-897,99,1.0,5,33,0.89,-252
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,3R,zufall,115,0.91,-445,99,0.9,-417,33,0.51,-1275
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,Gegenlevel,mit,115,1.02,104,99,0.5,-2426,33,0.46,-1502
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,Gegenlevel,gegen,115,0.72,-1665,99,1.12,537,33,1.36,855
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,Gegenlevel,zufall,115,0.72,-1638,99,0.81,-879,33,0.89,-292
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,16:00,mit,115,1.04,189,99,0.5,-2426,33,0.46,-1502
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,16:00,gegen,115,0.72,-1665,99,1.12,537,33,1.36,855
+Vorwoche RTH,Umkehr nach Sweep,3m,London,Struktur,16:00,zufall,115,0.72,-1638,99,0.81,-879,33,0.89,-292
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,1R,mit,89,0.73,-488,74,0.84,-234,29,1.03,24
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,1R,gegen,89,0.91,-141,74,0.82,-268,29,0.76,-211
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,1R,zufall,89,1.52,645,74,0.97,-46,29,0.55,-472
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,2R,mit,89,0.67,-817,74,0.6,-859,29,0.4,-810
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,2R,gegen,89,0.8,-473,74,0.76,-498,29,0.86,-164
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,2R,zufall,89,1.09,190,74,0.55,-991,29,0.5,-662
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,3R,mit,89,0.63,-1017,74,0.85,-321,29,0.61,-525
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,3R,gegen,89,0.81,-487,74,0.78,-500,29,0.75,-336
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,3R,zufall,89,0.86,-353,74,0.7,-698,29,0.33,-1003
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,Gegenlevel,mit,89,0.86,-435,74,0.49,-1350,29,0.72,-462
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,Gegenlevel,gegen,89,0.63,-1222,74,0.9,-268,29,0.8,-306
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,Gegenlevel,zufall,89,0.8,-645,74,0.89,-280,29,1.18,288
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,16:00,mit,89,0.88,-350,74,0.49,-1350,29,0.72,-462
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,16:00,gegen,89,0.63,-1222,74,0.9,-268,29,0.8,-306
+Vorwoche RTH,Umkehr nach Sweep,3m,London,FVG-Zone,16:00,zufall,89,0.8,-645,74,0.89,-280,29,1.18,288
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,1R,mit,92,0.94,-347,75,0.78,-1103,15,1.05,65
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,1R,gegen,92,0.89,-629,75,1.15,611,15,0.76,-372
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,1R,zufall,92,1.19,893,75,1.21,867,15,0.6,-677
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,2R,mit,92,0.95,-278,75,0.78,-1315,15,1.15,206
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,2R,gegen,92,1.0,-11,75,1.09,441,15,1.32,493
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,2R,zufall,92,1.08,439,75,1.48,2112,15,0.64,-619
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,3R,mit,92,0.79,-1385,75,0.72,-1675,15,1.08,101
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,3R,gegen,92,1.08,547,75,0.83,-951,15,1.04,73
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,3R,zufall,92,1.13,792,75,1.09,435,15,0.47,-986
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,Gegenlevel,mit,92,0.76,-1645,75,0.9,-620,15,1.54,722
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,Gegenlevel,gegen,92,1.06,449,75,0.79,-1161,15,0.84,-278
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,Gegenlevel,zufall,92,1.02,137,75,1.19,888,15,0.47,-972
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,16:00,mit,92,0.76,-1645,75,1.0,20,15,1.54,722
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,16:00,gegen,92,1.06,449,75,0.79,-1161,15,0.84,-278
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,Struktur,16:00,zufall,92,1.02,137,75,1.19,888,15,0.47,-972
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,1R,mit,98,0.77,-914,88,0.64,-1699,21,0.52,-792
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,1R,gegen,98,1.06,199,88,1.3,1014,21,1.66,621
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,1R,zufall,98,0.59,-1765,88,0.61,-1886,21,0.94,-82
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,2R,mit,98,0.76,-1165,88,0.72,-1516,21,0.41,-1204
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,2R,gegen,98,1.0,-16,88,1.51,1999,21,0.87,-235
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,2R,zufall,98,0.66,-1722,88,0.62,-2072,21,0.39,-1254
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,3R,mit,98,0.76,-1230,88,0.77,-1233,21,0.61,-788
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,3R,gegen,98,0.88,-556,88,1.56,2292,21,0.69,-618
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,3R,zufall,98,0.72,-1519,88,0.69,-1694,21,0.2,-1832
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,Gegenlevel,mit,98,0.85,-836,88,0.83,-988,21,0.9,-208
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,Gegenlevel,gegen,98,1.01,56,88,1.13,609,21,0.69,-639
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,Gegenlevel,zufall,98,0.79,-1190,88,0.57,-2459,21,0.7,-684
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,16:00,mit,98,0.85,-836,88,0.94,-348,21,0.9,-208
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,16:00,gegen,98,1.01,56,88,1.17,800,21,0.69,-639
+Vorwoche RTH,Umkehr nach Sweep,3m,RTH,FVG-Zone,16:00,zufall,98,0.79,-1190,88,0.57,-2459,21,0.7,-684
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,1R,mit,42,1.31,493,29,0.57,-717,8,0.83,-110
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,1R,gegen,42,0.66,-767,29,1.51,528,8,1.11,59
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,1R,zufall,42,0.83,-336,29,0.89,-147,8,0.42,-473
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,2R,mit,42,1.0,9,29,0.71,-522,8,1.12,89
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,2R,gegen,42,0.7,-781,29,0.95,-88,8,1.01,4
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,2R,zufall,42,0.61,-937,29,0.73,-490,8,0.52,-454
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,3R,mit,42,1.19,389,29,0.21,-1693,8,1.08,62
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,3R,gegen,42,0.85,-396,29,1.2,335,8,0.53,-387
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,3R,zufall,42,0.73,-666,29,0.45,-1132,8,0.29,-661
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,Gegenlevel,mit,42,1.29,632,29,0.65,-750,8,0.83,-139
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,Gegenlevel,gegen,42,0.73,-732,29,1.74,1307,8,0.53,-387
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,Gegenlevel,zufall,42,0.56,-1092,29,1.0,9,8,0.29,-661
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,16:00,mit,42,1.33,717,29,0.65,-750,8,0.83,-139
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,16:00,gegen,42,0.73,-732,29,1.74,1307,8,0.53,-387
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,Struktur,16:00,zufall,42,0.56,-1092,29,1.0,9,8,0.29,-661
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,1R,mit,37,0.78,-231,30,0.7,-294,9,1.06,19
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,1R,gegen,37,0.99,-9,30,1.13,100,9,0.78,-77
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,1R,zufall,37,0.23,-1180,30,1.11,90,9,0.35,-313
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,2R,mit,37,1.1,121,30,0.81,-220,9,0.54,-221
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,2R,gegen,37,0.79,-285,30,1.13,128,9,0.68,-157
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,2R,zufall,37,0.3,-1180,30,1.47,413,9,0.45,-300
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,3R,mit,37,0.8,-256,30,0.86,-179,9,0.18,-461
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,3R,gegen,37,0.95,-73,30,0.84,-195,9,0.23,-481
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,3R,zufall,37,0.44,-959,30,0.95,-53,9,0.0,-672
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,Gegenlevel,mit,37,1.19,263,30,1.38,494,9,0.18,-461
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,37,0.92,-123,30,1.6,754,9,0.0,-675
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,37,0.61,-718,30,2.16,1404,9,0.0,-672
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,16:00,mit,37,1.25,348,30,1.38,494,9,0.18,-461
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,16:00,gegen,37,0.92,-123,30,1.6,754,9,0.0,-675
+Vorwoche RTH,Umkehr nach Sweep,5m,ganzer Tag,FVG-Zone,16:00,zufall,37,0.66,-633,30,2.16,1404,9,0.0,-672
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,1R,mit,114,1.13,400,98,0.71,-916,21,0.81,-197
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,1R,gegen,114,0.71,-1137,98,0.96,-102,21,1.07,61
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,1R,zufall,114,0.53,-2060,98,0.77,-723,21,0.6,-477
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,2R,mit,114,1.2,853,98,0.95,-189,21,0.93,-87
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,2R,gegen,114,0.77,-1104,98,0.6,-1718,21,0.99,-15
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,2R,zufall,114,0.56,-2318,98,0.66,-1441,21,0.49,-793
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,3R,mit,114,1.37,1688,98,0.46,-2580,21,1.41,533
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,3R,gegen,114,0.86,-717,98,0.7,-1366,21,1.02,28
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,3R,zufall,114,0.68,-1765,98,0.39,-3040,21,0.74,-404
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,Gegenlevel,mit,114,1.2,1053,98,0.58,-2116,21,0.54,-782
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,Gegenlevel,gegen,114,0.67,-2031,98,1.14,714,21,1.7,1042
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,Gegenlevel,zufall,114,0.51,-3031,98,0.69,-1612,21,1.16,257
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,16:00,mit,114,1.22,1138,98,0.58,-2116,21,0.54,-782
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,16:00,gegen,114,0.67,-2031,98,1.14,714,21,1.7,1042
+Vorwoche RTH,Umkehr nach Sweep,5m,London,Struktur,16:00,zufall,114,0.51,-3031,98,0.69,-1612,21,1.16,257
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,1R,mit,88,0.97,-46,79,0.66,-570,20,1.08,43
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,1R,gegen,88,0.7,-565,79,1.01,19,20,0.7,-199
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,1R,zufall,88,1.13,201,79,1.01,12,20,1.17,89
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,2R,mit,88,0.69,-753,79,0.88,-238,20,0.79,-170
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,2R,gegen,88,0.68,-811,79,0.78,-446,20,1.26,184
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,2R,zufall,88,0.81,-430,79,0.87,-252,20,2.02,585
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,3R,mit,88,0.69,-826,79,0.88,-274,20,0.83,-154
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,3R,gegen,88,0.83,-457,79,0.75,-572,20,1.44,352
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,3R,zufall,88,0.89,-269,79,0.89,-236,20,2.35,883
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,Gegenlevel,mit,88,0.92,-254,79,0.57,-1202,20,0.46,-596
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,Gegenlevel,gegen,88,0.63,-1236,79,0.68,-886,20,1.59,538
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,Gegenlevel,zufall,88,1.41,1215,79,0.31,-1924,20,0.79,-178
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,16:00,mit,88,0.94,-169,79,0.57,-1202,20,0.46,-596
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,16:00,gegen,88,0.63,-1236,79,0.68,-886,20,1.59,538
+Vorwoche RTH,Umkehr nach Sweep,5m,London,FVG-Zone,16:00,zufall,88,1.44,1300,79,0.31,-1924,20,0.79,-178
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,1R,mit,111,0.86,-1061,68,1.07,288,15,0.44,-1052
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,1R,gegen,111,0.99,-102,68,0.84,-736,15,2.11,954
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,1R,zufall,111,0.59,-3540,68,0.95,-223,15,0.99,-12
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,2R,mit,111,0.72,-2331,68,1.1,481,15,0.3,-1407
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,2R,gegen,111,1.07,600,68,0.79,-1115,15,2.56,1629
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,2R,zufall,111,0.56,-4225,68,1.11,535,15,0.94,-97
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,3R,mit,111,0.72,-2387,68,0.65,-1826,15,0.2,-1614
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,3R,gegen,111,1.02,152,68,0.77,-1217,15,1.96,1041
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,3R,zufall,111,0.5,-4893,68,0.77,-1202,15,0.51,-820
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,Gegenlevel,mit,111,0.66,-2963,68,0.63,-1897,15,0.2,-1614
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,Gegenlevel,gegen,111,1.06,458,68,0.77,-1198,15,1.96,1041
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,Gegenlevel,zufall,111,0.48,-5146,68,0.77,-1202,15,0.51,-820
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,16:00,mit,111,0.66,-2963,68,0.63,-1897,15,0.2,-1614
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,16:00,gegen,111,1.06,458,68,0.77,-1198,15,1.96,1041
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,Struktur,16:00,zufall,111,0.48,-5146,68,0.77,-1202,15,0.51,-820
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,1R,mit,100,0.87,-534,74,1.06,164,21,0.29,-1024
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,1R,gegen,100,0.96,-139,74,0.79,-684,21,2.78,844
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,1R,zufall,100,0.54,-2271,74,1.01,36,21,0.65,-381
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,2R,mit,100,0.91,-453,74,1.3,1022,21,0.24,-1234
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,2R,gegen,100,1.02,115,74,0.84,-615,21,3.14,1505
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,2R,zufall,100,0.74,-1368,74,1.04,150,21,1.01,8
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,3R,mit,100,0.76,-1202,74,1.21,748,21,0.33,-1089
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,3R,gegen,100,1.13,665,74,0.96,-174,21,2.35,1341
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,3R,zufall,100,0.71,-1560,74,1.16,620,21,1.48,570
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,Gegenlevel,mit,100,0.71,-1552,74,1.07,250,21,0.1,-1510
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,Gegenlevel,gegen,100,1.03,176,74,0.72,-1166,21,1.79,879
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,Gegenlevel,zufall,100,0.68,-1874,74,0.96,-156,21,0.88,-161
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,16:00,mit,100,0.71,-1552,74,1.07,250,21,0.1,-1510
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,16:00,gegen,100,1.03,176,74,0.72,-1166,21,1.79,879
+Vorwoche RTH,Umkehr nach Sweep,5m,RTH,FVG-Zone,16:00,zufall,100,0.68,-1874,74,0.96,-156,21,0.88,-161
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,1R,mit,37,0.98,-27,24,0.61,-439,12,0.26,-957
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,1R,gegen,37,0.8,-320,24,1.37,279,12,3.42,879
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,1R,zufall,37,0.51,-958,24,0.98,-22,12,0.56,-462
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,2R,mit,37,0.95,-99,24,0.7,-366,12,0.41,-806
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,2R,gegen,37,0.88,-215,24,1.37,361,12,5.88,1769
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,2R,zufall,37,0.47,-1168,24,1.5,458,12,0.6,-440
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,3R,mit,37,0.88,-229,24,0.48,-721,12,0.45,-746
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,3R,gegen,37,1.04,65,24,1.66,643,12,1.51,441
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,3R,zufall,37,0.58,-916,24,1.47,489,12,0.52,-582
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,Gegenlevel,mit,37,0.71,-603,24,0.74,-369,12,0.23,-1133
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,Gegenlevel,gegen,37,0.89,-223,24,1.78,762,12,1.93,808
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,Gegenlevel,zufall,37,0.38,-1474,24,1.39,426,12,0.77,-285
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,16:00,mit,37,0.71,-603,24,0.74,-369,12,0.23,-1133
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,16:00,gegen,37,0.89,-223,24,1.78,762,12,1.93,808
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,Struktur,16:00,zufall,37,0.38,-1474,24,1.39,426,12,0.77,-285
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,1R,mit,38,0.94,-65,25,0.23,-838,14,1.47,198
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,1R,gegen,38,0.69,-411,25,3.19,674,14,0.57,-289
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,1R,zufall,38,1.76,622,25,0.76,-174,14,0.51,-335
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,2R,mit,38,1.1,138,25,0.21,-946,14,0.47,-339
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,2R,gegen,38,0.71,-467,25,1.81,469,14,1.06,41
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,2R,zufall,38,1.55,641,25,0.86,-125,14,0.32,-545
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,3R,mit,38,1.36,490,25,0.29,-852,14,0.3,-497
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,3R,gegen,38,0.78,-357,25,2.12,646,14,0.96,-33
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,3R,zufall,38,1.75,886,25,1.05,45,14,0.36,-527
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,Gegenlevel,mit,38,0.98,-24,25,0.66,-438,14,0.17,-607
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,38,0.59,-729,25,2.16,785,14,1.58,463
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,38,0.99,-17,25,1.48,495,14,1.07,61
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,16:00,mit,38,1.2,293,25,0.66,-438,14,0.17,-607
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,16:00,gegen,38,0.59,-729,25,2.16,785,14,1.58,463
+Vorwoche RTH,Umkehr nach Sweep,15m,ganzer Tag,FVG-Zone,16:00,zufall,38,1.22,300,25,1.48,495,14,1.07,61
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,1R,mit,97,1.21,811,89,0.73,-1220,30,1.19,386
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,1R,gegen,97,0.69,-1542,89,1.07,267,30,0.77,-580
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,1R,zufall,97,0.67,-1658,89,0.95,-184,30,1.59,990
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,2R,mit,97,1.12,659,89,0.79,-1187,30,1.48,1217
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,2R,gegen,97,0.69,-1883,89,1.0,-20,30,1.55,1367
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,2R,zufall,97,0.61,-2513,89,1.14,676,30,3.02,3532
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,3R,mit,97,0.88,-794,89,0.9,-590,30,1.91,2403
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,3R,gegen,97,0.77,-1501,89,0.97,-177,30,0.96,-124
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,3R,zufall,97,0.69,-2056,89,1.32,1652,30,2.0,2537
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,Gegenlevel,mit,97,0.82,-1272,89,0.99,-34,30,2.67,4596
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,Gegenlevel,gegen,97,0.7,-2161,89,1.12,657,30,1.3,967
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,Gegenlevel,zufall,97,0.87,-924,89,1.55,2869,30,3.04,5215
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,16:00,mit,97,0.82,-1272,89,0.99,-34,30,2.67,4596
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,16:00,gegen,97,0.73,-1992,89,1.12,657,30,1.3,967
+Vorwoche RTH,Umkehr nach Sweep,15m,London,Struktur,16:00,zufall,97,0.89,-755,89,1.55,2869,30,3.04,5215
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,1R,mit,84,0.63,-811,78,0.6,-814,33,0.47,-824
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,1R,gegen,84,1.08,138,78,1.05,72,33,1.74,611
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,1R,zufall,84,0.59,-908,78,0.6,-828,33,1.11,121
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,2R,mit,84,0.84,-395,78,0.51,-1297,33,0.38,-1209
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,2R,gegen,84,0.73,-734,78,1.0,-3,33,2.44,1509
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,2R,zufall,84,0.66,-907,78,0.7,-758,33,1.54,709
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,3R,mit,84,0.86,-381,78,0.53,-1347,33,0.47,-1071
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,3R,gegen,84,0.68,-935,78,1.11,268,33,1.09,147
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,3R,zufall,84,0.64,-1021,78,0.94,-157,33,1.19,302
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,Gegenlevel,mit,84,0.79,-664,78,1.02,67,33,1.11,248
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,Gegenlevel,gegen,84,0.25,-2636,78,1.27,738,33,1.37,712
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,Gegenlevel,zufall,84,0.43,-1781,78,1.12,361,33,1.92,1793
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,16:00,mit,84,0.79,-664,78,1.02,67,33,1.11,248
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,16:00,gegen,84,0.25,-2636,78,1.27,738,33,1.37,712
+Vorwoche RTH,Umkehr nach Sweep,15m,London,FVG-Zone,16:00,zufall,84,0.43,-1781,78,1.12,361,33,1.92,1793
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,1R,mit,89,0.75,-1449,66,0.94,-221,13,1.46,399
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,1R,gegen,89,1.19,860,66,0.94,-219,13,0.63,-484
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,1R,zufall,89,0.75,-1413,66,0.79,-824,13,1.19,184
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,2R,mit,89,0.86,-822,66,0.75,-986,13,1.64,561
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,2R,gegen,89,1.55,2538,66,0.76,-962,13,0.82,-244
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,2R,zufall,89,0.97,-180,66,0.71,-1232,13,1.07,74
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,3R,mit,89,0.82,-1089,66,0.55,-1881,13,2.2,1051
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,3R,gegen,89,1.67,3078,66,0.77,-922,13,0.79,-277
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,3R,zufall,89,0.98,-95,66,0.65,-1455,13,0.99,-11
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,Gegenlevel,mit,89,0.79,-1309,66,0.8,-827,13,2.12,979
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,Gegenlevel,gegen,89,1.59,2784,66,0.76,-951,13,0.79,-277
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,Gegenlevel,zufall,89,0.95,-288,66,0.9,-430,13,0.99,-11
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,16:00,mit,89,0.79,-1309,66,0.88,-518,13,2.12,979
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,16:00,gegen,89,1.59,2784,66,0.76,-951,13,0.79,-277
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,Struktur,16:00,zufall,89,0.95,-288,66,0.97,-120,13,0.99,-11
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,1R,mit,97,0.69,-1087,78,0.78,-723,28,1.06,77
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,1R,gegen,97,1.07,202,78,1.03,85,28,0.79,-328
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,1R,zufall,97,0.85,-473,78,1.47,1083,28,0.8,-301
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,2R,mit,97,0.88,-486,78,0.68,-1336,28,1.05,69
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,2R,gegen,97,1.15,521,78,0.84,-544,28,0.67,-637
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,2R,zufall,97,1.01,33,78,1.25,814,28,0.57,-741
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,3R,mit,97,0.93,-278,78,0.73,-1185,28,0.94,-94
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,3R,gegen,97,1.35,1282,78,0.8,-728,28,0.78,-427
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,3R,zufall,97,1.18,717,78,1.21,737,28,0.65,-629
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,Gegenlevel,mit,97,0.64,-1593,78,0.4,-2803,28,0.7,-522
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,Gegenlevel,gegen,97,1.49,1909,78,0.76,-903,28,0.81,-381
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,Gegenlevel,zufall,97,1.05,201,78,0.87,-464,28,0.32,-1293
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,16:00,mit,97,0.71,-1276,78,0.4,-2803,28,0.7,-522
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,16:00,gegen,97,1.49,1909,78,0.76,-903,28,0.81,-381
+Vorwoche RTH,Umkehr nach Sweep,15m,RTH,FVG-Zone,16:00,zufall,97,1.12,518,78,0.87,-464,28,0.32,-1293
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,1R,mit,35,1.01,14,27,2.33,1022,8,1.26,125
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,1R,gegen,35,0.85,-243,27,0.37,-1197,8,0.72,-177
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,1R,zufall,35,0.53,-950,27,1.33,368,8,1.1,53
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,2R,mit,35,1.67,1093,27,3.2,2089,8,0.72,-195
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,2R,gegen,35,0.89,-213,27,0.43,-1111,8,1.38,237
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,2R,zufall,35,0.63,-824,27,1.86,1064,8,0.6,-302
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,3R,mit,35,1.89,1467,27,4.03,2871,8,0.77,-160
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,3R,gegen,35,0.88,-240,27,0.59,-809,8,1.58,401
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,3R,zufall,35,0.69,-725,27,2.52,1882,8,0.6,-302
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,Gegenlevel,mit,2,0.0,-106,1,32520000000.0,33,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,Gegenlevel,gegen,2,0.21,-71,1,0.0,-34,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,Gegenlevel,zufall,2,0.0,-106,1,0.0,-34,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,16:00,mit,35,1.96,1572,27,2.99,2256,8,1.32,223
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,16:00,gegen,35,1.25,498,27,1.22,434,8,1.26,205
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,Struktur,16:00,zufall,35,0.75,-588,27,2.42,1984,8,0.6,-302
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,1R,mit,34,0.75,-332,28,1.33,233,9,2.36,329
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,1R,gegen,34,1.08,91,28,0.61,-413,9,0.37,-387
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,1R,zufall,34,0.53,-744,28,1.98,546,9,2.11,295
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,2R,mit,34,0.82,-277,28,1.09,98,9,1.17,89
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,2R,gegen,34,1.4,528,28,0.66,-445,9,0.76,-151
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,2R,zufall,34,0.8,-320,28,2.04,888,9,1.28,143
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,3R,mit,34,1.12,190,28,1.64,715,9,0.81,-112
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,3R,gegen,34,1.52,689,28,0.14,-1458,9,1.14,86
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,3R,zufall,34,0.92,-125,28,1.26,313,9,1.48,269
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,Gegenlevel,mit,2,0.0,-80,3,4.58,50,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,2,0.0,-82,3,0.0,-74,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,2,0.0,-81,3,0.28,-41,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,16:00,mit,34,1.64,1002,28,1.96,1140,9,0.69,-202
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,16:00,gegen,34,1.85,1136,28,0.83,-292,9,1.46,299
+Vorwoche RTH,Fortsetzung nach Bruch,3m,ganzer Tag,FVG-Zone,16:00,zufall,34,1.3,500,28,2.66,2064,9,2.0,595
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,1R,mit,97,0.78,-607,99,0.95,-108,24,1.41,281
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,1R,gegen,97,0.99,-20,99,0.79,-533,24,0.59,-436
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,1R,zufall,97,0.9,-252,99,0.71,-792,24,1.01,9
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,2R,mit,97,0.79,-753,99,1.01,44,24,1.64,600
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,2R,gegen,97,0.99,-47,99,0.8,-653,24,0.85,-181
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,2R,zufall,97,1.0,-10,99,0.81,-625,24,1.24,250
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,3R,mit,97,0.89,-424,99,1.22,735,24,2.05,1063
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,3R,gegen,97,1.31,1089,99,0.98,-80,24,1.11,136
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,3R,zufall,97,1.24,853,99,1.05,183,24,1.86,917
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,Gegenlevel,mit,3,0.11,-94,0,,0,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,Gegenlevel,gegen,3,0.18,-89,0,,0,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,Gegenlevel,zufall,3,0.11,-94,0,,0,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,16:00,mit,97,0.94,-243,99,1.15,586,24,4.32,4076
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,16:00,gegen,97,0.81,-842,99,0.87,-552,24,0.42,-893
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,Struktur,16:00,zufall,97,0.93,-318,99,1.06,231,24,1.46,663
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,1R,mit,72,0.79,-316,65,0.75,-311,23,2.51,457
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,1R,gegen,72,0.86,-207,65,0.87,-145,23,0.29,-606
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,1R,zufall,72,0.81,-281,65,1.02,19,23,0.83,-102
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,2R,mit,72,0.79,-430,65,0.46,-989,23,1.07,52
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,2R,gegen,72,0.95,-106,65,0.86,-215,23,0.56,-388
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,2R,zufall,72,0.66,-729,65,0.7,-492,23,0.45,-503
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,3R,mit,72,0.7,-698,65,0.65,-643,23,1.44,330
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,3R,gegen,72,1.03,70,65,0.93,-125,23,0.76,-213
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,3R,zufall,72,0.83,-389,65,0.83,-309,23,0.62,-357
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,Gegenlevel,mit,1,0.0,-56,1,16020000000.0,16,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,Gegenlevel,gegen,1,0.0,-57,1,0.0,-16,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,Gegenlevel,zufall,1,0.0,-56,1,0.0,-16,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,16:00,mit,72,0.78,-547,65,0.63,-775,23,3.54,2309
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,16:00,gegen,72,0.43,-1473,65,1.43,921,23,0.6,-411
+Vorwoche RTH,Fortsetzung nach Bruch,3m,London,FVG-Zone,16:00,zufall,72,0.78,-567,65,1.28,577,23,1.31,323
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,1R,mit,89,1.03,160,78,1.03,129,14,3.04,1191
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,1R,gegen,89,0.87,-742,78,0.87,-640,14,0.3,-1283
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,1R,zufall,89,1.02,92,78,0.95,-258,14,3.71,1361
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,2R,mit,89,1.19,1184,78,1.42,2020,14,1.88,842
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,2R,gegen,89,0.77,-1448,78,0.85,-883,14,0.31,-1274
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,2R,zufall,89,0.95,-339,78,1.17,920,14,3.16,1378
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,3R,mit,89,1.36,2223,78,1.57,2756,14,2.2,1141
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,3R,gegen,89,0.86,-850,78,0.79,-1203,14,0.37,-1166
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,3R,zufall,89,1.16,1044,78,1.17,897,14,3.8,1784
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,Gegenlevel,mit,2,1.1,16,3,1.34,38,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,Gegenlevel,gegen,2,2.12,93,3,2.89,198,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,Gegenlevel,zufall,2,2.12,93,3,0.18,-150,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,16:00,mit,89,1.34,2135,78,1.42,2126,14,1.76,724
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,16:00,gegen,89,0.79,-1291,78,1.29,1706,14,0.32,-1254
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,Struktur,16:00,zufall,89,1.08,542,78,1.49,2626,14,3.01,1280
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,1R,mit,97,1.11,388,84,1.06,199,22,1.39,356
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,1R,gegen,97,0.74,-1142,84,0.79,-768,22,0.54,-663
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,1R,zufall,97,0.8,-829,84,1.16,486,22,0.69,-397
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,2R,mit,97,0.87,-585,84,1.02,63,22,1.58,612
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,2R,gegen,97,0.75,-1315,84,0.58,-2182,22,0.29,-1246
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,2R,zufall,97,0.92,-367,84,0.92,-363,22,0.59,-604
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,3R,mit,97,1.07,315,84,1.12,521,22,1.31,343
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,3R,gegen,97,0.69,-1741,84,0.34,-3885,22,0.39,-1064
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,3R,zufall,97,0.81,-964,84,0.64,-1875,22,0.66,-526
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,Gegenlevel,mit,5,1.24,33,5,0.79,-15,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,Gegenlevel,gegen,5,1.2,29,5,3.38,213,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,Gegenlevel,zufall,5,1.2,30,5,11.0,325,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,16:00,mit,97,1.42,2064,84,1.03,150,22,1.33,389
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,16:00,gegen,97,0.71,-1647,84,0.61,-2341,22,0.22,-1399
+Vorwoche RTH,Fortsetzung nach Bruch,3m,RTH,FVG-Zone,16:00,zufall,97,0.93,-355,84,0.76,-1272,22,0.35,-1063
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,1R,mit,38,1.77,1085,34,1.77,1011,9,2.63,528
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,1R,gegen,38,0.47,-1439,34,0.5,-1231,9,0.34,-587
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,1R,zufall,38,0.9,-206,34,0.93,-130,9,0.41,-500
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,2R,mit,38,1.88,1540,34,1.92,1529,9,1.84,519
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,2R,gegen,38,0.5,-1480,34,0.55,-1144,9,0.62,-337
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,2R,zufall,38,1.18,406,34,1.18,359,9,0.11,-1020
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,3R,mit,38,1.92,1612,34,2.29,2140,9,1.61,380
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,3R,gegen,38,0.57,-1256,34,0.53,-1234,9,0.3,-733
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,3R,zufall,38,1.2,448,34,1.07,147,9,0.0,-1208
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,Gegenlevel,mit,2,0.81,-32,1,32520000000.0,33,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,Gegenlevel,gegen,2,0.0,-287,1,0.0,-34,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,Gegenlevel,zufall,2,0.0,-286,1,0.0,-34,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,16:00,mit,38,1.63,1180,34,2.31,2411,9,0.96,-31
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,16:00,gegen,38,0.78,-642,34,0.92,-203,9,0.05,-1087
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,Struktur,16:00,zufall,38,1.38,857,34,1.1,228,9,0.0,-1208
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,1R,mit,37,1.36,363,33,2.47,711,10,2.98,346
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,1R,gegen,37,0.58,-635,33,0.28,-962,10,0.27,-410
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,1R,zufall,37,1.56,523,33,1.67,423,10,1.55,149
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,2R,mit,37,1.71,790,33,2.78,1289,10,1.51,205
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,2R,gegen,37,0.64,-645,33,0.42,-833,10,0.24,-490
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,2R,zufall,37,1.57,664,33,2.56,1190,10,2.14,387
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,3R,mit,37,1.95,1053,33,3.7,2061,10,1.15,59
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,3R,gegen,37,0.66,-655,33,0.35,-1018,10,0.37,-408
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,3R,zufall,37,1.24,314,33,2.9,1704,10,1.89,302
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,Gegenlevel,mit,5,0.0,-252,6,1.93,81,1,28520000000.0,29
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,5,0.64,-71,6,0.5,-83,1,0.0,-24
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,5,0.0,-254,6,4.34,162,1,0.0,-24
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,16:00,mit,37,2.15,1291,33,3.03,1921,10,1.49,232
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,16:00,gegen,37,0.93,-137,33,1.31,495,10,0.0,-737
+Vorwoche RTH,Fortsetzung nach Bruch,5m,ganzer Tag,FVG-Zone,16:00,zufall,37,1.34,454,33,3.27,2384,10,1.47,227
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,1R,mit,96,0.81,-576,102,0.7,-1076,24,1.89,642
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,1R,gegen,96,0.95,-150,102,1.15,417,24,0.46,-797
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,1R,zufall,96,0.99,-17,102,1.28,721,24,1.06,63
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,2R,mit,96,0.8,-832,102,0.66,-1572,24,1.62,727
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,2R,gegen,96,1.19,698,102,1.15,589,24,0.62,-619
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,2R,zufall,96,0.88,-457,102,1.04,143,24,1.65,762
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,3R,mit,96,0.89,-460,102,0.69,-1527,24,1.57,800
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,3R,gegen,96,1.41,1596,102,1.03,154,24,0.72,-489
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,3R,zufall,96,0.95,-236,102,0.86,-674,24,1.56,792
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,Gegenlevel,mit,3,0.88,-20,0,,0,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,Gegenlevel,gegen,3,0.0,-305,0,,0,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,Gegenlevel,zufall,3,0.73,-50,0,,0,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,16:00,mit,96,0.77,-1131,102,0.82,-968,24,2.17,1873
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,16:00,gegen,96,1.32,1492,102,2.21,6191,24,0.94,-121
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,Struktur,16:00,zufall,96,0.7,-1548,102,1.14,743,24,2.73,2824
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,1R,mit,75,0.62,-631,80,0.63,-578,23,1.78,360
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,1R,gegen,75,1.1,125,80,1.03,40,23,0.44,-509
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,1R,zufall,75,1.45,469,80,0.51,-834,23,1.91,405
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,2R,mit,75,0.64,-754,80,0.54,-971,23,1.6,439
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,2R,gegen,75,1.15,259,80,1.05,95,23,0.64,-365
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,2R,zufall,75,1.32,522,80,0.41,-1311,23,1.72,511
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,3R,mit,75,0.72,-633,80,0.53,-1073,23,2.2,918
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,3R,gegen,75,0.97,-67,80,1.34,638,23,0.43,-683
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,3R,zufall,75,1.06,125,80,0.47,-1254,23,2.59,1136
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,Gegenlevel,mit,6,0.0,-296,2,0.83,-6,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,Gegenlevel,gegen,6,0.99,-3,2,1.12,5,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,Gegenlevel,zufall,6,1.0,-1,2,74040000000.0,74,0,,0
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,16:00,mit,75,0.69,-749,80,0.91,-218,23,3.44,2469
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,16:00,gegen,75,1.16,405,80,1.32,826,23,0.26,-933
+Vorwoche RTH,Fortsetzung nach Bruch,5m,London,FVG-Zone,16:00,zufall,75,1.26,597,80,1.04,99,23,3.37,2175
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,1R,mit,91,1.11,549,84,1.17,843,16,2.88,1367
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,1R,gegen,91,0.81,-1148,84,0.77,-1394,16,0.32,-1472
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,1R,zufall,91,0.94,-355,84,1.04,194,16,0.87,-195
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,2R,mit,91,1.33,1867,84,1.21,1209,16,2.4,1518
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,2R,gegen,91,0.76,-1649,84,0.95,-328,16,0.48,-1117
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,2R,zufall,91,0.87,-777,84,1.34,1935,16,0.93,-123
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,3R,mit,91,1.44,2534,84,1.34,1943,16,2.62,1762
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,3R,gegen,91,0.8,-1336,84,0.76,-1619,16,0.53,-1021
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,3R,zufall,91,0.88,-762,84,1.2,1170,16,1.15,272
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,Gegenlevel,mit,1,0.0,-78,3,0.65,-53,2,2.61,106
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,Gegenlevel,gegen,1,117520000000.0,118,3,1.92,99,2,0.0,-244
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,Gegenlevel,zufall,1,0.0,-78,3,303560000000.0,304,2,0.0,-244
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,16:00,mit,91,1.46,2690,84,1.35,2008,16,2.07,1165
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,16:00,gegen,91,0.88,-827,84,0.92,-537,16,0.44,-1217
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,Struktur,16:00,zufall,91,0.83,-1051,84,1.29,1679,16,0.81,-341
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,1R,mit,95,0.84,-570,93,1.12,401,31,1.38,497
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,1R,gegen,95,0.97,-103,93,0.7,-1265,31,0.59,-821
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,1R,zufall,95,1.02,77,93,0.84,-634,31,0.65,-658
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,2R,mit,95,0.75,-1056,93,0.93,-326,31,0.95,-91
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,2R,gegen,95,0.72,-1337,93,0.7,-1592,31,0.48,-1319
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,2R,zufall,95,0.97,-145,93,0.57,-2322,31,0.63,-810
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,3R,mit,95,0.78,-971,93,1.06,267,31,0.91,-169
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,3R,gegen,95,0.69,-1574,93,0.78,-1207,31,0.72,-707
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,3R,zufall,95,0.86,-643,93,0.6,-2229,31,0.81,-423
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,Gegenlevel,mit,5,1.57,71,9,1.16,31,2,0.0,-140
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,Gegenlevel,gegen,5,2.08,85,9,0.52,-157,2,0.0,-142
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,Gegenlevel,zufall,5,1.56,70,9,0.48,-144,2,0.0,-140
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,16:00,mit,95,1.07,301,93,1.04,199,31,0.97,-57
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,16:00,gegen,95,0.63,-1962,93,0.61,-2247,31,0.63,-937
+Vorwoche RTH,Fortsetzung nach Bruch,5m,RTH,FVG-Zone,16:00,zufall,95,0.92,-365,93,0.59,-2393,31,0.61,-869
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,1R,mit,37,0.67,-842,26,3.51,1475,8,0.94,-46
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,1R,gegen,37,1.26,492,26,0.24,-1645,8,0.99,-5
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,1R,zufall,37,0.4,-1837,26,1.71,701,8,5.64,1015
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,2R,mit,37,0.57,-1173,26,1.77,846,8,0.9,-97
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,2R,gegen,37,1.35,775,26,0.22,-1752,8,1.19,142
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,2R,zufall,37,0.53,-1542,26,1.16,233,8,2.88,900
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,3R,mit,37,0.55,-1245,26,1.93,1017,8,0.7,-329
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,3R,gegen,37,1.31,697,26,0.17,-1895,8,1.3,219
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,3R,zufall,37,0.57,-1442,26,1.14,202,8,2.92,917
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,Gegenlevel,mit,6,0.0,-424,2,3.56,60,1,0.0,-156
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,Gegenlevel,gegen,6,1.04,8,2,0.45,-50,1,247520000000.0,248
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,Gegenlevel,zufall,6,0.44,-167,2,0.45,-50,1,247520000000.0,248
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,16:00,mit,37,0.56,-1225,26,2.05,1212,8,0.76,-268
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,16:00,gegen,37,1.11,255,26,0.25,-1713,8,1.41,298
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,Struktur,16:00,zufall,37,0.46,-1865,26,1.45,677,8,3.08,996
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,1R,mit,33,0.95,-43,27,2.68,629,12,1.73,217
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,1R,gegen,33,0.8,-188,27,0.24,-899,12,0.46,-312
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,1R,zufall,33,0.36,-788,27,0.68,-268,12,0.81,-88
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,2R,mit,33,0.9,-99,27,2.07,701,12,1.01,8
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,2R,gegen,33,1.19,201,27,0.14,-1095,12,0.49,-351
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,2R,zufall,33,0.46,-712,27,0.66,-339,12,0.63,-234
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,3R,mit,33,0.68,-387,27,2.87,1220,12,1.16,94
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,3R,gegen,33,1.2,216,27,0.17,-1050,12,0.31,-541
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,3R,zufall,33,0.38,-878,27,0.92,-79,12,0.45,-400
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,Gegenlevel,mit,4,0.0,-149,2,4.4,65,2,4.14,146
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,Gegenlevel,gegen,4,5.11,175,2,0.25,-67,2,0.0,-146
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,Gegenlevel,zufall,4,0.0,-149,2,0.25,-67,2,0.0,-146
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,16:00,mit,33,0.72,-345,27,2.9,1506,12,0.63,-274
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,16:00,gegen,33,0.95,-56,27,0.07,-1232,12,0.15,-664
+Vorwoche RTH,Fortsetzung nach Bruch,15m,ganzer Tag,FVG-Zone,16:00,zufall,33,0.37,-919,27,1.06,64,12,0.02,-820
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,1R,mit,108,0.87,-634,80,1.01,20,27,0.97,-67
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,1R,gegen,108,0.95,-265,80,0.84,-604,27,0.95,-107
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,1R,zufall,108,0.66,-1923,80,1.2,624,27,0.85,-340
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,2R,mit,108,0.94,-355,80,1.06,284,27,1.04,104
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,2R,gegen,108,0.82,-1200,80,0.73,-1383,27,0.75,-713
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,2R,zufall,108,0.49,-3831,80,0.89,-541,27,0.66,-996
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,3R,mit,108,0.92,-597,80,1.13,659,27,1.56,1527
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,3R,gegen,108,0.92,-526,80,0.75,-1325,27,1.09,250
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,3R,zufall,108,0.57,-3299,80,0.91,-462,27,1.0,-4
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,Gegenlevel,mit,4,0.0,-275,3,0.68,-39,1,0.0,-156
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,Gegenlevel,gegen,4,0.88,-18,3,1.42,38,1,247520000000.0,248
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,Gegenlevel,zufall,4,0.89,-17,3,1.42,38,1,0.0,-156
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,16:00,mit,108,0.92,-621,80,1.01,55,27,1.92,2632
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,16:00,gegen,108,0.86,-1083,80,1.01,82,27,0.83,-517
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,Struktur,16:00,zufall,108,0.38,-5194,80,1.0,22,27,1.31,929
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,1R,mit,88,0.47,-1330,67,1.36,379,30,1.72,572
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,1R,gegen,88,1.49,697,67,0.52,-813,30,0.49,-766
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,1R,zufall,88,0.55,-1055,67,0.95,-71,30,1.12,121
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,2R,mit,88,0.69,-856,67,1.25,393,30,0.8,-326
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,2R,gegen,88,0.85,-399,67,0.66,-676,30,0.55,-790
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,2R,zufall,88,0.57,-1252,67,0.95,-82,30,0.81,-308
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,3R,mit,88,0.7,-923,67,1.1,194,30,0.92,-129
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,3R,gegen,88,0.96,-114,67,0.76,-493,30,0.65,-649
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,3R,zufall,88,0.68,-980,67,1.09,174,30,0.9,-172
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,Gegenlevel,mit,3,0.0,-76,3,0.79,-22,1,0.0,-46
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,Gegenlevel,gegen,3,3.8,97,3,0.56,-45,1,0.0,-47
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,Gegenlevel,zufall,3,0.0,-76,3,0.0,-196,1,0.0,-47
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,16:00,mit,88,0.58,-1453,67,0.98,-45,30,1.42,814
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,16:00,gegen,88,1.0,3,67,1.98,2289,30,0.7,-604
+Vorwoche RTH,Fortsetzung nach Bruch,15m,London,FVG-Zone,16:00,zufall,88,0.49,-1778,67,1.98,2315,30,1.23,443
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,1R,mit,83,1.03,131,78,0.74,-1127,13,0.35,-860
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,1R,gegen,83,0.87,-686,78,1.17,603,13,2.59,773
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,1R,zufall,83,1.02,120,78,1.41,1308,13,0.1,-1449
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,2R,mit,83,0.92,-404,78,0.63,-1792,13,0.54,-608
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,2R,gegen,83,0.74,-1504,78,1.28,1080,13,2.92,933
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,2R,zufall,83,1.02,122,78,1.35,1239,13,0.14,-1398
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,3R,mit,83,0.89,-582,78,0.61,-1890,13,0.49,-668
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,3R,gegen,83,0.76,-1393,78,1.3,1142,13,3.15,1046
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,3R,zufall,83,0.97,-170,78,1.26,932,13,0.14,-1398
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,Gegenlevel,mit,6,0.0,-678,5,2.58,144,2,0.7,-34
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,Gegenlevel,gegen,6,5.11,472,5,0.31,-172,2,7.77,596
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,Gegenlevel,zufall,6,1.88,213,5,1.01,2,2,0.0,-203
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,16:00,mit,83,0.91,-500,78,0.59,-1997,13,0.49,-668
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,16:00,gegen,83,0.75,-1423,78,1.25,946,13,3.68,1303
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,Struktur,16:00,zufall,83,0.99,-45,78,1.26,932,13,0.14,-1398
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,1R,mit,99,0.75,-919,99,0.78,-753,33,1.05,60
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,1R,gegen,99,1.06,195,99,0.98,-52,33,0.82,-276
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,1R,zufall,99,0.65,-1388,99,1.05,150,33,1.52,558
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,2R,mit,99,0.81,-839,99,0.83,-682,33,0.86,-234
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,2R,gegen,99,0.74,-1120,99,0.81,-725,33,1.0,-3
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,2R,zufall,99,0.56,-2077,99,1.0,-5,33,1.23,292
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,3R,mit,99,0.92,-361,99,0.69,-1329,33,0.74,-474
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,3R,gegen,99,0.73,-1188,99,0.85,-587,33,0.93,-99
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,3R,zufall,99,0.65,-1719,99,0.91,-363,33,1.13,165
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,Gegenlevel,mit,9,0.32,-236,10,0.49,-165,3,10.74,248
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,Gegenlevel,gegen,9,1.66,148,10,0.59,-105,3,0.0,-160
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,Gegenlevel,zufall,9,1.13,36,10,1.41,69,3,10.33,247
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,16:00,mit,99,0.93,-342,99,0.64,-1561,33,0.81,-362
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,16:00,gegen,99,0.55,-2101,99,0.99,-47,33,0.61,-630
+Vorwoche RTH,Fortsetzung nach Bruch,15m,RTH,FVG-Zone,16:00,zufall,99,0.57,-2191,99,0.93,-270,33,1.22,294

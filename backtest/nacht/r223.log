@@ -1,0 +1,30 @@
+2916 Zeilen in 6s
+mit    : 972 Varianten | Lernen PF>=1,15: 136 | +Pruefen >=1,1: 28 | +Test 2026: 2 | Median-PF 21-23 0.91 / 24-25 0.93 / 2026 0.81
+gegen  : 972 Varianten | Lernen PF>=1,15: 114 | +Pruefen >=1,1: 19 | +Test 2026: 5 | Median-PF 21-23 0.89 / 24-25 0.84 / 2026 0.81
+zufall : 972 Varianten | Lernen PF>=1,15: 125 | +Pruefen >=1,1: 30 | +Test 2026: 16 | Median-PF 21-23 0.91 / 24-25 0.87 / 2026 0.81
+
+Median-PF je Level x Setup (mit):
+                                        PF 21-23  PF 24-25  PF 2026
+Level         Setup                                                
+Vortag Globex S1 Ausbruch                   1.04      0.77     1.04
+              S2 Bruch+Ruecktest            0.91      0.79     1.04
+              S3 Sweep+Schluss zurueck      0.93      1.04     0.72
+              S4 Sweep+MSS                  1.08      0.86     0.59
+Vortag RTH    S1 Ausbruch                   0.94      0.87     0.84
+              S2 Bruch+Ruecktest            0.82      0.92     0.90
+              S3 Sweep+Schluss zurueck      0.80      0.98     0.76
+              S4 Sweep+MSS                  0.86      0.90     0.66
+Vorwoche RTH  S1 Ausbruch                   0.97      0.99     0.87
+              S2 Bruch+Ruecktest            0.94      1.11     0.79
+              S3 Sweep+Schluss zurueck      0.88      1.08     0.79
+              S4 Sweep+MSS                  0.84      0.93     0.81
+
+Bestehen ALLE DREI (echt): 7
+        Level              Setup LTF    Fenster     Stop  Ziel Richtung  N 21-23  PF 21-23  $ 21-23  N 24-25  PF 24-25  $ 24-25  N 2026  PF 2026  $ 2026
+Vortag Globex S2 Bruch+Ruecktest  3m     London Struktur 16:00    gegen      158      1.73     3153      116      1.54     1833      59     1.09     211
+Vortag Globex       S4 Sweep+MSS  1m ganzer Tag Struktur Mitte    gegen       75      1.42      783       69      1.51      877      31     1.42     490
+Vortag Globex       S4 Sweep+MSS  1m ganzer Tag Struktur    3R    gegen       75      1.54     1048       72      1.50     1042      31     1.81     962
+Vortag Globex        S1 Ausbruch  3m     London Struktur 16:00    gegen      226      1.46     3444      182      1.41     2743      82     1.10     417
+ Vorwoche RTH        S1 Ausbruch  1m ganzer Tag Struktur 16:00      mit      231      1.39     1993      225      1.29     1656      84     1.27     624
+Vortag Globex       S4 Sweep+MSS  1m ganzer Tag Struktur    2R    gegen       75      1.23      441       72      1.16      330      31     1.67     790
+   Vortag RTH       S4 Sweep+MSS  3m        RTH  fest 30 Mitte      mit      236      1.18     1899      189      1.10      890      84     1.34    1344
