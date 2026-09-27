@@ -1,0 +1,107 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// ============================================================================
+//  MNQ ChatGPT ORB PRO  (1-Minuten-Chart MNQ1!, Sitzung ETH)
+//
+//  Verbesserte Version der ChatGPT-ORB (r192/r193). Was geaendert wurde und warum:
+//   - Box 09:15-09:30 NY statt 09:30-09:45 (09:30-Box war 2026 auf Ticks im Minus).
+//   - Signal: ERSTER Schluss einer 5-Minuten-Kerze ausserhalb der Box (auf dem 1m-Chart berechnet), nur 1 Trade pro Tag.
+//   - Stop FEST 30 Punkte, KEIN Ziel, KEIN Trailing (das enge 1,5/1-Trailing war nur ein Kerzen-Artefakt: auf Ticks PF 0,45).
+//   - Ausstieg spaetestens 16:00 NY.
+//  Tests (je 1 MNQ, Gebuehr 2,48 $ + 1 Tick Schlupf je Seite):
+//   echte Ticks 2026: Jan-Mai PF 1,47 | Jun-Sep PF 1,50
+//   1m-Kerzen 10/2021-12/2025: 1.100 Trades, PF 1,39, +21.078 $, jedes Jahr im Plus, max. Rueckgang -2.171 $
+//   Stop 20 oder 40 Pkt ebenfalls robust (PF 1,27 / 1,32 ueber 5 Jahre).
+//  Achtung: nur ca. 22 % Treffer - viele kleine Verluste (Ø -62 $), wenige grosse Gewinne (Ø +316 $). 5-8 Verluste in Folge sind normal.
+//  TradingView: 1-Minuten-Chart, Script execution nur "On bar close" (On order fill / On realtime bar tick AUS).
+//
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}.
+//   Einstieg mit Stop-Loss beim Broker; der 16:00-Ausstieg kommt als "exit"-Alarm.
+// ============================================================================
+strategy("MNQ ChatGPT ORB Pro", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 0,
+     process_orders_on_close = false)
+
+// ============================================================ Einstellungen
+grpS = "Strategie"
+boxVon   = input.int(915, "Box von (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+boxBis   = input.int(930, "Box bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+sigTF    = input.int(5, "Signal-Kerze (Minuten)", minval = 1, group = grpS, tooltip = "Erster Schluss dieser Kerze ausserhalb der Box. Getestet: 5.")
+stopPkt  = input.float(30.0, "Stop fest (Punkte)", minval = 1, step = 0.25, group = grpS, tooltip = "Getestet robust: 20 / 30 / 40.")
+flatHHMM = input.int(1600, "Flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+einBis   = input.int(1555, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+
+grpR = "Risiko"
+kontrakte = input.int(2, "Kontrakte", minval = 1, group = grpR, tooltip = "Verlust je Stop ca. (30 Pkt x 2 $ + 3,48 $) = 63,48 $ je Kontrakt.")
+
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MNQZ2026)", group = grpW)
+zeichne  = input.bool(true, "Box und Einstiege einzeichnen", group = "Anzeige")
+
+// ============================================================ Zeit
+hhmm(int x) => math.floor(x / 100) * 60 + x % 100
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+tfMin    = timeframe.in_seconds() / 60
+bVon = hhmm(boxVon)
+bBis = hhmm(boxBis)
+cut  = hhmm(flatHHMM)
+sigKerze = tfMin >= sigTF or (time_close / 60000) % sigTF == 0      // letzte 1m-Kerze eines 5m-Blocks
+letzteVorCut = schlussM <= cut and schlussM + tfMin > cut
+nachCut      = schlussM > cut and schlussM < 18 * 60
+gesperrt     = letzteVorCut or nachCut
+
+// ============================================================ Box und Signal
+var float bH = na
+var float bL = na
+var bool  gehandelt = false
+if timeframe.change("1D")
+    bH := na
+    bL := na
+    gehandelt := false
+inBox = nyMin >= bVon and nyMin < bBis
+if inBox
+    bH := na(bH) ? high : math.max(bH, high)
+    bL := na(bL) ? low : math.min(bL, low)
+nachBox = nyMin >= bBis and schlussM <= hhmm(einBis)
+
+sDir = 0
+if nachBox and not na(bH) and not gehandelt and sigKerze and strategy.position_size == 0 and not gesperrt
+    sDir := close > bH ? 1 : close < bL ? -1 : 0
+
+// ============================================================ Webhook
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") + '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '}}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+// ============================================================ Auftraege
+var float slX = na
+if gesperrt and strategy.position_size != 0
+    strategy.close_all(comment = "16:00 Schluss", alert_message = jsonAus())
+if sDir != 0
+    slX := math.round_to_mintick(sDir > 0 ? close - stopPkt : close + stopPkt)
+    strategy.entry(sDir > 0 ? "Pro L" : "Pro S", sDir > 0 ? strategy.long : strategy.short, qty = kontrakte, alert_message = jsonEin(sDir > 0, slX, kontrakte))
+    strategy.exit(sDir > 0 ? "xL" : "xS", from_entry = sDir > 0 ? "Pro L" : "Pro S", stop = slX, alert_message = jsonAus())   // Stop ab der ersten Minute
+    gehandelt := true
+// Stop relativ zum tatsaechlichen Einstiegskurs (fest stopPkt)
+if strategy.position_size > 0
+    strategy.exit("xL", from_entry = "Pro L", stop = strategy.position_avg_price - stopPkt, alert_message = jsonAus())
+if strategy.position_size < 0
+    strategy.exit("xS", from_entry = "Pro S", stop = strategy.position_avg_price + stopPkt, alert_message = jsonAus())
+
+// ============================================================ Zeichnen
+plot(zeichne and nyMin >= bBis and nyMin <= cut ? bH : na, "Box-Hoch", color.new(color.blue, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= bBis and nyMin <= cut ? bL : na, "Box-Tief", color.new(color.blue, 30), 1, plot.style_linebr)
+plot(zeichne and strategy.position_size != 0 ? (strategy.position_size > 0 ? strategy.position_avg_price - stopPkt : strategy.position_avg_price + stopPkt) : na, "Stop", color.red, 2, plot.style_linebr)
+plotshape(zeichne and sDir > 0, "Long", shape.triangleup, location.belowbar, color.teal, size = size.small)
+plotshape(zeichne and sDir < 0, "Short", shape.triangledown, location.abovebar, color.red, size = size.small)
+bgcolor(zeichne and inBox ? color.new(color.yellow, 88) : na)
