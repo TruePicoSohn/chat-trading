@@ -178,3 +178,13 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - **r249 (8 beste Bausteine, nur nach Lernen/Prüfen ausgewählt, 1 % Risiko je Trade):** 2019–24 +1.600 R (PF 2,5), aber **TEST 2025–26 nur +31 R (PF 1,11) bzw. +10 R (PF 1,03) mit CFD-Kosten**.
   Nur Vol-Ausbruch, Range-Ausbruch+Vol und Bollinger-umgedreht halten im Test. Long bringt 3× mehr als Short (Bullenmarkt-Rückenwind).
   → **Lektion 18: „Beste Variante je Familie“ auswählen ist Überanpassung – die glänzenden Lernjahre sagen den Test nicht voraus. BTC-Trendfolge ist echt, aber dünn, und sie bricht in Seitwärtsjahren (2025) ein.**
+
+---
+# Runde 250: Volumenprofil + Vortages-Hoch/-Tief KOMPLETT (genaues Profil, Levels als Einstieg UND als Ziel/Stop)
+- Profile: Vortag RTH, Vortag Globex, Vorwoche; dazu Vortages-Hoch/-Tief (RTH und Globex). Setups: VA-Abpraller, POC-Abpraller, VA-Ausbruch, Sweep zurück, Ausbruch+Rücktest,
+  80-%-Regel (1/2 Schlüsse), nackter POC als Magnet. Ziele: POC / Gegenkante / Vortag-Hoch-Tief / nächster nackter POC / 1,5R / 3R / 16:00. Stops: Struktur / Level ±10 / 30.
+  Filter Eröffnung innen/außen, TF 1/5/15/30m, Einstieg sofort/Limit am Level, Fenster RTH/NY-Vormittag/London. ≈ 20.000 Varianten je Modus.
+- **Ergebnis: keine Kante.** Bestanden Regel 1,9 % = Münze 1,9 % = gegen 2,1 %; robust Regel 151 < Münze 182 < gegen 199; Median-PF brutto 0,986.
+  **Profil-Ziele (POC, Gegenkante) sind nicht besser als R-Ziele, eher schlechter.** Die 80-%-Regel: 3,3 % vs. 3,0 % Münze – kein Vorteil.
+  Die Kontrollen erzeugen genauso glänzende „Top-Varianten“ (z. B. Münze: VA-Abpraller PF 1,98/2,49/2,37) → Bestenlisten ohne Familienvorsprung sind Zufall.
+  → **Lektion 19: Volumenprofil- und Vortages-Levels liefern bei MNQ weder als Einstieg noch als Ziel eine Kante. Diese Richtung ist abgeschlossen.**

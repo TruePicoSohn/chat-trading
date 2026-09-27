@@ -1,0 +1,164 @@
+Profile fertig 5s (1293 Sitzungen, 262 Wochen)
+TF 1m fertig 13s
+TF 5m fertig 14s
+TF 15m fertig 15s
+TF 30m fertig 16s
+
+20190 Varianten je Modus (mit Trades). Bestanden = PF > 1 in Lernen, Pruefen, Test (>= 15/15/10 Trades); robust = zusaetzlich L und P > 1,1.
+
+=== GESAMT
+        Median_PF  Median_PF_brutto  besteht  robust
+Modus                                               
+Muenze      0.819             0.982    0.019     182
+Regel       0.819             0.986    0.019     151
+gegen       0.813             0.973    0.021     199
+
+=== nach Setup (Anteil bestanden)
+Modus                  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Setup                                                                  
+Sweep zurueck           0.022  0.031  0.018             0.87      0.009
+80%-Regel 1 Schluss     0.030  0.033  0.001             0.99      0.003
+VA-Ausbruch             0.019  0.023  0.020             0.81      0.003
+POC-Abpraller           0.018  0.015  0.023             0.82     -0.008
+80%-Regel 2 Schluesse   0.035  0.022  0.023             0.93     -0.013
+VA-Abpraller            0.011  0.009  0.023             0.76     -0.014
+Ausbruch+Ruecktest      0.013  0.010  0.028             0.76     -0.018
+Nackter-POC-Magnet      0.222  0.028  0.028             1.01     -0.194
+
+=== nach Profil (Anteil bestanden)
+Modus              Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Profil                                                             
+Woche               0.020  0.028  0.016             0.82      0.008
+Vortag H/L Globex   0.012  0.014  0.009             0.82      0.002
+RTH                 0.030  0.028  0.028             0.85     -0.002
+Vortag H/L RTH      0.012  0.018  0.028             0.81     -0.010
+Globex              0.019  0.007  0.024             0.79     -0.017
+
+=== nach TF (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+TF                                                     
+1       0.015  0.021  0.019             0.79      0.002
+5       0.018  0.019  0.015             0.82      0.001
+15      0.016  0.018  0.021             0.83     -0.003
+30      0.026  0.018  0.029             0.83     -0.011
+0       0.222  0.028  0.028             1.01     -0.194
+
+=== nach Fenster (Anteil bestanden)
+Modus         Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Fenster                                                       
+London         0.013  0.022  0.013             0.76      0.009
+RTH            0.016  0.017  0.019             0.82     -0.002
+NY-Vormittag   0.022  0.021  0.025             0.83     -0.004
+09:30          0.222  0.028  0.028             1.01     -0.194
+
+=== nach Filter (Anteil bestanden)
+Modus        Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Filter                                                       
+<=1 ATR       0.000  0.083  0.000             0.99      0.083
+egal          0.013  0.018  0.019             0.80     -0.001
+Open aussen   0.021  0.019  0.015             0.84     -0.002
+Open innen    0.022  0.021  0.032             0.82     -0.011
+<=0,5 ATR     0.333  0.000  0.000             1.08     -0.333
+<=2 ATR       0.333  0.000  0.083             1.01     -0.333
+
+=== nach Stop (Anteil bestanden)
+Modus         Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Stop                                                          
+Level+-10      0.013  0.021  0.014             0.77      0.007
+fest 30        0.012  0.016  0.019             0.83     -0.003
+Struktur       0.030  0.021  0.030             0.85     -0.009
+1x Abstand     0.167  0.083  0.000             1.01     -0.084
+0,5x Abstand   0.333  0.000  0.000             1.01     -0.333
+
+=== nach Ziel (Anteil bestanden)
+Modus        Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Ziel                                                         
+1,5R          0.013  0.019  0.013             0.80      0.006
+3R            0.018  0.019  0.016             0.82      0.001
+keins 16:00   0.028  0.029  0.029             0.87      0.000
+T1 Profil     0.012  0.014  0.018             0.79     -0.004
+T0 Profil     0.023  0.015  0.027             0.82     -0.012
+
+=== nach Einstieg (Anteil bestanden)
+Modus           Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Einstieg                                                        
+sofort           0.021  0.023  0.020             0.86      0.002
+Limit am Level   0.017  0.015  0.022             0.76     -0.007
+
+=== Setup x Ziel (Profil-Ziele vs. R-Ziele)
+Modus                              Muenze  Regel  gegen  Vorsprung
+Setup                 Ziel                                        
+80%-Regel 1 Schluss   1,5R          0.021  0.054  0.000      0.033
+VA-Ausbruch           3R            0.020  0.043  0.011      0.023
+Sweep zurueck         keins 16:00   0.039  0.061  0.033      0.021
+80%-Regel 1 Schluss   3R            0.025  0.042  0.000      0.017
+Sweep zurueck         3R            0.015  0.027  0.015      0.011
+                      1,5R          0.016  0.028  0.008      0.011
+VA-Ausbruch           1,5R          0.013  0.021  0.006      0.009
+80%-Regel 1 Schluss   T1 Profil     0.021  0.029  0.000      0.008
+Sweep zurueck         T1 Profil     0.023  0.028  0.020      0.005
+80%-Regel 2 Schluesse T1 Profil     0.017  0.021  0.000      0.004
+POC-Abpraller         1,5R          0.008  0.021  0.019      0.002
+VA-Ausbruch           keins 16:00   0.021  0.023  0.019      0.001
+Nackter-POC-Magnet    1,5R          0.000  0.000  0.000      0.000
+Ausbruch+Ruecktest    keins 16:00   0.021  0.024  0.025     -0.001
+Sweep zurueck         T0 Profil     0.016  0.013  0.014     -0.004
+POC-Abpraller         T0 Profil     0.019  0.015  0.010     -0.004
+80%-Regel 2 Schluesse 1,5R          0.054  0.046  0.033     -0.008
+VA-Abpraller          T1 Profil     0.005  0.011  0.021     -0.010
+                      1,5R          0.006  0.001  0.011     -0.010
+Ausbruch+Ruecktest    3R            0.008  0.003  0.014     -0.011
+80%-Regel 1 Schluss   keins 16:00   0.029  0.017  0.004     -0.012
+VA-Ausbruch           T1 Profil     0.000  0.002  0.015     -0.013
+POC-Abpraller         3R            0.015  0.006  0.021     -0.015
+                      T1 Profil     0.015  0.012  0.027     -0.015
+VA-Abpraller          keins 16:00   0.024  0.023  0.038     -0.015
+                      3R            0.015  0.004  0.020     -0.016
+80%-Regel 2 Schluesse T0 Profil     0.033  0.017  0.008     -0.017
+VA-Abpraller          T0 Profil     0.006  0.006  0.024     -0.018
+Ausbruch+Ruecktest    1,5R          0.004  0.004  0.023     -0.019
+                      T1 Profil     0.014  0.004  0.024     -0.020
+80%-Regel 2 Schluesse 3R            0.038  0.017  0.029     -0.021
+POC-Abpraller         keins 16:00   0.031  0.019  0.040     -0.021
+VA-Ausbruch           T0 Profil     0.034  0.021  0.045     -0.024
+80%-Regel 1 Schluss   T0 Profil     0.054  0.025  0.000     -0.029
+80%-Regel 2 Schluesse keins 16:00   0.033  0.012  0.046     -0.033
+Ausbruch+Ruecktest    T0 Profil     0.019  0.015  0.051     -0.035
+Nackter-POC-Magnet    keins 16:00   0.222  0.111  0.000     -0.111
+                      T0 Profil     0.222  0.000  0.000     -0.222
+                      3R            0.444  0.000  0.111     -0.444
+
+=== Robuste Kandidaten: 151
+              Setup            Profil  TF      Fenster      Filter      Stop        Ziel       Einstieg   N  PF_L  PF_P  PF_T  N_T  Summe$  PF_brutto
+      Sweep zurueck             Woche   5       London        egal  Struktur keins 16:00 Limit am Level 161  1.98  1.22  4.00   30 4351.94       2.65
+      Sweep zurueck             Woche   5       London        egal   fest 30 keins 16:00 Limit am Level 158  1.28  1.36  4.38   30 5880.32       2.06
+      Sweep zurueck             Woche   5       London        egal  Struktur   T1 Profil Limit am Level 163  1.49  1.20  3.58   31 3335.52       2.32
+      POC-Abpraller             Woche  30 NY-Vormittag  Open innen Level+-10   T0 Profil Limit am Level  65  2.05  1.62  1.52   16 1057.60       2.29
+      Sweep zurueck             Woche   1       London        egal Level+-10 keins 16:00 Limit am Level 152  1.53  1.95  1.65   26 2587.58       2.24
+      Sweep zurueck             Woche  30       London        egal   fest 30 keins 16:00 Limit am Level 128  1.39  1.85  2.33   25 3670.62       1.97
+      POC-Abpraller             Woche  30 NY-Vormittag  Open innen Level+-10          3R Limit am Level  67  2.24  1.39  1.46   16 1062.18       2.24
+      POC-Abpraller             Woche  30 NY-Vormittag  Open innen Level+-10        1,5R Limit am Level  67  1.31  2.02  1.72   16  981.68       2.26
+      Sweep zurueck             Woche   5       London        egal Level+-10 keins 16:00 Limit am Level 162  1.68  1.75  1.37   31 2537.98       2.16
+       VA-Abpraller             Woche   5       London        egal   fest 30 keins 16:00 Limit am Level 206  1.24  1.23  3.86   35 5856.74       1.86
+ Ausbruch+Ruecktest Vortag H/L Globex  15          RTH  Open innen   fest 30 keins 16:00 Limit am Level 184  1.96  1.29  1.11   15 3547.36       1.93
+      Sweep zurueck               RTH   5 NY-Vormittag Open aussen   fest 30 keins 16:00 Limit am Level 220  1.82  1.54  1.21   33 4914.30       1.89
+       VA-Abpraller             Woche   5       London        egal Level+-10 keins 16:00 Limit am Level 212  1.57  1.93  1.06   40 3048.48       2.11
+       VA-Abpraller             Woche  30       London        egal Level+-10 keins 16:00         sofort 197  1.66  1.14  2.13   41 5332.38       1.82
+      Sweep zurueck               RTH   5 NY-Vormittag Open aussen Level+-10 keins 16:00 Limit am Level 271  1.42  1.46  2.20   47 3706.34       2.07
+      POC-Abpraller             Woche  30 NY-Vormittag        egal Level+-10          3R Limit am Level  87  2.19  1.19  1.15   20 1140.98       2.08
+      POC-Abpraller             Woche  30 NY-Vormittag        egal Level+-10   T0 Profil Limit am Level  85  1.87  1.48  1.20   20 1056.40       2.07
+      Sweep zurueck             Woche   1       London        egal Level+-10 keins 16:00         sofort 176  1.99  1.29  1.13   30 3095.04       1.90
+      POC-Abpraller             Woche  30          RTH  Open innen Level+-10          3R Limit am Level 104  1.70  1.56  1.15   20 1263.16       2.04
+ Ausbruch+Ruecktest               RTH   1 NY-Vormittag  Open innen   fest 30   T0 Profil         sofort 155  1.52  1.45  1.79   18 3997.20       1.71
+      Sweep zurueck               RTH   5          RTH Open aussen   fest 30 keins 16:00 Limit am Level 260  1.65  1.51  1.17   34 4959.90       1.79
+80%-Regel 1 Schluss             Woche   1 NY-Vormittag Open aussen Level+-10 keins 16:00         sofort 187  1.81  1.46  1.09   30 3456.98       1.80
+      POC-Abpraller             Woche  30 NY-Vormittag        egal Level+-10        1,5R Limit am Level  87  1.46  1.70  1.34   20  966.73       2.02
+ Ausbruch+Ruecktest               RTH   1 NY-Vormittag  Open innen   fest 30 keins 16:00 Limit am Level 265  1.59  1.49  1.27   35 5386.10       1.74
+        VA-Ausbruch               RTH   5 NY-Vormittag  Open innen  Struktur          3R Limit am Level 324  1.39  1.12  2.74   43 8033.96       1.69
+        VA-Ausbruch             Woche  30 NY-Vormittag  Open innen  Struktur          3R Limit am Level 101  1.20  1.30  2.38   19 3667.54       1.60
+       VA-Abpraller               RTH   5 NY-Vormittag Open aussen Level+-10 keins 16:00 Limit am Level 265  1.61  1.43  1.12   45 2808.60       1.91
+80%-Regel 1 Schluss             Woche   1 NY-Vormittag Open aussen Level+-10   T1 Profil         sofort 187  1.70  1.21  1.36   30 2979.98       1.72
+ Ausbruch+Ruecktest               RTH   1 NY-Vormittag  Open innen   fest 30 keins 16:00         sofort 302  1.28  1.68  1.32   42 6747.08       1.62
+ Ausbruch+Ruecktest Vortag H/L Globex  30 NY-Vormittag  Open innen   fest 30 keins 16:00         sofort 155  1.72  1.21  1.25   26 3098.20       1.63
+
+Laufzeit 18s
