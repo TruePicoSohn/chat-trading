@@ -256,3 +256,14 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   (schnelle, volumenarme Bewegung)**: Durchbruch 41,7 % vs. 0 %.
   → **Lektion 25: Bei MNQ wird nicht die Zone gehandelt, sondern ihr Scheitern. Volumenarme Impulszonen, die gebrochen werden (IFVG/Breaker), tragen; volumenreiche „Hot Zones“,
   Order Blocks, FVGs, Support und Sweeps als Umkehr-Signal tragen nicht.**
+
+---
+# Runden 273–274: Impuls-Scalping und „ohne Stopp mit viel Hebel“ (MNQ)
+- **Eigener Fehler gefunden (r273):** Bei Limit-Einstieg in der Kerzenmitte zählte das Ziel schon in der Füll-Minute – deren Hoch kann VOR der Füllung liegen. Dadurch sah
+  „Rücklauf in dünne Impulskerze“ gut aus (PF 1,3–1,6). Korrigiert: PF 0,84–0,94 **schon ohne Gebühren**, mit Kosten 0 von 3.564 Varianten. Alle anderen Engines geprüft:
+  dort zählt das Ziel bei Limit korrekt erst ab der nächsten Minute (r244/r250/r257/r265/r267/r271/r219).
+- Impuls-Scalping gesamt: vor Gebühren eine winzige Momentum-Tendenz (Auswahl-Test 1,50 vs. 0,93), nach 2,48 $ + 1 Tick Schlupf keine Kante.
+- **Sofort in den Impuls, ohne Stopp (r274):** Erwartungswert je Kontrakt schon BRUTTO negativ (−0,9 bis −2,8 $), netto −3,3 bis −5,2 $, Trefferquote 41–46 %.
+  Mit 5/10/20/40 Kontrakten (2-ATR-Impuls, 3 Min): 5 Jahre −71k / −142k / −283k / −566k $; Tage mit Zwischenverlust über der Lucid-Grenze 2 / 36 / 213 / 631.
+  → **Lektion 26: Hebel vergrößert nur, was da ist. Ist die Erwartung negativ, macht mehr Hebel den Verlust schneller – ohne Stopp platzt ein 50K-Konto bei 10+ Kontrakten regelmäßig.
+  Und: jede Limit-Füllung braucht die Regel „Ziel erst ab der nächsten Kerze“.**

@@ -1,0 +1,38 @@
+fertig 15s
+
+##### Kosten A: 3564 Varianten je Modus
+        bestanden  Median_PF  bester_PF
+Modus                                  
+Fade          0.0      0.252      0.958
+Muenze        0.0      0.247      0.874
+mit           0.0      0.234      1.065
+  Median-PF nach Impuls_k: {1.5: 0.26, 2.0: 0.239, 3.0: 0.198} | Fade: {1.5: 0.268, 2.0: 0.247, 3.0: 0.236}
+  Median-PF nach Volumen: {'alle': 0.242, 'dick': 0.228, 'duenn': 0.233} | Fade: {'alle': 0.252, 'dick': 0.225, 'duenn': 0.284}
+  Median-PF nach Einstieg: {'Limit Mitte': 0.27, 'sofort': 0.197} | Fade: {'Limit Mitte': 0.309, 'sofort': 0.214}
+  Median-PF nach Zeit_Min: {1: 0.287, 3: 0.198, 10: 0.214} | Fade: {1: 0.365, 3: 0.202, 10: 0.213}
+  Median-PF nach Ziel_Ticks: {8: 0.08, 16: 0.22, 32: 0.356} | Fade: {8: 0.083, 16: 0.233, 32: 0.379}
+  Median-PF nach Filter: {'Trend': 0.232, 'keiner': 0.236} | Fade: {'Trend': 0.264, 'keiner': 0.243}
+  Auswahl-Test mit: Top-20 nach Lernen+Pruefen -> PF 2026 Median 1.17 (65% > 1)
+  Auswahl-Test Fade: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.83 (25% > 1)
+  Auswahl-Test Muenze: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.62 (15% > 1)
+
+##### Kosten B brutto: 3564 Varianten je Modus
+        bestanden  Median_PF  bester_PF
+Modus                                  
+Fade        0.008      0.490      1.599
+Muenze      0.003      0.478      1.260
+mit         0.000      0.474      1.438
+  Median-PF nach Impuls_k: {1.5: 0.525, 2.0: 0.48, 3.0: 0.389} | Fade: {1.5: 0.524, 2.0: 0.477, 3.0: 0.446}
+  Median-PF nach Volumen: {'alle': 0.468, 'dick': 0.427, 'duenn': 0.508} | Fade: {'alle': 0.489, 'dick': 0.421, 'duenn': 0.565}
+  Median-PF nach Einstieg: {'Limit Mitte': 0.537, 'sofort': 0.417} | Fade: {'Limit Mitte': 0.552, 'sofort': 0.454}
+  Median-PF nach Zeit_Min: {1: 0.608, 3: 0.41, 10: 0.434} | Fade: {1: 0.647, 3: 0.427, 10: 0.44}
+  Median-PF nach Ziel_Ticks: {8: 0.278, 16: 0.44, 32: 0.601} | Fade: {8: 0.295, 16: 0.473, 32: 0.635}
+  Median-PF nach Filter: {'Trend': 0.481, 'keiner': 0.468} | Fade: {'Trend': 0.515, 'keiner': 0.471}
+  Auswahl-Test mit: Top-20 nach Lernen+Pruefen -> PF 2026 Median 1.50 (100% > 1)
+  Auswahl-Test Fade: Top-20 nach Lernen+Pruefen -> PF 2026 Median 1.07 (55% > 1)
+  Auswahl-Test Muenze: Top-20 nach Lernen+Pruefen -> PF 2026 Median 0.93 (30% > 1)
+
+Bestehen mit Kosten (mit): 0
+Empty DataFrame
+Columns: [Impuls_k, Volumen, Schluss_am_Extrem, Fenster, Filter, Einstieg, Ziel_Ticks, Stop_Ticks, Zeit_Min, N, PF_L, PF_P, PF_T, Signale_je_Tag]
+Index: []
