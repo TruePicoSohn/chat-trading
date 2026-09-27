@@ -1,0 +1,26 @@
+Median-PF (mind. 30 Lern-Trades) je Level x Sweep x Richtung:
+                            N 21-23  PF 21-23  PF 24-25  PF 2026
+Level       Sweep Richtung                                      
+POC         ja    gegen      1234.0      0.84      0.90     0.95
+                  mit        1234.0      0.97      0.85     0.97
+            nein  gegen      2700.5      0.83      0.83     0.86
+                  mit        2700.5      0.91      0.83     0.87
+Range-Mitte ja    gegen      1206.0      0.86      0.88     1.04
+                  mit        1206.0      0.98      0.90     0.93
+            nein  gegen      2825.5      0.84      0.83     0.92
+                  mit        2825.5      0.91      0.82     0.85
+
+Reel-Regel (POC, mit Sweep) - 62 Varianten, davon alle drei Zeitraeume PF > 1,1: 1
+ TF  N   Spanne Fenster Level Sweep  Ziel Richtung  N 21-23  PF 21-23  N 24-25  PF 24-25  N 2026  PF 2026
+15m 24  0.3 ATR     RTH   POC    ja 16:00      mit       30      1.91       25      0.52       2     9.54
+15m 24  0.3 ATR     RTH   POC    ja    2R      mit       30      1.54       25      0.72       2     7.20
+ 5m 12 0.15 ATR     RTH   POC    ja 16:00      mit      187      1.36      192      0.71      58     0.70
+ 5m 24 0.15 ATR     24h   POC    ja 16:00      mit      688      1.36      581      1.22     129     1.46
+ 5m 12 0.15 ATR     RTH   POC    ja    2R      mit      187      1.32      192      0.81      58     0.78
+15m 12  0.3 ATR     RTH   POC    ja 16:00      mit       97      1.30       81      0.65      13     1.55
+15m 12  0.3 ATR     RTH   POC    ja    2R      mit       97      1.20       81      0.72      13     1.08
+15m 24  0.3 ATR     24h   POC    ja 16:00      mit      345      1.16      305      0.76      53     1.74
+15m 24  0.3 ATR     24h   POC    ja    2R      mit      345      1.13      305      0.84      53     1.44
+ 5m 24 0.15 ATR     24h   POC    ja    2R      mit      688      1.11      581      1.09     129     0.94
+ 5m 12 0.15 ATR     24h   POC    ja 16:00      mit     2641      1.11     2297      1.02     603     1.14
+ 5m 24  0.3 ATR     24h   POC    ja 16:00      mit     1234      1.09     1053      0.85     316     1.28
