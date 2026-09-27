@@ -10,6 +10,8 @@ from multiprocessing import Pool
 sys.path.insert(0, "."); sys.path.insert(0, "nacht")
 MK = os.environ.get("MARKT", "MNQ")
 SPEC = {"MNQ": (0.25, 2.0, 2.48, 4.0, 150.0), "BTC": (5.0, 0.1, 4.0, None, None)}
+SPEC.update({"ES": (0.25, 5.0, 2.48, 0.83, 31.2), "MGC": (0.1, 10.0, 2.48, 0.34, 12.6), "MCL": (0.01, 100.0, 2.48, 0.03, 1.05)})   # Runde 259: Mikros MES/MGC/MCL, Stop-Grenzen wie MNQ 4-150 Pkt skaliert
+RTHW = {"MGC": (500, 795), "MCL": (540, 855)}.get(MK, (570, 945))                                                          # Runde 259: Markt-RTH
 
 @numba.njit(cache=True)
 def simb(t, o, h, l, c, nm, sj, sdr, sdist, crv, trs, tro, tick, pv, fee):
@@ -99,7 +101,7 @@ EXITS = {"1R": (1.0, 0, 0), "2R": (2.0, 0, 0), "3R": (3.0, 0, 0), "Trail 1R/1R":
 def pf(x): return x[x > 0].sum() / -x[x < 0].sum() if (x < 0).any() else (np.inf if len(x) else np.nan)
 def eval_(name):
     S, F, b = G; j0, dr0, st0 = S[name]; tk, pv, fee = SPEC[MK][:3]; rows = []; rng = np.random.default_rng(abs(hash(name)) % 2**32)
-    nm = b["nm"]; rth = (nm[j0] >= 570) & (nm[j0] < 945)
+    nm = b["nm"]; rth = (nm[j0] >= RTHW[0]) & (nm[j0] < RTHW[1])
     for zuf in (False, True):
         dr = rng.choice(np.array([-1, 1]), len(dr0)) if zuf else dr0
         for fen in ("RTH", "ganzer Tag"):

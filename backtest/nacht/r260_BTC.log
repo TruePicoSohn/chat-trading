@@ -1,0 +1,164 @@
+Profile fertig 4s (1305 Sitzungen, 262 Wochen)
+TF 1m fertig 23s
+TF 5m fertig 36s
+TF 15m fertig 49s
+TF 30m fertig 61s
+
+20058 Varianten je Modus (mit Trades). Bestanden = PF > 1 in Lernen, Pruefen, Test (>= 15/15/10 Trades); robust = zusaetzlich L und P > 1,1.
+
+=== GESAMT
+        Median_PF  Median_PF_brutto  besteht  robust
+Modus                                               
+Muenze      0.612             1.064    0.006      56
+Regel       0.613             1.077    0.007      75
+gegen       0.602             1.054    0.003      23
+
+=== nach Setup (Anteil bestanden)
+Modus                  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Setup                                                                  
+VA-Ausbruch             0.005  0.012  0.000             0.73      0.007
+Ausbruch+Ruecktest      0.005  0.010  0.000             0.67      0.005
+80%-Regel 2 Schluesse   0.012  0.013  0.002             0.75      0.001
+Nackter-POC-Magnet      0.000  0.000  0.000             0.79      0.000
+Sweep zurueck           0.007  0.007  0.005             0.58      0.000
+POC-Abpraller           0.003  0.000  0.004             0.54     -0.004
+VA-Abpraller            0.002  0.001  0.005             0.51     -0.004
+80%-Regel 1 Schluss     0.016  0.006  0.000             0.72     -0.010
+
+=== nach Profil (Anteil bestanden)
+Modus              Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Profil                                                             
+Vortag H/L RTH      0.004  0.010  0.005             0.62      0.005
+Woche               0.009  0.012  0.003             0.63      0.003
+Vortag H/L Globex   0.005  0.007  0.001             0.63      0.002
+Globex              0.004  0.003  0.001             0.63     -0.001
+RTH                 0.005  0.002  0.003             0.57     -0.003
+
+=== nach TF (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+TF                                                     
+1       0.002  0.005  0.000             0.53      0.003
+15      0.005  0.008  0.002             0.66      0.003
+0       0.000  0.000  0.000             0.79      0.000
+30      0.008  0.008  0.007             0.66      0.000
+5       0.007  0.005  0.001             0.60     -0.002
+
+=== nach Fenster (Anteil bestanden)
+Modus           Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Fenster                                                         
+RTH              0.004  0.006  0.002             0.61      0.002
+09:30            0.000  0.000  0.000             0.79      0.000
+RTH 1. Haelfte   0.008  0.008  0.004             0.63      0.000
+London           0.002  0.001  0.001             0.57     -0.001
+
+=== nach Filter (Anteil bestanden)
+Modus        Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Filter                                                       
+egal          0.004  0.005  0.003             0.59      0.001
+<=0,5 ATR     0.000  0.000  0.000             0.74      0.000
+<=1 ATR       0.000  0.000  0.000             0.84      0.000
+<=2 ATR       0.000  0.000  0.000             0.89      0.000
+Open aussen   0.009  0.009  0.001             0.67      0.000
+Open innen    0.003  0.005  0.005             0.57      0.000
+
+=== nach Stop (Anteil bestanden)
+Modus         Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Stop                                                          
+fest 30        0.004  0.006  0.002             0.62      0.002
+0,5x Abstand   0.000  0.000  0.000             0.84      0.000
+1x Abstand     0.000  0.000  0.000             0.86      0.000
+Struktur       0.011  0.011  0.002             0.67      0.000
+Level+-10      0.002  0.003  0.004             0.56     -0.001
+
+=== nach Ziel (Anteil bestanden)
+Modus        Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Ziel                                                         
+T0 Profil     0.006  0.014  0.000             0.62      0.008
+T1 Profil     0.004  0.007  0.004             0.59      0.003
+3R            0.004  0.004  0.001             0.60      0.000
+1,5R          0.003  0.001  0.000             0.51     -0.002
+keins 16:00   0.010  0.007  0.007             0.74     -0.003
+
+=== nach Einstieg (Anteil bestanden)
+Modus           Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Einstieg                                                        
+sofort           0.007  0.009  0.005             0.69      0.002
+Limit am Level   0.004  0.004  0.000             0.52      0.000
+
+=== Setup x Ziel (Profil-Ziele vs. R-Ziele)
+Modus                              Muenze  Regel  gegen  Vorsprung
+Setup                 Ziel                                        
+Ausbruch+Ruecktest    T0 Profil     0.009  0.032  0.000      0.023
+VA-Ausbruch           T0 Profil     0.011  0.029  0.000      0.018
+80%-Regel 1 Schluss   T1 Profil     0.004  0.021  0.000      0.017
+80%-Regel 2 Schluesse T1 Profil     0.012  0.025  0.000      0.012
+                      keins 16:00   0.008  0.017  0.008      0.008
+VA-Ausbruch           keins 16:00   0.004  0.010  0.001      0.006
+                      3R            0.005  0.010  0.000      0.005
+Sweep zurueck         T1 Profil     0.008  0.013  0.006      0.005
+80%-Regel 2 Schluesse T0 Profil     0.008  0.012  0.000      0.004
+Ausbruch+Ruecktest    T1 Profil     0.000  0.002  0.000      0.002
+VA-Ausbruch           T1 Profil     0.002  0.004  0.000      0.002
+Sweep zurueck         T0 Profil     0.006  0.008  0.000      0.001
+Ausbruch+Ruecktest    1,5R          0.000  0.001  0.000      0.001
+                      3R            0.000  0.001  0.000      0.001
+Nackter-POC-Magnet    T0 Profil     0.000  0.000  0.000      0.000
+VA-Abpraller          T0 Profil     0.000  0.000  0.000      0.000
+                      3R            0.000  0.000  0.000      0.000
+                      1,5R          0.000  0.000  0.000      0.000
+Sweep zurueck         3R            0.005  0.005  0.003      0.000
+Nackter-POC-Magnet    keins 16:00   0.000  0.000  0.000      0.000
+                      3R            0.000  0.000  0.000      0.000
+POC-Abpraller         T0 Profil     0.000  0.000  0.000      0.000
+Nackter-POC-Magnet    1,5R          0.000  0.000  0.000      0.000
+VA-Ausbruch           1,5R          0.003  0.001  0.000     -0.001
+POC-Abpraller         T1 Profil     0.004  0.002  0.000     -0.002
+                      1,5R          0.000  0.000  0.002     -0.002
+Sweep zurueck         1,5R          0.003  0.000  0.001     -0.003
+Ausbruch+Ruecktest    keins 16:00   0.016  0.013  0.001     -0.004
+80%-Regel 2 Schluesse 3R            0.012  0.008  0.000     -0.004
+POC-Abpraller         3R            0.000  0.000  0.006     -0.006
+Sweep zurueck         keins 16:00   0.011  0.008  0.015     -0.008
+80%-Regel 1 Schluss   T0 Profil     0.008  0.000  0.000     -0.008
+VA-Abpraller          keins 16:00   0.005  0.003  0.013     -0.010
+POC-Abpraller         keins 16:00   0.008  0.000  0.011     -0.011
+VA-Abpraller          T1 Profil     0.003  0.001  0.013     -0.011
+80%-Regel 1 Schluss   1,5R          0.017  0.000  0.000     -0.017
+80%-Regel 2 Schluesse 1,5R          0.021  0.004  0.000     -0.017
+80%-Regel 1 Schluss   keins 16:00   0.025  0.004  0.000     -0.021
+                      3R            0.025  0.004  0.000     -0.021
+
+=== Robuste Kandidaten: 75
+                Setup            Profil  TF        Fenster      Filter     Stop        Ziel       Einstieg   N  PF_L  PF_P  PF_T  N_T  Summe$  PF_brutto
+   Ausbruch+Ruecktest    Vortag H/L RTH   1 RTH 1. Haelfte  Open innen  fest 30   T0 Profil         sofort 131  2.91  1.51  2.78   18 2282.34       3.23
+   Ausbruch+Ruecktest    Vortag H/L RTH   1 RTH 1. Haelfte        egal  fest 30   T0 Profil         sofort 185  2.17  1.79  2.98   20 2907.91       2.98
+80%-Regel 2 Schluesse             Woche  30            RTH Open aussen Struktur   T0 Profil         sofort 101  1.18  1.94  7.05   10 1469.54       2.45
+   Ausbruch+Ruecktest    Vortag H/L RTH   1            RTH  Open innen  fest 30   T0 Profil         sofort 163  2.20  1.46  2.22   21 2019.63       2.77
+80%-Regel 2 Schluesse Vortag H/L Globex  15 RTH 1. Haelfte Open aussen Struktur   T1 Profil Limit am Level  66  1.16  2.33  1.11   13 1481.64       2.24
+   Ausbruch+Ruecktest    Vortag H/L RTH   1            RTH        egal  fest 30   T0 Profil         sofort 221  1.79  1.75  2.42   23 2729.30       2.71
+   Ausbruch+Ruecktest Vortag H/L Globex   1 RTH 1. Haelfte  Open innen  fest 30   T0 Profil         sofort 117  2.43  1.52  1.20   16 1286.72       2.61
+80%-Regel 2 Schluesse    Vortag H/L RTH  30            RTH Open aussen Struktur        1,5R Limit am Level  62  1.12  2.21  1.15   11  979.48       2.24
+   Ausbruch+Ruecktest    Vortag H/L RTH   1 RTH 1. Haelfte        egal  fest 30   T0 Profil Limit am Level 151  1.83  1.76  1.39   14 1499.21       2.77
+        Sweep zurueck             Woche   5 RTH 1. Haelfte Open aussen  fest 30 keins 16:00         sofort  63  1.41  1.80  2.20   10  682.76       2.50
+        Sweep zurueck             Woche   5 RTH 1. Haelfte Open aussen Struktur   T0 Profil         sofort  64  1.15  1.45 15.00   11  915.06       2.12
+80%-Regel 2 Schluesse Vortag H/L Globex  15 RTH 1. Haelfte Open aussen Struktur          3R Limit am Level  66  1.29  2.00  1.08   13 1192.14       2.04
+   Ausbruch+Ruecktest Vortag H/L Globex   1 RTH 1. Haelfte        egal  fest 30   T0 Profil         sofort 144  1.83  1.67  1.20   16 1451.64       2.45
+80%-Regel 2 Schluesse Vortag H/L Globex  15 RTH 1. Haelfte Open aussen Struktur keins 16:00 Limit am Level  66  1.16  2.00  1.08   13 1142.14       2.01
+        Sweep zurueck             Woche   5            RTH Open aussen Struktur   T0 Profil         sofort  67  1.12  1.42 15.00   11  891.18       2.09
+   Ausbruch+Ruecktest    Vortag H/L RTH   1            RTH        egal  fest 30   T0 Profil Limit am Level 178  1.59  1.79  1.08   17 1426.02       2.60
+        Sweep zurueck             Woche   5            RTH Open aussen  fest 30 keins 16:00         sofort  66  1.26  1.72  2.20   10  615.77       2.34
+        Sweep zurueck             Woche  15 RTH 1. Haelfte Open aussen Struktur   T0 Profil         sofort 100  1.38  1.53  2.21   12 1332.50       1.90
+   Ausbruch+Ruecktest Vortag H/L Globex   1            RTH  Open innen  fest 30   T0 Profil         sofort 145  1.86  1.44  1.03   18 1129.40       2.29
+          VA-Ausbruch    Vortag H/L RTH   1 RTH 1. Haelfte  Open innen  fest 30   T0 Profil Limit am Level 174  1.79  1.35  1.32   25 1248.30       2.43
+   Ausbruch+Ruecktest Vortag H/L Globex   1            RTH        egal  fest 30   T0 Profil         sofort 173  1.59  1.58  1.03   18 1343.87       2.25
+80%-Regel 2 Schluesse             Woche  15 RTH 1. Haelfte Open aussen Struktur   T0 Profil         sofort  90  1.50  1.43  2.26   14 1063.10       1.86
+        Sweep zurueck            Globex  15 RTH 1. Haelfte Open aussen Struktur   T1 Profil Limit am Level 145  1.59  1.43  1.70   17 1506.30       1.95
+        Sweep zurueck             Woche  15            RTH Open aussen Struktur   T0 Profil         sofort 103  1.34  1.46  2.21   12 1239.62       1.84
+   Ausbruch+Ruecktest Vortag H/L Globex  30 RTH 1. Haelfte  Open innen Struktur keins 16:00 Limit am Level  52  1.43  1.52  1.51   14  311.08       2.48
+        Sweep zurueck             Woche  15 RTH 1. Haelfte Open aussen Struktur keins 16:00         sofort 100  1.27  1.40  3.23   12 1442.00       1.77
+        Sweep zurueck Vortag H/L Globex  30 RTH 1. Haelfte Open aussen Struktur   T1 Profil Limit am Level  80  1.13  1.68  1.07   13 1046.20       1.81
+   Ausbruch+Ruecktest Vortag H/L Globex   1 RTH 1. Haelfte  Open innen Struktur   T0 Profil         sofort 114  1.40  1.49  1.59   16  652.56       2.60
+   Ausbruch+Ruecktest               RTH   5 RTH 1. Haelfte  Open innen  fest 30 keins 16:00 Limit am Level 128  1.52  1.37  1.65   15  785.22       2.40
+   Ausbruch+Ruecktest    Vortag H/L RTH  30 RTH 1. Haelfte  Open innen Struktur        1,5R         sofort 117  1.14  1.68  1.25   20  847.93       2.04
+
+Laufzeit 63s
