@@ -1,1 +1,64 @@
 Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
+1800 Aufstellungen berechnet in 1067s
+
+################ 50K (Gebuehr je Eval 150 $ angenommen)
+Gleiche Aufstellung Eval+Funded - Top 10 (Starts 2021-10..2024-09):
+ Netto12M  Auszahlungen  Evals  bestanden  geplatzt                Aufstellung
+  8785.68          6.00   8.25       2.22      0.83 P3 C1 L2+2@45 B1 I2 HG1 M1
+  8753.20          6.11   8.19       2.25      0.78    P3 L2+2@45 B1 I1 HG1 M1
+  8722.44          5.75   7.28       2.19      0.89    P3 L1+2@45 B1 I2 HG1 M1
+  8686.25          5.83   6.31       2.47      1.17    P3 L1+2@45 B1 I1 HG1 M1
+  8646.92          6.03   6.97       2.47      1.14       P3 L1+2@45 B1 I2 HG1
+  8453.48          5.94   6.42       2.47      1.11       P3 L1+2@45 B1 I1 HG1
+  8411.39          5.72   7.08       2.47      1.03 P3 C1 L1+2@45 B1 I2 HG1 M1
+  8332.11          5.58   7.75       2.14      0.78     P3 C1 L2+2@45 B1 I2 M1
+  8243.26          5.64   6.78       2.39      0.94 P3 C1 L1+2@45 B1 I1 HG1 M1
+  8188.84          5.83   8.94       2.56      1.33       P3 C2 L2+2@45 B1 HG1
+  Referenz ORB Pro 2 allein: Netto12M 2,549 $ | Auszahlungen 2.2 | Evals 3.0
+  Referenz Kombi P2 C1 L2: Netto12M 5,698 $ | Auszahlungen 4.3 | Evals 3.3
+
+Getrennte Aufstellung Eval / Funded - Top 8:
+ Netto12M  Auszahlungen  Evals  bestanden  geplatzt        Eval-Aufstellung         Funded-Aufstellung
+  9441.79          6.47   7.86       2.61      1.11    P3 C1 L2+2@45 B1 HG1 P3 C2 L1+2@45 B1 I2 HG1 M1
+  9309.27          6.28   7.83       2.47      0.97    P3 C1 L2+2@45 B1 HG1 P3 C1 L1+2@45 B1 I1 HG1 M1
+  9296.55          6.19   7.25       2.58      1.11       P3 C2 L1+2@45 HG1    P3 L1+2@45 B1 I2 HG1 M1
+  9275.70          6.06   7.69       2.19      0.78  P3 C1 L2+2@45 B1 I2 M1 P3 C1 L2+2@45 B1 I2 HG1 M1
+  9125.02          6.14   6.86       2.58      1.11       P3 C2 L1+2@45 HG1    P3 L1+2@45 B1 I1 HG1 M1
+  9107.66          6.03   7.19       2.50      1.00 P3 C1 L2+2@45 I2 HG1 M1 P3 C1 L2+2@45 B1 I2 HG1 M1
+  9102.54          6.03   7.39       2.19      0.78  P3 C1 L2+2@45 B1 I2 M1 P3 C1 L2+2@45 B1 I1 HG1 M1
+  9086.69          6.14   7.42       2.50      1.03 P3 C1 L2+2@45 I2 HG1 M1 P3 C2 L1+2@45 B1 I2 HG1 M1
+  BESTE getrennt   Lernen: Netto12M   9,442 $ | TEST (Starts Q4/2025 bis 09/2026): Netto   7,550 $, Auszahlungen 5.0, Evals 9.7
+  BESTE gleich     Lernen: Netto12M   8,786 $ | TEST (Starts Q4/2025 bis 09/2026): Netto   7,839 $, Auszahlungen 5.3, Evals 9.0
+  Kombi P2 C1 L2   Lernen: Netto12M   5,698 $ | TEST (Starts Q4/2025 bis 09/2026): Netto   7,769 $, Auszahlungen 5.0, Evals 2.7
+  ORB Pro 2        Lernen: Netto12M   2,549 $ | TEST (Starts Q4/2025 bis 09/2026): Netto     -14 $, Auszahlungen 0.7, Evals 3.7
+
+################ 150K (Gebuehr je Eval 300 $ angenommen)
+Gleiche Aufstellung Eval+Funded - Top 10 (Starts 2021-10..2024-09):
+ Netto12M  Auszahlungen  Evals  bestanden  geplatzt                     Aufstellung
+ 10005.67          4.92   2.53       1.44      0.31         P3 C2 L2+2@45 B1 I2 HG1
+  9972.47          4.78   2.72       1.47      0.42      P3 C2 L2+2@45 B1 I2 HG1 M1
+  9783.86          4.58   3.44       1.56      0.53 P2+2@45 C2 L2+2@45 B1 I2 HG1 M1
+  9770.42          4.81   2.53       1.36      0.33         P3 L2+2@45 B1 I2 HG1 M1
+  9766.07          4.56   2.78       1.44      0.44      P3 C2 L2+2@45 B1 I1 HG1 M1
+  9762.22          4.61   2.75       1.44      0.39         P3 C2 L2+2@45 B1 HG1 M1
+  9748.21          4.36   2.86       1.61      0.50 P2+2@45 C1 L2+2@45 B1 I2 HG1 M1
+  9669.35          4.67   2.58       1.36      0.28      P3 C2 L1+2@45 B1 I2 HG1 M1
+  9620.22          4.31   3.25       1.47      0.44 P2+2@45 C2 L2+2@45 B1 I1 HG1 M1
+  9560.21          4.25   3.00       1.39      0.39    P2+2@45 C2 L2+2@45 B1 HG1 M1
+  Referenz ORB Pro 2 allein: Netto12M 802 $ | Auszahlungen 0.8 | Evals 1.2
+  Referenz Kombi P2 C1 L2: Netto12M 3,896 $ | Auszahlungen 2.9 | Evals 1.6
+
+Getrennte Aufstellung Eval / Funded - Top 8:
+ Netto12M  Auszahlungen  Evals  bestanden  geplatzt           Eval-Aufstellung         Funded-Aufstellung
+ 10383.00          5.03   2.67       1.47      0.42    P3 C2 L2+2@45 B1 I2 HG1 P3 C2 L2+2@45 B1 I2 HG1 M1
+ 10200.63          4.94   2.53       1.36      0.17       P3 C2 L2+2@45 I2 HG1 P3 C2 L2+2@45 B1 I2 HG1 M1
+ 10148.88          5.08   2.67       1.53      0.42    P3 C2 L2+2@45 B1 I2 HG1 P3 C2 L2+2@45 B1 I1 HG1 M1
+ 10122.66          4.83   2.78       1.47      0.44       P3 C2 L2+2@45 B1 HG1 P3 C2 L2+2@45 B1 I2 HG1 M1
+ 10104.81          4.94   2.72       1.42      0.36    P3 C2 L1+2@45 B1 I2 HG1 P3 C2 L2+2@45 B1 I2 HG1 M1
+ 10092.77          5.08   3.50       1.58      0.56   P2+2@45 C2 L2+2@45 B1 I2 P3 C2 L2+2@45 B1 I2 HG1 M1
+ 10085.14          4.92   2.56       1.36      0.25    P3 C1 L1+2@45 B1 I2 HG1 P3 C2 L2+2@45 B1 I2 HG1 M1
+ 10074.13          4.81   2.67       1.42      0.33 P3 C2 L1+2@45 B1 I2 HG1 M1 P3 C2 L2+2@45 B1 I2 HG1 M1
+  BESTE getrennt   Lernen: Netto12M  10,383 $ | TEST (Starts Q4/2025 bis 09/2026): Netto  12,363 $, Auszahlungen 5.0, Evals 3.7
+  BESTE gleich     Lernen: Netto12M  10,006 $ | TEST (Starts Q4/2025 bis 09/2026): Netto  12,363 $, Auszahlungen 5.0, Evals 3.7
+  Kombi P2 C1 L2   Lernen: Netto12M   3,896 $ | TEST (Starts Q4/2025 bis 09/2026): Netto   9,324 $, Auszahlungen 5.0, Evals 2.0
+  ORB Pro 2        Lernen: Netto12M     802 $ | TEST (Starts Q4/2025 bis 09/2026): Netto     208 $, Auszahlungen 1.0, Evals 1.0
