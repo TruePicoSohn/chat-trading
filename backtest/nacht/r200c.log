@@ -1,0 +1,20 @@
+(a) 2026 gleiche Signale: Ausfuehrung Sekunden vs. 1m-Kerzen
+Macro tf1 LB60 beide 1:2  SEKUNDEN                         N   472 PF 1.09 Summe   +1,975 $ | 2026:1.09
+Macro tf1 LB60 beide 1:2  1m-KERZEN                        N   472 PF 1.09 Summe   +2,009 $ | 2026:1.09
+Macro tf1 LB30 Breaker 1:2  SEKUNDEN                       N   312 PF 1.38 Summe   +5,267 $ | 2026:1.38
+Macro tf1 LB30 Breaker 1:2  1m-KERZEN                      N   312 PF 1.38 Summe   +5,267 $ | 2026:1.38
+Macro tf1 LB120 beide 1:2  SEKUNDEN                        N   312 PF 1.20 Summe   +3,087 $ | 2026:1.20
+Macro tf1 LB120 beide 1:2  1m-KERZEN                       N   312 PF 1.21 Summe   +3,121 $ | 2026:1.21
+Macro tf3 LB60 beide 1:2  SEKUNDEN                         N   120 PF 0.96 Summe     -278 $ | 2026:0.96
+Macro tf3 LB60 beide 1:2  1m-KERZEN                        N   120 PF 0.96 Summe     -278 $ | 2026:0.96
+SB tf1 Kante Ziel Liq  SEKUNDEN                            N   139 PF 1.54 Summe   +3,546 $ | 2026:1.54
+SB tf1 Kante Ziel Liq  1m-KERZEN                           N   141 PF 1.38 Summe   +2,801 $ | 2026:1.38
+
+(b) 5 Jahre 1m-Kerzen 2021-2025 fuer die Tick-Besten
+Macro tf1 LB30 Breaker 1:2                                 N  1919 PF 0.91 Summe   -6,699 $ | 2021:0.59 2022:0.93 2023:0.97 2024:0.83 2025:0.98
+Macro tf1 LB30 Breaker 1:1                                 N  1919 PF 0.86 Summe   -9,261 $ | 2021:0.61 2022:0.79 2023:0.90 2024:0.84 2025:0.95
+Macro tf1 LB30 beide 1:2                                   N  4160 PF 0.89 Summe  -17,181 $ | 2021:0.48 2022:0.94 2023:0.88 2024:0.86 2025:0.94
+Macro tf1 LB120 Breaker 1:2                                N   741 PF 0.97 Summe     -934 $ | 2021:0.51 2022:1.07 2023:0.97 2024:0.94 2025:1.00
+
+SilverBullet 10-11/14-15 tf1 Kante Ziel Liq                N   490 PF 0.71 Summe   -7,990 $ | 2021:0.44 2022:0.71 2023:0.47 2024:0.73 2025:0.93
+SilverBullet 10-11/14-15 tf1 Mitte Ziel Liq                N   444 PF 0.68 Summe   -7,897 $ | 2021:0.53 2022:0.65 2023:0.44 2024:0.78 2025:0.84

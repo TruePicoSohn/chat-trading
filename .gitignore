@@ -12,3 +12,4 @@ backtest/nacht/r188_mbt_sek.npz
 backtest/nacht/r188_trades.parquet
 backtest/nacht/r189_trades.parquet
 backtest/nacht/r200_sek.npz
+backtest/nacht/r200_trades.pkl

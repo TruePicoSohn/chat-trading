@@ -1,0 +1,24 @@
+Macro tf1 LB60 beide   1:2 Filter ohne     | 5J Kerzen N  2859 PF 0.88 Summe  -12,777 $ | 2021:0.37 2022:0.97 2023:0.83 2024:0.93 2025:0.89
+                                             | 2026 Ticks N   495 PF 1.10 Summe   +2,369 $ | 2026:1.10
+Macro tf1 LB60 beide   1:2 Filter PD       | 5J Kerzen N  1829 PF 0.93 Summe   -4,607 $ | 2021:0.39 2022:1.00 2023:0.87 2024:0.95 2025:1.02
+                                             | 2026 Ticks N   284 PF 1.16 Summe   +2,264 $ | 2026:1.16
+Macro tf1 LB60 beide   1:2 Filter PD-gegen | 5J Kerzen N  1030 PF 0.79 Summe   -8,170 $ | 2021:0.33 2022:0.92 2023:0.73 2024:0.89 2025:0.73
+                                             | 2026 Ticks N   211 PF 1.01 Summe     +105 $ | 2026:1.01
+Macro tf1 LB60 beide   1:2 Filter Trend    | 5J Kerzen N  1390 PF 0.88 Summe   -6,237 $ | 2021:0.51 2022:1.01 2023:0.98 2024:0.93 2025:0.74
+                                             | 2026 Ticks N   244 PF 1.24 Summe   +2,640 $ | 2026:1.24
+Macro tf1 LB30 Breaker 1:2 Filter ohne     | 5J Kerzen N  1918 PF 0.91 Summe   -6,665 $ | 2021:0.60 2022:0.93 2023:0.97 2024:0.83 2025:0.98
+                                             | 2026 Ticks N   323 PF 1.42 Summe   +5,942 $ | 2026:1.42
+Macro tf1 LB30 Breaker 1:2 Filter PD       | 5J Kerzen N  1183 PF 1.03 Summe   +1,481 $ | 2021:0.59 2022:0.98 2023:1.15 2024:0.91 2025:1.21
+                                             | 2026 Ticks N   192 PF 1.59 Summe   +4,724 $ | 2026:1.59
+Macro tf1 LB30 Breaker 1:2 Filter PD-gegen | 5J Kerzen N   735 PF 0.73 Summe   -8,146 $ | 2021:0.61 2022:0.85 2023:0.71 2024:0.70 2025:0.68
+                                             | 2026 Ticks N   131 PF 1.20 Summe   +1,218 $ | 2026:1.20
+Macro tf1 LB30 Breaker 1:2 Filter Trend    | 5J Kerzen N   928 PF 0.84 Summe   -6,094 $ | 2021:0.70 2022:0.76 2023:0.96 2024:0.80 2025:0.91
+                                             | 2026 Ticks N   167 PF 1.75 Summe   +5,254 $ | 2026:1.75
+Macro tf1 LB120 beide   1:2 Filter ohne     | 5J Kerzen N  1949 PF 0.88 Summe   -9,523 $ | 2021:0.47 2022:1.05 2023:0.76 2024:0.90 2025:0.85
+                                             | 2026 Ticks N   325 PF 1.22 Summe   +3,449 $ | 2026:1.22
+Macro tf1 LB120 beide   1:2 Filter PD       | 5J Kerzen N  1389 PF 0.91 Summe   -4,673 $ | 2021:0.51 2022:1.03 2023:0.78 2024:0.88 2025:0.99
+                                             | 2026 Ticks N   205 PF 1.25 Summe   +2,637 $ | 2026:1.25
+Macro tf1 LB120 beide   1:2 Filter PD-gegen | 5J Kerzen N   560 PF 0.79 Summe   -4,849 $ | 2021:0.39 2022:1.11 2023:0.67 2024:0.95 2025:0.63
+                                             | 2026 Ticks N   120 PF 1.16 Summe     +812 $ | 2026:1.16
+Macro tf1 LB120 beide   1:2 Filter Trend    | 5J Kerzen N   961 PF 0.91 Summe   -3,321 $ | 2021:0.70 2022:1.10 2023:0.88 2024:1.10 2025:0.71
+                                             | 2026 Ticks N   150 PF 1.34 Summe   +2,327 $ | 2026:1.34
