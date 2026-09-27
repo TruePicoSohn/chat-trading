@@ -137,3 +137,22 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - **BTC (r234, Binance 2019–26, 6 Bp Kosten):** Median-PF 0,76–0,82; praktisch nichts besteht. News-Tage eher schlechter.
 - **Lektion 13 (r235, bestätigt): ORB 09:30 (B) und ORB 10:00 (C) an News-Tagen (FOMC/CPI/NFP) aussetzen.** PF an News-Tagen 0,2–0,8 in allen drei Zeiträumen, sonst 1,3–2,6. London-ORB und Noise-Area laufen an News-Tagen besonders gut.
 - **Sitzungsplan v2 (r236):** News-Regel und neue Kandidaten verbessern den PF leicht (1,70 → 1,73), aber nicht die Zeit bis zur Auszahlung (Median bleibt bei ~60 Handelstagen). Das Tempo ist ausgereizt, weil die Auszahlungsregel (5 Tage ≥ 150 $, 50 %, min. 500 $) begrenzt.
+
+---
+# Runden 240–243: Fehler-Audit, exakter MNQ-Neutest, BTC-Neutest, Lucid-Drawdown, Elder
+- **Fehlerregister (alle gefunden und behoben):** r174 Vorgriff; r209b London-Box um 01:00 statt 03:00; r218 Holy-Grail-Einstieg zum Eröffnungskurs der Signalkerze (Vorgriff);
+  r230 Speicherüberlauf; r232 überschattete Variable; r239 LSR-Zeitstempel falsch (Filter griff nie); NFP-„erster Freitag“ an 6 von 48 Terminen falsch → echter Kalender `kalender.py`;
+  r243 SafeZone-Stop vom Schluss statt vom Einstieg gemessen und Wochen-Zuordnung mit falscher Zeiteinheit. Additive Tagessummen (R/W/N3) wurden in r240 durch exaktes Netting ersetzt → Ergebnis nicht aufgebläht.
+- **MNQ exakt (r240/r240b):** Bester Plan „Sitzungsplan ohne R + I1“ (L2 P2 C1 B1 W1 N3 I1, News-Regel an): PF 1,81, 5 Jahre +132 k$, MaxDD −4,5 k$, jedes Jahr PF ≥ 1,49;
+  TEST 63 Handelstage Median bis zur 1. Auszahlung, 48 % ≤ 60 Tage, netto ~6,1 k$/Jahr. W und N3 auf Ticks 2026 = Bars (PF 1,82/1,82 bzw. 1,99/2,02).
+- **BTC einheitlich (r241/r241b), mit Zufalls-Kontrolle:** Kapitulations-Kauf (60-Min-Absturz ≥ 4 Sigma, 60 Min halten) PF 1,28/1,03/1,10 bei 6 Bp Börsenkosten, aber bei 12 Bp (CFD) 1,17/0,90/0,92.
+  Verbesserte Hoss 1,16/1,01/1,06 (+1,9 Bp je Trade → zu dünn). Beide an News-Tagen schwächer (Hoss PF 0,57). → **Lektion 14: BTC-Kanten existieren nur mit Börsengebühren; über CFD/MT5 weg.**
+- **Lucid-Flex-Drawdown (r242, Hilfe-Center 09/2026):** MLL 2.000 $ unter dem höchsten TAGESSCHLUSS, steigt nur mit Schlüssen, sperrt bei 50.100 $, sobald ein Schluss > 52.100 $;
+  Auszahlungsantrag setzt MLL auf 50.100 $; Reset (nur Eval, 90 $) setzt Saldo, MLL und Tage zurück. Quellen uneins, ob Berührung INTRADAY bricht → Simulation nutzt die strenge Variante.
+  Locker (nur Schluss) wäre ~+300 $/Jahr und 3 Tage schneller → **Lektion 15: Die Ergebnisse sind konservativ gerechnet; nicht auf die lockere Auslegung verlassen.**
+- **Elder Triple Screen (r243):** MNQ intraday (5m, Gezeiten 30m/60m, Force Index 2, Buy-Stop, SafeZone): Median-PF 0,76, 0 % bestehen – schlechter als Münzwurf.
+  MNQ Swing Tag/Woche: 4 % bestehen (zu wenige Trades). **BTC Swing Tag/Woche: Median-PF 1,13, 33 % bestehen alle drei Zeiträume, Kontrollen 0 %**;
+  bester Kandidat „grün, SafeZone, 3R, Order 3 Tage gültig“ PF 1,21/1,28/2,12 (143 Trades in 7,7 Jahren). Das ist im Kern Wochen-Trendfolge; für Lucid (Tageshandel) nicht nutzbar.
+  → **Lektion 16: Elders Methode funktioniert dort, wofür sie gebaut ist (Tag/Woche, trendstarker Markt), nicht intraday im Index-Future.**
+- **Trade-X-Lernplan (PDF):** Grundregeln (Trend von groß nach klein, EMA 50/200, RSI-Divergenz, CRV ≥ 3:1, 1–3 % Risiko, keine News) – alles schon getestet;
+  RSI/EMA-Signale allein ohne Kante (r233), 3R-Ziele nur in Verbindung mit einer echten Einstiegskante sinnvoll, News-Pause bestätigt (Lektion 13).

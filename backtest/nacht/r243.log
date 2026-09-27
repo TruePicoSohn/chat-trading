@@ -1,0 +1,62 @@
+
+######## MNQ intraday 5m, Gezeiten 30m: 96 Varianten
+  Elder : Median-PF 0.76 | PF>1: 3% | alle 3 Zeitraeume >1: 0%
+  gegen : Median-PF 0.87 | PF>1: 0% | alle 3 Zeitraeume >1: 0%
+  Muenze: Median-PF 0.83 | PF>1: 0% | alle 3 Zeitraeume >1: 0%
+  Elder - Top 8 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten):
+                                     Variante    N  Treffer   PF  Summe  PF_L  PF_P  PF_T  N_T
+Elder  nicht rot SafeZone Ziel Zeit gueltig 1 2771     0.32 1.01   2067  1.04  1.06  0.85  381
+ Elder  nicht rot SafeZone Ziel 3.0 gueltig 1 3238     0.34 1.00    900  1.01  1.06  0.88  440
+ Elder  nicht rot SafeZone Ziel 2.0 gueltig 1 3876     0.37 0.97  -6750  1.00  1.01  0.85  520
+Elder  gruen     SafeZone Ziel Zeit gueltig 1 2474     0.32 0.99  -1330  0.95  1.08  0.93  333
+ Elder  nicht rot SafeZone Ziel 1.5 gueltig 1 4536     0.41 0.93 -20717  0.95  0.97  0.80  591
+ Elder  gruen     SafeZone Ziel 3.0 gueltig 1 2758     0.34 1.00   -851  0.93  1.08  0.98  368
+Elder  nicht rot SafeZone Ziel Zeit gueltig 3 2908     0.31 0.86 -35448  0.93  0.83  0.76  388
+ Elder  nicht rot SafeZone Ziel 3.0 gueltig 3 3325     0.33 0.86 -37363  0.93  0.85  0.75  440
+
+######## MNQ intraday 5m, Gezeiten 60m: 96 Varianten
+  Elder : Median-PF 0.76 | PF>1: 3% | alle 3 Zeitraeume >1: 0%
+  gegen : Median-PF 0.86 | PF>1: 3% | alle 3 Zeitraeume >1: 0%
+  Muenze: Median-PF 0.84 | PF>1: 3% | alle 3 Zeitraeume >1: 0%
+  Elder - Top 8 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten):
+                                     Variante    N  Treffer   PF  Summe  PF_L  PF_P  PF_T  N_T
+Elder  gruen     SafeZone Ziel Zeit gueltig 1 2464     0.33 1.03   4729  0.98  1.05  1.06  314
+ Elder  gruen     SafeZone Ziel 3.0 gueltig 1 2818     0.35 1.00    702  0.97  1.02  1.04  366
+ Elder  gruen     SafeZone Ziel 2.0 gueltig 1 3259     0.38 0.97  -7125  0.94  0.99  0.98  424
+ Elder  nicht rot SafeZone Ziel 2.0 gueltig 1 3765     0.37 0.92 -21097  0.93  0.93  0.90  504
+ Elder  nicht rot SafeZone Ziel 3.0 gueltig 1 3207     0.34 0.93 -16523  0.92  0.93  0.96  421
+Elder  nicht rot SafeZone Ziel Zeit gueltig 1 2792     0.32 0.94 -12685  0.92  0.94  1.00  359
+ Elder  nicht rot SafeZone Ziel 1.5 gueltig 1 4444     0.41 0.91 -27220  0.91  0.90  0.93  589
+ Elder  gruen     SafeZone Ziel 1.5 gueltig 1 3764     0.42 0.93 -16877  0.91  0.94  0.96  484
+
+######## MNQ Swing Tag, Gezeiten Woche: 72 Varianten
+  Elder : Median-PF 0.65 | PF>1: 12% | alle 3 Zeitraeume >1: 4%
+  gegen : Median-PF 0.92 | PF>1: 29% | alle 3 Zeitraeume >1: 0%
+  Muenze: Median-PF 0.85 | PF>1: 25% | alle 3 Zeitraeume >1: 0%
+  Elder - Top 8 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten):
+                                     Variante   N  Treffer   PF  Summe  PF_L  PF_P  PF_T  N_T
+Elder  gruen     SafeZone Ziel Zeit gueltig 1  69     0.41 1.13   4995  1.12  1.01  1.75    8
+Elder  nicht rot SafeZone Ziel Zeit gueltig 1 101     0.37 0.89  -6497  1.09  0.73  0.89   15
+ Elder  gruen     SafeZone Ziel 2.0 gueltig 1  73     0.41 1.19   7452  1.00  0.96  4.00    8
+ Elder  nicht rot SafeZone Ziel 3.0 gueltig 1 102     0.36 0.91  -5886  0.98  0.78  1.06   15
+ Elder  nicht rot Kerze    Ziel 2.0 gueltig 1 169     0.28 0.65 -27192  0.98  0.58  0.32   23
+ Elder  gruen     SafeZone Ziel 3.0 gueltig 1  70     0.40 1.14   5495  0.97  1.10  2.05    8
+ Elder  nicht rot SafeZone Ziel 2.0 gueltig 1 107     0.38 0.98  -1078  0.96  0.82  1.63   15
+Elder  nicht rot Kerze    Ziel Zeit gueltig 1 142     0.19 0.63 -24967  0.95  0.43  0.56   20
+
+######## BTC Swing Tag, Gezeiten Woche (Einheit %, 12 Bp): 72 Varianten
+  Elder : Median-PF 1.13 | PF>1: 54% | alle 3 Zeitraeume >1: 33%
+  gegen : Median-PF 0.74 | PF>1: 8% | alle 3 Zeitraeume >1: 0%
+  Muenze: Median-PF 0.81 | PF>1: 21% | alle 3 Zeitraeume >1: 0%
+  Elder - Top 8 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten):
+                                     Variante   N  Treffer   PF  Summe  PF_L  PF_P  PF_T  N_T
+Elder  nicht rot Kerze    Ziel Zeit gueltig 1 308     0.26 1.18    129  1.31  1.65  0.47   75
+ Elder  gruen     SafeZone Ziel 3.0 gueltig 3 143     0.50 1.33    140  1.21  1.28  2.12   27
+ Elder  gruen     SafeZone Ziel 2.0 gueltig 3 147     0.50 1.25    109  1.19  1.04  2.14   27
+ Elder  nicht rot SafeZone Ziel 2.0 gueltig 3 236     0.50 1.17    122  1.17  1.46  0.89   54
+Elder  nicht rot SafeZone Ziel Zeit gueltig 3 228     0.47 1.24    175  1.16  1.63  1.10   52
+ Elder  nicht rot SafeZone Ziel 3.0 gueltig 1 214     0.49 1.31    198  1.15  2.88  0.75   51
+Elder  gruen     SafeZone Ziel Zeit gueltig 3 141     0.48 1.26    110  1.14  1.28  1.81   26
+ Elder  nicht rot SafeZone Ziel 3.0 gueltig 3 230     0.47 1.16    121  1.13  1.49  0.96   54
+
+Lesart BTC: Summe = Summe der %-Ergebnisse je Trade (1 Einheit).  Perioden BTC: Lernen 2019-22 | Pruefen 2023-24 | Test 2025-26.
