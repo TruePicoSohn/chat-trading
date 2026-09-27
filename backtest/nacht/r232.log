@@ -1,0 +1,9 @@
+Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
+R: Trades 469 | PF 21-23 1.38 24-25 1.34 2026 0.94 | Summe +5,487 $
+W: Trades 550 | PF 21-23 1.28 24-25 1.37 2026 1.85 | Summe +9,397 $
+N3: Trades 147 | PF 21-23 2.32 24-25 2.14 2026 1.99 | Summe +5,106 $
+Kombi P2 C1 L2           50K: Tage mit Trade 100%, Tage >=150 $ 23%, PF 1.63, 5J +93,184 $ | Lernen: Median 82 T bis Auszahlung, <=60T 35%, Netto12M 5,468 $ | TEST: Median 79 T, <=60T 28%, Netto12M 4,245 $
+Kombi P2 C1 L2           150K: Tage mit Trade 100%, Tage >=150 $ 23%, PF 1.63, 5J +93,184 $ | Lernen: Median 147 T bis Auszahlung, <=60T 8%, Netto12M 3,543 $ | TEST: Median 131 T, <=60T 2%, Netto12M 4,332 $
+Sitzungsplan 1x          50K: Tage mit Trade 100%, Tage >=150 $ 28%, PF 1.74, 5J +126,452 $ | Lernen: Median 65 T bis Auszahlung, <=60T 46%, Netto12M 6,033 $ | TEST: Median 59 T, <=60T 51%, Netto12M 6,487 $
+Sitzungsplan + I + VP    50K: Tage mit Trade 100%, Tage >=150 $ 29%, PF 1.80, 5J +156,663 $ | Lernen: Median 74 T bis Auszahlung, <=60T 39%, Netto12M 4,460 $ | TEST: Median 62 T, <=60T 50%, Netto12M 6,254 $
+150K Sitzungsplan        150K: Tage mit Trade 100%, Tage >=150 $ 30%, PF 1.83, 5J +232,380 $ | Lernen: Median 84 T bis Auszahlung, <=60T 32%, Netto12M 9,250 $ | TEST: Median 69 T, <=60T 36%, Netto12M 11,482 $

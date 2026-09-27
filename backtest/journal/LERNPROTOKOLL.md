@@ -121,3 +121,12 @@ Kennzahl: Handelstage bis zur ersten Auszahlung (inkl. Neustarts), Start jeden 3
 | 150K | **Eval P4 L2+2@45 B2 I3 M1 HG1 LW2 K1 VP2 POC2 / Funded P4 C3 L1+2@45 B2 I3 HG1 LW2** | **63** | **47 %** | **10.535 $** |
 
 Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere Auszahlung. Aber: HG, LW, NA, K, VP und POC wurden als Tagessummen addiert (ohne Netting auf einem Konto), deshalb sind die Zahlen etwas zu optimistisch. Eine Auszahlung in ≤ 30 Tagen bleibt selten (12–18 %).
+
+---
+# Runden 230–232: Scalping, Order Blocks, Sitzungsplan
+- **Scalping auf Sekunden (r230, echte Ticks 2026):** kein Brutto-Vorteil. Median −0,1 bis −0,2 Pkt je Trade *vor* Kosten; keine „mit“-Variante in beiden Halbjahren im Plus. Kosten ≈ 1 Pkt je Scalp. → Nein.
+- **Order Blocks 15m/1h/4h/Tag (r231):** Median-PF 0,99 / 0,82 / 1,04, mit und gegen gleich oft bestanden. → Nein.
+- **Asien:** keine bestätigte Strategie (die Bibliotheks-Treffer sind das Wiedereröffnungs-Artefakt).
+- **Sitzungsplan (r232), 50K:** London L2 + ROC10-Trend R1, Vorbörse W1 (3WS-Fade), NY P2 C1 B1, NY-Nachmittag N3 (3WS 3m, ruhiger Vortag, Trail) 1
+  → TEST: Median **59 Handelstage** bis zur 1. Auszahlung, **51 %** innerhalb 60 Tagen, netto 6.487 $/Jahr (Kombi P2 C1 L2: 79 T, 28 %, 4.245 $).
+  150K-Variante: TEST 69 T, 36 %, netto 11.482 $/Jahr. R, W und N3 als Tagessummen ohne Netting (Näherung); R war 2026 schwach (PF 0,94).
