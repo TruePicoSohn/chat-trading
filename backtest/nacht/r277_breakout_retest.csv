@@ -1,0 +1,217 @@
+Box,Einstieg,Filter,Modus,Ziel,Stop,N,PF_L,PF_P,PF_T,N_T,Summe,besteht
+NY 09:30-10:00,Retest+Flip,keiner,mit,2.000,Struktur,798,0.910,0.849,0.933,125,-4464,False
+NY 09:30-10:00,Retest+Flip,keiner,mit,2.000,fest 30,798,1.024,1.056,0.955,125,830,False
+NY 09:30-10:00,Retest+Flip,keiner,mit,3.000,Struktur,798,0.937,0.960,0.821,125,-3332,False
+NY 09:30-10:00,Retest+Flip,keiner,mit,3.000,fest 30,798,0.951,1.114,1.054,125,1186,False
+NY 09:30-10:00,Retest+Flip,keiner,mit,0.000,Struktur,798,1.080,1.027,0.828,125,147,False
+NY 09:30-10:00,Retest+Flip,keiner,mit,0.000,fest 30,798,1.145,1.148,0.622,125,2086,False
+NY 09:30-10:00,Retest+Flip,keiner,gegen,2.000,Struktur,798,0.905,0.834,0.885,125,-5253,False
+NY 09:30-10:00,Retest+Flip,keiner,gegen,2.000,fest 30,798,0.804,0.826,0.754,125,-6686,False
+NY 09:30-10:00,Retest+Flip,keiner,gegen,3.000,Struktur,798,0.915,0.789,0.873,125,-6515,False
+NY 09:30-10:00,Retest+Flip,keiner,gegen,3.000,fest 30,798,0.808,0.832,0.941,125,-5991,False
+NY 09:30-10:00,Retest+Flip,keiner,gegen,0.000,Struktur,798,1.039,0.902,0.961,125,-1654,False
+NY 09:30-10:00,Retest+Flip,keiner,gegen,0.000,fest 30,798,0.921,0.858,1.063,125,-3214,False
+NY 09:30-10:00,Retest+Flip,keiner,Muenze,2.000,Struktur,798,0.857,0.778,0.754,125,-8208,False
+NY 09:30-10:00,Retest+Flip,keiner,Muenze,2.000,fest 30,798,0.875,0.932,0.809,125,-3743,False
+NY 09:30-10:00,Retest+Flip,keiner,Muenze,3.000,Struktur,798,0.846,0.731,0.782,125,-9768,False
+NY 09:30-10:00,Retest+Flip,keiner,Muenze,3.000,fest 30,798,0.868,0.899,1.097,125,-3063,False
+NY 09:30-10:00,Retest+Flip,keiner,Muenze,0.000,Struktur,798,1.072,0.853,0.813,125,-3571,False
+NY 09:30-10:00,Retest+Flip,keiner,Muenze,0.000,fest 30,798,1.070,1.008,0.610,125,-1358,False
+NY 09:30-10:00,Retest+Flip,Trend,mit,2.000,Struktur,167,0.690,1.596,1.168,30,1229,False
+NY 09:30-10:00,Retest+Flip,Trend,mit,2.000,fest 30,167,0.816,1.130,1.029,30,-114,False
+NY 09:30-10:00,Retest+Flip,Trend,mit,3.000,Struktur,167,0.837,2.004,1.464,30,3466,False
+NY 09:30-10:00,Retest+Flip,Trend,mit,3.000,fest 30,167,0.903,1.385,1.017,30,882,False
+NY 09:30-10:00,Retest+Flip,Trend,mit,0.000,Struktur,167,0.749,1.927,1.686,30,3610,False
+NY 09:30-10:00,Retest+Flip,Trend,mit,0.000,fest 30,167,0.965,1.999,1.260,30,3350,False
+NY 09:30-10:00,Retest+Flip,Trend,gegen,2.000,Struktur,167,0.819,0.440,0.770,30,-3362,False
+NY 09:30-10:00,Retest+Flip,Trend,gegen,2.000,fest 30,167,1.074,0.655,0.547,30,-1604,False
+NY 09:30-10:00,Retest+Flip,Trend,gegen,3.000,Struktur,167,0.843,0.457,0.638,30,-3689,False
+NY 09:30-10:00,Retest+Flip,Trend,gegen,3.000,fest 30,167,0.954,0.713,0.645,30,-1666,False
+NY 09:30-10:00,Retest+Flip,Trend,gegen,0.000,Struktur,167,1.245,0.662,0.776,30,-1361,False
+NY 09:30-10:00,Retest+Flip,Trend,gegen,0.000,fest 30,167,1.187,0.838,0.874,30,-248,False
+NY 09:30-10:00,Retest+Flip,Trend,Muenze,2.000,Struktur,167,0.848,0.946,0.585,30,-1407,False
+NY 09:30-10:00,Retest+Flip,Trend,Muenze,2.000,fest 30,167,1.271,0.949,0.447,30,-339,False
+NY 09:30-10:00,Retest+Flip,Trend,Muenze,3.000,Struktur,167,0.895,1.224,0.585,30,-281,False
+NY 09:30-10:00,Retest+Flip,Trend,Muenze,3.000,fest 30,167,1.143,1.179,0.507,30,173,False
+NY 09:30-10:00,Retest+Flip,Trend,Muenze,0.000,Struktur,167,1.344,1.197,0.826,30,1418,False
+NY 09:30-10:00,Retest+Flip,Trend,Muenze,0.000,fest 30,167,1.311,1.555,0.669,30,2142,False
+NY 09:30-10:00,direkt,keiner,mit,2.000,Struktur,1260,1.163,1.057,0.908,182,8890,False
+NY 09:30-10:00,direkt,keiner,mit,2.000,fest 30,1260,0.981,0.942,0.797,182,-3254,False
+NY 09:30-10:00,direkt,keiner,mit,3.000,Struktur,1260,1.168,1.116,0.941,182,12972,False
+NY 09:30-10:00,direkt,keiner,mit,3.000,fest 30,1260,0.961,0.943,0.952,182,-2721,False
+NY 09:30-10:00,direkt,keiner,mit,0.000,Struktur,1260,1.164,1.112,0.931,182,12318,False
+NY 09:30-10:00,direkt,keiner,mit,0.000,fest 30,1260,1.024,1.035,1.092,182,2408,True
+NY 09:30-10:00,direkt,keiner,gegen,2.000,Struktur,1260,0.841,0.904,0.901,182,-17395,False
+NY 09:30-10:00,direkt,keiner,gegen,2.000,fest 30,1260,0.799,0.798,1.057,182,-8950,False
+NY 09:30-10:00,direkt,keiner,gegen,3.000,Struktur,1260,0.858,0.856,0.877,182,-19648,False
+NY 09:30-10:00,direkt,keiner,gegen,3.000,fest 30,1260,0.831,0.782,1.291,182,-7535,False
+NY 09:30-10:00,direkt,keiner,gegen,0.000,Struktur,1260,0.879,0.887,0.867,182,-17099,False
+NY 09:30-10:00,direkt,keiner,gegen,0.000,fest 30,1260,0.996,0.692,1.035,182,-7838,False
+NY 09:30-10:00,direkt,keiner,Muenze,2.000,Struktur,1260,0.929,1.056,1.035,182,-349,False
+NY 09:30-10:00,direkt,keiner,Muenze,2.000,fest 30,1260,0.713,0.918,0.874,182,-10018,False
+NY 09:30-10:00,direkt,keiner,Muenze,3.000,Struktur,1260,0.930,1.027,1.041,182,-1603,False
+NY 09:30-10:00,direkt,keiner,Muenze,3.000,fest 30,1260,0.758,0.933,1.118,182,-7227,False
+NY 09:30-10:00,direkt,keiner,Muenze,0.000,Struktur,1260,0.936,1.062,1.031,182,189,False
+NY 09:30-10:00,direkt,keiner,Muenze,0.000,fest 30,1260,0.825,0.907,1.247,182,-5126,False
+NY 09:30-10:00,direkt,Trend,mit,2.000,Struktur,238,0.971,1.605,1.613,40,7099,False
+NY 09:30-10:00,direkt,Trend,mit,2.000,fest 30,238,0.933,1.051,0.676,40,-683,False
+NY 09:30-10:00,direkt,Trend,mit,3.000,Struktur,238,0.974,1.596,1.597,40,6985,False
+NY 09:30-10:00,direkt,Trend,mit,3.000,fest 30,238,1.026,1.173,0.646,40,126,False
+NY 09:30-10:00,direkt,Trend,mit,0.000,Struktur,238,0.974,1.617,1.597,40,7151,False
+NY 09:30-10:00,direkt,Trend,mit,0.000,fest 30,238,0.888,1.494,0.944,40,1504,False
+NY 09:30-10:00,direkt,Trend,gegen,2.000,Struktur,238,0.775,0.711,0.810,40,-7086,False
+NY 09:30-10:00,direkt,Trend,gegen,2.000,fest 30,238,0.815,0.800,0.898,40,-1836,False
+NY 09:30-10:00,direkt,Trend,gegen,3.000,Struktur,238,0.743,0.661,0.724,40,-8608,False
+NY 09:30-10:00,direkt,Trend,gegen,3.000,fest 30,238,0.836,0.737,1.162,40,-1715,False
+NY 09:30-10:00,direkt,Trend,gegen,0.000,Struktur,238,0.753,0.660,0.724,40,-8506,False
+NY 09:30-10:00,direkt,Trend,gegen,0.000,fest 30,238,1.117,0.653,1.230,40,-640,False
+NY 09:30-10:00,direkt,Trend,Muenze,2.000,Struktur,238,1.296,1.052,0.680,40,1156,False
+NY 09:30-10:00,direkt,Trend,Muenze,2.000,fest 30,238,0.975,0.841,0.708,40,-1301,False
+NY 09:30-10:00,direkt,Trend,Muenze,3.000,Struktur,238,1.221,1.002,0.680,40,54,False
+NY 09:30-10:00,direkt,Trend,Muenze,3.000,fest 30,238,1.047,0.702,0.705,40,-1791,False
+NY 09:30-10:00,direkt,Trend,Muenze,0.000,Struktur,238,1.212,1.003,0.680,40,-20,False
+NY 09:30-10:00,direkt,Trend,Muenze,0.000,fest 30,238,1.272,0.719,0.422,40,-1511,False
+NY 09:30-10:30,Retest+Flip,keiner,mit,2.000,Struktur,759,0.907,0.864,0.824,105,-4279,False
+NY 09:30-10:30,Retest+Flip,keiner,mit,2.000,fest 30,759,0.938,0.953,0.881,105,-1968,False
+NY 09:30-10:30,Retest+Flip,keiner,mit,3.000,Struktur,759,0.746,0.965,0.875,105,-5046,False
+NY 09:30-10:30,Retest+Flip,keiner,mit,3.000,fest 30,759,0.866,1.030,1.045,105,-1460,False
+NY 09:30-10:30,Retest+Flip,keiner,mit,0.000,Struktur,759,0.878,0.872,0.924,105,-4323,False
+NY 09:30-10:30,Retest+Flip,keiner,mit,0.000,fest 30,759,0.933,0.893,0.950,105,-2854,False
+NY 09:30-10:30,Retest+Flip,keiner,gegen,2.000,Struktur,759,0.838,0.717,0.661,105,-8549,False
+NY 09:30-10:30,Retest+Flip,keiner,gegen,2.000,fest 30,759,0.823,0.838,0.840,105,-5387,False
+NY 09:30-10:30,Retest+Flip,keiner,gegen,3.000,Struktur,759,0.922,0.650,0.614,105,-9408,False
+NY 09:30-10:30,Retest+Flip,keiner,gegen,3.000,fest 30,759,0.775,0.841,0.916,105,-6285,False
+NY 09:30-10:30,Retest+Flip,keiner,gegen,0.000,Struktur,759,0.887,0.855,0.571,105,-7388,False
+NY 09:30-10:30,Retest+Flip,keiner,gegen,0.000,fest 30,759,0.908,0.936,0.593,105,-4769,False
+NY 09:30-10:30,Retest+Flip,keiner,Muenze,2.000,Struktur,759,0.662,0.930,0.788,105,-7071,False
+NY 09:30-10:30,Retest+Flip,keiner,Muenze,2.000,fest 30,759,0.717,0.962,0.966,105,-4924,False
+NY 09:30-10:30,Retest+Flip,keiner,Muenze,3.000,Struktur,759,0.617,1.068,0.731,105,-6766,False
+NY 09:30-10:30,Retest+Flip,keiner,Muenze,3.000,fest 30,759,0.728,1.037,1.115,105,-3420,False
+NY 09:30-10:30,Retest+Flip,keiner,Muenze,0.000,Struktur,759,0.633,0.966,0.584,105,-9525,False
+NY 09:30-10:30,Retest+Flip,keiner,Muenze,0.000,fest 30,759,0.723,0.937,0.566,105,-8029,False
+NY 09:30-10:30,Retest+Flip,Trend,mit,2.000,Struktur,177,0.656,0.910,0.969,35,-1281,False
+NY 09:30-10:30,Retest+Flip,Trend,mit,2.000,fest 30,177,0.667,1.170,1.037,35,-658,False
+NY 09:30-10:30,Retest+Flip,Trend,mit,3.000,Struktur,177,0.633,1.164,1.274,35,-86,False
+NY 09:30-10:30,Retest+Flip,Trend,mit,3.000,fest 30,177,0.735,1.452,1.251,35,580,False
+NY 09:30-10:30,Retest+Flip,Trend,mit,0.000,Struktur,177,0.699,1.195,1.928,35,1652,False
+NY 09:30-10:30,Retest+Flip,Trend,mit,0.000,fest 30,177,0.702,1.331,2.381,35,2002,False
+NY 09:30-10:30,Retest+Flip,Trend,gegen,2.000,Struktur,177,1.366,0.970,0.539,35,-392,False
+NY 09:30-10:30,Retest+Flip,Trend,gegen,2.000,fest 30,177,1.013,0.777,0.639,35,-1193,False
+NY 09:30-10:30,Retest+Flip,Trend,gegen,3.000,Struktur,177,1.423,0.682,0.519,35,-1195,False
+NY 09:30-10:30,Retest+Flip,Trend,gegen,3.000,fest 30,177,1.049,0.880,0.543,35,-1033,False
+NY 09:30-10:30,Retest+Flip,Trend,gegen,0.000,Struktur,177,1.132,1.210,0.360,35,-615,False
+NY 09:30-10:30,Retest+Flip,Trend,gegen,0.000,fest 30,177,1.134,1.281,0.355,35,94,False
+NY 09:30-10:30,Retest+Flip,Trend,Muenze,2.000,Struktur,177,1.435,0.997,0.517,35,-254,False
+NY 09:30-10:30,Retest+Flip,Trend,Muenze,2.000,fest 30,177,1.013,1.022,0.741,35,-303,False
+NY 09:30-10:30,Retest+Flip,Trend,Muenze,3.000,Struktur,177,1.239,0.829,0.578,35,-958,False
+NY 09:30-10:30,Retest+Flip,Trend,Muenze,3.000,fest 30,177,1.004,1.117,0.665,35,-240,False
+NY 09:30-10:30,Retest+Flip,Trend,Muenze,0.000,Struktur,177,0.957,1.384,0.454,35,-391,False
+NY 09:30-10:30,Retest+Flip,Trend,Muenze,0.000,fest 30,177,0.874,1.384,0.546,35,-135,False
+NY 09:30-10:30,direkt,keiner,mit,2.000,Struktur,1172,1.196,1.048,0.887,166,8132,False
+NY 09:30-10:30,direkt,keiner,mit,2.000,fest 30,1172,1.038,0.948,0.835,166,-1375,False
+NY 09:30-10:30,direkt,keiner,mit,3.000,Struktur,1172,1.188,1.099,0.885,166,9935,False
+NY 09:30-10:30,direkt,keiner,mit,3.000,fest 30,1172,1.007,0.961,0.867,166,-1703,False
+NY 09:30-10:30,direkt,keiner,mit,0.000,Struktur,1172,1.188,1.127,0.885,166,11111,False
+NY 09:30-10:30,direkt,keiner,mit,0.000,fest 30,1172,1.095,0.983,0.990,166,1822,False
+NY 09:30-10:30,direkt,keiner,gegen,2.000,Struktur,1172,0.819,0.962,1.031,166,-10511,False
+NY 09:30-10:30,direkt,keiner,gegen,2.000,fest 30,1172,0.806,0.861,1.185,166,-6016,False
+NY 09:30-10:30,direkt,keiner,gegen,3.000,Struktur,1172,0.807,0.943,1.025,166,-12176,False
+NY 09:30-10:30,direkt,keiner,gegen,3.000,fest 30,1172,0.783,0.840,1.384,166,-6250,False
+NY 09:30-10:30,direkt,keiner,gegen,0.000,Struktur,1172,0.825,0.932,1.012,166,-12045,False
+NY 09:30-10:30,direkt,keiner,gegen,0.000,fest 30,1172,0.927,0.776,0.981,166,-7194,False
+NY 09:30-10:30,direkt,keiner,Muenze,2.000,Struktur,1172,1.007,1.156,0.937,166,5399,False
+NY 09:30-10:30,direkt,keiner,Muenze,2.000,fest 30,1172,0.881,0.918,0.835,166,-5377,False
+NY 09:30-10:30,direkt,keiner,Muenze,3.000,Struktur,1172,1.001,1.161,0.938,166,5314,False
+NY 09:30-10:30,direkt,keiner,Muenze,3.000,fest 30,1172,0.895,0.913,1.005,166,-4344,False
+NY 09:30-10:30,direkt,keiner,Muenze,0.000,Struktur,1172,1.006,1.138,0.938,166,4614,False
+NY 09:30-10:30,direkt,keiner,Muenze,0.000,fest 30,1172,1.018,1.026,1.040,166,1403,True
+NY 09:30-10:30,direkt,Trend,mit,2.000,Struktur,222,0.977,1.354,1.620,43,4361,False
+NY 09:30-10:30,direkt,Trend,mit,2.000,fest 30,222,1.080,1.198,0.571,43,60,False
+NY 09:30-10:30,direkt,Trend,mit,3.000,Struktur,222,0.977,1.354,1.600,43,4293,False
+NY 09:30-10:30,direkt,Trend,mit,3.000,fest 30,222,1.095,1.576,0.647,43,1542,False
+NY 09:30-10:30,direkt,Trend,mit,0.000,Struktur,222,0.977,1.354,1.600,43,4293,False
+NY 09:30-10:30,direkt,Trend,mit,0.000,fest 30,222,0.675,1.433,1.045,43,307,False
+NY 09:30-10:30,direkt,Trend,gegen,2.000,Struktur,222,0.898,0.738,0.672,43,-5143,False
+NY 09:30-10:30,direkt,Trend,gegen,2.000,fest 30,222,0.798,0.779,1.000,43,-1637,False
+NY 09:30-10:30,direkt,Trend,gegen,3.000,Struktur,222,0.875,0.728,0.632,43,-5663,False
+NY 09:30-10:30,direkt,Trend,gegen,3.000,fest 30,222,0.843,0.792,1.147,43,-1228,False
+NY 09:30-10:30,direkt,Trend,gegen,0.000,Struktur,222,0.876,0.719,0.632,43,-5741,False
+NY 09:30-10:30,direkt,Trend,gegen,0.000,fest 30,222,0.917,0.927,0.972,43,-737,False
+NY 09:30-10:30,direkt,Trend,Muenze,2.000,Struktur,222,0.754,1.307,1.458,43,1633,False
+NY 09:30-10:30,direkt,Trend,Muenze,2.000,fest 30,222,0.820,1.116,0.954,43,-404,False
+NY 09:30-10:30,direkt,Trend,Muenze,3.000,Struktur,222,0.690,1.256,1.458,43,650,False
+NY 09:30-10:30,direkt,Trend,Muenze,3.000,fest 30,222,0.897,1.410,1.239,43,1406,False
+NY 09:30-10:30,direkt,Trend,Muenze,0.000,Struktur,222,0.690,1.256,1.458,43,650,False
+NY 09:30-10:30,direkt,Trend,Muenze,0.000,fest 30,222,0.495,1.515,1.546,43,696,False
+London 03:00-04:00,Retest+Flip,keiner,mit,2.000,Struktur,824,1.031,0.955,0.978,118,-205,False
+London 03:00-04:00,Retest+Flip,keiner,mit,2.000,fest 30,824,0.872,1.187,0.852,118,-476,False
+London 03:00-04:00,Retest+Flip,keiner,mit,3.000,Struktur,824,0.994,0.836,0.900,118,-1965,False
+London 03:00-04:00,Retest+Flip,keiner,mit,3.000,fest 30,824,0.971,1.067,0.894,118,-108,False
+London 03:00-04:00,Retest+Flip,keiner,mit,0.000,Struktur,824,0.572,0.907,1.360,118,-3668,False
+London 03:00-04:00,Retest+Flip,keiner,mit,0.000,fest 30,824,0.867,1.082,1.536,118,2133,False
+London 03:00-04:00,Retest+Flip,keiner,gegen,2.000,Struktur,824,0.755,0.871,0.867,118,-3414,False
+London 03:00-04:00,Retest+Flip,keiner,gegen,2.000,fest 30,824,0.889,0.877,0.994,118,-3507,False
+London 03:00-04:00,Retest+Flip,keiner,gegen,3.000,Struktur,824,0.898,0.822,0.912,118,-2800,False
+London 03:00-04:00,Retest+Flip,keiner,gegen,3.000,fest 30,824,1.049,0.727,1.094,118,-3088,False
+London 03:00-04:00,Retest+Flip,keiner,gegen,0.000,Struktur,824,0.656,1.112,1.083,118,-2001,False
+London 03:00-04:00,Retest+Flip,keiner,gegen,0.000,fest 30,824,1.021,0.837,1.085,118,-1966,False
+London 03:00-04:00,Retest+Flip,keiner,Muenze,2.000,Struktur,824,0.808,0.844,1.231,118,-1816,False
+London 03:00-04:00,Retest+Flip,keiner,Muenze,2.000,fest 30,824,0.835,1.101,1.192,118,-501,False
+London 03:00-04:00,Retest+Flip,keiner,Muenze,3.000,Struktur,824,0.912,0.795,1.110,118,-2069,False
+London 03:00-04:00,Retest+Flip,keiner,Muenze,3.000,fest 30,824,0.957,0.996,1.339,118,899,False
+London 03:00-04:00,Retest+Flip,keiner,Muenze,0.000,Struktur,824,0.616,0.639,1.449,118,-5536,False
+London 03:00-04:00,Retest+Flip,keiner,Muenze,0.000,fest 30,824,0.874,0.997,1.810,118,2485,False
+London 03:00-04:00,Retest+Flip,Trend,mit,2.000,Struktur,136,1.514,1.005,1.185,23,672,True
+London 03:00-04:00,Retest+Flip,Trend,mit,2.000,fest 30,136,1.311,0.961,1.200,23,821,False
+London 03:00-04:00,Retest+Flip,Trend,mit,3.000,Struktur,136,1.517,1.033,1.078,23,751,True
+London 03:00-04:00,Retest+Flip,Trend,mit,3.000,fest 30,136,1.409,0.990,0.995,23,1055,False
+London 03:00-04:00,Retest+Flip,Trend,mit,0.000,Struktur,136,1.045,0.272,1.067,23,-1056,False
+London 03:00-04:00,Retest+Flip,Trend,mit,0.000,fest 30,136,1.299,0.931,2.703,23,2752,False
+London 03:00-04:00,Retest+Flip,Trend,gegen,2.000,Struktur,136,0.837,1.103,0.433,23,-607,False
+London 03:00-04:00,Retest+Flip,Trend,gegen,2.000,fest 30,136,0.789,1.244,0.393,23,-841,False
+London 03:00-04:00,Retest+Flip,Trend,gegen,3.000,Struktur,136,1.034,0.697,0.449,23,-883,False
+London 03:00-04:00,Retest+Flip,Trend,gegen,3.000,fest 30,136,1.008,1.096,0.593,23,-245,False
+London 03:00-04:00,Retest+Flip,Trend,gegen,0.000,Struktur,136,0.238,1.153,0.979,23,-1194,False
+London 03:00-04:00,Retest+Flip,Trend,gegen,0.000,fest 30,136,1.199,1.620,0.774,23,1955,False
+London 03:00-04:00,Retest+Flip,Trend,Muenze,2.000,Struktur,136,1.702,0.844,1.265,23,680,False
+London 03:00-04:00,Retest+Flip,Trend,Muenze,2.000,fest 30,136,1.592,1.244,1.200,23,1904,True
+London 03:00-04:00,Retest+Flip,Trend,Muenze,3.000,Struktur,136,1.928,0.748,0.892,23,608,False
+London 03:00-04:00,Retest+Flip,Trend,Muenze,3.000,fest 30,136,1.854,1.096,1.233,23,2498,True
+London 03:00-04:00,Retest+Flip,Trend,Muenze,0.000,Struktur,136,1.070,0.526,2.100,23,547,False
+London 03:00-04:00,Retest+Flip,Trend,Muenze,0.000,fest 30,136,2.128,1.812,3.012,23,7651,True
+London 03:00-04:00,direkt,keiner,mit,2.000,Struktur,1223,1.117,1.021,1.158,186,8746,True
+London 03:00-04:00,direkt,keiner,mit,2.000,fest 30,1223,0.965,1.118,0.956,186,1110,False
+London 03:00-04:00,direkt,keiner,mit,3.000,Struktur,1223,1.117,1.045,1.061,186,8410,True
+London 03:00-04:00,direkt,keiner,mit,3.000,fest 30,1223,1.022,1.052,1.060,186,2204,True
+London 03:00-04:00,direkt,keiner,mit,0.000,Struktur,1223,1.031,1.131,1.168,186,11166,True
+London 03:00-04:00,direkt,keiner,mit,0.000,fest 30,1223,0.887,1.318,1.374,186,8577,False
+London 03:00-04:00,direkt,keiner,gegen,2.000,Struktur,1223,0.905,0.896,0.899,186,-10564,False
+London 03:00-04:00,direkt,keiner,gegen,2.000,fest 30,1223,0.898,0.797,0.867,186,-7744,False
+London 03:00-04:00,direkt,keiner,gegen,3.000,Struktur,1223,0.870,0.873,0.911,186,-13822,False
+London 03:00-04:00,direkt,keiner,gegen,3.000,fest 30,1223,1.075,0.762,0.873,186,-4957,False
+London 03:00-04:00,direkt,keiner,gegen,0.000,Struktur,1223,0.852,0.900,0.952,186,-13064,False
+London 03:00-04:00,direkt,keiner,gegen,0.000,fest 30,1223,0.920,0.763,0.811,186,-10786,False
+London 03:00-04:00,direkt,keiner,Muenze,2.000,Struktur,1223,0.973,0.909,1.025,186,-4320,False
+London 03:00-04:00,direkt,keiner,Muenze,2.000,fest 30,1223,0.902,0.961,0.867,186,-4135,False
+London 03:00-04:00,direkt,keiner,Muenze,3.000,Struktur,1223,0.956,0.825,1.027,186,-9228,False
+London 03:00-04:00,direkt,keiner,Muenze,3.000,fest 30,1223,1.060,0.849,0.822,186,-3616,False
+London 03:00-04:00,direkt,keiner,Muenze,0.000,Struktur,1223,0.941,0.877,1.267,186,-2242,False
+London 03:00-04:00,direkt,keiner,Muenze,0.000,fest 30,1223,0.916,0.946,1.051,186,-3354,False
+London 03:00-04:00,direkt,Trend,mit,2.000,Struktur,195,1.297,0.919,0.588,37,-837,False
+London 03:00-04:00,direkt,Trend,mit,2.000,fest 30,195,0.966,0.972,1.136,37,-7,False
+London 03:00-04:00,direkt,Trend,mit,3.000,Struktur,195,1.428,0.961,0.700,37,860,False
+London 03:00-04:00,direkt,Trend,mit,3.000,fest 30,195,1.312,0.992,1.044,37,1187,False
+London 03:00-04:00,direkt,Trend,mit,0.000,Struktur,195,1.281,0.767,1.118,37,742,False
+London 03:00-04:00,direkt,Trend,mit,0.000,fest 30,195,1.168,0.928,1.966,37,2368,False
+London 03:00-04:00,direkt,Trend,gegen,2.000,Struktur,195,0.841,0.997,0.986,37,-1180,False
+London 03:00-04:00,direkt,Trend,gegen,2.000,fest 30,195,0.845,1.230,0.600,37,-629,False
+London 03:00-04:00,direkt,Trend,gegen,3.000,Struktur,195,0.684,1.065,0.851,37,-2634,False
+London 03:00-04:00,direkt,Trend,gegen,3.000,fest 30,195,1.123,1.216,0.778,37,746,False
+London 03:00-04:00,direkt,Trend,gegen,0.000,Struktur,195,0.905,0.932,0.974,37,-1332,False
+London 03:00-04:00,direkt,Trend,gegen,0.000,fest 30,195,0.855,1.269,0.778,37,-77,False
+London 03:00-04:00,direkt,Trend,Muenze,2.000,Struktur,195,0.794,1.078,1.041,37,-848,False
+London 03:00-04:00,direkt,Trend,Muenze,2.000,fest 30,195,0.813,1.377,0.896,37,140,False
+London 03:00-04:00,direkt,Trend,Muenze,3.000,Struktur,195,0.718,0.863,0.961,37,-3303,False
+London 03:00-04:00,direkt,Trend,Muenze,3.000,fest 30,195,1.085,1.216,1.044,37,1094,True
+London 03:00-04:00,direkt,Trend,Muenze,0.000,Struktur,195,0.825,0.731,1.226,37,-2157,False
+London 03:00-04:00,direkt,Trend,Muenze,0.000,fest 30,195,0.613,0.778,1.565,37,-1453,False

@@ -275,3 +275,13 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Lucid 50K: Impuls x2 → geplatzt 3,6 → 6,5/Jahr, PF 1,81 → 1,73, 5 % schlechteste Jahre −392 $; **Impuls x3 → Netto −1.783 $/Jahr, 14,6 Konten geplatzt/Jahr.**
   Gegenprobe „ruhig x2“: PF 1,86, Netto 7.500 $ (5 % schlechteste +1.798 $) – besser als normal, aber nur eine Beobachtung (Lucid-Werte 2021–25) → erst vorwärts prüfen.
   → **Lektion 27: Nach einem Impuls ist der Einstieg spät, die Bewegung ist schon gelaufen. Größe gehört eher dahin, wo es ruhig war (Ausbruch aus Ruhe), nicht in die Hektik.**
+
+---
+# Runden 276–277: Reels „not every inversion is valid“ und „Breakout + Retest + Flip“ (MNQ)
+- **IFVG/Breaker-Qualität (r276):** Der Reel-Filter (schnelle Umkehr + Displacement-Kerze + kein Docht) VERSCHLECHTERT die Kante:
+  IFVG alle 35,6 % bestanden (Auswahl-Test 2026 PF 1,62) → Reel-gültig 7,7 % (0,89); Breaker alle 29,8 % → Reel-gültig 0 % (0,73).
+  „Dauert zu lange → meiden“ ist falsch: langsame IFVG-Umkehrungen am besten (Auswahl-Test 2,70). Einzig passend: Breaker mit Ablehnungs-Docht 0 % bestanden.
+- **Breakout + Retest + Flip (r277, Box NY 09:30–10:00/10:30, London 03:00–04:00):** Retest+Flip ist schlechter als der direkte Ausbruch; NY: 0 % bestanden,
+  direkter NY-Ausbruch ohne Filter PF ~1,16/1,10/0,92 – schwächer als die Plan-Bausteine P/C/B mit ihren genauen Boxen und dem Trend-Score.
+  → **Lektion 28: Auf den Rücktest zu warten kostet bei MNQ die besten Trades (die starken Ausbrüche kommen nicht zurück). „Qualitätsfilter“ aus Reels klingen logisch,
+  verkleinern aber oft nur die Stichprobe und nehmen gute Trades mit raus – immer gegen „alle“ testen.**

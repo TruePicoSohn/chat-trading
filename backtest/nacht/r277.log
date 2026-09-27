@@ -1,0 +1,30 @@
+Modus                           Muenze  gegen   mit
+Box                Einstieg                        
+London 03:00-04:00 Retest+Flip    0.25    0.0  0.17
+                   direkt         0.08    0.0  0.33
+NY 09:30-10:00     Retest+Flip    0.00    0.0  0.00
+                   direkt         0.00    0.0  0.08
+NY 09:30-10:30     Retest+Flip    0.00    0.0  0.00
+                   direkt         0.08    0.0  0.00
+
+               Box    Einstieg Filter  Ziel     Stop    N  PF_L  PF_P  PF_T  N_T  Summe
+London 03:00-04:00 Retest+Flip  Trend   3.0 Struktur  136  1.52  1.03  1.08   23    751
+London 03:00-04:00 Retest+Flip  Trend   2.0 Struktur  136  1.51  1.01  1.18   23    672
+London 03:00-04:00 Retest+Flip  Trend   3.0  fest 30  136  1.41  0.99  0.99   23   1055
+London 03:00-04:00      direkt  Trend   3.0 Struktur  195  1.43  0.96  0.70   37    860
+London 03:00-04:00      direkt  Trend   3.0  fest 30  195  1.31  0.99  1.04   37   1187
+London 03:00-04:00      direkt  Trend   2.0 Struktur  195  1.30  0.92  0.59   37   -837
+    NY 09:30-10:00 Retest+Flip keiner   0.0  fest 30  798  1.15  1.15  0.62  125   2086
+    NY 09:30-10:00 Retest+Flip keiner   0.0 Struktur  798  1.08  1.03  0.83  125    147
+    NY 09:30-10:00 Retest+Flip keiner   2.0  fest 30  798  1.02  1.06  0.95  125    830
+    NY 09:30-10:00      direkt keiner   3.0 Struktur 1260  1.17  1.12  0.94  182  12972
+    NY 09:30-10:00      direkt keiner   0.0 Struktur 1260  1.16  1.11  0.93  182  12318
+    NY 09:30-10:00      direkt keiner   2.0 Struktur 1260  1.16  1.06  0.91  182   8890
+    NY 09:30-10:30 Retest+Flip keiner   2.0  fest 30  759  0.94  0.95  0.88  105  -1968
+    NY 09:30-10:30 Retest+Flip keiner   0.0  fest 30  759  0.93  0.89  0.95  105  -2854
+    NY 09:30-10:30 Retest+Flip keiner   2.0 Struktur  759  0.91  0.86  0.82  105  -4279
+    NY 09:30-10:30      direkt keiner   2.0 Struktur 1172  1.20  1.05  0.89  166   8132
+    NY 09:30-10:30      direkt keiner   0.0 Struktur 1172  1.19  1.13  0.88  166  11111
+    NY 09:30-10:30      direkt keiner   3.0 Struktur 1172  1.19  1.10  0.88  166   9935
+
+Laufzeit 7s

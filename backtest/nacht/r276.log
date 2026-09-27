@@ -1,0 +1,35 @@
+  Teil A 60m fertig
+  Teil A 240m fertig
+  Teil A 1440m fertig
+
+=== Teil A: Anteil bestanden und Median-PF (mit) je Filter
+Richtung                                                    gegen    mit  Median_PF_mit  N_Median
+Art     Filter                                                                                   
+Breaker Ablehnungs-Docht                                    0.083  0.000           0.87     121.0
+        Displacement                                        0.000  0.275           1.15     170.0
+        Reel-gueltig (schnell + Displacement + kein Docht)  0.000  0.000           1.12     140.5
+        alle                                                0.000  0.298           1.13     441.5
+        langsam (> Median-Dauer)                            0.083  0.306           1.18     247.0
+        ohne Displacement                                   0.012  0.179           1.00     294.0
+        schnell (<= Median-Dauer)                           0.000  0.153           1.08     249.0
+IFVG    Ablehnungs-Docht                                    0.053  0.093           1.04     146.0
+        Displacement                                        0.044  0.122           1.13     264.0
+        Reel-gueltig (schnell + Displacement + kein Docht)  0.013  0.077           1.11     157.0
+        alle                                                0.011  0.356           1.10     679.5
+        langsam (> Median-Dauer)                            0.000  0.278           1.12     397.5
+        ohne Displacement                                   0.011  0.211           1.11     415.5
+        schnell (<= Median-Dauer)                           0.011  0.200           1.15     266.5
+  Auswahl-Test Breaker / Ablehnungs-Docht: Top-10 nach Lernen+Pruefen -> PF 2026 Median 0.58 (10% > 1)
+  Auswahl-Test Breaker / Displacement: Top-10 nach Lernen+Pruefen -> PF 2026 Median 1.18 (60% > 1)
+  Auswahl-Test Breaker / Reel-gueltig (schnell + Displacement + kein Docht): Top-10 nach Lernen+Pruefen -> PF 2026 Median 0.73 (20% > 1)
+  Auswahl-Test Breaker / alle: Top-10 nach Lernen+Pruefen -> PF 2026 Median 0.99 (40% > 1)
+  Auswahl-Test Breaker / langsam (> Median-Dauer): Top-10 nach Lernen+Pruefen -> PF 2026 Median 0.77 (20% > 1)
+  Auswahl-Test Breaker / ohne Displacement: Top-10 nach Lernen+Pruefen -> PF 2026 Median 1.45 (60% > 1)
+  Auswahl-Test Breaker / schnell (<= Median-Dauer): Top-10 nach Lernen+Pruefen -> PF 2026 Median 0.82 (40% > 1)
+  Auswahl-Test IFVG / Ablehnungs-Docht: Top-10 nach Lernen+Pruefen -> PF 2026 Median 1.31 (70% > 1)
+  Auswahl-Test IFVG / Displacement: Top-10 nach Lernen+Pruefen -> PF 2026 Median 1.05 (50% > 1)
+  Auswahl-Test IFVG / Reel-gueltig (schnell + Displacement + kein Docht): Top-10 nach Lernen+Pruefen -> PF 2026 Median 0.89 (20% > 1)
+  Auswahl-Test IFVG / alle: Top-10 nach Lernen+Pruefen -> PF 2026 Median 1.62 (80% > 1)
+  Auswahl-Test IFVG / langsam (> Median-Dauer): Top-10 nach Lernen+Pruefen -> PF 2026 Median 2.70 (100% > 1)
+  Auswahl-Test IFVG / ohne Displacement: Top-10 nach Lernen+Pruefen -> PF 2026 Median 1.84 (80% > 1)
+  Auswahl-Test IFVG / schnell (<= Median-Dauer): Top-10 nach Lernen+Pruefen -> PF 2026 Median 0.87 (40% > 1)
