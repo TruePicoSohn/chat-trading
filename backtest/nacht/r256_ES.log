@@ -1,0 +1,171 @@
+Daten geladen 4s, 1,769,696 Minuten, 1289 RTH-Profile
+Behalten: ['3 Soldaten mitgehen', 'Bollinger Squeeze-Ausbruch', 'Camarilla H3/L3 Fade', 'Donchian20 Ausbruch', 'Gap-Fill', 'Inside-Bar Ausbruch', 'Profil-Ausbruch VAH/VAL', 'Range-Ausbruch+Vol', 'Vol-Ausbruch'] | Umgedreht: ['3 Soldaten Fade', 'Bollinger Fade', 'Pivot R1/S1 Ausbruch', 'RSI-Divergenz', 'RSI14 30/70 Fade', 'RSI2 10/90 Fade', 'VWAP-Band-Fade', 'Vol-Absorption', 'Vol-Klimax-Umkehr', 'Vortag Ausbruch']
+TF 5m fertig 28s
+TF 15m fertig 36s
+TF 30m fertig 41s
+TF 60m fertig 45s
+
+60480 Varianten je Modus. Bestanden = PF > 1 in Lernen, Pruefen UND Test (je >= 15 Trades).
+
+=== GESAMT
+        Median_PF  Median_PF_brutto  besteht
+Modus                                       
+Muenze      0.709             0.971    0.005
+Regel       0.743             1.014    0.012
+gegen       0.664             0.913    0.003
+
+=== nach Familie (Anteil bestanden)
+Modus                           Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Familie                                                                         
+RSI14 30/70 Fade UMGEDREHT       0.001  0.040  0.000             0.82      0.039
+RSI-Divergenz UMGEDREHT          0.001  0.025  0.000             0.77      0.024
+3 Soldaten mitgehen              0.003  0.023  0.002             0.77      0.020
+Donchian20 Ausbruch              0.004  0.020  0.000             0.79      0.016
+3 Soldaten Fade UMGEDREHT        0.007  0.023  0.002             0.77      0.016
+Inside-Bar Ausbruch              0.003  0.016  0.000             0.74      0.013
+Bollinger Fade UMGEDREHT         0.008  0.019  0.001             0.81      0.011
+RSI2 10/90 Fade UMGEDREHT        0.002  0.013  0.000             0.79      0.011
+Range-Ausbruch+Vol               0.005  0.016  0.006             0.79      0.010
+Bollinger Squeeze-Ausbruch       0.000  0.008  0.000             0.76      0.008
+Camarilla H3/L3 Fade             0.003  0.010  0.001             0.77      0.007
+Vol-Ausbruch                     0.009  0.015  0.008             0.77      0.006
+VWAP-Band-Fade UMGEDREHT         0.001  0.007  0.000             0.75      0.006
+Gap-Fill                         0.000  0.004  0.000             0.00      0.004
+Vol-Absorption UMGEDREHT         0.002  0.006  0.000             0.52      0.004
+Profil-Ausbruch VAH/VAL          0.005  0.004  0.003             0.72     -0.001
+Vortag Ausbruch UMGEDREHT        0.005  0.000  0.002             0.63     -0.005
+Pivot R1/S1 Ausbruch UMGEDREHT   0.011  0.006  0.012             0.63     -0.006
+Vol-Klimax-Umkehr UMGEDREHT      0.012  0.006  0.004             0.74     -0.006
+
+=== nach Sitzung (Anteil bestanden)
+Modus                    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Sitzung                                                                  
+RTH                       0.006  0.020  0.001             0.83      0.014
+RTH 1. Haelfte bis Ende   0.006  0.017  0.002             0.77      0.011
+RTH 2. Haelfte            0.007  0.017  0.002             0.82      0.010
+Asien bis RTH-Ende        0.005  0.007  0.004             0.70      0.002
+London bis RTH-Ende       0.002  0.001  0.005             0.64     -0.004
+
+=== nach TF (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+TF                                                     
+15      0.005  0.020  0.003             0.77      0.015
+5       0.005  0.012  0.002             0.73      0.007
+30      0.005  0.008  0.003             0.75      0.003
+60      0.005  0.008  0.004             0.74      0.003
+
+=== nach Filter (Anteil bestanden)
+Modus    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Filter                                                   
+Score3    0.004  0.013  0.004             0.72      0.009
+ohne      0.007  0.015  0.001             0.75      0.008
+4hTrend   0.004  0.009  0.003             0.74      0.005
+
+=== nach Einstieg (Anteil bestanden)
+Modus     Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Einstieg                                                  
+Limit      0.003  0.020  0.003             0.76      0.017
+sofort     0.006  0.012  0.004             0.76      0.006
+Stop       0.006  0.005  0.002             0.70     -0.001
+
+=== nach Stop (Anteil bestanden)
+Modus   Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Stop                                                    
+TF       0.007  0.018  0.005             0.79      0.011
+5m       0.008  0.018  0.005             0.82      0.010
+30 Pkt   0.002  0.008  0.001             0.73      0.006
+1m       0.003  0.006  0.001             0.65      0.003
+
+=== nach Ziel (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Ziel                                                   
+3.0     0.005  0.014  0.003             0.76      0.009
+0.0     0.008  0.016  0.004             0.79      0.008
+1.5     0.003  0.006  0.002             0.69      0.003
+
+=== Familie x Sitzung: Top 20 nach Vorsprung gegen die Kontrollen
+Modus                                               Muenze  Regel  gegen  Vorsprung
+Familie                    Sitzung                                                 
+RSI14 30/70 Fade UMGEDREHT RTH 2. Haelfte            0.007  0.086  0.000      0.079
+RSI-Divergenz UMGEDREHT    RTH 1. Haelfte bis Ende   0.000  0.056  0.000      0.056
+RSI14 30/70 Fade UMGEDREHT RTH 1. Haelfte bis Ende   0.000  0.056  0.000      0.056
+RSI-Divergenz UMGEDREHT    RTH                       0.000  0.051  0.000      0.051
+Inside-Bar Ausbruch        RTH 1. Haelfte bis Ende   0.005  0.053  0.000      0.049
+Donchian20 Ausbruch        RTH 2. Haelfte            0.007  0.051  0.000      0.044
+RSI2 10/90 Fade UMGEDREHT  RTH 1. Haelfte bis Ende   0.002  0.044  0.000      0.042
+3 Soldaten mitgehen        RTH 1. Haelfte bis Ende   0.009  0.051  0.000      0.042
+RSI14 30/70 Fade UMGEDREHT RTH                       0.000  0.042  0.000      0.042
+Range-Ausbruch+Vol         RTH                       0.005  0.042  0.000      0.037
+3 Soldaten mitgehen        RTH 2. Haelfte            0.000  0.032  0.002      0.030
+3 Soldaten Fade UMGEDREHT  RTH 2. Haelfte            0.000  0.032  0.002      0.030
+                           RTH 1. Haelfte bis Ende   0.023  0.051  0.000      0.028
+3 Soldaten mitgehen        RTH                       0.000  0.032  0.005      0.028
+Camarilla H3/L3 Fade       RTH                       0.007  0.032  0.000      0.025
+Bollinger Fade UMGEDREHT   RTH                       0.000  0.023  0.000      0.023
+Bollinger Squeeze-Ausbruch RTH 1. Haelfte bis Ende   0.000  0.025  0.002      0.023
+3 Soldaten Fade UMGEDREHT  RTH                       0.009  0.032  0.005      0.023
+Vol-Ausbruch               RTH 2. Haelfte            0.019  0.041  0.002      0.022
+Bollinger Fade UMGEDREHT   RTH 1. Haelfte bis Ende   0.025  0.046  0.000      0.021
+
+=== Top 15 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten)
+                                   Signal  TF        Sitzung Einstieg Stop  Ziel  N         PF_L  PF_P  PF_T  N_T  Summe$
+         Vol-Klimax-Umkehr UMGEDREHT|r3.0  30            RTH     Stop   5m   3.0 11 3.136471e+11  1.55   0.0    0 1686.51
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  15 RTH 2. Haelfte     Stop   5m   3.0 12 2.552149e+11  3.57   0.0    1 1416.19
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  15 RTH 2. Haelfte     Stop   5m   0.0 12 2.505720e+11  3.57   0.0    1 1392.98
+         Vol-Klimax-Umkehr UMGEDREHT|r3.0  30            RTH     Stop   TF   3.0 11 2.480221e+11  2.40   0.0    0 1418.65
+         Vol-Klimax-Umkehr UMGEDREHT|r3.0  30 RTH 2. Haelfte     Stop   TF   0.0  7 2.085240e+11  0.21   0.0    0  961.62
+         Vol-Klimax-Umkehr UMGEDREHT|r3.0  30 RTH 2. Haelfte     Stop   5m   0.0  7 2.085240e+11  0.11   0.0    0  874.57
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  30            RTH   sofort   5m   3.0 13 1.901749e+11  0.46   0.0    2  342.13
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  30            RTH    Limit   5m   3.0 13 1.901749e+11  0.46   0.0    2  342.13
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  15 RTH 2. Haelfte     Stop   5m   1.5 12 1.877684e+11  3.59   0.0    1 1080.57
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  30 RTH 2. Haelfte   sofort   TF   0.0 10 1.830240e+11  0.79   0.0    1  682.81
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  30 RTH 2. Haelfte   sofort   5m   0.0 10 1.830240e+11  0.61   0.0    1  541.29
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  30 RTH 2. Haelfte    Limit   TF   0.0 10 1.830240e+11  0.79   0.0    1  682.81
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  30 RTH 2. Haelfte    Limit   5m   0.0 10 1.830240e+11  0.61   0.0    1  541.29
+         Vol-Klimax-Umkehr UMGEDREHT|r3.0  30 RTH 2. Haelfte     Stop   5m   3.0  7 1.779883e+11  0.11   0.0    0  721.89
+         Vol-Klimax-Umkehr UMGEDREHT|r3.0  30            RTH     Stop   5m   1.5 11 1.714686e+11  1.31   0.0    0  923.65
+
+=== Robuste Kandidaten (alle 3 > 1, Lernen und Pruefen > 1,1): 305
+                               Signal  TF                 Sitzung Einstieg   Stop  Ziel   N  PF_L  PF_P  PF_T  N_T  Summe$  PF_brutto
+                    Vol-Ausbruch|r2.0  60                     RTH   sofort 30 Pkt   0.0  96  2.73  1.48  1.51   16 2315.89       2.47
+            Vol-Ausbruch|r2.0 +Score3  15                     RTH     Stop     1m   3.0  71  1.30  2.21  2.17   15 1798.20       2.31
+                    Vol-Ausbruch|r2.0  60                     RTH   sofort     TF   0.0  94  1.93  1.85  1.64   15 3388.13       2.11
+        Vol-Absorption UMGEDREHT|r1.5   5          RTH 2. Haelfte   sofort     5m   3.0 104  2.27  1.77  1.09   17 3628.98       2.08
+              Range-Ausbruch+Vol|r2.0  60                     RTH   sofort     5m   1.5 116  1.83  1.65  1.86   15 3562.59       2.02
+                    Vol-Ausbruch|r2.0  30          RTH 2. Haelfte   sofort 30 Pkt   0.0 126  2.08  1.41  1.71   15 2301.69       2.25
+           Vol-Ausbruch|r2.0 +4hTrend  15          RTH 2. Haelfte     Stop     1m   0.0 110  2.65  1.23  1.48   17 2583.69       2.09
+     Range-Ausbruch+Vol|r2.0 +4hTrend  15                     RTH    Limit 30 Pkt   0.0 160  1.89  1.57  1.59   21 2960.50       2.23
+                    Vol-Ausbruch|r2.0  60                     RTH   sofort     1m   0.0  95  2.13  1.48  1.55   16 2490.94       2.04
+        Inside-Bar Ausbruch|1 +Score3  15 RTH 1. Haelfte bis Ende    Limit     1m   0.0 107  1.33  1.84  1.95   18 1798.21       2.26
+        Vol-Absorption UMGEDREHT|r1.5   5          RTH 2. Haelfte    Limit     TF   0.0 107  2.23  1.30  1.58   16 2646.69       1.99
+                    Vol-Ausbruch|r2.0  60                     RTH   sofort     5m   0.0  94  1.68  1.73  1.45   15 2957.51       1.89
+VWAP-Band-Fade UMGEDREHT|r0.0 +Score3  15          RTH 2. Haelfte    Limit     TF   0.0 152  2.33  1.32  1.13   18 2075.19       2.21
+                    Vol-Ausbruch|r2.0  30          RTH 2. Haelfte   sofort     1m   0.0 123  2.13  1.39  1.23   15 2814.92       1.98
+        Inside-Bar Ausbruch|1 +Score3  30 RTH 1. Haelfte bis Ende   sofort 30 Pkt   0.0  75  1.67  1.30  2.25   15 1246.75       2.16
+                    Vol-Ausbruch|r2.0  60                     RTH   sofort     TF   3.0  95  1.58  1.64  1.76   15 2633.80       1.89
+              Range-Ausbruch+Vol|r1.5  60      Asien bis RTH-Ende     Stop 30 Pkt   0.0 142  1.54  1.82  1.53   27 2871.48       2.09
+         Profil-Ausbruch VAH/VAL|r1.5  60      Asien bis RTH-Ende    Limit 30 Pkt   0.0  90  1.31  1.58  2.49   15 1772.25       2.07
+                    Vol-Ausbruch|r2.0  60                     RTH   sofort     5m   3.0  95  1.61  1.70  1.45   15 2785.05       1.85
+                    Vol-Ausbruch|r2.0  60                     RTH   sofort     TF   1.5 101  1.16  1.62  3.08   16 2327.21       1.90
+                    Vol-Ausbruch|r2.0  60                     RTH   sofort     5m   1.5 100  1.17  1.54  3.15   16 2543.20       1.85
+        Vol-Absorption UMGEDREHT|r1.5   5          RTH 2. Haelfte     Stop     1m   0.0  97  2.28  1.19  1.43   16 1818.52       2.02
+        Vol-Absorption UMGEDREHT|r1.5   5          RTH 2. Haelfte     Stop     TF   0.0  96  2.28  1.37  1.05   16 2034.29       1.93
+                    Vol-Ausbruch|r3.0   5          RTH 2. Haelfte    Limit     5m   3.0 177  1.50  1.44  2.46   29 4299.49       1.83
+        Vol-Absorption UMGEDREHT|r1.5   5          RTH 2. Haelfte   sofort     TF   0.0 108  2.24  1.21  1.32   16 2467.36       1.87
+        Inside-Bar Ausbruch|1 +Score3  15 RTH 1. Haelfte bis Ende    Limit 30 Pkt   0.0 107  1.23  1.55  2.36   18 1485.28       2.04
+     Pivot R1/S1 Ausbruch UMGEDREHT|1  60                     RTH     Stop     TF   0.0 123  1.33  1.66  2.01   20 2408.58       1.84
+   Bollinger Fade UMGEDREHT|1 +Score3   5 RTH 1. Haelfte bis Ende    Limit 30 Pkt   0.0 311  1.69  1.44  1.38   57 4318.52       2.01
+     Vol-Klimax-Umkehr UMGEDREHT|r2.0  15          RTH 2. Haelfte    Limit     1m   0.0 176  2.03  1.21  1.08   20 3384.54       1.85
+     Vol-Klimax-Umkehr UMGEDREHT|r2.0  15          RTH 2. Haelfte   sofort     1m   0.0 176  2.03  1.21  1.08   20 3383.29       1.85
+                    Vol-Ausbruch|r3.0   5          RTH 2. Haelfte    Limit     5m   0.0 170  1.59  1.36  1.92   27 3878.85       1.77
+                    Vol-Ausbruch|r3.0   5          RTH 2. Haelfte     Stop     5m   0.0 188  1.77  1.36  1.26   28 4132.52       1.77
+     Range-Ausbruch+Vol|r2.0 +4hTrend  15                     RTH    Limit     TF   0.0 151  1.91  1.11  2.11   20 3013.99       1.80
+VWAP-Band-Fade UMGEDREHT|r0.0 +Score3  15          RTH 2. Haelfte    Limit     5m   0.0 153  2.20  1.18  1.03   18 1754.96       2.00
+   Bollinger Fade UMGEDREHT|1 +Score3   5 RTH 1. Haelfte bis Ende    Limit     1m   0.0 308  1.85  1.22  1.54   53 4497.14       1.95
+            Vol-Ausbruch|r2.0 +Score3  15                     RTH     Stop     5m   1.5  70  1.15  1.74  1.51   15 1468.87       1.74
+           Vol-Ausbruch|r3.0 +4hTrend   5          RTH 2. Haelfte    Limit     1m   0.0  85  1.84  1.18  1.55   15 1498.67       1.82
+                    Vol-Ausbruch|r3.0   5          RTH 2. Haelfte    Limit     1m   0.0 183  1.38  1.65  1.43   29 3224.55       1.82
+         Bollinger Squeeze-Ausbruch|1  30                     RTH   sofort     TF   0.0  96  1.93  1.12  1.45   15 1559.64       1.84
+         Bollinger Squeeze-Ausbruch|1  30                     RTH   sofort     TF   3.0  96  1.52  1.24  2.07   15 1457.32       1.85
+
+Laufzeit 50s

@@ -1,0 +1,13 @@
+Daten geladen 2s, 1,743,274 Minuten, 1290 RTH-Profile
+Behalten: ['VWAP-Kreuz', 'Vol-Absorption', 'Vol-Ausbruch', 'Vol-Klimax-Umkehr', 'Vortag Sweep'] | Umgedreht: ['IFVG']
+##### MCL: Auswahl (nur Lernen/Pruefen):
+                 Signal  TF                 Sitzung Einstieg   Stop  Ziel   N  PF_L  PF_P  PF_T  N_T
+    Vol-Absorption|r2.0  60      Asien bis RTH-Ende    Limit 30 Pkt   0.0 113  1.59  1.59  2.53   31
+ Vol-Klimax-Umkehr|r2.0  30                     RTH     Stop     TF   0.0 114  1.43  1.53  0.52   38
+Vortag Sweep|1 +4hTrend  30          RTH 2. Haelfte    Limit     TF   3.0 110  1.38  1.40  1.55   17
+      Vol-Ausbruch|r3.0  30      Asien bis RTH-Ende     Stop     5m   3.0 153  1.31  1.90  1.70   38
+        VWAP-Kreuz|r2.0   5 RTH 1. Haelfte bis Ende   sofort     5m   0.0 271  1.25  1.27  1.27   40
+
+  BOT MCL (1 Mikro-Kontrakt je Baustein): 699 Trades, PF 1.47, Summe +10,058 $, max. Rueckgang -1,547 $
+  Jahre: 2021: +938 $ PF 1.96 (38) | 2022: +3,569 $ PF 1.73 (131) | 2023: -6 $ PF 1.00 (130) | 2024: +212 $ PF 1.08 (115) | 2025: +2,630 $ PF 1.87 (141) | 2026: +2,715 $ PF 1.43 (144)
+  TEST 2026: +2,715 $ (PF 1.43, 144 Trades) | Zufallsrichtung gleiche Einstiege: Median +1,729 $, Anteil >= Bot 28.0%

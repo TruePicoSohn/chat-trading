@@ -1,0 +1,159 @@
+Daten geladen 2s, 1,799,320 Minuten, 1304 RTH-Profile
+Behalten: ['Bollinger Squeeze-Ausbruch', 'Donchian20 Ausbruch', 'Range-Ausbruch+Vol', 'Ruhe->Ausbruch'] | Umgedreht: ['Bollinger Fade', 'RSI14 30/70 Fade', 'VWAP-Band-Fade']
+TF 5m fertig 18s
+TF 15m fertig 22s
+TF 30m fertig 24s
+TF 60m fertig 25s
+
+19440 Varianten je Modus. Bestanden = PF > 1 in Lernen, Pruefen UND Test (je >= 15 Trades).
+
+=== GESAMT
+        Median_PF  Median_PF_brutto  besteht
+Modus                                       
+Muenze      0.668             1.007    0.004
+Regel       0.771             1.151    0.027
+gegen       0.565             0.862    0.000
+
+=== nach Familie (Anteil bestanden)
+Modus                       Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Familie                                                                     
+Bollinger Fade UMGEDREHT     0.006  0.041  0.000             0.80      0.035
+Range-Ausbruch+Vol           0.005  0.036  0.000             0.79      0.031
+VWAP-Band-Fade UMGEDREHT     0.003  0.030  0.000             0.75      0.027
+RSI14 30/70 Fade UMGEDREHT   0.008  0.034  0.000             0.82      0.026
+Donchian20 Ausbruch          0.000  0.022  0.000             0.77      0.022
+Bollinger Squeeze-Ausbruch   0.005  0.010  0.003             0.67      0.005
+Ruhe->Ausbruch               0.004  0.000  0.000             0.74     -0.004
+
+=== nach Sitzung (Anteil bestanden)
+Modus                    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Sitzung                                                                  
+RTH 1. Haelfte bis Ende   0.006  0.051  0.000             0.85      0.045
+Asien bis RTH-Ende        0.012  0.044  0.002             0.80      0.032
+RTH                       0.003  0.032  0.000             0.81      0.029
+RTH 2. Haelfte            0.000  0.005  0.000             0.72      0.005
+London bis RTH-Ende       0.001  0.000  0.000             0.70     -0.001
+
+=== nach TF (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+TF                                                     
+60      0.007  0.033  0.000             0.82      0.026
+15      0.004  0.029  0.001             0.78      0.025
+30      0.005  0.025  0.000             0.78      0.020
+5       0.001  0.019  0.000             0.73      0.018
+
+=== nach Filter (Anteil bestanden)
+Modus    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Filter                                                   
+4hTrend   0.002  0.030  0.000             0.78      0.028
+ohne      0.007  0.027  0.001             0.76      0.020
+Score3    0.004  0.022  0.000             0.78      0.018
+
+=== nach Einstieg (Anteil bestanden)
+Modus     Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Einstieg                                                  
+Limit      0.001  0.039    0.0             0.81      0.038
+sofort     0.003  0.025    0.0             0.77      0.022
+Stop       0.009  0.015    0.0             0.72      0.006
+
+=== nach Stop (Anteil bestanden)
+Modus   Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Stop                                                    
+5m       0.007  0.053  0.000             0.91      0.046
+TF       0.007  0.038  0.001             0.86      0.031
+1m       0.001  0.008  0.000             0.64      0.007
+30 Pkt   0.002  0.007  0.000             0.68      0.005
+
+=== nach Ziel (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Ziel                                                   
+0.0     0.008  0.050  0.001             0.87      0.042
+3.0     0.004  0.023  0.000             0.78      0.019
+1.5     0.001  0.007  0.000             0.66      0.006
+
+=== Familie x Sitzung: Top 20 nach Vorsprung gegen die Kontrollen
+Modus                                               Muenze  Regel  gegen  Vorsprung
+Familie                    Sitzung                                                 
+Bollinger Fade UMGEDREHT   Asien bis RTH-Ende        0.023  0.102    0.0      0.079
+VWAP-Band-Fade UMGEDREHT   RTH 1. Haelfte bis Ende   0.003  0.080    0.0      0.076
+Range-Ausbruch+Vol         Asien bis RTH-Ende        0.010  0.082    0.0      0.072
+Bollinger Fade UMGEDREHT   RTH 1. Haelfte bis Ende   0.005  0.069    0.0      0.065
+VWAP-Band-Fade UMGEDREHT   RTH                       0.000  0.065    0.0      0.065
+Donchian20 Ausbruch        Asien bis RTH-Ende        0.000  0.056    0.0      0.056
+RSI14 30/70 Fade UMGEDREHT Asien bis RTH-Ende        0.023  0.076    0.0      0.053
+Range-Ausbruch+Vol         RTH 1. Haelfte bis Ende   0.005  0.058    0.0      0.053
+RSI14 30/70 Fade UMGEDREHT RTH                       0.000  0.039    0.0      0.039
+                           RTH 1. Haelfte bis Ende   0.016  0.049    0.0      0.032
+Donchian20 Ausbruch        RTH 1. Haelfte bis Ende   0.002  0.035    0.0      0.032
+Bollinger Fade UMGEDREHT   RTH                       0.000  0.030    0.0      0.030
+Range-Ausbruch+Vol         RTH                       0.007  0.030    0.0      0.023
+Donchian20 Ausbruch        RTH                       0.000  0.014    0.0      0.014
+Bollinger Squeeze-Ausbruch RTH 1. Haelfte bis Ende   0.014  0.025    0.0      0.012
+Range-Ausbruch+Vol         RTH 2. Haelfte            0.001  0.012    0.0      0.010
+Bollinger Squeeze-Ausbruch RTH                       0.009  0.019    0.0      0.009
+RSI14 30/70 Fade UMGEDREHT RTH 2. Haelfte            0.000  0.007    0.0      0.007
+Donchian20 Ausbruch        RTH 2. Haelfte            0.000  0.005    0.0      0.005
+Bollinger Squeeze-Ausbruch RTH 2. Haelfte            0.000  0.005    0.0      0.005
+
+=== Top 15 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten)
+                              Signal  TF             Sitzung Einstieg   Stop  Ziel  N         PF_L         PF_P         PF_T  N_T  Summe$
+         Ruhe->Ausbruch|r1.5 +Score3  30 London bis RTH-Ende    Limit     5m   3.0  4 1.104729e+12 4.996857e+11 0.000000e+00    1  123.41
+         Ruhe->Ausbruch|r1.5 +Score3  30 London bis RTH-Ende    Limit     5m   0.0  4 1.093300e+12 9.454000e+11 0.000000e+00    1  166.84
+         Ruhe->Ausbruch|r1.5 +Score3  30 London bis RTH-Ende    Limit     TF   3.0  4 9.211571e+11 6.400429e+11 0.000000e+00    1  121.55
+         Ruhe->Ausbruch|r1.5 +Score3  30 London bis RTH-Ende    Limit     5m   1.5  4 6.575857e+11 2.200429e+11 0.000000e+00    1   50.73
+        Ruhe->Ausbruch|r1.5 +4hTrend  60      RTH 2. Haelfte   sofort     TF   1.5  5 5.927643e+11 8.086571e+11 0.000000e+00    1  105.32
+Bollinger Squeeze-Ausbruch|1 +Score3  60      RTH 2. Haelfte    Limit     TF   3.0  5 5.457571e+11 3.970000e+00 2.054000e+11    1  198.77
+Bollinger Squeeze-Ausbruch|1 +Score3  60      RTH 2. Haelfte   sofort     TF   3.0  6 5.457571e+11 3.400000e+00 1.204000e+11    1  183.31
+                 Ruhe->Ausbruch|r1.5  60 London bis RTH-Ende     Stop     TF   1.5 13 5.347714e+11 1.300000e-01 0.000000e+00    2 -425.89
+        Ruhe->Ausbruch|r1.5 +4hTrend  60 London bis RTH-Ende     Stop     5m   3.0  6 4.996857e+11 0.000000e+00 0.000000e+00    2 -172.47
+        Ruhe->Ausbruch|r1.5 +4hTrend  60 London bis RTH-Ende     Stop     TF   3.0  6 4.921857e+11 0.000000e+00 0.000000e+00    2 -276.40
+Bollinger Squeeze-Ausbruch|1 +Score3  60      RTH 2. Haelfte    Limit     5m   3.0  5 4.718286e+11 1.220000e+00 2.054000e+11    1   79.13
+Bollinger Squeeze-Ausbruch|1 +Score3  60      RTH 2. Haelfte   sofort     5m   3.0  6 4.589714e+11 1.010000e+00 1.204000e+11    1   58.81
+        Ruhe->Ausbruch|r1.5 +4hTrend  60 London bis RTH-Ende     Stop 30 Pkt   3.0  6 4.520500e+11 0.000000e+00 0.000000e+00    2  -69.87
+Bollinger Squeeze-Ausbruch|1 +Score3  60      RTH 2. Haelfte   sofort 30 Pkt   3.0  6 4.520500e+11 6.500000e-01 1.204000e+11    1   33.40
+Bollinger Squeeze-Ausbruch|1 +Score3  60      RTH 2. Haelfte    Limit 30 Pkt   3.0  5 4.520500e+11 9.800000e-01 2.054000e+11    1   64.92
+
+=== Robuste Kandidaten (alle 3 > 1, Lernen und Pruefen > 1,1): 202
+                                Signal  TF                 Sitzung Einstieg   Stop  Ziel   N  PF_L  PF_P  PF_T  N_T  Summe$  PF_brutto
+                   Ruhe->Ausbruch|r1.5   5 RTH 1. Haelfte bis Ende     Stop 30 Pkt   0.0 180  1.80  1.95  1.13   27 2125.37       2.58
+VWAP-Band-Fade UMGEDREHT|r1.5 +4hTrend  60 RTH 1. Haelfte bis Ende   sofort     1m   0.0  72  1.94  1.65  1.53   15  939.81       2.30
+          Bollinger Squeeze-Ausbruch|1  15 RTH 1. Haelfte bis Ende     Stop     5m   0.0 116  1.67  1.64  1.73   19 1770.28       2.10
+       Range-Ausbruch+Vol|r2.0 +Score3  60 RTH 1. Haelfte bis Ende   sofort     TF   1.5  60  2.02  1.58  1.47   16  912.44       2.01
+      Range-Ausbruch+Vol|r2.0 +4hTrend  60      Asien bis RTH-Ende     Stop     TF   3.0 105  1.23  1.71  2.03   16 2515.74       1.84
+      Range-Ausbruch+Vol|r1.5 +4hTrend  60      Asien bis RTH-Ende     Stop     TF   3.0 132  1.35  1.74  1.65   21 2962.32       1.83
+   Bollinger Fade UMGEDREHT|1 +4hTrend  30      Asien bis RTH-Ende     Stop     5m   0.0 292  1.37  1.51  2.15   49 4620.47       1.96
+       Range-Ausbruch+Vol|r1.5 +Score3  60      Asien bis RTH-Ende    Limit     TF   0.0 117  2.31  1.44  1.08   17 2796.89       1.80
+      Range-Ausbruch+Vol|r2.0 +4hTrend  60      Asien bis RTH-Ende   sofort     TF   3.0 194  1.15  1.77  1.53   27 4309.44       1.76
+       Range-Ausbruch+Vol|r2.0 +Score3  60                     RTH   sofort     TF   1.5 133  2.49  1.41  1.12   27 1544.45       1.92
+          Bollinger Squeeze-Ausbruch|1  15 RTH 1. Haelfte bis Ende     Stop     TF   0.0 117  1.85  1.33  1.71   19 1190.36       2.07
+   Bollinger Fade UMGEDREHT|1 +4hTrend  60      Asien bis RTH-Ende     Stop     5m   0.0 190  1.38  1.35  2.55   24 2555.24       1.90
+   Bollinger Fade UMGEDREHT|1 +4hTrend  60      Asien bis RTH-Ende     Stop     5m   3.0 214  1.36  1.49  1.99   26 2444.56       1.92
+   Bollinger Fade UMGEDREHT|1 +4hTrend  30      Asien bis RTH-Ende     Stop     TF   0.0 287  1.25  1.43  2.18   47 4280.94       1.83
+          Bollinger Squeeze-Ausbruch|1  15 RTH 1. Haelfte bis Ende   sofort     5m   0.0 140  1.49  1.50  1.51   22 1642.74       1.91
+      Range-Ausbruch+Vol|r1.5 +4hTrend  60      Asien bis RTH-Ende   sofort     TF   3.0 240  1.11  1.78  1.39   35 4614.42       1.72
+      Range-Ausbruch+Vol|r2.0 +4hTrend  60      Asien bis RTH-Ende   sofort     TF   0.0 182  1.21  1.53  1.94   25 3764.85       1.69
+          Bollinger Squeeze-Ausbruch|1  15                     RTH     Stop     5m   0.0 138  1.17  1.64  1.50   21 1487.66       1.92
+VWAP-Band-Fade UMGEDREHT|r1.5 +4hTrend  60 RTH 1. Haelfte bis Ende   sofort     TF   1.5  74  1.58  1.55  1.31   15  710.64       1.90
+      Range-Ausbruch+Vol|r1.5 +4hTrend  60      Asien bis RTH-Ende   sofort     TF   0.0 224  1.15  1.60  1.82   32 4351.85       1.69
+   Bollinger Fade UMGEDREHT|1 +4hTrend  60      Asien bis RTH-Ende     Stop     TF   3.0 193  1.13  1.79  1.19   24 3066.61       1.74
+       Range-Ausbruch+Vol|r2.0 +Score3  30      Asien bis RTH-Ende    Limit     5m   0.0 160  1.84  1.45  1.09   29 2681.54       1.73
+   Bollinger Fade UMGEDREHT|1 +4hTrend  60      Asien bis RTH-Ende     Stop     TF   0.0 182  1.15  1.55  1.86   23 2892.82       1.72
+VWAP-Band-Fade UMGEDREHT|r1.5 +4hTrend  30 RTH 1. Haelfte bis Ende    Limit     5m   0.0 109  1.32  1.14  3.71   15 1191.82       1.81
+          Bollinger Squeeze-Ausbruch|1  15 RTH 1. Haelfte bis Ende   sofort     1m   0.0 140  1.23  1.39  1.81   22 1102.81       2.02
+       Range-Ausbruch+Vol|r1.5 +Score3  60 RTH 1. Haelfte bis Ende   sofort     5m   3.0  98  1.32  1.25  1.95   22 1138.56       1.74
+    Bollinger Fade UMGEDREHT|1 +Score3  30      Asien bis RTH-Ende    Limit     5m   0.0 235  1.48  1.46  1.27   38 3243.83       1.71
+      Range-Ausbruch+Vol|r2.0 +4hTrend  30      Asien bis RTH-Ende    Limit     5m   0.0 233  1.18  1.41  1.75   37 3242.39       1.67
+VWAP-Band-Fade UMGEDREHT|r1.5 +4hTrend  15                     RTH    Limit     5m   3.0 377  1.17  1.61  1.21   45 3092.47       1.82
+    Bollinger Fade UMGEDREHT|1 +Score3  30      Asien bis RTH-Ende     Stop     TF   0.0 187  1.50  1.16  2.03   31 2446.94       1.68
+      Range-Ausbruch+Vol|r1.5 +4hTrend  60      Asien bis RTH-Ende    Limit     5m   0.0 151  1.17  1.63  1.12   21 2134.72       1.64
+VWAP-Band-Fade UMGEDREHT|r1.5 +4hTrend  15 RTH 1. Haelfte bis Ende    Limit     5m   0.0 211  1.31  1.54  1.17   32 2075.62       1.72
+       Range-Ausbruch+Vol|r1.5 +Score3  30      Asien bis RTH-Ende    Limit     5m   0.0 193  1.65  1.36  1.11   32 2598.36       1.63
+VWAP-Band-Fade UMGEDREHT|r1.5 +4hTrend  60 RTH 1. Haelfte bis Ende   sofort     TF   3.0  72  1.62  1.21  1.42   15  679.59       1.70
+       Range-Ausbruch+Vol|r1.5 +Score3  30      Asien bis RTH-Ende    Limit     TF   0.0 196  1.63  1.27  1.34   32 2686.73       1.61
+      Range-Ausbruch+Vol|r2.0 +4hTrend  30      Asien bis RTH-Ende     Stop     5m   0.0 194  1.17  1.36  1.76   30 2194.83       1.66
+ VWAP-Band-Fade UMGEDREHT|r1.5 +Score3  15                     RTH    Limit     5m   3.0 243  1.34  1.42  1.22   29 1893.11       1.76
+VWAP-Band-Fade UMGEDREHT|r1.5 +4hTrend  60 RTH 1. Haelfte bis Ende   sofort     TF   0.0  71  1.78  1.16  1.35   15  687.48       1.68
+VWAP-Band-Fade UMGEDREHT|r1.5 +4hTrend  15 RTH 1. Haelfte bis Ende    Limit     5m   3.0 220  1.10  1.56  1.29   32 1992.30       1.70
+       Range-Ausbruch+Vol|r1.5 +Score3  60      Asien bis RTH-Ende     Stop     TF   0.0  99  1.34  1.13  2.13   18 1549.67       1.56
+
+Laufzeit 26s

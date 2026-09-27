@@ -1,0 +1,196 @@
+Daten geladen 2s, 1,743,274 Minuten, 1290 RTH-Profile
+TF 5m fertig 27s
+TF 15m fertig 36s
+TF 30m fertig 42s
+TF 60m fertig 47s
+
+71280 Varianten je Modus. Bestanden = PF > 1 in Lernen, Pruefen UND Test (je >= 15 Trades).
+
+=== GESAMT
+        Median_PF  Median_PF_brutto  besteht
+Modus                                       
+Muenze      0.620             0.956    0.001
+Regel       0.614             0.947    0.001
+gegen       0.622             0.954    0.001
+
+=== nach Familie (Anteil bestanden)
+Modus                       Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Familie                                                                     
+Vortag Sweep                 0.002  0.007  0.000             0.72      0.005
+Vol-Ausbruch                 0.002  0.008  0.003             0.76      0.005
+Vol-Klimax-Umkehr            0.004  0.008  0.004             0.67      0.004
+Vol-Absorption               0.001  0.004  0.000             0.58      0.003
+VWAP-Kreuz                   0.000  0.004  0.001             0.68      0.003
+Profil-Ausbruch VAH/VAL      0.000  0.002  0.000             0.65      0.002
+FVG Rueckkehr                0.000  0.001  0.000             0.64      0.001
+Bollinger Squeeze-Ausbruch   0.000  0.000  0.000             0.53      0.000
+Camarilla H3/L3 Fade         0.000  0.000  0.000             0.64      0.000
+3 Soldaten mitgehen          0.000  0.000  0.000             0.67      0.000
+3 Soldaten Fade              0.000  0.000  0.000             0.62      0.000
+Asien-Range Sweep            0.000  0.000  0.000             0.66      0.000
+Ausbruch ohne Vol Fade       0.000  0.000  0.000             0.57      0.000
+Bollinger Fade               0.000  0.000  0.000             0.64      0.000
+Asien-Range Ausbruch         0.000  0.000  0.000             0.64      0.000
+RSI2 10/90 Fade              0.000  0.000  0.000             0.62      0.000
+Gap-Fill                     0.000  0.000  0.000             0.00      0.000
+EMA20-Ruecksetzer            0.000  0.000  0.000             0.63      0.000
+Engulfing                    0.000  0.000  0.000             0.61      0.000
+Camarilla H4/L4 Ausbruch     0.000  0.000  0.000             0.65      0.000
+Donchian20 Ausbruch          0.000  0.000  0.000             0.66      0.000
+Heikin-Ashi Farbwechsel      0.000  0.000  0.000             0.64      0.000
+Inside-Bar Ausbruch          0.000  0.000  0.000             0.62      0.000
+Pivot R1/S1 Ausbruch         0.000  0.000  0.000             0.66      0.000
+Pivot R1/S1 Abpraller        0.000  0.000  0.000             0.73      0.000
+MACD-Kreuz                   0.000  0.000  0.000             0.64      0.000
+ORB Asien                    0.000  0.000  0.000             0.00      0.000
+ORB RTH-Open                 0.000  0.000  0.000             0.56      0.000
+ORB London                   0.000  0.000  0.000             0.00      0.000
+ORB-Fehlausbruch London      0.000  0.000  0.000             0.00      0.000
+ORB-Fehlausbruch Asien       0.000  0.000  0.000             0.00      0.000
+Pinbar                       0.000  0.000  0.000             0.58      0.000
+VWAP-Band-Fade               0.000  0.000  0.000             0.67      0.000
+Supertrend-Wechsel           0.000  0.000  0.000             0.68      0.000
+Stochastik 20/80 Fade        0.000  0.000  0.000             0.58      0.000
+Ruhe->Ausbruch               0.000  0.000  0.000             0.45      0.000
+Order Block                  0.000  0.000  0.000             0.62      0.000
+Vortag Ausbruch              0.001  0.000  0.000             0.63     -0.001
+OBV-Divergenz                0.000  0.000  0.001             0.59     -0.001
+RSI-Divergenz                0.000  0.000  0.001             0.60     -0.001
+EMA 9/21 Kreuz               0.000  0.000  0.002             0.65     -0.002
+ORB-Fehlausbruch RTH-Open    0.002  0.000  0.000             0.50     -0.002
+Profil-Abpraller VAH/VAL     0.005  0.003  0.000             0.71     -0.002
+RSI14 30/70 Fade             0.000  0.000  0.002             0.67     -0.002
+POC-Abpraller                0.002  0.000  0.003             0.60     -0.003
+Range-Ausbruch+Vol           0.004  0.001  0.001             0.72     -0.003
+IFVG                         0.001  0.000  0.004             0.64     -0.004
+
+=== nach Sitzung (Anteil bestanden)
+Modus           Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Sitzung                                                         
+London           0.000  0.001  0.000             0.59      0.001
+RTH 1. Haelfte   0.001  0.002  0.000             0.66      0.001
+RTH              0.001  0.002  0.001             0.71      0.001
+RTH 2. Haelfte   0.001  0.001  0.001             0.62      0.000
+Asien            0.001  0.000  0.000             0.50     -0.001
+
+=== nach TF (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+TF                                                     
+5       0.000  0.001  0.000             0.60      0.001
+30      0.000  0.002  0.001             0.62      0.001
+15      0.001  0.001  0.001             0.63      0.000
+60      0.002  0.001  0.001             0.62     -0.001
+
+=== nach Filter (Anteil bestanden)
+Modus    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Filter                                                   
+4hTrend   0.001  0.001  0.001             0.60        0.0
+ohne      0.001  0.001  0.001             0.62        0.0
+
+=== nach Einstieg (Anteil bestanden)
+Modus     Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Einstieg                                                  
+Limit      0.001  0.002  0.001             0.61      0.001
+Stop       0.000  0.001  0.001             0.59      0.000
+sofort     0.001  0.001  0.000             0.64      0.000
+
+=== nach Stop (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Stop                                                   
+5m      0.001  0.002  0.001             0.68      0.001
+1m      0.000  0.000  0.000             0.53      0.000
+TF      0.001  0.001  0.001             0.65      0.000
+
+=== nach Ziel (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Ziel                                                   
+3.0     0.001  0.002  0.001             0.62      0.001
+0.0     0.001  0.001  0.001             0.64      0.000
+1.5     0.001  0.001  0.001             0.58      0.000
+
+=== Familie x Sitzung: Top 20 nach Vorsprung gegen die Kontrollen
+Modus                                    Muenze  Regel  gegen  Vorsprung
+Familie                  Sitzung                                        
+Vortag Sweep             RTH 2. Haelfte   0.000  0.037  0.000      0.037
+Vol-Ausbruch             RTH 1. Haelfte   0.000  0.014  0.000      0.014
+Vol-Klimax-Umkehr        RTH              0.002  0.014  0.002      0.012
+Profil-Abpraller VAH/VAL London           0.005  0.014  0.000      0.009
+Vol-Absorption           RTH              0.002  0.011  0.000      0.009
+Profil-Ausbruch VAH/VAL  London           0.000  0.009  0.000      0.009
+Vol-Ausbruch             RTH              0.000  0.014  0.006      0.008
+VWAP-Kreuz               RTH 1. Haelfte   0.000  0.007  0.000      0.007
+                         RTH              0.000  0.012  0.005      0.007
+Vol-Absorption           RTH 2. Haelfte   0.000  0.006  0.000      0.006
+Vol-Klimax-Umkehr        RTH 1. Haelfte   0.009  0.015  0.002      0.006
+FVG Rueckkehr            RTH 1. Haelfte   0.000  0.005  0.000      0.005
+Vol-Klimax-Umkehr        Asien            0.003  0.005  0.000      0.002
+Asien-Range Ausbruch     RTH 1. Haelfte   0.000  0.000  0.000      0.000
+                         RTH 2. Haelfte   0.000  0.000  0.000      0.000
+                         London           0.000  0.000  0.000      0.000
+                         RTH              0.000  0.000  0.000      0.000
+Asien-Range Sweep        RTH              0.000  0.000  0.000      0.000
+                         RTH 1. Haelfte   0.000  0.000  0.000      0.000
+                         RTH 2. Haelfte   0.000  0.000  0.000      0.000
+
+=== Top 15 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten)
+                         Signal  TF        Sitzung Einstieg Stop  Ziel  N         PF_L  PF_P         PF_T  N_T  Summe$
+    POC-Abpraller|r1.5 +4hTrend  30 RTH 2. Haelfte     Stop   TF   3.0 13 4.604771e+09  0.69 160400000.00    1  408.02
+Vol-Klimax-Umkehr|r2.0 +4hTrend  60 RTH 1. Haelfte    Limit   1m   3.0 18 4.153743e+09  0.08         1.66    8  449.36
+    POC-Abpraller|r1.5 +4hTrend  30 RTH 2. Haelfte     Stop   TF   0.0 13 4.151200e+09  0.69 160400000.00    1  362.66
+    POC-Abpraller|r1.5 +4hTrend  30 RTH 2. Haelfte     Stop   5m   3.0 13 4.151200e+09  0.72 160400000.00    1  372.38
+    POC-Abpraller|r1.5 +4hTrend  30 RTH 2. Haelfte     Stop   5m   0.0 13 4.151200e+09  0.72 160400000.00    1  372.38
+Vol-Klimax-Umkehr|r3.0 +4hTrend  60          Asien    Limit   TF   3.0 14 3.991200e+09  2.82         0.61    6  430.27
+Vol-Klimax-Umkehr|r3.0 +4hTrend  60          Asien    Limit   TF   0.0 14 3.991200e+09  2.82         0.61    6  430.27
+Vol-Klimax-Umkehr|r3.0 +4hTrend  60          Asien    Limit   TF   1.5 14 3.991200e+09  2.33         0.55    6  375.56
+    POC-Abpraller|r1.5 +4hTrend  60 RTH 2. Haelfte     Stop   TF   0.0  7 3.751200e+09  1.82 160400000.00    1  418.28
+    POC-Abpraller|r1.5 +4hTrend  30 RTH 2. Haelfte     Stop   5m   1.5 13 3.685486e+09  0.88 160400000.00    1  358.88
+Vol-Klimax-Umkehr|r3.0 +4hTrend  15 RTH 1. Haelfte    Limit   1m   1.5 18 3.599457e+09  0.37         0.37    8   19.43
+         Vol-Klimax-Umkehr|r3.0  60 RTH 1. Haelfte     Stop   5m   3.0  8 3.547543e+09  0.82         7.75    3  946.18
+    POC-Abpraller|r1.5 +4hTrend  30 RTH 2. Haelfte     Stop   TF   1.5 13 3.542986e+09  0.76 160400000.00    1  318.41
+Vol-Klimax-Umkehr|r2.0 +4hTrend  60 RTH 1. Haelfte    Limit   1m   1.5 18 3.139457e+09  0.42         0.90    8  232.58
+         Vol-Klimax-Umkehr|r3.0  60         London     Stop   TF   3.0 12 3.091114e+09  0.33         0.39    5 -232.88
+
+=== Robuste Kandidaten (alle 3 > 1, Lernen und Pruefen > 1,1): 56
+                                Signal  TF        Sitzung Einstieg Stop  Ziel   N  PF_L  PF_P  PF_T  N_T  Summe$  PF_brutto
+                Vol-Klimax-Umkehr|r2.0  60 RTH 1. Haelfte   sofort   5m   3.0  46  2.48  1.14  3.61   15 2008.13       2.93
+Profil-Abpraller VAH/VAL|r1.5 +4hTrend  30         London     Stop   5m   0.0  55  2.84  1.18  2.76   15 1067.63       3.25
+                Vol-Klimax-Umkehr|r2.0  60 RTH 1. Haelfte   sofort   5m   1.5  46  1.95  2.03  2.78   15 1467.34       2.74
+Profil-Abpraller VAH/VAL|r1.5 +4hTrend  30         London     Stop   TF   0.0  55  3.02  1.35  2.22   15 1042.84       3.14
+                   Vol-Absorption|r2.0   5            RTH   sofort   5m   0.0  86  2.21  1.11  2.64   27 2518.01       2.35
+                   Vol-Absorption|r2.0   5            RTH   sofort   5m   3.0  88  2.03  1.19  2.43   27 2283.81       2.24
+Profil-Abpraller VAH/VAL|r1.5 +4hTrend  30         London     Stop   5m   3.0  55  2.38  1.13  1.99   15  703.77       2.68
+                   Vol-Absorption|r2.0   5            RTH   sofort   5m   1.5  96  2.07  1.21  2.07   31 2302.34       2.17
+                   Vol-Absorption|r2.0   5            RTH     Stop   5m   3.0  81  2.30  1.16  1.95   27 1828.10       2.18
+       Vol-Klimax-Umkehr|r1.5 +4hTrend  60 RTH 1. Haelfte    Limit   5m   1.5  51  4.25  2.19  1.09   18  957.47       2.22
+                   Vol-Absorption|r2.0   5 RTH 2. Haelfte     Stop   5m   3.0  66  1.24  1.36  2.78   23 1090.93       2.30
+                Vol-Klimax-Umkehr|r3.0  60          Asien   sofort   TF   3.0  64  2.73  1.93  1.48   19 1541.85       2.06
+                   Vol-Absorption|r2.0   5 RTH 2. Haelfte     Stop   5m   1.5  69  1.29  1.22  2.69   24 1013.33       2.24
+Profil-Abpraller VAH/VAL|r1.5 +4hTrend  30         London     Stop   TF   3.0  55  2.42  1.44  1.29   15  573.20       2.44
+                Vol-Klimax-Umkehr|r1.5  60 RTH 1. Haelfte    Limit   5m   1.5  87  2.55  1.36  1.16   25 1388.55       2.03
+       Vol-Klimax-Umkehr|r1.5 +4hTrend  60 RTH 1. Haelfte    Limit   1m   0.0  51  2.52  1.17  1.42   18  672.83       2.17
+       Vol-Klimax-Umkehr|r1.5 +4hTrend  60 RTH 1. Haelfte    Limit   5m   3.0  51  2.31  1.23  1.42   18  841.11       1.91
+                Vol-Klimax-Umkehr|r2.0  30 RTH 2. Haelfte     Stop   TF   1.5  66  1.93  1.49  1.19   21  988.28       1.93
+                     Vol-Ausbruch|r3.0  15 RTH 1. Haelfte    Limit   TF   3.0  59  1.70  1.36  1.53   21 1152.93       1.83
+ Profil-Ausbruch VAH/VAL|r1.5 +4hTrend  30         London     Stop   5m   3.0  84  1.13  1.55  2.67   16  824.50       2.15
+            Vol-Ausbruch|r2.0 +4hTrend  60          Asien     Stop   TF   0.0  60  2.41  1.27  1.11   16  816.90       1.91
+                Vol-Klimax-Umkehr|r2.0  30 RTH 2. Haelfte     Stop   TF   3.0  64  1.47  1.47  1.57   20  899.49       1.88
+                     Vol-Ausbruch|r3.0  15 RTH 1. Haelfte    Limit   5m   3.0  58  1.72  1.28  1.46   20 1224.75       1.74
+Profil-Abpraller VAH/VAL|r1.5 +4hTrend  30         London     Stop   5m   1.5  56  2.16  1.28  1.05   15  391.60       2.21
+                Vol-Klimax-Umkehr|r2.0  30 RTH 2. Haelfte     Stop   5m   3.0  63  1.51  1.31  1.44   19  742.23       1.83
+                     Vol-Ausbruch|r3.0  15 RTH 1. Haelfte    Limit   TF   0.0  58  2.45  1.37  1.09   21  929.68       1.72
+                Vol-Klimax-Umkehr|r2.0  60 RTH 1. Haelfte   sofort   1m   3.0  47  1.63  1.32  1.27   16  547.88       1.82
+                Vol-Klimax-Umkehr|r2.0  60            RTH   sofort   TF   3.0  97  1.29  1.35  1.59   33 1941.74       1.61
+Profil-Abpraller VAH/VAL|r1.5 +4hTrend  30         London     Stop   TF   1.5  55  2.02  1.25  1.05   15  329.59       2.17
+               Vortag Sweep|1 +4hTrend  30 RTH 2. Haelfte    Limit   TF   3.0 110  1.38  1.40  1.55   17  898.47       1.93
+               Vortag Sweep|1 +4hTrend  30 RTH 2. Haelfte    Limit   TF   0.0 110  1.38  1.35  1.55   17  878.83       1.91
+                Vol-Klimax-Umkehr|r3.0  60          Asien   sofort   5m   1.5  68  2.84  1.55  1.04   21  782.58       1.73
+                Vol-Klimax-Umkehr|r2.0  30            RTH     Stop   TF   1.5 126  1.83  1.14  1.04   40 1677.40       1.65
+            Vol-Ausbruch|r3.0 +4hTrend  15         London    Limit   TF   0.0 100  1.57  1.36  1.27   26 1052.86       1.74
+               Vortag Sweep|1 +4hTrend  30 RTH 2. Haelfte    Limit   5m   0.0 110  1.49  1.25  1.25   17  807.19       1.88
+               Vortag Sweep|1 +4hTrend  30 RTH 2. Haelfte    Limit   5m   3.0 110  1.47  1.25  1.25   17  786.69       1.87
+                Vol-Klimax-Umkehr|r2.0  30 RTH 2. Haelfte     Stop   5m   1.5  64  1.56  1.34  1.11   20  570.56       1.71
+                Vol-Klimax-Umkehr|r1.5  60            RTH    Limit   5m   3.0 175  1.32  1.13  1.48   51 2090.93       1.61
+                Vol-Klimax-Umkehr|r3.0  60          Asien   sofort   5m   3.0  67  2.07  1.63  1.09   21  725.68       1.62
+               Vortag Sweep|1 +4hTrend  30 RTH 2. Haelfte    Limit   TF   1.5 112  1.16  1.43  1.55   17  652.30       1.80
+
+Laufzeit 53s

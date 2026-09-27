@@ -218,3 +218,14 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   → **Lektion 22: Die Kante ist MNQ-spezifisch (Nasdaq-Intraday-Momentum). Die Regeln lassen sich nicht auf andere Märkte übertragen – dort handeln = Geld verlieren.
   Mehr Geld kommt über mehr MNQ-Konten; andere Märkte bräuchten eigene Forschung mit eigenen Kontrollen. Ehrlicher Nebenbefund: dass der Plan auf ES nicht trägt,
   dämpft das Vertrauen etwas – die Kante hängt an einer Markteigenschaft von MNQ, die sich ändern kann. Deshalb Journal/Vorwärtstest weiterführen.**
+
+---
+# Runden 255–257: Eigene Strategie je Markt (MES, MGC, MCL, MBT) – gleiche 3-Runden-Forschung wie MNQ
+- **Runde 1 (r255, ~90.000 Varianten je Markt):** kaum Kante. Bestanden 0,1–0,4 % (MNQ 2,2 %); Regel ≈ Münze ≈ gegen.
+- **Runde 2 (r256, Lektionen je Markt: Familien mit Vorsprung behalten, mit Gegen-Vorsprung umdrehen):** robust Regel vs. Münze: MES 304/141, MGC 213/75, MBT 202/36, MCL 86/55.
+- **Runde 3 (r257, Bot je Markt, Auswahl nur Lernen/Prüfen, Test 2026 + 100× Zufallsrichtung auf denselben Einstiegen):**
+  MES: 2026 −2.205 $ (PF 0,55) = Zufall → **durchgefallen**. MBT: 2026 −540 $ (PF 0,87) → **durchgefallen**.
+  MCL: 2026 +2.715 $ (PF 1,43), aber Zufall genauso gut (28 %) → **nicht belegt**.
+  **MGC: 2026 +5.684 $ (PF 1,81), besser als 94 % der Zufallsrichtungen** → einziger Kandidat (ORB-Fehlausbruch zur Gold-Eröffnung, Range-Ausbruch 60m, Asien-Range-Ausbruch, MACD 60m, Pinbar 15m, VWAP-Kreuz); schwach 2023/24 (PF 1,04/1,16).
+  → **Lektion 23: Jeder Markt braucht eigene Forschung – und die meisten liefern nichts Belastbares. Gold ist ein Kandidat für den Papier-/Vorwärtstest, kein fertiger Bot.
+  In trendstarken Jahren gewinnt auch Zufallsrichtung mit Stop und Halten (Zufall-Median positiv) – deshalb IMMER gegen Zufall auf denselben Einstiegen vergleichen.**

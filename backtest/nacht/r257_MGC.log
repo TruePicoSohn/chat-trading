@@ -1,0 +1,14 @@
+Daten geladen 2s, 1,756,496 Minuten, 1290 RTH-Profile
+Behalten: ['Asien-Range Ausbruch', 'Ausbruch ohne Vol Fade', 'Camarilla H4/L4 Ausbruch', 'EMA20-Ruecksetzer', 'MACD-Kreuz', 'ORB-Fehlausbruch RTH-Open', 'Pinbar', 'Range-Ausbruch+Vol', 'VWAP-Kreuz', 'Vol-Ausbruch'] | Umgedreht: ['RSI14 30/70 Fade', 'VWAP-Band-Fade', 'Vol-Klimax-Umkehr']
+##### MGC: Auswahl (nur Lernen/Pruefen):
+                              Signal  TF                 Sitzung Einstieg Stop  Ziel   N  PF_L  PF_P  PF_T  N_T
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH    Limit   5m   0.0 143  1.63  1.65  3.79   23
+             Range-Ausbruch+Vol|r2.0  60          RTH 2. Haelfte   sofort   TF   1.5 113  1.89  1.62  2.36   10
+            VWAP-Kreuz|r1.0 +4hTrend  60          RTH 2. Haelfte   sofort   5m   3.0  84  1.58  1.73  0.07    9
+      Asien-Range Ausbruch|1 +Score3   5          RTH 2. Haelfte    Limit   5m   3.0 100  1.55  1.47  1.51   15
+               MACD-Kreuz|1 +4hTrend  60 RTH 1. Haelfte bis Ende     Stop   TF   1.5  99  1.41  1.53  2.21   14
+                    Pinbar|1 +Score3  15 RTH 1. Haelfte bis Ende   sofort   1m   0.0 108  1.38  1.49  1.87   13
+
+  BOT MGC (1 Mikro-Kontrakt je Baustein): 643 Trades, PF 1.68, Summe +13,925 $, max. Rueckgang -1,215 $
+  Jahre: 2021: +591 $ PF 2.46 (27) | 2022: +2,198 $ PF 1.96 (135) | 2023: +90 $ PF 1.04 (125) | 2024: +600 $ PF 1.16 (138) | 2025: +4,761 $ PF 2.03 (134) | 2026: +5,684 $ PF 1.81 (84)
+  TEST 2026: +5,684 $ (PF 1.81, 84 Trades) | Zufallsrichtung gleiche Einstiege: Median +1,632 $, Anteil >= Bot 6.0%

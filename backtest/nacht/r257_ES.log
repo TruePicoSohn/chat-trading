@@ -1,0 +1,14 @@
+Daten geladen 2s, 1,769,696 Minuten, 1289 RTH-Profile
+Behalten: ['3 Soldaten mitgehen', 'Bollinger Squeeze-Ausbruch', 'Camarilla H3/L3 Fade', 'Donchian20 Ausbruch', 'Gap-Fill', 'Inside-Bar Ausbruch', 'Profil-Ausbruch VAH/VAL', 'Range-Ausbruch+Vol', 'Vol-Ausbruch'] | Umgedreht: ['3 Soldaten Fade', 'Bollinger Fade', 'Pivot R1/S1 Ausbruch', 'RSI-Divergenz', 'RSI14 30/70 Fade', 'RSI2 10/90 Fade', 'VWAP-Band-Fade', 'Vol-Absorption', 'Vol-Klimax-Umkehr', 'Vortag Ausbruch']
+##### ES: Auswahl (nur Lernen/Pruefen):
+                               Signal  TF                 Sitzung Einstieg   Stop  Ziel   N  PF_L  PF_P  PF_T  N_T
+        Vol-Absorption UMGEDREHT|r1.5   5          RTH 2. Haelfte    Limit     5m   0.0 101  2.38  2.02  0.87   16
+     Range-Ausbruch+Vol|r2.0 +4hTrend  15          RTH 2. Haelfte    Limit 30 Pkt   0.0 101  1.78  1.98  1.28   12
+  Bollinger Fade UMGEDREHT|1 +4hTrend  60      Asien bis RTH-Ende    Limit     5m   0.0 102  1.74  1.72  0.31   17
+VWAP-Band-Fade UMGEDREHT|r0.0 +Score3  15          RTH 2. Haelfte    Limit 30 Pkt   0.0 158  1.71  1.68  0.35   19
+                    Vol-Ausbruch|r3.0   5          RTH 2. Haelfte   sofort     TF   0.0 229  1.91  1.66  0.84   33
+     Vol-Klimax-Umkehr UMGEDREHT|r1.5  30 RTH 1. Haelfte bis Ende     Stop     TF   0.0 114  1.54  1.74  0.05   17
+
+  BOT ES (1 Mikro-Kontrakt je Baustein): 773 Trades, PF 1.54, Summe +13,328 $, max. Rueckgang -2,782 $
+  Jahre: 2021: +1,234 $ PF 2.18 (39) | 2022: +4,759 $ PF 2.05 (139) | 2023: +437 $ PF 1.11 (160) | 2024: +1,608 $ PF 1.32 (161) | 2025: +7,494 $ PF 2.40 (167) | 2026: -2,205 $ PF 0.55 (107)
+  TEST 2026: -2,205 $ (PF 0.55, 107 Trades) | Zufallsrichtung gleiche Einstiege: Median -2,098 $, Anteil >= Bot 54.0%

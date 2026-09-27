@@ -1,0 +1,165 @@
+Daten geladen 2s, 1,756,496 Minuten, 1290 RTH-Profile
+Behalten: ['Asien-Range Ausbruch', 'Ausbruch ohne Vol Fade', 'Camarilla H4/L4 Ausbruch', 'EMA20-Ruecksetzer', 'MACD-Kreuz', 'ORB-Fehlausbruch RTH-Open', 'Pinbar', 'Range-Ausbruch+Vol', 'VWAP-Kreuz', 'Vol-Ausbruch'] | Umgedreht: ['RSI14 30/70 Fade', 'VWAP-Band-Fade', 'Vol-Klimax-Umkehr']
+TF 5m fertig 25s
+TF 15m fertig 30s
+TF 30m fertig 34s
+TF 60m fertig 37s
+
+45360 Varianten je Modus. Bestanden = PF > 1 in Lernen, Pruefen UND Test (je >= 15 Trades).
+
+=== GESAMT
+        Median_PF  Median_PF_brutto  besteht
+Modus                                       
+Muenze      0.715             0.949    0.004
+Regel       0.771             1.012    0.012
+gegen       0.669             0.893    0.003
+
+=== nach Familie (Anteil bestanden)
+Modus                        Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Familie                                                                      
+ORB-Fehlausbruch RTH-Open     0.007  0.044  0.000             0.60      0.037
+Asien-Range Ausbruch          0.000  0.021  0.000             0.77      0.021
+Camarilla H4/L4 Ausbruch      0.003  0.012  0.003             0.78      0.009
+VWAP-Band-Fade UMGEDREHT      0.003  0.009  0.003             0.79      0.006
+RSI14 30/70 Fade UMGEDREHT    0.000  0.005  0.000             0.75      0.005
+Ausbruch ohne Vol Fade        0.001  0.004  0.001             0.70      0.003
+Vol-Klimax-Umkehr UMGEDREHT   0.002  0.007  0.004             0.76      0.003
+MACD-Kreuz                    0.011  0.013  0.004             0.75      0.002
+EMA20-Ruecksetzer             0.012  0.014  0.002             0.78      0.002
+Range-Ausbruch+Vol            0.005  0.008  0.006             0.81      0.002
+Pinbar                        0.001  0.005  0.003             0.69      0.002
+VWAP-Kreuz                    0.003  0.005  0.001             0.79      0.002
+Vol-Ausbruch                  0.002  0.005  0.006             0.82     -0.001
+
+=== nach Sitzung (Anteil bestanden)
+Modus                    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Sitzung                                                                  
+RTH                       0.004  0.024  0.000             0.83      0.020
+RTH 1. Haelfte bis Ende   0.004  0.023  0.001             0.81      0.019
+RTH 2. Haelfte            0.002  0.004  0.000             0.77      0.002
+London bis RTH-Ende       0.004  0.004  0.005             0.69     -0.001
+Asien bis RTH-Ende        0.004  0.003  0.009             0.75     -0.006
+
+=== nach TF (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+TF                                                     
+5       0.001  0.013  0.000             0.77      0.012
+30      0.005  0.014  0.005             0.79      0.009
+15      0.004  0.012  0.004             0.78      0.008
+60      0.005  0.008  0.003             0.73      0.003
+
+=== nach Filter (Anteil bestanden)
+Modus    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Filter                                                   
+Score3    0.005  0.016  0.005             0.77      0.011
+4hTrend   0.004  0.011  0.002             0.77      0.007
+ohne      0.002  0.008  0.002             0.78      0.006
+
+=== nach Einstieg (Anteil bestanden)
+Modus     Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Einstieg                                                  
+sofort     0.004  0.013  0.003              0.8      0.009
+Limit      0.004  0.012  0.004              0.8      0.008
+Stop       0.004  0.010  0.002              0.7      0.006
+
+=== nach Stop (Anteil bestanden)
+Modus   Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Stop                                                    
+5m       0.005  0.023  0.004             0.87      0.018
+TF       0.007  0.016  0.005             0.84      0.009
+30 Pkt   0.001  0.004  0.000             0.64      0.003
+1m       0.002  0.004  0.002             0.74      0.002
+
+=== nach Ziel (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Ziel                                                   
+0.0     0.007  0.018  0.007             0.80      0.011
+3.0     0.003  0.013  0.002             0.78      0.010
+1.5     0.001  0.005  0.001             0.73      0.004
+
+=== Familie x Sitzung: Top 20 nach Vorsprung gegen die Kontrollen
+Modus                                                Muenze  Regel  gegen  Vorsprung
+Familie                     Sitzung                                                 
+ORB-Fehlausbruch RTH-Open   RTH                       0.020  0.116  0.000      0.096
+                            RTH 1. Haelfte bis Ende   0.016  0.105  0.000      0.089
+Asien-Range Ausbruch        RTH                       0.000  0.039  0.000      0.039
+                            RTH 2. Haelfte            0.000  0.039  0.000      0.039
+MACD-Kreuz                  RTH                       0.009  0.039  0.000      0.030
+EMA20-Ruecksetzer           RTH 1. Haelfte bis Ende   0.012  0.039  0.000      0.028
+Asien-Range Ausbruch        RTH 1. Haelfte bis Ende   0.000  0.028  0.000      0.028
+Camarilla H4/L4 Ausbruch    RTH 1. Haelfte bis Ende   0.005  0.032  0.000      0.028
+VWAP-Band-Fade UMGEDREHT    RTH                       0.000  0.016  0.000      0.016
+Range-Ausbruch+Vol          RTH 1. Haelfte bis Ende   0.002  0.017  0.002      0.015
+VWAP-Band-Fade UMGEDREHT    RTH 1. Haelfte bis Ende   0.000  0.017  0.002      0.015
+Range-Ausbruch+Vol          RTH                       0.002  0.017  0.000      0.015
+Pinbar                      RTH                       0.000  0.014  0.000      0.014
+Vol-Ausbruch                RTH 1. Haelfte bis Ende   0.002  0.015  0.000      0.014
+RSI14 30/70 Fade UMGEDREHT  RTH 1. Haelfte bis Ende   0.000  0.014  0.000      0.014
+Vol-Klimax-Umkehr UMGEDREHT RTH                       0.000  0.015  0.002      0.013
+Ausbruch ohne Vol Fade      London bis RTH-Ende       0.000  0.012  0.000      0.012
+VWAP-Kreuz                  RTH                       0.000  0.007  0.000      0.007
+Vol-Ausbruch                RTH                       0.002  0.007  0.000      0.005
+Ausbruch ohne Vol Fade      RTH                       0.000  0.005  0.000      0.005
+
+=== Top 15 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten)
+                                  Signal  TF                 Sitzung Einstieg Stop  Ziel  N         PF_L  PF_P         PF_T  N_T  Summe$
+                       Vol-Ausbruch|r3.0  60 RTH 1. Haelfte bis Ende   sofort   5m   3.0  8 7.552000e+10  0.91 0.000000e+00    1  321.32
+                       Vol-Ausbruch|r3.0  60 RTH 1. Haelfte bis Ende   sofort   5m   0.0  8 7.552000e+10  0.91 0.000000e+00    1  321.32
+              Vol-Ausbruch|r3.0 +4hTrend  60 RTH 1. Haelfte bis Ende   sofort   5m   3.0  7 6.641600e+10  0.91 0.000000e+00    1  230.28
+              Vol-Ausbruch|r3.0 +4hTrend  60 RTH 1. Haelfte bis Ende   sofort   5m   0.0  7 6.641600e+10  0.91 0.000000e+00    1  230.28
+                       Vol-Ausbruch|r3.0  60 RTH 1. Haelfte bis Ende   sofort   5m   1.5  8 6.619143e+10  0.91 6.144686e+10    1 1263.75
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +Score3  15 RTH 1. Haelfte bis Ende    Limit   5m   1.5  9 5.690571e+10  0.00 1.140000e+00    2  463.07
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +Score3  15 RTH 1. Haelfte bis Ende   sofort   5m   1.5  9 5.690571e+10  0.00 1.140000e+00    2  463.07
+              Vol-Ausbruch|r3.0 +4hTrend  60 RTH 1. Haelfte bis Ende   sofort   5m   1.5  7 5.113743e+10  0.91 6.144686e+10    1 1113.21
+                       Vol-Ausbruch|r3.0  60 RTH 1. Haelfte bis Ende     Stop   TF   3.0  6 3.732629e+10  0.00 0.000000e+00    1 -358.62
+                       Vol-Ausbruch|r3.0  60 RTH 1. Haelfte bis Ende     Stop   1m   3.0  6 3.729771e+10  0.00 0.000000e+00    1   -8.33
+   VWAP-Band-Fade UMGEDREHT|r1.5 +Score3  30 RTH 1. Haelfte bis Ende    Limit   TF   1.5 29 3.628786e+10  1.17 4.040000e+00    9 1566.80
+                       Vol-Ausbruch|r3.0  60 RTH 1. Haelfte bis Ende     Stop   5m   3.0  6 3.611200e+10  0.00 0.000000e+00    1 -368.19
+                       Vol-Ausbruch|r3.0  60 RTH 1. Haelfte bis Ende     Stop   5m   0.0  6 3.611200e+10  0.00 0.000000e+00    1 -368.19
+                       Vol-Ausbruch|r3.0  60 RTH 1. Haelfte bis Ende     Stop   TF   0.0  6 3.611200e+10  0.00 0.000000e+00    1 -370.76
+                       Vol-Ausbruch|r3.0  60 RTH 1. Haelfte bis Ende     Stop   1m   0.0  6 3.611200e+10  0.00 0.000000e+00    1  -20.19
+
+=== Robuste Kandidaten (alle 3 > 1, Lernen und Pruefen > 1,1): 213
+                              Signal  TF                 Sitzung Einstieg   Stop  Ziel   N  PF_L  PF_P  PF_T  N_T   Summe$  PF_brutto
+                    Pinbar|1 +Score3  30     London bis RTH-Ende   sofort     TF   0.0  62  1.34  1.30  3.71   15  3669.48       2.68
+                    Pinbar|1 +Score3  30     London bis RTH-Ende   sofort     5m   0.0  62  1.48  1.51  2.96   15  3224.77       2.55
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH    Limit     5m   3.0 143  1.59  1.73  3.90   23  5640.22       2.52
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende    Limit     5m   3.0 139  1.60  1.68  3.90   23  5488.77       2.51
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH    Limit     5m   0.0 143  1.63  1.65  3.79   23  5387.72       2.47
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende    Limit     5m   0.0 139  1.64  1.60  3.79   23  5236.27       2.45
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende    Limit     1m   0.0 139  1.50  1.14  4.18   23  3460.13       2.46
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH    Limit     5m   1.5 143  1.23  1.66  3.58   23  4003.29       2.27
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende    Limit     5m   1.5 139  1.23  1.64  3.58   23  3905.06       2.26
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende    Limit     TF   0.0 139  1.51  1.18  3.90   23  3517.70       2.38
+                   Vol-Ausbruch|r2.0  60                     RTH   sofort     TF   1.5 183  1.12  1.97  2.78   15  6125.50       2.17
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH    Limit     TF   0.0 143  1.52  1.12  3.90   23  3455.86       2.34
+      Asien-Range Ausbruch|1 +Score3  15          RTH 2. Haelfte   sofort     5m   1.5  77  1.49  1.50  2.16   17  1500.94       2.25
+ORB-Fehlausbruch RTH-Open|15 +Score3  30 RTH 1. Haelfte bis Ende     Stop     5m   3.0 105  1.24  1.72  2.50   20  3072.06       2.09
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende    Limit 30 Pkt   0.0 139  1.67  1.24  3.32   23  2434.36       2.41
+       VWAP-Band-Fade UMGEDREHT|r1.5  30 RTH 1. Haelfte bis Ende    Limit     TF   1.5  86  2.07  1.40  2.35   16  2417.26       2.05
+      Asien-Range Ausbruch|1 +Score3  15          RTH 2. Haelfte   sofort     5m   3.0  76  1.46  1.24  2.27   16  1429.90       2.20
+ORB-Fehlausbruch RTH-Open|15 +Score3  30 RTH 1. Haelfte bis Ende     Stop     TF   3.0 105  1.45  1.52  2.30   20  2887.41       2.06
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH    Limit 30 Pkt   0.0 143  1.66  1.18  3.32   23  2380.92       2.35
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH     Stop     5m   1.5 142  1.30  1.31  3.43   23  3469.61       2.06
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende     Stop     5m   1.5 138  1.31  1.28  3.43   23  3390.31       2.05
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH     Stop     5m   3.0 142  1.26  1.38  3.13   23  3733.25       2.04
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende     Stop     5m   3.0 138  1.27  1.33  3.13   23  3613.23       2.02
+ORB-Fehlausbruch RTH-Open|15 +Score3  30 RTH 1. Haelfte bis Ende   sofort     5m   3.0 143  1.77  1.16  2.36   26  4242.86       1.98
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH   sofort     5m   3.0 158  1.41  1.29  3.12   24  4262.46       1.99
+ORB-Fehlausbruch RTH-Open|15 +Score3  30                     RTH   sofort     5m   3.0 154  1.73  1.17  2.36   28  4283.02       1.97
+ORB-Fehlausbruch RTH-Open|30 +Score3   5                     RTH     Stop     5m   0.0 142  1.33  1.31  2.99   23  3590.25       2.00
+ORB-Fehlausbruch RTH-Open|30 +Score3  15                     RTH   sofort     TF   3.0 149  1.50  1.33  2.58   22  3320.89       2.05
+      Asien-Range Ausbruch|1 +Score3  15          RTH 2. Haelfte   sofort     5m   0.0  76  1.46  1.24  2.12   16  1296.61       2.12
+ORB-Fehlausbruch RTH-Open|15 +Score3  30 RTH 1. Haelfte bis Ende     Stop     5m   0.0 105  1.29  1.36  2.51   20  2721.77       1.99
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende   sofort     5m   3.0 154  1.42  1.25  3.12   24  4131.16       1.97
+ORB-Fehlausbruch RTH-Open|30 +Score3   5 RTH 1. Haelfte bis Ende     Stop     5m   0.0 138  1.35  1.26  2.99   23  3470.23       1.98
+                    Pinbar|1 +Score3  30     London bis RTH-Ende   sofort     5m   3.0  62  1.12  2.00  1.84   15  1678.48       1.97
+ORB-Fehlausbruch RTH-Open|15 +Score3  30                     RTH     Stop     5m   3.0 111  1.24  1.74  2.05   22  2880.87       1.96
+ORB-Fehlausbruch RTH-Open|30 +Score3  15 RTH 1. Haelfte bis Ende   sofort     TF   3.0 146  1.47  1.27  2.58   22  3164.70       2.02
+ORB-Fehlausbruch RTH-Open|15 +Score3  30                     RTH     Stop     TF   3.0 111  1.45  1.54  1.95   22  2731.01       1.95
+ORB-Fehlausbruch RTH-Open|15 +Score3  30 RTH 1. Haelfte bis Ende     Stop     TF   0.0 105  1.46  1.14  2.42   20  2564.63       1.96
+    Vol-Klimax-Umkehr UMGEDREHT|r1.5  60     London bis RTH-Ende    Limit     5m   0.0 238  1.17  1.75  1.81   35 10128.95       1.84
+ORB-Fehlausbruch RTH-Open|30 +Score3  30                     RTH   sofort     TF   3.0 149  1.31  1.26  2.72   24  3250.67       1.97
+    Vol-Klimax-Umkehr UMGEDREHT|r1.5  60     London bis RTH-Ende   sofort     5m   0.0 240  1.15  1.73  1.81   35 10016.17       1.83
+
+Laufzeit 41s

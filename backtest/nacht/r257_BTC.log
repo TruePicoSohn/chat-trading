@@ -1,0 +1,14 @@
+Daten geladen 4s, 1,799,320 Minuten, 1304 RTH-Profile
+Behalten: ['Bollinger Squeeze-Ausbruch', 'Donchian20 Ausbruch', 'Range-Ausbruch+Vol', 'Ruhe->Ausbruch'] | Umgedreht: ['Bollinger Fade', 'RSI14 30/70 Fade', 'VWAP-Band-Fade']
+##### BTC: Auswahl (nur Lernen/Pruefen):
+                               Signal  TF                 Sitzung Einstieg Stop  Ziel   N  PF_L  PF_P  PF_T  N_T
+      Range-Ausbruch+Vol|r1.5 +Score3  60      Asien bis RTH-Ende    Limit   1m   0.0 120  2.22  1.94  0.00   17
+                  Ruhe->Ausbruch|r1.5   5 RTH 1. Haelfte bis Ende     Stop   5m   0.0 177  1.85  2.10  0.67   26
+        Donchian20 Ausbruch|1 +Score3  60      Asien bis RTH-Ende    Limit   1m   0.0 177  1.68  1.85  0.00   27
+VWAP-Band-Fade UMGEDREHT|r1.5 +Score3  15 RTH 1. Haelfte bis Ende    Limit   1m   0.0 133  1.67  1.66  0.60   22
+         Bollinger Squeeze-Ausbruch|1  15 RTH 1. Haelfte bis Ende     Stop   5m   0.0 116  1.67  1.64  1.73   19
+   Bollinger Fade UMGEDREHT|1 +Score3  30      Asien bis RTH-Ende    Limit   5m   0.0 235  1.48  1.46  1.27   38
+
+  BOT BTC (1 Mikro-Kontrakt je Baustein): 951 Trades, PF 1.56, Summe +11,911 $, max. Rueckgang -1,719 $
+  Jahre: 2021: +2,023 $ PF 3.69 (41) | 2022: +1,433 $ PF 1.49 (181) | 2023: +693 $ PF 1.32 (166) | 2024: +3,592 $ PF 1.69 (197) | 2025: +4,710 $ PF 1.75 (217) | 2026: -540 $ PF 0.87 (149)
+  TEST 2026: -540 $ (PF 0.87, 149 Trades) | Zufallsrichtung gleiche Einstiege: Median -1,946 $, Anteil >= Bot 4.0%
