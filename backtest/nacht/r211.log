@@ -14,3 +14,14 @@ Ausgangslage (Kosten 2,48 $ + 1 Tick je Seite):
            ORB PF 1.16 Summe5J  +23,649 MaxDD  -6,022 | Lucid Eval 26% in 19 T, Ausz/Versuch   490 $, Funded geplatzt 100%
 
 (b) Nachbar-Einstellungen London-ORB (je 1 Kontrakt allein, alle Jahre) - Plateau?
+  54 Nachbarn: PF min 0.98 Median 1.27 max 1.85 | PF>1,2: 52% | alle 6 Jahre im Plus: 2%
+   Box: 02:30: PF 1.07 | 02:45: PF 1.12 | 03:00: PF 1.30 | 03:15: PF 1.53 | 03:30: PF 1.35 | 03:45: PF 1.43
+   Stop: 20.0: PF 1.31 | 30.0: PF 1.23 | 40.0: PF 1.19
+   Trend: 2: PF 1.10 | 3: PF 1.50 | 4: PF 1.33
+
+(c) Monte Carlo 10.000 x 12 Monate (echte Monate zufaellig gezogen):
+  NEU: 12 Monate Median +18,441 $, schlechteste 5 % +5,043 $, Jahre im Minus 0.8% | max. Rueckgang Median -3,191 $, schlimmste 5 % -5,921 $ | Lucid-Eval bestanden 68%
+  ALT: 12 Monate Median +17,033 $, schlechteste 5 % +3,171 $, Jahre im Minus 2.0% | max. Rueckgang Median -3,762 $, schlimmste 5 % -7,322 $ | Lucid-Eval bestanden 60%
+  ORB: 12 Monate Median +10,406 $, schlechteste 5 % -112 $, Jahre im Minus 5.3% | max. Rueckgang Median -3,264 $, schlimmste 5 % -6,262 $ | Lucid-Eval bestanden 55%
+
+(d) Walk-Forward: jedes Jahr Kontrakte (P,B,C,L je 0-3, max 6 gesamt) nur aus Vorjahren (Gewinn/max. Rueckgang):
