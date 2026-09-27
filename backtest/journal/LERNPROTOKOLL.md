@@ -130,3 +130,10 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - **Sitzungsplan (r232), 50K:** London L2 + ROC10-Trend R1, Vorbörse W1 (3WS-Fade), NY P2 C1 B1, NY-Nachmittag N3 (3WS 3m, ruhiger Vortag, Trail) 1
   → TEST: Median **59 Handelstage** bis zur 1. Auszahlung, **51 %** innerhalb 60 Tagen, netto 6.487 $/Jahr (Kombi P2 C1 L2: 79 T, 28 %, 4.245 $).
   150K-Variante: TEST 69 T, 36 %, netto 11.482 $/Jahr. R, W und N3 als Tagessummen ohne Netting (Näherung); R war 2026 schwach (PF 0,94).
+
+---
+# Runden 233–236: Neue Indikatoren aus dem Netz, BTC, News-Journal
+- **Neue Indikatoren (r233, MNQ):** UT-Bot, QQE, WaveTrend, SSL, Schaff, Fisher, Elder, TRIX, SMT ES/NQ, Camarilla-Fade: 0 % bestanden. Überlebende sind nur Trend/Ausbruch auf 60m: RSI(2)-Connors London (1,24/1,54/1,34), Camarilla H4/L4-Ausbruch RTH (1,47/1,22/1,22), Chandelier London, VWAP-z mitgehen.
+- **BTC (r234, Binance 2019–26, 6 Bp Kosten):** Median-PF 0,76–0,82; praktisch nichts besteht. News-Tage eher schlechter.
+- **Lektion 13 (r235, bestätigt): ORB 09:30 (B) und ORB 10:00 (C) an News-Tagen (FOMC/CPI/NFP) aussetzen.** PF an News-Tagen 0,2–0,8 in allen drei Zeiträumen, sonst 1,3–2,6. London-ORB und Noise-Area laufen an News-Tagen besonders gut.
+- **Sitzungsplan v2 (r236):** News-Regel und neue Kandidaten verbessern den PF leicht (1,70 → 1,73), aber nicht die Zeit bis zur Auszahlung (Median bleibt bei ~60 Handelstagen). Das Tempo ist ausgereizt, weil die Auszahlungsregel (5 Tage ≥ 150 $, 50 %, min. 500 $) begrenzt.

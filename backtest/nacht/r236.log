@@ -1,0 +1,9 @@
+W: Trades 550 | PF 21-23 1.28 24-25 1.37 2026 1.85 | Summe +9,397 $
+N3: Trades 147 | PF 21-23 2.32 24-25 2.14 2026 1.99 | Summe +5,106 $
+RS: Trades 495 PF 21-23 1.20 24-25 1.38 2026 1.01 Summe +14,365
+CH: Trades 517 PF 21-23 1.33 24-25 1.18 2026 1.40 Summe +10,931
+Sitzungsplan (r232)        PF 1.70 5J +120,132 $ Tage>=150 28% | Lernen: Median 64 T, <=60T 47%, Netto 5,245 $ | TEST: Median 59 T, <=60T 50%, Netto 6,191 $
+v2: C/B ohne News-Tage     PF 1.73 5J +122,540 $ Tage>=150 27% | Lernen: Median 63 T, <=60T 47%, Netto 4,730 $ | TEST: Median 62 T, <=60T 46%, Netto 5,909 $
+v2 + RSI2 London           PF 1.73 5J +136,905 $ Tage>=150 30% | Lernen: Median 66 T, <=60T 46%, Netto 5,601 $ | TEST: Median 63 T, <=60T 48%, Netto 6,162 $
+v2 + Camarilla             PF 1.72 5J +133,471 $ Tage>=150 28% | Lernen: Median 59 T, <=60T 51%, Netto 6,618 $ | TEST: Median 59 T, <=60T 51%, Netto 5,723 $
+v2 + beide                 PF 1.72 5J +147,836 $ Tage>=150 30% | Lernen: Median 63 T, <=60T 48%, Netto 6,176 $ | TEST: Median 107 T, <=60T 35%, Netto 4,739 $
