@@ -18,3 +18,4 @@ backtest/nacht/r205_raster.parquet
 backtest/nacht/r213_bausteine.pkl
 backtest/nacht/r218_trades.pkl
 backtest/nacht/r218b_trades.pkl
+backtest/nacht/r230_sek.npz

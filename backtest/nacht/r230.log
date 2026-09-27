@@ -1,0 +1,34 @@
+mit   : 243 Varianten | Netto > 0 in beiden Haelften: 0 | Brutto > 1 Pkt (deckt Kosten) in beiden: 0 | Median Brutto -0.17 Pkt
+gegen : 243 Varianten | Netto > 0 in beiden Haelften: 3 | Brutto > 1 Pkt (deckt Kosten) in beiden: 4 | Median Brutto -0.07 Pkt
+zufall: 243 Varianten | Netto > 0 in beiden Haelften: 0 | Brutto > 1 Pkt (deckt Kosten) in beiden: 0 | Median Brutto -0.12 Pkt
+
+Beste 20 nach Netto je Trade (Jan-Mai), dazu Jun-Sep:
+                        Signal              Ausstieg Richtung  N Jan-Mai  Brutto Pkt/Trade Jan-Mai  Netto $/Trade Jan-Mai  PF Jan-Mai  $ Jan-Mai  N Jun-Sep  Brutto Pkt/Trade Jun-Sep  Netto $/Trade Jun-Sep  PF Jun-Sep  $ Jun-Sep
+OFI 30s Ungleichgewicht >= 0.6                   30s    gegen         34                     3.272                   3.06        2.02        104         28                     2.955                   2.43        1.59         68
+OFI 30s Ungleichgewicht >= 0.6                   60s    gegen         34                     3.059                   2.64        1.68         90         27                     2.380                   1.28        1.20         35
+OFI 30s Ungleichgewicht >= 0.6                   10s    gegen         35                     2.443                   1.41        1.41         49         41                     2.073                   0.67        1.18         27
+OFI 30s Ungleichgewicht >= 0.6                    5s    gegen         38                     1.717                  -0.05        0.99         -2         56                     1.080                  -1.32        0.65        -74
+OFI 30s Ungleichgewicht >= 0.6 Ziel 16/Stop 16 Ticks    gegen         35                     0.764                  -1.69        0.63        -59         34                    -0.294                  -3.86        0.37       -131
+OFI 10s Ungleichgewicht >= 0.7                   30s    gegen        256                     0.759                  -1.96        0.63       -502        144                     0.035                  -3.41        0.54       -491
+OFI 10s Ungleichgewicht >= 0.7                   60s    gegen        240                     0.680                  -2.12        0.69       -509        137                    -1.128                  -5.74        0.42       -786
+OFI 60s Ungleichgewicht >= 0.4                   10s    gegen        332                     0.576                  -2.33        0.48       -773        152                     0.694                  -2.09        0.54       -318
+         K1M Koerper >= 15 Pkt                   60s    gegen       4675                     0.511                  -2.46        0.82     -11490       4530                    -0.307                  -4.09        0.76     -18544
+             RND 50er erreicht                   60s    gegen       9142                     0.471                  -2.54        0.79     -23204       8301                     0.099                  -3.28        0.78     -27248
+OFI 10s Ungleichgewicht >= 0.7                    5s    gegen        284                     0.430                  -2.62        0.39       -744        170                     0.321                  -2.84        0.46       -483
+OFI 60s Ungleichgewicht >= 0.4                   30s    gegen        241                     0.414                  -2.65        0.58       -639        106                     0.113                  -3.25        0.54       -345
+         K1M Koerper >= 15 Pkt                   30s    gegen       6039                     0.389                  -2.70        0.75     -16314       6149                    -0.418                  -4.32        0.69     -26535
+             MOM 30s >= 20 Pkt                   30s    gegen       8120                     0.387                  -2.71        0.77     -21978      10179                     0.037                  -3.41        0.77     -34671
+             MOM 30s >= 20 Pkt                   60s    gegen       6213                     0.381                  -2.72        0.82     -16883       7111                    -0.251                  -3.98        0.79     -28316
+         K1M Koerper >= 10 Pkt                   60s    gegen       8116                     0.358                  -2.76        0.77     -22425       7062                    -0.165                  -3.81        0.74     -26900
+            BRK 120s Hoch/Tief                   60s    gegen      20261                     0.303                  -2.87        0.72     -58226      15897                     0.202                  -3.08        0.74     -48894
+         K1M Koerper >= 15 Pkt                   10s    gegen       6039                     0.302                  -2.88        0.62     -17367       6149                    -0.003                  -3.49        0.61     -21439
+             BRK 60s Hoch/Tief                   60s    gegen      26367                     0.292                  -2.90        0.71     -76383      20297                     0.125                  -3.23        0.73     -65577
+            RND 100er erreicht                   60s    gegen       4834                     0.292                  -2.90        0.76     -13997       4206                     0.158                  -3.16        0.80     -13306
+
+Beste 5 Muenzwurf:
+                        Signal Ausstieg Richtung  N Jan-Mai  Brutto Pkt/Trade Jan-Mai  Netto $/Trade Jan-Mai  PF Jan-Mai  $ Jan-Mai  N Jun-Sep  Brutto Pkt/Trade Jun-Sep  Netto $/Trade Jun-Sep  PF Jun-Sep  $ Jun-Sep
+         K1M Koerper >= 15 Pkt      60s   zufall       4675                     0.531                  -2.42        0.82     -11302       4530                    -0.387                  -4.25        0.75     -19273
+             MOM 30s >= 20 Pkt      30s   zufall       8120                     0.355                  -2.77        0.77     -22500      10179                     0.004                  -3.47        0.76     -35333
+OFI 10s Ungleichgewicht >= 0.7      60s   zufall        240                     0.341                  -2.80        0.61       -672        137                     0.551                  -2.38        0.72       -326
+            RND 100er erreicht      60s   zufall       4834                     0.283                  -2.91        0.76     -14085       4206                    -0.520                  -4.52        0.73     -19013
+OFI 10s Ungleichgewicht >= 0.7      10s   zufall        264                     0.186                  -3.11        0.39       -821        153                    -0.129                  -3.74        0.39       -572
