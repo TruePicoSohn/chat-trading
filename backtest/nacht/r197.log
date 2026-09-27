@@ -1,0 +1,54 @@
+
+######## Z 3.5, 60 Min halten, Volumen-Filter aus
+  BTCUSDT  Stop aus     : n=1170 Ø   +7.1 Bp Treffer 55% PF 1.16 schlimmster  -1380 | Jahre Ø Bp: 2019:+0 2020:+4 2021:+44 2022:+1 2023:-4 2024:+9 2025:+1 2026:+8
+  BTCUSDT  Stop 3 Sigma : n=1170 Ø   +1.5 Bp Treffer 53% PF 1.03 schlimmster   -669 | Jahre Ø Bp: 2019:-0 2020:-12 2021:+31 2022:+5 2023:+1 2024:-1 2025:-7 2026:-4
+  BTCUSDT  Stop 4 Sigma : n=1170 Ø   +1.9 Bp Treffer 54% PF 1.04 schlimmster   -890 | Jahre Ø Bp: 2019:-1 2020:-19 2021:+26 2022:+0 2023:+2 2024:+4 2025:-2 2026:+8
+  BTCUSDT  Stop 6 Sigma : n=1170 Ø   +3.1 Bp Treffer 55% PF 1.06 schlimmster  -1105 | Jahre Ø Bp: 2019:+3 2020:-5 2021:+28 2022:+0 2023:-5 2024:+5 2025:-3 2026:+6
+  BTCUSDT  Zufall gleiche Anzahl: Ø -4.0 Bp PF 0.81
+  ETHUSDT  Stop aus     : n=1228 Ø   +9.3 Bp Treffer 57% PF 1.16 schlimmster  -1567 | Jahre Ø Bp: 2019:-12 2020:+28 2021:+46 2022:-11 2023:+1 2024:+16 2025:-3 2026:+22
+  ETHUSDT  Stop 3 Sigma : n=1228 Ø   +0.8 Bp Treffer 55% PF 1.01 schlimmster   -825 | Jahre Ø Bp: 2019:+6 2020:-3 2021:+0 2022:-14 2023:+5 2024:+11 2025:-9 2026:+14
+  ETHUSDT  Stop 4 Sigma : n=1228 Ø   +0.6 Bp Treffer 56% PF 1.01 schlimmster  -1098 | Jahre Ø Bp: 2019:+6 2020:-11 2021:+2 2022:-19 2023:+6 2024:+13 2025:-5 2026:+16
+  ETHUSDT  Stop 6 Sigma : n=1228 Ø   +4.7 Bp Treffer 57% PF 1.08 schlimmster  -1398 | Jahre Ø Bp: 2019:-4 2020:+23 2021:+15 2022:-16 2023:+4 2024:+11 2025:-6 2026:+20
+  ETHUSDT  Zufall gleiche Anzahl: Ø -4.7 Bp PF 0.83
+  SOLUSDT  Stop aus     : n= 793 Ø  +52.7 Bp Treffer 61% PF 1.81 schlimmster  -1754 | Jahre Ø Bp: 2020:+9 2021:+213 2022:+17 2023:+32 2024:+37 2025:+16 2026:+26
+  SOLUSDT  Stop 3 Sigma : n= 793 Ø  +26.4 Bp Treffer 57% PF 1.33 schlimmster   -969 | Jahre Ø Bp: 2020:-26 2021:+151 2022:-1 2023:+2 2024:+17 2025:+1 2026:+12
+  SOLUSDT  Stop 4 Sigma : n= 793 Ø  +30.0 Bp Treffer 59% PF 1.37 schlimmster  -1290 | Jahre Ø Bp: 2020:-1 2021:+151 2022:-1 2023:+8 2024:+22 2025:+4 2026:+14
+  SOLUSDT  Stop 6 Sigma : n= 793 Ø  +34.1 Bp Treffer 60% PF 1.42 schlimmster  -1933 | Jahre Ø Bp: 2020:-19 2021:+162 2022:+4 2023:+16 2024:+25 2025:+13 2026:+8
+  SOLUSDT  Zufall gleiche Anzahl: Ø -5.0 Bp PF 0.88
+  CME MBT  Stop aus     : n= 241 Ø   +7.7 Bp Treffer 54% PF 1.27 schlimmster   -250 | Jahre Ø Bp: 2025:+5 2026:+12
+  CME MBT  Stop 3 Sigma : n= 241 Ø   +0.3 Bp Treffer 53% PF 1.01 schlimmster   -329 | Jahre Ø Bp: 2025:-1 2026:+2
+  CME MBT  Stop 4 Sigma : n= 241 Ø   +2.2 Bp Treffer 54% PF 1.07 schlimmster   -266 | Jahre Ø Bp: 2025:-1 2026:+8
+  CME MBT  Stop 6 Sigma : n= 241 Ø   +5.5 Bp Treffer 54% PF 1.18 schlimmster   -278 | Jahre Ø Bp: 2025:+5 2026:+6
+
+######## Z 4.0, 60 Min halten, Volumen-Filter aus
+  BTCUSDT  Stop aus     : n= 817 Ø  +11.1 Bp Treffer 57% PF 1.23 schlimmster  -1295 | Jahre Ø Bp: 2019:+4 2020:+6 2021:+59 2022:-5 2023:-4 2024:+16 2025:+12 2026:+11
+  BTCUSDT  Stop 3 Sigma : n= 817 Ø   +6.2 Bp Treffer 54% PF 1.13 schlimmster   -669 | Jahre Ø Bp: 2019:+1 2020:-14 2021:+40 2022:-3 2023:+6 2024:+9 2025:+6 2026:+12
+  BTCUSDT  Stop 4 Sigma : n= 817 Ø   +4.0 Bp Treffer 55% PF 1.08 schlimmster   -890 | Jahre Ø Bp: 2019:+9 2020:-28 2021:+34 2022:-5 2023:+2 2024:+8 2025:+6 2026:+10
+  BTCUSDT  Stop 6 Sigma : n= 817 Ø   +5.9 Bp Treffer 57% PF 1.11 schlimmster  -1105 | Jahre Ø Bp: 2019:+6 2020:-7 2021:+34 2022:-6 2023:-5 2024:+13 2025:+9 2026:+7
+  BTCUSDT  Zufall gleiche Anzahl: Ø -4.8 Bp PF 0.78
+  ETHUSDT  Stop aus     : n= 847 Ø  +16.0 Bp Treffer 59% PF 1.26 schlimmster  -1468 | Jahre Ø Bp: 2019:-25 2020:+54 2021:+80 2022:-14 2023:-1 2024:+23 2025:-11 2026:+43
+  ETHUSDT  Stop 3 Sigma : n= 847 Ø   +7.3 Bp Treffer 55% PF 1.11 schlimmster   -825 | Jahre Ø Bp: 2019:+1 2020:+16 2021:+25 2022:-20 2023:+6 2024:+22 2025:-17 2026:+39
+  ETHUSDT  Stop 4 Sigma : n= 847 Ø   +7.6 Bp Treffer 57% PF 1.11 schlimmster   -934 | Jahre Ø Bp: 2019:-10 2020:+41 2021:+16 2022:-16 2023:+5 2024:+17 2025:-17 2026:+36
+  ETHUSDT  Stop 6 Sigma : n= 847 Ø   +9.6 Bp Treffer 58% PF 1.14 schlimmster  -1398 | Jahre Ø Bp: 2019:-23 2020:+48 2021:+24 2022:-11 2023:+5 2024:+19 2025:-11 2026:+38
+  ETHUSDT  Zufall gleiche Anzahl: Ø -3.8 Bp PF 0.86
+  SOLUSDT  Stop aus     : n= 526 Ø  +67.4 Bp Treffer 63% PF 2.09 schlimmster  -1754 | Jahre Ø Bp: 2020:+82 2021:+210 2022:+26 2023:+53 2024:+60 2025:+36 2026:+34
+  SOLUSDT  Stop 3 Sigma : n= 526 Ø  +34.0 Bp Treffer 58% PF 1.42 schlimmster   -969 | Jahre Ø Bp: 2020:+106 2021:+114 2022:-0 2023:+22 2024:+25 2025:+22 2026:+12
+  SOLUSDT  Stop 4 Sigma : n= 526 Ø  +34.5 Bp Treffer 60% PF 1.40 schlimmster  -1290 | Jahre Ø Bp: 2020:+83 2021:+143 2022:-5 2023:+18 2024:+16 2025:+23 2026:+13
+  SOLUSDT  Stop 6 Sigma : n= 526 Ø  +35.3 Bp Treffer 61% PF 1.40 schlimmster  -1933 | Jahre Ø Bp: 2020:+36 2021:+130 2022:-3 2023:+34 2024:+21 2025:+30 2026:+13
+  SOLUSDT  Zufall gleiche Anzahl: Ø -4.2 Bp PF 0.90
+  CME MBT  Stop aus     : n= 173 Ø   +9.9 Bp Treffer 54% PF 1.33 schlimmster   -255 | Jahre Ø Bp: 2025:+5 2026:+19
+  CME MBT  Stop 3 Sigma : n= 173 Ø   +2.9 Bp Treffer 52% PF 1.08 schlimmster   -208 | Jahre Ø Bp: 2025:-3 2026:+13
+  CME MBT  Stop 4 Sigma : n= 173 Ø   +2.4 Bp Treffer 53% PF 1.07 schlimmster   -240 | Jahre Ø Bp: 2025:-2 2026:+11
+  CME MBT  Stop 6 Sigma : n= 173 Ø   +6.4 Bp Treffer 53% PF 1.20 schlimmster   -278 | Jahre Ø Bp: 2025:+5 2026:+9
+BTCUSDT 1-Min-Schwankung (Test) Z3.5: 1170 Trades, Ø +5.8 Bp, PF 1.13
+BTCUSDT 1-Min-Schwankung (Test) Z4.0: 817 Trades, Ø +9.6 Bp, PF 1.20
+BTCUSDT 5-Min-Schwankung (Pine) Z3.5: 1225 Trades, Ø +5.1 Bp, PF 1.11
+BTCUSDT 5-Min-Schwankung (Pine) Z4.0: 846 Trades, Ø +7.7 Bp, PF 1.16
+ETHUSDT 1-Min-Schwankung (Test) Z3.5: 1228 Trades, Ø +7.4 Bp, PF 1.13
+ETHUSDT 1-Min-Schwankung (Test) Z4.0: 847 Trades, Ø +13.5 Bp, PF 1.21
+ETHUSDT 5-Min-Schwankung (Pine) Z3.5: 1259 Trades, Ø +5.0 Bp, PF 1.09
+ETHUSDT 5-Min-Schwankung (Pine) Z4.0: 862 Trades, Ø +11.1 Bp, PF 1.17
+SOLUSDT 1-Min-Schwankung (Test) Z3.5: 793 Trades, Ø +48.6 Bp, PF 1.74
+SOLUSDT 1-Min-Schwankung (Test) Z4.0: 526 Trades, Ø +63.2 Bp, PF 2.00
+SOLUSDT 5-Min-Schwankung (Pine) Z3.5: 837 Trades, Ø +40.0 Bp, PF 1.59
+SOLUSDT 5-Min-Schwankung (Pine) Z4.0: 543 Trades, Ø +56.3 Bp, PF 1.84

@@ -5,7 +5,8 @@
 //
 //  Regel (r158/r159, auf Tick-Daten entwickelt, auf 7 Jahren Binance und CME MBT geprueft):
 //   1) Fall der letzten 60 Minuten (Log-Rendite) geteilt durch die normale 60-Min-Schwankung
-//      (Standardabweichung der 1-Min-Renditen der letzten 7 Tage x Wurzel(60), OHNE die aktuelle Minute)  <=  -Z  (Standard 4,0).
+//      (Standardabweichung der 5-Min-Renditen der letzten 7 Tage x Wurzel(12), OHNE die aktuelle 5-Min-Kerze)  <=  -Z  (Standard 4,0).
+//      (TradingView erlaubt max. 5000 Kerzen Rueckblick -> 5-Min-Schwankung statt 1-Min; getestet r197: BTC PF 1,16, ETH 1,17, SOL 1,84)
 //   2) Kauf zur naechsten Minute (Market), GENAU 60 Minuten halten, KEIN Stop (Stops haben im Test immer geschadet).
 //   3) Danach 60 Minuten Sperre (keine ueberlappenden Trades).
 //  Test (netto nach ca. 5 Bp Kosten):  BTC Binance 2019-26: 817 Trades, Ø +11 Bp, PF 1,23 | ETH: PF 1,26 | SOL: PF 2,09
@@ -20,7 +21,7 @@
 strategy("Kapitulations-Kauf", overlay = true, initial_capital = 10000, currency = currency.USD,
      default_qty_type = strategy.percent_of_equity, default_qty_value = 10,
      commission_type = strategy.commission.percent, commission_value = 0.03, slippage = 1,
-     pyramiding = 0, process_orders_on_close = false, max_bars_back = 10200)
+     pyramiding = 0, process_orders_on_close = false)
 
 grpS = "Regel"
 zSchwelle = input.float(4.0, "Absturz-Schwelle Z (Vielfaches der normalen 60-Min-Schwankung)", minval = 2.0, step = 0.5, group = grpS,
@@ -36,10 +37,9 @@ whTicker = input.string("", "Symbol fuer den Broker (leer = Chart-Symbol)", grou
 zeichne  = input.bool(true, "Signale einzeichnen", group = "Anzeige")
 
 // ============================================================ Signal
-r1   = math.log(close / close[1])
-nVol = tageVola * 1440
-sig1 = ta.stdev(r1, nVol)[1]                                // normale 1-Min-Schwankung, ohne aktuelle Minute
-sig  = sig1 * math.sqrt(fenster)
+nVol5 = tageVola * 288                                      // 5-Min-Kerzen in den letzten Tagen (7 Tage = 2016)
+sig5 = request.security(syminfo.tickerid, "5", ta.stdev(math.log(close / close[1]), nVol5)[1], lookahead = barmerge.lookahead_on)   // letzte FERTIGE 5-Min-Kerze
+sig  = sig5 * math.sqrt(fenster / 5.0)
 rF   = math.log(close / close[fenster])
 z    = sig > 0 ? rF / sig : na
 

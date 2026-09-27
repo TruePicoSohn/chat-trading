@@ -1,0 +1,52 @@
+Einzelwerte je 1 MNQ (10/2021-09/2026):
+  ORB Pro (Phase 1) : 1288 Trades, Treffer 21%, PF 1.41, Ø +20.5 $
+  Tagesziel 20/40   : 1288 Trades, Treffer 67%, PF 0.92, Ø -2.2 $
+  Tagesziel 15/45   : 1288 Trades, Treffer 74%, PF 0.87, Ø -3.1 $
+  Tagesziel 25/25   : 1288 Trades, Treffer 51%, PF 0.94, Ø -1.5 $
+  A Trend-Trail     : 444 Trades, Treffer 76%, PF 1.28
+
+== Lucid Flex 150K: sortiert nach netto in 12 Monaten je Eval-Start
+          firma  pro_kontrakte          phase2  p2_kontrakte  wechsel_ab  netto_12M  auszahlung_12M mit_auszahlung  tage_bis_bestanden  tage_bis_1_ausz
+Lucid Flex 150K              4 - (nur ORB Pro)             0           0       3094            4088            79%               102.0            130.0
+Lucid Flex 150K              4   A Trend-Trail             8        5000       3069            4094            77%               102.0            130.0
+Lucid Flex 150K              4   A Trend-Trail             8        3000       2929            3939            83%               102.0            125.5
+Lucid Flex 150K              4   A Trend-Trail             6        5000       2527            3490            75%               102.0            141.5
+Lucid Flex 150K              4   A Trend-Trail             6        3000       2021            2969            79%               102.0            126.0
+Lucid Flex 150K              3   A Trend-Trail             8        3000       2011            2697            77%               109.5            151.0
+Lucid Flex 150K              4   A Trend-Trail             4        5000       1873            2806            79%               102.0            152.5
+Lucid Flex 150K              3   A Trend-Trail             6        3000       1863            2519            73%               109.5            148.0
+Lucid Flex 150K              3 - (nur ORB Pro)             0           0       1741            2427            60%               109.5            158.0
+Lucid Flex 150K              3   A Trend-Trail             6        5000       1655            2334            60%               109.5            158.0
+Lucid Flex 150K              3   A Trend-Trail             8        5000       1535            2221            60%               109.5            158.0
+Lucid Flex 150K              4 Tagesziel 15/45             6        5000       1487            2335            71%               102.0            161.5
+Lucid Flex 150K              4 Tagesziel 15/45             8        5000       1430            2309            75%               102.0            157.5
+Lucid Flex 150K              3   A Trend-Trail             4        3000       1339            1963            73%               109.5            154.0
+Lucid Flex 150K              4 Tagesziel 25/25             5        5000       1322            2178            69%               102.0            153.0
+   ohne Wechsel:
+          firma  pro_kontrakte          phase2  p2_kontrakte  wechsel_ab  netto_12M  auszahlung_12M mit_auszahlung  tage_bis_bestanden  tage_bis_1_ausz
+Lucid Flex 150K              2 - (nur ORB Pro)             0           0        586            1010            31%               128.0            144.0
+Lucid Flex 150K              3 - (nur ORB Pro)             0           0       1741            2427            60%               109.5            158.0
+Lucid Flex 150K              4 - (nur ORB Pro)             0           0       3094            4088            79%               102.0            130.0
+
+== Lucid Flex 50K: sortiert nach netto in 12 Monaten je Eval-Start
+         firma  pro_kontrakte          phase2  p2_kontrakte  wechsel_ab  netto_12M  auszahlung_12M mit_auszahlung  tage_bis_bestanden  tage_bis_1_ausz
+Lucid Flex 50K              3 Tagesziel 15/45             6        5000       2820            3634            79%                60.0             88.5
+Lucid Flex 50K              3 Tagesziel 20/40             5        5000       2760            3567            79%                60.0             88.5
+Lucid Flex 50K              3 Tagesziel 20/40             4        5000       2758            3566            79%                60.0             88.5
+Lucid Flex 50K              3 Tagesziel 15/45             8        5000       2746            3542            79%                60.0             88.5
+Lucid Flex 50K              3 Tagesziel 20/40             6        5000       2738            3546            79%                60.0             88.5
+Lucid Flex 50K              3   A Trend-Trail             4        5000       2641            3403            79%                60.0             90.0
+Lucid Flex 50K              3   A Trend-Trail             6        5000       2639            3419            79%                60.0             88.5
+Lucid Flex 50K              3 - (nur ORB Pro)             0           0       2613            3381            79%                60.0             88.5
+Lucid Flex 50K              3 Tagesziel 25/25             4        5000       2588            3375            79%                60.0             88.5
+Lucid Flex 50K              4 Tagesziel 25/25             4        3000       2583            3943            90%                45.0             94.0
+Lucid Flex 50K              3   A Trend-Trail             4        3000       2568            3262            79%                60.0             96.0
+Lucid Flex 50K              3 Tagesziel 25/25             5        5000       2562            3347            79%                60.0             88.5
+Lucid Flex 50K              4 Tagesziel 25/25             5        3000       2525            3882            90%                45.0             94.0
+Lucid Flex 50K              3   A Trend-Trail             8        5000       2499            3284            79%                60.0             88.5
+Lucid Flex 50K              3 Tagesziel 20/40             6        3000       2439            3326            85%                60.0             89.0
+   ohne Wechsel:
+         firma  pro_kontrakte          phase2  p2_kontrakte  wechsel_ab  netto_12M  auszahlung_12M mit_auszahlung  tage_bis_bestanden  tage_bis_1_ausz
+Lucid Flex 50K              2 - (nur ORB Pro)             0           0       1942            2387            73%                71.0            124.0
+Lucid Flex 50K              3 - (nur ORB Pro)             0           0       2613            3381            79%                60.0             88.5
+Lucid Flex 50K              4 - (nur ORB Pro)             0           0       1860            3076            75%                45.0             96.5
