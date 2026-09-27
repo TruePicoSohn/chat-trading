@@ -168,3 +168,13 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - **r246 (Gewinner in den Lucid-Plan, Auswahl nur nach Lernen/Prüfen):** bester Zusatz (+ Range-Ausbruch+Vol 30m, Vol-Ausbruch 5m, 2 umgedrehte Fades) → PF 1,81 → 1,94, TEST 63 → 58 Tage, 6,1 → 7,5 k$/Jahr,
   ABER MaxDD −4,5 → −5,5 k$ und das Jahr 2026 (am wenigsten in der Auswahl) wird NICHT besser (2,47 → 2,33).
   → **Lektion 17: Der Sitzungsplan ist gesättigt. Neue Momentum-Kanten überlappen mit P/C/B; der Gewinn liegt nur in den Jahren, nach denen ausgewählt wurde. Plan nicht ändern.**
+
+---
+# Runden 247–249: Gesamt-Maschine für BTC (Binance 2019–26, Kosten 6 Bp Börse / 12 Bp CFD, Lernen 2019–22 | Prüfen 2023–24 | Test 2025–26)
+- **r247 intraday (wie MNQ, + Taker-Delta/CVD, 24h-Fenster):** keine Kante. Robust: Regel 371 / gegen 484 / Münze 208; Median-PF brutto 0,98 (= Zufall). Mit 12 Bp besteht praktisch nichts.
+  Hinweise: längere TF, ohne Ziel halten, größere Stops besser; Fades verlieren wie bei MNQ.
+- **r248 (Lektion angewendet: 1h/4h/Tag, 1–10 Tage halten, Stop 1–3 ATR, Tages-Trend):** Kante auf Familienebene. Bestanden 16,9 % vs. Münze 8,6 % / gegen 2,9 % (6 Bp),
+  10,8 % vs. 5,7 % / 1,9 % (12 Bp). Beste Stellschrauben: Tages-Trendfilter, 10 Tage halten, 1h/4h. Gewinner = Trendfolge (Volumen-/Range-Ausbruch, CVD, umgedrehte Fades = mitgehen).
+- **r249 (8 beste Bausteine, nur nach Lernen/Prüfen ausgewählt, 1 % Risiko je Trade):** 2019–24 +1.600 R (PF 2,5), aber **TEST 2025–26 nur +31 R (PF 1,11) bzw. +10 R (PF 1,03) mit CFD-Kosten**.
+  Nur Vol-Ausbruch, Range-Ausbruch+Vol und Bollinger-umgedreht halten im Test. Long bringt 3× mehr als Short (Bullenmarkt-Rückenwind).
+  → **Lektion 18: „Beste Variante je Familie“ auswählen ist Überanpassung – die glänzenden Lernjahre sagen den Test nicht voraus. BTC-Trendfolge ist echt, aber dünn, und sie bricht in Seitwärtsjahren (2025) ein.**

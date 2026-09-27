@@ -1,0 +1,25 @@
+Daten geladen 17s, 4,027,911 Minuten, 2801 RTH-Profile
+Auswahl (nur Lernen/Pruefen):
+                                     Signal   TF Sitzung Einstieg  Stop  Ziel   N  PF_L  PF_P  PF_T  N_T
+        RSI-Divergenz UMGEDREHT|1 +TagTrend   60 10 Tage     Stop 1xATR   0.0 152 2.814 3.002 1.016   35
+              Delta-Ausbruch|r2.0 +TagTrend   60 10 Tage     Stop 2xATR   0.0 134 2.716 2.543 1.094   57
+          Range-Ausbruch+Vol|r2.0 +TagTrend  240 10 Tage     Stop 2xATR   0.0 101 2.942 2.377 1.717   26
+Stochastik 20/80 Fade UMGEDREHT|1 +TagTrend  240 10 Tage     Stop 1xATR   0.0 157 2.247 2.437 0.916   35
+                Vol-Ausbruch|r2.0 +TagTrend  240 10 Tage   sofort 1xATR   0.0 166 2.077 2.519 1.614   46
+                    Order Block UMGEDREHT|1   60 10 Tage     Stop 1xATR   0.0 260 2.128 2.063 0.712   62
+       Bollinger Fade UMGEDREHT|1 +TagTrend  240 10 Tage    Limit 1xATR   0.0 298 2.004 1.991 1.571   64
+            3 Soldaten mitgehen|1 +TagTrend 1440   1 Tag     Stop 2xATR   3.0 175 1.980 1.941 0.612   42
+
+=== Konto aus 8 Bausteinen, Kosten 6 Bp je Runde, 1 % Risiko je Trade: 1443 Trades, PF 2.52, Summe +1643 R, groesster Rueckgang -74.4 R
+  Jahre (R): 2019: +331.4 R PF 3.83 (174) | 2020: +438.2 R PF 4.79 (164) | 2021: +66.2 R PF 1.52 (168) | 2022: +186.3 R PF 2.41 (187) | 2023: +401.2 R PF 3.93 (172) | 2024: +188.3 R PF 2.18 (211) | 2025: -8.5 R PF 0.95 (229) | 2026: +39.7 R PF 1.36 (138)
+  nur Long: +1198.2 R PF 3.05 | nur Short: +444.7 R PF 1.89
+  TEST 2025-26: 367 Trades, +31.2 R, PF 1.11
+  je Baustein (TEST 2025-26): 3 Soldaten mitgehen: -1.4 R | Bollinger Fade UMGEDRE: +29.6 R | Delta-Ausbruch: -1.2 R | Order Block UMGEDREHT: -13.8 R | RSI-Divergenz UMGEDREH: -8.9 R | Range-Ausbruch+Vol: +10.3 R | Stochastik 20/80 Fade : -7.2 R | Vol-Ausbruch: +23.8 R
+
+=== Konto aus 8 Bausteinen, Kosten 12 Bp je Runde, 1 % Risiko je Trade: 1443 Trades, PF 2.37, Summe +1570 R, groesster Rueckgang -87.0 R
+  Jahre (R): 2019: +324.4 R PF 3.65 (174) | 2020: +430.9 R PF 4.56 (164) | 2021: +61.1 R PF 1.47 (168) | 2022: +178.4 R PF 2.29 (187) | 2023: +387.0 R PF 3.60 (172) | 2024: +177.6 R PF 2.05 (211) | 2025: -21.4 R PF 0.89 (229) | 2026: +31.5 R PF 1.27 (138)
+  nur Long: +1157.9 R PF 2.88 | nur Short: +411.7 R PF 1.78
+  TEST 2025-26: 367 Trades, +10.1 R, PF 1.03
+  je Baustein (TEST 2025-26): 3 Soldaten mitgehen: -1.8 R | Bollinger Fade UMGEDRE: +26.0 R | Delta-Ausbruch: -3.9 R | Order Block UMGEDREHT: -20.4 R | RSI-Divergenz UMGEDREH: -12.0 R | Range-Ausbruch+Vol: +9.7 R | Stochastik 20/80 Fade : -8.9 R | Vol-Ausbruch: +21.5 R
+
+Zum Vergleich BTC Kaufen & Halten je Jahr: 2019: +94 % | 2020: +302 % | 2021: +60 % | 2022: -64 % | 2023: +156 % | 2024: +121 % | 2025: -6 % | 2026: -10 %
