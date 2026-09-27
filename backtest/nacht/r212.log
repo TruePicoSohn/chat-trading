@@ -1,0 +1,80 @@
+Kombinationen mit Tick- und Kerzen-Ergebnis: 316,512
+
+== Auswahl auf Ticks: PF >= 1.2 in beiden Tick-Haelften 2026
+  mit    :  4,284 ausgewaehlt | spaeter PF>1 2021-23: 44% | 2024-25: 41% | beide: 20% | beide >=1,2: 0.9% | Median-PF 2021-23 0.98 / 2024-25 0.96
+  gegen  :  3,079 ausgewaehlt | spaeter PF>1 2021-23: 26% | 2024-25: 29% | beide: 9% | beide >=1,2: 1.1% | Median-PF 2021-23 0.88 / 2024-25 0.91
+  zufall :  3,470 ausgewaehlt | spaeter PF>1 2021-23: 29% | 2024-25: 31% | beide: 10% | beide >=1,2: 0.6% | Median-PF 2021-23 0.92 / 2024-25 0.93
+
+== Auswahl auf Ticks: PF >= 1.5 in beiden Tick-Haelften 2026
+  mit    :    689 ausgewaehlt | spaeter PF>1 2021-23: 43% | 2024-25: 45% | beide: 21% | beide >=1,2: 0.7% | Median-PF 2021-23 0.97 / 2024-25 0.97
+  gegen  :    595 ausgewaehlt | spaeter PF>1 2021-23: 29% | 2024-25: 32% | beide: 11% | beide >=1,2: 2.5% | Median-PF 2021-23 0.87 / 2024-25 0.91
+  zufall :    788 ausgewaehlt | spaeter PF>1 2021-23: 31% | 2024-25: 35% | beide: 11% | beide >=1,2: 0.6% | Median-PF 2021-23 0.93 / 2024-25 0.93
+
+== Auswahl auf Ticks: PF >= 2.0 in beiden Tick-Haelften 2026
+  mit    :     48 ausgewaehlt | spaeter PF>1 2021-23: 58% | 2024-25: 56% | beide: 38% | beide >=1,2: 2.1% | Median-PF 2021-23 1.04 / 2024-25 1.03
+  gegen  :     66 ausgewaehlt | spaeter PF>1 2021-23: 38% | 2024-25: 38% | beide: 17% | beide >=1,2: 7.6% | Median-PF 2021-23 0.89 / 2024-25 0.91
+  zufall :     80 ausgewaehlt | spaeter PF>1 2021-23: 30% | 2024-25: 26% | beide: 8% | beide >=1,2: 0.0% | Median-PF 2021-23 0.91 / 2024-25 0.87
+
+== Bestehen ALLES (Ticks 2026 beide Haelften >= 1,3 UND 2021-23 >= 1,2 UND 2024-25 >= 1,2): 48 Kombinationen, Familien:
+familie
+Kerze Three White Soldiers / Black Crows    13
+Turtle 20                                    6
+ORB COMEX 08:20                              3
+CCI +-100 Momentum                           3
+Keltner-Ausbruch                             3
+Kerze Spinning Top nach Trend                3
+Stretch                                      3
+ORB-Raster 12:00                             3
+Kerze Tweezer Bottom / Top                   2
+ORB-Raster 11:00                             2
+Fibonacci 61,8 %                             1
+ORB-Raster 08:00                             1
+Kerze Pin Bar                                1
+KAMA 10 Kreuz                                1
+Innenkerze                                   1
+Heikin-Ashi Wechsel                          1
+VWAP-Ruecksetzer                             1
+   Muenzwurf mit derselben Huerde: 9 Kombinationen
+
+== Top 40 nach schwaechstem der vier Zeitraeume:
+                                   einstieg                  filter      sitzung              exit richtung   n_A  tickJanMai  n_B  tickJunSep  N_21_23  PF_21_23  N_24_25  PF_24_25
+Kerze Three White Soldiers / Black Crows 1m             R:15m-EMA20    Vorboerse         bis 16:10    gegen  56.0        1.81 46.0        2.44    440.0      1.63    339.0      1.64
+                       ORB-Raster 11:00 30m   B:innerhalb Wochen-VA          RTH  bis Sitzungsende    gegen  29.0        2.62 22.0        2.00    183.0      1.68    137.0      1.49
+                       ORB-Raster 11:00 30m   B:innerhalb Wochen-VA   ganzer Tag  bis Sitzungsende    gegen  29.0        2.62 22.0        2.00    183.0      1.68    137.0      1.49
+Kerze Three White Soldiers / Black Crows 1m             R:60m-EMA20    Vorboerse         bis 16:10    gegen  59.0        1.40 45.0        1.78    429.0      1.44    355.0      1.52
+Kerze Three White Soldiers / Black Crows 3m        B:ruhiger Vortag          RTH  bis Sitzungsende      mit  29.0        1.38 20.0        2.06    203.0      1.95    210.0      2.09
+                              Innenkerze 5m    B:Staerke |Trend|>=3    Vorboerse         bis 16:10    gegen  34.0        1.77 35.0        1.38    166.0      1.60    142.0      1.65
+                       Fibonacci 61,8 % 15m                       -       London         bis 16:10    gegen  35.0        1.61 28.0        2.02    181.0      1.37    176.0      1.42
+Kerze Three White Soldiers / Black Crows 1m     R:Trend >= 2 (Wert)    Vorboerse         bis 16:10    gegen  44.0        1.83 32.0        1.69    328.0      1.33    267.0      1.41
+                        ORB COMEX 08:20 15m R:Vortagesschluss-Seite    Vorboerse       Trail 1R/1R    gegen  54.0        1.81 40.0        1.40    297.0      1.32    258.0      1.34
+                          KAMA 10 Kreuz 15m            R:240m-SMA50    Vorboerse         bis 16:10      mit  38.0        1.50 34.0        2.07    250.0      1.83    243.0      1.31
+Kerze Three White Soldiers / Black Crows 3m B:Vormittag 09:30-11:30   ganzer Tag         bis 16:10      mit  62.0        1.31 25.0        2.88    317.0      1.36    278.0      1.31
+Kerze Three White Soldiers / Black Crows 3m B:Vormittag 09:30-11:30 NY-Vormittag         bis 16:10      mit  62.0        1.31 25.0        2.88    317.0      1.36    278.0      1.31
+Kerze Three White Soldiers / Black Crows 3m B:Vormittag 09:30-11:30          RTH         bis 16:10      mit  62.0        1.31 25.0        2.88    317.0      1.36    278.0      1.31
+Kerze Three White Soldiers / Black Crows 1m            R:VWAP-Seite    Vorboerse         bis 16:10    gegen  64.0        1.30 56.0        2.15    535.0      1.60    401.0      1.45
+Kerze Three White Soldiers / Black Crows 1m R:Vortagesschluss-Seite    Vorboerse         bis 16:10    gegen  57.0        1.78 50.0        2.32    472.0      1.71    358.0      1.30
+Kerze Three White Soldiers / Black Crows 1m      R:Wochen-POC-Seite    Vorboerse         bis 16:10    gegen  55.0        1.68 42.0        1.54    435.0      1.29    339.0      1.35
+                               Turtle 20 5m    B:Staerke |Trend|>=3 NY-Vormittag         bis 16:10      mit  93.0        1.48 68.0        1.91    490.0      1.29    423.0      1.29
+Kerze Three White Soldiers / Black Crows 1m            R:240m-SMA50    Vorboerse         bis 16:10    gegen  49.0        1.51 42.0        1.55    417.0      1.28    334.0      1.40
+                              Turtle 20 15m    B:Staerke |Trend|>=3 NY-Vormittag         bis 16:10      mit  34.0        1.36 20.0        2.70    219.0      1.27    178.0      1.31
+                        ORB COMEX 08:20 15m R:Vortagesschluss-Seite   ganzer Tag       Trail 1R/1R    gegen  56.0        2.01 40.0        1.40    314.0      1.26    273.0      1.27
+          Kerze Spinning Top nach Trend 60m      R:Wochen-POC-Seite          RTH  bis Sitzungsende    gegen  29.0        2.63 22.0        2.77    143.0      1.26    116.0      1.42
+          Kerze Spinning Top nach Trend 60m      R:Wochen-POC-Seite          RTH         bis 16:10    gegen  29.0        2.72 22.0        2.21    143.0      1.25    116.0      1.35
+                          Kerze Pin Bar 60m            R:240m-SMA50       London         bis 16:10      mit  38.0        2.08 37.0        1.36    176.0      1.25    167.0      1.92
+                              Turtle 20 15m    B:Staerke |Trend|>=3          RTH                3R      mit  73.0        1.52 35.0        1.98    458.0      1.24    337.0      1.26
+                      CCI +-100 Momentum 3m    B:Staerke |Trend|>=3 NY-Vormittag BE ab 1R, Ziel 2R      mit 156.0        1.39 99.0        1.44    795.0      1.24    702.0      1.34
+                        ORB COMEX 08:20 15m             R:60m-EMA20    Vorboerse       Trail 1R/1R    gegen  47.0        1.53 33.0        1.42    246.0      1.33    222.0      1.24
+                      CCI +-100 Momentum 5m     R:Trend >= 3 (Wert)          RTH       Trail 1R/1R      mit 145.0        1.45 76.0        3.72    729.0      1.28    570.0      1.24
+                              Turtle 20 15m    B:Staerke |Trend|>=3          RTH                2R      mit  73.0        1.52 35.0        1.70    458.0      1.24    337.0      1.30
+                              Turtle 20 15m    B:Staerke |Trend|>=3          RTH         bis 16:10      mit  73.0        1.63 35.0        2.78    458.0      1.26    337.0      1.23
+                      CCI +-100 Momentum 5m     R:Trend >= 3 (Wert)          RTH BE ab 1R, Ziel 2R      mit 145.0        1.37 76.0        3.28    729.0      1.24    570.0      1.23
+             Kerze Tweezer Bottom / Top 15m                       -    Vorboerse         bis 16:10    gegen  25.0        2.62 24.0        1.67    175.0      1.22    137.0      1.24
+          Kerze Spinning Top nach Trend 60m      R:Wochen-POC-Seite          RTH                2R    gegen  29.0        2.24 22.0        2.27    143.0      1.32    116.0      1.22
+                       ORB-Raster 08:00 60m                       -    Vorboerse         bis 16:10      mit  49.0        1.62 33.0        1.73    296.0      1.23    280.0      1.22
+                                    Stretch    B:Staerke |Trend|>=3 NY-Vormittag         bis 16:10      mit  33.0        2.20 21.0        1.43    133.0      1.42    116.0      1.22
+                        Keltner-Ausbruch 3m    B:Staerke |Trend|>=3 NY-Vormittag         bis 16:10      mit  82.0        1.42 56.0        1.41    411.0      1.32    367.0      1.22
+                        Keltner-Ausbruch 5m    B:Staerke |Trend|>=3          RTH                1R      mit  94.0        1.32 73.0        1.31    613.0      1.22    486.0      1.22
+                        Keltner-Ausbruch 5m     R:Trend >= 3 (Wert)          RTH  bis Sitzungsende      mit  59.0        1.30 50.0        2.67    392.0      1.29    328.0      1.22
+Kerze Three White Soldiers / Black Crows 1m                       -    Vorboerse         bis 16:10    gegen 108.0        1.53 90.0        1.61    852.0      1.23    643.0      1.22
+Kerze Three White Soldiers / Black Crows 1m             R:15m-EMA20    Vorboerse BE ab 1R, Ziel 2R    gegen  56.0        1.82 46.0        1.74    440.0      1.22    339.0      1.23
+                       ORB-Raster 12:00 15m   B:innerhalb Wochen-VA   ganzer Tag       Trail 1R/1R    gegen  37.0        1.33 30.0        1.37    176.0      1.33    152.0      1.22

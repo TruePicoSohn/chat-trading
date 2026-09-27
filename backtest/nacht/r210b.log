@@ -1,0 +1,45 @@
+Kerzen-Trades 2026: 45 | Tick-Trades: 75 | gemeinsame Tage: 15 | nur Ticks: 60 | nur Kerzen: 30
+Gemeinsame Tage: gleiche Richtung 53% | PF Ticks 6.92 (+1,066 $) | PF Kerzen 2.06 (+850 $)
+Nur in Ticks: PF 0.92 (-391 $) | Nur in Kerzen: PF 1.22 (+522 $)
+Abstand Median: Ticks 70.8 vs. Kerzen 63.5 Pkt
+     datum richt_tick  abstand_tick  usd_tick               box richt_kerze  abstand_kerze   usd_kerze     _merge
+2026-01-01        NaN           NaN       NaN               NaN       Short          96.25 -195.479996 right_only
+2026-01-05      Short         18.75     35.02   25573.0-25590.5         NaN            NaN         NaN  left_only
+2026-01-06      Short         25.25     48.02  25809.75-25826.5       Short          18.75   35.020000       both
+2026-01-07      Short         22.75     43.02   25821.5-25836.0         NaN            NaN         NaN  left_only
+2026-01-08      Short         37.50     72.52 25681.25-25701.75         NaN            NaN         NaN  left_only
+2026-01-11        NaN           NaN       NaN               NaN        Long          60.25 -123.480003 right_only
+2026-01-12       Long         25.50    -53.98  25948.0-25964.75       Short          36.50   70.519997       both
+2026-01-14       Long         73.50    144.52   25620.5-25658.5        Long         142.25  282.019989       both
+2026-01-15        NaN           NaN       NaN               NaN       Short          50.75 -104.480003 right_only
+2026-01-21      Short         81.50      9.52  25466.25-25528.0        Long         131.50  260.519989       both
+2026-01-22       Long         98.25    194.02  25628.25-25678.5         NaN            NaN         NaN  left_only
+2026-01-27      Short         72.25   -147.48   26061.0-26090.0         NaN            NaN         NaN  left_only
+2026-01-28      Short        285.00     66.52  25996.25-26199.5         NaN            NaN         NaN  left_only
+2026-02-03       Long         89.25    176.02  25435.75-25472.5         NaN            NaN         NaN  left_only
+2026-02-04      Short        191.75    -17.48  24875.0-25064.25         NaN            NaN         NaN  left_only
+2026-02-05       Long        259.50    202.52  24552.0-24703.75         NaN            NaN         NaN  left_only
+2026-02-09      Short         50.00     97.52  25336.0-25374.75         NaN            NaN         NaN  left_only
+2026-02-10      Short         63.50   -129.98  25208.5-25239.75         NaN            NaN         NaN  left_only
+2026-02-12      Short         80.50    158.52  24744.0-24807.25       Short          59.75  117.019997       both
+2026-02-16        NaN           NaN       NaN               NaN        Long          36.25   70.019997 right_only
+2026-02-17       Long         33.25    -69.48 24764.75-24796.25         NaN            NaN         NaN  left_only
+2026-02-18        NaN           NaN       NaN               NaN       Short         104.50  206.520004 right_only
+2026-02-19       Long         40.50     78.52  24851.25-24872.0         NaN            NaN         NaN  left_only
+2026-02-23      Short         31.75    -66.48 24757.75-24786.75         NaN            NaN         NaN  left_only
+2026-02-26       Long         96.00     68.02   25058.5-25090.0       Short          49.50   96.519997       both
+2026-03-03       Long         61.25    120.02   24726.5-24759.0         NaN            NaN         NaN  left_only
+2026-03-04        NaN           NaN       NaN               NaN       Short         132.50  262.519989 right_only
+2026-03-05       Long         43.25     84.02   25020.0-25051.0         NaN            NaN         NaN  left_only
+2026-03-09        NaN           NaN       NaN               NaN        Long          91.00 -184.979996 right_only
+2026-03-10        NaN           NaN       NaN               NaN       Short          47.25  -97.480003 right_only
+2026-03-11       Long         61.75   -126.48 24946.75-24991.25         NaN            NaN         NaN  left_only
+2026-03-16       Long         42.25    -87.48 24651.25-24685.25         NaN            NaN         NaN  left_only
+2026-03-18       Long         70.75    139.02 24401.25-24468.25       Short          53.50  104.519997       both
+2026-03-19      Short         87.50    172.52  24563.25-24615.5         NaN            NaN         NaN  left_only
+2026-03-24      Short        214.75     96.02  24214.25-24238.5       Short          61.50 -125.980003       both
+2026-03-25       Long         36.00    -74.98  24367.75-24393.5         NaN            NaN         NaN  left_only
+2026-03-29        NaN           NaN       NaN               NaN       Short          86.25 -175.479996 right_only
+2026-04-01       Long         40.75     79.02  24180.75-24216.0        Long          54.75  107.019997       both
+2026-04-07      Short        256.50   -515.98 24345.75-24400.75         NaN            NaN         NaN  left_only
+2026-04-09        NaN           NaN       NaN               NaN        Long          68.25  134.020004 right_only
