@@ -38,3 +38,40 @@ Nach langen Serien war das Ergebnis nicht schlechter, eher besser: nach 6 oder m
 - Prüfen 2024–25: nach Gewinn PF 0,45 (−2.888 $); 2026: PF 0,85 (−290 $, nur 34 Trades).
 - Mögliche Erklärung: Nach einem großen Trendtag folgt oft ein Konsolidierungstag.
 → Beobachten. Frühestens umsetzen, wenn es sich 2027 weiter bestätigt, zum Beispiel mit halber Größe am Tag nach einem Gewinn.
+
+---
+# Nachtrag Runden 205–216: großer MNQ-Test mit den Lektionen oben
+
+## Lektion 5: Die meisten Strategie-Familien haben keinen Vorteil (bestätigt)
+Getestet wurde die komplette Bibliothek (r207): 341 Einstiegsarten × 18 Filter × 7 Ausstiege, 5 Jahre, drei Zeiträume, Münzwurf-Kontrolle.
+- **37 von 83 Familien** sind nicht besser als Münzwurf, darunter die meisten Indikatoren, Kerzen- und Chartmuster.
+- Echten Vorsprung haben nur: PO3 Midnight Open, ORB 10:00, BB-Squeeze, Stretch und ORB 09:30.
+- **Einzelne Top-Treffer sind wertlos:** Auch Münzwurf-Varianten erreichen PF ~2 in zwei Zeiträumen. Es zählen nur Familien mit Plateau.
+
+## Lektion 6: Ein Jahr Ticks reicht zum Lernen nicht (bestätigt)
+r212: Auswahl auf Ticks 2026, Test auf 2021–25.
+- Von den auf Ticks guten Kombinationen halten nur 20 % später in beiden Zeiträumen (Münzwurf 10 %).
+- Auf Ticks erst lernen ist nur als Vorfilter sinnvoll, dann auf Jahren prüfen.
+
+## Lektion 7: 1m-Kerzen = Ticks, wenn die Regel exakt gleich ist
+- Bei London-ORB (r209c), PO3 (r202b) und Macro (r200c) sind Ticks und Kerzen fast identisch.
+- **Achtung bei Sitzungsgrenzen (16:00–18:00):** Die Bibliotheks-Regel „ORB-Raster 16:00“ war eine andere Regel als gedacht. Exakt nachgebaut ist der Wiedereröffnungs-Fade über 5 Jahre im Minus (PF 0,85, r210c).
+- **Immer Trade für Trade gegen Ticks prüfen**, bevor man einer Kerzen-Zahl traut. r209b hatte selbst einen Fehler (Box 01:00 statt 03:00).
+
+## Lektion 8: London-ORB ist ein neuer, unabhängiger Baustein (bestätigt)
+- **Regel L:** Box 03:00–03:15 NY, erster 5m-Schluss außerhalb bis 04:15, nur bei |Trend| ≥ 3, Stop 30 Pkt, raus 16:00.
+- PF 1,70, jedes Jahr im Plus, Korrelation zu P/C ≈ 0, Ticks 2026 = Kerzen (PF 2,29).
+- **Ohne Trendfilter taugt es nichts** (Trend ≥ 2: PF 1,10). Box 02:30 ist schwach, 03:00–03:45 ist gut.
+
+## Lektion 9: Nachkaufen im Gewinn ja, Break-even nein (bestätigt)
+r215: 1 Kontrakt, +2 nachkaufen bei +45 bis +60 Pkt, gemeinsamer Stop bleibt.
+- Fast derselbe Gewinn wie 3 Kontrakte von Anfang an, aber 20–30 % weniger Rückgang. Das gilt für P und L in allen drei Zeiträumen.
+- **Mit Stop auf Break-even beim Nachkauf** ist es in jeder Variante schlechter (P: Gewinn/Rückgang 5,7 statt 15,1).
+
+## Stand der besten MNQ-Aufstellung (r211, r216, r216b)
+| Konto | Aufstellung | Lucid: Auszahlung je Eval-Versuch |
+|---|---|---|
+| 50K | P2 C1 L2, ohne Nachkauf | 3.751 $ (ORB Pro allein 2.176 $) |
+| 150K | P 1+2@45, C2, L 2+2@45 | 8.488 $ (P2 C1 L2: 5.408 $; ORB Pro 4 Kt.: 3.045 $) |
+
+Walk-Forward (jedes Jahr nur aus Vorjahren ausgewählt), 2023–26: +52.656 $ gegenüber ORB Pro +35.305 $. Die feste Aufstellung (+67.197 $) ist teilweise im Rückblick gewählt.
