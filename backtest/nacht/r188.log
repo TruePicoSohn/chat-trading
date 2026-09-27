@@ -1,0 +1,65 @@
+ausgeschlossene Kontraktwechsel-Tage (Basis-Sprung vs. Binance, r188): 48
+setup
+S1 VWAP-Beruehrung im Trend                9753
+S10 Grosse 1m-Kerze                       48728
+S2 1-Min-Eroeffnungsausbruch                386
+S3 EMA9/21-Ruecksetzer                    73234
+S4 Momentum-Schub 150 Pkt/10 Sek           9269
+S5 Runde Marke (500er)                     7022
+S6 Stop-Run 15-Min-Hoch/Tief              18790
+S7 Drei gleichfarbige Kerzen              78525
+S8 Bollinger-Beruehrung                   87419
+S9 Sweep 5-Min-Extrem + Rueckeroberung    62005
+
+Kombis: 1344
+  gegen  : PF>1 in beiden 0.0% | Median PF Lern 0.29 Pruef 0.28
+  mit    : PF>1 in beiden 0.0% | Median PF Lern 0.29 Pruef 0.30
+  zufall : PF>1 in beiden 0.0% | Median PF Lern 0.30 Pruef 0.29
+
+== Top 25 (echt: mit/gegen) nach schlechterem PF:
+                                 setup       sitzung           ziel_stop richtung  n_A  treffer_A  pf_A  usd_A  n_B  treffer_B  pf_B  usd_B   min
+                S5 Runde Marke (500er)  NY-Vormittag Ziel 300 / Stop 150    gegen  431      0.339 0.634 -4.556  318      0.362 0.691 -3.417 0.634
+      S4 Momentum-Schub 150 Pkt/10 Sek  NY-Vormittag Ziel 300 / Stop 150      mit 2308      0.337 0.636 -4.869  826      0.328 0.616 -5.087 0.616
+                S3 EMA9/21-Ruecksetzer  NY-Vormittag Ziel 300 / Stop 150      mit 5934      0.354 0.665 -4.140 4401      0.352 0.613 -4.420 0.613
+          S7 Drei gleichfarbige Kerzen  NY-Vormittag Ziel 300 / Stop 150      mit 6464      0.342 0.629 -4.683 4597      0.345 0.599 -4.647 0.599
+      S4 Momentum-Schub 150 Pkt/10 Sek        London Ziel 300 / Stop 150    gegen  587      0.365 0.673 -3.911  267      0.345 0.594 -4.642 0.594
+           S1 VWAP-Beruehrung im Trend  NY-Vormittag Ziel 300 / Stop 150      mit  749      0.328 0.592 -5.406  472      0.328 0.591 -4.844 0.591
+      S4 Momentum-Schub 150 Pkt/10 Sek  NY-Vormittag Ziel 300 / Stop 150    gegen 2308      0.323 0.613 -5.175  826      0.322 0.590 -5.344 0.590
+                S5 Runde Marke (500er) NY-Nachmittag Ziel 300 / Stop 150    gegen  683      0.357 0.613 -4.469  425      0.362 0.586 -3.947 0.586
+                   S10 Grosse 1m-Kerze  NY-Vormittag Ziel 300 / Stop 150      mit 1931      0.346 0.650 -4.447 1630      0.326 0.580 -4.992 0.580
+      S4 Momentum-Schub 150 Pkt/10 Sek          alle Ziel 300 / Stop 150      mit 5866      0.322 0.573 -5.753 2036      0.330 0.604 -5.026 0.573
+          S6 Stop-Run 15-Min-Hoch/Tief  NY-Vormittag Ziel 300 / Stop 150      mit 1048      0.355 0.665 -4.066  904      0.340 0.572 -4.861 0.572
+               S8 Bollinger-Beruehrung  NY-Vormittag Ziel 300 / Stop 150    gegen 6707      0.320 0.569 -5.537 4959      0.345 0.583 -4.772 0.569
+S9 Sweep 5-Min-Extrem + Rueckeroberung  NY-Vormittag Ziel 300 / Stop 150      mit 5342      0.336 0.610 -4.972 3687      0.332 0.561 -5.214 0.561
+S9 Sweep 5-Min-Extrem + Rueckeroberung  NY-Vormittag Ziel 300 / Stop 150    gegen 5342      0.335 0.609 -4.945 3687      0.337 0.561 -5.106 0.561
+               S8 Bollinger-Beruehrung  NY-Vormittag Ziel 300 / Stop 150      mit 6707      0.334 0.615 -4.935 4959      0.328 0.559 -5.261 0.559
+          S6 Stop-Run 15-Min-Hoch/Tief NY-Nachmittag Ziel 300 / Stop 150    gegen 1747      0.349 0.556 -4.960 1203      0.366 0.566 -3.811 0.556
+               S8 Bollinger-Beruehrung NY-Nachmittag Ziel 300 / Stop 150    gegen 8805      0.337 0.558 -5.194 5565      0.358 0.550 -4.191 0.550
+          S2 1-Min-Eroeffnungsausbruch          alle Ziel 300 / Stop 150    gegen  205      0.332 0.639 -4.824  156      0.327 0.550 -5.737 0.550
+          S2 1-Min-Eroeffnungsausbruch  NY-Vormittag Ziel 300 / Stop 150    gegen  205      0.332 0.639 -4.824  156      0.327 0.550 -5.737 0.550
+          S6 Stop-Run 15-Min-Hoch/Tief  NY-Vormittag Ziel 300 / Stop 150    gegen 1048      0.321 0.551 -5.752  904      0.336 0.549 -5.039 0.549
+                S5 Runde Marke (500er)          alle Ziel 300 / Stop 150    gegen 2799      0.367 0.602 -4.288 1863      0.359 0.548 -4.314 0.548
+      S4 Momentum-Schub 150 Pkt/10 Sek NY-Nachmittag Ziel 300 / Stop 150      mit 1406      0.307 0.546 -6.233  402      0.323 0.594 -5.066 0.546
+                   S10 Grosse 1m-Kerze  NY-Vormittag Ziel 300 / Stop 150    gegen 1931      0.309 0.543 -6.057 1630      0.331 0.549 -5.271 0.543
+      S4 Momentum-Schub 150 Pkt/10 Sek          alle Ziel 300 / Stop 150    gegen 5866      0.342 0.637 -4.668 2036      0.324 0.542 -5.791 0.542
+           S1 VWAP-Beruehrung im Trend NY-Nachmittag Ziel 200 / Stop 100      mit  468      0.353 0.539 -4.344  328      0.384 0.643 -2.904 0.539
+
+== Top 5 Zufall:
+                                 setup      sitzung           ziel_stop richtung  n_A  treffer_A  pf_A  usd_A  n_B  treffer_B  pf_B  usd_B   min
+                S5 Runde Marke (500er) NY-Vormittag Ziel 300 / Stop 150   zufall  431      0.329 0.591 -5.300  318      0.355 0.658 -3.857 0.591
+                S3 EMA9/21-Ruecksetzer NY-Vormittag Ziel 300 / Stop 150   zufall 5934      0.327 0.584 -5.334 4401      0.346 0.584 -4.768 0.584
+                   S10 Grosse 1m-Kerze NY-Vormittag Ziel 300 / Stop 150   zufall 1931      0.329 0.600 -5.134 1630      0.340 0.582 -4.834 0.582
+S9 Sweep 5-Min-Extrem + Rueckeroberung NY-Vormittag Ziel 300 / Stop 150   zufall 5342      0.342 0.631 -4.634 3687      0.341 0.576 -4.923 0.576
+      S4 Momentum-Schub 150 Pkt/10 Sek NY-Vormittag Ziel 300 / Stop 150   zufall 2308      0.331 0.627 -4.995  826      0.312 0.569 -5.767 0.569
+
+== Je Ziel/Stop: Median Ø $ je Trade (Pruefzeit, echte Richtung 'mit'):
+                     usd_A  usd_B  pf_B
+ziel_stop                              
+Ziel 100 / Stop 100  -5.27  -5.25  0.32
+Ziel 100 / Stop 50   -5.22  -5.22  0.25
+Ziel 150 / Stop 150  -5.31  -5.22  0.42
+Ziel 200 / Stop 100  -5.33  -5.26  0.42
+Ziel 25 / Stop 25    -5.28  -5.25  0.00
+Ziel 300 / Stop 150  -5.51  -5.15  0.48
+Ziel 50 / Stop 100   -5.38  -5.34  0.10
+Ziel 50 / Stop 50    -5.27  -5.29  0.08

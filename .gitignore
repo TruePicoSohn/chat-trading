@@ -8,3 +8,6 @@ backtest/nacht/dl_*.log
 backtest/nacht/r179_sek.npz
 backtest/nacht/r184_trades.parquet
 backtest/nacht/r186_trades.parquet
+backtest/nacht/r188_mbt_sek.npz
+backtest/nacht/r188_trades.parquet
+backtest/nacht/r189_trades.parquet

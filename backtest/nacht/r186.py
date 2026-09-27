@@ -6,6 +6,7 @@
 #  S5 Runde Marke (xx00 / xx50) erste Beruehrung je Stunde | S6 Stop-Run: neues 15-Min-Hoch/Tief um 1-3 Ticks, Minute schliesst zurueck
 #  S7 3 gleichfarbige 1m-Kerzen in Folge | S8 Bollinger 1m (20, 2) Beruehrung | S9 Sweep des 5-Min-Hochs/Tiefs mit Rueckeroberung
 #  S10 Grosse 1m-Kerze (Spanne >= 2x Schnitt der letzten 20)
+# Hinweis: VWAP ohne Volumen (Sekunden-Daten ohne Volumen) = Naeherung. Pruefung auf rohen Ticks: r187.
 # Ziel/Stop in Punkten: 2/2, 4/4, 4/8, 6/6, 8/4, 8/8, 10/5, 12/6. Lernen Jan-Mai, Pruefen Jun-Sep. Kontraktwechsel-Tage ausgeschlossen.
 import numpy as np, pandas as pd, numba
 TICK = 0.25; ROLL = {"2026-03-15", "2026-03-16", "2026-03-17", "2026-03-18", "2026-06-15", "2026-06-16", "2026-09-14", "2026-09-15", "2026-09-16"}
@@ -18,7 +19,8 @@ def scalp(t, o, h, l, c, st, d, tp_p, sl_p, maxs):
         if i >= n or t[i] - st[q] > 5: continue
         dq = d[q]; e = o[i] + dq * TICK; sl = e - dq * sl_p; tp = e + dq * tp_p; j = i; x = np.nan
         while j < n:
-            if t[j] - t[i] >= maxs or (j > i and t[j] - t[j - 1] > 600): x = o[j] - dq * TICK; break
+            if j > i and t[j] - t[j - 1] > 600: x = c[j - 1] - dq * TICK; break   # korrigiert r187: Kurs VOR der Luecke
+            if t[j] - t[i] >= maxs: x = o[j] - dq * TICK; break
             if (dq == 1 and l[j] <= sl) or (dq == -1 and h[j] >= sl): x = (min(o[j], sl) if dq == 1 else max(o[j], sl)) - dq * TICK; break
             if (dq == 1 and h[j] >= tp + TICK) or (dq == -1 and l[j] <= tp - TICK): x = tp; break
             j += 1
@@ -51,7 +53,7 @@ ny4 = pd.to_datetime(t[k4], unit="s", utc=True).tz_convert("America/New_York"); 
 s4 = np.select([(mi4 >= 1080) | (mi4 < 120), mi4 < 480, mi4 < 570, mi4 < 720, mi4 < 960], ["Asien", "London", "Vorboerse", "NY-Vormittag", "NY-Nachmittag"], "Pause")
 tg4 = (ny4 + pd.Timedelta(hours=6)).strftime("%Y-%m-%d").to_numpy(); m4 = (s4 != "Pause") & ~np.isin(tg4, list(ROLL))
 S.append(pd.DataFrame({"setup": "S4 Momentum-Schub 8 Pkt/10 Sek", "st": t[k4][m4] + 1, "dr": np.sign(mv[k4][m4]).astype(int), "sitz": s4[m4], "tag": tg4[m4]}))
-rd = np.floor(C / 50) * 50; hit_up = (H >= rd + 50) & (O < rd + 50); hit_dn = (L <= rd) & (O > rd)
+rd = np.floor(O / 50) * 50; hit_up = H >= rd + 50; hit_dn = (L <= rd) & (O > rd)   # korrigiert r187: Marke aus der Eroeffnung
 first = pd.Series(hit_up | hit_dn).groupby([M.sess, M.mi // 60]).cumsum().to_numpy() == 1
 add("S5 Runde Marke (00/50)", (hit_up | hit_dn) & first, np.where(hit_up, 1, -1))
 h15, l15 = M.h15.to_numpy(), M.l15.to_numpy()

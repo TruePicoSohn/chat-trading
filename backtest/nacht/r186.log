@@ -4,7 +4,7 @@ S10 Grosse 1m-Kerze                        8766
 S2 1-Min-Eroeffnungsausbruch                179
 S3 EMA9/21-Ruecksetzer                    64090
 S4 Momentum-Schub 8 Pkt/10 Sek            30935
-S5 Runde Marke (00/50)                     3471
+S5 Runde Marke (00/50)                     3537
 S6 Stop-Run 15-Min-Hoch/Tief               6852
 S7 Drei gleichfarbige Kerzen              51137
 S8 Bollinger-Beruehrung                   56202
@@ -13,52 +13,52 @@ S9 Sweep 5-Min-Extrem + Rueckeroberung    51379
 Kombis: 1344
   gegen  : PF>1 in beiden 0.0% | Median PF Lern 0.55 Pruef 0.55
   mit    : PF>1 in beiden 0.0% | Median PF Lern 0.54 Pruef 0.54
-  zufall : PF>1 in beiden 0.0% | Median PF Lern 0.55 Pruef 0.55
+  zufall : PF>1 in beiden 0.0% | Median PF Lern 0.55 Pruef 0.54
 
 == Top 25 (echt: mit/gegen) nach schlechterem PF:
                                  setup       sitzung        ziel_stop richtung   n_A  treffer_A  pf_A  usd_A   n_B  treffer_B  pf_B  usd_B   min
-                S5 Runde Marke (00/50)        London  Ziel 8 / Stop 8      mit   542      0.513 0.750 -2.299   451      0.517 0.759 -2.207 0.750
           S2 1-Min-Eroeffnungsausbruch          alle Ziel 12 / Stop 6    gegen   101      0.337 0.729 -2.693    78      0.333 0.718 -2.813 0.718
           S2 1-Min-Eroeffnungsausbruch  NY-Vormittag Ziel 12 / Stop 6    gegen   101      0.337 0.729 -2.693    78      0.333 0.718 -2.813 0.718
-                S5 Runde Marke (00/50)        London Ziel 12 / Stop 6      mit   542      0.338 0.710 -2.872   451      0.346 0.754 -2.410 0.710
-                S5 Runde Marke (00/50)     Vorboerse  Ziel 8 / Stop 8    gegen   188      0.500 0.710 -2.741   154      0.500 0.712 -2.730 0.710
-                S5 Runde Marke (00/50)  NY-Vormittag  Ziel 8 / Stop 8      mit   216      0.495 0.699 -2.880   161      0.503 0.721 -2.632 0.699
 S9 Sweep 5-Min-Extrem + Rueckeroberung  NY-Vormittag  Ziel 8 / Stop 8    gegen  3708      0.495 0.698 -2.899  2972      0.498 0.708 -2.781 0.698
-           S1 VWAP-Beruehrung im Trend NY-Nachmittag  Ziel 8 / Stop 8    gegen   348      0.514 0.757 -2.227   363      0.499 0.683 -2.990 0.683
+                S5 Runde Marke (00/50)     Vorboerse Ziel 12 / Stop 6    gegen   195      0.328 0.696 -3.062   157      0.357 0.784 -2.079 0.696
+                S5 Runde Marke (00/50)        London Ziel 12 / Stop 6      mit   562      0.327 0.690 -3.103   459      0.327 0.692 -3.106 0.690
            S1 VWAP-Beruehrung im Trend        London  Ziel 8 / Stop 8    gegen   871      0.488 0.682 -3.070   539      0.492 0.685 -3.035 0.682
-                S5 Runde Marke (00/50)          alle  Ziel 8 / Stop 8      mit  1886      0.494 0.694 -2.909  1585      0.489 0.679 -3.105 0.679
           S6 Stop-Run 15-Min-Hoch/Tief NY-Nachmittag Ziel 12 / Stop 6      mit   630      0.327 0.692 -3.095   493      0.323 0.678 -3.263 0.678
-          S2 1-Min-Eroeffnungsausbruch  NY-Vormittag Ziel 12 / Stop 6      mit   101      0.337 0.729 -2.693    78      0.321 0.677 -3.288 0.677
           S2 1-Min-Eroeffnungsausbruch          alle Ziel 12 / Stop 6      mit   101      0.337 0.729 -2.693    78      0.321 0.677 -3.288 0.677
+          S2 1-Min-Eroeffnungsausbruch  NY-Vormittag Ziel 12 / Stop 6      mit   101      0.337 0.729 -2.693    78      0.321 0.677 -3.288 0.677
           S7 Drei gleichfarbige Kerzen        London  Ziel 8 / Stop 8    gegen  8108      0.485 0.677 -3.113  6362      0.488 0.681 -3.081 0.677
         S4 Momentum-Schub 8 Pkt/10 Sek         Asien Ziel 12 / Stop 6      mit  3239      0.328 0.698 -3.045  4884      0.323 0.676 -3.329 0.676
+                S5 Runde Marke (00/50)     Vorboerse  Ziel 8 / Stop 8    gegen   195      0.487 0.675 -3.157   157      0.516 0.759 -2.212 0.675
+                S5 Runde Marke (00/50)         Asien Ziel 12 / Stop 6      mit   573      0.326 0.674 -3.241   522      0.333 0.711 -2.874 0.674
           S7 Drei gleichfarbige Kerzen        London Ziel 12 / Stop 6    gegen  8108      0.324 0.674 -3.272  6362      0.325 0.687 -3.155 0.674
+           S1 VWAP-Beruehrung im Trend NY-Nachmittag  Ziel 8 / Stop 8    gegen   348      0.514 0.757 -2.227   363      0.488 0.672 -3.122 0.672
                S8 Bollinger-Beruehrung     Vorboerse  Ziel 8 / Stop 8    gegen  2460      0.500 0.712 -2.736  1836      0.485 0.672 -3.209 0.672
           S6 Stop-Run 15-Min-Hoch/Tief  NY-Vormittag  Ziel 8 / Stop 8      mit   224      0.487 0.675 -3.165   134      0.485 0.671 -3.215 0.671
         S4 Momentum-Schub 8 Pkt/10 Sek         Asien  Ziel 8 / Stop 8      mit  3239      0.496 0.702 -2.840  4884      0.484 0.668 -3.248 0.668
 S9 Sweep 5-Min-Extrem + Rueckeroberung         Asien Ziel 12 / Stop 6    gegen  8382      0.337 0.679 -3.084  7261      0.323 0.665 -3.375 0.665
-                S3 EMA9/21-Ruecksetzer          alle Ziel 12 / Stop 6    gegen 36370      0.325 0.665 -3.338 27590      0.321 0.667 -3.395 0.665
+                S3 EMA9/21-Ruecksetzer          alle Ziel 12 / Stop 6    gegen 36370      0.325 0.665 -3.338 27590      0.321 0.669 -3.369 0.665
         S4 Momentum-Schub 8 Pkt/10 Sek     Vorboerse Ziel 12 / Stop 6    gegen  1436      0.317 0.665 -3.434  1501      0.331 0.711 -2.896 0.665
-                S5 Runde Marke (00/50)         Asien  Ziel 8 / Stop 8      mit   550      0.484 0.664 -3.189   519      0.495 0.696 -2.895 0.664
 S9 Sweep 5-Min-Extrem + Rueckeroberung        London Ziel 12 / Stop 6    gegen  8134      0.321 0.663 -3.401  6688      0.318 0.665 -3.421 0.663
-          S7 Drei gleichfarbige Kerzen          alle  Ziel 8 / Stop 8    gegen 28576      0.481 0.663 -3.259 22507      0.482 0.667 -3.253 0.663
+          S7 Drei gleichfarbige Kerzen          alle  Ziel 8 / Stop 8    gegen 28576      0.481 0.663 -3.259 22507      0.482 0.665 -3.269 0.663
+           S1 VWAP-Beruehrung im Trend        London Ziel 12 / Stop 6    gegen   871      0.321 0.663 -3.398   539      0.330 0.698 -3.019 0.663
+S9 Sweep 5-Min-Extrem + Rueckeroberung          alle Ziel 12 / Stop 6    gegen 28190      0.325 0.672 -3.276 23130      0.318 0.663 -3.439 0.663
 
 == Top 5 Zufall:
                        setup      sitzung        ziel_stop richtung  n_A  treffer_A  pf_A  usd_A  n_B  treffer_B  pf_B  usd_B   min
-      S5 Runde Marke (00/50)    Vorboerse  Ziel 8 / Stop 8   zufall  188      0.559 0.892 -0.906  154      0.571  0.95 -0.409 0.892
-S2 1-Min-Eroeffnungsausbruch NY-Vormittag  Ziel 8 / Stop 8   zufall  101      0.525 0.787 -1.926   78      0.513  0.75 -2.313 0.750
-S2 1-Min-Eroeffnungsausbruch         alle  Ziel 8 / Stop 8   zufall  101      0.525 0.787 -1.926   78      0.513  0.75 -2.313 0.750
-S2 1-Min-Eroeffnungsausbruch NY-Vormittag Ziel 10 / Stop 5   zufall  101      0.356 0.747 -2.114   78      0.397  0.89 -0.858 0.747
-S2 1-Min-Eroeffnungsausbruch         alle Ziel 10 / Stop 5   zufall  101      0.356 0.747 -2.114   78      0.397  0.89 -0.858 0.747
+      S5 Runde Marke (00/50)    Vorboerse  Ziel 8 / Stop 8   zufall  195      0.492 0.695 -2.921  157      0.535 0.820 -1.591 0.695
+         S10 Grosse 1m-Kerze       London  Ziel 8 / Stop 8   zufall 1373      0.496 0.702 -2.827 1158      0.494 0.694 -2.933 0.694
+S6 Stop-Run 15-Min-Hoch/Tief NY-Vormittag Ziel 12 / Stop 6   zufall  224      0.321 0.680 -3.248  134      0.336 0.726 -2.723 0.680
+         S10 Grosse 1m-Kerze    Vorboerse  Ziel 8 / Stop 8   zufall  446      0.498 0.706 -2.804  375      0.485 0.672 -3.208 0.672
+         S10 Grosse 1m-Kerze NY-Vormittag Ziel 12 / Stop 6   zufall  710      0.318 0.671 -3.362  501      0.333 0.718 -2.814 0.671
 
 == Je Ziel/Stop: Median Ø $ je Trade (Pruefzeit, echte Richtung 'mit'):
                   usd_A  usd_B  pf_B
 ziel_stop                           
-Ziel 10 / Stop 5  -3.64  -3.68  0.59
-Ziel 12 / Stop 6  -3.66  -3.65  0.65
-Ziel 2 / Stop 2   -3.52  -3.62  0.14
-Ziel 4 / Stop 4   -3.53  -3.60  0.41
-Ziel 4 / Stop 8   -3.44  -3.58  0.49
+Ziel 10 / Stop 5  -3.65  -3.68  0.59
+Ziel 12 / Stop 6  -3.64  -3.62  0.65
+Ziel 2 / Stop 2   -3.52  -3.61  0.14
+Ziel 4 / Stop 4   -3.54  -3.60  0.41
+Ziel 4 / Stop 8   -3.45  -3.60  0.49
 Ziel 6 / Stop 6   -3.55  -3.59  0.55
-Ziel 8 / Stop 4   -3.57  -3.66  0.52
-Ziel 8 / Stop 8   -3.45  -3.82  0.62
+Ziel 8 / Stop 4   -3.58  -3.67  0.52
+Ziel 8 / Stop 8   -3.46  -3.76  0.63
