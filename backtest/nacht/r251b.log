@@ -1,0 +1,8 @@
+Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
+{'HG': (9398, 289), 'LW': (19986, 557), 'NA': (17826, 727), 'K': (3841, 203), 'VP': (15170, 699), 'POC': (12857, 522)}
+W: exakt nachgerechnet N 566 PF 1.43 Summe +9,368 $
+N3: exakt nachgerechnet N 150 PF 2.16 Summe +5,055 $
+R: exakt nachgerechnet N 489 PF 1.27 Summe +5,995 $
+3x gleicher Plan                              | Monate mit Auszahlung Median 4 (25 % schlechteste 3) | >= 9 Monate 1% | geplatzt/Jahr 10.7 | Netto/Jahr Median 15,055 $ (5 % schlechteste 2,919 $)
+A: P+L 2x | B: C+B+W 2x | C: N3+I+W 2x        | Monate mit Auszahlung Median 5 (25 % schlechteste 4) | >= 9 Monate 8% | geplatzt/Jahr 6.1 | Netto/Jahr Median 7,749 $ (5 % schlechteste 1,731 $)
+A: P 2x | B: L 2x + C | C: B+W+N3+I 2x        | Monate mit Auszahlung Median 4 (25 % schlechteste 3) | >= 9 Monate 1% | geplatzt/Jahr 4.4 | Netto/Jahr Median 4,848 $ (5 % schlechteste -63 $)

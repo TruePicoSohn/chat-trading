@@ -188,3 +188,12 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   **Profil-Ziele (POC, Gegenkante) sind nicht besser als R-Ziele, eher schlechter.** Die 80-%-Regel: 3,3 % vs. 3,0 % Münze – kein Vorteil.
   Die Kontrollen erzeugen genauso glänzende „Top-Varianten“ (z. B. Münze: VA-Abpraller PF 1,98/2,49/2,37) → Bestenlisten ohne Familienvorsprung sind Zufall.
   → **Lektion 19: Volumenprofil- und Vortages-Levels liefern bei MNQ weder als Einstieg noch als Ziel eine Kante. Diese Richtung ist abgeschlossen.**
+
+---
+# Runde 251: „Jeden Monat auszahlen?“ (Lucid 50K Flex, 196 Zwölf-Monats-Fenster 10/2021–09/2025)
+- Sitzungsplan x1: Median **4 Monate mit Auszahlung** von 12, ≥ 9 Monate nur in 1 % der Fenster, ~3,6 geplatzte Konten/Jahr, netto ~5.000 $/Jahr, kein Verlustjahr.
+- Mehr Kontrakte (x1,5 … x4): Monate mit Auszahlung steigen NICHT (3–4), geplatzt 7–44/Jahr, Netto sinkt, Verlustjahre 15–51 %.
+- Mehrere Konten mit derselben Strategie: Geld skaliert (3 Konten ~15.000 $, 5 Konten ~23.000 $), aber die Auszahlungen fallen in dieselben Monate (4–5 Monate).
+  Bausteine auf Konten aufteilen: 5 Monate, ≥ 9 Monate in 8 % – kaum besser, weniger Geld.
+  → **Lektion 20: Ein Konto platzen lassen kostet eine neue Eval (~2–3 Monate bis zum Bestehen). „3× platzen, 9 Monate auszahlen“ geht deshalb rechnerisch nicht.
+  Realistisch sind 4–5 Auszahlungsmonate im Jahr; mehr Geld kommt über mehr Konten, nicht über mehr Risiko.**
