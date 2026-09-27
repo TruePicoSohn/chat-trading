@@ -1,0 +1,26 @@
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu87.py:63: RuntimeWarning: invalid value encountered in cast
+  jj = np.asarray(jj, int); ok = zz[jj] & np.isfinite(st) & (st > 0); jj, dr, st = jj[ok], np.asarray(dr, int)[ok], np.asarray(st, float)[ok]
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+/home/user/chat-trading/backtest/nacht/neu115.py:31: RuntimeWarning: invalid value encountered in cast
+  j = np.flatnonzero(mask & zz); dr = np.asarray(dr)[j].astype(int)
+/home/user/chat-trading/backtest/nacht/r146.py:39: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  return {"Woche": ny.to_period("W-SUN").astype(str).to_numpy(), "Tag": ny.strftime("%Y-%m-%d").to_numpy()}
+/home/user/chat-trading/backtest/nacht/r146.py:39: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  return {"Woche": ny.to_period("W-SUN").astype(str).to_numpy(), "Tag": ny.strftime("%Y-%m-%d").to_numpy()}
+/home/user/chat-trading/backtest/nacht/r146.py:39: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  return {"Woche": ny.to_period("W-SUN").astype(str).to_numpy(), "Tag": ny.strftime("%Y-%m-%d").to_numpy()}
+/home/user/chat-trading/backtest/nacht/r146.py:39: UserWarning: Converting to PeriodArray/Index representation will drop timezone information.
+  return {"Woche": ny.to_period("W-SUN").astype(str).to_numpy(), "Tag": ny.strftime("%Y-%m-%d").to_numpy()}
+MGC Einstiege: 338
+Kombis: 95800

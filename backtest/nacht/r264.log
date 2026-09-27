@@ -1,0 +1,31 @@
+                           Anteil_PF2026>1             PF2026_Median            
+Modus                               Muenze Regel gegen        Muenze Regel gegen
+Markt Quelle                                                                    
+BTC   Bibliothek                      0.20  0.35   NaN          0.59  0.85   NaN
+      FVG/IFVG-Kette                   NaN  0.05  0.00           NaN  0.62  0.76
+      Maschine R1                     0.30  0.20  0.15          0.65  0.63  0.72
+      Maschine R2                     0.55  0.20  0.45          1.18  0.63  0.82
+      Volumenprofil/Vortag            0.15  0.45  0.35          0.45  0.91  0.69
+ES    Bibliothek                      0.85  0.55   NaN          2.06  1.14   NaN
+      FVG/IFVG-Kette                   NaN  0.50  0.40           NaN  1.00  0.97
+      Maschine R1                     0.40  0.30  0.25          0.67  0.86  0.64
+      Maschine R2                     0.30  0.35  0.50          0.80  0.87  0.99
+      Swing (Tage halten)             0.40  0.35  0.90          0.89  0.70  1.50
+      Volumenprofil/Vortag            0.10  0.30  0.20          0.52  0.67  0.73
+MCL   Bibliothek                      0.30  0.35   NaN          0.88  0.71   NaN
+      FVG/IFVG-Kette                   NaN  0.45  0.00           NaN  0.76  0.79
+      Maschine R1                     0.15  0.55  0.20          0.55  1.14  0.64
+      Maschine R2                     0.40  0.65  0.15          0.93  1.25  0.66
+      Swing (Tage halten)             0.50  0.90  0.10          1.00  1.38  0.84
+      Volumenprofil/Vortag            0.20  0.65  0.35          0.61  1.15  0.68
+MGC   Bibliothek                      0.45  0.50   NaN          0.84  1.04   NaN
+      FVG/IFVG-Kette                   NaN  0.35  0.40           NaN  0.73  0.89
+      Maschine R1                     0.40  0.60  0.40          0.74  1.08  0.52
+      Maschine R2                     0.35  0.90  0.20          0.71  1.71  0.10
+      Swing (Tage halten)             0.80  0.55  0.55          1.38  1.05  1.01
+      Volumenprofil/Vortag            0.25  0.40  0.65          0.29  0.78  1.85
+MNQ   Bibliothek                      0.30  0.25   NaN          0.63  0.94   NaN
+      FVG/IFVG-Kette                   NaN  0.75  0.30           NaN  1.48  0.74
+      Maschine R1                     0.50  0.55  0.30          0.99  1.06  0.76
+      Maschine R2                     0.55  0.75  0.45          1.15  1.38  0.91
+      Volumenprofil/Vortag            0.45  0.35  0.40          0.85  0.96  0.74

@@ -1,0 +1,15 @@
+Daten geladen 2s, 1,743,274 Minuten, 1291 RTH-Profile
+Behalten: ['FVG Rueckkehr', 'Profil-Ausbruch VAH/VAL', 'VWAP-Kreuz', 'Vol-Absorption', 'Vol-Ausbruch', 'Vol-Klimax-Umkehr', 'Vortag Sweep', 'Donchian20 Ausbruch', 'EMA 9/21 Kreuz', 'MACD-Kreuz', 'Supertrend-Wechsel'] | Umgedreht: ['IFVG', 'OBV-Divergenz', 'POC-Abpraller', 'RSI-Divergenz', 'RSI14 30/70 Fade']
+##### MCL Swing (Regel): Auswahl nur Lernen/Pruefen
+                                Signal   TF Sitzung Einstieg  Stop  Ziel   N  PF_L  PF_P  PF_T  N_T
+           Vol-Ausbruch|r1.5 +TagTrend  240   1 Tag   sofort 2xATR   3.0 122  1.62  1.52  1.58   32
+                   Vol-Absorption|r2.0   60  3 Tage   sofort 3xATR   1.5 106  1.40  1.45  1.28   23
+            EMA 9/21 Kreuz|1 +TagTrend  240  3 Tage   sofort 1xATR   0.0 121  1.62  1.38  1.10   16
+              VWAP-Kreuz|r1.0 +4hTrend 1440  3 Tage     Stop 1xATR   1.5  96  1.37  1.78  1.44   13
+ POC-Abpraller UMGEDREHT|r0.0 +4hTrend 1440   1 Tag    Limit 2xATR   1.5 192  1.37  1.59  2.28   29
+Profil-Ausbruch VAH/VAL|r0.0 +TagTrend 1440  3 Tage     Stop 1xATR   1.5 112  1.27  1.23  2.07   19
+
+  SWING-BOT MCL (Regel, 1 Mikro je Baustein): 669 Trades, PF 1.54, Summe +30,416 $, max. Rueckgang -4,561 $
+  Jahre: 2021: -1,448 $ PF 0.54 (28) | 2022: +11,092 $ PF 1.70 (134) | 2023: +5,301 $ PF 1.51 (152) | 2024: +1,197 $ PF 1.15 (123) | 2025: +4,857 $ PF 1.79 (119) | 2026: +9,418 $ PF 1.73 (113)
+  Long +19,416 $ | Short +11,000 $
+  TEST 2026: +9,418 $ (PF 1.73, 113 Trades) | Zufallsrichtung gleiche Einstiege: Median +1,392 $, Anteil >= Bot 2%

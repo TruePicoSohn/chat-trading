@@ -1,0 +1,43 @@
+  15m FVG: 23048 Zonen, 4s
+  15m IFVG: 19947 Zonen, 4s
+  60m FVG: 5834 Zonen, 5s
+  60m IFVG: 4982 Zonen, 5s
+  240m FVG: 1645 Zonen, 5s
+  240m IFVG: 1394 Zonen, 5s
+  1440m FVG: 305 Zonen, 6s
+  1440m IFVG: 250 Zonen, 6s
+mit   : 237 Varianten | Lernen PF>=1,15: 8 | + Pruefen >=1,1: 0 | + Test 2026: 0 | Median-PF 21-23 0.84
+gegen : 237 Varianten | Lernen PF>=1,15: 10 | + Pruefen >=1,1: 0 | + Test 2026: 0 | Median-PF 21-23 0.82
+
+Je HTF/Art/Einstieg Median-PF (mit):
+                      PF 21-23  PF 24-25  PF 2026
+HTF Art  Einstieg                                
+15m FVG  LTF-IFVG         0.75      0.62     0.84
+         LTF-MSS          0.90      0.64     0.95
+         Limit Kante      0.68      0.52     0.76
+    IFVG LTF-IFVG         0.88      0.70     0.84
+         LTF-MSS          0.85      0.72     0.82
+         Limit Kante      0.70      0.52     0.67
+1h  FVG  LTF-IFVG         0.78      0.74     0.91
+         LTF-MSS          0.82      0.85     1.02
+         Limit Kante      0.81      0.66     0.74
+    IFVG LTF-IFVG         0.95      0.66     0.82
+         LTF-MSS          0.94      0.72     0.78
+         Limit Kante      0.72      0.78     0.65
+4h  FVG  LTF-IFVG         0.86      0.56     1.16
+         LTF-MSS          0.80      0.69     1.77
+         Limit Kante      1.02      0.76     1.56
+    IFVG LTF-IFVG         0.82      0.75     0.60
+         LTF-MSS          0.84      0.86     0.54
+         Limit Kante      0.76      1.00     0.54
+Tag FVG  LTF-IFVG         0.58      0.68     0.63
+         LTF-MSS          0.95      0.61     0.80
+         Limit Kante      1.14      0.99     0.13
+    IFVG LTF-IFVG         0.80      0.68     0.54
+         LTF-MSS          0.96      0.46     0.45
+         Limit Kante      1.10      0.72     0.46
+
+Bestehen Lernen + Pruefen:
+Empty DataFrame
+Columns: [HTF, Art, Einstieg, LTF, Sitzung, Ziel, Richtung, N 21-23, PF 21-23, $ 21-23, N 24-25, PF 24-25, $ 24-25, N 2026, PF 2026, $ 2026]
+Index: []

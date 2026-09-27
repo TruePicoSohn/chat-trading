@@ -1,0 +1,47 @@
+  15m FVG: 22832 Zonen, 3s
+  15m IFVG: 19583 Zonen, 4s
+  60m FVG: 5617 Zonen, 4s
+  60m IFVG: 4721 Zonen, 4s
+  240m FVG: 1651 Zonen, 4s
+  240m IFVG: 1365 Zonen, 4s
+  1440m FVG: 292 Zonen, 5s
+  1440m IFVG: 227 Zonen, 5s
+mit   : 234 Varianten | Lernen PF>=1,15: 7 | + Pruefen >=1,1: 4 | + Test 2026: 0 | Median-PF 21-23 0.80
+gegen : 234 Varianten | Lernen PF>=1,15: 8 | + Pruefen >=1,1: 2 | + Test 2026: 0 | Median-PF 21-23 0.74
+
+Je HTF/Art/Einstieg Median-PF (mit):
+                      PF 21-23  PF 24-25  PF 2026
+HTF Art  Einstieg                                
+15m FVG  LTF-IFVG         0.76      0.94     0.77
+         LTF-MSS          0.83      0.95     0.94
+         Limit Kante      0.59      0.66     0.84
+    IFVG LTF-IFVG         0.80      0.80     0.82
+         LTF-MSS          0.81      0.77     0.82
+         Limit Kante      0.62      0.66     0.68
+1h  FVG  LTF-IFVG         0.80      1.02     0.94
+         LTF-MSS          0.86      1.00     0.87
+         Limit Kante      0.64      0.90     0.99
+    IFVG LTF-IFVG         0.89      0.89     0.70
+         LTF-MSS          0.92      0.76     0.84
+         Limit Kante      0.74      0.78     0.77
+4h  FVG  LTF-IFVG         0.80      1.06     1.06
+         LTF-MSS          1.08      1.23     0.97
+         Limit Kante      0.79      0.83     0.76
+    IFVG LTF-IFVG         0.72      0.86     0.85
+         LTF-MSS          0.81      0.70     0.89
+         Limit Kante      0.72      0.74     0.98
+Tag FVG  LTF-IFVG         0.62      0.67     0.73
+         LTF-MSS          0.82      0.40     2.30
+         Limit Kante      0.42      0.48     0.34
+    IFVG LTF-IFVG         0.98      0.76     0.47
+         LTF-MSS          1.16      1.04     0.00
+         Limit Kante      1.15      1.17     3.26
+
+Bestehen Lernen + Pruefen:
+HTF  Art    Einstieg LTF Sitzung Ziel Richtung  N 21-23  PF 21-23  $ 21-23  N 24-25  PF 24-25  $ 24-25  N 2026  PF 2026  $ 2026
+ 4h  FVG     LTF-MSS  1m     RTH   3R      mit       62      1.23      293       56      1.76     1389      11     0.14    -923
+ 4h  FVG     LTF-MSS  1m     RTH   2R      mit       62      1.18      226       56      1.41      748      11     0.28    -777
+Tag  FVG Limit Kante  1m     24h   3R    gegen       87      1.21      462       65      1.20      553      10     2.54     714
+Tag IFVG     LTF-MSS  5m     24h   3R      mit       70      1.30      472       70      1.20      481      11     0.34    -588
+Tag IFVG     LTF-MSS  5m     24h   2R      mit       70      1.25      366       70      1.15      347      11     0.23    -691
+Tag  FVG    LTF-IFVG  1m     24h   2R    gegen       96      1.15      312       87      1.13      434      17     0.88    -148

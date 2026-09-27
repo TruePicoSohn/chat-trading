@@ -1,0 +1,65 @@
+
+##### MNQ: echte Richtung bestanden 7.3% (robust 1436) | Muenzwurf 4.3% (robust 660) | Kombis je Modus 49380
+  Familien mit Vorsprung: Stretch 0.39/0.04, ORB US 0.45/0.11, ICT Umkehr 0.37/0.04, ORB-Raster 10:00 0.42/0.14, Open-Drive 10:00 0.27/0.00, ORB-Raster 09:00 0.27/0.05, Open-Drive 11:00 0.55/0.33, Open-Drive 10:30 0.21/0.00
+  Beste robuste:
+                                 einstieg    fenster                   filter        exit  n_A  pf_A  pf_B  pf_C  n_C
+Kerze Inverted Hammer / Shooting Star 15m ganzer Tag              R:15m-EMA20   bis 16:10   96  1.10  2.69  2.04   34
+         Kerze Rising / Falling Window 5m ganzer Tag             R:240m-SMA50          3R   55  1.29  2.59  1.53   19
+         Kerze Rising / Falling Window 5m ganzer Tag      R:Trend >= 2 (Wert)          2R   57  1.14  2.58  1.20   16
+         Kerze Rising / Falling Window 5m ganzer Tag             R:240m-SMA50   bis 16:10   55  1.26  2.51  1.54   19
+                       Chart Doppeltop 5m ganzer Tag B:Nachmittag 13:00-15:45 Trail 1R/1R   37  1.65  2.49  2.11   10
+                       Chart Doppeltop 5m        RTH B:Nachmittag 13:00-15:45 Trail 1R/1R   37  1.65  2.49  2.11   10
+                       Chart Doppeltop 5m        RTH B:Nachmittag 13:00-15:45   bis 16:10   37  1.13  2.47  2.06   10
+                       Chart Doppeltop 5m ganzer Tag B:Nachmittag 13:00-15:45   bis 16:10   37  1.13  2.47  2.06   10
+
+##### ES: echte Richtung bestanden 2.0% (robust 375) | Muenzwurf 1.2% (robust 224) | Kombis je Modus 49625
+  Familien mit Vorsprung: Stretch 0.32/0.05, ORB NYSE 0.17/0.01, PO3 Midnight 0.12/0.00, ORB-Raster 10:00 0.13/0.01, ORB US 0.09/0.00, Keltner-Ausbruch 0.09/0.01, Chart Umgekehrte 0.07/0.00, Open-Drive 10:30 0.08/0.01
+  Beste robuste:
+                         einstieg    fenster                   filter        exit  n_A  pf_A  pf_B  pf_C  n_C
+ Kerze Rising / Falling Window 5m ganzer Tag  B:hohes Volumen (>1,5x)   bis 16:10   33  2.61  3.18  1.74   11
+       TTM-Squeeze Ausloesung 15m        RTH         B:ruhiger Vortag Trail 1R/1R   37  1.36  2.99  1.10   11
+       TTM-Squeeze Ausloesung 15m        RTH         B:ruhiger Vortag          3R   37  1.64  2.99  1.11   11
+ Kerze Rising / Falling Window 5m ganzer Tag  B:hohes Volumen (>1,5x)          3R   33  3.01  2.91  1.17   11
+       TTM-Squeeze Ausloesung 15m        RTH         B:ruhiger Vortag   bis 16:10   37  1.44  2.89  1.41   11
+              Kerze Belt Hold 60m        RTH B:Nachmittag 13:00-15:45 Trail 1R/1R   42  2.17  2.49  1.23   11
+              Kerze Belt Hold 60m ganzer Tag B:Nachmittag 13:00-15:45 Trail 1R/1R   42  2.17  2.49  1.23   11
+Chart Umgekehrte Kopf-Schulter 5m        RTH     B:Staerke |Trend|>=3          3R   38  1.30  2.28  2.45   12
+
+##### MGC: echte Richtung bestanden 0.8% (robust 114) | Muenzwurf 0.8% (robust 122) | Kombis je Modus 47670
+  Familien mit Vorsprung: ORB COMEX 0.15/0.01, ORB-Raster 09:00 0.11/0.03, ORB-Raster 00:00 0.10/0.05, Chart Doppelboden 0.04/0.01, BB-Squeeze 0.03/0.00, ORB-Raster 22:00 0.04/0.01, Kerze Harami 0.02/0.00, Aroon 25 0.02/0.01
+  Beste robuste:
+                       einstieg    fenster                      filter      exit  n_A  pf_A  pf_B  pf_C  n_C
+                 BB-Squeeze 15m ganzer Tag            B:ruhiger Vortag bis 16:10   42  1.49  2.84  1.24   25
+        Chart Fallender Keil 5m        RTH                R:240m-SMA50 bis 16:10   63  1.15  2.12  1.41   13
+        Chart Fallender Keil 5m        RTH          R:Wochen-POC-Seite bis 16:10   57  1.18  2.09  1.08   10
+                 BB-Squeeze 15m ganzer Tag        B:Staerke |Trend|>=3        3R   51  1.54  1.85  1.11   26
+               Kerze Harami 60m ganzer Tag                 R:60m-EMA20        3R   97  1.10  1.73  1.39   14
+               Kerze Harami 60m ganzer Tag                R:VWAP-Seite        3R   81  1.27  1.71  1.56   13
+Kerze Morning / Evening Star 5m        RTH         R:Trend >= 3 (Wert) bis 16:10   75  1.49  1.66  1.20   23
+      Bruch+Ruecktest Vortag 3m ganzer Tag B:niedriges Volumen (<0,7x) bis 16:10   55  1.21  1.61  1.78   11
+
+##### MCL: echte Richtung bestanden 0.5% (robust 91) | Muenzwurf 0.5% (robust 100) | Kombis je Modus 48870
+  Familien mit Vorsprung: Chart Baerische 0.38/0.00, ORB-Raster 06:00 0.03/0.00, ICT Umkehr 0.03/0.00, Chart Steigender 0.02/0.00, ORB-Raster 23:00 0.03/0.01, Kerze Morning 0.02/0.00, Chart Aufsteigendes 0.07/0.06, Supertrend-Wechsel 0.02/0.00
+  Beste robuste:
+                        einstieg    fenster                  filter      exit  n_A  pf_A  pf_B  pf_C  n_C
+            ORB-Raster 00:00 60m ganzer Tag B:hohes Volumen (>1,5x) bis 16:10   40  1.27  3.34  1.75   20
+       Chart Baerische Flagge 5m ganzer Tag             R:15m-EMA20        2R   49  1.26  2.40  1.16   22
+       Chart Baerische Flagge 5m ganzer Tag  B:ausserhalb Wochen-VA        2R   30  1.10  2.28  3.29   12
+       Chart Baerische Flagge 5m ganzer Tag             R:60m-EMA20        3R   42  1.36  2.16  1.25   19
+            ORB-Raster 00:00 60m ganzer Tag  B:Volatil (ATR>Median) bis 16:10   87  1.32  2.12  1.49   60
+       Chart Baerische Flagge 5m ganzer Tag R:Vortagesschluss-Seite        2R   41  1.57  2.12  1.49   16
+       Chart Baerische Flagge 5m ganzer Tag             R:15m-EMA20        3R   49  1.22  2.05  1.40   22
+Kerze Morning / Evening Star 60m ganzer Tag    B:Staerke |Trend|>=3        2R   31  1.86  2.04  1.45   11
+
+##### BTC: echte Richtung bestanden 1.3% (robust 321) | Muenzwurf 0.6% (robust 148) | Kombis je Modus 50895
+  Familien mit Vorsprung: Crabel Vortagesspanne 0.29/0.00, Open-Drive 11:00 0.23/0.04, PO3 Midnight 0.11/0.00, Kerze Marubozu 0.08/0.00, Kerze Rising 0.11/0.04, CCI +-100 0.07/0.00, ORB US 0.05/0.00, ORB-Raster 10:00 0.05/0.00
+  Beste robuste:
+                      einstieg    fenster                  filter        exit  n_A  pf_A  pf_B  pf_C  n_C
+        VP Woche Akzeptanz VAL ganzer Tag        B:ruhiger Vortag          3R   57  2.32  2.68  1.02   26
+        CCI +-100 Momentum 60m        RTH        B:ruhiger Vortag   bis 16:10   60  1.38  2.65  1.20   22
+        VP Woche Akzeptanz VAL ganzer Tag        B:ruhiger Vortag Trail 1R/1R   57  2.23  2.59  1.01   26
+        CCI +-100 Momentum 60m        RTH        B:ruhiger Vortag          3R   60  1.42  2.42  1.20   22
+        CCI +-100 Momentum 60m        RTH        B:ruhiger Vortag          2R   60  1.33  2.41  1.27   22
+Kerze Tweezer Bottom / Top 60m ganzer Tag        B:ruhiger Vortag   bis 16:10  133  1.17  2.37  1.54   40
+          VP Tag Akzeptanz VAL        RTH B:hohes Volumen (>1,5x)          3R   40  1.86  2.32  1.51   10
+          VP Tag Akzeptanz VAL ganzer Tag B:Vormittag 09:30-11:30          2R   62  1.12  2.25  1.54   20

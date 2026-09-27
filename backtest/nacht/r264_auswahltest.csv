@@ -1,0 +1,75 @@
+Markt,Quelle,Modus,PF2026_Median,Anteil_PF2026>1,n
+MNQ,Maschine R1,Regel,1.0645,0.55,20
+MNQ,Maschine R1,Muenze,0.9884999999999999,0.5,20
+MNQ,Maschine R1,gegen,0.758,0.3,20
+MNQ,Maschine R2,Regel,1.385,0.75,20
+MNQ,Maschine R2,Muenze,1.153,0.55,20
+MNQ,Maschine R2,gegen,0.909,0.45,20
+MNQ,Volumenprofil/Vortag,Regel,0.955,0.35,20
+MNQ,Volumenprofil/Vortag,Muenze,0.8495,0.45,20
+MNQ,Volumenprofil/Vortag,gegen,0.7384999999999999,0.4,20
+MNQ,Bibliothek,Regel,0.9370440552778727,0.25,20
+MNQ,Bibliothek,Muenze,0.6338956072397959,0.3,20
+MNQ,FVG/IFVG-Kette,Regel,1.475,0.75,20
+MNQ,FVG/IFVG-Kette,gegen,0.74,0.3,20
+ES,Maschine R1,Regel,0.8605,0.3,20
+ES,Maschine R1,Muenze,0.6719999999999999,0.4,20
+ES,Maschine R1,gegen,0.639,0.25,20
+ES,Maschine R2,Regel,0.8714999999999999,0.35,20
+ES,Maschine R2,Muenze,0.8005,0.3,20
+ES,Maschine R2,gegen,0.9884999999999999,0.5,20
+ES,Volumenprofil/Vortag,Regel,0.668,0.3,20
+ES,Volumenprofil/Vortag,Muenze,0.5165,0.1,20
+ES,Volumenprofil/Vortag,gegen,0.7255,0.2,20
+ES,Swing (Tage halten),Regel,0.699,0.35,20
+ES,Swing (Tage halten),Muenze,0.889,0.4,20
+ES,Swing (Tage halten),gegen,1.495,0.9,20
+ES,Bibliothek,Regel,1.1392586934380913,0.55,20
+ES,Bibliothek,Muenze,2.062856954453793,0.85,20
+ES,FVG/IFVG-Kette,Regel,1.005,0.5,20
+ES,FVG/IFVG-Kette,gegen,0.97,0.4,20
+MGC,Maschine R1,Regel,1.085,0.6,20
+MGC,Maschine R1,Muenze,0.7395,0.4,20
+MGC,Maschine R1,gegen,0.5185,0.4,20
+MGC,Maschine R2,Regel,1.7075,0.9,20
+MGC,Maschine R2,Muenze,0.7110000000000001,0.35,20
+MGC,Maschine R2,gegen,0.096,0.2,20
+MGC,Volumenprofil/Vortag,Regel,0.781,0.4,20
+MGC,Volumenprofil/Vortag,Muenze,0.28500000000000003,0.25,20
+MGC,Volumenprofil/Vortag,gegen,1.847,0.65,20
+MGC,Swing (Tage halten),Regel,1.0495,0.55,20
+MGC,Swing (Tage halten),Muenze,1.3775,0.8,20
+MGC,Swing (Tage halten),gegen,1.012,0.55,20
+MGC,Bibliothek,Regel,1.0405072797963728,0.5,20
+MGC,Bibliothek,Muenze,0.8367836455818316,0.45,20
+MGC,FVG/IFVG-Kette,Regel,0.73,0.35,20
+MGC,FVG/IFVG-Kette,gegen,0.89,0.4,20
+MCL,Maschine R1,Regel,1.139,0.55,20
+MCL,Maschine R1,Muenze,0.5465,0.15,20
+MCL,Maschine R1,gegen,0.635,0.2,20
+MCL,Maschine R2,Regel,1.249,0.65,20
+MCL,Maschine R2,Muenze,0.9255,0.4,20
+MCL,Maschine R2,gegen,0.655,0.15,20
+MCL,Volumenprofil/Vortag,Regel,1.1515,0.65,20
+MCL,Volumenprofil/Vortag,Muenze,0.6054999999999999,0.2,20
+MCL,Volumenprofil/Vortag,gegen,0.6805,0.35,20
+MCL,Swing (Tage halten),Regel,1.3795000000000002,0.9,20
+MCL,Swing (Tage halten),Muenze,1.002,0.5,20
+MCL,Swing (Tage halten),gegen,0.842,0.1,20
+MCL,Bibliothek,Regel,0.7115033034526577,0.35,20
+MCL,Bibliothek,Muenze,0.8809617048816053,0.3,20
+MCL,FVG/IFVG-Kette,Regel,0.765,0.45,20
+MCL,FVG/IFVG-Kette,gegen,0.79,0.0,20
+BTC,Maschine R1,Regel,0.6275,0.2,20
+BTC,Maschine R1,Muenze,0.654,0.3,20
+BTC,Maschine R1,gegen,0.7165,0.15,20
+BTC,Maschine R2,Regel,0.634,0.2,20
+BTC,Maschine R2,Muenze,1.1789999999999998,0.55,20
+BTC,Maschine R2,gegen,0.8180000000000001,0.45,20
+BTC,Volumenprofil/Vortag,Regel,0.909,0.45,20
+BTC,Volumenprofil/Vortag,Muenze,0.45399999999999996,0.15,20
+BTC,Volumenprofil/Vortag,gegen,0.688,0.35,20
+BTC,Bibliothek,Regel,0.8463572874737628,0.35,20
+BTC,Bibliothek,Muenze,0.5907674206491818,0.2,20
+BTC,FVG/IFVG-Kette,Regel,0.615,0.05,20
+BTC,FVG/IFVG-Kette,gegen,0.755,0.0,20
