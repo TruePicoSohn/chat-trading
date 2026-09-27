@@ -197,3 +197,15 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Bausteine auf Konten aufteilen: 5 Monate, ≥ 9 Monate in 8 % – kaum besser, weniger Geld.
   → **Lektion 20: Ein Konto platzen lassen kostet eine neue Eval (~2–3 Monate bis zum Bestehen). „3× platzen, 9 Monate auszahlen“ geht deshalb rechnerisch nicht.
   Realistisch sind 4–5 Auszahlungsmonate im Jahr; mehr Geld kommt über mehr Konten, nicht über mehr Risiko.**
+
+---
+# Runden 252–253: Wie sicher sind die Tests? (Prüfprogramm nach Literatur: unabhängige Zweit-Umsetzung, Abschneide-Test, Walk-Forward, PBO, Deflated Sharpe)
+- **Zweit-Umsetzung (r252)** des Sitzungsplans exakt nach Pine-Logik, Minute für Minute, ohne alten Code: an gemeinsamen Tagen stimmen Richtung und Einstiegsminute
+  zu **99–100 %** (L 342/342, P 1224/1224, C 256/256, B 209/209, W 565/566, N 148/150, I 115/115). Trend-Score Pine vs. Backtest: 97,8 % gleich (4h-Kerzen UTC vs. ab 18:00).
+  Gefunden: (1) Pine handelte **US-Feiertage/Halbtage**, die im Backtest fehlen (dort eher Verluste) → Feiertagssperre ins Pine-Skript. (2) Der alte Backtest übersah einen N-Trade (09.04.2025, +1.236 $).
+- **Abschneide-Test (r252b):** Signale mit Daten bis Stichtag = Signale mit allen Daten, **0 Abweichungen** bei 908 / 1.671 / 2.430 Signalen → kein Vorgriff.
+- **Walk-Forward (r253):** Nur mit Vorjahren ausgewählt, wäre ab 2024 jedes Jahr genau der volle Plan (alle 7) gewählt worden – und war dann jeweils Rang 1 von 127.
+- **PBO (CSCV, 127 Teilpläne):** 30 % – die *Feinauswahl* von Teilmengen ist teils Zufall; deshalb immer den vollen Plan nehmen, nicht „den besten Teilplan“.
+- **Deflated Sharpe:** Sharpe 2,6/Jahr; bei 100.000 unterstellten Versuchen DSR 0,96, bei 1.000.000 Versuchen 0,86. Vorzeichen-Permutation: p < 0,0001.
+  → **Lektion 21: Fehlerfreiheit lässt sich nie beweisen, nur prüfen. Der Plan besteht alle Prüfungen; das Restrisiko ist die Auswahl aus sehr vielen Varianten (DSR 0,86–0,96) und die Zukunft.
+  Die Maschinen-Kontrollen haben einen kleinen konservativen Knick (Münzwurf brutto PF ~0,97 statt 1,00: Stop vor Ziel, Limit nur bei Durchhandeln).**

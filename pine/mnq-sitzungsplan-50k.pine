@@ -21,6 +21,8 @@
 //   netto ~6.100 $/Jahr je Konto-Platz nach Eval-Gebuehren.
 //  Journal-Regeln: KEIN Break-even, Stops nie verschieben, 20-30 Verluste in Folge sind normal.
 //  Abweichung zum Backtest: W, N und B liefen dort bis 16:10 - hier wie alle anderen bis 16:00 (Lucid-sicher, Effekt minimal).
+//  Gegenpruefung (Runde 252): unabhaengige Zweit-Umsetzung dieser Pine-Logik = Backtest-Signale zu 99-100 %; Abschneide-Test ohne Vorgriff.
+//   US-Feiertage/Halbtage waren im Backtest nicht enthalten -> hier per Liste gesperrt.
 //
 //  TradingView: 1-Minuten-Chart, Kerzen normal, Script "On bar close". News-Tage monatlich in der Liste ergaenzen (FOMC, CPI, NFP).
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}. Jeder Einstieg schickt Menge + Stop (+ Ziel).
@@ -47,6 +49,9 @@ nurEine = input.bool(false, "Nur eine Position gleichzeitig (nicht aufstocken)",
 grpN = "News-Tage (B und C werden ausgesetzt)"
 newsTage = input.string("2026-10-02,2026-10-14,2026-10-28,2026-11-06,2026-11-10,2026-12-04,2026-12-09,2026-12-10", "Datumsliste JJJJ-MM-TT (Komma)", group = grpN,
      tooltip = "FOMC-, CPI- und NFP-Tage (BLS/Fed-Kalender). Monatlich ergaenzen.")
+grpF = "Feiertage / Halbtage (KEIN neuer Trade)"
+feiertage = input.string("2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24",
+     "Datumsliste JJJJ-MM-TT (Komma)", group = grpF, tooltip = "US-Boersenfeiertage und Halbtage (CME verkuerzt). Im Backtest nicht enthalten - dort verloren die Bausteine eher. Jaehrlich ergaenzen.")
 grpS = "Regeln (getestete Werte - nicht aendern)"
 stopPkt  = input.float(30.0, "L/P: Stop fest (Punkte)", minval = 1, step = 0.25, group = grpS)
 trendMin = input.int(3, "L/C/B: mind. |Trend| (0-5)", minval = 0, maxval = 5, group = grpS)
@@ -90,6 +95,7 @@ gesperrt = (schlussM <= cut and schlussM + tfMin > cut) or (schlussM > cut and s
 fuenf    = (time_close / 60000) % 5 == 0
 heute    = str.format_time(time, "yyyy-MM-dd", "America/New_York")
 newsTag  = str.contains(newsTage, heute)
+feiertag = str.contains(feiertage, heute)
 neuerTag = timeframe.change("1D")                  // neue Sitzung (18:00 NY)
 
 // ============================================================ Hilfen: 3-Soldaten-Muster, 15m-EMA20, ruhiger Vortag
@@ -360,7 +366,7 @@ pos = strategy.position_size
 var int richt = 0
 richt := pos != 0 ? int(math.sign(pos)) : 0
 nimm(int d) =>
-    ok = d != 0 and (nurEine ? (pos == 0 and richt == 0) : (richt == 0 or richt == d))
+    ok = d != 0 and not feiertag and (nurEine ? (pos == 0 and richt == 0) : (richt == 0 or richt == d))
     ok
 if nimm(dP)
     richt := dP

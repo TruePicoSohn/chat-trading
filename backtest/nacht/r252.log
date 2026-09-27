@@ -1,0 +1,38 @@
+Trend-Score: Minuten mit gleichem Wert 96.5% | |Trend|>=3 gleich 97.8% | Vorzeichen gleich (wo beide >=3) 100.0%
+Signale: {'L': 365, 'P': 1289, 'C': 284, 'B': 220, 'W': 578, 'N': 152, 'I': 124} (26s)
+
+Baustein | alt: N PF Summe | neu (Pine-Logik): N PF Summe | gleiche Tage | davon gleiche Richtung + Minute | nur alt | nur neu
+  L |  360 1.70  +12,988 |  365 1.67  +12,594 |  342 |  342 (100%) |  18 |  23
+      Beispiel 2021-09-28: alt None | neu (200, -1, np.float64(558.52))
+      Beispiel 2021-10-01: alt None | neu (200, 1, np.float64(-63.48))
+      Beispiel 2021-10-07: alt None | neu (200, -1, np.float64(-62.98))
+      Beispiel 2021-10-12: alt None | neu (225, 1, np.float64(-63.98))
+  P | 1224 1.43  +26,512 | 1289 1.39  +24,975 | 1224 | 1224 (100%) |   0 |  65
+      Beispiel 2021-09-24: alt None | neu (575, 1, np.float64(182.52))
+      Beispiel 2021-09-27: alt None | neu (575, -1, np.float64(-62.98))
+      Beispiel 2021-09-28: alt None | neu (575, -1, np.float64(428.52))
+      Beispiel 2021-09-29: alt None | neu (575, 1, np.float64(-62.48))
+  C |  260 1.55   +9,702 |  284 1.64  +11,558 |  256 |  256 (100%) |   4 |  28
+      Beispiel 2021-09-28: alt None | neu (659, -1, np.float64(116.02))
+      Beispiel 2021-10-04: alt None | neu (631, -1, np.float64(44.52))
+      Beispiel 2021-10-07: alt None | neu (638, 1, np.float64(-105.98))
+      Beispiel 2021-10-14: alt None | neu (651, 1, np.float64(79.02))
+  B |  219 1.74  +12,891 |  220 1.71  +12,724 |  209 |  209 (100%) |  10 |  11
+      Beispiel 2021-09-28: alt None | neu (587, -1, np.float64(308.02))
+      Beispiel 2021-10-04: alt None | neu (586, -1, np.float64(239.52))
+      Beispiel 2021-10-06: alt None | neu (602, -1, np.float64(-267.98))
+      Beispiel 2021-10-07: alt None | neu (600, 1, np.float64(-142.48))
+  W |  566 1.43   +9,368 |  578 1.51  +11,869 |  566 |  565 (100%) |   0 |  12
+      Beispiel 2021-09-28: alt None | neu (533, np.int64(1), np.float64(-30.48))
+      Beispiel 2021-09-29: alt None | neu (495, np.int64(1), np.float64(-29.98))
+      Beispiel 2021-10-04: alt None | neu (528, np.int64(-1), np.float64(526.52))
+      Beispiel 2021-10-07: alt None | neu (494, np.int64(-1), np.float64(-12.48))
+  N |  150 2.16   +5,055 |  152 2.62   +7,027 |  150 |  148 (99%) |   0 |   2
+      Beispiel 2022-01-26: alt None | neu (888, np.int64(-1), np.float64(190.02))
+      Beispiel 2025-04-09: alt None | neu (807, np.int64(1), np.float64(1236.52))
+      Beispiel 2025-09-17: alt (906, 1, np.float64(95.52)) | neu (903, np.int64(1), np.float64(79.02))
+      Beispiel 2026-06-11: alt (891, 1, np.float64(273.52)) | neu (813, np.int64(1), np.float64(539.02))
+  I |  115 2.58   +7,292 |  116 2.53   +7,194 |  115 |  115 (100%) |   0 |   1
+      Beispiel 2025-11-30: alt None | neu (1081, 1, np.float64(-97.98))
+
+Laufzeit 145s
