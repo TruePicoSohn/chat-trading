@@ -1,0 +1,27 @@
+tf 5 fertig 70s
+tf 15 fertig 101s
+tf 60 fertig 112s
+mit    : 918 | bestehen alle drei: 1 | Median-PF 0.82/0.80/0.76
+gegen  : 918 | bestehen alle drei: 1 | Median-PF 0.82/0.74/0.76
+zufall : 918 | bestehen alle drei: 0 | Median-PF 0.81/0.78/0.76
+Richtung                       gegen    mit  zufall  Vorsprung mit  Vorsprung gegen
+Indikator                                                                          
+Awesome-Osz. Nulllinie         0.000  0.019     0.0          0.019            0.000
+Alligator + Fraktal-Ausbruch   0.000  0.000     0.0          0.000            0.000
+Chandelier-Exit Wechsel        0.000  0.000     0.0          0.000            0.000
+DMI-Kreuz mit ADX>20           0.000  0.000     0.0          0.000            0.000
+Elder-Impulse Wechsel          0.000  0.000     0.0          0.000            0.000
+Fisher-Transform Kreuz         0.000  0.000     0.0          0.000            0.000
+QQE Kreuz                      0.000  0.000     0.0          0.000            0.000
+RSI2-Connors 10/90 mit EMA200  0.000  0.000     0.0          0.000            0.000
+RSI2-Connors 5/95 ohne Filter  0.019  0.000     0.0          0.000            0.019
+Regressions-Steigung Wechsel   0.000  0.000     0.0          0.000            0.000
+SSL-Channel Wechsel            0.000  0.000     0.0          0.000            0.000
+Schaff-Trend-Cycle 25/75       0.000  0.000     0.0          0.000            0.000
+
+Bestehen alle drei (echt):
+                    Indikator  TF Sitzung  Stop  Ziel Richtung  N 19-22  PF 19-22  N 23-24  PF 23-24  N 25-26  PF 25-26  PF News  PF ohne News  Bp/Trade    m
+RSI2-Connors 5/95 ohne Filter 60m     RTH 2 ATR 16:00    gegen     1095      1.15      646      1.17      565      1.09     1.02          1.15       6.2 1.09
+       Awesome-Osz. Nulllinie 60m     RTH 1 ATR 16:00      mit      442      1.15      251      1.10      193      1.05     0.68          1.16       4.0 1.05
+
+News-Vergleich (alle echten Varianten, Median-PF): News-Tage 0.78 | ohne News 0.81
