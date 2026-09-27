@@ -1,0 +1,91 @@
+ TF     Aktion           Klasse  Ziel  N 21-23  PF 21-23  N 24-25  PF 24-25  N 2026  PF 2026 Reel-Regel
+15m IFVG gegen ALLE (Kontrolle) 16:00      999      1.01      799      1.07     279     0.89           
+15m IFVG gegen  Ablehnungsdocht 16:00      334      0.90      242      1.27      76     0.73    <- REEL
+15m IFVG gegen   Konsolidierung 16:00      214      1.11      168      1.73      62     0.62           
+15m IFVG gegen         Sonstige 16:00      383      1.04      326      0.74     117     1.24           
+15m IFVG gegen            Stark 16:00       68      1.02       63      0.86      24     0.79           
+15m IFVG gegen ALLE (Kontrolle)    2R      999      0.94      799      0.99     279     0.92           
+15m IFVG gegen  Ablehnungsdocht    2R      334      0.98      242      1.14      76     0.93    <- REEL
+15m IFVG gegen   Konsolidierung    2R      214      0.91      168      1.32      62     0.70           
+15m IFVG gegen         Sonstige    2R      383      0.88      326      0.80     117     1.13           
+15m IFVG gegen            Stark    2R       68      1.14       63      0.77      24     0.72           
+15m  Ruecktest ALLE (Kontrolle) 16:00     1649      1.08     1360      0.92     501     0.72           
+15m  Ruecktest  Ablehnungsdocht 16:00      539      1.20      397      0.95     151     0.82           
+15m  Ruecktest   Konsolidierung 16:00      339      0.92      282      1.06      99     0.88    <- REEL
+15m  Ruecktest         Sonstige 16:00      631      1.06      540      0.77     197     0.62           
+15m  Ruecktest            Stark 16:00      140      1.06      141      1.17      54     0.49           
+15m  Ruecktest ALLE (Kontrolle)    2R     1649      0.97     1360      0.95     501     0.87           
+15m  Ruecktest  Ablehnungsdocht    2R      539      0.96      397      0.95     151     1.00           
+15m  Ruecktest   Konsolidierung    2R      339      1.04      282      1.30      99     0.96    <- REEL
+15m  Ruecktest         Sonstige    2R      631      0.94      540      0.80     197     0.78           
+15m  Ruecktest            Stark    2R      140      0.99      141      0.97      54     0.69           
+15m     sofort ALLE (Kontrolle) 16:00     2709      1.22     2224      0.91     749     0.97           
+15m     sofort  Ablehnungsdocht 16:00      673      1.22      505      1.03     184     1.18           
+15m     sofort   Konsolidierung 16:00      506      1.02      439      0.98     146     1.06           
+15m     sofort         Sonstige 16:00     1075      1.17      904      0.83     304     0.88           
+15m     sofort            Stark 16:00      455      1.53      376      0.91     115     0.83    <- REEL
+15m     sofort ALLE (Kontrolle)    2R     2709      1.19     2224      0.92     749     0.88           
+15m     sofort  Ablehnungsdocht    2R      673      1.18      505      1.01     184     1.24           
+15m     sofort   Konsolidierung    2R      506      0.97      439      0.96     146     0.72           
+15m     sofort         Sonstige    2R     1075      1.16      904      0.88     304     0.82           
+15m     sofort            Stark    2R      455      1.45      376      0.91     115     0.81    <- REEL
+ 1m IFVG gegen ALLE (Kontrolle) 16:00    24562      0.98    21219      0.94    8677     0.85           
+ 1m IFVG gegen  Ablehnungsdocht 16:00     6221      0.98     5755      0.96    2199     0.83    <- REEL
+ 1m IFVG gegen   Konsolidierung 16:00     4631      0.98     4020      0.90    1730     0.88           
+ 1m IFVG gegen         Sonstige 16:00    10157      1.01     8521      0.91    3519     0.87           
+ 1m IFVG gegen            Stark 16:00     3553      0.89     2923      1.02    1229     0.79           
+ 1m IFVG gegen ALLE (Kontrolle)    2R    24562      0.87    21219      0.89    8677     0.89           
+ 1m IFVG gegen  Ablehnungsdocht    2R     6221      0.86     5755      0.88    2199     0.94    <- REEL
+ 1m IFVG gegen   Konsolidierung    2R     4631      0.87     4020      0.90    1730     0.87           
+ 1m IFVG gegen         Sonstige    2R    10157      0.89     8521      0.89    3519     0.88           
+ 1m IFVG gegen            Stark    2R     3553      0.85     2923      0.89    1229     0.87           
+ 1m  Ruecktest ALLE (Kontrolle) 16:00    25989      0.81    23100      0.75    9810     0.76           
+ 1m  Ruecktest  Ablehnungsdocht 16:00     6682      0.83     6276      0.81    2452     0.60           
+ 1m  Ruecktest   Konsolidierung 16:00     4782      0.72     4277      0.71    1920     0.90    <- REEL
+ 1m  Ruecktest         Sonstige 16:00    10759      0.83     9281      0.71    3999     0.76           
+ 1m  Ruecktest            Stark 16:00     3766      0.81     3266      0.76    1439     0.87           
+ 1m  Ruecktest ALLE (Kontrolle)    2R    25989      0.57    23100      0.57    9810     0.63           
+ 1m  Ruecktest  Ablehnungsdocht    2R     6682      0.57     6276      0.56    2452     0.52           
+ 1m  Ruecktest   Konsolidierung    2R     4782      0.52     4277      0.54    1920     0.64    <- REEL
+ 1m  Ruecktest         Sonstige    2R    10759      0.59     9281      0.58    3999     0.69           
+ 1m  Ruecktest            Stark    2R     3766      0.60     3266      0.56    1439     0.65           
+ 1m     sofort ALLE (Kontrolle) 16:00    33170      1.00    29007      0.94   11683     0.85           
+ 1m     sofort  Ablehnungsdocht 16:00     7647      0.92     7217      0.92    2723     0.82           
+ 1m     sofort   Konsolidierung 16:00     6122      0.99     5323      0.85    2254     0.79           
+ 1m     sofort         Sonstige 16:00    13849      1.03    11790      0.94    4781     0.83           
+ 1m     sofort            Stark 16:00     5552      1.01     4677      1.02    1925     0.97    <- REEL
+ 1m     sofort ALLE (Kontrolle)    2R    33170      0.82    29007      0.87   11683     0.83           
+ 1m     sofort  Ablehnungsdocht    2R     7647      0.72     7217      0.72    2723     0.74           
+ 1m     sofort   Konsolidierung    2R     6122      0.79     5323      0.83    2254     0.84           
+ 1m     sofort         Sonstige    2R    13849      0.84    11790      0.89    4781     0.81           
+ 1m     sofort            Stark    2R     5552      0.89     4677      1.00    1925     0.89    <- REEL
+ 5m IFVG gegen ALLE (Kontrolle) 16:00     4170      0.97     3471      0.96    1374     0.97           
+ 5m IFVG gegen  Ablehnungsdocht 16:00     1185      0.99      992      0.87     377     1.01    <- REEL
+ 5m IFVG gegen   Konsolidierung 16:00      816      1.05      712      0.99     321     0.79           
+ 5m IFVG gegen         Sonstige 16:00     1712      0.98     1343      1.03     523     0.85           
+ 5m IFVG gegen            Stark 16:00      457      0.81      424      0.85     153     1.77           
+ 5m IFVG gegen ALLE (Kontrolle)    2R     4170      0.93     3471      0.93    1374     0.95           
+ 5m IFVG gegen  Ablehnungsdocht    2R     1185      0.90      992      0.89     377     0.96    <- REEL
+ 5m IFVG gegen   Konsolidierung    2R      816      0.95      712      0.95     321     0.88           
+ 5m IFVG gegen         Sonstige    2R     1712      0.96     1343      0.96     523     0.88           
+ 5m IFVG gegen            Stark    2R      457      0.87      424      0.87     153     1.41           
+ 5m  Ruecktest ALLE (Kontrolle) 16:00     5376      0.91     4554      0.87    1864     0.82           
+ 5m  Ruecktest  Ablehnungsdocht 16:00     1519      0.89     1310      0.90     491     0.96           
+ 5m  Ruecktest   Konsolidierung 16:00     1018      0.93      918      1.07     426     1.15    <- REEL
+ 5m  Ruecktest         Sonstige 16:00     2209      0.90     1754      0.80     729     0.58           
+ 5m  Ruecktest            Stark 16:00      630      0.94      572      0.71     218     0.77           
+ 5m  Ruecktest ALLE (Kontrolle)    2R     5376      0.78     4554      0.82    1864     0.83           
+ 5m  Ruecktest  Ablehnungsdocht    2R     1519      0.87     1310      0.84     491     0.75           
+ 5m  Ruecktest   Konsolidierung    2R     1018      0.84      918      0.81     426     0.99    <- REEL
+ 5m  Ruecktest         Sonstige    2R     2209      0.72     1754      0.82     729     0.78           
+ 5m  Ruecktest            Stark    2R      630      0.71      572      0.80     218     0.89           
+ 5m     sofort ALLE (Kontrolle) 16:00     7677      1.12     6466      1.01    2501     0.89           
+ 5m     sofort  Ablehnungsdocht 16:00     1804      0.97     1526      0.99     579     0.94           
+ 5m     sofort   Konsolidierung 16:00     1394      1.12     1263      0.87     541     0.95           
+ 5m     sofort         Sonstige 16:00     3239      1.16     2587      1.04     997     0.74           
+ 5m     sofort            Stark 16:00     1240      1.15     1090      1.07     384     1.13    <- REEL
+ 5m     sofort ALLE (Kontrolle)    2R     7677      0.97     6466      0.97    2501     0.92           
+ 5m     sofort  Ablehnungsdocht    2R     1804      0.89     1526      0.87     579     0.88           
+ 5m     sofort   Konsolidierung    2R     1394      0.96     1263      0.93     541     0.97           
+ 5m     sofort         Sonstige    2R     3239      0.97     2587      1.04     997     0.80           
+ 5m     sofort            Stark    2R     1240      1.03     1090      0.97     384     1.18    <- REEL
