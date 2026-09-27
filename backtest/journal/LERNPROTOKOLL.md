@@ -106,3 +106,18 @@ Kennzahl: netto in 12 Monaten je Konto-Platz. Auswahl mit Starts 10/2021–09/20
 
 Lektion 11: Bei **50K** bringt „alles“ im Test nicht mehr als die Kombi, braucht aber dreimal so viele Evals (anfällig für Gebühren und Stress). → **50K: Kombi P2 C1 L2.**
 Bei **150K** gewinnt „alles“ in Lernen UND Test klar. → **150K: P3 C2 L2+2@45 B1 I2 HG1.** (HG wurde ohne Netting addiert, das ist eine Näherung.)
+
+---
+# Runde 229: Schnellste erste Auszahlung (LucidFlex, alles kreuz und quer, 13 Bausteine inkl. Volume Profile + POC)
+Kennzahl: Handelstage bis zur ersten Auszahlung (inkl. Neustarts), Start jeden 3. Handelstag. Auswahl: Starts 10/2021–09/2024; Test: Starts 10/2024–03/2026.
+
+| Konto | Aufstellung (Eval / Funded) | TEST: Median Tage bis 1. Auszahlung | ≤ 60 Tage | Netto 12 M |
+|---|---|---|---|---|
+| 50K | ORB Pro 2 | nie (Median > 250) | 2 % | −152 $ |
+| 50K | Kombi P2 C1 L2 | 79 | 28 % | 4.245 $ |
+| 50K | **Eval C2 L1+2@45 I3 M1 LW1 NA1 VP1 POC2 / Funded P1 C3 L1+2@45 B1 I3 LW1 POC2** | **77** | **41 %** | **6.431 $** |
+| 150K | Kombi P2 C1 L2 | 131 | 2 % | 4.332 $ |
+| 150K | Alles r222 | 75 | 37 % | 8.599 $ |
+| 150K | **Eval P4 L2+2@45 B2 I3 M1 HG1 LW2 K1 VP2 POC2 / Funded P4 C3 L1+2@45 B2 I3 HG1 LW2** | **63** | **47 %** | **10.535 $** |
+
+Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere Auszahlung. Aber: HG, LW, NA, K, VP und POC wurden als Tagessummen addiert (ohne Netting auf einem Konto), deshalb sind die Zahlen etwas zu optimistisch. Eine Auszahlung in ≤ 30 Tagen bleibt selten (12–18 %).

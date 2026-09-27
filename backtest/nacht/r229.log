@@ -3,3 +3,57 @@ Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
 1200 Zufalls-Aufstellungen in 666s
 
 ################ 50K
+Top 10 nach Chance auf erste Auszahlung <= 60 Handelstage (Lernen):
+                         Aufstellung  Netto12M  Median_Tage  P30  P60  P120
+   C3 L1+2@45 I1 M1 LW1 NA1 VP1 POC2   6595.68         54.0 0.14 0.56  0.84
+C3 L1+2@45 I3 M1 LW2 NA1 K2 VP1 POC2   7701.49         53.0 0.20 0.55  0.76
+   C2 L1+2@45 I3 M1 LW1 NA1 VP1 POC2   6274.81         56.0 0.17 0.54  0.84
+  C2 L3 B1 I1 M1 LW2 NA1 K2 VP1 POC2   8081.13         56.0 0.16 0.53  0.75
+        P1 C3 L1+2@45 I3 LW1 K1 POC2   6726.06         56.0 0.15 0.53  0.80
+       C2 L1+2@45 I1 M1 LW1 NA1 POC2   6954.62         58.0 0.11 0.53  0.85
+        C3 L3 I2 M1 LW2 NA1 VP2 POC2   7916.33         56.0 0.20 0.53  0.76
+C2 L1+2@45 I1 M1 LW1 NA1 K2 VP1 POC2   5878.56         57.0 0.16 0.53  0.84
+    C3 L3 I2 M1 HG1 LW2 NA1 VP2 POC2   7358.35         57.0 0.20 0.53  0.75
+         P3 C2 L2+2@45 I1 HG2 LW2 K1   7295.01         58.0 0.17 0.53  0.89
+
+BESTE getrennt: Eval [C2 L1+2@45 I3 M1 LW1 NA1 VP1 POC2] / Funded [P1 C3 L1+2@45 B1 I3 LW1 POC2]: Netto12M 8035.29 | Median_Tage 50.00 | P30 0.17 | P60 0.62 | P120 0.87
+
+TEST (Starts 10/2024-03/2026, ungesehen fuer die Auswahl):
+  BESTE gleich     [C3 L1+2@45 I1 M1 LW1 NA1 VP1 POC2]
+      Lernen: Median 54 Tage, <=30T 14%, <=60T 56%, Netto12M 6,596 $ | TEST: Median 94 Tage, <=30T 15%, <=60T 32%, Netto12M 5,582 $
+  BESTE getrennt   [C2 L1+2@45 I3 M1 LW1 NA1 VP1 POC2 / P1 C3 L1+2@45 B1 I3 LW1 POC2]
+      Lernen: Median 50 Tage, <=30T 17%, <=60T 62%, Netto12M 8,035 $ | TEST: Median 77 Tage, <=30T 18%, <=60T 41%, Netto12M 6,431 $
+  ORB Pro 2        [P2]
+      Lernen: Median 116 Tage, <=30T 1%, <=60T 18%, Netto12M 2,355 $ | TEST: Median 999 Tage, <=30T 0%, <=60T 2%, Netto12M -152 $
+  Kombi P2 C1 L2   [P2 C1 L2]
+      Lernen: Median 82 Tage, <=30T 7%, <=60T 35%, Netto12M 5,468 $ | TEST: Median 79 Tage, <=30T 2%, <=60T 28%, Netto12M 4,245 $
+  150K-Alles r222  [P3 C2 L2+2@45 B1 I2 HG1]
+      Lernen: Median 75 Tage, <=30T 14%, <=60T 40%, Netto12M 5,740 $ | TEST: Median 100 Tage, <=30T 10%, <=60T 36%, Netto12M 4,907 $
+
+################ 150K
+Top 10 nach Chance auf erste Auszahlung <= 60 Handelstage (Lernen):
+                               Aufstellung  Netto12M  Median_Tage  P30  P60  P120
+      P4 C2 L2+2@45 B2 I3 LW1 NA1 VP2 POC1  10504.46         67.0 0.06 0.44  0.87
+     P4 C1 L2+2@45 B1 I3 M1 LW2 NA1 K2 VP2   9764.62         67.0 0.08 0.44  0.83
+      P4 C2 L2+2@45 B2 I3 LW1 NA1 VP1 POC1  10559.54         68.0 0.05 0.44  0.78
+   P4 C2 L2+2@45 B2 I3 LW1 NA1 K1 VP2 POC1  10372.55         70.0 0.06 0.43  0.86
+P4 C3 L2+2@45 B1 I3 M1 HG2 LW2 K1 VP2 POC2  11275.67         70.0 0.08 0.43  0.77
+  P4 L2+2@45 I3 M1 HG1 LW2 NA1 K1 VP2 POC2  10136.59         70.0 0.06 0.43  0.77
+      P4 C2 L2+2@45 B1 I3 LW1 NA1 VP2 POC1  10597.99         69.0 0.05 0.43  0.84
+           P4 C2 L2+2@45 B2 I3 LW1 NA1 VP2  10215.57         70.0 0.09 0.43  0.87
+   P4 C3 L2+2@45 B2 I1 M1 LW2 NA1 VP1 POC1  11586.11         70.0 0.08 0.43  0.82
+       P4 C3 L1+2@45 B2 I3 HG1 LW2 NA1 VP2  10349.49         70.0 0.07 0.43  0.81
+
+BESTE getrennt: Eval [P4 L2+2@45 B2 I3 M1 HG1 LW2 K1 VP2 POC2] / Funded [P4 C3 L1+2@45 B2 I3 HG1 LW2]: Netto12M 11645.75 | Median_Tage 62.00 | P30 0.07 | P60 0.47 | P120 0.83
+
+TEST (Starts 10/2024-03/2026, ungesehen fuer die Auswahl):
+  BESTE gleich     [P4 C2 L2+2@45 B2 I3 LW1 NA1 VP2 POC1]
+      Lernen: Median 67 Tage, <=30T 6%, <=60T 44%, Netto12M 10,504 $ | TEST: Median 80 Tage, <=30T 10%, <=60T 40%, Netto12M 9,693 $
+  BESTE getrennt   [P4 L2+2@45 B2 I3 M1 HG1 LW2 K1 VP2 POC2 / P4 C3 L1+2@45 B2 I3 HG1 LW2]
+      Lernen: Median 62 Tage, <=30T 7%, <=60T 47%, Netto12M 11,646 $ | TEST: Median 63 Tage, <=30T 12%, <=60T 47%, Netto12M 10,535 $
+  ORB Pro 2        [P2]
+      Lernen: Median 999 Tage, <=30T 0%, <=60T 0%, Netto12M 612 $ | TEST: Median 999 Tage, <=30T 0%, <=60T 0%, Netto12M 394 $
+  Kombi P2 C1 L2   [P2 C1 L2]
+      Lernen: Median 147 Tage, <=30T 0%, <=60T 8%, Netto12M 3,543 $ | TEST: Median 131 Tage, <=30T 0%, <=60T 2%, Netto12M 4,332 $
+  150K-Alles r222  [P3 C2 L2+2@45 B1 I2 HG1]
+      Lernen: Median 94 Tage, <=30T 1%, <=60T 21%, Netto12M 9,766 $ | TEST: Median 75 Tage, <=30T 2%, <=60T 37%, Netto12M 8,599 $
