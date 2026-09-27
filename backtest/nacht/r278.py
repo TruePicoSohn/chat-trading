@@ -1,0 +1,176 @@
+# Runde 278: Gold Runde 4 (neue Erkenntnisse) - Basis r269 (MGC).
+# Runde 269: Konfluenz-Test HTF-Zonen -> LTF-Einstieg (Basis r262/r219), Markt per MARKT.
+# Runde 262: FVG/IFVG hoeherer Zeitrahmen -> Einstieg 1m/5m (Runde 219) fuer MARKT (ES/MGC/MCL/BTC), Markt-RTH, feste Punkte skaliert.
+# Runde 219: FVG / IFVG auf HOEHEREM Zeitrahmen (15m, 1h, 4h, Tag) -> Einstieg auf NIEDRIGEM Zeitrahmen (1m / 5m). MNQ 1m-Kerzen 10/2021-09/2026.
+# Zonen: bullische FVG (Tief[i] > Hoch[i-2]) = Unterstuetzung, bearische = Widerstand; nur der ERSTE Test (frische Zone), max. Alter je Zeitrahmen.
+# IFVG-Variante: Zone wurde vorher mit Schluss durchbrochen (invertiert) -> beim ersten Ruecktest in die Gegenrichtung handeln.
+# Einstieg:  A "Limit" = Kauf an der Zonenkante (1 Tick durch), Stop hinter der Zone
+#            B "LTF-MSS" = nach dem Antippen Schluss ueber das hoechste Hoch der 5 LTF-Kerzen vor dem Tipp, Stop unter dem Tief seit Tipp
+#            C "LTF-IFVG" = nach dem Antippen wird eine gegenlaeufige LTF-FVG mit Schluss durchbrochen, Stop unter dem Tief seit Tipp
+# Ziel 2R / 3R / Tagesschluss 16:00 (bzw. naechstes 16:00). Sitzung: nur Einstiege 09:30-15:30 oder rund um die Uhr. Richtung mit / gegen (Kontrolle).
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "nacht")
+import numpy as np, pandas as pd, numba, markt, itertools, time
+import os
+M = "MGC"; import markt as _mk; TK, PVc = _mk.SPEC[M]; FEEc = 2.48
+SK = {"ES": 0.208, "MGC": 0.084, "MCL": 0.007, "BTC": 5.685, "MNQ": 1.0}[M]; R0, R1 = {"MGC": (500, 795), "MCL": (540, 855)}.get(M, (570, 930)); EXM = {"MGC": 810, "MCL": 870}.get(M, 960)
+T, PV, FEE = TK, PVc, FEEc
+d = markt.lade(M).reset_index(drop=True)
+ny = pd.to_datetime(d.t, unit="s", utc=True).dt.tz_convert("America/New_York")
+loc = ny.dt.tz_localize(None); d["lm"] = ((loc - pd.Timestamp("2000-01-01")).dt.total_seconds() // 60).astype(np.int64).to_numpy()
+d["mi"] = (ny.dt.hour * 60 + ny.dt.minute).to_numpy(); d["dt"] = ny.dt.strftime("%Y-%m-%d").to_numpy()
+d = d[d.dt >= "2021-08-01"].reset_index(drop=True)
+O, H, L, C = (d[c].to_numpy(np.float64) for c in "ohlc"); LM = d.lm.to_numpy(np.int64); MI = d.mi.to_numpy(np.int64)
+DT = d.dt.to_numpy(); JAHR = np.array([int(x[:4]) for x in DT]); PER = np.where(DT < "2024-01-01", 0, np.where(DT < "2026-01-01", 1, 2))
+def htf(tfmin):
+    if tfmin == 1440: key = ((LM - 18 * 60) // 1440)                                        # Sitzung 18:00-17:00
+    elif tfmin == 240: key = ((LM - 18 * 60) // 240)
+    else: key = LM // tfmin
+    idx = np.flatnonzero(np.r_[True, key[1:] != key[:-1]]); end = np.r_[idx[1:], len(key)]
+    h = np.maximum.reduceat(H, idx); l = np.minimum.reduceat(L, idx); c = C[end - 1]
+    return idx, end, h, l, c
+def ltf_arrays(tf):
+    key = LM // tf; idx = np.flatnonzero(np.r_[True, key[1:] != key[:-1]]); end = np.r_[idx[1:], len(key)]
+    m2k = np.repeat(np.arange(len(idx)), end - idx)        # 1m-Zeile -> LTF-Kerze
+    return idx, end, O[idx], np.maximum.reduceat(H, idx), np.minimum.reduceat(L, idx), C[end - 1], m2k
+@numba.njit
+def exit_sim(O, H, L, MI, i, dr, sl, tp):
+    e = O[i] + dr * TK
+    if dr * (e - sl) <= 0: return np.nan
+    n = len(O)
+    for j in range(i, n):
+        if MI[j] == EXM or (j > i and MI[j] > EXM and MI[j - 1] < EXM): return ((O[j] - dr * TK) - e) * dr * PVc - FEEc
+        if (dr == 1 and L[j] <= sl) or (dr == -1 and H[j] >= sl): return ((min(O[j], sl) if dr == 1 else max(O[j], sl)) - dr * TK - e) * dr * PVc - FEEc
+        if tp > 0 and j > i and ((dr == 1 and H[j] >= tp + TK) or (dr == -1 and L[j] <= tp - TK)): return (tp - e) * dr * PVc - FEEc
+    return np.nan
+@numba.njit
+def zonen_lauf(O, H, L, C, MI, zs, zd, zlo, zhi, maxalter, modus, lidx, lend, lo_, lh, ll, lc, m2k, rth, zielR):
+    """zs: 1m-Startzeile (erste Minute NACH Bildung), zd: Richtung (+1 = Unterstuetzung/long), zlo/zhi Zone. Liefert je Zone Ergebnis fuer 'mit' und 'gegen'."""
+    nz = len(zs); out = np.full((nz, 2), np.nan); ein = np.full(nz, -1)
+    n = len(O)
+    for z in range(nz):
+        s = zs[z]; dr = zd[z]; lo = zlo[z]; hi = zhi[z]
+        if hi - lo < 1.0 * SK: continue
+        tap = -1
+        for j in range(s, min(s + maxalter, n)):
+            if (dr == 1 and L[j] <= hi) or (dr == -1 and H[j] >= lo): tap = j; break
+            # Zone bereits ueberrannt ohne Tipp? (nicht moeglich ohne Tipp) -> weiter
+        if tap < 0: continue
+        if rth and not (MI[tap] >= R0 and MI[tap] < R1): continue
+        ei = -1; sl = 0.0
+        if modus == 0:                                    # Limit an der Kante
+            e_lim = hi if dr == 1 else lo
+            if (dr == 1 and L[tap] <= e_lim - TK) or (dr == -1 and H[tap] >= e_lim + TK):
+                sl = (lo - 2 * TK) if dr == 1 else (hi + 2 * TK); dist = abs(e_lim - sl)
+                if dist < 4 * SK or dist > 200 * SK: continue
+                # Limit-Fuellung in Minute tap: Stop in derselben Minute zuerst (konservativ)
+                if (dr == 1 and L[tap] <= sl) or (dr == -1 and H[tap] >= sl): r_mit = (sl - dr * TK - e_lim) * dr * PVc - FEEc
+                else:
+                    tp = e_lim + dr * zielR * dist if zielR > 0 else 0.0
+                    r_mit = exit_sim(O, H, L, MI, tap + 1, dr, sl, tp) if tap + 1 < n else np.nan
+                    if r_mit == r_mit: r_mit += (O[tap + 1] + dr * 0.25 - e_lim) * dr * 2.0 * 0   # Einstieg zum Limitkurs (Naeherung: Weg ab naechster Minute)
+                out[z, 0] = r_mit; ein[z] = tap
+                # gegen: Gegenrichtung ab naechster Minute, gleicher Abstand
+                if tap + 1 < n:
+                    e2 = O[tap + 1]; sl2 = e2 + dr * dist; tp2 = e2 - dr * zielR * dist if zielR > 0 else 0.0
+                    out[z, 1] = exit_sim(O, H, L, MI, tap + 1, -dr, sl2, tp2)
+            continue
+        # LTF-Bestaetigung
+        k0 = m2k[tap]; ext = L[tap] if dr == 1 else H[tap]
+        ref = -1e18 if dr == 1 else 1e18
+        for q in range(max(0, k0 - 5), k0):
+            ref = max(ref, lh[q]) if dr == 1 else min(ref, ll[q])
+        inv_lvl = 0.0; inv_ok = False
+        for k in range(k0, min(k0 + 60, len(lc))):
+            ext = min(ext, ll[k]) if dr == 1 else max(ext, lh[k])
+            if (dr == 1 and lc[k] < lo - 0.5 * (hi - lo) - 5 * SK) or (dr == -1 and lc[k] > hi + 0.5 * (hi - lo) + 5 * SK): break      # Zone klar durchbrochen -> Abbruch
+            if modus == 1:
+                if (dr == 1 and lc[k] > ref) or (dr == -1 and lc[k] < ref):
+                    ei = lend[k]; break
+            else:
+                if k >= k0 + 2 and ((dr == 1 and lh[k] < ll[k - 2]) or (dr == -1 and ll[k] > lh[k - 2])):
+                    inv_lvl = ll[k - 2] if dr == 1 else lh[k - 2]; inv_ok = True
+                if inv_ok and ((dr == 1 and lc[k] > inv_lvl) or (dr == -1 and lc[k] < inv_lvl)):
+                    ei = lend[k]; break
+        if ei < 0 or ei >= n: continue
+        sl = ext - dr * 2 * TK; e = O[ei] + dr * TK; dist = abs(e - sl)
+        if dist < 4 * SK or dist > 200 * SK: continue
+        tp = e + dr * zielR * dist if zielR > 0 else 0.0
+        out[z, 0] = exit_sim(O, H, L, MI, ei, dr, sl, tp)
+        tp2 = e - dr * zielR * dist if zielR > 0 else 0.0
+        out[z, 1] = exit_sim(O, H, L, MI, ei, -dr, e + dr * dist, tp2); ein[z] = ei
+    return out, ein
+
+# ======================= Runde 269: KONFLUENZ - Zonen hoeherer Zeitrahmen (Order Block, OB+Strukturbruch, OB+FVG, FVG, Support/Resistance und ihre
+# INVERTIERTEN Versionen = Breaker / IFVG / S-R-Flip) -> Einstieg auf 1m/5m (Limit an der Zone, LTF-Strukturbruch MSS, LTF-IFVG). Richtung mit/gegen.
+ALTER = {60: 3 * 1440, 240: 10 * 1440, 1440: 30 * 1440}
+@numba.njit
+def ob_zonen(o, h, l, c, atr, kd, art):
+    n = len(c); I = []; D = []; LO = []; HI = []; swh = np.nan; swl = np.nan
+    for j in range(5, n - 1):
+        if h[j - 2] > h[j - 3] and h[j - 2] > h[j - 4] and h[j - 2] > h[j - 1] and h[j - 2] > h[j]: swh = h[j - 2]
+        if l[j - 2] < l[j - 3] and l[j - 2] < l[j - 4] and l[j - 2] < l[j - 1] and l[j - 2] < l[j]: swl = l[j - 2]
+        a = atr[j - 1]
+        if not (a > 0): continue
+        for dd in (1, -1):
+            if dd * (c[j] - o[j]) < kd * a: continue
+            ob = -1
+            for q in range(j - 1, max(j - 6, 0), -1):
+                if dd * (c[q] - o[q]) < 0: ob = q; break
+            if ob < 0 or (dd == 1 and c[j] <= h[ob]) or (dd == -1 and c[j] >= l[ob]): continue
+            if art == 1 and not ((dd == 1 and c[j] > swh) or (dd == -1 and c[j] < swl)): continue
+            fert = j
+            if art == 2:
+                if not ((dd == 1 and l[j + 1] > h[j - 1]) or (dd == -1 and h[j + 1] < l[j - 1])): continue
+                fert = j + 1
+            I.append(fert); D.append(dd); LO.append(l[ob]); HI.append(h[ob])
+    return np.array(I, np.int64), np.array(D, np.int64), np.array(LO), np.array(HI)
+@numba.njit
+def sr_zonen(h, l, atr, tol):
+    n = len(h); I = []; D = []; LO = []; HI = []; PH = np.full(n, np.nan); PL = np.full(n, np.nan)
+    for j in range(4, n):
+        a = atr[j - 1]
+        if not (a > 0): continue
+        if h[j - 2] > h[j - 3] and h[j - 2] > h[j - 4] and h[j - 2] > h[j - 1] and h[j - 2] > h[j]:
+            p = h[j - 2]; PH[j - 2] = p
+            for q in range(max(0, j - 52), j - 4):
+                if PH[q] == PH[q] and abs(PH[q] - p) <= tol * a:
+                    I.append(j); D.append(-1); LO.append(min(p, PH[q]) - 0.1 * a); HI.append(max(p, PH[q]) + 0.1 * a); break
+        if l[j - 2] < l[j - 3] and l[j - 2] < l[j - 4] and l[j - 2] < l[j - 1] and l[j - 2] < l[j]:
+            p = l[j - 2]; PL[j - 2] = p
+            for q in range(max(0, j - 52), j - 4):
+                if PL[q] == PL[q] and abs(PL[q] - p) <= tol * a:
+                    I.append(j); D.append(1); LO.append(min(p, PL[q]) - 0.1 * a); HI.append(max(p, PL[q]) + 0.1 * a); break
+    return np.array(I, np.int64), np.array(D, np.int64), np.array(LO), np.array(HI)
+def invertieren(Z, alter):
+    out = []
+    for r in Z.itertuples():
+        seg = C[r.s:min(r.s + alter, len(C))]; br = np.flatnonzero(seg < r.lo) if r.d == 1 else np.flatnonzero(seg > r.hi)
+        if len(br): out.append((r.s + br[0] + 1, -r.d, r.lo, r.hi))
+    return pd.DataFrame(out, columns=["s", "d", "lo", "hi"])
+pf = lambda v: v[v > 0].sum() / max(-v[v < 0].sum(), 1e-9)
+
+# ==== Runde 278: GOLD RUNDE 4 - neuer Baustein "4h-S/R-Flip gegen" (gebrochene 4h-Support/Resistance haelt doch -> Fehlausbruch ausfaden),
+# Limit an der Zone, 1m, RTH, raus 13:30. Auswahl kam NUR aus Lernen+Pruefen (r269). Dann zusammen mit dem Gold-Bot (r257) und mit dem MNQ-Plan.
+from scipy.stats import norm, skew, kurtosis
+import math
+LTF = {1: ltf_arrays(1)}; idx, end, h, l, c = htf(240)
+tr = np.maximum(h - l, np.maximum(np.abs(h - np.r_[c[0], c[:-1]]), np.abs(l - np.r_[c[0], c[:-1]]))); atr = pd.Series(tr).rolling(14).mean().to_numpy()
+zi, zd, lo_, hi_ = sr_zonen(h, l, atr, 0.25); Z = pd.DataFrame(dict(s=end[zi], d=zd, lo=lo_, hi=hi_)); Z = invertieren(Z[Z.s < len(O)], ALTER[240]); Z = Z[(Z.s < len(O)) & (Z.hi - Z.lo >= 1.0 * SK)]
+li, le, lo2, lh, ll, lc, m2k = LTF[1]
+out, ein = zonen_lauf(O, H, L, C, MI, Z.s.to_numpy(np.int64), Z.d.to_numpy(np.int64), Z.lo.to_numpy(), Z.hi.to_numpy(), ALTER[240], 0, li, le, lo2, lh, ll, lc, m2k, 1, 0.0)
+ok = (ein >= 0) & ~np.isnan(out[:, 1]); SR = pd.DataFrame(dict(dt=DT[ein[ok]], usd=out[ok, 1], mit=out[ok, 0]))
+pf = lambda v: v[v > 0].sum() / max(-v[v < 0].sum(), 1e-9)
+print(f"S/R-Flip gegen (4h, tol 0,25): {len(SR)} Trades, PF {pf(SR.usd.to_numpy()):.2f}, Summe {SR.usd.sum():+,.0f} $ | Kontrolle mit-Richtung PF {pf(SR.mit.dropna().to_numpy()):.2f}")
+print("  Jahre:", " | ".join(f"{y}: {g.usd.sum():+,.0f} $ PF {pf(g.usd.to_numpy()):.2f} ({len(g)})" for y, g in SR.groupby(SR.dt.str[:4])))
+G = pd.read_pickle("nacht/r257_MGC.pkl")["B"][["dt", "usd"]]
+BOT = pd.concat([G.assign(k="Gold-Bot"), SR[["dt", "usd"]].assign(k="S/R-Flip")])
+tag = BOT.groupby("dt").usd.sum(); tage = pd.bdate_range(tag.index.min(), tag.index.max()).strftime("%Y-%m-%d"); r = tag.reindex(tage).fillna(0).to_numpy()
+print(f"\nGold-Bot + S/R-Flip: {len(BOT)} Trades, PF {pf(BOT.usd.to_numpy()):.2f}, Summe {BOT.usd.sum():+,.0f} $, max. Rueckgang {(np.cumsum(r) - np.maximum.accumulate(np.cumsum(r))).min():,.0f} $")
+print("  Jahre:", " | ".join(f"{y}: {g.usd.sum():+,.0f} $ PF {pf(g.usd.to_numpy()):.2f}" for y, g in BOT.groupby(BOT.dt.str[:4])))
+g0 = G.groupby("dt").usd.sum().reindex(tage).fillna(0).to_numpy()
+for nm, rr in (("Gold-Bot allein", g0), ("Gold-Bot + S/R-Flip", r)):
+    T_ = len(rr); sr = rr.mean() / rr.std(); g3 = skew(rr); g4 = kurtosis(rr, fisher=False); emc = 0.5772156649
+    for n_tr in (100_000, 1_000_000):
+        sr0 = np.sqrt(1.0 / T_) * ((1 - emc) * norm.ppf(1 - 1 / n_tr) + emc * norm.ppf(1 - 1 / (n_tr * math.e)))
+        print(f"  DSR {nm}: Sharpe/Jahr {sr * np.sqrt(252):.2f} | {n_tr:,} Versuche -> {norm.cdf((sr - sr0) * np.sqrt(T_ - 1) / np.sqrt(1 - g3 * sr + (g4 - 1) / 4 * sr ** 2)):.3f}")
+BOT.to_pickle("nacht/r278_gold_r4.pkl")

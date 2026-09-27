@@ -285,3 +285,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   direkter NY-Ausbruch ohne Filter PF ~1,16/1,10/0,92 – schwächer als die Plan-Bausteine P/C/B mit ihren genauen Boxen und dem Trend-Score.
   → **Lektion 28: Auf den Rücktest zu warten kostet bei MNQ die besten Trades (die starken Ausbrüche kommen nicht zurück). „Qualitätsfilter“ aus Reels klingen logisch,
   verkleinern aber oft nur die Stichprobe und nehmen gute Trades mit raus – immer gegen „alle“ testen.**
+
+---
+# Runde 278: Gold Runde 4 (neue Erkenntnisse auf Gold angewendet)
+- Aus den späteren Tests für Gold: 60m-FVG + Trend (1,98/2,65) → Test 2026 PF 1,00 → raus. **4h-S/R-Flip GEGEN** (gebrochene 4h-Support/Resistance hält doch → Fehlausbruch ausfaden,
+  Limit an der Zone, RTH, raus 13:30): 213 Trades, PF 1,44, Kontrolle Gegenrichtung PF 0,60; nur 2022 negativ (0,35).
+- **Gold-Bot + S/R-Flip:** 856 Trades, PF 1,62, +16.900 $ (1 Mikro je Baustein), max. Rückgang −1.369 $, **jedes Jahr im Plus** (2023 1,04 → 1,45; 2024 1,16 → 1,20), 2026 +6.329 $.
+  DSR 0,11 → 0,26 (100.000 Versuche) bzw. 0,03 → 0,11 (1 Mio.) – besser, aber weiter nicht gesichert.
+  → **Lektion 29: Gold ist das Spiegelbild von MNQ – bei Gold scheitern Ausbrüche (Fehlausbruch ausfaden), bei MNQ laufen sie. Der Gold-Bot wird robuster, bleibt aber ein Papier-Kandidat.**

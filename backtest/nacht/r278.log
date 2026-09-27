@@ -1,0 +1,9 @@
+S/R-Flip gegen (4h, tol 0,25): 213 Trades, PF 1.44, Summe +2,971 $ | Kontrolle mit-Richtung PF 0.60
+  Jahre: 2021: +166 $ PF 1.55 (16) | 2022: -715 $ PF 0.35 (38) | 2023: +1,412 $ PF 2.50 (47) | 2024: +353 $ PF 1.31 (46) | 2025: +1,110 $ PF 1.72 (41) | 2026: +645 $ PF 1.37 (25)
+
+Gold-Bot + S/R-Flip: 856 Trades, PF 1.62, Summe +16,896 $, max. Rueckgang -1,369 $
+  Jahre: 2021: +757 $ PF 2.07 | 2022: +1,483 $ PF 1.44 | 2023: +1,502 $ PF 1.45 | 2024: +953 $ PF 1.20 | 2025: +5,871 $ PF 1.95 | 2026: +6,329 $ PF 1.72
+  DSR Gold-Bot allein: Sharpe/Jahr 1.50 | 100,000 Versuche -> 0.106
+  DSR Gold-Bot allein: Sharpe/Jahr 1.50 | 1,000,000 Versuche -> 0.032
+  DSR Gold-Bot + S/R-Flip: Sharpe/Jahr 1.70 | 100,000 Versuche -> 0.263
+  DSR Gold-Bot + S/R-Flip: Sharpe/Jahr 1.70 | 1,000,000 Versuche -> 0.112
