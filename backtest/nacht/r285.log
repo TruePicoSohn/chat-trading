@@ -1,0 +1,23 @@
+1145 Starttage 10/2021-2026 (fuer Statistik: Start bis 12/2025, 1042 Pfade)
+
+1) EVAL bestehen (inkl. neuer Versuche nach Platzen):
+   Wochen: Median 8.3 | 25 % schneller als 4.6 | 25 % langsamer als 13.3 | schlechteste 10 % > 19.1
+   Versuche: {1: 0.54, 2: 0.34, 3: 0.04, 4: 0.06, 5: 0.02} | Median Gebuehren 150 $
+
+2) Funded-Konto -> ERSTE Auszahlung erreicht: 78% (vorher geplatzt: 22%)
+   Wochen ab Funded: Median 3.1 | 25 % schneller als 2.7 | 25 % langsamer als 4.3 | schlechteste 10 % > 5.0
+
+3) GESAMT: Start -> erstes Geld auf dem Konto (nur Pfade mit Auszahlung):
+   Wochen: Median 11.7 | 25 % schneller als 7.9 | 25 % langsamer als 17.0 | schlechteste 10 % > 23.3
+   Betrag erste Auszahlung (90 %): Median 803 $
+
+4) Danach: Abstand zwischen Auszahlungen (Wochen): Median 3.3 | 25 % schneller als 3.1 | 25 % langsamer als 4.1 | schlechteste 10 % > 4.7
+   Auszahlungen je Funded-Konto (max. 5): Median 3, Summe Median 2,692 $
+
+5) Nach Startjahr (Median Wochen bis erstes Geld | Anteil mit Auszahlung):
+   2021:  14.5 Wochen | 75% (48 Starts)
+   2022:   9.0 Wochen | 89% (250 Starts)
+   2023:  16.5 Wochen | 94% (248 Starts)
+   2024:  11.0 Wochen | 82% (249 Starts)
+   2025:  11.0 Wochen | 47% (247 Starts)
+   2026:   9.3 Wochen | 83% (103 Starts)
