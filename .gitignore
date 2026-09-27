@@ -19,3 +19,5 @@ backtest/nacht/r213_bausteine.pkl
 backtest/nacht/r218_trades.pkl
 backtest/nacht/r218b_trades.pkl
 backtest/nacht/r230_sek.npz
+backtest/daten/binance_funding/
+backtest/daten/binance_metrics/
