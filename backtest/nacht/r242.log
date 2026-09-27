@@ -1,0 +1,12 @@
+Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
+{'HG': (9398, 289), 'LW': (19986, 557), 'NA': (17826, 727), 'K': (3841, 203), 'VP': (15170, 699), 'POC': (12857, 522)}
+W: exakt nachgerechnet N 566 PF 1.43 Summe +9,368 $
+N3: exakt nachgerechnet N 150 PF 2.16 Summe +5,055 $
+R: exakt nachgerechnet N 489 PF 1.27 Summe +5,995 $
+Sitzungsplan ohne R + I1, News-Regel an, 50K, Konto-Starts 2024-10..2026-03 (TEST):
+  Bruch intraday (streng)   Eval/Reset 150 $           Netto/12M   6,135 $ | Median Tage bis 1. Auszahlung 63 | <=60 T 48% | nie 0%
+  Bruch nur Tagesschluss (locker) Eval/Reset 150 $     Netto/12M   6,431 $ | Median Tage bis 1. Auszahlung 60 | <=60 T 50% | nie 0%
+  Bruch intraday (streng)   Eval/Reset 90 $            Netto/12M   6,393 $ | Median Tage bis 1. Auszahlung 63 | <=60 T 48% | nie 0%
+  Bruch nur Tagesschluss (locker) Eval/Reset 90 $      Netto/12M   6,684 $ | Median Tage bis 1. Auszahlung 60 | <=60 T 50% | nie 0%
+
+Tage mit intraday-Tief schlechter als Tagesschluss um >500 $: 265 von 1224

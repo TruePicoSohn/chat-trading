@@ -1,0 +1,14 @@
+
+=== Kosten 6 Bp je Runde (Boerse)
+  K Kapitulations-Kauf Z<=-4, 60 Min               N   750 Treffer 57% Ø   +9.2 Bp | PF 1.28 (370) / 1.03 (217) / 1.10 (163) | Wachstum bei 100 % Einsatz x1.77
+  K Kapitulations-Kauf Z<=-3,5, 60 Min             N  1053 Treffer 55% Ø   +6.3 Bp | PF 1.22 (524) / 1.00 (301) / 1.04 (228) | Wachstum bei 100 % Einsatz x1.68
+  Z Zufalls-Long 60 Min (Kontrolle)                N   785 Treffer 42% Ø   -6.5 Bp | PF 0.78 (418) / 0.85 (190) / 0.47 (177) | Wachstum bei 100 % Einsatz x0.59
+  H verbesserte Hoss (LSR 20 %, Funding)           N   336 Treffer 65% Ø   +1.9 Bp | PF 1.16 (68) / 1.01 (122) / 1.06 (146) | Wachstum bei 100 % Einsatz x1.05
+
+=== Kosten 12 Bp je Runde (CFD)
+  K Kapitulations-Kauf Z<=-4, 60 Min               N   750 Treffer 55% Ø   +3.2 Bp | PF 1.17 (370) / 0.90 (217) / 0.92 (163) | Wachstum bei 100 % Einsatz x1.13
+  K Kapitulations-Kauf Z<=-3,5, 60 Min             N  1053 Treffer 53% Ø   +0.3 Bp | PF 1.10 (524) / 0.87 (301) / 0.88 (228) | Wachstum bei 100 % Einsatz x0.90
+  Z Zufalls-Long 60 Min (Kontrolle)                N   785 Treffer 36% Ø  -12.5 Bp | PF 0.61 (418) / 0.59 (190) / 0.32 (177) | Wachstum bei 100 % Einsatz x0.37
+  H verbesserte Hoss (LSR 20 %, Funding)           N   336 Treffer 65% Ø   -3.7 Bp | PF 0.98 (68) / 0.84 (122) / 0.87 (146) | Wachstum bei 100 % Einsatz x0.87
+
+Bewertung: ein Kandidat zaehlt nur, wenn PF > 1 in allen drei Zeitraeumen UND deutlich besser als die Zufalls-Kontrolle.
