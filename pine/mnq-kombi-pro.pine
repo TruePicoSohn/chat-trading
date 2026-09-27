@@ -1,0 +1,193 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// ============================================================================
+//  MNQ KOMBI PRO  (1-Minuten-Chart MNQ1!, Sitzung ETH)  -  Runde 204
+//
+//  Drei unabhaengig gepruefte Bausteine auf EINEM Konto (Auswahl nur nach 2021-2025, 2026 ungesehen getestet):
+//   P = ChatGPT ORB Pro : Box 09:15-09:30, erster 5m-Schluss ausserhalb, Stop fest 30 Pkt, kein Ziel   (Standard 2 Kontrakte)
+//   B = ORB 09:30-09:45 : erster 1m-Schluss ausserhalb (bis 10:45), nur bei starkem 60m-Trend |Trend|>=3,
+//                         Stop andere Box-Seite (+2 Ticks), Ziel 3R                                     (Standard 1 Kontrakt)
+//   C = ORB 10:00-10:30 : erster 1m-Schluss ausserhalb (bis 12:30), |Trend|>=3, Stop andere Box-Seite, Ziel 2R (Standard 2 Kontrakte)
+//   Gleiche Richtung = aufstocken. Ist eine GEGENposition offen, wird das neue Signal ausgelassen. Alles flat 16:00 NY.
+//  Journal-Lektionen (r203): keine Filter, kein Break-even, Stops nicht nachziehen, 20-30 Verluste in Folge sind normal.
+//
+//  Test (1m-Kerzen, Kosten 2,48 $ + 1 Tick je Seite, Standard-Kontrakte):
+//   2021-2025: PF 1,51, +66.917 $, max. Rueckgang -7.502 $      |  ORB Pro allein (2 Kt.): PF 1,40, +41.772 $, -4.145 $
+//   2026 (ungesehen): PF 1,89, +18.511 $, max. Rueckgang -2.844 $  |  ORB Pro allein: PF 1,60, +11.253 $
+//   Lucid 50K (Eval + 12 Monate Funded, Start jeden Monat): Eval bestanden 67 % in Ø 34 Tagen, Auszahlung je Versuch 3.046 $
+//                                                          (ORB Pro allein 2 Kt.: 69 % in 57 Tagen, 2.176 $)
+//
+//  TradingView: Script execution nur "On bar close".
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}.
+//   Jeder Einstieg schickt Menge + Stop (+ Ziel bei B/C) als Broker-Bracket. Stops/Ziele erledigt der Broker; ihre TradingView-Fuellungen
+//   schicken absichtlich KEINE Nachricht (ein "exit" wuerde sonst auch die anderen Bausteine schliessen). Nur 16:00 schickt "exit" (alles zu).
+//   Vorher mit TradersPost pruefen, dass mehrere Brackets in dieselbe Richtung erlaubt sind (sonst "Nur eine Position" einschalten).
+// ============================================================================
+strategy("MNQ Kombi Pro", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 3, process_orders_on_close = false)
+
+// ============================================================ Einstellungen
+grpK = "Kontrakte je Baustein (0 = aus)"
+kP = input.int(2, "P  ORB Pro 09:15 (Stop 30)", minval = 0, group = grpK)
+kB = input.int(1, "B  ORB 09:30-09:45 (3R)", minval = 0, group = grpK)
+kC = input.int(2, "C  ORB 10:00-10:30 (2R)", minval = 0, group = grpK)
+nurEine = input.bool(false, "Nur eine Position gleichzeitig (nicht aufstocken)", group = grpK,
+     tooltip = "Sicherer, falls TradersPost keine mehreren Brackets erlaubt. Kostet laut Test ca. 30 % Gewinn (2021-25 +47.014 statt +66.917 $).")
+grpS = "Regeln (getestete Werte)"
+stopP    = input.float(30.0, "P: Stop fest (Punkte)", minval = 1, step = 0.25, group = grpS)
+trendMin = input.int(3, "B/C: mind. |Trend| (0-5)", minval = 0, maxval = 5, group = grpS)
+flatHHMM = input.int(1600, "Alles flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MNQZ2026)", group = grpW)
+zeichne  = input.bool(true, "Boxen und Einstiege einzeichnen", group = "Anzeige")
+
+tick = syminfo.mintick
+
+// ============================================================ 60m-Trend (wie r181/bib.trend_minute, letzte fertige Kerze)
+donch(int T, float vorher) =>
+    hi = ta.highest(close, T)[1]
+    lo = ta.lowest(close, T)[1]
+    close <= lo ? -1.0 : close >= hi ? 1.0 : vorher
+
+signale60() =>
+    s50 = ta.sma(close, 50)
+    g   = math.sign(s50 - ta.sma(close, 200))
+    z   = math.sign(ta.sma(close, 10) - s50)
+    var float k50 = 0.0
+    k50 := donch(50, k50)
+    var float k20 = 0.0
+    k20 := donch(20, k20)
+    mL  = ta.ema(close, 12) - ta.ema(close, 26)
+    ms  = math.sign(mL - ta.ema(mL, 9))
+    st  = math.sign(close - s50) + ms + k20 + math.sign(close / close[16] - 1) + math.sign(ta.ema(close, 5) - ta.ema(close, 13))
+    e   = st >= 4 ? 1.0 : st <= -4 ? -1.0 : 0.0
+    [nz(g[1]), nz(z[1]), nz(k50[1]), nz(ms[1]), nz(e[1])]
+
+[golden, zweiMA, kanal50, macdSg, ens] = request.security(syminfo.tickerid, "60", signale60(), lookahead = barmerge.lookahead_on)
+trend4h = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+trend   = golden + zweiMA + kanal50 + macdSg + (ens == trend4h ? ens : 0.0)
+
+// ============================================================ Zeit
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+tfMin    = timeframe.in_seconds() / 60
+cut      = math.floor(flatHHMM / 100) * 60 + flatHHMM % 100
+gesperrt = (schlussM <= cut and schlussM + tfMin > cut) or (schlussM > cut and schlussM < 18 * 60)
+fuenf    = (time_close / 60000) % 5 == 0          // letzte 1m-Kerze eines 5m-Blocks
+
+// ============================================================ Boxen
+var float pH = na
+var float pL = na
+var float bH = na
+var float bL = na
+var float cH = na
+var float cL = na
+var bool pFertig = false
+var bool bFertig = false
+var bool cFertig = false
+if timeframe.change("1D")
+    pH := na
+    pL := na
+    bH := na
+    bL := na
+    cH := na
+    cL := na
+    pFertig := false
+    bFertig := false
+    cFertig := false
+if nyMin >= 555 and nyMin < 570
+    pH := na(pH) ? high : math.max(pH, high)
+    pL := na(pL) ? low : math.min(pL, low)
+if nyMin >= 570 and nyMin < 585
+    bH := na(bH) ? high : math.max(bH, high)
+    bL := na(bL) ? low : math.min(bL, low)
+if nyMin >= 600 and nyMin < 630
+    cH := na(cH) ? high : math.max(cH, high)
+    cL := na(cL) ? low : math.min(cL, low)
+
+pos = strategy.position_size
+erlaubt(int d) => nurEine ? pos == 0 : (pos == 0 or math.sign(pos) == d)
+
+// P: erster 5m-Schluss ausserhalb 09:15-09:30 (Signal-Kerze schliesst 09:35 ... 15:55)
+dP = 0
+if kP > 0 and not pFertig and not na(pH) and fuenf and schlussM >= 575 and schlussM <= 955 and not gesperrt
+    d = close > pH ? 1 : close < pL ? -1 : 0
+    if d != 0
+        pFertig := true
+        dP := erlaubt(d) ? d : 0
+// B/C: nur der ERSTE 1m-Schluss ausserhalb zaehlt (Trendfilter oder Stop-Groesse falsch -> kein Trade an dem Tag)
+orb(float H, float L, int von, int bis, bool fertig) =>
+    int r = 0
+    bool f = fertig
+    if not fertig and not na(H) and nyMin >= von and nyMin < bis and nyMin < 945
+        d = close > H ? 1 : close < L ? -1 : 0
+        if d != 0
+            f := true
+            dist = (d > 0 ? close - L : H - close) + 2 * syminfo.mintick
+            if math.abs(trend) >= trendMin and dist >= 4 and dist <= 150
+                r := d
+    [r, f]
+[dB0, bF] = orb(bH, bL, 585, 645, bFertig)
+[dC0, cF] = orb(cH, cL, 630, 750, cFertig)
+bFertig := bF
+cFertig := cF
+dB = kB > 0 and not gesperrt and dB0 != 0 and erlaubt(dB0) ? dB0 : 0
+dC = kC > 0 and not gesperrt and dC0 != 0 and erlaubt(dC0) and (dB == 0 or dB == dC0) ? dC0 : 0
+if dP != 0 and dB != 0 and dB != dP
+    dB := 0
+if dC != 0 and ((dP != 0 and dC != dP) or (dB != 0 and dC != dB))
+    dC := 0
+
+// ============================================================ Webhook
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(int d, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (d > 0 ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (d > 0 ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '}' + (na(tp) ? '' : ',"takeProfit":{"limitPrice":' + px(tp) + '}') + '}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+// ============================================================ Auftraege
+var float slP = na
+var float slB = na
+var float tpB = na
+var float slC = na
+var float tpC = na
+if gesperrt and pos != 0
+    strategy.close_all(comment = "16:00 Schluss", alert_message = jsonAus())
+if dP != 0
+    slP := math.round_to_mintick(close - dP * stopP)
+    strategy.entry(dP > 0 ? "P L" : "P S", dP > 0 ? strategy.long : strategy.short, qty = kP, alert_message = jsonEin(dP, slP, na, kP))
+if dB != 0
+    slB := math.round_to_mintick(dB > 0 ? bL - 2 * tick : bH + 2 * tick)
+    tpB := math.round_to_mintick(close + dB * 3.0 * math.abs(close - slB))
+    strategy.entry(dB > 0 ? "B L" : "B S", dB > 0 ? strategy.long : strategy.short, qty = kB, alert_message = jsonEin(dB, slB, tpB, kB))
+if dC != 0
+    slC := math.round_to_mintick(dC > 0 ? cL - 2 * tick : cH + 2 * tick)
+    tpC := math.round_to_mintick(close + dC * 2.0 * math.abs(close - slC))
+    strategy.entry(dC > 0 ? "C L" : "C S", dC > 0 ? strategy.long : strategy.short, qty = kC, alert_message = jsonEin(dC, slC, tpC, kC))
+// Stops/Ziele: jede Kerze erneuern; Nachricht leer (der Broker-Bracket erledigt das Schliessen)
+strategy.exit("xP L", from_entry = "P L", stop = slP, alert_message = "")
+strategy.exit("xP S", from_entry = "P S", stop = slP, alert_message = "")
+strategy.exit("xB L", from_entry = "B L", stop = slB, limit = tpB, alert_message = "")
+strategy.exit("xB S", from_entry = "B S", stop = slB, limit = tpB, alert_message = "")
+strategy.exit("xC L", from_entry = "C L", stop = slC, limit = tpC, alert_message = "")
+strategy.exit("xC S", from_entry = "C S", stop = slC, limit = tpC, alert_message = "")
+
+// ============================================================ Zeichnen
+plot(zeichne and nyMin >= 570 and nyMin <= cut ? pH : na, "P Box-Hoch", color.new(color.blue, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 570 and nyMin <= cut ? pL : na, "P Box-Tief", color.new(color.blue, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 585 and nyMin <= cut ? bH : na, "B Box-Hoch", color.new(color.orange, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 585 and nyMin <= cut ? bL : na, "B Box-Tief", color.new(color.orange, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 630 and nyMin <= cut ? cH : na, "C Box-Hoch", color.new(color.purple, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 630 and nyMin <= cut ? cL : na, "C Box-Tief", color.new(color.purple, 30), 1, plot.style_linebr)
+plotshape(zeichne and dP != 0, "P", shape.triangleup, location.belowbar, color.blue, text = "P", size = size.tiny)
+plotshape(zeichne and dB != 0, "B", shape.triangleup, location.belowbar, color.orange, text = "B", size = size.tiny)
+plotshape(zeichne and dC != 0, "C", shape.triangleup, location.belowbar, color.purple, text = "C", size = size.tiny)
+bgcolor(zeichne and nyMin >= 555 and nyMin < 570 ? color.new(color.yellow, 90) : na)

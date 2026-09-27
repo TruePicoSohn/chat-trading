@@ -1,0 +1,11 @@
+Bausteine je 1 Kontrakt (alle Jahre):
+  B: N  244 PF 1.60 Summe  +12,156 $ Ø Risiko/MAE   122 $ | 2021:0.65 2022:2.81 2023:1.12 2024:1.27 2025:1.57 2026:1.99
+  C: N  288 PF 1.45 Summe   +8,985 $ Ø Risiko/MAE   111 $ | 2021:2.77 2022:2.15 2023:1.12 2024:1.26 2025:1.15 2026:1.62
+  M: N  178 PF 1.57 Summe  +10,957 $ Ø Risiko/MAE   172 $ | 2021:1.24 2022:1.41 2023:1.59 2024:0.77 2025:1.93 2026:2.58
+  P: N 1224 PF 1.43 Summe  +26,512 $ Ø Risiko/MAE    68 $ | 2021:1.36 2022:1.64 2023:1.33 2024:1.34 2025:1.31 2026:1.60
+ORB Pro allein 2   aufstocken Trades 1224 | 2021-25 PF 1.40 Summe  +41,772 | 2026 PF 1.60 Summe +11,253 | Lucid: Eval 69% in 57 T, Auszahlung/Versuch 2,176 $, Funded geplatzt 81%
+ORB Pro allein 2   eine       Trades 1224 | 2021-25 PF 1.40 Summe  +41,772 | 2026 PF 1.60 Summe +11,253 | Lucid: Eval 69% in 57 T, Auszahlung/Versuch 2,176 $, Funded geplatzt 81%
+P2 B1 C2           aufstocken Trades 1690 | 2021-25 PF 1.51 Summe  +66,917 | 2026 PF 1.89 Summe +18,511 | Lucid: Eval 67% in 34 T, Auszahlung/Versuch 3,046 $, Funded geplatzt 54%
+P2 B1 C2           eine       Trades 1451 | 2021-25 PF 1.41 Summe  +47,014 | 2026 PF 1.76 Summe +15,102 | Lucid: Eval 54% in 39 T, Auszahlung/Versuch 2,305 $, Funded geplatzt 67%
+P2 B1 C1           aufstocken Trades 1690 | 2021-25 PF 1.49 Summe  +59,218 | 2026 PF 1.80 Summe +16,006 | Lucid: Eval 67% in 40 T, Auszahlung/Versuch 3,045 $, Funded geplatzt 54%
+P2 B1 C1           eine       Trades 1451 | 2021-25 PF 1.42 Summe  +45,907 | 2026 PF 1.71 Summe +13,714 | Lucid: Eval 72% in 50 T, Auszahlung/Versuch 2,381 $, Funded geplatzt 71%
