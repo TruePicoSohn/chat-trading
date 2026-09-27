@@ -1,0 +1,58 @@
+FOMC-Check: Volumen 14:00-14:05 an FOMC-Tagen Median 31,432 vs. andere Tage 8,863 (40 FOMC-Tage in Daten)
+mit   : 372 Varianten | Lernen PF>=1,2: 33 | + Pruefen >=1,15: 9 | + Test 2026 >=1,1: 7
+gegen : 372 Varianten | Lernen PF>=1,2: 16 | + Pruefen >=1,15: 12 | + Test 2026 >=1,1: 1
+
+Bestehen Lernen + Pruefen (dazu Test 2026):
+                                        regel         stop ziel richtung  N0  PF0    S0  N1  PF1   S1  N2  PF2    S2
+                Wochentag Do long 09:35-16:00      0.5 ATR Zeit    gegen 112 1.23  3284  97 1.72 7930  37 0.90  -776
+                Wochentag Fr long 09:35-16:00     0.25 ATR Zeit      mit 110 1.27  2591  99 1.54 4190  35 0.72 -1404
+                Wochentag Mo long 09:35-16:00 ohne (5 ATR) Zeit      mit 100 1.56  5000  96 1.52 4956  34 1.82  3471
+                Wochentag Mo long 09:35-16:00 ohne (5 ATR)   2R      mit 100 1.56  5000  96 1.52 4956  34 1.82  3471
+                Wochentag Mo long 09:35-16:00 ohne (5 ATR)   1R      mit 100 1.56  5000  96 1.52 4956  34 1.82  3471
+                Wochentag Do long 09:35-16:00     0.25 ATR Zeit    gegen 112 1.26  2642  97 1.39 3698  37 0.63 -2096
+                Wochentag Do long 09:35-16:00      0.1 ATR Zeit    gegen 112 1.78  3895  97 1.35 1716  37 1.14   369
+                Wochentag Mo long 09:35-16:00      0.1 ATR   1R      mit 100 1.34   750  96 1.22  548  34 1.31   369
+ErsteStunde-Umkehr 09:30-10:30 -> 10:30-16:00     0.25 ATR Zeit    gegen 551 1.23  9818 496 1.21 8018 182 0.79 -4774
+ErsteStunde-Umkehr 09:30-10:30 -> 10:30-16:00      0.1 ATR Zeit    gegen 551 1.22  5173 496 1.20 4626 182 0.96  -421
+ErsteStunde-Umkehr 09:30-10:30 -> 10:30-16:00 ohne (5 ATR) Zeit    gegen 551 1.24 13139 496 1.19 9631 182 1.06  1470
+ErsteStunde-Umkehr 09:30-10:30 -> 10:30-16:00 ohne (5 ATR)   1R    gegen 551 1.24 13139 496 1.19 9631 182 1.06  1470
+ErsteStunde-Umkehr 09:30-10:30 -> 10:30-12:00     0.25 ATR Zeit    gegen 551 1.20  5681 496 1.19 5355 182 0.84 -2963
+                Wochentag Mi long 09:35-16:00      0.5 ATR Zeit      mit 115 1.27  3326 100 1.19 2566  38 0.60 -3295
+                Wochentag Mo long 09:35-16:00     0.25 ATR   1R      mit 100 1.36  1931  96 1.19 1207  34 1.31   924
+ErsteStunde-Umkehr 09:30-10:30 -> 10:30-16:00 ohne (5 ATR)   2R    gegen 551 1.24 13139 496 1.19 9631 182 1.06  1470
+                Wochentag Mo long 09:35-16:00      0.5 ATR Zeit      mit 100 1.22  2274  96 1.18 1918  34 1.47  2272
+     Mittag-Umkehr 09:30-12:00 -> 12:00-16:00 ohne (5 ATR)   1R    gegen 551 1.21  8791 496 1.16 6425 182 0.98  -480
+     Mittag-Umkehr 09:30-12:00 -> 12:00-16:00 ohne (5 ATR)   2R    gegen 551 1.21  8791 496 1.16 6425 182 0.98  -480
+     Mittag-Umkehr 09:30-12:00 -> 12:00-16:00 ohne (5 ATR) Zeit    gegen 551 1.21  8791 496 1.16 6425 182 0.98  -480
+                Wochentag Mo long 09:35-16:00      0.5 ATR   2R      mit 100 1.26  2632  96 1.16 1697  34 1.30  1465
+
+Je Regel beste Variante nach Lernen (Ueberblick, 'mit'):
+                                        regel         stop ziel richtung  N0  PF0    S0  N1  PF1    S1  N2  PF2    S2
+                Vor-Feiertag long 09:35-16:00      0.1 ATR Zeit      mit  22 2.58  1285  21 0.85  -176   7 0.00  -610
+               OPEX-Woche Mo long 09:35-16:00     0.25 ATR   1R      mit  24 2.27  1202  22 1.12   192   8 1.35   239
+                Wochentag Fr long 09:35-16:00      0.1 ATR Zeit      mit 110 1.76  3676  99 0.94  -325  35 0.81  -445
+                Wochentag Mo long 09:35-16:00 ohne (5 ATR)   2R      mit 100 1.56  5000  96 1.52  4956  34 1.82  3471
+                 Monatsmitte long 09:35-16:00      0.5 ATR Zeit      mit  56 1.49  2700  49 0.88  -748  18 0.88  -371
+                Wochentag Do long 09:35-16:00      0.1 ATR Zeit      mit 112 1.48  2442  97 0.71 -1498  37 0.89  -271
+                Wochentag Mi long 09:35-16:00      0.5 ATR   1R      mit 115 1.44  4374 100 1.14  1624  38 0.69 -2302
+      LetzteStunde 09:30-15:00 -> 15:00-16:00      0.5 ATR Zeit      mit 550 1.43  8570 496 0.89 -2645 182 0.82 -2101
+           Optionsverfall Fr long 09:35-16:00      0.1 ATR Zeit      mit  26 1.34   403  23 0.22  -948   8 1.03    17
+    Nacht-Richtung 00:00-09:30 -> 09:35-16:00      0.1 ATR Zeit      mit 550 1.25  6151 495 0.93 -1866 182 0.89 -1523
+           Gap-and-Go >= 0.3 ATR -> bis 16:00     0.25 ATR   2R      mit 244 1.20  3765 241 1.11  2251 105 1.06   720
+           Gap-and-Go >= 0.2 ATR -> bis 16:00     0.25 ATR   2R      mit 333 1.20  5114 313 1.02   660 125 0.94  -908
+       LetzteHalbe 09:30-15:30 -> 15:30-16:00      0.5 ATR Zeit      mit 551 1.19  3153 495 0.75 -5443 182 0.76 -2267
+           Gap-and-Go >= 0.1 ATR -> bis 16:00      0.5 ATR   2R      mit 426 1.14  6934 403 0.90 -5284 154 1.11  2856
+             Gap-Fade >= 0.3 ATR -> bis 16:00      0.5 ATR Zeit      mit 244 1.13  3938 241 1.16  5054 105 0.80 -3922
+             Gap-Fade >= 0.2 ATR -> bis 16:00      0.5 ATR Zeit      mit 333 1.12  4818 313 1.16  6138 125 0.91 -2111
+             Gap-Fade >= 0.1 ATR -> bis 16:00      0.5 ATR Zeit      mit 426 1.07  3673 403 1.11  5767 154 0.91 -2480
+             Gap-Fade >= 0.1 ATR -> bis 12:00 ohne (5 ATR) Zeit      mit 426 1.04  1514 403 0.98  -784 154 1.24  5014
+             Gap-Fade >= 0.3 ATR -> bis 12:00      0.1 ATR Zeit      mit 244 1.03   373 241 0.98  -187 105 0.96  -268
+                Wochentag Di long 09:35-16:00     0.25 ATR Zeit      mit 114 1.01   116 104 0.90  -987  38 1.26  1264
+             Gap-Fade >= 0.2 ATR -> bis 12:00 ohne (5 ATR)   2R      mit 333 1.01   322 313 1.07  2385 125 1.32  5494
+     Mittag-Umkehr 09:30-12:00 -> 12:00-14:00      0.1 ATR   1R      mit 551 0.97  -399 496 0.76 -3866 182 0.89  -847
+     Mittag-Umkehr 09:30-12:00 -> 12:00-16:00      0.1 ATR   1R      mit 551 0.95  -661 496 0.76 -3998 182 0.91  -721
+ErsteStunde-Umkehr 09:30-10:30 -> 10:30-16:00     0.25 ATR   2R      mit 551 0.95 -2095 496 0.83 -7686 182 0.97  -591
+       IntradayMom 09:30-10:00 -> 15:00-16:00      0.5 ATR Zeit      mit 550 0.94 -1396 496 1.07  1549 182 0.97  -346
+ErsteStunde-Umkehr 09:30-10:30 -> 10:30-12:00     0.25 ATR   2R      mit 551 0.92 -2657 496 0.82 -5761 182 1.09  1479
+       IntradayMom 09:30-10:00 -> 15:30-16:00     0.25 ATR   1R      mit 550 0.87 -2477 496 0.90 -1960 182 0.79 -1846
+      IntradayMom Vortag-10:00 -> 15:30-16:00      0.1 ATR   2R      mit 550 0.86 -2146 496 0.91 -1423 182 1.32  2002
