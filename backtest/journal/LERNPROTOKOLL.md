@@ -89,3 +89,20 @@ Walk-Forward (jedes Jahr nur aus Vorjahren ausgewählt), 2023–26: +52.656 $ ge
 | FVG auf 15m/1h/4h mit LTF-Einstieg | Median-PF ≈ 1, 2026 meist < 1 | nein; nur **Tages-IFVG** trägt |
 
 Lektion 10: **Bei Stop-Order-Einstiegen nie zur Eröffnung der Auslöse-Kerze einsteigen**, sonst entsteht ein Blick in die Zukunft. Immer erst ab dem Moment der Berührung rechnen.
+
+---
+# Runde 222: Alles verbunden, LucidFlex-Geschäft mit echten Regeln (Hilfecenter 09/2026)
+Ablauf: Eval (Ziel, EOD-Trailing, min. 2 Tage, Konsistenz 50 %) → Funded (5 einzelne Tage ≥ 150 bzw. 250 $, 50 % bis 2.000 bzw. 3.000 $, min. 500 $, 90 % Anteil, max. 5 Auszahlungen) → neue Eval. Eval-Gebühr angenommen 150 / 300 $.
+Kennzahl: netto in 12 Monaten je Konto-Platz. Auswahl mit Starts 10/2021–09/2024, Test mit Starts Q4/2025 (bis 09/2026).
+
+| Konto | Aufstellung | Lernen netto/12 M | Test netto | Evals/Jahr |
+|---|---|---|---|---|
+| 50K | ORB Pro 2 | 2.549 $ | −14 $ | 3,0 |
+| 50K | Kombi P2 C1 L2 | 5.698 $ | 7.769 $ | 2,7 (Test) |
+| 50K | Bestes „alles“: P3 C1 L2+2@45 B1 I2 HG1 M1 | 8.786 $ | 7.839 $ | ~9 |
+| 150K | ORB Pro 2 | 802 $ | 208 $ | 1 |
+| 150K | Kombi P2 C1 L2 | 3.896 $ | 9.324 $ | 2 |
+| 150K | **Bestes „alles“: P3 C2 L2+2@45 B1 I2 HG1** | **10.006 $** | **12.363 $** | ~3 |
+
+Lektion 11: Bei **50K** bringt „alles“ im Test nicht mehr als die Kombi, braucht aber dreimal so viele Evals (anfällig für Gebühren und Stress). → **50K: Kombi P2 C1 L2.**
+Bei **150K** gewinnt „alles“ in Lernen UND Test klar. → **150K: P3 C2 L2+2@45 B1 I2 HG1.** (HG wurde ohne Netting addiert, das ist eine Näherung.)
