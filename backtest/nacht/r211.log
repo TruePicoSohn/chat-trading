@@ -25,3 +25,10 @@ Ausgangslage (Kosten 2,48 $ + 1 Tick je Seite):
   ORB: 12 Monate Median +10,406 $, schlechteste 5 % -112 $, Jahre im Minus 5.3% | max. Rueckgang Median -3,264 $, schlimmste 5 % -6,262 $ | Lucid-Eval bestanden 55%
 
 (d) Walk-Forward: jedes Jahr Kontrakte (P,B,C,L je 0-3, max 6 gesamt) nur aus Vorjahren (Gewinn/max. Rueckgang):
+  2023: gewaehlt P2 B1 C2 L1 ->  +14,343 $ (PF 1.48) | fest P2 C1 L2  +15,320 $ | ORB Pro 2   +7,589 $
+  2024: gewaehlt P2 B1 C1 L1 ->  +14,556 $ (PF 1.45) | fest P2 C1 L2  +15,203 $ | ORB Pro 2   +8,483 $
+  2025: gewaehlt P1 B1 C0 L2 ->  +10,326 $ (PF 1.48) | fest P2 C1 L2  +13,328 $ | ORB Pro 2   +7,980 $
+  2026: gewaehlt P1 B1 C0 L1 ->  +13,431 $ (PF 2.09) | fest P2 C1 L2  +23,346 $ | ORB Pro 2  +11,253 $
+  Summe 2023-26: Walk-Forward +52,656 $ | fest NEU +67,197 $ | ORB Pro +35,305 $
+
+(e) Kontrakte je Kontogroesse (Starts 2021-24):
