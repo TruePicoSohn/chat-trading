@@ -1,0 +1,34 @@
+Journal: 1224 Trades 2021-10-22..2026-09-23 | Lernen 546 | Pruefen 496 | Test 2026 182
+  Lernen 2021-23   PF 1.48 Summe  +12,654 $ Treffer 23%
+  Pruefen 2024-25  PF 1.33 Summe   +8,231 $ Treffer 19%
+  Test 2026        PF 1.60 Summe   +5,627 $ Treffer 18%
+
+Lektion A - schlechte Bereiche: 47 Kandidaten, 0 auf Lern-Daten schlecht, davon 0 auf Pruef-Daten bestaetigt
+Empty DataFrame
+Columns: [Merkmal, Bereich, N_lern, PF_lern, Summe_lern, N_pruef, PF_pruef, Summe_pruef, gelernt, bestaetigt]
+Index: []
+
+Abschlusstest 2026 mit allen bestaetigten Filtern:
+  Lernen     ohne Filter N  546 PF 1.48 Summe +12,654 | mit Filter N  546 PF 1.48 Summe +12,654
+  Pruefen    ohne Filter N  496 PF 1.33 Summe  +8,231 | mit Filter N  496 PF 1.33 Summe  +8,231
+  Test 2026  ohne Filter N  182 PF 1.60 Summe  +5,627 | mit Filter N  182 PF 1.60 Summe  +5,627
+
+Lektion B - Verlust-Trades: wie weit waren sie vorher im Plus? (Lern-Daten)
+  MFE >= 10 Pkt vor dem Stop: 72% der Stops
+  MFE >= 20 Pkt vor dem Stop: 53% der Stops
+  MFE >= 30 Pkt vor dem Stop: 41% der Stops
+  MFE >= 45 Pkt vor dem Stop: 29% der Stops
+  MFE >= 60 Pkt vor dem Stop: 21% der Stops
+  Gewinner: Ø MAE 14.2 Pkt, 30% waren zwischendurch >= 20 Pkt im Minus
+  Break-even ab +20 Pkt: Lernen PF 1.27 (-9,062 $) | Pruefen PF 1.20 (-5,483 $) | Test 2026 PF 2.03 (  -518 $)
+  Break-even ab +30 Pkt: Lernen PF 1.22 (-9,045 $) | Pruefen PF 1.25 (-4,127 $) | Test 2026 PF 1.81 (  -932 $)
+  Break-even ab +45 Pkt: Lernen PF 1.39 (-5,027 $) | Pruefen PF 1.27 (-3,152 $) | Test 2026 PF 1.62 (-1,135 $)
+  Break-even ab +60 Pkt: Lernen PF 1.53 (-1,399 $) | Pruefen PF 1.28 (-2,464 $) | Test 2026 PF 1.64 (  -547 $)
+  Break-even ab +90 Pkt: Lernen PF 1.57 (  +737 $) | Pruefen PF 1.37 (   +26 $) | Test 2026 PF 1.67 (  -120 $)
+
+Lektion C - Ergebnis abhaengig von der Verlustserie davor (alle Jahre):
+  nach 0-0 Verlusten in Folge: N  253 PF 0.91 Ø -4.6 $
+  nach 1-2 Verlusten in Folge: N  376 PF 1.44 Ø +22.0 $
+  nach 3-5 Verlusten in Folge: N  312 PF 1.53 Ø +25.8 $
+  nach 6-99 Verlusten in Folge: N  283 PF 1.83 Ø +40.1 $
+  laengste Verlustserie: 27 | Anteil Monate im Plus: 65%

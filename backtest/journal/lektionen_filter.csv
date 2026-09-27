@@ -1,0 +1,48 @@
+Merkmal,Bereich,N_lern,PF_lern,Summe_lern,N_pruef,PF_pruef,Summe_pruef,gelernt,bestaetigt
+Wochentag,= Mo,99,0.93,-383,96,1.19,927,False,False
+Monatswechsel,= 1,53,1.06,149,48,2.28,2899,False,False
+Abstand_SMA20_ATR,unteres Drittel (-inf..-1.06),182,1.12,1073,161,1.3,2410,False,False
+Nacht_Pos,mittleres Drittel (0.32..0.70),182,1.13,1158,161,1.12,1063,False,False
+Nacht_Range_ATR,oberes Drittel (0.70..inf),182,1.14,1276,210,1.61,6274,False,False
+Mit_Trend20,= 0,255,1.16,2052,243,1.32,3880,False,False
+Box_Pkt,unteres Drittel (-inf..20.25),186,1.16,1388,98,1.47,2150,False,False
+ATR5_Pkt,unteres Drittel (-inf..207.70),182,1.19,1579,123,1.65,3604,False,False
+Vortag_Range_ATR,mittleres Drittel (0.84..1.09),181,1.22,1982,157,1.89,6646,False,False
+Vortag_Range_ATR,oberes Drittel (1.09..inf),182,1.28,2629,169,1.3,2627,False,False
+Box_zu_ATR,mittleres Drittel (0.09..0.12),183,1.29,2620,144,1.25,1814,False,False
+Min_nach_0930,unteres Drittel (-inf..5.00),392,1.3,5803,370,1.32,5940,False,False
+Wochentag,= We,114,1.3,1702,100,1.28,1384,False,False
+Luecke_ATR,unteres Drittel (-inf..-0.18),182,1.32,2891,135,1.61,4038,False,False
+Ausbruch_Staerke,mittleres Drittel (0.42..1.05),182,1.33,3112,156,1.11,934,False,False
+Vortrade,= Gewinn,123,1.35,2064,95,0.45,-2888,False,False
+Wochentag,= Tu,113,1.36,1906,104,1.2,1066,False,False
+Ausbruch_Staerke,oberes Drittel (1.05..inf),182,1.39,3436,146,1.79,5365,False,False
+Mit_Vortag,= 1,269,1.43,5611,262,1.32,4261,False,False
+Boxvol_rel,unteres Drittel (-inf..0.78),182,1.45,3879,150,0.94,-444,False,False
+Richtung,= Short,268,1.47,6212,260,1.51,6672,False,False
+Richtung,= Long,278,1.48,6442,236,1.13,1559,False,False
+Boxvol_rel,oberes Drittel (1.07..inf),181,1.49,4344,186,1.48,4450,False,False
+Boxvol_rel,mittleres Drittel (0.78..1.07),183,1.49,4432,160,1.52,4225,False,False
+Mit_Vortag,= 0,277,1.52,7043,234,1.34,3970,False,False
+Vortrade,= Verlust,422,1.52,10653,401,1.56,11120,False,False
+Monatswechsel,= 0,493,1.52,12506,448,1.23,5332,False,False
+Box_zu_ATR,unteres Drittel (-inf..0.09),182,1.54,4654,134,1.35,2347,False,False
+Box_Pkt,oberes Drittel (30.83..inf),182,1.54,5105,229,1.24,2992,False,False
+Luecke_ATR,mittleres Drittel (-0.18..0.14),182,1.55,4852,144,0.86,-1140,False,False
+Luecke_ATR,oberes Drittel (0.14..inf),182,1.56,4912,217,1.5,5333,False,False
+Nacht_Pos,oberes Drittel (0.70..inf),182,1.57,4972,210,1.45,4741,False,False
+ATR5_Pkt,oberes Drittel (281.27..inf),182,1.58,5547,191,1.21,2267,False,False
+Abstand_SMA20_ATR,oberes Drittel (1.19..inf),182,1.58,5008,150,1.25,1884,False,False
+Box_zu_ATR,oberes Drittel (0.12..inf),181,1.6,5380,218,1.37,4070,False,False
+Nacht_Range_ATR,unteres Drittel (-inf..0.51),184,1.62,5350,146,0.6,-3100,False,False
+ATR5_Pkt,mittleres Drittel (207.70..281.27),182,1.65,5529,182,1.26,2361,False,False
+Wochentag,= Fr,109,1.68,3544,99,1.3,1534,False,False
+Nacht_Range_ATR,mittleres Drittel (0.51..0.70),180,1.68,6029,140,1.72,5057,False,False
+Ausbruch_Staerke,unteres Drittel (-inf..0.42),182,1.73,6106,194,1.19,1933,False,False
+Abstand_SMA20_ATR,mittleres Drittel (-1.06..1.19),182,1.74,6574,185,1.41,3938,False,False
+Box_Pkt,mittleres Drittel (20.25..30.83),178,1.75,6162,169,1.38,3089,False,False
+Nacht_Pos,unteres Drittel (-inf..0.32),182,1.76,6525,125,1.4,2427,False,False
+Mit_Trend20,= 1,291,1.78,10603,253,1.33,4351,False,False
+Min_nach_0930,oberes Drittel (5.00..inf),154,1.96,6851,126,1.34,2292,False,False
+Vortag_Range_ATR,unteres Drittel (-inf..0.84),183,1.98,8043,170,0.88,-1042,False,False
+Wochentag,= Th,111,2.14,5885,97,1.67,3320,False,False
