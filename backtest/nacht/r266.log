@@ -1,0 +1,13 @@
+=== Deflated Sharpe (Tagesergebnisse; Versuche = Varianten der Maschine je Markt x 3 Modi)
+  Gold-Bot intraday: Sharpe/Jahr 1.51 | 100,000 Versuche -> DSR 0.091
+  Gold-Bot intraday: Sharpe/Jahr 1.51 | 1,000,000 Versuche -> DSR 0.026
+=== Korrelation Tagesergebnisse MNQ-Plan vs. Gold-Bot: -0.03
+=== Lucid 50K Flex, 12-Monats-Fenster (Start alle 5 Handelstage 10/2021-09/2025) - Gold 2021-25 in-sample!
+Aufstellung | Monate mit Auszahlung Median | geplatzt/Jahr | Netto/Jahr Median (5 % schlechteste) | Jahre mit Verlust
+  MNQ-Plan allein    |   4 |  3.6 |    5,018 $ (     973 $) |   0%
+  Gold-Bot x1 allein |   0 |  0.0 |     -150 $ (    -150 $) |  82%
+  Gold-Bot x3 allein |   1 |  0.6 |      582 $ (    -300 $) |  46%
+  MNQ + Gold x1      |   4 |  3.3 |    5,654 $ (     588 $) |   0%
+  MNQ + Gold x2      |   4 |  4.0 |    5,091 $ (     192 $) |   1%
+  MNQ + Gold x3      |   5 |  4.4 |    8,463 $ (   1,281 $) |   0%
+=== Nur 2026 (fuer Gold ungesehen): MNQ +34,844 $ | Gold x1 +5,836 $ | zusammen +40,680 $ | groesster Rueckgang zusammen -2,289 $

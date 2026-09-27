@@ -229,3 +229,17 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   **MGC: 2026 +5.684 $ (PF 1,81), besser als 94 % der Zufallsrichtungen** → einziger Kandidat (ORB-Fehlausbruch zur Gold-Eröffnung, Range-Ausbruch 60m, Asien-Range-Ausbruch, MACD 60m, Pinbar 15m, VWAP-Kreuz); schwach 2023/24 (PF 1,04/1,16).
   → **Lektion 23: Jeder Markt braucht eigene Forschung – und die meisten liefern nichts Belastbares. Gold ist ein Kandidat für den Papier-/Vorwärtstest, kein fertiger Bot.
   In trendstarken Jahren gewinnt auch Zufallsrichtung mit Stop und Halten (Zufall-Median positiv) – deshalb IMMER gegen Zufall auf denselben Einstiegen vergleichen.**
+
+---
+# Runden 258–266: Rest-Programm je Markt (Bibliothek, Volumenprofil, Swing, FVG-Ketten) + Prüfprogramm
+- Gold-Pine gegen Backtest (r258): Signale 94–100 % gleich (Rest = 4h-Raster des Trend-Scores).
+- Bibliothek (r147-Protokoll, ~48.000 Kombis je Markt): MNQ 7,3 % vs. Münze 4,3 %; MES 2,0/1,2; BTC 1,3/0,6; **MGC 0,8/0,8; MCL 0,5/0,5 (nichts)**.
+- Volumenprofil/Vortag (r260): **Öl 80-%-Regel** 10,5 % vs. 1,1 % Münze; MES leicht; Gold/BTC nichts. FVG/IFVG-Ketten (r262): nirgends.
+- Swing 1h/4h/Tag, 1–10 Tage halten (r261): Gold 933 vs. 423 robust (Trendjahre!), **MES: Gegenrichtung gewinnt (Rücksetzer kaufen)**, Öl leicht.
+- **Auswahl-Test über alle Quellen (r264, Top-20 nach Lernen+Prüfen → PF 2026, gegen dieselbe Auswahl aus Kontrollen):**
+  MNQ Maschine 1,38 vs. 1,15 | **Gold Maschine 1,71 vs. 0,71** | Gold Swing 1,05 vs. 1,38 (= Trend-Glück) | **MES Swing gegen 1,50 vs. 0,70** | **Öl Swing 1,38 vs. 1,00** | BTC nirgends.
+- **Bots mit Zufallsrichtungs-Kontrolle auf 2026:** Gold intraday +5.684 $ (6 % Zufall ≥), **MES-Swing Rücksetzer +6.218 $ (2 %)**, **Öl-Swing +9.418 $ (2 %)**.
+- **Deflated Sharpe (Mehrfachtest-Korrektur):** MNQ-Plan 0,86–0,96 | **MES-Swing 0,45–0,69** | Gold intraday 0,03–0,09 | Öl-Swing 0,03–0,10.
+- Lucid: kein Halten über Nacht (flat 16:45 ET) → Swing-Bots nur für eigenes/Live-Konto. MNQ + Gold x3 auf einem Lucid-Konto: 8.463 $/Jahr statt 5.018 $ (Gold in-sample!), 2026: MNQ +34.844 $, Gold +5.836 $, Korrelation −0,03.
+  → **Lektion 24: Nach allen Prüfungen ist nur MNQ wirklich belastbar. MES-Swing (Rücksetzer kaufen) ist der beste Zweitkandidat (eigenes Konto). Gold und Öl bestehen den Zufallstest 2026,
+  aber nicht die Mehrfachtest-Korrektur → nur Papier-/Vorwärtstest. Einzelne gute Testjahre reichen nicht; die DSR entscheidet mit.**
