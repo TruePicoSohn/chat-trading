@@ -1,0 +1,254 @@
+Strategie,N 21-23,PF 21-23,$ 21-23,N 24-25,PF 24-25,$ 24-25,N 2026,PF 2026,$ 2026,Jahre>1
+N1 Noise-Area N14 alle 15min Stop Grenze,387,1.27,6707,313,1.23,5908,117,1.17,2044,6
+N1 Noise-Area N14 alle 15min Stop VWAP,387,1.22,6596,313,1.17,5167,117,1.05,724,5
+N1 Noise-Area N14 alle 15min Stop Grenze+VWAP,387,1.27,6672,313,1.22,5777,117,1.18,2152,5
+N1 Noise-Area N14 alle 30min Stop Grenze,341,1.44,9167,280,1.3,6618,106,1.19,2040,6
+N1 Noise-Area N14 alle 30min Stop VWAP,341,1.49,11323,280,1.18,4831,106,1.02,279,6
+N1 Noise-Area N14 alle 30min Stop Grenze+VWAP,341,1.43,9062,280,1.29,6389,106,1.18,1967,6
+N1 Noise-Area N14 alle 60min Stop Grenze,311,1.51,8678,248,1.24,5191,92,1.17,1673,6
+N1 Noise-Area N14 alle 60min Stop VWAP,311,1.51,10025,248,1.23,5143,92,1.03,314,6
+N1 Noise-Area N14 alle 60min Stop Grenze+VWAP,311,1.51,8647,248,1.24,5087,92,1.17,1645,6
+N1 Noise-Area N30 alle 15min Stop Grenze,363,1.41,9641,305,1.12,3322,113,1.09,1048,5
+N1 Noise-Area N30 alle 15min Stop VWAP,363,1.31,9135,305,1.11,3617,113,1.03,479,5
+N1 Noise-Area N30 alle 15min Stop Grenze+VWAP,363,1.4,9560,305,1.11,3167,113,1.09,1088,5
+N1 Noise-Area N30 alle 30min Stop Grenze,329,1.45,9355,283,1.14,3730,101,1.1,1110,6
+N1 Noise-Area N30 alle 30min Stop VWAP,329,1.43,10516,283,1.11,3244,101,0.99,-98,4
+N1 Noise-Area N30 alle 30min Stop Grenze+VWAP,329,1.44,9289,283,1.13,3489,101,1.09,1041,6
+N1 Noise-Area N30 alle 60min Stop Grenze,291,1.55,9344,250,1.1,2515,89,1.03,322,6
+N1 Noise-Area N30 alle 60min Stop VWAP,291,1.41,8516,250,1.09,2246,89,0.94,-768,5
+N1 Noise-Area N30 alle 60min Stop Grenze+VWAP,291,1.55,9323,250,1.1,2404,89,1.03,298,6
+N1 Noise-Area N90 alle 15min Stop Grenze,312,1.34,6625,306,1.11,3243,111,1.04,545,4
+N1 Noise-Area N90 alle 15min Stop VWAP,312,1.27,6616,306,1.06,1910,111,0.96,-595,2
+N1 Noise-Area N90 alle 15min Stop Grenze+VWAP,312,1.33,6601,306,1.1,3149,111,1.05,588,4
+N1 Noise-Area N90 alle 30min Stop Grenze,286,1.51,8624,282,1.06,1562,100,0.92,-1065,3
+N1 Noise-Area N90 alle 30min Stop VWAP,286,1.35,7493,282,1.0,13,100,0.81,-2904,3
+N1 Noise-Area N90 alle 30min Stop Grenze+VWAP,286,1.5,8561,282,1.05,1377,100,0.91,-1131,3
+N1 Noise-Area N90 alle 60min Stop Grenze,252,1.51,7249,239,1.08,1977,89,0.9,-1222,4
+N1 Noise-Area N90 alle 60min Stop VWAP,252,1.37,6531,239,1.1,2541,89,0.86,-1829,4
+N1 Noise-Area N90 alle 60min Stop Grenze+VWAP,252,1.51,7228,239,1.08,1897,89,0.89,-1239,4
+N2 VWAP-Trend alle 5min ab 9:35,552,1.04,3099,496,0.94,-4163,182,0.76,-9421,2
+N2 VWAP-Trend alle 5min ab 10:00,552,1.11,6841,496,0.86,-10214,182,0.73,-9884,2
+N2 VWAP-Trend alle 15min ab 9:35,552,0.99,-688,496,1.04,2600,182,0.79,-7901,3
+N2 VWAP-Trend alle 15min ab 10:00,552,1.26,15307,496,0.85,-11149,182,0.85,-4302,3
+N2 VWAP-Trend alle 30min ab 9:35,552,1.15,9943,496,1.01,535,182,0.9,-3274,3
+N2 VWAP-Trend alle 30min ab 10:00,552,1.15,9514,496,0.87,-9081,182,0.93,-2126,4
+N2 VWAP-Trend alle 60min ab 9:35,552,1.14,8834,496,0.96,-2925,182,0.95,-1683,3
+N2 VWAP-Trend alle 60min ab 10:00,552,1.19,11620,496,0.94,-4043,182,0.76,-7772,4
+"N3 IB-Ausbruch mit Ziel 0,5 IB Stop IB-Mitte [alle]",508,1.19,5201,455,1.08,2137,161,0.68,-5973,5
+"N3 IB-Ausbruch mit Ziel 0,5 IB Stop IB-Mitte [IB eng]",236,1.15,1527,209,0.94,-618,56,0.71,-1381,4
+"N3 IB-Ausbruch gegen Ziel 0,5 IB Stop IB-Mitte [alle]",508,0.75,-8598,455,0.88,-3924,161,1.26,3529,1
+"N3 IB-Ausbruch gegen Ziel 0,5 IB Stop IB-Mitte [IB eng]",236,0.67,-4369,209,0.93,-731,56,1.19,677,1
+"N3 IB-Ausbruch mit Ziel 0,5 IB Stop andere IB-Seite [alle]",508,1.16,4867,455,1.15,4463,161,0.87,-2223,5
+"N3 IB-Ausbruch mit Ziel 0,5 IB Stop andere IB-Seite [IB eng]",236,1.18,1976,209,1.09,993,56,1.05,198,5
+"N3 IB-Ausbruch gegen Ziel 0,5 IB Stop andere IB-Seite [alle]",508,0.77,-8766,455,1.04,1075,161,1.2,3070,3
+"N3 IB-Ausbruch gegen Ziel 0,5 IB Stop andere IB-Seite [IB eng]",236,0.78,-3118,209,1.12,1319,56,1.26,992,2
+"N3 IB-Ausbruch mit Ziel 1,0 IB Stop IB-Mitte [alle]",508,1.15,5295,455,0.94,-2085,161,0.81,-3953,3
+"N3 IB-Ausbruch mit Ziel 1,0 IB Stop IB-Mitte [IB eng]",236,1.14,1940,209,0.84,-2321,56,0.84,-954,3
+"N3 IB-Ausbruch gegen Ziel 1,0 IB Stop IB-Mitte [alle]",508,0.81,-7851,455,0.85,-6234,161,1.02,330,1
+"N3 IB-Ausbruch gegen Ziel 1,0 IB Stop IB-Mitte [IB eng]",236,0.79,-3481,209,0.84,-2512,56,0.76,-1332,0
+"N3 IB-Ausbruch mit Ziel 1,0 IB Stop andere IB-Seite [alle]",508,1.12,4774,455,1.03,1141,161,0.97,-564,4
+"N3 IB-Ausbruch mit Ziel 1,0 IB Stop andere IB-Seite [IB eng]",236,1.12,2010,209,0.96,-640,56,1.14,704,5
+"N3 IB-Ausbruch gegen Ziel 1,0 IB Stop andere IB-Seite [alle]",508,0.82,-8571,455,0.94,-2357,161,1.03,490,1
+"N3 IB-Ausbruch gegen Ziel 1,0 IB Stop andere IB-Seite [IB eng]",236,0.85,-2895,209,1.02,325,56,0.89,-611,1
+N3 IB-Ausbruch mit bis 16:00 Stop IB-Mitte [alle],508,1.23,8388,455,1.09,3433,161,0.75,-5613,5
+N3 IB-Ausbruch mit bis 16:00 Stop IB-Mitte [IB eng],236,1.13,2015,209,1.04,691,56,0.77,-1506,3
+N3 IB-Ausbruch gegen bis 16:00 Stop IB-Mitte [alle],508,0.83,-7762,455,0.85,-6273,161,0.98,-371,1
+N3 IB-Ausbruch gegen bis 16:00 Stop IB-Mitte [IB eng],236,0.91,-1676,209,0.79,-3473,56,0.77,-1420,1
+N3 IB-Ausbruch mit bis 16:00 Stop andere IB-Seite [alle],508,1.19,7987,455,1.12,5259,161,0.89,-2182,5
+N3 IB-Ausbruch mit bis 16:00 Stop andere IB-Seite [IB eng],236,1.13,2328,209,1.08,1488,56,1.13,719,4
+N3 IB-Ausbruch gegen bis 16:00 Stop andere IB-Seite [alle],508,0.83,-8894,455,0.94,-2771,161,1.0,36,2
+N3 IB-Ausbruch gegen bis 16:00 Stop andere IB-Seite [IB eng],236,0.91,-1950,209,0.92,-1381,56,0.91,-588,2
+"N3 IB-Ausbruch mit Ziel 0,5 IB Stop IB-Mitte [IB normal]",257,1.13,2089,219,1.32,4224,93,0.69,-3519,4
+"N3 IB-Ausbruch gegen Ziel 0,5 IB Stop IB-Mitte [IB normal]",257,0.86,-2603,219,0.77,-4127,93,1.18,1646,2
+"N3 IB-Ausbruch mit Ziel 0,5 IB Stop andere IB-Seite [IB normal]",257,1.07,1345,219,1.33,4635,93,0.92,-802,4
+"N3 IB-Ausbruch gegen Ziel 0,5 IB Stop andere IB-Seite [IB normal]",257,0.83,-3623,219,0.93,-1104,93,1.17,1661,2
+"N3 IB-Ausbruch mit Ziel 1,0 IB Stop IB-Mitte [IB normal]",257,1.08,1639,219,1.09,1607,93,0.84,-2081,3
+"N3 IB-Ausbruch gegen Ziel 1,0 IB Stop IB-Mitte [IB normal]",257,0.88,-2863,219,0.75,-5503,93,0.98,-197,0
+"N3 IB-Ausbruch mit Ziel 1,0 IB Stop andere IB-Seite [IB normal]",257,1.05,1087,219,1.16,2994,93,1.02,198,4
+"N3 IB-Ausbruch gegen Ziel 1,0 IB Stop andere IB-Seite [IB normal]",257,0.85,-3769,219,0.81,-4390,93,1.0,31,1
+N3 IB-Ausbruch mit bis 16:00 Stop IB-Mitte [IB normal],257,1.21,4332,219,1.26,4692,93,0.8,-2624,3
+N3 IB-Ausbruch gegen bis 16:00 Stop IB-Mitte [IB normal],257,0.81,-4579,219,0.82,-4201,93,1.05,507,2
+N3 IB-Ausbruch mit bis 16:00 Stop andere IB-Seite [IB normal],257,1.16,3658,219,1.28,5563,93,0.93,-872,4
+N3 IB-Ausbruch gegen bis 16:00 Stop andere IB-Seite [IB normal],257,0.81,-5037,219,0.89,-2717,93,1.07,872,2
+"N3 IB-Ausbruch mit Ziel 0,5 IB Stop IB-Mitte [IB weit]",15,3.52,1585,27,0.65,-1470,12,0.56,-1072,3
+"N3 IB-Ausbruch gegen Ziel 0,5 IB Stop IB-Mitte [IB weit]",15,0.26,-1626,27,1.33,934,12,2.08,1206,3
+"N3 IB-Ausbruch mit Ziel 0,5 IB Stop andere IB-Seite [IB weit]",15,3.32,1546,27,0.7,-1165,12,0.45,-1619,3
+"N3 IB-Ausbruch gegen Ziel 0,5 IB Stop andere IB-Seite [IB weit]",15,0.23,-2025,27,1.29,860,12,1.22,416,3
+"N3 IB-Ausbruch mit Ziel 1,0 IB Stop IB-Mitte [IB weit]",15,3.36,1716,27,0.7,-1371,12,0.63,-919,2
+"N3 IB-Ausbruch gegen Ziel 1,0 IB Stop IB-Mitte [IB weit]",15,0.32,-1507,27,1.62,1781,12,2.67,1859,3
+"N3 IB-Ausbruch mit Ziel 1,0 IB Stop andere IB-Seite [IB weit]",15,3.19,1677,27,0.72,-1213,12,0.52,-1465,2
+"N3 IB-Ausbruch gegen Ziel 1,0 IB Stop andere IB-Seite [IB weit]",15,0.27,-1907,27,1.58,1708,12,1.56,1069,3
+N3 IB-Ausbruch mit bis 16:00 Stop IB-Mitte [IB weit],15,3.81,2041,27,0.57,-1949,12,0.41,-1483,2
+N3 IB-Ausbruch gegen bis 16:00 Stop IB-Mitte [IB weit],15,0.32,-1507,27,1.49,1401,12,1.36,541,3
+N3 IB-Ausbruch mit bis 16:00 Stop andere IB-Seite [IB weit],15,3.62,2002,27,0.59,-1792,12,0.33,-2029,2
+N3 IB-Ausbruch gegen bis 16:00 Stop andere IB-Seite [IB weit],15,0.27,-1907,27,1.45,1327,12,0.89,-249,2
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung bis 16:00 [alle],541,1.08,3588,483,1.17,7078,176,0.96,-941,4
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung bis 16:00 [NR7],84,1.33,1793,85,0.87,-751,22,1.16,316,5
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung bis 16:00 [alle],541,0.99,-370,483,0.87,-5800,176,0.99,-114,1
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung bis 16:00 [NR7],84,1.56,2914,85,1.1,604,22,1.35,679,6
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung Ziel 1R [alle],541,0.81,-6995,483,0.98,-791,176,0.85,-2764,0
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung Ziel 1R [NR7],84,0.71,-1152,85,0.59,-1982,22,0.85,-217,0
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung Ziel 1R [alle],541,1.09,2650,483,0.86,-4821,176,1.04,583,4
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung Ziel 1R [NR7],84,1.04,127,85,1.08,278,22,0.84,-240,3
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung Ziel 2R [alle],541,0.9,-4129,483,1.05,1994,176,0.87,-2676,1
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung Ziel 2R [NR7],84,0.8,-973,85,0.72,-1555,22,0.94,-101,1
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung Ziel 2R [alle],541,0.87,-5375,483,0.8,-8715,176,1.23,4404,2
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung Ziel 2R [NR7],84,0.82,-867,85,0.95,-256,22,1.1,172,4
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand bis 16:00 [alle]",541,1.05,1459,483,0.87,-3754,176,1.02,224,3
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand bis 16:00 [NR7]",84,0.61,-1337,85,0.46,-2031,22,0.3,-949,1
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand bis 16:00 [alle]",541,0.85,-4283,483,0.89,-3077,176,1.05,678,2
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand bis 16:00 [NR7]",84,1.26,807,85,1.06,214,22,1.91,948,4
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand Ziel 1R [alle]",541,0.81,-3683,483,0.7,-6029,176,0.64,-3794,0
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand Ziel 1R [NR7]",84,0.4,-1508,85,0.5,-1291,22,0.14,-1043,0
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand Ziel 1R [alle]",541,0.83,-3138,483,0.86,-2649,176,1.01,122,2
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand Ziel 1R [NR7]",84,0.91,-154,85,0.64,-852,22,1.47,253,2
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand Ziel 2R [alle]",541,0.82,-4524,483,0.77,-5714,176,0.72,-3578,1
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand Ziel 2R [NR7]",84,0.59,-1115,85,0.55,-1411,22,0.29,-866,0
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand Ziel 2R [alle]",541,0.94,-1345,483,0.81,-4693,176,1.14,1547,2
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand Ziel 2R [NR7]",84,1.18,406,85,0.91,-256,22,1.63,471,5
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung bis 16:00 [alle],396,1.27,9039,366,1.32,10719,135,1.16,2559,6
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung bis 16:00 [NR7],77,1.67,3794,79,0.96,-257,20,0.97,-65,4
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung bis 16:00 [alle],396,0.82,-7471,366,0.79,-8422,135,0.65,-7301,1
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung bis 16:00 [NR7],77,1.01,91,79,0.74,-2026,20,1.11,296,2
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 1R [alle],396,1.17,5156,366,1.21,6174,135,1.28,3963,6
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 1R [NR7],77,1.49,2163,79,1.03,188,20,1.0,4,4
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung Ziel 1R [alle],396,0.78,-8191,366,0.76,-9105,135,0.72,-5189,0
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung Ziel 1R [NR7],77,0.62,-2601,79,0.82,-1171,20,0.94,-118,1
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 2R [alle],396,1.25,8275,366,1.32,10474,135,1.25,3844,6
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 2R [NR7],77,1.41,2238,79,0.94,-352,20,0.93,-178,3
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung Ziel 2R [alle],396,0.78,-8830,366,0.75,-10126,135,0.68,-6661,1
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung Ziel 2R [NR7],77,0.83,-1300,79,0.64,-2755,20,0.93,-165,1
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand bis 16:00 [alle]",396,1.39,9985,366,1.18,5069,135,0.98,-266,4
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand bis 16:00 [NR7]",77,2.13,4471,79,0.93,-329,20,0.82,-335,4
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand bis 16:00 [alle]",396,0.9,-3103,366,0.85,-4351,135,0.83,-2479,1
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand bis 16:00 [NR7]",77,1.17,823,79,0.83,-900,20,1.55,995,5
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand Ziel 1R [alle]",396,1.09,1821,366,1.0,77,135,1.03,287,5
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand Ziel 1R [NR7]",77,1.06,188,79,0.77,-895,20,1.16,165,4
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand Ziel 1R [alle]",396,0.78,-5132,366,0.8,-4858,135,0.9,-1054,0
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand Ziel 1R [NR7]",77,0.77,-800,79,1.04,123,20,0.79,-274,2
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand Ziel 2R [alle]",396,1.19,4623,366,1.11,2916,135,1.08,1027,5
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand Ziel 2R [NR7]",77,1.42,1477,79,0.92,-357,20,1.2,288,4
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand Ziel 2R [alle]",396,0.85,-4143,366,0.78,-6226,135,0.86,-1934,1
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand Ziel 2R [NR7]",77,0.72,-1302,79,0.89,-501,20,1.03,46,3
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung bis 16:00 [alle],243,1.54,9077,236,1.41,8838,82,1.2,1982,6
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung bis 16:00 [NR7],62,1.88,3466,67,1.07,345,17,1.2,431,5
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung bis 16:00 [alle],243,0.69,-7996,236,0.71,-8620,82,0.53,-6421,0
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung bis 16:00 [NR7],62,0.94,-333,67,0.81,-1059,17,0.77,-538,2
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 1R [alle],243,1.46,7506,236,1.38,7745,82,1.41,3716,6
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 1R [NR7],62,1.47,1749,67,1.12,568,17,1.05,109,5
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung Ziel 1R [alle],243,0.61,-9769,236,0.68,-9220,82,0.66,-4438,0
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung Ziel 1R [NR7],62,0.55,-2710,67,0.82,-982,17,0.91,-209,0
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 2R [alle],243,1.51,8532,236,1.36,7839,82,1.4,3902,6
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 2R [NR7],62,1.76,2986,67,1.1,497,17,1.44,980,5
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung Ziel 2R [alle],243,0.67,-8513,236,0.71,-8655,82,0.53,-6421,0
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung Ziel 2R [NR7],62,0.74,-1575,67,0.81,-1049,17,0.77,-538,0
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand bis 16:00 [alle]",243,1.43,6826,236,1.28,5182,82,1.12,1091,6
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand bis 16:00 [NR7]",62,1.72,2594,67,1.03,140,17,1.07,123,5
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand bis 16:00 [alle]",243,0.77,-4780,236,0.69,-7221,82,0.48,-6003,0
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand bis 16:00 [NR7]",62,1.22,953,67,0.76,-1156,17,0.46,-1043,3
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 1R [alle]",243,1.18,2585,236,1.43,6106,82,1.21,1637,5
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 1R [NR7]",62,1.22,616,67,1.37,1118,17,1.22,271,6
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand Ziel 1R [alle]",243,0.76,-4356,236,0.59,-8849,82,0.78,-2104,0
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand Ziel 1R [NR7]",62,0.72,-1040,67,0.65,-1529,17,0.76,-366,0
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 2R [alle]",243,1.32,5125,236,1.4,6946,82,1.2,1804,5
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 2R [NR7]",62,1.18,639,67,1.14,523,17,0.84,-295,4
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand Ziel 2R [alle]",243,0.7,-6054,236,0.69,-7220,82,0.64,-3868,0
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand Ziel 2R [NR7]",62,0.63,-1574,67,0.76,-1129,17,0.66,-671,0
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung bis 16:00 [normal],413,0.99,-406,349,1.18,5731,135,0.98,-344,3
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung bis 16:00 [normal],413,0.95,-1914,349,0.91,-3032,135,0.98,-446,1
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung Ziel 1R [normal],413,0.8,-5953,349,1.0,26,135,0.85,-2173,1
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung Ziel 1R [normal],413,1.11,2874,349,0.87,-3517,135,1.04,553,4
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung Ziel 2R [normal],413,0.87,-4715,349,1.05,1570,135,0.9,-1774,1
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung Ziel 2R [normal],413,0.88,-4127,349,0.81,-6411,135,1.25,3938,2
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand bis 16:00 [normal]",413,1.09,1995,349,0.87,-3015,135,1.18,2075,4
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand bis 16:00 [normal]",413,0.83,-3899,349,0.94,-1186,135,0.99,-105,1
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand Ziel 1R [normal]",413,0.89,-1644,349,0.69,-5093,135,0.79,-1720,1
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand Ziel 1R [normal]",413,0.81,-3061,349,0.97,-477,135,0.88,-934,1
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand Ziel 2R [normal]",413,0.84,-3184,349,0.78,-4424,135,0.81,-1930,1
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand Ziel 2R [normal]",413,0.91,-1760,349,0.84,-3004,135,1.11,1036,2
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung bis 16:00 [normal],278,1.17,4288,246,1.44,9829,99,1.14,1672,6
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung bis 16:00 [normal],278,0.8,-5697,246,0.75,-7009,99,0.59,-6537,2
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 1R [normal],278,1.03,814,246,1.25,5183,99,1.36,3865,5
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung Ziel 1R [normal],278,0.88,-3175,246,0.74,-6897,99,0.67,-4882,0
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 2R [normal],278,1.21,5122,246,1.42,9399,99,1.23,2575,6
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung Ziel 2R [normal],278,0.8,-5638,246,0.72,-7841,99,0.66,-5421,1
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand bis 16:00 [normal]",278,1.21,3998,246,1.15,2955,99,0.99,-97,4
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand bis 16:00 [normal]",278,0.84,-3559,246,0.79,-4385,99,0.77,-2602,2
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand Ziel 1R [normal]",278,1.06,855,246,0.96,-617,99,1.08,624,3
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand Ziel 1R [normal]",278,0.81,-3330,246,0.82,-3167,99,0.86,-1193,0
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand Ziel 2R [normal]",278,1.04,791,246,1.07,1311,99,1.14,1321,5
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand Ziel 2R [normal]",278,0.92,-1611,246,0.75,-5052,99,0.81,-1956,1
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung bis 16:00 [normal],148,1.47,5013,141,1.59,7921,54,1.08,518,6
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung bis 16:00 [normal],148,0.56,-7495,141,0.67,-6601,54,0.53,-3856,0
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 1R [normal],148,1.51,5365,141,1.48,6270,54,1.23,1443,6
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung Ziel 1R [normal],148,0.61,-6451,141,0.64,-7164,54,0.74,-1999,0
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 2R [normal],148,1.47,4949,141,1.49,6619,54,1.29,1890,6
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung Ziel 2R [normal],148,0.62,-6429,141,0.66,-6705,54,0.53,-3856,0
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand bis 16:00 [normal]",148,1.37,3793,141,1.29,3532,54,0.97,-225,5
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand bis 16:00 [normal]",148,0.65,-4687,141,0.62,-6030,54,0.47,-4202,0
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 1R [normal]",148,1.11,1085,141,1.47,4394,54,1.13,757,5
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand Ziel 1R [normal]",148,0.81,-2240,141,0.56,-6569,54,0.84,-1070,0
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 2R [normal]",148,1.41,4238,141,1.41,4756,54,1.06,398,6
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand Ziel 2R [normal]",148,0.73,-3501,141,0.63,-5933,54,0.69,-2236,0
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung bis 16:00 [NR4],44,1.83,2201,49,1.52,2098,19,0.56,-913,5
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung bis 16:00 [NR4],44,0.62,-1370,49,0.34,-3372,19,0.84,-347,2
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung Ziel 1R [NR4],44,1.05,110,49,1.47,1165,19,0.78,-374,4
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung Ziel 1R [NR4],44,0.85,-350,49,0.59,-1583,19,1.2,270,1
+N4 LW-Breakout k0.25 mit Stop = Eroeffnung Ziel 2R [NR4],44,1.67,1558,49,1.61,1979,19,0.59,-801,5
+N4 LW-Breakout k0.25 gegen Stop = Eroeffnung Ziel 2R [NR4],44,0.87,-382,49,0.55,-2048,19,1.16,294,2
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand bis 16:00 [NR4]",44,1.42,801,49,1.5,1292,19,0.32,-902,2
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand bis 16:00 [NR4]",44,0.42,-1191,49,0.31,-2104,19,0.88,-164,1
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand Ziel 1R [NR4]",44,0.61,-531,49,1.25,355,19,0.19,-1031,1
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand Ziel 1R [NR4]",44,1.07,77,49,0.42,-1320,19,3.48,802,3
+"N4 LW-Breakout k0.25 mit Stop 0,5x Abstand Ziel 2R [NR4]",44,0.85,-226,49,1.06,120,19,0.39,-782,2
+"N4 LW-Breakout k0.25 gegen Stop 0,5x Abstand Ziel 2R [NR4]",44,1.01,8,49,0.46,-1433,19,1.04,40,2
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung bis 16:00 [NR4],41,1.31,957,41,1.25,1146,16,1.58,952,6
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung bis 16:00 [NR4],41,0.66,-1865,41,1.13,614,16,0.53,-1061,1
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 1R [NR4],41,1.82,2179,41,1.22,803,16,1.06,94,5
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung Ziel 1R [NR4],41,0.52,-2415,41,0.78,-1037,16,0.89,-189,1
+N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 2R [NR4],41,1.29,914,41,1.33,1427,16,1.88,1446,6
+N4 LW-Breakout k0.5 gegen Stop = Eroeffnung Ziel 2R [NR4],41,0.64,-1892,41,1.1,470,16,0.52,-1075,1
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand bis 16:00 [NR4]",41,1.67,1515,41,1.82,2443,16,1.1,167,6
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand bis 16:00 [NR4]",41,0.89,-367,41,1.27,933,16,0.43,-872,3
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand Ziel 1R [NR4]",41,1.48,778,41,2.04,1589,16,0.63,-502,5
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand Ziel 1R [NR4]",41,0.61,-1002,41,0.45,-1814,16,1.46,414,1
+"N4 LW-Breakout k0.5 mit Stop 0,5x Abstand Ziel 2R [NR4]",41,2.23,2354,41,1.84,1962,16,0.66,-581,5
+"N4 LW-Breakout k0.5 gegen Stop 0,5x Abstand Ziel 2R [NR4]",41,0.61,-1230,41,0.8,-673,16,0.98,-24,0
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung bis 16:00 [NR4],33,1.27,598,28,1.17,572,11,2.07,1032,6
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung bis 16:00 [NR4],33,0.94,-168,28,0.76,-960,11,0.3,-2027,1
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 1R [NR4],33,1.18,393,28,1.3,908,11,4.12,2165,6
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung Ziel 1R [NR4],33,0.78,-609,28,0.73,-1074,11,0.23,-2229,0
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 2R [NR4],33,1.27,598,28,1.21,723,11,2.07,1032,6
+N4 LW-Breakout k0.75 gegen Stop = Eroeffnung Ziel 2R [NR4],33,0.81,-509,28,0.77,-902,11,0.3,-2027,1
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand bis 16:00 [NR4]",33,1.21,439,28,1.64,1510,11,2.47,1193,5
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand bis 16:00 [NR4]",33,0.62,-1046,28,0.99,-35,11,0.54,-759,1
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 1R [NR4]",33,1.56,884,28,1.32,594,11,1.75,609,4
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand Ziel 1R [NR4]",33,0.58,-1076,28,0.71,-752,11,0.54,-669,2
+"N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 2R [NR4]",33,1.12,247,28,1.79,1667,11,3.1,1701,5
+"N4 LW-Breakout k0.75 gegen Stop 0,5x Abstand Ziel 2R [NR4]",33,0.64,-978,28,0.94,-158,11,0.41,-961,1
+N5 ORB 09:15-09:30 Stop30 [alle],552,1.47,12565,496,1.33,8231,182,1.6,5627,6
+N5 ORB 09:15-09:30 Stop30 [NR7],84,1.75,2991,85,0.54,-2098,22,0.74,-327,3
+N5 ORB 09:30-09:45 Stop30 [alle],551,1.25,6867,496,1.06,1445,182,0.67,-3348,5
+N5 ORB 09:30-09:45 Stop30 [NR7],84,2.81,6253,85,1.01,40,22,0.09,-1203,4
+N5 ORB 09:15-09:30 Stop30 [normal],424,1.37,7718,361,1.48,8690,141,1.77,5518,6
+N5 ORB 09:30-09:45 Stop30 [normal],423,0.96,-850,361,1.16,2822,141,0.7,-2361,3
+N5 ORB 09:15-09:30 Stop30 [NR4],44,1.98,1856,50,1.61,1639,19,1.46,435,5
+N5 ORB 09:30-09:45 Stop30 [NR4],44,1.68,1464,50,0.5,-1417,19,1.21,215,3
+N6 Sweep Overnight Umkehr Ziel 1R,461,0.78,-2619,421,0.74,-3204,152,1.3,1627,2
+N6 Sweep Overnight Fortsetzung Ziel 1R,461,0.84,-1877,421,0.86,-1668,152,0.55,-3706,2
+N6 Sweep Overnight Umkehr Ziel 2R,461,0.89,-1648,421,0.9,-1506,152,1.38,2812,3
+N6 Sweep Overnight Fortsetzung Ziel 2R,461,0.84,-2445,421,0.85,-2283,152,0.55,-4521,1
+N6 Sweep Overnight Umkehr bis 16:00,461,0.88,-2259,421,1.01,177,152,1.19,1766,2
+N6 Sweep Overnight Fortsetzung bis 16:00,461,0.89,-2061,421,1.17,3075,152,0.7,-3280,1
+N6 Sweep Vortag Umkehr Ziel 1R,341,0.86,-1671,273,1.02,195,108,0.74,-1647,1
+N6 Sweep Vortag Fortsetzung Ziel 1R,341,0.88,-1376,273,0.73,-2964,108,1.09,506,1
+N6 Sweep Vortag Umkehr Ziel 2R,341,0.94,-822,273,0.92,-1051,108,0.97,-243,1
+N6 Sweep Vortag Fortsetzung Ziel 2R,341,0.93,-991,273,0.83,-2319,108,1.17,1156,1
+N6 Sweep Vortag Umkehr bis 16:00,341,1.12,2040,273,0.79,-2954,108,0.61,-3405,2
+N6 Sweep Vortag Fortsetzung bis 16:00,341,0.93,-1318,273,0.87,-1970,108,0.72,-2333,0
+N7 Holy Grail 5m Ziel 2R,400,1.33,4236,302,2.01,9656,139,1.47,3124,6
+N7 Holy Grail 5m bis 16:00,400,1.41,5632,302,2.2,12151,139,1.67,4803,6
+N7 Holy Grail 15m Ziel 2R,145,2.63,7637,120,2.03,6245,41,2.11,2703,5
+N7 Holy Grail 15m bis 16:00,145,2.54,7340,120,2.54,9602,41,2.16,2843,5
+N8 tsw-ORB beide Richtungen,498,0.98,-440,469,1.03,634,166,0.9,-968,3
+N8 tsw-ORB nur long (Tag ausgelassen wenn zuerst unten),264,0.9,-1226,231,1.31,2619,90,0.93,-379,2

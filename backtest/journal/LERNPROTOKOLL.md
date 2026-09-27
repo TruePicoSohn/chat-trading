@@ -75,3 +75,17 @@ r215: 1 Kontrakt, +2 nachkaufen bei +45 bis +60 Pkt, gemeinsamer Stop bleibt.
 | 150K | P 1+2@45, C2, L 2+2@45 | 8.488 $ (P2 C1 L2: 5.408 $; ORB Pro 4 Kt.: 3.045 $) |
 
 Walk-Forward (jedes Jahr nur aus Vorjahren ausgewählt), 2023–26: +52.656 $ gegenüber ORB Pro +35.305 $. Die feste Aufstellung (+67.197 $) ist teilweise im Rückblick gewählt.
+
+---
+# Nachtrag Runden 218–221: Strategien aus dem Internet + FVG/IFVG über mehrere Zeitrahmen
+
+| Strategie (Quelle) | Ergebnis 2021-23 / 2024-25 / 2026 | Urteil |
+|---|---|---|
+| **Tages-IFVG → 1m-IFVG-Einstieg, RTH, raus 16:00** (r219/r220) | PF 2,11 / 2,66 / 2,96, jedes Jahr > 1, Ticks = Kerzen | **Neuer Baustein I** (nur ~25 Trades/Jahr, Korrelation zur Kombi 0,27) |
+| Larry-Williams-Volatility-Breakout k0,75 | PF 1,51 / 1,36 / 1,40 | besteht, aber Korrelation 0,38 zur Kombi, großer Drawdown |
+| Noise-Area-Momentum (Zarattini u. a.) N14/30min | PF 1,44 / 1,30 / 1,19 | besteht, aber Korrelation 0,36, großer Drawdown |
+| Raschke Holy Grail | r218 hatte einen **Blick in die Zukunft** (Einstieg zur Kerzen-Eröffnung); korrigiert (r218b) nur 15m ADX>25 mäßig (1,21 / 1,46 / 1,36) | schwach |
+| VWAP-Trend (Concretum), Initial Balance, Sweep & Reclaim, tradethatswing-ORB, NR7-Filter | fallen durch | nein |
+| FVG auf 15m/1h/4h mit LTF-Einstieg | Median-PF ≈ 1, 2026 meist < 1 | nein; nur **Tages-IFVG** trägt |
+
+Lektion 10: **Bei Stop-Order-Einstiegen nie zur Eröffnung der Auslöse-Kerze einsteigen**, sonst entsteht ein Blick in die Zukunft. Immer erst ab dem Moment der Berührung rechnen.

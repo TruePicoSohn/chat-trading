@@ -1,0 +1,79 @@
+/home/user/chat-trading/backtest/nacht/r218.py:57: RuntimeWarning: Mean of empty slice
+  sig = np.nanmean(np.stack([MOVES[x] for x in TAGE[di - N:di]]), axis=0)
+N1 fertig
+N2 fertig
+N3 fertig
+N4 fertig
+N5 fertig
+N6 fertig
+N7 fertig
+N8 fertig
+
+253 Varianten | bestehen alle drei Zeitraeume: 38
+
+Je Strategie: beste Variante nach Lernen 2021-23 (mind. 60 Trades) und wie sie spaeter laeuft:
+                                                 Strategie  N 21-23  PF 21-23  $ 21-23  N 24-25  PF 24-25  $ 24-25  N 2026  PF 2026  $ 2026  Jahre>1
+             N1 Noise-Area N30 alle 60min Stop Grenze+VWAP      291      1.55     9323      250      1.10     2404      89     1.03     298        6
+                  N1 Noise-Area N30 alle 60min Stop Grenze      291      1.55     9344      250      1.10     2515      89     1.03     322        6
+                  N1 Noise-Area N90 alle 60min Stop Grenze      252      1.51     7249      239      1.08     1977      89     0.90   -1222        4
+                         N2 VWAP-Trend alle 15min ab 10:00      552      1.26    15307      496      0.85   -11149     182     0.85   -4302        3
+                         N2 VWAP-Trend alle 60min ab 10:00      552      1.19    11620      496      0.94    -4043     182     0.76   -7772        4
+                          N2 VWAP-Trend alle 30min ab 9:35      552      1.15     9943      496      1.01      535     182     0.90   -3274        3
+         N3 IB-Ausbruch mit bis 16:00 Stop IB-Mitte [alle]      508      1.23     8388      455      1.09     3433     161     0.75   -5613        5
+    N3 IB-Ausbruch mit bis 16:00 Stop IB-Mitte [IB normal]      257      1.21     4332      219      1.26     4692      93     0.80   -2624        3
+       N3 IB-Ausbruch mit Ziel 0,5 IB Stop IB-Mitte [alle]      508      1.19     5201      455      1.08     2137     161     0.68   -5973        5
+ N4 LW-Breakout k0.5 mit Stop 0,5x Abstand bis 16:00 [NR7]       77      2.13     4471       79      0.93     -329      20     0.82    -335        4
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung bis 16:00 [NR7]       62      1.88     3466       67      1.07      345      17     1.20     431        5
+  N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 2R [NR7]       62      1.76     2986       67      1.10      497      17     1.44     980        5
+                           N5 ORB 09:30-09:45 Stop30 [NR7]       84      2.81     6253       85      1.01       40      22     0.09   -1203        4
+                           N5 ORB 09:15-09:30 Stop30 [NR7]       84      1.75     2991       85      0.54    -2098      22     0.74    -327        3
+                          N5 ORB 09:15-09:30 Stop30 [alle]      552      1.47    12565      496      1.33     8231     182     1.60    5627        6
+                          N6 Sweep Vortag Umkehr bis 16:00      341      1.12     2040      273      0.79    -2954     108     0.61   -3405        2
+                            N6 Sweep Vortag Umkehr Ziel 2R      341      0.94     -822      273      0.92    -1051     108     0.97    -243        1
+                       N6 Sweep Vortag Fortsetzung Ziel 2R      341      0.93     -991      273      0.83    -2319     108     1.17    1156        1
+                                 N7 Holy Grail 15m Ziel 2R      145      2.63     7637      120      2.03     6245      41     2.11    2703        5
+                               N7 Holy Grail 15m bis 16:00      145      2.54     7340      120      2.54     9602      41     2.16    2843        5
+                                N7 Holy Grail 5m bis 16:00      400      1.41     5632      302      2.20    12151     139     1.67    4803        6
+                               N8 tsw-ORB beide Richtungen      498      0.98     -440      469      1.03      634     166     0.90    -968        3
+   N8 tsw-ORB nur long (Tag ausgelassen wenn zuerst unten)      264      0.90    -1226      231      1.31     2619      90     0.93    -379        2
+
+Alle, die alle drei Zeitraeume bestehen:
+                                                    Strategie  N 21-23  PF 21-23  $ 21-23  N 24-25  PF 24-25  $ 24-25  N 2026  PF 2026  $ 2026  Jahre>1
+                                  N7 Holy Grail 15m bis 16:00      145      2.54     7340      120      2.54     9602      41     2.16    2843        5
+                                   N7 Holy Grail 5m bis 16:00      400      1.41     5632      302      2.20    12151     139     1.67    4803        6
+                                    N7 Holy Grail 15m Ziel 2R      145      2.63     7637      120      2.03     6245      41     2.11    2703        5
+                                     N7 Holy Grail 5m Ziel 2R      400      1.33     4236      302      2.01     9656     139     1.47    3124        6
+N4 LW-Breakout k0.75 mit Stop = Eroeffnung bis 16:00 [normal]      148      1.47     5013      141      1.59     7921      54     1.08     518        6
+  N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 2R [normal]      148      1.47     4949      141      1.49     6619      54     1.29    1890        6
+  N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 1R [normal]      148      1.51     5365      141      1.48     6270      54     1.23    1443        6
+                           N5 ORB 09:15-09:30 Stop30 [normal]      424      1.37     7718      361      1.48     8690     141     1.77    5518        6
+ N4 LW-Breakout k0.5 mit Stop = Eroeffnung bis 16:00 [normal]      278      1.17     4288      246      1.44     9829      99     1.14    1672        6
+    N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 1R [alle]      243      1.18     2585      236      1.43     6106      82     1.21    1637        5
+   N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 2R [normal]      278      1.21     5122      246      1.42     9399      99     1.23    2575        6
+  N4 LW-Breakout k0.75 mit Stop = Eroeffnung bis 16:00 [alle]      243      1.54     9077      236      1.41     8838      82     1.20    1982        6
+  N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 2R [normal]      148      1.41     4238      141      1.41     4756      54     1.06     398        6
+    N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 2R [alle]      243      1.32     5125      236      1.40     6946      82     1.20    1804        5
+    N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 1R [alle]      243      1.46     7506      236      1.38     7745      82     1.41    3716        6
+     N4 LW-Breakout k0.75 mit Stop 0,5x Abstand Ziel 1R [NR7]       62      1.22      616       67      1.37     1118      17     1.22     271        6
+    N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 2R [alle]      243      1.51     8532      236      1.36     7839      82     1.40    3902        6
+                             N5 ORB 09:15-09:30 Stop30 [alle]      552      1.47    12565      496      1.33     8231     182     1.60    5627        6
+   N4 LW-Breakout k0.5 mit Stop = Eroeffnung bis 16:00 [alle]      396      1.27     9039      366      1.32    10719     135     1.16    2559        6
+     N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 2R [alle]      396      1.25     8275      366      1.32    10474     135     1.25    3844        6
+                     N1 Noise-Area N14 alle 30min Stop Grenze      341      1.44     9167      280      1.30     6618     106     1.19    2040        6
+                N1 Noise-Area N14 alle 30min Stop Grenze+VWAP      341      1.43     9062      280      1.29     6389     106     1.18    1967        6
+  N4 LW-Breakout k0.75 mit Stop 0,5x Abstand bis 16:00 [alle]      243      1.43     6826      236      1.28     5182      82     1.12    1091        6
+                N1 Noise-Area N14 alle 60min Stop Grenze+VWAP      311      1.51     8647      248      1.24     5087      92     1.17    1645        6
+                     N1 Noise-Area N14 alle 60min Stop Grenze      311      1.51     8678      248      1.24     5191      92     1.17    1673        6
+                     N1 Noise-Area N14 alle 15min Stop Grenze      387      1.27     6707      313      1.23     5908     117     1.17    2044        6
+                N1 Noise-Area N14 alle 15min Stop Grenze+VWAP      387      1.27     6672      313      1.22     5777     117     1.18    2152        5
+     N4 LW-Breakout k0.5 mit Stop = Eroeffnung Ziel 1R [alle]      396      1.17     5156      366      1.21     6174     135     1.28    3963        6
+                       N1 Noise-Area N14 alle 15min Stop VWAP      387      1.22     6596      313      1.17     5167     117     1.05     724        5
+                     N1 Noise-Area N30 alle 30min Stop Grenze      329      1.45     9355      283      1.14     3730     101     1.10    1110        6
+                N1 Noise-Area N30 alle 30min Stop Grenze+VWAP      329      1.44     9289      283      1.13     3489     101     1.09    1041        6
+     N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 1R [NR7]       62      1.47     1749       67      1.12      568      17     1.05     109        5
+                     N1 Noise-Area N30 alle 15min Stop Grenze      363      1.41     9641      305      1.12     3322     113     1.09    1048        5
+                N1 Noise-Area N30 alle 15min Stop Grenze+VWAP      363      1.40     9560      305      1.11     3167     113     1.09    1088        5
+     N4 LW-Breakout k0.5 mit Stop 0,5x Abstand Ziel 2R [alle]      396      1.19     4623      366      1.11     2916     135     1.08    1027        5
+     N4 LW-Breakout k0.75 mit Stop = Eroeffnung Ziel 2R [NR7]       62      1.76     2986       67      1.10      497      17     1.44     980        5
+                N1 Noise-Area N90 alle 15min Stop Grenze+VWAP      312      1.33     6601      306      1.10     3149     111     1.05     588        4
+ N4 LW-Breakout k0.25 gegen Stop = Eroeffnung bis 16:00 [NR7]       84      1.56     2914       85      1.10      604      22     1.35     679        6

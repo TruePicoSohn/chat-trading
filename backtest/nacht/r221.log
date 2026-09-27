@@ -1,0 +1,29 @@
+Korrelation der Tagesergebnisse:
+       Kombi     I    LW    NA    HG
+Kombi   1.00  0.27  0.38  0.36  0.06
+I       0.27  1.00  0.33  0.47  0.07
+LW      0.38  0.33  1.00  0.54  0.22
+NA      0.36  0.47  0.54  1.00  0.29
+HG      0.06  0.07  0.22  0.29  1.00
+
+Kombi P2 C1 L2: PF 1.63 Summe  +93,184 MaxDD  -5,851 | 2026 +23,346 | Lucid Eval 74% in 36 T, Ausz/Versuch 3,719 $
+I 1 Kt. als eigenes Konto: PF 2.66 Summe   +7,759 MaxDD    -512 | 2026  +2,049 | Lucid Eval 100% in 524 T, Ausz/Versuch   319 $
+I 2 Kt. als eigenes Konto: PF 2.66 Summe  +15,519 MaxDD  -1,024 | 2026  +4,098 | Lucid Eval 100% in 271 T, Ausz/Versuch   580 $
+I 3 Kt. als eigenes Konto: PF 2.66 Summe  +23,278 MaxDD  -1,535 | 2026  +6,147 | Lucid Eval 100% in 171 T, Ausz/Versuch   987 $
+Kombi + I (1 Kt., Summe ohne Netting): PF 1.68 Summe +100,943 MaxDD  -6,215 | 2026 +25,394 | Lucid Eval 77% in 32 T, Ausz/Versuch 3,709 $
+
+LW 1 Kt. als eigenes Konto: PF 1.42 Summe  +19,986 MaxDD  -3,598 | 2026  +3,902 | Lucid Eval 85% in 128 T, Ausz/Versuch   727 $
+LW 2 Kt. als eigenes Konto: PF 1.42 Summe  +39,972 MaxDD  -7,195 | 2026  +7,804 | Lucid Eval 46% in 40 T, Ausz/Versuch 1,111 $
+LW 3 Kt. als eigenes Konto: PF 1.42 Summe  +59,958 MaxDD -10,793 | 2026 +11,706 | Lucid Eval 54% in 37 T, Ausz/Versuch 1,354 $
+Kombi + LW (1 Kt., Summe ohne Netting): PF 1.64 Summe +113,170 MaxDD  -9,017 | 2026 +27,248 | Lucid Eval 64% in 23 T, Ausz/Versuch 2,373 $
+
+NA 1 Kt. als eigenes Konto: PF 1.33 Summe  +17,826 MaxDD  -4,252 | 2026  +2,040 | Lucid Eval 100% in 181 T, Ausz/Versuch 1,987 $
+NA 2 Kt. als eigenes Konto: PF 1.33 Summe  +35,651 MaxDD  -8,504 | 2026  +4,081 | Lucid Eval 74% in 58 T, Ausz/Versuch 2,011 $
+NA 3 Kt. als eigenes Konto: PF 1.33 Summe  +53,477 MaxDD -12,756 | 2026  +6,121 | Lucid Eval 54% in 33 T, Ausz/Versuch 1,473 $
+Kombi + NA (1 Kt., Summe ohne Netting): PF 1.63 Summe +111,009 MaxDD  -7,197 | 2026 +25,386 | Lucid Eval 59% in 18 T, Ausz/Versuch 2,138 $
+
+HG 1 Kt. als eigenes Konto: PF 1.39 Summe   +9,398 MaxDD  -2,566 | 2026  +1,725 | Lucid Eval 41% in 170 T, Ausz/Versuch   581 $
+HG 2 Kt. als eigenes Konto: PF 1.39 Summe  +18,796 MaxDD  -5,132 | 2026  +3,450 | Lucid Eval 51% in 162 T, Ausz/Versuch   667 $
+HG 3 Kt. als eigenes Konto: PF 1.39 Summe  +28,195 MaxDD  -7,697 | 2026  +5,175 | Lucid Eval 46% in 84 T, Ausz/Versuch   714 $
+Kombi + HG (1 Kt., Summe ohne Netting): PF 1.65 Summe +102,582 MaxDD  -6,304 | 2026 +25,071 | Lucid Eval 72% in 32 T, Ausz/Versuch 4,005 $
+
