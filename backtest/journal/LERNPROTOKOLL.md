@@ -300,3 +300,13 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - BTC: Order Blocks 0,1 %, FVG 0,2 %, HTF-Zonen 2,1 % (Breaker 7–10 % mit vs. 0 % gegen), aber Auswahl-Test 0,83 / 0,77 → **nichts Belastbares**.
 - Gold-Pine Baustein S gegen Backtest geprüft (r279): 197 von 197 Signalen identisch.
   → **Lektion 30: Die Zonen-Erkenntnisse übertragen sich nicht. MNQ (Brüche laufen) und Gold (Fehlausbrüche kehren um) haben je eine eigene Struktur; Öl und BTC zeigen keine.**
+
+---
+# Runden 281-284: Fremde TradingView-Scripts geprueft
+- r281 MA-Kreuz 5/10: nach Kosten nichts (brutto Spiegelbild von "gegen").
+- r282 Harmonische Muster: nichts. Einstieg zum D-Preis (Chart-Illusion) PF 5-17 -> zeigt, wie Muster im Nachhinein taeuschen (D steht erst n Kerzen spaeter fest).
+- r283 ICT 10AM First FVG: nach Kosten leicht negativ, "gegen" ohne Muster.
+- r284 Pivot Reversal (Stop-and-Reverse ueber letztes Swing-Hoch/-Tief): MNQ 15m/60m RUND UM DIE UHR in allen 3 Zeitraeumen im Plus (Cluster, "gegen" immer Minus),
+  ~+35.000 $/1 Mikro in 5 Jahren vs. Kaufen-Halten +23.400 $, Short auch im Plus (2022 positiv). ABER max. Rueckgang 9-11 T$ je Mikro, haelt ueber Nacht -> fuer Lucid verboten;
+  Lucid-Version (flat 16:00) besteht nicht. Gold nichts.
+  → **Lektion 31: MNQ-Trendfolge auf 15m/60m-Swings ist echt, aber nur mit Uebernacht-Halten – nur fuers eigene Konto (ca. 20 T$ Puffer je Mikro), nicht Prop.**
