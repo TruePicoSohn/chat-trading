@@ -5,7 +5,7 @@
 //
 //  Verbesserte Version der ChatGPT-ORB (r192/r193). Was geaendert wurde und warum:
 //   - Box 09:15-09:30 NY statt 09:30-09:45 (09:30-Box war 2026 auf Ticks im Minus).
-//   - Signal: ERSTER Schluss einer 5-Minuten-Kerze ausserhalb der Box (auf dem 1m-Chart berechnet), nur 1 Trade pro Tag.
+//   - Signal: ERSTER Schluss einer 5-Minuten-Kerze ausserhalb der Box (auf dem 1m-Chart berechnet), Standard 1 Trade pro Tag (einstellbar).
 //   - Stop FEST 30 Punkte, KEIN Ziel, KEIN Trailing (das enge 1,5/1-Trailing war nur ein Kerzen-Artefakt: auf Ticks PF 0,45).
 //   - Ausstieg spaetestens 16:00 NY.
 //  Tests (je 1 MNQ, Gebuehr 2,48 $ + 1 Tick Schlupf je Seite):
@@ -34,6 +34,8 @@ sigTF    = input.int(5, "Signal-Kerze (Minuten)", minval = 1, group = grpS, tool
 stopPkt  = input.float(30.0, "Stop fest (Punkte)", minval = 1, step = 0.25, group = grpS, tooltip = "Getestet robust: 20 / 30 / 40.")
 flatHHMM = input.int(1600, "Flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
 einBis   = input.int(1555, "Einstieg spaetestens bis (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+maxTrades = input.int(1, "Max. Trades pro Tag", minval = 1, maxval = 10, group = grpS,
+     tooltip = "1 = getestete Standard-Regel (5 J. PF 1,39). Mehr Trades: nach einem Ausstieg zaehlt der naechste 5m-Schluss ausserhalb der Box. 3 Trades/Tag war im Test schwaecher (5 J. PF 1,16).")
 
 grpR = "Risiko"
 kontrakte = input.int(2, "Kontrakte", minval = 1, group = grpR, tooltip = "Verlust je Stop ca. (30 Pkt x 2 $ + 3,48 $) = 63,48 $ je Kontrakt.")
@@ -58,11 +60,11 @@ gesperrt     = letzteVorCut or nachCut
 // ============================================================ Box und Signal
 var float bH = na
 var float bL = na
-var bool  gehandelt = false
+var int   heuteTrades = 0
 if timeframe.change("1D")
     bH := na
     bL := na
-    gehandelt := false
+    heuteTrades := 0
 inBox = nyMin >= bVon and nyMin < bBis
 if inBox
     bH := na(bH) ? high : math.max(bH, high)
@@ -70,7 +72,7 @@ if inBox
 nachBox = nyMin >= bBis and schlussM <= hhmm(einBis)
 
 sDir = 0
-if nachBox and not na(bH) and not gehandelt and sigKerze and strategy.position_size == 0 and not gesperrt
+if nachBox and not na(bH) and heuteTrades < maxTrades and sigKerze and strategy.position_size == 0 and not gesperrt
     sDir := close > bH ? 1 : close < bL ? -1 : 0
 
 // ============================================================ Webhook
@@ -91,7 +93,7 @@ if sDir != 0
     slX := math.round_to_mintick(sDir > 0 ? close - stopPkt : close + stopPkt)
     strategy.entry(sDir > 0 ? "Pro L" : "Pro S", sDir > 0 ? strategy.long : strategy.short, qty = kontrakte, alert_message = jsonEin(sDir > 0, slX, kontrakte))
     strategy.exit(sDir > 0 ? "xL" : "xS", from_entry = sDir > 0 ? "Pro L" : "Pro S", stop = slX, alert_message = jsonAus())   // Stop ab der ersten Minute
-    gehandelt := true
+    heuteTrades += 1
 // Stop relativ zum tatsaechlichen Einstiegskurs (fest stopPkt)
 if strategy.position_size > 0
     strategy.exit("xL", from_entry = "Pro L", stop = strategy.position_avg_price - stopPkt, alert_message = jsonAus())
