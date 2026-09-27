@@ -1,0 +1,54 @@
+0 / 768
+50 / 768
+100 / 768
+150 / 768
+200 / 768
+250 / 768
+300 / 768
+350 / 768
+400 / 768
+450 / 768
+500 / 768
+550 / 768
+600 / 768
+650 / 768
+700 / 768
+750 / 768
+
+== ORIGINAL ChatGPT (auf Ticks):
+ box  tf  maxT   stop   ziel   trail  staerke  zufall  n_A  pf_A  usd_A  n_B  pf_B   usd_B  min
+9:30  15     3 20 Pkt 20 Pkt 1.5/1.0    False   False  300  0.76 -258.0  231  0.45 -663.38 0.45
+Echt  : 756 Varianten, PF>1 in beiden 8%, beide >=1,3: 24
+Zufall: 753 Varianten, PF>1 in beiden 8%, beide >=1,3: 17
+
+== Einfluss jedes Bausteins (Median PF Jun-Sep, echt):
+  box     : 9:15: 0.75 | 9:30: 0.65
+  tf      : 1: 0.68 | 3: 0.72 | 5: 0.68 | 15: 0.73
+  maxT    : 1: 0.69 | 3: 0.71
+  stop    : 20 Pkt: 0.66 | Box: 0.74
+  ziel    : 20 Pkt: 0.72 | 2R: 0.67 | keins: 0.70
+  trail   : 0/0: 0.76 | 1.5/1.0: 0.43 | 10/5: 0.73 | 20/10: 0.74
+  staerke : False: 0.72 | True: 0.70
+
+== Top 20 stabil (echt):
+ box  tf  maxT   stop   ziel trail  staerke  zufall  n_A  pf_A   usd_A  n_B  pf_B   usd_B  min
+9:15  15     1 20 Pkt  keins   0/0     True   False   73  1.88 2275.96   44  1.75 1187.88 1.75
+9:15   3     1    Box     2R  10/5     True   False   56  1.60  332.62   30  1.87  227.10 1.60
+9:15   3     1    Box  keins  10/5     True   False   56  1.60  332.62   30  1.87  227.10 1.60
+9:15   3     1    Box 20 Pkt  10/5     True   False   56  1.53  295.62   30  1.91  237.60 1.53
+9:30   1     3    Box 20 Pkt  10/5     True   False  106  1.50  609.62   35  1.82  242.70 1.50
+9:30   1     3    Box  keins  10/5     True   False  106  1.49  592.62   35  1.71  209.20 1.49
+9:30   1     3    Box     2R  10/5     True   False  106  1.49  592.62   35  1.71  209.20 1.49
+9:15  15     1    Box 20 Pkt  10/5    False   False   95  1.48  526.40   73  1.80  562.46 1.48
+9:15   5     1 20 Pkt  keins   0/0    False   False  102  1.45 1734.04   79  1.58 1760.58 1.45
+9:30   3     1    Box 20 Pkt  10/5     True   False   37  1.40  173.74   13   NaN  191.76 1.40
+9:30   1     1    Box  keins 20/10     True   False   39  1.39  385.78   14  1.43  125.78 1.39
+9:30   1     1    Box     2R 20/10     True   False   39  1.39  385.78   14  1.43  125.78 1.39
+9:15  15     1    Box     2R  10/5    False   False   95  1.39  420.40   73  1.83  579.96 1.39
+9:15  15     1    Box  keins  10/5    False   False   95  1.39  420.40   73  1.83  579.96 1.39
+9:30   5     1    Box 20 Pkt 20/10     True   False   36  1.38  331.72   12   NaN  450.24 1.38
+9:30   5     1    Box 20 Pkt   0/0     True   False   36  1.38  331.72   12   NaN  450.24 1.38
+9:30   1     3    Box 20 Pkt   0/0     True   False   99  1.91 1612.48   30  1.38  277.10 1.38
+9:15  15     1    Box 20 Pkt  10/5     True   False   52  1.37  235.04   26  3.13  365.52 1.37
+9:30   3     1    Box     2R  10/5     True   False   37  1.37  159.74   13   NaN  181.76 1.37
+9:30   3     1    Box  keins  10/5     True   False   37  1.37  159.74   13   NaN  181.76 1.37

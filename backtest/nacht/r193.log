@@ -1,0 +1,12 @@
+Stop 20: neu 1100 Trades PF 1.27 Summe +10,833 $ | alt 1100 Trades PF 1.27 Summe +10,857 $ | gleicher Tag 1100, identisches Ergebnis 100%, nur neu 0, nur alt 0
+        dt  usd_neu  usd_alt _merge
+2024-12-24   355.52   363.02   both
+2025-12-24    73.52    90.02   both
+Stop 30: neu 1100 Trades PF 1.39 Summe +21,078 $ | alt 1100 Trades PF 1.39 Summe +21,108 $ | gleicher Tag 1100, identisches Ergebnis 100%, nur neu 0, nur alt 0
+        dt  usd_neu  usd_alt _merge
+2024-11-29   230.02   236.02   both
+2024-12-24   355.52   363.02   both
+2025-12-24    73.52    90.02   both
+Stop 20 (je 1 MNQ, 10/2021-12/2025): 1100 Trades, Treffer 15%, Ø Gewinn +309 $, Ø Verlust -43 $, max. Rueckgang -1,593 $, Monate im Plus 60%, Ø Monat +208 $
+Stop 30 (je 1 MNQ, 10/2021-12/2025): 1100 Trades, Treffer 22%, Ø Gewinn +316 $, Ø Verlust -62 $, max. Rueckgang -2,171 $, Monate im Plus 65%, Ø Monat +405 $
+Stop 40 (je 1 MNQ, 10/2021-12/2025): 1100 Trades, Treffer 26%, Ø Gewinn +311 $, Ø Verlust -82 $, max. Rueckgang -2,495 $, Monate im Plus 62%, Ø Monat +406 $
