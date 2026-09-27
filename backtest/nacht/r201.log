@@ -1,3 +1,68 @@
 
 ######## MNQ: 24 Nachrichten-Termine mit Ticks ({'NFP': 9, 'CPI': 9, 'FOMC': 6}), 326 Kontroll-Zeitpunkte
 Trades in den ersten 5 s: Nachricht Median 408 | Kontrolltage Median 154  (Kalender-Check)
+384 Varianten | PF>1: 46% | beide Haelften >1: 12% | Median-PF 0.95
+Beste 12 (min. 15 Trades):
+                           Variante  N  Treffer   PF  Summe  PF_H1  PF_H2  PF_NFP  PF_CPI  PF_FOMC
+ vorher 10s X40 S5 Trail H60s beide 21     0.52 5.15    493   2.07   9.34    0.23   16.15    23.61
+  vorher 10s X40 S5 fest H60s beide 21     0.38 4.93   1003   1.47  11.25    0.83    7.59    15.43
+vorher 10s X40 S5 Trail H600s beide 23     0.52 4.29    473   1.73   7.93    0.18   16.15    11.11
+vorher 10s X40 S5 Trail H300s beide 23     0.52 4.29    473   1.73   7.93    0.18   16.15    11.11
+vorher 10s X40 S10 Trail H60s beide 21     0.48 3.67    442   1.95   6.23    0.81   12.68    18.59
+    vorher 10s X40 S5 fest H60s OCO 21     0.29 3.58    742   1.60   5.79    0.83    6.24     4.60
+   vorher 10s X40 S5 Trail H60s OCO 21     0.48 3.16    269   1.66   5.00    0.23   11.61     3.06
+  vorher 10s X40 S5 Trail H600s OCO 23     0.48 3.11    269   1.64   5.00    0.23   11.61     2.59
+  vorher 10s X40 S5 Trail H300s OCO 23     0.48 3.11    269   1.64   5.00    0.23   11.61     2.59
+ vorher 10s X40 S5 fest H300s beide 23     0.17 2.93    785   0.00   6.76    0.00    3.71     8.37
+ vorher 60s X20 S5 Trail H60s beide 24     0.50 2.89    374   3.74   2.34    0.60   10.71     4.99
+vorher 60s X20 S5 Trail H600s beide 24     0.50 2.89    374   3.74   2.34    0.60   10.71     4.99
+Kontrolle (gleiche Regel, Tage ohne Nachricht, gleiche Uhrzeit):
+  vorher 10s X40 S5 Trail H60s beide: Nachrichten PF 5.15 (N 21) | ohne Nachricht N 19 PF 0.30 Summe -124 $
+  vorher 10s X40 S5 fest H60s beide: Nachrichten PF 4.93 (N 21) | ohne Nachricht N 19 PF 0.08 Summe -282 $
+  vorher 10s X40 S5 Trail H600s beide: Nachrichten PF 4.29 (N 23) | ohne Nachricht N 108 PF 0.41 Summe -418 $
+  vorher 10s X40 S5 Trail H300s beide: Nachrichten PF 4.29 (N 23) | ohne Nachricht N 58 PF 0.27 Summe -301 $
+  vorher 10s X40 S10 Trail H60s beide: Nachrichten PF 3.67 (N 21) | ohne Nachricht N 19 PF 0.35 Summe -179 $
+Reel-nah (10 s vorher, beide Seiten, Trailing, 5-10 Min):
+                            Variante  N  Treffer   PF  Summe  PF_H1  PF_H2  PF_NFP  PF_CPI  PF_FOMC
+ vorher 10s X40 S5 Trail H300s beide 23     0.52 4.29    473   1.73   7.93    0.18   16.15    11.11
+ vorher 10s X40 S5 Trail H600s beide 23     0.52 4.29    473   1.73   7.93    0.18   16.15    11.11
+vorher 10s X40 S10 Trail H300s beide 23     0.48 2.83    398   1.69   4.23    0.65   12.68     3.73
+vorher 10s X40 S10 Trail H600s beide 23     0.48 2.83    398   1.69   4.23    0.65   12.68     3.73
+ vorher 10s X20 S5 Trail H600s beide 24     0.58 2.21    323   1.32   4.78    3.01    1.60     3.10
+ vorher 10s X20 S5 Trail H300s beide 24     0.58 2.21    323   1.32   4.78    3.01    1.60     3.10
+vorher 10s X40 S20 Trail H300s beide 23     0.43 1.76    346   0.46   4.75    0.39    4.25     1.09
+vorher 10s X40 S20 Trail H600s beide 23     0.39 1.72    334   0.48   3.96    0.42    4.25     0.81
+
+######## MBT: 54 Nachrichten-Termine mit Ticks ({'NFP': 20, 'CPI': 20, 'FOMC': 14}), 762 Kontroll-Zeitpunkte
+Trades in den ersten 5 s: Nachricht Median 40 | Kontrolltage Median 2  (Kalender-Check)
+384 Varianten | PF>1: 10% | beide Haelften >1: 3% | Median-PF 0.55
+Beste 12 (min. 15 Trades):
+                            Variante  N  Treffer   PF  Summe  PF_H1  PF_H2  PF_NFP  PF_CPI  PF_FOMC
+  vorher 60s X100 S400 fest H60s OCO 54     0.57 1.70    446   2.39   0.87    1.28    2.92     0.85
+    vorher 60s X50 S50 fest H60s OCO 54     0.28 1.35    160   1.76   0.88    1.78    2.16     0.13
+ vorher 60s X50 S100 fest H60s beide 54     0.44 1.29    226   1.45   1.08    1.20    1.97     0.59
+   vorher 60s X50 S100 fest H60s OCO 54     0.33 1.28    164   1.82   0.71    1.38    2.32     0.25
+   vorher 10s X50 S400 fest H60s OCO 54     0.48 1.28    231   1.26   1.32    1.22    3.10     0.24
+   vorher 60s X50 S200 fest H60s OCO 54     0.41 1.24    181   1.98   0.55    1.01    3.42     0.17
+   vorher 60s X50 S400 fest H60s OCO 54     0.50 1.23    191   1.85   0.55    1.51    2.41     0.20
+ vorher 60s X100 S200 Trail H60s OCO 54     0.50 1.23     90   1.40   0.97    0.91    2.02     1.01
+  vorher 60s X100 S200 fest H60s OCO 54     0.43 1.20    135   1.48   0.82    0.87    1.87     0.83
+  vorher 60s X200 S400 fest H60s OCO 53     0.49 1.19    140   2.29   0.49    0.90    2.19     0.53
+   vorher 60s X50 S50 fest H300s OCO 54     0.24 1.17     86   1.30   1.02    1.08    2.44     0.09
+vorher 60s X100 S400 fest H60s beide 54     0.50 1.17    149   1.53   0.73    0.94    2.01     0.53
+Kontrolle (gleiche Regel, Tage ohne Nachricht, gleiche Uhrzeit):
+  vorher 60s X100 S400 fest H60s OCO: Nachrichten PF 1.7 (N 54) | ohne Nachricht N 251 PF 0.29 Summe -1,297 $
+  vorher 60s X50 S50 fest H60s OCO: Nachrichten PF 1.35 (N 54) | ohne Nachricht N 564 PF 0.13 Summe -3,335 $
+  vorher 60s X50 S100 fest H60s beide: Nachrichten PF 1.29 (N 54) | ohne Nachricht N 564 PF 0.17 Summe -3,642 $
+  vorher 60s X50 S100 fest H60s OCO: Nachrichten PF 1.28 (N 54) | ohne Nachricht N 564 PF 0.15 Summe -3,312 $
+  vorher 10s X50 S400 fest H60s OCO: Nachrichten PF 1.28 (N 54) | ohne Nachricht N 498 PF 0.16 Summe -2,922 $
+Reel-nah (10 s vorher, beide Seiten, Trailing, 5-10 Min):
+                              Variante  N  Treffer   PF  Summe  PF_H1  PF_H2  PF_NFP  PF_CPI  PF_FOMC
+vorher 10s X100 S200 Trail H600s beide 54     0.46 0.88    -84   0.96   0.79    0.79    0.90     0.95
+vorher 10s X100 S200 Trail H300s beide 54     0.46 0.83   -116   1.03   0.61    0.87    0.96     0.63
+ vorher 10s X50 S200 Trail H600s beide 54     0.44 0.82   -128   0.79   0.86    0.99    0.78     0.65
+ vorher 10s X50 S100 Trail H300s beide 54     0.37 0.78   -119   0.81   0.73    2.21    0.36     0.36
+ vorher 10s X50 S200 Trail H300s beide 54     0.48 0.77   -154   0.84   0.65    1.17    0.85     0.22
+ vorher 10s X50 S100 Trail H600s beide 54     0.35 0.70   -164   0.73   0.66    2.11    0.27     0.36
+vorher 10s X100 S100 Trail H300s beide 54     0.43 0.60   -212   0.75   0.45    1.51    0.26     0.34
+vorher 10s X100 S100 Trail H600s beide 54     0.41 0.58   -228   0.73   0.42    1.47    0.23     0.35
