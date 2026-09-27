@@ -2,7 +2,7 @@
 # Kennzahlen je Start (jeder 3. Handelstag): Handelstage bis zur ERSTEN Auszahlung (inkl. Neustarts nach geplatzter Eval/Funded, Gebuehr je Eval),
 # Anteil erste Auszahlung <= 30 / <= 60 Handelstage, Netto 12 Monate. Auswahl: Starts 10/2021-09/2024; Test: Starts 10/2024-03/2026 (Horizont bis 09/2026).
 # Bausteine: P ORB Pro, B ORB 09:30, C ORB 10:00, L London (auch mit Nachkauf), I Tages-IFVG, M Monatswechsel (mit Netting/Uhrzeiten);
-#            HG Holy Grail, LW Larry Williams, NA Noise-Area, K Level-Kette (als Tagessummen addiert, ohne Netting = Naeherung).
+#            HG Holy Grail, LW Larry Williams, NA Noise-Area, K Level-Kette, VP Volumenprofil-Sweep (als Tagessummen addiert, ohne Netting = Naeherung).
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "nacht")
 import numpy as np, pandas as pd, itertools, time
 src = open("nacht/r222.py").read(); exec(src.split("PAR = {")[0])                     # Bausteine + serie() aus r222
@@ -22,6 +22,34 @@ for (i, dr, sl, lev) in sigK:
         u = ns["aus"](ns["O"], ns["H"], ns["L"], ns["MI"], i, dr, sl, e + dr * 2 * dist)
         if u == u: kk.append((ns["sdate"][ns["SES"][i]], u))
 ADD["K"] = pd.DataFrame(kk, columns=["dt", "usd"]).groupby("dt").usd.sum()
+
+# VP: Volumenprofil Vortag RTH, Sweep an VAH/VAL + 3m-MSS, RTH, Stop fest 30, raus 16:00 (r225a)
+s225 = open("nacht/r225a.py").read(); nv = {}
+exec(s225.split("\npf = lambda")[0], nv)
+stv, env_, lov, lhv, llv, lcv, lsv, lmiv = nv["ltf"](3)
+HIv, LOv = nv["LEV"]["VP Vortag RTH VAH/VAL"]
+sigV = nv["signale"](stv, env_, lov, lhv, llv, lcv, lsv, lmiv, HIv, LOv, 4, 2)
+vv = []
+for (i, dr, lev, ext) in sigV:
+    if i >= len(nv["O"]): continue
+    e = nv["O"][i] + dr * 0.25
+    u = nv["aus"](nv["O"], nv["H"], nv["L"], nv["MI"], i, dr, e - dr * 30.0, 0.0)
+    if u == u: vv.append((nv["sdate"][nv["SES"][i]], u))
+ADD["VP"] = pd.DataFrame(vv, columns=["dt", "usd"]).groupby("dt").usd.sum()
+
+# POC: Volumenprofil Vortag RTH, POC-Kette (Bruch -> 5m-FVG -> 1m-IFVG), London, Stop Struktur, raus 16:00, GEGEN-Richtung (r225b)
+s225b = open("nacht/r225b.py").read(); npc = {}
+exec(s225b.split("\npf = lambda")[0], npc)
+k5 = npc["LM"] // 5; st5 = np.flatnonzero(np.r_[True, (k5[1:] != k5[:-1]) | (npc["SES"][1:] != npc["SES"][:-1])]); en5 = np.r_[st5[1:], len(k5)]
+HIp, LOp = npc["LEV"]["VP Vortag RTH POC (+-0)"]
+sigP = npc["kette"](npc["O"], npc["H"], npc["L"], npc["C"], npc["MI"], npc["SES"], st5, en5, np.maximum.reduceat(npc["H"], st5), np.minimum.reduceat(npc["L"], st5), npc["SES"][st5], HIp, LOp, 1, 1, 0)
+pp = []
+for (i, dr, sl, lev) in sigP:
+    e = npc["O"][i] + dr * 0.25; dist = abs(e - sl)
+    if 4 <= dist <= 150:
+        u = npc["aus"](npc["O"], npc["H"], npc["L"], npc["MI"], i, -dr, e + dr * dist, 0.0)
+        if u == u: pp.append((npc["sdate"][npc["SES"][i]], u))
+ADD["POC"] = pd.DataFrame(pp, columns=["dt", "usd"]).groupby("dt").usd.sum()
 ADDA = {k: v.reindex(TAGE).fillna(0).to_numpy() for k, v in ADD.items()}
 print({k: (round(float(v[v != 0].sum())), int((v != 0).sum())) for k, v in ADDA.items()}, flush=True)
 PAR = {"50K": dict(ziel=3000, dd=2000, gtag=150, cap=2000, fee=150), "150K": dict(ziel=9000, dd=4500, gtag=250, cap=3000, fee=300)}
@@ -51,14 +79,14 @@ def bewert(se, sf, starts, P_):
     t = X[:, 1]; return dict(Netto12M=X[:, 0].mean(), Median_Tage=np.median(t), P30=(t <= 30).mean(), P60=(t <= 60).mean(), P120=(t <= 120).mean())
 def serie2(k):
     p, t = serie({s: q for s, q in k.items() if s in ("P", "C", "L", "B", "I", "M")} | {"HG": 0})
-    for s in ("HG", "LW", "NA", "K"):
+    for s in ("HG", "LW", "NA", "K", "VP", "POC"):
         if k.get(s, 0): a = ADDA[s] * k[s]; p = p + a; t = t + np.minimum(a, 0)
     return p, t
 def name(k):
     f = lambda q: (f"{q[0]}" + (f"+{q[1]}@{q[2]}" if q[1] else "")) if isinstance(q, tuple) else str(q)
     return " ".join(f"{s}{f(q)}" for s, q in k.items() if (q[0] if isinstance(q, tuple) else q))
 RAUM = dict(P=[(0, 0, 0), (1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 0, 0), (1, 2, 45), (2, 2, 45), (2, 3, 45)], C=[0, 1, 2, 3], L=[(0, 0, 0), (1, 0, 0), (2, 0, 0), (3, 0, 0), (1, 2, 45), (2, 2, 45)],
-            B=[0, 1, 2], I=[0, 1, 2, 3], M=[0, 1], HG=[0, 1, 2], LW=[0, 1, 2], NA=[0, 1], K=[0, 1, 2])
+            B=[0, 1, 2], I=[0, 1, 2, 3], M=[0, 1], HG=[0, 1, 2], LW=[0, 1, 2], NA=[0, 1], K=[0, 1, 2], VP=[0, 1, 2], POC=[0, 1, 2])
 rng = np.random.default_rng(7); SER = {}; t0 = time.time()
 def hole(k):
     key = name(k)
