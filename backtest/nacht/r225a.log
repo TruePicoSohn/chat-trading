@@ -1,0 +1,34 @@
+2916 Zeilen in 7s
+mit    : 972 Varianten | Lernen PF>=1,15: 56 | +Pruefen >=1,1: 19 | +Test 2026: 6 | Median-PF 21-23 0.87 / 24-25 0.86 / 2026 0.87
+gegen  : 972 Varianten | Lernen PF>=1,15: 58 | +Pruefen >=1,1: 9 | +Test 2026: 5 | Median-PF 21-23 0.88 / 24-25 0.86 / 2026 0.83
+zufall : 972 Varianten | Lernen PF>=1,15: 58 | +Pruefen >=1,1: 13 | +Test 2026: 5 | Median-PF 21-23 0.87 / 24-25 0.88 / 2026 0.84
+
+Median-PF je Level x Setup (mit):
+                                                       PF 21-23  PF 24-25  PF 2026
+Level                        Setup                                                
+VP Vorsitzung Globex VAH/VAL S1 Ausbruch                   0.93      0.85     0.79
+                             S2 Bruch+Ruecktest            0.86      0.73     0.74
+                             S3 Sweep+Schluss zurueck      0.83      0.96     1.00
+                             S4 Sweep+MSS                  0.84      0.88     0.76
+VP Vortag RTH POC (+-0)      S1 Ausbruch                   0.96      0.86     0.96
+                             S2 Bruch+Ruecktest            0.98      0.86     1.00
+                             S3 Sweep+Schluss zurueck      0.88      0.81     1.01
+                             S4 Sweep+MSS                  0.80      0.82     0.79
+VP Vortag RTH VAH/VAL        S1 Ausbruch                   0.96      0.82     0.93
+                             S2 Bruch+Ruecktest            0.90      0.82     0.86
+                             S3 Sweep+Schluss zurueck      0.77      1.01     0.89
+                             S4 Sweep+MSS                  0.79      0.98     0.72
+
+Bestehen ALLE DREI (echt): 11
+                       Level                    Setup LTF Fenster     Stop  Ziel Richtung  N 21-23  PF 21-23  $ 21-23  N 24-25  PF 24-25  $ 24-25  N 2026  PF 2026  $ 2026
+       VP Vortag RTH VAH/VAL             S4 Sweep+MSS  3m     RTH  fest 30 16:00      mit      347      1.33     5725      300      1.36     5229     119     1.75    4533
+VP Vorsitzung Globex VAH/VAL             S4 Sweep+MSS  3m     RTH  fest 30 16:00      mit      268      1.36     4917      227      1.34     3742      92     1.60    2813
+VP Vorsitzung Globex VAH/VAL             S4 Sweep+MSS  1m  London  fest 30 16:00    gegen      198      1.50     5125      176      1.31     2962      50     1.43    1176
+VP Vorsitzung Globex VAH/VAL       S2 Bruch+Ruecktest  3m     RTH  fest 30    3R    gegen      293      1.18     2271      254      1.29     3124      72     1.44    1313
+       VP Vortag RTH VAH/VAL             S4 Sweep+MSS  1m     RTH  fest 30 16:00      mit      342      1.18     3089      277      1.29     3966     107     1.05     300
+VP Vorsitzung Globex VAH/VAL       S2 Bruch+Ruecktest  3m     RTH  fest 30 16:00    gegen      293      1.49     6536      254      1.26     3178      72     1.13     497
+VP Vorsitzung Globex VAH/VAL             S4 Sweep+MSS  1m  London  fest 30 Mitte    gegen      196      1.24     2054      174      1.22     1685      50     2.44    2663
+       VP Vortag RTH VAH/VAL S3 Sweep+Schluss zurueck  5m     RTH Struktur 16:00      mit      349      1.30     6165      320      1.21     4066     106     1.29    2882
+       VP Vortag RTH VAH/VAL             S4 Sweep+MSS  1m  London  fest 30 16:00    gegen      264      1.23     3248      217      1.19     2227      76     1.21     878
+       VP Vortag RTH VAH/VAL S3 Sweep+Schluss zurueck  3m     RTH Struktur 16:00      mit      340      1.26     4799      306      1.18     3108     111     1.45    3685
+       VP Vortag RTH VAH/VAL S3 Sweep+Schluss zurueck  5m     RTH  fest 30 16:00      mit      374      1.36     6624      337      1.11     1849     124     1.16    1104
