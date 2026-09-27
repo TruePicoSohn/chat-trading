@@ -1,0 +1,451 @@
+HTF,Zone,Einstieg,LTF,Sitzung,Ziel,Richtung,N 21-23,PF 21-23,N 24-25,PF 24-25,N 2026,PF 2026
+15m,Docht,Limit Kante,1m,RTH,2R,mit,1194,0.94,1055,0.84,343,1.1
+15m,Docht,Limit Kante,1m,RTH,2R,gegen,1194,0.92,1055,1.01,343,0.74
+15m,Docht,Limit Kante,1m,RTH,3R,mit,1194,0.97,1055,0.78,343,1.1
+15m,Docht,Limit Kante,1m,RTH,3R,gegen,1194,0.95,1055,1.01,343,0.77
+15m,Docht,Limit Kante,1m,RTH,16:00,mit,1194,1.03,1055,0.73,343,0.89
+15m,Docht,Limit Kante,1m,RTH,16:00,gegen,1194,1.02,1055,1.12,343,0.69
+15m,Docht,Limit Kante,1m,24h,2R,mit,3459,0.89,3067,0.8,1229,0.98
+15m,Docht,Limit Kante,1m,24h,2R,gegen,3459,0.89,3067,0.96,1229,0.83
+15m,Docht,Limit Kante,1m,24h,3R,mit,3459,0.9,3067,0.76,1229,1.0
+15m,Docht,Limit Kante,1m,24h,3R,gegen,3459,0.89,3067,0.97,1229,0.87
+15m,Docht,Limit Kante,1m,24h,16:00,mit,3459,0.93,3067,0.82,1229,1.17
+15m,Docht,Limit Kante,1m,24h,16:00,gegen,3459,1.0,3067,1.06,1229,0.96
+15m,Docht,LTF-MSS,1m,RTH,2R,mit,589,1.05,511,0.78,177,0.65
+15m,Docht,LTF-MSS,1m,RTH,2R,gegen,589,0.86,511,1.02,177,1.35
+15m,Docht,LTF-MSS,1m,RTH,3R,mit,589,1.08,511,0.79,177,0.65
+15m,Docht,LTF-MSS,1m,RTH,3R,gegen,589,0.88,511,1.03,177,1.33
+15m,Docht,LTF-MSS,1m,RTH,16:00,mit,589,1.12,511,0.74,177,0.63
+15m,Docht,LTF-MSS,1m,RTH,16:00,gegen,589,0.9,511,1.08,177,1.33
+15m,Docht,LTF-MSS,1m,24h,2R,mit,1856,0.95,1625,0.84,651,0.85
+15m,Docht,LTF-MSS,1m,24h,2R,gegen,1856,0.94,1625,0.96,651,1.04
+15m,Docht,LTF-MSS,1m,24h,3R,mit,1856,0.93,1625,0.87,651,0.92
+15m,Docht,LTF-MSS,1m,24h,3R,gegen,1856,0.92,1625,0.95,651,1.06
+15m,Docht,LTF-MSS,1m,24h,16:00,mit,1856,0.97,1625,0.92,651,1.08
+15m,Docht,LTF-MSS,1m,24h,16:00,gegen,1856,0.96,1625,0.91,651,1.13
+15m,Docht,LTF-MSS,5m,RTH,2R,mit,545,1.3,424,0.93,145,0.92
+15m,Docht,LTF-MSS,5m,RTH,2R,gegen,545,0.77,424,0.91,145,1.13
+15m,Docht,LTF-MSS,5m,RTH,3R,mit,545,1.33,424,0.83,145,0.76
+15m,Docht,LTF-MSS,5m,RTH,3R,gegen,545,0.83,424,0.86,145,1.2
+15m,Docht,LTF-MSS,5m,RTH,16:00,mit,545,1.32,424,0.79,145,0.77
+15m,Docht,LTF-MSS,5m,RTH,16:00,gegen,545,0.81,424,0.88,145,1.22
+15m,Docht,LTF-MSS,5m,24h,2R,mit,1851,1.0,1564,0.96,611,1.06
+15m,Docht,LTF-MSS,5m,24h,2R,gegen,1851,0.92,1564,0.91,611,0.93
+15m,Docht,LTF-MSS,5m,24h,3R,mit,1851,1.0,1564,0.95,611,1.03
+15m,Docht,LTF-MSS,5m,24h,3R,gegen,1851,0.93,1564,0.93,611,0.97
+15m,Docht,LTF-MSS,5m,24h,16:00,mit,1851,1.02,1564,0.96,611,1.27
+15m,Docht,LTF-MSS,5m,24h,16:00,gegen,1851,0.95,1564,0.89,611,1.13
+15m,Docht,LTF-IFVG,1m,RTH,2R,mit,942,0.88,785,0.84,252,1.02
+15m,Docht,LTF-IFVG,1m,RTH,2R,gegen,942,0.9,785,1.05,252,1.03
+15m,Docht,LTF-IFVG,1m,RTH,3R,mit,942,0.92,785,0.83,252,1.01
+15m,Docht,LTF-IFVG,1m,RTH,3R,gegen,942,0.98,785,1.04,252,0.83
+15m,Docht,LTF-IFVG,1m,RTH,16:00,mit,942,1.08,785,0.75,252,0.83
+15m,Docht,LTF-IFVG,1m,RTH,16:00,gegen,942,1.15,785,1.06,252,0.83
+15m,Docht,LTF-IFVG,1m,24h,2R,mit,3045,0.88,2642,0.85,1001,0.95
+15m,Docht,LTF-IFVG,1m,24h,2R,gegen,3045,0.83,2642,0.98,1001,0.94
+15m,Docht,LTF-IFVG,1m,24h,3R,mit,3045,0.9,2642,0.84,1001,0.98
+15m,Docht,LTF-IFVG,1m,24h,3R,gegen,3045,0.85,2642,0.96,1001,0.85
+15m,Docht,LTF-IFVG,1m,24h,16:00,mit,3045,0.94,2642,0.9,1001,1.09
+15m,Docht,LTF-IFVG,1m,24h,16:00,gegen,3045,1.06,2642,1.05,1001,0.83
+15m,Docht,LTF-IFVG,5m,RTH,2R,mit,660,1.21,522,0.85,185,1.17
+15m,Docht,LTF-IFVG,5m,RTH,2R,gegen,661,0.82,522,0.83,185,0.78
+15m,Docht,LTF-IFVG,5m,RTH,3R,mit,660,1.18,522,0.77,185,1.21
+15m,Docht,LTF-IFVG,5m,RTH,3R,gegen,661,0.8,522,0.79,185,0.79
+15m,Docht,LTF-IFVG,5m,RTH,16:00,mit,660,1.23,522,0.7,185,1.13
+15m,Docht,LTF-IFVG,5m,RTH,16:00,gegen,661,0.79,522,0.86,185,0.81
+15m,Docht,LTF-IFVG,5m,24h,2R,mit,2255,1.04,1874,0.95,718,1.06
+15m,Docht,LTF-IFVG,5m,24h,2R,gegen,2257,0.79,1874,0.84,718,0.89
+15m,Docht,LTF-IFVG,5m,24h,3R,mit,2255,1.03,1874,0.91,718,1.09
+15m,Docht,LTF-IFVG,5m,24h,3R,gegen,2257,0.8,1874,0.83,718,0.85
+15m,Docht,LTF-IFVG,5m,24h,16:00,mit,2255,1.02,1874,0.9,718,1.13
+15m,Docht,LTF-IFVG,5m,24h,16:00,gegen,2257,0.85,1874,0.83,718,0.95
+15m,Koerper,Limit Kante,1m,RTH,2R,mit,841,0.65,721,0.76,286,0.72
+15m,Koerper,Limit Kante,1m,RTH,2R,gegen,841,0.79,721,0.84,286,0.78
+15m,Koerper,Limit Kante,1m,RTH,3R,mit,841,0.69,721,0.74,286,0.81
+15m,Koerper,Limit Kante,1m,RTH,3R,gegen,841,0.86,721,0.97,286,0.87
+15m,Koerper,Limit Kante,1m,RTH,16:00,mit,841,0.88,721,0.69,286,0.68
+15m,Koerper,Limit Kante,1m,RTH,16:00,gegen,841,0.96,721,1.09,286,0.86
+15m,Koerper,Limit Kante,1m,24h,2R,mit,2020,0.66,1827,0.68,914,0.66
+15m,Koerper,Limit Kante,1m,24h,2R,gegen,2020,0.76,1827,0.78,914,0.8
+15m,Koerper,Limit Kante,1m,24h,3R,mit,2020,0.7,1827,0.69,914,0.71
+15m,Koerper,Limit Kante,1m,24h,3R,gegen,2020,0.8,1827,0.86,914,0.86
+15m,Koerper,Limit Kante,1m,24h,16:00,mit,2020,0.75,1827,0.71,914,0.78
+15m,Koerper,Limit Kante,1m,24h,16:00,gegen,2020,0.94,1827,1.01,914,0.86
+15m,Koerper,LTF-MSS,1m,RTH,2R,mit,390,1.13,338,0.93,123,1.16
+15m,Koerper,LTF-MSS,1m,RTH,2R,gegen,390,0.88,338,0.88,123,0.99
+15m,Koerper,LTF-MSS,1m,RTH,3R,mit,390,1.18,338,0.95,123,1.17
+15m,Koerper,LTF-MSS,1m,RTH,3R,gegen,390,0.93,338,0.88,123,1.04
+15m,Koerper,LTF-MSS,1m,RTH,16:00,mit,390,1.18,338,0.86,123,1.05
+15m,Koerper,LTF-MSS,1m,RTH,16:00,gegen,390,0.96,338,0.99,123,1.11
+15m,Koerper,LTF-MSS,1m,24h,2R,mit,1259,0.97,1099,0.92,442,0.94
+15m,Koerper,LTF-MSS,1m,24h,2R,gegen,1259,0.91,1099,0.88,442,0.9
+15m,Koerper,LTF-MSS,1m,24h,3R,mit,1259,0.97,1099,0.95,442,0.99
+15m,Koerper,LTF-MSS,1m,24h,3R,gegen,1259,0.91,1099,0.89,442,0.98
+15m,Koerper,LTF-MSS,1m,24h,16:00,mit,1259,1.03,1099,0.99,442,1.14
+15m,Koerper,LTF-MSS,1m,24h,16:00,gegen,1259,0.99,1099,0.87,442,1.13
+15m,Koerper,LTF-MSS,5m,RTH,2R,mit,331,1.12,251,0.96,90,1.3
+15m,Koerper,LTF-MSS,5m,RTH,2R,gegen,331,0.82,251,0.84,90,0.79
+15m,Koerper,LTF-MSS,5m,RTH,3R,mit,331,1.15,251,0.87,90,1.04
+15m,Koerper,LTF-MSS,5m,RTH,3R,gegen,331,0.9,251,0.81,90,0.86
+15m,Koerper,LTF-MSS,5m,RTH,16:00,mit,331,1.16,251,0.87,90,1.03
+15m,Koerper,LTF-MSS,5m,RTH,16:00,gegen,331,0.88,251,0.87,90,0.85
+15m,Koerper,LTF-MSS,5m,24h,2R,mit,1122,0.92,920,1.01,373,1.06
+15m,Koerper,LTF-MSS,5m,24h,2R,gegen,1122,0.98,920,0.81,373,0.88
+15m,Koerper,LTF-MSS,5m,24h,3R,mit,1122,0.93,920,1.02,373,0.98
+15m,Koerper,LTF-MSS,5m,24h,3R,gegen,1122,0.96,920,0.85,373,0.92
+15m,Koerper,LTF-MSS,5m,24h,16:00,mit,1122,0.98,920,1.04,373,1.22
+15m,Koerper,LTF-MSS,5m,24h,16:00,gegen,1122,0.97,920,0.81,373,1.04
+15m,Koerper,LTF-IFVG,1m,RTH,2R,mit,553,0.89,448,0.75,150,1.41
+15m,Koerper,LTF-IFVG,1m,RTH,2R,gegen,553,0.91,448,0.97,150,0.79
+15m,Koerper,LTF-IFVG,1m,RTH,3R,mit,553,0.9,448,0.67,150,1.47
+15m,Koerper,LTF-IFVG,1m,RTH,3R,gegen,553,0.97,448,0.96,150,0.7
+15m,Koerper,LTF-IFVG,1m,RTH,16:00,mit,553,0.95,448,0.65,150,1.3
+15m,Koerper,LTF-IFVG,1m,RTH,16:00,gegen,553,0.97,448,1.04,150,0.79
+15m,Koerper,LTF-IFVG,1m,24h,2R,mit,1871,0.83,1624,0.87,607,1.09
+15m,Koerper,LTF-IFVG,1m,24h,2R,gegen,1871,0.9,1624,0.87,607,0.86
+15m,Koerper,LTF-IFVG,1m,24h,3R,mit,1871,0.86,1624,0.85,607,1.17
+15m,Koerper,LTF-IFVG,1m,24h,3R,gegen,1871,0.95,1624,0.86,607,0.86
+15m,Koerper,LTF-IFVG,1m,24h,16:00,mit,1871,0.91,1624,0.88,607,1.14
+15m,Koerper,LTF-IFVG,1m,24h,16:00,gegen,1871,1.11,1624,0.88,607,1.05
+15m,Koerper,LTF-IFVG,5m,RTH,2R,mit,340,1.02,254,0.85,87,1.27
+15m,Koerper,LTF-IFVG,5m,RTH,2R,gegen,340,0.85,254,0.78,87,0.87
+15m,Koerper,LTF-IFVG,5m,RTH,3R,mit,340,0.95,254,0.8,87,1.29
+15m,Koerper,LTF-IFVG,5m,RTH,3R,gegen,340,0.77,254,0.8,87,0.95
+15m,Koerper,LTF-IFVG,5m,RTH,16:00,mit,340,0.85,254,0.76,87,1.2
+15m,Koerper,LTF-IFVG,5m,RTH,16:00,gegen,340,0.78,254,0.85,87,1.05
+15m,Koerper,LTF-IFVG,5m,24h,2R,mit,1213,0.91,980,0.93,367,1.11
+15m,Koerper,LTF-IFVG,5m,24h,2R,gegen,1213,0.83,980,0.87,367,0.8
+15m,Koerper,LTF-IFVG,5m,24h,3R,mit,1213,0.88,980,0.91,367,1.12
+15m,Koerper,LTF-IFVG,5m,24h,3R,gegen,1213,0.87,980,0.88,367,0.78
+15m,Koerper,LTF-IFVG,5m,24h,16:00,mit,1213,0.89,980,0.84,367,1.14
+15m,Koerper,LTF-IFVG,5m,24h,16:00,gegen,1213,0.91,980,0.86,367,0.92
+1h,Docht,Limit Kante,1m,RTH,2R,mit,497,1.08,411,0.73,97,1.6
+1h,Docht,Limit Kante,1m,RTH,2R,gegen,497,0.88,411,1.27,97,0.55
+1h,Docht,Limit Kante,1m,RTH,3R,mit,497,1.04,411,0.72,97,1.56
+1h,Docht,Limit Kante,1m,RTH,3R,gegen,497,0.91,411,1.22,97,0.59
+1h,Docht,Limit Kante,1m,RTH,16:00,mit,497,1.03,411,0.72,97,1.45
+1h,Docht,Limit Kante,1m,RTH,16:00,gegen,497,1.02,411,1.59,97,0.45
+1h,Docht,Limit Kante,1m,24h,2R,mit,958,0.97,814,0.79,284,1.15
+1h,Docht,Limit Kante,1m,24h,2R,gegen,958,0.95,814,1.2,284,0.79
+1h,Docht,Limit Kante,1m,24h,3R,mit,958,0.94,814,0.78,284,1.15
+1h,Docht,Limit Kante,1m,24h,3R,gegen,958,0.95,814,1.2,284,0.86
+1h,Docht,Limit Kante,1m,24h,16:00,mit,958,0.89,814,0.83,284,1.12
+1h,Docht,Limit Kante,1m,24h,16:00,gegen,958,1.1,814,1.49,284,0.84
+1h,Docht,LTF-MSS,1m,RTH,2R,mit,235,1.17,166,1.09,63,0.88
+1h,Docht,LTF-MSS,1m,RTH,2R,gegen,235,0.88,166,0.78,63,1.23
+1h,Docht,LTF-MSS,1m,RTH,3R,mit,235,1.19,166,0.92,63,1.01
+1h,Docht,LTF-MSS,1m,RTH,3R,gegen,235,0.94,166,0.8,63,1.35
+1h,Docht,LTF-MSS,1m,RTH,16:00,mit,235,1.22,166,0.87,63,1.04
+1h,Docht,LTF-MSS,1m,RTH,16:00,gegen,235,0.9,166,0.69,63,1.24
+1h,Docht,LTF-MSS,1m,24h,2R,mit,463,1.03,389,0.92,160,0.86
+1h,Docht,LTF-MSS,1m,24h,2R,gegen,463,0.91,389,1.02,160,1.26
+1h,Docht,LTF-MSS,1m,24h,3R,mit,463,1.04,389,0.85,160,0.94
+1h,Docht,LTF-MSS,1m,24h,3R,gegen,463,0.92,389,0.96,160,1.2
+1h,Docht,LTF-MSS,1m,24h,16:00,mit,463,0.97,389,0.85,160,1.06
+1h,Docht,LTF-MSS,1m,24h,16:00,gegen,463,1.0,389,0.83,160,1.05
+1h,Docht,LTF-MSS,5m,RTH,2R,mit,213,1.28,132,0.81,44,0.71
+1h,Docht,LTF-MSS,5m,RTH,2R,gegen,213,0.87,132,0.83,44,1.43
+1h,Docht,LTF-MSS,5m,RTH,3R,mit,213,1.25,132,0.66,44,0.77
+1h,Docht,LTF-MSS,5m,RTH,3R,gegen,213,0.94,132,0.75,44,1.56
+1h,Docht,LTF-MSS,5m,RTH,16:00,mit,213,1.25,132,0.72,44,0.82
+1h,Docht,LTF-MSS,5m,RTH,16:00,gegen,213,0.96,132,0.63,44,1.41
+1h,Docht,LTF-MSS,5m,24h,2R,mit,480,0.92,361,0.92,138,1.03
+1h,Docht,LTF-MSS,5m,24h,2R,gegen,480,1.18,361,0.93,138,0.74
+1h,Docht,LTF-MSS,5m,24h,3R,mit,480,0.86,361,0.85,138,1.15
+1h,Docht,LTF-MSS,5m,24h,3R,gegen,480,1.15,361,0.84,138,0.77
+1h,Docht,LTF-MSS,5m,24h,16:00,mit,480,0.83,361,0.88,138,1.29
+1h,Docht,LTF-MSS,5m,24h,16:00,gegen,480,1.16,361,0.7,138,0.67
+1h,Docht,LTF-IFVG,1m,RTH,2R,mit,442,0.99,345,0.82,89,1.5
+1h,Docht,LTF-IFVG,1m,RTH,2R,gegen,442,0.93,345,0.95,89,0.56
+1h,Docht,LTF-IFVG,1m,RTH,3R,mit,442,0.93,345,0.75,89,1.42
+1h,Docht,LTF-IFVG,1m,RTH,3R,gegen,442,0.92,345,0.89,89,0.48
+1h,Docht,LTF-IFVG,1m,RTH,16:00,mit,442,1.1,345,0.68,89,1.64
+1h,Docht,LTF-IFVG,1m,RTH,16:00,gegen,442,1.0,345,0.81,89,0.43
+1h,Docht,LTF-IFVG,1m,24h,2R,mit,876,0.91,744,0.88,267,1.27
+1h,Docht,LTF-IFVG,1m,24h,2R,gegen,876,0.86,744,0.9,267,0.71
+1h,Docht,LTF-IFVG,1m,24h,3R,mit,876,0.86,744,0.86,267,1.32
+1h,Docht,LTF-IFVG,1m,24h,3R,gegen,876,0.85,744,0.86,267,0.71
+1h,Docht,LTF-IFVG,1m,24h,16:00,mit,876,0.91,744,0.95,267,1.51
+1h,Docht,LTF-IFVG,1m,24h,16:00,gegen,876,1.03,744,0.87,267,0.67
+1h,Docht,LTF-IFVG,5m,RTH,2R,mit,340,1.18,248,0.65,69,1.09
+1h,Docht,LTF-IFVG,5m,RTH,2R,gegen,340,0.81,248,1.07,69,0.97
+1h,Docht,LTF-IFVG,5m,RTH,3R,mit,340,1.21,248,0.72,69,1.09
+1h,Docht,LTF-IFVG,5m,RTH,3R,gegen,340,0.82,248,1.09,69,0.9
+1h,Docht,LTF-IFVG,5m,RTH,16:00,mit,340,1.35,248,0.65,69,1.09
+1h,Docht,LTF-IFVG,5m,RTH,16:00,gegen,340,0.83,248,0.87,69,0.95
+1h,Docht,LTF-IFVG,5m,24h,2R,mit,690,1.05,581,0.93,217,1.24
+1h,Docht,LTF-IFVG,5m,24h,2R,gegen,690,0.87,581,0.96,217,0.97
+1h,Docht,LTF-IFVG,5m,24h,3R,mit,690,1.02,581,0.94,217,1.5
+1h,Docht,LTF-IFVG,5m,24h,3R,gegen,690,0.86,581,0.96,217,1.05
+1h,Docht,LTF-IFVG,5m,24h,16:00,mit,690,1.04,581,0.98,217,1.62
+1h,Docht,LTF-IFVG,5m,24h,16:00,gegen,690,0.96,581,0.82,217,1.18
+1h,Koerper,Limit Kante,1m,RTH,2R,mit,397,0.72,344,0.52,91,1.04
+1h,Koerper,Limit Kante,1m,RTH,2R,gegen,397,0.9,344,0.89,91,0.56
+1h,Koerper,Limit Kante,1m,RTH,3R,mit,397,0.7,344,0.56,91,1.28
+1h,Koerper,Limit Kante,1m,RTH,3R,gegen,397,0.95,344,0.92,91,0.74
+1h,Koerper,Limit Kante,1m,RTH,16:00,mit,397,0.97,344,0.55,91,1.19
+1h,Koerper,Limit Kante,1m,RTH,16:00,gegen,397,0.83,344,1.33,91,0.5
+1h,Koerper,Limit Kante,1m,24h,2R,mit,732,0.71,653,0.74,246,0.93
+1h,Koerper,Limit Kante,1m,24h,2R,gegen,732,0.93,653,0.83,246,0.65
+1h,Koerper,Limit Kante,1m,24h,3R,mit,732,0.77,653,0.66,246,0.94
+1h,Koerper,Limit Kante,1m,24h,3R,gegen,732,1.01,653,0.84,246,0.78
+1h,Koerper,Limit Kante,1m,24h,16:00,mit,732,0.81,653,0.61,246,0.96
+1h,Koerper,Limit Kante,1m,24h,16:00,gegen,732,1.12,653,0.96,246,0.87
+1h,Koerper,LTF-MSS,1m,RTH,2R,mit,175,1.11,121,0.86,38,0.98
+1h,Koerper,LTF-MSS,1m,RTH,2R,gegen,175,0.94,121,0.92,38,0.8
+1h,Koerper,LTF-MSS,1m,RTH,3R,mit,175,1.2,121,0.63,38,1.19
+1h,Koerper,LTF-MSS,1m,RTH,3R,gegen,175,0.91,121,1.1,38,0.89
+1h,Koerper,LTF-MSS,1m,RTH,16:00,mit,175,1.22,121,0.62,38,1.19
+1h,Koerper,LTF-MSS,1m,RTH,16:00,gegen,175,0.91,121,0.98,38,0.81
+1h,Koerper,LTF-MSS,1m,24h,2R,mit,348,0.98,294,0.88,95,0.86
+1h,Koerper,LTF-MSS,1m,24h,2R,gegen,348,0.98,294,0.9,95,1.12
+1h,Koerper,LTF-MSS,1m,24h,3R,mit,348,1.0,294,0.8,95,1.03
+1h,Koerper,LTF-MSS,1m,24h,3R,gegen,348,0.97,294,1.08,95,1.15
+1h,Koerper,LTF-MSS,1m,24h,16:00,mit,348,0.99,294,0.81,95,1.26
+1h,Koerper,LTF-MSS,1m,24h,16:00,gegen,348,1.06,294,1.17,95,0.76
+1h,Koerper,LTF-MSS,5m,RTH,2R,mit,136,1.22,76,1.06,21,0.65
+1h,Koerper,LTF-MSS,5m,RTH,2R,gegen,136,0.88,76,0.83,21,0.84
+1h,Koerper,LTF-MSS,5m,RTH,3R,mit,136,1.25,76,0.78,21,0.72
+1h,Koerper,LTF-MSS,5m,RTH,3R,gegen,136,0.89,76,0.89,21,0.94
+1h,Koerper,LTF-MSS,5m,RTH,16:00,mit,136,1.27,76,0.87,21,0.63
+1h,Koerper,LTF-MSS,5m,RTH,16:00,gegen,136,0.99,76,0.6,21,0.66
+1h,Koerper,LTF-MSS,5m,24h,2R,mit,304,0.96,225,0.87,72,0.81
+1h,Koerper,LTF-MSS,5m,24h,2R,gegen,304,0.98,225,0.99,72,1.01
+1h,Koerper,LTF-MSS,5m,24h,3R,mit,304,0.97,225,0.8,72,0.94
+1h,Koerper,LTF-MSS,5m,24h,3R,gegen,304,0.87,225,0.97,72,0.98
+1h,Koerper,LTF-MSS,5m,24h,16:00,mit,304,0.89,225,0.9,72,1.29
+1h,Koerper,LTF-MSS,5m,24h,16:00,gegen,304,0.94,225,0.8,72,0.97
+1h,Koerper,LTF-IFVG,1m,RTH,2R,mit,255,1.27,193,0.6,54,1.29
+1h,Koerper,LTF-IFVG,1m,RTH,2R,gegen,255,0.87,193,1.16,54,0.97
+1h,Koerper,LTF-IFVG,1m,RTH,3R,mit,255,1.25,193,0.57,54,1.15
+1h,Koerper,LTF-IFVG,1m,RTH,3R,gegen,255,0.8,193,1.21,54,0.92
+1h,Koerper,LTF-IFVG,1m,RTH,16:00,mit,255,1.31,193,0.59,54,1.48
+1h,Koerper,LTF-IFVG,1m,RTH,16:00,gegen,255,0.95,193,1.07,54,0.86
+1h,Koerper,LTF-IFVG,1m,24h,2R,mit,558,0.97,460,0.65,160,1.33
+1h,Koerper,LTF-IFVG,1m,24h,2R,gegen,558,0.89,460,1.13,160,0.84
+1h,Koerper,LTF-IFVG,1m,24h,3R,mit,558,0.99,460,0.72,160,1.24
+1h,Koerper,LTF-IFVG,1m,24h,3R,gegen,558,0.86,460,1.17,160,0.84
+1h,Koerper,LTF-IFVG,1m,24h,16:00,mit,558,1.04,460,0.86,160,1.28
+1h,Koerper,LTF-IFVG,1m,24h,16:00,gegen,558,1.1,460,1.05,160,1.05
+1h,Koerper,LTF-IFVG,5m,RTH,2R,mit,175,1.08,122,0.31,30,1.06
+1h,Koerper,LTF-IFVG,5m,RTH,2R,gegen,175,0.9,122,1.34,30,1.4
+1h,Koerper,LTF-IFVG,5m,RTH,3R,mit,175,1.08,122,0.3,30,0.96
+1h,Koerper,LTF-IFVG,5m,RTH,3R,gegen,175,0.9,122,1.37,30,1.37
+1h,Koerper,LTF-IFVG,5m,RTH,16:00,mit,175,1.17,122,0.3,30,0.85
+1h,Koerper,LTF-IFVG,5m,RTH,16:00,gegen,175,1.01,122,1.19,30,1.27
+1h,Koerper,LTF-IFVG,5m,24h,2R,mit,378,0.91,310,0.6,96,1.39
+1h,Koerper,LTF-IFVG,5m,24h,2R,gegen,378,0.93,310,1.03,96,0.92
+1h,Koerper,LTF-IFVG,5m,24h,3R,mit,378,0.8,310,0.61,96,1.67
+1h,Koerper,LTF-IFVG,5m,24h,3R,gegen,378,0.97,310,1.0,96,0.99
+1h,Koerper,LTF-IFVG,5m,24h,16:00,mit,378,0.84,310,0.75,96,1.66
+1h,Koerper,LTF-IFVG,5m,24h,16:00,gegen,378,1.12,310,0.93,96,0.78
+4h,Docht,Limit Kante,1m,RTH,2R,mit,121,1.01,91,0.68,35,1.12
+4h,Docht,Limit Kante,1m,RTH,2R,gegen,121,1.08,91,1.27,35,0.94
+4h,Docht,Limit Kante,1m,RTH,3R,mit,121,0.95,91,0.67,35,0.92
+4h,Docht,Limit Kante,1m,RTH,3R,gegen,121,1.2,91,1.33,35,1.02
+4h,Docht,Limit Kante,1m,RTH,16:00,mit,121,1.04,91,0.7,35,0.89
+4h,Docht,Limit Kante,1m,RTH,16:00,gegen,121,1.22,91,1.98,35,0.93
+4h,Docht,Limit Kante,1m,24h,2R,mit,235,0.8,166,0.74,63,1.0
+4h,Docht,Limit Kante,1m,24h,2R,gegen,235,1.05,166,1.36,63,0.93
+4h,Docht,Limit Kante,1m,24h,3R,mit,235,0.8,166,0.78,63,0.96
+4h,Docht,Limit Kante,1m,24h,3R,gegen,235,1.13,166,1.42,63,0.96
+4h,Docht,Limit Kante,1m,24h,16:00,mit,235,0.87,166,0.98,63,0.97
+4h,Docht,Limit Kante,1m,24h,16:00,gegen,235,1.22,166,1.74,63,0.95
+4h,Docht,LTF-MSS,1m,RTH,2R,mit,61,0.84,46,0.6,19,0.88
+4h,Docht,LTF-MSS,1m,RTH,2R,gegen,61,0.82,46,1.49,19,0.86
+4h,Docht,LTF-MSS,1m,RTH,3R,mit,61,0.94,46,0.6,19,0.72
+4h,Docht,LTF-MSS,1m,RTH,3R,gegen,61,0.83,46,1.52,19,0.93
+4h,Docht,LTF-MSS,1m,RTH,16:00,mit,61,0.84,46,0.64,19,0.85
+4h,Docht,LTF-MSS,1m,RTH,16:00,gegen,61,0.85,46,1.93,19,0.86
+4h,Docht,LTF-MSS,1m,24h,2R,mit,111,0.91,77,0.93,45,0.71
+4h,Docht,LTF-MSS,1m,24h,2R,gegen,111,0.77,77,1.33,45,1.12
+4h,Docht,LTF-MSS,1m,24h,3R,mit,111,0.99,77,1.13,45,0.77
+4h,Docht,LTF-MSS,1m,24h,3R,gegen,111,0.84,77,1.17,45,1.24
+4h,Docht,LTF-MSS,1m,24h,16:00,mit,111,0.93,77,1.09,45,0.53
+4h,Docht,LTF-MSS,1m,24h,16:00,gegen,111,0.75,77,1.52,45,1.45
+4h,Docht,LTF-MSS,5m,RTH,2R,mit,48,1.62,32,0.38,13,0.93
+4h,Docht,LTF-MSS,5m,RTH,2R,gegen,48,0.49,32,2.77,13,0.91
+4h,Docht,LTF-MSS,5m,RTH,3R,mit,48,1.72,32,0.42,13,1.1
+4h,Docht,LTF-MSS,5m,RTH,3R,gegen,48,0.6,32,2.52,13,0.97
+4h,Docht,LTF-MSS,5m,RTH,16:00,mit,48,1.76,32,0.43,13,2.34
+4h,Docht,LTF-MSS,5m,RTH,16:00,gegen,48,0.61,32,2.33,13,0.97
+4h,Docht,LTF-MSS,5m,24h,2R,mit,109,0.94,66,0.92,27,0.72
+4h,Docht,LTF-MSS,5m,24h,2R,gegen,109,0.99,66,1.46,27,0.55
+4h,Docht,LTF-MSS,5m,24h,3R,mit,109,1.07,66,0.82,27,0.52
+4h,Docht,LTF-MSS,5m,24h,3R,gegen,109,1.14,66,1.5,27,0.64
+4h,Docht,LTF-MSS,5m,24h,16:00,mit,109,1.09,66,1.12,27,1.01
+4h,Docht,LTF-MSS,5m,24h,16:00,gegen,109,1.25,66,1.44,27,0.6
+4h,Docht,LTF-IFVG,1m,RTH,2R,mit,127,0.79,87,0.71,43,0.95
+4h,Docht,LTF-IFVG,1m,RTH,2R,gegen,127,1.05,87,1.37,43,0.73
+4h,Docht,LTF-IFVG,1m,RTH,3R,mit,127,0.78,87,0.68,43,0.77
+4h,Docht,LTF-IFVG,1m,RTH,3R,gegen,127,1.16,87,1.49,43,0.7
+4h,Docht,LTF-IFVG,1m,RTH,16:00,mit,127,0.93,87,0.8,43,1.04
+4h,Docht,LTF-IFVG,1m,RTH,16:00,gegen,127,1.16,87,2.21,43,1.03
+4h,Docht,LTF-IFVG,1m,24h,2R,mit,234,0.95,178,0.7,88,0.89
+4h,Docht,LTF-IFVG,1m,24h,2R,gegen,234,0.91,178,1.4,88,0.97
+4h,Docht,LTF-IFVG,1m,24h,3R,mit,234,1.02,178,0.77,88,0.9
+4h,Docht,LTF-IFVG,1m,24h,3R,gegen,234,0.94,178,1.48,88,1.1
+4h,Docht,LTF-IFVG,1m,24h,16:00,mit,234,1.14,178,1.14,88,1.16
+4h,Docht,LTF-IFVG,1m,24h,16:00,gegen,234,1.18,178,1.69,88,1.7
+4h,Docht,LTF-IFVG,5m,RTH,2R,mit,113,1.04,73,1.31,38,0.97
+4h,Docht,LTF-IFVG,5m,RTH,2R,gegen,113,0.71,73,1.32,38,1.35
+4h,Docht,LTF-IFVG,5m,RTH,3R,mit,113,1.07,73,1.22,38,1.2
+4h,Docht,LTF-IFVG,5m,RTH,3R,gegen,113,0.68,73,1.22,38,1.5
+4h,Docht,LTF-IFVG,5m,RTH,16:00,mit,113,1.33,73,1.18,38,1.17
+4h,Docht,LTF-IFVG,5m,RTH,16:00,gegen,113,0.67,73,1.03,38,1.54
+4h,Docht,LTF-IFVG,5m,24h,2R,mit,218,1.05,152,1.3,80,1.19
+4h,Docht,LTF-IFVG,5m,24h,2R,gegen,218,0.59,152,1.31,80,0.97
+4h,Docht,LTF-IFVG,5m,24h,3R,mit,218,1.06,152,1.29,80,1.37
+4h,Docht,LTF-IFVG,5m,24h,3R,gegen,218,0.64,152,1.27,80,1.05
+4h,Docht,LTF-IFVG,5m,24h,16:00,mit,218,1.34,152,1.34,80,1.24
+4h,Docht,LTF-IFVG,5m,24h,16:00,gegen,218,0.73,152,1.2,80,1.28
+4h,Koerper,Limit Kante,1m,RTH,2R,mit,116,0.66,107,0.79,44,2.03
+4h,Koerper,Limit Kante,1m,RTH,2R,gegen,116,1.43,107,1.25,44,0.5
+4h,Koerper,Limit Kante,1m,RTH,3R,mit,116,0.75,107,0.82,44,1.45
+4h,Koerper,Limit Kante,1m,RTH,3R,gegen,116,1.49,107,0.98,44,0.67
+4h,Koerper,Limit Kante,1m,RTH,16:00,mit,116,1.01,107,0.73,44,1.01
+4h,Koerper,Limit Kante,1m,RTH,16:00,gegen,116,1.48,107,1.21,44,0.68
+4h,Koerper,Limit Kante,1m,24h,2R,mit,220,0.91,182,0.66,84,1.35
+4h,Koerper,Limit Kante,1m,24h,2R,gegen,220,0.96,182,1.06,84,0.81
+4h,Koerper,Limit Kante,1m,24h,3R,mit,220,1.04,182,0.75,84,1.27
+4h,Koerper,Limit Kante,1m,24h,3R,gegen,220,1.0,182,0.89,84,0.83
+4h,Koerper,Limit Kante,1m,24h,16:00,mit,220,0.93,182,0.63,84,1.46
+4h,Koerper,Limit Kante,1m,24h,16:00,gegen,220,1.15,182,0.94,84,0.83
+4h,Koerper,LTF-MSS,1m,RTH,2R,mit,41,1.03,44,0.55,21,1.2
+4h,Koerper,LTF-MSS,1m,RTH,2R,gegen,41,0.85,44,1.52,21,1.24
+4h,Koerper,LTF-MSS,1m,RTH,3R,mit,41,1.24,44,0.56,21,0.47
+4h,Koerper,LTF-MSS,1m,RTH,3R,gegen,41,0.66,44,1.61,21,1.34
+4h,Koerper,LTF-MSS,1m,RTH,16:00,mit,41,1.18,44,0.54,21,0.47
+4h,Koerper,LTF-MSS,1m,RTH,16:00,gegen,41,0.66,44,1.38,21,1.23
+4h,Koerper,LTF-MSS,1m,24h,2R,mit,81,0.93,79,0.76,40,1.12
+4h,Koerper,LTF-MSS,1m,24h,2R,gegen,81,0.86,79,1.4,40,1.18
+4h,Koerper,LTF-MSS,1m,24h,3R,mit,81,0.94,79,0.78,40,0.67
+4h,Koerper,LTF-MSS,1m,24h,3R,gegen,81,0.72,79,1.24,40,1.38
+4h,Koerper,LTF-MSS,1m,24h,16:00,mit,81,1.06,79,0.74,40,0.99
+4h,Koerper,LTF-MSS,1m,24h,16:00,gegen,81,0.61,79,1.04,40,1.29
+4h,Koerper,LTF-MSS,5m,RTH,2R,mit,33,2.14,24,0.41,10,1.01
+4h,Koerper,LTF-MSS,5m,RTH,2R,gegen,33,0.32,24,1.91,10,0.97
+4h,Koerper,LTF-MSS,5m,RTH,3R,mit,33,2.42,24,0.53,10,1.34
+4h,Koerper,LTF-MSS,5m,RTH,3R,gegen,33,0.34,24,2.14,10,1.26
+4h,Koerper,LTF-MSS,5m,RTH,16:00,mit,33,2.51,24,0.39,10,2.08
+4h,Koerper,LTF-MSS,5m,RTH,16:00,gegen,33,0.29,24,1.89,10,1.22
+4h,Koerper,LTF-MSS,5m,24h,2R,mit,74,1.32,53,1.14,25,0.45
+4h,Koerper,LTF-MSS,5m,24h,2R,gegen,74,0.54,53,0.86,25,2.51
+4h,Koerper,LTF-MSS,5m,24h,3R,mit,74,1.4,53,0.92,25,0.64
+4h,Koerper,LTF-MSS,5m,24h,3R,gegen,74,0.63,53,0.98,25,2.73
+4h,Koerper,LTF-MSS,5m,24h,16:00,mit,74,1.51,53,0.9,25,1.1
+4h,Koerper,LTF-MSS,5m,24h,16:00,gegen,74,0.76,53,0.75,25,3.57
+4h,Koerper,LTF-IFVG,1m,RTH,2R,mit,86,0.53,63,1.2,32,0.91
+4h,Koerper,LTF-IFVG,1m,RTH,2R,gegen,86,1.1,63,0.82,32,1.27
+4h,Koerper,LTF-IFVG,1m,RTH,3R,mit,86,0.38,63,0.88,32,0.77
+4h,Koerper,LTF-IFVG,1m,RTH,3R,gegen,86,1.28,63,0.75,32,1.37
+4h,Koerper,LTF-IFVG,1m,RTH,16:00,mit,86,0.54,63,1.0,32,0.6
+4h,Koerper,LTF-IFVG,1m,RTH,16:00,gegen,86,1.63,63,1.28,32,1.67
+4h,Koerper,LTF-IFVG,1m,24h,2R,mit,168,0.74,127,1.22,67,0.92
+4h,Koerper,LTF-IFVG,1m,24h,2R,gegen,168,1.03,127,0.86,67,1.45
+4h,Koerper,LTF-IFVG,1m,24h,3R,mit,168,0.69,127,1.14,67,0.98
+4h,Koerper,LTF-IFVG,1m,24h,3R,gegen,168,1.08,127,0.95,67,1.55
+4h,Koerper,LTF-IFVG,1m,24h,16:00,mit,168,0.81,127,1.37,67,0.97
+4h,Koerper,LTF-IFVG,1m,24h,16:00,gegen,168,1.28,127,0.98,67,1.69
+4h,Koerper,LTF-IFVG,5m,RTH,2R,mit,74,1.22,49,0.77,20,0.6
+4h,Koerper,LTF-IFVG,5m,RTH,2R,gegen,74,0.6,49,1.79,20,0.93
+4h,Koerper,LTF-IFVG,5m,RTH,3R,mit,74,1.37,49,0.78,20,0.72
+4h,Koerper,LTF-IFVG,5m,RTH,3R,gegen,74,0.63,49,1.91,20,1.07
+4h,Koerper,LTF-IFVG,5m,RTH,16:00,mit,74,1.44,49,0.82,20,0.57
+4h,Koerper,LTF-IFVG,5m,RTH,16:00,gegen,74,0.72,49,1.72,20,0.93
+4h,Koerper,LTF-IFVG,5m,24h,2R,mit,135,1.14,94,0.83,43,0.82
+4h,Koerper,LTF-IFVG,5m,24h,2R,gegen,135,0.53,94,1.53,43,0.66
+4h,Koerper,LTF-IFVG,5m,24h,3R,mit,135,1.17,94,0.91,43,0.92
+4h,Koerper,LTF-IFVG,5m,24h,3R,gegen,135,0.59,94,1.49,43,0.78
+4h,Koerper,LTF-IFVG,5m,24h,16:00,mit,135,1.07,94,1.02,43,1.13
+4h,Koerper,LTF-IFVG,5m,24h,16:00,gegen,135,0.67,94,1.25,43,0.84
+Tag,Docht,LTF-MSS,1m,24h,2R,mit,19,3.36,17,1.06,4,0.32
+Tag,Docht,LTF-MSS,1m,24h,2R,gegen,19,0.45,17,0.88,4,6.73
+Tag,Docht,LTF-MSS,1m,24h,3R,mit,19,1.79,17,1.18,4,0.48
+Tag,Docht,LTF-MSS,1m,24h,3R,gegen,19,0.41,17,1.02,4,0.57
+Tag,Docht,LTF-MSS,1m,24h,16:00,mit,19,1.14,17,1.1,4,0.59
+Tag,Docht,LTF-MSS,1m,24h,16:00,gegen,19,0.66,17,1.54,4,0.57
+Tag,Docht,LTF-MSS,5m,24h,2R,mit,21,0.49,17,1.19,3,1.84
+Tag,Docht,LTF-MSS,5m,24h,2R,gegen,21,0.49,17,0.98,3,1.83
+Tag,Docht,LTF-MSS,5m,24h,3R,mit,21,0.46,17,1.3,3,1.27
+Tag,Docht,LTF-MSS,5m,24h,3R,gegen,21,0.53,17,1.13,3,0.0
+Tag,Docht,LTF-MSS,5m,24h,16:00,mit,21,0.5,17,1.42,3,1.27
+Tag,Docht,LTF-MSS,5m,24h,16:00,gegen,21,0.5,17,0.9,3,0.0
+Tag,Docht,LTF-IFVG,1m,RTH,2R,mit,24,1.44,20,0.88,4,0.0
+Tag,Docht,LTF-IFVG,1m,RTH,2R,gegen,24,1.03,20,1.29,4,11.78
+Tag,Docht,LTF-IFVG,1m,RTH,3R,mit,24,1.45,20,0.94,4,0.0
+Tag,Docht,LTF-IFVG,1m,RTH,3R,gegen,24,1.28,20,1.56,4,0.56
+Tag,Docht,LTF-IFVG,1m,RTH,16:00,mit,24,1.03,20,0.9,4,0.0
+Tag,Docht,LTF-IFVG,1m,RTH,16:00,gegen,24,1.31,20,2.29,4,1.75
+Tag,Docht,LTF-IFVG,1m,24h,2R,mit,41,1.52,39,1.21,11,0.35
+Tag,Docht,LTF-IFVG,1m,24h,2R,gegen,41,0.72,39,1.15,11,1.96
+Tag,Docht,LTF-IFVG,1m,24h,3R,mit,41,1.31,39,1.31,11,0.46
+Tag,Docht,LTF-IFVG,1m,24h,3R,gegen,41,0.9,39,1.32,11,0.86
+Tag,Docht,LTF-IFVG,1m,24h,16:00,mit,41,0.88,39,1.09,11,0.9
+Tag,Docht,LTF-IFVG,1m,24h,16:00,gegen,41,1.11,39,1.26,11,1.82
+Tag,Docht,LTF-IFVG,5m,RTH,2R,mit,24,0.3,18,0.51,4,0.4
+Tag,Docht,LTF-IFVG,5m,RTH,2R,gegen,24,2.61,18,0.68,4,9.04
+Tag,Docht,LTF-IFVG,5m,RTH,3R,mit,24,0.3,18,0.51,4,0.61
+Tag,Docht,LTF-IFVG,5m,RTH,3R,gegen,24,2.93,18,0.66,4,1.92
+Tag,Docht,LTF-IFVG,5m,RTH,16:00,mit,24,0.3,18,0.51,4,0.51
+Tag,Docht,LTF-IFVG,5m,RTH,16:00,gegen,24,3.14,18,0.92,4,1.92
+Tag,Docht,LTF-IFVG,5m,24h,2R,mit,41,0.49,41,1.28,12,1.46
+Tag,Docht,LTF-IFVG,5m,24h,2R,gegen,41,1.91,41,0.4,12,1.35
+Tag,Docht,LTF-IFVG,5m,24h,3R,mit,41,0.59,41,0.95,12,2.12
+Tag,Docht,LTF-IFVG,5m,24h,3R,gegen,41,1.95,41,0.49,12,0.44
+Tag,Docht,LTF-IFVG,5m,24h,16:00,mit,41,0.39,41,1.21,12,0.29
+Tag,Docht,LTF-IFVG,5m,24h,16:00,gegen,41,2.27,41,0.65,12,0.44
+Tag,Koerper,Limit Kante,1m,RTH,2R,mit,23,2.46,21,0.61,3,0.81
+Tag,Koerper,Limit Kante,1m,RTH,2R,gegen,23,0.43,21,1.57,3,0.0
+Tag,Koerper,Limit Kante,1m,RTH,3R,mit,23,3.03,21,0.51,3,1.16
+Tag,Koerper,Limit Kante,1m,RTH,3R,gegen,23,0.31,21,2.27,3,0.0
+Tag,Koerper,Limit Kante,1m,RTH,16:00,mit,23,3.31,21,0.46,3,4.42
+Tag,Koerper,Limit Kante,1m,RTH,16:00,gegen,23,0.31,21,1.9,3,0.0
+Tag,Koerper,Limit Kante,1m,24h,2R,mit,31,1.13,30,0.6,7,1.1
+Tag,Koerper,Limit Kante,1m,24h,2R,gegen,31,0.65,30,2.03,7,0.88
+Tag,Koerper,Limit Kante,1m,24h,3R,mit,31,1.4,30,0.58,7,1.45
+Tag,Koerper,Limit Kante,1m,24h,3R,gegen,31,0.52,30,2.52,7,0.44
+Tag,Koerper,Limit Kante,1m,24h,16:00,mit,31,1.44,30,0.58,7,2.13
+Tag,Koerper,Limit Kante,1m,24h,16:00,gegen,31,0.52,30,1.98,7,0.44
+Tag,Koerper,LTF-MSS,1m,RTH,2R,mit,15,1.23,12,0.81,4,1.39
+Tag,Koerper,LTF-MSS,1m,RTH,2R,gegen,15,0.73,12,2.53,4,0.55
+Tag,Koerper,LTF-MSS,1m,RTH,3R,mit,15,0.76,12,0.65,4,1.96
+Tag,Koerper,LTF-MSS,1m,RTH,3R,gegen,15,0.73,12,2.39,4,0.55
+Tag,Koerper,LTF-MSS,1m,RTH,16:00,mit,15,0.76,12,0.65,4,1.25
+Tag,Koerper,LTF-MSS,1m,RTH,16:00,gegen,15,0.73,12,3.02,4,0.55
+Tag,Koerper,LTF-MSS,1m,24h,2R,mit,19,0.93,18,1.02,5,2.37
+Tag,Koerper,LTF-MSS,1m,24h,2R,gegen,19,0.63,18,1.82,5,0.36
+Tag,Koerper,LTF-MSS,1m,24h,3R,mit,19,0.6,18,0.73,5,1.31
+Tag,Koerper,LTF-MSS,1m,24h,3R,gegen,19,0.67,18,2.04,5,0.36
+Tag,Koerper,LTF-MSS,1m,24h,16:00,mit,19,0.6,18,0.74,5,0.84
+Tag,Koerper,LTF-MSS,1m,24h,16:00,gegen,19,0.74,18,2.94,5,0.36
+Tag,Koerper,LTF-MSS,5m,24h,2R,mit,14,0.27,13,0.7,4,0.0
+Tag,Koerper,LTF-MSS,5m,24h,2R,gegen,14,1.55,13,1.14,4,2.28
+Tag,Koerper,LTF-MSS,5m,24h,3R,mit,14,0.27,13,0.75,4,0.0
+Tag,Koerper,LTF-MSS,5m,24h,3R,gegen,14,1.68,13,0.83,4,0.18
+Tag,Koerper,LTF-MSS,5m,24h,16:00,mit,14,0.27,13,0.67,4,0.0
+Tag,Koerper,LTF-MSS,5m,24h,16:00,gegen,14,1.72,13,0.79,4,0.18
+Tag,Koerper,LTF-IFVG,1m,RTH,2R,mit,25,1.61,18,0.72,4,8.65
+Tag,Koerper,LTF-IFVG,1m,RTH,2R,gegen,25,1.07,18,1.45,4,0.0
+Tag,Koerper,LTF-IFVG,1m,RTH,3R,mit,25,1.46,18,0.51,4,13.03
+Tag,Koerper,LTF-IFVG,1m,RTH,3R,gegen,25,1.15,18,1.09,4,0.0
+Tag,Koerper,LTF-IFVG,1m,RTH,16:00,mit,25,1.8,18,0.5,4,7.97
+Tag,Koerper,LTF-IFVG,1m,RTH,16:00,gegen,25,1.08,18,1.59,4,0.0
+Tag,Koerper,LTF-IFVG,1m,24h,2R,mit,36,1.6,31,0.97,9,1.62
+Tag,Koerper,LTF-IFVG,1m,24h,2R,gegen,36,0.98,31,0.92,9,0.81
+Tag,Koerper,LTF-IFVG,1m,24h,3R,mit,36,1.32,31,0.95,9,2.33
+Tag,Koerper,LTF-IFVG,1m,24h,3R,gegen,36,1.0,31,0.86,9,0.0
+Tag,Koerper,LTF-IFVG,1m,24h,16:00,mit,36,1.39,31,0.94,9,1.26
+Tag,Koerper,LTF-IFVG,1m,24h,16:00,gegen,36,0.8,31,0.81,9,0.0
+Tag,Koerper,LTF-IFVG,5m,RTH,2R,mit,25,0.88,11,1.22,3,0.0
+Tag,Koerper,LTF-IFVG,5m,RTH,2R,gegen,25,0.78,11,1.72,3,299060000000.0
+Tag,Koerper,LTF-IFVG,5m,RTH,3R,mit,25,0.74,11,1.26,3,0.0
+Tag,Koerper,LTF-IFVG,5m,RTH,3R,gegen,25,0.96,11,1.98,3,299060000000.0
+Tag,Koerper,LTF-IFVG,5m,RTH,16:00,mit,25,0.69,11,1.31,3,0.0
+Tag,Koerper,LTF-IFVG,5m,RTH,16:00,gegen,25,1.23,11,3.6,3,299060000000.0
+Tag,Koerper,LTF-IFVG,5m,24h,2R,mit,36,0.89,24,1.53,8,0.58
+Tag,Koerper,LTF-IFVG,5m,24h,2R,gegen,36,0.7,24,0.93,8,1.46
+Tag,Koerper,LTF-IFVG,5m,24h,3R,mit,36,0.87,24,1.16,8,0.88
+Tag,Koerper,LTF-IFVG,5m,24h,3R,gegen,36,0.67,24,0.9,8,1.04
+Tag,Koerper,LTF-IFVG,5m,24h,16:00,mit,36,0.72,24,1.05,8,0.21
+Tag,Koerper,LTF-IFVG,5m,24h,16:00,gegen,36,0.85,24,1.43,8,1.26

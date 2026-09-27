@@ -1,0 +1,31 @@
+15m Docht: 9571 OBs
+15m Koerper: 9571 OBs
+60m Docht: 2527 OBs
+60m Koerper: 2527 OBs
+240m Docht: 650 OBs
+240m Koerper: 650 OBs
+1440m Docht: 129 OBs
+1440m Koerper: 129 OBs
+mit   : 225 | Lernen: 37 | +Pruefen: 3 | +Test: 2 | Median-PF 0.99/0.82/1.04
+gegen : 225 | Lernen: 18 | +Pruefen: 10 | +Test: 2 | Median-PF 0.91/1.01/0.92
+                 PF 21-23  PF 24-25  PF 2026
+HTF Einstieg                                
+15m LTF-IFVG         0.92      0.84     1.13
+    LTF-MSS          1.04      0.92     1.03
+    Limit Kante      0.88      0.75     0.85
+1h  LTF-IFVG         1.04      0.70     1.31
+    LTF-MSS          1.08      0.86     0.96
+    Limit Kante      0.92      0.72     1.15
+4h  LTF-IFVG         1.04      1.01     0.94
+    LTF-MSS          1.08      0.69     0.86
+    Limit Kante      0.92      0.74     1.06
+Tag LTF-IFVG         0.88      0.96     0.54
+    LTF-MSS          0.60      0.81     1.25
+    Limit Kante      1.95      0.58     1.30
+
+Bestehen alle drei:
+HTF    Zone Einstieg LTF Sitzung  Ziel Richtung  N 21-23  PF 21-23  N 24-25  PF 24-25  N 2026  PF 2026
+ 4h   Docht LTF-IFVG  1m     24h 16:00    gegen      234      1.18      178      1.69      88     1.70
+ 4h   Docht LTF-IFVG  5m     24h 16:00      mit      218      1.34      152      1.34      80     1.24
+ 4h Koerper LTF-IFVG  1m     RTH 16:00    gegen       86      1.63       63      1.28      32     1.67
+ 4h   Docht LTF-IFVG  5m     RTH 16:00      mit      113      1.33       73      1.18      38     1.17
