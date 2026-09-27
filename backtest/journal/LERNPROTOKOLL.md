@@ -156,3 +156,15 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   → **Lektion 16: Elders Methode funktioniert dort, wofür sie gebaut ist (Tag/Woche, trendstarker Markt), nicht intraday im Index-Future.**
 - **Trade-X-Lernplan (PDF):** Grundregeln (Trend von groß nach klein, EMA 50/200, RSI-Divergenz, CRV ≥ 3:1, 1–3 % Risiko, keine News) – alles schon getestet;
   RSI/EMA-Signale allein ohne Kante (r233), 3R-Ziele nur in Verbindung mit einer echten Einstiegskante sinnvoll, News-Pause bestätigt (Lektion 13).
+
+---
+# Runden 244–246: Gesamt-Maschine (alle Familien × TF × Sitzung × Einstieg × Stop × Ziel × Filter, mit Kontrollen)
+- **r244 (≈90.000 Varianten je Modus, 49 Familien):** insgesamt kein Vorsprung (bestanden: Regel 2,2 % / Münze 1,3 % / gegen 2,0 %). Aber klares Muster:
+  **Ausbruch/Momentum im RTH-Handel gewinnt** (Donchian, Range-Ausbruch mit Volumen, 3 Soldaten mitgehen, Volumen-Ausbruch, ORB NY, Supertrend: 9 % robust vs. 1,7 % Münze / 0,4 % gegen),
+  **alle Fade-/Umkehr-Familien verlieren** (RSI-, Bollinger-, VWAP-Band-Fade, Pinbar, Klimax, Sweeps, Divergenzen) – ihre Gegenrichtung gewinnt. Asien/London mit kurzem Fenster: nichts.
+  Eigener Fehler gefunden: Supertrend blieb wegen NaN-Startwert stumm → behoben.
+- **r245 (Lektionen angewendet: nur Momentum + umgedrehte Fades, Halten bis 16:00, 30-Pkt-Stop, Trend-Score):** robust Regel 3.172 / Münze 768 / gegen 366.
+  Beste Bausteine: Limit-Einstieg im Rücksetzer, 5m-ATR-Stop, RTH/NY-Nachmittag. Asien/London auch mit Halten bis 16:00 schwach (London-ORB L lebt von seinen genauen Regeln).
+- **r246 (Gewinner in den Lucid-Plan, Auswahl nur nach Lernen/Prüfen):** bester Zusatz (+ Range-Ausbruch+Vol 30m, Vol-Ausbruch 5m, 2 umgedrehte Fades) → PF 1,81 → 1,94, TEST 63 → 58 Tage, 6,1 → 7,5 k$/Jahr,
+  ABER MaxDD −4,5 → −5,5 k$ und das Jahr 2026 (am wenigsten in der Auswahl) wird NICHT besser (2,47 → 2,33).
+  → **Lektion 17: Der Sitzungsplan ist gesättigt. Neue Momentum-Kanten überlappen mit P/C/B; der Gewinn liegt nur in den Jahren, nach denen ausgewählt wurde. Plan nicht ändern.**

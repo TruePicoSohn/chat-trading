@@ -145,7 +145,7 @@ def merkmale(tf):
     up3 = (c > o) & (np.r_[np.nan, c[:-1]] > np.r_[np.nan, o[:-1]]) & (np.r_[np.nan, np.nan, c[:-2]] > np.r_[np.nan, np.nan, o[:-2]]) & (c > cp) & (cp > np.r_[np.nan, np.nan, c[:-2]])
     dn3 = (c < o) & (np.r_[np.nan, c[:-1]] < np.r_[np.nan, o[:-1]]) & (np.r_[np.nan, np.nan, c[:-2]] < np.r_[np.nan, np.nan, o[:-2]]) & (c < cp) & (cp < np.r_[np.nan, np.nan, c[:-2]])
     S["3 Soldaten mitgehen|1"] = np.where(up3, 1, np.where(dn3, -1, 0)); S["3 Soldaten Fade|1"] = -S["3 Soldaten mitgehen|1"]
-    hl2 = (h + l) / 2; ub = hl2 + 3 * atr; lb = hl2 - 3 * atr; stv = np.zeros(n_); fu = ub.copy(); fl = lb.copy(); dirn = np.ones(n_)
+    hl2 = (h + l) / 2; atr_ = np.nan_to_num(atr, nan=np.nanmedian(atr)); ub = hl2 + 3 * atr_; lb = hl2 - 3 * atr_; stv = np.zeros(n_); fu = ub.copy(); fl = lb.copy(); dirn = np.ones(n_)
     for j in range(1, n_):
         fu[j] = ub[j] if (ub[j] < fu[j - 1] or c[j - 1] > fu[j - 1]) else fu[j - 1]; fl[j] = lb[j] if (lb[j] > fl[j - 1] or c[j - 1] < fl[j - 1]) else fl[j - 1]
         dirn[j] = 1 if c[j] > fu[j - 1] else (-1 if c[j] < fl[j - 1] else dirn[j - 1])

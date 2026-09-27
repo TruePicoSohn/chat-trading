@@ -1,0 +1,178 @@
+Daten geladen 4s, 1,770,279 Minuten, 1289 RTH-Profile
+TF 5m fertig 29s
+TF 15m fertig 38s
+TF 30m fertig 44s
+TF 60m fertig 49s
+
+79920 Varianten je Modus. Bestanden = PF > 1 in Lernen, Pruefen UND Test (je >= 15 Trades).
+
+=== GESAMT
+        Median_PF  Median_PF_brutto  besteht
+Modus                                       
+Muenze      0.840             0.974    0.022
+Regel       0.892             1.030    0.067
+gegen       0.762             0.883    0.010
+
+=== nach Familie (Anteil bestanden)
+Modus                             Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Familie                                                                           
+RSI14 30/70 Fade UMGEDREHT         0.074  0.329  0.018             1.04      0.255
+Donchian20 Ausbruch                0.055  0.223  0.012             1.00      0.168
+RSI2 10/90 Fade UMGEDREHT          0.014  0.177  0.003             0.98      0.163
+Bollinger Fade UMGEDREHT           0.033  0.192  0.007             1.00      0.159
+3 Soldaten mitgehen                0.035  0.139  0.007             0.96      0.104
+Ausbruch ohne Vol Fade UMGEDREHT   0.038  0.138  0.004             0.99      0.100
+Range-Ausbruch+Vol                 0.022  0.098  0.022             0.97      0.076
+RSI-Divergenz UMGEDREHT            0.030  0.105  0.002             0.97      0.075
+Pinbar UMGEDREHT                   0.027  0.094  0.009             0.91      0.067
+ORB NY                             0.017  0.054  0.008             0.84      0.037
+Vortag Ausbruch                    0.033  0.069  0.005             0.89      0.036
+Pivot R1/S1 Ausbruch               0.033  0.070  0.035             0.97      0.035
+Camarilla H4/L4 Ausbruch           0.048  0.078  0.009             0.99      0.030
+VWAP-Band-Fade UMGEDREHT           0.024  0.049  0.005             0.93      0.025
+Vol-Ausbruch                       0.016  0.043  0.019             0.92      0.024
+Order Block                        0.025  0.045  0.012             0.87      0.020
+Vortag Sweep UMGEDREHT             0.020  0.036  0.006             0.88      0.016
+Gap-Fill                           0.002  0.017  0.000             0.00      0.015
+Supertrend-Wechsel                 0.008  0.026  0.012             0.89      0.014
+Vol-Klimax-Umkehr UMGEDREHT        0.017  0.028  0.013             0.88      0.011
+Profil-Ausbruch VAH/VAL            0.013  0.019  0.009             0.87      0.006
+MACD-Kreuz                         0.017  0.022  0.012             0.89      0.005
+ORB London                         0.005  0.005  0.000             0.00      0.000
+Bollinger Squeeze-Ausbruch         0.025  0.024  0.005             1.03     -0.001
+ORB Asien                          0.003  0.001  0.002             0.00     -0.002
+Asien-Range Ausbruch               0.022  0.018  0.010             0.85     -0.004
+EMA 9/21 Kreuz                     0.024  0.019  0.020             0.89     -0.005
+
+=== nach Sitzung (Anteil bestanden)
+Modus                Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Sitzung                                                              
+RTH                   0.029  0.126  0.005             0.98      0.097
+NY-Nachmittag         0.027  0.095  0.005             0.99      0.068
+NY-Vormittag bis 16   0.024  0.080  0.007             0.92      0.056
+Asien bis 16          0.014  0.023  0.014             0.82      0.009
+London bis 16         0.017  0.012  0.020             0.79     -0.008
+
+=== nach TF (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+TF                                                     
+5       0.022  0.083  0.011             0.88      0.061
+15      0.027  0.086  0.009             0.91      0.059
+30      0.021  0.055  0.010             0.89      0.034
+60      0.020  0.046  0.010             0.89      0.026
+
+=== nach Filter (Anteil bestanden)
+Modus    Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Filter                                                   
+Score3    0.024  0.071  0.013             0.89      0.047
+4hTrend   0.022  0.068  0.009             0.89      0.046
+ohne      0.021  0.062  0.008             0.90      0.041
+
+=== nach Einstieg (Anteil bestanden)
+Modus     Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Einstieg                                                  
+Limit      0.017  0.098  0.012             0.90      0.081
+sofort     0.024  0.064  0.011             0.91      0.040
+Stop       0.027  0.039  0.008             0.86      0.012
+
+=== nach Stop (Anteil bestanden)
+Modus   Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Stop                                                    
+5m       0.034  0.089  0.019             0.94      0.055
+TF       0.028  0.073  0.012             0.91      0.045
+30 Pkt   0.016  0.060  0.005             0.90      0.044
+1m       0.011  0.047  0.005             0.82      0.036
+
+=== nach Ziel (Anteil bestanden)
+Modus  Muenze  Regel  gegen  Median_PF_Regel  Vorsprung
+Ziel                                                   
+3.0     0.022  0.070  0.010             0.90      0.048
+0.0     0.033  0.077  0.015             0.92      0.044
+1.5     0.013  0.054  0.005             0.86      0.041
+
+=== Familie x Sitzung: Top 20 nach Vorsprung gegen die Kontrollen
+Modus                                                 Muenze  Regel  gegen  Vorsprung
+Familie                          Sitzung                                             
+RSI14 30/70 Fade UMGEDREHT       RTH                   0.113  0.579  0.000      0.465
+                                 NY-Vormittag bis 16   0.111  0.481  0.000      0.370
+                                 NY-Nachmittag         0.083  0.447  0.000      0.363
+Donchian20 Ausbruch              NY-Nachmittag         0.042  0.391  0.000      0.350
+Bollinger Fade UMGEDREHT         RTH                   0.039  0.345  0.005      0.306
+Donchian20 Ausbruch              RTH                   0.086  0.368  0.000      0.282
+RSI2 10/90 Fade UMGEDREHT        NY-Vormittag bis 16   0.019  0.299  0.000      0.280
+                                 RTH                   0.019  0.292  0.005      0.273
+3 Soldaten mitgehen              RTH                   0.042  0.285  0.000      0.243
+Bollinger Fade UMGEDREHT         NY-Nachmittag         0.030  0.269  0.009      0.238
+                                 NY-Vormittag bis 16   0.060  0.287  0.000      0.227
+RSI2 10/90 Fade UMGEDREHT        NY-Nachmittag         0.023  0.250  0.000      0.227
+Ausbruch ohne Vol Fade UMGEDREHT RTH                   0.051  0.264  0.000      0.213
+                                 NY-Vormittag bis 16   0.025  0.234  0.000      0.208
+Range-Ausbruch+Vol               RTH                   0.028  0.233  0.005      0.205
+Donchian20 Ausbruch              NY-Vormittag bis 16   0.069  0.273  0.005      0.204
+RSI-Divergenz UMGEDREHT          RTH                   0.046  0.241  0.005      0.194
+Range-Ausbruch+Vol               NY-Nachmittag         0.031  0.197  0.005      0.166
+Pinbar UMGEDREHT                 RTH                   0.035  0.197  0.014      0.162
+                                 NY-Nachmittag         0.023  0.167  0.005      0.144
+
+=== Top 15 nach LERN-PF (Pruefen/Test sind die ehrlichen Spalten)
+                                   Signal  TF             Sitzung Einstieg   Stop  Ziel  N         PF_L  PF_P  PF_T  N_T  Summe$
+             Bollinger Squeeze-Ausbruch|1  30       NY-Nachmittag   sofort     5m   3.0 14 5.332829e+11  1.88  1.23    3 1251.42
+             Bollinger Squeeze-Ausbruch|1  30       NY-Nachmittag   sofort     TF   0.0 14 5.198900e+11  1.64  1.45    3 1258.10
+             Bollinger Squeeze-Ausbruch|1  30       NY-Nachmittag   sofort     5m   0.0 14 5.198900e+11  1.88  1.23    3 1224.63
+             Bollinger Squeeze-Ausbruch|1  30       NY-Nachmittag   sofort 30 Pkt   0.0 15 5.198900e+11  0.60  3.09    3 1235.10
+             Bollinger Squeeze-Ausbruch|1  30       NY-Nachmittag   sofort     TF   3.0 14 4.983721e+11  1.64  1.45    3 1215.06
+    Bollinger Squeeze-Ausbruch|1 +4hTrend  60        Asien bis 16     Stop 30 Pkt   0.0  8 4.775400e+11  3.83  0.00    2 1196.82
+    Bollinger Squeeze-Ausbruch|1 +4hTrend  60        Asien bis 16     Stop     TF   0.0  8 4.775400e+11  3.32  0.00    2 1185.68
+               Vol-Ausbruch|r3.0 +4hTrend   5 NY-Vormittag bis 16   sofort     5m   3.0 13 4.730243e+11  0.80  0.00    1  575.31
+                        Vol-Ausbruch|r3.0  60       NY-Nachmittag    Limit     TF   0.0  1 4.637700e+11  0.00  0.00    0  927.54
+                        Vol-Ausbruch|r3.0  60                 RTH    Limit     TF   0.0  1 4.637700e+11  0.00  0.00    0  927.54
+                        Vol-Ausbruch|r3.0  60                 RTH    Limit     5m   0.0  1 4.637700e+11  0.00  0.00    0  927.54
+                        Vol-Ausbruch|r3.0  60       NY-Nachmittag    Limit     1m   0.0  1 4.637700e+11  0.00  0.00    0  927.54
+                        Vol-Ausbruch|r3.0  60       NY-Nachmittag    Limit     5m   0.0  1 4.637700e+11  0.00  0.00    0  927.54
+                        Vol-Ausbruch|r3.0  60                 RTH    Limit     1m   0.0  1 4.637700e+11  0.00  0.00    0  927.54
+Vol-Klimax-Umkehr UMGEDREHT|r3.0 +4hTrend  30                 RTH   sofort     TF   3.0  8 4.616671e+11  1.25  0.52    3  706.89
+
+=== Robuste Kandidaten (alle 3 > 1, Lernen und Pruefen > 1,1): 3178
+                                    Signal  TF             Sitzung Einstieg   Stop  Ziel   N  PF_L  PF_P  PF_T  N_T   Summe$  PF_brutto
+                 Vortag Ausbruch|1 +Score3  30       NY-Nachmittag   sofort     1m   0.0 118  2.62  2.31  1.42   15  4387.36       2.69
+        Camarilla H4/L4 Ausbruch|1 +Score3  15        Asien bis 16    Limit     1m   0.0  63  1.25  2.60  2.59   16  2552.02       2.73
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag     Stop     TF   0.0 123  2.85  1.82  2.07   19  5773.78       2.48
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag     Stop     5m   0.0 123  3.10  1.70  2.05   19  5829.49       2.47
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag   sofort     TF   0.0 131  2.70  1.87  2.04   22  6165.95       2.44
+                 EMA 9/21 Kreuz|1 +4hTrend  60        Asien bis 16   sofort     5m   0.0  80  1.25  1.33  3.87   20  4417.34       2.48
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag    Limit     TF   0.0  82  1.79  3.07  1.47   15  3895.74       2.43
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag   sofort     5m   0.0 134  3.01  1.73  1.88   24  6405.50       2.41
+      Bollinger Squeeze-Ausbruch|1 +Score3   5       London bis 16    Limit 30 Pkt   0.0  63  1.47  1.36  3.82   19  3957.77       2.39
+              Bollinger Squeeze-Ausbruch|1  15                 RTH   sofort     TF   0.0  67  1.46  2.01  2.71   20  4039.07       2.38
+                         Vol-Ausbruch|r3.0   5                 RTH    Limit     1m   0.0 201  2.06  2.77  1.07   29 12913.11       2.34
+                   Range-Ausbruch+Vol|r2.0  30                 RTH     Stop     5m   3.0 120  2.26  1.96  2.38   16  9394.30       2.29
+Ausbruch ohne Vol Fade UMGEDREHT|1 +Score3  60                 RTH   sofort     TF   0.0 137  2.21  1.97  2.35   15  4565.41       2.48
+Ausbruch ohne Vol Fade UMGEDREHT|1 +Score3  60                 RTH   sofort     TF   3.0 141  2.15  2.04  2.41   15  4778.82       2.47
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag   sofort     TF   3.0 131  2.60  1.79  2.11   22  5881.63       2.38
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag     Stop     5m   3.0 124  2.85  1.60  2.16   19  5312.32       2.36
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag     Stop     TF   3.0 123  2.68  1.62  2.16   19  5139.71       2.34
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag    Limit     TF   3.0  82  1.60  2.79  1.79   15  3599.85       2.33
+Ausbruch ohne Vol Fade UMGEDREHT|1 +Score3  30                 RTH    Limit     TF   0.0 140  2.50  1.97  1.24   17  4511.67       2.41
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag   sofort     5m   3.0 135  2.86  1.58  2.01   24  5918.76       2.32
+                         Vol-Ausbruch|r3.0   5                 RTH    Limit     5m   0.0 190  1.75  2.78  1.39   27 13778.46       2.22
+                 Vortag Ausbruch|1 +Score3   5       NY-Nachmittag     Stop     5m   0.0 169  2.32  2.00  1.61   23  7014.97       2.30
+          Vol-Klimax-Umkehr UMGEDREHT|r2.0  30       NY-Nachmittag   sofort 30 Pkt   0.0  96  2.28  2.06  1.58   18  4464.34       2.28
+          Vol-Klimax-Umkehr UMGEDREHT|r2.0  30       NY-Nachmittag    Limit 30 Pkt   0.0  96  2.28  2.06  1.58   18  4464.34       2.28
+              Bollinger Squeeze-Ausbruch|1  15 NY-Vormittag bis 16   sofort     TF   0.0  61  1.37  2.03  2.39   17  3572.83       2.23
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag     Stop     TF   1.5 124  2.25  1.72  2.19   19  4566.42       2.26
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag    Limit     5m   0.0  85  1.54  2.91  1.44   16  3616.15       2.24
+Ausbruch ohne Vol Fade UMGEDREHT|1 +Score3  60                 RTH   sofort     TF   1.5 152  2.20  1.62  2.36   16  4118.12       2.35
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag   sofort     TF   1.5 132  2.29  1.75  2.03   22  4913.67       2.24
+                         Vol-Ausbruch|r3.0   5                 RTH    Limit     5m   3.0 200  1.58  2.77  1.39   28 13227.07       2.14
+                 Vortag Ausbruch|1 +Score3   5       NY-Nachmittag   sofort     5m   0.0 176  2.43  1.83  1.49   28  7305.68       2.22
+Ausbruch ohne Vol Fade UMGEDREHT|1 +Score3  30                 RTH    Limit     TF   3.0 147  2.35  1.90  1.24   17  4379.45       2.29
+                         Vol-Ausbruch|r2.0  30                 RTH   sofort     1m   0.0 161  1.90  1.86  2.63   19  9438.80       2.16
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag    Limit     5m   3.0  86  1.45  2.91  1.44   16  3503.58       2.20
+       Camarilla H4/L4 Ausbruch|1 +4hTrend  15        Asien bis 16    Limit 30 Pkt   1.5  89  1.98  1.87  2.12   24  2229.56       2.31
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag   sofort     5m   1.5 136  2.54  1.53  1.90   24  4819.55       2.18
+                 Vortag Ausbruch|1 +Score3   5       NY-Nachmittag     Stop     5m   3.0 170  2.17  1.81  1.69   23  6238.37       2.18
+           Range-Ausbruch+Vol|r1.5 +Score3  30                 RTH   sofort     1m   3.0 115  1.56  1.88  2.55   19  4930.96       2.14
+                         Vol-Ausbruch|r3.0   5       NY-Nachmittag    Limit     1m   0.0 179  2.27  2.01  1.06   27  9521.55       2.10
+                 Vortag Ausbruch|1 +Score3  15       NY-Nachmittag    Limit     TF   1.5  83  1.29  2.84  1.54   15  2883.57       2.16
+
+Laufzeit 55s
