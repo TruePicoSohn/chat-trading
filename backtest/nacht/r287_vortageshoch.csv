@@ -1,0 +1,325 @@
+Markt,Vortag,Puffer_ATR,Ziel,Fenster,Modus,N,PF_L,$L,PF_P,$P,PF_T,$T,besteht
+MNQ,RTH,0.05,PDL/PDH,RTH,mit (Fade),1055,0.89,-2495,0.84,-3600,1.09,1065,False
+MNQ,RTH,0.05,PDL/PDH,RTH,gegen (Ausbruch),1055,0.97,-634,1.06,1111,0.83,-2137,False
+MNQ,RTH,0.05,PDL/PDH,RTH,Muenze,1055,0.7,-7604,1.04,805,0.88,-1465,False
+MNQ,RTH,0.05,PDL/PDH,24h,mit (Fade),1462,0.9,-3257,0.79,-6689,0.69,-5698,False
+MNQ,RTH,0.05,PDL/PDH,24h,gegen (Ausbruch),1462,0.95,-1579,1.1,2733,1.33,4208,False
+MNQ,RTH,0.05,PDL/PDH,24h,Muenze,1462,0.93,-2101,0.71,-9461,0.9,-1657,False
+MNQ,RTH,0.05,2R,RTH,mit (Fade),1078,0.8,-4158,0.81,-3478,1.26,2410,False
+MNQ,RTH,0.05,2R,RTH,gegen (Ausbruch),1079,1.04,779,1.01,85,0.7,-3721,False
+MNQ,RTH,0.05,2R,RTH,Muenze,1079,1.0,-69,0.96,-672,0.78,-2586,False
+MNQ,RTH,0.05,2R,24h,mit (Fade),1482,0.73,-7440,0.78,-5732,0.83,-2632,False
+MNQ,RTH,0.05,2R,24h,gegen (Ausbruch),1483,1.07,1519,1.03,723,1.05,691,True
+MNQ,RTH,0.05,2R,24h,Muenze,1482,0.89,-2808,1.05,1152,0.99,-86,False
+MNQ,RTH,0.05,4R,RTH,mit (Fade),1067,0.86,-3277,0.82,-3844,1.03,373,False
+MNQ,RTH,0.05,4R,RTH,gegen (Ausbruch),1067,1.01,149,1.06,1038,0.88,-1437,False
+MNQ,RTH,0.05,4R,RTH,Muenze,1067,0.92,-1731,0.78,-4597,1.01,111,False
+MNQ,RTH,0.05,4R,24h,mit (Fade),1476,0.72,-8849,0.81,-5670,0.85,-2660,False
+MNQ,RTH,0.05,4R,24h,gegen (Ausbruch),1476,1.14,3537,1.04,1115,1.06,934,True
+MNQ,RTH,0.05,4R,24h,Muenze,1476,1.04,967,1.06,1630,0.93,-1148,False
+MNQ,RTH,0.1,PDL/PDH,RTH,mit (Fade),1055,0.93,-2762,0.81,-6386,0.98,-451,False
+MNQ,RTH,0.1,PDL/PDH,RTH,gegen (Ausbruch),1054,0.98,-562,1.12,3469,0.98,-441,False
+MNQ,RTH,0.1,PDL/PDH,RTH,Muenze,1055,0.99,-351,0.76,-8447,0.97,-567,False
+MNQ,RTH,0.1,PDL/PDH,24h,mit (Fade),1471,1.06,3021,0.72,-15033,0.77,-7163,False
+MNQ,RTH,0.1,PDL/PDH,24h,gegen (Ausbruch),1472,0.87,-7228,1.26,10541,1.24,5891,False
+MNQ,RTH,0.1,PDL/PDH,24h,Muenze,1471,1.14,6634,0.92,-3760,0.8,-5952,False
+MNQ,RTH,0.1,2R,RTH,mit (Fade),1106,0.91,-3200,0.85,-5153,1.0,-41,False
+MNQ,RTH,0.1,2R,RTH,gegen (Ausbruch),1106,1.0,-24,1.06,1827,0.95,-879,False
+MNQ,RTH,0.1,2R,RTH,Muenze,1106,1.07,2389,1.06,1866,1.22,3595,True
+MNQ,RTH,0.1,2R,24h,mit (Fade),1530,0.89,-5893,0.8,-10106,0.78,-6691,False
+MNQ,RTH,0.1,2R,24h,gegen (Ausbruch),1532,1.03,1464,1.09,4232,1.2,4840,True
+MNQ,RTH,0.1,2R,24h,Muenze,1531,1.05,2124,0.94,-3134,0.83,-4903,False
+MNQ,RTH,0.1,4R,RTH,mit (Fade),1020,0.94,-2259,0.78,-7390,1.05,962,False
+MNQ,RTH,0.1,4R,RTH,gegen (Ausbruch),1019,0.99,-274,1.17,4626,0.9,-1809,False
+MNQ,RTH,0.1,4R,RTH,Muenze,1020,0.99,-262,0.88,-3940,1.47,6885,False
+MNQ,RTH,0.1,4R,24h,mit (Fade),1426,1.08,3938,0.74,-14226,0.83,-5371,False
+MNQ,RTH,0.1,4R,24h,gegen (Ausbruch),1426,0.86,-8023,1.24,10062,1.16,4134,False
+MNQ,RTH,0.1,4R,24h,Muenze,1426,0.9,-5524,1.07,3125,0.79,-6830,False
+MNQ,RTH,0.2,PDL/PDH,RTH,mit (Fade),970,0.98,-679,0.96,-1732,0.78,-4919,False
+MNQ,RTH,0.2,PDL/PDH,RTH,gegen (Ausbruch),970,0.95,-2075,0.98,-966,1.24,4175,False
+MNQ,RTH,0.2,PDL/PDH,RTH,Muenze,970,1.11,4603,0.8,-9019,0.89,-2227,False
+MNQ,RTH,0.2,PDL/PDH,24h,mit (Fade),1360,0.94,-4480,0.95,-3460,0.98,-667,False
+MNQ,RTH,0.2,PDL/PDH,24h,gegen (Ausbruch),1361,1.0,-48,0.99,-900,0.99,-517,False
+MNQ,RTH,0.2,PDL/PDH,24h,Muenze,1360,0.81,-14165,1.08,4655,1.16,5803,False
+MNQ,RTH,0.2,2R,RTH,mit (Fade),945,1.0,-91,0.85,-6428,0.76,-5702,False
+MNQ,RTH,0.2,2R,RTH,gegen (Ausbruch),945,0.94,-2557,1.12,4294,1.27,4957,False
+MNQ,RTH,0.2,2R,RTH,Muenze,945,0.84,-7760,0.8,-8766,0.99,-151,False
+MNQ,RTH,0.2,2R,24h,mit (Fade),1335,0.9,-6990,0.95,-3660,0.98,-970,False
+MNQ,RTH,0.2,2R,24h,gegen (Ausbruch),1335,1.05,3478,1.0,158,1.0,-168,False
+MNQ,RTH,0.2,2R,24h,Muenze,1335,1.0,279,1.25,15099,0.79,-9484,False
+MNQ,RTH,0.2,4R,RTH,mit (Fade),911,1.1,4337,0.86,-5830,0.87,-2971,False
+MNQ,RTH,0.2,4R,RTH,gegen (Ausbruch),911,0.86,-6770,1.1,3738,1.12,2254,False
+MNQ,RTH,0.2,4R,RTH,Muenze,911,0.88,-5766,0.98,-784,0.75,-6005,False
+MNQ,RTH,0.2,4R,24h,mit (Fade),1245,0.97,-1930,0.96,-2602,1.08,3209,False
+MNQ,RTH,0.2,4R,24h,gegen (Ausbruch),1245,0.98,-1279,1.0,-209,0.9,-4275,False
+MNQ,RTH,0.2,4R,24h,Muenze,1245,0.97,-2277,0.89,-7744,2.13,29203,False
+MNQ,Sitzung,0.05,PDL/PDH,RTH,mit (Fade),973,0.97,-595,0.96,-844,0.87,-1414,False
+MNQ,Sitzung,0.05,PDL/PDH,RTH,gegen (Ausbruch),973,0.92,-1913,0.94,-1286,1.07,664,False
+MNQ,Sitzung,0.05,PDL/PDH,RTH,Muenze,973,0.85,-3624,0.89,-2428,0.97,-356,False
+MNQ,Sitzung,0.05,PDL/PDH,24h,mit (Fade),1340,0.81,-6162,0.86,-4584,0.58,-7639,False
+MNQ,Sitzung,0.05,PDL/PDH,24h,gegen (Ausbruch),1340,1.09,2368,1.02,711,1.6,6554,True
+MNQ,Sitzung,0.05,PDL/PDH,24h,Muenze,1340,0.76,-8071,0.82,-6053,0.85,-2278,False
+MNQ,Sitzung,0.05,2R,RTH,mit (Fade),990,0.74,-5336,0.85,-2920,1.05,455,False
+MNQ,Sitzung,0.05,2R,RTH,gegen (Ausbruch),990,1.12,2056,0.98,-384,0.79,-2275,False
+MNQ,Sitzung,0.05,2R,RTH,Muenze,990,1.03,595,0.85,-2836,1.16,1386,False
+MNQ,Sitzung,0.05,2R,24h,mit (Fade),1364,0.66,-9921,0.82,-4949,0.81,-2835,False
+MNQ,Sitzung,0.05,2R,24h,gegen (Ausbruch),1364,1.23,4810,0.99,-256,1.03,358,False
+MNQ,Sitzung,0.05,2R,24h,Muenze,1364,0.94,-1358,0.94,-1414,0.8,-3040,False
+MNQ,Sitzung,0.05,4R,RTH,mit (Fade),987,0.84,-3845,0.85,-3370,0.95,-529,False
+MNQ,Sitzung,0.05,4R,RTH,gegen (Ausbruch),987,1.06,1305,1.05,1007,0.98,-222,False
+MNQ,Sitzung,0.05,4R,RTH,Muenze,987,0.87,-2968,0.88,-2418,1.02,211,False
+MNQ,Sitzung,0.05,4R,24h,mit (Fade),1361,0.67,-10786,0.87,-4209,0.67,-5803,False
+MNQ,Sitzung,0.05,4R,24h,gegen (Ausbruch),1361,1.26,6203,1.01,204,1.39,4711,True
+MNQ,Sitzung,0.05,4R,24h,Muenze,1361,0.85,-4303,0.92,-2315,0.93,-1119,False
+MNQ,Sitzung,0.1,PDL/PDH,RTH,mit (Fade),994,0.99,-353,0.88,-4269,0.87,-2411,False
+MNQ,Sitzung,0.1,PDL/PDH,RTH,gegen (Ausbruch),994,0.94,-2233,1.07,2076,1.1,1606,False
+MNQ,Sitzung,0.1,PDL/PDH,RTH,Muenze,994,0.92,-2908,0.91,-3216,0.79,-4072,False
+MNQ,Sitzung,0.1,PDL/PDH,24h,mit (Fade),1363,1.02,815,0.83,-8849,0.93,-2054,False
+MNQ,Sitzung,0.1,PDL/PDH,24h,gegen (Ausbruch),1363,0.9,-5725,1.09,4059,1.03,892,False
+MNQ,Sitzung,0.1,PDL/PDH,24h,Muenze,1363,0.96,-2347,0.88,-5903,0.92,-2614,False
+MNQ,Sitzung,0.1,2R,RTH,mit (Fade),1037,0.88,-4646,0.92,-2549,0.97,-564,False
+MNQ,Sitzung,0.1,2R,RTH,gegen (Ausbruch),1037,1.05,1646,1.01,286,0.99,-260,False
+MNQ,Sitzung,0.1,2R,RTH,Muenze,1037,0.9,-3727,1.07,2029,1.05,783,False
+MNQ,Sitzung,0.1,2R,24h,mit (Fade),1422,0.94,-3025,0.89,-5477,0.81,-5765,False
+MNQ,Sitzung,0.1,2R,24h,gegen (Ausbruch),1422,0.96,-2126,1.03,1192,1.19,4584,False
+MNQ,Sitzung,0.1,2R,24h,Muenze,1422,0.92,-4147,0.96,-1741,0.81,-5631,False
+MNQ,Sitzung,0.1,4R,RTH,mit (Fade),972,0.94,-2126,0.79,-7175,1.01,274,False
+MNQ,Sitzung,0.1,4R,RTH,gegen (Ausbruch),972,0.99,-409,1.18,5041,0.94,-1075,False
+MNQ,Sitzung,0.1,4R,RTH,Muenze,972,0.98,-797,0.88,-4051,1.13,2274,False
+MNQ,Sitzung,0.1,4R,24h,mit (Fade),1336,1.1,5220,0.8,-10347,0.91,-2664,False
+MNQ,Sitzung,0.1,4R,24h,gegen (Ausbruch),1336,0.83,-10201,1.14,6067,1.06,1541,False
+MNQ,Sitzung,0.1,4R,24h,Muenze,1336,1.01,451,1.11,4995,1.03,879,True
+MNQ,Sitzung,0.2,PDL/PDH,RTH,mit (Fade),937,0.96,-1970,1.02,889,0.67,-8618,False
+MNQ,Sitzung,0.2,PDL/PDH,RTH,gegen (Ausbruch),938,0.99,-492,0.91,-3777,1.44,7852,False
+MNQ,Sitzung,0.2,PDL/PDH,RTH,Muenze,937,0.92,-3585,0.84,-7143,1.07,1378,False
+MNQ,Sitzung,0.2,PDL/PDH,24h,mit (Fade),1297,0.94,-4048,1.03,2288,1.08,3350,False
+MNQ,Sitzung,0.2,PDL/PDH,24h,gegen (Ausbruch),1298,1.0,236,0.91,-6605,0.9,-4444,False
+MNQ,Sitzung,0.2,PDL/PDH,24h,Muenze,1298,1.02,1651,0.96,-2832,0.98,-1037,False
+MNQ,Sitzung,0.2,2R,RTH,mit (Fade),916,0.94,-2840,0.94,-2330,0.67,-8583,False
+MNQ,Sitzung,0.2,2R,RTH,gegen (Ausbruch),916,1.01,413,1.0,188,1.45,7838,False
+MNQ,Sitzung,0.2,2R,RTH,Muenze,916,0.97,-1400,0.85,-6626,0.99,-136,False
+MNQ,Sitzung,0.2,2R,24h,mit (Fade),1261,0.93,-5013,1.04,2382,1.02,764,False
+MNQ,Sitzung,0.2,2R,24h,gegen (Ausbruch),1261,1.02,1085,0.92,-5888,0.96,-1836,False
+MNQ,Sitzung,0.2,2R,24h,Muenze,1261,0.94,-4163,1.1,6357,1.13,4888,False
+MNQ,Sitzung,0.2,4R,RTH,mit (Fade),885,1.05,2069,1.02,804,0.72,-6956,False
+MNQ,Sitzung,0.2,4R,RTH,gegen (Ausbruch),885,0.91,-4447,0.93,-2869,1.34,6224,False
+MNQ,Sitzung,0.2,4R,RTH,Muenze,885,0.84,-8208,1.04,1458,1.36,6554,False
+MNQ,Sitzung,0.2,4R,24h,mit (Fade),1193,1.02,1056,1.05,3431,1.22,7958,True
+MNQ,Sitzung,0.2,4R,24h,gegen (Ausbruch),1193,0.94,-4134,0.91,-6160,0.8,-8974,False
+MNQ,Sitzung,0.2,4R,24h,Muenze,1193,0.93,-5028,1.03,1931,1.01,212,False
+ES,RTH,0.05,PDL/PDH,RTH,mit (Fade),1060,0.76,-3360,0.58,-5248,0.8,-1153,False
+ES,RTH,0.05,PDL/PDH,RTH,gegen (Ausbruch),1059,1.03,327,1.3,2424,1.03,155,True
+ES,RTH,0.05,PDL/PDH,RTH,Muenze,1060,0.84,-2107,0.73,-3000,0.97,-133,False
+ES,RTH,0.05,PDL/PDH,24h,mit (Fade),1461,0.93,-1421,0.63,-6492,1.09,756,False
+ES,RTH,0.05,PDL/PDH,24h,gegen (Ausbruch),1462,0.81,-3766,1.14,1847,0.65,-3690,False
+ES,RTH,0.05,PDL/PDH,24h,Muenze,1462,0.71,-6145,0.8,-3123,0.91,-798,False
+ES,RTH,0.05,2R,RTH,mit (Fade),1077,0.68,-3970,0.72,-3061,0.63,-1826,False
+ES,RTH,0.05,2R,RTH,gegen (Ausbruch),1077,0.99,-142,0.93,-626,1.14,496,False
+ES,RTH,0.05,2R,RTH,Muenze,1077,0.8,-2305,0.91,-891,0.63,-1832,False
+ES,RTH,0.05,2R,24h,mit (Fade),1487,0.81,-2968,0.72,-4143,0.92,-507,False
+ES,RTH,0.05,2R,24h,gegen (Ausbruch),1487,0.8,-3231,0.87,-1715,0.77,-1680,False
+ES,RTH,0.05,2R,24h,Muenze,1487,0.86,-2158,0.76,-3489,0.96,-236,False
+ES,RTH,0.05,4R,RTH,mit (Fade),1066,0.71,-4048,0.74,-3166,0.64,-2002,False
+ES,RTH,0.05,4R,RTH,gegen (Ausbruch),1065,1.08,860,1.02,200,1.27,1025,True
+ES,RTH,0.05,4R,RTH,Muenze,1066,0.81,-2473,0.88,-1320,0.95,-235,False
+ES,RTH,0.05,4R,24h,mit (Fade),1473,0.88,-2197,0.74,-4436,0.92,-671,False
+ES,RTH,0.05,4R,24h,gegen (Ausbruch),1473,0.83,-3062,0.98,-295,0.84,-1268,False
+ES,RTH,0.05,4R,24h,Muenze,1473,0.69,-6164,0.88,-1894,0.81,-1562,False
+ES,RTH,0.1,PDL/PDH,RTH,mit (Fade),1051,0.81,-4236,0.92,-1405,0.55,-4081,False
+ES,RTH,0.1,PDL/PDH,RTH,gegen (Ausbruch),1051,1.05,873,0.91,-1541,1.59,3117,False
+ES,RTH,0.1,PDL/PDH,RTH,Muenze,1051,0.95,-938,0.91,-1685,1.43,2457,False
+ES,RTH,0.1,PDL/PDH,24h,mit (Fade),1465,0.79,-6719,0.8,-5473,1.0,29,False
+ES,RTH,0.1,PDL/PDH,24h,gegen (Ausbruch),1462,1.04,1166,1.0,-57,0.83,-2292,False
+ES,RTH,0.1,PDL/PDH,24h,Muenze,1464,0.93,-2054,1.02,426,1.0,-34,False
+ES,RTH,0.1,2R,RTH,mit (Fade),1093,0.79,-4519,0.97,-546,0.67,-2786,False
+ES,RTH,0.1,2R,RTH,gegen (Ausbruch),1094,1.04,673,0.85,-2806,1.27,1667,False
+ES,RTH,0.1,2R,RTH,Muenze,1094,0.9,-2024,0.99,-140,1.12,802,False
+ES,RTH,0.1,2R,24h,mit (Fade),1509,0.82,-5370,0.83,-4408,0.9,-1298,False
+ES,RTH,0.1,2R,24h,gegen (Ausbruch),1512,0.97,-928,0.97,-832,0.95,-642,False
+ES,RTH,0.1,2R,24h,Muenze,1510,0.92,-2341,0.8,-5268,1.1,1101,False
+ES,RTH,0.1,4R,RTH,mit (Fade),1020,0.82,-3863,0.99,-242,0.63,-3330,False
+ES,RTH,0.1,4R,RTH,gegen (Ausbruch),1021,1.03,540,0.86,-2557,1.41,2385,False
+ES,RTH,0.1,4R,RTH,Muenze,1021,0.88,-2504,0.94,-1059,0.95,-355,False
+ES,RTH,0.1,4R,24h,mit (Fade),1406,0.78,-6766,0.85,-4068,0.86,-1813,False
+ES,RTH,0.1,4R,24h,gegen (Ausbruch),1405,1.05,1373,0.97,-823,0.99,-80,False
+ES,RTH,0.1,4R,24h,Muenze,1406,0.94,-1648,0.96,-960,0.85,-2012,False
+ES,RTH,0.2,PDL/PDH,RTH,mit (Fade),941,0.78,-5870,1.03,602,0.61,-4406,False
+ES,RTH,0.2,PDL/PDH,RTH,gegen (Ausbruch),941,1.14,3075,0.86,-3192,1.36,2733,False
+ES,RTH,0.2,PDL/PDH,RTH,Muenze,941,0.94,-1558,1.1,1913,0.88,-1161,False
+ES,RTH,0.2,PDL/PDH,24h,mit (Fade),1348,0.85,-6137,0.91,-3179,1.08,1211,False
+ES,RTH,0.2,PDL/PDH,24h,gegen (Ausbruch),1350,1.05,1686,0.98,-693,0.81,-3262,False
+ES,RTH,0.2,PDL/PDH,24h,Muenze,1348,0.87,-5282,0.98,-670,0.9,-1727,False
+ES,RTH,0.2,2R,RTH,mit (Fade),921,0.81,-5108,1.03,558,0.67,-3555,False
+ES,RTH,0.2,2R,RTH,gegen (Ausbruch),920,1.1,2329,0.82,-4200,1.24,1921,False
+ES,RTH,0.2,2R,RTH,Muenze,920,1.13,3023,1.11,2108,0.83,-1742,False
+ES,RTH,0.2,2R,24h,mit (Fade),1289,0.86,-5962,0.86,-4978,0.96,-685,False
+ES,RTH,0.2,2R,24h,gegen (Ausbruch),1288,1.04,1696,1.0,-1,0.93,-1226,False
+ES,RTH,0.2,2R,24h,Muenze,1289,0.92,-3362,0.95,-1711,1.04,643,False
+ES,RTH,0.2,4R,RTH,mit (Fade),892,0.91,-2526,1.06,1301,0.68,-3454,False
+ES,RTH,0.2,4R,RTH,gegen (Ausbruch),891,0.99,-258,0.83,-3808,1.19,1548,False
+ES,RTH,0.2,4R,RTH,Muenze,891,0.82,-5079,0.91,-1942,0.86,-1423,False
+ES,RTH,0.2,4R,24h,mit (Fade),1223,0.95,-1977,0.91,-3171,1.04,624,False
+ES,RTH,0.2,4R,24h,gegen (Ausbruch),1222,0.96,-1783,0.99,-416,0.89,-1842,False
+ES,RTH,0.2,4R,24h,Muenze,1223,0.86,-5860,0.99,-193,0.71,-5468,False
+ES,Sitzung,0.05,PDL/PDH,RTH,mit (Fade),980,0.67,-4775,0.68,-4011,1.0,-5,False
+ES,Sitzung,0.05,PDL/PDH,RTH,gegen (Ausbruch),980,1.19,1948,1.08,730,0.81,-1138,False
+ES,Sitzung,0.05,PDL/PDH,RTH,Muenze,980,0.92,-982,0.72,-3378,0.76,-1506,False
+ES,Sitzung,0.05,PDL/PDH,24h,mit (Fade),1350,0.73,-5311,0.58,-7795,1.03,281,False
+ES,Sitzung,0.05,PDL/PDH,24h,gegen (Ausbruch),1351,1.03,486,1.3,3576,0.82,-1599,False
+ES,Sitzung,0.05,PDL/PDH,24h,Muenze,1351,0.85,-2695,0.77,-3657,0.79,-1965,False
+ES,Sitzung,0.05,2R,RTH,mit (Fade),992,0.73,-3323,0.71,-3233,0.87,-605,False
+ES,Sitzung,0.05,2R,RTH,gegen (Ausbruch),992,1.01,127,0.95,-502,0.79,-1061,False
+ES,Sitzung,0.05,2R,RTH,Muenze,992,1.06,593,0.85,-1492,0.87,-608,False
+ES,Sitzung,0.05,2R,24h,mit (Fade),1373,0.75,-4148,0.61,-6218,1.09,556,False
+ES,Sitzung,0.05,2R,24h,gegen (Ausbruch),1373,0.92,-1180,1.08,946,0.66,-2778,False
+ES,Sitzung,0.05,2R,24h,Muenze,1373,0.77,-3744,0.74,-3808,1.03,172,False
+ES,Sitzung,0.05,4R,RTH,mit (Fade),989,0.81,-2651,0.74,-3113,0.93,-348,False
+ES,Sitzung,0.05,4R,RTH,gegen (Ausbruch),989,0.98,-279,1.01,89,0.85,-780,False
+ES,Sitzung,0.05,4R,RTH,Muenze,989,0.87,-1672,0.92,-877,1.06,308,False
+ES,Sitzung,0.05,4R,24h,mit (Fade),1365,0.74,-5029,0.64,-6377,1.04,321,False
+ES,Sitzung,0.05,4R,24h,gegen (Ausbruch),1366,1.01,155,1.19,2355,0.78,-1950,False
+ES,Sitzung,0.05,4R,24h,Muenze,1365,0.84,-2785,0.84,-2450,0.85,-1281,False
+ES,Sitzung,0.1,PDL/PDH,RTH,mit (Fade),986,0.72,-6146,0.86,-2516,0.66,-3020,False
+ES,Sitzung,0.1,PDL/PDH,RTH,gegen (Ausbruch),986,1.17,2912,0.95,-771,1.35,2125,False
+ES,Sitzung,0.1,PDL/PDH,RTH,Muenze,986,0.81,-3921,0.89,-2010,1.18,1210,False
+ES,Sitzung,0.1,PDL/PDH,24h,mit (Fade),1353,0.78,-7089,0.79,-5800,1.14,1807,False
+ES,Sitzung,0.1,PDL/PDH,24h,gegen (Ausbruch),1353,1.09,2407,1.0,23,0.78,-3272,False
+ES,Sitzung,0.1,PDL/PDH,24h,Muenze,1353,0.81,-5861,0.85,-3893,1.09,1137,False
+ES,Sitzung,0.1,2R,RTH,mit (Fade),1016,0.72,-6326,0.92,-1444,0.67,-2731,False
+ES,Sitzung,0.1,2R,RTH,gegen (Ausbruch),1018,1.17,2951,0.9,-1858,1.31,1836,False
+ES,Sitzung,0.1,2R,RTH,Muenze,1017,0.98,-302,1.01,98,0.87,-992,False
+ES,Sitzung,0.1,2R,24h,mit (Fade),1404,0.75,-7707,0.75,-6649,0.95,-576,False
+ES,Sitzung,0.1,2R,24h,gegen (Ausbruch),1405,1.13,3247,1.05,1112,0.94,-795,False
+ES,Sitzung,0.1,2R,24h,Muenze,1405,0.92,-2185,1.03,697,0.98,-293,False
+ES,Sitzung,0.1,4R,RTH,mit (Fade),962,0.73,-5878,0.88,-2099,0.7,-2562,False
+ES,Sitzung,0.1,4R,RTH,gegen (Ausbruch),964,1.16,2775,0.92,-1383,1.26,1671,False
+ES,Sitzung,0.1,4R,RTH,Muenze,963,1.01,252,0.79,-3949,0.85,-1182,False
+ES,Sitzung,0.1,4R,24h,mit (Fade),1320,0.72,-9003,0.77,-6486,1.04,539,False
+ES,Sitzung,0.1,4R,24h,gegen (Ausbruch),1320,1.19,4629,1.03,651,0.86,-1836,False
+ES,Sitzung,0.1,4R,24h,Muenze,1320,0.93,-2071,0.92,-2147,0.92,-1009,False
+ES,Sitzung,0.2,PDL/PDH,RTH,mit (Fade),926,0.72,-7926,1.02,517,0.71,-3068,False
+ES,Sitzung,0.2,PDL/PDH,RTH,gegen (Ausbruch),927,1.23,4968,0.86,-3134,1.26,2115,False
+ES,Sitzung,0.2,PDL/PDH,RTH,Muenze,926,0.98,-539,0.93,-1539,1.15,1285,False
+ES,Sitzung,0.2,PDL/PDH,24h,mit (Fade),1284,0.75,-11140,1.09,3080,1.19,2951,False
+ES,Sitzung,0.2,PDL/PDH,24h,gegen (Ausbruch),1285,1.18,6358,0.79,-8264,0.77,-4373,False
+ES,Sitzung,0.2,PDL/PDH,24h,Muenze,1283,1.0,140,1.1,3413,0.94,-1072,False
+ES,Sitzung,0.2,2R,RTH,mit (Fade),913,0.72,-7922,1.0,94,0.83,-1666,False
+ES,Sitzung,0.2,2R,RTH,gegen (Ausbruch),913,1.22,4865,0.84,-3686,1.09,746,False
+ES,Sitzung,0.2,2R,RTH,Muenze,913,0.96,-885,0.78,-5192,1.38,2928,False
+ES,Sitzung,0.2,2R,24h,mit (Fade),1245,0.76,-10658,1.02,662,1.04,641,False
+ES,Sitzung,0.2,2R,24h,gegen (Ausbruch),1245,1.17,5978,0.83,-6536,0.87,-2257,False
+ES,Sitzung,0.2,2R,24h,Muenze,1245,1.05,2080,1.0,85,0.92,-1329,False
+ES,Sitzung,0.2,4R,RTH,mit (Fade),881,0.81,-5238,0.95,-958,0.86,-1413,False
+ES,Sitzung,0.2,4R,RTH,gegen (Ausbruch),881,1.09,2253,0.93,-1528,1.06,512,False
+ES,Sitzung,0.2,4R,RTH,Muenze,881,1.09,2244,1.11,2145,0.74,-2740,False
+ES,Sitzung,0.2,4R,24h,mit (Fade),1158,0.8,-8430,1.02,588,1.15,2171,False
+ES,Sitzung,0.2,4R,24h,gegen (Ausbruch),1156,1.12,4424,0.85,-5148,0.81,-3372,False
+ES,Sitzung,0.2,4R,24h,Muenze,1158,1.05,2015,0.81,-6720,0.81,-3387,False
+MGC,RTH,0.05,PDL/PDH,RTH,mit (Fade),825,0.47,-3894,0.73,-2810,1.13,1110,False
+MGC,RTH,0.05,PDL/PDH,RTH,gegen (Ausbruch),823,1.2,905,1.1,787,0.81,-1870,False
+MGC,RTH,0.05,PDL/PDH,RTH,Muenze,824,0.67,-2051,0.77,-2197,0.69,-3246,False
+MGC,RTH,0.05,PDL/PDH,24h,mit (Fade),1607,0.67,-4748,0.78,-5060,1.28,5238,False
+MGC,RTH,0.05,PDL/PDH,24h,gegen (Ausbruch),1609,0.94,-707,1.02,292,0.73,-6704,False
+MGC,RTH,0.05,PDL/PDH,24h,Muenze,1609,0.87,-1561,1.01,155,1.12,2394,False
+MGC,RTH,0.05,2R,RTH,mit (Fade),845,0.59,-2643,0.83,-1514,0.9,-894,False
+MGC,RTH,0.05,2R,RTH,gegen (Ausbruch),845,0.86,-706,0.89,-933,0.95,-378,False
+MGC,RTH,0.05,2R,RTH,Muenze,845,0.75,-1426,0.67,-3276,0.82,-1650,False
+MGC,RTH,0.05,2R,24h,mit (Fade),1652,0.73,-3217,0.67,-6480,1.32,5058,False
+MGC,RTH,0.05,2R,24h,gegen (Ausbruch),1652,0.7,-3542,1.06,875,0.65,-7932,False
+MGC,RTH,0.05,2R,24h,Muenze,1652,0.68,-3832,0.81,-3445,0.83,-3362,False
+MGC,RTH,0.05,4R,RTH,mit (Fade),829,0.53,-3405,0.79,-2119,1.14,1222,False
+MGC,RTH,0.05,4R,RTH,gegen (Ausbruch),829,1.07,323,0.95,-449,0.81,-1939,False
+MGC,RTH,0.05,4R,RTH,Muenze,829,0.7,-1896,0.88,-1195,1.12,1041,False
+MGC,RTH,0.05,4R,24h,mit (Fade),1640,0.75,-3463,0.78,-4758,1.46,8471,False
+MGC,RTH,0.05,4R,24h,gegen (Ausbruch),1640,0.75,-3305,0.99,-270,0.62,-10406,False
+MGC,RTH,0.05,4R,24h,Muenze,1640,0.78,-2947,0.89,-2279,1.19,3916,False
+MGC,RTH,0.1,PDL/PDH,RTH,mit (Fade),797,0.59,-4256,0.8,-2975,0.68,-4539,False
+MGC,RTH,0.1,PDL/PDH,RTH,gegen (Ausbruch),796,1.27,1836,1.04,458,1.37,3766,True
+MGC,RTH,0.1,PDL/PDH,RTH,Muenze,797,0.91,-780,0.85,-2112,0.75,-3494,False
+MGC,RTH,0.1,PDL/PDH,24h,mit (Fade),1650,0.83,-3867,0.87,-4505,1.25,7495,False
+MGC,RTH,0.1,PDL/PDH,24h,gegen (Ausbruch),1651,0.94,-1273,0.99,-295,0.76,-9277,False
+MGC,RTH,0.1,PDL/PDH,24h,Muenze,1650,0.99,-202,0.85,-5312,0.9,-3572,False
+MGC,RTH,0.1,2R,RTH,mit (Fade),818,0.67,-3394,0.82,-2661,0.73,-3757,False
+MGC,RTH,0.1,2R,RTH,gegen (Ausbruch),819,1.09,697,0.98,-301,1.22,2422,False
+MGC,RTH,0.1,2R,RTH,Muenze,819,0.84,-1421,0.83,-2511,0.89,-1382,False
+MGC,RTH,0.1,2R,24h,mit (Fade),1689,0.82,-3962,0.86,-5187,1.19,5743,False
+MGC,RTH,0.1,2R,24h,gegen (Ausbruch),1690,0.9,-2038,0.98,-679,0.78,-8220,False
+MGC,RTH,0.1,2R,24h,Muenze,1689,0.93,-1392,1.0,150,0.76,-8765,False
+MGC,RTH,0.1,4R,RTH,mit (Fade),759,0.6,-4113,0.78,-3275,0.71,-3908,False
+MGC,RTH,0.1,4R,RTH,gegen (Ausbruch),756,1.27,1848,1.03,362,1.33,3204,True
+MGC,RTH,0.1,4R,RTH,Muenze,757,0.97,-266,0.78,-3169,1.5,4617,False
+MGC,RTH,0.1,4R,24h,mit (Fade),1543,0.83,-3929,0.9,-3669,1.43,12641,False
+MGC,RTH,0.1,4R,24h,gegen (Ausbruch),1543,0.95,-1092,0.96,-1540,0.67,-14027,False
+MGC,RTH,0.1,4R,24h,Muenze,1544,0.93,-1425,1.08,2500,1.11,3754,False
+MGC,RTH,0.2,PDL/PDH,RTH,mit (Fade),718,0.63,-4319,0.87,-2054,0.75,-3211,False
+MGC,RTH,0.2,PDL/PDH,RTH,gegen (Ausbruch),723,1.24,2036,1.0,36,1.26,2534,False
+MGC,RTH,0.2,PDL/PDH,RTH,Muenze,722,0.79,-2221,1.03,500,1.0,-46,False
+MGC,RTH,0.2,PDL/PDH,24h,mit (Fade),1530,0.82,-4885,0.92,-3509,0.89,-4541,False
+MGC,RTH,0.2,PDL/PDH,24h,gegen (Ausbruch),1538,1.02,380,0.98,-967,1.08,3045,False
+MGC,RTH,0.2,PDL/PDH,24h,Muenze,1532,1.02,432,1.09,3749,0.89,-4571,False
+MGC,RTH,0.2,2R,RTH,mit (Fade),684,0.67,-3982,0.76,-3889,0.92,-1084,False
+MGC,RTH,0.2,2R,RTH,gegen (Ausbruch),684,1.21,1866,1.16,2026,1.04,454,True
+MGC,RTH,0.2,2R,RTH,Muenze,684,1.13,1209,0.92,-1165,0.78,-3289,False
+MGC,RTH,0.2,2R,24h,mit (Fade),1372,0.9,-2766,1.06,2699,1.18,6793,False
+MGC,RTH,0.2,2R,24h,gegen (Ausbruch),1373,0.95,-1484,0.86,-6723,0.82,-7989,False
+MGC,RTH,0.2,2R,24h,Muenze,1372,0.83,-5050,0.9,-4838,0.94,-2551,False
+MGC,RTH,0.2,4R,RTH,mit (Fade),674,0.68,-3832,0.76,-3777,0.97,-442,False
+MGC,RTH,0.2,4R,RTH,gegen (Ausbruch),674,1.19,1741,1.15,1925,0.99,-188,False
+MGC,RTH,0.2,4R,RTH,Muenze,674,0.97,-255,0.96,-531,1.11,1410,False
+MGC,RTH,0.2,4R,24h,mit (Fade),1288,0.88,-3202,1.11,4561,1.14,5182,False
+MGC,RTH,0.2,4R,24h,gegen (Ausbruch),1288,0.97,-648,0.83,-8503,0.85,-6362,False
+MGC,RTH,0.2,4R,24h,Muenze,1288,0.84,-4567,1.0,7,1.18,6728,False
+MGC,Sitzung,0.05,PDL/PDH,RTH,mit (Fade),724,0.54,-3537,0.65,-3718,1.19,1838,False
+MGC,Sitzung,0.05,PDL/PDH,RTH,gegen (Ausbruch),724,1.26,1246,1.2,1552,0.79,-2472,False
+MGC,Sitzung,0.05,PDL/PDH,RTH,Muenze,724,1.08,450,0.78,-2083,0.72,-3366,False
+MGC,Sitzung,0.05,PDL/PDH,24h,mit (Fade),1280,0.54,-6507,0.6,-9200,1.03,621,False
+MGC,Sitzung,0.05,PDL/PDH,24h,gegen (Ausbruch),1280,1.3,2588,1.33,5064,0.86,-2902,False
+MGC,Sitzung,0.05,PDL/PDH,24h,Muenze,1280,0.85,-1637,0.98,-380,0.89,-2327,False
+MGC,Sitzung,0.05,2R,RTH,mit (Fade),729,0.59,-2836,0.75,-2403,0.75,-2345,False
+MGC,Sitzung,0.05,2R,RTH,gegen (Ausbruch),729,1.0,-12,0.99,-109,1.14,1123,False
+MGC,Sitzung,0.05,2R,RTH,Muenze,729,0.92,-458,0.86,-1260,0.72,-2694,False
+MGC,Sitzung,0.05,2R,24h,mit (Fade),1306,0.63,-4509,0.6,-8055,0.94,-1044,False
+MGC,Sitzung,0.05,2R,24h,gegen (Ausbruch),1306,0.88,-1225,1.2,2829,0.81,-3315,False
+MGC,Sitzung,0.05,2R,24h,Muenze,1306,0.88,-1249,0.82,-3097,0.91,-1563,False
+MGC,Sitzung,0.05,4R,RTH,mit (Fade),728,0.52,-3745,0.67,-3491,0.91,-876,False
+MGC,Sitzung,0.05,4R,RTH,gegen (Ausbruch),728,1.3,1395,1.12,991,0.92,-759,False
+MGC,Sitzung,0.05,4R,RTH,Muenze,728,0.7,-2023,0.8,-1889,1.38,2912,False
+MGC,Sitzung,0.05,4R,24h,mit (Fade),1305,0.56,-6121,0.62,-8636,0.91,-1665,False
+MGC,Sitzung,0.05,4R,24h,gegen (Ausbruch),1305,1.12,1173,1.26,4095,0.89,-2241,False
+MGC,Sitzung,0.05,4R,24h,Muenze,1305,0.94,-606,1.01,144,0.95,-867,False
+MGC,Sitzung,0.1,PDL/PDH,RTH,mit (Fade),715,0.55,-5147,0.76,-3436,0.92,-1070,False
+MGC,Sitzung,0.1,PDL/PDH,RTH,gegen (Ausbruch),714,1.38,2702,1.11,1300,1.03,439,True
+MGC,Sitzung,0.1,PDL/PDH,RTH,Muenze,714,0.74,-2614,0.98,-253,1.92,8183,False
+MGC,Sitzung,0.1,PDL/PDH,24h,mit (Fade),1335,0.71,-6608,0.84,-5998,1.19,5715,False
+MGC,Sitzung,0.1,PDL/PDH,24h,gegen (Ausbruch),1333,1.14,2432,1.06,1926,0.81,-6901,False
+MGC,Sitzung,0.1,PDL/PDH,24h,Muenze,1334,0.72,-6148,1.05,1802,1.58,14952,False
+MGC,Sitzung,0.1,2R,RTH,mit (Fade),730,0.64,-4065,0.76,-3321,0.8,-2709,False
+MGC,Sitzung,0.1,2R,RTH,gegen (Ausbruch),731,1.2,1625,1.1,1133,1.07,881,True
+MGC,Sitzung,0.1,2R,RTH,Muenze,730,0.86,-1334,0.74,-3629,1.13,1469,False
+MGC,Sitzung,0.1,2R,24h,mit (Fade),1390,0.74,-5915,0.86,-4892,1.06,1735,False
+MGC,Sitzung,0.1,2R,24h,gegen (Ausbruch),1389,1.05,881,1.01,343,0.85,-4846,False
+MGC,Sitzung,0.1,2R,24h,Muenze,1390,0.81,-3995,0.91,-3033,1.04,1126,False
+MGC,Sitzung,0.1,4R,RTH,mit (Fade),707,0.54,-5084,0.71,-4060,0.8,-2675,False
+MGC,Sitzung,0.1,4R,RTH,gegen (Ausbruch),707,1.34,2430,1.18,1941,1.18,2043,True
+MGC,Sitzung,0.1,4R,RTH,Muenze,708,0.9,-937,1.12,1353,1.07,814,False
+MGC,Sitzung,0.1,4R,24h,mit (Fade),1309,0.67,-7651,0.88,-4216,1.22,6550,False
+MGC,Sitzung,0.1,4R,24h,gegen (Ausbruch),1309,1.24,3853,1.02,564,0.79,-7712,False
+MGC,Sitzung,0.1,4R,24h,Muenze,1311,0.81,-3945,0.91,-3044,1.19,5890,False
+MGC,Sitzung,0.2,PDL/PDH,RTH,mit (Fade),713,0.67,-4225,0.67,-6085,0.96,-568,False
+MGC,Sitzung,0.2,PDL/PDH,RTH,gegen (Ausbruch),713,1.22,2045,1.3,3968,0.99,-84,False
+MGC,Sitzung,0.2,PDL/PDH,RTH,Muenze,713,0.84,-1788,0.77,-4057,0.91,-1251,False
+MGC,Sitzung,0.2,PDL/PDH,24h,mit (Fade),1299,0.77,-7108,0.88,-5466,1.07,2843,False
+MGC,Sitzung,0.2,PDL/PDH,24h,gegen (Ausbruch),1300,1.13,3293,1.03,1315,0.9,-4027,False
+MGC,Sitzung,0.2,PDL/PDH,24h,Muenze,1299,0.9,-2718,0.95,-2203,1.07,2562,False
+MGC,Sitzung,0.2,2R,RTH,mit (Fade),701,0.76,-2945,0.68,-5941,1.04,559,False
+MGC,Sitzung,0.2,2R,RTH,gegen (Ausbruch),701,1.07,752,1.29,3863,0.92,-1214,False
+MGC,Sitzung,0.2,2R,RTH,Muenze,701,0.99,-142,0.91,-1372,1.02,220,False
+MGC,Sitzung,0.2,2R,24h,mit (Fade),1253,0.79,-6501,0.97,-1628,1.28,9665,False
+MGC,Sitzung,0.2,2R,24h,gegen (Ausbruch),1253,1.11,2738,0.97,-1535,0.76,-10762,False
+MGC,Sitzung,0.2,2R,24h,Muenze,1253,1.04,1098,1.05,2239,0.84,-6783,False
+MGC,Sitzung,0.2,4R,RTH,mit (Fade),692,0.75,-3066,0.65,-6331,1.09,1271,False
+MGC,Sitzung,0.2,4R,RTH,gegen (Ausbruch),692,1.09,913,1.33,4271,0.88,-1917,False
+MGC,Sitzung,0.2,4R,RTH,Muenze,692,0.78,-2715,0.79,-3562,1.67,7383,False
+MGC,Sitzung,0.2,4R,24h,mit (Fade),1183,0.81,-5634,1.03,1135,1.15,5093,False
+MGC,Sitzung,0.2,4R,24h,gegen (Ausbruch),1183,1.08,2041,0.91,-4197,0.85,-6148,False
+MGC,Sitzung,0.2,4R,24h,Muenze,1183,0.88,-3540,1.11,4914,1.12,4158,False

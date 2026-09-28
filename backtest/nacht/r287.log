@@ -1,0 +1,53 @@
+MNQ fertig
+ES fertig
+MGC fertig
+                        Varianten  bestanden  PF_L  PF_P  PF_T   Summe
+Markt Modus                                                           
+ES    Muenze                   36       0.00  0.92  0.91  0.92 -2089.0
+      gegen (Ausbruch)         36       0.06  1.05  0.96  0.94  1269.5
+      mit (Fade)               36       0.00  0.78  0.86  0.91 -5274.5
+MGC   Muenze                   36       0.00  0.86  0.91  1.01 -1493.5
+      gegen (Ausbruch)         36       0.17  1.10  1.03  0.87  1043.0
+      mit (Fade)               36       0.00  0.67  0.78  1.05 -4023.5
+MNQ   Muenze                   36       0.06  0.94  0.93  0.98 -2312.0
+      gegen (Ausbruch)         36       0.14  0.99  1.03  1.04  -341.5
+      mit (Fade)               36       0.03  0.94  0.85  0.89 -2932.5
+
+Reel-Variante (Vortag RTH, Ziel PDL/PDH, RTH-Fenster):
+Markt Vortag  Puffer_ATR    Ziel Fenster            Modus    N  PF_L    $L  PF_P    $P  PF_T    $T  besteht
+  MNQ    RTH        0.05 PDL/PDH     RTH       mit (Fade) 1055  0.89 -2495  0.84 -3600  1.09  1065    False
+  MNQ    RTH        0.05 PDL/PDH     RTH gegen (Ausbruch) 1055  0.97  -634  1.06  1111  0.83 -2137    False
+  MNQ    RTH        0.05 PDL/PDH     RTH           Muenze 1055  0.70 -7604  1.04   805  0.88 -1465    False
+  MNQ    RTH        0.10 PDL/PDH     RTH       mit (Fade) 1055  0.93 -2762  0.81 -6386  0.98  -451    False
+  MNQ    RTH        0.10 PDL/PDH     RTH gegen (Ausbruch) 1054  0.98  -562  1.12  3469  0.98  -441    False
+  MNQ    RTH        0.10 PDL/PDH     RTH           Muenze 1055  0.99  -351  0.76 -8447  0.97  -567    False
+  MNQ    RTH        0.20 PDL/PDH     RTH       mit (Fade)  970  0.98  -679  0.96 -1732  0.78 -4919    False
+  MNQ    RTH        0.20 PDL/PDH     RTH gegen (Ausbruch)  970  0.95 -2075  0.98  -966  1.24  4175    False
+  MNQ    RTH        0.20 PDL/PDH     RTH           Muenze  970  1.11  4603  0.80 -9019  0.89 -2227    False
+   ES    RTH        0.05 PDL/PDH     RTH       mit (Fade) 1060  0.76 -3360  0.58 -5248  0.80 -1153    False
+   ES    RTH        0.05 PDL/PDH     RTH gegen (Ausbruch) 1059  1.03   327  1.30  2424  1.03   155     True
+   ES    RTH        0.05 PDL/PDH     RTH           Muenze 1060  0.84 -2107  0.73 -3000  0.97  -133    False
+   ES    RTH        0.10 PDL/PDH     RTH       mit (Fade) 1051  0.81 -4236  0.92 -1405  0.55 -4081    False
+   ES    RTH        0.10 PDL/PDH     RTH gegen (Ausbruch) 1051  1.05   873  0.91 -1541  1.59  3117    False
+   ES    RTH        0.10 PDL/PDH     RTH           Muenze 1051  0.95  -938  0.91 -1685  1.43  2457    False
+   ES    RTH        0.20 PDL/PDH     RTH       mit (Fade)  941  0.78 -5870  1.03   602  0.61 -4406    False
+   ES    RTH        0.20 PDL/PDH     RTH gegen (Ausbruch)  941  1.14  3075  0.86 -3192  1.36  2733    False
+   ES    RTH        0.20 PDL/PDH     RTH           Muenze  941  0.94 -1558  1.10  1913  0.88 -1161    False
+  MGC    RTH        0.05 PDL/PDH     RTH       mit (Fade)  825  0.47 -3894  0.73 -2810  1.13  1110    False
+  MGC    RTH        0.05 PDL/PDH     RTH gegen (Ausbruch)  823  1.20   905  1.10   787  0.81 -1870    False
+  MGC    RTH        0.05 PDL/PDH     RTH           Muenze  824  0.67 -2051  0.77 -2197  0.69 -3246    False
+  MGC    RTH        0.10 PDL/PDH     RTH       mit (Fade)  797  0.59 -4256  0.80 -2975  0.68 -4539    False
+  MGC    RTH        0.10 PDL/PDH     RTH gegen (Ausbruch)  796  1.27  1836  1.04   458  1.37  3766     True
+  MGC    RTH        0.10 PDL/PDH     RTH           Muenze  797  0.91  -780  0.85 -2112  0.75 -3494    False
+  MGC    RTH        0.20 PDL/PDH     RTH       mit (Fade)  718  0.63 -4319  0.87 -2054  0.75 -3211    False
+  MGC    RTH        0.20 PDL/PDH     RTH gegen (Ausbruch)  723  1.24  2036  1.00    36  1.26  2534    False
+  MGC    RTH        0.20 PDL/PDH     RTH           Muenze  722  0.79 -2221  1.03   500  1.00   -46    False
+Auswahl-Test MNQ mit (Fade): Top-10 -> PF 2026 Median 0.93
+Auswahl-Test MNQ gegen (Ausbruch): Top-10 -> PF 2026 Median 1.02
+Auswahl-Test MNQ Muenze: Top-10 -> PF 2026 Median 0.96
+Auswahl-Test ES mit (Fade): Top-10 -> PF 2026 Median 0.88
+Auswahl-Test ES gegen (Ausbruch): Top-10 -> PF 2026 Median 0.84
+Auswahl-Test ES Muenze: Top-10 -> PF 2026 Median 0.90
+Auswahl-Test MGC mit (Fade): Top-10 -> PF 2026 Median 1.19
+Auswahl-Test MGC gegen (Ausbruch): Top-10 -> PF 2026 Median 0.99
+Auswahl-Test MGC Muenze: Top-10 -> PF 2026 Median 0.98
