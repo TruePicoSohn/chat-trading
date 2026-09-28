@@ -318,3 +318,5 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - S/R-Ziele (Vortag H/T/S, Uebernacht H/T, 60m-Swings, runde 100er): jedes Ziel schlechter als "kein Ziel". Ganz raus am 1. Level ab 10 Pkt: -8.063 $ statt +55.483 $.
   Halb raus: +24-36 T$. P lebt von wenigen Riesentagen (21 % Treffer).
   → **Lektion 32: Beim MNQ-Momentum KEINE S/R-Ziele. Levels werden durchlaufen; die grossen Trendtage bezahlen alle kleinen Verluste.**
+- r290 Gold (Baustein F, Fehlausbruch ausfaden): S/R-Ziele ebenfalls schlechter oder gleich (kein Ziel +11.885 $, PF 1,89/1,78/3,96; 1. Level ab 0,5R nur +3.608 $).
+  → Lektion 32 gilt auch fuer Gold: Gewinner laufen lassen, keine Level-Ziele.
