@@ -310,3 +310,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   ~+35.000 $/1 Mikro in 5 Jahren vs. Kaufen-Halten +23.400 $, Short auch im Plus (2022 positiv). ABER max. Rueckgang 9-11 T$ je Mikro, haelt ueber Nacht -> fuer Lucid verboten;
   Lucid-Version (flat 16:00) besteht nicht. Gold nichts.
   → **Lektion 31: MNQ-Trendfolge auf 15m/60m-Swings ist echt, aber nur mit Uebernacht-Halten – nur fuers eigene Konto (ca. 20 T$ Puffer je Mikro), nicht Prop.**
+
+---
+# Runde 289: Support/Resistance als Ziel (P-Baustein) + TradingView-Abgleich Kombi Pro 31.08.-28.09.2026
+- TV-Liste des Nutzers (alte "MNQ Kombi Pro"): P 16/16 identisch mit Backtest (+-2 $). Abweichungen: 07.09. Labor Day -> Trade am Feiertag, ueber 16:00 gehalten (kein 16:00-Bar)
+  -> Feiertagssperre noetig (hat nur der Sitzungsplan). B/C weichen an 4 Tagen ab (Trendfilter an der Schwelle / "Nur eine Position").
+- S/R-Ziele (Vortag H/T/S, Uebernacht H/T, 60m-Swings, runde 100er): jedes Ziel schlechter als "kein Ziel". Ganz raus am 1. Level ab 10 Pkt: -8.063 $ statt +55.483 $.
+  Halb raus: +24-36 T$. P lebt von wenigen Riesentagen (21 % Treffer).
+  → **Lektion 32: Beim MNQ-Momentum KEINE S/R-Ziele. Levels werden durchlaufen; die grossen Trendtage bezahlen alle kleinen Verluste.**
