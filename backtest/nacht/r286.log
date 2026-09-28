@@ -1,0 +1,79 @@
+MNQ 15min fertig
+MNQ 60min fertig
+ES 15min fertig
+ES 60min fertig
+MGC 15min fertig
+MGC 60min fertig
+Markt HTF   LTF      Paar Halten  Modus   N  Treffer  N_L         PF_L    $L  N_P         PF_P    $P  N_T         PF_T    $T  besteht
+  MNQ Tag 15min     Kreuz  Lucid    mit   5     0.00    2 0.000000e+00  -506    3 0.000000e+00  -396    0 0.000000e+00     0    False
+  MNQ Tag 15min     Kreuz  Lucid  gegen   5     1.00    2 4.955400e+11   496    3 3.785600e+11   379    0 0.000000e+00     0    False
+  MNQ Tag 15min     Kreuz  Lucid Muenze   5     0.40    2 0.000000e+00  -506    3 3.180000e+00   201    0 0.000000e+00     0    False
+  MNQ Tag 15min     Kreuz  Swing    mit  13     0.08    5 0.000000e+00 -1155    7 9.800000e-01   -29    1 0.000000e+00  -297    False
+  MNQ Tag 15min     Kreuz  Swing  gegen  13     0.92    5 1.127600e+12  1128    7 9.900000e-01    -9    1 2.915200e+11   292    False
+  MNQ Tag 15min     Kreuz  Swing Muenze  13     0.62    5 8.000000e-01  -126    7 5.300000e-01 -1032    1 2.915200e+11   292    False
+  MNQ  4h 15min Reel-Paar  Lucid    mit  45     0.36   20 7.400000e-01  -554   20 7.200000e-01  -493    5 2.200000e+00   831    False
+  MNQ  4h 15min Reel-Paar  Lucid  gegen  45     0.64   20 1.270000e+00   440   20 1.300000e+00   379    5 4.400000e-01  -860    False
+  MNQ  4h 15min Reel-Paar  Lucid Muenze  45     0.42   20 1.830000e+00  1089   20 5.700000e-01  -820    5 2.900000e-01 -1224    False
+  MNQ  4h 15min Reel-Paar  Swing    mit  83     0.30   38 9.000000e-01  -506   32 1.140000e+00   662   13 2.130000e+00  2367    False
+  MNQ  4h 15min Reel-Paar  Swing  gegen  83     0.70   38 1.070000e+00   299   32 8.400000e-01  -837   13 4.500000e-01 -2512    False
+  MNQ  4h 15min Reel-Paar  Swing Muenze  83     0.54   38 9.500000e-01  -251   32 1.630000e+00  2356   13 1.830000e+00  1946    False
+  MNQ Tag 60min Reel-Paar  Lucid    mit   2     0.00    0 0.000000e+00     0    2 0.000000e+00  -227    0 0.000000e+00     0    False
+  MNQ Tag 60min Reel-Paar  Lucid  gegen   2     1.00    0 0.000000e+00     0    2 2.150400e+11   215    0 0.000000e+00     0    False
+  MNQ Tag 60min Reel-Paar  Lucid Muenze   2     0.50    0 0.000000e+00     0    2 8.830000e+00   176    0 0.000000e+00     0    False
+  MNQ Tag 60min Reel-Paar  Swing    mit  12     0.17    3 2.350000e+00  1384    7 3.500000e-01 -1316    2 0.000000e+00 -1048    False
+  MNQ Tag 60min Reel-Paar  Swing  gegen  12     0.83    3 4.200000e-01 -1400    7 2.780000e+00  1278    2 1.037040e+12  1037    False
+  MNQ Tag 60min Reel-Paar  Swing Muenze  12     0.58    3 3.428060e+12  3428    7 4.400000e-01 -1070    2 1.037040e+12  1037    False
+  MNQ  4h 60min     Kreuz  Lucid    mit  20     0.40   10 3.300000e-01  -486    8 1.850000e+00   455    2 0.000000e+00  -766    False
+  MNQ  4h 60min     Kreuz  Lucid  gegen  20     0.60   10 2.610000e+00   427    8 5.000000e-01  -502    2 8.985400e+11   899    False
+  MNQ  4h 60min     Kreuz  Lucid Muenze  20     0.65   10 6.640000e+00   693    8 3.900000e-01  -669    2 4.230000e+00   559    False
+  MNQ  4h 60min     Kreuz  Swing    mit  58     0.29   25 1.340000e+00  1126   23 8.800000e-01  -540   10 3.800000e-01 -2473    False
+  MNQ  4h 60min     Kreuz  Swing  gegen  58     0.66   25 6.100000e-01 -1986   23 1.020000e+00    86   10 2.600000e+00  2419    False
+  MNQ  4h 60min     Kreuz  Swing Muenze  58     0.59   25 1.040000e+00   155   23 1.040000e+00   172   10 1.875000e+01  4890     True
+   ES Tag 15min     Kreuz  Lucid    mit  11     0.55    5 2.560000e+00   255    5 1.140000e+00    25    1 8.752000e+10    88     True
+   ES Tag 15min     Kreuz  Lucid  gegen  11     0.45    5 3.400000e-01  -292    5 7.300000e-01   -59    1 0.000000e+00   -95    False
+   ES Tag 15min     Kreuz  Lucid Muenze  11     0.55    5 1.400000e-01  -445    5 2.170000e+00   140    1 8.752000e+10    88    False
+   ES Tag 15min     Kreuz  Swing    mit  17     0.29    7 4.320000e+00  1831    5 1.960000e+00   364    5 7.900000e-01   -90    False
+   ES Tag 15min     Kreuz  Swing  gegen  17     0.71    7 2.200000e-01 -1877    5 4.400000e-01  -447    5 1.160000e+00    58    False
+   ES Tag 15min     Kreuz  Swing Muenze  17     0.59    7 5.430000e+00  2018    5 7.800000e+00   859    5 3.600000e-01  -361    False
+   ES  4h 15min Reel-Paar  Lucid    mit  53     0.38   21 5.400000e-01  -486   21 3.080000e+00  1103   11 6.400000e-01  -300    False
+   ES  4h 15min Reel-Paar  Lucid  gegen  53     0.60   21 1.530000e+00   339   21 2.600000e-01 -1247   11 1.410000e+00   225    False
+   ES  4h 15min Reel-Paar  Lucid Muenze  53     0.47   21 1.070000e+00    53   21 2.300000e-01 -1348   11 5.600000e-01  -385    False
+   ES  4h 15min Reel-Paar  Swing    mit 100     0.22   40 1.020000e+00    71   38 5.900000e-01 -1195   22 9.300000e-01  -146    False
+   ES  4h 15min Reel-Paar  Swing  gegen  99     0.77   39 8.700000e-01  -400   38 1.500000e+00   888   22 1.000000e+00     9    False
+   ES  4h 15min Reel-Paar  Swing Muenze 100     0.50   40 6.400000e-01 -1299   38 9.900000e-01   -13   22 2.900000e-01 -2293    False
+   ES Tag 60min Reel-Paar  Lucid    mit   4     0.75    2 6.700000e-01   -35    2 2.675400e+11   268    0 0.000000e+00     0    False
+   ES Tag 60min Reel-Paar  Lucid  gegen   4     0.25    2 1.270000e+00    21    2 0.000000e+00  -282    0 0.000000e+00     0    False
+   ES Tag 60min Reel-Paar  Lucid Muenze   4     0.50    2 0.000000e+00  -187    2 2.675400e+11   268    0 0.000000e+00     0    False
+   ES Tag 60min Reel-Paar  Swing    mit  14     0.21    5 7.700000e-01  -205    5 8.600000e-01  -126    4 1.720000e+00   445    False
+   ES Tag 60min Reel-Paar  Swing  gegen  14     0.79    5 1.250000e+00   174    5 1.120000e+00    94    4 5.600000e-01  -470    False
+   ES Tag 60min Reel-Paar  Swing Muenze  14     0.43    5 1.360000e+00   235    5 2.000000e-02 -1642    4 1.500000e-01 -1229    False
+   ES  4h 60min     Kreuz  Lucid    mit  26     0.31   11 1.410000e+00   156   14 3.100000e-01  -658    1 0.000000e+00  -124    False
+   ES  4h 60min     Kreuz  Lucid  gegen  26     0.62   11 6.000000e-01  -232   14 1.720000e+00   335    1 1.162700e+11   116    False
+   ES  4h 60min     Kreuz  Lucid Muenze  26     0.50   11 5.100000e-01  -307   14 7.400000e-01  -188    1 1.162700e+11   116    False
+   ES  4h 60min     Kreuz  Swing    mit  58     0.26   24 1.210000e+00   462   26 1.520000e+00  1144    8 5.600000e-01  -425    False
+   ES  4h 60min     Kreuz  Swing  gegen  58     0.72   24 7.600000e-01  -638   26 5.400000e-01 -1738    8 1.670000e+00   375    False
+   ES  4h 60min     Kreuz  Swing Muenze  58     0.57   24 9.100000e-01  -215   26 7.200000e-01  -882    8 7.500000e-01  -212    False
+  MGC Tag 15min     Kreuz  Lucid    mit   4     0.75    3 3.045600e+11   305    1 0.000000e+00    -6    0 0.000000e+00     0    False
+  MGC Tag 15min     Kreuz  Lucid  gegen   4     0.00    3 0.000000e+00  -325    1 0.000000e+00     0    0 0.000000e+00     0    False
+  MGC Tag 15min     Kreuz  Lucid Muenze   4     0.75    3 3.045600e+11   305    1 0.000000e+00     0    0 0.000000e+00     0    False
+  MGC Tag 15min     Kreuz  Swing    mit   9     0.11    5 4.140000e+00  1038    3 0.000000e+00  -416    1 0.000000e+00  -485    False
+  MGC Tag 15min     Kreuz  Swing  gegen   9     0.89    5 2.200000e-01 -1067    3 3.985600e+11   399    1 4.795200e+11   480    False
+  MGC Tag 15min     Kreuz  Swing Muenze   9     0.56    5 1.500000e-01 -1242    3 1.780000e+00   114    1 0.000000e+00  -485    False
+  MGC  4h 15min Reel-Paar  Lucid    mit  27     0.33   17 5.400000e-01  -314   10 1.360000e+00   102    0 0.000000e+00     0    False
+  MGC  4h 15min Reel-Paar  Lucid  gegen  27     0.63   17 1.510000e+00   202   10 5.900000e-01  -171    0 0.000000e+00     0    False
+  MGC  4h 15min Reel-Paar  Lucid Muenze  27     0.44   17 7.300000e-01  -159   10 6.300000e-01  -150    0 0.000000e+00     0    False
+  MGC  4h 15min Reel-Paar  Swing    mit  85     0.25   46 9.000000e-01  -279   34 2.430000e+00  2869    5 0.000000e+00 -1409    False
+  MGC  4h 15min Reel-Paar  Swing  gegen  85     0.74   46 1.000000e+00     5   34 3.300000e-01 -3537    5 1.379600e+12  1380    False
+  MGC  4h 15min Reel-Paar  Swing Muenze  85     0.54   46 5.500000e-01 -1501   34 3.260000e+00  3623    5 1.150000e+00    96    False
+  MGC Tag 60min Reel-Paar  Lucid    mit   3     0.33    2 0.000000e+00   -15    1 3.452000e+10    35    0 0.000000e+00     0    False
+  MGC Tag 60min Reel-Paar  Lucid  gegen   3     0.67    2 1.040000e+09     1    1 0.000000e+00   -41    0 0.000000e+00     0    False
+  MGC Tag 60min Reel-Paar  Lucid Muenze   3     0.67    2 7.000000e-02    -7    1 3.452000e+10    35    0 0.000000e+00     0    False
+  MGC Tag 60min Reel-Paar  Swing    mit   8     0.50    3 0.000000e+00  -402    3 7.450000e+00  2055    2 4.321040e+12  4321    False
+  MGC Tag 60min Reel-Paar  Swing  gegen   8     0.50    3 3.845600e+11   385    3 1.300000e-01 -2073    2 0.000000e+00 -4335    False
+  MGC Tag 60min Reel-Paar  Swing Muenze   8     0.50    3 6.400000e-01   -87    3 7.450000e+00  2055    2 5.160000e+00  2923    False
+  MGC  4h 60min     Kreuz  Lucid    mit  16     0.50    9 4.600000e-01  -102    6 1.290000e+00    36    1 2.652000e+10    27    False
+  MGC  4h 60min     Kreuz  Lucid  gegen  16     0.31    9 3.500000e-01  -186    6 5.900000e-01   -77    1 0.000000e+00   -33    False
+  MGC  4h 60min     Kreuz  Lucid Muenze  16     0.56    9 1.150000e+00    19    6 1.230000e+00    29    1 0.000000e+00   -33    False
+  MGC  4h 60min     Kreuz  Swing    mit  68     0.26   30 4.600000e-01 -1214   26 1.160000e+00   522   12 2.350000e+00  4642    False
+  MGC  4h 60min     Kreuz  Swing  gegen  68     0.72   30 1.580000e+00   748   26 8.200000e-01  -676   12 4.200000e-01 -4714    False
+  MGC  4h 60min     Kreuz  Swing Muenze  68     0.49   30 6.200000e-01  -787   26 1.370000e+00  1087   12 8.400000e-01  -968    False
