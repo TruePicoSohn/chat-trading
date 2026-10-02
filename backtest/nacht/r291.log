@@ -1,0 +1,27 @@
+A) Baustein P mit Orderflow-Filtern (2 Kontrakte)
+  alle P-Trades                          N  275 | PF H1  1.71 | PF H2  1.38 | Summe  +14,568 $
+  Delta der Kerze MIT Richtung           N  140 | PF H1  1.21 | PF H2  1.61 | Summe   +6,254 $
+  Delta der Kerze GEGEN Richtung         N  135 | PF H1  2.17 | PF H2  1.13 | Summe   +8,314 $
+  CVD seit 09:30 MIT                     N  140 | PF H1  1.21 | PF H2  1.61 | Summe   +6,254 $
+  CVD seit 09:30 GEGEN                   N  135 | PF H1  2.17 | PF H2  1.13 | Summe   +8,314 $
+  Absorption (gr. Vol., Delta gegen)     N  115 | PF H1  1.81 | PF H2  0.60 | Summe     +914 $
+  ohne Absorption                        N  160 | PF H1  1.64 | PF H2  2.06 | Summe  +13,654 $
+
+B) Delta-Extrem-Kerze 1m -> naechste Minute (Stop 20, Ziel 2R, max 30 Min)
+  |D/V|>=0.4 Vol>=2x mit                 N  433 | PF H1  0.80 | PF H2  0.93 | Summe   -1,618 $
+  |D/V|>=0.4 Vol>=2x gegen               N  433 | PF H1  0.75 | PF H2  0.61 | Summe   -4,165 $
+  |D/V|>=0.4 Vol>=2x Muenze              N  433 | PF H1  0.67 | PF H2  0.77 | Summe   -3,519 $
+  |D/V|>=0.4 Vol>=3x mit                 N  115 | PF H1  1.26 | PF H2  1.11 | Summe     +523 $
+  |D/V|>=0.4 Vol>=3x gegen               N  115 | PF H1  0.72 | PF H2  0.52 | Summe   -1,315 $
+  |D/V|>=0.4 Vol>=3x Muenze              N  115 | PF H1  0.79 | PF H2  0.85 | Summe     -572 $
+  |D/V|>=0.6 Vol>=2x mit                 N  431 | PF H1  0.81 | PF H2  0.94 | Summe   -1,532 $
+  |D/V|>=0.6 Vol>=2x gegen               N  431 | PF H1  0.76 | PF H2  0.61 | Summe   -4,116 $
+  |D/V|>=0.6 Vol>=2x Muenze              N  431 | PF H1  0.76 | PF H2  0.89 | Summe   -2,172 $
+  |D/V|>=0.6 Vol>=3x mit                 N  113 | PF H1  1.30 | PF H2  1.10 | Summe     +554 $
+  |D/V|>=0.6 Vol>=3x gegen               N  113 | PF H1  0.74 | PF H2  0.53 | Summe   -1,229 $
+  |D/V|>=0.6 Vol>=3x Muenze              N  113 | PF H1  0.90 | PF H2  1.00 | Summe     -164 $
+
+C) CVD-Divergenz an neuem 30-Min-Extrem (09:45-11:55)
+  Fade (Divergenz)                       N  545 | PF H1  1.19 | PF H2  0.77 | Summe     -643 $
+  mit (Ausbruch)                         N  545 | PF H1  0.63 | PF H2  0.65 | Summe   -5,938 $
+  Muenze                                 N  545 | PF H1  0.96 | PF H2  0.72 | Summe   -2,580 $

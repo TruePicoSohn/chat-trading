@@ -320,3 +320,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   → **Lektion 32: Beim MNQ-Momentum KEINE S/R-Ziele. Levels werden durchlaufen; die grossen Trendtage bezahlen alle kleinen Verluste.**
 - r290 Gold (Baustein F, Fehlausbruch ausfaden): S/R-Ziele ebenfalls schlechter oder gleich (kein Ziel +11.885 $, PF 1,89/1,78/3,96; 1. Level ab 0,5R nur +3.608 $).
   → Lektion 32 gilt auch fuer Gold: Gewinner laufen lassen, keine Level-Ziele.
+
+---
+# Runde 291: ORDERFLOW (ATAS-Ideen) auf MNQ-Ticks 09/2025-09/2026 (277 Tage, Kaeufer/Verkaeufer-Seite)
+- P mit Delta-/CVD-Filter: Delta MIT Richtung PF 1,21/1,61, GEGEN 2,17/1,13 -> kein Filter-Wert (alle: 1,71/1,38).
+- P ohne "Absorption" (Ausbruchskerze >= 2x Volumen, Delta gegen Richtung): 1,64/2,06 vs. Absorptions-Trades 1,81/0,60 -> uneinheitlich, nur 1 Jahr -> BEOBACHTEN, nicht einbauen.
+- Delta-Extrem-Kerze 1m (Imbalance + Volumen): Fade verliert klar; "mit" bei >= 3x Volumen PF 1,26-1,30/1,10-1,11, nur ~115 Trades/Jahr, +~550 $ -> zu duenn.
+- CVD-Divergenz ausfaden: H1 1,19, H2 0,77 -> nichts. Ausbruch mit Divergenz verliert noch mehr.
+  → **Lektion 33: Orderflow (Delta/CVD/Divergenz) bringt auf MNQ-Intraday keinen belastbaren Zusatz. Einzig Hinweis: grosse Ausbruchskerzen mit Gegen-Delta (Absorption) koennten P schwaechen – nachpruefen, wenn mehr Tickjahre da sind.**
