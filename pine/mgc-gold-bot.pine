@@ -56,7 +56,7 @@ nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York"
 schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
 heute    = str.format_time(time, "yyyy-MM-dd", "America/New_York")
 feiertag = str.contains(feiertage, heute)
-neuerTag = timeframe.change("1D")
+neuerTag = str.format_time(time + 6 * 3600000, "yyyy-MM-dd", "America/New_York") != str.format_time(time[1] + 6 * 3600000, "yyyy-MM-dd", "America/New_York")   // 18:00 NY; nicht timeframe.change("1D") (Feiertage, Runde 295)
 RTH0 = 500                      // 08:20
 RTHM = 655                      // 10:55 (Mitte)
 RTH1 = 810                      // 13:30

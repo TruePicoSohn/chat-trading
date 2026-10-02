@@ -96,7 +96,10 @@ fuenf    = (time_close / 60000) % 5 == 0
 heute    = str.format_time(time, "yyyy-MM-dd", "America/New_York")
 newsTag  = str.contains(newsTage, heute)
 feiertag = str.contains(feiertage, heute)
-neuerTag = timeframe.change("1D")                  // neue Sitzung (18:00 NY)
+// Neue Sitzung um 18:00 NY. NICHT timeframe.change("1D"): an US-Feiertagen legt TradingView die kurze Feiertags-Sitzung mit dem Folgetag
+// zusammen -> am Tag nach dem Feiertag wurde nicht zurueckgesetzt und P/C/B/L fielen aus (TV-Abgleich Runde 295).
+sitzung  = str.format_time(time + 6 * 3600000, "yyyy-MM-dd", "America/New_York")   // 18:00 NY -> naechstes Datum
+neuerTag = sitzung != sitzung[1]
 
 // ============================================================ Hilfen: 3-Soldaten-Muster, 15m-EMA20, ruhiger Vortag
 // Muster auf Kerzen (0 = aktuell, 1, 2 = aelter). Ergebnis [Richtung, Stop-Abstand ab Schluss]

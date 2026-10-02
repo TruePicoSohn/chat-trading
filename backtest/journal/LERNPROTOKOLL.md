@@ -352,3 +352,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Auswahl-Test mit 1,43 vs. Muenze 1,16 vs. gegen 0,65 -> leichter Hinweis, getragen von Varianten mit 17-23 Trades (Zufall moeglich).
 - Orderflow-Bestaetigung (Delta A < 0, B > 0, Tick-Jahr): PF 2026 1,04 vs. ohne 1,06 -> bringt nichts. GEX nicht testbar (keine Optionsdaten).
   → **Lektion 36: Die diskretionaere Wettbewerbs-Strategie laesst sich mechanisch nicht als Vorteil bestaetigen; sie feuert regelgetreu kaum. Ein Monat +100 % im Wettbewerb ist Auslese (viele Teilnehmer, hohes Risiko), kein Beweis.**
+
+---
+# Runde 295: TradingView-Liste des Nutzers (Sitzungsplan 50K, 02.10.2025-02.10.2026, 522 Trades, +35.022 $) vs. Backtest
+- Gleiche Trades: L/P/B/W/N 99-100 % gleiches Ergebnis (+-10 $), C 97 %, I 75 % (mehrere I am selben Tag). TV +35.672 $ PF 1,83 vs. Backtest ohne Netting +33.422 $ PF 1,68.
+- Nur im Backtest: 39 durch Netting (Gegenposition offen - gewollt); Rest: Trend-Score knapp an der Schwelle, Anlaufzeit am Listenbeginn - und
+  **FEHLER im Pine: Tag NACH einem US-Feiertag fehlte (28.11., 20.01., 17.02., 26.05., 22.06., 06.07., 08.09.).** timeframe.change("1D") legt die
+  Feiertags-Sitzung mit dem Folgetag zusammen -> keine Box-/Zaehler-Ruecksetzung. Behoben: Sitzung = NY-Datum von (Zeit + 6 h). Gleiches im Gold-Bot behoben.
+  → **Lektion 37: Tageswechsel in Pine nie mit timeframe.change("1D") bei Futures mit Feiertagen; immer ueber das 18:00-NY-Datum.**
