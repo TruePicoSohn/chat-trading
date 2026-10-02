@@ -11,7 +11,10 @@ echo "== 1/5 ATAS X suchen"
 if [ ! -f "$ATAS/ATAS.Indicators.dll" ]; then
   echo "FEHLER: ATAS X nicht gefunden unter /Applications/ATAS X.app"; echo "Bitte ATAS X installieren oder den Pfad in diesem Skript (Zeile ATAS=) anpassen."; exit 1
 fi
-TFM=$(grep -o '"tfm": *"[^"]*"' "$ATAS/OFT.PlatformX.runtimeconfig.json" 2>/dev/null | sed 's/.*"\(net[0-9.]*\)".*/\1/'); TFM=${TFM:-net8.0}
+# .NET-Version von ATAS X: aus irgendeiner runtimeconfig.json im Programm lesen, sonst .NET 10 (ATAS X 2026)
+TFM=$(cat "$ATAS"/*.runtimeconfig.json "$ATAS"/../*/*.runtimeconfig.json 2>/dev/null | grep -o '"tfm": *"net[0-9.]*"' | head -1 | grep -o 'net[0-9.]*')
+if [ -z "$TFM" ]; then V=$(cat "$ATAS"/*.runtimeconfig.json "$ATAS"/../*/*.runtimeconfig.json 2>/dev/null | grep -o '"version": *"[0-9]*' | head -1 | grep -o '[0-9]*$'); [ -n "$V" ] && TFM="net$V.0"; fi
+TFM=${TFM:-net10.0}
 KANAL=$(echo "$TFM" | sed 's/net//'); echo "   ATAS X braucht $TFM"
 echo "== 2/5 .NET SDK $KANAL"
 export PATH="$HOME/.dotnet:$PATH"; export DOTNET_CLI_TELEMETRY_OPTOUT=1
@@ -414,8 +417,17 @@ if [ ! -f "$ATAS/ATAS.Strategies.dll" ]; then
   echo "HINWEIS: ATAS.Strategies.dll nicht gefunden - ATAS X unterstuetzt eigene Strategien (noch) nicht. Baue nur die Anzeige."
   sed -i '' '/ATAS.Strategies/d' "$ZIEL/MnqPBox/MnqPBox.csproj"; BOT=0; else BOT=1; fi
 echo "== 4/5 bauen"
-( cd "$ZIEL/MnqPBox" && dotnet build -c Release -nologo -v q )
-[ "$BOT" = 1 ] && ( cd "$ZIEL/MnqPlanBot" && dotnet build -c Release -nologo -v q )
+baue() {   # $1 = Projektordner; bei Versionsfehler (CS1705) automatisch mit der anderen .NET-Version neu
+  if ! ( cd "$1" && dotnet build -c Release -nologo -v q ) ; then
+    ALT=$TFM; if [ "$TFM" = "net10.0" ]; then TFM=net8.0; else TFM=net10.0; fi
+    echo "   neuer Versuch mit $TFM ..."; KANAL=$(echo "$TFM" | sed 's/net//')
+    dotnet --list-sdks | grep -q "^$KANAL" || { curl -sSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh; bash /tmp/dotnet-install.sh --channel "$KANAL" --install-dir "$HOME/.dotnet" >/dev/null; }
+    sed -i '' "s#<TargetFramework>$ALT</TargetFramework>#<TargetFramework>$TFM</TargetFramework>#" "$ZIEL/MnqPBox/MnqPBox.csproj" "$ZIEL/MnqPlanBot/MnqPlanBot.csproj"
+    ( cd "$1" && dotnet build -c Release -nologo -v q )
+  fi
+}
+baue "$ZIEL/MnqPBox"
+[ "$BOT" = 1 ] && baue "$ZIEL/MnqPlanBot"
 echo "== 5/5 in ATAS kopieren"
 IND="$HOME/Library/Application Support/ATAS/Indicators"; STR="$HOME/Library/Application Support/ATAS/Strategies"
 mkdir -p "$IND" "$STR"
