@@ -344,3 +344,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Erster Lauf zeigte riesige Abweichungen -> eigener Fehler: Kerzen sind back-adjusted (+300 bis +940 Pkt), Ticks haben echte Preise. Nach Verschiebung je Tag:
 - Trade fuer Trade 89-100 % gleich (+-5 $), Vorzeichen 100 % gleich. Plan: Kerzen +28.461 $ PF 1,76 | Ticks +28.756 $ PF 1,77 (Ziel streng 1 Tick durch: gleich).
   → **Lektion 35: Der Sitzungsplan ist auf Ticks bestaetigt – die 1m-Kerzen-Rechnung ist nicht zu optimistisch. Bei jedem Tick-Vergleich die Back-Adjust-Verschiebung beachten!**
+
+---
+# Runde 294: Chris Creamer (Robbins World Cup Micro 07/2025, +100 %) - Umfeld (Value up/down) -> Location (Fib 0,705-0,886 unter VAL) -> Bestaetigung (Absorption + 2. Kerze scheitert hoeher), MNQ 5m, 09:30-11:00
+- 312 Varianten je Modus (5 J. Kerzen): bestanden mit 12 % | Muenze 11 % | gegen 4 %. Median-PF mit 0,86/0,91/1,24 vs. Muenze 0,96/0,96/0,96 -> als Familie kein Vorteil.
+- Exakte Chris-Regel: nur 26 Trades in 5 Jahren (~5/Jahr), Summe wenige 100 $ -> mechanisch zu selten, um etwas zu beweisen. "Fib unter VA" hat die hoechsten Median-PF (0,90/1,42/1,66), aber nur ~35 Trades.
+- Auswahl-Test mit 1,43 vs. Muenze 1,16 vs. gegen 0,65 -> leichter Hinweis, getragen von Varianten mit 17-23 Trades (Zufall moeglich).
+- Orderflow-Bestaetigung (Delta A < 0, B > 0, Tick-Jahr): PF 2026 1,04 vs. ohne 1,06 -> bringt nichts. GEX nicht testbar (keine Optionsdaten).
+  → **Lektion 36: Die diskretionaere Wettbewerbs-Strategie laesst sich mechanisch nicht als Vorteil bestaetigen; sie feuert regelgetreu kaum. Ein Monat +100 % im Wettbewerb ist Auslese (viele Teilnehmer, hohes Risiko), kein Beweis.**

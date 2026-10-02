@@ -1,0 +1,66 @@
+Vorberechnung fertig
+keine Fib unter VA A+B aus False 47
+keine Fib unter VA A+B 20k False 36
+keine Fib unter VA A+B relativ False 32
+keine Fib unter VA nur A aus False 78
+keine Fib unter VA nur A 20k False 57
+keine Fib unter VA nur A relativ False 52
+keine Fib A+B aus False 131
+keine Fib A+B 20k False 99
+keine Fib A+B relativ False 94
+keine Fib nur A aus False 208
+keine Fib nur A aus True 30
+keine Fib nur A 20k False 149
+keine Fib nur A 20k True 24
+keine Fib nur A relativ False 144
+keine Fib nur A relativ True 19
+keine keine A+B aus False 642
+keine keine A+B 20k False 479
+keine keine A+B relativ False 485
+keine keine nur A aus False 996
+keine keine nur A aus True 140
+keine keine nur A 20k False 772
+keine keine nur A 20k True 124
+keine keine nur A relativ False 785
+keine keine nur A relativ True 93
+POC 2T Fib unter VA A+B aus False 36
+POC 2T Fib unter VA A+B 20k False 26
+POC 2T Fib unter VA A+B relativ False 23
+POC 2T Fib unter VA nur A aus False 52
+POC 2T Fib unter VA nur A 20k False 36
+POC 2T Fib unter VA nur A relativ False 33
+POC 2T Fib A+B aus False 83
+POC 2T Fib A+B 20k False 56
+POC 2T Fib A+B relativ False 55
+POC 2T Fib nur A aus False 129
+POC 2T Fib nur A aus True 17
+POC 2T Fib nur A 20k False 88
+POC 2T Fib nur A relativ False 86
+POC 2T keine A+B aus False 382
+POC 2T keine A+B 20k False 275
+POC 2T keine A+B relativ False 276
+POC 2T keine nur A aus False 631
+POC 2T keine nur A aus True 60
+POC 2T keine nur A 20k False 476
+POC 2T keine nur A 20k True 48
+POC 2T keine nur A relativ False 479
+POC 2T keine nur A relativ True 35
+POC 3T Fib unter VA A+B aus False 16
+POC 3T Fib unter VA nur A aus False 23
+POC 3T Fib unter VA nur A 20k False 18
+POC 3T Fib unter VA nur A relativ False 17
+POC 3T Fib A+B aus False 43
+POC 3T Fib A+B 20k False 31
+POC 3T Fib A+B relativ False 32
+POC 3T Fib nur A aus False 67
+POC 3T Fib nur A 20k False 51
+POC 3T Fib nur A relativ False 50
+POC 3T keine A+B aus False 191
+POC 3T keine A+B 20k False 136
+POC 3T keine A+B relativ False 144
+POC 3T keine nur A aus False 320
+POC 3T keine nur A aus True 26
+POC 3T keine nur A 20k False 240
+POC 3T keine nur A 20k True 21
+POC 3T keine nur A relativ False 244
+POC 3T keine nur A relativ True 18

@@ -1,0 +1,92 @@
+=== 5 JAHRE KERZEN: Anteil bestanden / Median-PF nach Modus
+        Var  bestanden  PF_L  PF_P  PF_T  Summe
+Modus                                          
+Muenze  312       0.11  0.96  0.96  0.96 -172.0
+gegen   312       0.04  1.01  0.98  0.74 -413.0
+mit     312       0.12  0.86  0.91  1.24 -383.5
+
+Median-PF (mit) nach Umfeld:
+        PF_L  PF_P  PF_T      N
+Umfeld                         
+POC 2T  0.86  0.96  1.39   84.5
+POC 3T  0.83  0.87  0.96   50.5
+keine   0.88  0.92  1.13  137.5
+
+Median-PF (mit) nach Location:
+              PF_L  PF_P  PF_T      N
+Location                             
+Fib           0.66  0.96  1.33   84.5
+Fib unter VA  0.90  1.42  1.66   34.5
+keine         0.96  0.81  0.82  428.0
+
+Median-PF (mit) nach Bestaetigung:
+              PF_L  PF_P  PF_T     N
+Bestaetigung                        
+A+B           0.73  0.86  1.08  83.0
+nur A         0.94  1.04  1.32  88.0
+
+Median-PF (mit) nach Volumen:
+         PF_L  PF_P  PF_T      N
+Volumen                         
+20k      0.90  0.96  1.19   88.0
+aus      0.79  0.81  1.11  106.0
+relativ  0.90  1.02  1.38   86.0
+
+Median-PF (mit) nach Ziel:
+       PF_L  PF_P  PF_T     N
+Ziel                         
+1.5R   0.78  0.96  1.25  87.0
+2R     0.84  1.00  1.16  87.0
+Swing  1.00  0.82  1.29  87.0
+
+Median-PF (mit) nach Ende:
+      PF_L  PF_P  PF_T     N
+Ende                        
+720   0.88  0.90  1.28  87.0
+960   0.84  0.92  1.17  87.0
+
+Chris-Regel genau (Umfeld POC 2T, Fib unter VA, A+B, 20k):
+ Ziel  Ende  Modus  N  PF_L   $L  PF_P   $P  PF_T   $T
+ 1.5R   720    mit 26  0.57 -150  1.11   50  1.36  115
+ 1.5R   720  gegen 26  1.50  106  0.78 -121  0.68 -142
+ 1.5R   720 Muenze 26  1.12   30  1.41  161  0.50 -251
+ 1.5R   960    mit 26  0.57 -150  1.41  187  1.36  115
+ 1.5R   960  gegen 26  1.50  106  0.62 -258  0.68 -142
+ 1.5R   960 Muenze 26  2.79  248  2.25  420  2.72  344
+   2R   720    mit 26  0.76  -82  1.45  204  1.82  261
+   2R   720  gegen 26  1.14   39  0.60 -276  0.51 -288
+   2R   720 Muenze 26  0.28 -345  3.37  598  0.25 -535
+   2R   960    mit 26  0.76  -82  1.89  406  1.82  261
+   2R   960  gegen 26  1.14   39  0.47 -477  0.51 -288
+   2R   960 Muenze 26  0.21 -400  0.56 -372  0.06 -798
+Swing   720    mit 26  1.05   20  1.48  260  1.94  299
+Swing   720  gegen 26  0.85  -64  0.60 -332  0.48 -326
+Swing   720 Muenze 26  0.37 -375  0.98  -14  0.85  -76
+Swing   960    mit 26  1.25  102  1.89  547  0.89  -40
+Swing   960  gegen 26  0.72 -145  0.48 -618  1.04   12
+Swing   960 Muenze 26  5.36  602  0.78 -216  4.18  402
+Auswahl-Test mit: Top-20 -> PF 2026 Median 1.43 (75% > 1)
+Auswahl-Test gegen: Top-20 -> PF 2026 Median 0.65 (15% > 1)
+Auswahl-Test Muenze: Top-20 -> PF 2026 Median 1.16 (60% > 1)
+
+Beste 'mit':
+Umfeld     Location Bestaetigung Volumen Ziel  Ende Modus  N  N_L  PF_L  $L  N_P  PF_P  $P  N_T  PF_T  $T  besteht  Summe
+POC 3T Fib unter VA        nur A relativ 1.5R   720   mit 17    7  5.72 559    6  4.17 392    4  4.57 384     True   1335
+POC 3T Fib unter VA        nur A     20k 1.5R   720   mit 18    8  4.01 537    6  4.17 392    4  4.57 384     True   1313
+POC 3T Fib unter VA        nur A relativ 1.5R   960   mit 17    7  2.48 355    6  4.17 392    4  4.57 384     True   1131
+POC 3T Fib unter VA        nur A     aus 1.5R   720   mit 23   11  2.12 320    6  4.17 392    6  2.01 246     True    958
+POC 3T Fib unter VA        nur A     20k 1.5R   960   mit 18    8  2.11 333    6  4.17 392    4  4.57 384     True   1109
+POC 3T Fib unter VA        nur A relativ   2R   720   mit 17    7  3.49 510    6  1.84 206    4  3.14 250     True    966
+POC 3T Fib unter VA        nur A     aus   2R   720   mit 23   11  2.27 406    6  1.84 206    6  1.44 112     True    724
+POC 3T Fib unter VA        nur A relativ   2R   960   mit 17    7  1.94 306    6  1.84 206    4  1.42 109     True    621
+POC 3T Fib unter VA        nur A     20k   2R   960   mit 18    8  2.83 548    6  1.84 206    4  1.42 109     True    863
+POC 3T Fib unter VA        nur A     20k   2R   720   mit 18    8  5.21 752    6  1.84 206    4  3.14 250     True   1208
+
+=== ORDERFLOW-Varianten (Tick-Jahr): PF 09-12/2025 | PF 2026
+        Var     N  PF_P  PF_T
+Modus                        
+Muenze   78  30.0  0.88  1.04
+gegen    78  30.0  1.08  0.89
+mit      78  30.0  0.83  1.04
+Gleiche Varianten OHNE Orderflow im selben Zeitraum ist nicht getrennt -> Vergleich ueber 2026:
+  78 Paare: Median PF 2026 ohne Orderflow 1.06 | mit Orderflow 1.04 | Orderflow besser in 65%
