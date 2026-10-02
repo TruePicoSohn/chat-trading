@@ -338,3 +338,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Gold (MGC): alles negativ (PF 0,25-0,86).
 - Gleiche Regel mit Box 15:30 DE (= NY 09:30), Einstieg sofort, 1:4, Stop 10-20: PF 1,18-1,22 / 1,19 / 1,10 -> echt, aber das ist im Kern Baustein B/C (schon im Plan).
   → **Lektion 34: Die London-nahe 09:30-DE-Box ist auf MNQ kaum besser als Zufall; enge Stops am Level werden ausgestoppt. Wirkung hat die Box zur NY-Eroeffnung – die steckt schon im Sitzungsplan.**
+
+---
+# Runde 293: KOMPLETTER Sitzungsplan auf echten Ticks vs. 1m-Kerzen (189 Tage 01-09/2026, 426 Trades, alle 7 Bausteine)
+- Erster Lauf zeigte riesige Abweichungen -> eigener Fehler: Kerzen sind back-adjusted (+300 bis +940 Pkt), Ticks haben echte Preise. Nach Verschiebung je Tag:
+- Trade fuer Trade 89-100 % gleich (+-5 $), Vorzeichen 100 % gleich. Plan: Kerzen +28.461 $ PF 1,76 | Ticks +28.756 $ PF 1,77 (Ziel streng 1 Tick durch: gleich).
+  → **Lektion 35: Der Sitzungsplan ist auf Ticks bestaetigt – die 1m-Kerzen-Rechnung ist nicht zu optimistisch. Bei jedem Tick-Vergleich die Back-Adjust-Verschiebung beachten!**
