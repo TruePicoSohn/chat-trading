@@ -330,3 +330,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   → **Lektion 33: Orderflow (Delta/CVD/Divergenz) bringt auf MNQ-Intraday keinen belastbaren Zusatz. Einzig Hinweis: grosse Ausbruchskerzen mit Gegen-Delta (Absorption) koennten P schwaechen – nachpruefen, wenn mehr Tickjahre da sind.**
 - KORREKTUR r291: Der Absorptions-Test nutzte den Volumen-Median des GANZEN Tages (Blick in die Zukunft). Kausal (Median der 20 vorherigen 5m-Kerzen):
   Absorption PF 1,91/1,16, ohne 1,55/1,57 -> kein Unterschied. Der Hinweis entfaellt. Orderflow bringt fuer P nichts.
+
+---
+# Runde 292: Nutzer-ORB "30-Min-Kerze 09:30 deutscher Zeit, Einstieg am Box-Hoch/-Tief, Stop knapp dahinter, Ziel 1:4"
+- MNQ, Limit am Level, 1:4: Stop 5/10 Pkt verliert in allen Zeitraeumen (PF 0,54-0,99). Stop 20 Pkt knapp positiv (PF 1,01-1,23), +2.200 bis +4.400 $ in 5 J. je Mikro.
+  Kontrollen: mit Median-PF 0,92/0,93/1,02 vs. Muenze 0,82/0,88/0,86; Auswahl-Test 1,13 vs. gegen 1,06 vs. Muenze 1,01 -> schwach, kaum vom Zufall zu trennen.
+- Gold (MGC): alles negativ (PF 0,25-0,86).
+- Gleiche Regel mit Box 15:30 DE (= NY 09:30), Einstieg sofort, 1:4, Stop 10-20: PF 1,18-1,22 / 1,19 / 1,10 -> echt, aber das ist im Kern Baustein B/C (schon im Plan).
+  → **Lektion 34: Die London-nahe 09:30-DE-Box ist auf MNQ kaum besser als Zufall; enge Stops am Level werden ausgestoppt. Wirkung hat die Box zur NY-Eroeffnung – die steckt schon im Sitzungsplan.**
