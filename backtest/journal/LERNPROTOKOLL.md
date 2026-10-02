@@ -328,3 +328,5 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Delta-Extrem-Kerze 1m (Imbalance + Volumen): Fade verliert klar; "mit" bei >= 3x Volumen PF 1,26-1,30/1,10-1,11, nur ~115 Trades/Jahr, +~550 $ -> zu duenn.
 - CVD-Divergenz ausfaden: H1 1,19, H2 0,77 -> nichts. Ausbruch mit Divergenz verliert noch mehr.
   → **Lektion 33: Orderflow (Delta/CVD/Divergenz) bringt auf MNQ-Intraday keinen belastbaren Zusatz. Einzig Hinweis: grosse Ausbruchskerzen mit Gegen-Delta (Absorption) koennten P schwaechen – nachpruefen, wenn mehr Tickjahre da sind.**
+- KORREKTUR r291: Der Absorptions-Test nutzte den Volumen-Median des GANZEN Tages (Blick in die Zukunft). Kausal (Median der 20 vorherigen 5m-Kerzen):
+  Absorption PF 1,91/1,16, ohne 1,55/1,57 -> kein Unterschied. Der Hinweis entfaellt. Orderflow bringt fuer P nichts.
