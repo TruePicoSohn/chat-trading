@@ -360,3 +360,14 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   **FEHLER im Pine: Tag NACH einem US-Feiertag fehlte (28.11., 20.01., 17.02., 26.05., 22.06., 06.07., 08.09.).** timeframe.change("1D") legt die
   Feiertags-Sitzung mit dem Folgetag zusammen -> keine Box-/Zaehler-Ruecksetzung. Behoben: Sitzung = NY-Datum von (Zeit + 6 h). Gleiches im Gold-Bot behoben.
   → **Lektion 37: Tageswechsel in Pine nie mit timeframe.change("1D") bei Futures mit Feiertagen; immer ueber das 18:00-NY-Datum.**
+
+---
+# Runde 297: SSRN-/Forschungs-Effekte (7 Arbeiten) auf MNQ, ES(MES), MGC, MCL - regelgetreu, mit Kosten
+- A Gao/Han/Li/Zhou Intraday-Momentum (erste -> letzte 30 Min): ueberall Verlust (PF 0,5-0,9). Veroeffentlichter Effekt nach Kosten auf Futures 2021-26 nicht vorhanden.
+- B Zarattini/Aziz/Barbon Noise Area: MNQ besteht (PF 1,39/1,30/1,17, +16,9 T$ je Mikro), ES nicht (2026 PF 0,69). r297b: 2021-25 robust (alle Nachbarn PF_L 1,3-1,7, Muenze 0,94/0,91),
+  aber 2026 Median PF 1,01, Auswahl-Test 0,98. Korrelation zum Sitzungsplan 0,44; Plan + Noise Area: Sharpe 2,74 -> 2,62, Rueckgang -4,5 -> -5,9 T$ -> bringt dem Plan NICHTS.
+- C Pre-FOMC-Drift: 2026 PF 0,02-0,19 -> verschwunden (passt zur Literatur "disappearing drift").
+- D Overnight-Drift 02-04 NY nach rotem Vortag: MNQ 1,26/1,11/1,24 (+3,9 T$), Short-Kontrolle verliert; ES nicht -> schwach, nur Beobachtung.
+- E Gap-Fade: MNQ/MGC/MCL nein, ES >= 0,5 ATR knapp (1,07/1,16/1,08, +2,8 T$) -> zu schwach.
+- F Turn-of-Month: uneinheitlich, Kontrolle aehnlich -> nein. G Vor-Feiertag: 14-50 Trades -> nicht belastbar.
+  → **Lektion 38: Beruehmte Paper-Effekte sind nach Kosten auf Mikro-Futures 2021-26 meist weg. Der einzige robuste (Noise Area auf MNQ) ist wieder MNQ-Momentum – und steckt im Sitzungsplan schon drin.**

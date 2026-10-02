@@ -1,0 +1,36 @@
+        Var  bestanden  PF_L  PF_P  PF_T    Summe
+Modus                                            
+Muenze   24        0.0  0.94  0.91  0.88  -4594.5
+mit      24        0.5  1.44  1.21  1.01  12159.0
+ Faktor  Rueckblick  Pruefung Modus   N  PF_L  PF_P  PF_T  Summe  besteht
+    0.8          10        30   mit 870  1.42  1.08  0.91  12428    False
+    0.8          10        60   mit 786  1.43  1.10  0.94  11754    False
+    0.8          14        30   mit 858  1.43  1.11  0.96  14100    False
+    0.8          14        60   mit 769  1.51  1.07  0.93  12059    False
+    0.8          20        30   mit 848  1.39  1.06  1.00  12160    False
+    0.8          20        60   mit 759  1.50  1.07  0.98  12158    False
+    1.0          10        30   mit 759  1.45  1.18  1.05  14515     True
+    1.0          10        60   mit 666  1.52  1.06  0.98  10099    False
+    1.0          14        30   mit 732  1.39  1.30  1.17  16928     True
+    1.0          14        60   mit 656  1.49  1.24  1.16  15082     True
+    1.0          20        30   mit 722  1.44  1.20  1.02  14465     True
+    1.0          20        60   mit 650  1.51  1.14  1.04  12580     True
+    1.2          10        30   mit 643  1.40  1.27  1.04  12595     True
+    1.2          10        60   mit 554  1.65  1.17  0.99  11418    False
+    1.2          14        30   mit 631  1.30  1.39  1.16  14262     True
+    1.2          14        60   mit 541  1.61  1.17  1.04  11291     True
+    1.2          20        30   mit 617  1.35  1.42  1.16  15368     True
+    1.2          20        60   mit 532  1.56  1.22  1.03  11668     True
+    1.5          10        30   mit 494  1.38  1.44  0.70   8063    False
+    1.5          10        60   mit 410  1.64  1.40  0.88   9781    False
+    1.5          14        30   mit 497  1.33  1.27  0.97   8226    False
+    1.5          14        60   mit 410  1.53  1.34  0.86   8524    False
+    1.5          20        30   mit 466  1.34  1.59  1.07  12817     True
+    1.5          20        60   mit 381  1.69  1.33  1.16  11422     True
+Auswahl-Test mit: Top-6 -> PF 2026 Median 0.98
+Auswahl-Test Muenze: Top-6 -> PF 2026 Median 0.97
+
+Korrelation Tages-PnL Noise Area (1 Mikro) vs. Sitzungsplan: 0.44
+  Plan               Summe  +131,998 $ | PF 1.81 | max. Rueckgang   -4,507 $ | Sharpe/Jahr 2.74
+  Noise Area         Summe   +16,854 $ | PF 1.31 | max. Rueckgang   -4,445 $ | Sharpe/Jahr 1.08
+  Plan + Noise Area  Summe  +148,852 $ | PF 1.77 | max. Rueckgang   -5,932 $ | Sharpe/Jahr 2.62
