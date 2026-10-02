@@ -17,11 +17,13 @@ if [ -z "$TFM" ]; then V=$(cat "$ATAS"/*.runtimeconfig.json "$ATAS"/../*/*.runti
 TFM=${TFM:-net10.0}
 KANAL=$(echo "$TFM" | sed 's/net//'); echo "   ATAS X braucht $TFM"
 echo "== 2/5 .NET SDK $KANAL"
-export PATH="$HOME/.dotnet:$PATH"; export DOTNET_CLI_TELEMETRY_OPTOUT=1
+# Vorhandenes System-.NET zuerst (z. B. /usr/local/share/dotnet mit .NET 10), eigenes ~/.dotnet nur als Ersatz
+export PATH="/usr/local/share/dotnet:$PATH:$HOME/.dotnet"; export DOTNET_CLI_TELEMETRY_OPTOUT=1
 if ! dotnet --list-sdks 2>/dev/null | grep -q "^$KANAL"; then
   echo "   installiere .NET $KANAL nach ~/.dotnet (kein Admin noetig) ..."
   curl -sSL https://dot.net/v1/dotnet-install.sh -o /tmp/dotnet-install.sh
   bash /tmp/dotnet-install.sh --channel "$KANAL" --install-dir "$HOME/.dotnet" >/dev/null
+  export PATH="$HOME/.dotnet:$PATH"
 fi
 dotnet --version
 echo "== 3/5 Projekte anlegen in $ZIEL"
