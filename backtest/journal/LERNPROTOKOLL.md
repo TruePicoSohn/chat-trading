@@ -674,3 +674,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Plan + NFP + BR 90 % / 3,57 / 4.158 / 4.193 / 1.181 $; Plan + F + NFP + BR 87 % / 3,35 / 4.646 / 4.050 / 518 $.
   → **Lektion 74: Den Plan NICHT erweitern, solange 2026 keinen Vorteil zeigt. F fuer Lucid ungeeignet (grosse Verlusttage). NFP waere die einzige sinnvolle Ergaenzung
     (wenige, kleine Trades) - erst Papier-Bestaetigung.**
+
+### Runde 342 (Nutzerwunsch): kleine Gewinne mitnehmen, dafuer mehr Trades
+- Jeder Plan-Trade minutengenau nachgespielt (Kontrolle: ohne Ziel exakt 0,00 $ Abweichung), Ziel 4-50 Pkt bzw. 5-30 % der Tagesspanne, mit/ohne Wiedereinstieg in Signalrichtung.
+- Kleine Ziele heben die Trefferquote (26 % -> 70-90 %), zerstoeren aber den Gewinn: Ziel 4/8/12/20 Pkt allein = Verlust (PF 0,16-0,84), Eval nie bestanden.
+  Grund: Verlierer bleiben voll (Stop), Gewinner werden gekappt, und je Runde ~1,7 Pkt Kosten.
+- Bester Fall Ziel 30 % Tagesspanne + Wiedereinstieg: Sharpe 2,42 / 3,30, Summe 122 k $ - knapp UNTER dem Plan (2,61 / 3,45, 132 k $), Auszahlungen je Monat gleich (0,88 vs 0,87).
+- Achtung: Tages-Tal = Summe der MAE ist bei vielen Wiedereinstiegen zu pessimistisch -> Lucid-Zahlen dieser Varianten zu schlecht; Sharpe/Summe zeigen aber ebenfalls keinen Vorteil.
+  → **Lektion 75: Die grossen Gewinner tragen den Plan (26 % Treffer, PF 1,6-2,5). Gewinne kappen + oefter handeln bringt nichts; Ausstiege so lassen.**
