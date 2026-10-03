@@ -609,3 +609,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Runde 329: Verallgemeinert sich der NFP-Fade? (erste Reaktion 08:30-08:45 faden)
 - MNQ: NFP 2,80/4,10/2,87; CPI 0,97/1,67/11,18 (Lernen < 1); PPI 0,94/0,61/1,36; Erstantraege 0,96/1,02/0,75. ES aehnlich (NFP ja, PPI nein, Erstantraege ~1).
   -> NUR NFP. Kein allgemeiner "Daten-Ueberreaktions"-Effekt -> N bleibt ein schwacher Einzelkandidat (59 Faelle). (PPI-Termine aus BLS-Archiv, Januar weggelassen; BLS sperrt Bots.)
+
+# Runde 330 (Zyklus 24): UEBERNACHT-DRIFT (reine Nachtfenster 18:00/20:00/00:00/02:00/04:00 -> 03:00/06:00/08:29/09:29, long/short, Filter) auf MNQ und MES
+- MNQ long alle Naechte: 2021-23 durchweg < 1 (0,80-1,01), 2024-26 1,0-1,3; bestanden 10 % (Zufallsregel-Niveau). MES: 1 %. Bester Filter "nach rotem RTH-Tag" 1,07/1,25/1,25.
+  → **Lektion 68: Der beruehmte Overnight-Drift reicht nach Kosten auf Mikro-Futures nicht fuer einen eigenen Baustein (und war 2021-23 negativ).**
