@@ -714,3 +714,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - 500t: ALLES negativ, -33 bis -49 $ je Tag und Kontrakt (PF 0,7-0,88). Kleine Kerzen -> kleines Risiko (wenige Pkt) -> 1,24 Pkt MNQ-Kosten je Kontrakt fressen alles. Teilgewinne aendern daran nichts.
 - 2-Min: je Kontrakt 11-18 $/Tag, Teilgewinne NICHT besser als 1 MNQ mit 1:3 (17,8 $). Einstand nach 1. Ziel: Treffer 43 % -> 61 %, aber PF Test 2,0 -> 1,7.
   → **Lektion 80: Teilgewinne/Einstand machen die Kurve ruhiger, nicht profitabler. Auf 500t-MNQ ist das Absorptions-Setup nach Kosten negativ.**
+### Runde 349b: alle 22 Scalping-Indikatoren x Filter x Klammern TICK-GENAU auf ALLEN Handelszeiten (Asien, London, NY-Vormittag, NY-Nachmittag; 01-09/2026, MNQ)
+- Je Sitzung ganze Zeit: Median -1,6 bis -1,8 Pkt je Trade, nur 1-2 % der Regeln positiv. Lernen+Test > 1,1: Regeln 0,1-0,8 % vs Muenze 0,3-1,0 % -> Zufall.
+- Auswahl-Test Top 12 je Sitzung: PF Test 0,64-1,17 (Muenze derselben Felder 0,69-1,03).
+  → **Lektion 81: Auch in Asien/London/Nachmittag hat kein Kerzen-Indikator-Scalp eine Kante nach MNQ-Kosten.**
