@@ -649,3 +649,6 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 | 5 | voll | 20 | 5 | 21,6 Wo | 23.041 $ | 5.451 $ |
 | 5 | klein | 23 | 6 | 19,0 Wo | 21.043 $ | 9.178 $ |
   → Im Median ~gleich viel Geld, aber schlechte Jahre deutlich besser (+56-74 %), mehr Monate mit Auszahlung, kuerzere Luecken. Bestaetigt Lektion 65.
+
+# Runde 337 (Zyklus 28): ZEITPUNKT DES TAGESEXTREMS ("Tief/Hoch steht schon" nach 15/30/60 Min, Pruefung +60/+90/+150, mit VWAP/Abstand)
+- MNQ allein 9,4 % vs. Muenze 10,9 %; mit Tagestrend 17,7 % vs. 8,3 %, aber Auswahl 0,96 vs. 1,00. BTC 3,6 % vs. 4,5 %. -> nichts Neues (nur Tagestrend).

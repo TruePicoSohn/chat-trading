@@ -1,0 +1,104 @@
+MNQ 48 Setups 3s
+MNQ fertig 5s
+BTC 48 Setups 7s
+BTC fertig 14s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           192      0.109  0.951  0.965  0.968
+                         mit              192      0.094  0.960  0.950  0.960
+2 Regime                 Muenze           768      0.064  0.958  0.946  0.931
+                         mit              768      0.090  0.990  0.940  0.954
+2 Tagesfilter gegen      Muenze          1536      0.071  0.959  0.957  0.946
+                         mit             1536      0.040  0.956  0.909  0.867
+2 Tagesfilter zustimmend Muenze          1536      0.083  0.971  0.958  0.956
+                         mit             1536      0.177  0.962  1.007  1.057
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.03 (57% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (37% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.90 (37% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (40% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.02 (53% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.78 (13% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.00 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (37% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                               Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+2 Tagesfilter zustimmend Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 370 1.446 1.435 1.180   50 12341.0
+2 Tagesfilter zustimmend     Extrem in ersten 15 Min, Pruefung +90 + ueber/unter VWAP -> mit               20-Tage-Rendite                  60 Min 316 1.459 1.418 1.009   47  4451.0
+     2 Tagesfilter gegen Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                        Vortag            Stop 0,5 ATR 359 1.404 1.438 1.030   52 12502.0
+2 Tagesfilter zustimmend     Extrem in ersten 30 Min, Pruefung +60 + ueber/unter VWAP -> mit                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 476 1.370 1.410 1.001   60 12672.0
+2 Tagesfilter zustimmend Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                5-Tage-Rendite Stop 0,3 ATR / Ziel 0,6 307 1.414 1.360 1.043   49  8522.0
+     2 Tagesfilter gegen     Extrem in ersten 30 Min, Pruefung +60 + ueber/unter VWAP -> mit                        Vortag            Stop 0,5 ATR 452 1.344 1.413 1.019   62 13572.0
+2 Tagesfilter zustimmend     Extrem in ersten 15 Min, Pruefung +90 + ueber/unter VWAP -> mit                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 331 1.343 1.427 1.045   39  8409.0
+2 Tagesfilter zustimmend     Extrem in ersten 30 Min, Pruefung +90 + ueber/unter VWAP -> mit                  SMA200-Trend                  60 Min 380 1.453 1.338 1.402   70  5543.0
+2 Tagesfilter zustimmend     Extrem in ersten 15 Min, Pruefung +90 + ueber/unter VWAP -> mit                    RSI14 > 50 Stop 0,3 ATR / Ziel 0,6 332 1.325 1.457 1.029   47  8165.0
+     2 Tagesfilter gegen Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                5-Tage-Rendite            Stop 0,5 ATR 356 1.466 1.313 1.039   54 11188.0
+                2 Regime Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit     ATR ueber 1-Jahres-Median Stop 0,3 ATR / Ziel 0,6 367 1.411 1.312 1.003   89  9280.0
+2 Tagesfilter zustimmend Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 297 1.310 1.524 1.046   37  8701.0
+2 Tagesfilter zustimmend     Extrem in ersten 30 Min, Pruefung +90 + ueber/unter VWAP -> mit                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 450 1.335 1.300 1.159   57 10078.0
+2 Tagesfilter zustimmend Extrem in ersten 30 Min, Pruefung +90 + > 0,3 ATR vom Extrem -> mit                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 387 1.477 1.289 1.060   56  9815.0
+2 Tagesfilter zustimmend     Extrem in ersten 30 Min, Pruefung +90 + ueber/unter VWAP -> mit               20-Tage-Rendite Stop 0,3 ATR / Ziel 0,6 434 1.455 1.287 1.061   62 10261.0
+2 Tagesfilter zustimmend     Extrem in ersten 30 Min, Pruefung +90 + ueber/unter VWAP -> mit                    RSI14 > 50 Stop 0,3 ATR / Ziel 0,6 448 1.285 1.310 1.066   63  8834.0
+2 Tagesfilter zustimmend     Extrem in ersten 15 Min, Pruefung +90 + ueber/unter VWAP -> mit Ichimoku (Kurs vs. 26T-Mitte) Stop 0,3 ATR / Ziel 0,6 320 1.294 1.279 1.291   43  7167.0
+     2 Tagesfilter gegen Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                   SMA50-Trend            Stop 0,5 ATR 339 1.512 1.279 1.125   55 12014.0
+2 Tagesfilter zustimmend Extrem in ersten 60 Min, Pruefung +90 + > 0,3 ATR vom Extrem -> mit               20-Tage-Rendite Stop 0,3 ATR / Ziel 0,6 443 1.318 1.279 1.110   71  9470.0
+                2 Regime Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit        Vola hoch (ATR5>ATR20) Stop 0,3 ATR / Ziel 0,6 377 1.278 1.573 1.162   52 12371.0
+2 Tagesfilter zustimmend     Extrem in ersten 15 Min, Pruefung +90 + ueber/unter VWAP -> mit                  SMA200-Trend Stop 0,3 ATR / Ziel 0,6 291 1.510 1.272 1.197   57  6518.0
+2 Tagesfilter zustimmend     Extrem in ersten 15 Min, Pruefung +90 + ueber/unter VWAP -> mit                   SMA20-Trend            Stop 0,5 ATR 331 1.268 1.304 1.131   39  7523.0
+     2 Tagesfilter gegen                        Extrem in ersten 30 Min, Pruefung +60 -> mit                        Vortag            Stop 0,5 ATR 539 1.268 1.434 1.044   68 15371.0
+                2 Regime                       Extrem in ersten 60 Min, Pruefung +150 -> mit     ATR ueber 1-Jahres-Median            Sitzungsende 576 1.425 1.265 1.063  134 13031.0
+2 Tagesfilter zustimmend     Extrem in ersten 15 Min, Pruefung +90 + ueber/unter VWAP -> mit                5-Tage-Rendite Stop 0,3 ATR / Ziel 0,6 342 1.264 1.272 1.245   51  7057.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 11 von 48 | Muenze: 20
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           336      0.045  0.937  0.886  0.893
+                         mit              336      0.036  0.924  0.865  0.824
+2 Regime                 Muenze          1344      0.049  0.927  0.886  0.857
+                         mit             1344      0.062  0.923  0.855  0.821
+2 Tagesfilter gegen      Muenze          2688      0.053  0.924  0.871  0.866
+                         mit             2688      0.032  0.855  0.880  0.750
+2 Tagesfilter zustimmend Muenze          2688      0.037  0.914  0.867  0.861
+                         mit             2688      0.042  0.991  0.845  0.923
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.94 (37% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.23 (63% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.87 (30% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.60 (47% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.14 (57% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.07 (57% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.82 (23% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (50% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                 Setup                        Filter           Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                2 Regime   Extrem in ersten 15 Min, Pruefung +90 + > 0,3 ATR vom Extrem -> mit     Vola niedrig (ATR5<ATR20) 3 Tage, Stop 1 ATR 170 1.519 1.688 6.400   26 19986.0
+                2 Regime      Extrem in ersten 15 Min, Pruefung +150 + ueber/unter VWAP -> mit     Vola niedrig (ATR5<ATR20) 3 Tage, Stop 1 ATR 317 1.424 1.480 3.110   42 24236.0
+     2 Tagesfilter gegen Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> gegen               20-Tage-Rendite 3 Tage, Stop 1 ATR 140 1.417 1.861 1.342   24  9449.0
+     2 Tagesfilter gegen   Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit Ichimoku (Kurs vs. 26T-Mitte)       Sitzungsende 149 1.552 1.404 1.021   23  3873.0
+     2 Tagesfilter gegen   Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                   SMA50-Trend             60 Min 113 1.394 1.650 1.136   16  1543.0
+     2 Tagesfilter gegen   Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                   SMA20-Trend       Sitzungsende 127 1.487 1.394 1.052   19  3341.0
+     2 Tagesfilter gegen   Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit               20-Tage-Rendite       Sitzungsende 133 1.404 1.384 1.981   23  3691.0
+     2 Tagesfilter gegen   Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit Ichimoku (Kurs vs. 26T-Mitte)       Stop 0,5 ATR 149 1.485 1.359 1.122   23  3419.0
+                2 Regime Extrem in ersten 15 Min, Pruefung +90 + > 0,3 ATR vom Extrem -> gegen        Vola hoch (ATR5>ATR20) 3 Tage, Stop 1 ATR 147 1.350 1.730 1.597   19 10848.0
+     2 Tagesfilter gegen   Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit Ichimoku (Kurs vs. 26T-Mitte)       Sitzungsende 122 1.824 1.347 1.278   19  4081.0
+                2 Regime       Extrem in ersten 15 Min, Pruefung +90 + ueber/unter VWAP -> mit     Vola niedrig (ATR5<ATR20) 3 Tage, Stop 1 ATR 383 1.346 1.597 3.156   53 29528.0
+     2 Tagesfilter gegen   Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                    RSI14 > 50       Sitzungsende 127 1.337 1.410 1.222   17  3034.0
+                2 Regime  Extrem in ersten 15 Min, Pruefung +150 + > 0,3 ATR vom Extrem -> mit     ATR unter 1-Jahres-Median       Sitzungsende 192 1.641 1.326 1.128   46  4250.0
+     2 Tagesfilter gegen   Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit Ichimoku (Kurs vs. 26T-Mitte)       1 Tag halten 122 1.320 1.503 1.098   19  3639.0
+     2 Tagesfilter gegen   Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                   SMA20-Trend       Stop 0,5 ATR 127 1.372 1.314 1.269   19  2732.0
+2 Tagesfilter zustimmend  Extrem in ersten 15 Min, Pruefung +150 + > 0,3 ATR vom Extrem -> mit                        Vortag       Sitzungsende 166 2.438 1.309 1.019   29  5375.0
+2 Tagesfilter zustimmend  Extrem in ersten 15 Min, Pruefung +150 + > 0,3 ATR vom Extrem -> mit                  SMA200-Trend       Sitzungsende 144 3.935 1.298 1.059   29  4847.0
+     2 Tagesfilter gegen   Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                   SMA50-Trend       Sitzungsende 113 1.296 1.437 2.445   16  3042.0
+     2 Tagesfilter gegen   Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                   SMA50-Trend       Sitzungsende 141 1.290 1.397 1.783   22  3251.0
+                2 Regime Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> gegen        Vola hoch (ATR5>ATR20) 3 Tage, Stop 1 ATR 120 1.283 1.658 1.119   19  6400.0
+2 Tagesfilter zustimmend      Extrem in ersten 15 Min, Pruefung +150 + ueber/unter VWAP -> mit                        Vortag 3 Tage, Stop 1 ATR 267 1.539 1.282 1.712   44 17309.0
+                2 Regime  Extrem in ersten 15 Min, Pruefung +150 + > 0,3 ATR vom Extrem -> mit     Vola niedrig (ATR5<ATR20) 3 Tage, Stop 1 ATR 192 1.278 1.534 3.830   31 15902.0
+2 Tagesfilter zustimmend      Extrem in ersten 30 Min, Pruefung +150 + ueber/unter VWAP -> mit                        Vortag 3 Tage, Stop 1 ATR 372 1.425 1.274 1.534   58 19801.0
+     2 Tagesfilter gegen   Extrem in ersten 15 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit               20-Tage-Rendite       Stop 0,5 ATR 133 1.268 1.310 2.388   23  3013.0
+     2 Tagesfilter gegen   Extrem in ersten 30 Min, Pruefung +60 + > 0,3 ATR vom Extrem -> mit                5-Tage-Rendite       Stop 0,5 ATR 151 1.332 1.265 1.246   23  2851.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 12 von 48 | Muenze: 13
