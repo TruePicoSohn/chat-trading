@@ -1,0 +1,118 @@
+//@version=6
+// ============================================================================
+//  MNQ BEOBACHTUNG (PAPIER-TEST) - zwei Kandidaten aus den Nacht-Runden 308-310. NICHT live, NICHT auf dem Lucid-Konto.
+//
+//  F  Fuehrungs-Ausbruch: MNQ beruehrt das Vortages-Hoch/-Tief (RTH 09:30-16:00), ES hat SEIN Vortages-Extrem seit 09:30 noch NICHT erreicht
+//     -> MIT MNQ (Hoch -> long, Tief -> short). Nur wenn der Tagestrend zustimmt (RTH-Schluss Vortag ueber/unter SMA20 der RTH-Schluesse).
+//     Kein Stop, flat 16:00. Backtest 10/2021-09/2026: PF 1,76 / 1,95 / 1,67 (Lernen / Pruefen / 2026), 249 Trades.
+//  N  NFP-Fade: am NFP-Tag Bewegung 08:30-08:45 -> Gegenrichtung ab 08:45, flat 16:00. PF 2,80 / 4,10 / 2,87, 59 Trades (klein!).
+//
+//  Warum nur Papier: in einer Nacht mit ~1.000 getesteten Ideen gefunden (Mehrfachtest-Risiko). Im Lucid-Modell brachte F zusammen mit dem
+//  Sitzungsplan KEINE besseren Auszahlungen. Erst einige Monate vorwaerts beobachten.
+//  Chart: MNQ1! (CME_MINI), 1 Minute, alle Sitzungen. ES-Daten kommen per request.security (gleiche 1-Minuten-Kerzen).
+//  Hinweis: F und N haben eigene Auftrags-IDs; laufen sie am selben Tag gegeneinander, dreht TradingView die Position (selten, nur NFP-Tage).
+// ============================================================================
+strategy("MNQ Beobachtung: Fuehrung + NFP", overlay = true, initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
+         commission_type = strategy.commission.cash_per_contract, commission_value = 1.24, slippage = 1, process_orders_on_close = true, calc_on_every_tick = false, pyramiding = 2)
+
+grp = "Bausteine"
+nutzeF   = input.bool(true, "F: Fuehrungs-Ausbruch (MNQ vor ES)", group = grp)
+nutzeN   = input.bool(true, "N: NFP-Fade 08:45", group = grp)
+esSymbol = input.symbol("CME_MINI:ES1!", "Partner (ES)", group = grp)
+trendLen = input.int(20, "F: Tagestrend SMA (RTH-Schluesse)", minval = 2, group = grp)
+nfpTage  = input.string("2026-10-02,2026-11-06,2026-12-04,2027-01-08,2027-02-05,2027-03-05", "N: NFP-Termine JJJJ-MM-TT (Komma)", group = grp,
+     tooltip = "BLS-Kalender, monatlich ergaenzen. Verschobene Termine (z. B. Shutdown) beachten.")
+
+// ------------------------------------------------------------ Zeit
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")       // Startminute der 1m-Kerze
+rth      = nyMin >= 570 and nyMin < 960
+heute    = str.format_time(time, "yyyy-MM-dd", "America/New_York")
+sitzung  = str.format_time(time + 6 * 3600000, "yyyy-MM-dd", "America/New_York")       // 18:00 NY -> naechstes Datum
+neuerTag = sitzung != sitzung[1]
+
+// ------------------------------------------------------------ ES-Daten (gleiche Minute)
+[esH, esL] = request.security(esSymbol, timeframe.period, [high, low], lookahead = barmerge.lookahead_off, gaps = barmerge.gaps_off)
+
+// ------------------------------------------------------------ RTH-Hoch/-Tief heute und Vortag (MNQ und ES), RTH-Schluesse fuer den Trend
+var float mH = na
+var float mL = na
+var float eH = na
+var float eL = na
+var float pmH = na
+var float pmL = na
+var float peH = na
+var float peL = na
+var float rthClose = na
+var array<float> schluesse = array.new<float>()
+var bool fertigF = false
+var bool fertigN = false
+var float nfpOpen = na
+if neuerTag
+    if not na(mH)
+        pmH := mH
+        pmL := mL
+        peH := eH
+        peL := eL
+        array.push(schluesse, rthClose)
+        if array.size(schluesse) > 400
+            array.shift(schluesse)
+    mH := na
+    mL := na
+    eH := na
+    eL := na
+    fertigF := false
+    fertigN := false
+    nfpOpen := na
+
+trendDir = 0
+if array.size(schluesse) >= trendLen
+    s = 0.0
+    for k = array.size(schluesse) - trendLen to array.size(schluesse) - 1
+        s += array.get(schluesse, k)
+    letzter = array.get(schluesse, array.size(schluesse) - 1)
+    trendDir := letzter > s / trendLen ? 1 : letzter < s / trendLen ? -1 : 0
+
+// ES laufend seit 09:30 INKLUSIVE der aktuellen Minute (wie im Backtest)
+if rth
+    eH := na(eH) ? esH : math.max(eH, esH)
+    eL := na(eL) ? esL : math.min(eL, esL)
+
+// ------------------------------------------------------------ F: Fuehrungs-Ausbruch
+dF = 0
+if nutzeF and rth and not fertigF and nyMin < 930 and not na(pmH) and not na(peH)
+    longF  = high > pmH and eH < peH
+    shortF = low < pmL and eL > peL
+    if longF or shortF
+        fertigF := true                                     // nur der ERSTE Ausbruch des Tages zaehlt (wie im Backtest), Trend gefiltert danach
+        dF := longF and not shortF ? 1 : shortF and not longF ? -1 : 0
+        dF := dF == trendDir ? dF : 0
+if rth
+    mH := na(mH) ? high : math.max(mH, high)
+    mL := na(mL) ? low : math.min(mL, low)
+    rthClose := close
+
+// ------------------------------------------------------------ N: NFP-Fade
+dN = 0
+if nutzeN and str.contains(nfpTage, heute)
+    if nyMin == 510
+        nfpOpen := open
+    if nyMin == 524 and not na(nfpOpen) and not fertigN
+        fertigN := true
+        dN := close > nfpOpen ? -1 : close < nfpOpen ? 1 : 0
+
+// ------------------------------------------------------------ Auftraege (je Baustein eigene ID), flat 16:00
+if dF > 0
+    strategy.entry("F", strategy.long)
+if dF < 0
+    strategy.entry("F", strategy.short)
+if dN > 0
+    strategy.entry("N", strategy.long)
+if dN < 0
+    strategy.entry("N", strategy.short)
+if nyMin == 959
+    strategy.close_all("16:00 flat")
+
+plot(pmH, "Vortages-Hoch MNQ (RTH)", color.new(color.teal, 30), style = plot.style_linebr)
+plot(pmL, "Vortages-Tief MNQ (RTH)", color.new(color.maroon, 30), style = plot.style_linebr)
+plotshape(dF != 0, "F-Signal", shape.diamond, location.abovebar, dF > 0 ? color.lime : color.red, size = size.tiny)
+plotshape(dN != 0, "N-Signal", shape.circle, location.belowbar, color.orange, size = size.tiny)

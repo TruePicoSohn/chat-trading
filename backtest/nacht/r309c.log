@@ -1,0 +1,7 @@
+Zweit-Umsetzung: 247 Trades, PF 1.75/1.69/1.56, Summe +16,619 $
+Rahmen: 249 Trades | gleiche Tage+Richtung: 246 | nur Pine-Logik: 1 | nur Rahmen: 3 | Richtung verschieden: 0
+       tag  dr_pine     pkt  per  dr_rahmen     _merge
+2023-07-05      NaN     NaN  NaN        1.0 right_only
+2025-02-18      NaN     NaN  NaN        1.0 right_only
+2025-12-26      NaN     NaN  NaN        1.0 right_only
+2026-04-07     -1.0 -158.74  2.0        NaN  left_only
