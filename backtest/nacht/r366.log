@@ -1,0 +1,80 @@
+NY-Vormittag 276
+NY-Nachmittag 190
+London 191
+Asien 153
+
+(A) ZUFALLSTRADES (Pruefung der Maschine), brutto vor Gebuehr (inkl. 1 Tick Einstiegs-Schlupf, Stop-Schlupf):
+      Sitzung  Ziel_Ticks  Stop_Ticks     Fuellung  Trades Winrate Erwartung_Winrate_Zufall  Brutto_Pkt
+ NY-Vormittag           4           4   Beruehrung  119083   37.4%                    50.0%      -0.456
+ NY-Vormittag           4           4 1 Tick durch  118376   33.7%                    50.0%      -0.543
+ NY-Vormittag           8           8   Beruehrung  109797   43.9%                    50.0%      -0.418
+ NY-Vormittag           8           8 1 Tick durch  108774   41.4%                    50.0%      -0.525
+ NY-Vormittag          16          16   Beruehrung   88598   47.2%                    50.0%      -0.377
+ NY-Vormittag          16          16 1 Tick durch   87510   45.3%                    50.0%      -0.533
+ NY-Vormittag           4          12   Beruehrung  111221   68.3%                    75.0%      -0.363
+ NY-Vormittag           4          12 1 Tick durch  109415   64.1%                    75.0%      -0.540
+ NY-Vormittag           8          24   Beruehrung   92899   71.7%                    75.0%      -0.344
+ NY-Vormittag           8          24 1 Tick durch   90836   69.5%                    75.0%      -0.525
+NY-Nachmittag           4           4   Beruehrung  124162   37.6%                    50.0%      -0.446
+NY-Nachmittag           4           4 1 Tick durch  122817   33.5%                    50.0%      -0.542
+NY-Nachmittag           8           8   Beruehrung  106762   43.8%                    50.0%      -0.418
+NY-Nachmittag           8           8 1 Tick durch  104807   41.4%                    50.0%      -0.522
+NY-Nachmittag          16          16   Beruehrung   74033   46.9%                    50.0%      -0.396
+NY-Nachmittag          16          16 1 Tick durch   72476   45.3%                    50.0%      -0.530
+NY-Nachmittag           4          12   Beruehrung  109187   68.4%                    75.0%      -0.354
+NY-Nachmittag           4          12 1 Tick durch  106101   64.3%                    75.0%      -0.530
+NY-Nachmittag           8          24   Beruehrung   79877   71.6%                    75.0%      -0.351
+NY-Nachmittag           8          24 1 Tick durch   76929   69.4%                    75.0%      -0.537
+       London           4           4   Beruehrung  270871   37.8%                    50.0%      -0.463
+       London           4           4 1 Tick durch  265551   33.8%                    50.0%      -0.556
+       London           8           8   Beruehrung  210654   44.1%                    50.0%      -0.424
+       London           8           8 1 Tick durch  204842   41.5%                    50.0%      -0.537
+       London          16          16   Beruehrung  125347   46.8%                    50.0%      -0.427
+       London          16          16 1 Tick durch  121769   45.5%                    50.0%      -0.532
+       London           4          12   Beruehrung  218290   68.1%                    75.0%      -0.379
+       London           4          12 1 Tick durch  208324   64.1%                    75.0%      -0.552
+       London           8          24   Beruehrung  138517   71.6%                    75.0%      -0.361
+       London           8          24 1 Tick durch  132100   69.5%                    75.0%      -0.529
+        Asien           4           4   Beruehrung  137479   37.1%                    50.0%      -0.476
+        Asien           4           4 1 Tick durch  134187   33.1%                    50.0%      -0.568
+        Asien           8           8   Beruehrung  102615   44.0%                    50.0%      -0.425
+        Asien           8           8 1 Tick durch   99541   41.4%                    50.0%      -0.538
+        Asien          16          16   Beruehrung   59047   46.7%                    50.0%      -0.429
+        Asien          16          16 1 Tick durch   57322   45.4%                    50.0%      -0.545
+        Asien           4          12   Beruehrung  106904   68.5%                    75.0%      -0.361
+        Asien           4          12 1 Tick durch  101406   64.4%                    75.0%      -0.535
+        Asien           8          24   Beruehrung   65582   71.8%                    75.0%      -0.335
+        Asien           8          24 1 Tick durch   62322   69.7%                    75.0%      -0.517
+
+(B) MEAN REVERSION: Varianten 960 | PF > 1: 5.8% | Winrate >= 55 % UND PF > 1: 5.8%
+Median PF je Steingroesse x Fuellung:
+Fuellung  1 Tick durch  Beruehrung
+Renko                             
+6                 0.44        0.50
+12                0.71        0.76
+24                0.89        0.92
+48                0.94        0.96
+
+Winrate >= 55 % und >= 10 Trades/Tag: Top 20 nach PF Lernen -> PF Test Median 0.94
+     Sitzung  Renko  Umkehr  nach_k_Steinen  Ziel_Steine  Stop_Steine     Fuellung  Trades_je_Tag  Winrate  Brutto_Pkt  Netto_USD_je_Trade   PF  PF_L  PF_T  PnL_je_Tag  schlechtester_Tag  max_Rueckgang
+      London     24       1               5            2            4   Beruehrung           24.6     67.9       0.396               -0.21 0.99  1.04  0.90        -5.1               -964          -3534
+      London     24       2               3            2            4   Beruehrung           49.9     68.0       0.467               -0.07 1.00  1.03  0.93        -3.3               -974          -8152
+      London     24       1               3            2            4   Beruehrung           64.0     68.6       0.690                0.38 1.02  1.02  1.04        24.3               -796          -5319
+      London     24       1               5            2            4 1 Tick durch           24.5     67.4       0.244               -0.51 0.97  1.02  0.88       -12.5               -964          -4535
+NY-Vormittag     48       1               3            2            4   Beruehrung           20.6     66.4       0.281               -0.44 0.99  1.02  0.94        -9.0              -1932          -6231
+NY-Vormittag     48       1               3            2            4 1 Tick durch           20.3     66.3       0.146               -0.71 0.98  1.02  0.93       -14.4              -1882          -6532
+      London     24       2               3            2            4 1 Tick durch           49.1     67.7       0.353               -0.29 0.98  1.02  0.91       -14.4               -848          -8814
+NY-Vormittag     48       1               3            2            3   Beruehrung           24.5     60.5       0.454               -0.09 1.00  1.02  0.97        -2.2              -1302          -4866
+      London     24       1               5            2            3   Beruehrung           25.0     61.3       0.303               -0.39 0.97  1.02  0.89        -9.9               -824          -3808
+NY-Vormittag     48       2               3            2            4   Beruehrung           16.2     66.4       0.169               -0.66 0.98  1.01  0.94       -10.7              -1194          -6608
+      London     24       2               3            2            3   Beruehrung           56.8     61.3       0.298               -0.40 0.97  1.01  0.91       -22.9               -886          -9390
+NY-Vormittag     48       1               3            2            3 1 Tick durch           24.2     60.2       0.303               -0.39 0.99  1.01  0.96        -9.5              -1396          -5336
+       Asien     24       1               5            1            2   Beruehrung           14.3     69.8       0.476               -0.05 0.99  1.01  0.97        -0.7               -212          -1054
+      London     48       2               3            1            4   Beruehrung           14.2     80.2       0.431               -0.14 0.99  1.01  0.96        -2.0               -658          -1643
+      London     24       1               5            2            3 1 Tick durch           25.0     60.9       0.169               -0.66 0.95  1.00  0.87       -16.6               -824          -4651
+       Asien     24       1               5            1            3   Beruehrung           14.3     76.7       0.326               -0.35 0.96  1.00  0.89        -5.0               -418          -1656
+      London     48       2               3            1            2   Beruehrung           14.8     68.4       0.564                0.13 1.01  1.00  1.03         1.9               -395          -1864
+NY-Vormittag     48       2               3            2            4 1 Tick durch           16.0     66.2       0.003               -0.99 0.97  1.00  0.94       -15.9              -1194          -7270
+      London     24       1               3            2            4 1 Tick durch           62.5     68.3       0.554                0.11 1.01  1.00  1.03         6.7              -1153          -6540
+      London     24       1               3            2            3   Beruehrung           76.3     62.0       0.498               -0.00 1.00  1.00  1.00        -0.3              -1333         -10590
+FERTIG 0

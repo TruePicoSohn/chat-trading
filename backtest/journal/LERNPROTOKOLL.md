@@ -795,3 +795,10 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Eigentliches Leck: raus bei jeder roten Kerze + Wiedereinstieg bei gruener kostet je Ruecksetzer ~2 Steine raus + 2 Steine rein (Umkehr 2) plus Kosten.
 - 365b drinbleiben (Stop unter Swing-Tief nachgezogen / nur CHoCH): PF 0,51 -> ~0,8, Trades 575 -> ~30/Tag, Brutto je Trade trotzdem -0,4 bis -0,6 Pkt; nur 1,8 % der Varianten PF > 1, beste ~1,0 (London, Renko 12-16).
   → **Lektion 96: Trenderkennung war nicht der Fehler. MNQ ist auf diesen Skalen innerhalb des Tages eher rueckkehrend als trendfolgend - Renko-Trendfolge hat brutto keine Kante.**
+
+### Runde 366 – Maschinen-Pruefung mit Zufallstrades + Renko Mean Reversion
+- Zufallstrades Ziel 4 / Stop 4 Ticks, Markteinstieg 1 Tick Schlupf: Winrate 37,4 % gemessen, theoretisch 3/8 = 37,5 % (Ziel effektiv 5 Ticks, Stop 3 Ticks weg). 4/12: 68,3 % vs. theoretisch 13/16·… (Zufall 75 % ohne Schlupf). Maschine rechnet exakt richtig.
+- Brutto je Zufallstrade -0,34 bis -0,57 Pkt allein durch Spread/Schlupf; + 0,5 Pkt Lucid-Gebuehr = ~1 Pkt Huerde je Trade.
+- Ziel bei Beruehrung statt 1 Tick durch: +2 bis +4 Prozentpunkte Winrate, aendert das Gesamtbild nicht.
+- Mean Reversion auf Renko (960 Varianten): nur 5,8 % PF > 1, Renko 6 Median PF 0,44-0,50, 48er 0,94-0,96. Beste mit >= 55 % Winrate und >= 10 Trades/Tag: Test-PF Median 0,94. Einziger knapper Kandidat London Renko 24, nach 3 Steinen gegen, Ziel 2 / Stop 4 Steine: 64 Trades/Tag, 68,6 % Winrate, PF 1,02/1,04, +24 $/Tag, Rueckgang -5.319 $ -> nicht handelbar.
+  → **Lektion 97: Kein Rechenfehler in der Maschine. Hohe Winrate ist billig (kleines Ziel, grosser Stop), Gewinn nicht: jeder Trade kostet ~1 Pkt (Spread + Schlupf + Gebuehr). Sehr viele Trades brauchen eine Brutto-Kante > 1 Pkt je Trade, die es auf MNQ-Tick-Skalen nicht gibt.**

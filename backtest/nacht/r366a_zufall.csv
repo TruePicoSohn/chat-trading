@@ -1,0 +1,41 @@
+Sitzung,Ziel_Ticks,Stop_Ticks,Fuellung,Trades,Winrate,Erwartung_Winrate_Zufall,Brutto_Pkt
+NY-Vormittag,4,4,Beruehrung,119083,37.4%,50.0%,-0.456
+NY-Vormittag,4,4,1 Tick durch,118376,33.7%,50.0%,-0.543
+NY-Vormittag,8,8,Beruehrung,109797,43.9%,50.0%,-0.418
+NY-Vormittag,8,8,1 Tick durch,108774,41.4%,50.0%,-0.525
+NY-Vormittag,16,16,Beruehrung,88598,47.2%,50.0%,-0.377
+NY-Vormittag,16,16,1 Tick durch,87510,45.3%,50.0%,-0.533
+NY-Vormittag,4,12,Beruehrung,111221,68.3%,75.0%,-0.363
+NY-Vormittag,4,12,1 Tick durch,109415,64.1%,75.0%,-0.54
+NY-Vormittag,8,24,Beruehrung,92899,71.7%,75.0%,-0.344
+NY-Vormittag,8,24,1 Tick durch,90836,69.5%,75.0%,-0.525
+NY-Nachmittag,4,4,Beruehrung,124162,37.6%,50.0%,-0.446
+NY-Nachmittag,4,4,1 Tick durch,122817,33.5%,50.0%,-0.542
+NY-Nachmittag,8,8,Beruehrung,106762,43.8%,50.0%,-0.418
+NY-Nachmittag,8,8,1 Tick durch,104807,41.4%,50.0%,-0.522
+NY-Nachmittag,16,16,Beruehrung,74033,46.9%,50.0%,-0.396
+NY-Nachmittag,16,16,1 Tick durch,72476,45.3%,50.0%,-0.53
+NY-Nachmittag,4,12,Beruehrung,109187,68.4%,75.0%,-0.354
+NY-Nachmittag,4,12,1 Tick durch,106101,64.3%,75.0%,-0.53
+NY-Nachmittag,8,24,Beruehrung,79877,71.6%,75.0%,-0.351
+NY-Nachmittag,8,24,1 Tick durch,76929,69.4%,75.0%,-0.537
+London,4,4,Beruehrung,270871,37.8%,50.0%,-0.463
+London,4,4,1 Tick durch,265551,33.8%,50.0%,-0.556
+London,8,8,Beruehrung,210654,44.1%,50.0%,-0.424
+London,8,8,1 Tick durch,204842,41.5%,50.0%,-0.537
+London,16,16,Beruehrung,125347,46.8%,50.0%,-0.427
+London,16,16,1 Tick durch,121769,45.5%,50.0%,-0.532
+London,4,12,Beruehrung,218290,68.1%,75.0%,-0.379
+London,4,12,1 Tick durch,208324,64.1%,75.0%,-0.552
+London,8,24,Beruehrung,138517,71.6%,75.0%,-0.361
+London,8,24,1 Tick durch,132100,69.5%,75.0%,-0.529
+Asien,4,4,Beruehrung,137479,37.1%,50.0%,-0.476
+Asien,4,4,1 Tick durch,134187,33.1%,50.0%,-0.568
+Asien,8,8,Beruehrung,102615,44.0%,50.0%,-0.425
+Asien,8,8,1 Tick durch,99541,41.4%,50.0%,-0.538
+Asien,16,16,Beruehrung,59047,46.7%,50.0%,-0.429
+Asien,16,16,1 Tick durch,57322,45.4%,50.0%,-0.545
+Asien,4,12,Beruehrung,106904,68.5%,75.0%,-0.361
+Asien,4,12,1 Tick durch,101406,64.4%,75.0%,-0.535
+Asien,8,24,Beruehrung,65582,71.8%,75.0%,-0.335
+Asien,8,24,1 Tick durch,62322,69.7%,75.0%,-0.517
