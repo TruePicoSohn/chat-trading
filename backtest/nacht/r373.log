@@ -1,0 +1,52 @@
+Asien 152
+London 190
+NY-Nachmittag 189
+NY-Vormittag 275
+
+Median PF Lernen | Test je Ausstieg x Renko (alle Sitzungen):
+Renko                                 12           24            4            6           q1
+Ausstieg                                                                                    
+Stop unter Swing (Struktur)  0.88 | 0.85  0.90 | 0.95  0.72 | 0.68  0.80 | 0.74  1.08 | 0.77
+Trail 12 Steine              0.88 | 0.85  0.92 | 0.92  0.71 | 0.67  0.79 | 0.74  1.08 | 0.81
+Trail 3 Steine               0.70 | 0.69  0.83 | 0.84  0.41 | 0.41  0.53 | 0.52  0.92 | 0.85
+Trail 5 Steine               0.80 | 0.78  0.89 | 0.87  0.55 | 0.55  0.65 | 0.62  0.98 | 0.81
+Trail 8 Steine               0.83 | 0.82  0.90 | 0.92  0.64 | 0.63  0.74 | 0.70  1.00 | 0.93
+Ziel 3 Steine                0.87 | 0.88  0.95 | 1.04  0.61 | 0.60  0.73 | 0.72  1.02 | 1.08
+Ziel 4 Steine                0.90 | 0.90  0.97 | 1.04  0.68 | 0.67  0.78 | 0.76  1.04 | 1.08
+
+Median Winrate je Ausstieg:
+                              WR_L   WR_T   TpT_L  Haltedauer_min
+Ausstieg                                                         
+Stop unter Swing (Struktur)  27.80  27.20   26.00            4.05
+Trail 12 Steine              28.30  28.30   30.25            4.10
+Trail 3 Steine               30.85  30.75  137.00            0.45
+Trail 5 Steine               30.40  30.50   85.70            1.10
+Trail 8 Steine               28.70  29.20   48.70            2.40
+Ziel 3 Steine                68.90  68.40   80.45            1.00
+Ziel 4 Steine                63.45  62.20   66.40            1.50
+
+Beste LERN-Variante je Sitzung x Ausstieg-Art (>= 3 Trades/Tag) -> Test:
+      Sitzung Renko  Swing Einstieg                    Ausstieg  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T  Haltedauer_min Anteil_CHoCH
+        Asien    12      6 3 Steine Stop unter Swing (Struktur)   13.0  24.7  0.86  -43.3   15.9  22.8  0.71 -113.8             7.5           0%
+        Asien    24      5 3 Steine              Trail 3 Steine   16.4  33.3  0.91  -20.6   19.0  35.8  0.91  -24.6             2.6           0%
+        Asien    24      5   1 Tick               Ziel 3 Steine   11.9  72.1  1.10   26.4   13.8  72.5  1.18   53.0             5.8          10%
+       London    24      6 3 Steine Stop unter Swing (Struktur)    6.0  30.0  1.09   20.6    6.2  30.4  1.13   30.9            30.8           0%
+       London    24      6 3 Steine             Trail 12 Steine    6.7  33.5  1.06   14.6    6.7  35.3  1.15   37.6            30.0          28%
+       London    24      6   1 Tick               Ziel 4 Steine   15.7  67.3  1.05   21.4   16.3  67.8  1.09   44.6             9.3          11%
+NY-Nachmittag    24      6 3 Steine Stop unter Swing (Struktur)    6.0  29.7  0.96  -10.3    5.0  26.9  0.83  -33.2            12.4           0%
+NY-Nachmittag    q1      6   1 Tick              Trail 5 Steine    3.3  41.4  1.26   27.9    3.2  31.7  0.81  -18.7            10.9           0%
+NY-Nachmittag    q1      6   1 Tick               Ziel 3 Steine    3.4  72.5  1.20   24.8    3.0  62.8  0.77  -32.1             9.0           4%
+ NY-Vormittag    12      5 3 Steine Stop unter Swing (Struktur)   36.8  27.2  0.93  -46.1   63.3  27.0  0.89 -127.9             1.1           0%
+ NY-Vormittag    q1      5 3 Steine              Trail 3 Steine    3.0  36.7  1.02    1.5    3.0  35.3  0.85  -14.8             2.9           0%
+ NY-Vormittag    24      6   1 Tick               Ziel 3 Steine   21.7  72.1  0.94  -36.7   38.7  73.2  0.99  -10.0             1.5           8%
+
+Nur Renko 4 und 6 (Nutzer-Auswahl): beste Lern-Variante je Sitzung -> Test:
+      Sitzung Renko  Swing Einstieg                    Ausstieg  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T  Haltedauer_min Anteil_CHoCH  Art
+NY-Nachmittag     6      6 3 Steine Stop unter Swing (Struktur)   90.6  28.4  0.84 -184.9   70.0  27.5  0.73 -231.0             1.0           0% Stop
+NY-Nachmittag     6      6   1 Tick Stop unter Swing (Struktur)   90.6  28.5  0.83 -194.6   70.0  28.2  0.75 -219.1             1.1           0% Stop
+ NY-Vormittag     6      6 3 Steine Stop unter Swing (Struktur)  102.2  27.6  0.82 -236.0  171.9  28.4  0.83 -362.0             0.4           0% Stop
+ NY-Vormittag     6      6   1 Tick Stop unter Swing (Struktur)  102.2  28.0  0.82 -234.4  172.0  29.0  0.84 -361.6             0.5           0% Stop
+        Asien     6      6   1 Tick Stop unter Swing (Struktur)   50.9  28.3  0.82 -122.7   61.3  27.2  0.75 -201.9             2.3           0% Stop
+        Asien     6      6 3 Steine Stop unter Swing (Struktur)   50.9  28.0  0.81 -121.1   61.3  26.8  0.74 -200.8             2.2           0% Stop
+       London     6      6   1 Tick Stop unter Swing (Struktur)   90.4  28.3  0.78 -263.9  100.9  27.1  0.72 -374.9             2.3           1% Stop
+       London     6      6 3 Steine Stop unter Swing (Struktur)   90.4  27.9  0.77 -264.8  100.9  26.3  0.71 -384.1             2.2           1% Stop

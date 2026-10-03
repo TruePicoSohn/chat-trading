@@ -846,3 +846,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - NY: keine Regel, die im Lernen UND Test traegt. Asien: Minutencharts zu wenige Trades, Renko 24 bleibt dort besser.
 - Ruhe-Filter und Modell verbessern Tick-/Minutencharts NICHT verlaesslich (Median Test-PF 1,09 / 1,11 / 1,09) – Tick-Kerzen passen sich der Hektik schon selbst an.
   → **Lektion 103: Die Idee (Limit im Ruecksetzer eines klaren Trends) uebertraegt sich auf Tick-/Minutencharts nur in London; Renko bleibt fuer Asien die beste Darstellung.**
+
+### Runde 373 – Nutzer-Idee "bis Trendende halten, Stop mit Luft nachziehen" + Renko-Bauweise vs ATAS
+- ATAS-Bild MNQ 4REN (01.10.26 10:55-11:03): ~45 Kerzen/min; unser Renko 4 (klassisch, Umkehr 2) am 24.09. gleiches Fenster 62/min -> gleiche Bauweise (Umkehr 1 waere 65-120/min). ATAS erlaubt eigene Renko-Werte (Zeitrahmen -> Konfigurieren, Einheit Ticks) -> Renko 24 moeglich.
+- Halten bis Trendende: Stop unter jedem neuen Swing-Tief oder 3/5/8/12 Steine hinter bestem Kurs (+ CHoCH). Winrate faellt auf ~28 %; Median PF schlechter als festes Ziel auf allen Renko-Groessen.
+- Renko 4/6: alle Varianten deutlich negativ (PF 0,7-0,85, bis 170 Trades/Tag). Einzige Ausnahme: London Renko 24, Stop unter Swing: Lernen 1,09 -> Test 1,13, 6 Trades/Tag, 30 %, +31 $/Tag; Trail 12 Steine 1,06 -> 1,15.
+  → **Lektion 104: Auf MNQ laufen Trends innerhalb des Tages selten weit genug, um Nachziehen zu bezahlen; festes Ziel schlaegt Trail – ausser London auf grossen Steinen.**
