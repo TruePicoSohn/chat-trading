@@ -852,3 +852,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Halten bis Trendende: Stop unter jedem neuen Swing-Tief oder 3/5/8/12 Steine hinter bestem Kurs (+ CHoCH). Winrate faellt auf ~28 %; Median PF schlechter als festes Ziel auf allen Renko-Groessen.
 - Renko 4/6: alle Varianten deutlich negativ (PF 0,7-0,85, bis 170 Trades/Tag). Einzige Ausnahme: London Renko 24, Stop unter Swing: Lernen 1,09 -> Test 1,13, 6 Trades/Tag, 30 %, +31 $/Tag; Trail 12 Steine 1,06 -> 1,15.
   → **Lektion 104: Auf MNQ laufen Trends innerhalb des Tages selten weit genug, um Nachziehen zu bezahlen; festes Ziel schlaegt Trail – ausser London auf grossen Steinen.**
+
+### Runde 374 / 375 – "Die eingezeichneten Wellen mitnehmen"
+- Nutzer-Bild (01.10. NY): Wellen 35-50 Pkt in 2-3 min. Solche Wellen gibt es reichlich (NY-Vormittag ~45/Tag >= 35 Pkt).
+- Zickzack mit Schwelle T (3-30 Pkt), alle Sitzungen: Wellenlaenge im Schnitt = 2,00 x T (Verhaeltnis 0,97-1,04) = Kennzeichen des Zufallswegs. Im Moment der Erkennung ist die Welle im Schnitt genau "halb vorbei"; nur 1/3 laeuft weit genug.
+- Mitgehen ab Bestaetigung: Winrate 33 %, PF 0,72-0,83 in allen Sitzungen. Modell (13 Merkmale: Delta, Tempo, Volumen, Vorwelle, VWAP, EMA, Uhrzeit, Extrem-Abstand, Spanne, Kaufdruck, hoeheres Hoch) nur im Lernen: Test-PF hoechstens 0,99; Gewichte winzig und widerspruechlich.
+  → **Lektion 105: Die Wellen sind nur im Nachhinein sichtbar. Beim Erkennen ist die Fortsetzung ein Muenzwurf; kein gemessenes Merkmal sagt sie voraus. Was traegt, ist das Gegenteil: im bestehenden Trend den Ruecksetzer per Limit kaufen.**
