@@ -1,0 +1,38 @@
+
+######## MNQ Sitzungsplan: 2902 Trades | ohne Filter PF 1.56 / 1.42 / 1.86 | Summe +123,776
+  Filter getestet: 82 | 'verbessert' (alle 3 Zeitraeume): 21% | Zufallsfilter: 10%
+                               Filter  behalten  PF_L  PF_P  PF_T  Summe  verbessert
+                Gap in Trade-Richtung      0.67  1.56  1.43  2.39  87975        True
+         Vortagesrendite ueber Median      0.50  1.65  1.46  2.24  72462        True
+           Einstieg nicht 09:30-10:00      0.52  1.66  1.49  2.11  60228        True
+ Vortagesrendite nicht unterstes 20 %      0.80  1.69  1.51  2.07 117290        True
+        Uebernachtspanne ueber Median      0.66  2.06  1.94  2.04 136949        True
+        Vortagesrendite mittlere 60 %      0.60  1.57  1.59  2.04  84986        True
+                            nur Short      0.48  1.62  1.62  2.03  73160        True
+           Einstieg nicht 09:30-10:30      0.49  1.59  1.50  2.03  53785        True
+             ohne letzte 2 Tage Monat      0.85  1.59  1.47  2.00 116146        True
+   Vortagesspanne nicht oberstes 20 %      0.80  1.60  1.57  1.99 112615        True
+Uebernachtspanne nicht unterstes 20 %      0.86  1.69  1.67  1.99 138307        True
+                         ohne Monat 1      0.91  1.61  1.51  1.98 127346        True
+         Vortagesspanne mittlere 60 %      0.60  1.67  1.76  1.97  96873        True
+        Vortagesvolumen mittlere 60 %      0.60  1.76  1.49  1.95  90610        True
+             ATR-Regime mittlere 60 %      0.57  1.61  1.53  1.94  79550        True
+                   ohne Verfallswoche      0.77  1.58  1.43  1.92  97760        True
+               Vol 5/20 mittlere 60 %      0.60  1.75  1.47  1.86  85726        True
+/usr/local/lib/python3.11/dist-packages/numpy/lib/_nanfunctions_impl.py:1573: RuntimeWarning: All-NaN slice encountered
+  return _nanquantile_unchecked(
+/home/user/chat-trading/backtest/nacht/r302b.py:79: RuntimeWarning: All-NaN slice encountered
+  for lab, m in (("nicht unterstes 20 %", xv > qs[0]), ("nicht oberstes 20 %", xv < qs[3]), ("unter Median", xv < np.nanmedian(xv)), ("ueber Median", xv >= np.nanmedian(xv)), ("mittlere 60 %", (xv > qs[0]) & (xv < qs[3]))):
+
+######## BTC Ichimoku 1D L/S: 66 Trades | ohne Filter PF 1.80 / 1.36 / 5.36 | Summe +13,805
+  Filter getestet: 66 | 'verbessert' (alle 3 Zeitraeume): 11% | Zufallsfilter: 11%
+                             Filter  behalten  PF_L  PF_P  PF_T  Summe  verbessert
+Abstand SMA200 nicht unterstes 20 %      0.70  2.10  1.41 31.48  10506        True
+                 RSI14 ueber Median      0.50  2.66  2.17 20.57  12417        True
+           Volumen 20T ueber Median      0.50  2.79  2.13 17.65  16456        True
+      Choppiness-Proxy unter Median      0.50  2.21  4.09 13.23  18410        True
+               Vol 20T unter Median      0.50  7.39  3.17  7.69  18487        True
+                       ohne Monat 3      0.91  2.38  1.56  7.69  16993        True
+      Vol 5/20 nicht unterstes 20 %      0.79  2.64  2.09  5.39  19401        True
+
+Filter gesamt: MNQ 82, BTC 66
