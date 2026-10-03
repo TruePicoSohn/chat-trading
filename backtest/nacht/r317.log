@@ -1,0 +1,104 @@
+MGC 318 Setups 10s
+MGC fertig 18s
+ES 318 Setups 22s
+ES fertig 30s
+
+################ MGC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze          1120      0.031  0.836  0.883  0.973
+                         mit             1120      0.048  0.859  0.889  0.931
+2 Regime                 Muenze          3604      0.039  0.843  0.889  0.964
+                         mit             3604      0.056  0.855  0.898  0.928
+2 Tagesfilter gegen      Muenze          6976      0.037  0.839  0.885  0.969
+                         mit             6976      0.048  0.797  0.904  0.931
+2 Tagesfilter zustimmend Muenze          6944      0.036  0.835  0.887  0.970
+                         mit             6944      0.068  0.917  0.891  0.948
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.02 (40% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.99 (40% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.38 (43% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.82 (33% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.86 (23% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.01 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.22 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.30 (63% > 1)
+
+  MGC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                               Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                2 Regime                  Buch: Neutraltag: zweite IB-Seite gebrochen -> mit     Vola niedrig (ATR5<ATR20)                  60 Min  89 2.966 2.194 5.357   19  3253.0
+2 Tagesfilter zustimmend                                     Buch: Williams Smash-Tag Umkehr                        Vortag Stop 0,3 ATR / Ziel 0,6  95 2.276 1.917 1.352   19  3485.0
+2 Tagesfilter zustimmend                                     Buch: Williams Smash-Tag Umkehr                        Vortag            Sitzungsende  96 2.476 1.761 1.237   19  3137.0
+     2 Tagesfilter gegen                                  Buch: Vorwochen-Hoch/Tief Ausbruch Ichimoku (Kurs vs. 26T-Mitte)            Sitzungsende 173 1.761 1.761 1.193   25  4698.0
+                2 Regime                                                     Buch: Double 7s     Vola niedrig (ATR5<ATR20)                  60 Min  88 1.728 3.696 1.267   20  1757.0
+2 Tagesfilter zustimmend                  Buch: Neutraltag: zweite IB-Seite gebrochen -> mit               20-Tage-Rendite            Sitzungsende  85 3.794 1.681 1.899   16  3373.0
+2 Tagesfilter zustimmend Brooks: Brooks Zweiter Versuch am Sitzungsextrem faden 15m -> gegen                   SMA50-Trend            Stop 0,5 ATR 228 1.681 1.958 1.240   35  4170.0
+2 Tagesfilter zustimmend                                     Buch: Williams Smash-Tag Umkehr                   SMA50-Trend            Stop 0,5 ATR 116 1.802 1.659 1.026   29  2589.0
+2 Tagesfilter zustimmend                                     Buch: Williams Smash-Tag Umkehr                  SMA200-Trend            Stop 0,5 ATR 114 1.691 1.648 1.522   28  3800.0
+2 Tagesfilter zustimmend                  Buch: Neutraltag: zweite IB-Seite gebrochen -> mit               20-Tage-Rendite                  60 Min  85 3.254 1.643 1.692   16  1685.0
+2 Tagesfilter zustimmend Brooks: Brooks Zweiter Versuch am Sitzungsextrem faden 15m -> gegen                   SMA50-Trend            Sitzungsende 228 1.639 1.798 1.135   35  3650.0
+                2 Regime                                  Buch: Vorwochen-Hoch/Tief Ausbruch        Vola hoch (ATR5>ATR20)            Sitzungsende 244 3.387 1.616 1.380   36 10404.0
+     2 Tagesfilter gegen                                  Buch: Vorwochen-Hoch/Tief Ausbruch                5-Tage-Rendite            Stop 0,5 ATR 107 1.854 1.609 2.010   18  4476.0
+                2 Regime                                 Buch: Gap unter Bollinger-Band long     Vola niedrig (ATR5<ATR20)                  60 Min 106 1.599 1.692 1.387   15  1987.0
+     2 Tagesfilter gegen                                         Kalender: Fr Vormittag long                        Vortag            Stop 0,5 ATR 119 1.585 1.583 1.288   21  2983.0
+2 Tagesfilter zustimmend                                     Buch: Williams Smash-Tag Umkehr                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6  97 1.587 1.575 1.086   18  1815.0
+     2 Tagesfilter gegen                  Buch: Neutraltag: zweite IB-Seite gebrochen -> mit                    RSI14 > 50                  60 Min  96 1.723 1.562 1.727   17  1473.0
+     2 Tagesfilter gegen                                         Kalender: Fr Vormittag long                    RSI14 > 50            Stop 0,5 ATR  99 1.560 1.615 1.506   19  2443.0
+2 Tagesfilter zustimmend                  Buch: Neutraltag: zweite IB-Seite gebrochen -> mit               20-Tage-Rendite            Stop 0,5 ATR  85 3.794 1.550 2.031   16  3328.0
+     2 Tagesfilter gegen                                         Kalender: Fr Vormittag long                    RSI14 > 50                  60 Min  99 1.623 1.539 1.075   19  1235.0
+2 Tagesfilter zustimmend                                     Buch: Williams Smash-Tag Umkehr                  SMA200-Trend Stop 0,3 ATR / Ziel 0,6 114 1.492 1.681 1.247   28  2857.0
+2 Tagesfilter zustimmend                                     Buch: Williams Smash-Tag Umkehr                  SMA200-Trend            Sitzungsende 114 1.483 1.502 1.441   28  3264.0
+2 Tagesfilter zustimmend Brooks: Brooks Zweiter Versuch am Sitzungsextrem faden 15m -> gegen                   SMA20-Trend            Stop 0,5 ATR 247 1.481 1.491 1.263   36  3099.0
+                2 Regime                           Buch: Vortages-Hoch/Tief Schluss-Ausbruch        Vola hoch (ATR5>ATR20)            Stop 0,5 ATR 491 1.642 1.481 1.027   79  9733.0
+     2 Tagesfilter gegen                                         Kalender: Fr Vormittag long                5-Tage-Rendite                  60 Min 114 1.462 1.510 1.451   17  2114.0
+
+  MGC Einzel-Setups bestanden (irgendein Ausstieg): 29 von 280 | Muenze: 35
+
+################ ES: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze          1156      0.039  0.906  0.902  0.918
+                         mit             1156      0.050  0.915  0.916  0.921
+2 Regime                 Muenze          3620      0.051  0.911  0.897  0.899
+                         mit             3620      0.044  0.916  0.912  0.909
+2 Tagesfilter gegen      Muenze          7176      0.048  0.900  0.903  0.896
+                         mit             7176      0.040  0.925  0.901  0.872
+2 Tagesfilter zustimmend Muenze          7136      0.044  0.897  0.902  0.904
+                         mit             7136      0.049  0.900  0.917  0.962
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.78 (27% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.12 (43% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.85 (40% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.97 (40% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.02 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.86 (30% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.05 (27% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.79 (27% > 1)
+
+  ES beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                          Setup                    Filter                Ausstieg   N   PF_L  PF_P  PF_T  n_T  Summe
+                2 Regime                                ICT: CBDR 3 SD faden (ab 02:00) ATR ueber 1-Jahres-Median            Stop 0,5 ATR  57  3.026 3.149 1.600   18 3773.0
+                2 Regime                                ICT: CBDR 3 SD faden (ab 02:00) ATR ueber 1-Jahres-Median            Sitzungsende  57  2.760 3.135 1.656   18 3821.0
+     2 Tagesfilter gegen          Brooks: Brooks H2/L2 nach EMA-Beruehrung 15m -> gegen              SMA200-Trend            Sitzungsende  72  2.538 1.907 1.734   15 2292.0
+                2 Regime                                ICT: CBDR 3 SD faden (ab 02:00) ATR ueber 1-Jahres-Median Stop 0,3 ATR / Ziel 0,6  57  1.848 3.540 1.331   18 2736.0
+2 Tagesfilter zustimmend                         ICT: NWOG (Montag) schliessen ab 09:30              SMA200-Trend            Sitzungsende  69  1.845 2.048 3.074   17 3712.0
+     2 Tagesfilter gegen          Brooks: Brooks H2/L2 nach EMA-Beruehrung 15m -> gegen              SMA200-Trend            Stop 0,5 ATR  72  2.087 1.840 1.448   15 2067.0
+     2 Tagesfilter gegen         Brooks: Brooks Spike (3 starke Trendkerzen) 15m -> mit            5-Tage-Rendite Stop 0,3 ATR / Ziel 0,6  51  2.365 1.802 1.083   15 1125.0
+2 Tagesfilter zustimmend                                    Kalender: Mo Vormittag long               SMA50-Trend            Sitzungsende 159  1.744 1.868 2.086   26 4750.0
+                2 Regime         Buch: 2-Perioden-ROC Wende -> Erste Stunde in Richtung Vola niedrig (ATR5<ATR20)            Sitzungsende 122  1.821 1.673 1.016   18 3216.0
+2 Tagesfilter zustimmend         Buch: 2-Perioden-ROC Wende -> Erste Stunde in Richtung              SMA200-Trend            Sitzungsende 110  1.607 1.764 1.617   21 2458.0
+     2 Tagesfilter gegen                                ICT: CBDR 2 SD faden (ab 02:00)                RSI14 > 50                  60 Min 115  1.589 1.815 1.009   22 1170.0
+     2 Tagesfilter gegen                               Buch: Kumulativer RSI2 < 35 long           20-Tage-Rendite            Stop 0,5 ATR  54  1.695 1.547 1.213   17 1613.0
+2 Tagesfilter zustimmend         Buch: 2-Perioden-ROC Wende -> Erste Stunde in Richtung                    Vortag            Sitzungsende 188  1.535 1.583 1.541   30 4486.0
+2 Tagesfilter zustimmend                           Buch: Montag nach rotem Freitag long              SMA200-Trend            Sitzungsende  71 14.133 1.534 1.464   16 2148.0
+                2 Regime              Buch: Williams Vola-Ausbruch 1.0 x Vortagesspanne    Vola hoch (ATR5>ATR20)            Sitzungsende 130  1.533 1.571 1.360   21 3036.0
+2 Tagesfilter zustimmend             Buch: Neutraltag: zweite IB-Seite gebrochen -> mit           20-Tage-Rendite                  60 Min 141  2.029 1.470 1.063   17 1928.0
+2 Tagesfilter zustimmend                     ICT: 08:30-Open Magnet (>0.2 ATR entfernt)            5-Tage-Rendite            Stop 0,5 ATR 130  1.467 1.512 1.136   16 4042.0
+     2 Tagesfilter gegen                                ICT: CBDR 3 SD faden (ab 02:00)               SMA20-Trend            Sitzungsende  47  1.467 1.760 2.236   16 2182.0
+2 Tagesfilter zustimmend         Buch: 2-Perioden-ROC Wende -> Erste Stunde in Richtung            5-Tage-Rendite            Sitzungsende 119  1.464 1.491 3.011   16 2929.0
+2 Tagesfilter zustimmend                     ICT: 08:30-Open Magnet (>0.2 ATR entfernt)               SMA20-Trend            Stop 0,5 ATR 126  1.451 1.766 1.231   17 4347.0
+     2 Tagesfilter gegen                                    Kalender: Mo Vormittag long               SMA20-Trend            Sitzungsende 101  1.679 1.449 1.125   21 3262.0
+2 Tagesfilter zustimmend                                    Kalender: Mo Vormittag long              SMA200-Trend            Sitzungsende 170  2.934 1.448 1.868   34 5155.0
+     2 Tagesfilter gegen                               Buch: Kumulativer RSI2 < 35 long            5-Tage-Rendite            Stop 0,5 ATR  78  1.821 1.391 1.065   18 1803.0
+2 Tagesfilter zustimmend Brooks: Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit               SMA20-Trend Stop 0,3 ATR / Ziel 0,6 123  1.382 1.445 1.042   18 1342.0
+                2 Regime                                ICT: CBDR 2 SD faden (ab 02:00) ATR ueber 1-Jahres-Median            Sitzungsende 133  1.379 1.873 1.028   29 3554.0
+
+  ES Einzel-Setups bestanden (irgendein Ausstieg): 39 von 289 | Muenze: 43

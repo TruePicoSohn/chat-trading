@@ -519,3 +519,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Runde 316 (Zyklus 13): ANALOG-TAGE (k-naechste-Nachbarn ueber den bisherigen Tagespfad; euklidisch / Korrelation / DTW; k 10/30/100; nur fruehere Sitzungen)
 - MNQ allein 3,8 % vs. Muenze 5,2 %; BTC allein 0 % vs. 3,9 % (Auswahl 0,76). Nur mit Tagestrend-Filter (zustimmend) Auswahl 1,42 - das ist der Tagestrend, nicht die Analogie.
   → **Lektion 57: "Heute sieht aus wie damals" sagt den Rest des Tages nicht voraus - weder bei MNQ noch bei BTC.**
+
+# Runde 317 (Zyklus 14): QUERSCHNITT - Buch-Setups, ICT, Kalender, Brooks auf Gold (MGC) und S&P (MES), richtige Kosten
+- Familien: MGC allein 4,8 % vs. Muenze 3,1 %; ES 5,0 % vs. 3,9 % -> nichts Neues.
+- Kandidaten-Gegenprobe: NFP-Fade auf ES 1,47/2,92/2,90 (traegt bei Aktienindizes, bei Gold nicht); Montag long auf ES 1,21/1,51/1,56 (Aktien-Montagseffekt, Gold nicht);
+  Brooks Ausbruch-Ruecklauf auf ES 2026 0,44-0,85, auf Gold 0,59-0,93 in Pruefen -> NUR MNQ -> herabgestuft.
+  → **Lektion 58: Echte Effekte sollten auf verwandten Maerkten (MNQ <-> ES) wenigstens in die gleiche Richtung zeigen. NFP-Fade und Montag tun das, Brooks-Ruecklauf nicht.**
