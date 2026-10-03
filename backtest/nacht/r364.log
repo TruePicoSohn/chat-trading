@@ -1,0 +1,31 @@
+Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
+{'HG': (9398, 289), 'LW': (19986, 557), 'NA': (17826, 727), 'K': (3841, 203), 'VP': (15170, 699), 'POC': (12857, 522)}
+W: exakt nachgerechnet N 566 PF 1.43 Summe +9,368 $
+N3: exakt nachgerechnet N 150 PF 2.16 Summe +5,055 $
+R: exakt nachgerechnet N 489 PF 1.27 Summe +5,995 $
+F 249 Trades 18368 $
+NFP 59 Trades 11742 $
+BR 229 Trades 5968 $
+                            Strategie  Trades_je_Tag Winrate_alt Winrate  PF_alt  Profitfaktor  PnL_je_Tag_alt(2,48$)  PnL_je_Tag  max_Verlustserie  schlechtester_Tag  max_Rueckgang
+                       MNQ Plan heute           2.18         27%     27%    1.64          1.69                  107.8       112.9                24               -804          -4150
+                MNQ Plan Funded L1 P1           2.18         27%     27%    1.68          1.72                   72.6        75.8                24               -682          -3470
+                       MNQ Plan + NFP           2.20         27%     27%    1.69          1.73                  116.8       121.8                25               -804          -4359
+MNQ Plan mit Ziel 20 + Wiedereinstieg          10.08         79%     79%    1.15          1.21                   60.0        83.2                 8              -1173          -4960
+
+Renko-System r363b: Brutto je Trade -> PF bei Lucid-Kosten (1,0 Pkt mit Schlupf / 0,5 Pkt ohne Schlupf)
+  NY-Vormittag  Renko 6 Umkehr 1 real (ausloesender Tick)  brutto -0.26 Pkt | PF bei 1,0 Pkt 0.27 | bei 0,5 Pkt 0.44
+  NY-Vormittag  Renko 6 Umkehr 1 ideal (Steinpreis)        brutto +0.02 Pkt | PF bei 1,0 Pkt 0.35 | bei 0,5 Pkt 0.58
+  NY-Vormittag  Renko 6 Umkehr 2 real (ausloesender Tick)  brutto -0.29 Pkt | PF bei 1,0 Pkt 0.43 | bei 0,5 Pkt 0.59
+  NY-Vormittag  Renko 6 Umkehr 2 ideal (Steinpreis)        brutto +0.02 Pkt | PF bei 1,0 Pkt 0.51 | bei 0,5 Pkt 0.70
+  NY-Nachmittag Renko 6 Umkehr 1 real (ausloesender Tick)  brutto -0.16 Pkt | PF bei 1,0 Pkt 0.29 | bei 0,5 Pkt 0.48
+  NY-Nachmittag Renko 6 Umkehr 1 ideal (Steinpreis)        brutto +0.07 Pkt | PF bei 1,0 Pkt 0.37 | bei 0,5 Pkt 0.61
+  NY-Nachmittag Renko 6 Umkehr 2 real (ausloesender Tick)  brutto -0.17 Pkt | PF bei 1,0 Pkt 0.46 | bei 0,5 Pkt 0.64
+  NY-Nachmittag Renko 6 Umkehr 2 ideal (Steinpreis)        brutto +0.07 Pkt | PF bei 1,0 Pkt 0.53 | bei 0,5 Pkt 0.74
+  London        Renko 6 Umkehr 1 real (ausloesender Tick)  brutto -0.24 Pkt | PF bei 1,0 Pkt 0.28 | bei 0,5 Pkt 0.45
+  London        Renko 6 Umkehr 1 ideal (Steinpreis)        brutto +0.14 Pkt | PF bei 1,0 Pkt 0.42 | bei 0,5 Pkt 0.68
+  London        Renko 6 Umkehr 2 real (ausloesender Tick)  brutto -0.35 Pkt | PF bei 1,0 Pkt 0.41 | bei 0,5 Pkt 0.56
+  London        Renko 6 Umkehr 2 ideal (Steinpreis)        brutto +0.17 Pkt | PF bei 1,0 Pkt 0.58 | bei 0,5 Pkt 0.80
+  Asien         Renko 6 Umkehr 1 real (ausloesender Tick)  brutto -0.27 Pkt | PF bei 1,0 Pkt 0.26 | bei 0,5 Pkt 0.43
+  Asien         Renko 6 Umkehr 1 ideal (Steinpreis)        brutto +0.03 Pkt | PF bei 1,0 Pkt 0.36 | bei 0,5 Pkt 0.59
+  Asien         Renko 6 Umkehr 2 real (ausloesender Tick)  brutto -0.29 Pkt | PF bei 1,0 Pkt 0.43 | bei 0,5 Pkt 0.59
+  Asien         Renko 6 Umkehr 2 ideal (Steinpreis)        brutto +0.05 Pkt | PF bei 1,0 Pkt 0.54 | bei 0,5 Pkt 0.75

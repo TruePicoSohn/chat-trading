@@ -1,0 +1,5 @@
+Strategie,Zeitraum,Trades,Trades_je_Tag,Winrate,Profitfaktor,Schnitt_je_Trade,PnL_je_Tag,max_Gewinnserie,max_Verlustserie,bester_Tag,schlechtester_Tag,max_Plus_Tage_Serie,max_Einkommen_Serie,max_Minus_Tage_Serie,max_Rueckgang,"PnL_je_Tag_alt(2,48$)",PF_alt,Winrate_alt
+MNQ Plan heute,2021-10 bis 2026-09,2666,2.18,27%,1.69,51.8,112.9,7,24,5789,-804,5,6443,18,-4150,107.8,1.64,27%
+MNQ Plan Funded L1 P1,2021-10 bis 2026-09,2666,2.18,27%,1.72,34.8,75.8,7,24,3518,-682,5,3845,18,-3470,72.6,1.68,27%
+MNQ Plan + NFP,2021-10 bis 2026-09,2694,2.2,27%,1.73,55.3,121.8,7,25,7048,-804,5,7048,13,-4359,116.8,1.69,27%
+MNQ Plan mit Ziel 20 + Wiedereinstieg,2021-10 bis 2026-09,12337,10.08,79%,1.21,8.3,83.2,88,8,4968,-1173,6,5598,13,-4960,60.0,1.15,79%

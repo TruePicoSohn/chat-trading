@@ -786,3 +786,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Struktur ueber grosse Swings (Zickzack 3-12 Steine) statt jeden Farbwechsel aendert nichts.
 - 363b Obergrenze mit IDEALEN Fuellungen genau auf dem Steinpreis: Brutto ~0 (PF ohne Kosten 0,95-1,19) -> System ist vor Kosten ein Nullsummenspiel; reale Tick-Fuellung kostet ~0,25-0,3 Pkt.
   → **Lektion 94: Renko-Charts verstecken Rauschen und Fuellungsrutsch; im Chart sieht man die Trends, nicht die vielen 1-Stein-Verluste. Abgleich nur mit echtem Trade-Journal moeglich.**
+### Runde 364: ECHTE LUCID-GEBUEHREN (support.lucidtrading.com): MNQ 0,50 $ je Seite = 1,00 $ Runde (bisher angenommen 2,48 $), MGC 0,80, NQ/ES 1,75 je Seite
+- Plan heute 107,8 -> 112,9 $/Tag (PF 1,64 -> 1,69), Funded L1 P1 72,6 -> 75,8, Plan+NFP 116,8 -> 121,8, Ziel 20 + Wiedereinstieg 60,0 -> 83,2 $/Tag (PF 1,15 -> 1,21).
+- Renko 6 bleibt negativ: PF bei 1,0 Pkt Kosten 0,26-0,46 (reale Fuellung), selbst ideal + ohne Schlupf 0,58-0,80.
+  → **Lektion 95: Kosten immer gegen die echte Gebuehrenliste pruefen. Ab jetzt MNQ-Standard: 1,00 $ Gebuehr + 1 Tick Schlupf je Seite (= 1,0 Pkt je Runde).**
