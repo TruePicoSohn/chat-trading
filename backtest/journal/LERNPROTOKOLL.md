@@ -621,3 +621,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 
 # Runde 332 (Zyklus 25): ANCHORED VWAP (Anker: Woche, Monat, Jahr, FOMC, NFP, Luecken-Tag, 20-T-Hoch/-Tief, 52-W-Hoch/-Tief, Vortag; Eroeffnung-Seite, erster Test Abprallen/Durchbruch, weit weg -> zurueck)
 - MNQ allein 9,7 % vs. Muenze 11,4 %; BTC 4,2 % vs. 3,2 % -> nichts. → **Lektion 69: Anchored VWAPs sind auf MNQ/BTC keine besseren Level als Zufall.**
+
+# Runde 333 (Zyklus 26): ZERFALLSANALYSE der Plan-Bausteine (Halbjahres-PF, Trend je Trade, letzte 12 Monate vs. davor)
+- Gesamtplan: ALLE 11 Halbjahre im Plus; PF letzte 12 Monate 1,76 vs. davor 1,49; Trend +2,3 $/Trade/Jahr (t +0,5) -> kein Zerfall.
+- Je Baustein kein signifikanter Zerfall (t zwischen -1,4 und +1,3). Leicht abnehmend: C (-12 $/Trade/Jahr, t -1,3; PF 1,44 vs. 1,58) und N3 (t -1,4). Steigend: L, I.
+  Schwaechste Konstanz: B und C (64 % der Halbjahre im Plus), W 73 %; P, L, I 91 %.
+  → **Lektion 70: Der Plan zerfaellt nicht. C und N3 beobachten (leicht fallend), aber kein Grund zum Abschalten.**
