@@ -1,0 +1,56 @@
+MGC 58 Setups 3s
+MGC fertig 7s
+
+################ MGC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           232      0.017  0.855  0.910  0.962
+                         mit              232      0.026  0.863  0.933  0.913
+2 Regime                 Muenze           788      0.032  0.869  0.921  0.936
+                         mit              788      0.037  0.855  0.918  0.928
+2 Tagesfilter gegen      Muenze          1564      0.033  0.857  0.918  0.925
+                         mit             1564      0.052  0.864  0.917  1.073
+2 Tagesfilter zustimmend Muenze          1572      0.039  0.861  0.927  0.932
+                         mit             1572      0.023  0.862  0.920  0.802
+3 Paar                   Muenze          4272      0.045  0.857  0.916  0.949
+                         mit             4272      0.033  0.854  0.910  0.920
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.98 (47% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (27% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (40% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.09 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.01 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.17 (53% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.93 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.94 (40% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.29 (57% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.66 (33% > 1)
+
+  MGC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                Setup                    Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T  Summe
+     2 Tagesfilter gegen                                                        Fr long 08:20                RSI14 > 50            Sitzungsende 101 1.626 2.074 1.294   19 2842.0
+                2 Regime                                                       Mo short 08:20 Vola niedrig (ATR5<ATR20)            Sitzungsende 128 1.577 2.157 2.615   18 5755.0
+                  3 Paar         Uebernacht 18:00-08:20 -> ab 08:20 mitgehen + Mo short 08:20                         - Stop 0,3 ATR / Ziel 0,6 125 1.561 1.614 1.991   17 3632.0
+                  3 Paar         Uebernacht 18:00-08:20 -> ab 08:20 mitgehen + Mo short 08:20                         -            Sitzungsende 127 1.478 1.846 2.290   17 5164.0
+                  3 Paar                           Mo short 08:20 + Luecke > 0.1 ATR mitgehen                         -            Stop 0,5 ATR 105 1.471 2.661 1.054   20 3544.0
+                  3 Paar         Uebernacht 18:00-08:20 -> ab 08:20 mitgehen + Mo short 08:20                         -            Stop 0,5 ATR 125 1.449 2.360 1.540   17 5035.0
+                  3 Paar                 COMEX-ORB 30 Min Fehlausbruch faden + Mo short 08:20                         - Stop 0,3 ATR / Ziel 0,6 117 1.448 1.475 1.409   19 2482.0
+                  3 Paar                           Mo short 08:20 + Luecke > 0.1 ATR mitgehen                         - Stop 0,3 ATR / Ziel 0,6 105 1.423 1.796 1.279   20 2419.0
+                2 Regime                                                       Do short 08:20 Vola niedrig (ATR5<ATR20) Stop 0,3 ATR / Ziel 0,6 138 1.392 1.531 1.828   20 4223.0
+                  3 Paar                 COMEX-ORB 20 Min Fehlausbruch faden + Mo short 08:20                         - Stop 0,3 ATR / Ziel 0,6 124 1.390 1.452 1.561   20 2644.0
+2 Tagesfilter zustimmend                                                       Di short 08:20               SMA50-Trend            Stop 0,5 ATR 103 1.375 1.451 1.209   20 1845.0
+     2 Tagesfilter gegen                                                        Fr long 08:20               SMA50-Trend            Sitzungsende 101 1.373 1.860 1.264   19 2454.0
+                2 Regime                                                       Mo short 08:20 Vola niedrig (ATR5<ATR20)            Stop 0,5 ATR 128 1.363 2.217 2.615   18 5543.0
+                  3 Paar Uebernacht 18:00-08:20 -> ab 08:20 faden + Luecke > 0.1 ATR mitgehen                         -            Sitzungsende  86 2.070 1.361 1.527   19 3068.0
+                  3 Paar Uebernacht 18:00-08:20 -> ab 08:20 faden + Luecke > 0.1 ATR mitgehen                         - Stop 0,3 ATR / Ziel 0,6  85 1.348 2.036 1.554   19 3277.0
+                  3 Paar             London 02:00-08:20 -> ab 08:20 mitgehen + Mo short 08:20                         -                  60 Min 121 1.345 1.517 1.232   16 1130.0
+                  3 Paar                           Mo short 08:20 + Luecke > 0.1 ATR mitgehen                         -            Sitzungsende 107 1.332 1.940 1.450   20 3464.0
+     2 Tagesfilter gegen                                                        Fr long 08:20           20-Tage-Rendite            Sitzungsende 102 1.323 4.401 1.393   19 4261.0
+                  3 Paar              AM-Fixing 05:30: 60 Min davor mitgehen + Mo short 08:20                         -                  60 Min 133 1.537 1.322 1.207   24 1324.0
+                  3 Paar                 COMEX-ORB 10 Min Fehlausbruch faden + Mo short 08:20                         -                  60 Min 116 1.836 1.309 1.847   20 1820.0
+     2 Tagesfilter gegen                                                        Fr long 08:20               SMA20-Trend                  60 Min 115 1.304 1.742 1.259   23 1380.0
+     2 Tagesfilter gegen                                                       Do short 08:20               SMA20-Trend Stop 0,3 ATR / Ziel 0,6 141 1.546 1.295 1.536   18 3393.0
+                  3 Paar   Shanghai 20:00-22:00 -> ab 08:20 faden + Luecke > 0.3 ATR mitgehen                         - Stop 0,3 ATR / Ziel 0,6 197 1.294 1.461 1.396   28 4176.0
+                  3 Paar           Shanghai 20:00-22:00 -> ab 08:20 mitgehen + Mo short 08:20                         - Stop 0,3 ATR / Ziel 0,6 132 1.742 1.291 1.509   20 3100.0
+2 Tagesfilter zustimmend                                                        Mi long 08:20            5-Tage-Rendite            Sitzungsende 145 1.450 1.278 1.289   19 2402.0
+
+  MGC Einzel-Setups bestanden (irgendein Ausstieg): 4 von 58 | Muenze: 4

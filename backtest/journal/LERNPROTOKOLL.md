@@ -561,3 +561,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - F verschlechtert den Median (mehr Eval-Versuche); N + B verbessert ihn deutlich. ABER: beide aus dieser Nacht (Mehrfachtest), B nur auf MNQ, N nur 59 Trades.
   -> Pine-Beobachtungs-Strategie um B erweitert (pine/mnq-beobachtung-fuehrung-nfp.pine). Empfehlung: 3-6 Monate Papier, dann neu entscheiden.
 - r323b Zweit-Umsetzung (Minuten-Zustandsmaschine wie Pine): B 229/229 Trades identisch (PF 1,86/1,91/2,33); N 59 Trades, PF 2,84/5,00/3,34 (Rahmen 2,80/4,10/2,87).
+
+# Runde 324 (Zyklus 20): GOLD-SPEZIAL (MGC 08:20-13:30: London-Fixing AM/PM, COMEX-ORB, London/Shanghai/Uebernacht -> 08:20, Risk-off mit MNQ, NFP/CPI, Monatsende, Wochentag,
+# Luecke, runde Marken 10/50 $, Vortagslage, 10:00-Wende)
+- allein 2,6 % vs. Muenze 1,7 % (unter der Zufallsregel-Messlatte), Auswahl 0,89 vs. 0,98; nur Wochentags-Zufaelle (Mo short, Fr long) oben.
+  → **Lektion 64: Gold-typische Zeitpunkte (Fixing, COMEX-Eroeffnung, Shanghai) geben dem Gold-Bot keinen neuen Baustein.**
