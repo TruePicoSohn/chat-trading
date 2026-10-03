@@ -657,3 +657,6 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Eval voll (L2 P2 ...): Eval 8,1 Wochen, 1,70 Versuche, erstes Geld nach 13,0 Wochen, Netto Median 3.021 $.
 - Kleinere Evals (L1 P1 ...): Netto Median 2.779-3.944 $, aber erstes Geld erst nach 16-23 Wochen; Jahres-Mediane springen (Rauschen). Groessere Evals (P3/L3, C2 B2): 2,05-2,28 Versuche, kein Vorteil.
   → **Empfehlung bleibt: Eval mit vollem Plan (schnellstes Geld), Funded L1 P1.**
+
+# Runde 339 (Zyklus 30): PIVOT-PUNKTE (klassisch, Woodie, Fibonacci, DeMark; Tag/Woche/Monat; Eroeffnungsseite, R1/S1, R2/S2, P-Test)
+- MNQ allein 3,3 % vs. Muenze 6,5 % (UNTER Zufall); BTC 2,8 % vs. 3,1 %. → **Lektion 72: Pivot-Punkte sind auf MNQ und BTC keine Unterstuetzungen/Widerstaende.**
