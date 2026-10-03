@@ -702,3 +702,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   165 Trades, 0,6 je Tag, 43 % Treffer, PF 1,66 (Lernen 1,51 / Test 2,08), ~190 $/Tag mit 1 NQ, ~18 $/Tag mit 1 MNQ.
 - Nicht robust: 1 Min 1,05 | 1,5 Min 0,73 | 2,5 Min 0,87 | 3 Min 0,97. Orderflow-Bedingungen helfen etwas (ohne alle: PF ~1,1).
   → **Lektion 78: Footprint-Absorption ist der erste Scalping-Ansatz ueber der Muenze, aber nur auf 2-Min-Kerzen und 1 Jahr -> Paper-Test, mehr Tick-Historie noetig.**
+### Runde 346c: Absorption auf Tick-Kerzen (250t-3000t)
+- Woertlich (E1) auf allen Tick-Kerzen PF ~0,4. E2/E3: 250t-1000t negativ (PF 0,9-0,99), 1500t/3000t ~1,04-1,08, Auswahl-Test Top 20 -> PF Test 1,08.
+  Kaum besser als Zufalls-Kerzen (Anteil Lernen+Test>1: 6 % vs 4 %). Die 2-Min-Kerze aus r346 bleibt die Ausnahme.
+### Runde 347/347b: "Ziel 20 + Wiedereinstieg" mit weniger Risiko
+- Enger Stop (8-25 Pkt) fuer Wiedereinstiege oder alle Trades, begrenzte Wiedereinstiege (1-5): alle schlechter, meist negativ.
+  Grund: der Gewinn steckt im LETZTEN Wiedereinstieg, der den grossen Original-Lauf mitnimmt; enger Stop / Limit nimmt genau den weg.
+- Tagesgrenze -400/-600/-1000 $: wirkungslos (schlechte Tage = ein grosser Verlust). Wiedereinstiege nur 1 Kontrakt: schlechtester Tag -858 statt -1.237 $, 40 statt 60 $/Tag.
+  → **Lektion 79: Risiko kleiner machen geht hier nur ueber kleinere Groesse. Der Original-Plan (108 $/Tag, Sharpe 2,6/3,45) bleibt besser als jede Ziel-20-Variante.**
