@@ -580,3 +580,4 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 | L1 P1 | 95 % | 15,9 | 3,81 | 40 % | 3.449 $ | 3.128 $ | 2.417 $ |
   Mechanismus: jede Auszahlung ist gedeckelt (max. 2.000 $, 50 % des Gewinns) und die Verlustgrenze zieht nach -> Ueberleben zaehlt mehr als Groesse. Preis: erstes Geld ~1-4 Wochen spaeter.
   → **Lektion 65: Bei Lucid Flex im Funded-Konto KLEINER handeln als in der Eval. Empfehlung: Eval voll (L2 P2 ...), Funded L1 P1 (Rest gleich). Einfach, ohne neue Strategie, logisch begruendet.**
+- r325b je Startjahr (Netto Median / Anteil mit Auszahlung): voll 8.700/75 %, 1.923/89 %, 2.829/94 %, 1.873/82 %, -150/47 % (2021-2025) vs. Funded L1 P1: 8.700/100 %, 2.697/100 %, 3.050/95 %, 6.024/91 %, 788/80 % -> in JEDEM Startjahr gleich oder besser.

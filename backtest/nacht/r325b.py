@@ -42,3 +42,11 @@ for fund in VAR:
                          Auszahl=round(np.mean([len(r["aus"]) for r in R]), 2), geplatzt=f"{np.mean([r['platzt'] is not None for r in R]):.0%}",
                          Netto_Med=round(np.median(netto)), Netto_Mittel=round(netto.mean()), Netto_25=round(np.percentile(netto, 25)), Wochen_bis_letzte=round(np.median(dauer), 1)))
 pd.set_option("display.width", 230); X_ = pd.DataFrame(rows); print(X_.to_string(index=False)); X_.to_csv("nacht/r325b_funded.csv", index=False)
+print("\nJe Startjahr (Netto Median / Anteil erste Auszahlung):")
+for fund in ("voll L2 P2 C1 B1 W1 N1 I1", "L1 P1 C1 B1 W1 N1 I1", "P1 W1 C1 B1", "L1 P1"):
+    R = [pfad3(s, fund, None) for s in range(N - 20)]; R = [r for r in R if r is not None and TAGE[r["start"]] <= "2025-12-31"]
+    zeile = []
+    for y in ("2021", "2022", "2023", "2024", "2025"):
+        g = [r for r in R if TAGE[r["start"]][:4] == y]; net = [sum(b for _, b in r["aus"]) - r["geb"] for r in g]
+        zeile.append(f"{y}: {np.median(net):6,.0f} $ / {np.mean([len(r['aus']) > 0 for r in g]):.0%}")
+    print(f"  {fund:28s} " + " | ".join(zeile))
