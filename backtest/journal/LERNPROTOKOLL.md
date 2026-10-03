@@ -497,3 +497,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - MNQ: allein 5,6 % vs. Muenze 3,4 %; zustimmend 3,2 % vs. 4,3 %; widersprechend 2,4 % vs. 3,9 %; Auswahl zustimmend 1,19 vs. 1,09 -> nichts.
 - BTC: allein 1,9 % = Muenze; zustimmend 5,6 % vs. 5,9 % -> nichts. Camarilla H4/L4-Ausbruch MNQ bis 16:00 ~1,3/1,15/1,13 = bekannter Tagestrend-Effekt.
   → **Lektion 53: Die beliebten TradingView-Indikatoren (UT Bot, Supertrend, Squeeze, WaveTrend, QQE ...) sind - allein und mit Trendfilter hoeherer Zeitebene - Muenzwurf.**
+
+# Runde 313 (Zyklus 10): META-STRATEGIEN ueber alle 687 MNQ-Setups der Nacht (Rotation zu den zuletzt besten / schlechtesten, Ensemble "alle mit positiver Bilanz")
+- Rotation: 13 % bestanden vs. Zufallsportfolios 5-9 %; beste Sharpe 0,75 (Plan: 2,52), max. Rueckgang bis -21k $. Anti-Rotation 6 %. Ensemble: 0 %, -265k bis -716k $.
+  → **Lektion 54: "Immer die Strategie handeln, die zuletzt lief" holt aus vielen Null-Strategien keinen brauchbaren Vorteil heraus; Ensembles aus Null-Strategien verlieren die Kosten.**

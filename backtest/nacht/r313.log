@@ -1,0 +1,32 @@
+687 Setups 26s
+Tagesmatrix fertig (1292, 687) 27s
+
+Zufallsportfolios (k Setups/Tag): Median PF Lernen/Pruefen/Test und Anteil bestanden
+  k= 1: 0.97/0.95/0.98  bestanden 8%
+  k= 3: 0.99/0.99/0.98  bestanden 9%
+  k= 5: 0.97/0.96/0.98  bestanden 9%
+  k=10: 0.95/0.96/0.96  bestanden 5%
+  k=20: 0.93/0.95/0.98  bestanden 5%
+
+Bestanden-Anteil je Art: {'A Rotation (beste)': 0.13, 'B Anti-Rotation (schlechteste)': 0.06, 'C Ensemble (alle mit positiver Summe)': 0.0}
+                                  Art   L    Kriterium  k  PF_L  PF_P  PF_T   Summe  Trades  Sharpe   maxDD  p_Zufall(P&T)  besteht
+                   A Rotation (beste) 250           PF 20 1.230 1.382 1.009   51201    4514    0.75  -20881          0.003     True
+                   A Rotation (beste)  60 Trefferquote 10 1.241 1.176 1.118   29959    2348    0.74  -10343          0.037     True
+                   A Rotation (beste)  60 Trefferquote  3 1.375 1.185 1.242   13774     585    0.65   -6205          0.013     True
+                   A Rotation (beste)  20 Trefferquote  5 1.066 0.995 1.647   24835    2503    0.53  -16287          0.003    False
+                   A Rotation (beste)  60 Trefferquote  5 1.437 1.122 0.943   14196    1014    0.52   -7566          0.110    False
+                   A Rotation (beste) 250 Trefferquote  5 1.189 1.091 1.381    6130     721    0.46   -3790          0.017     True
+                   A Rotation (beste)  20 Trefferquote  3 1.010 1.076 1.430   15390    1479    0.43   -8960          0.010     True
+                   A Rotation (beste)  60           PF  1 1.822 1.182 1.014    4393     161    0.42   -2721          0.083     True
+       B Anti-Rotation (schlechteste)  20        Summe  3 1.005 1.166 1.347   43177    3577    0.60  -18327          0.013     True
+       B Anti-Rotation (schlechteste)  20        Summe 10 0.983 1.036 1.221   38547   11621    0.23  -61153          0.033    False
+       B Anti-Rotation (schlechteste) 250        Summe 10 1.059 0.892 1.321   16317   11811    0.13  -56909          0.047    False
+       B Anti-Rotation (schlechteste) 120        Summe  3 1.186 0.907 0.975    2204    3642    0.03  -31754          0.373    False
+       B Anti-Rotation (schlechteste) 250           PF  3 1.188 0.617 2.506      52     435    0.00   -7241          0.000    False
+       B Anti-Rotation (schlechteste) 120           PF  3 1.152 1.034 0.730    -390     351   -0.03   -4319          0.347    False
+       B Anti-Rotation (schlechteste) 250        Summe  3 0.917 0.899 1.320   -6136    3695   -0.10  -46085          0.080    False
+       B Anti-Rotation (schlechteste)  20           PF 10 0.868 1.166 0.796  -17288    5118   -0.24  -35029          0.090    False
+C Ensemble (alle mit positiver Summe) 250      Summe>0 -1 0.930 0.947 0.908 -265147  179770   -0.30 -404261          0.337    False
+C Ensemble (alle mit positiver Summe) 120      Summe>0 -1 0.867 0.944 0.875 -411167  184097   -0.47 -586792          0.360    False
+C Ensemble (alle mit positiver Summe)  60      Summe>0 -1 0.928 0.796 0.978 -519076  186401   -0.62 -798591          0.460    False
+C Ensemble (alle mit positiver Summe)  20      Summe>0 -1 0.839 0.797 0.922 -715576  175838   -0.89 -893465          0.543    False
