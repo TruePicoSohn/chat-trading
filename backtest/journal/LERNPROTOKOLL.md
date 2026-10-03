@@ -724,3 +724,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - BTC: 3,9 % vs 3,7 %, ABER Auswahl-Test Top 30 PF 2026 1,47 (77 % > 1) vs Muenze 0,92: Cluster "US-Sitzung 14-17 UTC, Kurs > 0,3 ATR vom Tages-VWAP -> MIT,
   nur mit Tagestrend (SMA200 / Vortag), bis Tagesende oder 3 Tage" - mehrere Nachbar-Stunden/Filter gleich -> Kandidat (0,07-0,1 Trades/Tag, wenige Trades).
   → **Lektion 82: Uhrzeit allein ist keine Kante. Einziger neuer Kandidat: BTC-Momentum weg vom VWAP in der US-Sitzung mit Tagestrend - nur Beobachtung.**
+### Runde 351/351b: Absorption durch die Lucid-50K-Regeln (09/2025-09/2026, MNQ), allein und mit dem Plan
+- Plan allein (gleicher Zeitraum): 1. Auszahlung 68 %, Netto-Median 2.684 $ (kurzer Zeitraum -> niedriger als 5-Jahres-Wert 92 %).
+- Plan + Absorption 2-Min 1 MNQ: 76 % / 4.277 $; 2 MNQ: 77 % / 7.153 $ (25 %: 1.288 $). 3-4 MNQ: Konten platzen (23-30 %).
+- Alle anderen Charts verschlechtern den Plan: 500t 1 MNQ 62 % / 533 $; Tick 250-3000 meist schlechter; Range 4/8/16 und Renko 4/8 = 50-320 Trades/Tag,
+  -34 bis -1.146 $/Tag je MNQ, Eval nie bestanden. Einzig Tick 1500 1 MNQ (80 % / 3.028 $) knapp besser - Nachbarn nicht.
+  → **Lektion 83: Fuer Lucid nur Absorption 2-Min mit 1-2 MNQ als Zusatz denkbar (Papier zuerst). 500t/Range/Renko-Scalping nach MNQ-Kosten schaedlich.**
