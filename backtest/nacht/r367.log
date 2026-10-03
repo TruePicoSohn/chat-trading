@@ -1,0 +1,75 @@
+NY-Vormittag 275
+NY-Nachmittag 189
+London 190
+Asien 152
+
+Varianten 3024 | Brutto > 0: 36.4% | PF > 1: 18.3% | PF_L>1 & PF_T>1: 5.7%
+
+Median PF je Renko x Fuellung:
+Fuellung  Beruehrung  durch
+Renko                      
+12              0.82   0.74
+24              0.94   0.88
+48              1.00   0.96
+6               0.68   0.56
+q0.5            0.90   0.85
+q1              0.99   0.95
+q2              1.02   0.99
+
+Median PF je Renko x Sitzung (durch):
+Sitzung  Asien  London  NY-Nachmittag  NY-Vormittag
+Renko                                              
+12        0.74    0.73           0.75          0.76
+24        0.89    0.90           0.86          0.88
+48        0.96    0.99           0.96          0.95
+6         0.56    0.55           0.56          0.57
+q0.5      0.77    0.80           0.85          0.89
+q1        0.92    0.92           0.97          1.02
+q2        0.94    0.99           1.02          1.07
+
+[alle] Fuellung 'durch', Top 20 nach PF Lernen -> PF Test Median 0.94
+     Sitzung Renko  Swing  Limit_Steine_unter_Hoch  Ziel_Steine     Stop Fuellung  Trades_je_Tag  Winrate  Brutto_Pkt   PF  PF_L  PF_T  PnL_je_Tag  PnL_Tag_Test  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  Plus_Tage  max_Rueckgang
+NY-Vormittag    q1      5                        3            2    Swing    durch            3.0     72.0       3.108 1.17  1.31  1.00        15.8          -0.3               22                 5         642               -812         35          -1680
+NY-Vormittag    q1      5                        3            2 4 Steine    durch            3.7     65.7       1.727 1.08  1.21  0.92         9.0         -10.6               19                 6         642               -651         32          -1822
+NY-Vormittag    q1      5                        1            2    Swing    durch            3.4     72.5       0.947 1.03  1.21  0.80         3.0         -30.6               25                 7         476               -893         33          -3256
+NY-Vormittag    q1      5                        2            2    Swing    durch            3.4     72.5       0.947 1.03  1.21  0.80         3.0         -30.6               25                 7         476               -893         33          -3256
+NY-Vormittag    q1      3                        3            4 4 Steine    durch            3.9     46.6       3.564 1.15  1.20  1.07        23.7          14.7               11                11        1022               -808         47          -2073
+NY-Vormittag    q1      3                        3            2 4 Steine    durch            5.2     60.8       2.182 1.11  1.20  0.99        17.6          -1.6               14                 7         561               -578         48          -1794
+NY-Vormittag    q1      5                        3            1    Swing    durch            3.8     81.2       1.348 1.09  1.16  1.01         6.5           0.8               30                 4         528               -606         37          -1376
+NY-Vormittag    q1      3                        3            4    Swing    durch            3.8     44.7       3.525 1.15  1.16  1.13        22.9          23.9               11                12        1076               -783         48          -2068
+NY-Vormittag    q1      5                        1            1    Swing    durch            4.5     82.8       0.597 1.01  1.14  0.85         0.9         -18.4               32                 4         565               -652         36          -2804
+NY-Vormittag    q1      5                        2            1    Swing    durch            4.5     82.8       0.597 1.01  1.14  0.85         0.9         -18.4               32                 4         565               -652         36          -2804
+NY-Vormittag    q1      5                        3            4 2 Steine    durch            3.3     37.2       1.402 1.06  1.14  0.95         5.9          -6.8                7                15         532               -590         29          -1796
+NY-Vormittag    q1      3                        3            2    Swing    durch            5.1     55.1       2.002 1.11  1.13  1.08        15.4          12.9                9                 7         506               -652         51          -1794
+NY-Vormittag    q1      5                        1            2 4 Steine    durch            4.4     64.1      -0.103 0.96  1.12  0.76        -5.3         -43.0               16                 7         448               -743         31          -4229
+NY-Vormittag    q1      5                        2            2 4 Steine    durch            4.4     64.1      -0.103 0.96  1.12  0.76        -5.3         -43.0               16                 7         448               -743         31          -4229
+NY-Vormittag    q1      5                        3            2 2 Steine    durch            4.3     52.3       0.959 1.04  1.11  0.93         3.9          -8.5               11                 8         508               -464         28          -1588
+NY-Vormittag    q1      3                        1            2 4 Steine    durch            6.7     62.9       1.000 1.03  1.10  0.92         6.7         -21.1               13                 8         660               -840         44          -3556
+NY-Vormittag    q1      3                        1            2    Swing    durch            6.2     62.1       1.213 1.04  1.10  0.95         8.9         -11.8               14                 8         628               -783         47          -2584
+NY-Vormittag    q1      3                        2            2    Swing    durch            6.2     62.1       1.213 1.04  1.10  0.95         8.9         -11.8               14                 8         628               -783         47          -2584
+NY-Vormittag    q1      3                        2            2 4 Steine    durch            6.7     62.9       1.000 1.03  1.10  0.92         6.7         -21.1               13                 8         660               -840         44          -3556
+NY-Vormittag    q1      3                        3            4 2 Steine    durch            4.6     35.4       1.521 1.06  1.09  1.02         9.4           2.9                6                13        1043               -605         41          -2022
+
+[Winrate>=55 & >=10 Trades/Tag] Fuellung 'durch', Top 20 nach PF Lernen -> PF Test Median 1.08
+      Sitzung Renko  Swing  Limit_Steine_unter_Hoch  Ziel_Steine     Stop Fuellung  Trades_je_Tag  Winrate  Brutto_Pkt   PF  PF_L  PF_T  PnL_je_Tag  PnL_Tag_Test  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  Plus_Tage  max_Rueckgang
+        Asien    24      5                        1            4    Swing    durch           10.0     65.7       1.928 1.10  1.06  1.18        28.5          51.1               17                 8         976              -1380         50          -1588
+        Asien    24      5                        2            4    Swing    durch           10.0     65.7       1.928 1.10  1.06  1.18        28.5          51.1               17                 8         976              -1380         50          -1588
+       London    q1      5                        1            4    Swing    durch           10.2     61.7       1.447 1.06  1.04  1.09        19.3          30.5               16                 9         834               -778         49          -1556
+       London    q1      5                        2            4    Swing    durch           10.2     61.7       1.447 1.06  1.04  1.09        19.3          30.5               16                 9         834               -778         49          -1556
+       London    q1      5                        3            2    Swing    durch           15.0     73.0       1.066 1.06  1.04  1.09        16.9          25.1               24                 7         807               -658         48          -1731
+       London    24      5                        3            4    Swing    durch           18.5     60.6       1.167 1.05  1.02  1.11        24.7          56.3               15                 9         886               -991         54          -1978
+ NY-Vormittag  q0.5      5                        3            4    Swing    durch           10.8     58.6       0.512 1.00  1.02  0.98         0.3         -10.2               17                 7        1042               -845         52          -4091
+ NY-Vormittag    48      5                        3            1    Swing    durch           10.7     82.0       0.426 0.99  1.02  0.97        -1.6         -10.2               32                 5         564               -993         47          -2307
+       London    24      5                        1            4    Swing    durch           19.6     62.7       0.987 1.03  1.01  1.08        19.1          43.2               21                 9        1082               -808         53          -1771
+ NY-Vormittag  q0.5      5                        2            4    Swing    durch           11.5     61.2       0.318 0.99  1.01  0.96        -4.2         -18.3               15                10        1056               -982         50          -3828
+       London    24      5                        2            4    Swing    durch           19.6     62.7       0.987 1.03  1.01  1.08        19.1          43.2               21                 9        1082               -808         53          -1771
+ NY-Vormittag    48      5                        3            1 4 Steine    durch           12.8     78.5       0.041 0.95  1.01  0.90       -11.8         -38.2               26                 5         466               -853         44          -4752
+        Asien    24      5                        3            2    Swing    durch           15.2     75.8       1.173 1.08  1.01  1.21        20.5          54.2               21                 5         472              -1082         54          -1372
+ NY-Vormittag  q0.5      5                        1            4    Swing    durch           11.5     61.2       0.318 0.99  1.01  0.96        -4.2         -18.3               15                10        1056               -982         50          -3828
+ NY-Vormittag    48      5                        3            2 4 Steine    durch           10.9     64.9       0.027 0.97  1.01  0.93       -10.3         -35.2               17                 8         903               -944         38          -6285
+       London    48      3                        3            1 4 Steine    durch           10.4     71.9       0.242 0.97  1.01  0.90        -5.4         -20.3               17                 4         426               -526         51          -3904
+NY-Nachmittag    48      3                        1            1    Swing    durch           12.0     74.2       0.240 0.97  1.00  0.90        -6.2         -17.9               28                 5         604              -1423         47          -2251
+        Asien    24      5                        1            2    Swing    durch           16.6     78.5       0.955 1.05  1.00  1.16        15.1          46.8               27                 4         593              -1296         51          -1920
+        Asien    24      5                        2            2    Swing    durch           16.6     78.5       0.955 1.05  1.00  1.16        15.1          46.8               27                 4         593              -1296         51          -1920
+NY-Nachmittag    48      3                        2            1    Swing    durch           12.0     74.2       0.240 0.97  1.00  0.90        -6.2         -17.9               28                 5         604              -1423         47          -2251
+FERTIG 0
