@@ -537,3 +537,10 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Runde 320 (Zyklus 17): BTC-DERIVATE 2.0 (Funding, OI, Top-Trader-L/S Konten/Positionen, globales L/S, Taker-L/S; z-Score/Extrem/Aenderung/Quadranten/Divergenz; Halten bis 3 Tage)
 - allein 6,7 % vs. Muenze 4,7 % (Einzel-Setups mit irgendeinem Ausstieg 15 vs. Muenze 20); zustimmend Auswahl-Test 0,44 vs. 0,80; Paare Auswahl 1,21 vs. 0,67 (aber nur 47 % > 1).
   → **Lektion 61: Auch Positionierungsdaten der Futures-Haendler (Funding, OI, Long/Short) sagen BTC ueber 1-3 Tage nicht verlaesslich voraus (bestaetigt r299 mit mehr Varianten).**
+
+# Runde 321 (Zyklus 18): KALIBRIERUNG mit 300 ZUFALLSREGELN je Markt (zufaelliges Merkmal/Schwelle/Uhrzeit/Richtung, gleicher Test)
+- MNQ Zufallsregeln: allein 6,5 % bestanden, mit Tagestrend zustimmend 9,9 %, Auswahl-Test zustimmend 0,82. BTC: 2,0 % / 4,5 %, Auswahl 0,96.
+- Messlatte fuer die Nacht (MNQ allein / zustimmend): Buch-Setups 8,5/11 %, Intermarket+ML+Unger 9,7/10,4 %, Volumen 9,5/12,5 %, Formationen 6,9/11,3 %, ICT 10,8/14 %,
+  Kalender 14,9/11,7 % (Long-Drift), Wirtschaftsdaten 10,9/11,6 %, TradingView-Indikatoren 5,6/3,2 %, Brooks 10,7/14,6 %, Esoterik 12,9/13,4 %, Analog 3,8/9,6 %, Sitzungsraster 10,7/10,1 %.
+  -> Fast alles liegt beim Zufallsregel-Niveau (+0-5 Punkte). Deutlich darueber nur die vorab definierte Familie "MNQ fuehrt -> mit MNQ" (31 %).
+  → **Lektion 62: Die richtige Messlatte ist nicht 0 %, sondern das, was ZUFALLSREGELN schaffen (~6-10 % bei MNQ). Erst deutlich darueber lohnt ein zweiter Blick.**

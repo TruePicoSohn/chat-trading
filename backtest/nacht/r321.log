@@ -1,0 +1,104 @@
+MNQ 300 Setups 3s
+MNQ fertig 11s
+BTC 300 Setups 13s
+BTC fertig 53s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze          1200      0.075  0.953  0.961  0.970
+                         mit             1200      0.065  0.954  0.974  0.952
+2 Regime                 Muenze          4792      0.082  0.961  0.962  0.949
+                         mit             4792      0.074  0.957  0.969  0.943
+2 Tagesfilter gegen      Muenze          9348      0.078  0.959  0.951  0.954
+                         mit             9348      0.058  0.924  0.957  0.907
+2 Tagesfilter zustimmend Muenze          9400      0.085  0.961  0.951  0.959
+                         mit             9400      0.099  0.994  0.971  0.984
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.97 (43% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.11 (63% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.90 (33% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.06 (47% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (33% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.47 (60% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.67 (20% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.82 (43% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                 Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+     2 Tagesfilter gegen                  Zufall 044: Monatstag unter Q0.3 um +120 Min, Richtung gegen Merkmal                        Vortag Stop 0,3 ATR / Ziel 0,6 151 2.194 2.119 1.240   24  8628.0
+     2 Tagesfilter gegen Zufall 252: Rendite seit Start bis 30 Min ueber Q0.8 um +60 Min, Richtung mit Merkmal Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR  94 2.168 1.997 2.260   24 11254.0
+     2 Tagesfilter gegen Zufall 252: Rendite seit Start bis 30 Min ueber Q0.8 um +60 Min, Richtung mit Merkmal               20-Tage-Rendite            Stop 0,5 ATR 101 2.009 1.993 2.010   28 10826.0
+2 Tagesfilter zustimmend                       Zufall 124: Vortagesrendite ueber Q0.8 um +0 Min, Richtung long                   SMA20-Trend            Sitzungsende 153 2.068 1.985 1.489   27 10658.0
+2 Tagesfilter zustimmend                       Zufall 025: Vortagesrendite ueber Q0.8 um +0 Min, Richtung long                   SMA20-Trend            Sitzungsende 153 2.068 1.985 1.489   27 10658.0
+     2 Tagesfilter gegen                   Zufall 116: Vortagesspanne/ATR ueber Q0.7 um +30 Min, Richtung long                        Vortag            Sitzungsende 190 1.829 2.520 1.608   26 16738.0
+     2 Tagesfilter gegen Zufall 252: Rendite seit Start bis 30 Min ueber Q0.8 um +60 Min, Richtung mit Merkmal                   SMA50-Trend            Stop 0,5 ATR  95 1.802 2.370 2.547   23 10754.0
+     2 Tagesfilter gegen                  Zufall 044: Monatstag unter Q0.3 um +120 Min, Richtung gegen Merkmal Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 127 1.838 1.795 1.472   25  9251.0
+     2 Tagesfilter gegen Zufall 252: Rendite seit Start bis 30 Min ueber Q0.8 um +60 Min, Richtung mit Merkmal                    RSI14 > 50            Stop 0,5 ATR 105 1.880 1.756 2.828   26 11447.0
+2 Tagesfilter zustimmend            Zufall 076: Volumen Vortag rel. ueber Q0.8 um +0 Min, Richtung mit Merkmal Ichimoku (Kurs vs. 26T-Mitte)            Sitzungsende 107 1.754 2.657 1.910   17  9881.0
+     2 Tagesfilter gegen        Zufall 292: Rendite seit Start bis 30 Min ueber Q0.7 um +60 Min, Richtung long                        Vortag            Stop 0,5 ATR 162 1.744 1.838 1.082   33  9478.0
+     2 Tagesfilter gegen                  Zufall 044: Monatstag unter Q0.3 um +120 Min, Richtung gegen Merkmal                    RSI14 > 50            Stop 0,5 ATR 139 1.718 1.817 1.817   29 10212.0
+     2 Tagesfilter gegen                  Zufall 044: Monatstag unter Q0.3 um +120 Min, Richtung gegen Merkmal                   SMA20-Trend            Stop 0,5 ATR 142 1.717 1.728 1.571   29  9217.0
+2 Tagesfilter zustimmend             Zufall 139: Vortagesspanne/ATR ueber Q0.7 um +0 Min, Richtung mit Merkmal                   SMA50-Trend            Sitzungsende 185 1.995 1.683 1.025   25  9612.0
+2 Tagesfilter zustimmend                             Zufall 136: Monatstag unter Q0.2 um +0 Min, Richtung long                  SMA200-Trend            Stop 0,5 ATR 169 1.693 1.644 1.742   34 11590.0
+     2 Tagesfilter gegen Zufall 252: Rendite seit Start bis 30 Min ueber Q0.8 um +60 Min, Richtung mit Merkmal                5-Tage-Rendite            Stop 0,5 ATR 106 1.726 1.635 1.746   24  8176.0
+2 Tagesfilter zustimmend                   Zufall 116: Vortagesspanne/ATR ueber Q0.7 um +30 Min, Richtung long                5-Tage-Rendite            Sitzungsende 135 1.635 2.001 1.232   20  6993.0
+     2 Tagesfilter gegen                  Zufall 044: Monatstag unter Q0.3 um +120 Min, Richtung gegen Merkmal                        Vortag            Stop 0,5 ATR 151 1.635 2.350 1.113   24  8938.0
+2 Tagesfilter zustimmend                            Zufall 013: Wochentag unter Q0.3 um +15 Min, Richtung long                5-Tage-Rendite            Sitzungsende 139 1.635 1.877 2.821   21  7489.0
+2 Tagesfilter zustimmend            Zufall 076: Volumen Vortag rel. ueber Q0.8 um +0 Min, Richtung mit Merkmal                    RSI14 > 50            Sitzungsende 103 1.611 3.192 2.997   15 11344.0
+2 Tagesfilter zustimmend             Zufall 139: Vortagesspanne/ATR ueber Q0.7 um +0 Min, Richtung mit Merkmal                5-Tage-Rendite            Sitzungsende 135 1.606 1.925 1.267   20  8060.0
+     2 Tagesfilter gegen Zufall 252: Rendite seit Start bis 30 Min ueber Q0.8 um +60 Min, Richtung mit Merkmal                        Vortag            Stop 0,5 ATR 104 2.260 1.598 1.201   21  7449.0
+     2 Tagesfilter gegen                   Zufall 212: Monatstag unter Q0.3 um +60 Min, Richtung gegen Merkmal                        Vortag            Sitzungsende 151 1.596 2.489 1.458   24 10952.0
+2 Tagesfilter zustimmend            Zufall 236: Vortagesrendite ueber Q0.8 um +120 Min, Richtung gegen Merkmal                5-Tage-Rendite                  60 Min  69 1.594 1.601 1.417   15  1912.0
+     2 Tagesfilter gegen Zufall 252: Rendite seit Start bis 30 Min ueber Q0.8 um +60 Min, Richtung mit Merkmal                   SMA20-Trend            Stop 0,5 ATR 102 1.970 1.591 2.493   28 10341.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 47 von 300 | Muenze: 80
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze          2100      0.032  0.915  0.875  0.862
+                         mit             2100      0.020  0.918  0.866  0.854
+2 Regime                 Muenze          8372      0.040  0.902  0.876  0.855
+                         mit             8372      0.030  0.909  0.866  0.841
+2 Tagesfilter gegen      Muenze         16387      0.041  0.901  0.878  0.858
+                         mit            16387      0.011  0.895  0.878  0.724
+2 Tagesfilter zustimmend Muenze         16261      0.042  0.902  0.876  0.854
+                         mit            16261      0.045  0.931  0.866  0.990
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.91 (40% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.81 (30% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.74 (27% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.97 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.54 (7% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.15 (57% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (30% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                             Setup                        Filter           Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                2 Regime                      Zufall 093: ATR-Regime unter Q0.2 um +60 Min, Richtung short        Vola hoch (ATR5>ATR20) 3 Tage, Stop 1 ATR 101 2.475 3.220 1.512   24 13065.0
+                2 Regime                      Zufall 093: ATR-Regime unter Q0.2 um +60 Min, Richtung short        Vola hoch (ATR5>ATR20)      3 Tage halten 101 2.041 8.078 1.386   24 13005.0
+2 Tagesfilter zustimmend                      Zufall 093: ATR-Regime unter Q0.2 um +60 Min, Richtung short                        Vortag      3 Tage halten 171 1.787 2.474 1.003   38 14640.0
+2 Tagesfilter zustimmend                      Zufall 093: ATR-Regime unter Q0.2 um +60 Min, Richtung short                        Vortag 3 Tage, Stop 1 ATR 171 1.673 2.476 1.153   38 14020.0
+     2 Tagesfilter gegen                  Zufall 043: Abstand SMA20 unter Q0.5 um +120 Min, Richtung short               20-Tage-Rendite      3 Tage halten 109 1.662 1.636 1.057   16  7297.0
+2 Tagesfilter zustimmend                 Zufall 083: 20-Tage-Rendite ueber Q0.7 um +15 Min, Richtung short                  SMA200-Trend      3 Tage halten 143 1.626 1.747 1.514   49 12225.0
+                2 Regime         Zufall 242: Vortagesrendite unter Q0.2 um +15 Min, Richtung gegen Merkmal     Vola niedrig (ATR5<ATR20)      3 Tage halten 136 1.505 1.525 2.548   22  9879.0
+2 Tagesfilter zustimmend                      Zufall 093: ATR-Regime unter Q0.2 um +60 Min, Richtung short                        Vortag       1 Tag halten 171 1.488 1.673 1.235   38  5071.0
+                2 Regime                   Zufall 076: Vortagesrendite unter Q0.2 um +0 Min, Richtung long     Vola niedrig (ATR5<ATR20)      3 Tage halten 136 1.550 1.477 2.273   22  9730.0
+                2 Regime                       Zufall 170: Monatstag ueber Q0.5 um +120 Min, Richtung long        Vola hoch (ATR5>ATR20)      3 Tage halten 333 1.500 1.457 1.200   42 17559.0
+                2 Regime                  Zufall 054: Vortagesrendite unter Q0.2 um +30 Min, Richtung long     Vola niedrig (ATR5<ATR20)      3 Tage halten 136 1.452 1.512 2.508   22  9659.0
+                2 Regime         Zufall 283: Vortagesrendite unter Q0.2 um +30 Min, Richtung gegen Merkmal     Vola niedrig (ATR5<ATR20)      3 Tage halten 136 1.452 1.512 2.508   22  9659.0
+                2 Regime                       Zufall 181: Monatstag ueber Q0.5 um +240 Min, Richtung long        Vola hoch (ATR5>ATR20)      3 Tage halten 333 1.476 1.449 1.136   42 16947.0
+     2 Tagesfilter gegen Zufall 042: Rendite seit Start bis 120 Min unter Q0.2 um +120 Min, Richtung short                5-Tage-Rendite 3 Tage, Stop 1 ATR 195 1.448 1.534 1.105   20 11016.0
+                2 Regime           Zufall 147: 5-Tage-Rendite unter Q0.3 um +0 Min, Richtung gegen Merkmal     Vola niedrig (ATR5<ATR20)       1 Tag halten 205 1.595 1.430 1.075   33  7234.0
+                2 Regime          Zufall 119: 5-Tage-Rendite unter Q0.3 um +30 Min, Richtung gegen Merkmal     Vola niedrig (ATR5<ATR20)       1 Tag halten 205 1.428 1.546 1.356   33  7747.0
+                2 Regime        Zufall 207: Vortagesrendite unter Q0.2 um +240 Min, Richtung gegen Merkmal     Vola niedrig (ATR5<ATR20) 3 Tage, Stop 1 ATR 136 1.748 1.426 3.995   22 11087.0
+                2 Regime        Zufall 207: Vortagesrendite unter Q0.2 um +240 Min, Richtung gegen Merkmal     Vola niedrig (ATR5<ATR20)      3 Tage halten 136 1.832 1.405 2.146   22 10616.0
+                2 Regime          Zufall 182: Vortagesrendite ueber Q0.7 um +120 Min, Richtung mit Merkmal     ATR unter 1-Jahres-Median      3 Tage halten 242 1.371 1.572 1.067   51 11314.0
+     2 Tagesfilter gegen Zufall 042: Rendite seit Start bis 120 Min unter Q0.2 um +120 Min, Richtung short                5-Tage-Rendite      3 Tage halten 195 1.449 1.370 1.357   20 10586.0
+2 Tagesfilter zustimmend                Zufall 079: Wochentag ueber Q0.3 um +120 Min, Richtung mit Merkmal                        Vortag       1 Tag halten 359 1.514 1.368 1.088   55  8110.0
+2 Tagesfilter zustimmend                Zufall 265: Wochentag ueber Q0.3 um +120 Min, Richtung mit Merkmal                        Vortag       1 Tag halten 359 1.514 1.368 1.088   55  8110.0
+2 Tagesfilter zustimmend                      Zufall 093: ATR-Regime unter Q0.2 um +60 Min, Richtung short Ichimoku (Kurs vs. 26T-Mitte)      3 Tage halten 181 1.361 5.771 1.415   29 16031.0
+                2 Regime Zufall 042: Rendite seit Start bis 120 Min unter Q0.2 um +120 Min, Richtung short     Vola niedrig (ATR5<ATR20) 3 Tage, Stop 1 ATR 218 1.354 1.467 2.688   27 13786.0
+2 Tagesfilter zustimmend                      Zufall 093: ATR-Regime unter Q0.2 um +60 Min, Richtung short                   SMA50-Trend      3 Tage halten 191 1.345 6.644 1.506   15 18870.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 26 von 300 | Muenze: 66
