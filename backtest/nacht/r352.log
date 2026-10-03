@@ -8,3 +8,5 @@ MNQ 5min QQE (RSI6-EMA5 vs 50) Wechsel 64s, Zeilen 41132
 MNQ 5min Hull 55 Wechsel 73s, Zeilen 49360
 MNQ 5min WaveTrend Wechsel 84s, Zeilen 57588
 MNQ 5min Chandelier 22/3 Wechsel 93s, Zeilen 65816
+MNQ 5min Range Filter 100/3 Wechsel 101s, Zeilen 74044
+MNQ 5min Squeeze-Momentum Wechsel 109s, Zeilen 82272
