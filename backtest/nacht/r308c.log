@@ -1,0 +1,33 @@
+(0) Basis: MNQ fuehrt (Beruehrung), ES nicht -> mit MNQ
+  Basis                                                                    N  448 PF 1.27/1.52/1.18  Mittel +19.89 Pkt  Trefferquote 56%
+  Basis, doppelte Kosten                                                   N  448 PF 1.24/1.48/1.15  Mittel +18.15 Pkt  Trefferquote 54%
+(3) long / short getrennt
+  nur long                                                                 N  224 PF 1.60/1.36/0.82  Mittel +15.95 Pkt  Trefferquote 58%
+  nur short                                                                N  224 PF 1.07/1.71/2.68  Mittel +23.83 Pkt  Trefferquote 53%
+(4) Einstiegszeit
+  Einstieg 09:30-10:00                                                     N  273 PF 1.30/1.54/1.27  Mittel +23.22 Pkt  Trefferquote 56%
+  Einstieg 10:00-11:00                                                     N   91 PF 0.91/0.96/2.65  Mittel  +5.44 Pkt  Trefferquote 54%
+  Einstieg 11:00-13:00                                                     N   48 PF 0.76/3.97/0.42  Mittel +11.96 Pkt  Trefferquote 60%
+  Einstieg 13:00-15:30                                                     N   36 PF 5.23/2.12/0.27  Mittel +41.75 Pkt  Trefferquote 50%
+(1) Rollentausch: ES bricht zuerst, MNQ noch nicht
+  MNQ in ES-Richtung (Aufholen)                                            N  376 PF 1.23/0.63/0.89  Mittel  -6.97 Pkt  Trefferquote 51%
+  MNQ gegen ES-Richtung                                                    N  376 PF 0.76/1.49/1.08  Mittel  +3.49 Pkt  Trefferquote 47%
+(2) Spiegel auf ES gehandelt: ES fuehrt, MNQ nicht -> ES mit ES (Kosten 1,0 Pkt)
+  ES mit ES                                                                N  376 PF 1.08/0.56/0.94  Mittel  -2.49 Pkt  Trefferquote 48%
+(2b) ES in MNQ-Fuehrungsrichtung (ES holt auf?)
+  ES in Richtung des MNQ-Ausbruchs                                         N  448 PF 1.19/1.42/0.97  Mittel  +3.04 Pkt  Trefferquote 56%
+(7) Variante mit SMA20-Tagestrend (zustimmend)
+  Basis + SMA20 zustimmend                                                 N  249 PF 1.76/1.95/1.67  Mittel +36.88 Pkt  Trefferquote 61%
+Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
+{'HG': (9398, 289), 'LW': (19986, 557), 'NA': (17826, 727), 'K': (3841, 203), 'VP': (15170, 699), 'POC': (12857, 522)}
+W: exakt nachgerechnet N 566 PF 1.43 Summe +9,368 $
+N3: exakt nachgerechnet N 150 PF 2.16 Summe +5,055 $
+R: exakt nachgerechnet N 489 PF 1.27 Summe +5,995 $
+(6) Tageskorrelation Plan vs. neu: 0.19 | Plan Summe +123,776 $, neu (1 MNQ) +17,814 $
+    Plan         Sharpe 2.52  max. Rueckgang -5,211 $  Jahre: 2021:+2,860 2022:+36,156 2023:+14,421 2024:+21,598 2025:+17,910 2026:+30,832
+    neu          Sharpe 0.99  max. Rueckgang -6,139 $  Jahre: 2021:-1,918 2022:+4,974 2023:+2,895 2024:+7,596 2025:+2,394 2026:+1,873
+    Plan + neu   Sharpe 2.55  max. Rueckgang -6,848 $  Jahre: 2021:+942 2022:+41,129 2023:+17,316 2024:+29,195 2025:+20,304 2026:+32,705
+    Korrelation Plan/neu20 0.16
+    neu20            Sharpe 1.48  max. Rueckgang -3,640 $  Summe +18,368 $
+    Plan + neu20     Sharpe 2.71  max. Rueckgang -5,711 $  Summe +142,144 $
+    Plan + 2 x neu20 Sharpe 2.75  max. Rueckgang -6,454 $  Summe +160,512 $

@@ -1,0 +1,27 @@
+=== A: SMT am Vortages-Extrem, MIT MNQ (gegen ES) ===
+ES noch nicht gebrochen, Beruehrung, ohne Filter                       N  443 | Sitzungsende: 1.28/1.52/1.18 $ +17,929 | p(Muenze>=) 0.017 | 2021:0.53 2022:1.46 2023:1.43 2024:2.28 2025:1.18 2026:1.18 | Stop 0,5 ATR: 1.44/1.48/1.30 $ +20,084
+ES noch nicht gebrochen, Beruehrung, SMA20                             N  249 | Sitzungsende: 1.76/1.95/1.67 $ +18,368 | p(Muenze>=) 0.000 | 2021:0.37 2022:2.86 2023:1.63 2024:3.83 2025:1.42 2026:1.67 | Stop 0,5 ATR: 1.84/1.77/1.60 $ +17,306
+ES noch nicht gebrochen, Beruehrung, SMA50                             N  238 | Sitzungsende: 1.65/2.04/1.30 $ +16,874 | p(Muenze>=) 0.000 | 2021:0.60 2022:1.70 2023:1.83 2024:4.78 2025:1.34 2026:1.30 | Stop 0,5 ATR: 1.92/1.78/1.31 $ +16,844
+ES noch nicht gebrochen, Schluss, ohne Filter                          N  399 | Sitzungsende: 1.56/1.62/1.28 $ +22,042 | Stop 0,5 ATR: 1.67/1.40/1.36 $ +19,574
+ES noch nicht gebrochen, Schluss, SMA20                                N  222 | Sitzungsende: 2.04/1.87/2.44 $ +18,649 | Stop 0,5 ATR: 1.93/1.66/1.84 $ +15,655
+ES noch nicht gebrochen, Schluss, SMA50                                N  213 | Sitzungsende: 2.07/1.96/1.52 $ +17,790 | Stop 0,5 ATR: 2.09/1.67/1.40 $ +15,457
+ES >= 0,05 ATR vom Level entfernt, Beruehrung, ohne Filter             N  348 | Sitzungsende: 1.34/1.41/1.42 $ +15,219 | Stop 0,5 ATR: 1.42/1.38/1.48 $ +15,403
+ES >= 0,05 ATR vom Level entfernt, Beruehrung, SMA20                   N  190 | Sitzungsende: 1.73/2.06/2.18 $ +15,151 | Stop 0,5 ATR: 1.68/1.85/1.88 $ +13,336
+ES >= 0,05 ATR vom Level entfernt, Beruehrung, SMA50                   N  176 | Sitzungsende: 1.75/2.10/1.34 $ +12,949 | Stop 0,5 ATR: 1.66/1.78/1.30 $ +10,940
+ES >= 0,05 ATR vom Level entfernt, Schluss, ohne Filter                N  313 | Sitzungsende: 1.42/1.61/1.64 $ +17,077 | Stop 0,5 ATR: 1.50/1.44/1.49 $ +14,696
+ES >= 0,05 ATR vom Level entfernt, Schluss, SMA20                      N  174 | Sitzungsende: 1.69/2.13/2.35 $ +13,644 | Stop 0,5 ATR: 1.64/2.06/1.89 $ +12,430
+ES >= 0,05 ATR vom Level entfernt, Schluss, SMA50                      N  161 | Sitzungsende: 1.85/2.17/1.71 $ +13,069 | Stop 0,5 ATR: 1.71/2.10/1.30 $ +11,160
+ES >= 0,15 ATR entfernt, Beruehrung, ohne Filter                       N  219 | Sitzungsende: 1.22/0.95/1.74 $  +5,078 | Stop 0,5 ATR: 1.50/1.14/2.17 $  +9,766
+ES >= 0,15 ATR entfernt, Beruehrung, SMA20                             N  117 | Sitzungsende: 1.30/1.24/2.38 $  +5,591 | Stop 0,5 ATR: 1.71/1.29/1.98 $  +6,665
+ES >= 0,15 ATR entfernt, Beruehrung, SMA50                             N  109 | Sitzungsende: 1.74/1.31/1.86 $  +6,798 | Stop 0,5 ATR: 2.17/1.37/2.03 $  +8,005
+ES >= 0,15 ATR entfernt, Schluss, ohne Filter                          N  195 | Sitzungsende: 1.40/1.14/2.39 $  +8,806 | Stop 0,5 ATR: 1.72/1.09/2.48 $  +9,788
+ES >= 0,15 ATR entfernt, Schluss, SMA20                                N  106 | Sitzungsende: 1.28/1.37/2.72 $  +5,756 | Stop 0,5 ATR: 1.82/1.46/2.09 $  +6,976
+ES >= 0,15 ATR entfernt, Schluss, SMA50                                N  101 | Sitzungsende: 1.79/1.44/2.82 $  +7,731 | Stop 0,5 ATR: 2.26/1.53/2.15 $  +8,257
+
+=== Vergleich: gleicher Vortages-Ausbruch OHNE ES-Bedingung ===
+Vortages-Ausbruch Beruehrung, ohne Filter                              N 1147 | Sitzungsende: 1.06/1.01/1.31 $ +11,588 | Stop 0,5 ATR: 1.14/1.01/1.00 $  +8,353
+Vortages-Ausbruch Beruehrung, SMA20                                    N  646 | Sitzungsende: 1.09/1.06/1.18 $  +7,175 | Stop 0,5 ATR: 1.12/1.01/0.92 $  +2,825
+Vortages-Ausbruch Beruehrung, SMA50                                    N  617 | Sitzungsende: 1.04/1.07/1.16 $  +5,901 | Stop 0,5 ATR: 1.12/1.01/1.00 $  +4,180
+Vortages-Ausbruch Beruehrung, ES hat SCHON gebrochen, ohne Filter      N 1052 | Sitzungsende: 1.12/0.94/1.12 $  +6,108 | Stop 0,5 ATR: 1.14/0.98/0.81 $    +868
+Vortages-Ausbruch Beruehrung, ES hat SCHON gebrochen, SMA20            N  594 | Sitzungsende: 1.11/0.98/1.06 $  +3,330 | Stop 0,5 ATR: 1.10/0.96/0.75 $  -1,591
+Vortages-Ausbruch Schluss, ohne Filter             

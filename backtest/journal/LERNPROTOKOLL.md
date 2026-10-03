@@ -456,3 +456,15 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - BTC allein 4,3 % vs. 3,1 %; Auswahl zustimmend 1,36 vs. 0,88 (wieder nur der Tagestrend). Auffaellig: "CHoCH 60m mitgehen, 1 Tag halten" PF 1,40/1,37/1,50 (259 Trades, p = 0,014 gegen 500 Muenzen).
 - r307b Robustheit: 30m 0,89/0,96/0,90, 45m 1,13/0,73/0,96 -> KEIN Plateau, nur die eine Einstellung -> verworfen (bei ~800 Varianten erwartet man solche p-Werte).
   → **Lektion 48: Chartformationen (Dreiecke, Flaggen, Kopf-Schulter, Doppel-Tops, BOS/CHoCH ...) sind auf MNQ und BTC intraday Muenzwurf. Einzelne Treffer ohne Nachbar-Plateau = Zufall.**
+
+# Runde 308 (Zyklus 5): ICT/Smart-Money-Konzepte (Silver Bullet 3 Fenster, Judas Swing, Power of Three, Midnight-/08:30-Open, NDOG/NWOG, CBDR/Asien-SD, SMT, OTE,
+# Premium/Discount, MSS+Displacement, Breaker, Kill Zones, IPDA, FPFVG, Opening Range Gap, Makrozeiten) - 106 Setups, MNQ und BTC im NY-Raster
+- MNQ: erstmals ueber Muenze in fast allen Ebenen (allein 10,8 % vs. 7,5 %; zustimmend 14 % vs. 8,2 %, Auswahl-Test 1,53 / 87 % > 1 vs. 0,96). BTC: nichts (0-2 %).
+- ICT-SMT wie gelehrt (Umkehr) VERLIERT auf MNQ an allen 3 Levels (PF 0,62-0,82). Die GEGENRICHTUNG gewinnt ueberall:
+- **r308b/c KANDIDAT "MNQ-Fuehrungs-Ausbruch":** MNQ beruehrt Vortages-Hoch/-Tief (RTH), ES hat sein Vortages-Extrem seit 09:30 noch NICHT erreicht -> MIT MNQ, flat 16:00, kein Stop:
+  ohne Filter 1,27/1,52/1,18 (448 Trades, p 0,017 gegen 300 Muenzen, doppelte Kosten 1,24/1,48/1,15); mit SMA20-Tagestrend zustimmend 1,76/1,95/1,67 (249 Trades, p < 0,003).
+  18 Nachbarn (Beruehrung/Schluss, ES-Abstand 0/0,05/0,15 ATR, SMA20/50/ohne) ALLE > 1. Gegenprobe "ES hat schon gebrochen": ~1,0. Andere Level (Uebernacht, erste Stunde/30 Min) ebenfalls 1,1-1,5.
+  Rollentausch (ES fuehrt) wirkt NICHT (MNQ aufholen 1,23/0,63/0,89; ES mit ES 1,08/0,56/0,94) -> Nasdaq-Fuehrung ist asymmetrisch. BTC/ETH: nichts.
+  Schwaechen: long 2026 0,82, short 2021-23 1,07; Grossteil 09:30-10:00; Sharpe allein 0,99 (SMA20: 1,48). Mit Plan: Korrelation 0,16-0,19; Plan 2,52 -> Plan + SMA20-Variante 2,71 (+18k $ / 5 J.).
+  Gefunden in einer Nacht mit ~600 Setups x Filtern -> Mehrfachtest-Risiko; Plateau + asymmetrische Gegenprobe sprechen dafuer. Status: BEOBACHTEN / Papier-Vorwaertstest, nicht live.
+  → **Lektion 49: ICT-SMT als Umkehrsignal ist auf MNQ falsch herum. Wenn der Nasdaq ein Vortages-Extrem VOR dem S&P bricht, laeuft er eher weiter (Fuehrung, nicht Divergenz).**
