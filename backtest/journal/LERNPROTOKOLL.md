@@ -735,3 +735,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Ziel 3R + Runner offen mit Stop auf +1R: 40,7 $/Tag (+14 %), Rueckgang -1.721. Nachziehen 1R bringt nichts.
 - 1-Min und 500t: alle Varianten ~0 bzw. negativ (500t -57 bis -80 $/Tag mit 2 Lots).
   → **Lektion 84: Bei einem positiven Setup glaetten Teilgewinne die Kurve (Haelfte+Ziel) bzw. Runner mit Stop +1R holt etwas mehr. Aus einem negativen Setup machen sie nichts.**
+### Runde 349 (Teil: Asien, London, NY-Nachmittag): Absorption kreuz und quer auf allen Handelszeiten (MNQ-Ticks 01-09/2026)
+- Volles Setup besteht seltener als "jede Kerze" (Basis): Asien 2,3 vs 7,0 %, London 3,0 vs 9,4 %, NY-Nachmittag 0,7 vs 5,0 %. Median PF Test 0,74-0,80.
+- Auswahl-Test: Top 15 London PF Test 1,55, aber Basis-Auswahl 2,10 (= Long-Drift nachts 2026, keine Orderflow-Kante). Range/Renko 4-8 stark negativ.
+- Bedingungen: nur Bestaetigung (+0,03 PF) und POC (+0,02) minimal hilfreich; Delta-Divergenz/Farbe/Docht-Delta wirkungslos.
+  → **Lektion 85: Ausserhalb NY-Vormittag (2-Min) hat das Absorptions-Setup keine Kante - in keiner Sitzung, keinem Chart.**

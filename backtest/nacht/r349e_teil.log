@@ -1,0 +1,103 @@
+Konfigurationen 2,272,997 (MNQ-Kosten) | Lernen>1,1 UND Test>1,1: alle 2.3% | volles Setup 2.0% | Basis (jede Kerze) 6.3%
+
+Je Sitzung und Stunde (ganzes Raster, volles Setup vs. Basis): Anteil bestanden | Median PF Test
+  asien   18h            voll  3.3% (  2144) PF_T 0.74 | Basis  5.0% PF_T 0.78
+  asien   19h            voll  1.0% (  2086) PF_T 0.68 | Basis  6.9% PF_T 0.67
+  asien   20h            voll  0.7% (  2330) PF_T 0.63 | Basis  3.4% PF_T 0.64
+  asien   21h            voll  1.8% (  2212) PF_T 0.70 | Basis  6.1% PF_T 0.77
+  asien   22h            voll  2.3% (  2006) PF_T 0.67 | Basis  2.2% PF_T 0.68
+  asien   23h            voll  6.7% (  1675) PF_T 0.80 | Basis  8.1% PF_T 0.82
+  asien   ganze Sitzung  voll  2.3% (  3509) PF_T 0.74 | Basis  7.0% PF_T 0.76
+  london  00h            voll  3.9% (  2300) PF_T 0.71 | Basis 21.5% PF_T 0.88
+  london  01h            voll  2.3% (  2302) PF_T 0.86 | Basis 12.7% PF_T 0.97
+  london  02h            voll  3.9% (  2198) PF_T 0.73 | Basis  7.2% PF_T 0.73
+  london  03h            voll  0.6% (  2299) PF_T 0.75 | Basis  4.9% PF_T 0.80
+  london  04h            voll  1.9% (  2325) PF_T 0.68 | Basis  7.1% PF_T 0.75
+  london  05h            voll  1.2% (  2167) PF_T 0.61 | Basis  1.7% PF_T 0.58
+  london  06h            voll  0.9% (  2161) PF_T 0.57 | Basis  1.7% PF_T 0.52
+  london  07h            voll  1.7% (  2319) PF_T 0.73 | Basis  5.9% PF_T 0.78
+  london  08h            voll  3.2% (  2499) PF_T 0.73 | Basis  5.0% PF_T 0.79
+  london  09h            voll  0.0% (  1007) PF_T 0.56 | Basis  0.8% PF_T 0.61
+  london  ganze Sitzung  voll  3.0% (  3773) PF_T 0.80 | Basis  9.4% PF_T 0.84
+  nypm    12h            voll  1.2% (  2972) PF_T 0.72 | Basis  6.3% PF_T 0.84
+  nypm    13h            voll  0.4% (  2924) PF_T 0.72 | Basis  3.7% PF_T 0.71
+  nypm    14h            voll  2.1% (  2784) PF_T 0.69 | Basis  2.7% PF_T 0.72
+  nypm    15h            voll  1.5% (  2736) PF_T 0.67 | Basis  4.3% PF_T 0.69
+  nypm    ganze Sitzung  voll  0.7% (  3651) PF_T 0.74 | Basis  5.0% PF_T 0.79
+
+Je Chart (alle Sitzungen, volles Setup): Anteil bestanden | Median PF Test | Median PnL/Tag MNQ
+  Min 1       3.7% | 0.78 | -3.2 $
+  Min 2       8.6% | 0.84 | -1.2 $
+  Min 3       4.1% | 0.99 | -1.4 $
+  Tick 250    2.2% | 0.82 | -3.8 $
+  Tick 500    3.1% | 0.84 | -3.2 $
+  Tick 1000   9.9% | 0.92 | -1.5 $
+  Range 4     0.1% | 0.55 | -31.4 $
+  Range 8     0.3% | 0.64 | -19.6 $
+  Range 16    0.1% | 0.73 | -9.2 $
+  Renko 4     0.2% | 0.62 | -20.9 $
+  Renko 8     0.4% | 0.74 | -7.5 $
+  Renko 16    2.0% | 0.81 | -3.8 $
+  Min 5      15.3% | 1.01 | -0.9 $
+  Tick 2000   2.7% | 0.81 | -5.2 $
+
+Wirkung jeder Bedingung (Median PF Test mit - ohne):
+  Farbe            Lernen +0.000 | Test +0.000 | Test besser in 46%
+  Delta-Divergenz  Lernen -0.008 | Test -0.005 | Test besser in 48%
+  POC              Lernen +0.015 | Test +0.017 | Test besser in 57%
+  Docht-Delta      Lernen +0.002 | Test +0.003 | Test besser in 53%
+  Bestaetigung     Lernen +0.029 | Test +0.033 | Test besser in 70%
+
+=== asien: Top 15 nach PF Lernen -> PF Test Median 1.19 (Basis-Auswahl 1.42)
+    Chart                                        weggelassen           Einstieg  Stop_Ticks  CRV  Richtung Stunde         Trend           VWAP                  Zeitraum  Trades_je_Tag  Treffer     PF_L     PF_T  PnL_je_Tag_MNQ  PnL_Test_je_Tag_MNQ
+Tick 2000 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung           E3 Markt          16    2  nur Long    19h          egal           egal 2026-01-01 bis 2026-09-24       0.647059 0.474747 2.736302 0.934472       14.107712            -2.004314
+    Min 3                                          Farbe|POC           E3 Markt          16    3 nur Short    22h          egal           egal 2026-01-01 bis 2026-09-24       0.712418 0.403670 2.724689 1.717079       14.605752            12.526667
+Tick 2000              Farbe|Delta-Divergenz|POC|Docht-Delta           E3 Markt          16    2  nur Long    19h          egal           egal 2026-01-01 bis 2026-09-24       0.679739 0.442308 2.639872 0.930255       13.395948            -2.140784
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    1  nur Long    19h mit 60m-Trend mit VWAP-Seite 2026-01-01 bis 2026-09-24       0.535948 0.731707 2.605082 1.186681        4.478039             0.603529
+Tick 2000       Delta-Divergenz|POC|Docht-Delta|Bestaetigung           E3 Markt          16    2  nur Long    19h          egal           egal 2026-01-01 bis 2026-09-24       0.692810 0.452830 2.540668 0.999867       13.500784            -0.003922
+Tick 1000                                                              E3 Markt           3    4     beide    20h          egal           egal 2026-01-01 bis 2026-09-24       0.771242 0.313559 2.516348 0.911559       14.195163            -3.047059
+    Min 2                                   POC|Bestaetigung           E3 Markt           3    2  nur Long    18h          egal mit VWAP-Seite 2026-01-01 bis 2026-09-24       0.542484 0.373494 2.450378 0.840757        6.687320            -0.804706
+    Min 5              Farbe|Delta-Divergenz|POC|Docht-Delta E2 Stop ueber Hoch           3    1     beide    23h          egal           egal 2026-01-01 bis 2026-09-24       0.771242 0.500000 2.441025 0.709753        4.257255            -9.449412
+    Min 3                              Farbe|POC|Docht-Delta           E3 Markt          16    3 nur Short    22h          egal           egal 2026-01-01 bis 2026-09-24       0.718954 0.354545 2.428165 1.626435       12.942484             9.672157
+    Min 5 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           8    1     beide    21h          egal           egal 2026-01-01 bis 2026-09-24       1.183007 0.613260 2.389037 1.335219       22.160915            14.361176
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           8    1  nur Long    19h mit 60m-Trend           egal 2026-01-01 bis 2026-09-24       0.633987 0.742268 2.378011 2.670016        6.251242             4.106275
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    1  nur Long    19h          egal mit VWAP-Seite 2026-01-01 bis 2026-09-24       2.836601 0.728111 2.365641 1.856922       23.850850            21.718431
+ Tick 500                              Farbe|Delta-Divergenz E2 Stop ueber Hoch           8    4  nur Long    19h          egal           egal 2026-01-01 bis 2026-09-24       0.594771 0.384615 2.363784 1.660639       17.237386            11.432941
+Tick 1000                                        Docht-Delta           E3 Markt           3    4     beide    20h          egal           egal 2026-01-01 bis 2026-09-24       0.843137 0.317829 2.343838 0.997380       15.748889            -0.094902
+    Min 2 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    2  nur Long    18h          egal mit VWAP-Seite 2026-01-01 bis 2026-09-24       0.594771 0.439560 2.343027 1.219461       16.292941             4.325098
+
+=== london: Top 15 nach PF Lernen -> PF Test Median 1.55 (Basis-Auswahl 2.10)
+    Chart                                        weggelassen           Einstieg  Stop_Ticks  CRV  Richtung Stunde         Trend           VWAP                  Zeitraum  Trades_je_Tag  Treffer     PF_L     PF_T  PnL_je_Tag_MNQ  PnL_Test_je_Tag_MNQ
+Tick 2000 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch          16    1  nur Long    00h          egal           egal 2026-01-02 bis 2026-09-25       0.596859 0.763158 3.844054 2.365670       20.538115            22.687188
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    1  nur Long    00h mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.471204 0.800000 3.391334 3.215550        5.512042             5.360938
+Tick 2000 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           8    1  nur Long    00h          egal           egal 2026-01-02 bis 2026-09-25       0.623037 0.756303 3.105962 2.774930       19.881571            24.217813
+Tick 2000 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    1  nur Long    00h          egal           egal 2026-01-02 bis 2026-09-25       0.638743 0.762295 2.790865 3.817640       20.224817            28.342813
+    Min 2 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch          16    2  nur Long    02h          egal           egal 2026-01-02 bis 2026-09-25       0.607330 0.500000 2.636005 0.696135       11.773927            -7.753125
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           8    1  nur Long    04h mit 60m-Trend mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.518325 0.767677 2.599516 2.506105        5.659581             5.126875
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           8    1  nur Long    04h mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.732984 0.778571 2.594336 2.903343        8.255497             8.381250
+Tick 1000 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           8    2  nur Long    02h          egal           egal 2026-01-02 bis 2026-09-25       0.565445 0.518519 2.592835 0.941244       11.673613            -1.399062
+    Min 5 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           8    1  nur Long    02h          egal mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.497382 0.652632 2.554648 1.168811       10.083246             2.541875
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    1  nur Long    04h mit 60m-Trend mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.675393 0.728682 2.532812 1.552022        5.400942             3.374062
+    Min 2                                              Farbe E2 Stop ueber Hoch           8    3 nur Short    08h          egal           egal 2026-01-02 bis 2026-09-25       0.450262 0.511628 2.525247 1.455147       10.857173             3.781562
+Tick 2000                                 Farbe|Bestaetigung E2 Stop ueber Hoch          16    2     beide    00h          egal           egal 2026-01-02 bis 2026-09-25       0.539267 0.417476 2.505398 0.596993       10.186178           -12.432500
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           8    1  nur Long    00h mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.465969 0.775281 2.500443 3.618992        5.244921             5.602188
+    Min 2 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung           E3 Markt          16    4  nur Long    02h          egal mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.544503 0.269231 2.496292 0.537463       10.686283            -8.708125
+ Tick 500 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    4  nur Long    03h          egal           egal 2026-01-02 bis 2026-09-25       0.623037 0.361345 2.488532 0.456101       12.962723           -10.575938
+
+=== nypm: Top 15 nach PF Lernen -> PF Test Median 0.75 (Basis-Auswahl 0.97)
+    Chart                                        weggelassen           Einstieg  Stop_Ticks  CRV  Richtung        Stunde         Trend           VWAP                  Zeitraum  Trades_je_Tag  Treffer     PF_L     PF_T  PnL_je_Tag_MNQ  PnL_Test_je_Tag_MNQ
+Tick 2000 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    2  nur Long           15h          egal mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.500000 0.526316 2.971592 0.670362       12.528421            -4.469062
+    Min 3                                 Farbe|Bestaetigung           E3 Markt          16    2 nur Short ganze Sitzung mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.500000 0.431579 2.684524 0.668083        6.828421            -4.981250
+    Min 5 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung           E3 Markt          16    1     beide           15h mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.721053 0.598540 2.681843 0.742751       10.593368            -4.799375
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch          16    1  nur Long           15h mit 60m-Trend mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.515789 0.755102 2.658742 2.076279        6.005053             4.462187
+    Min 5              Farbe|Delta-Divergenz|POC|Docht-Delta           E3 Markt          16    1     beide           15h mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.731579 0.597122 2.585038 0.752192       10.109368            -4.557500
+    Min 5     Farbe|Delta-Divergenz|Docht-Delta|Bestaetigung           E3 Markt           3    1     beide           15h mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.410526 0.538462 2.537523 0.557041        4.268737            -2.846563
+    Min 3                     Farbe|Docht-Delta|Bestaetigung           E3 Markt           8    4     beide           12h mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.452632 0.279070 2.524372 0.598445        9.659053            -5.149063
+ Renko 16 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch          16    1  nur Long           15h mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.763158 0.731034 2.503519 1.389810        7.381053             2.754375
+    Min 3                              Farbe|POC|Docht-Delta E2 Stop ueber Hoch           8    1  nur Long           15h          egal mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.542105 0.582524 2.464288 0.396042        3.534526           -11.872500
+    Min 3                     Farbe|Docht-Delta|Bestaetigung           E3 Markt           8    3     beide           12h mit 60m-Trend           egal 2026-01-02 bis 2026-09-25       0.478947 0.296703 2.447281 0.905703       10.472737            -1.101562
+    Min 3     Farbe|Delta-Divergenz|Docht-Delta|Bestaetigung E2 Stop ueber Hoch          16    3     beide ganze Sitzung mit 60m-Trend mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.536842 0.431373 2.438027 0.787137       14.613368            -6.370938
+Tick 2000 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    4  nur Long           15h          egal           egal 2026-01-02 bis 2026-09-25       0.489474 0.473118 2.416654 0.816693       12.096632            -3.232500
+    Min 5 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung           E3 Markt          16    1     beide           15h mit 60m-Trend mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.573684 0.568807 2.381967 0.734846        6.390421            -4.737813
+    Min 5              Farbe|Delta-Divergenz|POC|Docht-Delta           E3 Markt          16    1     beide           15h mit 60m-Trend mit VWAP-Seite 2026-01-02 bis 2026-09-25       0.578947 0.581818 2.361375 0.749567        6.485263            -4.379062
+Tick 2000 Farbe|Delta-Divergenz|POC|Docht-Delta|Bestaetigung E2 Stop ueber Hoch           3    2  nur Long           15h          egal           egal 2026-01-02 bis 2026-09-25       0.905263 0.523256 2.271090 0.882869       17.831263            -2.811875
