@@ -560,3 +560,4 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 | Plan + F + N + B | 85-86 % | 10,1-10,4 | 1,69-1,85 | 2,97-3,06 | 2.629-2.779 $ | 4.181-4.203 $ |
 - F verschlechtert den Median (mehr Eval-Versuche); N + B verbessert ihn deutlich. ABER: beide aus dieser Nacht (Mehrfachtest), B nur auf MNQ, N nur 59 Trades.
   -> Pine-Beobachtungs-Strategie um B erweitert (pine/mnq-beobachtung-fuehrung-nfp.pine). Empfehlung: 3-6 Monate Papier, dann neu entscheiden.
+- r323b Zweit-Umsetzung (Minuten-Zustandsmaschine wie Pine): B 229/229 Trades identisch (PF 1,86/1,91/2,33); N 59 Trades, PF 2,84/5,00/3,34 (Rahmen 2,80/4,10/2,87).
