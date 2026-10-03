@@ -718,3 +718,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Je Sitzung ganze Zeit: Median -1,6 bis -1,8 Pkt je Trade, nur 1-2 % der Regeln positiv. Lernen+Test > 1,1: Regeln 0,1-0,8 % vs Muenze 0,3-1,0 % -> Zufall.
 - Auswahl-Test Top 12 je Sitzung: PF Test 0,64-1,17 (Muenze derselben Felder 0,69-1,03).
   → **Lektion 81: Auch in Asien/London/Nachmittag hat kein Kerzen-Indikator-Scalp eine Kante nach MNQ-Kosten.**
+### Runde 350: Daytrading-Raster ueber ALLE Zeiten (jede halbe Stunde 18:00-15:30 NY bzw. jede Stunde UTC), 9 Familien x mit/gegen, alle Filter/Regime/Ausstiege, 5 Jahre
+- MNQ: bestanden 7,1 % vs Muenze 8,0 % -> keine Kante; einzig "immer Long" (Index-Drift) und VWAP-Abstand ueber Muenze. Auswahl-Test Top 30: PF 2026 0,63 (Muenze 1,22).
+- MGC: 4,8 % vs 4,2 %; NY-Tageszeit (09:00-13:30) etwas ueber Muenze, Nacht darunter.
+- BTC: 3,9 % vs 3,7 %, ABER Auswahl-Test Top 30 PF 2026 1,47 (77 % > 1) vs Muenze 0,92: Cluster "US-Sitzung 14-17 UTC, Kurs > 0,3 ATR vom Tages-VWAP -> MIT,
+  nur mit Tagestrend (SMA200 / Vortag), bis Tagesende oder 3 Tage" - mehrere Nachbar-Stunden/Filter gleich -> Kandidat (0,07-0,1 Trades/Tag, wenige Trades).
+  → **Lektion 82: Uhrzeit allein ist keine Kante. Einziger neuer Kandidat: BTC-Momentum weg vom VWAP in der US-Sitzung mit Tagestrend - nur Beobachtung.**

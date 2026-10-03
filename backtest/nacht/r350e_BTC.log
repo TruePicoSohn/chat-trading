@@ -1,0 +1,69 @@
+
+################ BTC (2021-09 bis 2026-08, 1803 Tage) | Varianten 110,880
+  bestanden gesamt: Setups 3.9% | Muenze 3.7%
+
+  Je Uhrzeit (Anteil bestanden, alle Ebenen/Ausstiege): Setups vs Muenze
+Kontrolle  Muenze  mit  Vorsprung
+Uhrzeit                          
+00:00 UTC     3.7  7.8        4.1
+01:00 UTC     3.9  3.5       -0.4
+02:00 UTC     4.1  6.8        2.7
+03:00 UTC     4.3  3.4       -0.9
+04:00 UTC     4.3  3.2       -1.1
+05:00 UTC     3.5  5.7        2.2
+06:00 UTC     4.1  3.4       -0.8
+07:00 UTC     3.9  4.8        0.8
+08:00 UTC     4.3  5.4        1.1
+09:00 UTC     3.5  3.5        0.0
+10:00 UTC     3.1  4.0        0.9
+11:00 UTC     3.9  4.0        0.2
+12:00 UTC     3.9  3.6       -0.3
+13:00 UTC     4.3  4.3        0.0
+14:00 UTC     3.5  3.7        0.2
+15:00 UTC     3.8  4.9        1.1
+16:00 UTC     3.2  4.4        1.1
+17:00 UTC     3.2  4.6        1.4
+18:00 UTC     3.1  2.3       -0.8
+19:00 UTC     3.2  3.3        0.1
+20:00 UTC     4.0  2.2       -1.8
+21:00 UTC     3.0  2.3       -0.7
+22:00 UTC     2.7  1.2       -1.5
+
+  Je Familie:
+Kontrolle                            Muenze  mit  Vorsprung
+Fam                                                        
+Luecke zum Vortagesschluss >0,2 ATR     5.1  7.3        2.2
+VWAP-Abstand >0,3 ATR                   5.0  6.3        1.3
+15m-Spanne Ausbruch                     2.9  3.9        1.0
+Momentum 15m                            2.5  2.9        0.4
+Momentum 60m                            3.4  3.4        0.0
+Lage 60m-Spanne Viertel                 4.5  4.5       -0.1
+immer Long                              3.0  3.0       -0.1
+Vortag-Richtung                         3.2  3.0       -0.1
+4h-Hoch/Tief Ausbruch                   3.7  2.6       -1.1
+immer Short                             2.9  0.0       -2.9
+
+  Auswahl-Test (mit): Top 30 nach min(PF Lernen, PF Pruefen) -> PF 2026 Median 1.47, 77% > 1
+                   Ebene                                             Setup                    Filter                Ausstieg            Zeitraum   N  Trades_je_Tag  PF_L  PF_P  PF_T  n_T   Summe  PnL_je_Tag
+2 Tagesfilter zustimmend               14:00 UTC VWAP-Abstand >0,3 ATR mit              SMA200-Trend           3 Tage halten 2021-09 bis 2026-08 126          0.070 3.786 1.969 1.545   28 17929.0        9.94
+2 Tagesfilter zustimmend               14:00 UTC VWAP-Abstand >0,3 ATR mit                    Vortag            Sitzungsende 2021-09 bis 2026-08 124          0.069 2.159 1.718 2.033   30  7183.0        3.98
+2 Tagesfilter zustimmend               14:00 UTC VWAP-Abstand >0,3 ATR mit              SMA200-Trend      3 Tage, Stop 1 ATR 2021-09 bis 2026-08 126          0.070 2.389 1.715 1.504   28 13673.0        7.58
+     2 Tagesfilter gegen             13:00 UTC VWAP-Abstand >0,3 ATR gegen               SMA50-Trend                  60 Min 2021-09 bis 2026-08 108          0.060 1.695 1.962 0.474   18  1391.0        0.77
+2 Tagesfilter zustimmend               17:00 UTC VWAP-Abstand >0,3 ATR mit              SMA200-Trend            Sitzungsende 2021-09 bis 2026-08 202          0.112 1.959 1.641 1.397   42  6413.0        3.56
+2 Tagesfilter zustimmend               17:00 UTC VWAP-Abstand >0,3 ATR mit                    Vortag Stop 0,3 ATR / Ziel 0,6 2021-09 bis 2026-08 208          0.115 1.639 1.705 0.798   40  4482.0        2.49
+2 Tagesfilter zustimmend               16:00 UTC VWAP-Abstand >0,3 ATR mit              SMA200-Trend            Sitzungsende 2021-09 bis 2026-08 188          0.104 1.913 1.633 2.025   34  7027.0        3.90
+2 Tagesfilter zustimmend             13:00 UTC VWAP-Abstand >0,3 ATR gegen               SMA50-Trend            1 Tag halten 2021-09 bis 2026-08  92          0.051 1.758 1.597 0.776   16  3706.0        2.06
+2 Tagesfilter zustimmend               16:00 UTC VWAP-Abstand >0,3 ATR mit                    Vortag      3 Tage, Stop 1 ATR 2021-09 bis 2026-08 185          0.103 1.595 1.719 1.818   37 17214.0        9.55
+2 Tagesfilter zustimmend               16:00 UTC VWAP-Abstand >0,3 ATR mit                    Vortag            Stop 0,5 ATR 2021-09 bis 2026-08 185          0.103 2.029 1.586 1.420   37  6482.0        3.60
+     2 Tagesfilter gegen             13:00 UTC VWAP-Abstand >0,3 ATR gegen               SMA20-Trend                  60 Min 2021-09 bis 2026-08 106          0.059 1.542 1.863 0.306   17  1066.0        0.59
+2 Tagesfilter zustimmend 02:00 UTC Luecke zum Vortagesschluss >0,2 ATR mit              SMA200-Trend            Stop 0,5 ATR 2021-09 bis 2026-08 133          0.074 1.538 1.686 1.443   25  6444.0        3.57
+2 Tagesfilter zustimmend               16:00 UTC VWAP-Abstand >0,3 ATR mit                    Vortag            Sitzungsende 2021-09 bis 2026-08 188          0.104 2.068 1.506 1.665   37  7463.0        4.14
+2 Tagesfilter zustimmend             08:00 UTC Lage 60m-Spanne Viertel mit              SMA200-Trend           3 Tage halten 2021-09 bis 2026-08 358          0.199 2.272 1.501 1.078   70 29183.0       16.19
+2 Tagesfilter zustimmend               17:00 UTC VWAP-Abstand >0,3 ATR mit                    Vortag            Stop 0,5 ATR 2021-09 bis 2026-08 208          0.115 2.471 1.499 1.201   40  7748.0        4.30
+                2 Regime               14:00 UTC VWAP-Abstand >0,3 ATR mit ATR unter 1-Jahres-Median           3 Tage halten 2021-09 bis 2026-08 154          0.085 1.690 1.482 1.179   41 11883.0        6.59
+2 Tagesfilter zustimmend               15:00 UTC VWAP-Abstand >0,3 ATR mit           20-Tage-Rendite            Stop 0,5 ATR 2021-09 bis 2026-08 187          0.104 1.611 1.477 1.936   35  6415.0        3.56
+2 Tagesfilter zustimmend 02:00 UTC Luecke zum Vortagesschluss >0,2 ATR mit              SMA200-Trend            Sitzungsende 2021-09 bis 2026-08 133          0.074 1.503 1.476 1.298   25  6053.0        3.36
+2 Tagesfilter zustimmend               16:00 UTC VWAP-Abstand >0,3 ATR mit                    Vortag           3 Tage halten 2021-09 bis 2026-08 188          0.104 1.474 1.813 1.895   37 18429.0       10.22
+2 Tagesfilter zustimmend               17:00 UTC VWAP-Abstand >0,3 ATR mit              SMA200-Trend            Stop 0,5 ATR 2021-09 bis 2026-08 202          0.112 2.479 1.472 1.327   42  6623.0        3.67
+
+  Auswahl-Test (Muenze): Top 30 nach min(PF Lernen, PF Pruefen) -> PF 2026 Median 0.92, 43% > 1
