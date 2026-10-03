@@ -1,0 +1,49 @@
+Sitzung,Renko,Umkehr,Fuellung,Trades_je_Tag,Winrate_vor_Kosten,Brutto_Pkt,Gewinner,Verlierer,PF Kosten 0.0,PF Kosten 1.24,PF Kosten 1.74,PnL_Tag_1MNQ_Kosten1.74
+NY-Vormittag,6,1,real (ausloesender Tick),3787.5,26%,-0.255,2.74,-1.28,0.73,0.21,0.14,-15115
+NY-Vormittag,6,1,ideal (Steinpreis),3501.2,26%,0.022,3.03,-1.03,1.03,0.28,0.18,-12029
+NY-Vormittag,6,2,real (ausloesender Tick),1201.6,30%,-0.287,4.23,-2.21,0.81,0.37,0.28,-4871
+NY-Vormittag,6,2,ideal (Steinpreis),1140.5,30%,0.024,4.46,-1.91,1.02,0.45,0.33,-3914
+NY-Vormittag,12,1,real (ausloesender Tick),960.4,26%,-0.283,5.66,-2.32,0.84,0.43,0.33,-3886
+NY-Vormittag,12,1,ideal (Steinpreis),895.6,26%,0.016,5.91,-2.02,1.01,0.49,0.38,-3089
+NY-Vormittag,12,2,real (ausloesender Tick),301.8,30%,-0.333,8.61,-4.11,0.88,0.58,0.5,-1251
+NY-Vormittag,12,2,ideal (Steinpreis),289.7,30%,-0.043,8.78,-3.81,0.98,0.64,0.54,-1033
+NY-Vormittag,24,1,real (ausloesender Tick),240.2,25%,-0.319,11.59,-4.29,0.9,0.62,0.54,-990
+NY-Vormittag,24,1,ideal (Steinpreis),227.5,25%,-0.038,11.75,-4.0,0.99,0.67,0.59,-809
+NY-Vormittag,24,2,real (ausloesender Tick),73.6,30%,-0.406,17.18,-7.78,0.93,0.74,0.68,-316
+NY-Vormittag,24,2,ideal (Steinpreis),71.8,30%,-0.215,17.2,-7.54,0.96,0.76,0.7,-281
+NY-Nachmittag,6,1,real (ausloesender Tick),2379.0,27%,-0.158,2.75,-1.22,0.82,0.23,0.15,-9031
+NY-Nachmittag,6,1,ideal (Steinpreis),2216.7,27%,0.075,3.01,-1.01,1.1,0.29,0.18,-7383
+NY-Nachmittag,6,2,real (ausloesender Tick),772.0,31%,-0.174,4.19,-2.11,0.88,0.39,0.29,-2955
+NY-Nachmittag,6,2,ideal (Steinpreis),737.2,31%,0.073,4.4,-1.88,1.06,0.46,0.34,-2458
+NY-Nachmittag,12,1,real (ausloesender Tick),620.3,26%,-0.186,5.61,-2.21,0.89,0.44,0.34,-2389
+NY-Nachmittag,12,1,ideal (Steinpreis),583.2,26%,0.048,5.85,-1.98,1.03,0.5,0.39,-1974
+NY-Nachmittag,12,2,real (ausloesender Tick),197.2,30%,-0.24,8.48,-3.98,0.91,0.59,0.51,-781
+NY-Nachmittag,12,2,ideal (Steinpreis),190.0,30%,-0.014,8.67,-3.76,0.99,0.64,0.54,-667
+NY-Nachmittag,24,1,real (ausloesender Tick),156.7,25%,-0.265,11.31,-4.18,0.92,0.63,0.55,-628
+NY-Nachmittag,24,1,ideal (Steinpreis),149.1,25%,-0.043,11.61,-3.97,0.99,0.67,0.58,-532
+NY-Nachmittag,24,2,real (ausloesender Tick),48.2,29%,-0.427,17.54,-7.7,0.92,0.74,0.68,-209
+NY-Nachmittag,24,2,ideal (Steinpreis),47.1,29%,-0.279,17.66,-7.54,0.95,0.76,0.69,-190
+London,6,1,real (ausloesender Tick),2523.8,27%,-0.238,2.76,-1.35,0.76,0.23,0.15,-9986
+London,6,1,ideal (Steinpreis),2317.5,28%,0.141,3.16,-1.02,1.19,0.33,0.21,-7412
+London,6,2,real (ausloesender Tick),843.1,30%,-0.354,4.22,-2.35,0.78,0.37,0.28,-3531
+London,6,2,ideal (Steinpreis),793.2,32%,0.169,4.58,-1.89,1.13,0.5,0.37,-2493
+London,12,1,real (ausloesender Tick),685.4,26%,-0.398,5.62,-2.5,0.79,0.41,0.32,-2930
+London,12,1,ideal (Steinpreis),631.5,27%,0.154,6.05,-1.99,1.11,0.54,0.42,-2003
+London,12,2,real (ausloesender Tick),224.7,28%,-0.861,8.53,-4.54,0.74,0.49,0.42,-1169
+London,12,2,ideal (Steinpreis),212.6,29%,-0.112,8.8,-3.81,0.96,0.62,0.53,-788
+London,24,1,real (ausloesender Tick),181.1,24%,-0.889,11.43,-4.82,0.76,0.54,0.47,-952
+London,24,1,ideal (Steinpreis),168.0,25%,-0.148,11.61,-4.04,0.95,0.65,0.57,-635
+London,24,2,real (ausloesender Tick),57.4,27%,-1.733,16.8,-8.76,0.73,0.59,0.54,-399
+London,24,2,ideal (Steinpreis),54.9,28%,-0.773,16.97,-7.67,0.86,0.69,0.63,-276
+Asien,6,1,real (ausloesender Tick),1631.6,26%,-0.266,2.71,-1.29,0.72,0.21,0.14,-6545
+Asien,6,1,ideal (Steinpreis),1499.5,26%,0.027,3.06,-1.03,1.04,0.28,0.18,-5138
+Asien,6,2,real (ausloesender Tick),516.0,30%,-0.293,4.22,-2.22,0.81,0.37,0.28,-2098
+Asien,6,2,ideal (Steinpreis),488.1,31%,0.051,4.52,-1.91,1.04,0.46,0.34,-1649
+Asien,12,1,real (ausloesender Tick),414.2,26%,-0.272,5.67,-2.33,0.84,0.43,0.34,-1667
+Asien,12,1,ideal (Steinpreis),384.0,26%,0.056,6.01,-2.02,1.04,0.51,0.4,-1293
+Asien,12,2,real (ausloesender Tick),131.5,29%,-0.36,8.67,-4.13,0.88,0.58,0.49,-552
+Asien,12,2,ideal (Steinpreis),125.4,30%,-0.015,8.91,-3.81,0.99,0.65,0.55,-440
+Asien,24,1,real (ausloesender Tick),104.7,25%,-0.343,11.62,-4.33,0.89,0.62,0.54,-436
+Asien,24,1,ideal (Steinpreis),98.1,25%,-0.061,11.77,-4.04,0.98,0.67,0.58,-353
+Asien,24,2,real (ausloesender Tick),30.5,29%,-0.156,18.29,-7.78,0.97,0.78,0.72,-116
+Asien,24,2,ideal (Steinpreis),29.7,29%,0.142,18.45,-7.51,1.03,0.82,0.76,-95

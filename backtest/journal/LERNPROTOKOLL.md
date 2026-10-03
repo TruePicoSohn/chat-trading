@@ -780,3 +780,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Kein Filter aendert den Brutto-Ertrag je Trade: alle -0,15 bis -0,41 Pkt VOR Kosten (Kostenschwelle 1,74 Pkt). PF ohne Kosten 0,73-0,91, nach Kosten 0,14-0,51.
 - Filter halbieren nur die Trade-Zahl (und damit den Verlust), Winrate bleibt 13/20/29 % (Renko 6 U1 / 6 U2 / 12 U2). Bester: 60m-Trend im NY-Nachmittag, brutto -0,15 Pkt.
   → **Lektion 93: Bei Hunderten Trades/Tag muss jeder Trade brutto > 1,74 Pkt bringen - kein Trendfilter schafft auch nur > 0. Hohe Frequenz auf MNQ ist mit diesen Kosten nicht machbar.**
+### Runden 362/363/363b: Renko breit optimiert (5.119 Varianten) + Denkfehler-Suche
+- 362: nur 0,5 % netto PF > 1, Brutto im Median negativ fuer alle Steingroessen (6: -0,22 ... 64: -1,18 Pkt), alle Ein-/Ausstiege/Filter.
+- 363 Korrektur der Darstellung: Winrate 20 % war NACH Kosten. VOR Kosten 25-31 % (Umkehr 1 / 2). Gewinner 2,7-4,3 Pkt, Verlierer 1,2-2,2 Pkt (Renko 6).
+  Struktur ueber grosse Swings (Zickzack 3-12 Steine) statt jeden Farbwechsel aendert nichts.
+- 363b Obergrenze mit IDEALEN Fuellungen genau auf dem Steinpreis: Brutto ~0 (PF ohne Kosten 0,95-1,19) -> System ist vor Kosten ein Nullsummenspiel; reale Tick-Fuellung kostet ~0,25-0,3 Pkt.
+  → **Lektion 94: Renko-Charts verstecken Rauschen und Fuellungsrutsch; im Chart sieht man die Trends, nicht die vielen 1-Stein-Verluste. Abgleich nur mit echtem Trade-Journal moeglich.**
