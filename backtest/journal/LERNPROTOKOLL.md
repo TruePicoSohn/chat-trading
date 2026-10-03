@@ -613,3 +613,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Runde 330 (Zyklus 24): UEBERNACHT-DRIFT (reine Nachtfenster 18:00/20:00/00:00/02:00/04:00 -> 03:00/06:00/08:29/09:29, long/short, Filter) auf MNQ und MES
 - MNQ long alle Naechte: 2021-23 durchweg < 1 (0,80-1,01), 2024-26 1,0-1,3; bestanden 10 % (Zufallsregel-Niveau). MES: 1 %. Bester Filter "nach rotem RTH-Tag" 1,07/1,25/1,25.
   → **Lektion 68: Der beruehmte Overnight-Drift reicht nach Kosten auf Mikro-Futures nicht fuer einen eigenen Baustein (und war 2021-23 negativ).**
+
+# Runde 331: Gegenprobe BTC-Regel (Ichimoku-Long + Chop<50, unveraendert) auf ETH und SOL (24/7, 20 Bp)
+- 100 EUR -> BTC 188 / ETH 155 / SOL 133 EUR (Kaufen+Halten 183 / 84 / 74); max. Rueckgang -21 / -32 / -55 % (Halten -77 / -79 / -96 %).
+  PF ETH 0,97/1,30/1,05, SOL 1,10/0,98/1,28 -> auf ETH/SOL nicht in jedem Zeitraum > 1, aber ueberall positiv und viel geringere Rueckgaenge.
+  → Die Regel ist vor allem ein RISIKO-Filter (weniger Absturz) mit leicht positivem Ertrag - passend fuer kleines Eigengeld, kein Renditewunder.
