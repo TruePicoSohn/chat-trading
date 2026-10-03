@@ -1,0 +1,17 @@
+Binance Spot, nur Long  -> 2021-23 | 2024-25 | 2026
+  Filter kein, Ziel 1R, 15 Bp                      N 128 | PF 0.89 (-5 %) | PF 1.58 (+18 %) | PF 5.84 (+8 %) | Treffer 63% | max. Rueckgang -22 %
+  Filter kein, Ziel 1R, 20 Bp                      N 128 | PF 0.84 (-8 %) | PF 1.48 (+15 %) | PF 5.19 (+7 %) | Treffer 63% | max. Rueckgang -23 %
+  Filter kein, Ziel 2R, 15 Bp                      N 128 | PF 1.01 (+1 %) | PF 1.73 (+32 %) | PF 1.73 (+5 %) | Treffer 46% | max. Rueckgang -25 %
+  Filter kein, Ziel 2R, 20 Bp                      N 128 | PF 0.97 (-2 %) | PF 1.65 (+29 %) | PF 1.61 (+4 %) | Treffer 46% | max. Rueckgang -25 %
+  Filter SMA50, Ziel 1R, 15 Bp                     N  62 | PF 1.18 (+3 %) | PF 1.42 (+7 %) | PF 243095657185.01 (+2 %) | Treffer 63% | max. Rueckgang -9 %
+  Filter SMA50, Ziel 1R, 20 Bp                     N  62 | PF 1.10 (+2 %) | PF 1.31 (+5 %) | PF 223095657185.01 (+2 %) | Treffer 63% | max. Rueckgang -9 %
+  Filter SMA50, Ziel 2R, 15 Bp                     N  62 | PF 1.19 (+5 %) | PF 2.39 (+24 %) | PF 3.75 (+3 %) | Treffer 50% | max. Rueckgang -15 %
+  Filter SMA50, Ziel 2R, 20 Bp                     N  62 | PF 1.13 (+4 %) | PF 2.25 (+23 %) | PF 3.44 (+3 %) | Treffer 50% | max. Rueckgang -15 %
+  Filter Mom50, Ziel 1R, 15 Bp                     N  67 | PF 1.62 (+12 %) | PF 1.77 (+11 %) | PF 5.77 (+2 %) | Treffer 64% | max. Rueckgang -8 %
+  Filter Mom50, Ziel 1R, 20 Bp                     N  67 | PF 1.53 (+11 %) | PF 1.63 (+9 %) | PF 4.74 (+2 %) | Treffer 64% | max. Rueckgang -8 %
+  Filter Mom50, Ziel 2R, 15 Bp                     N  67 | PF 1.21 (+7 %) | PF 2.24 (+23 %) | PF 2.66 (+2 %) | Treffer 46% | max. Rueckgang -9 %
+  Filter Mom50, Ziel 2R, 20 Bp                     N  67 | PF 1.16 (+6 %) | PF 2.11 (+22 %) | PF 2.39 (+2 %) | Treffer 46% | max. Rueckgang -9 %
+
+Vantage CFD, beide Richtungen (8 Bp Spread + Swap Long 0,019 %/Tag)
+  Ziel 1R                                          N 219 | PF 1.53 (+33 %) | PF 1.51 (+31 %) | PF 1.41 (+7 %) | Treffer 63% | max. Rueckgang -20 %
+  Ziel 2R                                          N 219 | PF 1.76 (+65 %) | PF 1.35 (+29 %) | PF 1.48 (+11 %) | Treffer 46% | max. Rueckgang -27 %

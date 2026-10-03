@@ -389,3 +389,5 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   ABER: nur Long schwach 2021-23 (Baerenmarkt), nur Short schwach 2024-26 -> wirkt nur mit beiden Richtungen; ~44 Trades/Jahr; eine von ~50 Varianten dieser Runde.
 - Zeitreihen-Momentum 30-70 Tage: duenn, Nachbarn uneinheitlich, Rueckgang 50-80 %. 50 T long/flach PF 1,14/1,18/1,08 (6 Bp), Kosten fast egal.
   → **Lektion 40: Bei BTC fuer kleines Eigengeld entscheiden die Gebuehren (> 0,3 % je Runde = alles weg) und ob man shorten kann. Wochenend-Momentum ist der einzige brauchbare Kandidat - erst klein/papier.**
+- r299c: Binance Spot (DE, nur Long, 0,1 %/Seite): ohne Filter 2021-23 Verlust; MIT Trendfilter (50-Tage-Rendite > 0) 1R: PF 1,53/1,63/4,74 (20 Bp), Rueckgang -8 %, aber nur ~13 Trades/Jahr
+  (Filter nach Sichtung gewaehlt -> leichtes Datenschnueffeln). Vantage-CFD beide Richtungen (8 Bp + Swap): 1R 1,53/1,51/1,41, 2R 1,76/1,35/1,48; Problem: Mindestgroesse 0,01 BTC (~840 $) = Hebel bei 100 EUR.
