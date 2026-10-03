@@ -1,0 +1,22 @@
+                               Regel  Summe  Sharpe  maxDD erste_Ausz  Netto_Med  Netto_Mittel  Netto_25
+                               Basis 131998    2.74  -4507        78%       1923          3177       617
+    A Kapitalkurve ueber 10-T-Mittel  66090    1.80 -10880        74%       2956          2999      -150
+          A letzte 10 Tage Summe > 0  85587    2.24  -4026        63%       1500          3720      -150
+    A Kapitalkurve ueber 20-T-Mittel  85311    2.16  -6310        64%        927          2702      -300
+          A letzte 20 Tage Summe > 0 100872    2.39  -4943        69%       1650          3754      -150
+    A Kapitalkurve ueber 50-T-Mittel 116352    2.54  -4912        81%       3594          3961      1240
+          A letzte 50 Tage Summe > 0 123980    2.63  -3970        79%       2815          4091       653
+        B ATR-Regime: hohe Vola 0,5x  94710    2.69  -3303        85%       5792          4338       653
+    B ATR-Regime: niedrige Vola 0,5x 103287    2.52  -4019        86%       1650          3016       419
+        B ATR-Regime: hohe Vola 1,5x 169286    2.63  -6180        59%       1276          2505      -150
+    B ATR-Regime: niedrige Vola 1,5x 160710    2.75  -5522        68%        668          2854      -150
+C Pause nach 2 Verlusttagen in Folge  47015    1.49  -4422        63%        688          1306      -150
+C Pause nach 3 Verlusttagen in Folge  64446    1.76  -4914        56%        200          1434      -300
+C Pause nach 4 Verlusttagen in Folge  79946    2.03  -5478        78%       1612          2931       246
+                           D ohne Mo 120287    2.74  -4714        77%       6025          4658       350
+                           D ohne Di 109738    2.50  -4788        87%       3300          4008      1032
+                           D ohne Mi 107709    2.44  -4335        60%        462          1504      -150
+                           D ohne Do  86137    2.08  -4695        90%       1215          2658       548
+                           D ohne Fr 104123    2.43  -5288        75%       3340          4049       363
+              E nach Verlusttag 0,5x  71195    2.34  -3734        89%       4287          3601      1013
+               E nach Gewinntag 0,5x 126773    2.85  -3614        87%       5396          4498       709

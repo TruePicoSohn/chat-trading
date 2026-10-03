@@ -627,3 +627,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Je Baustein kein signifikanter Zerfall (t zwischen -1,4 und +1,3). Leicht abnehmend: C (-12 $/Trade/Jahr, t -1,3; PF 1,44 vs. 1,58) und N3 (t -1,4). Steigend: L, I.
   Schwaechste Konstanz: B und C (64 % der Halbjahre im Plus), W 73 %; P, L, I 91 %.
   → **Lektion 70: Der Plan zerfaellt nicht. C und N3 beobachten (leicht fallend), aber kein Grund zum Abschalten.**
+
+# Runde 334 (Zyklus 27): EQUITY-CURVE-TRADING und REGIME-GROESSE fuer den Plan
+- Kapitalkurven-Filter (10/20/50 Tage) senkt die Sharpe von 2,74 auf 1,80-2,63; Pausen nach 2-4 Verlusttagen 1,49-2,03 -> schaedlich (der Plan erholt sich schnell, Pausen verpassen die Erholung).
+- ATR-Regime-Groesse, Wochentag weglassen, nach Gewinn/Verlust kleiner: Sharpe 2,08-2,85, kein klares Muster; Lucid-Mediane springen zufaellig (ohne Mo 6.025 $, ohne Mi 462 $) -> Rauschen.
+  → **Lektion 71: Den Plan NICHT nach seiner eigenen Kapitalkurve oder nach Verlustserien an-/abschalten. Einziger robuster Groessen-Hebel bleibt: Funded kleiner (r325b).**
