@@ -597,3 +597,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Bestanden (alle 3 Zeitraeume > 1): 12h 46 %, 1D 67 %, 2D 100 % der Nachbarn; laengere Ichimoku (10/30/60, 12/36/72) und Chop < 45 am stabilsten (92 %).
 - Standard 9/26/52, Chop 14 < 50: PF 1,25/1,25/1,63, 100 EUR -> 188 EUR (5 J.), max. Rueckgang -21 %, 17 % der Zeit investiert, ~15 Kaeufe/Jahr.
   -> pine/btc-ichimoku-long-chop.pine (Tageschart BINANCE:BTCUSDT, Alarme Kaufen/Verkaufen fuer manuelle Ausfuehrung).
+
+# Runde 328 (Zyklus 23): "FUEHRUNG" ALS FILTER FUER DIE PLAN-BAUSTEINE (Trade nur, wenn MNQ in Trade-Richtung staerker als ES ist; seit 18:00 / Vortagsschluss / 09:30 / 60 Min)
+- **EIGENER FEHLER, sofort korrigiert:** 'ein' in der Plan-Trade-Liste ist die SCHLUSSZEIT der Einstiegskerze; der erste Lauf nahm die Minute danach (1 Minute Blick voraus) und
+  zeigte z. B. P "hinkt" = -966 $. Korrigiert: P "hinkt" +3.111 $ (1,26/1,07/0,63), P "fuehrt" 1,58/1,46/2,15 (ohne Filter 1,48/1,33/1,60) bei 94 % des Gewinns.
+  C: "fuehrt seit 18:00" 2,41/1,82/2,33 (ohne 1,83/1,30/1,50), "hinkt" -1.188 $. Gesamtplan: fuehrt 1,74/1,53/2,24 vs. hinkt 1,26/1,25/1,34. Zufallsfilter besser in ~10-13 %.
+- r328b Lucid: Filter nur C 1.899 $ Median (wie Plan), P+C 6.036 $ (!), P+C+B 2.190 $, alle 1.283 $ - Sharpe kaum veraendert (2,74 -> 2,75-2,77).
+  -> Die Lucid-Pfad-Kennzahl springt zwischen aehnlichen Varianten stark = Rauschen. Fuehrungs-Filter: Beobachtung, nicht uebernehmen.
+  → **Lektion 67: Einzelne Lucid-Mediane sind pfadabhaengig und verrauscht. Nur Ergebnisse uebernehmen, die ueber viele Varianten UND Startjahre gleich ausfallen (wie "Funded kleiner").**
