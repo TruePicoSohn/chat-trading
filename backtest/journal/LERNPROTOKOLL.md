@@ -740,3 +740,18 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Auswahl-Test: Top 15 London PF Test 1,55, aber Basis-Auswahl 2,10 (= Long-Drift nachts 2026, keine Orderflow-Kante). Range/Renko 4-8 stark negativ.
 - Bedingungen: nur Bestaetigung (+0,03 PF) und POC (+0,02) minimal hilfreich; Delta-Divergenz/Farbe/Docht-Delta wirkungslos.
   → **Lektion 85: Ausserhalb NY-Vormittag (2-Min) hat das Absorptions-Setup keine Kante - in keiner Sitzung, keinem Chart.**
+### Standard-Kennzahlen (Nutzerwunsch, ab Runde 354): nacht/metriken.py
+- Zeitraum, Trades, Trades/Tag, Winrate, Profitfaktor, Schnitt/Trade, PnL/Tag, max. Gewinn-/Verlustserie (Trades), bester/schlechtester Tag,
+  max. Plus-Tage-Serie, max. Einkommen in einer Plus-Tage-Serie, max. Minus-Tage-Serie, max. Rueckgang. Bei Summen-Kreuztests Serien nur fuer die besten nachrechnen.
+### Runde 353: 19 Indikator-Scalps direkt auf Tick 500/1000/2000, Range 8/16, Renko 8/16, alle Sitzungen (MNQ-Ticks 01-09/2026)
+- Bestanden 0,4 % = Muenze 0,4 %; Median -1,75 Pkt/Trade; je Sitzung/Chart Median -10 bis -186 $/Tag je MNQ, fast nichts positiv.
+  → **Lektion 86: Auch auf Tick-/Range-/Renko-Charts keine Indikator-Scalp-Kante - die Kosten bei vielen kleinen Trades entscheiden.**
+### Runde 356: Key-Level-Filter (VAH/VAL/POC Vortag, PDH/PDL, pwVAH/pwVAL/pwPOC, Sitzungs-/Wochen-VWAP) auf den Plan (5 Jahre)
+- Plan-Trades an einem Level (<=4 Pkt, 15 % der Trades): PF 1,67 vs. ohne Level 1,65 -> kein Unterschied; PnL/Tag faellt auf 19 $ (von 101 $ ohne Netting).
+- Einzelne Level (POC, PDH, Sitzungs-VWAP) PF > 2, aber nur 1-4 % der Trades; VAH/VAL schlechter (PF 0,85-1,06). W an Leveln deutlich schlechter.
+  → **Lektion 87: Key-Level als Pflicht-Filter verbessert den Plan nicht; er kostet 85 % der Trades.**
+### Runde 352: 34 TradingView-Indikatoren (5m/15m) x HTF-Zustaende (60m/240m/1D) in 11 Zeitfenstern rund um die Uhr, MNQ 5 Jahre
+- Bestanden je Fenster 0,9-4,4 % vs Muenze 1,3-5,3 % -> insgesamt keine Kante; Auswahl-Test gemischt (00-02: 1,69, 11:30-13:30: 2,59, aber 09:30-11:30: 0,88).
+- Einziges stabiles Buendel: 18-20 Uhr NY (Globex-Start), Supertrend 10/3 (5m) Wechsel bzw. Squeeze-Ausloesung (15m) GEGEN den Tagestrend-Zustand, 2 h halten:
+  PF 1,6-2,2 / 1,8-2,4 / 1,1-1,5 ueber viele verschiedene Tagesfilter (Laguerre, Force, SSL, TSI, ZLEMA, VWMA ...), ~45 Trades/Jahr -> Kandidat, nur Beobachtung.
+  → **Lektion 88: TV-Indikatoren sind zu keiner Uhrzeit allgemein besser als Muenze. Kandidat: Gegentrend-Supertrend zum Globex-Start (18-20 NY).**

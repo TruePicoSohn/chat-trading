@@ -10,3 +10,181 @@ MNQ 5min WaveTrend Wechsel 84s, Zeilen 57588
 MNQ 5min Chandelier 22/3 Wechsel 93s, Zeilen 65816
 MNQ 5min Range Filter 100/3 Wechsel 101s, Zeilen 74044
 MNQ 5min Squeeze-Momentum Wechsel 109s, Zeilen 82272
+MNQ 5min McGinley 14 Wechsel 119s, Zeilen 90500
+MNQ 5min Schaff Trend Cycle Wechsel 128s, Zeilen 98728
+MNQ 5min Ehlers Fisher Wechsel 139s, Zeilen 106956
+MNQ 5min KST Wechsel 148s, Zeilen 115184
+MNQ 5min TSI Wechsel 156s, Zeilen 123412
+MNQ 5min Laguerre-RSI Wechsel 166s, Zeilen 131640
+MNQ 5min SMI Wechsel 177s, Zeilen 139868
+MNQ 5min Vortex Wechsel 186s, Zeilen 148096
+MNQ 5min Elder Impulse Wechsel 195s, Zeilen 156324
+MNQ 5min Alligator Wechsel 195s, Zeilen 156324
+MNQ 5min ALMA 9/21 Wechsel 205s, Zeilen 164552
+MNQ 5min ZLEMA 21 Wechsel 215s, Zeilen 172780
+MNQ 5min VWMA 20 Wechsel 225s, Zeilen 181008
+MNQ 5min Coppock Wechsel 234s, Zeilen 189236
+MNQ 5min DPO 20 Wechsel 243s, Zeilen 197464
+MNQ 5min Klinger Wechsel 253s, Zeilen 205692
+MNQ 5min Force Index 13 Wechsel 265s, Zeilen 213920
+MNQ 5min RVI 10 Wechsel 279s, Zeilen 222148
+MNQ 5min Connors-RSI Wechsel 295s, Zeilen 230376
+MNQ 5min Effizienz > 0,3 mit Richtung Wechsel 296s, Zeilen 230952
+MNQ 5min Nadaraya-Watson Wechsel 308s, Zeilen 239180
+MNQ 5min WaveTrend Kreuz in Extremzone (+-53) 317s, Zeilen 247244
+MNQ 5min Squeeze-Ausloesung 328s, Zeilen 255472
+MNQ 5min STC 25/75 Rueckkehr 338s, Zeilen 263700
+MNQ 5min Laguerre 0,2/0,8 Rueckkehr 350s, Zeilen 271928
+MNQ 5min Connors-RSI 10/90 Rueckkehr 360s, Zeilen 280156
+MNQ 5min Nadaraya-Watson-Huelle Beruehrung -> Umkehr 370s, Zeilen 288384
+MNQ 5min Williams-Fraktal-Ausbruch 382s, Zeilen 296612
+MNQ 5min Camarilla H3/L3 faden 391s, Zeilen 304804
+MNQ 5min Camarilla H4/L4 Ausbruch 399s, Zeilen 312836
+/home/user/chat-trading/backtest/nacht/r352.py:128: RuntimeWarning: invalid value encountered in cast
+  flip = lambda s: np.where((s != np.r_[0, s[:-1]]) & (s != 0) & (np.r_[0, s[:-1]] != 0), s, 0).astype(np.int8)
+MNQ 15min Supertrend 10/3 Wechsel 408s, Zeilen 320208
+MNQ 15min UT Bot 1/10 Wechsel 416s, Zeilen 328436
+MNQ 15min HalfTrend (vereinf.) Wechsel 425s, Zeilen 336664
+MNQ 15min SSL-Kanal 10 Wechsel 434s, Zeilen 344892
+MNQ 15min QQE (RSI6-EMA5 vs 50) Wechsel 442s, Zeilen 353120
+MNQ 15min Hull 55 Wechsel 449s, Zeilen 361328
+MNQ 15min WaveTrend Wechsel 458s, Zeilen 369556
+MNQ 15min Chandelier 22/3 Wechsel 465s, Zeilen 377772
+MNQ 15min Range Filter 100/3 Wechsel 472s, Zeilen 385672
+MNQ 15min Squeeze-Momentum Wechsel 480s, Zeilen 393884
+MNQ 15min McGinley 14 Wechsel 488s, Zeilen 402112
+MNQ 15min Schaff Trend Cycle Wechsel 495s, Zeilen 410296
+MNQ 15min Ehlers Fisher Wechsel 503s, Zeilen 418524
+MNQ 15min KST Wechsel 511s, Zeilen 426752
+MNQ 15min TSI Wechsel 520s, Zeilen 434980
+MNQ 15min Laguerre-RSI Wechsel 530s, Zeilen 443208
+MNQ 15min SMI Wechsel 540s, Zeilen 451436
+MNQ 15min Vortex Wechsel 548s, Zeilen 459664
+MNQ 15min Elder Impulse Wechsel 555s, Zeilen 467888
+MNQ 15min Alligator Wechsel 555s, Zeilen 467888
+MNQ 15min ALMA 9/21 Wechsel 563s, Zeilen 476116
+MNQ 15min ZLEMA 21 Wechsel 572s, Zeilen 484344
+MNQ 15min VWMA 20 Wechsel 580s, Zeilen 492572
+MNQ 15min Coppock Wechsel 589s, Zeilen 500776
+MNQ 15min DPO 20 Wechsel 597s, Zeilen 509000
+MNQ 15min Klinger Wechsel 607s, Zeilen 517228
+MNQ 15min Force Index 13 Wechsel 616s, Zeilen 525456
+MNQ 15min RVI 10 Wechsel 627s, Zeilen 533684
+MNQ 15min Connors-RSI Wechsel 640s, Zeilen 541912
+MNQ 15min Effizienz > 0,3 mit Richtung Wechsel 640s, Zeilen 541912
+MNQ 15min Nadaraya-Watson Wechsel 649s, Zeilen 550140
+MNQ 15min WaveTrend Kreuz in Extremzone (+-53) 656s, Zeilen 556756
+MNQ 15min Squeeze-Ausloesung 665s, Zeilen 564852
+MNQ 15min STC 25/75 Rueckkehr 676s, Zeilen 573052
+MNQ 15min Laguerre 0,2/0,8 Rueckkehr 688s, Zeilen 581272
+MNQ 15min Connors-RSI 10/90 Rueckkehr 698s, Zeilen 589364
+MNQ 15min Nadaraya-Watson-Huelle Beruehrung -> Umkehr 708s, Zeilen 595908
+MNQ 15min Williams-Fraktal-Ausbruch 719s, Zeilen 604136
+MNQ 15min Camarilla H3/L3 faden 730s, Zeilen 612316
+MNQ 15min Camarilla H4/L4 Ausbruch 739s, Zeilen 619980
+
+Je Zeitfenster (NY): Anteil bestanden (PF>1 in Lernen, Pruefen, Test) Indikator vs Muenze
+Kontrolle    Muenze  mit  Vorsprung
+Fenster                            
+00-02           1.7  2.2        0.5
+02-04           2.4  2.0       -0.3
+04-06           2.0  2.8        0.8
+06-08           2.8  2.0       -0.9
+08:00-09:30     5.3  4.2       -1.1
+09:30-11:30     4.8  4.4       -0.4
+11:30-13:30     4.3  2.5       -1.8
+13:30-15:30     4.8  2.5       -2.3
+18-20           2.4  2.2       -0.2
+20-22           1.9  1.4       -0.5
+22-24           1.3  0.9       -0.4
+
+Je Indikator (Ausloeser): bestanden mit / Muenze
+                                             mit  Muenze
+Ausloeser                                               
+ALMA 9/21 Wechsel                            1.3     1.9
+Camarilla H3/L3 faden                        4.0     4.8
+Camarilla H4/L4 Ausbruch                     5.4     7.3
+Chandelier 22/3 Wechsel                      2.5     3.8
+Connors-RSI 10/90 Rueckkehr                  5.7     4.7
+Connors-RSI Wechsel                          0.7     1.3
+Coppock Wechsel                              3.9     3.4
+DPO 20 Wechsel                               2.0     3.1
+Effizienz > 0,3 mit Richtung Wechsel         0.0     8.3
+Ehlers Fisher Wechsel                        0.9     1.7
+Elder Impulse Wechsel                        3.3     3.4
+Force Index 13 Wechsel                       1.8     2.4
+HalfTrend (vereinf.) Wechsel                 1.1     2.8
+Hull 55 Wechsel                              2.2     3.6
+KST Wechsel                                  1.5     3.1
+Klinger Wechsel                              1.4     2.2
+Laguerre 0,2/0,8 Rueckkehr                   1.9     2.3
+Laguerre-RSI Wechsel                         0.9     2.1
+McGinley 14 Wechsel                          1.2     2.5
+Nadaraya-Watson Wechsel                      1.1     2.2
+Nadaraya-Watson-Huelle Beruehrung -> Umkehr  6.3     4.6
+QQE (RSI6-EMA5 vs 50) Wechsel                1.3     2.5
+RVI 10 Wechsel                               0.9     1.3
+Range Filter 100/3 Wechsel                   5.0     5.6
+SMI Wechsel                                  1.1     1.7
+SSL-Kanal 10 Wechsel                         1.7     2.5
+STC 25/75 Rueckkehr                          3.1     3.7
+Schaff Trend Cycle Wechsel                   2.3     3.9
+Squeeze-Ausloesung                           5.2     4.0
+Squeeze-Momentum Wechsel                     3.4     3.3
+Supertrend 10/3 Wechsel                      4.1     5.0
+TSI Wechsel                                  2.0     3.0
+UT Bot 1/10 Wechsel                          1.3     2.3
+VWMA 20 Wechsel                              1.3     1.9
+Vortex Wechsel                               3.1     2.6
+WaveTrend Kreuz in Extremzone (+-53)         6.3     5.3
+WaveTrend Wechsel                            1.6     2.0
+Williams-Fraktal-Ausbruch                    1.5     2.3
+ZLEMA 21 Wechsel                             1.0     1.9
+  Auswahl-Test 00-02        mit    : Top 30 -> PF 2026 Median 1.69 (63% > 1)
+  Auswahl-Test 00-02        Muenze : Top 30 -> PF 2026 Median 0.93 (43% > 1)
+  Auswahl-Test 02-04        mit    : Top 30 -> PF 2026 Median 1.17 (63% > 1)
+  Auswahl-Test 02-04        Muenze : Top 30 -> PF 2026 Median 0.68 (30% > 1)
+  Auswahl-Test 04-06        mit    : Top 30 -> PF 2026 Median 0.92 (47% > 1)
+  Auswahl-Test 04-06        Muenze : Top 30 -> PF 2026 Median 0.89 (40% > 1)
+  Auswahl-Test 06-08        mit    : Top 30 -> PF 2026 Median 1.40 (67% > 1)
+  Auswahl-Test 06-08        Muenze : Top 30 -> PF 2026 Median 0.76 (37% > 1)
+  Auswahl-Test 08:00-09:30  mit    : Top 30 -> PF 2026 Median 1.05 (53% > 1)
+  Auswahl-Test 08:00-09:30  Muenze : Top 30 -> PF 2026 Median 0.82 (40% > 1)
+  Auswahl-Test 09:30-11:30  mit    : Top 30 -> PF 2026 Median 0.88 (30% > 1)
+  Auswahl-Test 09:30-11:30  Muenze : Top 30 -> PF 2026 Median 1.10 (53% > 1)
+  Auswahl-Test 11:30-13:30  mit    : Top 30 -> PF 2026 Median 2.59 (87% > 1)
+  Auswahl-Test 11:30-13:30  Muenze : Top 30 -> PF 2026 Median 0.85 (47% > 1)
+  Auswahl-Test 13:30-15:30  mit    : Top 30 -> PF 2026 Median 0.81 (37% > 1)
+  Auswahl-Test 13:30-15:30  Muenze : Top 30 -> PF 2026 Median 0.83 (37% > 1)
+  Auswahl-Test 18-20        mit    : Top 30 -> PF 2026 Median 0.86 (30% > 1)
+  Auswahl-Test 18-20        Muenze : Top 30 -> PF 2026 Median 0.84 (40% > 1)
+  Auswahl-Test 20-22        mit    : Top 30 -> PF 2026 Median 1.24 (57% > 1)
+  Auswahl-Test 20-22        Muenze : Top 30 -> PF 2026 Median 0.88 (37% > 1)
+  Auswahl-Test 22-24        mit    : Top 30 -> PF 2026 Median 0.71 (30% > 1)
+  Auswahl-Test 22-24        Muenze : Top 30 -> PF 2026 Median 0.82 (33% > 1)
+    Fenster   LTF                            Ausloeser                 HTF_Filter          Modus  Halten   N  PF_L  PF_P  PF_T  besteht
+      18-20  5min              Supertrend 10/3 Wechsel            1D Laguerre-RSI widersprechend    7200 227  2.16  1.95  1.53     True
+      18-20  5min              Supertrend 10/3 Wechsel          1D Force Index 13 widersprechend    7200 229  1.93  2.12  1.22     True
+      18-20 15min                   Squeeze-Ausloesung            1D Laguerre-RSI widersprechend    7200 157  1.82  1.84  1.33     True
+      18-20  5min              Supertrend 10/3 Wechsel         1D Nadaraya-Watson widersprechend    7200 223  1.81  1.92  1.13     True
+      04-06 15min          Connors-RSI 10/90 Rueckkehr            1D SSL-Kanal 10 widersprechend    1800 150  1.80  1.94  1.07     True
+      18-20  5min              Supertrend 10/3 Wechsel            1D SSL-Kanal 10 widersprechend    7200 233  1.92  1.78  1.23     True
+      18-20 15min                   Squeeze-Ausloesung           240min WaveTrend widersprechend    7200 165  1.77  2.08  1.14     True
+      18-20 15min                   Squeeze-Ausloesung         60min SSL-Kanal 10 widersprechend    7200 153  1.80  1.76  1.20     True
+      18-20 15min                   Squeeze-Ausloesung 60min HalfTrend (vereinf.) widersprechend    7200 150  2.24  1.71  1.27     True
+      18-20 15min                   Squeeze-Ausloesung               60min Vortex widersprechend    7200 154  2.27  1.71  1.07     True
+      18-20  5min              Supertrend 10/3 Wechsel                     1D TSI widersprechend    7200 227  1.67  1.97  1.21     True
+      06-08 15min              Chandelier 22/3 Wechsel             1D Connors-RSI widersprechend    7200 238  2.05  1.66  1.36     True
+08:00-09:30  5min WaveTrend Kreuz in Extremzone (+-53)               1D Alligator widersprechend    7200 216  1.77  1.64  1.32     True
+      18-20  5min              Supertrend 10/3 Wechsel            60min Alligator widersprechend    7200 175  1.64  2.38  1.06     True
+      04-06 15min          Connors-RSI 10/90 Rueckkehr                 1D Hull 55 widersprechend    1800 152  1.78  1.63  1.10     True
+      06-08  5min           Range Filter 100/3 Wechsel                  60min SMI     zustimmend    7200 235  1.63  1.77  1.06     True
+      04-06 15min          Connors-RSI 10/90 Rueckkehr         1D Chandelier 22/3 widersprechend    1800 158  1.62  1.69  1.11     True
+      04-06 15min          Connors-RSI 10/90 Rueckkehr    1D HalfTrend (vereinf.) widersprechend    1800 151  1.66  1.60  1.32     True
+      02-04  5min WaveTrend Kreuz in Extremzone (+-53)           1D Elder Impulse widersprechend    7200 198  1.60  1.71  1.10     True
+      18-20  5min              Supertrend 10/3 Wechsel                 1D VWMA 20 widersprechend    7200 226  1.59  1.80  1.08     True
+      18-20  5min              Supertrend 10/3 Wechsel                1D ZLEMA 21 widersprechend    7200 236  1.57  1.85  1.22     True
+      18-20  5min              Supertrend 10/3 Wechsel     240min Supertrend 10/3 widersprechend    7200 224  1.61  1.56  1.25     True
+      18-20 15min                   Squeeze-Ausloesung         60min Laguerre-RSI widersprechend    7200 160  1.55  1.58  1.13     True
+      18-20 15min                   Squeeze-Ausloesung              60min Coppock widersprechend    7200 158  2.05  1.54  1.06     True
+      18-20 15min                   Squeeze-Ausloesung                  1D RVI 10 widersprechend    7200 151  1.59  1.53  1.47     True
