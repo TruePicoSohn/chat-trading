@@ -450,3 +450,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - NY-Fed-Uebernacht-Drift auf MNQ: long ab 18:00/01:00/02:00/03:00 = nur der allgemeine Long-Drift (PF ~1,0-1,2), "nach Verkaufsdruck am Schluss" SCHLECHTER (0,75-0,95).
 - BTC: allein 3,6 % vs. Muenze 4,6 %, auch mit 1-3 Tagen Halten. Echte Taker-Daten (CVD, Divergenz, Absorption, Taker-Quote) = kein Vorteil.
   → **Lektion 47: Volumen und Orderfluss (auch ECHTER Kaeufer/Verkaeufer-Fluss bei BTC ueber 5 Jahre) sagen die naechsten Stunden/Tage nicht voraus. Bestaetigt r291 (MNQ-Ticks).**
+
+# Runde 307 (Zyklus 4): 15 klassische Chartformationen (Bulkowski/Edwards-Magee/Sperandeo; ZigZag-Wendepunkte erst nach Bestaetigung) x 1/5/15/60 Min x mit/gegen
+- MNQ allein 6,9 % vs. Muenze 5,3 %; zustimmend 11,3 % vs. 7,5 %, aber Auswahl-Test 0,61 vs. Muenze 1,07; Paare = Muenze -> nichts.
+- BTC allein 4,3 % vs. 3,1 %; Auswahl zustimmend 1,36 vs. 0,88 (wieder nur der Tagestrend). Auffaellig: "CHoCH 60m mitgehen, 1 Tag halten" PF 1,40/1,37/1,50 (259 Trades, p = 0,014 gegen 500 Muenzen).
+- r307b Robustheit: 30m 0,89/0,96/0,90, 45m 1,13/0,73/0,96 -> KEIN Plateau, nur die eine Einstellung -> verworfen (bei ~800 Varianten erwartet man solche p-Werte).
+  → **Lektion 48: Chartformationen (Dreiecke, Flaggen, Kopf-Schulter, Doppel-Tops, BOS/CHoCH ...) sind auf MNQ und BTC intraday Muenzwurf. Einzelne Treffer ohne Nachbar-Plateau = Zufall.**

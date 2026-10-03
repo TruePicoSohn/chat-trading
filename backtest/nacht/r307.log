@@ -1,0 +1,112 @@
+MNQ 120 Setups 6s
+MNQ fertig 10s
+BTC 120 Setups 12s
+BTC fertig 71s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           304      0.053  0.986  0.948  0.959
+                         mit              304      0.069  0.956  0.940  0.946
+2 Regime                 Muenze          1112      0.081  0.964  0.942  0.956
+                         mit             1112      0.074  0.956  0.948  0.948
+2 Tagesfilter gegen      Muenze          2280      0.073  0.959  0.948  0.956
+                         mit             2280      0.045  0.935  0.903  0.882
+2 Tagesfilter zustimmend Muenze          2280      0.075  0.958  0.953  0.939
+                         mit             2280      0.113  0.993  0.989  1.018
+3 Paar                   Muenze          7912      0.071  0.954  0.928  0.943
+                         mit             7912      0.066  0.954  0.932  0.933
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.92 (40% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.88 (27% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.87 (27% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.74 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.90 (33% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.68 (33% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.07 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.61 (3% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.99 (17% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.88 (20% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                 Setup                 Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                  3 Paar Steigendes/fallendes Dreieck 5m -> mit + ABC-Ruecksetzer kaufen/verkaufen 5m -> gegen                      -            Sitzungsende  83 1.743 2.298 1.700   15  3684.0
+                  3 Paar                           Megafon (faden) 1m -> gegen + Rechteck-Ausbruch 1m -> gegen                      -                  60 Min 125 1.638 2.001 1.316   15  3233.0
+                  3 Paar Steigendes/fallendes Dreieck 5m -> mit + ABC-Ruecksetzer kaufen/verkaufen 5m -> gegen                      -            Stop 0,5 ATR  83 1.592 1.673 1.700   15  2849.0
+                  3 Paar Steigendes/fallendes Dreieck 5m -> mit + ABC-Ruecksetzer kaufen/verkaufen 5m -> gegen                      - Stop 0,3 ATR / Ziel 0,6  83 1.496 1.759 1.707   15  2390.0
+     2 Tagesfilter gegen                                                                      Keil 5m -> gegen           SMA200-Trend            Sitzungsende 248 1.473 1.671 1.288   37  7623.0
+                1 allein                                                         Rechteck-Ausbruch 1m -> gegen                      -                  60 Min 210 1.459 1.838 1.229   25  4909.0
+2 Tagesfilter zustimmend                                                         Dreifach-Top/-Boden 1m -> mit         5-Tage-Rendite            Sitzungsende 324 1.442 1.452 1.805   47 10030.0
+                  3 Paar                                      Flagge 1m -> gegen + Strukturbruch BOS 5m -> mit                      -            Stop 0,5 ATR 201 1.454 1.427 2.850   15  7116.0
+                  3 Paar                               Charakterwechsel CHoCH 1m -> mit + V-Umkehr 1m -> gegen                      -                  60 Min 111 1.496 1.414 2.020   15  3243.0
+                  3 Paar                  Megafon (faden) 1m -> gegen + Steigendes/fallendes Dreieck 5m -> mit                      -            Sitzungsende 214 1.390 1.466 1.482   37  5886.0
+                  3 Paar                  Megafon (faden) 1m -> gegen + Steigendes/fallendes Dreieck 5m -> mit                      -            Stop 0,5 ATR 213 1.569 1.381 1.470   37  6037.0
+                  3 Paar                         Strukturbruch BOS 1m -> mit + Symmetrisches Dreieck 5m -> mit                      - Stop 0,3 ATR / Ziel 0,6 349 1.493 1.378 2.162   46  9956.0
+                  3 Paar                           Drei Antriebe 1m -> gegen + Symmetrisches Dreieck 5m -> mit                      - Stop 0,3 ATR / Ziel 0,6 357 1.374 1.594 2.216   47 10921.0
+                  3 Paar                                   Kopf-Schulter 5m -> mit + Drei Antriebe 5m -> gegen                      - Stop 0,3 ATR / Ziel 0,6 115 1.370 1.510 1.660   19  2740.0
+                  3 Paar          Dreifach-Top/-Boden 1m -> mit + ABC-Ruecksetzer kaufen/verkaufen 5m -> gegen                      -                  60 Min 127 1.758 1.366 1.118   16  2240.0
+     2 Tagesfilter gegen                                                          2B Fehlausbruch 15m -> gegen            SMA50-Trend            Sitzungsende 159 1.355 1.418 1.041   29  2232.0
+2 Tagesfilter zustimmend                                          ABC-Ruecksetzer kaufen/verkaufen 5m -> gegen         5-Tage-Rendite Stop 0,3 ATR / Ziel 0,6 322 1.351 1.366 1.649   34  7782.0
+                  3 Paar                                    Dreifach-Top/-Boden 1m -> mit + Flagge 1m -> gegen                      -                  60 Min 138 1.349 1.583 1.042   25  2288.0
+                2 Regime                                                             Kopf-Schulter 5m -> gegen Vola hoch (ATR5>ATR20)                  60 Min 106 1.346 2.325 1.110   20  2275.0
+                  3 Paar                               Doppel-Top/-Boden 1m -> gegen + Kopf-Schulter 5m -> mit                      -            Stop 0,5 ATR 116 1.392 1.346 1.040   23  1896.0
+                  3 Paar                                        Dreifach-Top/-Boden 1m -> mit + Keil 1m -> mit                      -            Stop 0,5 ATR 337 1.356 1.336 1.086   51  6826.0
+                  3 Paar                         Keil 1m -> mit + ABC-Ruecksetzer kaufen/verkaufen 5m -> gegen                      -            Stop 0,5 ATR 314 1.335 1.509 1.243   45  7731.0
+                  3 Paar                             Drei Antriebe 1m -> mit + Dreifach-Top/-Boden 5m -> gegen                      -                  60 Min  66 1.352 1.334 1.040   15   704.0
+2 Tagesfilter zustimmend                                                Steigendes/fallendes Dreieck 5m -> mit            SMA50-Trend            Stop 0,5 ATR 229 1.377 1.332 1.676   36  5249.0
+                  3 Paar                      Kopf-Schulter 5m -> mit + Steigendes/fallendes Dreieck 5m -> mit                      -            Stop 0,5 ATR  89 1.322 1.469 1.091   15  1420.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 13 von 76 | Muenze: 14
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           770      0.031  0.903  0.896  0.878
+                         mit              770      0.043  0.901  0.898  0.871
+2 Regime                 Muenze          2982      0.037  0.900  0.892  0.879
+                         mit             2982      0.049  0.895  0.887  0.876
+2 Tagesfilter gegen      Muenze          5915      0.039  0.894  0.889  0.868
+                         mit             5915      0.015  0.861  0.896  0.718
+2 Tagesfilter zustimmend Muenze          5915      0.039  0.896  0.890  0.874
+                         mit             5915      0.073  0.935  0.885  1.055
+3 Paar                   Muenze         35700      0.040  0.888  0.877  0.857
+                         mit            35700      0.041  0.888  0.880  0.851
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.82 (30% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.04 (53% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.99 (33% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.17 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.72 (23% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.29 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.88 (27% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.36 (63% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.01 (30% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 3.35 (33% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                      Setup                        Filter           Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                  3 Paar          Rechteck-Ausbruch 1m -> gegen + Charakterwechsel CHoCH 60m -> mit                             -      3 Tage halten  58 1.939 2.223 1.372   15  5338.0
+                  3 Paar              Symmetrisches Dreieck 5m -> mit + Rechteck-Ausbruch 5m -> mit                             -       1 Tag halten 150 1.902 1.989 2.432   25 10931.0
+                  3 Paar              Megafon (faden) 5m -> mit + Charakterwechsel CHoCH 60m -> mit                             -      3 Tage halten 125 1.901 2.285 1.046   23 12951.0
+                  3 Paar         Charakterwechsel CHoCH 15m -> mit + Strukturbruch BOS 60m -> gegen                             - 3 Tage, Stop 1 ATR 101 1.889 1.946 2.694   15 11141.0
+     2 Tagesfilter gegen                                          Charakterwechsel CHoCH 60m -> mit                  SMA200-Trend      3 Tage halten 110 1.859 1.846 1.031   20  7903.0
+2 Tagesfilter zustimmend                                          Charakterwechsel CHoCH 60m -> mit                  SMA200-Trend       1 Tag halten 113 1.822 2.085 1.348   22  5239.0
+                  3 Paar                  Doppel-Top/-Boden 1m -> mit + Rechteck-Ausbruch 5m -> mit                             -       1 Tag halten 153 2.450 1.766 1.954   16  9436.0
+                  3 Paar                    Kopf-Schulter 1m -> gegen + Rechteck-Ausbruch 5m -> mit                             -       Sitzungsende 145 1.750 3.324 1.935   21  6761.0
+                  3 Paar             Rechteck-Ausbruch 5m -> mit + Symmetrisches Dreieck 15m -> mit                             -       Stop 0,5 ATR 129 1.748 1.923 1.446   15  3641.0
+                  3 Paar    Charakterwechsel CHoCH 15m -> gegen + Charakterwechsel CHoCH 60m -> mit                             -       1 Tag halten 119 2.066 1.735 1.752   20  6869.0
+2 Tagesfilter zustimmend                                             Strukturbruch BOS 60m -> gegen                   SMA50-Trend       1 Tag halten 128 2.050 1.724 1.862   19  7648.0
+2 Tagesfilter zustimmend                                          Charakterwechsel CHoCH 60m -> mit                   SMA20-Trend      3 Tage halten 125 1.720 1.818 1.694   24 10711.0
+2 Tagesfilter zustimmend                                          Charakterwechsel CHoCH 60m -> mit                    RSI14 > 50      3 Tage halten 125 1.916 1.716 1.677   23 11677.0
+2 Tagesfilter zustimmend                                          Charakterwechsel CHoCH 60m -> mit Ichimoku (Kurs vs. 26T-Mitte)      3 Tage halten 119 2.031 1.706 1.397   25 11204.0
+2 Tagesfilter zustimmend                                             Strukturbruch BOS 60m -> gegen                   SMA20-Trend       1 Tag halten 129 1.758 1.705 2.489   21  7068.0
+                  3 Paar              Megafon (faden) 5m -> mit + Charakterwechsel CHoCH 60m -> mit                             -       1 Tag halten 125 1.700 1.930 1.077   23  5929.0
+                  3 Paar             Charakterwechsel CHoCH 60m -> mit + 2B Fehlausbruch 60m -> mit                             -      3 Tage halten  92 1.688 1.689 4.535   15  9264.0
+2 Tagesfilter zustimmend                                             Strukturbruch BOS 60m -> gegen Ichimoku (Kurs vs. 26T-Mitte)       1 Tag halten 135 1.673 1.738 2.489   21  7061.0
+                  3 Paar              Symmetrisches Dreieck 5m -> mit + Rechteck-Ausbruch 5m -> mit                             -       Stop 0,5 ATR 148 1.759 1.666 2.860   25  6095.0
+                  3 Paar                    Kopf-Schulter 5m -> gegen + Rechteck-Ausbruch 5m -> mit                             -       Stop 0,5 ATR 112 1.659 2.720 1.767   17  4852.0
+                  3 Paar Steigendes/fallendes Dreieck 1m -> mit + Charakterwechsel CHoCH 60m -> mit                             -      3 Tage halten 132 2.489 1.637 1.024   21 13143.0
+                  3 Paar                Drei Antriebe 5m -> mit + Charakterwechsel CHoCH 60m -> mit                             -       1 Tag halten 115 1.724 1.636 1.475   17  5207.0
+                  3 Paar          Strukturbruch BOS 1m -> gegen + Charakterwechsel CHoCH 60m -> mit                             -       1 Tag halten 133 2.180 1.628 1.916   22  7430.0
+                  3 Paar     Charakterwechsel CHoCH 5m -> gegen + Charakterwechsel CHoCH 60m -> mit                             -       1 Tag halten 129 1.626 1.949 1.345   18  6051.0
+                  3 Paar             Megafon (faden) 15m -> mit + Charakterwechsel CHoCH 60m -> mit                             -      3 Tage halten 108 1.985 1.625 1.635   20 11542.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 18 von 110 | Muenze: 23
