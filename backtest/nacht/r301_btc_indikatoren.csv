@@ -1,0 +1,1576 @@
+TF,Regel,Filter,Modus,Kontrolle,Wechsel_Jahr,Zeit_im_Markt,PF_L,%_L,PF_P,%_P,PF_T,%_T,besteht
+1h,Supertrend 10/3,kein,L/S Vantage,mit,147.9,1.0,1.0,-4.2,0.99,-17.6,1.0,2.9,False
+1h,Supertrend 10/3,kein,L/S Vantage,gegen,147.9,1.0,0.98,-57.4,0.98,-42.2,0.97,-23.6,False
+1h,Supertrend 10/3,kein,L/S Vantage,Muenze,135.3,0.69,0.99,-24.7,0.95,-76.9,1.01,6.1,False
+1h,Supertrend 10/3,kein,Long Binance,mit,74.0,0.48,0.98,-21.4,1.01,11.3,0.98,-6.2,False
+1h,Supertrend 10/3,kein,Long Binance,Muenze,38.1,0.46,0.98,-34.5,1.01,10.8,1.1,23.1,False
+1h,Supertrend 10/3,ADX>25,L/S Vantage,mit,153.9,0.53,1.06,95.6,1.03,46.5,1.0,-2.1,False
+1h,Supertrend 10/3,ADX>25,L/S Vantage,gegen,153.9,0.53,0.91,-155.5,0.93,-100.6,0.95,-19.8,False
+1h,Supertrend 10/3,ADX>25,L/S Vantage,Muenze,136.5,0.68,0.98,-46.4,0.99,-19.5,0.92,-51.4,False
+1h,Supertrend 10/3,ADX>25,Long Binance,mit,76.6,0.25,1.06,44.4,1.04,22.2,1.0,-0.3,False
+1h,Supertrend 10/3,ADX>25,Long Binance,Muenze,37.6,0.49,0.95,-74.6,1.0,4.7,1.06,22.7,False
+1h,Supertrend 10/3,Chop<50,L/S Vantage,mit,412.9,0.55,0.96,-59.4,0.96,-58.7,1.0,-2.2,False
+1h,Supertrend 10/3,Chop<50,L/S Vantage,gegen,412.9,0.55,0.94,-92.9,0.94,-82.7,0.9,-47.5,False
+1h,Supertrend 10/3,Chop<50,L/S Vantage,Muenze,364.9,0.66,0.92,-156.4,0.98,-26.0,0.91,-46.4,False
+1h,Supertrend 10/3,Chop<50,Long Binance,mit,199.2,0.27,0.91,-75.5,0.94,-40.8,0.97,-6.5,False
+1h,Supertrend 10/3,Chop<50,Long Binance,Muenze,100.1,0.52,0.98,-30.3,1.05,62.4,0.96,-14.7,False
+1h,Supertrend 10/3,Vol hoch,L/S Vantage,mit,184.3,0.46,1.0,1.9,0.98,-34.3,1.0,2.3,False
+1h,Supertrend 10/3,Vol hoch,L/S Vantage,gegen,184.3,0.46,0.95,-67.2,0.98,-34.4,0.95,-26.7,False
+1h,Supertrend 10/3,Vol hoch,L/S Vantage,Muenze,164.6,0.66,1.02,43.9,0.93,-117.1,1.01,4.8,False
+1h,Supertrend 10/3,Vol hoch,Long Binance,mit,89.6,0.23,1.01,8.7,0.99,-5.8,1.03,7.3,False
+1h,Supertrend 10/3,Vol hoch,Long Binance,Muenze,45.6,0.48,1.01,15.8,1.03,44.3,0.92,-38.1,False
+1h,Supertrend 10/3,SMA200-Richtung,L/S Vantage,mit,77.4,0.45,1.0,-2.9,0.99,-11.3,1.04,19.1,False
+1h,Supertrend 10/3,SMA200-Richtung,L/S Vantage,gegen,77.4,0.45,0.98,-22.7,0.98,-25.2,0.93,-29.7,False
+1h,Supertrend 10/3,SMA200-Richtung,L/S Vantage,Muenze,61.8,0.67,0.97,-55.1,1.09,151.4,0.98,-9.9,False
+1h,Supertrend 10/3,SMA200-Richtung,Long Binance,mit,43.0,0.26,1.06,25.4,1.03,25.6,1.31,12.9,True
+1h,Supertrend 10/3,SMA200-Richtung,Long Binance,Muenze,20.0,0.57,1.02,21.0,1.04,61.1,0.95,-30.6,False
+1h,Ichimoku Wolke+TK,kein,L/S Vantage,mit,287.2,0.66,0.99,-9.9,0.97,-58.3,1.02,11.7,False
+1h,Ichimoku Wolke+TK,kein,L/S Vantage,gegen,287.2,0.66,0.95,-104.5,0.98,-41.1,0.92,-43.4,False
+1h,Ichimoku Wolke+TK,kein,L/S Vantage,Muenze,247.9,0.67,1.03,57.7,1.01,12.3,0.94,-36.2,False
+1h,Ichimoku Wolke+TK,kein,Long Binance,mit,140.8,0.34,0.99,-8.2,0.98,-17.8,1.02,3.9,False
+1h,Ichimoku Wolke+TK,kein,Long Binance,Muenze,71.1,0.53,1.01,12.1,1.01,17.0,0.95,-25.2,False
+1h,Ichimoku Wolke+TK,ADX>25,L/S Vantage,mit,155.0,0.43,1.05,66.5,1.0,5.3,0.99,-1.8,False
+1h,Ichimoku Wolke+TK,ADX>25,L/S Vantage,gegen,155.0,0.43,0.91,-129.1,0.95,-57.1,0.95,-18.0,False
+1h,Ichimoku Wolke+TK,ADX>25,L/S Vantage,Muenze,141.1,0.69,0.98,-41.9,0.98,-29.1,1.0,-2.8,False
+1h,Ichimoku Wolke+TK,ADX>25,Long Binance,mit,72.0,0.21,1.08,47.7,1.03,15.2,1.01,1.8,True
+1h,Ichimoku Wolke+TK,ADX>25,Long Binance,Muenze,36.9,0.53,0.95,-73.5,1.02,22.5,1.02,6.9,False
+1h,Ichimoku Wolke+TK,Chop<50,L/S Vantage,mit,351.2,0.39,0.96,-50.8,0.96,-36.2,1.1,32.3,False
+1h,Ichimoku Wolke+TK,Chop<50,L/S Vantage,gegen,351.2,0.39,0.93,-83.2,0.92,-81.3,0.81,-71.0,False
+1h,Ichimoku Wolke+TK,Chop<50,L/S Vantage,Muenze,327.1,0.69,0.98,-31.1,0.98,-34.4,1.05,26.0,False
+1h,Ichimoku Wolke+TK,Chop<50,Long Binance,mit,175.4,0.2,0.92,-46.7,0.96,-22.1,1.06,8.5,False
+1h,Ichimoku Wolke+TK,Chop<50,Long Binance,Muenze,88.9,0.53,0.93,-108.6,1.01,17.1,0.95,-24.9,False
+1h,Ichimoku Wolke+TK,Vol hoch,L/S Vantage,mit,188.0,0.32,1.01,14.6,0.96,-36.8,1.05,17.4,False
+1h,Ichimoku Wolke+TK,Vol hoch,L/S Vantage,gegen,188.0,0.32,0.92,-79.6,0.97,-33.9,0.89,-39.9,False
+1h,Ichimoku Wolke+TK,Vol hoch,L/S Vantage,Muenze,171.1,0.67,1.0,5.2,0.96,-62.7,0.88,-59.1,False
+1h,Ichimoku Wolke+TK,Vol hoch,Long Binance,mit,90.0,0.17,1.04,21.9,0.99,-6.4,1.12,18.6,False
+1h,Ichimoku Wolke+TK,Vol hoch,Long Binance,Muenze,46.6,0.49,0.94,-91.9,0.96,-45.0,1.0,-1.6,False
+1h,Ichimoku Wolke+TK,SMA200-Richtung,L/S Vantage,mit,139.6,0.32,0.98,-11.9,0.98,-18.7,1.05,14.6,False
+1h,Ichimoku Wolke+TK,SMA200-Richtung,L/S Vantage,gegen,139.6,0.32,0.95,-33.8,0.96,-39.0,0.9,-30.5,False
+1h,Ichimoku Wolke+TK,SMA200-Richtung,L/S Vantage,Muenze,122.9,0.65,1.0,-7.2,0.99,-16.4,0.95,-29.5,False
+1h,Ichimoku Wolke+TK,SMA200-Richtung,Long Binance,mit,82.0,0.2,0.99,-4.4,0.99,-11.4,1.44,14.1,False
+1h,Ichimoku Wolke+TK,SMA200-Richtung,Long Binance,Muenze,42.8,0.52,0.95,-67.3,1.0,-5.8,0.93,-35.4,False
+1h,HMA 21 Steigung,kein,L/S Vantage,mit,667.5,1.0,0.97,-98.6,0.98,-57.8,0.97,-25.0,False
+1h,HMA 21 Steigung,kein,L/S Vantage,gegen,667.5,1.0,0.94,-162.3,0.94,-158.8,0.93,-55.2,False
+1h,HMA 21 Steigung,kein,L/S Vantage,Muenze,588.1,0.66,0.92,-147.3,0.92,-147.6,0.9,-56.0,False
+1h,HMA 21 Steigung,kein,Long Binance,mit,333.8,0.5,0.91,-142.8,0.95,-67.6,0.9,-42.3,False
+1h,HMA 21 Steigung,kein,Long Binance,Muenze,162.0,0.5,0.95,-82.0,0.97,-37.4,0.96,-17.7,False
+1h,HMA 21 Steigung,ADX>25,L/S Vantage,mit,437.3,0.53,0.96,-69.6,0.96,-50.3,0.95,-22.4,False
+1h,HMA 21 Steigung,ADX>25,L/S Vantage,gegen,437.3,0.53,0.94,-101.1,0.94,-89.1,0.93,-29.8,False
+1h,HMA 21 Steigung,ADX>25,L/S Vantage,Muenze,389.7,0.65,0.91,-180.3,0.93,-124.0,0.92,-40.4,False
+1h,HMA 21 Steigung,ADX>25,Long Binance,mit,219.6,0.27,0.91,-80.8,0.92,-57.4,0.9,-22.7,False
+1h,HMA 21 Steigung,ADX>25,Long Binance,Muenze,114.4,0.51,0.98,-35.4,0.99,-7.0,0.9,-39.9,False
+1h,HMA 21 Steigung,Chop<50,L/S Vantage,mit,590.1,0.55,0.93,-106.5,0.96,-52.7,0.91,-40.9,False
+1h,HMA 21 Steigung,Chop<50,L/S Vantage,gegen,590.1,0.55,0.93,-112.8,0.91,-142.3,0.94,-29.9,False
+1h,HMA 21 Steigung,Chop<50,L/S Vantage,Muenze,511.5,0.66,0.94,-116.8,0.93,-122.4,0.87,-73.4,False
+1h,HMA 21 Steigung,Chop<50,Long Binance,mit,292.2,0.28,0.85,-128.3,0.92,-58.2,0.85,-36.6,False
+1h,HMA 21 Steigung,Chop<50,Long Binance,Muenze,141.9,0.5,0.95,-76.2,0.98,-21.2,1.05,19.7,False
+1h,HMA 21 Steigung,Vol hoch,L/S Vantage,mit,400.5,0.46,0.98,-34.0,0.95,-74.4,0.94,-31.1,False
+1h,HMA 21 Steigung,Vol hoch,L/S Vantage,gegen,400.5,0.46,0.93,-98.7,0.95,-68.6,0.95,-24.7,False
+1h,HMA 21 Steigung,Vol hoch,L/S Vantage,Muenze,347.6,0.67,0.92,-153.4,0.97,-47.0,0.94,-33.8,False
+1h,HMA 21 Steigung,Vol hoch,Long Binance,mit,202.2,0.24,0.95,-33.9,0.93,-56.4,0.91,-23.3,False
+1h,HMA 21 Steigung,Vol hoch,Long Binance,Muenze,99.9,0.51,1.01,9.2,0.98,-25.1,0.96,-16.4,False
+1h,HMA 21 Steigung,SMA200-Richtung,L/S Vantage,mit,302.6,0.45,0.98,-23.2,0.98,-31.3,1.01,5.2,False
+1h,HMA 21 Steigung,SMA200-Richtung,L/S Vantage,gegen,302.6,0.45,0.93,-74.7,0.94,-83.4,0.9,-45.4,False
+1h,HMA 21 Steigung,SMA200-Richtung,L/S Vantage,Muenze,269.5,0.67,0.97,-59.6,1.02,35.9,0.93,-36.8,False
+1h,HMA 21 Steigung,SMA200-Richtung,Long Binance,mit,181.0,0.27,0.9,-50.9,0.92,-89.2,1.13,6.6,False
+1h,HMA 21 Steigung,SMA200-Richtung,Long Binance,Muenze,86.5,0.49,1.04,56.7,1.0,1.4,0.98,-7.2,False
+1h,HMA 55 Steigung,kein,L/S Vantage,mit,281.3,1.0,1.02,60.3,1.0,-9.5,1.0,-3.5,False
+1h,HMA 55 Steigung,kein,L/S Vantage,gegen,281.3,1.0,0.94,-169.7,0.96,-94.4,0.96,-31.9,False
+1h,HMA 55 Steigung,kein,L/S Vantage,Muenze,245.7,0.67,0.96,-86.9,0.95,-89.5,1.07,35.7,False
+1h,HMA 55 Steigung,kein,Long Binance,mit,140.6,0.5,1.0,-3.1,1.0,-1.3,0.96,-14.8,False
+1h,HMA 55 Steigung,kein,Long Binance,Muenze,69.9,0.5,0.98,-25.1,0.99,-8.9,0.98,-6.9,False
+1h,HMA 55 Steigung,ADX>25,L/S Vantage,mit,212.7,0.53,1.06,97.6,0.98,-21.9,0.96,-19.2,False
+1h,HMA 55 Steigung,ADX>25,L/S Vantage,gegen,212.7,0.53,0.9,-177.9,0.96,-52.2,0.98,-9.2,False
+1h,HMA 55 Steigung,ADX>25,L/S Vantage,Muenze,198.3,0.68,0.98,-30.2,0.96,-66.7,0.97,-14.7,False
+1h,HMA 55 Steigung,ADX>25,Long Binance,mit,107.2,0.26,1.05,37.5,0.97,-18.9,0.95,-11.9,False
+1h,HMA 55 Steigung,ADX>25,Long Binance,Muenze,55.0,0.48,1.03,34.3,1.03,36.4,1.04,13.3,True
+1h,HMA 55 Steigung,Chop<50,L/S Vantage,mit,427.3,0.55,0.97,-40.0,0.97,-50.6,1.0,-1.6,False
+1h,HMA 55 Steigung,Chop<50,L/S Vantage,gegen,427.3,0.55,0.93,-118.5,0.94,-94.6,0.9,-49.6,False
+1h,HMA 55 Steigung,Chop<50,L/S Vantage,Muenze,381.1,0.67,0.97,-67.0,0.98,-37.5,1.0,-1.0,False
+1h,HMA 55 Steigung,Chop<50,Long Binance,mit,213.8,0.28,0.91,-75.1,0.95,-40.3,0.97,-7.5,False
+1h,HMA 55 Steigung,Chop<50,Long Binance,Muenze,102.3,0.5,0.95,-74.5,0.97,-34.4,0.92,-31.4,False
+1h,HMA 55 Steigung,Vol hoch,L/S Vantage,mit,236.5,0.46,0.99,-14.2,0.99,-8.7,0.95,-25.7,False
+1h,HMA 55 Steigung,Vol hoch,L/S Vantage,gegen,236.5,0.46,0.95,-67.6,0.95,-77.4,0.99,-6.6,False
+1h,HMA 55 Steigung,Vol hoch,L/S Vantage,Muenze,225.1,0.69,0.99,-16.0,0.95,-83.9,0.88,-66.4,False
+1h,HMA 55 Steigung,Vol hoch,Long Binance,mit,120.0,0.24,0.99,-6.0,1.0,-2.4,0.96,-10.5,False
+1h,HMA 55 Steigung,Vol hoch,Long Binance,Muenze,60.6,0.5,1.01,10.5,1.02,25.8,0.9,-40.3,False
+1h,HMA 55 Steigung,SMA200-Richtung,L/S Vantage,mit,135.0,0.46,1.05,51.5,0.99,-7.3,1.04,15.9,False
+1h,HMA 55 Steigung,SMA200-Richtung,L/S Vantage,gegen,135.0,0.46,0.91,-93.9,0.96,-51.3,0.92,-33.8,False
+1h,HMA 55 Steigung,SMA200-Richtung,L/S Vantage,Muenze,122.0,0.66,0.98,-47.3,1.03,55.9,0.91,-33.2,False
+1h,HMA 55 Steigung,SMA200-Richtung,Long Binance,mit,78.8,0.27,1.09,38.4,1.0,-3.6,1.33,14.9,False
+1h,HMA 55 Steigung,SMA200-Richtung,Long Binance,Muenze,41.7,0.5,0.97,-48.0,1.06,62.0,0.98,-7.9,False
+1h,KAMA 10/2/30,kein,L/S Vantage,mit,835.3,1.0,0.98,-52.7,0.98,-60.3,0.95,-42.0,False
+1h,KAMA 10/2/30,kein,L/S Vantage,gegen,835.3,1.0,0.91,-259.5,0.91,-220.6,0.93,-56.8,False
+1h,KAMA 10/2/30,kein,L/S Vantage,Muenze,748.8,0.67,0.92,-161.2,0.88,-198.1,0.86,-82.6,False
+1h,KAMA 10/2/30,kein,Long Binance,mit,417.6,0.49,0.91,-136.7,0.93,-93.0,0.87,-57.8,False
+1h,KAMA 10/2/30,kein,Long Binance,Muenze,209.9,0.53,0.94,-92.1,0.97,-35.9,0.93,-35.2,False
+1h,KAMA 10/2/30,ADX>25,L/S Vantage,mit,482.3,0.53,1.0,7.0,0.96,-49.9,0.91,-41.6,False
+1h,KAMA 10/2/30,ADX>25,L/S Vantage,gegen,482.3,0.53,0.89,-190.3,0.92,-107.5,0.96,-16.2,False
+1h,KAMA 10/2/30,ADX>25,L/S Vantage,Muenze,438.7,0.69,0.93,-140.5,0.95,-80.1,0.97,-14.4,False
+1h,KAMA 10/2/30,ADX>25,Long Binance,mit,242.2,0.26,0.95,-44.4,0.91,-65.0,0.86,-33.7,False
+1h,KAMA 10/2/30,ADX>25,Long Binance,Muenze,120.0,0.5,0.95,-74.3,0.99,-12.2,0.94,-30.4,False
+1h,KAMA 10/2/30,Chop<50,L/S Vantage,mit,641.9,0.55,0.97,-43.8,0.96,-58.8,0.92,-38.1,False
+1h,KAMA 10/2/30,Chop<50,L/S Vantage,gegen,641.9,0.55,0.88,-193.3,0.9,-155.4,0.92,-37.3,False
+1h,KAMA 10/2/30,Chop<50,L/S Vantage,Muenze,557.8,0.67,0.98,-29.7,0.98,-31.7,0.96,-24.0,False
+1h,KAMA 10/2/30,Chop<50,Long Binance,mit,316.6,0.27,0.88,-98.5,0.91,-71.4,0.85,-34.7,False
+1h,KAMA 10/2/30,Chop<50,Long Binance,Muenze,155.5,0.53,1.0,1.3,0.98,-20.2,0.95,-22.5,False
+1h,KAMA 10/2/30,Vol hoch,L/S Vantage,mit,457.7,0.46,0.96,-55.8,0.97,-47.1,0.94,-29.1,False
+1h,KAMA 10/2/30,Vol hoch,L/S Vantage,gegen,457.7,0.46,0.93,-93.5,0.92,-120.0,0.94,-31.6,False
+1h,KAMA 10/2/30,Vol hoch,L/S Vantage,Muenze,411.9,0.69,0.95,-106.2,0.9,-174.7,0.93,-40.4,False
+1h,KAMA 10/2/30,Vol hoch,Long Binance,mit,226.8,0.24,0.93,-49.9,0.93,-49.6,0.91,-23.7,False
+1h,KAMA 10/2/30,Vol hoch,Long Binance,Muenze,111.1,0.51,1.0,-0.2,0.95,-58.4,0.99,-2.9,False
+1h,KAMA 10/2/30,SMA200-Richtung,L/S Vantage,mit,370.4,0.45,1.02,15.9,0.97,-32.7,0.99,-3.3,False
+1h,KAMA 10/2/30,SMA200-Richtung,L/S Vantage,gegen,370.4,0.45,0.88,-126.4,0.92,-114.4,0.89,-46.2,False
+1h,KAMA 10/2/30,SMA200-Richtung,L/S Vantage,Muenze,325.2,0.69,0.94,-117.5,1.0,4.6,0.95,-26.2,False
+1h,KAMA 10/2/30,SMA200-Richtung,Long Binance,mit,220.6,0.27,0.94,-26.4,0.91,-97.7,1.11,5.3,False
+1h,KAMA 10/2/30,SMA200-Richtung,Long Binance,Muenze,107.7,0.52,0.97,-53.3,1.05,66.8,1.06,19.3,False
+1h,Parabolic SAR,kein,L/S Vantage,mit,505.7,1.0,1.0,-7.1,1.0,-8.1,0.98,-12.5,False
+1h,Parabolic SAR,kein,L/S Vantage,gegen,505.7,1.0,0.94,-178.6,0.93,-172.0,0.94,-50.0,False
+1h,Parabolic SAR,kein,L/S Vantage,Muenze,431.9,0.67,0.97,-59.6,0.95,-85.5,0.98,-9.8,False
+1h,Parabolic SAR,kein,Long Binance,mit,252.9,0.5,0.95,-69.3,0.98,-29.1,0.93,-29.4,False
+1h,Parabolic SAR,kein,Long Binance,Muenze,132.4,0.49,0.91,-125.6,0.95,-57.1,0.96,-17.4,False
+1h,Parabolic SAR,ADX>25,L/S Vantage,mit,369.9,0.53,0.98,-38.4,0.99,-11.2,0.99,-4.9,False
+1h,Parabolic SAR,ADX>25,L/S Vantage,gegen,369.9,0.53,0.94,-99.5,0.92,-112.9,0.91,-41.6,False
+1h,Parabolic SAR,ADX>25,L/S Vantage,Muenze,333.3,0.66,0.95,-94.2,1.0,-4.6,0.93,-36.4,False
+1h,Parabolic SAR,ADX>25,Long Binance,mit,186.5,0.27,0.94,-53.6,0.95,-32.6,0.95,-11.3,False
+1h,Parabolic SAR,ADX>25,Long Binance,Muenze,94.9,0.48,0.99,-19.1,0.98,-17.4,1.01,5.1,False
+1h,Parabolic SAR,Chop<50,L/S Vantage,mit,519.7,0.55,0.96,-58.2,0.98,-23.1,0.97,-13.0,False
+1h,Parabolic SAR,Chop<50,L/S Vantage,gegen,519.7,0.55,0.92,-127.8,0.9,-156.1,0.89,-50.7,False
+1h,Parabolic SAR,Chop<50,L/S Vantage,Muenze,454.7,0.68,0.95,-97.3,0.93,-116.9,0.97,-14.1,False
+1h,Parabolic SAR,Chop<50,Long Binance,mit,257.1,0.27,0.89,-90.0,0.95,-38.6,0.92,-17.8,False
+1h,Parabolic SAR,Chop<50,Long Binance,Muenze,127.5,0.52,0.96,-58.4,1.0,1.8,0.91,-42.2,False
+1h,Parabolic SAR,Vol hoch,L/S Vantage,mit,317.5,0.46,0.99,-20.1,0.99,-15.1,0.96,-17.7,False
+1h,Parabolic SAR,Vol hoch,L/S Vantage,gegen,317.5,0.46,0.94,-85.6,0.93,-102.6,0.95,-24.0,False
+1h,Parabolic SAR,Vol hoch,L/S Vantage,Muenze,278.5,0.66,0.94,-112.8,0.98,-38.0,0.95,-26.5,False
+1h,Parabolic SAR,Vol hoch,Long Binance,mit,161.1,0.23,0.97,-18.6,0.98,-16.5,0.96,-10.9,False
+1h,Parabolic SAR,Vol hoch,Long Binance,Muenze,83.6,0.46,0.92,-109.0,0.96,-39.6,0.85,-59.3,False
+1h,Parabolic SAR,SMA200-Richtung,L/S Vantage,mit,230.7,0.45,1.04,41.3,0.99,-6.4,1.03,11.5,False
+1h,Parabolic SAR,SMA200-Richtung,L/S Vantage,gegen,230.7,0.45,0.89,-108.9,0.93,-89.9,0.9,-42.8,False
+1h,Parabolic SAR,SMA200-Richtung,L/S Vantage,Muenze,201.7,0.68,1.02,30.7,0.98,-36.9,0.99,-3.6,False
+1h,Parabolic SAR,SMA200-Richtung,Long Binance,mit,137.5,0.27,1.01,6.0,0.94,-66.9,1.19,9.2,False
+1h,Parabolic SAR,SMA200-Richtung,Long Binance,Muenze,70.8,0.5,0.99,-14.9,1.02,29.2,1.09,31.9,False
+1h,"DMI (+DI/-DI, ADX>20)",kein,L/S Vantage,mit,302.7,0.72,1.01,19.7,0.99,-13.2,0.98,-11.4,False
+1h,"DMI (+DI/-DI, ADX>20)",kein,L/S Vantage,gegen,302.7,0.72,0.94,-139.3,0.95,-87.7,0.95,-27.4,False
+1h,"DMI (+DI/-DI, ADX>20)",kein,L/S Vantage,Muenze,265.3,0.65,0.98,-30.0,0.97,-45.8,1.01,5.0,False
+1h,"DMI (+DI/-DI, ADX>20)",kein,Long Binance,mit,149.6,0.34,0.98,-19.7,0.98,-18.2,0.95,-15.1,False
+1h,"DMI (+DI/-DI, ADX>20)",kein,Long Binance,Muenze,76.8,0.52,1.0,-6.3,1.03,34.5,0.86,-60.0,False
+1h,"DMI (+DI/-DI, ADX>20)",ADX>25,L/S Vantage,mit,207.3,0.53,1.04,72.2,1.02,22.3,1.0,0.4,False
+1h,"DMI (+DI/-DI, ADX>20)",ADX>25,L/S Vantage,gegen,207.3,0.53,0.91,-153.8,0.93,-93.4,0.94,-26.0,False
+1h,"DMI (+DI/-DI, ADX>20)",ADX>25,L/S Vantage,Muenze,187.5,0.66,0.98,-48.0,0.92,-126.1,1.04,19.4,False
+1h,"DMI (+DI/-DI, ADX>20)",ADX>25,Long Binance,mit,104.4,0.25,1.03,22.7,1.01,4.3,1.0,-0.6,False
+1h,"DMI (+DI/-DI, ADX>20)",ADX>25,Long Binance,Muenze,54.5,0.49,0.99,-7.8,1.01,6.1,1.01,3.3,False
+1h,"DMI (+DI/-DI, ADX>20)",Chop<50,L/S Vantage,mit,361.7,0.44,1.01,14.1,1.01,15.1,0.95,-19.3,False
+1h,"DMI (+DI/-DI, ADX>20)",Chop<50,L/S Vantage,gegen,361.7,0.44,0.89,-148.7,0.89,-135.7,0.93,-25.4,False
+1h,"DMI (+DI/-DI, ADX>20)",Chop<50,L/S Vantage,Muenze,319.7,0.67,0.93,-144.9,0.93,-115.0,1.04,23.7,False
+1h,"DMI (+DI/-DI, ADX>20)",Chop<50,Long Binance,mit,172.2,0.22,0.97,-20.4,0.99,-3.1,0.91,-16.3,False
+1h,"DMI (+DI/-DI, ADX>20)",Chop<50,Long Binance,Muenze,90.7,0.48,1.02,32.2,1.01,7.4,0.93,-25.1,False
+1h,"DMI (+DI/-DI, ADX>20)",Vol hoch,L/S Vantage,mit,217.7,0.37,1.04,39.1,0.97,-32.7,1.02,7.0,False
+1h,"DMI (+DI/-DI, ADX>20)",Vol hoch,L/S Vantage,gegen,217.7,0.37,0.9,-114.7,0.96,-46.9,0.91,-34.9,False
+1h,"DMI (+DI/-DI, ADX>20)",Vol hoch,L/S Vantage,Muenze,198.2,0.66,1.0,5.2,1.02,31.8,1.01,7.3,False
+1h,"DMI (+DI/-DI, ADX>20)",Vol hoch,Long Binance,mit,105.2,0.18,1.04,21.9,0.98,-12.5,0.98,-3.0,False
+1h,"DMI (+DI/-DI, ADX>20)",Vol hoch,Long Binance,Muenze,52.4,0.51,0.95,-78.4,1.06,82.0,0.84,-60.9,False
+1h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,L/S Vantage,mit,143.4,0.33,1.01,6.9,1.01,6.7,1.01,2.2,True
+1h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,L/S Vantage,gegen,143.4,0.33,0.93,-54.3,0.94,-62.0,0.94,-21.9,False
+1h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,L/S Vantage,Muenze,123.7,0.64,0.97,-55.9,1.04,60.2,1.04,20.3,False
+1h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,Long Binance,mit,82.8,0.19,1.02,6.7,0.99,-7.4,1.16,6.7,False
+1h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,Long Binance,Muenze,44.0,0.51,1.02,29.9,1.06,68.9,0.9,-36.3,False
+1h,Aroon 25,kein,L/S Vantage,mit,215.8,0.69,0.99,-29.4,0.98,-37.0,1.07,40.2,False
+1h,Aroon 25,kein,L/S Vantage,gegen,215.8,0.69,0.97,-57.4,0.98,-39.5,0.89,-66.0,False
+1h,Aroon 25,kein,L/S Vantage,Muenze,194.1,0.69,1.04,73.2,1.0,5.8,0.88,-68.4,False
+1h,Aroon 25,kein,Long Binance,mit,109.8,0.36,0.95,-50.1,0.97,-23.0,1.04,11.6,False
+1h,Aroon 25,kein,Long Binance,Muenze,56.7,0.5,1.01,16.2,1.01,14.1,0.9,-50.1,False
+1h,Aroon 25,ADX>25,L/S Vantage,mit,162.0,0.42,1.0,3.4,1.01,6.4,1.06,22.2,False
+1h,Aroon 25,ADX>25,L/S Vantage,gegen,162.0,0.42,0.95,-67.4,0.94,-62.2,0.89,-41.8,False
+1h,Aroon 25,ADX>25,L/S Vantage,Muenze,139.4,0.69,0.96,-80.6,1.03,42.7,0.94,-36.5,False
+1h,Aroon 25,ADX>25,Long Binance,mit,81.8,0.21,0.98,-11.3,1.02,7.8,1.09,15.0,False
+1h,Aroon 25,ADX>25,Long Binance,Muenze,40.4,0.47,1.02,32.0,1.02,25.4,1.0,1.0,False
+1h,Aroon 25,Chop<50,L/S Vantage,mit,324.2,0.42,0.96,-49.3,0.96,-44.3,1.06,21.0,False
+1h,Aroon 25,Chop<50,L/S Vantage,gegen,324.2,0.42,0.94,-71.5,0.94,-65.7,0.85,-59.6,False
+1h,Aroon 25,Chop<50,L/S Vantage,Muenze,284.0,0.65,1.01,27.4,0.99,-11.3,0.94,-32.3,False
+1h,Aroon 25,Chop<50,Long Binance,mit,169.0,0.23,0.88,-86.1,0.92,-50.1,1.02,3.5,False
+1h,Aroon 25,Chop<50,Long Binance,Muenze,84.4,0.5,0.94,-88.5,1.01,17.3,0.96,-15.8,False
+1h,Aroon 25,Vol hoch,L/S Vantage,mit,172.6,0.33,1.01,6.6,1.01,8.1,1.14,44.2,True
+1h,Aroon 25,Vol hoch,L/S Vantage,gegen,172.6,0.33,0.93,-69.0,0.94,-70.5,0.83,-65.4,False
+1h,Aroon 25,Vol hoch,L/S Vantage,Muenze,149.5,0.65,0.98,-42.3,0.99,-21.7,0.94,-30.1,False
+1h,Aroon 25,Vol hoch,Long Binance,mit,87.4,0.18,1.0,-1.2,0.99,-6.5,1.21,31.3,False
+1h,Aroon 25,Vol hoch,Long Binance,Muenze,43.7,0.53,1.03,39.5,1.05,58.1,0.98,-5.4,False
+1h,Aroon 25,SMA200-Richtung,L/S Vantage,mit,108.4,0.33,1.01,4.5,0.99,-12.4,1.11,32.4,False
+1h,Aroon 25,SMA200-Richtung,L/S Vantage,gegen,108.4,0.33,0.95,-40.0,0.97,-32.6,0.86,-46.4,False
+1h,Aroon 25,SMA200-Richtung,L/S Vantage,Muenze,97.3,0.64,1.02,35.7,0.98,-35.1,1.02,10.2,False
+1h,Aroon 25,SMA200-Richtung,Long Binance,mit,64.4,0.2,1.03,9.1,0.98,-13.0,1.27,10.1,False
+1h,Aroon 25,SMA200-Richtung,Long Binance,Muenze,34.7,0.51,1.01,12.7,1.01,7.1,1.07,26.5,True
+1h,Vortex 14,kein,L/S Vantage,mit,631.3,1.0,1.0,-9.9,0.99,-31.7,0.98,-14.6,False
+1h,Vortex 14,kein,L/S Vantage,gegen,631.3,1.0,0.92,-244.7,0.93,-166.8,0.93,-61.0,False
+1h,Vortex 14,kein,L/S Vantage,Muenze,570.2,0.67,0.93,-126.6,0.91,-152.4,0.89,-61.1,False
+1h,Vortex 14,kein,Long Binance,mit,315.8,0.5,0.94,-92.4,0.96,-48.7,0.91,-35.6,False
+1h,Vortex 14,kein,Long Binance,Muenze,158.8,0.5,0.95,-70.7,0.97,-37.4,1.03,13.5,False
+1h,Vortex 14,ADX>25,L/S Vantage,mit,361.3,0.53,1.03,49.8,0.98,-27.9,0.95,-23.3,False
+1h,Vortex 14,ADX>25,L/S Vantage,gegen,361.3,0.53,0.89,-197.3,0.94,-82.0,0.95,-20.9,False
+1h,Vortex 14,ADX>25,L/S Vantage,Muenze,316.5,0.66,0.94,-112.1,0.95,-86.7,0.96,-19.1,False
+1h,Vortex 14,ADX>25,Long Binance,mit,181.4,0.26,0.99,-10.2,0.95,-36.1,0.91,-20.1,False
+1h,Vortex 14,ADX>25,Long Binance,Muenze,92.5,0.5,0.97,-50.9,1.03,36.7,0.98,-8.6,False
+1h,Vortex 14,Chop<50,L/S Vantage,mit,455.9,0.55,1.0,-4.6,0.97,-45.8,0.96,-19.0,False
+1h,Vortex 14,Chop<50,L/S Vantage,gegen,455.9,0.55,0.9,-165.5,0.93,-105.2,0.92,-37.8,False
+1h,Vortex 14,Chop<50,L/S Vantage,Muenze,396.3,0.67,0.94,-115.5,0.99,-15.5,0.94,-35.2,False
+1h,Vortex 14,Chop<50,Long Binance,mit,227.4,0.28,0.93,-58.2,0.95,-38.9,0.92,-19.3,False
+1h,Vortex 14,Chop<50,Long Binance,Muenze,114.9,0.49,0.94,-95.4,0.97,-38.4,0.95,-17.2,False
+1h,Vortex 14,Vol hoch,L/S Vantage,mit,375.5,0.46,1.0,3.6,0.98,-35.3,0.96,-20.4,False
+1h,Vortex 14,Vol hoch,L/S Vantage,gegen,375.5,0.46,0.91,-133.0,0.94,-96.4,0.94,-29.8,False
+1h,Vortex 14,Vol hoch,L/S Vantage,Muenze,328.9,0.66,1.0,-7.8,1.05,78.3,1.0,1.2,False
+1h,Vortex 14,Vol hoch,Long Binance,mit,189.8,0.24,0.98,-14.3,0.95,-33.8,0.94,-15.3,False
+1h,Vortex 14,Vol hoch,Long Binance,Muenze,97.2,0.51,0.95,-78.4,0.96,-55.7,1.01,6.0,False
+1h,Vortex 14,SMA200-Richtung,L/S Vantage,mit,287.6,0.46,1.01,15.1,0.99,-17.0,1.03,10.6,False
+1h,Vortex 14,SMA200-Richtung,L/S Vantage,gegen,287.6,0.46,0.89,-112.6,0.93,-88.7,0.89,-48.4,False
+1h,Vortex 14,SMA200-Richtung,L/S Vantage,Muenze,265.1,0.69,0.98,-37.0,0.99,-22.7,0.93,-43.8,False
+1h,Vortex 14,SMA200-Richtung,Long Binance,mit,167.8,0.27,0.97,-12.8,0.96,-44.2,1.3,14.1,False
+1h,Vortex 14,SMA200-Richtung,Long Binance,Muenze,84.6,0.5,0.92,-116.9,0.97,-39.7,0.98,-8.3,False
+1h,CCI 20 Momentum,kein,L/S Vantage,mit,309.9,0.76,1.05,99.8,0.99,-21.9,1.04,22.0,False
+1h,CCI 20 Momentum,kein,L/S Vantage,gegen,309.9,0.76,0.9,-220.3,0.95,-88.0,0.91,-57.7,False
+1h,CCI 20 Momentum,kein,L/S Vantage,Muenze,275.5,0.65,0.97,-59.3,1.02,36.9,1.02,9.5,False
+1h,CCI 20 Momentum,kein,Long Binance,mit,154.4,0.38,1.02,16.3,0.98,-22.6,1.0,1.2,False
+1h,CCI 20 Momentum,kein,Long Binance,Muenze,74.6,0.52,0.97,-46.1,1.02,25.8,0.93,-29.5,False
+1h,CCI 20 Momentum,ADX>25,L/S Vantage,mit,210.3,0.44,1.07,96.8,0.97,-33.4,1.0,0.8,False
+1h,CCI 20 Momentum,ADX>25,L/S Vantage,gegen,210.3,0.44,0.88,-178.7,0.97,-38.1,0.93,-26.2,False
+1h,CCI 20 Momentum,ADX>25,L/S Vantage,Muenze,182.7,0.65,0.99,-24.9,0.99,-21.0,1.0,-2.5,False
+1h,CCI 20 Momentum,ADX>25,Long Binance,mit,105.6,0.22,1.06,36.1,0.96,-23.4,0.98,-3.8,False
+1h,CCI 20 Momentum,ADX>25,Long Binance,Muenze,52.2,0.49,0.99,-15.8,1.05,57.7,1.04,16.0,False
+1h,CCI 20 Momentum,Chop<50,L/S Vantage,mit,345.9,0.48,1.01,19.7,0.99,-16.3,1.02,9.4,False
+1h,CCI 20 Momentum,Chop<50,L/S Vantage,gegen,345.9,0.48,0.9,-149.5,0.92,-100.9,0.88,-50.6,False
+1h,CCI 20 Momentum,Chop<50,L/S Vantage,Muenze,303.8,0.68,1.03,55.4,0.94,-91.5,1.05,27.1,False
+1h,CCI 20 Momentum,Chop<50,Long Binance,mit,172.0,0.24,0.94,-43.7,0.97,-21.3,1.0,-0.3,False
+1h,CCI 20 Momentum,Chop<50,Long Binance,Muenze,90.4,0.47,1.0,-6.3,0.97,-36.4,0.9,-36.9,False
+1h,CCI 20 Momentum,Vol hoch,L/S Vantage,mit,208.1,0.35,1.04,45.3,0.97,-34.1,1.02,6.2,False
+1h,CCI 20 Momentum,Vol hoch,L/S Vantage,gegen,208.1,0.35,0.9,-115.8,0.96,-45.3,0.92,-31.3,False
+1h,CCI 20 Momentum,Vol hoch,L/S Vantage,Muenze,188.5,0.66,0.94,-123.3,0.97,-52.0,1.02,10.1,False
+1h,CCI 20 Momentum,Vol hoch,Long Binance,mit,106.0,0.18,1.04,23.4,0.96,-20.1,1.04,6.5,False
+1h,CCI 20 Momentum,Vol hoch,Long Binance,Muenze,53.3,0.52,1.02,31.6,1.02,24.6,0.91,-30.6,False
+1h,CCI 20 Momentum,SMA200-Richtung,L/S Vantage,mit,149.0,0.36,1.07,56.8,1.0,3.4,1.07,22.8,False
+1h,CCI 20 Momentum,SMA200-Richtung,L/S Vantage,gegen,149.0,0.36,0.88,-104.7,0.94,-64.8,0.88,-41.2,False
+1h,CCI 20 Momentum,SMA200-Richtung,L/S Vantage,Muenze,127.9,0.69,1.04,73.3,1.04,61.1,0.96,-19.9,False
+1h,CCI 20 Momentum,SMA200-Richtung,Long Binance,mit,87.6,0.22,1.1,35.7,0.99,-12.4,1.35,14.0,False
+1h,CCI 20 Momentum,SMA200-Richtung,Long Binance,Muenze,41.1,0.47,0.98,-20.1,0.99,-9.4,1.01,3.9,False
+1h,Bollinger-Squeeze-Ausbruch,kein,L/S Vantage,mit,129.2,0.32,1.09,82.2,1.02,11.9,1.11,28.1,True
+1h,Bollinger-Squeeze-Ausbruch,kein,L/S Vantage,gegen,129.2,0.32,0.87,-133.6,0.93,-56.1,0.85,-43.6,False
+1h,Bollinger-Squeeze-Ausbruch,kein,L/S Vantage,Muenze,112.1,0.69,1.01,17.9,0.97,-55.2,0.97,-14.3,False
+1h,Bollinger-Squeeze-Ausbruch,kein,Long Binance,mit,63.0,0.16,1.04,18.4,1.04,13.8,1.18,22.7,True
+1h,Bollinger-Squeeze-Ausbruch,kein,Long Binance,Muenze,31.3,0.47,0.98,-23.8,1.01,15.3,1.03,12.6,False
+1h,Bollinger-Squeeze-Ausbruch,ADX>25,L/S Vantage,mit,88.8,0.2,1.12,71.0,1.0,0.1,1.06,10.6,False
+1h,Bollinger-Squeeze-Ausbruch,ADX>25,L/S Vantage,gegen,88.8,0.2,0.85,-105.4,0.94,-29.0,0.88,-23.1,False
+1h,Bollinger-Squeeze-Ausbruch,ADX>25,L/S Vantage,Muenze,84.9,0.7,0.97,-54.9,1.01,13.5,1.07,38.3,False
+1h,Bollinger-Squeeze-Ausbruch,ADX>25,Long Binance,mit,40.6,0.1,1.08,23.2,1.07,14.5,1.21,19.0,True
+1h,Bollinger-Squeeze-Ausbruch,ADX>25,Long Binance,Muenze,20.3,0.52,1.0,5.1,0.98,-25.8,1.06,22.5,False
+1h,Bollinger-Squeeze-Ausbruch,Chop<50,L/S Vantage,mit,152.8,0.22,1.08,51.1,1.01,7.8,1.06,11.8,True
+1h,Bollinger-Squeeze-Ausbruch,Chop<50,L/S Vantage,gegen,152.8,0.22,0.85,-110.4,0.9,-56.6,0.85,-31.2,False
+1h,Bollinger-Squeeze-Ausbruch,Chop<50,L/S Vantage,Muenze,136.9,0.67,0.96,-75.1,1.03,49.9,1.01,5.0,False
+1h,Bollinger-Squeeze-Ausbruch,Chop<50,Long Binance,mit,73.6,0.11,1.01,1.9,1.02,6.0,1.12,11.1,True
+1h,Bollinger-Squeeze-Ausbruch,Chop<50,Long Binance,Muenze,34.2,0.51,1.03,45.6,1.04,47.3,0.94,-24.9,False
+1h,Bollinger-Squeeze-Ausbruch,Vol hoch,L/S Vantage,mit,73.8,0.14,1.09,39.5,0.99,-4.1,1.07,11.2,False
+1h,Bollinger-Squeeze-Ausbruch,Vol hoch,L/S Vantage,gegen,73.8,0.14,0.86,-65.8,0.95,-22.4,0.88,-20.8,False
+1h,Bollinger-Squeeze-Ausbruch,Vol hoch,L/S Vantage,Muenze,65.9,0.68,0.96,-78.8,1.08,130.0,0.93,-38.1,False
+1h,Bollinger-Squeeze-Ausbruch,Vol hoch,Long Binance,mit,34.0,0.07,1.07,15.3,1.07,11.8,1.13,10.3,True
+1h,Bollinger-Squeeze-Ausbruch,Vol hoch,Long Binance,Muenze,15.6,0.46,0.97,-45.5,1.11,101.0,1.03,14.8,False
+1h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,L/S Vantage,mit,62.4,0.16,1.13,46.1,1.08,29.7,1.14,20.9,True
+1h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,L/S Vantage,gegen,62.4,0.16,0.84,-67.5,0.87,-53.6,0.83,-29.3,False
+1h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,L/S Vantage,Muenze,54.7,0.67,0.97,-65.1,0.97,-44.5,1.05,18.8,False
+1h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,Long Binance,mit,35.4,0.09,1.24,43.8,1.09,29.9,1.54,15.3,True
+1h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,Long Binance,Muenze,16.8,0.53,1.0,-0.8,1.05,60.2,1.01,6.0,False
+1h,Keltner-Ausbruch 2 ATR,kein,L/S Vantage,mit,134.5,0.43,1.08,98.8,0.94,-64.6,1.03,9.8,False
+1h,Keltner-Ausbruch 2 ATR,kein,L/S Vantage,gegen,134.5,0.43,0.89,-148.3,1.01,13.3,0.93,-26.9,False
+1h,Keltner-Ausbruch 2 ATR,kein,L/S Vantage,Muenze,118.8,0.67,0.97,-58.8,1.02,31.6,0.95,-27.6,False
+1h,Keltner-Ausbruch 2 ATR,kein,Long Binance,mit,66.6,0.22,1.07,41.7,0.96,-23.4,1.12,19.5,False
+1h,Keltner-Ausbruch 2 ATR,kein,Long Binance,Muenze,34.2,0.53,0.97,-43.8,1.01,8.2,0.98,-9.7,False
+1h,Keltner-Ausbruch 2 ATR,ADX>25,L/S Vantage,mit,117.9,0.35,1.11,109.2,0.95,-41.9,0.99,-2.1,False
+1h,Keltner-Ausbruch 2 ATR,ADX>25,L/S Vantage,gegen,117.9,0.35,0.87,-153.3,1.0,-0.7,0.96,-13.9,False
+1h,Keltner-Ausbruch 2 ATR,ADX>25,L/S Vantage,Muenze,112.7,0.68,0.91,-192.8,0.99,-20.8,0.95,-26.2,False
+1h,Keltner-Ausbruch 2 ATR,ADX>25,Long Binance,mit,57.0,0.18,1.07,36.0,1.0,-1.7,1.07,10.2,False
+1h,Keltner-Ausbruch 2 ATR,ADX>25,Long Binance,Muenze,25.6,0.43,0.98,-35.3,1.05,48.8,0.91,-30.7,False
+1h,Keltner-Ausbruch 2 ATR,Chop<50,L/S Vantage,mit,196.1,0.32,1.08,73.8,0.94,-57.7,1.03,7.4,False
+1h,Keltner-Ausbruch 2 ATR,Chop<50,L/S Vantage,gegen,196.1,0.32,0.85,-146.1,0.99,-10.4,0.9,-31.7,False
+1h,Keltner-Ausbruch 2 ATR,Chop<50,L/S Vantage,Muenze,179.9,0.68,0.96,-72.0,0.96,-66.2,1.06,29.9,False
+1h,Keltner-Ausbruch 2 ATR,Chop<50,Long Binance,mit,97.2,0.17,1.05,23.1,0.93,-29.7,1.01,1.7,False
+1h,Keltner-Ausbruch 2 ATR,Chop<50,Long Binance,Muenze,47.3,0.5,0.93,-104.1,1.01,14.8,1.03,16.4,False
+1h,Keltner-Ausbruch 2 ATR,Vol hoch,L/S Vantage,mit,113.3,0.24,1.07,54.6,0.92,-66.3,1.01,2.8,False
+1h,Keltner-Ausbruch 2 ATR,Vol hoch,L/S Vantage,gegen,113.3,0.24,0.88,-94.4,1.03,24.6,0.93,-17.6,False
+1h,Keltner-Ausbruch 2 ATR,Vol hoch,L/S Vantage,Muenze,108.9,0.65,1.0,3.0,0.93,-107.6,1.0,-2.8,False
+1h,Keltner-Ausbruch 2 ATR,Vol hoch,Long Binance,mit,54.4,0.12,1.11,38.9,0.95,-16.3,1.12,14.1,False
+1h,Keltner-Ausbruch 2 ATR,Vol hoch,Long Binance,Muenze,26.0,0.52,0.97,-43.3,1.03,42.3,0.99,-4.1,False
+1h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,L/S Vantage,mit,71.4,0.22,1.09,44.8,0.96,-26.0,1.01,3.3,False
+1h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,L/S Vantage,gegen,71.4,0.22,0.88,-65.9,0.99,-5.3,0.94,-13.3,False
+1h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,L/S Vantage,Muenze,66.1,0.64,1.01,20.8,0.94,-92.7,0.88,-60.2,False
+1h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,Long Binance,mit,41.6,0.13,1.09,21.6,0.97,-13.7,1.43,14.3,False
+1h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,Long Binance,Muenze,20.5,0.4,0.93,-76.9,1.01,7.6,1.09,22.7,False
+1h,Fisher 10,kein,L/S Vantage,mit,1952.7,1.0,0.9,-310.1,0.9,-263.7,0.81,-165.8,False
+1h,Fisher 10,kein,L/S Vantage,gegen,1952.7,1.0,0.86,-413.5,0.86,-360.2,0.91,-72.5,False
+1h,Fisher 10,kein,L/S Vantage,Muenze,1726.5,0.67,0.86,-304.5,0.8,-381.8,0.8,-122.0,False
+1h,Fisher 10,kein,Long Binance,mit,976.3,0.51,0.76,-419.5,0.78,-323.4,0.67,-172.0,False
+1h,Fisher 10,kein,Long Binance,Muenze,492.2,0.5,0.85,-244.6,0.88,-155.4,0.84,-73.5,False
+1h,Fisher 10,ADX>25,L/S Vantage,mit,1123.5,0.53,0.88,-208.4,0.86,-205.3,0.75,-123.7,False
+1h,Fisher 10,ADX>25,L/S Vantage,gegen,1123.5,0.53,0.88,-215.1,0.9,-150.8,0.98,-8.1,False
+1h,Fisher 10,ADX>25,L/S Vantage,Muenze,992.1,0.67,0.9,-196.8,0.92,-144.1,0.99,-3.1,False
+1h,Fisher 10,ADX>25,Long Binance,mit,563.9,0.27,0.76,-242.4,0.74,-216.8,0.64,-103.8,False
+1h,Fisher 10,ADX>25,Long Binance,Muenze,279.1,0.49,0.88,-179.0,0.96,-48.9,0.86,-61.9,False
+1h,Fisher 10,Chop<50,L/S Vantage,mit,1280.9,0.55,0.89,-176.2,0.86,-223.7,0.76,-120.9,False
+1h,Fisher 10,Chop<50,L/S Vantage,gegen,1280.9,0.55,0.83,-284.0,0.87,-198.5,0.93,-34.6,False
+1h,Fisher 10,Chop<50,L/S Vantage,Muenze,1130.4,0.67,0.85,-309.7,0.95,-89.5,0.9,-54.9,False
+1h,Fisher 10,Chop<50,Long Binance,mit,634.1,0.28,0.74,-252.7,0.74,-224.7,0.65,-106.8,False
+1h,Fisher 10,Chop<50,Long Binance,Muenze,318.7,0.5,0.96,-56.3,0.95,-58.9,0.83,-76.1,False
+1h,Fisher 10,Vol hoch,L/S Vantage,mit,958.1,0.46,0.88,-170.3,0.93,-109.2,0.84,-81.7,False
+1h,Fisher 10,Vol hoch,L/S Vantage,gegen,958.1,0.46,0.9,-138.5,0.85,-230.4,0.9,-47.4,False
+1h,Fisher 10,Vol hoch,L/S Vantage,Muenze,859.9,0.67,0.87,-273.5,0.84,-279.6,0.93,-37.7,False
+1h,Fisher 10,Vol hoch,Long Binance,mit,478.3,0.24,0.79,-168.0,0.83,-144.8,0.75,-76.4,False
+1h,Fisher 10,Vol hoch,Long Binance,Muenze,234.7,0.49,0.96,-56.0,0.95,-54.8,1.01,5.9,False
+1h,Fisher 10,SMA200-Richtung,L/S Vantage,mit,862.5,0.44,0.91,-85.3,0.9,-133.8,0.85,-65.2,False
+1h,Fisher 10,SMA200-Richtung,L/S Vantage,gegen,862.5,0.44,0.83,-178.4,0.86,-183.6,0.88,-54.1,False
+1h,Fisher 10,SMA200-Richtung,L/S Vantage,Muenze,766.8,0.66,0.89,-227.8,0.9,-176.5,0.89,-58.0,False
+1h,Fisher 10,SMA200-Richtung,Long Binance,mit,512.1,0.26,0.81,-99.6,0.74,-314.1,0.83,-10.0,False
+1h,Fisher 10,SMA200-Richtung,Long Binance,Muenze,255.5,0.47,0.91,-133.8,0.97,-38.4,0.92,-35.3,False
+1h,StochRSI Rueckkehr,kein,L/S Vantage,mit,298.3,0.86,0.93,-176.1,0.96,-83.2,0.96,-26.6,False
+1h,StochRSI Rueckkehr,kein,L/S Vantage,gegen,298.3,0.86,1.03,62.6,0.99,-24.5,0.98,-11.1,False
+1h,StochRSI Rueckkehr,kein,L/S Vantage,Muenze,255.1,0.65,1.02,37.9,0.97,-46.2,0.96,-17.9,False
+1h,StochRSI Rueckkehr,kein,Long Binance,mit,148.1,0.43,0.88,-156.0,0.94,-64.5,0.9,-35.3,False
+1h,StochRSI Rueckkehr,kein,Long Binance,Muenze,71.5,0.47,0.99,-15.5,1.01,17.1,0.95,-19.0,False
+1h,StochRSI Rueckkehr,ADX>25,L/S Vantage,mit,242.9,0.46,0.89,-165.3,0.97,-31.2,0.98,-7.7,False
+1h,StochRSI Rueckkehr,ADX>25,L/S Vantage,gegen,242.9,0.46,1.05,74.8,0.96,-51.2,0.94,-24.8,False
+1h,StochRSI Rueckkehr,ADX>25,L/S Vantage,Muenze,219.9,0.67,0.96,-72.4,0.91,-146.5,0.96,-20.1,False
+1h,StochRSI Rueckkehr,ADX>25,Long Binance,mit,120.5,0.23,0.86,-110.4,0.94,-37.2,0.91,-17.2,False
+1h,StochRSI Rueckkehr,ADX>25,Long Binance,Muenze,62.2,0.5,0.97,-43.0,0.97,-33.3,0.99,-4.1,False
+1h,StochRSI Rueckkehr,Chop<50,L/S Vantage,mit,408.3,0.5,0.89,-165.0,0.91,-114.7,0.92,-32.5,False
+1h,StochRSI Rueckkehr,Chop<50,L/S Vantage,gegen,408.3,0.5,1.01,15.3,0.98,-23.8,0.96,-17.9,False
+1h,StochRSI Rueckkehr,Chop<50,L/S Vantage,Muenze,370.2,0.67,0.89,-231.4,0.93,-119.9,0.99,-6.6,False
+1h,StochRSI Rueckkehr,Chop<50,Long Binance,mit,204.9,0.25,0.82,-146.0,0.9,-69.2,0.86,-35.1,False
+1h,StochRSI Rueckkehr,Chop<50,Long Binance,Muenze,102.5,0.52,0.93,-106.6,1.04,50.0,1.0,1.7,False
+1h,StochRSI Rueckkehr,Vol hoch,L/S Vantage,mit,246.3,0.4,0.94,-77.1,0.95,-60.7,0.98,-8.0,False
+1h,StochRSI Rueckkehr,Vol hoch,L/S Vantage,gegen,246.3,0.4,0.99,-7.5,0.98,-29.6,0.94,-23.7,False
+1h,StochRSI Rueckkehr,Vol hoch,L/S Vantage,Muenze,214.1,0.67,0.95,-101.4,0.94,-91.8,0.93,-36.1,False
+1h,StochRSI Rueckkehr,Vol hoch,Long Binance,mit,120.7,0.19,0.9,-58.6,0.93,-44.0,0.92,-17.3,False
+1h,StochRSI Rueckkehr,Vol hoch,Long Binance,Muenze,61.9,0.52,0.95,-73.4,1.03,33.6,0.98,-7.9,False
+1h,StochRSI Rueckkehr,SMA200-Richtung,L/S Vantage,mit,140.3,0.38,0.95,-38.3,0.94,-63.4,1.03,10.7,False
+1h,StochRSI Rueckkehr,SMA200-Richtung,L/S Vantage,gegen,140.3,0.38,0.99,-5.7,1.01,5.2,0.92,-29.6,False
+1h,StochRSI Rueckkehr,SMA200-Richtung,L/S Vantage,Muenze,125.5,0.68,0.93,-147.3,1.0,-1.7,1.04,17.2,False
+1h,StochRSI Rueckkehr,SMA200-Richtung,Long Binance,mit,83.5,0.23,0.92,-27.6,0.92,-66.8,1.0,0.1,False
+1h,StochRSI Rueckkehr,SMA200-Richtung,Long Binance,Muenze,41.8,0.52,0.95,-89.1,1.0,2.0,0.95,-20.1,False
+1h,RSI(2) Rueckkehr,kein,L/S Vantage,mit,548.0,0.55,0.91,-163.1,0.91,-130.1,0.95,-24.6,False
+1h,RSI(2) Rueckkehr,kein,L/S Vantage,gegen,548.0,0.55,0.98,-38.2,0.96,-52.9,0.91,-42.7,False
+1h,RSI(2) Rueckkehr,kein,L/S Vantage,Muenze,469.9,0.67,0.94,-111.0,0.96,-64.7,0.91,-52.8,False
+1h,RSI(2) Rueckkehr,kein,Long Binance,mit,276.6,0.27,0.85,-148.7,0.86,-110.2,0.88,-30.6,False
+1h,RSI(2) Rueckkehr,kein,Long Binance,Muenze,140.0,0.5,0.98,-33.7,0.98,-23.5,1.04,16.4,False
+1h,RSI(2) Rueckkehr,ADX>25,L/S Vantage,mit,335.6,0.3,0.9,-104.9,0.9,-89.2,1.0,-0.0,False
+1h,RSI(2) Rueckkehr,ADX>25,L/S Vantage,gegen,335.6,0.3,0.98,-20.1,0.98,-20.7,0.85,-40.8,False
+1h,RSI(2) Rueckkehr,ADX>25,L/S Vantage,Muenze,291.3,0.66,0.95,-97.4,0.95,-88.6,0.95,-30.5,False
+1h,RSI(2) Rueckkehr,ADX>25,Long Binance,mit,168.8,0.15,0.84,-92.9,0.84,-78.4,0.97,-4.3,False
+1h,RSI(2) Rueckkehr,ADX>25,Long Binance,Muenze,82.3,0.5,0.98,-29.2,1.03,33.7,1.06,19.3,False
+1h,RSI(2) Rueckkehr,Chop<50,L/S Vantage,mit,444.8,0.37,0.88,-146.6,0.89,-115.9,0.95,-15.9,False
+1h,RSI(2) Rueckkehr,Chop<50,L/S Vantage,gegen,444.8,0.37,0.99,-12.6,0.97,-33.1,0.88,-40.4,False
+1h,RSI(2) Rueckkehr,Chop<50,L/S Vantage,Muenze,390.5,0.66,0.97,-63.6,0.93,-111.0,0.92,-44.0,False
+1h,RSI(2) Rueckkehr,Chop<50,Long Binance,mit,228.0,0.18,0.81,-120.3,0.85,-85.9,0.9,-18.3,False
+1h,RSI(2) Rueckkehr,Chop<50,Long Binance,Muenze,111.1,0.49,0.94,-81.3,1.01,14.5,0.93,-29.1,False
+1h,RSI(2) Rueckkehr,Vol hoch,L/S Vantage,mit,296.2,0.27,0.89,-102.2,0.91,-87.5,0.99,-4.0,False
+1h,RSI(2) Rueckkehr,Vol hoch,L/S Vantage,gegen,296.2,0.27,1.01,6.3,0.98,-19.6,0.88,-36.3,False
+1h,RSI(2) Rueckkehr,Vol hoch,L/S Vantage,Muenze,274.5,0.66,0.93,-137.9,1.04,52.3,0.98,-9.1,False
+1h,RSI(2) Rueckkehr,Vol hoch,Long Binance,mit,145.2,0.13,0.85,-72.1,0.86,-69.4,0.99,-1.4,False
+1h,RSI(2) Rueckkehr,Vol hoch,Long Binance,Muenze,70.4,0.5,1.05,73.4,1.0,1.8,1.0,-1.4,False
+1h,RSI(2) Rueckkehr,SMA200-Richtung,L/S Vantage,mit,236.4,0.22,0.99,-6.7,0.9,-66.2,0.98,-3.6,False
+1h,RSI(2) Rueckkehr,SMA200-Richtung,L/S Vantage,gegen,236.4,0.22,0.88,-65.4,0.96,-23.2,0.87,-29.3,False
+1h,RSI(2) Rueckkehr,SMA200-Richtung,L/S Vantage,Muenze,207.5,0.64,1.0,8.6,0.91,-151.9,0.99,-5.7,False
+1h,RSI(2) Rueckkehr,SMA200-Richtung,Long Binance,mit,142.0,0.13,0.88,-28.1,0.85,-91.4,0.91,-2.2,False
+1h,RSI(2) Rueckkehr,SMA200-Richtung,Long Binance,Muenze,74.4,0.48,0.96,-58.5,1.06,67.1,0.92,-31.6,False
+1h,OBV ueber EMA20,kein,L/S Vantage,mit,875.7,1.0,0.99,-43.1,0.97,-66.0,0.99,-11.1,False
+1h,OBV ueber EMA20,kein,L/S Vantage,gegen,875.7,1.0,0.9,-304.6,0.92,-212.3,0.9,-87.0,False
+1h,OBV ueber EMA20,kein,L/S Vantage,Muenze,781.1,0.66,0.92,-170.3,0.89,-178.9,0.91,-50.8,False
+1h,OBV ueber EMA20,kein,Long Binance,mit,437.8,0.48,0.9,-147.9,0.92,-95.0,0.9,-42.2,False
+1h,OBV ueber EMA20,kein,Long Binance,Muenze,211.7,0.49,0.94,-86.6,0.96,-44.2,0.9,-37.4,False
+1h,OBV ueber EMA20,ADX>25,L/S Vantage,mit,456.7,0.53,1.03,43.4,0.98,-25.1,0.98,-7.8,False
+1h,OBV ueber EMA20,ADX>25,L/S Vantage,gegen,456.7,0.53,0.87,-227.4,0.92,-119.3,0.91,-41.7,False
+1h,OBV ueber EMA20,ADX>25,L/S Vantage,Muenze,413.4,0.65,0.96,-85.1,1.03,46.3,1.03,14.7,False
+1h,OBV ueber EMA20,ADX>25,Long Binance,mit,228.6,0.26,0.96,-29.7,0.93,-45.8,0.93,-14.5,False
+1h,OBV ueber EMA20,ADX>25,Long Binance,Muenze,111.6,0.51,1.0,2.1,0.98,-28.1,0.99,-2.2,False
+1h,OBV ueber EMA20,Chop<50,L/S Vantage,mit,653.1,0.55,0.97,-46.6,0.97,-42.0,0.96,-19.1,False
+1h,OBV ueber EMA20,Chop<50,L/S Vantage,gegen,653.1,0.55,0.88,-197.5,0.89,-174.6,0.88,-55.8,False
+1h,OBV ueber EMA20,Chop<50,L/S Vantage,Muenze,564.8,0.65,0.93,-135.0,0.96,-60.8,0.92,-42.3,False
+1h,OBV ueber EMA20,Chop<50,Long Binance,mit,317.2,0.27,0.88,-101.7,0.92,-59.2,0.89,-25.5,False
+1h,OBV ueber EMA20,Chop<50,Long Binance,Muenze,158.2,0.49,0.91,-135.4,0.99,-11.6,1.05,18.3,False
+1h,OBV ueber EMA20,Vol hoch,L/S Vantage,mit,485.3,0.46,0.99,-13.6,0.96,-59.6,0.98,-8.9,False
+1h,OBV ueber EMA20,Vol hoch,L/S Vantage,gegen,485.3,0.46,0.9,-146.9,0.92,-115.7,0.89,-54.5,False
+1h,OBV ueber EMA20,Vol hoch,L/S Vantage,Muenze,428.0,0.69,1.01,26.0,0.97,-53.2,0.92,-46.3,False
+1h,OBV ueber EMA20,Vol hoch,Long Binance,mit,240.2,0.23,0.95,-32.2,0.92,-59.8,0.94,-14.1,False
+1h,OBV ueber EMA20,Vol hoch,Long Binance,Muenze,125.2,0.5,0.99,-11.6,0.96,-53.4,0.95,-18.4,False
+1h,OBV ueber EMA20,SMA200-Richtung,L/S Vantage,mit,391.6,0.46,1.01,11.8,0.97,-35.5,1.03,12.1,False
+1h,OBV ueber EMA20,SMA200-Richtung,L/S Vantage,gegen,391.6,0.46,0.87,-141.0,0.92,-110.2,0.87,-61.4,False
+1h,OBV ueber EMA20,SMA200-Richtung,L/S Vantage,Muenze,346.9,0.68,0.96,-79.9,0.95,-78.1,0.92,-47.1,False
+1h,OBV ueber EMA20,SMA200-Richtung,Long Binance,mit,233.4,0.27,0.89,-54.5,0.93,-74.6,1.14,7.0,False
+1h,OBV ueber EMA20,SMA200-Richtung,Long Binance,Muenze,125.6,0.51,0.97,-43.6,1.04,51.6,0.94,-24.3,False
+1h,Taker-Kaufanteil EMA20 > 50 %,kein,L/S Vantage,mit,0.1,1.0,1.0,5.4,0.97,-72.9,1.0,3.8,False
+1h,Taker-Kaufanteil EMA20 > 50 %,kein,L/S Vantage,gegen,0.1,1.0,0.99,-16.2,1.03,63.4,0.99,-7.2,False
+1h,Taker-Kaufanteil EMA20 > 50 %,kein,L/S Vantage,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,kein,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,kein,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,L/S Vantage,mit,102.1,0.53,0.97,-46.6,0.96,-50.7,0.95,-21.6,False
+1h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,L/S Vantage,gegen,102.1,0.53,1.0,5.5,1.01,13.5,1.01,5.7,False
+1h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,L/S Vantage,Muenze,90.8,0.69,0.94,-133.4,0.94,-110.2,1.05,26.4,False
+1h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,L/S Vantage,mit,340.7,0.55,0.96,-67.1,0.91,-131.7,0.92,-39.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,L/S Vantage,gegen,340.7,0.55,0.96,-60.9,1.01,15.6,0.99,-2.6,False
+1h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,L/S Vantage,Muenze,307.3,0.67,0.97,-64.9,0.97,-56.2,0.94,-35.4,False
+1h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,L/S Vantage,mit,127.1,0.46,0.94,-82.3,0.94,-87.8,0.94,-31.3,False
+1h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,L/S Vantage,gegen,127.1,0.46,1.02,32.1,1.03,42.4,1.03,14.3,True
+1h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,L/S Vantage,Muenze,107.3,0.64,0.98,-38.2,0.97,-47.9,1.13,58.2,False
+1h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,L/S Vantage,mit,12.8,0.35,1.01,6.1,0.92,-37.2,1.03,19.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,L/S Vantage,gegen,12.8,0.35,0.99,-13.7,1.07,29.4,0.97,-22.1,False
+1h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,L/S Vantage,Muenze,9.7,0.65,1.03,62.0,0.97,-38.3,0.98,-9.9,False
+1h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1h,Heikin-Ashi 2 gleiche,kein,L/S Vantage,mit,1180.9,0.75,0.97,-68.4,0.94,-120.7,0.83,-113.3,False
+1h,Heikin-Ashi 2 gleiche,kein,L/S Vantage,gegen,1180.9,0.75,0.84,-376.9,0.87,-255.0,0.95,-28.1,False
+1h,Heikin-Ashi 2 gleiche,kein,L/S Vantage,Muenze,1053.0,0.67,0.93,-150.9,0.94,-106.8,0.84,-95.8,False
+1h,Heikin-Ashi 2 gleiche,kein,Long Binance,mit,590.1,0.38,0.85,-182.5,0.85,-167.1,0.72,-101.4,False
+1h,Heikin-Ashi 2 gleiche,kein,Long Binance,Muenze,299.8,0.49,0.9,-155.4,0.95,-57.3,0.89,-48.7,False
+1h,Heikin-Ashi 2 gleiche,ADX>25,L/S Vantage,mit,679.3,0.4,0.98,-23.1,0.91,-97.7,0.78,-82.2,False
+1h,Heikin-Ashi 2 gleiche,ADX>25,L/S Vantage,gegen,679.3,0.4,0.83,-234.9,0.9,-116.1,1.0,1.2,False
+1h,Heikin-Ashi 2 gleiche,ADX>25,L/S Vantage,Muenze,595.3,0.66,0.89,-219.9,0.93,-124.5,1.03,14.3,False
+1h,Heikin-Ashi 2 gleiche,ADX>25,Long Binance,mit,339.7,0.2,0.89,-75.7,0.83,-103.5,0.69,-64.7,False
+1h,Heikin-Ashi 2 gleiche,ADX>25,Long Binance,Muenze,178.8,0.48,1.0,-5.9,1.06,64.8,0.9,-40.6,False
+1h,Heikin-Ashi 2 gleiche,Chop<50,L/S Vantage,mit,771.9,0.43,0.99,-12.3,0.94,-72.6,0.8,-78.8,False
+1h,Heikin-Ashi 2 gleiche,Chop<50,L/S Vantage,gegen,771.9,0.43,0.8,-271.0,0.85,-180.6,0.97,-12.5,False
+1h,Heikin-Ashi 2 gleiche,Chop<50,L/S Vantage,Muenze,682.7,0.67,0.93,-129.9,0.97,-51.9,1.03,15.2,False
+1h,Heikin-Ashi 2 gleiche,Chop<50,Long Binance,mit,378.5,0.22,0.87,-88.2,0.86,-91.6,0.73,-56.2,False
+1h,Heikin-Ashi 2 gleiche,Chop<50,Long Binance,Muenze,185.8,0.5,0.95,-81.9,0.99,-11.2,1.01,2.7,False
+1h,Heikin-Ashi 2 gleiche,Vol hoch,L/S Vantage,mit,593.3,0.35,1.0,-1.3,0.94,-72.0,0.85,-59.8,False
+1h,Heikin-Ashi 2 gleiche,Vol hoch,L/S Vantage,gegen,593.3,0.35,0.84,-187.8,0.88,-141.9,0.95,-20.1,False
+1h,Heikin-Ashi 2 gleiche,Vol hoch,L/S Vantage,Muenze,520.6,0.69,0.98,-46.0,0.93,-124.9,0.94,-32.9,False
+1h,Heikin-Ashi 2 gleiche,Vol hoch,Long Binance,mit,298.1,0.18,0.94,-37.3,0.84,-105.4,0.81,-40.7,False
+1h,Heikin-Ashi 2 gleiche,Vol hoch,Long Binance,Muenze,151.6,0.5,0.95,-85.1,1.0,-0.4,1.0,-1.5,False
+1h,Heikin-Ashi 2 gleiche,SMA200-Richtung,L/S Vantage,mit,526.1,0.34,0.96,-30.0,0.96,-41.6,0.85,-52.6,False
+1h,Heikin-Ashi 2 gleiche,SMA200-Richtung,L/S Vantage,gegen,526.1,0.34,0.84,-135.0,0.86,-150.8,0.94,-18.9,False
+1h,Heikin-Ashi 2 gleiche,SMA200-Richtung,L/S Vantage,Muenze,471.1,0.67,0.91,-171.7,0.95,-82.0,0.84,-86.0,False
+1h,Heikin-Ashi 2 gleiche,SMA200-Richtung,Long Binance,mit,313.3,0.21,0.85,-60.5,0.83,-153.7,0.93,-3.1,False
+1h,Heikin-Ashi 2 gleiche,SMA200-Richtung,Long Binance,Muenze,155.3,0.5,0.94,-90.7,0.98,-19.3,0.93,-30.3,False
+1h,Chandelier 22/3,kein,L/S Vantage,mit,270.3,1.0,1.01,37.3,1.01,17.7,0.95,-41.0,False
+1h,Chandelier 22/3,kein,L/S Vantage,gegen,270.3,1.0,0.95,-141.0,0.95,-114.3,1.0,1.4,False
+1h,Chandelier 22/3,kein,L/S Vantage,Muenze,240.0,0.67,1.0,2.2,1.05,86.9,0.9,-55.7,False
+1h,Chandelier 22/3,kein,Long Binance,mit,135.2,0.52,0.99,-14.3,1.01,15.3,0.92,-35.1,False
+1h,Chandelier 22/3,kein,Long Binance,Muenze,70.1,0.49,0.98,-28.3,0.96,-46.0,0.91,-32.9,False
+1h,Chandelier 22/3,ADX>25,L/S Vantage,mit,221.3,0.53,1.06,99.1,0.99,-8.6,0.91,-39.6,False
+1h,Chandelier 22/3,ADX>25,L/S Vantage,gegen,221.3,0.53,0.89,-181.3,0.95,-67.2,1.02,8.0,False
+1h,Chandelier 22/3,ADX>25,L/S Vantage,Muenze,194.1,0.68,0.92,-151.6,0.97,-57.9,1.01,3.5,False
+1h,Chandelier 22/3,ADX>25,Long Binance,mit,114.0,0.28,1.05,37.4,0.98,-15.0,0.9,-22.7,False
+1h,Chandelier 22/3,ADX>25,Long Binance,Muenze,58.1,0.52,1.01,15.4,1.05,54.5,1.02,10.0,True
+1h,Chandelier 22/3,Chop<50,L/S Vantage,mit,445.9,0.55,0.97,-40.4,0.99,-15.9,0.98,-7.9,False
+1h,Chandelier 22/3,Chop<50,L/S Vantage,gegen,445.9,0.55,0.92,-125.9,0.91,-132.4,0.9,-47.3,False
+1h,Chandelier 22/3,Chop<50,L/S Vantage,Muenze,385.5,0.67,0.94,-105.7,0.98,-33.2,1.0,-0.5,False
+1h,Chandelier 22/3,Chop<50,Long Binance,mit,233.2,0.29,0.91,-79.4,0.96,-29.8,0.94,-14.0,False
+1h,Chandelier 22/3,Chop<50,Long Binance,Muenze,121.0,0.49,0.99,-19.2,0.94,-72.8,0.96,-18.1,False
+1h,Chandelier 22/3,Vol hoch,L/S Vantage,mit,248.5,0.46,1.0,6.0,1.01,8.5,0.91,-42.8,False
+1h,Chandelier 22/3,Vol hoch,L/S Vantage,gegen,248.5,0.46,0.94,-89.5,0.94,-98.0,1.01,6.1,False
+1h,Chandelier 22/3,Vol hoch,L/S Vantage,Muenze,216.3,0.64,0.89,-216.4,0.99,-23.6,1.05,25.6,False
+1h,Chandelier 22/3,Vol hoch,Long Binance,mit,127.2,0.25,1.0,2.6,1.01,4.5,0.92,-20.6,False
+1h,Chandelier 22/3,Vol hoch,Long Binance,Muenze,63.2,0.49,1.03,34.9,0.97,-32.0,0.95,-21.7,False
+1h,Chandelier 22/3,SMA200-Richtung,L/S Vantage,mit,132.0,0.47,1.02,24.2,1.0,6.2,0.99,-2.8,False
+1h,Chandelier 22/3,SMA200-Richtung,L/S Vantage,gegen,132.0,0.47,0.94,-65.9,0.96,-61.4,0.96,-17.1,False
+1h,Chandelier 22/3,SMA200-Richtung,L/S Vantage,Muenze,119.8,0.67,1.03,70.1,1.0,0.4,0.99,-5.1,False
+1h,Chandelier 22/3,SMA200-Richtung,Long Binance,mit,76.2,0.29,1.04,17.2,1.01,12.1,1.28,12.4,True
+1h,Chandelier 22/3,SMA200-Richtung,Long Binance,Muenze,39.3,0.48,0.96,-49.2,1.02,23.3,0.95,-19.2,False
+1h,Williams %R Momentum,kein,L/S Vantage,mit,405.7,0.71,1.0,4.8,0.97,-54.2,1.0,-1.7,False
+1h,Williams %R Momentum,kein,L/S Vantage,gegen,405.7,0.71,0.93,-153.8,0.95,-90.3,0.92,-46.3,False
+1h,Williams %R Momentum,kein,L/S Vantage,Muenze,365.9,0.67,0.98,-43.5,1.02,31.5,0.93,-39.9,False
+1h,Williams %R Momentum,kein,Long Binance,mit,206.6,0.37,0.96,-45.3,0.94,-58.2,0.96,-12.2,False
+1h,Williams %R Momentum,kein,Long Binance,Muenze,107.3,0.49,0.95,-62.1,0.99,-16.9,0.91,-38.8,False
+1h,Williams %R Momentum,ADX>25,L/S Vantage,mit,261.1,0.4,1.07,85.2,0.97,-32.4,0.98,-7.8,False
+1h,Williams %R Momentum,ADX>25,L/S Vantage,gegen,261.1,0.4,0.86,-181.5,0.95,-57.3,0.93,-24.5,False
+1h,Williams %R Momentum,ADX>25,L/S Vantage,Muenze,234.5,0.69,0.97,-54.0,0.99,-18.8,0.94,-33.8,False
+1h,Williams %R Momentum,ADX>25,Long Binance,mit,134.2,0.21,1.03,21.1,0.93,-36.7,0.98,-4.5,False
+1h,Williams %R Momentum,ADX>25,Long Binance,Muenze,70.5,0.5,1.0,-6.6,1.03,31.3,0.91,-31.1,False
+1h,Williams %R Momentum,Chop<50,L/S Vantage,mit,363.3,0.47,1.0,2.6,0.99,-14.8,0.98,-8.4,False
+1h,Williams %R Momentum,Chop<50,L/S Vantage,gegen,363.3,0.47,0.9,-135.1,0.92,-109.1,0.91,-37.1,False
+1h,Williams %R Momentum,Chop<50,L/S Vantage,Muenze,320.7,0.69,0.95,-96.2,1.01,10.2,0.95,-29.8,False
+1h,Williams %R Momentum,Chop<50,Long Binance,mit,184.0,0.24,0.95,-34.9,0.96,-25.5,0.97,-6.0,False
+1h,Williams %R Momentum,Chop<50,Long Binance,Muenze,97.0,0.49,0.92,-123.4,1.03,30.7,0.98,-8.4,False
+1h,Williams %R Momentum,Vol hoch,L/S Vantage,mit,246.1,0.35,1.01,8.3,0.96,-48.8,0.94,-23.9,False
+1h,Williams %R Momentum,Vol hoch,L/S Vantage,gegen,246.1,0.35,0.92,-88.0,0.96,-43.0,0.97,-9.7,False
+1h,Williams %R Momentum,Vol hoch,L/S Vantage,Muenze,222.3,0.67,1.05,88.7,0.99,-20.3,0.99,-6.9,False
+1h,Williams %R Momentum,Vol hoch,Long Binance,mit,125.4,0.19,1.02,8.3,0.94,-36.2,0.96,-7.3,False
+1h,Williams %R Momentum,Vol hoch,Long Binance,Muenze,60.3,0.52,0.95,-83.1,0.99,-10.0,0.97,-13.7,False
+1h,Williams %R Momentum,SMA200-Richtung,L/S Vantage,mit,190.2,0.33,1.0,0.7,0.99,-7.0,1.05,14.8,False
+1h,Williams %R Momentum,SMA200-Richtung,L/S Vantage,gegen,190.2,0.33,0.92,-57.9,0.93,-72.2,0.88,-38.4,False
+1h,Williams %R Momentum,SMA200-Richtung,L/S Vantage,Muenze,172.4,0.65,1.05,88.9,1.01,15.0,0.95,-27.0,False
+1h,Williams %R Momentum,SMA200-Richtung,Long Binance,mit,114.8,0.2,1.01,3.7,0.94,-51.1,1.52,18.3,False
+1h,Williams %R Momentum,SMA200-Richtung,Long Binance,Muenze,56.3,0.51,0.94,-87.3,1.0,-3.9,0.93,-23.7,False
+1h,MFI 14 Rueckkehr,kein,L/S Vantage,mit,111.3,0.33,0.92,-73.4,0.96,-34.4,0.94,-18.9,False
+1h,MFI 14 Rueckkehr,kein,L/S Vantage,gegen,111.3,0.33,1.03,31.4,0.99,-6.8,1.02,5.3,False
+1h,MFI 14 Rueckkehr,kein,L/S Vantage,Muenze,99.6,0.67,0.99,-28.5,0.96,-65.0,0.89,-60.6,False
+1h,MFI 14 Rueckkehr,kein,Long Binance,mit,56.3,0.17,0.89,-57.0,0.97,-15.6,0.89,-18.0,False
+1h,MFI 14 Rueckkehr,kein,Long Binance,Muenze,29.7,0.53,0.99,-11.8,1.0,-3.2,0.97,-15.1,False
+1h,MFI 14 Rueckkehr,ADX>25,L/S Vantage,mit,96.1,0.25,0.89,-86.0,0.98,-10.5,0.94,-15.1,False
+1h,MFI 14 Rueckkehr,ADX>25,L/S Vantage,gegen,96.1,0.25,1.07,50.6,0.96,-24.2,1.01,2.5,False
+1h,MFI 14 Rueckkehr,ADX>25,L/S Vantage,Muenze,85.1,0.71,0.98,-31.5,1.0,3.9,0.98,-13.7,False
+1h,MFI 14 Rueckkehr,ADX>25,Long Binance,mit,49.1,0.13,0.86,-57.1,0.97,-12.7,0.92,-10.6,False
+1h,MFI 14 Rueckkehr,ADX>25,Long Binance,Muenze,25.3,0.54,1.01,8.0,1.04,44.7,0.97,-12.6,False
+1h,MFI 14 Rueckkehr,Chop<50,L/S Vantage,mit,161.1,0.22,0.88,-77.1,0.94,-40.1,0.86,-29.9,False
+1h,MFI 14 Rueckkehr,Chop<50,L/S Vantage,gegen,161.1,0.22,1.03,21.0,0.97,-17.7,1.05,9.6,False
+1h,MFI 14 Rueckkehr,Chop<50,L/S Vantage,Muenze,142.9,0.67,0.98,-30.6,0.98,-37.1,1.01,6.3,False
+1h,MFI 14 Rueckkehr,Chop<50,Long Binance,mit,80.9,0.11,0.8,-71.6,0.91,-29.8,0.78,-26.7,False
+1h,MFI 14 Rueckkehr,Chop<50,Long Binance,Muenze,40.1,0.49,1.03,47.6,1.05,49.8,0.96,-12.7,False
+1h,MFI 14 Rueckkehr,Vol hoch,L/S Vantage,mit,98.7,0.17,0.88,-71.0,0.96,-24.0,0.88,-24.0,False
+1h,MFI 14 Rueckkehr,Vol hoch,L/S Vantage,gegen,98.7,0.17,1.07,35.4,0.98,-10.7,1.06,11.2,False
+1h,MFI 14 Rueckkehr,Vol hoch,L/S Vantage,Muenze,88.3,0.69,0.99,-11.6,0.98,-30.7,1.02,12.1,False
+1h,MFI 14 Rueckkehr,Vol hoch,Long Binance,mit,48.1,0.08,0.85,-42.7,0.98,-6.1,0.82,-19.0,False
+1h,MFI 14 Rueckkehr,Vol hoch,Long Binance,Muenze,23.5,0.49,1.0,-1.8,1.09,94.7,0.94,-24.4,False
+1h,MFI 14 Rueckkehr,SMA200-Richtung,L/S Vantage,mit,50.5,0.14,1.03,6.9,0.96,-14.7,1.09,11.6,False
+1h,MFI 14 Rueckkehr,SMA200-Richtung,L/S Vantage,gegen,50.5,0.14,0.92,-22.1,0.98,-6.8,0.87,-18.5,False
+1h,MFI 14 Rueckkehr,SMA200-Richtung,L/S Vantage,Muenze,44.9,0.61,1.02,32.0,0.95,-72.3,0.87,-57.9,False
+1h,MFI 14 Rueckkehr,SMA200-Richtung,Long Binance,mit,31.5,0.09,0.87,-17.7,0.93,-24.0,1.02,0.3,False
+1h,MFI 14 Rueckkehr,SMA200-Richtung,Long Binance,Muenze,14.8,0.52,0.97,-38.4,1.09,97.0,0.94,-30.6,False
+4h,Supertrend 10/3,kein,L/S Vantage,mit,41.7,1.0,1.09,134.8,0.96,-49.0,1.01,3.6,False
+4h,Supertrend 10/3,kein,L/S Vantage,gegen,41.7,1.0,0.9,-160.4,1.02,24.2,0.97,-12.1,False
+4h,Supertrend 10/3,kein,L/S Vantage,Muenze,34.9,0.67,1.11,103.9,1.03,25.8,0.85,-37.4,False
+4h,Supertrend 10/3,kein,Long Binance,mit,20.9,0.5,1.1,62.5,1.01,9.3,1.0,-0.9,False
+4h,Supertrend 10/3,kein,Long Binance,Muenze,10.9,0.46,0.98,-18.8,0.97,-11.7,1.06,7.9,False
+4h,Supertrend 10/3,ADX>25,L/S Vantage,mit,44.5,0.5,1.04,33.3,0.97,-17.9,1.06,11.8,False
+4h,Supertrend 10/3,ADX>25,L/S Vantage,gegen,44.5,0.5,0.94,-56.6,1.0,-1.1,0.92,-18.0,False
+4h,Supertrend 10/3,ADX>25,L/S Vantage,Muenze,37.6,0.7,1.0,6.1,1.02,13.0,0.82,-49.2,False
+4h,Supertrend 10/3,ADX>25,Long Binance,mit,21.9,0.24,1.08,29.0,1.03,7.4,0.92,-8.8,False
+4h,Supertrend 10/3,ADX>25,Long Binance,Muenze,12.1,0.51,1.14,87.0,1.07,45.0,0.88,-39.1,False
+4h,Supertrend 10/3,Chop<50,L/S Vantage,mit,109.0,0.55,1.07,58.4,0.96,-30.8,1.1,22.9,False
+4h,Supertrend 10/3,Chop<50,L/S Vantage,gegen,109.0,0.55,0.89,-103.6,0.99,-10.9,0.86,-37.3,False
+4h,Supertrend 10/3,Chop<50,L/S Vantage,Muenze,99.9,0.66,0.99,-10.9,0.96,-37.6,0.87,-39.1,False
+4h,Supertrend 10/3,Chop<50,Long Binance,mit,52.2,0.28,1.1,41.0,0.96,-16.6,1.06,7.3,False
+4h,Supertrend 10/3,Chop<50,Long Binance,Muenze,26.9,0.56,1.0,1.7,1.12,80.8,0.95,-10.8,False
+4h,Supertrend 10/3,Vol hoch,L/S Vantage,mit,50.9,0.44,1.1,62.3,0.93,-58.7,0.98,-5.5,False
+4h,Supertrend 10/3,Vol hoch,L/S Vantage,gegen,50.9,0.44,0.88,-83.4,1.05,36.5,0.99,-3.4,False
+4h,Supertrend 10/3,Vol hoch,L/S Vantage,Muenze,50.9,0.7,1.0,0.1,1.01,8.8,0.86,-40.3,False
+4h,Supertrend 10/3,Vol hoch,Long Binance,mit,24.7,0.2,1.07,17.7,0.97,-9.5,0.94,-7.7,False
+4h,Supertrend 10/3,Vol hoch,Long Binance,Muenze,12.2,0.45,0.99,-7.1,0.99,-5.3,0.83,-25.3,False
+4h,Supertrend 10/3,SMA200-Richtung,L/S Vantage,mit,25.5,0.5,1.09,54.7,0.97,-21.6,1.09,19.5,False
+4h,Supertrend 10/3,SMA200-Richtung,L/S Vantage,gegen,25.5,0.5,0.9,-66.7,1.01,5.0,0.9,-24.0,False
+4h,Supertrend 10/3,SMA200-Richtung,L/S Vantage,Muenze,19.9,0.7,1.02,19.6,1.01,6.8,0.89,-29.4,False
+4h,Supertrend 10/3,SMA200-Richtung,Long Binance,mit,14.1,0.3,1.11,28.8,1.02,10.6,1.19,5.4,True
+4h,Supertrend 10/3,SMA200-Richtung,Long Binance,Muenze,8.2,0.49,1.06,39.5,1.14,93.8,1.18,26.2,True
+4h,Ichimoku Wolke+TK,kein,L/S Vantage,mit,77.7,0.68,1.07,71.4,0.99,-8.5,1.03,9.4,False
+4h,Ichimoku Wolke+TK,kein,L/S Vantage,gegen,77.7,0.68,0.9,-106.4,0.98,-23.1,0.93,-22.2,False
+4h,Ichimoku Wolke+TK,kein,L/S Vantage,Muenze,66.7,0.68,1.03,29.4,0.81,-186.8,1.05,11.6,False
+4h,Ichimoku Wolke+TK,kein,Long Binance,mit,38.3,0.36,1.06,30.2,1.01,3.8,1.04,5.1,True
+4h,Ichimoku Wolke+TK,kein,Long Binance,Muenze,18.8,0.45,1.04,22.3,1.06,35.7,1.04,7.2,True
+4h,Ichimoku Wolke+TK,ADX>25,L/S Vantage,mit,39.3,0.41,1.06,43.4,1.0,-1.7,1.07,12.6,False
+4h,Ichimoku Wolke+TK,ADX>25,L/S Vantage,gegen,39.3,0.41,0.92,-62.7,0.97,-14.3,0.9,-19.3,False
+4h,Ichimoku Wolke+TK,ADX>25,L/S Vantage,Muenze,35.5,0.64,1.02,22.0,1.04,33.2,1.04,9.8,True
+4h,Ichimoku Wolke+TK,ADX>25,Long Binance,mit,19.3,0.21,1.1,32.0,1.07,18.4,0.93,-6.2,False
+4h,Ichimoku Wolke+TK,ADX>25,Long Binance,Muenze,9.6,0.47,0.95,-42.4,1.15,90.4,0.84,-21.5,False
+4h,Ichimoku Wolke+TK,Chop<50,L/S Vantage,mit,91.8,0.4,1.09,52.2,0.97,-15.9,1.12,20.8,False
+4h,Ichimoku Wolke+TK,Chop<50,L/S Vantage,gegen,91.8,0.4,0.87,-87.6,0.97,-19.0,0.84,-34.1,False
+4h,Ichimoku Wolke+TK,Chop<50,L/S Vantage,Muenze,80.2,0.68,0.97,-28.9,0.93,-66.3,1.1,23.6,False
+4h,Ichimoku Wolke+TK,Chop<50,Long Binance,mit,47.6,0.22,1.12,36.1,0.99,-4.2,1.05,4.5,False
+4h,Ichimoku Wolke+TK,Chop<50,Long Binance,Muenze,22.8,0.49,1.03,21.4,0.94,-38.6,1.07,12.9,False
+4h,Ichimoku Wolke+TK,Vol hoch,L/S Vantage,mit,53.5,0.31,1.1,47.5,0.99,-6.0,1.01,1.3,False
+4h,Ichimoku Wolke+TK,Vol hoch,L/S Vantage,gegen,53.5,0.31,0.87,-67.0,0.97,-16.4,0.94,-10.1,False
+4h,Ichimoku Wolke+TK,Vol hoch,L/S Vantage,Muenze,49.1,0.65,1.0,-1.0,0.99,-10.8,0.85,-55.2,False
+4h,Ichimoku Wolke+TK,Vol hoch,Long Binance,mit,26.5,0.15,0.99,-3.0,1.03,7.8,0.96,-3.0,False
+4h,Ichimoku Wolke+TK,Vol hoch,Long Binance,Muenze,15.1,0.54,1.02,18.3,1.12,87.1,1.17,36.4,True
+4h,Ichimoku Wolke+TK,SMA200-Richtung,L/S Vantage,mit,45.3,0.37,1.06,27.3,0.99,-6.0,1.07,11.8,False
+4h,Ichimoku Wolke+TK,SMA200-Richtung,L/S Vantage,gegen,45.3,0.37,0.91,-44.4,0.97,-15.3,0.89,-19.1,False
+4h,Ichimoku Wolke+TK,SMA200-Richtung,L/S Vantage,Muenze,43.1,0.64,1.04,32.2,0.89,-104.6,0.83,-55.2,False
+4h,Ichimoku Wolke+TK,SMA200-Richtung,Long Binance,mit,26.1,0.23,1.06,12.2,1.01,6.0,1.36,7.8,True
+4h,Ichimoku Wolke+TK,SMA200-Richtung,Long Binance,Muenze,13.8,0.5,0.98,-15.2,1.12,63.7,0.94,-10.3,False
+4h,HMA 21 Steigung,kein,L/S Vantage,mit,169.3,1.0,1.04,64.1,1.0,-4.9,1.07,26.9,False
+4h,HMA 21 Steigung,kein,L/S Vantage,gegen,169.3,1.0,0.91,-137.5,0.96,-60.1,0.89,-49.5,False
+4h,HMA 21 Steigung,kein,L/S Vantage,Muenze,152.9,0.67,0.86,-154.0,0.97,-28.5,1.04,11.0,False
+4h,HMA 21 Steigung,kein,Long Binance,mit,84.6,0.5,1.02,12.7,1.03,16.1,1.03,5.4,True
+4h,HMA 21 Steigung,kein,Long Binance,Muenze,42.3,0.47,0.87,-109.2,0.96,-26.5,0.84,-22.4,False
+4h,HMA 21 Steigung,ADX>25,L/S Vantage,mit,109.3,0.5,1.02,17.5,0.95,-33.9,1.0,-0.9,False
+4h,HMA 21 Steigung,ADX>25,L/S Vantage,gegen,109.3,0.5,0.93,-63.9,0.99,-5.4,0.94,-13.7,False
+4h,HMA 21 Steigung,ADX>25,L/S Vantage,Muenze,96.3,0.65,0.91,-94.9,0.93,-63.9,1.07,18.6,False
+4h,HMA 21 Steigung,ADX>25,Long Binance,mit,55.0,0.25,1.04,15.6,0.97,-8.3,0.84,-18.2,False
+4h,HMA 21 Steigung,ADX>25,Long Binance,Muenze,24.7,0.5,1.02,13.6,1.02,14.2,1.1,18.2,True
+4h,HMA 21 Steigung,Chop<50,L/S Vantage,mit,156.6,0.55,1.14,111.2,0.99,-10.3,1.03,7.1,False
+4h,HMA 21 Steigung,Chop<50,L/S Vantage,gegen,156.6,0.55,0.82,-172.7,0.94,-47.0,0.89,-27.5,False
+4h,HMA 21 Steigung,Chop<50,L/S Vantage,Muenze,144.8,0.68,0.93,-74.5,1.0,0.4,1.07,18.1,False
+4h,HMA 21 Steigung,Chop<50,Long Binance,mit,77.4,0.28,1.15,60.8,0.97,-11.7,0.97,-3.6,False
+4h,HMA 21 Steigung,Chop<50,Long Binance,Muenze,38.3,0.51,0.92,-64.9,1.07,42.9,1.21,41.4,False
+4h,HMA 21 Steigung,Vol hoch,L/S Vantage,mit,104.3,0.44,0.93,-45.0,0.93,-61.3,0.99,-3.0,False
+4h,HMA 21 Steigung,Vol hoch,L/S Vantage,gegen,104.3,0.44,1.01,7.3,1.03,19.8,0.95,-12.5,False
+4h,HMA 21 Steigung,Vol hoch,L/S Vantage,Muenze,95.3,0.65,0.88,-124.7,0.98,-20.5,1.17,42.7,False
+4h,HMA 21 Steigung,Vol hoch,Long Binance,mit,52.6,0.23,0.88,-43.2,0.96,-17.6,0.92,-9.5,False
+4h,HMA 21 Steigung,Vol hoch,Long Binance,Muenze,24.1,0.54,0.92,-79.3,1.02,9.9,0.91,-20.8,False
+4h,HMA 21 Steigung,SMA200-Richtung,L/S Vantage,mit,80.6,0.46,1.12,57.9,1.0,0.6,1.14,31.2,False
+4h,HMA 21 Steigung,SMA200-Richtung,L/S Vantage,gegen,80.6,0.46,0.85,-86.4,0.95,-36.9,0.83,-42.6,False
+4h,HMA 21 Steigung,SMA200-Richtung,L/S Vantage,Muenze,67.1,0.65,0.98,-22.8,0.85,-144.3,1.02,5.7,False
+4h,HMA 21 Steigung,SMA200-Richtung,Long Binance,mit,46.8,0.27,1.15,36.0,1.03,16.8,1.84,17.7,True
+4h,HMA 21 Steigung,SMA200-Richtung,Long Binance,Muenze,24.4,0.43,1.02,12.4,1.1,48.6,0.95,-10.5,False
+4h,HMA 55 Steigung,kein,L/S Vantage,mit,85.3,0.99,0.97,-41.4,0.97,-38.1,0.99,-5.7,False
+4h,HMA 55 Steigung,kein,L/S Vantage,gegen,85.3,0.99,1.0,0.3,1.0,-0.8,0.98,-7.9,False
+4h,HMA 55 Steigung,kein,L/S Vantage,Muenze,70.0,0.66,0.89,-123.2,1.05,43.1,0.98,-6.7,False
+4h,HMA 55 Steigung,kein,Long Binance,mit,42.7,0.5,0.95,-41.1,1.01,9.3,0.96,-7.6,False
+4h,HMA 55 Steigung,kein,Long Binance,Muenze,21.6,0.51,0.97,-29.8,1.01,3.4,1.39,50.4,False
+4h,HMA 55 Steigung,ADX>25,L/S Vantage,mit,56.5,0.49,1.03,23.8,0.98,-11.4,1.01,2.5,False
+4h,HMA 55 Steigung,ADX>25,L/S Vantage,gegen,56.5,0.49,0.94,-50.5,0.98,-11.1,0.95,-11.1,False
+4h,HMA 55 Steigung,ADX>25,L/S Vantage,Muenze,54.5,0.67,0.88,-118.4,0.98,-22.5,1.18,46.9,False
+4h,HMA 55 Steigung,ADX>25,Long Binance,mit,28.5,0.25,1.03,13.3,1.03,9.4,0.87,-14.5,False
+4h,HMA 55 Steigung,ADX>25,Long Binance,Muenze,12.6,0.47,1.04,29.2,1.12,75.7,1.01,1.3,True
+4h,HMA 55 Steigung,Chop<50,L/S Vantage,mit,113.8,0.54,1.01,9.9,0.95,-36.4,1.18,40.0,False
+4h,HMA 55 Steigung,Chop<50,L/S Vantage,gegen,113.8,0.54,0.93,-58.3,0.99,-5.9,0.8,-54.4,False
+4h,HMA 55 Steigung,Chop<50,L/S Vantage,Muenze,99.3,0.67,1.07,67.4,1.02,20.4,0.85,-37.9,False
+4h,HMA 55 Steigung,Chop<50,Long Binance,mit,58.2,0.28,1.01,4.9,0.95,-20.8,1.15,15.7,False
+4h,HMA 55 Steigung,Chop<50,Long Binance,Muenze,30.2,0.56,0.92,-74.5,1.08,60.5,0.89,-22.2,False
+4h,HMA 55 Steigung,Vol hoch,L/S Vantage,mit,67.9,0.44,0.97,-17.6,0.98,-17.5,0.98,-5.7,False
+4h,HMA 55 Steigung,Vol hoch,L/S Vantage,gegen,67.9,0.44,0.98,-10.3,0.99,-8.9,0.98,-5.5,False
+4h,HMA 55 Steigung,Vol hoch,L/S Vantage,Muenze,62.6,0.69,0.95,-57.0,0.98,-19.2,1.1,29.1,False
+4h,HMA 55 Steigung,Vol hoch,Long Binance,mit,33.7,0.23,0.93,-25.7,1.03,10.0,0.93,-8.6,False
+4h,HMA 55 Steigung,Vol hoch,Long Binance,Muenze,15.3,0.54,0.93,-51.9,1.11,80.0,1.03,6.4,False
+4h,HMA 55 Steigung,SMA200-Richtung,L/S Vantage,mit,44.9,0.46,1.0,-0.5,0.98,-16.1,1.07,14.9,False
+4h,HMA 55 Steigung,SMA200-Richtung,L/S Vantage,gegen,44.9,0.46,0.97,-16.9,0.99,-7.4,0.9,-21.8,False
+4h,HMA 55 Steigung,SMA200-Richtung,L/S Vantage,Muenze,32.7,0.64,1.19,182.7,0.99,-6.1,1.2,55.1,False
+4h,HMA 55 Steigung,SMA200-Richtung,Long Binance,mit,26.5,0.28,0.98,-6.1,1.02,10.4,1.46,9.7,False
+4h,HMA 55 Steigung,SMA200-Richtung,Long Binance,Muenze,13.6,0.51,1.05,31.8,1.05,33.6,0.96,-10.8,False
+4h,KAMA 10/2/30,kein,L/S Vantage,mit,238.9,1.0,1.0,-1.2,0.97,-43.3,1.02,7.7,False
+4h,KAMA 10/2/30,kein,L/S Vantage,gegen,238.9,1.0,0.94,-94.0,0.97,-46.0,0.91,-40.0,False
+4h,KAMA 10/2/30,kein,L/S Vantage,Muenze,212.7,0.68,0.92,-95.2,0.89,-106.1,0.96,-9.5,False
+4h,KAMA 10/2/30,kein,Long Binance,mit,119.4,0.5,0.96,-30.3,0.98,-12.2,0.97,-7.7,False
+4h,KAMA 10/2/30,kein,Long Binance,Muenze,61.7,0.52,0.93,-52.8,1.02,16.7,0.95,-11.2,False
+4h,KAMA 10/2/30,ADX>25,L/S Vantage,mit,139.5,0.5,0.96,-36.2,0.95,-35.4,0.94,-14.4,False
+4h,KAMA 10/2/30,ADX>25,L/S Vantage,gegen,139.5,0.5,0.98,-22.2,0.98,-11.6,0.98,-4.6,False
+4h,KAMA 10/2/30,ADX>25,L/S Vantage,Muenze,119.8,0.69,0.9,-105.9,0.92,-78.0,0.91,-28.9,False
+4h,KAMA 10/2/30,ADX>25,Long Binance,mit,69.8,0.25,0.96,-17.6,0.96,-11.7,0.79,-26.8,False
+4h,KAMA 10/2/30,ADX>25,Long Binance,Muenze,35.3,0.48,0.91,-58.0,1.11,68.4,1.21,35.1,False
+4h,KAMA 10/2/30,Chop<50,L/S Vantage,mit,179.2,0.55,1.07,57.2,0.97,-23.1,1.05,12.9,False
+4h,KAMA 10/2/30,Chop<50,L/S Vantage,gegen,179.2,0.55,0.86,-125.9,0.95,-42.4,0.86,-36.1,False
+4h,KAMA 10/2/30,Chop<50,L/S Vantage,Muenze,154.5,0.65,0.86,-143.9,0.97,-28.5,0.89,-33.5,False
+4h,KAMA 10/2/30,Chop<50,Long Binance,mit,88.2,0.28,1.07,30.4,0.94,-21.3,0.99,-1.1,False
+4h,KAMA 10/2/30,Chop<50,Long Binance,Muenze,45.4,0.45,1.03,20.3,1.1,55.6,0.99,-1.9,False
+4h,KAMA 10/2/30,Vol hoch,L/S Vantage,mit,130.3,0.44,0.94,-38.3,0.9,-79.9,0.97,-7.5,False
+4h,KAMA 10/2/30,Vol hoch,L/S Vantage,gegen,130.3,0.44,0.99,-5.0,1.03,27.2,0.95,-12.1,False
+4h,KAMA 10/2/30,Vol hoch,L/S Vantage,Muenze,114.5,0.67,0.96,-45.1,0.99,-4.9,1.16,41.3,False
+4h,KAMA 10/2/30,Vol hoch,Long Binance,mit,64.4,0.23,0.88,-41.1,0.92,-30.7,0.9,-13.2,False
+4h,KAMA 10/2/30,Vol hoch,Long Binance,Muenze,32.7,0.48,1.12,77.6,1.14,87.2,1.08,15.4,True
+4h,KAMA 10/2/30,SMA200-Richtung,L/S Vantage,mit,112.4,0.47,1.01,3.1,0.97,-18.8,1.11,21.7,False
+4h,KAMA 10/2/30,SMA200-Richtung,L/S Vantage,gegen,112.4,0.47,0.93,-40.2,0.96,-30.0,0.84,-37.8,False
+4h,KAMA 10/2/30,SMA200-Richtung,L/S Vantage,Muenze,107.4,0.65,0.97,-31.3,0.91,-81.5,0.84,-43.3,False
+4h,KAMA 10/2/30,SMA200-Richtung,Long Binance,mit,67.4,0.28,0.99,-3.0,0.98,-11.2,1.59,12.7,False
+4h,KAMA 10/2/30,SMA200-Richtung,Long Binance,Muenze,32.8,0.47,0.97,-21.5,1.0,1.4,1.07,12.8,False
+4h,Parabolic SAR,kein,L/S Vantage,mit,139.1,1.0,1.01,14.8,1.0,1.1,1.0,-0.8,False
+4h,Parabolic SAR,kein,L/S Vantage,gegen,139.1,1.0,0.95,-75.0,0.96,-57.5,0.95,-19.5,False
+4h,Parabolic SAR,kein,L/S Vantage,Muenze,127.3,0.7,0.92,-83.4,0.98,-19.3,1.01,3.3,False
+4h,Parabolic SAR,kein,Long Binance,mit,69.6,0.51,0.99,-10.3,1.03,22.4,0.96,-7.6,False
+4h,Parabolic SAR,kein,Long Binance,Muenze,36.6,0.47,0.87,-91.4,0.97,-24.1,1.03,6.8,False
+4h,Parabolic SAR,ADX>25,L/S Vantage,mit,101.9,0.5,0.93,-60.9,0.99,-7.1,1.0,-0.7,False
+4h,Parabolic SAR,ADX>25,L/S Vantage,gegen,101.9,0.5,1.02,18.2,0.95,-31.4,0.94,-12.4,False
+4h,Parabolic SAR,ADX>25,L/S Vantage,Muenze,92.9,0.67,0.96,-42.3,0.89,-104.5,1.0,-0.2,False
+4h,Parabolic SAR,ADX>25,Long Binance,mit,51.0,0.26,0.94,-26.4,1.02,6.0,0.85,-17.5,False
+4h,Parabolic SAR,ADX>25,Long Binance,Muenze,24.5,0.54,0.94,-61.8,1.1,62.2,0.81,-41.5,False
+4h,Parabolic SAR,Chop<50,L/S Vantage,mit,138.2,0.55,1.07,59.3,0.94,-47.7,1.04,10.7,False
+4h,Parabolic SAR,Chop<50,L/S Vantage,gegen,138.2,0.55,0.88,-113.2,0.99,-4.3,0.89,-29.4,False
+4h,Parabolic SAR,Chop<50,L/S Vantage,Muenze,130.4,0.69,1.09,83.4,0.88,-123.8,0.88,-36.3,False
+4h,Parabolic SAR,Chop<50,Long Binance,mit,69.0,0.29,1.09,37.7,0.92,-30.2,0.99,-0.8,False
+4h,Parabolic SAR,Chop<50,Long Binance,Muenze,37.0,0.53,0.98,-17.1,1.05,34.7,1.04,8.2,False
+4h,Parabolic SAR,Vol hoch,L/S Vantage,mit,88.9,0.44,0.87,-90.6,0.94,-45.8,0.99,-1.3,False
+4h,Parabolic SAR,Vol hoch,L/S Vantage,gegen,88.9,0.44,1.09,57.7,1.01,9.5,0.95,-12.0,False
+4h,Parabolic SAR,Vol hoch,L/S Vantage,Muenze,80.9,0.65,0.94,-64.4,0.89,-97.5,0.9,-27.1,False
+4h,Parabolic SAR,Vol hoch,Long Binance,mit,43.4,0.23,0.82,-63.0,0.98,-7.9,0.94,-7.3,False
+4h,Parabolic SAR,Vol hoch,Long Binance,Muenze,20.9,0.47,1.0,3.2,1.09,51.9,1.01,2.8,False
+4h,Parabolic SAR,SMA200-Richtung,L/S Vantage,mit,67.0,0.45,1.01,7.1,1.01,3.7,1.08,17.4,True
+4h,Parabolic SAR,SMA200-Richtung,L/S Vantage,gegen,67.0,0.45,0.95,-30.2,0.95,-35.6,0.88,-27.6,False
+4h,Parabolic SAR,SMA200-Richtung,L/S Vantage,Muenze,61.9,0.67,1.01,14.1,0.95,-47.8,1.01,3.3,False
+4h,Parabolic SAR,SMA200-Richtung,Long Binance,mit,39.4,0.27,0.97,-7.1,1.04,21.1,1.21,4.8,False
+4h,Parabolic SAR,SMA200-Richtung,Long Binance,Muenze,18.4,0.46,1.07,46.5,1.1,68.0,1.24,41.1,True
+4h,"DMI (+DI/-DI, ADX>20)",kein,L/S Vantage,mit,88.1,0.72,1.04,43.2,0.97,-26.2,0.99,-4.2,False
+4h,"DMI (+DI/-DI, ADX>20)",kein,L/S Vantage,gegen,88.1,0.72,0.93,-81.9,0.99,-11.9,0.97,-7.8,False
+4h,"DMI (+DI/-DI, ADX>20)",kein,L/S Vantage,Muenze,79.5,0.66,0.93,-72.7,1.0,0.9,1.05,13.6,False
+4h,"DMI (+DI/-DI, ADX>20)",kein,Long Binance,mit,45.1,0.35,1.08,39.4,1.01,2.3,0.94,-9.2,False
+4h,"DMI (+DI/-DI, ADX>20)",kein,Long Binance,Muenze,23.5,0.49,1.03,23.8,1.0,1.5,0.96,-8.4,False
+4h,"DMI (+DI/-DI, ADX>20)",ADX>25,L/S Vantage,mit,59.5,0.5,1.08,69.9,0.95,-36.4,1.11,23.2,False
+4h,"DMI (+DI/-DI, ADX>20)",ADX>25,L/S Vantage,gegen,59.5,0.5,0.9,-97.9,1.02,10.8,0.87,-30.1,False
+4h,"DMI (+DI/-DI, ADX>20)",ADX>25,L/S Vantage,Muenze,53.0,0.66,1.04,43.7,1.1,79.7,0.95,-13.7,False
+4h,"DMI (+DI/-DI, ADX>20)",ADX>25,Long Binance,mit,29.1,0.25,1.12,45.3,0.99,-3.6,0.96,-3.6,False
+4h,"DMI (+DI/-DI, ADX>20)",ADX>25,Long Binance,Muenze,16.0,0.45,0.95,-26.9,1.16,88.9,1.01,1.5,False
+4h,"DMI (+DI/-DI, ADX>20)",Chop<50,L/S Vantage,mit,96.8,0.44,1.06,44.4,0.97,-19.2,1.15,29.0,False
+4h,"DMI (+DI/-DI, ADX>20)",Chop<50,L/S Vantage,gegen,96.8,0.44,0.89,-83.8,0.97,-17.9,0.82,-41.2,False
+4h,"DMI (+DI/-DI, ADX>20)",Chop<50,L/S Vantage,Muenze,86.7,0.7,1.0,-5.7,1.02,15.1,1.1,28.3,False
+4h,"DMI (+DI/-DI, ADX>20)",Chop<50,Long Binance,mit,48.4,0.22,1.14,45.4,0.97,-8.9,1.06,5.4,False
+4h,"DMI (+DI/-DI, ADX>20)",Chop<50,Long Binance,Muenze,25.0,0.46,0.91,-63.5,1.03,20.4,0.91,-18.0,False
+4h,"DMI (+DI/-DI, ADX>20)",Vol hoch,L/S Vantage,mit,60.9,0.35,1.05,26.9,0.94,-38.4,1.02,3.1,False
+4h,"DMI (+DI/-DI, ADX>20)",Vol hoch,L/S Vantage,gegen,60.9,0.35,0.91,-49.7,1.02,13.6,0.94,-13.1,False
+4h,"DMI (+DI/-DI, ADX>20)",Vol hoch,L/S Vantage,Muenze,53.7,0.71,0.95,-58.4,0.95,-54.1,0.98,-5.2,False
+4h,"DMI (+DI/-DI, ADX>20)",Vol hoch,Long Binance,mit,29.3,0.16,0.99,-2.1,1.05,11.0,0.89,-9.3,False
+4h,"DMI (+DI/-DI, ADX>20)",Vol hoch,Long Binance,Muenze,13.2,0.49,0.92,-74.2,1.14,71.0,1.09,13.6,False
+4h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,L/S Vantage,mit,43.9,0.37,1.08,36.0,0.96,-19.4,1.12,21.9,False
+4h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,L/S Vantage,gegen,43.9,0.37,0.9,-51.6,0.99,-3.5,0.87,-27.8,False
+4h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,L/S Vantage,Muenze,37.6,0.67,1.03,32.2,0.9,-84.4,1.35,75.7,False
+4h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,Long Binance,mit,26.9,0.22,1.2,41.7,1.01,3.1,1.39,10.5,True
+4h,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,Long Binance,Muenze,11.5,0.55,1.03,24.7,1.17,122.7,0.94,-11.1,False
+4h,Aroon 25,kein,L/S Vantage,mit,55.5,0.69,0.98,-16.7,1.02,16.4,1.12,34.2,False
+4h,Aroon 25,kein,L/S Vantage,gegen,55.5,0.69,0.99,-10.7,0.96,-41.9,0.87,-43.4,False
+4h,Aroon 25,kein,L/S Vantage,Muenze,46.3,0.71,1.02,15.7,0.98,-25.3,0.93,-23.9,False
+4h,Aroon 25,kein,Long Binance,mit,28.7,0.36,0.94,-28.3,1.04,18.2,1.06,8.1,False
+4h,Aroon 25,kein,Long Binance,Muenze,12.6,0.44,0.99,-9.6,1.15,78.7,0.86,-31.1,False
+4h,Aroon 25,ADX>25,L/S Vantage,mit,42.3,0.4,1.0,1.8,1.08,40.0,1.16,27.4,False
+4h,Aroon 25,ADX>25,L/S Vantage,gegen,42.3,0.4,0.97,-22.2,0.9,-57.4,0.83,-33.6,False
+4h,Aroon 25,ADX>25,L/S Vantage,Muenze,38.7,0.65,1.05,46.1,0.97,-28.9,0.9,-26.5,False
+4h,Aroon 25,ADX>25,Long Binance,mit,21.1,0.21,1.0,0.4,1.09,22.9,1.01,0.4,False
+4h,Aroon 25,ADX>25,Long Binance,Muenze,12.8,0.46,1.08,56.3,1.02,9.5,1.24,46.8,True
+4h,Aroon 25,Chop<50,L/S Vantage,mit,87.6,0.42,0.94,-38.3,1.0,-2.5,1.36,61.9,False
+4h,Aroon 25,Chop<50,L/S Vantage,gegen,87.6,0.42,1.0,2.8,0.95,-30.9,0.69,-73.8,False
+4h,Aroon 25,Chop<50,L/S Vantage,Muenze,74.8,0.65,1.26,244.5,0.98,-13.2,0.85,-45.6,False
+4h,Aroon 25,Chop<50,Long Binance,mit,45.2,0.23,0.92,-23.6,1.0,-1.6,1.26,20.4,False
+4h,Aroon 25,Chop<50,Long Binance,Muenze,22.5,0.42,0.98,-10.5,1.01,6.5,0.99,-1.2,False
+4h,Aroon 25,Vol hoch,L/S Vantage,mit,45.5,0.31,1.03,15.1,1.12,64.9,1.1,17.4,True
+4h,Aroon 25,Vol hoch,L/S Vantage,gegen,45.5,0.31,0.93,-32.8,0.86,-84.1,0.88,-24.8,False
+4h,Aroon 25,Vol hoch,L/S Vantage,Muenze,37.8,0.61,0.93,-66.7,1.07,57.4,0.91,-20.0,False
+4h,Aroon 25,Vol hoch,Long Binance,mit,22.3,0.15,0.91,-16.7,1.15,38.1,0.98,-1.8,False
+4h,Aroon 25,Vol hoch,Long Binance,Muenze,11.7,0.5,0.99,-10.2,1.09,65.2,0.99,-1.1,False
+4h,Aroon 25,SMA200-Richtung,L/S Vantage,mit,31.7,0.35,0.97,-13.9,1.0,-2.0,1.22,35.6,False
+4h,Aroon 25,SMA200-Richtung,L/S Vantage,gegen,31.7,0.35,1.0,1.4,0.97,-15.0,0.8,-40.4,False
+4h,Aroon 25,SMA200-Richtung,L/S Vantage,Muenze,26.1,0.68,0.9,-117.0,1.03,23.4,0.92,-16.5,False
+4h,Aroon 25,SMA200-Richtung,Long Binance,mit,18.5,0.21,1.01,2.5,1.0,1.0,1.7,10.7,False
+4h,Aroon 25,SMA200-Richtung,Long Binance,Muenze,10.9,0.52,1.03,23.5,1.09,66.4,1.2,23.0,True
+4h,Vortex 14,kein,L/S Vantage,mit,171.3,1.0,0.97,-42.1,1.01,11.3,1.03,11.5,False
+4h,Vortex 14,kein,L/S Vantage,gegen,171.3,1.0,0.98,-36.9,0.94,-76.0,0.93,-30.5,False
+4h,Vortex 14,kein,L/S Vantage,Muenze,151.9,0.68,1.09,90.8,1.0,1.6,0.94,-17.8,False
+4h,Vortex 14,kein,Long Binance,mit,85.7,0.5,0.94,-45.1,1.04,25.5,1.0,-0.9,False
+4h,Vortex 14,kein,Long Binance,Muenze,45.7,0.51,0.86,-117.8,0.95,-39.3,0.87,-27.6,False
+4h,Vortex 14,ADX>25,L/S Vantage,mit,93.5,0.5,1.0,-0.8,1.0,-3.1,0.98,-4.6,False
+4h,Vortex 14,ADX>25,L/S Vantage,gegen,93.5,0.5,0.95,-42.2,0.96,-29.6,0.97,-7.2,False
+4h,Vortex 14,ADX>25,L/S Vantage,Muenze,85.6,0.68,0.98,-24.4,0.92,-69.9,1.05,12.6,False
+4h,Vortex 14,ADX>25,Long Binance,mit,46.3,0.25,1.02,7.5,1.03,10.5,0.83,-19.2,False
+4h,Vortex 14,ADX>25,Long Binance,Muenze,24.2,0.5,0.98,-14.7,1.06,38.8,1.13,26.5,False
+4h,Vortex 14,Chop<50,L/S Vantage,mit,117.2,0.55,1.06,50.8,1.0,-1.6,1.09,21.3,False
+4h,Vortex 14,Chop<50,L/S Vantage,gegen,117.2,0.55,0.89,-100.1,0.95,-42.6,0.86,-35.5,False
+4h,Vortex 14,Chop<50,L/S Vantage,Muenze,101.0,0.65,0.97,-27.1,1.07,58.4,1.08,18.0,False
+4h,Vortex 14,Chop<50,Long Binance,mit,60.2,0.29,1.08,33.3,0.99,-4.0,1.05,5.8,False
+4h,Vortex 14,Chop<50,Long Binance,Muenze,30.5,0.5,0.98,-19.3,1.06,35.7,0.86,-34.1,False
+4h,Vortex 14,Vol hoch,L/S Vantage,mit,101.3,0.44,0.95,-36.3,1.01,5.6,0.99,-1.8,False
+4h,Vortex 14,Vol hoch,L/S Vantage,gegen,101.3,0.44,1.0,-2.4,0.94,-45.9,0.95,-11.7,False
+4h,Vortex 14,Vol hoch,L/S Vantage,Muenze,89.7,0.62,0.83,-194.7,1.05,36.5,0.91,-24.3,False
+4h,Vortex 14,Vol hoch,Long Binance,mit,48.5,0.22,0.88,-37.2,1.05,17.5,0.94,-7.6,False
+4h,Vortex 14,Vol hoch,Long Binance,Muenze,24.6,0.45,0.88,-103.8,1.06,29.5,0.93,-18.4,False
+4h,Vortex 14,SMA200-Richtung,L/S Vantage,mit,83.5,0.47,0.97,-14.7,1.01,9.7,1.11,23.5,False
+4h,Vortex 14,SMA200-Richtung,L/S Vantage,gegen,83.5,0.47,0.97,-18.2,0.94,-46.0,0.87,-33.1,False
+4h,Vortex 14,SMA200-Richtung,L/S Vantage,Muenze,76.0,0.66,1.08,79.6,0.96,-33.2,0.95,-13.5,False
+4h,Vortex 14,SMA200-Richtung,Long Binance,mit,49.7,0.28,0.97,-7.6,1.05,28.4,1.45,10.5,False
+4h,Vortex 14,SMA200-Richtung,Long Binance,Muenze,24.6,0.55,1.01,9.5,1.02,10.7,0.88,-23.7,False
+4h,CCI 20 Momentum,kein,L/S Vantage,mit,83.6,0.73,1.04,50.3,1.0,-2.7,1.0,0.1,False
+4h,CCI 20 Momentum,kein,L/S Vantage,gegen,83.6,0.73,0.93,-88.5,0.97,-31.5,0.96,-13.4,False
+4h,CCI 20 Momentum,kein,L/S Vantage,Muenze,75.9,0.65,0.99,-7.5,1.03,22.9,1.14,32.8,False
+4h,CCI 20 Momentum,kein,Long Binance,mit,40.6,0.37,1.07,37.7,1.03,16.0,1.03,3.8,True
+4h,CCI 20 Momentum,kein,Long Binance,Muenze,19.2,0.48,1.04,23.8,1.04,20.1,1.02,4.1,True
+4h,CCI 20 Momentum,ADX>25,L/S Vantage,mit,54.8,0.41,1.05,35.2,0.97,-17.0,1.03,6.0,False
+4h,CCI 20 Momentum,ADX>25,L/S Vantage,gegen,54.8,0.41,0.92,-60.7,0.99,-4.1,0.93,-13.8,False
+4h,CCI 20 Momentum,ADX>25,L/S Vantage,Muenze,46.9,0.65,1.01,6.6,1.09,68.2,1.19,56.6,True
+4h,CCI 20 Momentum,ADX>25,Long Binance,mit,26.0,0.21,1.12,40.7,1.02,4.5,0.89,-9.6,False
+4h,CCI 20 Momentum,ADX>25,Long Binance,Muenze,13.5,0.51,0.91,-65.3,1.03,19.5,0.98,-4.1,False
+4h,CCI 20 Momentum,Chop<50,L/S Vantage,mit,88.8,0.48,1.09,65.2,0.99,-6.8,1.15,30.5,False
+4h,CCI 20 Momentum,Chop<50,L/S Vantage,gegen,88.8,0.48,0.87,-102.8,0.96,-26.3,0.82,-42.9,False
+4h,CCI 20 Momentum,Chop<50,L/S Vantage,Muenze,80.0,0.67,1.02,14.6,1.01,11.0,1.27,69.0,True
+4h,CCI 20 Momentum,Chop<50,Long Binance,mit,45.4,0.25,1.08,27.9,1.0,1.5,1.15,14.8,False
+4h,CCI 20 Momentum,Chop<50,Long Binance,Muenze,22.7,0.52,1.0,2.0,1.02,13.2,1.16,32.8,False
+4h,CCI 20 Momentum,Vol hoch,L/S Vantage,mit,53.8,0.32,1.0,1.7,1.02,9.6,1.03,4.8,False
+4h,CCI 20 Momentum,Vol hoch,L/S Vantage,gegen,53.8,0.32,0.96,-22.0,0.95,-31.2,0.93,-14.1,False
+4h,CCI 20 Momentum,Vol hoch,L/S Vantage,Muenze,44.7,0.67,1.02,22.0,0.92,-73.6,0.83,-52.9,False
+4h,CCI 20 Momentum,Vol hoch,Long Binance,mit,26.6,0.16,0.97,-7.5,1.05,14.1,0.94,-4.8,False
+4h,CCI 20 Momentum,Vol hoch,Long Binance,Muenze,11.8,0.44,1.06,40.3,0.94,-38.8,1.28,47.1,False
+4h,CCI 20 Momentum,SMA200-Richtung,L/S Vantage,mit,43.0,0.36,1.09,39.5,1.01,4.9,1.06,10.6,True
+4h,CCI 20 Momentum,SMA200-Richtung,L/S Vantage,gegen,43.0,0.36,0.88,-55.0,0.95,-26.1,0.91,-17.6,False
+4h,CCI 20 Momentum,SMA200-Richtung,L/S Vantage,Muenze,39.9,0.65,1.01,6.2,0.94,-59.2,0.9,-26.1,False
+4h,CCI 20 Momentum,SMA200-Richtung,Long Binance,mit,25.2,0.22,1.09,17.9,1.06,24.0,1.32,7.4,True
+4h,CCI 20 Momentum,SMA200-Richtung,Long Binance,Muenze,12.0,0.56,1.03,28.6,1.02,11.7,0.98,-4.6,False
+4h,Bollinger-Squeeze-Ausbruch,kein,L/S Vantage,mit,35.6,0.33,1.16,74.2,0.96,-15.8,1.2,28.9,False
+4h,Bollinger-Squeeze-Ausbruch,kein,L/S Vantage,gegen,35.6,0.33,0.83,-89.7,1.0,-0.2,0.81,-34.2,False
+4h,Bollinger-Squeeze-Ausbruch,kein,L/S Vantage,Muenze,32.1,0.58,1.04,34.9,0.94,-50.6,1.01,1.9,False
+4h,Bollinger-Squeeze-Ausbruch,kein,Long Binance,mit,18.2,0.18,1.09,18.7,1.07,17.3,1.52,31.4,True
+4h,Bollinger-Squeeze-Ausbruch,kein,Long Binance,Muenze,9.5,0.47,1.05,30.9,1.07,49.5,1.07,11.9,True
+4h,Bollinger-Squeeze-Ausbruch,ADX>25,L/S Vantage,mit,24.8,0.2,1.12,41.6,0.99,-2.3,1.16,15.6,False
+4h,Bollinger-Squeeze-Ausbruch,ADX>25,L/S Vantage,gegen,24.8,0.2,0.86,-53.0,0.97,-7.9,0.83,-19.0,False
+4h,Bollinger-Squeeze-Ausbruch,ADX>25,L/S Vantage,Muenze,22.8,0.68,1.13,104.7,1.0,-1.6,0.89,-23.7,False
+4h,Bollinger-Squeeze-Ausbruch,ADX>25,Long Binance,mit,13.0,0.11,1.17,24.7,1.18,25.9,1.27,13.4,True
+4h,Bollinger-Squeeze-Ausbruch,ADX>25,Long Binance,Muenze,7.3,0.48,1.01,6.7,1.07,33.9,1.17,33.3,True
+4h,Bollinger-Squeeze-Ausbruch,Chop<50,L/S Vantage,mit,41.8,0.24,1.2,68.1,0.93,-22.4,1.35,35.9,False
+4h,Bollinger-Squeeze-Ausbruch,Chop<50,L/S Vantage,gegen,41.8,0.24,0.8,-84.7,1.02,5.3,0.7,-41.8,False
+4h,Bollinger-Squeeze-Ausbruch,Chop<50,L/S Vantage,Muenze,35.6,0.7,0.94,-64.4,1.03,28.8,1.09,30.7,False
+4h,Bollinger-Squeeze-Ausbruch,Chop<50,Long Binance,mit,21.4,0.13,1.14,21.6,1.01,2.1,1.67,29.8,True
+4h,Bollinger-Squeeze-Ausbruch,Chop<50,Long Binance,Muenze,10.0,0.53,0.99,-8.7,1.02,15.6,0.94,-8.0,False
+4h,Bollinger-Squeeze-Ausbruch,Vol hoch,L/S Vantage,mit,19.0,0.13,1.23,37.1,1.02,4.3,1.23,19.5,True
+4h,Bollinger-Squeeze-Ausbruch,Vol hoch,L/S Vantage,gegen,19.0,0.13,0.79,-43.0,0.95,-13.3,0.78,-23.2,False
+4h,Bollinger-Squeeze-Ausbruch,Vol hoch,L/S Vantage,Muenze,15.4,0.64,1.04,45.1,0.92,-65.5,1.08,18.3,False
+4h,Bollinger-Squeeze-Ausbruch,Vol hoch,Long Binance,mit,10.2,0.07,1.09,5.2,1.17,23.6,1.27,8.2,True
+4h,Bollinger-Squeeze-Ausbruch,Vol hoch,Long Binance,Muenze,5.8,0.54,1.03,24.8,1.04,29.5,1.0,0.5,False
+4h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,L/S Vantage,mit,18.6,0.17,1.22,41.5,1.07,17.2,1.1,9.5,True
+4h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,L/S Vantage,gegen,18.6,0.17,0.8,-47.8,0.9,-26.6,0.88,-13.0,False
+4h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,L/S Vantage,Muenze,19.3,0.67,1.07,73.8,1.05,39.9,1.06,12.9,True
+4h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,Long Binance,mit,11.4,0.11,1.23,19.7,1.15,32.6,1.81,11.5,True
+4h,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,Long Binance,Muenze,5.7,0.5,0.98,-14.4,1.16,89.7,1.01,3.4,False
+4h,Keltner-Ausbruch 2 ATR,kein,L/S Vantage,mit,36.8,0.41,1.12,78.7,0.97,-17.1,1.04,7.5,False
+4h,Keltner-Ausbruch 2 ATR,kein,L/S Vantage,gegen,36.8,0.41,0.87,-95.9,1.0,0.5,0.94,-13.6,False
+4h,Keltner-Ausbruch 2 ATR,kein,L/S Vantage,Muenze,31.1,0.65,1.15,148.7,0.98,-17.7,1.11,24.8,False
+4h,Keltner-Ausbruch 2 ATR,kein,Long Binance,mit,19.4,0.22,1.19,59.3,1.06,17.9,0.87,-12.5,False
+4h,Keltner-Ausbruch 2 ATR,kein,Long Binance,Muenze,11.0,0.46,0.94,-44.3,1.02,10.6,1.0,-0.2,False
+4h,Keltner-Ausbruch 2 ATR,ADX>25,L/S Vantage,mit,32.4,0.33,1.11,67.1,0.95,-24.1,1.1,16.7,False
+4h,Keltner-Ausbruch 2 ATR,ADX>25,L/S Vantage,gegen,32.4,0.33,0.88,-82.4,1.02,10.2,0.88,-21.8,False
+4h,Keltner-Ausbruch 2 ATR,ADX>25,L/S Vantage,Muenze,28.8,0.67,0.88,-128.2,1.0,3.5,1.08,20.8,False
+4h,Keltner-Ausbruch 2 ATR,ADX>25,Long Binance,mit,16.6,0.17,1.18,47.7,1.02,5.0,0.88,-9.4,False
+4h,Keltner-Ausbruch 2 ATR,ADX>25,Long Binance,Muenze,8.5,0.49,1.0,1.4,1.07,43.0,0.99,-1.2,False
+4h,Keltner-Ausbruch 2 ATR,Chop<50,L/S Vantage,mit,49.6,0.31,1.17,81.3,1.02,7.9,1.09,13.1,True
+4h,Keltner-Ausbruch 2 ATR,Chop<50,L/S Vantage,gegen,49.6,0.31,0.82,-101.7,0.94,-27.8,0.87,-20.4,False
+4h,Keltner-Ausbruch 2 ATR,Chop<50,L/S Vantage,Muenze,43.4,0.68,1.01,10.0,1.03,22.2,1.05,13.3,True
+4h,Keltner-Ausbruch 2 ATR,Chop<50,Long Binance,mit,26.6,0.17,1.23,55.1,1.07,15.7,0.87,-10.0,False
+4h,Keltner-Ausbruch 2 ATR,Chop<50,Long Binance,Muenze,15.8,0.54,1.03,26.8,1.05,32.8,1.07,20.2,True
+4h,Keltner-Ausbruch 2 ATR,Vol hoch,L/S Vantage,mit,29.0,0.22,1.1,35.4,0.95,-19.3,0.97,-4.7,False
+4h,Keltner-Ausbruch 2 ATR,Vol hoch,L/S Vantage,gegen,29.0,0.22,0.88,-45.9,1.02,6.7,0.99,-1.0,False
+4h,Keltner-Ausbruch 2 ATR,Vol hoch,L/S Vantage,Muenze,26.9,0.7,0.9,-138.3,0.97,-26.3,0.85,-55.7,False
+4h,Keltner-Ausbruch 2 ATR,Vol hoch,Long Binance,mit,14.6,0.11,1.1,15.4,1.06,9.0,0.74,-15.6,False
+4h,Keltner-Ausbruch 2 ATR,Vol hoch,Long Binance,Muenze,5.6,0.36,1.04,20.9,1.02,10.9,1.06,10.4,True
+4h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,L/S Vantage,mit,21.2,0.23,1.15,42.7,1.0,1.3,1.23,27.7,False
+4h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,L/S Vantage,gegen,21.2,0.23,0.85,-50.5,0.97,-13.1,0.79,-30.9,False
+4h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,L/S Vantage,Muenze,19.8,0.58,1.03,25.6,1.03,26.7,1.02,4.7,True
+4h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,Long Binance,mit,12.6,0.14,1.22,31.7,1.08,20.2,1.45,8.7,True
+4h,Keltner-Ausbruch 2 ATR,SMA200-Richtung,Long Binance,Muenze,5.5,0.59,0.95,-47.5,1.06,43.8,0.98,-5.2,False
+4h,Fisher 10,kein,L/S Vantage,mit,520.5,1.0,0.98,-34.4,0.93,-89.9,0.99,-5.7,False
+4h,Fisher 10,kein,L/S Vantage,gegen,520.5,1.0,0.9,-169.1,0.94,-86.6,0.87,-56.2,False
+4h,Fisher 10,kein,L/S Vantage,Muenze,462.0,0.67,0.9,-105.3,0.99,-11.2,0.81,-56.9,False
+4h,Fisher 10,kein,Long Binance,mit,260.2,0.5,0.9,-87.5,0.9,-68.3,0.89,-25.7,False
+4h,Fisher 10,kein,Long Binance,Muenze,130.1,0.5,1.05,36.8,1.04,27.4,0.9,-23.8,False
+4h,Fisher 10,ADX>25,L/S Vantage,mit,280.5,0.5,1.0,0.2,0.93,-48.6,0.88,-26.7,False
+4h,Fisher 10,ADX>25,L/S Vantage,gegen,280.5,0.5,0.88,-112.8,0.94,-44.3,0.98,-5.0,False
+4h,Fisher 10,ADX>25,L/S Vantage,Muenze,244.2,0.67,0.88,-138.6,0.91,-84.5,1.06,17.1,False
+4h,Fisher 10,ADX>25,Long Binance,mit,141.6,0.25,0.96,-21.2,0.9,-36.2,0.71,-36.8,False
+4h,Fisher 10,ADX>25,Long Binance,Muenze,72.3,0.49,0.96,-30.9,0.97,-20.3,0.88,-28.6,False
+4h,Fisher 10,Chop<50,L/S Vantage,mit,340.4,0.55,1.03,26.4,0.92,-60.3,0.93,-16.7,False
+4h,Fisher 10,Chop<50,L/S Vantage,gegen,340.4,0.55,0.84,-153.1,0.93,-58.5,0.91,-24.3,False
+4h,Fisher 10,Chop<50,L/S Vantage,Muenze,293.0,0.66,0.91,-98.2,0.96,-32.8,0.94,-18.0,False
+4h,Fisher 10,Chop<50,Long Binance,mit,169.0,0.27,0.98,-8.0,0.86,-59.0,0.84,-22.5,False
+4h,Fisher 10,Chop<50,Long Binance,Muenze,83.4,0.54,0.93,-65.4,0.99,-7.8,0.89,-24.1,False
+4h,Fisher 10,Vol hoch,L/S Vantage,mit,242.9,0.44,0.91,-60.5,0.94,-46.0,1.0,-0.7,False
+4h,Fisher 10,Vol hoch,L/S Vantage,gegen,242.9,0.44,0.97,-16.7,0.94,-48.0,0.87,-33.7,False
+4h,Fisher 10,Vol hoch,L/S Vantage,Muenze,214.3,0.67,0.98,-26.8,0.93,-59.5,1.06,17.6,False
+4h,Fisher 10,Vol hoch,Long Binance,mit,121.8,0.22,0.82,-65.7,0.93,-29.8,0.89,-15.2,False
+4h,Fisher 10,Vol hoch,Long Binance,Muenze,64.5,0.5,0.95,-47.2,1.01,6.6,0.94,-12.4,False
+4h,Fisher 10,SMA200-Richtung,L/S Vantage,mit,232.0,0.44,1.03,16.1,0.94,-41.3,1.08,14.9,False
+4h,Fisher 10,SMA200-Richtung,L/S Vantage,gegen,232.0,0.44,0.84,-91.0,0.93,-49.6,0.8,-46.0,False
+4h,Fisher 10,SMA200-Richtung,L/S Vantage,Muenze,202.9,0.66,1.07,64.5,0.98,-20.8,0.87,-38.8,False
+4h,Fisher 10,SMA200-Richtung,Long Binance,mit,138.8,0.26,1.0,-0.0,0.86,-83.5,1.41,6.8,False
+4h,Fisher 10,SMA200-Richtung,Long Binance,Muenze,68.6,0.49,0.91,-70.0,1.03,20.6,0.86,-27.4,False
+4h,StochRSI Rueckkehr,kein,L/S Vantage,mit,83.5,0.86,0.95,-75.2,0.98,-22.2,0.92,-32.5,False
+4h,StochRSI Rueckkehr,kein,L/S Vantage,gegen,83.5,0.86,1.03,34.8,0.99,-12.8,1.05,19.0,False
+4h,StochRSI Rueckkehr,kein,L/S Vantage,Muenze,74.4,0.68,0.95,-45.5,0.91,-86.8,1.08,20.5,False
+4h,StochRSI Rueckkehr,kein,Long Binance,mit,41.5,0.43,0.92,-56.8,1.04,22.2,0.9,-18.9,False
+4h,StochRSI Rueckkehr,kein,Long Binance,Muenze,22.1,0.54,1.07,54.8,1.06,43.9,0.94,-11.0,False
+4h,StochRSI Rueckkehr,ADX>25,L/S Vantage,mit,63.5,0.44,0.89,-94.2,0.97,-17.7,0.94,-11.8,False
+4h,StochRSI Rueckkehr,ADX>25,L/S Vantage,gegen,63.5,0.44,1.08,64.7,0.99,-6.3,1.02,3.1,False
+4h,StochRSI Rueckkehr,ADX>25,L/S Vantage,Muenze,57.2,0.66,0.89,-125.8,0.94,-46.3,0.91,-28.9,False
+4h,StochRSI Rueckkehr,ADX>25,Long Binance,mit,32.3,0.22,0.89,-44.5,1.06,17.9,0.79,-21.8,False
+4h,StochRSI Rueckkehr,ADX>25,Long Binance,Muenze,15.8,0.5,1.04,35.5,1.17,107.4,0.85,-22.2,False
+4h,StochRSI Rueckkehr,Chop<50,L/S Vantage,mit,107.8,0.5,0.86,-122.1,0.95,-38.5,0.83,-42.1,False
+4h,StochRSI Rueckkehr,Chop<50,L/S Vantage,gegen,107.8,0.5,1.1,77.2,1.0,-1.2,1.13,27.6,False
+4h,StochRSI Rueckkehr,Chop<50,L/S Vantage,Muenze,96.2,0.66,1.03,26.1,0.9,-97.1,1.01,2.1,False
+4h,StochRSI Rueckkehr,Chop<50,Long Binance,mit,54.0,0.24,0.87,-57.3,0.94,-22.2,0.82,-22.2,False
+4h,StochRSI Rueckkehr,Chop<50,Long Binance,Muenze,29.3,0.51,0.97,-24.1,1.06,50.0,1.11,22.2,False
+4h,StochRSI Rueckkehr,Vol hoch,L/S Vantage,mit,65.5,0.39,0.91,-52.9,0.98,-13.7,0.9,-23.4,False
+4h,StochRSI Rueckkehr,Vol hoch,L/S Vantage,gegen,65.5,0.39,1.05,27.2,0.98,-12.4,1.06,12.9,False
+4h,StochRSI Rueckkehr,Vol hoch,L/S Vantage,Muenze,53.9,0.69,0.99,-12.3,0.99,-9.8,0.86,-49.1,False
+4h,StochRSI Rueckkehr,Vol hoch,Long Binance,mit,32.1,0.18,0.82,-50.4,1.07,23.4,0.86,-15.0,False
+4h,StochRSI Rueckkehr,Vol hoch,Long Binance,Muenze,15.1,0.5,0.95,-39.3,1.1,61.3,0.94,-19.5,False
+4h,StochRSI Rueckkehr,SMA200-Richtung,L/S Vantage,mit,40.5,0.39,1.01,3.4,0.97,-15.6,0.98,-3.1,False
+4h,StochRSI Rueckkehr,SMA200-Richtung,L/S Vantage,gegen,40.5,0.39,0.96,-19.7,0.99,-3.6,0.98,-3.9,False
+4h,StochRSI Rueckkehr,SMA200-Richtung,L/S Vantage,Muenze,36.2,0.67,1.03,30.5,0.94,-55.5,1.09,25.4,False
+4h,StochRSI Rueckkehr,SMA200-Richtung,Long Binance,mit,23.3,0.23,1.11,20.2,0.99,-6.4,0.89,-2.7,False
+4h,StochRSI Rueckkehr,SMA200-Richtung,Long Binance,Muenze,13.3,0.51,0.94,-52.4,1.1,61.0,1.06,11.8,False
+4h,RSI(2) Rueckkehr,kein,L/S Vantage,mit,151.5,0.59,0.9,-107.8,0.96,-30.7,0.88,-28.8,False
+4h,RSI(2) Rueckkehr,kein,L/S Vantage,gegen,151.5,0.59,1.05,46.1,0.97,-25.2,1.04,10.0,False
+4h,RSI(2) Rueckkehr,kein,L/S Vantage,Muenze,134.4,0.65,1.04,39.8,1.0,1.2,1.21,53.4,False
+4h,RSI(2) Rueckkehr,kein,Long Binance,mit,75.5,0.29,0.85,-83.0,1.01,2.5,0.83,-23.8,False
+4h,RSI(2) Rueckkehr,kein,Long Binance,Muenze,35.4,0.56,0.86,-120.3,0.94,-40.7,0.9,-27.4,False
+4h,RSI(2) Rueckkehr,ADX>25,L/S Vantage,mit,88.9,0.31,0.9,-62.8,0.96,-18.8,0.9,-13.8,False
+4h,RSI(2) Rueckkehr,ADX>25,L/S Vantage,gegen,88.9,0.31,1.04,25.0,0.97,-11.9,1.03,3.3,False
+4h,RSI(2) Rueckkehr,ADX>25,L/S Vantage,Muenze,80.7,0.66,0.98,-17.7,0.96,-40.9,0.81,-53.7,False
+4h,RSI(2) Rueckkehr,ADX>25,Long Binance,mit,45.1,0.15,0.89,-36.6,1.04,10.2,0.82,-14.8,False
+4h,RSI(2) Rueckkehr,ADX>25,Long Binance,Muenze,23.9,0.53,0.97,-26.5,1.0,0.1,0.94,-18.0,False
+4h,RSI(2) Rueckkehr,Chop<50,L/S Vantage,mit,120.8,0.38,0.79,-154.0,0.95,-28.0,0.83,-29.8,False
+4h,RSI(2) Rueckkehr,Chop<50,L/S Vantage,gegen,120.8,0.38,1.18,107.0,0.97,-17.4,1.11,15.8,False
+4h,RSI(2) Rueckkehr,Chop<50,L/S Vantage,Muenze,107.3,0.68,1.06,61.7,0.89,-105.1,0.85,-44.4,False
+4h,RSI(2) Rueckkehr,Chop<50,Long Binance,mit,60.6,0.18,0.81,-70.9,0.97,-10.0,0.79,-19.8,False
+4h,RSI(2) Rueckkehr,Chop<50,Long Binance,Muenze,29.1,0.54,0.9,-92.2,1.05,31.0,0.94,-14.1,False
+4h,RSI(2) Rueckkehr,Vol hoch,L/S Vantage,mit,78.9,0.26,0.93,-30.2,1.03,15.2,0.97,-4.7,False
+4h,RSI(2) Rueckkehr,Vol hoch,L/S Vantage,gegen,78.9,0.26,1.01,3.8,0.9,-47.4,0.96,-6.6,False
+4h,RSI(2) Rueckkehr,Vol hoch,L/S Vantage,Muenze,64.1,0.69,0.97,-29.8,0.9,-103.4,1.08,17.6,False
+4h,RSI(2) Rueckkehr,Vol hoch,Long Binance,mit,39.3,0.13,0.88,-29.6,1.07,17.7,0.9,-8.9,False
+4h,RSI(2) Rueckkehr,Vol hoch,Long Binance,Muenze,17.1,0.51,0.96,-28.8,1.0,1.4,0.91,-20.1,False
+4h,RSI(2) Rueckkehr,SMA200-Richtung,L/S Vantage,mit,64.9,0.23,0.96,-11.3,1.01,3.7,1.03,2.7,False
+4h,RSI(2) Rueckkehr,SMA200-Richtung,L/S Vantage,gegen,64.9,0.23,0.96,-9.7,0.92,-31.3,0.88,-11.9,False
+4h,RSI(2) Rueckkehr,SMA200-Richtung,L/S Vantage,Muenze,56.3,0.71,1.0,4.9,0.99,-11.9,0.91,-25.4,False
+4h,RSI(2) Rueckkehr,SMA200-Richtung,Long Binance,mit,38.9,0.14,0.87,-17.4,0.96,-13.3,0.8,-1.8,False
+4h,RSI(2) Rueckkehr,SMA200-Richtung,Long Binance,Muenze,20.9,0.52,0.99,-11.4,1.04,18.8,0.84,-39.5,False
+4h,OBV ueber EMA20,kein,L/S Vantage,mit,225.7,1.0,1.02,23.2,1.01,9.1,1.0,2.0,False
+4h,OBV ueber EMA20,kein,L/S Vantage,gegen,225.7,1.0,0.93,-118.8,0.93,-89.2,0.92,-32.4,False
+4h,OBV ueber EMA20,kein,L/S Vantage,Muenze,199.8,0.64,0.98,-15.7,1.02,18.3,0.97,-9.1,False
+4h,OBV ueber EMA20,kein,Long Binance,mit,112.9,0.48,0.97,-20.1,1.03,17.2,0.95,-10.0,False
+4h,OBV ueber EMA20,kein,Long Binance,Muenze,52.5,0.52,0.92,-69.0,1.01,9.3,1.04,7.5,False
+4h,OBV ueber EMA20,ADX>25,L/S Vantage,mit,113.3,0.5,1.04,36.9,1.11,70.7,1.03,6.4,True
+4h,OBV ueber EMA20,ADX>25,L/S Vantage,gegen,113.3,0.5,0.91,-87.5,0.85,-109.2,0.91,-20.8,False
+4h,OBV ueber EMA20,ADX>25,L/S Vantage,Muenze,102.4,0.62,0.97,-29.4,1.09,72.3,0.84,-42.0,False
+4h,OBV ueber EMA20,ADX>25,Long Binance,mit,56.1,0.24,1.05,19.9,1.17,45.3,0.86,-14.7,False
+4h,OBV ueber EMA20,ADX>25,Long Binance,Muenze,26.3,0.46,0.94,-45.5,1.11,67.1,1.0,0.2,False
+4h,OBV ueber EMA20,Chop<50,L/S Vantage,mit,176.6,0.55,1.09,71.4,1.04,30.6,1.1,22.7,True
+4h,OBV ueber EMA20,Chop<50,L/S Vantage,gegen,176.6,0.55,0.85,-140.3,0.88,-94.7,0.83,-45.1,False
+4h,OBV ueber EMA20,Chop<50,L/S Vantage,Muenze,154.9,0.66,0.95,-56.8,0.95,-42.8,1.03,8.2,False
+4h,OBV ueber EMA20,Chop<50,Long Binance,mit,87.0,0.28,1.09,37.1,1.02,6.6,1.03,3.7,True
+4h,OBV ueber EMA20,Chop<50,Long Binance,Muenze,48.3,0.49,0.94,-50.5,0.97,-18.1,1.01,1.3,False
+4h,OBV ueber EMA20,Vol hoch,L/S Vantage,mit,126.9,0.44,1.06,38.5,1.02,12.4,0.96,-9.0,False
+4h,OBV ueber EMA20,Vol hoch,L/S Vantage,gegen,126.9,0.44,0.88,-80.4,0.92,-64.3,0.96,-10.1,False
+4h,OBV ueber EMA20,Vol hoch,L/S Vantage,Muenze,115.8,0.68,1.06,63.4,0.97,-26.5,1.25,55.1,False
+4h,OBV ueber EMA20,Vol hoch,Long Binance,mit,63.5,0.22,0.99,-2.0,1.05,14.9,0.89,-14.0,False
+4h,OBV ueber EMA20,Vol hoch,Long Binance,Muenze,30.9,0.49,0.99,-5.2,1.06,39.4,0.96,-9.3,False
+4h,OBV ueber EMA20,SMA200-Richtung,L/S Vantage,mit,103.9,0.46,1.04,21.6,1.01,7.8,1.08,18.7,True
+4h,OBV ueber EMA20,SMA200-Richtung,L/S Vantage,gegen,103.9,0.46,0.91,-57.6,0.93,-51.3,0.86,-34.1,False
+4h,OBV ueber EMA20,SMA200-Richtung,L/S Vantage,Muenze,89.3,0.68,1.02,25.9,0.91,-85.1,1.01,3.3,False
+4h,OBV ueber EMA20,SMA200-Richtung,Long Binance,mit,58.3,0.27,1.05,13.3,1.04,19.1,1.56,14.7,True
+4h,OBV ueber EMA20,SMA200-Richtung,Long Binance,Muenze,27.7,0.5,0.94,-50.2,1.07,48.5,0.92,-18.2,False
+4h,Taker-Kaufanteil EMA20 > 50 %,kein,L/S Vantage,mit,0.1,1.0,1.0,4.6,0.95,-72.9,1.01,3.8,False
+4h,Taker-Kaufanteil EMA20 > 50 %,kein,L/S Vantage,gegen,0.1,1.0,0.99,-16.3,1.05,62.6,0.98,-7.5,False
+4h,Taker-Kaufanteil EMA20 > 50 %,kein,L/S Vantage,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,kein,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,kein,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,L/S Vantage,mit,29.3,0.5,0.96,-37.8,0.93,-45.9,1.12,24.3,False
+4h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,L/S Vantage,gegen,29.3,0.5,1.02,21.0,1.05,31.7,0.87,-29.5,False
+4h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,L/S Vantage,Muenze,24.2,0.71,1.0,1.2,1.0,-0.1,0.87,-50.4,False
+4h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,ADX>25,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,L/S Vantage,mit,89.4,0.55,0.93,-62.7,0.96,-35.1,0.98,-4.3,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,L/S Vantage,gegen,89.4,0.55,1.03,24.5,1.0,0.1,0.97,-8.1,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,L/S Vantage,Muenze,84.3,0.73,0.98,-22.2,1.04,39.9,1.06,17.1,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Chop<50,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,L/S Vantage,mit,35.1,0.44,1.02,10.8,0.93,-55.5,1.02,4.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,L/S Vantage,gegen,35.1,0.44,0.96,-28.2,1.05,40.2,0.96,-10.8,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,L/S Vantage,Muenze,30.2,0.65,0.99,-10.2,1.01,6.4,1.13,21.2,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,L/S Vantage,mit,7.0,0.35,1.02,11.6,0.88,-31.4,1.05,19.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,L/S Vantage,gegen,7.0,0.35,0.97,-17.7,1.12,26.4,0.94,-22.3,False
+4h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,L/S Vantage,Muenze,5.1,0.73,1.15,109.1,0.91,-101.8,0.81,-75.1,False
+4h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+4h,Heikin-Ashi 2 gleiche,kein,L/S Vantage,mit,302.5,0.76,1.07,78.9,1.0,-2.5,1.0,0.4,False
+4h,Heikin-Ashi 2 gleiche,kein,L/S Vantage,gegen,302.5,0.76,0.85,-195.6,0.9,-104.3,0.89,-38.4,False
+4h,Heikin-Ashi 2 gleiche,kein,L/S Vantage,Muenze,264.1,0.68,0.92,-90.6,0.95,-47.6,0.99,-3.4,False
+4h,Heikin-Ashi 2 gleiche,kein,Long Binance,mit,150.4,0.38,1.0,0.8,1.02,12.4,0.91,-15.0,False
+4h,Heikin-Ashi 2 gleiche,kein,Long Binance,Muenze,72.3,0.53,0.96,-35.2,1.06,42.0,0.93,-15.3,False
+4h,Heikin-Ashi 2 gleiche,ADX>25,L/S Vantage,mit,166.7,0.39,1.1,67.5,1.01,3.2,0.97,-4.8,False
+4h,Heikin-Ashi 2 gleiche,ADX>25,L/S Vantage,gegen,166.7,0.39,0.83,-133.0,0.89,-59.1,0.9,-17.0,False
+4h,Heikin-Ashi 2 gleiche,ADX>25,L/S Vantage,Muenze,153.5,0.68,0.82,-182.6,1.05,45.8,0.92,-25.5,False
+4h,Heikin-Ashi 2 gleiche,ADX>25,Long Binance,mit,82.8,0.2,1.1,33.4,1.08,20.6,0.73,-24.1,False
+4h,Heikin-Ashi 2 gleiche,ADX>25,Long Binance,Muenze,40.9,0.43,0.91,-59.8,1.03,19.6,1.06,11.2,False
+4h,Heikin-Ashi 2 gleiche,Chop<50,L/S Vantage,mit,200.4,0.44,1.18,114.5,0.92,-49.6,0.94,-12.4,False
+4h,Heikin-Ashi 2 gleiche,Chop<50,L/S Vantage,gegen,200.4,0.44,0.77,-186.8,0.96,-23.0,0.93,-14.1,False
+4h,Heikin-Ashi 2 gleiche,Chop<50,L/S Vantage,Muenze,180.8,0.65,0.95,-49.9,0.98,-13.0,0.93,-18.5,False
+4h,Heikin-Ashi 2 gleiche,Chop<50,Long Binance,mit,98.2,0.23,1.15,51.0,0.96,-13.1,0.86,-15.7,False
+4h,Heikin-Ashi 2 gleiche,Chop<50,Long Binance,Muenze,51.4,0.48,0.97,-23.8,1.1,57.6,0.9,-18.6,False
+4h,Heikin-Ashi 2 gleiche,Vol hoch,L/S Vantage,mit,155.9,0.34,1.02,12.0,0.92,-53.2,0.9,-20.2,False
+4h,Heikin-Ashi 2 gleiche,Vol hoch,L/S Vantage,gegen,155.9,0.34,0.88,-61.7,0.99,-8.5,0.99,-1.8,False
+4h,Heikin-Ashi 2 gleiche,Vol hoch,L/S Vantage,Muenze,133.6,0.65,1.04,34.0,0.96,-32.6,0.95,-15.8,False
+4h,Heikin-Ashi 2 gleiche,Vol hoch,Long Binance,mit,77.6,0.17,0.93,-18.6,0.98,-4.8,0.77,-23.0,False
+4h,Heikin-Ashi 2 gleiche,Vol hoch,Long Binance,Muenze,37.8,0.48,0.98,-17.2,0.96,-23.5,1.0,0.2,False
+4h,Heikin-Ashi 2 gleiche,SMA200-Richtung,L/S Vantage,mit,142.8,0.35,1.12,48.9,1.04,19.4,1.13,21.6,True
+4h,Heikin-Ashi 2 gleiche,SMA200-Richtung,L/S Vantage,gegen,142.8,0.35,0.8,-94.0,0.86,-78.3,0.79,-40.9,False
+4h,Heikin-Ashi 2 gleiche,SMA200-Richtung,L/S Vantage,Muenze,123.6,0.67,0.92,-87.4,0.89,-104.2,1.19,48.2,False
+4h,Heikin-Ashi 2 gleiche,SMA200-Richtung,Long Binance,mit,82.2,0.21,1.2,38.2,1.03,12.1,2.19,17.4,True
+4h,Heikin-Ashi 2 gleiche,SMA200-Richtung,Long Binance,Muenze,38.6,0.51,0.98,-11.8,0.96,-29.9,0.89,-26.7,False
+4h,Chandelier 22/3,kein,L/S Vantage,mit,67.9,1.0,1.03,46.2,1.01,17.5,1.0,0.3,False
+4h,Chandelier 22/3,kein,L/S Vantage,gegen,67.9,1.0,0.95,-81.5,0.96,-50.2,0.97,-12.2,False
+4h,Chandelier 22/3,kein,L/S Vantage,Muenze,58.2,0.64,1.09,83.7,1.04,34.7,0.95,-11.6,False
+4h,Chandelier 22/3,kein,Long Binance,mit,33.9,0.52,1.03,17.7,1.06,39.8,0.98,-3.9,False
+4h,Chandelier 22/3,kein,Long Binance,Muenze,18.9,0.44,0.99,-12.2,1.09,44.9,0.93,-11.3,False
+4h,Chandelier 22/3,ADX>25,L/S Vantage,mit,53.3,0.5,1.09,73.8,1.0,-0.4,1.06,13.6,False
+4h,Chandelier 22/3,ADX>25,L/S Vantage,gegen,53.3,0.5,0.89,-99.3,0.97,-22.7,0.91,-20.3,False
+4h,Chandelier 22/3,ADX>25,L/S Vantage,Muenze,51.7,0.63,0.98,-20.8,0.94,-43.0,1.31,85.8,False
+4h,Chandelier 22/3,ADX>25,Long Binance,mit,26.7,0.26,1.13,51.7,1.04,14.5,0.93,-8.0,False
+4h,Chandelier 22/3,ADX>25,Long Binance,Muenze,13.1,0.46,0.96,-29.2,1.1,44.8,1.09,21.1,False
+4h,Chandelier 22/3,Chop<50,L/S Vantage,mit,111.0,0.55,1.08,66.4,0.95,-35.9,1.15,33.4,False
+4h,Chandelier 22/3,Chop<50,L/S Vantage,gegen,111.0,0.55,0.88,-112.5,0.99,-6.5,0.82,-47.6,False
+4h,Chandelier 22/3,Chop<50,L/S Vantage,Muenze,93.4,0.69,0.95,-47.0,1.02,19.6,0.78,-72.5,False
+4h,Chandelier 22/3,Chop<50,Long Binance,mit,57.0,0.3,1.11,44.2,0.95,-21.9,1.11,12.6,False
+4h,Chandelier 22/3,Chop<50,Long Binance,Muenze,32.1,0.49,0.95,-43.2,0.98,-11.4,1.07,12.4,False
+4h,Chandelier 22/3,Vol hoch,L/S Vantage,mit,61.3,0.44,1.06,38.7,0.97,-21.9,1.01,2.1,False
+4h,Chandelier 22/3,Vol hoch,L/S Vantage,gegen,61.3,0.44,0.91,-62.2,0.99,-4.9,0.95,-12.2,False
+4h,Chandelier 22/3,Vol hoch,L/S Vantage,Muenze,50.2,0.7,0.94,-67.7,0.92,-79.1,0.75,-87.7,False
+4h,Chandelier 22/3,Vol hoch,Long Binance,mit,30.7,0.23,1.02,5.0,1.02,6.9,0.96,-4.7,False
+4h,Chandelier 22/3,Vol hoch,Long Binance,Muenze,15.0,0.55,1.07,56.2,1.09,72.6,0.86,-22.0,False
+4h,Chandelier 22/3,SMA200-Richtung,L/S Vantage,mit,36.9,0.5,1.05,31.0,1.02,11.5,1.08,17.9,True
+4h,Chandelier 22/3,SMA200-Richtung,L/S Vantage,gegen,36.9,0.5,0.93,-46.5,0.96,-32.3,0.9,-24.0,False
+4h,Chandelier 22/3,SMA200-Richtung,L/S Vantage,Muenze,33.8,0.75,1.02,19.7,0.97,-32.3,0.9,-32.4,False
+4h,Chandelier 22/3,SMA200-Richtung,Long Binance,mit,21.9,0.31,1.07,17.5,1.05,28.6,1.31,7.7,True
+4h,Chandelier 22/3,SMA200-Richtung,Long Binance,Muenze,11.8,0.54,0.96,-31.6,1.1,76.6,1.21,25.6,False
+4h,Williams %R Momentum,kein,L/S Vantage,mit,109.0,0.71,1.01,6.3,0.97,-26.1,0.96,-13.6,False
+4h,Williams %R Momentum,kein,L/S Vantage,gegen,109.0,0.71,0.95,-53.5,0.98,-15.9,0.99,-2.6,False
+4h,Williams %R Momentum,kein,L/S Vantage,Muenze,100.1,0.69,0.86,-161.7,0.83,-169.6,0.87,-36.9,False
+4h,Williams %R Momentum,kein,Long Binance,mit,55.8,0.37,0.97,-14.6,1.0,2.1,0.86,-22.8,False
+4h,Williams %R Momentum,kein,Long Binance,Muenze,29.5,0.52,1.04,30.6,0.99,-10.2,1.04,6.3,False
+4h,Williams %R Momentum,ADX>25,L/S Vantage,mit,68.6,0.37,1.02,12.7,0.98,-11.4,0.98,-4.0,False
+4h,Williams %R Momentum,ADX>25,L/S Vantage,gegen,68.6,0.37,0.94,-42.9,0.98,-13.0,0.97,-5.9,False
+4h,Williams %R Momentum,ADX>25,L/S Vantage,Muenze,65.6,0.67,0.93,-73.2,0.93,-62.6,1.15,33.0,False
+4h,Williams %R Momentum,ADX>25,Long Binance,mit,35.2,0.2,1.05,15.8,1.0,-0.7,0.79,-20.1,False
+4h,Williams %R Momentum,ADX>25,Long Binance,Muenze,17.0,0.54,1.02,13.2,1.11,76.4,0.96,-8.9,False
+4h,Williams %R Momentum,Chop<50,L/S Vantage,mit,93.6,0.46,1.12,81.3,0.94,-37.6,1.05,11.2,False
+4h,Williams %R Momentum,Chop<50,L/S Vantage,gegen,93.6,0.46,0.85,-119.2,1.0,2.0,0.89,-24.4,False
+4h,Williams %R Momentum,Chop<50,L/S Vantage,Muenze,88.5,0.67,0.93,-82.9,1.01,7.8,0.85,-41.1,False
+4h,Williams %R Momentum,Chop<50,Long Binance,mit,48.2,0.25,1.13,45.8,0.97,-10.7,1.0,-0.3,False
+4h,Williams %R Momentum,Chop<50,Long Binance,Muenze,24.6,0.45,0.97,-15.8,1.09,61.5,0.91,-19.5,False
+4h,Williams %R Momentum,Vol hoch,L/S Vantage,mit,65.0,0.32,0.96,-21.7,0.96,-22.9,0.9,-18.9,False
+4h,Williams %R Momentum,Vol hoch,L/S Vantage,gegen,65.0,0.32,1.0,-1.2,0.99,-3.1,1.04,7.6,False
+4h,Williams %R Momentum,Vol hoch,L/S Vantage,Muenze,58.1,0.68,0.99,-13.7,0.93,-59.9,0.87,-40.0,False
+4h,Williams %R Momentum,Vol hoch,Long Binance,mit,32.4,0.17,0.93,-17.6,1.02,4.7,0.76,-24.2,False
+4h,Williams %R Momentum,Vol hoch,Long Binance,Muenze,16.8,0.49,0.9,-91.7,1.08,46.7,1.0,-0.3,False
+4h,Williams %R Momentum,SMA200-Richtung,L/S Vantage,mit,54.0,0.35,1.04,17.8,0.96,-25.7,1.13,21.1,False
+4h,Williams %R Momentum,SMA200-Richtung,L/S Vantage,gegen,54.0,0.35,0.92,-36.4,1.0,-0.1,0.85,-28.7,False
+4h,Williams %R Momentum,SMA200-Richtung,L/S Vantage,Muenze,47.5,0.63,1.03,28.5,0.97,-30.3,1.32,68.2,False
+4h,Williams %R Momentum,SMA200-Richtung,Long Binance,mit,32.0,0.21,0.97,-5.2,1.01,2.5,1.63,11.0,False
+4h,Williams %R Momentum,SMA200-Richtung,Long Binance,Muenze,14.5,0.52,0.92,-63.7,1.02,12.6,0.9,-22.4,False
+4h,MFI 14 Rueckkehr,kein,L/S Vantage,mit,29.9,0.33,0.91,-46.3,0.95,-30.6,0.77,-41.5,False
+4h,MFI 14 Rueckkehr,kein,L/S Vantage,gegen,29.9,0.33,1.07,33.1,1.03,16.2,1.27,36.8,True
+4h,MFI 14 Rueckkehr,kein,L/S Vantage,Muenze,25.0,0.65,1.03,32.1,0.93,-54.0,0.95,-16.1,False
+4h,MFI 14 Rueckkehr,kein,Long Binance,mit,15.4,0.17,0.93,-18.6,0.98,-6.7,0.76,-20.4,False
+4h,MFI 14 Rueckkehr,kein,Long Binance,Muenze,7.0,0.51,1.05,31.8,1.18,118.3,1.03,6.1,True
+4h,MFI 14 Rueckkehr,ADX>25,L/S Vantage,mit,25.5,0.24,0.85,-60.9,0.94,-23.8,0.78,-29.3,False
+4h,MFI 14 Rueckkehr,ADX>25,L/S Vantage,gegen,25.5,0.24,1.14,50.0,1.03,11.5,1.25,25.7,True
+4h,MFI 14 Rueckkehr,ADX>25,L/S Vantage,Muenze,23.2,0.68,1.06,58.6,1.09,70.8,1.06,17.9,True
+4h,MFI 14 Rueckkehr,ADX>25,Long Binance,mit,13.2,0.12,0.87,-29.6,0.97,-6.9,0.71,-21.4,False
+4h,MFI 14 Rueckkehr,ADX>25,Long Binance,Muenze,5.1,0.49,1.02,18.4,1.03,16.0,0.95,-10.8,False
+4h,MFI 14 Rueckkehr,Chop<50,L/S Vantage,mit,42.2,0.22,0.83,-62.6,0.9,-38.3,0.64,-53.2,False
+4h,MFI 14 Rueckkehr,Chop<50,L/S Vantage,gegen,42.2,0.22,1.15,47.3,1.06,20.2,1.49,47.2,True
+4h,MFI 14 Rueckkehr,Chop<50,L/S Vantage,Muenze,38.0,0.66,1.09,94.1,1.02,12.8,0.95,-13.3,False
+4h,MFI 14 Rueckkehr,Chop<50,Long Binance,mit,21.8,0.11,0.83,-33.1,0.93,-15.2,0.71,-22.1,False
+4h,MFI 14 Rueckkehr,Chop<50,Long Binance,Muenze,11.5,0.54,0.93,-58.9,1.0,-1.8,1.06,12.2,False
+4h,MFI 14 Rueckkehr,Vol hoch,L/S Vantage,mit,24.3,0.16,0.87,-34.1,0.91,-33.7,0.82,-19.8,False
+4h,MFI 14 Rueckkehr,Vol hoch,L/S Vantage,gegen,24.3,0.16,1.11,25.5,1.07,22.7,1.17,15.8,True
+4h,MFI 14 Rueckkehr,Vol hoch,L/S Vantage,Muenze,19.5,0.66,0.98,-17.1,0.97,-31.1,0.99,-3.8,False
+4h,MFI 14 Rueckkehr,Vol hoch,Long Binance,mit,13.4,0.08,0.76,-34.0,0.98,-5.2,0.86,-8.6,False
+4h,MFI 14 Rueckkehr,Vol hoch,Long Binance,Muenze,7.0,0.47,0.91,-71.9,1.12,92.4,1.04,3.9,False
+4h,MFI 14 Rueckkehr,SMA200-Richtung,L/S Vantage,mit,13.8,0.13,1.09,11.1,0.9,-25.5,0.91,-6.3,False
+4h,MFI 14 Rueckkehr,SMA200-Richtung,L/S Vantage,gegen,13.8,0.13,0.88,-15.6,1.08,18.4,1.05,3.6,False
+4h,MFI 14 Rueckkehr,SMA200-Richtung,L/S Vantage,Muenze,11.6,0.66,0.95,-43.6,0.9,-96.8,1.15,46.1,False
+4h,MFI 14 Rueckkehr,SMA200-Richtung,Long Binance,mit,8.6,0.08,1.07,3.2,0.89,-26.6,0.73,-1.9,False
+4h,MFI 14 Rueckkehr,SMA200-Richtung,Long Binance,Muenze,4.0,0.47,1.01,6.1,1.13,73.3,0.95,-15.5,False
+1D,Supertrend 10/3,kein,L/S Vantage,mit,9.3,1.0,1.04,30.0,0.87,-84.1,1.13,24.9,False
+1D,Supertrend 10/3,kein,L/S Vantage,gegen,9.3,1.0,0.94,-46.7,1.12,68.8,0.87,-30.0,False
+1D,Supertrend 10/3,kein,L/S Vantage,Muenze,7.3,0.67,1.15,68.7,0.91,-49.7,0.92,-4.4,False
+1D,Supertrend 10/3,kein,Long Binance,mit,4.7,0.5,1.05,16.1,0.99,-3.7,1.12,11.5,False
+1D,Supertrend 10/3,kein,Long Binance,Muenze,2.5,0.55,0.87,-55.7,1.31,112.5,0.89,-9.2,False
+1D,Supertrend 10/3,ADX>25,L/S Vantage,mit,7.7,0.51,1.24,98.7,0.87,-37.4,1.05,6.5,False
+1D,Supertrend 10/3,ADX>25,L/S Vantage,gegen,7.7,0.51,0.79,-108.6,1.12,29.9,0.92,-10.3,False
+1D,Supertrend 10/3,ADX>25,L/S Vantage,Muenze,9.0,0.52,1.08,35.2,1.21,41.4,1.16,20.8,True
+1D,Supertrend 10/3,ADX>25,Long Binance,mit,3.9,0.27,1.22,43.5,1.01,1.7,1.36,19.2,True
+1D,Supertrend 10/3,ADX>25,Long Binance,Muenze,2.3,0.56,0.89,-52.2,1.05,17.5,1.07,10.8,False
+1D,Supertrend 10/3,Chop<50,L/S Vantage,mit,21.9,0.53,0.97,-14.7,1.05,16.3,1.85,59.5,False
+1D,Supertrend 10/3,Chop<50,L/S Vantage,gegen,21.9,0.53,1.0,-1.3,0.92,-29.0,0.52,-64.0,False
+1D,Supertrend 10/3,Chop<50,L/S Vantage,Muenze,16.9,0.67,1.22,92.8,0.88,-54.7,0.91,-12.8,False
+1D,Supertrend 10/3,Chop<50,Long Binance,mit,10.3,0.26,1.02,4.8,1.41,61.3,1.24,7.4,True
+1D,Supertrend 10/3,Chop<50,Long Binance,Muenze,3.8,0.59,0.9,-48.5,1.0,-1.2,0.67,-47.0,False
+1D,Supertrend 10/3,Vol hoch,L/S Vantage,mit,10.7,0.42,1.11,29.3,0.72,-105.3,1.25,27.2,False
+1D,Supertrend 10/3,Vol hoch,L/S Vantage,gegen,10.7,0.42,0.88,-37.5,1.34,95.6,0.78,-30.2,False
+1D,Supertrend 10/3,Vol hoch,L/S Vantage,Muenze,11.4,0.75,1.1,48.0,0.92,-46.2,0.92,-13.4,False
+1D,Supertrend 10/3,Vol hoch,Long Binance,mit,5.5,0.2,1.22,28.0,0.72,-40.4,1.2,10.3,False
+1D,Supertrend 10/3,Vol hoch,Long Binance,Muenze,2.6,0.44,0.85,-42.9,0.92,-27.2,0.85,-25.4,False
+1D,Supertrend 10/3,SMA200-Richtung,L/S Vantage,mit,7.5,0.59,1.05,20.8,0.91,-35.2,1.25,29.4,False
+1D,Supertrend 10/3,SMA200-Richtung,L/S Vantage,gegen,7.5,0.59,0.92,-31.0,1.07,24.7,0.78,-32.4,False
+1D,Supertrend 10/3,SMA200-Richtung,L/S Vantage,Muenze,4.9,0.61,0.96,-21.7,1.08,28.1,1.19,14.3,False
+1D,Supertrend 10/3,SMA200-Richtung,Long Binance,mit,3.7,0.34,1.2,31.8,1.0,-0.6,1.75,14.4,False
+1D,Supertrend 10/3,SMA200-Richtung,Long Binance,Muenze,1.4,0.82,0.96,-25.3,1.03,17.3,0.84,-31.0,False
+1D,Ichimoku Wolke+TK,kein,L/S Vantage,mit,13.2,0.63,1.14,59.8,1.09,36.6,1.38,41.6,True
+1D,Ichimoku Wolke+TK,kein,L/S Vantage,gegen,13.2,0.63,0.85,-71.5,0.89,-50.4,0.7,-45.5,False
+1D,Ichimoku Wolke+TK,kein,L/S Vantage,Muenze,12.7,0.76,1.22,116.3,1.06,23.3,0.8,-44.0,False
+1D,Ichimoku Wolke+TK,kein,Long Binance,mit,5.0,0.33,1.3,44.3,1.2,48.6,1.63,21.4,True
+1D,Ichimoku Wolke+TK,kein,Long Binance,Muenze,2.2,0.45,1.1,37.5,1.54,111.7,3.0,23.1,True
+1D,Ichimoku Wolke+TK,ADX>25,L/S Vantage,mit,7.2,0.41,1.26,79.9,1.11,24.8,1.2,19.0,True
+1D,Ichimoku Wolke+TK,ADX>25,L/S Vantage,gegen,7.2,0.41,0.77,-88.1,0.87,-31.5,0.81,-22.1,False
+1D,Ichimoku Wolke+TK,ADX>25,L/S Vantage,Muenze,6.5,0.65,1.27,129.7,1.16,62.2,0.81,-23.7,False
+1D,Ichimoku Wolke+TK,ADX>25,Long Binance,mit,3.6,0.21,1.3,36.6,1.19,24.3,1.63,21.4,True
+1D,Ichimoku Wolke+TK,ADX>25,Long Binance,Muenze,0.9,0.68,1.31,93.2,1.21,101.9,1.16,25.3,True
+1D,Ichimoku Wolke+TK,Chop<50,L/S Vantage,mit,16.2,0.35,1.19,46.8,1.14,30.2,1.97,53.0,True
+1D,Ichimoku Wolke+TK,Chop<50,L/S Vantage,gegen,16.2,0.35,0.8,-57.4,0.85,-39.7,0.49,-56.3,False
+1D,Ichimoku Wolke+TK,Chop<50,L/S Vantage,Muenze,11.7,0.62,0.68,-120.6,1.17,78.1,0.73,-37.8,False
+1D,Ichimoku Wolke+TK,Chop<50,Long Binance,mit,7.8,0.18,1.55,46.0,1.5,57.4,2.2,14.7,True
+1D,Ichimoku Wolke+TK,Chop<50,Long Binance,Muenze,3.7,0.54,1.05,16.5,1.23,73.2,1.17,20.4,True
+1D,Ichimoku Wolke+TK,Vol hoch,L/S Vantage,mit,10.0,0.29,1.22,37.4,0.98,-3.9,1.44,31.3,False
+1D,Ichimoku Wolke+TK,Vol hoch,L/S Vantage,gegen,10.0,0.29,0.79,-43.4,0.98,-4.2,0.67,-34.0,False
+1D,Ichimoku Wolke+TK,Vol hoch,L/S Vantage,Muenze,8.6,0.56,1.07,29.4,0.92,-26.1,1.37,45.3,False
+1D,Ichimoku Wolke+TK,Vol hoch,Long Binance,mit,4.2,0.14,1.57,34.7,1.09,11.1,1.61,10.9,True
+1D,Ichimoku Wolke+TK,Vol hoch,Long Binance,Muenze,1.8,0.56,1.08,27.3,1.32,115.5,0.68,-38.9,False
+1D,Ichimoku Wolke+TK,SMA200-Richtung,L/S Vantage,mit,10.0,0.48,1.14,40.1,1.09,28.6,1.41,37.5,True
+1D,Ichimoku Wolke+TK,SMA200-Richtung,L/S Vantage,gegen,10.0,0.48,0.85,-48.8,0.89,-39.0,0.69,-40.7,False
+1D,Ichimoku Wolke+TK,SMA200-Richtung,L/S Vantage,Muenze,8.3,0.65,0.94,-33.2,0.95,-17.5,0.94,-9.0,False
+1D,Ichimoku Wolke+TK,SMA200-Richtung,Long Binance,mit,4.4,0.29,1.37,45.6,1.19,45.1,2.02,16.9,True
+1D,Ichimoku Wolke+TK,SMA200-Richtung,Long Binance,Muenze,1.6,0.59,1.01,5.6,1.34,79.5,0.63,-43.9,False
+1D,HMA 21 Steigung,kein,L/S Vantage,mit,33.3,0.98,0.98,-15.4,0.97,-19.7,1.23,42.9,False
+1D,HMA 21 Steigung,kein,L/S Vantage,gegen,33.3,0.98,0.99,-10.3,1.0,-2.3,0.78,-51.1,False
+1D,HMA 21 Steigung,kein,L/S Vantage,Muenze,28.6,0.6,0.94,-30.8,1.07,24.6,0.92,-7.3,False
+1D,HMA 21 Steigung,kein,Long Binance,mit,16.7,0.51,0.92,-27.4,1.08,26.1,1.22,19.2,False
+1D,HMA 21 Steigung,kein,Long Binance,Muenze,8.5,0.55,1.05,18.8,1.04,15.9,1.09,6.8,True
+1D,HMA 21 Steigung,ADX>25,L/S Vantage,mit,21.3,0.49,1.06,25.8,0.79,-61.2,0.87,-17.6,False
+1D,HMA 21 Steigung,ADX>25,L/S Vantage,gegen,21.3,0.49,0.91,-40.6,1.21,51.1,1.09,10.8,False
+1D,HMA 21 Steigung,ADX>25,L/S Vantage,Muenze,19.1,0.65,0.92,-39.9,1.09,35.4,1.53,60.7,False
+1D,HMA 21 Steigung,ADX>25,Long Binance,mit,10.9,0.26,0.94,-13.3,0.92,-11.3,1.09,5.9,False
+1D,HMA 21 Steigung,ADX>25,Long Binance,Muenze,4.9,0.55,1.01,5.9,1.16,47.6,1.44,43.4,True
+1D,HMA 21 Steigung,Chop<50,L/S Vantage,mit,29.1,0.52,0.91,-39.2,0.98,-7.9,1.23,20.3,False
+1D,HMA 21 Steigung,Chop<50,L/S Vantage,gegen,29.1,0.52,1.05,20.4,0.98,-7.2,0.78,-25.1,False
+1D,HMA 21 Steigung,Chop<50,L/S Vantage,Muenze,28.7,0.63,0.91,-49.0,1.0,-1.7,1.11,12.0,False
+1D,HMA 21 Steigung,Chop<50,Long Binance,mit,15.1,0.27,0.93,-13.9,1.3,47.8,0.71,-12.9,False
+1D,HMA 21 Steigung,Chop<50,Long Binance,Muenze,7.8,0.51,0.97,-15.6,1.18,48.8,1.47,24.6,False
+1D,HMA 21 Steigung,Vol hoch,L/S Vantage,mit,19.5,0.42,1.05,12.8,0.98,-7.3,1.04,4.5,False
+1D,HMA 21 Steigung,Vol hoch,L/S Vantage,gegen,19.5,0.42,0.92,-23.5,0.99,-4.8,0.93,-9.6,False
+1D,HMA 21 Steigung,Vol hoch,L/S Vantage,Muenze,18.8,0.71,0.89,-64.6,0.88,-59.7,1.38,48.6,False
+1D,HMA 21 Steigung,Vol hoch,Long Binance,mit,9.5,0.23,1.14,18.7,1.05,8.6,0.97,-1.7,False
+1D,HMA 21 Steigung,Vol hoch,Long Binance,Muenze,5.4,0.61,1.02,9.4,1.03,10.9,0.91,-13.6,False
+1D,HMA 21 Steigung,SMA200-Richtung,L/S Vantage,mit,18.3,0.48,1.05,14.9,0.99,-2.8,1.41,38.6,False
+1D,HMA 21 Steigung,SMA200-Richtung,L/S Vantage,gegen,18.3,0.48,0.91,-26.3,0.97,-10.6,0.68,-42.7,False
+1D,HMA 21 Steigung,SMA200-Richtung,L/S Vantage,Muenze,15.9,0.66,0.96,-18.5,0.78,-99.3,0.98,-3.4,False
+1D,HMA 21 Steigung,SMA200-Richtung,Long Binance,mit,10.3,0.3,1.18,23.4,1.03,9.8,2.14,9.5,True
+1D,HMA 21 Steigung,SMA200-Richtung,Long Binance,Muenze,5.1,0.55,0.99,-3.2,1.24,59.6,1.4,32.4,False
+1D,HMA 55 Steigung,kein,L/S Vantage,mit,14.7,0.96,1.0,-2.7,0.96,-22.7,1.07,13.3,False
+1D,HMA 55 Steigung,kein,L/S Vantage,gegen,14.7,0.96,0.98,-14.0,1.01,5.3,0.91,-19.5,False
+1D,HMA 55 Steigung,kein,L/S Vantage,Muenze,12.3,0.68,0.9,-49.7,0.89,-62.9,1.02,3.2,False
+1D,HMA 55 Steigung,kein,Long Binance,mit,7.3,0.49,0.98,-7.7,1.09,26.2,1.05,5.2,False
+1D,HMA 55 Steigung,kein,Long Binance,Muenze,4.4,0.48,0.92,-29.6,1.23,74.4,0.91,-13.3,False
+1D,HMA 55 Steigung,ADX>25,L/S Vantage,mit,11.9,0.47,1.01,5.0,0.93,-19.7,0.78,-32.8,False
+1D,HMA 55 Steigung,ADX>25,L/S Vantage,gegen,11.9,0.47,0.96,-14.8,1.04,11.2,1.24,27.6,False
+1D,HMA 55 Steigung,ADX>25,L/S Vantage,Muenze,12.3,0.84,1.18,107.9,0.82,-101.0,0.83,-36.0,False
+1D,HMA 55 Steigung,ADX>25,Long Binance,mit,6.1,0.26,0.94,-11.8,1.07,10.2,0.98,-1.2,False
+1D,HMA 55 Steigung,ADX>25,Long Binance,Muenze,2.3,0.57,1.14,53.8,1.35,94.4,1.54,51.2,True
+1D,HMA 55 Steigung,Chop<50,L/S Vantage,mit,21.1,0.51,1.04,14.6,1.12,37.4,1.64,48.2,True
+1D,HMA 55 Steigung,Chop<50,L/S Vantage,gegen,21.1,0.51,0.93,-29.6,0.86,-49.8,0.58,-52.8,False
+1D,HMA 55 Steigung,Chop<50,L/S Vantage,Muenze,20.9,0.62,0.84,-89.2,0.88,-50.2,1.33,22.1,False
+1D,HMA 55 Steigung,Chop<50,Long Binance,mit,11.3,0.26,1.07,12.1,1.52,71.8,1.03,1.2,True
+1D,HMA 55 Steigung,Chop<50,Long Binance,Muenze,5.9,0.45,0.83,-49.8,1.18,60.8,0.77,-33.6,False
+1D,HMA 55 Steigung,Vol hoch,L/S Vantage,mit,13.3,0.42,0.94,-18.2,0.92,-28.4,1.04,5.1,False
+1D,HMA 55 Steigung,Vol hoch,L/S Vantage,gegen,13.3,0.42,1.04,9.8,1.05,17.3,0.93,-8.6,False
+1D,HMA 55 Steigung,Vol hoch,L/S Vantage,Muenze,12.9,0.72,1.09,50.0,1.02,10.0,0.91,-16.9,False
+1D,HMA 55 Steigung,Vol hoch,Long Binance,mit,6.3,0.21,1.03,4.3,0.99,-2.1,0.99,-0.8,False
+1D,HMA 55 Steigung,Vol hoch,Long Binance,Muenze,4.3,0.51,1.4,95.6,1.12,41.7,0.93,-10.8,False
+1D,HMA 55 Steigung,SMA200-Richtung,L/S Vantage,mit,9.9,0.49,1.15,41.1,0.99,-4.2,1.22,23.7,False
+1D,HMA 55 Steigung,SMA200-Richtung,L/S Vantage,gegen,9.9,0.49,0.84,-49.5,0.98,-6.7,0.79,-27.0,False
+1D,HMA 55 Steigung,SMA200-Richtung,L/S Vantage,Muenze,8.7,0.71,0.98,-10.0,0.93,-32.0,0.77,-17.2,False
+1D,HMA 55 Steigung,SMA200-Richtung,Long Binance,mit,5.1,0.3,1.4,48.9,1.1,28.4,1.07,1.4,True
+1D,HMA 55 Steigung,SMA200-Richtung,Long Binance,Muenze,1.6,0.34,1.13,41.4,1.92,84.9,0.9,-9.6,False
+1D,KAMA 10/2/30,kein,L/S Vantage,mit,40.5,0.99,0.96,-32.7,1.08,50.0,1.17,32.0,False
+1D,KAMA 10/2/30,kein,L/S Vantage,gegen,40.5,0.99,1.01,4.1,0.89,-74.7,0.82,-40.7,False
+1D,KAMA 10/2/30,kein,L/S Vantage,Muenze,37.2,0.72,0.9,-67.9,1.07,30.3,1.15,17.3,False
+1D,KAMA 10/2/30,kein,Long Binance,mit,20.3,0.49,0.9,-32.7,1.21,59.8,1.14,13.7,False
+1D,KAMA 10/2/30,kein,Long Binance,Muenze,9.0,0.44,0.81,-84.7,1.37,80.8,0.65,-23.8,False
+1D,KAMA 10/2/30,ADX>25,L/S Vantage,mit,26.7,0.5,0.92,-36.4,0.83,-50.0,0.85,-21.9,False
+1D,KAMA 10/2/30,ADX>25,L/S Vantage,gegen,26.7,0.5,1.04,18.8,1.16,38.3,1.12,14.9,True
+1D,KAMA 10/2/30,ADX>25,L/S Vantage,Muenze,26.6,0.72,1.04,23.0,0.9,-47.9,0.86,-18.7,False
+1D,KAMA 10/2/30,ADX>25,Long Binance,mit,13.3,0.26,0.81,-40.8,0.96,-6.0,1.06,3.8,False
+1D,KAMA 10/2/30,ADX>25,Long Binance,Muenze,6.6,0.44,0.96,-17.1,1.0,-0.6,1.46,30.1,False
+1D,KAMA 10/2/30,Chop<50,L/S Vantage,mit,31.9,0.53,1.02,7.5,1.09,28.6,1.4,33.5,True
+1D,KAMA 10/2/30,Chop<50,L/S Vantage,gegen,31.9,0.53,0.94,-27.5,0.87,-44.6,0.68,-38.6,False
+1D,KAMA 10/2/30,Chop<50,L/S Vantage,Muenze,28.7,0.64,1.1,47.2,0.96,-18.1,1.2,20.5,False
+1D,KAMA 10/2/30,Chop<50,Long Binance,mit,16.1,0.27,1.07,14.3,1.43,66.0,0.84,-6.3,False
+1D,KAMA 10/2/30,Chop<50,Long Binance,Muenze,7.0,0.55,1.02,7.7,1.34,102.7,1.05,6.5,True
+1D,KAMA 10/2/30,Vol hoch,L/S Vantage,mit,23.9,0.42,1.01,1.7,0.96,-13.2,1.07,8.9,False
+1D,KAMA 10/2/30,Vol hoch,L/S Vantage,gegen,23.9,0.42,0.96,-13.1,1.0,-1.4,0.89,-14.3,False
+1D,KAMA 10/2/30,Vol hoch,L/S Vantage,Muenze,20.9,0.67,1.03,12.4,0.9,-50.3,0.72,-52.5,False
+1D,KAMA 10/2/30,Vol hoch,Long Binance,mit,11.7,0.21,1.12,12.9,1.03,4.3,1.01,0.3,True
+1D,KAMA 10/2/30,Vol hoch,Long Binance,Muenze,6.2,0.48,1.12,42.5,1.13,35.3,0.65,-39.9,False
+1D,KAMA 10/2/30,SMA200-Richtung,L/S Vantage,mit,21.1,0.53,1.02,5.4,1.09,31.9,1.35,33.2,True
+1D,KAMA 10/2/30,SMA200-Richtung,L/S Vantage,gegen,21.1,0.53,0.95,-18.6,0.88,-47.0,0.71,-37.5,False
+1D,KAMA 10/2/30,SMA200-Richtung,L/S Vantage,Muenze,17.2,0.71,0.82,-131.3,1.24,86.1,1.02,2.2,False
+1D,KAMA 10/2/30,SMA200-Richtung,Long Binance,mit,13.5,0.31,1.06,8.8,1.21,57.2,1.3,3.9,True
+1D,KAMA 10/2/30,SMA200-Richtung,Long Binance,Muenze,7.7,0.5,0.77,-90.5,1.01,2.2,1.02,2.5,False
+1D,Parabolic SAR,kein,L/S Vantage,mit,28.1,1.0,0.96,-32.8,0.85,-98.6,1.18,34.0,False
+1D,Parabolic SAR,kein,L/S Vantage,gegen,28.1,1.0,1.01,9.3,1.13,77.1,0.82,-41.2,False
+1D,Parabolic SAR,kein,L/S Vantage,Muenze,23.8,0.62,0.8,-108.4,0.91,-40.4,1.22,22.4,False
+1D,Parabolic SAR,kein,Long Binance,mit,14.1,0.53,0.96,-17.5,0.96,-13.2,1.16,15.2,False
+1D,Parabolic SAR,kein,Long Binance,Muenze,7.0,0.51,0.93,-38.0,0.87,-32.3,0.78,-13.5,False
+1D,Parabolic SAR,ADX>25,L/S Vantage,mit,19.7,0.51,1.02,9.2,0.76,-72.3,0.82,-25.9,False
+1D,Parabolic SAR,ADX>25,L/S Vantage,gegen,19.7,0.51,0.95,-23.1,1.26,61.6,1.16,19.7,False
+1D,Parabolic SAR,ADX>25,L/S Vantage,Muenze,18.3,0.7,0.84,-79.6,1.0,-1.0,0.73,-50.4,False
+1D,Parabolic SAR,ADX>25,Long Binance,mit,10.1,0.29,0.99,-2.8,0.89,-16.9,1.03,2.1,False
+1D,Parabolic SAR,ADX>25,Long Binance,Muenze,4.5,0.39,0.94,-21.5,1.36,42.9,1.06,7.1,False
+1D,Parabolic SAR,Chop<50,L/S Vantage,mit,25.9,0.53,0.94,-28.2,0.99,-2.5,1.3,25.9,False
+1D,Parabolic SAR,Chop<50,L/S Vantage,gegen,25.9,0.53,1.02,10.8,0.96,-11.8,0.73,-30.6,False
+1D,Parabolic SAR,Chop<50,L/S Vantage,Muenze,24.7,0.66,0.76,-155.7,0.85,-64.8,0.83,-18.5,False
+1D,Parabolic SAR,Chop<50,Long Binance,mit,13.7,0.29,0.99,-3.0,1.29,51.3,0.81,-9.8,False
+1D,Parabolic SAR,Chop<50,Long Binance,Muenze,8.7,0.47,0.94,-22.4,1.07,18.9,1.13,14.3,False
+1D,Parabolic SAR,Vol hoch,L/S Vantage,mit,16.3,0.42,1.16,41.3,0.9,-35.8,1.1,11.3,False
+1D,Parabolic SAR,Vol hoch,L/S Vantage,gegen,16.3,0.42,0.84,-50.5,1.08,24.1,0.88,-15.8,False
+1D,Parabolic SAR,Vol hoch,L/S Vantage,Muenze,14.7,0.67,1.16,79.7,0.83,-68.0,0.95,-8.6,False
+1D,Parabolic SAR,Vol hoch,Long Binance,mit,8.5,0.24,1.26,33.4,0.97,-6.0,1.03,2.1,False
+1D,Parabolic SAR,Vol hoch,Long Binance,Muenze,3.3,0.48,0.9,-31.1,1.17,49.7,0.93,-7.5,False
+1D,Parabolic SAR,SMA200-Richtung,L/S Vantage,mit,15.5,0.51,1.09,24.7,0.9,-42.3,1.34,34.2,False
+1D,Parabolic SAR,SMA200-Richtung,L/S Vantage,gegen,15.5,0.51,0.89,-35.4,1.08,29.0,0.72,-37.8,False
+1D,Parabolic SAR,SMA200-Richtung,L/S Vantage,Muenze,14.2,0.61,0.84,-67.5,1.06,23.2,0.68,-60.4,False
+1D,Parabolic SAR,SMA200-Richtung,Long Binance,mit,9.5,0.32,1.14,21.5,0.94,-19.4,1.85,10.8,False
+1D,Parabolic SAR,SMA200-Richtung,Long Binance,Muenze,4.8,0.58,0.89,-56.3,1.25,85.0,1.62,28.5,False
+1D,"DMI (+DI/-DI, ADX>20)",kein,L/S Vantage,mit,15.5,0.73,1.06,36.9,0.99,-4.6,1.11,18.5,False
+1D,"DMI (+DI/-DI, ADX>20)",kein,L/S Vantage,gegen,15.5,0.73,0.92,-53.7,0.98,-7.5,0.88,-23.8,False
+1D,"DMI (+DI/-DI, ADX>20)",kein,L/S Vantage,Muenze,14.9,0.64,1.32,126.0,0.97,-12.0,1.04,5.6,False
+1D,"DMI (+DI/-DI, ADX>20)",kein,Long Binance,mit,7.7,0.35,1.1,26.8,1.15,24.5,1.15,10.9,True
+1D,"DMI (+DI/-DI, ADX>20)",kein,Long Binance,Muenze,4.5,0.65,0.91,-45.7,0.97,-12.8,1.27,34.0,False
+1D,"DMI (+DI/-DI, ADX>20)",ADX>25,L/S Vantage,mit,10.1,0.51,1.19,82.5,0.99,-1.9,0.86,-19.2,False
+1D,"DMI (+DI/-DI, ADX>20)",ADX>25,L/S Vantage,gegen,10.1,0.51,0.82,-93.3,0.98,-5.9,1.12,14.7,False
+1D,"DMI (+DI/-DI, ADX>20)",ADX>25,L/S Vantage,Muenze,8.8,0.67,0.89,-58.9,0.89,-60.1,0.85,-19.0,False
+1D,"DMI (+DI/-DI, ADX>20)",ADX>25,Long Binance,mit,4.9,0.26,1.17,35.2,1.17,19.4,1.11,5.8,True
+1D,"DMI (+DI/-DI, ADX>20)",ADX>25,Long Binance,Muenze,2.7,0.68,1.18,79.2,1.12,50.8,1.16,23.7,True
+1D,"DMI (+DI/-DI, ADX>20)",Chop<50,L/S Vantage,mit,18.7,0.4,0.98,-6.5,1.11,23.9,1.47,33.4,False
+1D,"DMI (+DI/-DI, ADX>20)",Chop<50,L/S Vantage,gegen,18.7,0.4,0.98,-7.9,0.87,-32.3,0.65,-37.5,False
+1D,"DMI (+DI/-DI, ADX>20)",Chop<50,L/S Vantage,Muenze,15.2,0.67,0.89,-61.3,0.95,-20.4,0.82,-26.1,False
+1D,"DMI (+DI/-DI, ADX>20)",Chop<50,Long Binance,mit,9.3,0.19,1.05,9.2,1.46,41.2,0.97,-1.0,False
+1D,"DMI (+DI/-DI, ADX>20)",Chop<50,Long Binance,Muenze,4.0,0.58,1.0,1.4,1.01,3.4,1.04,7.5,False
+1D,"DMI (+DI/-DI, ADX>20)",Vol hoch,L/S Vantage,mit,11.3,0.34,1.23,50.0,0.93,-20.2,1.06,5.8,False
+1D,"DMI (+DI/-DI, ADX>20)",Vol hoch,L/S Vantage,gegen,11.3,0.34,0.79,-57.3,1.05,11.5,0.91,-9.0,False
+1D,"DMI (+DI/-DI, ADX>20)",Vol hoch,L/S Vantage,Muenze,10.3,0.67,1.13,62.6,0.89,-46.3,0.97,-5.3,False
+1D,"DMI (+DI/-DI, ADX>20)",Vol hoch,Long Binance,mit,5.5,0.16,1.32,30.2,1.09,8.9,0.99,-0.3,False
+1D,"DMI (+DI/-DI, ADX>20)",Vol hoch,Long Binance,Muenze,2.6,0.33,0.71,-95.9,1.35,47.9,0.8,-19.4,False
+1D,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,L/S Vantage,mit,9.9,0.44,1.13,39.0,1.02,4.9,1.19,22.8,True
+1D,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,L/S Vantage,gegen,9.9,0.44,0.86,-48.1,0.95,-13.3,0.82,-26.3,False
+1D,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,L/S Vantage,Muenze,8.8,0.61,0.97,-13.8,0.91,-39.0,0.94,-5.7,False
+1D,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,Long Binance,mit,5.3,0.25,1.32,47.7,1.14,24.1,1.75,14.4,True
+1D,"DMI (+DI/-DI, ADX>20)",SMA200-Richtung,Long Binance,Muenze,2.9,0.35,0.84,-35.1,1.29,62.9,0.93,-9.0,False
+1D,Aroon 25,kein,L/S Vantage,mit,11.0,0.71,0.91,-54.9,1.01,5.7,1.12,14.9,False
+1D,Aroon 25,kein,L/S Vantage,gegen,11.0,0.71,1.08,41.3,0.96,-17.8,0.87,-19.2,False
+1D,Aroon 25,kein,L/S Vantage,Muenze,8.7,0.7,1.2,101.6,1.2,74.0,1.0,0.8,False
+1D,Aroon 25,kein,Long Binance,mit,5.8,0.41,0.88,-35.0,1.16,40.8,0.96,-3.1,False
+1D,Aroon 25,kein,Long Binance,Muenze,3.1,0.64,0.87,-55.6,1.17,74.8,1.0,-0.5,False
+1D,Aroon 25,ADX>25,L/S Vantage,mit,8.6,0.4,1.07,21.2,1.1,23.8,0.92,-7.3,False
+1D,Aroon 25,ADX>25,L/S Vantage,gegen,8.6,0.4,0.91,-29.7,0.88,-30.4,1.04,3.7,False
+1D,Aroon 25,ADX>25,L/S Vantage,Muenze,8.1,0.79,0.96,-26.4,0.76,-141.0,0.73,-57.3,False
+1D,Aroon 25,ADX>25,Long Binance,mit,5.4,0.23,0.96,-7.1,1.25,33.2,1.0,0.0,False
+1D,Aroon 25,ADX>25,Long Binance,Muenze,2.3,0.62,0.93,-37.3,1.05,18.0,1.14,17.3,False
+1D,Aroon 25,Chop<50,L/S Vantage,mit,17.6,0.4,0.93,-26.6,1.29,67.8,1.37,22.4,False
+1D,Aroon 25,Chop<50,L/S Vantage,gegen,17.6,0.4,1.04,13.8,0.74,-77.6,0.69,-25.9,False
+1D,Aroon 25,Chop<50,L/S Vantage,Muenze,14.2,0.67,0.85,-91.6,0.76,-95.0,0.89,-19.0,False
+1D,Aroon 25,Chop<50,Long Binance,mit,10.6,0.23,0.96,-7.7,1.5,66.6,0.9,-2.7,False
+1D,Aroon 25,Chop<50,Long Binance,Muenze,4.9,0.47,1.01,3.7,1.16,46.0,1.15,21.2,True
+1D,Aroon 25,Vol hoch,L/S Vantage,mit,9.2,0.29,1.0,-0.8,0.95,-12.6,1.22,14.7,False
+1D,Aroon 25,Vol hoch,L/S Vantage,gegen,9.2,0.29,0.97,-5.4,1.02,5.3,0.79,-17.2,False
+1D,Aroon 25,Vol hoch,L/S Vantage,Muenze,9.2,0.65,1.15,78.7,1.14,49.2,1.08,7.9,True
+1D,Aroon 25,Vol hoch,Long Binance,mit,5.0,0.17,1.27,20.0,1.05,7.4,1.14,5.6,True
+1D,Aroon 25,Vol hoch,Long Binance,Muenze,2.6,0.58,0.91,-36.6,1.28,111.8,0.75,-24.3,False
+1D,Aroon 25,SMA200-Richtung,L/S Vantage,mit,7.2,0.39,1.0,-0.4,1.09,25.5,1.35,21.6,False
+1D,Aroon 25,SMA200-Richtung,L/S Vantage,gegen,7.2,0.39,0.97,-7.0,0.89,-33.3,0.72,-23.7,False
+1D,Aroon 25,SMA200-Richtung,L/S Vantage,Muenze,6.3,0.7,0.81,-84.1,1.08,42.8,0.74,-38.7,False
+1D,Aroon 25,SMA200-Richtung,Long Binance,mit,3.8,0.26,1.35,38.2,1.13,30.6,1.15,2.4,True
+1D,Aroon 25,SMA200-Richtung,Long Binance,Muenze,2.0,0.44,0.93,-28.5,1.09,13.6,0.93,-7.6,False
+1D,Vortex 14,kein,L/S Vantage,mit,31.1,0.99,1.07,52.0,1.05,31.4,1.04,7.4,True
+1D,Vortex 14,kein,L/S Vantage,gegen,31.1,0.99,0.9,-75.2,0.92,-54.5,0.93,-15.4,False
+1D,Vortex 14,kein,L/S Vantage,Muenze,26.7,0.66,1.23,116.7,1.2,71.1,1.34,31.4,True
+1D,Vortex 14,kein,Long Binance,mit,15.5,0.51,1.03,12.7,1.17,51.1,1.02,2.0,True
+1D,Vortex 14,kein,Long Binance,Muenze,7.1,0.49,1.05,19.5,1.07,18.9,1.0,-0.4,False
+1D,Vortex 14,ADX>25,L/S Vantage,mit,17.9,0.5,1.12,50.1,0.96,-11.9,0.88,-17.1,False
+1D,Vortex 14,ADX>25,L/S Vantage,gegen,17.9,0.5,0.87,-62.7,1.01,1.8,1.09,10.6,False
+1D,Vortex 14,ADX>25,L/S Vantage,Muenze,13.1,0.65,0.85,-90.1,0.87,-53.6,1.06,8.0,False
+1D,Vortex 14,ADX>25,Long Binance,mit,9.1,0.27,1.02,5.1,1.1,13.4,1.11,6.6,True
+1D,Vortex 14,ADX>25,Long Binance,Muenze,4.0,0.51,1.25,54.2,1.14,51.6,0.98,-1.8,False
+1D,Vortex 14,Chop<50,L/S Vantage,mit,22.3,0.53,1.04,16.7,1.1,31.5,1.47,37.8,True
+1D,Vortex 14,Chop<50,L/S Vantage,gegen,22.3,0.53,0.93,-32.7,0.87,-44.3,0.65,-42.4,False
+1D,Vortex 14,Chop<50,L/S Vantage,Muenze,18.1,0.66,1.08,41.4,1.14,35.8,1.07,14.2,True
+1D,Vortex 14,Chop<50,Long Binance,mit,11.9,0.27,1.1,19.9,1.5,68.6,0.9,-3.9,False
+1D,Vortex 14,Chop<50,Long Binance,Muenze,6.3,0.48,0.89,-45.9,0.92,-20.7,1.14,11.7,False
+1D,Vortex 14,Vol hoch,L/S Vantage,mit,19.7,0.41,1.18,47.4,1.05,16.0,0.99,-0.8,False
+1D,Vortex 14,Vol hoch,L/S Vantage,gegen,19.7,0.41,0.82,-57.3,0.91,-29.5,0.97,-3.8,False
+1D,Vortex 14,Vol hoch,L/S Vantage,Muenze,16.8,0.61,0.98,-11.4,0.91,-39.8,0.8,-25.5,False
+1D,Vortex 14,Vol hoch,Long Binance,mit,9.7,0.22,1.28,36.4,1.14,19.1,0.94,-3.7,False
+1D,Vortex 14,Vol hoch,Long Binance,Muenze,4.6,0.58,0.97,-13.4,1.38,122.2,1.47,32.7,False
+1D,Vortex 14,SMA200-Richtung,L/S Vantage,mit,17.5,0.53,1.15,43.2,1.06,22.5,1.19,20.3,True
+1D,Vortex 14,SMA200-Richtung,L/S Vantage,gegen,17.5,0.53,0.84,-54.1,0.91,-36.9,0.81,-24.7,False
+1D,Vortex 14,SMA200-Richtung,L/S Vantage,Muenze,14.6,0.68,1.06,28.0,1.14,53.2,1.38,63.5,True
+1D,Vortex 14,SMA200-Richtung,Long Binance,mit,9.3,0.32,1.24,33.5,1.18,49.1,1.55,8.4,True
+1D,Vortex 14,SMA200-Richtung,Long Binance,Muenze,4.4,0.45,0.85,-46.2,1.05,17.1,1.37,22.1,False
+1D,CCI 20 Momentum,kein,L/S Vantage,mit,16.9,0.78,1.04,25.4,1.02,9.3,1.15,24.5,True
+1D,CCI 20 Momentum,kein,L/S Vantage,gegen,16.9,0.78,0.93,-41.9,0.95,-24.0,0.84,-30.0,False
+1D,CCI 20 Momentum,kein,L/S Vantage,Muenze,15.7,0.61,0.9,-55.9,0.98,-8.6,1.01,1.6,False
+1D,CCI 20 Momentum,kein,Long Binance,mit,8.9,0.4,0.95,-13.9,1.21,46.5,1.05,4.3,False
+1D,CCI 20 Momentum,kein,Long Binance,Muenze,5.3,0.43,0.98,-5.0,1.15,53.1,1.16,7.1,False
+1D,CCI 20 Momentum,ADX>25,L/S Vantage,mit,11.3,0.42,1.06,21.2,0.96,-8.3,0.87,-15.3,False
+1D,CCI 20 Momentum,ADX>25,L/S Vantage,gegen,11.3,0.42,0.92,-31.5,1.01,1.5,1.11,10.9,False
+1D,CCI 20 Momentum,ADX>25,L/S Vantage,Muenze,7.5,0.6,0.96,-22.0,1.01,3.2,0.6,-51.8,False
+1D,CCI 20 Momentum,ADX>25,Long Binance,mit,6.5,0.23,0.91,-18.6,1.09,10.9,0.98,-1.3,False
+1D,CCI 20 Momentum,ADX>25,Long Binance,Muenze,4.4,0.43,0.88,-26.9,1.21,61.9,0.81,-31.5,False
+1D,CCI 20 Momentum,Chop<50,L/S Vantage,mit,18.9,0.48,1.13,46.9,1.14,38.8,1.6,45.5,True
+1D,CCI 20 Momentum,Chop<50,L/S Vantage,gegen,18.9,0.48,0.85,-60.8,0.85,-49.9,0.6,-49.8,False
+1D,CCI 20 Momentum,Chop<50,L/S Vantage,Muenze,17.1,0.74,0.95,-28.9,0.86,-74.3,0.94,-7.6,False
+1D,CCI 20 Momentum,Chop<50,Long Binance,mit,10.3,0.25,1.12,20.7,1.56,72.6,1.05,1.7,True
+1D,CCI 20 Momentum,Chop<50,Long Binance,Muenze,3.5,0.42,0.82,-58.4,1.16,46.8,0.86,-18.7,False
+1D,CCI 20 Momentum,Vol hoch,L/S Vantage,mit,11.1,0.32,1.28,52.2,0.98,-4.9,1.18,18.1,False
+1D,CCI 20 Momentum,Vol hoch,L/S Vantage,gegen,11.1,0.32,0.75,-59.4,0.99,-3.2,0.82,-21.4,False
+1D,CCI 20 Momentum,Vol hoch,L/S Vantage,Muenze,9.1,0.64,1.17,69.3,1.13,54.3,1.11,15.4,True
+1D,CCI 20 Momentum,Vol hoch,Long Binance,mit,6.3,0.17,1.38,32.9,1.05,5.5,1.02,1.0,True
+1D,CCI 20 Momentum,Vol hoch,Long Binance,Muenze,2.6,0.31,0.91,-10.2,1.12,29.3,1.03,2.0,False
+1D,CCI 20 Momentum,SMA200-Richtung,L/S Vantage,mit,10.3,0.45,1.17,45.1,1.06,17.9,1.39,34.8,True
+1D,CCI 20 Momentum,SMA200-Richtung,L/S Vantage,gegen,10.3,0.45,0.83,-53.6,0.92,-27.9,0.7,-37.9,False
+1D,CCI 20 Momentum,SMA200-Richtung,L/S Vantage,Muenze,11.3,0.67,0.93,-37.2,1.06,23.5,0.96,-7.8,False
+1D,CCI 20 Momentum,SMA200-Richtung,Long Binance,mit,5.1,0.27,1.44,53.1,1.23,49.9,1.55,8.3,True
+1D,CCI 20 Momentum,SMA200-Richtung,Long Binance,Muenze,2.1,0.46,1.21,65.1,1.15,50.5,1.36,3.6,True
+1D,Bollinger-Squeeze-Ausbruch,kein,L/S Vantage,mit,6.0,0.23,1.07,15.0,0.93,-9.9,0.76,-12.2,False
+1D,Bollinger-Squeeze-Ausbruch,kein,L/S Vantage,gegen,6.0,0.23,0.91,-20.6,1.05,5.8,1.26,10.4,False
+1D,Bollinger-Squeeze-Ausbruch,kein,L/S Vantage,Muenze,6.9,0.74,0.81,-120.8,1.2,89.8,1.13,17.3,False
+1D,Bollinger-Squeeze-Ausbruch,kein,Long Binance,mit,3.4,0.12,0.86,-9.9,0.95,-4.0,0.84,-6.9,False
+1D,Bollinger-Squeeze-Ausbruch,kein,Long Binance,Muenze,1.2,0.55,1.23,72.3,1.22,58.7,0.81,-32.5,False
+1D,Bollinger-Squeeze-Ausbruch,ADX>25,L/S Vantage,mit,4.0,0.13,1.09,11.9,0.8,-14.4,0.63,-17.8,False
+1D,Bollinger-Squeeze-Ausbruch,ADX>25,L/S Vantage,gegen,4.0,0.13,0.89,-15.4,1.21,12.5,1.52,16.2,False
+1D,Bollinger-Squeeze-Ausbruch,ADX>25,L/S Vantage,Muenze,3.9,0.62,0.95,-13.6,0.9,-57.3,1.33,60.0,False
+1D,Bollinger-Squeeze-Ausbruch,ADX>25,Long Binance,mit,2.4,0.07,0.65,-17.8,0.96,-1.9,0.68,-12.6,False
+1D,Bollinger-Squeeze-Ausbruch,ADX>25,Long Binance,Muenze,1.1,0.58,0.82,-88.9,1.28,91.9,1.07,12.2,False
+1D,Bollinger-Squeeze-Ausbruch,Chop<50,L/S Vantage,mit,5.8,0.15,1.29,33.3,1.14,12.0,1.02,0.7,True
+1D,Bollinger-Squeeze-Ausbruch,Chop<50,L/S Vantage,gegen,5.8,0.15,0.75,-37.8,0.85,-14.8,0.92,-2.6,False
+1D,Bollinger-Squeeze-Ausbruch,Chop<50,L/S Vantage,Muenze,4.5,0.67,1.25,99.3,0.91,-45.1,0.99,-2.8,False
+1D,Bollinger-Squeeze-Ausbruch,Chop<50,Long Binance,mit,3.4,0.08,1.3,11.7,1.36,16.4,1.14,3.3,True
+1D,Bollinger-Squeeze-Ausbruch,Chop<50,Long Binance,Muenze,1.8,0.45,1.15,57.5,1.48,114.4,3.68,28.1,True
+1D,Bollinger-Squeeze-Ausbruch,Vol hoch,L/S Vantage,mit,1.6,0.06,1.4,20.1,1.01,0.4,0.49,-11.4,False
+1D,Bollinger-Squeeze-Ausbruch,Vol hoch,L/S Vantage,gegen,1.6,0.06,0.7,-21.2,0.96,-1.6,1.94,10.7,False
+1D,Bollinger-Squeeze-Ausbruch,Vol hoch,L/S Vantage,Muenze,1.5,0.88,1.06,43.7,0.85,-100.4,1.97,62.2,False
+1D,Bollinger-Squeeze-Ausbruch,Vol hoch,Long Binance,mit,1.0,0.03,0.0,0.0,1.24,7.3,0.5,-11.3,False
+1D,Bollinger-Squeeze-Ausbruch,Vol hoch,Long Binance,Muenze,0.4,0.69,0.85,-78.7,1.12,72.9,1.66,5.4,False
+1D,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,L/S Vantage,mit,3.8,0.13,1.08,8.3,0.87,-13.1,0.97,-0.6,False
+1D,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,L/S Vantage,gegen,3.8,0.13,0.9,-11.4,1.11,10.0,0.99,-0.2,False
+1D,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,L/S Vantage,Muenze,4.1,0.75,1.0,0.4,0.85,-82.3,1.32,57.0,False
+1D,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,Long Binance,mit,2.2,0.09,0.9,-3.2,0.95,-4.0,1.36,4.5,False
+1D,Bollinger-Squeeze-Ausbruch,SMA200-Richtung,Long Binance,Muenze,1.1,0.6,1.65,96.9,1.09,52.2,0.97,-3.9,False
+1D,Keltner-Ausbruch 2 ATR,kein,L/S Vantage,mit,6.7,0.42,1.16,57.1,1.07,16.4,1.31,24.0,True
+1D,Keltner-Ausbruch 2 ATR,kein,L/S Vantage,gegen,6.7,0.42,0.84,-65.9,0.91,-23.4,0.74,-26.1,False
+1D,Keltner-Ausbruch 2 ATR,kein,L/S Vantage,Muenze,7.1,0.73,1.1,45.8,1.29,124.0,0.7,-54.1,False
+1D,Keltner-Ausbruch 2 ATR,kein,Long Binance,mit,3.5,0.25,1.33,54.7,1.27,37.9,1.3,5.8,True
+1D,Keltner-Ausbruch 2 ATR,kein,Long Binance,Muenze,1.5,0.4,0.96,-8.2,1.28,77.1,1.33,10.1,False
+1D,Keltner-Ausbruch 2 ATR,ADX>25,L/S Vantage,mit,5.7,0.32,1.27,74.4,1.03,4.7,0.96,-2.9,False
+1D,Keltner-Ausbruch 2 ATR,ADX>25,L/S Vantage,gegen,5.7,0.32,0.77,-81.8,0.94,-9.5,1.01,0.9,False
+1D,Keltner-Ausbruch 2 ATR,ADX>25,L/S Vantage,Muenze,6.9,0.66,0.93,-30.8,0.78,-109.2,0.9,-19.8,False
+1D,Keltner-Ausbruch 2 ATR,ADX>25,Long Binance,mit,3.1,0.19,1.28,43.1,1.2,18.8,1.3,5.8,True
+1D,Keltner-Ausbruch 2 ATR,ADX>25,Long Binance,Muenze,1.8,0.38,0.93,-17.7,0.97,-9.0,0.58,-16.3,False
+1D,Keltner-Ausbruch 2 ATR,Chop<50,L/S Vantage,mit,9.3,0.31,1.2,48.3,1.15,30.0,1.86,40.4,True
+1D,Keltner-Ausbruch 2 ATR,Chop<50,L/S Vantage,gegen,9.3,0.31,0.81,-56.3,0.84,-36.7,0.52,-42.3,False
+1D,Keltner-Ausbruch 2 ATR,Chop<50,L/S Vantage,Muenze,9.5,0.6,0.89,-56.7,1.46,147.6,0.99,-1.2,False
+1D,Keltner-Ausbruch 2 ATR,Chop<50,Long Binance,mit,4.7,0.17,1.45,47.4,1.55,53.9,2.12,11.8,True
+1D,Keltner-Ausbruch 2 ATR,Chop<50,Long Binance,Muenze,2.3,0.7,0.83,-95.8,1.13,51.3,0.89,-22.4,False
+1D,Keltner-Ausbruch 2 ATR,Vol hoch,L/S Vantage,mit,5.3,0.21,1.26,37.7,1.07,8.4,1.12,7.3,True
+1D,Keltner-Ausbruch 2 ATR,Vol hoch,L/S Vantage,gegen,5.3,0.21,0.77,-42.1,0.9,-12.4,0.87,-9.1,False
+1D,Keltner-Ausbruch 2 ATR,Vol hoch,L/S Vantage,Muenze,4.5,0.77,0.94,-27.4,0.85,-91.0,0.8,-38.2,False
+1D,Keltner-Ausbruch 2 ATR,Vol hoch,Long Binance,mit,2.5,0.11,1.58,34.0,1.32,19.5,0.76,-3.8,False
+1D,Keltner-Ausbruch 2 ATR,Vol hoch,Long Binance,Muenze,1.4,0.45,1.09,22.1,1.16,39.6,0.82,-28.0,False
+1D,Keltner-Ausbruch 2 ATR,SMA200-Richtung,L/S Vantage,mit,6.1,0.32,1.11,24.4,1.1,19.4,1.25,18.8,True
+1D,Keltner-Ausbruch 2 ATR,SMA200-Richtung,L/S Vantage,gegen,6.1,0.32,0.88,-30.4,0.89,-25.8,0.78,-20.9,False
+1D,Keltner-Ausbruch 2 ATR,SMA200-Richtung,L/S Vantage,Muenze,5.5,0.68,0.97,-15.0,0.66,-127.4,1.19,29.6,False
+1D,Keltner-Ausbruch 2 ATR,SMA200-Richtung,Long Binance,mit,3.1,0.21,1.36,39.9,1.27,37.9,1.03,0.6,True
+1D,Keltner-Ausbruch 2 ATR,SMA200-Richtung,Long Binance,Muenze,2.4,0.5,1.04,12.7,1.09,26.4,0.96,-5.8,False
+1D,Fisher 10,kein,L/S Vantage,mit,106.3,0.99,1.07,51.6,1.14,83.6,0.78,-52.9,False
+1D,Fisher 10,kein,L/S Vantage,gegen,106.3,0.99,0.87,-105.6,0.82,-126.9,1.19,35.6,False
+1D,Fisher 10,kein,L/S Vantage,Muenze,90.7,0.66,1.1,47.2,1.07,25.5,1.45,54.0,True
+1D,Fisher 10,kein,Long Binance,mit,53.1,0.5,1.0,0.4,1.24,69.5,0.76,-32.1,False
+1D,Fisher 10,kein,Long Binance,Muenze,28.6,0.47,0.91,-35.7,0.99,-1.7,0.57,-43.4,False
+1D,Fisher 10,ADX>25,L/S Vantage,mit,60.7,0.5,0.98,-9.4,0.86,-40.1,0.75,-37.8,False
+1D,Fisher 10,ADX>25,L/S Vantage,gegen,60.7,0.5,0.95,-22.7,1.08,20.8,1.22,25.8,False
+1D,Fisher 10,ADX>25,L/S Vantage,Muenze,56.3,0.67,0.89,-63.3,0.93,-25.5,1.21,28.5,False
+1D,Fisher 10,ADX>25,Long Binance,mit,30.3,0.25,0.85,-32.9,0.97,-3.8,0.92,-6.2,False
+1D,Fisher 10,ADX>25,Long Binance,Muenze,15.6,0.44,1.12,30.0,1.15,46.5,0.62,-46.3,False
+1D,Fisher 10,Chop<50,L/S Vantage,mit,71.9,0.53,0.96,-16.3,1.19,57.4,0.59,-52.0,False
+1D,Fisher 10,Chop<50,L/S Vantage,gegen,71.9,0.53,0.95,-20.9,0.77,-83.8,1.55,42.6,False
+1D,Fisher 10,Chop<50,L/S Vantage,Muenze,65.7,0.65,1.28,123.2,1.15,56.4,0.72,-41.6,False
+1D,Fisher 10,Chop<50,Long Binance,mit,36.9,0.27,0.98,-4.6,1.54,75.6,0.42,-50.0,False
+1D,Fisher 10,Chop<50,Long Binance,Muenze,19.6,0.53,0.95,-23.9,1.15,43.7,0.72,-33.9,False
+1D,Fisher 10,Vol hoch,L/S Vantage,mit,47.7,0.42,1.18,47.1,1.13,40.0,0.77,-31.7,False
+1D,Fisher 10,Vol hoch,L/S Vantage,gegen,47.7,0.42,0.79,-66.3,0.83,-61.7,1.2,22.2,False
+1D,Fisher 10,Vol hoch,L/S Vantage,Muenze,43.9,0.69,0.88,-61.5,1.2,76.8,1.13,20.6,False
+1D,Fisher 10,Vol hoch,Long Binance,mit,24.9,0.23,1.26,32.6,1.17,27.4,0.72,-21.7,False
+1D,Fisher 10,Vol hoch,Long Binance,Muenze,13.4,0.48,1.18,60.4,0.85,-38.4,1.11,12.6,False
+1D,Fisher 10,SMA200-Richtung,L/S Vantage,mit,48.3,0.42,1.15,35.5,1.17,49.5,0.91,-9.3,False
+1D,Fisher 10,SMA200-Richtung,L/S Vantage,gegen,48.3,0.42,0.81,-55.1,0.79,-72.3,1.01,0.6,False
+1D,Fisher 10,SMA200-Richtung,L/S Vantage,Muenze,40.5,0.65,1.1,50.9,0.99,-3.3,1.77,66.4,False
+1D,Fisher 10,SMA200-Richtung,Long Binance,mit,28.5,0.25,1.15,16.3,1.19,45.2,1.54,7.6,True
+1D,Fisher 10,SMA200-Richtung,Long Binance,Muenze,15.4,0.52,0.96,-13.4,1.07,21.3,0.88,-14.6,False
+1D,StochRSI Rueckkehr,kein,L/S Vantage,mit,15.4,0.85,0.89,-75.8,0.97,-16.6,0.94,-12.2,False
+1D,StochRSI Rueckkehr,kein,L/S Vantage,gegen,15.4,0.85,1.1,60.0,1.0,0.7,1.03,6.2,False
+1D,StochRSI Rueckkehr,kein,L/S Vantage,Muenze,15.1,0.61,1.06,28.5,1.1,36.1,0.84,-22.9,False
+1D,StochRSI Rueckkehr,kein,Long Binance,mit,8.0,0.44,0.88,-44.5,1.12,35.6,0.94,-5.6,False
+1D,StochRSI Rueckkehr,kein,Long Binance,Muenze,4.7,0.48,1.04,12.2,1.25,65.7,0.96,-5.7,False
+1D,StochRSI Rueckkehr,ADX>25,L/S Vantage,mit,12.2,0.44,0.88,-49.2,1.04,8.8,1.32,33.1,False
+1D,StochRSI Rueckkehr,ADX>25,L/S Vantage,gegen,12.2,0.44,1.1,39.1,0.93,-16.5,0.72,-38.2,False
+1D,StochRSI Rueckkehr,ADX>25,L/S Vantage,Muenze,11.0,0.61,0.97,-17.1,1.09,26.9,0.86,-18.2,False
+1D,StochRSI Rueckkehr,ADX>25,Long Binance,mit,6.6,0.23,0.79,-53.2,1.3,34.9,2.08,33.8,False
+1D,StochRSI Rueckkehr,ADX>25,Long Binance,Muenze,4.1,0.33,1.18,44.3,1.21,43.4,1.32,22.2,True
+1D,StochRSI Rueckkehr,Chop<50,L/S Vantage,mit,20.6,0.46,0.93,-29.2,0.92,-23.5,0.73,-30.7,False
+1D,StochRSI Rueckkehr,Chop<50,L/S Vantage,gegen,20.6,0.46,1.04,15.0,1.04,12.4,1.3,25.7,True
+1D,StochRSI Rueckkehr,Chop<50,L/S Vantage,Muenze,20.7,0.63,0.92,-38.2,0.95,-25.7,1.4,36.9,False
+1D,StochRSI Rueckkehr,Chop<50,Long Binance,mit,10.0,0.22,0.97,-6.0,1.44,46.3,0.52,-35.7,False
+1D,StochRSI Rueckkehr,Chop<50,Long Binance,Muenze,5.3,0.6,1.13,56.8,1.2,63.5,0.94,-10.0,False
+1D,StochRSI Rueckkehr,Vol hoch,L/S Vantage,mit,11.8,0.37,0.97,-8.0,0.89,-33.7,1.03,3.9,False
+1D,StochRSI Rueckkehr,Vol hoch,L/S Vantage,gegen,11.8,0.37,1.0,0.4,1.09,24.6,0.94,-7.7,False
+1D,StochRSI Rueckkehr,Vol hoch,L/S Vantage,Muenze,12.9,0.66,0.87,-69.0,1.07,24.4,0.94,-10.1,False
+1D,StochRSI Rueckkehr,Vol hoch,Long Binance,mit,6.6,0.17,1.03,2.9,1.0,0.4,1.01,0.4,False
+1D,StochRSI Rueckkehr,Vol hoch,Long Binance,Muenze,3.4,0.4,0.82,-64.8,1.2,58.0,0.41,-22.6,False
+1D,StochRSI Rueckkehr,SMA200-Richtung,L/S Vantage,mit,10.2,0.42,0.98,-5.4,0.99,-1.7,1.11,11.9,False
+1D,StochRSI Rueckkehr,SMA200-Richtung,L/S Vantage,gegen,10.2,0.42,0.99,-2.4,0.97,-7.6,0.87,-15.4,False
+1D,StochRSI Rueckkehr,SMA200-Richtung,L/S Vantage,Muenze,7.1,0.83,1.16,87.2,0.84,-92.5,0.89,-22.7,False
+1D,StochRSI Rueckkehr,SMA200-Richtung,Long Binance,mit,6.2,0.25,0.94,-6.8,1.0,0.6,2.06,8.4,False
+1D,StochRSI Rueckkehr,SMA200-Richtung,Long Binance,Muenze,2.8,0.41,0.87,-52.9,1.19,49.0,1.15,5.0,False
+1D,RSI(2) Rueckkehr,kein,L/S Vantage,mit,29.5,0.55,0.88,-56.6,1.04,13.5,0.77,-33.1,False
+1D,RSI(2) Rueckkehr,kein,L/S Vantage,gegen,29.5,0.55,1.09,38.7,0.92,-29.6,1.24,27.1,False
+1D,RSI(2) Rueckkehr,kein,L/S Vantage,Muenze,29.7,0.72,1.16,79.9,0.97,-15.6,1.32,33.7,False
+1D,RSI(2) Rueckkehr,kein,Long Binance,mit,14.6,0.27,0.83,-44.1,1.23,40.0,0.72,-23.7,False
+1D,RSI(2) Rueckkehr,kein,Long Binance,Muenze,7.4,0.54,1.04,17.6,1.16,50.3,0.64,-40.0,False
+1D,RSI(2) Rueckkehr,ADX>25,L/S Vantage,mit,16.1,0.27,0.77,-64.0,1.29,41.1,1.06,4.0,False
+1D,RSI(2) Rueckkehr,ADX>25,L/S Vantage,gegen,16.1,0.27,1.25,54.3,0.75,-48.0,0.89,-8.3,False
+1D,RSI(2) Rueckkehr,ADX>25,L/S Vantage,Muenze,14.3,0.7,1.31,134.1,1.13,58.0,0.65,-54.6,False
+1D,RSI(2) Rueckkehr,ADX>25,Long Binance,mit,8.6,0.12,0.66,-48.1,2.12,61.1,1.34,11.1,False
+1D,RSI(2) Rueckkehr,ADX>25,Long Binance,Muenze,3.4,0.44,0.98,-6.9,1.03,9.8,0.79,-33.0,False
+1D,RSI(2) Rueckkehr,Chop<50,L/S Vantage,mit,21.7,0.35,0.96,-13.2,0.88,-25.9,0.72,-25.8,False
+1D,RSI(2) Rueckkehr,Chop<50,L/S Vantage,gegen,21.7,0.35,1.0,-0.4,1.08,15.7,1.31,21.9,False
+1D,RSI(2) Rueckkehr,Chop<50,L/S Vantage,Muenze,18.5,0.71,1.08,41.1,0.96,-18.7,1.07,12.7,False
+1D,RSI(2) Rueckkehr,Chop<50,Long Binance,mit,10.0,0.15,1.04,6.5,1.64,39.0,0.55,-31.5,False
+1D,RSI(2) Rueckkehr,Chop<50,Long Binance,Muenze,5.6,0.45,1.01,2.4,1.15,50.2,0.96,-4.0,False
+1D,RSI(2) Rueckkehr,Vol hoch,L/S Vantage,mit,13.7,0.22,0.77,-40.5,1.02,4.9,0.97,-2.7,False
+1D,RSI(2) Rueckkehr,Vol hoch,L/S Vantage,gegen,13.7,0.22,1.25,34.5,0.94,-12.5,0.98,-1.2,False
+1D,RSI(2) Rueckkehr,Vol hoch,L/S Vantage,Muenze,10.6,0.61,1.13,53.1,0.96,-17.0,1.15,10.6,False
+1D,RSI(2) Rueckkehr,Vol hoch,Long Binance,mit,6.8,0.11,0.71,-27.5,1.16,16.0,0.86,-6.6,False
+1D,RSI(2) Rueckkehr,Vol hoch,Long Binance,Muenze,3.3,0.36,1.08,22.0,1.23,42.2,0.97,-3.5,False
+1D,RSI(2) Rueckkehr,SMA200-Richtung,L/S Vantage,mit,11.8,0.17,1.02,2.1,1.11,15.4,0.98,-1.0,False
+1D,RSI(2) Rueckkehr,SMA200-Richtung,L/S Vantage,gegen,11.8,0.17,0.92,-7.4,0.86,-21.9,0.96,-1.6,False
+1D,RSI(2) Rueckkehr,SMA200-Richtung,L/S Vantage,Muenze,11.0,0.63,0.97,-10.6,1.12,54.0,0.85,-24.4,False
+1D,RSI(2) Rueckkehr,SMA200-Richtung,Long Binance,mit,6.6,0.1,0.7,-13.0,1.16,19.8,3.53,1.9,False
+1D,RSI(2) Rueckkehr,SMA200-Richtung,Long Binance,Muenze,4.0,0.44,1.02,5.7,1.25,53.7,0.86,-12.7,False
+1D,OBV ueber EMA20,kein,L/S Vantage,mit,48.1,1.0,1.05,35.0,1.03,21.4,1.0,0.6,False
+1D,OBV ueber EMA20,kein,L/S Vantage,gegen,48.1,1.0,0.91,-68.9,0.93,-44.9,0.95,-11.5,False
+1D,OBV ueber EMA20,kein,L/S Vantage,Muenze,44.7,0.65,1.01,4.2,0.85,-72.8,0.99,-1.2,False
+1D,OBV ueber EMA20,kein,Long Binance,mit,24.1,0.43,1.03,11.9,1.21,45.2,0.97,-3.1,False
+1D,OBV ueber EMA20,kein,Long Binance,Muenze,13.2,0.52,0.98,-7.4,1.29,81.1,0.95,-4.2,False
+1D,OBV ueber EMA20,ADX>25,L/S Vantage,mit,21.9,0.51,1.29,119.0,1.01,2.9,1.01,1.0,True
+1D,OBV ueber EMA20,ADX>25,L/S Vantage,gegen,21.9,0.51,0.75,-135.0,0.96,-11.9,0.94,-8.6,False
+1D,OBV ueber EMA20,ADX>25,L/S Vantage,Muenze,17.5,0.65,0.88,-73.0,0.83,-67.9,1.44,49.3,False
+1D,OBV ueber EMA20,ADX>25,Long Binance,mit,10.3,0.23,1.26,51.1,1.26,21.8,1.31,14.8,True
+1D,OBV ueber EMA20,ADX>25,Long Binance,Muenze,4.6,0.52,1.11,48.0,1.21,67.3,1.49,20.2,True
+1D,OBV ueber EMA20,Chop<50,L/S Vantage,mit,32.9,0.53,0.96,-17.0,1.28,80.7,1.6,45.8,False
+1D,OBV ueber EMA20,Chop<50,L/S Vantage,gegen,32.9,0.53,0.99,-5.3,0.75,-94.5,0.59,-51.5,False
+1D,OBV ueber EMA20,Chop<50,L/S Vantage,Muenze,27.5,0.68,1.1,46.7,1.09,38.1,0.94,-9.6,False
+1D,OBV ueber EMA20,Chop<50,Long Binance,mit,14.7,0.25,1.01,1.9,1.81,93.4,1.0,0.0,False
+1D,OBV ueber EMA20,Chop<50,Long Binance,Muenze,6.6,0.54,1.19,70.8,1.27,87.4,0.9,-9.3,False
+1D,OBV ueber EMA20,Vol hoch,L/S Vantage,mit,22.1,0.42,1.1,28.1,1.14,43.5,1.08,9.0,True
+1D,OBV ueber EMA20,Vol hoch,L/S Vantage,gegen,22.1,0.42,0.87,-40.4,0.84,-56.4,0.89,-13.8,False
+1D,OBV ueber EMA20,Vol hoch,L/S Vantage,Muenze,18.5,0.76,1.03,14.5,1.12,53.0,1.15,20.9,True
+1D,OBV ueber EMA20,Vol hoch,Long Binance,mit,10.5,0.17,1.23,25.9,1.41,33.0,1.01,0.6,True
+1D,OBV ueber EMA20,Vol hoch,Long Binance,Muenze,4.9,0.52,1.28,70.1,1.15,51.0,1.2,20.3,True
+1D,OBV ueber EMA20,SMA200-Richtung,L/S Vantage,mit,24.5,0.51,1.06,20.9,1.06,18.1,1.13,17.2,True
+1D,OBV ueber EMA20,SMA200-Richtung,L/S Vantage,gegen,24.5,0.51,0.9,-36.2,0.9,-31.5,0.84,-23.3,False
+1D,OBV ueber EMA20,SMA200-Richtung,L/S Vantage,Muenze,18.5,0.56,0.89,-38.0,0.97,-11.5,1.28,22.9,False
+1D,OBV ueber EMA20,SMA200-Richtung,Long Binance,mit,12.5,0.26,1.27,33.4,1.19,37.5,1.82,13.3,True
+1D,OBV ueber EMA20,SMA200-Richtung,Long Binance,Muenze,5.9,0.5,1.03,14.7,1.19,51.4,0.71,-47.1,False
+1D,Taker-Kaufanteil EMA20 > 50 %,kein,L/S Vantage,mit,0.1,1.0,1.0,1.5,0.89,-72.9,1.02,3.8,False
+1D,Taker-Kaufanteil EMA20 > 50 %,kein,L/S Vantage,gegen,0.1,1.0,0.98,-15.0,1.1,61.0,0.96,-8.1,False
+1D,Taker-Kaufanteil EMA20 > 50 %,kein,L/S Vantage,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,kein,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,kein,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,ADX>25,L/S Vantage,mit,5.7,0.51,1.03,13.1,0.85,-41.8,0.79,-31.2,False
+1D,Taker-Kaufanteil EMA20 > 50 %,ADX>25,L/S Vantage,gegen,5.7,0.51,0.95,-22.2,1.14,35.0,1.23,27.4,False
+1D,Taker-Kaufanteil EMA20 > 50 %,ADX>25,L/S Vantage,Muenze,4.2,0.67,1.33,163.0,1.11,38.8,0.82,-33.1,False
+1D,Taker-Kaufanteil EMA20 > 50 %,ADX>25,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,ADX>25,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Chop<50,L/S Vantage,mit,17.7,0.53,0.94,-29.7,0.71,-109.2,1.53,41.8,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Chop<50,L/S Vantage,gegen,17.7,0.53,1.03,15.4,1.35,98.1,0.63,-46.1,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Chop<50,L/S Vantage,Muenze,18.5,0.7,0.86,-78.1,1.07,31.5,1.06,9.9,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Chop<50,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Chop<50,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,L/S Vantage,mit,7.1,0.42,0.9,-28.4,0.92,-26.7,1.06,6.9,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,L/S Vantage,gegen,7.1,0.42,1.08,21.5,1.06,18.5,0.92,-9.8,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,L/S Vantage,Muenze,6.5,0.76,0.99,-4.5,0.93,-34.8,1.25,24.7,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,Vol hoch,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,L/S Vantage,mit,3.4,0.35,1.04,9.9,0.78,-26.8,1.1,18.2,False
+1D,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,L/S Vantage,gegen,3.4,0.35,0.94,-15.9,1.25,23.6,0.89,-22.1,False
+1D,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,L/S Vantage,Muenze,3.5,0.83,0.87,-96.8,0.88,-57.7,0.88,-24.2,False
+1D,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,Long Binance,mit,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Taker-Kaufanteil EMA20 > 50 %,SMA200-Richtung,Long Binance,Muenze,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,False
+1D,Heikin-Ashi 2 gleiche,kein,L/S Vantage,mit,61.3,0.75,1.07,37.1,1.01,5.3,0.95,-8.6,False
+1D,Heikin-Ashi 2 gleiche,kein,L/S Vantage,gegen,61.3,0.75,0.88,-69.6,0.93,-33.2,0.99,-2.3,False
+1D,Heikin-Ashi 2 gleiche,kein,L/S Vantage,Muenze,50.5,0.67,1.0,-2.7,0.9,-42.8,0.69,-48.0,False
+1D,Heikin-Ashi 2 gleiche,kein,Long Binance,mit,29.5,0.39,1.1,23.6,1.17,40.8,1.0,-0.3,False
+1D,Heikin-Ashi 2 gleiche,kein,Long Binance,Muenze,14.7,0.48,0.94,-27.5,0.94,-16.3,1.17,17.6,False
+1D,Heikin-Ashi 2 gleiche,ADX>25,L/S Vantage,mit,37.1,0.37,1.03,10.7,0.75,-56.6,0.7,-37.1,False
+1D,Heikin-Ashi 2 gleiche,ADX>25,L/S Vantage,gegen,37.1,0.37,0.91,-29.9,1.25,43.5,1.32,28.8,False
+1D,Heikin-Ashi 2 gleiche,ADX>25,L/S Vantage,Muenze,32.3,0.66,1.0,1.3,0.88,-53.8,0.83,-27.1,False
+1D,Heikin-Ashi 2 gleiche,ADX>25,Long Binance,mit,18.1,0.2,1.06,10.0,0.82,-22.2,1.07,3.5,False
+1D,Heikin-Ashi 2 gleiche,ADX>25,Long Binance,Muenze,8.8,0.4,1.06,16.5,1.06,18.5,0.72,-17.0,False
+1D,Heikin-Ashi 2 gleiche,Chop<50,L/S Vantage,mit,39.5,0.41,0.95,-18.7,1.06,15.7,0.98,-1.8,False
+1D,Heikin-Ashi 2 gleiche,Chop<50,L/S Vantage,gegen,39.5,0.41,0.99,-3.0,0.89,-32.2,0.96,-3.8,False
+1D,Heikin-Ashi 2 gleiche,Chop<50,L/S Vantage,Muenze,37.5,0.7,1.01,3.6,1.03,11.5,1.08,11.0,True
+1D,Heikin-Ashi 2 gleiche,Chop<50,Long Binance,mit,20.1,0.22,1.04,5.9,1.39,52.5,0.53,-22.1,False
+1D,Heikin-Ashi 2 gleiche,Chop<50,Long Binance,Muenze,10.8,0.56,0.97,-14.3,1.27,84.5,0.96,-5.8,False
+1D,Heikin-Ashi 2 gleiche,Vol hoch,L/S Vantage,mit,29.3,0.31,1.07,13.6,0.99,-3.6,0.82,-20.2,False
+1D,Heikin-Ashi 2 gleiche,Vol hoch,L/S Vantage,gegen,29.3,0.31,0.88,-25.8,0.96,-10.2,1.14,13.6,False
+1D,Heikin-Ashi 2 gleiche,Vol hoch,L/S Vantage,Muenze,22.2,0.63,1.04,17.8,0.97,-13.5,1.16,21.4,False
+1D,Heikin-Ashi 2 gleiche,Vol hoch,Long Binance,mit,15.1,0.17,1.03,3.0,1.01,1.8,0.89,-5.8,False
+1D,Heikin-Ashi 2 gleiche,Vol hoch,Long Binance,Muenze,7.8,0.51,0.89,-43.0,1.29,89.3,0.8,-22.6,False
+1D,Heikin-Ashi 2 gleiche,SMA200-Richtung,L/S Vantage,mit,29.5,0.39,1.12,29.5,1.12,34.8,1.1,8.7,True
+1D,Heikin-Ashi 2 gleiche,SMA200-Richtung,L/S Vantage,gegen,29.5,0.39,0.84,-42.9,0.84,-51.1,0.86,-14.3,False
+1D,Heikin-Ashi 2 gleiche,SMA200-Richtung,L/S Vantage,Muenze,26.8,0.7,1.03,16.8,1.01,5.4,1.46,56.2,True
+1D,Heikin-Ashi 2 gleiche,SMA200-Richtung,Long Binance,mit,16.5,0.24,1.26,26.8,1.2,43.4,2.04,8.8,True
+1D,Heikin-Ashi 2 gleiche,SMA200-Richtung,Long Binance,Muenze,6.9,0.39,1.0,1.1,1.33,55.8,0.9,-12.8,False
+1D,Chandelier 22/3,kein,L/S Vantage,mit,13.7,0.99,1.06,43.7,0.93,-47.6,1.22,42.2,False
+1D,Chandelier 22/3,kein,L/S Vantage,gegen,13.7,0.99,0.92,-61.0,1.05,29.9,0.8,-47.5,False
+1D,Chandelier 22/3,kein,L/S Vantage,Muenze,13.4,0.63,1.0,0.2,0.96,-15.0,0.67,-65.0,False
+1D,Chandelier 22/3,kein,Long Binance,mit,6.9,0.51,1.01,2.2,1.04,14.0,1.22,20.1,True
+1D,Chandelier 22/3,kein,Long Binance,Muenze,2.9,0.6,0.94,-28.2,1.06,28.7,1.86,27.4,False
+1D,Chandelier 22/3,ADX>25,L/S Vantage,mit,9.3,0.49,1.14,56.0,0.88,-32.8,1.07,8.3,False
+1D,Chandelier 22/3,ADX>25,L/S Vantage,gegen,9.3,0.49,0.86,-65.9,1.1,24.6,0.91,-12.4,False
+1D,Chandelier 22/3,ADX>25,L/S Vantage,Muenze,10.7,0.7,1.29,131.5,0.92,-39.9,1.02,2.6,False
+1D,Chandelier 22/3,ADX>25,Long Binance,mit,4.9,0.28,1.0,0.8,1.02,4.0,1.36,19.9,False
+1D,Chandelier 22/3,ADX>25,Long Binance,Muenze,2.7,0.54,0.99,-6.1,0.91,-31.0,1.02,1.6,False
+1D,Chandelier 22/3,Chop<50,L/S Vantage,mit,22.5,0.52,0.99,-5.3,1.06,18.9,1.88,61.1,False
+1D,Chandelier 22/3,Chop<50,L/S Vantage,gegen,22.5,0.52,0.98,-10.7,0.91,-32.0,0.51,-65.4,False
+1D,Chandelier 22/3,Chop<50,L/S Vantage,Muenze,19.7,0.59,0.76,-139.7,0.81,-77.0,1.61,44.8,False
+1D,Chandelier 22/3,Chop<50,Long Binance,mit,11.3,0.27,1.01,1.1,1.4,62.2,1.3,8.1,True
+1D,Chandelier 22/3,Chop<50,Long Binance,Muenze,7.4,0.47,1.02,7.9,0.91,-25.9,0.88,-12.9,False
+1D,Chandelier 22/3,Vol hoch,L/S Vantage,mit,13.7,0.42,1.09,24.2,0.85,-54.0,1.1,11.8,False
+1D,Chandelier 22/3,Vol hoch,L/S Vantage,gegen,13.7,0.42,0.89,-32.9,1.14,42.7,0.89,-15.1,False
+1D,Chandelier 22/3,Vol hoch,L/S Vantage,Muenze,14.1,0.66,1.16,76.3,1.14,55.0,0.85,-27.3,False
+1D,Chandelier 22/3,Vol hoch,Long Binance,mit,7.1,0.21,1.22,25.2,0.92,-15.1,1.05,2.4,False
+1D,Chandelier 22/3,Vol hoch,Long Binance,Muenze,2.2,0.74,0.83,-88.3,1.06,33.2,0.77,-40.8,False
+1D,Chandelier 22/3,SMA200-Richtung,L/S Vantage,mit,9.3,0.55,1.15,49.7,0.96,-16.9,1.33,38.1,False
+1D,Chandelier 22/3,SMA200-Richtung,L/S Vantage,gegen,9.3,0.55,0.85,-59.1,1.01,5.4,0.73,-41.1,False
+1D,Chandelier 22/3,SMA200-Richtung,L/S Vantage,Muenze,7.9,0.68,1.07,39.1,1.05,24.1,1.01,0.8,True
+1D,Chandelier 22/3,SMA200-Richtung,Long Binance,mit,4.9,0.34,1.32,44.1,1.03,10.8,1.75,14.4,True
+1D,Chandelier 22/3,SMA200-Richtung,Long Binance,Muenze,2.2,0.55,1.2,50.2,1.11,55.0,0.6,-31.4,False
+1D,Williams %R Momentum,kein,L/S Vantage,mit,22.3,0.74,1.07,37.4,0.95,-22.6,1.23,33.6,False
+1D,Williams %R Momentum,kein,L/S Vantage,gegen,22.3,0.74,0.91,-55.0,1.01,6.4,0.78,-39.4,False
+1D,Williams %R Momentum,kein,L/S Vantage,Muenze,19.8,0.62,0.96,-18.2,0.98,-8.9,0.86,-22.2,False
+1D,Williams %R Momentum,kein,Long Binance,mit,11.9,0.4,1.0,0.1,1.13,31.7,1.13,9.2,False
+1D,Williams %R Momentum,kein,Long Binance,Muenze,5.9,0.6,1.01,4.7,1.08,31.6,1.07,7.3,True
+1D,Williams %R Momentum,ADX>25,L/S Vantage,mit,13.9,0.39,1.15,51.1,0.8,-44.5,0.87,-14.2,False
+1D,Williams %R Momentum,ADX>25,L/S Vantage,gegen,13.9,0.39,0.84,-61.8,1.21,37.0,1.1,9.5,False
+1D,Williams %R Momentum,ADX>25,L/S Vantage,Muenze,14.0,0.76,1.21,93.0,0.82,-100.8,0.79,-43.9,False
+1D,Williams %R Momentum,ADX>25,Long Binance,mit,7.5,0.22,0.99,-2.3,1.01,0.8,1.2,9.2,False
+1D,Williams %R Momentum,ADX>25,Long Binance,Muenze,4.3,0.54,1.07,26.5,1.1,33.2,1.17,14.0,True
+1D,Williams %R Momentum,Chop<50,L/S Vantage,mit,19.1,0.47,1.08,28.6,1.14,36.0,1.56,42.1,True
+1D,Williams %R Momentum,Chop<50,L/S Vantage,gegen,19.1,0.47,0.89,-43.2,0.84,-46.6,0.61,-46.2,False
+1D,Williams %R Momentum,Chop<50,L/S Vantage,Muenze,15.4,0.57,0.91,-51.5,1.04,11.3,1.3,28.1,False
+1D,Williams %R Momentum,Chop<50,Long Binance,mit,10.3,0.25,1.16,27.5,1.63,79.9,1.05,1.7,True
+1D,Williams %R Momentum,Chop<50,Long Binance,Muenze,4.8,0.55,0.88,-50.0,1.21,75.5,1.14,14.2,False
+1D,Williams %R Momentum,Vol hoch,L/S Vantage,mit,13.1,0.31,1.13,26.8,0.9,-24.6,1.23,19.9,False
+1D,Williams %R Momentum,Vol hoch,L/S Vantage,gegen,13.1,0.31,0.85,-34.1,1.07,15.6,0.79,-23.3,False
+1D,Williams %R Momentum,Vol hoch,L/S Vantage,Muenze,12.1,0.64,0.9,-49.9,0.97,-12.1,0.85,-22.3,False
+1D,Williams %R Momentum,Vol hoch,Long Binance,mit,6.9,0.17,1.28,24.8,1.0,0.3,1.09,3.9,False
+1D,Williams %R Momentum,Vol hoch,Long Binance,Muenze,3.4,0.46,1.35,72.4,1.06,17.7,0.93,-11.1,False
+1D,Williams %R Momentum,SMA200-Richtung,L/S Vantage,mit,13.1,0.42,1.06,14.5,1.05,15.7,1.54,41.5,True
+1D,Williams %R Momentum,SMA200-Richtung,L/S Vantage,gegen,13.1,0.42,0.91,-23.4,0.92,-26.6,0.63,-44.7,False
+1D,Williams %R Momentum,SMA200-Richtung,L/S Vantage,Muenze,12.7,0.65,0.97,-14.5,1.01,2.6,1.0,-0.1,False
+1D,Williams %R Momentum,SMA200-Richtung,Long Binance,mit,7.9,0.27,1.18,22.1,1.14,32.7,1.85,10.8,True
+1D,Williams %R Momentum,SMA200-Richtung,Long Binance,Muenze,3.4,0.44,0.95,-18.6,1.4,73.3,0.68,-51.6,False
+1D,MFI 14 Rueckkehr,kein,L/S Vantage,mit,5.6,0.37,0.89,-38.1,0.79,-60.4,0.75,-19.2,False
+1D,MFI 14 Rueckkehr,kein,L/S Vantage,gegen,5.6,0.37,1.1,30.7,1.23,54.2,1.29,17.3,True
+1D,MFI 14 Rueckkehr,kein,L/S Vantage,Muenze,5.7,0.64,0.99,-3.4,0.87,-50.6,0.76,-27.2,False
+1D,MFI 14 Rueckkehr,kein,Long Binance,mit,2.4,0.15,0.91,-17.4,1.0,0.3,0.46,-14.2,False
+1D,MFI 14 Rueckkehr,kein,Long Binance,Muenze,1.3,0.48,0.98,-8.4,0.97,-3.6,1.1,13.1,False
+1D,MFI 14 Rueckkehr,ADX>25,L/S Vantage,mit,4.4,0.27,0.8,-60.1,0.84,-34.3,0.79,-7.3,False
+1D,MFI 14 Rueckkehr,ADX>25,L/S Vantage,gegen,4.4,0.27,1.23,54.1,1.16,30.0,1.21,6.1,True
+1D,MFI 14 Rueckkehr,ADX>25,L/S Vantage,Muenze,3.5,0.62,0.97,-15.9,0.91,-37.4,1.17,24.6,False
+1D,MFI 14 Rueckkehr,ADX>25,Long Binance,mit,2.0,0.12,0.75,-43.5,1.25,18.3,0.74,-4.4,False
+1D,MFI 14 Rueckkehr,ADX>25,Long Binance,Muenze,1.3,0.44,0.98,-3.1,1.19,70.4,0.89,-19.4,False
+1D,MFI 14 Rueckkehr,Chop<50,L/S Vantage,mit,7.4,0.25,1.05,11.0,0.72,-54.6,0.58,-18.8,False
+1D,MFI 14 Rueckkehr,Chop<50,L/S Vantage,gegen,7.4,0.25,0.92,-17.9,1.34,50.1,1.63,17.1,False
+1D,MFI 14 Rueckkehr,Chop<50,L/S Vantage,Muenze,6.5,0.5,0.83,-84.3,1.01,2.8,1.55,36.5,False
+1D,MFI 14 Rueckkehr,Chop<50,Long Binance,mit,3.4,0.11,1.13,15.3,1.05,3.9,0.4,-15.9,False
+1D,MFI 14 Rueckkehr,Chop<50,Long Binance,Muenze,1.3,0.66,1.13,60.6,1.01,1.7,0.98,-3.8,False
+1D,MFI 14 Rueckkehr,Vol hoch,L/S Vantage,mit,4.8,0.2,0.82,-30.0,0.8,-34.9,0.92,-4.9,False
+1D,MFI 14 Rueckkehr,Vol hoch,L/S Vantage,gegen,4.8,0.2,1.19,25.9,1.22,30.9,1.06,3.1,True
+1D,MFI 14 Rueckkehr,Vol hoch,L/S Vantage,Muenze,2.7,0.41,1.21,35.8,1.17,42.9,0.99,-2.0,False
+1D,MFI 14 Rueckkehr,Vol hoch,Long Binance,mit,2.0,0.08,0.75,-26.2,0.98,-1.2,1.1,0.9,False
+1D,MFI 14 Rueckkehr,Vol hoch,Long Binance,Muenze,0.8,0.54,1.02,13.0,0.83,-25.4,1.02,2.2,False
+1D,MFI 14 Rueckkehr,SMA200-Richtung,L/S Vantage,mit,3.2,0.08,0.93,-2.5,0.8,-16.4,0.84,-6.9,False
+1D,MFI 14 Rueckkehr,SMA200-Richtung,L/S Vantage,gegen,3.2,0.08,1.03,1.3,1.2,13.6,1.16,5.8,True
+1D,MFI 14 Rueckkehr,SMA200-Richtung,L/S Vantage,Muenze,2.9,0.73,1.02,8.9,0.93,-33.5,0.83,-29.2,False
+1D,MFI 14 Rueckkehr,SMA200-Richtung,Long Binance,mit,2.2,0.04,2.09,11.0,0.82,-14.1,0.0,0.0,False
+1D,MFI 14 Rueckkehr,SMA200-Richtung,Long Binance,Muenze,1.4,0.68,1.03,15.4,1.2,68.1,0.87,-17.6,False

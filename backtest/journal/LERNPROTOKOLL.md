@@ -397,3 +397,12 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Brutto-Vorteil je Trade ueberall nur -4 bis +4 Bp (Mittel ~0); Kosten Vantage ~8 Bp -> PF mit Kosten 0,16-0,89, NICHTS > 1 bei >= 1 Trade/Tag.
 - Einzige Ausnahme: Wochenende 60-Min-Bewegung > 2 Sigma MITgehen, 60 Min (+11,6 Bp, PF 1,15) - nur 0,1 Trades/Tag, 206 Trades.
   → **Lektion 41: Fuer viele Trades am Tag braucht man > Kosten an Vorteil je Trade (hier > 8 Bp). BTC liefert intraday ~0 Bp. Viele Trades = sicherer Verlust.**
+
+---
+# Runde 301: BTC Indikator-Bibliothek (20 neue Indikatoren x 5 Filter x 1h/4h/1D, L/S Vantage + Long Binance)
+- Familie: L/S bestanden 13 % vs. Muenze 6 % vs. gegen 3 %; Long 20 % vs. Muenze 11 %. Auswahl-Test L/S 1,17 vs. Muenze 0,99; Long 1,31 vs. 1,03. 1h: fast nichts (5-8 %), Tag: 24-36 %.
+- Staerkster Cluster: TAGES-Trendfolge. **Ichimoku (Kurs ueber/unter Wolke + Tenkan/Kijun)** besteht mit fast allen Filtern:
+  L/S Vantage ohne Filter: JEDES Jahr im Plus (+13/+15/+32/+26/+11/+42 %), +138 % vs. Kaufen-Halten +67 %, aber Rueckgang -53 %, 13 Trades/Jahr.
+  Long Binance + Choppiness<50: +118 %, Rueckgang -23 %, 8 Trades/Jahr. Keltner-Ausbruch 1D + Chop<50 aehnlich (+113 %, -21 %).
+- Bollinger-Squeeze sah in der Breite gut aus, im Detail nicht (Summe -21 bis +46 %).
+  → **Lektion 42: BTC belohnt nur langsame Trendfolge auf Tagesbasis (wenige Trades). Ichimoku 1D ist der robusteste Kandidat (1 von 315 Varianten - Mehrfachtest beachten, aber Cluster stimmt mit r248/r299 ueberein).**

@@ -1,0 +1,83 @@
+1h fertig
+4h fertig
+1D fertig
+
+######## L/S Vantage
+           Var  bestanden  PF_L  PF_P  PF_T
+Kontrolle                                  
+Muenze     315       0.06  0.98  0.97  0.96
+gegen      315       0.03  0.92  0.96  0.92
+mit        315       0.13  1.02  0.97  1.01
+  Auswahl-Test mit: Top-20 -> PF 2026 Median 1.17 (80% > 1)
+  Auswahl-Test gegen: Top-20 -> PF 2026 Median 1.09 (60% > 1)
+  Auswahl-Test Muenze: Top-20 -> PF 2026 Median 0.99 (45% > 1)
+  Bestanden-Anteil je Regel (alle TF/Filter):
+Regel
+Bollinger-Squeeze-Ausbruch    0.40
+OBV ueber EMA20               0.40
+Keltner-Ausbruch 2 ATR        0.33
+CCI 20 Momentum               0.27
+Ichimoku Wolke+TK             0.27
+Vortex 14                     0.20
+Heikin-Ashi 2 gleiche         0.13
+Aroon 25                      0.13
+DMI (+DI/-DI, ADX>20)         0.13
+KAMA 10/2/30                  0.13
+Williams %R Momentum          0.13
+Chandelier 22/3               0.07
+  Bestanden-Anteil je Filter: {'ADX>25': 0.05, 'Chop<50': 0.17, 'SMA200-Richtung': 0.27, 'Vol hoch': 0.08, 'kein': 0.08} | je TF: {'1D': 0.24, '1h': 0.05, '4h': 0.1}
+TF                      Regel          Filter  Wechsel_Jahr  Zeit_im_Markt  PF_L  %_L  PF_P  %_P  PF_T  %_T  besteht
+1D          Ichimoku Wolke+TK         Chop<50          16.2           0.35  1.19 46.8  1.14 30.2  1.97 53.0     True
+1D     Keltner-Ausbruch 2 ATR         Chop<50           9.3           0.31  1.20 48.3  1.15 30.0  1.86 40.4     True
+1D            HMA 55 Steigung         Chop<50          21.1           0.51  1.04 14.6  1.12 37.4  1.64 48.2     True
+1D            CCI 20 Momentum         Chop<50          18.9           0.48  1.13 46.9  1.14 38.8  1.60 45.5     True
+1D       Williams %R Momentum         Chop<50          19.1           0.47  1.08 28.6  1.14 36.0  1.56 42.1     True
+1D       Williams %R Momentum SMA200-Richtung          13.1           0.42  1.06 14.5  1.05 15.7  1.54 41.5     True
+1D                  Vortex 14         Chop<50          22.3           0.53  1.04 16.7  1.10 31.5  1.47 37.8     True
+1D          Ichimoku Wolke+TK SMA200-Richtung          10.0           0.48  1.14 40.1  1.09 28.6  1.41 37.5     True
+1D               KAMA 10/2/30         Chop<50          31.9           0.53  1.02  7.5  1.09 28.6  1.40 33.5     True
+1D            CCI 20 Momentum SMA200-Richtung          10.3           0.45  1.17 45.1  1.06 17.9  1.39 34.8     True
+1D          Ichimoku Wolke+TK            kein          13.2           0.63  1.14 59.8  1.09 36.6  1.38 41.6     True
+1D               KAMA 10/2/30 SMA200-Richtung          21.1           0.53  1.02  5.4  1.09 31.9  1.35 33.2     True
+1D     Keltner-Ausbruch 2 ATR            kein           6.7           0.42  1.16 57.1  1.07 16.4  1.31 24.0     True
+1D     Keltner-Ausbruch 2 ATR SMA200-Richtung           6.1           0.32  1.11 24.4  1.10 19.4  1.25 18.8     True
+4h Bollinger-Squeeze-Ausbruch        Vol hoch          19.0           0.13  1.23 37.1  1.02  4.3  1.23 19.5     True
+
+######## Long Binance
+           Var  bestanden  PF_L  PF_P  PF_T
+Kontrolle                                  
+Muenze     315       0.11  0.97  1.04  0.96
+mit        315       0.20  0.99  1.00  0.97
+  Auswahl-Test mit: Top-20 -> PF 2026 Median 1.31 (90% > 1)
+  Auswahl-Test Muenze: Top-20 -> PF 2026 Median 1.03 (50% > 1)
+  Bestanden-Anteil je Regel (alle TF/Filter):
+Regel
+Bollinger-Squeeze-Ausbruch    0.73
+Ichimoku Wolke+TK             0.53
+Chandelier 22/3               0.33
+Keltner-Ausbruch 2 ATR        0.33
+CCI 20 Momentum               0.33
+OBV ueber EMA20               0.33
+DMI (+DI/-DI, ADX>20)         0.27
+Supertrend 10/3               0.27
+HMA 21 Steigung               0.20
+Vortex 14                     0.20
+Aroon 25                      0.13
+KAMA 10/2/30                  0.13
+  Bestanden-Anteil je Filter: {'ADX>25': 0.14, 'Chop<50': 0.17, 'SMA200-Richtung': 0.43, 'Vol hoch': 0.11, 'kein': 0.16} | je TF: {'1D': 0.36, '1h': 0.08, '4h': 0.17}
+TF                      Regel          Filter  Wechsel_Jahr  Zeit_im_Markt  PF_L  %_L  PF_P  %_P  PF_T  %_T  besteht
+1D          Ichimoku Wolke+TK         Chop<50           7.8           0.18  1.55 46.0  1.50 57.4  2.20 14.7     True
+4h      Heikin-Ashi 2 gleiche SMA200-Richtung          82.2           0.21  1.20 38.2  1.03 12.1  2.19 17.4     True
+1D            HMA 21 Steigung SMA200-Richtung          10.3           0.30  1.18 23.4  1.03  9.8  2.14  9.5     True
+1D     Keltner-Ausbruch 2 ATR         Chop<50           4.7           0.17  1.45 47.4  1.55 53.9  2.12 11.8     True
+1D      Heikin-Ashi 2 gleiche SMA200-Richtung          16.5           0.24  1.26 26.8  1.20 43.4  2.04  8.8     True
+1D          Ichimoku Wolke+TK SMA200-Richtung           4.4           0.29  1.37 45.6  1.19 45.1  2.02 16.9     True
+1D       Williams %R Momentum SMA200-Richtung           7.9           0.27  1.18 22.1  1.14 32.7  1.85 10.8     True
+4h            HMA 21 Steigung SMA200-Richtung          46.8           0.27  1.15 36.0  1.03 16.8  1.84 17.7     True
+1D            OBV ueber EMA20 SMA200-Richtung          12.5           0.26  1.27 33.4  1.19 37.5  1.82 13.3     True
+4h Bollinger-Squeeze-Ausbruch SMA200-Richtung          11.4           0.11  1.23 19.7  1.15 32.6  1.81 11.5     True
+1D            Chandelier 22/3 SMA200-Richtung           4.9           0.34  1.32 44.1  1.03 10.8  1.75 14.4     True
+1D      DMI (+DI/-DI, ADX>20) SMA200-Richtung           5.3           0.25  1.32 47.7  1.14 24.1  1.75 14.4     True
+4h Bollinger-Squeeze-Ausbruch         Chop<50          21.4           0.13  1.14 21.6  1.01  2.1  1.67 29.8     True
+1D          Ichimoku Wolke+TK          ADX>25           3.6           0.21  1.30 36.6  1.19 24.3  1.63 21.4     True
+1D          Ichimoku Wolke+TK            kein           5.0           0.33  1.30 44.3  1.20 48.6  1.63 21.4     True

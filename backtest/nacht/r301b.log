@@ -1,0 +1,25 @@
+Kaufen und Halten je Jahr (%): {2021: 8.0, 2022: -103.0, 2023: 94.0, 2024: 79.0, 2025: -7.0, 2026: -4.0}
+Ichimoku Wolke+TK            kein             Long Binance | Trades  25 (5/Jahr) | Summe  +114 % | max. Rueckgang   -31 % | je Jahr {2021: 0, 2022: -12, 2023: 56, 2024: 49, 2025: 0, 2026: 21}
+Ichimoku Wolke+TK            kein             L/S Vantage  | Trades  66 (13/Jahr) | Summe  +138 % | max. Rueckgang   -53 % | je Jahr {2021: 13, 2022: 15, 2023: 32, 2024: 26, 2025: 11, 2026: 42}
+Ichimoku Wolke+TK            SMA200-Richtung  Long Binance | Trades  22 (4/Jahr) | Summe  +108 % | max. Rueckgang   -31 % | je Jahr {2021: 0, 2022: 0, 2023: 46, 2024: 46, 2025: 0, 2026: 17}
+Ichimoku Wolke+TK            SMA200-Richtung  L/S Vantage  | Trades  50 (10/Jahr) | Summe  +106 % | max. Rueckgang   -47 % | je Jahr {2021: 0, 2022: 19, 2023: 21, 2024: 27, 2025: 2, 2026: 38}
+Ichimoku Wolke+TK            Chop<50          Long Binance | Trades  39 (8/Jahr) | Summe  +118 % | max. Rueckgang   -23 % | je Jahr {2021: 0, 2022: -6, 2023: 52, 2024: 44, 2025: 14, 2026: 15}
+Ichimoku Wolke+TK            Chop<50          L/S Vantage  | Trades  81 (16/Jahr) | Summe  +130 % | max. Rueckgang   -41 % | je Jahr {2021: -4, 2022: 11, 2023: 40, 2024: 24, 2025: 6, 2026: 53}
+Keltner-Ausbruch 2 ATR       kein             Long Binance | Trades  17 (3/Jahr) | Summe   +98 % | max. Rueckgang   -32 % | je Jahr {2021: 8, 2022: -8, 2023: 55, 2024: 38, 2025: 0, 2026: 6}
+Keltner-Ausbruch 2 ATR       kein             L/S Vantage  | Trades  33 (7/Jahr) | Summe   +97 % | max. Rueckgang   -48 % | je Jahr {2021: 5, 2022: 21, 2023: 32, 2024: 21, 2025: -5, 2026: 24}
+Keltner-Ausbruch 2 ATR       SMA200-Richtung  Long Binance | Trades  15 (3/Jahr) | Summe   +78 % | max. Rueckgang   -32 % | je Jahr {2021: 0, 2022: 0, 2023: 40, 2024: 38, 2025: 0, 2026: 1}
+Keltner-Ausbruch 2 ATR       SMA200-Richtung  L/S Vantage  | Trades  30 (6/Jahr) | Summe   +63 % | max. Rueckgang   -57 % | je Jahr {2021: 0, 2022: 3, 2023: 21, 2024: 12, 2025: 7, 2026: 19}
+Keltner-Ausbruch 2 ATR       Chop<50          Long Binance | Trades  23 (5/Jahr) | Summe  +113 % | max. Rueckgang   -21 % | je Jahr {2021: 13, 2022: -8, 2023: 43, 2024: 47, 2025: 7, 2026: 12}
+Keltner-Ausbruch 2 ATR       Chop<50          L/S Vantage  | Trades  46 (9/Jahr) | Summe  +119 % | max. Rueckgang   -38 % | je Jahr {2021: 17, 2022: 10, 2023: 21, 2024: 30, 2025: 0, 2026: 40}
+Bollinger-Squeeze-Ausbruch   kein             Long Binance | Trades  17 (3/Jahr) | Summe   -21 % | max. Rueckgang   -38 % | je Jahr {2021: 0, 2022: -26, 2023: 17, 2024: 9, 2025: -13, 2026: -7}
+Bollinger-Squeeze-Ausbruch   kein             L/S Vantage  | Trades  30 (6/Jahr) | Summe    -7 % | max. Rueckgang   -70 % | je Jahr {2021: 0, 2022: 16, 2023: -1, 2024: 16, 2025: -26, 2026: -12}
+Bollinger-Squeeze-Ausbruch   SMA200-Richtung  Long Binance | Trades  11 (2/Jahr) | Summe    -3 % | max. Rueckgang   -33 % | je Jahr {2021: 0, 2022: 0, 2023: -3, 2024: 9, 2025: -13, 2026: 5}
+Bollinger-Squeeze-Ausbruch   SMA200-Richtung  L/S Vantage  | Trades  19 (4/Jahr) | Summe    -5 % | max. Rueckgang   -41 % | je Jahr {2021: 0, 2022: 19, 2023: -11, 2024: 7, 2025: -20, 2026: -1}
+Bollinger-Squeeze-Ausbruch   Chop<50          Long Binance | Trades  17 (3/Jahr) | Summe   +31 % | max. Rueckgang   -21 % | je Jahr {2021: 0, 2022: -11, 2023: 23, 2024: 20, 2025: -4, 2026: 3}
+Bollinger-Squeeze-Ausbruch   Chop<50          L/S Vantage  | Trades  29 (6/Jahr) | Summe   +46 % | max. Rueckgang   -32 % | je Jahr {2021: 0, 2022: 17, 2023: 16, 2024: 26, 2025: -14, 2026: 1}
+CCI 20 Momentum              kein             Long Binance | Trades  44 (9/Jahr) | Summe   +37 % | max. Rueckgang   -93 % | je Jahr {2021: -20, 2022: -66, 2023: 72, 2024: 41, 2025: 6, 2026: 4}
+CCI 20 Momentum              kein             L/S Vantage  | Trades  84 (17/Jahr) | Summe   +59 % | max. Rueckgang   -62 % | je Jahr {2021: -3, 2022: -23, 2023: 51, 2024: 35, 2025: -26, 2026: 24}
+CCI 20 Momentum              SMA200-Richtung  Long Binance | Trades  25 (5/Jahr) | Summe  +111 % | max. Rueckgang   -30 % | je Jahr {2021: 0, 2022: 0, 2023: 53, 2024: 40, 2025: 10, 2026: 8}
+CCI 20 Momentum              SMA200-Richtung  L/S Vantage  | Trades  51 (10/Jahr) | Summe   +98 % | max. Rueckgang   -55 % | je Jahr {2021: 0, 2022: 14, 2023: 31, 2024: 14, 2025: 4, 2026: 35}
+CCI 20 Momentum              Chop<50          Long Binance | Trades  51 (10/Jahr) | Summe   +95 % | max. Rueckgang   -44 % | je Jahr {2021: 1, 2022: -38, 2023: 58, 2024: 57, 2025: 16, 2026: 2}
+CCI 20 Momentum              Chop<50          L/S Vantage  | Trades  94 (19/Jahr) | Summe  +131 % | max. Rueckgang   -29 % | je Jahr {2021: 5, 2022: 6, 2023: 36, 2024: 47, 2025: -9, 2026: 46}
