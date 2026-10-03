@@ -605,3 +605,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - r328b Lucid: Filter nur C 1.899 $ Median (wie Plan), P+C 6.036 $ (!), P+C+B 2.190 $, alle 1.283 $ - Sharpe kaum veraendert (2,74 -> 2,75-2,77).
   -> Die Lucid-Pfad-Kennzahl springt zwischen aehnlichen Varianten stark = Rauschen. Fuehrungs-Filter: Beobachtung, nicht uebernehmen.
   → **Lektion 67: Einzelne Lucid-Mediane sind pfadabhaengig und verrauscht. Nur Ergebnisse uebernehmen, die ueber viele Varianten UND Startjahre gleich ausfallen (wie "Funded kleiner").**
+
+# Runde 329: Verallgemeinert sich der NFP-Fade? (erste Reaktion 08:30-08:45 faden)
+- MNQ: NFP 2,80/4,10/2,87; CPI 0,97/1,67/11,18 (Lernen < 1); PPI 0,94/0,61/1,36; Erstantraege 0,96/1,02/0,75. ES aehnlich (NFP ja, PPI nein, Erstantraege ~1).
+  -> NUR NFP. Kein allgemeiner "Daten-Ueberreaktions"-Effekt -> N bleibt ein schwacher Einzelkandidat (59 Faelle). (PPI-Termine aus BLS-Archiv, Januar weggelassen; BLS sperrt Bots.)
