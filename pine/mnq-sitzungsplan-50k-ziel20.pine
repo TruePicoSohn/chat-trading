@@ -1,0 +1,622 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// ============================================================================
+//  MNQ SITZUNGSPLAN 50K  -  TESTVARIANTE "ZIEL 20 PKT + WIEDEREINSTIEG" (Runde 342)  -  NUR PAPIERKONTO!
+//
+//  Unterschied zum Live-Plan: jeder Trade bekommt zusaetzlich ein Gewinnziel von 20 Punkten (Limit). Nach dem Ziel wird zur naechsten Kerze
+//  in DERSELBEN Richtung wieder eingestiegen (gleiche Menge, gleicher Original-Stop), solange das Original-Signal noch laufen wuerde
+//  (Original-Stop / Original-Ziel C-B / Trailing N / 16:00 noch nicht erreicht). Ein "Schatten" je Baustein verfolgt das Original-Signal.
+//  Backtest Runde 342 (gleiche Daten wie unten): Ziel 20 + Wiedereinstieg unbegrenzt: 12.813 Trades, 79 % Treffer, PF 1,21 (2024-25) / 1,71 (2026),
+//  Sharpe 1,57 / 2,20, +73.000 $ in 5 Jahren  -  DER ORIGINAL-PLAN IST BESSER (Sharpe 2,61 / 3,45, +132.000 $). Mit max. 3 Wiedereinstiegen nur +25.000 $.
+//  Ziel 20 OHNE Wiedereinstieg (Wiedereinstiege = 0) war ein Verlust (-7.000 $). Ziel 0 = Original-Logik.
+//  Webhook: Wiedereinstiege schicken Menge + Stop + Ziel. Beim Wiedereinstieg von N wird ein FESTER Stop auf Hoehe des aktuellen Schatten-Trails gesendet.
+// ============================================================================
+//  Ursprung: MNQ SITZUNGSPLAN 50K  (1-Minuten-Chart MNQ1!, Sitzung ETH / "Extended")  -  bester getesteter Plan (Runden 240-246)
+//
+//  Sieben gepruefte Bausteine auf EINEM Konto (gleiche Richtung = aufstocken, Gegensignal = auslassen, alles flat 16:00 NY):
+//   L  London-ORB  : Box 03:00-03:15, erster 5m-Schluss ausserhalb bis 04:15, nur wenn |60m-Trend| >= 3, Stop 30 Pkt, kein Ziel      (2 Kontrakte)
+//   P  ORB Pro     : Box 09:15-09:30, erster 5m-Schluss ausserhalb, Stop 30 Pkt, kein Ziel                                        (2)
+//   C  ORB 10:00   : Box 10:00-10:30, erster 1m-Schluss ausserhalb bis 12:30, |Trend| >= 3, Stop andere Box-Seite, Ziel 2R, NICHT an News-Tagen (1)
+//   B  ORB 09:30   : Box 09:30-09:45, erster 1m-Schluss ausserhalb bis 10:45, |Trend| >= 3, Stop andere Box-Seite, Ziel 3R, NICHT an News-Tagen (1)
+//   W  3-Soldaten-Fade Vorboerse : 1m Three White Soldiers / Black Crows (Schluss 08:00-09:29), nur wenn 15m-Schluss auf derselben Seite
+//                    der 15m-EMA20 -> GEGEN das Muster handeln; Stop = Abstand Schluss bis Musterende (+1 Tick); erstes Signal je Tag     (1)
+//   N  3-Soldaten NY-Nachmittag  : 3m Three White Soldiers / Black Crows (Schluss 12:00-15:44), nur nach RUHIGEM VORTAG (NR7 oder Innentag),
+//                    MIT dem Muster; Stop wie W; Trailing 1R/1R (ab +1R Stop 1R hinter dem Bestkurs); erstes Signal je Tag             (1)
+//   I  Tages-IFVG  : Tages-FVG (Sitzung 18-17 Uhr) wird innerhalb ~30 Tagen mit 1m-Schluss durchbrochen (= invertiert); erster Ruecklauf
+//                    in die Zone waehrend 09:30-15:29 -> binnen 60 Min 1m-IFVG in Gegenrichtung durchbrochen -> Einstieg; Stop hinter Extrem (1)
+//
+//  Backtest (Runde 240, exaktes Netting, 1m-Kerzen 10/2021-09/2026, Kosten 2,48 $ + 1 Tick je Seite):
+//   PF 1,81 | +132.000 $ in 5 Jahren | max. Rueckgang -4.500 $ | jedes Jahr PF >= 1,49 | W und N3 auf echten Ticks 2026 bestaetigt.
+//   Lucid 50K (echte Regeln 09/2026, Test-Starts 10/2024-03/2026): Median 63 Handelstage bis zur 1. Auszahlung, 48 % innerhalb 60 Tagen,
+//   netto ~6.100 $/Jahr je Konto-Platz nach Eval-Gebuehren.
+//  Journal-Regeln: KEIN Break-even, Stops nie verschieben, 20-30 Verluste in Folge sind normal.
+//  Abweichung zum Backtest: W, N und B liefen dort bis 16:10 - hier wie alle anderen bis 16:00 (Lucid-sicher, Effekt minimal).
+//  Gegenpruefung (Runde 252): unabhaengige Zweit-Umsetzung dieser Pine-Logik = Backtest-Signale zu 99-100 %; Abschneide-Test ohne Vorgriff.
+//   US-Feiertage/Halbtage waren im Backtest nicht enthalten -> hier per Liste gesperrt.
+//
+//  TradingView: 1-Minuten-Chart, Kerzen normal, Script "On bar close". News-Tage monatlich in der Liste ergaenzen (FOMC, CPI, NFP).
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}. Jeder Einstieg schickt Menge + Stop (+ Ziel).
+//   Stop-/Ziel-Fuellungen schicken KEINE Nachricht (Broker-Bracket). 16:00 schickt "exit". N schickt einen Trailing-Stop (Broker trailt SOFORT,
+//   nicht erst ab +1R - Naeherung; Feldnamen vor dem Live-Einsatz im TradersPost-Papierkonto pruefen).
+// ============================================================================
+strategy("MNQ Sitzungsplan 50K - Ziel 20 + Wiedereinstieg (TEST)", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     margin_long = 0, margin_short = 0,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 1.24,
+     slippage = 1, pyramiding = 40, close_entries_rule = "ANY", process_orders_on_close = false, max_bars_back = 500)
+
+// ============================================================ Einstellungen
+grpK = "Kontrakte je Baustein (0 = aus)"
+kL = input.int(2, "L  London-ORB 03:00", minval = 0, group = grpK)
+kP = input.int(2, "P  ORB Pro 09:15", minval = 0, group = grpK)
+kC = input.int(1, "C  ORB 10:00-10:30", minval = 0, group = grpK)
+kB = input.int(1, "B  ORB 09:30-09:45", minval = 0, group = grpK)
+kW = input.int(1, "W  3-Soldaten-Fade Vorboerse", minval = 0, group = grpK)
+kN = input.int(1, "N  3-Soldaten 3m NY-Nachmittag", minval = 0, group = grpK)
+kI = input.int(1, "I  Tages-IFVG", minval = 0, group = grpK)
+nurEine = input.bool(false, "Nur eine Position gleichzeitig (nicht aufstocken)", group = grpK)
+grpN = "News-Tage (B und C werden ausgesetzt)"
+newsTage = input.string("2026-10-02,2026-10-14,2026-10-28,2026-11-06,2026-11-10,2026-12-04,2026-12-09,2026-12-10", "Datumsliste JJJJ-MM-TT (Komma)", group = grpN,
+     tooltip = "FOMC-, CPI- und NFP-Tage (BLS/Fed-Kalender). Monatlich ergaenzen.")
+grpF = "Feiertage / Halbtage (KEIN neuer Trade)"
+feiertage = input.string("2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24",
+     "Datumsliste JJJJ-MM-TT (Komma)", group = grpF, tooltip = "US-Boersenfeiertage und Halbtage (CME verkuerzt). Im Backtest nicht enthalten - dort verloren die Bausteine eher. Jaehrlich ergaenzen.")
+grpS = "Regeln (getestete Werte - nicht aendern)"
+stopPkt  = input.float(30.0, "L/P: Stop fest (Punkte)", minval = 1, step = 0.25, group = grpS)
+trendMin = input.int(3, "L/C/B: mind. |Trend| (0-5)", minval = 0, maxval = 5, group = grpS)
+flatHHMM = input.int(1600, "Alles flat um (HHMM, New York)", minval = 0, maxval = 2359, group = grpS)
+grpW = "Automatisierung (TradersPost)"
+whTicker = input.string("", "Symbol fuer den Broker (leer = aktueller Kontrakt, z. B. MNQZ2026)", group = grpW)
+zeichne  = input.bool(true, "Boxen und Einstiege einzeichnen", group = "Anzeige")
+grpZ = "Kleine Gewinne + Wiedereinstieg (Runde 342 - NUR PAPIER)"
+zielPkt   = input.float(20.0, "Gewinnziel je Trade (Punkte, 0 = aus = Original)", minval = 0, step = 0.25, group = grpZ)
+maxWieder = input.int(999, "Wiedereinstiege je Signal (0 = keiner, 999 = unbegrenzt)", minval = 0, group = grpZ)
+
+tick = syminfo.mintick
+
+// ============================================================ 60m-Trend (wie Backtest, letzte fertige Kerze)
+donch(int T, float vorher) =>
+    hi = ta.highest(close, T)[1]
+    lo = ta.lowest(close, T)[1]
+    close <= lo ? -1.0 : close >= hi ? 1.0 : vorher
+
+signale60() =>
+    s50 = ta.sma(close, 50)
+    g   = math.sign(s50 - ta.sma(close, 200))
+    z   = math.sign(ta.sma(close, 10) - s50)
+    var float k50 = 0.0
+    k50 := donch(50, k50)
+    var float k20 = 0.0
+    k20 := donch(20, k20)
+    mL  = ta.ema(close, 12) - ta.ema(close, 26)
+    ms  = math.sign(mL - ta.ema(mL, 9))
+    st  = math.sign(close - s50) + ms + k20 + math.sign(close / close[16] - 1) + math.sign(ta.ema(close, 5) - ta.ema(close, 13))
+    e   = st >= 4 ? 1.0 : st <= -4 ? -1.0 : 0.0
+    [nz(g[1]), nz(z[1]), nz(k50[1]), nz(ms[1]), nz(e[1])]
+
+[golden, zweiMA, kanal50, macdSg, ens] = request.security(syminfo.tickerid, "60", signale60(), lookahead = barmerge.lookahead_on)
+trend4h = request.security(syminfo.tickerid, "240", math.sign(close - ta.sma(close, 50))[1], lookahead = barmerge.lookahead_on)
+trend   = golden + zweiMA + kanal50 + macdSg + (ens == trend4h ? ens : 0.0)
+
+// ============================================================ Zeit / News
+nyMin    = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+schlussM = hour(time_close, "America/New_York") * 60 + minute(time_close, "America/New_York")
+tfMin    = timeframe.in_seconds() / 60
+cut      = math.floor(flatHHMM / 100) * 60 + flatHHMM % 100
+gesperrt = (schlussM <= cut and schlussM + tfMin > cut) or (schlussM > cut and schlussM < 18 * 60)
+fuenf    = (time_close / 60000) % 5 == 0
+heute    = str.format_time(time, "yyyy-MM-dd", "America/New_York")
+newsTag  = str.contains(newsTage, heute)
+feiertag = str.contains(feiertage, heute)
+// Neue Sitzung um 18:00 NY. NICHT timeframe.change("1D"): an US-Feiertagen legt TradingView die kurze Feiertags-Sitzung mit dem Folgetag
+// zusammen -> am Tag nach dem Feiertag wurde nicht zurueckgesetzt und P/C/B/L fielen aus (TV-Abgleich Runde 295).
+sitzung  = str.format_time(time + 6 * 3600000, "yyyy-MM-dd", "America/New_York")   // 18:00 NY -> naechstes Datum
+neuerTag = sitzung != sitzung[1]
+
+// ============================================================ Hilfen: 3-Soldaten-Muster, 15m-EMA20, ruhiger Vortag
+// Muster auf Kerzen (0 = aktuell, 1, 2 = aelter). Ergebnis [Richtung, Stop-Abstand ab Schluss]
+soldaten(float o0, float h0, float l0, float c0, float o1, float h1, float l1, float c1, float o2, float h2, float l2, float c2) =>
+    r0 = math.max(h0 - l0, tick)
+    r1 = math.max(h1 - l1, tick)
+    r2 = math.max(h2 - l2, tick)
+    b0 = math.abs(c0 - o0)
+    b1 = math.abs(c1 - o1)
+    b2 = math.abs(c2 - o2)
+    gross = b0 >= 0.5 * r0 and b1 >= 0.5 * r1 and b2 >= 0.5 * r2
+    g3 = gross and c0 > o0 and c1 > o1 and c2 > o2 and c0 > c1 and c1 > c2 and o0 >= o1 and o0 <= c1
+    r3 = gross and c0 < o0 and c1 < o1 and c2 < o2 and c0 < c1 and c1 < c2 and o0 <= o1 and o0 >= c1
+    d = g3 ? 1 : r3 ? -1 : 0
+    dist = d > 0 ? c0 - math.min(l0, math.min(l1, l2)) + tick : d < 0 ? math.max(h0, math.max(h1, h2)) - c0 + tick : na
+    [d, dist]
+
+var float ema15 = na
+var float c15 = na
+if (time_close / 60000) % 15 == 0
+    ema15 := na(ema15) ? close : ema15 + 2.0 / 21.0 * (close - ema15)
+    c15 := close
+seite15 = na(ema15) ? 0 : int(math.sign(c15 - ema15))
+
+// 3m-Kerzen aus 1m-Kerzen (letzte 3 fertige)
+var float o3 = na
+var float h3 = na
+var float l3 = na
+var array<float> a3o = array.new_float()
+var array<float> a3h = array.new_float()
+var array<float> a3l = array.new_float()
+var array<float> a3c = array.new_float()
+if (time / 60000) % 3 == 0 or na(o3)
+    o3 := open
+    h3 := high
+    l3 := low
+else
+    h3 := math.max(h3, high)
+    l3 := math.min(l3, low)
+ende3 = (time_close / 60000) % 3 == 0
+if ende3
+    a3o.push(o3)
+    a3h.push(h3)
+    a3l.push(l3)
+    a3c.push(close)
+    if a3o.size() > 3
+        a3o.shift()
+        a3h.shift()
+        a3l.shift()
+        a3c.shift()
+    o3 := na
+
+// Ruhiger Vortag: Spanne der Vorsitzung (18:00-16:10) = kleinste der letzten 7, oder Innentag
+var float sH = na
+var float sL = na
+var float vH = na
+var float vL = na
+var array<float> spannen = array.new_float()
+var bool ruhig = false
+// Tages-FVG: Hoch/Tief der ganzen Sitzung
+var float dsH = na
+var float dsL = na
+var array<float> tagH = array.new_float()
+var array<float> tagL = array.new_float()
+// IFVG-Zonen
+var array<float> zLo = array.new_float()
+var array<float> zHi = array.new_float()
+var array<int>   zDir = array.new_int()
+var array<int>   zSt = array.new_int()       // 0 = wartet auf Durchbruch, 1 = invertiert/wartet auf Ruecklauf, 3 = 1m-Bestaetigung laeuft
+var array<int>   zBar = array.new_int()
+var array<float> zExt = array.new_float()
+var array<float> zInv = array.new_float()
+
+// ============================================================ Schatten des Original-Signals (fuer Gewinnziel + Wiedereinstieg)
+type Schatten
+    int   d = 0
+    float ein = na
+    float sl = na
+    float zielO = na
+    float tp = na
+    float dist = na
+    float best = na
+    bool  trail = false
+    bool  akt = false
+    int   start = 0
+    int   einBar = 0
+    int   wieder = 0
+    bool  aktiv = false
+    bool  drin = false
+
+method starte(Schatten s, int d, float sl, float zielO, bool trail, float dist) =>
+    s.d := d
+    s.ein := close
+    s.sl := sl
+    s.zielO := zielO
+    s.trail := trail
+    s.dist := dist
+    s.best := close
+    s.akt := false
+    s.start := bar_index
+    s.einBar := bar_index + 1
+    s.wieder := 0
+    s.aktiv := true
+    s.drin := true
+    s.tp := zielPkt > 0 ? math.round_to_mintick(close + d * zielPkt) : na
+    true
+
+// liefert true, wenn in dieser Kerze das 20-Pkt-Ziel erreicht wurde und das Original-Signal weiterlaeuft -> Wiedereinstieg
+method pruefe(Schatten s, bool sperre) =>
+    bool nochmal = false
+    if s.aktiv and bar_index > s.start
+        stopHit = s.d > 0 ? low <= s.sl : high >= s.sl
+        zielHit = not na(s.zielO) and (s.d > 0 ? high >= s.zielO : low <= s.zielO)
+        if stopHit or zielHit or sperre
+            s.aktiv := false
+            s.drin := false
+        else
+            if s.trail
+                ex = s.d > 0 ? high : low
+                s.best := s.d > 0 ? math.max(s.best, ex) : math.min(s.best, ex)
+                if not s.akt and (ex - s.ein) * s.d >= s.dist
+                    s.akt := true
+                if s.akt
+                    ns = math.round_to_mintick(s.best - s.d * s.dist)
+                    if (ns - s.sl) * s.d > 0
+                        s.sl := ns
+            tpHit = s.drin and not na(s.tp) and bar_index > s.einBar and (s.d > 0 ? high >= s.tp : low <= s.tp)
+            if tpHit
+                s.drin := false
+                nochmal := s.wieder < maxWieder
+    nochmal
+
+method neu(Schatten s) =>
+    s.drin := true
+    s.einBar := bar_index + 1
+    s.wieder += 1
+    s.tp := math.round_to_mintick(close + s.d * zielPkt)
+    true
+
+// naeheres Ziel (Original-Ziel C/B oder 20-Pkt-Ziel)
+nah(Schatten s) =>
+    na(s.zielO) ? s.tp : na(s.tp) ? s.zielO : s.d > 0 ? math.min(s.zielO, s.tp) : math.max(s.zielO, s.tp)
+
+var Schatten shL = Schatten.new()
+var Schatten shP = Schatten.new()
+var Schatten shC = Schatten.new()
+var Schatten shB = Schatten.new()
+var Schatten shW = Schatten.new()
+var Schatten shN = Schatten.new()
+var Schatten shI = Schatten.new()
+
+// ============================================================ Boxen / Tageswechsel
+var float lH = na
+var float lL = na
+var float pH = na
+var float pL = na
+var float cH = na
+var float cL = na
+var float bH = na
+var float bL = na
+var bool lFertig = false
+var bool pFertig = false
+var bool cFertig = false
+var bool bFertig = false
+var bool wFertig = false
+var bool nFertig = false
+if neuerTag
+    if not na(sH)
+        r = sH - sL
+        spannen.push(r)
+        if spannen.size() > 7
+            spannen.shift()
+        innen = not na(vH) and sH < vH and sL > vL
+        ruhig := (spannen.size() == 7 and r <= spannen.min()) or innen
+        vH := sH
+        vL := sL
+    sH := na
+    sL := na
+    if not na(dsH)
+        tagH.push(dsH)
+        tagL.push(dsL)
+        if tagH.size() > 3
+            tagH.shift()
+            tagL.shift()
+        if tagH.size() == 3
+            h0 = tagH.get(2)
+            l0 = tagL.get(2)
+            h2 = tagH.get(0)
+            l2 = tagL.get(0)
+            if l0 > h2 and l0 - h2 >= 1.0
+                zLo.push(h2)
+                zHi.push(l0)
+                zDir.push(1)
+                zSt.push(0)
+                zBar.push(bar_index)
+                zExt.push(na)
+                zInv.push(na)
+            if h0 < l2 and l2 - h0 >= 1.0
+                zLo.push(h0)
+                zHi.push(l2)
+                zDir.push(-1)
+                zSt.push(0)
+                zBar.push(bar_index)
+                zExt.push(na)
+                zInv.push(na)
+    dsH := na
+    dsL := na
+    lH := na
+    lL := na
+    pH := na
+    pL := na
+    cH := na
+    cL := na
+    bH := na
+    bL := na
+    lFertig := false
+    pFertig := false
+    cFertig := false
+    bFertig := false
+    wFertig := false
+    nFertig := false
+dsH := na(dsH) ? high : math.max(dsH, high)
+dsL := na(dsL) ? low : math.min(dsL, low)
+if nyMin < 970 or nyMin >= 1080
+    sH := na(sH) ? high : math.max(sH, high)
+    sL := na(sL) ? low : math.min(sL, low)
+if nyMin >= 180 and nyMin < 195
+    lH := na(lH) ? high : math.max(lH, high)
+    lL := na(lL) ? low : math.min(lL, low)
+if nyMin >= 555 and nyMin < 570
+    pH := na(pH) ? high : math.max(pH, high)
+    pL := na(pL) ? low : math.min(pL, low)
+if nyMin >= 570 and nyMin < 585
+    bH := na(bH) ? high : math.max(bH, high)
+    bL := na(bL) ? low : math.min(bL, low)
+if nyMin >= 600 and nyMin < 630
+    cH := na(cH) ? high : math.max(cH, high)
+    cL := na(cL) ? low : math.min(cL, low)
+
+// ============================================================ Signale (Rohrichtung, Netting danach)
+// L: erster 5m-Schluss ausserhalb 03:00-03:15 (Signal-Kerze schliesst 03:20 ... 04:15), nur bei starkem Trend
+dL = 0
+if kL > 0 and not lFertig and not na(lH) and fuenf and schlussM >= 200 and schlussM <= 255
+    d = close > lH ? 1 : close < lL ? -1 : 0
+    if d != 0
+        lFertig := true
+        dL := math.abs(trend) >= trendMin ? d : 0
+// P: erster 5m-Schluss ausserhalb 09:15-09:30
+dP = 0
+if kP > 0 and not pFertig and not na(pH) and fuenf and schlussM >= 575 and schlussM <= 955 and not gesperrt
+    d = close > pH ? 1 : close < pL ? -1 : 0
+    if d != 0
+        pFertig := true
+        dP := d
+// B: erster 1m-Schluss ausserhalb 09:30-09:45 (bis 10:45), Trend, Stop 4-150, nicht an News-Tagen
+dB = 0
+distB = 0.0
+if kB > 0 and not bFertig and not na(bH) and nyMin >= 585 and nyMin < 645 and not gesperrt
+    d = close > bH ? 1 : close < bL ? -1 : 0
+    if d != 0
+        bFertig := true
+        distB := (d > 0 ? close - bL : bH - close) + 2 * tick
+        dB := not newsTag and math.abs(trend) >= trendMin and distB >= 4 and distB <= 150 ? d : 0
+// C: erster 1m-Schluss ausserhalb 10:00-10:30 (bis 12:30), Trend, Stop 4-150, nicht an News-Tagen
+dC = 0
+if kC > 0 and not cFertig and not na(cH) and nyMin >= 630 and nyMin < 750 and not gesperrt
+    d = close > cH ? 1 : close < cL ? -1 : 0
+    if d != 0
+        cFertig := true
+        dist = (d > 0 ? close - cL : cH - close) + 2 * tick
+        dC := not newsTag and math.abs(trend) >= trendMin and dist >= 4 and dist <= 150 ? d : 0
+// W: 1m-3-Soldaten, Schluss 08:00-09:29, 15m-EMA20-Seite = Musterrichtung -> gegen das Muster
+dW = 0
+distW = 0.0
+[mW, sW] = soldaten(open, high, low, close, open[1], high[1], low[1], close[1], open[2], high[2], low[2], close[2])
+if kW > 0 and not wFertig and schlussM >= 480 and schlussM < 570 and mW != 0 and seite15 == mW
+    wFertig := true
+    dW := -mW
+    distW := sW
+// N: 3m-3-Soldaten, Schluss 12:00-15:44, nur nach ruhigem Vortag -> mit dem Muster, Trailing 1R/1R
+dN = 0
+distN = 0.0
+if kN > 0 and not nFertig and ende3 and ruhig and a3o.size() == 3 and schlussM >= 720 and schlussM < 945 and not gesperrt
+    [mN, sN] = soldaten(a3o.get(2), a3h.get(2), a3l.get(2), a3c.get(2), a3o.get(1), a3h.get(1), a3l.get(1), a3c.get(1), a3o.get(0), a3h.get(0), a3l.get(0), a3c.get(0))
+    if mN != 0
+        nFertig := true
+        dN := mN
+        distN := sN
+// I: Tages-IFVG -> 1m-IFVG-Bestaetigung
+dI = 0
+slIneu = 0.0
+if zLo.size() > 0
+    for i = zLo.size() - 1 to 0
+        st = zSt.get(i)
+        lo = zLo.get(i)
+        hi = zHi.get(i)
+        dr = zDir.get(i)
+        weg = false
+        if st == 0
+            if bar_index - zBar.get(i) > 43200
+                weg := true
+            else if (dr == 1 and close < lo) or (dr == -1 and close > hi)
+                zDir.set(i, -dr)
+                zSt.set(i, 1)
+                zBar.set(i, bar_index + 1)
+        else if st == 1 and bar_index >= zBar.get(i)
+            if bar_index - zBar.get(i) > 43200
+                weg := true
+            else if (dr == 1 and low <= hi) or (dr == -1 and high >= lo)
+                if nyMin >= 570 and nyMin < 930
+                    zSt.set(i, 3)
+                    zBar.set(i, bar_index)
+                    zExt.set(i, dr == 1 ? low : high)
+                    st := 3
+                else
+                    weg := true
+        if st == 3 and not weg
+            k0 = zBar.get(i)
+            ext = dr == 1 ? math.min(zExt.get(i), low) : math.max(zExt.get(i), high)
+            zExt.set(i, ext)
+            if bar_index - k0 >= 60 or (dr == 1 and close < lo - 0.5 * (hi - lo) - 5) or (dr == -1 and close > hi + 0.5 * (hi - lo) + 5)
+                weg := true
+            else
+                if bar_index >= k0 + 2 and ((dr == 1 and high < low[2]) or (dr == -1 and low > high[2]))
+                    zInv.set(i, dr == 1 ? low[2] : high[2])
+                inv = zInv.get(i)
+                if not na(inv) and ((dr == 1 and close > inv) or (dr == -1 and close < inv))
+                    sl = ext - dr * 0.5
+                    dist = math.abs(close - sl)
+                    if kI > 0 and dI == 0 and dist >= 4 and dist <= 200 and not gesperrt
+                        dI := dr
+                        slIneu := sl
+                    weg := true
+        if weg
+            zLo.remove(i)
+            zHi.remove(i)
+            zDir.remove(i)
+            zSt.remove(i)
+            zBar.remove(i)
+            zExt.remove(i)
+            zInv.remove(i)
+
+// ============================================================ Netting: gleiche Richtung aufstocken, Gegensignal auslassen
+pos = strategy.position_size
+var int richt = 0
+richt := pos != 0 ? int(math.sign(pos)) : 0
+nimm(int d) =>
+    ok = d != 0 and not feiertag and (nurEine ? (pos == 0 and richt == 0) : (richt == 0 or richt == d))
+    ok
+if nimm(dP)
+    richt := dP
+else
+    dP := 0
+if nimm(dC)
+    richt := dC
+else
+    dC := 0
+if nimm(dB)
+    richt := dB
+else
+    dB := 0
+if nimm(dL)
+    richt := dL
+else
+    dL := 0
+if nimm(dW)
+    richt := dW
+else
+    dW := 0
+if nimm(dN)
+    richt := dN
+else
+    dN := 0
+if nimm(dI)
+    richt := dI
+else
+    dI := 0
+
+// ============================================================ Webhook
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+kopf(int d, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (d > 0 ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (d > 0 ? "bullish" : "bearish") + '"'
+jsonEin(int d, float sl, float tp, int q) =>
+    kopf(d, q) + ',"stopLoss":{"type":"stop","stopPrice":' + px(sl) + '}' + (na(tp) ? '' : ',"takeProfit":{"limitPrice":' + px(tp) + '}') + '}'
+jsonTrail(int d, float dist, float tp, int q) =>
+    kopf(d, q) + ',"stopLoss":{"type":"trailing_stop","trailAmount":' + px(dist) + '}' + (na(tp) ? '' : ',"takeProfit":{"limitPrice":' + px(tp) + '}') + '}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+// ============================================================ Auftraege
+var float slL = na
+var float slP = na
+var float slC = na
+var float tpC = na
+var float slB = na
+var float tpB = na
+var float slW = na
+var float slN = na
+var float trN = na
+var float slI = na
+if gesperrt and pos != 0
+    strategy.close_all(comment = "16:00 Schluss", alert_message = jsonAus())
+// Schatten pruefen (vor neuen Signalen)
+wL = shL.pruefe(gesperrt)
+wP = shP.pruefe(gesperrt)
+wC = shC.pruefe(gesperrt)
+wB = shB.pruefe(gesperrt)
+wW = shW.pruefe(gesperrt)
+wN = shN.pruefe(gesperrt)
+wI = shI.pruefe(gesperrt)
+if dL != 0
+    slL := math.round_to_mintick(close - dL * stopPkt)
+    shL.starte(dL, slL, na, false, na)
+    strategy.entry(dL > 0 ? "L L" : "L S", dL > 0 ? strategy.long : strategy.short, qty = kL, alert_message = jsonEin(dL, slL, shL.tp, kL))
+if dP != 0
+    slP := math.round_to_mintick(close - dP * stopPkt)
+    shP.starte(dP, slP, na, false, na)
+    strategy.entry(dP > 0 ? "P L" : "P S", dP > 0 ? strategy.long : strategy.short, qty = kP, alert_message = jsonEin(dP, slP, shP.tp, kP))
+if dC != 0
+    slC := math.round_to_mintick(dC > 0 ? cL - 2 * tick : cH + 2 * tick)
+    tpC := math.round_to_mintick(close + dC * 2.0 * math.abs(close - slC))
+    shC.starte(dC, slC, tpC, false, na)
+    strategy.entry(dC > 0 ? "C L" : "C S", dC > 0 ? strategy.long : strategy.short, qty = kC, alert_message = jsonEin(dC, slC, nah(shC), kC))
+if dB != 0
+    slB := math.round_to_mintick(close - dB * distB)
+    tpB := math.round_to_mintick(close + dB * 3.0 * distB)
+    shB.starte(dB, slB, tpB, false, na)
+    strategy.entry(dB > 0 ? "B L" : "B S", dB > 0 ? strategy.long : strategy.short, qty = kB, alert_message = jsonEin(dB, slB, nah(shB), kB))
+if dW != 0
+    slW := math.round_to_mintick(close - dW * distW)
+    shW.starte(dW, slW, na, false, na)
+    strategy.entry(dW > 0 ? "W L" : "W S", dW > 0 ? strategy.long : strategy.short, qty = kW, alert_message = jsonEin(dW, slW, shW.tp, kW))
+if dN != 0
+    slN := math.round_to_mintick(close - dN * distN)
+    trN := math.max(1, math.round(distN / tick))
+    shN.starte(dN, slN, na, true, distN)
+    strategy.entry(dN > 0 ? "N L" : "N S", dN > 0 ? strategy.long : strategy.short, qty = kN, alert_message = jsonTrail(dN, distN, shN.tp, kN))
+if dI != 0
+    slI := math.round_to_mintick(slIneu)
+    shI.starte(dI, slI, na, false, na)
+    strategy.entry(dI > 0 ? "I L" : "I S", dI > 0 ? strategy.long : strategy.short, qty = kI, alert_message = jsonEin(dI, slI, shI.tp, kI))
+// Wiedereinstiege nach erreichtem Gewinnziel (naechste Kerze, gleiche Richtung, Original-Stop), Netting-Regel wie oben
+wieder(Schatten s, bool w, int q) =>
+    bool rein = false
+    if w
+        if q > 0 and not gesperrt and nimm(s.d) and s.aktiv
+            s.neu()
+            rein := true
+        else
+            s.wieder := maxWieder
+    rein
+if wieder(shL, wL and dL == 0, kL)
+    richt := shL.d
+    strategy.entry(shL.d > 0 ? "L L" : "L S", shL.d > 0 ? strategy.long : strategy.short, qty = kL, comment = "L+", alert_message = jsonEin(shL.d, shL.sl, shL.tp, kL))
+if wieder(shP, wP and dP == 0, kP)
+    richt := shP.d
+    strategy.entry(shP.d > 0 ? "P L" : "P S", shP.d > 0 ? strategy.long : strategy.short, qty = kP, comment = "P+", alert_message = jsonEin(shP.d, shP.sl, shP.tp, kP))
+if wieder(shC, wC and dC == 0, kC)
+    richt := shC.d
+    strategy.entry(shC.d > 0 ? "C L" : "C S", shC.d > 0 ? strategy.long : strategy.short, qty = kC, comment = "C+", alert_message = jsonEin(shC.d, shC.sl, nah(shC), kC))
+if wieder(shB, wB and dB == 0, kB)
+    richt := shB.d
+    strategy.entry(shB.d > 0 ? "B L" : "B S", shB.d > 0 ? strategy.long : strategy.short, qty = kB, comment = "B+", alert_message = jsonEin(shB.d, shB.sl, nah(shB), kB))
+if wieder(shW, wW and dW == 0, kW)
+    richt := shW.d
+    strategy.entry(shW.d > 0 ? "W L" : "W S", shW.d > 0 ? strategy.long : strategy.short, qty = kW, comment = "W+", alert_message = jsonEin(shW.d, shW.sl, shW.tp, kW))
+if wieder(shN, wN and dN == 0, kN)
+    richt := shN.d
+    strategy.entry(shN.d > 0 ? "N L" : "N S", shN.d > 0 ? strategy.long : strategy.short, qty = kN, comment = "N+", alert_message = jsonEin(shN.d, shN.sl, shN.tp, kN))
+if wieder(shI, wI and dI == 0, kI)
+    richt := shI.d
+    strategy.entry(shI.d > 0 ? "I L" : "I S", shI.d > 0 ? strategy.long : strategy.short, qty = kI, comment = "I+", alert_message = jsonEin(shI.d, shI.sl, shI.tp, kI))
+strategy.exit("xL L", from_entry = "L L", stop = shL.sl, limit = shL.tp, alert_message = "")
+strategy.exit("xL S", from_entry = "L S", stop = shL.sl, limit = shL.tp, alert_message = "")
+strategy.exit("xP L", from_entry = "P L", stop = shP.sl, limit = shP.tp, alert_message = "")
+strategy.exit("xP S", from_entry = "P S", stop = shP.sl, limit = shP.tp, alert_message = "")
+strategy.exit("xC L", from_entry = "C L", stop = shC.sl, limit = nah(shC), alert_message = "")
+strategy.exit("xC S", from_entry = "C S", stop = shC.sl, limit = nah(shC), alert_message = "")
+strategy.exit("xB L", from_entry = "B L", stop = shB.sl, limit = nah(shB), alert_message = "")
+strategy.exit("xB S", from_entry = "B S", stop = shB.sl, limit = nah(shB), alert_message = "")
+strategy.exit("xW L", from_entry = "W L", stop = shW.sl, limit = shW.tp, alert_message = "")
+strategy.exit("xW S", from_entry = "W S", stop = shW.sl, limit = shW.tp, alert_message = "")
+strategy.exit("xN L", from_entry = "N L", stop = shN.sl, limit = shN.tp, alert_message = "")      // Trail 1R/1R ueber den Schatten (Stop wird je Kerze nachgezogen)
+strategy.exit("xN S", from_entry = "N S", stop = shN.sl, limit = shN.tp, alert_message = "")
+strategy.exit("xI L", from_entry = "I L", stop = shI.sl, limit = shI.tp, alert_message = "")
+strategy.exit("xI S", from_entry = "I S", stop = shI.sl, limit = shI.tp, alert_message = "")
+
+// ============================================================ Zeichnen
+plot(zeichne and nyMin >= 195 and nyMin <= cut ? lH : na, "L Box-Hoch", color.new(color.green, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 195 and nyMin <= cut ? lL : na, "L Box-Tief", color.new(color.green, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 570 and nyMin <= cut ? pH : na, "P Box-Hoch", color.new(color.blue, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 570 and nyMin <= cut ? pL : na, "P Box-Tief", color.new(color.blue, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 585 and nyMin <= cut ? bH : na, "B Box-Hoch", color.new(color.teal, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 585 and nyMin <= cut ? bL : na, "B Box-Tief", color.new(color.teal, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 630 and nyMin <= cut ? cH : na, "C Box-Hoch", color.new(color.purple, 30), 1, plot.style_linebr)
+plot(zeichne and nyMin >= 630 and nyMin <= cut ? cL : na, "C Box-Tief", color.new(color.purple, 30), 1, plot.style_linebr)
+plotshape(zeichne and dL != 0, "L", shape.triangleup, location.belowbar, color.green, text = "L", size = size.tiny)
+plotshape(zeichne and dP != 0, "P", shape.triangleup, location.belowbar, color.blue, text = "P", size = size.tiny)
+plotshape(zeichne and dC != 0, "C", shape.triangleup, location.belowbar, color.purple, text = "C", size = size.tiny)
+plotshape(zeichne and dB != 0, "B", shape.triangleup, location.belowbar, color.teal, text = "B", size = size.tiny)
+plotshape(zeichne and dW != 0, "W", shape.triangledown, location.abovebar, color.orange, text = "W", size = size.tiny)
+plotshape(zeichne and dN != 0, "N", shape.triangledown, location.abovebar, color.maroon, text = "N", size = size.tiny)
+plotshape(zeichne and dI != 0, "I", shape.diamond, location.abovebar, color.fuchsia, text = "I", size = size.tiny)
+bgcolor(zeichne and newsTag ? color.new(color.orange, 92) : na)
