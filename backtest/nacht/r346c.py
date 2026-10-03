@@ -25,6 +25,7 @@ NT = (250, 500, 750, 1000, 1500, 2000, 3000)
 GRID = list(itertools.product(NT, (0.0, 0.05, 0.1, 0.2), ("unter Koerper", "unteres Drittel"), ("A", "B")))
 ARTEN = {0: "E1 Limit 1T ueber POC / SL 3T unter POC", 1: "E2 Stop 1T ueber Hoch k+1 / SL 3T unter Tief k", 2: "E3 Markt / SL 3T unter POC"}
 FENSTER = {"Kill Zone 09:30-11:00": 11 * 60, "09:30-12:00": 12 * 60}
+KOSTEN = {"MNQ": 1.24, "NQ": 0.25}
 erg = {}; rng = np.random.default_rng(3463); t0 = time.time(); ntage = 0
 for ti, (tag, f) in enumerate(zip(TAGE, FILES)):
     x = pd.read_parquet(f, columns=["price", "size", "side", "t"])

@@ -1,1 +1,68 @@
 2025-09-01 1s
+2025-10-27 15s
+2025-12-22 33s
+2026-02-18 51s
+2026-04-15 69s
+2026-06-10 92s
+2026-08-05 123s
+
+NQ: 1893 Setup-Varianten | PF Lernen>1 UND Test>1: 6% (Zufall 4%) | Pkt/Trade Median Setup -0.73, Zufall -1.04
+
+Je Tick-Kerze (Kill Zone, CRV 1:3, Bestaetigung B, Docht 5 %, POC unter Koerper) - Nachbar-Robustheit:
+Kerze Einstieg                  Zeitraum  Trades  Trades_je_Tag  Treffer  Pkt_je_Trade   PF  PF_Lernen  PF_Test  PnL_je_Tag_USD
+ 250t       E1 2025-09-01 bis 2026-09-24    3354          12.15     0.17         -0.79 0.38       0.38     0.37          -192.1
+ 250t       E2 2025-09-01 bis 2026-09-24    4708          17.06     0.24         -0.64 0.93       0.97     0.89          -218.9
+ 250t       E3 2025-09-01 bis 2026-09-24    6394          23.17     0.24         -0.50 0.93       0.98     0.86          -232.4
+ 500t       E2 2025-09-01 bis 2026-09-24    2509           9.09     0.24         -0.82 0.94       0.94     0.94          -148.8
+ 500t       E3 2025-09-01 bis 2026-09-24    3425          12.41     0.24         -0.74 0.92       0.88     0.97          -182.5
+ 500t       E1 2025-09-01 bis 2026-09-24    1863           6.75     0.19         -0.72 0.42       0.40     0.44           -97.1
+ 750t       E1 2025-09-01 bis 2026-09-24    1321           4.79     0.20         -0.70 0.43       0.41     0.47           -67.4
+ 750t       E2 2025-09-01 bis 2026-09-24    1708           6.19     0.25         -0.16 0.99       1.00     0.98           -20.3
+ 750t       E3 2025-09-01 bis 2026-09-24    2337           8.47     0.24         -0.61 0.94       0.92     0.98          -103.7
+1000t       E1 2025-09-01 bis 2026-09-24    1002           3.63     0.18         -0.77 0.40       0.36     0.46           -55.7
+1000t       E2 2025-09-01 bis 2026-09-24    1295           4.69     0.25         -0.59 0.97       0.97     0.97           -55.4
+1000t       E3 2025-09-01 bis 2026-09-24    1747           6.33     0.24         -0.83 0.93       0.90     0.97          -104.7
+1500t       E1 2025-09-01 bis 2026-09-24     735           2.66     0.16         -0.84 0.34       0.36     0.31           -44.7
+1500t       E2 2025-09-01 bis 2026-09-24     928           3.36     0.26          0.78 1.04       0.97     1.13            52.4
+1500t       E3 2025-09-01 bis 2026-09-24    1199           4.34     0.26          0.50 1.04       0.88     1.27            43.3
+2000t       E2 2025-09-01 bis 2026-09-24     674           2.44     0.25         -0.91 0.96       0.87     1.10           -44.3
+2000t       E3 2025-09-01 bis 2026-09-24     887           3.21     0.25         -0.49 0.97       0.90     1.06           -31.2
+3000t       E1 2025-09-01 bis 2026-09-24     354           1.28     0.17         -0.80 0.36       0.38     0.34           -20.5
+3000t       E2 2025-09-01 bis 2026-09-24     489           1.77     0.29          0.79 1.03       1.20     0.83            27.9
+3000t       E3 2025-09-01 bis 2026-09-24     651           2.36     0.27          1.43 1.08       1.08     1.07            67.3
+2000t       E1 2025-09-01 bis 2026-09-24     513           1.86     0.18         -0.73 0.41       0.40     0.42           -27.0
+
+Je Tick-Kerze: Anteil Varianten mit PF Lernen>1 und Test>1 (Setup vs Zufall), E2:
+  250t: Setup 0% (96) | Zufall 0% | Median PF Setup 0.90
+  500t: Setup 3% (96) | Zufall 0% | Median PF Setup 0.93
+  750t: Setup 11% (96) | Zufall 0% | Median PF Setup 0.97
+  1000t: Setup 12% (96) | Zufall 6% | Median PF Setup 0.96
+  1500t: Setup 4% (96) | Zufall 9% | Median PF Setup 1.00
+  2000t: Setup 6% (84) | Zufall 12% | Median PF Setup 0.97
+  3000t: Setup 31% (72) | Zufall 17% | Median PF Setup 1.04
+
+Top 20 nach PF Lernen:
+Kerze Docht_Delta             POC Bestaetigung Einstieg               Fenster CRV  Trades  Trades_je_Tag  Treffer  PF_Lernen  PF_Test  PnL_je_Tag_USD
+2000t         20%   unter Koerper            A       E3 Kill Zone 09:30-11:00 1:3     109           0.39     0.32       1.58     1.46            49.7
+2000t         20%   unter Koerper            A       E3           09:30-12:00 1:3     130           0.47     0.35       1.54     1.90            71.3
+2000t         20%   unter Koerper            A       E2 Kill Zone 09:30-11:00 1:3      85           0.31     0.33       1.43     1.10            44.0
+2000t         20%   unter Koerper            B       E3 Kill Zone 09:30-11:00 1:3      77           0.28     0.30       1.30     1.45            30.0
+2000t         20%   unter Koerper            A       E2           09:30-12:00 1:3     103           0.37     0.33       1.30     1.27            48.2
+2000t         20%   unter Koerper            B       E3           09:30-12:00 1:3      96           0.35     0.33       1.30     1.94            51.5
+3000t         10%   unter Koerper            B       E2 Kill Zone 09:30-11:00 1:3     292           1.06     0.29       1.29     0.75            37.9
+3000t         10% unteres Drittel            B       E3 Kill Zone 09:30-11:00 1:1     215           0.78     0.53       1.28     0.97            32.4
+3000t          0%   unter Koerper            A       E2 Kill Zone 09:30-11:00 1:3     583           2.11     0.31       1.27     1.11           210.4
+3000t          0%   unter Koerper            A       E2 Kill Zone 09:30-11:00 1:2     654           2.37     0.37       1.27     1.01           166.6
+3000t          0%   unter Koerper            B       E2 Kill Zone 09:30-11:00 1:3     504           1.83     0.31       1.26     1.00           140.7
+3000t         10% unteres Drittel            B       E3           09:30-12:00 1:1     258           0.93     0.53       1.26     1.01            39.9
+3000t          5% unteres Drittel            B       E3 Kill Zone 09:30-11:00 1:1     413           1.50     0.56       1.25     1.38           114.8
+3000t          0% unteres Drittel            B       E3 Kill Zone 09:30-11:00 1:1     468           1.70     0.56       1.25     1.27           108.6
+2000t         20%   unter Koerper            A       E2 Kill Zone 09:30-11:00 1:2      86           0.31     0.36       1.24     0.92            16.3
+3000t          0%   unter Koerper            B       E2 Kill Zone 09:30-11:00 1:2     559           2.03     0.36       1.24     0.94           101.6
+3000t          0% unteres Drittel            B       E2 Kill Zone 09:30-11:00 1:2     362           1.31     0.38       1.24     1.06           102.7
+3000t         10%   unter Koerper            B       E3 Kill Zone 09:30-11:00 1:2     373           1.35     0.36       1.24     0.71             5.7
+3000t         10%   unter Koerper            A       E2 Kill Zone 09:30-11:00 1:3     348           1.26     0.29       1.24     0.81            36.9
+3000t          0% unteres Drittel            B       E3 Kill Zone 09:30-11:00 1:3     427           1.55     0.31       1.23     1.16           120.2
+Auswahl-Test: Top 20 -> PF Test Median 1.08
+
+Woertlich (E1, Kill Zone, 1:3) je Tick-Kerze: PF Median {'1000t': 0.38, '1500t': 0.39, '2000t': 0.42, '250t': 0.37, '3000t': 0.42, '500t': 0.4, '750t': 0.42}
