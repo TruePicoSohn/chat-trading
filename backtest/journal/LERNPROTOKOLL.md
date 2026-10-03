@@ -548,3 +548,15 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Runde 322 (Zyklus 19): MARKET PROFILE 2.0 (TPO-Tagestypen nach Dalton um +90/+150 Min, Single Prints, Poor High/Low, Excess, TPO-Wertbereich, Profilform P/b)
 - MNQ allein 6,2 % = Muenze 6,2 %; zustimmend 6,1 % vs. 8,9 %. BTC allein 2,6 % vs. 8,7 %. -> nichts (unter der Zufallsregel-Messlatte).
   → **Lektion 63: Dalton-Tagestypen und TPO-Feinheiten (Single Prints, Poor Highs, Excess) haben auf MNQ/BTC keinen messbaren Vorteil.**
+
+# Runde 323: KANDIDATEN DER NACHT AUF DEM LUCID-KONTO (Regeln wie r285; Tal vorsichtig = alle Zwischentiefs gleichzeitig / optimistisch)
+| Kombination | erste Auszahlung | Wochen bis Geld | Eval-Versuche | Auszahlungen | Netto/Pfad Median | Mittel |
+|---|---|---|---|---|---|---|
+| Plan | 78 % | 11,7 | 1,70 | 2,52 | 1.923 $ | 3.177 $ |
+| Plan + F (Fuehrung) | 78-80 % | 10,6-11,0 | 1,66-1,89 | 2,39 | 1.314-1.476 $ | 3.266-3.375 $ |
+| Plan + N (NFP-Fade) | 83-84 % | 11,6 | 1,58-1,60 | 2,30-2,34 | 1.240-1.354 $ | 2.947-3.013 $ |
+| Plan + B (Brooks) | 77 % | 11,1 | 1,60 | 2,84 | 2.637 $ | 3.851 $ |
+| **Plan + N + B** | **85-86 %** | 11,1-11,3 | 1,54-1,59 | **3,04** | **2.972 $** | **4.121-4.133 $** |
+| Plan + F + N + B | 85-86 % | 10,1-10,4 | 1,69-1,85 | 2,97-3,06 | 2.629-2.779 $ | 4.181-4.203 $ |
+- F verschlechtert den Median (mehr Eval-Versuche); N + B verbessert ihn deutlich. ABER: beide aus dieser Nacht (Mehrfachtest), B nur auf MNQ, N nur 59 Trades.
+  -> Pine-Beobachtungs-Strategie um B erweitert (pine/mnq-beobachtung-fuehrung-nfp.pine). Empfehlung: 3-6 Monate Papier, dann neu entscheiden.

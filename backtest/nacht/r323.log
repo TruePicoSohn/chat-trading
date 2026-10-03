@@ -1,0 +1,15 @@
+F 249 Trades, Summe +18,368 $
+N 59 Trades, Summe +11,742 $
+B 229 Trades, Summe +5,968 $
+     Kombination       Modell erste_Auszahlung  Wochen_bis_Geld  Eval_Versuche  Auszahlungen  Netto_Median  Netto_Mittel  Netto_schlechteste_25
+            Plan   vorsichtig              78%             11.7           1.70          2.52          1923          3177                    617
+        Plan + F   vorsichtig              80%             11.0           1.89          2.39          1314          3266                    -96
+        Plan + F optimistisch              78%             10.6           1.66          2.39          1476          3375                    -96
+        Plan + N   vorsichtig              83%             11.6           1.60          2.30          1240          2947                    185
+        Plan + N optimistisch              84%             11.6           1.58          2.34          1354          3013                    185
+        Plan + B   vorsichtig              77%             11.1           1.60          2.84          2637          3851                    362
+        Plan + B optimistisch              77%             11.1           1.60          2.84          2637          3852                    362
+    Plan + N + B   vorsichtig              86%             11.3           1.59          3.04          2972          4121                    378
+    Plan + N + B optimistisch              85%             11.1           1.54          3.05          2972          4133                    478
+Plan + F + N + B   vorsichtig              85%             10.4           1.85          2.97          2629          4203                    924
+Plan + F + N + B optimistisch              86%             10.1           1.69          3.06          2779          4181                    877

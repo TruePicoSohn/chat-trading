@@ -1,23 +1,27 @@
 //@version=6
 // ============================================================================
-//  MNQ BEOBACHTUNG (PAPIER-TEST) - zwei Kandidaten aus den Nacht-Runden 308-310. NICHT live, NICHT auf dem Lucid-Konto.
+//  MNQ BEOBACHTUNG (PAPIER-TEST) - drei Kandidaten aus den Nacht-Runden 308-314. NICHT live, NICHT auf dem Lucid-Konto.
 //
 //  F  Fuehrungs-Ausbruch: MNQ beruehrt das Vortages-Hoch/-Tief (RTH 09:30-16:00), ES hat SEIN Vortages-Extrem seit 09:30 noch NICHT erreicht
 //     -> MIT MNQ (Hoch -> long, Tief -> short). Nur wenn der Tagestrend zustimmt (RTH-Schluss Vortag ueber/unter SMA20 der RTH-Schluesse).
 //     Kein Stop, flat 16:00. Backtest 10/2021-09/2026: PF 1,76 / 1,95 / 1,67 (Lernen / Pruefen / 2026), 249 Trades.
-//  N  NFP-Fade: am NFP-Tag Bewegung 08:30-08:45 -> Gegenrichtung ab 08:45, flat 16:00. PF 2,80 / 4,10 / 2,87, 59 Trades (klein!).
+//  N  NFP-Fade: am NFP-Tag Bewegung 08:30-08:45 -> Gegenrichtung ab 08:45, flat 16:00. PF 2,80 / 4,10 / 2,87, 59 Trades (klein!). Auch auf ES positiv.
+//  B  Brooks Ausbruch-Ruecklauf: Eroeffnungsspanne 09:30-11:00 (6 x 15 Min). Nach einem 15-Min-Schluss ausserhalb (nur eine Seite) die erste 15-Min-Kerze mit
+//     tieferem Hoch UND tieferem Tief, die ganz ausserhalb der Spanne bleibt = Signalkerze. Einstieg per Stop ueber/unter ihr in der naechsten 15-Min-Kerze,
+//     Ausstieg nach 60 Min. PF 1,86 / 1,88 / 2,33, 229 Trades (klein: ~ +1.200 $/Jahr je MNQ). Nur MNQ (auf ES/Gold nicht).
 //
-//  Warum nur Papier: in einer Nacht mit ~1.000 getesteten Ideen gefunden (Mehrfachtest-Risiko). Im Lucid-Modell brachte F zusammen mit dem
-//  Sitzungsplan KEINE besseren Auszahlungen. Erst einige Monate vorwaerts beobachten.
+//  Warum nur Papier: in einer Nacht mit ~1.000 getesteten Ideen gefunden (Mehrfachtest-Risiko). Lucid-Modell (r323): Plan + N + B -> Netto je Konto-Pfad
+//  Median 1.923 -> 2.972 $, Plan + F -> schlechter. Erst einige Monate vorwaerts beobachten.
 //  Chart: MNQ1! (CME_MINI), 1 Minute, alle Sitzungen. ES-Daten kommen per request.security (gleiche 1-Minuten-Kerzen).
 //  Hinweis: F und N haben eigene Auftrags-IDs; laufen sie am selben Tag gegeneinander, dreht TradingView die Position (selten, nur NFP-Tage).
 // ============================================================================
-strategy("MNQ Beobachtung: Fuehrung + NFP", overlay = true, initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
-         commission_type = strategy.commission.cash_per_contract, commission_value = 1.24, slippage = 1, process_orders_on_close = true, calc_on_every_tick = false, pyramiding = 2)
+strategy("MNQ Beobachtung: Fuehrung + NFP + Brooks", overlay = true, initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
+         commission_type = strategy.commission.cash_per_contract, commission_value = 1.24, slippage = 1, process_orders_on_close = true, calc_on_every_tick = false, pyramiding = 3)
 
 grp = "Bausteine"
 nutzeF   = input.bool(true, "F: Fuehrungs-Ausbruch (MNQ vor ES)", group = grp)
 nutzeN   = input.bool(true, "N: NFP-Fade 08:45", group = grp)
+nutzeB   = input.bool(true, "B: Brooks Ausbruch-Ruecklauf (15 Min)", group = grp)
 esSymbol = input.symbol("CME_MINI:ES1!", "Partner (ES)", group = grp)
 trendLen = input.int(20, "F: Tagestrend SMA (RTH-Schluesse)", minval = 2, group = grp)
 nfpTage  = input.string("2026-10-02,2026-11-06,2026-12-04,2027-01-08,2027-02-05,2027-03-05", "N: NFP-Termine JJJJ-MM-TT (Komma)", group = grp,
@@ -100,6 +104,72 @@ if nutzeN and str.contains(nfpTage, heute)
         fertigN := true
         dN := close > nfpOpen ? -1 : close < nfpOpen ? 1 : 0
 
+// ------------------------------------------------------------ B: Brooks Ausbruch-Ruecklauf auf 15-Min-Kerzen ab 09:30 (aus 1-Min-Kerzen gebaut)
+var float bO = na
+var float bHi = na
+var float bLo = na
+var float vorH = na
+var float vorL = na
+var float orH = na
+var float orL = na
+var bool bu = false
+var bool bd = false
+var bool fertigB = false
+var int sigBar = -1
+var int sigDir = 0
+var float sigH = na
+var float sigL = na
+var int einB = -1
+dB = 0
+if nyMin == 570
+    orH := na
+    orL := na
+    bu := false
+    bd := false
+    fertigB := false
+    sigBar := -1
+    sigDir := 0
+    vorH := na
+    vorL := na
+k15 = math.floor((nyMin - 570) / 15)
+if nutzeB and nyMin >= 570 and nyMin < 930
+    // Ausloesung in der Kerze nach der Signalkerze (Stop 1 Tick ueber/unter der Signalkerze -> hier: erste Minute, die durchbricht)
+    if sigBar >= 0 and k15 == sigBar + 1 and not fertigB
+        if sigDir > 0 and high > sigH
+            dB := 1
+            fertigB := true
+        else if sigDir < 0 and low < sigL
+            dB := -1
+            fertigB := true
+    if sigBar >= 0 and k15 > sigBar + 1
+        fertigB := true
+    // 15-Min-Kerze aufbauen
+    if (nyMin - 570) % 15 == 0
+        bO := open
+        bHi := high
+        bLo := low
+    else
+        bHi := math.max(bHi, high)
+        bLo := math.min(bLo, low)
+    if (nyMin - 570) % 15 == 14
+        if k15 < 6
+            orH := na(orH) ? bHi : math.max(orH, bHi)
+            orL := na(orL) ? bLo : math.min(orL, bLo)
+        else
+            bu := bu or close > orH
+            bd := bd or close < orL
+            if k15 > 6 and sigBar < 0 and k15 <= 22
+                if bu and not bd and bLo > orH and bLo < vorL and bHi < vorH
+                    sigBar := k15
+                    sigDir := 1
+                    sigH := bHi
+                else if bd and not bu and bHi < orL and bHi > vorH and bLo > vorL
+                    sigBar := k15
+                    sigDir := -1
+                    sigL := bLo
+        vorH := bHi
+        vorL := bLo
+
 // ------------------------------------------------------------ Auftraege (je Baustein eigene ID), flat 16:00
 if dF > 0
     strategy.entry("F", strategy.long)
@@ -109,10 +179,21 @@ if dN > 0
     strategy.entry("N", strategy.long)
 if dN < 0
     strategy.entry("N", strategy.short)
+if dB > 0
+    strategy.entry("B", strategy.long)
+    einB := bar_index
+if dB < 0
+    strategy.entry("B", strategy.short)
+    einB := bar_index
+if einB >= 0 and bar_index - einB == 60
+    strategy.close("B", comment = "B 60 Min")
+    einB := -1
 if nyMin == 959
     strategy.close_all("16:00 flat")
+    einB := -1
 
 plot(pmH, "Vortages-Hoch MNQ (RTH)", color.new(color.teal, 30), style = plot.style_linebr)
 plot(pmL, "Vortages-Tief MNQ (RTH)", color.new(color.maroon, 30), style = plot.style_linebr)
 plotshape(dF != 0, "F-Signal", shape.diamond, location.abovebar, dF > 0 ? color.lime : color.red, size = size.tiny)
 plotshape(dN != 0, "N-Signal", shape.circle, location.belowbar, color.orange, size = size.tiny)
+plotshape(dB != 0, "B-Signal", shape.triangleup, location.belowbar, dB > 0 ? color.aqua : color.fuchsia, size = size.tiny)
