@@ -1,0 +1,112 @@
+MNQ 79 Setups 3s
+MNQ fertig 8s
+BTC 84 Setups 11s
+BTC fertig 39s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           296      0.088  0.964  0.956  0.970
+                         mit              296      0.095  0.970  0.982  0.948
+2 Regime                 Muenze          1096      0.088  0.956  0.942  0.963
+                         mit             1096      0.081  0.962  0.982  0.957
+2 Tagesfilter gegen      Muenze          2232      0.087  0.962  0.964  0.958
+                         mit             2232      0.063  0.941  0.962  0.914
+2 Tagesfilter zustimmend Muenze          2216      0.083  0.965  0.960  0.963
+                         mit             2216      0.125  0.986  0.978  1.007
+3 Paar                   Muenze          7712      0.076  0.962  0.948  0.950
+                         mit             7712      0.067  0.923  0.974  0.898
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.09 (53% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (33% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (47% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.86 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.87 (33% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.61 (23% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.90 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.53 (27% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.61 (13% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.63 (3% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                                      Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                  3 Paar                    Volumen-Spitze 3x -> mitgehen + Delta/Preis-Divergenz 4 Std vor Start -> Delta-Richtung                             -            Stop 0,5 ATR  89 1.880 2.849 1.559   18  7773.0
+                  3 Paar                    Volumen-Spitze 3x -> mitgehen + Delta/Preis-Divergenz 4 Std vor Start -> Delta-Richtung                             -            Sitzungsende  89 1.763 3.236 1.613   18  8184.0
+2 Tagesfilter zustimmend                                                                           Delta Uebernacht extrem -> faden                5-Tage-Rendite            Stop 0,5 ATR 185 1.687 1.764 1.441   26 13705.0
+2 Tagesfilter zustimmend                                                                                   ORB 5 nur bei RVOL < 0,9                5-Tage-Rendite            Stop 0,5 ATR 194 1.659 1.719 1.371   19 11414.0
+                  3 Paar                    Volumen-Spitze 3x -> mitgehen + Delta/Preis-Divergenz 4 Std vor Start -> Delta-Richtung                             -                  60 Min  89 1.637 3.474 1.619   18  5268.0
+                  3 Paar                                                    ORB 5 nur bei RVOL < 0,9 + Delta Uebernacht -> mitgehen                             -            Stop 0,5 ATR 189 1.703 1.631 2.666   17 12111.0
+                  3 Paar           Delta erste 15 Min -> mitgehen + Delta/Preis-Divergenz letzte Stunde vor Start -> Delta-Richtung                             -            Sitzungsende 157 2.020 1.617 1.583   25 10346.0
+                  3 Paar                           Volumen-Spitze 3x -> mitgehen + Delta erste 30 Min extrem (Top 30 %) -> mitgehen                             -            Sitzungsende 140 1.603 2.299 1.687   20  8454.0
+     2 Tagesfilter gegen                                                           Delta erste 30 Min extrem (Top 30 %) -> mitgehen                  SMA200-Trend            Sitzungsende 132 1.624 1.598 1.063   24  7049.0
+                  3 Paar                                                    ORB 5 nur bei RVOL < 0,9 + Delta Uebernacht -> mitgehen                             -            Sitzungsende 190 1.774 1.572 3.179   17 12880.0
+                  3 Paar              Delta letzte Stunde vor Start extrem (Top 30 %) -> mitgehen + VWAP-Kreuz mit Volumen -> faden                             -            Sitzungsende 112 1.564 1.609 1.318   15  4917.0
+2 Tagesfilter zustimmend                                                                                   ORB 5 nur bei RVOL < 0,9                   SMA20-Trend            Stop 0,5 ATR 190 1.561 1.747 1.604   20 11829.0
+                  3 Paar                             Volumen-Spitze 3x -> mitgehen + Delta Uebernacht extrem (Top 30 %) -> mitgehen                             -            Sitzungsende 107 1.565 1.559 2.219   16  4802.0
+                  3 Paar Delta/Preis-Divergenz 4 Std vor Start -> Delta-Richtung + Uebernacht-Drift long ab 01:00 nach rotem Vortag                             -            Stop 0,5 ATR  76 1.558 2.658 2.371   17  9004.0
+                  3 Paar Delta/Preis-Divergenz 4 Std vor Start -> Delta-Richtung + Uebernacht-Drift long ab 02:00 nach rotem Vortag                             -            Stop 0,5 ATR  76 1.558 2.658 2.371   17  9004.0
+                  3 Paar Delta/Preis-Divergenz 4 Std vor Start -> Delta-Richtung + Uebernacht-Drift long ab 18:00 nach rotem Vortag                             -            Stop 0,5 ATR  76 1.558 2.658 2.371   17  9004.0
+                  3 Paar Delta/Preis-Divergenz 4 Std vor Start -> Delta-Richtung + Uebernacht-Drift long ab 03:00 nach rotem Vortag                             -            Stop 0,5 ATR  76 1.558 2.658 2.371   17  9004.0
+     2 Tagesfilter gegen                                                    Delta/Preis-Divergenz 4 Std vor Start -> Delta-Richtung Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 115 1.533 2.142 1.069   21  8856.0
+                  3 Paar        Delta erste 30 Min extrem (Top 30 %) -> mitgehen + Uebernacht-Drift long ab 18:00 nach rotem Vortag                             -            Stop 0,5 ATR  94 1.528 2.564 1.058   16  7033.0
+                  3 Paar        Delta erste 30 Min extrem (Top 30 %) -> mitgehen + Uebernacht-Drift long ab 02:00 nach rotem Vortag                             -            Stop 0,5 ATR  94 1.528 2.564 1.058   16  7033.0
+                  3 Paar        Delta erste 30 Min extrem (Top 30 %) -> mitgehen + Uebernacht-Drift long ab 03:00 nach rotem Vortag                             -            Stop 0,5 ATR  94 1.528 2.564 1.058   16  7033.0
+                  3 Paar        Delta erste 30 Min extrem (Top 30 %) -> mitgehen + Uebernacht-Drift long ab 01:00 nach rotem Vortag                             -            Stop 0,5 ATR  94 1.528 2.564 1.058   16  7033.0
+2 Tagesfilter zustimmend                                                                      Delta 4 Std vor Start extrem -> faden                   SMA20-Trend            Stop 0,5 ATR 171 1.877 1.525 1.071   28 11768.0
+2 Tagesfilter zustimmend                                                                                   ORB 5 nur bei RVOL < 0,9                   SMA50-Trend Stop 0,3 ATR / Ziel 0,6 187 1.505 1.587 1.122   20  7253.0
+2 Tagesfilter zustimmend                                                                                   ORB 5 nur bei RVOL < 0,9                   SMA20-Trend                  60 Min 190 1.494 1.586 1.222   20  5118.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 20 von 74 | Muenze: 23
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           588      0.046  0.914  0.897  0.861
+                         mit              588      0.036  0.918  0.903  0.879
+2 Regime                 Muenze          2324      0.048  0.911  0.880  0.881
+                         mit             2324      0.039  0.904  0.898  0.866
+2 Tagesfilter gegen      Muenze          4592      0.044  0.898  0.882  0.871
+                         mit             4592      0.015  0.868  0.909  0.748
+2 Tagesfilter zustimmend Muenze          4599      0.044  0.908  0.890  0.873
+                         mit             4599      0.057  0.940  0.888  1.006
+3 Paar                   Muenze         20202      0.047  0.890  0.873  0.852
+                         mit            20202      0.046  0.887  0.890  0.858
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.08 (60% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.07 (53% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.20 (47% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.87 (33% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.02 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.70 (20% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.72 (20% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.84 (30% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.95 (33% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.78 (20% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                                      Setup         Filter           Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                  3 Paar                                  RVOL 30 Min niedrig (<0,8) -> Richtung mitgehen + Absorption -> mit Delta              -      3 Tage halten  68 8.185 2.101 1.036   21  6922.0
+                  3 Paar          RVOL 5 Min hoch (>1,5) -> Richtung mitgehen + Delta 4 Std vor Start extrem (Top 30 %) -> mitgehen              -       1 Tag halten  71 2.299 1.987 1.379   16  4439.0
+                  3 Paar       Absorption (viel Volumen, kleine Kerze) -> gegen Delta + Taker-Quote 13:30-Fenster 4h z>1.0 -> faden              -       1 Tag halten  54 2.045 1.904 1.554   15  2959.0
+     2 Tagesfilter gegen                                                                       Taker-Quote Vortag z>1.0 -> mitgehen 5-Tage-Rendite      3 Tage halten 178 1.848 1.926 1.290   32 14252.0
+                  3 Paar                               Absorption -> mit Delta + Delta/Preis-Divergenz Uebernacht -> Delta-Richtung              -      3 Tage halten  56 3.421 1.814 1.209   15  5534.0
+                  3 Paar                                      Absorption -> mit Delta + Intraday-Momentum nur niedrige Unsicherheit              -      3 Tage halten  76 4.670 1.746 1.039   22  5664.0
+                  3 Paar         Delta erste 15 Min extrem (Top 30 %) -> mitgehen + Vortag hohes Volumen (>1,3) -> Vortagesrichtung              - 3 Tage, Stop 1 ATR  75 1.741 1.734 3.259   15  8660.0
+                  3 Paar                            Delta erste 15 Min extrem -> faden + CVD/Preis-Divergenz 3 Tage -> CVD-Richtung              -       1 Tag halten 123 2.585 1.686 1.553   30  6858.0
+                  3 Paar                     Delta/Preis-Divergenz erste 15 Min -> Delta-Richtung + VWAP-Kreuz mit Volumen -> faden              -      3 Tage halten 161 1.671 2.512 1.807   32 18980.0
+                  3 Paar                     Delta/Preis-Divergenz erste 15 Min -> Delta-Richtung + VWAP-Kreuz mit Volumen -> faden              - 3 Tage, Stop 1 ATR 161 1.806 1.651 1.335   32 15532.0
+                  3 Paar                            Delta erste 15 Min extrem -> faden + CVD/Preis-Divergenz 7 Tage -> CVD-Richtung              -       Stop 0,5 ATR 114 1.643 2.006 1.054   24  3584.0
+                  3 Paar                                             ORB 30 nur bei RVOL < 0,9 + Delta erste 15 Min extrem -> faden              -       1 Tag halten 229 1.630 1.660 1.237   35  8301.0
+                  3 Paar                                  RVOL 15 Min hoch (>1,5) -> Richtung mitgehen + Volumen-Spitze 5x -> faden              - 3 Tage, Stop 1 ATR 114 1.609 1.964 1.171   15 10806.0
+                  3 Paar        Neues Tagesextrem bei schwachem Volumen -> Umkehr + Vortag niedriges Volumen (<0,8) -> gegen Vortag              -      3 Tage halten 105 2.988 1.602 2.068   19 11319.0
+                  3 Paar                            Delta erste 30 Min extrem -> faden + CVD/Preis-Divergenz 3 Tage -> CVD-Richtung              -       1 Tag halten 122 1.594 1.680 1.403   32  4885.0
+                  3 Paar RVOL 30 Min hoch (>1,5) -> Richtung mitgehen + Delta letzte Stunde vor Start extrem (Top 30 %) -> mitgehen              -      3 Tage halten  73 4.119 1.582 1.382   19  7620.0
+                  3 Paar                Delta erste 15 Min extrem -> faden + Vortag Volumen sehr niedrig (z<-1) -> Vortagesrichtung              -       Sitzungsende  73 3.358 1.580 2.177   18  2252.0
+                  3 Paar  RVOL 5 Min hoch (>1,5) -> Richtung mitgehen + Delta letzte Stunde vor Start extrem (Top 30 %) -> mitgehen              - 3 Tage, Stop 1 ATR  75 2.415 1.580 1.609   16  6670.0
+                  3 Paar                          Taker-Quote Vortag z>1.0 -> mitgehen + CVD/Preis-Divergenz 3 Tage -> CVD-Richtung              - 3 Tage, Stop 1 ATR  96 1.822 1.575 3.389   23  8876.0
+                  3 Paar                     Delta/Preis-Divergenz erste 15 Min -> Delta-Richtung + VWAP-Kreuz mit Volumen -> faden              -       1 Tag halten 161 1.737 1.571 1.893   32  8236.0
+                  3 Paar RVOL 30 Min hoch (>1,5) -> Richtung mitgehen + Delta letzte Stunde vor Start extrem (Top 30 %) -> mitgehen              - 3 Tage, Stop 1 ATR  73 4.062 1.568 1.381   19  7557.0
+                  3 Paar                                           CVD/Preis-Divergenz 3 Tage -> CVD-Richtung + CVD 7 Tage -> faden              - 3 Tage, Stop 1 ATR  76 1.643 1.566 1.924   19  6081.0
+                  3 Paar                          Taker-Quote Vortag z>1.0 -> mitgehen + CVD/Preis-Divergenz 3 Tage -> CVD-Richtung              -      3 Tage halten  96 1.564 1.599 1.919   23  7315.0
+2 Tagesfilter zustimmend                                                                 CVD/Preis-Divergenz 7 Tage -> CVD-Richtung    SMA50-Trend       Stop 0,5 ATR 249 1.544 1.748 1.008   33  8309.0
+                  3 Paar                 Delta letzte Stunde vor Start extrem -> faden + CVD/Preis-Divergenz 7 Tage -> CVD-Richtung              - 3 Tage, Stop 1 ATR 123 2.119 1.539 1.063   20  8517.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 15 von 84 | Muenze: 23

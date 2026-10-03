@@ -444,3 +444,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Tagesfilter zustimmend: 10,4 % vs. 7,8 %, Auswahl 1,19 vs. 0,87 (leicht); Paare 10,2 % vs. 7,4 %, Auswahl-Median 2,12 aber nur 30 % > 1 (Ausreisser, ~60 Trades).
 - BTC: alles unter/gleich Muenze (1-2 %). Einziger Ausreisser "gelernter Donnerstag" (Einstieg 13:30 UTC bis 24:00: 1,68/1,39/1,49, 191 Trades) - 1 von 137, r299 fand bei Wochentagen nichts -> nur beobachten.
   → **Lektion 46: Weder andere Maerkte (Intermarket) noch Machine Learning noch gelernte Uhrzeiten liefern MNQ/BTC-intraday einen Vorteil ueber Zufall. ML lernt auf 1.000 Tagen nur Rauschen.**
+
+# Runde 306 (Zyklus 3): Volumen, Orderfluss, Uebernacht-Drift (~160 Setups; BTC mit ECHTEN Taker-Daten 5 Jahre + Halten 1-3 Tage)
+- MNQ allein 9,5 % vs. Muenze 8,8 %; zustimmend 12,5 % vs. 8,3 %, aber Auswahl-Test 0,53 (!) vs. Muenze 0,90; Paare UNTER Muenze. -> nichts.
+- NY-Fed-Uebernacht-Drift auf MNQ: long ab 18:00/01:00/02:00/03:00 = nur der allgemeine Long-Drift (PF ~1,0-1,2), "nach Verkaufsdruck am Schluss" SCHLECHTER (0,75-0,95).
+- BTC: allein 3,6 % vs. Muenze 4,6 %, auch mit 1-3 Tagen Halten. Echte Taker-Daten (CVD, Divergenz, Absorption, Taker-Quote) = kein Vorteil.
+  → **Lektion 47: Volumen und Orderfluss (auch ECHTER Kaeufer/Verkaeufer-Fluss bei BTC ueber 5 Jahre) sagen die naechsten Stunden/Tage nicht voraus. Bestaetigt r291 (MNQ-Ticks).**

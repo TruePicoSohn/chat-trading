@@ -76,6 +76,23 @@ def sim(PH, PL, P, ent, dr, ende, hold, stop, ziel, kost):
         r[s] = out - kost
     return r
 
+@numba.njit
+def sim_flach(PH, PL, P, ent, dr, hold, stop, kost):
+    # Krypto: ueber Sitzungsgrenzen halten (Matrix flach, Zeilen = aufeinanderfolgende UTC-Tage)
+    S = len(ent); r = np.full(S, np.nan); n = len(P)
+    for s in range(S):
+        if ent[s] < 0 or dr[s] == 0: continue
+        e = ent[s]; last = e + hold
+        if last >= n: continue
+        p0 = P[e]; out = (P[last] - p0) * dr[s]
+        if stop[s] > 0:
+            for k in range(e + 1, last + 1):
+                if dr[s] > 0 and PL[k] <= p0 - stop[s]: out = -stop[s]; break
+                if dr[s] < 0 and PH[k] >= p0 + stop[s]: out = -stop[s]; break
+        r[s] = out - kost
+    return r
+
+AUSSTIEGE_LANG = {"1 Tag halten": (1440, 0), "3 Tage halten": (4320, 0), "3 Tage, Stop 1 ATR": (4320, 1.0)}
 AUSSTIEGE = {"Sitzungsende": (0, 0, 0), "60 Min": (60, 0, 0), "Stop 0,3 ATR / Ziel 0,6": (0, 0.3, 0.6), "Stop 0,5 ATR": (0, 0.5, 0)}
 pf = lambda v: v[v > 0].sum() / max(-v[v < 0].sum(), 1e-9)
 
@@ -95,6 +112,17 @@ def bewerte(X, ent, dr, rng, kontrollen=True):
                 v = r[ok & (X["per"] == k)]; z["PF_" + lab] = round(pf(v), 3) if len(v) >= 8 else np.nan; z["n_" + lab] = len(v)
             z["Summe"] = round(np.nansum(r[ok]) * (X["usd"] or 1), 0)
             out.append(z)
+    if X["raster"] == "utc":
+        S, M = X["P"].shape; ef = np.where(ent >= 0, np.arange(S) * M + ent, -1)
+        if "Pf" not in X: X["Pf"], X["PHf"], X["PLf"] = X["P"].ravel(), X["PH"].ravel(), X["PL"].ravel()
+        for xn, (h, sk) in AUSSTIEGE_LANG.items():
+            for ko in (("mit", "Muenze") if kontrollen else ("mit",)):
+                d2 = dr if ko == "mit" else np.where(dr != 0, rng.choice(np.array([-1, 1]), len(dr)), 0)
+                r = sim_flach(X["PHf"], X["PLf"], X["Pf"], ef, d2, h, sk * a, X["kost"]); ok = ~np.isnan(r) & ((sk == 0) | (a > 0))
+                z = dict(Ausstieg=xn, Kontrolle=ko, N=int(ok.sum()))
+                for k, lab in enumerate("LPT"):
+                    v = r[ok & (X["per"] == k)]; z["PF_" + lab] = round(pf(v), 3) if len(v) >= 8 else np.nan; z["n_" + lab] = len(v)
+                z["Summe"] = round(np.nansum(r[ok]), 0); out.append(z)
     return out
 
 def bericht(R, titel, gruppe=("Ebene",)):
