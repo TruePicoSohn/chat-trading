@@ -1,0 +1,108 @@
+/home/user/chat-trading/backtest/nacht/r359.py:21: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+NY-Vormittag 56s, Trades 1740991
+/home/user/chat-trading/backtest/nacht/r359.py:21: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+/home/user/chat-trading/backtest/nacht/r359.py:21: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+NY-Nachmittag 86s, Trades 2590849
+/home/user/chat-trading/backtest/nacht/r359.py:21: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+/home/user/chat-trading/backtest/nacht/r359.py:21: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+London 108s, Trades 3142730
+/home/user/chat-trading/backtest/nacht/r359.py:21: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+Asien 125s, Trades 3437986
+
+Median Profitfaktor je Sitzung / Signal / Filter (alle Einstiegs-/Stop-/CRV-Varianten):
+Filter                                         alle  an Key-Level <=1,5  an Key-Level <=4  kein Key-Level (>4)
+Sitzung       Signal                 Richtung                                                                 
+Asien         Doppel-POC             gegen     0.60                0.47              0.47                 0.62
+                                     mit       0.74                0.66              0.74                 0.73
+              Einzel-POC (Kontrolle) gegen     0.55                0.55              0.56                 0.55
+                                     mit       0.76                0.86              0.78                 0.75
+London        Doppel-POC             gegen     0.53                0.52              0.50                 0.53
+                                     mit       0.68                1.02              0.82                 0.66
+              Einzel-POC (Kontrolle) gegen     0.57                0.54              0.56                 0.57
+                                     mit       0.72                0.74              0.78                 0.72
+NY-Nachmittag Doppel-POC             gegen     0.44                0.59              0.55                 0.44
+                                     mit       0.64                0.74              0.67                 0.64
+              Einzel-POC (Kontrolle) gegen     0.51                0.48              0.51                 0.51
+                                     mit       0.70                0.70              0.66                 0.70
+NY-Vormittag  Doppel-POC             gegen     0.48                0.48              0.42                 0.48
+                                     mit       0.71                0.73              0.76                 0.70
+              Einzel-POC (Kontrolle) gegen     0.52                0.50              0.50                 0.53
+                                     mit       0.72                0.72              0.72                 0.72
+
+Anteil bestanden (PF > 1,1 Lernen UND Test): Doppel-POC vs Einzel-POC je Filter
+Signal                  Doppel-POC  Einzel-POC (Kontrolle)
+Filter                                                    
+alle                           0.0                     0.0
+an Key-Level <=1,5             1.7                     0.0
+an Key-Level <=4               0.0                     0.0
+kein Key-Level (>4)            0.0                     0.0
+nur PDH (<=4)                  6.6                     1.0
+nur PDL (<=4)                  0.0                     2.1
+nur POC (<=4)                  1.6                     3.1
+nur VAH (<=4)                  0.8                     0.0
+nur VAL (<=4)                  6.3                     0.0
+nur VWAP Sitzung (<=4)         2.3                     0.0
+nur VWAP Woche (<=4)           1.3                     0.0
+nur pwPOC (<=4)                1.5                     4.3
+nur pwVAH (<=4)                0.0                     0.0
+nur pwVAL (<=4)                3.0                     0.0
+
+Top 15 Doppel-POC (mind. 40 Trades) nach PF Lernen:
+                                                                                       Strategie            Zeitraum  Trades_je_Tag Winrate  Profitfaktor  PF_Lernen  PF_Test  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Rueckgang
+ NY-Nachmittag | Doppel-POC | mit | Tol 1 | E3 Markt | Stop hinter POC | CRV 1:3 | nur VAH (<=4) 2026-01 bis 2026-09           0.22     36%          1.73       3.80     0.40         1.1                4                 7         111                -48                    3                  241           -104
+ NY-Nachmittag | Doppel-POC | mit | Tol 1 | E3 Markt | Stop hinter POC | CRV 1:2 | nur VAH (<=4) 2026-01 bis 2026-09           0.23     44%          1.56       3.56     0.40         0.7                4                 7          72                -48                    4                  152            -92
+ London | Doppel-POC | mit | Tol 0 | E3 Markt | Stop hinter Kerze | CRV 1:3 | an Key-Level <=1,5 2026-01 bis 2026-09           0.22     32%          1.48       2.06     0.93         1.3                3                12         128                -64                    2                  144           -245
+NY-Vormittag | Doppel-POC | mit | Tol 0 | E3 Markt | Stop hinter Kerze | CRV 1:3 | nur POC (<=4) 2025-09 bis 2026-09           0.16     38%          1.53       1.96     0.90         1.0                4                 7         135                -63                    3                  237           -152
+    London | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter Kerze | CRV 1:2 | an Key-Level <=4 2026-01 bis 2026-09           0.51     37%          1.00       1.77     0.47         0.0                7                20          98               -114                    5                  238           -665
+NY-Vormittag | Doppel-POC | mit | Tol 0 | E3 Markt | Stop hinter Kerze | CRV 1:3 | nur VAL (<=4) 2025-09 bis 2026-09           0.15     34%          1.08       1.75     0.37         0.2                5                 9          94                -74                    4                  199           -216
+  London | Doppel-POC | gegen | Tol 1 | E2 Stop | Stop hinter Kerze | CRV 1:3 | an Key-Level <=4 2026-01 bis 2026-09           0.72     34%          1.33       1.69     0.93         4.0                4                10         149               -110                    4                  266           -295
+ NY-Nachmittag | Doppel-POC | mit | Tol 1 | E3 Markt | Stop hinter POC | CRV 1:1 | nur VAH (<=4) 2026-01 bis 2026-09           0.24     56%          0.93       1.69     0.32        -0.1                5                 3          34                -26                    3                   63            -78
+  NY-Nachmittag | Doppel-POC | mit | Tol 1 | E2 Stop | Stop hinter POC | CRV 1:2 | nur PDH (<=4) 2026-01 bis 2026-08           0.22     51%          1.86       1.67     3.01         1.3                4                 3          71                -27                    5                  162            -27
+      London | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:2 | an Key-Level <=4 2026-01 bis 2026-09           0.53     43%          1.13       1.67     0.71         0.8                7                10          99                -85                    6                  199           -351
+      London | Doppel-POC | mit | Tol 1 | E3 Markt | Stop hinter Kerze | CRV 1:1 | nur VAL (<=4) 2026-01 bis 2026-09           0.23     49%          0.79       1.66     0.47        -0.5                4                 4          70                -48                    3                   70           -204
+ NY-Nachmittag | Doppel-POC | mit | Tol 1 | E3 Markt | Stop hinter POC | CRV 1:2 | nur PDH (<=4) 2026-01 bis 2026-08           0.25     45%          1.70       1.64     1.97         0.9                4                 4          64                -22                    6                  167            -53
+    London | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter Kerze | CRV 1:1 | an Key-Level <=4 2026-01 bis 2026-09           0.53     55%          1.04       1.52     0.69         0.3                7                 8          73               -114                    6                  192           -385
+NY-Vormittag | Doppel-POC | mit | Tol 0 | E3 Markt | Stop hinter Kerze | CRV 1:2 | nur POC (<=4) 2025-09 bis 2026-09           0.17     43%          1.32       1.47     1.07         0.6                4                 7          88                -63                    4                  153           -128
+ NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter Kerze | CRV 1:2 | nur POC (<=4) 2025-09 bis 2026-09           0.15     41%          1.21       1.45     0.78         0.4                4                 7         123                -60                    3                  188           -175
+Auswahl-Test: Top 15 -> PF Test Median 0.71
+
+Dein Setup im Kern (Doppel-POC, mit, Tol 0, E2, Stop hinter POC, CRV 1:3) je Sitzung und Filter:
+                                                                                              Strategie            Zeitraum  Trades_je_Tag Winrate  Profitfaktor  PF_Lernen  PF_Test  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Rueckgang
+                          Asien | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | alle 2026-01 bis 2026-09           2.94     24%          0.75       0.78     0.72       -10.1                4                18         139               -170                    4                  235          -1631
+            Asien | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=1,5 2026-01 bis 2026-09           0.18     21%          0.76       0.28     1.97        -0.6                1                 8          77                -30                    1                   77           -184
+              Asien | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2026-01 bis 2026-09           0.51     27%          0.87       0.60     1.27        -0.8                3                20         105                -63                    3                  182           -446
+           Asien | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | kein Key-Level (>4) 2026-01 bis 2026-09           2.43     24%          0.73       0.82     0.63        -9.3                4                14         139               -170                    4                  235          -1462
+        Asien | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur VWAP Sitzung (<=4) 2026-01 bis 2026-09           0.16     28%          0.93       1.12     0.60        -0.1                3                11          77                -32                    3                  109           -179
+                         London | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | alle 2026-01 bis 2026-09           4.67     23%          0.68       0.70     0.66       -22.7                5                25         229               -193                    4                  246          -4284
+           London | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=1,5 2026-01 bis 2026-09           0.20     30%          1.11       1.67     0.67         0.3                2                10         113                -36                    2                  113           -197
+             London | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2026-01 bis 2026-09           0.52     29%          0.95       1.27     0.65        -0.4                5                13         113                -85                    4                  195           -469
+          London | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | kein Key-Level (>4) 2026-01 bis 2026-09           4.15     22%          0.65       0.65     0.66       -22.4                5                28         210               -177                    3                  244          -4228
+                London | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur VAH (<=4) 2026-01 bis 2026-08           0.08     20%          0.41       1.00     0.00        -0.6                1                 6          32                -30                    1                   32           -123
+       London | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur VWAP Sitzung (<=4) 2026-01 bis 2026-09           0.12     23%          0.72       1.04     0.34        -0.5                3                12         113                -36                    3                  183           -246
+                  NY-Nachmittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | alle 2026-01 bis 2026-09           8.23     22%          0.65       0.64     0.68       -34.8                5                31         157               -295                    2                  188          -6513
+    NY-Nachmittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=1,5 2026-01 bis 2026-09           0.27     27%          1.05       1.15     0.85         0.1                2                11         175                -48                    2                  175           -185
+      NY-Nachmittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2026-01 bis 2026-09           0.72     24%          0.77       0.91     0.54        -1.9                3                12         175                -63                    4                  175           -426
+   NY-Nachmittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | kein Key-Level (>4) 2026-01 bis 2026-09           7.51     22%          0.64       0.62     0.69       -32.8                4                28         127               -281                    2                  173          -6183
+         NY-Nachmittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur VAH (<=4) 2026-01 bis 2026-09           0.09     25%          1.27       1.96     0.45         0.3                2                 6          94                -33                    3                  136            -88
+         NY-Nachmittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur PDL (<=4) 2026-01 bis 2026-09           0.08      7%          0.11       0.00     0.29        -1.2                1                 9          28                -48                    1                   28           -198
+NY-Nachmittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur VWAP Sitzung (<=4) 2026-01 bis 2026-09           0.16     10%          0.39       0.48     0.24        -1.4                1                16          82                -39                    2                  103           -307
+                   NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | alle 2025-09 bis 2026-09          11.21     23%          0.71       0.70     0.74       -40.4                4                25         244               -261                    4                  244         -11140
+     NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=1,5 2025-09 bis 2026-09           0.48     26%          0.69       0.56     0.94        -1.9                3                 9          77                -71                    4                  110           -591
+       NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2025-09 bis 2026-09           1.21     26%          0.80       0.79     0.81        -3.0                5                14         119                -74                    4                  252           -828
+    NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | kein Key-Level (>4) 2025-09 bis 2026-09          10.00     23%          0.70       0.69     0.73       -37.4                4                28         152               -311                    3                  212         -10317
+          NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur VAH (<=4) 2025-09 bis 2026-09           0.15     20%          0.76       0.94     0.36        -0.4                2                14         113                -43                    2                  113           -198
+          NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur VAL (<=4) 2025-09 bis 2026-09           0.14     26%          0.75       0.85     0.56        -0.5                3                 6          47                -45                    5                  154           -248
+          NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur POC (<=4) 2025-09 bis 2026-09           0.15     26%          0.94       1.19     0.48        -0.1                2                 8          77                -40                    2                  142           -134
+          NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur PDH (<=4) 2025-09 bis 2026-08           0.11     28%          0.75       0.59     1.11        -0.3                2                 5          59                -36                    2                   59           -160
+          NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur PDL (<=4) 2025-10 bis 2026-09           0.09     17%          0.47       0.15     1.12        -0.7                1                13          44                -50                    2                   64           -267
+        NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur pwVAH (<=4) 2025-09 bis 2026-09           0.06     35%          0.98       2.00     0.00        -0.0                3                 6          62                -31                    4                  117            -96
+        NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur pwVAL (<=4) 2025-09 bis 2026-09           0.06     25%          1.05       1.42     0.45         0.0                1                 3          58                -26                    1                   58            -40
+        NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur pwPOC (<=4) 2025-09 bis 2026-09           0.08     27%          0.88       0.76     1.13        -0.1                2                 7          73                -42                    2                   73           -125
+ NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur VWAP Sitzung (<=4) 2025-09 bis 2026-09           0.29     30%          0.89       0.66     1.28        -0.4                3                10         107                -39                    3                  107           -218
+   NY-Vormittag | Doppel-POC | mit | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | nur VWAP Woche (<=4) 2025-09 bis 2026-09           0.09     21%          0.53       0.33     0.82        -0.5                1                 8          41                -45                    1                   41           -144

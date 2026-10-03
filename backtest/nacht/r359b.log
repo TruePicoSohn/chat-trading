@@ -1,0 +1,110 @@
+/home/user/chat-trading/backtest/nacht/r359b.py:22: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+NY-Vormittag 53s, Trades 788620
+/home/user/chat-trading/backtest/nacht/r359b.py:22: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+/home/user/chat-trading/backtest/nacht/r359b.py:22: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+NY-Nachmittag 82s, Trades 1150265
+/home/user/chat-trading/backtest/nacht/r359b.py:22: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+/home/user/chat-trading/backtest/nacht/r359b.py:22: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+London 103s, Trades 1370679
+/home/user/chat-trading/backtest/nacht/r359b.py:22: RuntimeWarning: All-NaN slice encountered
+  mc = pd.Series(pxx).groupby(tsx // 60000 * 60).last(); off = np.nanmedian(mc.to_numpy() - LV.c.reindex(mc.index.to_numpy()).to_numpy())
+Asien 117s, Trades 1488748
+
+Median Profitfaktor je Sitzung / Signal / Filter (alle Einstiegs-/Stop-/CRV-Varianten):
+Filter                                                  alle  an Key-Level <=1,5  an Key-Level <=4  kein Key-Level (>4)
+Sitzung       Stufe             Signal                                                                                 
+Asien         A Div             Doppel-POC              0.54                0.41              0.74                 0.48
+                                Einzel-POC (Kontrolle)  0.74                0.70              0.66                 0.74
+              B Div+POC Koerper Doppel-POC              0.48                 NaN              2.33                 0.38
+                                Einzel-POC (Kontrolle)  0.76                0.72              0.74                 0.76
+              C Div+POC+Docht   Doppel-POC              0.50                 NaN              1.91                 0.40
+                                Einzel-POC (Kontrolle)  0.76                0.76              0.76                 0.76
+              D Div beide       Doppel-POC              0.72                 NaN               NaN                 0.55
+London        A Div             Doppel-POC              0.60                0.41              0.87                 0.56
+                                Einzel-POC (Kontrolle)  0.66                0.70              0.68                 0.66
+              B Div+POC Koerper Doppel-POC              0.68                 NaN              1.27                 0.66
+                                Einzel-POC (Kontrolle)  0.70                0.68              0.68                 0.70
+              C Div+POC+Docht   Doppel-POC              0.76                 NaN              1.23                 0.73
+                                Einzel-POC (Kontrolle)  0.71                0.74              0.70                 0.70
+              D Div beide       Doppel-POC              0.74                 NaN               NaN                 0.78
+NY-Nachmittag A Div             Doppel-POC              0.57                0.50              0.44                 0.59
+                                Einzel-POC (Kontrolle)  0.64                0.57              0.58                 0.64
+              B Div+POC Koerper Doppel-POC              0.62                0.30              0.38                 0.66
+                                Einzel-POC (Kontrolle)  0.68                0.62              0.62                 0.68
+              C Div+POC+Docht   Doppel-POC              0.64                0.33              0.36                 0.66
+                                Einzel-POC (Kontrolle)  0.68                0.60              0.62                 0.68
+              D Div beide       Doppel-POC              0.74                 NaN              0.55                 0.80
+NY-Vormittag  A Div             Doppel-POC              0.66                0.50              0.50                 0.68
+                                Einzel-POC (Kontrolle)  0.68                0.68              0.67                 0.68
+              B Div+POC Koerper Doppel-POC              0.64                0.50              0.57                 0.64
+                                Einzel-POC (Kontrolle)  0.70                0.72              0.69                 0.70
+              C Div+POC+Docht   Doppel-POC              0.65                0.57              0.59                 0.63
+                                Einzel-POC (Kontrolle)  0.70                0.74              0.70                 0.70
+              D Div beide       Doppel-POC              0.61                0.53              0.37                 0.64
+
+Anteil bestanden (PF > 1,1 Lernen UND Test): Doppel-POC vs Einzel-POC je Filter
+Signal                  Doppel-POC  Einzel-POC (Kontrolle)
+Filter                                                    
+alle                           0.5                     0.0
+an Key-Level <=1,5             0.0                     0.0
+an Key-Level <=4              12.1                     0.0
+kein Key-Level (>4)            0.5                     0.0
+nur PDH (<=4)                  1.7                     2.1
+nur PDL (<=4)                  0.0                     0.0
+nur POC (<=4)                  0.0                     0.0
+nur VAH (<=4)                  9.5                     2.1
+nur VAL (<=4)                  0.0                     0.0
+nur VWAP Sitzung (<=4)         0.0                     0.0
+nur VWAP Woche (<=4)           0.0                     0.0
+nur pwPOC (<=4)                0.0                     0.0
+nur pwVAH (<=4)                0.0                     7.9
+nur pwVAL (<=4)                0.0                     4.2
+
+Je Stufe (alle Sitzungen, Filter alle): Median PF / Anteil bestanden
+                                             PF  bestanden  Trades_Tag
+Stufe             Signal                                              
+A Div             Doppel-POC              0.580      0.000       2.775
+                  Einzel-POC (Kontrolle)  0.675      0.000      53.230
+B Div+POC Koerper Doppel-POC              0.620      0.000       0.860
+                  Einzel-POC (Kontrolle)  0.710      0.000      28.000
+C Div+POC+Docht   Doppel-POC              0.640      0.000       0.790
+                  Einzel-POC (Kontrolle)  0.710      0.000      26.510
+D Div beide       Doppel-POC              0.665      0.026       0.235
+
+Top 15 Doppel-POC (mind. 30 Trades) nach PF Lernen:
+                                                                                                      Strategie            Zeitraum  Trades_je_Tag Winrate  Profitfaktor  PF_Lernen  PF_Test  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Rueckgang
+                    Asien | Doppel-POC | A Div | Tol 1 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2026-01 bis 2026-09           0.29     32%          1.36       1.44     1.29         1.0                4                 7          82                -33                    4                  184            -93
+                   London | Doppel-POC | A Div | Tol 1 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2026-01 bis 2026-09           0.36     29%          0.98       1.40     0.60        -0.1                4                 7          85                -69                    2                  138           -161
+               NY-Nachmittag | Doppel-POC | D Div beide | Tol 0 | E3 Markt | Stop hinter Kerze | CRV 1:2 | alle 2026-01 bis 2026-09           0.16     30%          0.65       1.32     0.16        -0.7                3                11          42                -39                    3                   90           -268
+                   London | Doppel-POC | C Div+POC+Docht | Tol 1 | E2 Stop | Stop hinter Kerze | CRV 1:3 | alle 2026-01 bis 2026-09           0.86     31%          1.15       1.20     1.05         2.3                5                11         166               -107                    4                  387           -304
+NY-Nachmittag | Doppel-POC | D Div beide | Tol 1 | E3 Markt | Stop hinter Kerze | CRV 1:3 | kein Key-Level (>4) 2026-01 bis 2026-09           0.46     31%          1.08       1.18     0.90         0.5                4                11          86                -78                    3                  174           -205
+       London | Doppel-POC | D Div beide | Tol 1 | E3 Markt | Stop hinter Kerze | CRV 1:3 | kein Key-Level (>4) 2026-01 bis 2026-09           0.23     32%          1.11       1.17     1.03         0.4                2                 6          85                -31                    3                  120           -130
+    London | Doppel-POC | C Div+POC+Docht | Tol 1 | E2 Stop | Stop hinter Kerze | CRV 1:3 | kein Key-Level (>4) 2026-01 bis 2026-09           0.76     30%          1.11       1.17     1.02         1.6                4                11         166               -107                    3                  344           -314
+               NY-Nachmittag | Doppel-POC | D Div beide | Tol 0 | E3 Markt | Stop hinter Kerze | CRV 1:3 | alle 2026-01 bis 2026-09           0.16     23%          0.69       1.17     0.24        -0.7                2                11          56                -39                    3                   82           -232
+                   Asien | Doppel-POC | A Div | Tol 1 | E3 Markt | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2026-01 bis 2026-09           0.32     25%          1.01       1.16     0.87         0.0                3                 8          70                -26                    3                  111           -113
+                    Asien | Doppel-POC | A Div | Tol 1 | E2 Stop | Stop hinter POC | CRV 1:2 | an Key-Level <=4 2026-01 bis 2026-09           0.29     36%          1.05       1.15     0.94         0.1                4                 7          51                -33                    4                  119            -93
+                  Asien | Doppel-POC | A Div | Tol 1 | E2 Stop | Stop hinter Kerze | CRV 1:2 | an Key-Level <=4 2026-01 bis 2026-09           0.28     40%          1.12       1.14     1.11         0.5                4                 7          81                -49                    4                  182           -174
+                  Asien | Doppel-POC | A Div | Tol 1 | E2 Stop | Stop hinter Kerze | CRV 1:3 | an Key-Level <=4 2026-01 bis 2026-09           0.28     31%          1.18       1.13     1.22         0.8                4                 7          88                -49                    4                  278           -174
+                   London | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter Kerze | CRV 1:3 | alle 2026-01 bis 2026-09           0.36     29%          1.04       1.10     0.94         0.3                3                 7         138                -64                    2                  233           -333
+ NY-Vormittag | Doppel-POC | C Div+POC+Docht | Tol 1 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=1,5 2025-09 bis 2026-09           0.12     28%          0.98       1.10     0.77        -0.0                3                 6          70                -35                    3                  102            -88
+   NY-Vormittag | Doppel-POC | C Div+POC+Docht | Tol 1 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2025-09 bis 2026-09           0.25     29%          0.92       1.10     0.66        -0.2                5                 9         123                -36                    5                  156           -160
+Auswahl-Test: Top 15 -> PF Test Median 0.94
+
+Dein Setup im Kern (Doppel-POC, Stufe C, Tol 0, E2, Stop hinter POC, CRV 1:3) je Sitzung und Filter:
+                                                                                                       Strategie            Zeitraum  Trades_je_Tag Winrate  Profitfaktor  PF_Lernen  PF_Test  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Rueckgang
+                       Asien | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | alle 2026-01 bis 2026-09           0.23     26%          0.62       0.34     1.25        -1.1                2                 7          37                -41                    3                   73           -271
+        Asien | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | kein Key-Level (>4) 2026-01 bis 2026-09           0.18     18%          0.37       0.26     0.61        -1.7                1                 9          37                -41                    1                   37           -304
+                      London | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | alle 2026-01 bis 2026-09           0.37     22%          0.58       0.55     0.64        -2.3                3                19          94                -56                    2                  149           -529
+       London | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | kein Key-Level (>4) 2026-02 bis 2026-09           0.33     21%          0.53       0.44     0.72        -2.3                2                18          58                -56                    2                   96           -492
+               NY-Nachmittag | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | alle 2026-01 bis 2026-09           0.53     21%          0.57       0.56     0.57        -2.5                3                17          59                -43                    2                   82           -573
+   NY-Nachmittag | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2026-01 bis 2026-08           0.07     15%          0.31       0.23     0.55        -0.6                1                 6          26                -31                    1                   26           -128
+NY-Nachmittag | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | kein Key-Level (>4) 2026-01 bis 2026-09           0.46     22%          0.61       0.63     0.58        -2.0                2                14          59                -43                    2                   60           -448
+                NY-Vormittag | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | alle 2025-09 bis 2026-09           0.92     21%          0.65       0.77     0.53        -3.8                3                17          88                -66                    4                  122          -1125
+  NY-Vormittag | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=1,5 2025-09 bis 2026-09           0.04     30%          0.95       1.13     0.76        -0.0                1                 3          37                -22                    1                   37            -35
+    NY-Vormittag | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | an Key-Level <=4 2025-09 bis 2026-09           0.08     29%          0.89       1.37     0.67        -0.1                2                 6          40                -38                    2                   66            -91
+ NY-Vormittag | Doppel-POC | C Div+POC+Docht | Tol 0 | E2 Stop | Stop hinter POC | CRV 1:3 | kein Key-Level (>4) 2025-09 bis 2026-09           0.84     20%          0.63       0.74     0.51        -3.7                3                17          88                -66                    3                  102          -1074

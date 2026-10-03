@@ -766,3 +766,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Ergebnis alle Sitzungen, Steine 4-32 Ticks: PF 0,18-0,80, Winrate 19-31 %, z. B. NY-Vormittag 32 Ticks: 27 Trades/Tag, PF 0,77, -105 $/Tag je MNQ; 16 Ticks: 110 Trades/Tag, PF 0,61.
 - Strukturfilter wirkungslos (streng = nur BOS = ohne Struktur). Gegen die Struktur PF bis 1,12 (London 24-32 Ticks), Test 0,94-1,09 -> Zufall.
   → **Lektion 90: Renko-Trendfolge mit Ruecksetzer-Einstieg ist bei MNQ nach Kosten klar negativ; Renko-Steine sind im Rauschen zu klein, die Struktur hilft nicht.**
+### Runde 359/359b: Doppel-POC (2 Kerzen gleicher POC) + Key-Level, dann Doppel-POC-Absorption mit Delta-Divergenz, 500t, MNQ-Ticks, alle Sitzungen
+- 359 Doppel-POC allein: Median PF 0,65-0,76 je Sitzung, nicht besser als Einzel-POC (0,72); Key-Level aendert nichts; Auswahl-Test Top 15 PF Test 0,71.
+- 359b mit Delta-Divergenz / POC unter Koerper / Docht-Delta: Doppel-POC PF 0,58-0,67 (Einzel-POC 0,68-0,71) -> das "Doppel" macht es eher schlechter.
+  Kern-Setup (Stufe C, E2, Stop hinter POC, 1:3): PF 0,57-0,65, 0,2-0,9 Trades/Tag. Auswahl-Test Top 15: PF Test 0,94.
+  → **Lektion 91: Doppel-POC (auch mit Absorption + Delta-Divergenz + Key-Level) hat auf 500t-MNQ keine Kante.**
