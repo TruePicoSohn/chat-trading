@@ -1,0 +1,37 @@
+                                         Regel  erste_Ausz  Wochen  Evals  Auszahl  Netto_Med  Netto_Mittel  Netto_25
+                        Basis (Plan wie heute)       0.780    11.7   1.70     2.52       1923          3177       617
+                    A Tagesverlust-Stopp 300 $       0.750    16.1   2.50     2.79       4870          3457        15
+                    A Tagesverlust-Stopp 500 $       0.771    11.6   1.62     2.32       1505          2990       160
+                    A Tagesverlust-Stopp 750 $       0.780    11.7   1.70     2.52       1923          3177       617
+                   A Tagesverlust-Stopp 1000 $       0.780    11.7   1.70     2.52       1923          3177       617
+                   A Tagesverlust-Stopp 1500 $       0.780    11.7   1.70     2.52       1923          3177       617
+      B Polster: 1x bis 1.000 Polster, dann 2x       0.617    15.4   3.64     1.76        210          2195      -300
+   B Polster: 0,5x unter 800 Polster, sonst 1x       0.944    15.2   1.42     3.25       3442          4398      1231
+B Polster: 0,5x < 800, 1x < 2.500, 2x darueber       0.944    15.2   1.42     3.25       3180          4400      1231
+            B Polster: 1x bis 2.000, dann 1,5x       0.792    11.9   1.71     2.29       1350          2991         9
+              B Polster: 1x bis 3.000, dann 2x       0.780    11.7   1.70     2.42       1923          3037       617
+           B Polster: 0,5x unter 1.200 Polster       0.901    16.0   1.38     3.56       4966          4527      1635
+                     C Eval 1.0x / Funded 0.5x       0.973    14.4   1.70     4.27       4709          4260      2491
+                     C Eval 1.0x / Funded 1.5x       0.545    10.6   1.70     1.50        390          2111      -150
+                     C Eval 1.5x / Funded 0.5x       0.916    14.9   2.45     3.98       3980          3847      1966
+                     C Eval 1.5x / Funded 1.0x       0.699    10.6   2.45     2.30       1873          2866      -150
+                     C Eval 1.5x / Funded 1.5x       0.569    10.0   2.45     1.80        393          2581      -300
+                     C Eval 2.0x / Funded 0.5x       0.912    15.2   4.32     3.54       2781          3040      1116
+                     C Eval 2.0x / Funded 1.0x       0.764    11.1   4.32     2.22       1393          2536      -150
+                     C Eval 2.0x / Funded 1.5x       0.639    10.6   4.32     1.76        344          2171      -450
+                     C Eval 3.0x / Funded 0.5x       0.929    19.9  13.71     3.40       1406          1817      -519
+                     C Eval 3.0x / Funded 1.0x       0.919    19.3  13.71     3.37       2692          2985       823
+                     C Eval 3.0x / Funded 1.5x       0.780    21.1  13.71     2.25       -150          1464     -1500
+        D Pause 1 Tag(e) nach Verlust >= 500 $       0.796    12.0   1.74     2.50       1923          3160       474
+        D Pause 2 Tag(e) nach Verlust >= 500 $       0.760    12.1   1.73     2.47       1635          3091       416
+       D Pause 1 Tag(e) nach Verlust >= 1000 $       0.780    11.7   1.70     2.52       1923          3177       617
+       D Pause 2 Tag(e) nach Verlust >= 1000 $       0.780    11.7   1.70     2.52       1923          3177       617
+       D Pause 1 Tag(e) nach Verlust >= 1500 $       0.780    11.7   1.70     2.52       1923          3177       617
+       D Pause 2 Tag(e) nach Verlust >= 1500 $       0.780    11.7   1.70     2.52       1923          3177       617
+                  E Wochen-Verlustgrenze 750 $       0.790    12.6   1.88     2.75       1923          3556       684
+                 E Wochen-Verlustgrenze 1000 $       0.800    11.9   1.69     2.69       1923          3449       619
+                 E Wochen-Verlustgrenze 1500 $       0.780    11.7   1.70     2.52       1923          3177       617
+                 E Wochen-Verlustgrenze 2000 $       0.780    11.7   1.70     2.52       1923          3177       617
+     F nach Auszahlung 0.5x bis Polster 1000 $       0.780    11.7   1.70     2.62       2502          3279       638
+     F nach Auszahlung 0.5x bis Polster 1500 $       0.780    11.7   1.70     3.05       2912          3997       660
+    F nach Auszahlung 0.75x bis Polster 1000 $       0.780    11.7   1.70     2.35       1663          2902       638

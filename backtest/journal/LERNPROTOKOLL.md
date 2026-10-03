@@ -566,3 +566,17 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Luecke, runde Marken 10/50 $, Vortagslage, 10:00-Wende)
 - allein 2,6 % vs. Muenze 1,7 % (unter der Zufallsregel-Messlatte), Auswahl 0,89 vs. 0,98; nur Wochentags-Zufaelle (Mo short, Fr long) oben.
   → **Lektion 64: Gold-typische Zeitpunkte (Fixing, COMEX-Eroeffnung, Shanghai) geben dem Gold-Bot keinen neuen Baustein.**
+
+# Runde 325 (Zyklus 21): KONTO-REGELN fuer Lucid 50K Flex (Tagesverlust-Stopp, Polster-Groesse, Eval-/Funded-Groesse, Pause, Wochenlimit, nach Auszahlung kleiner)
+- Tagesverlust-Stopp >= 750 $ und Pausen ab 1.000 $ greifen nie (Plan-Tage sind kleiner); 300/500 $ schaden (mehr Evals bzw. weniger Netto im Mittel).
+- **Groesse im FUNDED-Konto ist der groesste Hebel:** Eval 1x / Funded 0,5x: erste Auszahlung 97 % (statt 78 %), 4,3 Auszahlungen (2,5), Netto Median 4.709 $ (1.923), 25 %-Quantil 2.491 $ (617).
+  Groesser handeln (Eval 2-3x, Funded 1,5x) ist durchweg SCHLECHTER (mehr Evals, mehr Platzer).
+- **r325b umsetzbar (ganze Kontrakte), Eval = voller Plan:**
+| Funded-Aufstellung | erste Auszahlung | Wochen bis Geld | Auszahlungen | geplatzt | Netto Median | Mittel | schlechteste 25 % |
+|---|---|---|---|---|---|---|---|
+| voll L2 P2 C1 B1 W1 N1 I1 (heute) | 78 % | 11,7 | 2,52 | 70 % | 1.923 $ | 3.177 $ | 617 $ |
+| **L1 P1 C1 B1 W1 N1 I1** | **92 %** | 13,0 | **3,47** | 58 % | **3.021 $** | **3.750 $** | **1.490 $** |
+| P1 W1 C1 B1 | 96 % | 15,9 | 3,68 | 47 % | 3.484 $ | 3.819 $ | 1.405 $ |
+| L1 P1 | 95 % | 15,9 | 3,81 | 40 % | 3.449 $ | 3.128 $ | 2.417 $ |
+  Mechanismus: jede Auszahlung ist gedeckelt (max. 2.000 $, 50 % des Gewinns) und die Verlustgrenze zieht nach -> Ueberleben zaehlt mehr als Groesse. Preis: erstes Geld ~1-4 Wochen spaeter.
+  → **Lektion 65: Bei Lucid Flex im Funded-Konto KLEINER handeln als in der Eval. Empfehlung: Eval voll (L2 P2 ...), Funded L1 P1 (Rest gleich). Einfach, ohne neue Strategie, logisch begruendet.**
