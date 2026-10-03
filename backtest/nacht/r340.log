@@ -1,0 +1,104 @@
+MNQ 24 Setups 3s
+MNQ fertig 4s
+BTC 24 Setups 6s
+BTC fertig 11s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze            96      0.010  0.948  0.930  0.932
+                         mit               96      0.083  0.937  0.950  0.941
+2 Regime                 Muenze           384      0.096  0.963  0.948  0.929
+                         mit              384      0.070  0.952  0.956  0.952
+2 Tagesfilter gegen      Muenze           768      0.059  0.952  0.954  0.983
+                         mit              768      0.043  0.948  0.958  0.782
+2 Tagesfilter zustimmend Muenze           768      0.082  0.944  0.953  0.942
+                         mit              768      0.104  0.933  0.948  1.166
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.91 (33% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.12 (63% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.12 (63% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.95 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.97 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.91 (47% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.05 (57% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.24 (77% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                     Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+2 Tagesfilter zustimmend MACD-Hist-Divergenz regulaer 15m -> gegen                   SMA20-Trend            Sitzungsende 282 1.456 1.423 1.689   33  6088.0
+     2 Tagesfilter gegen MACD-Hist-Divergenz regulaer 15m -> gegen                  SMA200-Trend            Sitzungsende 213 1.513 1.397 2.124   33  6432.0
+     2 Tagesfilter gegen  Stoch %K-Divergenz regulaer 15m -> gegen                  SMA200-Trend Stop 0,3 ATR / Ziel 0,6 215 1.582 1.328 1.370   30  4415.0
+     2 Tagesfilter gegen MACD-Hist-Divergenz regulaer 15m -> gegen                  SMA200-Trend Stop 0,3 ATR / Ziel 0,6 213 1.616 1.319 1.452   33  4793.0
+     2 Tagesfilter gegen MACD-Hist-Divergenz regulaer 15m -> gegen                  SMA200-Trend            Stop 0,5 ATR 213 1.530 1.273 1.534   33  4852.0
+                2 Regime     RSI14-Divergenz regulaer 15m -> gegen     ATR ueber 1-Jahres-Median            Sitzungsende 192 1.668 1.267 1.083   47  3220.0
+2 Tagesfilter zustimmend MACD-Hist-Divergenz regulaer 15m -> gegen                5-Tage-Rendite            Sitzungsende 297 1.492 1.253 1.542   38  5751.0
+                2 Regime       RSI14-Divergenz versteckt 5m -> mit     Vola niedrig (ATR5<ATR20)            Sitzungsende 597 1.259 1.236 1.206   98 10297.0
+     2 Tagesfilter gegen     RSI14-Divergenz regulaer 15m -> gegen                  SMA200-Trend            Sitzungsende 142 1.232 1.263 1.392   20  2185.0
+     2 Tagesfilter gegen  Stoch %K-Divergenz regulaer 15m -> gegen                  SMA200-Trend            Sitzungsende 215 1.851 1.225 1.913   30  5703.0
+2 Tagesfilter zustimmend MACD-Hist-Divergenz regulaer 15m -> gegen Ichimoku (Kurs vs. 26T-Mitte)            Sitzungsende 288 1.407 1.181 1.495   39  4751.0
+2 Tagesfilter zustimmend MACD-Hist-Divergenz regulaer 15m -> gegen                    RSI14 > 50            Sitzungsende 283 1.663 1.180 1.682   34  6224.0
+     2 Tagesfilter gegen    RSI14-Divergenz versteckt 15m -> gegen                  SMA200-Trend                  60 Min 227 1.347 1.180 1.167   44  1670.0
+                2 Regime MACD-Hist-Divergenz regulaer 15m -> gegen     Vola niedrig (ATR5<ATR20) Stop 0,3 ATR / Ziel 0,6 289 1.446 1.178 1.281   44  4175.0
+2 Tagesfilter zustimmend MACD-Hist-Divergenz regulaer 15m -> gegen                        Vortag            Sitzungsende 287 1.422 1.174 1.110   40  4284.0
+     2 Tagesfilter gegen  Stoch %K-Divergenz regulaer 15m -> gegen                  SMA200-Trend                  60 Min 215 1.174 1.540 1.633   30  2962.0
+2 Tagesfilter zustimmend   Stoch %K-Divergenz regulaer 5m -> gegen                   SMA20-Trend            Sitzungsende 638 1.566 1.173 1.240   85 16976.0
+                2 Regime       RSI14-Divergenz versteckt 5m -> mit     ATR ueber 1-Jahres-Median Stop 0,3 ATR / Ziel 0,6 587 1.367 1.171 1.252  141 11491.0
+2 Tagesfilter zustimmend   Stoch %K-Divergenz regulaer 5m -> gegen                    RSI14 > 50            Sitzungsende 637 1.393 1.171 1.580   84 15685.0
+2 Tagesfilter zustimmend   Stoch %K-Divergenz regulaer 5m -> gegen                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 638 1.243 1.157 1.325   85 10488.0
+2 Tagesfilter zustimmend MACD-Hist-Divergenz regulaer 15m -> gegen                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 282 1.377 1.156 1.085   33  3288.0
+     2 Tagesfilter gegen       RSI14-Divergenz versteckt 5m -> mit                        Vortag            Stop 0,5 ATR 531 1.154 1.173 1.066   85  5751.0
+2 Tagesfilter zustimmend       RSI14-Divergenz versteckt 5m -> mit                   SMA50-Trend Stop 0,3 ATR / Ziel 0,6 547 1.154 1.209 1.075   80  6273.0
+                2 Regime MACD-Hist-Divergenz regulaer 15m -> gegen     Vola niedrig (ATR5<ATR20)                  60 Min 289 1.146 1.237 1.418   44  2077.0
+     2 Tagesfilter gegen MACD-Hist-Divergenz regulaer 15m -> gegen                   SMA50-Trend            Stop 0,5 ATR 255 1.262 1.144 1.028   43  2249.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 6 von 24 | Muenze: 1
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           168      0.012  0.917  0.895  0.841
+                         mit              168      0.006  0.897  0.889  0.866
+2 Regime                 Muenze           672      0.036  0.897  0.864  0.862
+                         mit              672      0.034  0.896  0.876  0.854
+2 Tagesfilter gegen      Muenze          1344      0.032  0.885  0.869  0.830
+                         mit             1344      0.018  0.859  0.902  0.707
+2 Tagesfilter zustimmend Muenze          1344      0.029  0.881  0.882  0.848
+                         mit             1344      0.080  0.915  0.866  1.025
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (27% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (23% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.92 (33% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.88 (23% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.70 (23% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.86 (27% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.15 (70% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                     Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                2 Regime  MACD-Hist-Divergenz versteckt 60m -> mit        Vola hoch (ATR5>ATR20)            1 Tag halten 320 1.451 1.320 1.607   39  9664.0
+     2 Tagesfilter gegen MACD-Hist-Divergenz regulaer 60m -> gegen               20-Tage-Rendite            Stop 0,5 ATR 402 1.349 1.285 1.052   50  5317.0
+     2 Tagesfilter gegen MACD-Hist-Divergenz regulaer 60m -> gegen Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 402 1.434 1.285 1.201   55  5941.0
+     2 Tagesfilter gegen  MACD-Hist-Divergenz versteckt 60m -> mit               20-Tage-Rendite            1 Tag halten 344 1.730 1.283 1.030   49 10505.0
+     2 Tagesfilter gegen MACD-Hist-Divergenz regulaer 60m -> gegen               20-Tage-Rendite            Sitzungsende 402 1.276 1.349 1.252   50  5403.0
+     2 Tagesfilter gegen MACD-Hist-Divergenz regulaer 60m -> gegen Ichimoku (Kurs vs. 26T-Mitte)            Sitzungsende 402 1.276 1.473 1.423   55  6085.0
+                2 Regime      RSI14-Divergenz versteckt 60m -> mit        Vola hoch (ATR5>ATR20) Stop 0,3 ATR / Ziel 0,6 267 1.226 1.340 1.180   36  2560.0
+2 Tagesfilter zustimmend      RSI14-Divergenz versteckt 60m -> mit                  SMA200-Trend            1 Tag halten 292 1.388 1.222 1.225   48  6609.0
+2 Tagesfilter zustimmend   Stoch %K-Divergenz versteckt 15m -> mit                    RSI14 > 50           3 Tage halten 885 1.228 1.201 1.347  104 30960.0
+2 Tagesfilter zustimmend   Stoch %K-Divergenz versteckt 15m -> mit                   SMA50-Trend           3 Tage halten 894 1.273 1.191 1.136  112 30329.0
+2 Tagesfilter zustimmend   Stoch %K-Divergenz versteckt 15m -> mit                    RSI14 > 50      3 Tage, Stop 1 ATR 885 1.208 1.190 1.261  104 27107.0
+                2 Regime  MACD-Hist-Divergenz versteckt 60m -> mit        Vola hoch (ATR5>ATR20)            Stop 0,5 ATR 320 1.190 1.213 1.303   39  3258.0
+     2 Tagesfilter gegen     RSI14-Divergenz regulaer 60m -> gegen Ichimoku (Kurs vs. 26T-Mitte)            Sitzungsende 329 1.673 1.189 1.017   42  5992.0
+2 Tagesfilter zustimmend     RSI14-Divergenz regulaer 15m -> gegen                   SMA50-Trend      3 Tage, Stop 1 ATR 774 1.182 1.273 1.024  108 22701.0
+     2 Tagesfilter gegen   MACD-Hist-Divergenz regulaer 60m -> mit               20-Tage-Rendite      3 Tage, Stop 1 ATR 382 1.231 1.173 1.075   46 10028.0
+2 Tagesfilter zustimmend     RSI14-Divergenz regulaer 15m -> gegen                  SMA200-Trend            Sitzungsende 702 1.347 1.173 1.326  105 10633.0
+2 Tagesfilter zustimmend     RSI14-Divergenz regulaer 15m -> gegen                    RSI14 > 50      3 Tage, Stop 1 ATR 793 1.178 1.173 1.259  103 22093.0
+2 Tagesfilter zustimmend  Stoch %K-Divergenz regulaer 15m -> gegen                    RSI14 > 50           3 Tage halten 901 1.207 1.172 1.407  109 28008.0
+                2 Regime  Stoch %K-Divergenz regulaer 15m -> gegen     ATR unter 1-Jahres-Median      3 Tage, Stop 1 ATR 982 1.165 1.221 1.074  195 21934.0
+2 Tagesfilter zustimmend  Stoch %K-Divergenz regulaer 15m -> gegen                   SMA50-Trend           3 Tage halten 896 1.286 1.163 1.161  110 29158.0
+     2 Tagesfilter gegen  MACD-Hist-Divergenz versteckt 60m -> mit                        Vortag            1 Tag halten 258 1.342 1.162 1.097   36  4621.0
+                2 Regime  MACD-Hist-Divergenz versteckt 60m -> mit        Vola hoch (ATR5>ATR20)            Sitzungsende 320 1.250 1.160 1.240   39  3389.0
+     2 Tagesfilter gegen     RSI14-Divergenz regulaer 60m -> gegen                   SMA50-Trend            Sitzungsende 336 1.377 1.155 1.467   39  4420.0
+2 Tagesfilter zustimmend   Stoch %K-Divergenz versteckt 15m -> mit                   SMA50-Trend      3 Tage, Stop 1 ATR 894 1.215 1.150 1.050  112 22609.0
+2 Tagesfilter zustimmend      RSI14-Divergenz versteckt 60m -> mit                    RSI14 > 50      3 Tage, Stop 1 ATR 351 1.195 1.148 1.350   48  9614.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 1 von 24 | Muenze: 2

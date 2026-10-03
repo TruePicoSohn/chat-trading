@@ -660,3 +660,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 
 # Runde 339 (Zyklus 30): PIVOT-PUNKTE (klassisch, Woodie, Fibonacci, DeMark; Tag/Woche/Monat; Eroeffnungsseite, R1/S1, R2/S2, P-Test)
 - MNQ allein 3,3 % vs. Muenze 6,5 % (UNTER Zufall); BTC 2,8 % vs. 3,1 %. → **Lektion 72: Pivot-Punkte sind auf MNQ und BTC keine Unterstuetzungen/Widerstaende.**
+
+# Runde 340 (Zyklus 31): DIVERGENZEN (RSI14, MACD-Histogramm, Stochastik; regulaer/versteckt; MNQ 5/15m, BTC 15/60m)
+- MNQ allein 8,3 % (Zufallsregel-Messlatte 6,5 %); BTC 0,6 %. Bestes: regulaere Divergenz GEGEN handeln (= Trend laeuft weiter), Stoch 5m 1,48/1,01/1,13, Pruefen ~1,0 -> schwach.
+  → **Lektion 73: Wie bei SMT (r308) und Gann-Wende (r315): klassische Umkehrsignale verlieren auf MNQ eher, die Gegenrichtung (Fortsetzung) gewinnt leicht - aber zu schwach fuer einen Baustein.**
