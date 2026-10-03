@@ -515,3 +515,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Einzig "Gann Square of 9 90 Grad Ausbruch" 1,10/1,30/1,39 (1.209 Trades) und "Gann-Zeit: mit Tagesbewegung" ~1,1 - das ist nur der bekannte MNQ-Effekt
   "Ausbruch vom Eroeffnungskurs / Morgenrichtung laeuft weiter" (sqrt(Kurs) ist bloss eine Volatilitaets-Skala). Alle "Wende"-Varianten verlieren (Gann-Zeit-Wende 0,73-0,85).
   → **Lektion 56: Esoterik hat keinen eigenen Vorteil. Wo Gann "funktioniert", steckt der schon bekannte Intraday-Momentum-Effekt dahinter; die magischen Zahlen sind egal.**
+
+# Runde 316 (Zyklus 13): ANALOG-TAGE (k-naechste-Nachbarn ueber den bisherigen Tagespfad; euklidisch / Korrelation / DTW; k 10/30/100; nur fruehere Sitzungen)
+- MNQ allein 3,8 % vs. Muenze 5,2 %; BTC allein 0 % vs. 3,9 % (Auswahl 0,76). Nur mit Tagestrend-Filter (zustimmend) Auswahl 1,42 - das ist der Tagestrend, nicht die Analogie.
+  → **Lektion 57: "Heute sieht aus wie damals" sagt den Rest des Tages nicht voraus - weder bei MNQ noch bei BTC.**

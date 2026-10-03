@@ -1,0 +1,110 @@
+  Zeit 960 fertig
+  Zeit 990 fertig
+  Zeit 1020 fertig
+  Zeit 1080 fertig
+MNQ 72 Setups 13s
+MNQ fertig 16s
+  Zeit 360 fertig
+  Zeit 810 fertig
+BTC 36 Setups 66s
+BTC fertig 72s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           288      0.052  0.922  0.951  0.976
+                         mit              288      0.038  0.967  0.922  0.932
+2 Regime                 Muenze          1128      0.064  0.920  0.943  0.958
+                         mit             1128      0.051  0.971  0.905  0.940
+2 Tagesfilter gegen      Muenze          2192      0.072  0.947  0.953  0.971
+                         mit             2192      0.020  0.891  0.884  0.867
+2 Tagesfilter zustimmend Muenze          2304      0.070  0.937  0.972  0.952
+                         mit             2304      0.096  1.030  0.957  0.947
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.00 (50% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.92 (37% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.10 (53% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.93 (40% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.99 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.82 (27% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.07 (57% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.42 (93% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                            Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T  Summe
+     2 Tagesfilter gegen Analog Korrelation k=100 um 10:30: Mehrheit 60 %                   SMA50-Trend Stop 0,3 ATR / Ziel 0,6  50 3.001 2.366 1.124   18 3216.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %                   SMA20-Trend            Sitzungsende 149 1.947 1.919 1.473   28 6935.0
+2 Tagesfilter zustimmend         Analog DTW k=100 um 10:00: Mehrheit 60 %                5-Tage-Rendite            Stop 0,5 ATR  60 2.088 1.896 1.494   16 3933.0
+                2 Regime Analog Korrelation k=100 um 10:30: Mehrheit 60 %     ATR ueber 1-Jahres-Median Stop 0,3 ATR / Ziel 0,6 118 4.907 1.870 1.103   37 5833.0
+2 Tagesfilter zustimmend         Analog DTW k=100 um 10:00: Mehrheit 60 %                5-Tage-Rendite Stop 0,3 ATR / Ziel 0,6  60 1.794 2.058 1.221   16 2961.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %                   SMA20-Trend            Stop 0,5 ATR 149 1.948 1.788 1.433   28 6459.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %                    RSI14 > 50            Stop 0,5 ATR 154 1.782 1.777 1.512   31 6732.0
+2 Tagesfilter zustimmend         Analog DTW k=100 um 10:00: Mehrheit 60 %                5-Tage-Rendite            Sitzungsende  60 1.756 2.146 1.381   16 3878.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %                    RSI14 > 50            Sitzungsende 154 1.739 1.899 1.553   31 7159.0
+     2 Tagesfilter gegen Analog Korrelation k=100 um 10:30: Mehrheit 60 %                   SMA50-Trend            Sitzungsende  50 2.403 1.647 1.467   18 2972.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %                5-Tage-Rendite            Stop 0,5 ATR 143 1.645 1.991 1.486   31 6719.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 % Ichimoku (Kurs vs. 26T-Mitte)            Sitzungsende 153 1.613 1.875 1.533   29 6915.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 10:30: Mehrheit 60 %                5-Tage-Rendite            Stop 0,5 ATR 129 2.472 1.612 1.786   27 7217.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %               20-Tage-Rendite            Sitzungsende 135 1.608 1.869 2.174   24 7163.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 10:30: Mehrheit 60 %                  SMA200-Trend Stop 0,3 ATR / Ziel 0,6 167 2.878 1.605 1.120   40 6319.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %                5-Tage-Rendite                  60 Min 143 4.407 1.597 1.056   31 2846.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 % Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 153 1.638 1.586 1.492   29 5880.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %                5-Tage-Rendite Stop 0,3 ATR / Ziel 0,6 143 1.562 1.838 1.393   31 5491.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %                   SMA20-Trend                  60 Min 149 2.064 1.558 1.156   28 2539.0
+2 Tagesfilter zustimmend  Analog euklidisch k=100 um 11:00: Mehrheit 60 %                5-Tage-Rendite                  60 Min 128 2.738 1.547 2.484   24 3671.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 10:30: Mehrheit 60 %                5-Tage-Rendite Stop 0,3 ATR / Ziel 0,6 129 1.755 1.535 2.162   27 6177.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 10:30: Mehrheit 60 %                        Vortag Stop 0,3 ATR / Ziel 0,6 134 1.531 1.617 1.399   26 5402.0
+2 Tagesfilter zustimmend Analog Korrelation k=100 um 11:00: Mehrheit 60 %                    RSI14 > 50 Stop 0,3 ATR / Ziel 0,6 154 1.550 1.511 1.247   31 4462.0
+     2 Tagesfilter gegen         Analog DTW k=100 um 11:00: Mehrheit 60 %                        Vortag            Sitzungsende  82 1.732 1.500 2.547   20 5340.0
+2 Tagesfilter zustimmend         Analog DTW k=100 um 11:00: Mehrheit 60 %                5-Tage-Rendite                  60 Min 144 1.717 1.498 1.335   28 2237.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 7 von 72 | Muenze: 15
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           231      0.039  0.901  0.897  0.858
+                         mit              231      0.000  0.923  0.918  0.766
+2 Regime                 Muenze           861      0.034  0.887  0.879  0.847
+                         mit              861      0.006  0.903  0.920  0.766
+2 Tagesfilter gegen      Muenze          1694      0.044  0.889  0.892  0.869
+                         mit             1694      0.002  0.907  0.897  0.637
+2 Tagesfilter zustimmend Muenze          1701      0.042  0.907  0.903  0.863
+                         mit             1701      0.052  0.914  0.912  0.924
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (37% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.76 (0% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.90 (40% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.75 (0% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.00 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.54 (3% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.98 (40% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.85 (23% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                           Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+2 Tagesfilter zustimmend Analog Korrelation k=10 um 06:00: Mehrheit 60 %                   SMA50-Trend           3 Tage halten 583 1.555 1.376 1.018   95 27626.0
+2 Tagesfilter zustimmend Analog Korrelation k=30 um 06:00: Mehrheit 60 %                   SMA50-Trend            Stop 0,5 ATR 303 1.227 1.379 1.095   38  5779.0
+2 Tagesfilter zustimmend   Analog Korrelation k=100 um 06:00: Mittelwert                   SMA50-Trend           3 Tage halten 913 1.375 1.210 1.069  132 32598.0
+2 Tagesfilter zustimmend   Analog Korrelation k=100 um 06:00: Mittelwert                    RSI14 > 50           3 Tage halten 904 1.197 1.200 1.230  129 26918.0
+2 Tagesfilter zustimmend   Analog Korrelation k=100 um 06:00: Mittelwert                    RSI14 > 50      3 Tage, Stop 1 ATR 904 1.267 1.195 1.043  129 25826.0
+2 Tagesfilter zustimmend    Analog Korrelation k=30 um 13:30: Mittelwert                   SMA50-Trend           3 Tage halten 804 1.303 1.190 1.007  120 23948.0
+2 Tagesfilter zustimmend   Analog Korrelation k=100 um 06:00: Mittelwert                   SMA20-Trend      3 Tage, Stop 1 ATR 892 1.168 1.179 1.084  134 20670.0
+2 Tagesfilter zustimmend Analog Korrelation k=30 um 06:00: Mehrheit 60 %                5-Tage-Rendite      3 Tage, Stop 1 ATR 261 1.166 1.431 1.425   43 10972.0
+2 Tagesfilter zustimmend Analog Korrelation k=10 um 06:00: Mehrheit 60 %               20-Tage-Rendite           3 Tage halten 572 1.150 1.215 1.049   94 13256.0
+2 Tagesfilter zustimmend Analog Korrelation k=30 um 06:00: Mehrheit 60 %                    RSI14 > 50            Stop 0,5 ATR 285 1.144 1.385 1.258   38  5434.0
+2 Tagesfilter zustimmend Analog Korrelation k=30 um 06:00: Mehrheit 60 % Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 280 1.137 1.245 1.166   38  3790.0
+2 Tagesfilter zustimmend    Analog Korrelation k=30 um 13:30: Mittelwert                    RSI14 > 50      3 Tage, Stop 1 ATR 771 1.186 1.137 1.082  123 16027.0
+2 Tagesfilter zustimmend    Analog Korrelation k=10 um 13:30: Mittelwert                   SMA50-Trend      3 Tage, Stop 1 ATR 786 1.509 1.122 1.047  120 26236.0
+2 Tagesfilter zustimmend    Analog Korrelation k=10 um 13:30: Mittelwert                    RSI14 > 50           3 Tage halten 773 1.204 1.120 1.244  125 19763.0
+2 Tagesfilter zustimmend    Analog Korrelation k=10 um 13:30: Mittelwert                    RSI14 > 50      3 Tage, Stop 1 ATR 773 1.436 1.113 1.199  125 25024.0
+2 Tagesfilter zustimmend    Analog Korrelation k=10 um 06:00: Mittelwert                    RSI14 > 50           3 Tage halten 809 1.112 1.219 1.169  120 19309.0
+2 Tagesfilter zustimmend    Analog Korrelation k=10 um 13:30: Mittelwert                   SMA50-Trend           3 Tage halten 786 1.486 1.111 1.050  120 26252.0
+2 Tagesfilter zustimmend Analog Korrelation k=10 um 06:00: Mehrheit 60 %                   SMA20-Trend      3 Tage, Stop 1 ATR 537 1.109 1.395 1.041   93 16833.0
+2 Tagesfilter zustimmend Analog Korrelation k=10 um 06:00: Mehrheit 60 %                    RSI14 > 50           3 Tage halten 559 1.099 1.489 1.183   95 21779.0
+2 Tagesfilter zustimmend Analog Korrelation k=30 um 06:00: Mehrheit 60 %                    RSI14 > 50 Stop 0,3 ATR / Ziel 0,6 285 1.363 1.095 1.219   38  3433.0
+                2 Regime Analog Korrelation k=10 um 06:00: Mehrheit 60 %     ATR unter 1-Jahres-Median Stop 0,3 ATR / Ziel 0,6 647 1.184 1.093 1.012  147  3959.0
+2 Tagesfilter zustimmend   Analog Korrelation k=100 um 06:00: Mittelwert               20-Tage-Rendite           3 Tage halten 855 1.137 1.083 1.160  127 14870.0
+2 Tagesfilter zustimmend         Analog DTW k=30 um 06:00: Mehrheit 60 %                   SMA50-Trend            Sitzungsende 293 1.249 1.081 1.132   40  3206.0
+2 Tagesfilter zustimmend   Analog Korrelation k=100 um 06:00: Mittelwert                   SMA20-Trend           3 Tage halten 892 1.080 1.237 1.271  134 23007.0
+2 Tagesfilter zustimmend    Analog Korrelation k=10 um 06:00: Mittelwert                5-Tage-Rendite      3 Tage, Stop 1 ATR 770 1.108 1.078 1.028  118  9189.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 0 von 33 | Muenze: 9
