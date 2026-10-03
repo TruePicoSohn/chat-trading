@@ -771,3 +771,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - 359b mit Delta-Divergenz / POC unter Koerper / Docht-Delta: Doppel-POC PF 0,58-0,67 (Einzel-POC 0,68-0,71) -> das "Doppel" macht es eher schlechter.
   Kern-Setup (Stufe C, E2, Stop hinter POC, 1:3): PF 0,57-0,65, 0,2-0,9 Trades/Tag. Auswahl-Test Top 15: PF Test 0,94.
   → **Lektion 91: Doppel-POC (auch mit Absorption + Delta-Divergenz + Key-Level) hat auf 500t-MNQ keine Kante.**
+### Runde 360: Renko-6-Trendsystem des Nutzers (ATAS-Screenshot): BOS bis CHoCH, nach jedem roten Ruecksetzer erste gruene Kerze rein, Stop am Docht, raus bei roter Kerze
+- Steinzahl geprueft gegen Screenshot (Asien 21:34-21:46, ~40 Pkt Spanne): Umkehr 1 -> 186-206 Steine, Umkehr 2 -> 103-112; Screenshot ~150 -> ATAS liegt dazwischen.
+- Renko 6: NY-Vormittag 1.200 (Umkehr 2) bis 3.800 (Umkehr 1) Trades/Tag, Winrate 13-22 %, PF 0,14-0,29, schon VOR Kosten ~0 (brutto -0,7 Pkt/Trade inkl. Schlupf).
+  Alle Sitzungen gleich; 4-12 Ticks PF 0,06-0,46; Trendfilter BOS/CHoCH aendert nichts (= ohne Filter); Stop nachziehen schlechter.
+  → **Lektion 92: Renko-Trendfolge mit Einstieg je Ruecksetzer auf kleinen Steinen = Hunderte Trades/Tag im Rauschen; nach MNQ-Kosten nicht handelbar.**
