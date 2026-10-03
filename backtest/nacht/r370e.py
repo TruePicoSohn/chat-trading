@@ -137,3 +137,21 @@ for mitf in (False, True):
     pe = np.array([sum(v for _, v in S.get(d, [])) for d in alle]); te_ = np.array([min(0, np.cumsum([0] + [v for _, v in sorted(S.get(d, []))]).min()) for d in alle])
     for m in (1, 2): z_ = lucid(None, pe * m, te_ * m, m); z_["Strategie"] = nm; LU.append(z_)
 print(pd.DataFrame(K).to_string(index=False)); print(); print(pd.DataFrame(LU).to_string(index=False))
+# ---------- 7) Psychologie: in welcher Lage funktioniert der Kauf im Ruecksetzer? PF je Fuenftel jedes Merkmals (Lernen | Test), gepoolt ueber die Paket-Regeln
+print("\n=== 7) Psychologie-Tabelle: PF je Fuenftel (Q1 = kleinste Werte ... Q5 = groesste), Lernen | Test ===")
+DEUT = {"d_rueck": "Delta im Ruecksetzer (+ = Gegenseite absorbiert/erschoepft)", "d_60s": "Delta letzte 60 s in Trendrichtung", "d_5min": "Delta 5 min in Trendrichtung",
+        "d_15min": "Delta 15 min in Trendrichtung", "vwap": "Abstand VWAP in Trendrichtung (Steine; - = 'Rabatt')", "ema20": "Abstand EMA20 (Steine)", "ema50": "Abstand EMA50 (Steine)",
+        "tempo": "Steine je 5 min (Hektik/FOMO)", "vol_schub": "Volumen 60 s / Schnitt (Panik/Gier)", "minute": "Minute in Sitzung", "alter": "Trendalter (Steine seit Bruch)",
+        "nr_rueck": "Wievielter Ruecksetzer im Trend", "bewegung": "Groesse der letzten Bewegung (Steine)", "rsi": "Renko-RSI(14) in Trendrichtung", "effizienz": "Effizienz 30 Steine"}
+P = []
+for sn, (ci, c, _) in PAKET.items():
+    A = teil(sn, ci); A = np.column_stack([A, (A[:, 1] < DAT[sn]["nL"]).astype(float)]); P.append(A)
+P = np.concatenate(P); lern = P[:, -1] == 1; v = (P[:, 2] - 0.5) * 2; zeilen = []
+for fi, name in enumerate(MERK):
+    x = P[:, 6 + fi]; ok = np.isfinite(x); grenzen = np.quantile(x[ok & lern], [0.2, 0.4, 0.6, 0.8]); q = np.digitize(x, grenzen)
+    z = {"Merkmal": DEUT[name]}
+    for k in range(5):
+        mL = ok & lern & (q == k); mT = ok & ~lern & (q == k)
+        z[f"Q{k + 1}"] = f"{pf(v[mL]):.2f} | {pf(v[mT]):.2f}"
+    z["Grenzen"] = " / ".join(f"{g:.1f}" for g in grenzen); zeilen.append(z)
+print(pd.DataFrame(zeilen).to_string(index=False))
