@@ -1,0 +1,43 @@
+1) CME-Wochenendluecke mitgehen (Ausfuehrung Binance)  -> Spalten: 2021-23 | 2024-25 | 2026
+  Ziel 1R, Kosten 6 Bp                             N 219 | PF 1.58 (+36 %) | PF 1.55 (+33 %) | PF 1.44 (+7 %) | Treffer 63% | max. Rueckgang -19 %
+  Ziel 1R, Kosten 20 Bp                            N 219 | PF 1.32 (+21 %) | PF 1.31 (+20 %) | PF 1.23 (+4 %) | Treffer 63% | max. Rueckgang -22 %
+  Ziel 1R, Kosten 50 Bp                            N 219 | PF 0.88 (-10 %) | PF 0.89 (-9 %) | PF 0.86 (-3 %) | Treffer 49% | max. Rueckgang -29 %
+  Ziel 2R, Kosten 6 Bp                             N 219 | PF 1.81 (+68 %) | PF 1.39 (+32 %) | PF 1.51 (+12 %) | Treffer 46% | max. Rueckgang -27 %
+  Ziel 2R, Kosten 20 Bp                            N 219 | PF 1.58 (+54 %) | PF 1.21 (+19 %) | PF 1.35 (+8 %) | Treffer 46% | max. Rueckgang -30 %
+  Ziel 2R, Kosten 50 Bp                            N 219 | PF 1.21 (+23 %) | PF 0.91 (-9 %) | PF 1.07 (+2 %) | Treffer 43% | max. Rueckgang -38 %
+  Ziel keins (5 T), Kosten 6 Bp                    N 219 | PF 1.54 (+61 %) | PF 0.72 (-32 %) | PF 0.63 (-10 %) | Treffer 17% | max. Rueckgang -54 %
+  Ziel keins (5 T), Kosten 20 Bp                   N 219 | PF 1.38 (+47 %) | PF 0.64 (-46 %) | PF 0.56 (-13 %) | Treffer 17% | max. Rueckgang -65 %
+  Ziel keins (5 T), Kosten 50 Bp                   N 219 | PF 1.11 (+16 %) | PF 0.51 (-74 %) | PF 0.44 (-20 %) | Treffer 17% | max. Rueckgang -99 %
+
+2) Trendfolge (Vorzeichen N-Tage-Rendite)
+  Kaufen und Halten: +nan % | +73 % | -4 %
+   30 T long/flach  6 Bp | Wechsel 130 | PF 1.12 (+35 %) | PF 1.18 (+57 %) | PF 1.00 (-0 %) | max. Rueckgang -56 %
+   30 T long/flach 20 Bp | Wechsel 130 | PF 1.09 (+29 %) | PF 1.16 (+50 %) | PF 0.95 (-5 %) | max. Rueckgang -60 %
+   30 T long/flach 50 Bp | Wechsel 130 | PF 1.04 (+14 %) | PF 1.11 (+35 %) | PF 0.88 (-15 %) | max. Rueckgang -70 %
+   30 T long/short  6 Bp | Wechsel 130 | PF 1.17 (+112 %) | PF 1.07 (+44 %) | PF 1.02 (+5 %) | max. Rueckgang -57 %
+   30 T long/short 20 Bp | Wechsel 130 | PF 1.16 (+106 %) | PF 1.06 (+37 %) | PF 1.00 (+0 %) | max. Rueckgang -59 %
+   30 T long/short 50 Bp | Wechsel 130 | PF 1.13 (+91 %) | PF 1.04 (+22 %) | PF 0.96 (-9 %) | max. Rueckgang -62 %
+   40 T long/flach  6 Bp | Wechsel 104 | PF 1.05 (+16 %) | PF 1.17 (+53 %) | PF 1.39 (+29 %) | max. Rueckgang -57 %
+   40 T long/flach 20 Bp | Wechsel 104 | PF 1.04 (+11 %) | PF 1.14 (+46 %) | PF 1.35 (+27 %) | max. Rueckgang -61 %
+   40 T long/flach 50 Bp | Wechsel 104 | PF 1.00 (-1 %) | PF 1.09 (+30 %) | PF 1.29 (+23 %) | max. Rueckgang -69 %
+   40 T long/short  6 Bp | Wechsel 104 | PF 1.11 (+77 %) | PF 1.06 (+37 %) | PF 1.35 (+62 %) | max. Rueckgang -55 %
+   40 T long/short 20 Bp | Wechsel 104 | PF 1.11 (+72 %) | PF 1.05 (+29 %) | PF 1.33 (+60 %) | max. Rueckgang -59 %
+   40 T long/short 50 Bp | Wechsel 104 | PF 1.09 (+61 %) | PF 1.02 (+13 %) | PF 1.31 (+56 %) | max. Rueckgang -66 %
+   50 T long/flach  6 Bp | Wechsel  82 | PF 1.14 (+38 %) | PF 1.18 (+61 %) | PF 1.08 (+7 %) | max. Rueckgang -52 %
+   50 T long/flach 20 Bp | Wechsel  82 | PF 1.12 (+34 %) | PF 1.16 (+55 %) | PF 1.06 (+5 %) | max. Rueckgang -54 %
+   50 T long/flach 50 Bp | Wechsel  82 | PF 1.09 (+26 %) | PF 1.12 (+41 %) | PF 1.02 (+2 %) | max. Rueckgang -59 %
+   50 T long/short  6 Bp | Wechsel  82 | PF 1.16 (+106 %) | PF 1.08 (+50 %) | PF 1.09 (+18 %) | max. Rueckgang -60 %
+   50 T long/short 20 Bp | Wechsel  82 | PF 1.16 (+102 %) | PF 1.07 (+44 %) | PF 1.08 (+16 %) | max. Rueckgang -64 %
+   50 T long/short 50 Bp | Wechsel  82 | PF 1.14 (+94 %) | PF 1.05 (+31 %) | PF 1.06 (+13 %) | max. Rueckgang -72 %
+   60 T long/flach  6 Bp | Wechsel  68 | PF 0.92 (-21 %) | PF 1.26 (+82 %) | PF 1.27 (+15 %) | max. Rueckgang -66 %
+   60 T long/flach 20 Bp | Wechsel  68 | PF 0.91 (-25 %) | PF 1.24 (+77 %) | PF 1.26 (+14 %) | max. Rueckgang -68 %
+   60 T long/flach 50 Bp | Wechsel  68 | PF 0.88 (-33 %) | PF 1.20 (+67 %) | PF 1.22 (+13 %) | max. Rueckgang -74 %
+   60 T long/short  6 Bp | Wechsel  68 | PF 0.98 (-16 %) | PF 1.16 (+94 %) | PF 1.18 (+34 %) | max. Rueckgang -80 %
+   60 T long/short 20 Bp | Wechsel  68 | PF 0.97 (-20 %) | PF 1.15 (+89 %) | PF 1.18 (+34 %) | max. Rueckgang -82 %
+   60 T long/short 50 Bp | Wechsel  68 | PF 0.96 (-29 %) | PF 1.13 (+78 %) | PF 1.17 (+32 %) | max. Rueckgang -88 %
+   70 T long/flach  6 Bp | Wechsel  68 | PF 1.11 (+26 %) | PF 1.18 (+64 %) | PF 0.83 (-9 %) | max. Rueckgang -35 %
+   70 T long/flach 20 Bp | Wechsel  68 | PF 1.09 (+23 %) | PF 1.17 (+59 %) | PF 0.82 (-10 %) | max. Rueckgang -39 %
+   70 T long/flach 50 Bp | Wechsel  68 | PF 1.05 (+14 %) | PF 1.13 (+49 %) | PF 0.79 (-11 %) | max. Rueckgang -48 %
+   70 T long/short  6 Bp | Wechsel  68 | PF 1.11 (+69 %) | PF 1.10 (+58 %) | PF 0.94 (-14 %) | max. Rueckgang -58 %
+   70 T long/short 20 Bp | Wechsel  68 | PF 1.10 (+65 %) | PF 1.09 (+53 %) | PF 0.93 (-14 %) | max. Rueckgang -60 %
+   70 T long/short 50 Bp | Wechsel  68 | PF 1.09 (+57 %) | PF 1.07 (+42 %) | PF 0.93 (-16 %) | max. Rueckgang -65 %

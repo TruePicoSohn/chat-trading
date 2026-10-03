@@ -380,3 +380,12 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Haltedauer in Kerzen statt Zeit gezaehlt; Binance hat Minuten-Luecken -> Trades liefen laenger und uebersprangen Folgetage. Zeitgenau (r298b): PF 1,02-1,10 (Binance),
   1,05-1,24 (CME), 2025 in allen Varianten deutlich im Minus, Binance unter Kaufen-und-Halten.
   → **Lektion 39: OCO-Straddle auf BTC hat keinen belastbaren Vorteil. Und: Zeitfenster immer ueber die Uhrzeit, nie ueber Kerzen-Anzahl (Datenluecken!).**
+
+---
+# Runde 299: BTC - alles Restliche (Stunde, Wochentag, Funding, Open Interest, Long/Short-Ratio, CME-Luecke, ETH/BTC, Absturz-Kauf, Zeitreihen-Momentum)
+- Nichts bei Stunde/Wochentag/ETH-BTC/Absturz-Kauf/RSI2; Funding/OI/LSR nur knapp mit 6 Bp, mit 12 Bp weg.
+- **CME-Wochenendluecke MITGEHEN** (nicht schliessen!): Richtung Fr 17:00 NY -> So 18:00 NY, Einstieg So 18:00, Stop = Freitagsschluss, Ziel 1R/2R, max 5 Tage.
+  1R: PF 1,58/1,55/1,44 (6 Bp), 1,32/1,31/1,23 (20 Bp), 0,88 bei 50 Bp. 2R: 1,81/1,39/1,51 (6 Bp), 1,58/1,21/1,35 (20 Bp). "Luecke schliessen" verliert (PF 0,55).
+  ABER: nur Long schwach 2021-23 (Baerenmarkt), nur Short schwach 2024-26 -> wirkt nur mit beiden Richtungen; ~44 Trades/Jahr; eine von ~50 Varianten dieser Runde.
+- Zeitreihen-Momentum 30-70 Tage: duenn, Nachbarn uneinheitlich, Rueckgang 50-80 %. 50 T long/flach PF 1,14/1,18/1,08 (6 Bp), Kosten fast egal.
+  → **Lektion 40: Bei BTC fuer kleines Eigengeld entscheiden die Gebuehren (> 0,3 % je Runde = alles weg) und ob man shorten kann. Wochenend-Momentum ist der einzige brauchbare Kandidat - erst klein/papier.**
