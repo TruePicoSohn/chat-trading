@@ -664,3 +664,13 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Runde 340 (Zyklus 31): DIVERGENZEN (RSI14, MACD-Histogramm, Stochastik; regulaer/versteckt; MNQ 5/15m, BTC 15/60m)
 - MNQ allein 8,3 % (Zufallsregel-Messlatte 6,5 %); BTC 0,6 %. Bestes: regulaere Divergenz GEGEN handeln (= Trend laeuft weiter), Stoch 5m 1,48/1,01/1,13, Pruefen ~1,0 -> schwach.
   → **Lektion 73: Wie bei SMT (r308) und Gann-Wende (r315): klassische Umkehrsignale verlieren auf MNQ eher, die Gegenrichtung (Fortsetzung) gewinnt leicht - aber zu schwach fuer einen Baustein.**
+
+# Runde 341: ALTE + NEUE BAUSTEINE, ALLE 1.024 KOMBINATIONEN (L2 P2 C B W N3 I + F, NFP, BR; Konto exakt wie Plan; Auswahl nur 2021-25)
+- Jeder alte Baustein verbessert die Sharpe 2021-25 in 86-100 % der Kombinationen (W neutral 51 %, aber 2026 +0,39) -> der Plan ist gut gebaut, nichts streichen.
+- Neue Bausteine verbessern Sharpe 2021-25 in 100 % der Kombinationen (F +0,24, NFP +0,25, BR +0,16), 2026: F +0,21, BR +0,13, NFP -0,06.
+- **Auswahl-Test: Top-20 Kombinationen nach Sharpe 2021-25 -> Sharpe 2026 Median 3,33 vs. Plan heute 3,45 -> AUSSERHALB DER STICHPROBE KEIN GEWINN durch Erweitern.**
+- F erhoeht max. Rueckgang (-783 $ im Mittel) und den schlechtesten Tag (-816 -> -2.050 $) -> im Lucid-Modell schlechter (25 %-Quantil 518 $ statt 1.490 $).
+- Lucid (Eval = Aufstellung, Funded L1 P1): Plan 92 % / 3,47 Ausz. / Median 3.021 / Mittel 3.750 / 25 % 1.490 $; Plan + NFP 95 % / 4,14 / 4.698 / 4.776 / 3.068 $;
+  Plan + NFP + BR 90 % / 3,57 / 4.158 / 4.193 / 1.181 $; Plan + F + NFP + BR 87 % / 3,35 / 4.646 / 4.050 / 518 $.
+  → **Lektion 74: Den Plan NICHT erweitern, solange 2026 keinen Vorteil zeigt. F fuer Lucid ungeeignet (grosse Verlusttage). NFP waere die einzige sinnvolle Ergaenzung
+    (wenige, kleine Trades) - erst Papier-Bestaetigung.**

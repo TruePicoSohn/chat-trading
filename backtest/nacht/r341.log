@@ -1,0 +1,59 @@
+F 249 Trades 18368 $
+NFP 59 Trades 11742 $
+BR 229 Trades 5968 $
+
+Referenz Plan heute: {'Bausteine': 'L P C B W N3 I', 'n': 7, 'Sharpe_21_25': 2.61, 'Sharpe_2026': 3.45, 'PF_L': 1.84, 'PF_P': 1.56, 'PF_T': 2.47, 'Summe': 131998, 'Summe_2026': 34844, 'maxDD': -4507, 'schlechtester_Tag': -816}
+
+Top 20 nach Sharpe 2021-25 (Auswahl ohne 2026):
+              Bausteine  n  Sharpe_21_25  Sharpe_2026  PF_L  PF_P  PF_T  Summe  Summe_2026  maxDD  schlechtester_Tag
+  L P C B N3 I F NFP BR  9          2.95         3.31  1.98  1.72  2.58 156896       37000  -6161              -2050
+L P C B W N3 I F NFP BR 10          2.94         3.65  1.95  1.71  2.72 165601       42333  -5372              -2050
+    L P C N3 I F NFP BR  8          2.92         2.99  1.95  1.75  2.37 143229       32928  -6546              -2050
+    L P C B N3 F NFP BR  8          2.90         3.41  1.96  1.69  2.53 150349       35181  -5873              -2050
+    L C B N3 I F NFP BR  8          2.90         3.89  2.21  1.90  3.27 100578       25668  -4945              -1924
+  L P C W N3 I F NFP BR  9          2.90         3.34  1.92  1.72  2.49 152029       38261  -5854              -2050
+  L P C B W N3 F NFP BR  9          2.89         3.76  1.93  1.68  2.67 159054       40514  -5085              -2050
+  L P B W N3 I F NFP BR  9          2.89         3.50  1.89  1.71  2.58 155051       39659  -5384              -2050
+     L P C B I F NFP BR  8          2.88         3.27  1.93  1.70  2.57 152252       36563  -6135              -2050
+   L P C B W I F NFP BR  9          2.88         3.63  1.91  1.69  2.71 161031       41896  -5346              -2050
+    L P B N3 I F NFP BR  8          2.88         3.15  1.91  1.73  2.44 145926       34326  -6035              -2050
+     L P C B N3 I F NFP  8          2.87         3.24  1.95  1.69  2.55 151307       36007  -6048              -2050
+      C B N3 I F NFP BR  7          2.86         2.91  2.26  1.99  2.35  71371       12795  -4414              -1924
+   L P C B W N3 I F NFP  9          2.86         3.59  1.92  1.68  2.70 159972       41340  -5280              -2050
+          C N3 I NFP BR  5          2.85         1.89  2.36  2.19  2.31  40575        6918  -1882               -761
+        C N3 I F NFP BR  6          2.85         2.19  2.24  2.12  1.96  57678        9025  -3493              -1924
+      L P C N3 F NFP BR  7          2.85         3.07  1.91  1.72  2.32 136410       31109  -6259              -2050
+  L P C B W N3 I NFP BR  9          2.85         3.50  1.91  1.67  2.63 148744       39368  -4875               -946
+       L P C I F NFP BR  7          2.84         2.96  1.90  1.72  2.36 138469       32491  -6601              -2050
+  L C B W N3 I F NFP BR  9          2.84         4.08  2.09  1.82  3.17 107131       29742  -4901              -1924
+
+Auswahl-Test: Top-20 nach Sharpe 21-25 -> Sharpe 2026 Median 3.33 (Plan heute 3.45)
+
+Wirkung jedes Bausteins (Mittel der Sharpe-Differenz mit vs. ohne, ueber alle Kombinationen):
+  L    Sharpe 21-25 +0.21 | Sharpe 2026 +0.77 | maxDD -823 $ | verbessert 21-25 in 89%
+  P    Sharpe 21-25 +0.26 | Sharpe 2026 -0.08 | maxDD -1,732 $ | verbessert 21-25 in 86%
+  C    Sharpe 21-25 +0.19 | Sharpe 2026 +0.18 | maxDD -476 $ | verbessert 21-25 in 100%
+  B    Sharpe 21-25 +0.16 | Sharpe 2026 +0.49 | maxDD -190 $ | verbessert 21-25 in 99%
+  W    Sharpe 21-25 -0.02 | Sharpe 2026 +0.39 | maxDD -53 $ | verbessert 21-25 in 51%
+  N3   Sharpe 21-25 +0.15 | Sharpe 2026 +0.06 | maxDD +133 $ | verbessert 21-25 in 100%
+  I    Sharpe 21-25 +0.15 | Sharpe 2026 +0.04 | maxDD -55 $ | verbessert 21-25 in 100%
+  F    Sharpe 21-25 +0.24 | Sharpe 2026 +0.21 | maxDD -783 $ | verbessert 21-25 in 100%
+  NFP  Sharpe 21-25 +0.25 | Sharpe 2026 -0.06 | maxDD +230 $ | verbessert 21-25 in 100%
+  BR   Sharpe 21-25 +0.16 | Sharpe 2026 +0.13 | maxDD -56 $ | verbessert 21-25 in 100%
+              Bausteine  Sharpe_21_25  Sharpe_2026  Summe  maxDD erste_Ausz  Auszahlungen  Evals  Netto_Med  Netto_Mittel  Netto_25
+         L P C B W N3 I          2.61         3.45 131998  -4507        92%          3.47   1.70       3021          3750      1490
+  L P C B W N3 I NFP BR          2.85         3.50 148744  -4875        90%          3.57   1.62       4158          4193      1181
+L P C B W N3 I F NFP BR          2.94         3.65 165601  -5372        87%          3.35   1.73       4646          4050       518
+      L P C B W N3 I BR          2.71         3.50 137816  -4666        87%          3.34   1.60       3370          3777       939
+     L P C B W N3 I NFP          2.76         3.44 142916  -4716        95%          4.14   1.63       4698          4776      3068
+  L P C B N3 I F NFP BR          2.95         3.31 156896  -6161        89%          2.91   1.72       2686          3455       434
+    L P C N3 I F NFP BR          2.92         2.99 143229  -6546        91%          3.22   1.70       4167          3585       453
+    L P C B N3 F NFP BR          2.90         3.41 150349  -5873        86%          3.19   1.66       4523          3864       349
+    L C B N3 I F NFP BR          2.90         3.89 100578  -4945        91%          3.72   1.33       5298          4608      1664
+  L P C W N3 I F NFP BR          2.90         3.34 152029  -5854        86%          3.10   1.67       4155          3613       382
+  L P C B W N3 F NFP BR          2.89         3.76 159054  -5085        86%          3.40   1.74       4581          4065       610
+  L P B W N3 I F NFP BR          2.89         3.50 155051  -5384        90%          3.26   1.62       4048          3762      1226
+     L P C B I F NFP BR          2.88         3.27 152252  -6135        88%          3.17   1.73       4784          3825       409
+   L P C B W I F NFP BR          2.88         3.63 161031  -5346        85%          3.26   1.63       4279          4002       553
+    L P B N3 I F NFP BR          2.88         3.15 145926  -6035        94%          3.23   1.67       4185          3681       546
+     L P C B N3 I F NFP          2.87         3.24 151307  -6048        87%          3.08   1.69       4233          3681       422
