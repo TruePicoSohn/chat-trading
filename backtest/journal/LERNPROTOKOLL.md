@@ -839,3 +839,10 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Asien + logistisches Modell (60 % behalten): Lernen PF 1,24 -> Test 1,30, 8,6 Trades/Tag, 78 % Winrate, +54 $/Tag; ohne Modell Test 1,18. Lernen ~ Test = nicht ueberangepasst.
 - Nacht + Boosting (60 %): Test PF 1,14, 18,6 Trades/Tag, 70 %, +62 $/Tag. NY bleibt um PF 1,0 (auch mit Modell).
   → **Lektion 102: Einzelne Psychologie-Regeln sind schwach; die Kombination traegt dort, wo sie eine klare Geschichte erzaehlt: starker Trend + Panik der Gegenseite im Ruecksetzer + eigene Limit-Order.**
+
+### Runde 372 / 372e – Renko-Erkenntnisse auf Tick- und Minuten-Charts
+- 1.980 Varianten (Tick 250-3000, Minute 1-10, 4 Sitzungen), Zickzack in ATR, Limit im Ruecksetzer, Stop unter Swing, Ziel in ATR. Median PF ~1,0; T250 ueberall < 1.
+- Nach Lern-Auswahl traegt nur London: Tick 1000 (Swing 2 ATR, 1 Tick unter Gegenkerze, Ziel 1,5 ATR): Lernen 1,07 -> Test 1,15, 11 Trades/Tag, 68 %, +52 $/Tag; Minute 3 (Retr 0,382, Ziel 2 ATR): 1,08 -> 1,27, 4/Tag.
+- NY: keine Regel, die im Lernen UND Test traegt. Asien: Minutencharts zu wenige Trades, Renko 24 bleibt dort besser.
+- Ruhe-Filter und Modell verbessern Tick-/Minutencharts NICHT verlaesslich (Median Test-PF 1,09 / 1,11 / 1,09) – Tick-Kerzen passen sich der Hektik schon selbst an.
+  → **Lektion 103: Die Idee (Limit im Ruecksetzer eines klaren Trends) uebertraegt sich auf Tick-/Minutencharts nur in London; Renko bleibt fuer Asien die beste Darstellung.**
