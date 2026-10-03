@@ -509,3 +509,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Plateau bei 15- und 30-Min-Kerzen (alle Spannen 30-120 Min meist > 1), NICHT bei 5/10 Min. Klein: +6k $ in 5 J. (1 MNQ), Rueckgang nur -0,7k; Korrelation Plan 0,11;
   Plan-Sharpe 2,52 -> 2,61 (1 MNQ) / 2,69 (2 MNQ). Status: Beobachtung.
   → **Lektion 55: Bei Brooks traegt nur der "Ausbruch-Ruecklauf" auf 15/30-Min-Kerzen; H1/H2-Zaehlen, Keile, MTR, Spikes sind allein Muenzwurf.**
+
+# Runde 315 (Zyklus 12): "Esoterik & Zahlen" - Mondphasen, Merkur rueckläufig, Sonnenwende, Freitag 13., Gann Square of 9, Gann-Zeitzyklen, Fibonacci-Extension/-Retracement, drei Schuebe
+- Mond/Merkur/Sonnenwende/Fr 13.: Muenzwurf (Vorzeichen wechseln zwischen Zeitraeumen; BTC sogar umgekehrt zu Dichev/Janes). Fibonacci-Retracement-Abpraller: alle < 1 oder ~1.
+- Einzig "Gann Square of 9 90 Grad Ausbruch" 1,10/1,30/1,39 (1.209 Trades) und "Gann-Zeit: mit Tagesbewegung" ~1,1 - das ist nur der bekannte MNQ-Effekt
+  "Ausbruch vom Eroeffnungskurs / Morgenrichtung laeuft weiter" (sqrt(Kurs) ist bloss eine Volatilitaets-Skala). Alle "Wende"-Varianten verlieren (Gann-Zeit-Wende 0,73-0,85).
+  → **Lektion 56: Esoterik hat keinen eigenen Vorteil. Wo Gann "funktioniert", steckt der schon bekannte Intraday-Momentum-Effekt dahinter; die magischen Zahlen sind egal.**
