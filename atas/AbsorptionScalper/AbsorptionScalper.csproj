@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- ATAS X (Mac): Ziel-Framework muss zur Plattform passen. Pruefen in
+       /Applications/ATAS X.app/Contents/MonoBundle/OFT.PlatformX.runtimeconfig.json  ("tfm": "net8.0" oder "net10.0") -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>AbsorptionScalper</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AtasDir>/Applications/ATAS X.app/Contents/MonoBundle</AtasDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ATAS.Indicators"><HintPath>$(AtasDir)/ATAS.Indicators.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ATAS.DataFeedsCore"><HintPath>$(AtasDir)/ATAS.DataFeedsCore.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="ATAS.Strategies"><HintPath>$(AtasDir)/ATAS.Strategies.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="Utils.Common"><HintPath>$(AtasDir)/Utils.Common.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

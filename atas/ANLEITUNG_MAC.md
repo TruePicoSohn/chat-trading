@@ -25,3 +25,8 @@ Ergebnis: `bin/Release/net8.0/MnqPlanBot.dll`
 5. Dann im SIM-Konto „Handel aktiv“ einschalten. Echtes Konto erst nach 2–3 Wochen ohne Abweichung.
 
 **Nicht gleichzeitig** mit dem TradingView-Bot auf demselben Konto.
+
+## Absorptions-Scalper (NQ, NY Kill Zone) – nur SIM
+- Ordner `atas/AbsorptionScalper` genauso bauen: `cd AbsorptionScalper && dotnet build -c Release`, die DLL nach `~/Library/Application Support/ATAS/Strategies` kopieren.
+- Chart NQ oder MNQ, **2 Minuten**. Strategie „Absorptions-Scalper (NY Kill Zone)“, SIM-Konto, zuerst „Handel aktiv“ = aus und die Signale im Log mit dem Footprint vergleichen.
+- Backtest (Runden 346/346b): wörtliche Variante E1 (Stopp 3 Ticks am POC) verliert; E2 (Stop-Kauf über dem Hoch, Stopp unter dem Tief) auf 2-Min-Kerzen positiv, auf 1/1,5/2,5/3 Min nicht → nicht robust, nur 1 Jahr Daten.
