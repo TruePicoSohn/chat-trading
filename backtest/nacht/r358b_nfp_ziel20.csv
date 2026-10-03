@@ -1,0 +1,5 @@
+Variante,Eval_bestanden,Eval_Versuche,Handelstage_bis_Eval,erste_Ausz,Handelstage_bis_1_Ausz,Kalendertage_bis_1_Ausz,schnellste_25pct_Tage,alle_5_Ausz,mind_3_Ausz,Ausz_Mittel,Netto_Median,Netto_25,PnL_je_Tag,max_Plus_Tage_Serie,max_Einkommen_Serie,max_Minus_Tage_Serie,Plus_Tage_Anteil
+Plan + NFP (Referenz),100%,1.63,39.0,95%,61.0,90.0,63.0,69%,88%,4.14,4698,3068,117,5,7038,13,33%
+Plan + NFP mit Ziel 20 + Wiedereinstieg,100%,2.12,58.0,90%,82.0,121.0,76.0,24%,55%,2.69,2475,519,69,6,6321,13,33%
+Mischung: Eval Ziel20+NFP / Funded Plan+NFP,100%,2.12,58.0,99%,78.0,116.0,72.0,79%,93%,4.48,5461,3802,69,6,6321,13,33%
+Mischung: Eval Plan+NFP / Funded Ziel20+NFP,100%,1.63,39.0,91%,67.0,98.5,66.0,17%,47%,2.63,2095,669,117,5,7038,13,33%
