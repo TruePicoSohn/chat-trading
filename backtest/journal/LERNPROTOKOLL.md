@@ -371,3 +371,12 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - E Gap-Fade: MNQ/MGC/MCL nein, ES >= 0,5 ATR knapp (1,07/1,16/1,08, +2,8 T$) -> zu schwach.
 - F Turn-of-Month: uneinheitlich, Kontrolle aehnlich -> nein. G Vor-Feiertag: 14-50 Trades -> nicht belastbar.
   → **Lektion 38: Beruehmte Paper-Effekte sind nach Kosten auf Mikro-Futures 2021-26 meist weg. Der einzige robuste (Noise Area auf MNQ) ist wieder MNQ-Momentum – und steckt im Sitzungsplan schon drin.**
+
+---
+# Runde 298: BTC OCO-Straddle (Buy-Stop + Sell-Stop, eine fuellt -> andere geloescht), Binance 1m 09/2021-09/2026
+- 448 Varianten (Anker 00:00 UTC / 08:00 UTC / 09:30 NY / alle 4 Std; Abstand 60-Min-Spanne / 0,5-2 ATR / 0,3-1 %; Stop andere Order / halber Abstand; Ziel 1-3R / Zeit):
+  bestanden mit 3 % | Muenze 1 % | gegen 0 %; Median-PF 0,89/0,89/0,88 (6 Bp), 0,79/0,79/0,77 (12 Bp CFD). Auswahl-Test mit 0,92 vs. Muenze 0,88.
+- Scheinbarer Treffer "Tages-OCO 00:00 UTC +-1 %, 24 Std gueltig, Stop andere Order, raus nach 48 Std" (PF 1,19/1,19/1,18) war ein EIGENER FEHLER:
+  Haltedauer in Kerzen statt Zeit gezaehlt; Binance hat Minuten-Luecken -> Trades liefen laenger und uebersprangen Folgetage. Zeitgenau (r298b): PF 1,02-1,10 (Binance),
+  1,05-1,24 (CME), 2025 in allen Varianten deutlich im Minus, Binance unter Kaufen-und-Halten.
+  → **Lektion 39: OCO-Straddle auf BTC hat keinen belastbaren Vorteil. Und: Zeitfenster immer ueber die Uhrzeit, nie ueber Kerzen-Anzahl (Datenluecken!).**

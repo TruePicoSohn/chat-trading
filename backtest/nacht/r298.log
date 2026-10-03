@@ -1,0 +1,52 @@
+00:00 UTC 9s
+08:00 UTC 10s
+09:30 NY 10s
+alle 4 Std 12s
+
+##### Kosten 6 Bp je Runde
+        Var  bestanden  PF_L  PF_P  PF_T
+Modus                                   
+Muenze  448       0.01  0.87  0.85  0.87
+gegen   448       0.00  0.83  0.80  0.77
+mit     448       0.03  0.89  0.89  0.88
+  Median-PF (mit) nach Anker: {'00:00 UTC': {'PF_L': 0.95, 'PF_P': 0.87, 'PF_T': 0.85}, '08:00 UTC': {'PF_L': 0.79, 'PF_P': 0.87, 'PF_T': 1.19}, '09:30 NY': {'PF_L': 1.0, 'PF_P': 0.97, 'PF_T': 0.9}, 'alle 4 Std': {'PF_L': 0.88, 'PF_P': 0.84, 'PF_T': 0.83}}
+  Median-PF (mit) nach Abstand: {'A 0.5': {'PF_L': 0.78, 'PF_P': 0.8, 'PF_T': 0.87}, 'A 1': {'PF_L': 0.95, 'PF_P': 0.9, 'PF_T': 0.92}, 'A 2': {'PF_L': 1.14, 'PF_P': 1.03, 'PF_T': 0.85}, 'P 0.3': {'PF_L': 0.76, 'PF_P': 0.76, 'PF_T': 0.82}, 'P 0.6': {'PF_L': 0.9, 'PF_P': 0.87, 'PF_T': 0.85}, 'P 1.0': {'PF_L': 0.99, 'PF_P': 0.99, 'PF_T': 1.04}, 'R 60 Min': {'PF_L': 0.81, 'PF_P': 0.86, 'PF_T': 0.84}}
+  Median-PF (mit) nach Stop: {'andere Order': {'PF_L': 0.92, 'PF_P': 0.92, 'PF_T': 0.92}, 'halber Abstand': {'PF_L': 0.86, 'PF_P': 0.87, 'PF_T': 0.86}}
+  Median-PF (mit) nach Ziel: {'1R': {'PF_L': 0.83, 'PF_P': 0.83, 'PF_T': 0.84}, '2R': {'PF_L': 0.88, 'PF_P': 0.88, 'PF_T': 0.86}, '3R': {'PF_L': 0.9, 'PF_P': 0.94, 'PF_T': 0.9}, 'Zeit': {'PF_L': 1.0, 'PF_P': 0.93, 'PF_T': 0.98}}
+  Auswahl-Test mit: Top-20 -> PF 2026 Median 0.92 (25% > 1)
+  Auswahl-Test gegen: Top-20 -> PF 2026 Median 0.76 (15% > 1)
+  Auswahl-Test Muenze: Top-20 -> PF 2026 Median 0.88 (35% > 1)
+  Beste 'mit':
+    Anker Abstand  Gueltig_h           Stop Ziel Modus   N  PF_L  bp_L  PF_P  bp_P  PF_T  bp_T  besteht
+00:00 UTC     A 2          4 halber Abstand   2R   mit 247  1.33  2279  1.83  2923  0.50  -889    False
+00:00 UTC     A 2          4 halber Abstand   3R   mit 247  1.33  2382  1.95  3340  0.46  -951    False
+00:00 UTC     A 2          4 halber Abstand Zeit   mit 247  1.28  1998  1.76  2659  0.46  -951    False
+00:00 UTC     A 2          4   andere Order   1R   mit 247  1.27  1987  1.55  2283  0.48  -960    False
+00:00 UTC     A 2          4   andere Order   2R   mit 247  1.25  1869  1.49  2031  0.45 -1022    False
+00:00 UTC     A 2          4   andere Order   3R   mit 247  1.24  1764  1.49  2020  0.45 -1022    False
+00:00 UTC     A 2          4   andere Order Zeit   mit 247  1.24  1764  1.49  2020  0.45 -1022    False
+00:00 UTC   P 1.0         24   andere Order Zeit   mit 606  1.19  6698  1.19  5656  1.18  1546     True
+
+##### Kosten 12 Bp je Runde
+        Var  bestanden  PF_L  PF_P  PF_T
+Modus                                   
+Muenze  448       0.00  0.76  0.74  0.73
+gegen   448       0.00  0.71  0.69  0.67
+mit     448       0.01  0.79  0.79  0.77
+  Median-PF (mit) nach Anker: {'00:00 UTC': {'PF_L': 0.86, 'PF_P': 0.75, 'PF_T': 0.72}, '08:00 UTC': {'PF_L': 0.7, 'PF_P': 0.77, 'PF_T': 1.05}, '09:30 NY': {'PF_L': 0.9, 'PF_P': 0.87, 'PF_T': 0.8}, 'alle 4 Std': {'PF_L': 0.77, 'PF_P': 0.74, 'PF_T': 0.72}}
+  Median-PF (mit) nach Abstand: {'A 0.5': {'PF_L': 0.69, 'PF_P': 0.69, 'PF_T': 0.72}, 'A 1': {'PF_L': 0.86, 'PF_P': 0.81, 'PF_T': 0.82}, 'A 2': {'PF_L': 1.05, 'PF_P': 0.94, 'PF_T': 0.77}, 'P 0.3': {'PF_L': 0.63, 'PF_P': 0.63, 'PF_T': 0.67}, 'P 0.6': {'PF_L': 0.8, 'PF_P': 0.78, 'PF_T': 0.76}, 'P 1.0': {'PF_L': 0.92, 'PF_P': 0.9, 'PF_T': 0.93}, 'R 60 Min': {'PF_L': 0.7, 'PF_P': 0.7, 'PF_T': 0.69}}
+  Median-PF (mit) nach Stop: {'andere Order': {'PF_L': 0.83, 'PF_P': 0.83, 'PF_T': 0.81}, 'halber Abstand': {'PF_L': 0.75, 'PF_P': 0.74, 'PF_T': 0.72}}
+  Median-PF (mit) nach Ziel: {'1R': {'PF_L': 0.73, 'PF_P': 0.7, 'PF_T': 0.69}, '2R': {'PF_L': 0.78, 'PF_P': 0.78, 'PF_T': 0.75}, '3R': {'PF_L': 0.8, 'PF_P': 0.84, 'PF_T': 0.78}, 'Zeit': {'PF_L': 0.89, 'PF_P': 0.84, 'PF_T': 0.87}}
+  Auswahl-Test mit: Top-20 -> PF 2026 Median 0.84 (30% > 1)
+  Auswahl-Test gegen: Top-20 -> PF 2026 Median 0.70 (10% > 1)
+  Auswahl-Test Muenze: Top-20 -> PF 2026 Median 0.94 (30% > 1)
+  Beste 'mit':
+    Anker Abstand  Gueltig_h           Stop Ziel Modus   N  PF_L  bp_L  PF_P  bp_P  PF_T  bp_T  besteht
+00:00 UTC     A 2          4 halber Abstand   3R   mit 247  1.22  1644  1.76  2848  0.37 -1203    False
+00:00 UTC     A 2          4 halber Abstand   2R   mit 247  1.21  1541  1.65  2431  0.41 -1141    False
+00:00 UTC     A 2          4 halber Abstand Zeit   mit 247  1.17  1260  1.58  2167  0.37 -1203    False
+00:00 UTC     A 2          4   andere Order   1R   mit 247  1.16  1249  1.41  1791  0.39 -1212    False
+00:00 UTC     A 2          4   andere Order   2R   mit 247  1.15  1131  1.35  1539  0.36 -1274    False
+00:00 UTC   P 1.0         24   andere Order Zeit   mit 606  1.14  5018  1.14  4192  1.12  1054     True
+00:00 UTC     A 2          4   andere Order   3R   mit 247  1.13  1026  1.35  1528  0.36 -1274    False
+00:00 UTC     A 2          4   andere Order Zeit   mit 247  1.13  1026  1.35  1528  0.36 -1274    False
