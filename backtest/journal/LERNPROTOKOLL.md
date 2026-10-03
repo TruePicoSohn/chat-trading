@@ -544,3 +544,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Kalender 14,9/11,7 % (Long-Drift), Wirtschaftsdaten 10,9/11,6 %, TradingView-Indikatoren 5,6/3,2 %, Brooks 10,7/14,6 %, Esoterik 12,9/13,4 %, Analog 3,8/9,6 %, Sitzungsraster 10,7/10,1 %.
   -> Fast alles liegt beim Zufallsregel-Niveau (+0-5 Punkte). Deutlich darueber nur die vorab definierte Familie "MNQ fuehrt -> mit MNQ" (31 %).
   → **Lektion 62: Die richtige Messlatte ist nicht 0 %, sondern das, was ZUFALLSREGELN schaffen (~6-10 % bei MNQ). Erst deutlich darueber lohnt ein zweiter Blick.**
+
+# Runde 322 (Zyklus 19): MARKET PROFILE 2.0 (TPO-Tagestypen nach Dalton um +90/+150 Min, Single Prints, Poor High/Low, Excess, TPO-Wertbereich, Profilform P/b)
+- MNQ allein 6,2 % = Muenze 6,2 %; zustimmend 6,1 % vs. 8,9 %. BTC allein 2,6 % vs. 8,7 %. -> nichts (unter der Zufallsregel-Messlatte).
+  → **Lektion 63: Dalton-Tagestypen und TPO-Feinheiten (Single Prints, Poor Highs, Excess) haben auf MNQ/BTC keinen messbaren Vorteil.**
