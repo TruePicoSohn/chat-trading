@@ -10,7 +10,9 @@ from metriken import kennzahlen
 TK = 0.25
 @numba.njit
 def steine(px, box, rev):
-    n = len(px); I = np.empty(n, np.int64); D = np.empty(n, np.int64); WL = np.empty(n); WH = np.empty(n); k = 0; base = px[0]; rich = 0; lo = px[0]; hi = px[0]
+    n = len(px); cap = n + 5
+    for q in range(1, n): cap += int(abs(px[q] - px[q - 1]) / box) + 1   # ein Tick kann mehrere Steine erzeugen (Kurssprung)
+    I = np.empty(cap, np.int64); D = np.empty(cap, np.int64); WL = np.empty(cap); WH = np.empty(cap); k = 0; base = px[0]; rich = 0; lo = px[0]; hi = px[0]
     for i in range(n):
         p = px[i]; lo = min(lo, p); hi = max(hi, p)
         while True:

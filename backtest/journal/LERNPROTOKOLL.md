@@ -867,3 +867,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - LONDON: IS PF 1,14 vs Zufall Median 0,99 -> p 0,0075; WF (Apr-Sep, monatlich neu auf 3 Monaten) PF 1,10 vs Zufall 0,95 -> p 0,015 -> BESTANDEN.
   WF London 1 MNQ: 11,9 Trades/Tag, 70 %, +31 $/Tag, Rueckgang -1.542, Monate +1072/-664/-99/+2438/+157/+1060. Lucid 2 MNQ: Eval 85 %, 1. Auszahlung 77 % (Median 44 Tage), Netto Median +1.125 $.
   → **Lektion 106: Nur London hat einen echten Trend-Ruecksetzer-Vorteil. Jede neue Idee zuerst durch den In-Sample-Permutationstest, dann Walk-Forward, und Testdaten nie mehrfach verbrauchen.**
+
+### Runde 377 – BTC (CME Micro Bitcoin MBT, echte Ticks 2025-01..2026-09) auf Renko 2-6
+- FEHLER behoben: steine() reservierte nur so viele Plaetze wie Ticks; bei BTC mit 2-Tick-Steinen erzeugt ein Kurssprung viele Steine -> Speicher ueberschrieben (Absturz). Jetzt Platz = Ticks + Summe(|Sprung|/Stein). MNQ nie betroffen (Steine << Ticks).
+- MBT: 1 Tick = 5 Pkt = 0,50 $; Kurs springt zwischen Abschluessen oft 10-35 Pkt (duenner Markt). Schon VOR Gebuehr verliert jede Renko-2-10-Variante ~1,7-2,2 $ je Trade (Spruenge/Schlupf).
+- Renko 2-6: PF 0,00-0,55 (Gebuehr 2 $/Seite) bzw. 0,12-0,64 (1 $/Seite), 50-360 Trades/Tag, -100 bis -2.200 $/Tag je Kontrakt. Kein Lernergebnis > 1. Renko 20/40: ~PF 0,7-1,0, kaum Trades.
+  → **Lektion 107: Auf MBT sind Kosten + Kursspruenge groesser als ein Renko-2-6-Stein; BTC-Scalping auf kleinen Steinen ist mathematisch ausgeschlossen.**
