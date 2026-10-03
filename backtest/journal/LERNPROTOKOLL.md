@@ -858,3 +858,12 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Zickzack mit Schwelle T (3-30 Pkt), alle Sitzungen: Wellenlaenge im Schnitt = 2,00 x T (Verhaeltnis 0,97-1,04) = Kennzeichen des Zufallswegs. Im Moment der Erkennung ist die Welle im Schnitt genau "halb vorbei"; nur 1/3 laeuft weit genug.
 - Mitgehen ab Bestaetigung: Winrate 33 %, PF 0,72-0,83 in allen Sitzungen. Modell (13 Merkmale: Delta, Tempo, Volumen, Vorwelle, VWAP, EMA, Uhrzeit, Extrem-Abstand, Spanne, Kaufdruck, hoeheres Hoch) nur im Lernen: Test-PF hoechstens 0,99; Gewichte winzig und widerspruechlich.
   → **Lektion 105: Die Wellen sind nur im Nachhinein sichtbar. Beim Erkennen ist die Fortsetzung ein Muenzwurf; kein gemessenes Merkmal sagt sie voraus. Was traegt, ist das Gegenteil: im bestehenden Trend den Ruecksetzer per Limit kaufen.**
+
+### Runde 376 / 376b – Pruefung nach Masters (Video neurotrader): In-Sample-Permutation + Walk-Forward + WF-Permutation
+- Eigene Fehler im Vorgehen: kein Permutationstest; derselbe Testzeitraum (Jun-Sep) in r367-r375 immer wieder benutzt -> Auswahlverzerrung. Ruhe-Filter, Asien-Modell, Nacht v2 wurden nach Blick auf den Test gewaehlt -> deren Test-PF zu optimistisch.
+- Familie Renko-Limit-Ruecksetzer (48 Varianten), Permutation = 1-Minuten-Bloecke der Tick-Aenderungen je Tag umordnen (Start/Ende/Schritte/Mikrostruktur bleiben, Lag-1 -0,149 vs -0,147).
+- Asien: IS p 0,74, WF p 0,64 (Zufallsdaten sogar besser) -> DURCHGEFALLEN; Gewinn kam aus Mikrostruktur + Limit-Fuellung, nicht aus Trend.
+- NY-Nachmittag p 0,48/0,49, NY-Vormittag p 0,76/0,19 -> DURCHGEFALLEN.
+- LONDON: IS PF 1,14 vs Zufall Median 0,99 -> p 0,0075; WF (Apr-Sep, monatlich neu auf 3 Monaten) PF 1,10 vs Zufall 0,95 -> p 0,015 -> BESTANDEN.
+  WF London 1 MNQ: 11,9 Trades/Tag, 70 %, +31 $/Tag, Rueckgang -1.542, Monate +1072/-664/-99/+2438/+157/+1060. Lucid 2 MNQ: Eval 85 %, 1. Auszahlung 77 % (Median 44 Tage), Netto Median +1.125 $.
+  → **Lektion 106: Nur London hat einen echten Trend-Ruecksetzer-Vorteil. Jede neue Idee zuerst durch den In-Sample-Permutationstest, dann Walk-Forward, und Testdaten nie mehrfach verbrauchen.**

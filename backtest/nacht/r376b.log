@@ -1,0 +1,8 @@
+                Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+London Walk-Forward 1 MNQ 2026-04 bis 2026-09    1525          11.91     70%           1.1               2.6        31.0               19                 6         640               -554                    7                 1517                     4          -1542
+London Walk-Forward 2 MNQ 2026-04 bis 2026-09    1525          11.91     70%           1.1               5.2        61.9               19                 6        1280              -1108                    7                 3034                     4          -3084
+Monate (1 MNQ): {Timestamp('2026-04-30 00:00:00'): 1072, Timestamp('2026-05-31 00:00:00'): -664, Timestamp('2026-06-30 00:00:00'): -99, Timestamp('2026-07-31 00:00:00'): 2438, Timestamp('2026-08-31 00:00:00'): 157, Timestamp('2026-09-30 00:00:00'): 1060}
+ MNQ Eval_bestanden  Tage_bis_Eval erste_Ausz  Tage_bis_1_Ausz  Ausz_Mittel  Netto_Median  Netto_25
+   1            61%           77.0         5%            119.0         0.05          -150      -150
+   2            85%           35.0        77%             44.0         1.50          1125       336
+   3            99%           23.0        70%             34.5         1.92          2444      -150
