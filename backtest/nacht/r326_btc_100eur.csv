@@ -1,0 +1,29 @@
+Strategie,Groesse,Endwert_EUR,Rendite_pa,max_Rueckgang,schlechtestes_Jahr,Ruin_%,Bootstrap_Endwert_Median,Bootstrap_schlechteste_10%
+"Ichimoku L/S (Vantage, 8 Bp + Swap)","fest 0,5x",117,+3%,-34%,-4%,0%,115,67
+"Ichimoku L/S (Vantage, 8 Bp + Swap)",fest 1x,111,+2%,-57%,-10%,10%,104,32
+"Ichimoku L/S (Vantage, 8 Bp + Swap)",fest 2x,53,-12%,-85%,-35%,52%,39,4
+"Ichimoku L/S (Vantage, 8 Bp + Swap)",fest 3x,11,-36%,-97%,-64%,78%,8,0
+"Ichimoku L/S (Vantage, 8 Bp + Swap)","Vantage-Mindestlot 0,01 BTC",0,-100%,-100%,-100%,82%,0,0
+"Ichimoku L/S (Vantage, 8 Bp + Swap)",Vol-Ziel 20 % (max 3x),107,+1%,-28%,-9%,0%,107,58
+"Ichimoku L/S (Vantage, 8 Bp + Swap)",Vol-Ziel 40 % (max 3x),99,-0%,-51%,-20%,6%,83,30
+"Ichimoku L/S (Vantage, 8 Bp + Swap)",Vol-Ziel 60 % (max 3x),81,-4%,-67%,-32%,32%,62,11
+"Ichimoku L/S (Vantage, 8 Bp + Swap)","1x, halbieren ab -20 %",103,+1%,-42%,-13%,0%,106,53
+"Ichimoku L/S (Vantage, 8 Bp + Swap)","2x, halbieren ab -30 %",50,-13%,-70%,-32%,14%,71,23
+"Ichimoku nur Long + Chop<50 (Binance, 20 Bp)","fest 0,5x",135,+6%,-12%,-4%,0%,123,93
+"Ichimoku nur Long + Chop<50 (Binance, 20 Bp)",fest 1x,175,+12%,-23%,-9%,0%,144,79
+"Ichimoku nur Long + Chop<50 (Binance, 20 Bp)",fest 2x,257,+21%,-43%,-19%,0%,185,62
+"Ichimoku nur Long + Chop<50 (Binance, 20 Bp)",fest 3x,319,+27%,-59%,-29%,8%,212,35
+"Ichimoku nur Long + Chop<50 (Binance, 20 Bp)",Vol-Ziel 20 % (max 3x),131,+6%,-14%,-7%,0%,118,88
+"Ichimoku nur Long + Chop<50 (Binance, 20 Bp)",Vol-Ziel 40 % (max 3x),163,+10%,-27%,-14%,0%,138,76
+"Ichimoku nur Long + Chop<50 (Binance, 20 Bp)",Vol-Ziel 60 % (max 3x),198,+15%,-38%,-20%,0%,151,55
+"Ichimoku nur Long + Chop<50 (Binance, 20 Bp)","1x, halbieren ab -20 %",170,+11%,-22%,-9%,0%,144,86
+"Ichimoku nur Long + Chop<50 (Binance, 20 Bp)","2x, halbieren ab -30 %",216,+17%,-40%,-19%,0%,143,67
+Kaufen und Halten (Binance),"fest 0,5x",160,+10%,-49%,-37%,0%,137,60
+Kaufen und Halten (Binance),fest 1x,183,+13%,-77%,-64%,6%,143,42
+Kaufen und Halten (Binance),fest 2x,89,-2%,-97%,-92%,62%,44,2
+Kaufen und Halten (Binance),fest 3x,11,-36%,-100%,-99%,88%,3,0
+Kaufen und Halten (Binance),Vol-Ziel 20 % (max 3x),152,+9%,-40%,-31%,0%,111,50
+Kaufen und Halten (Binance),Vol-Ziel 40 % (max 3x),152,+9%,-66%,-55%,14%,124,22
+Kaufen und Halten (Binance),Vol-Ziel 60 % (max 3x),120,+4%,-82%,-73%,44%,66,7
+Kaufen und Halten (Binance),"1x, halbieren ab -20 %",177,+12%,-55%,-37%,0%,137,59
+Kaufen und Halten (Binance),"2x, halbieren ab -30 %",139,+7%,-83%,-64%,17%,102,21

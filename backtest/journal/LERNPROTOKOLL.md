@@ -581,3 +581,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Mechanismus: jede Auszahlung ist gedeckelt (max. 2.000 $, 50 % des Gewinns) und die Verlustgrenze zieht nach -> Ueberleben zaehlt mehr als Groesse. Preis: erstes Geld ~1-4 Wochen spaeter.
   → **Lektion 65: Bei Lucid Flex im Funded-Konto KLEINER handeln als in der Eval. Empfehlung: Eval voll (L2 P2 ...), Funded L1 P1 (Rest gleich). Einfach, ohne neue Strategie, logisch begruendet.**
 - r325b je Startjahr (Netto Median / Anteil mit Auszahlung): voll 8.700/75 %, 1.923/89 %, 2.829/94 %, 1.873/82 %, -150/47 % (2021-2025) vs. Funded L1 P1: 8.700/100 %, 2.697/100 %, 3.050/95 %, 6.024/91 %, 788/80 % -> in JEDEM Startjahr gleich oder besser.
+
+# Runde 326 (Zyklus 22): BTC MIT 100 EURO - Positionsgroesse/Risiko + KORREKTUR
+- **EIGENER FEHLER (r301):** markt.lade("BTC") = Binance-Daten auf CME-Handelszeiten beschnitten (KEIN Samstag, Sonntag nur ab 22 Uhr) -> die Tageskerzen waren falsch.
+  Auf echten 24/7-Tagen (daten/btc_binance_1m_247.parquet): Ichimoku L/S (Vantage) PF 1,08/0,99/1,22, nur +2 %/Jahr (r301 zeigte +138 % in 5 J.) -> NICHT mehr empfehlen.
+  Ichimoku NUR LONG + Choppiness<50 (Binance) haelt: PF 1,21/1,22/1,58, 1x: +12 %/Jahr, max. Rueckgang -23 % (Kaufen+Halten +13 %/Jahr, aber -77 %).
+- Groessen (100 EUR): Long+Chop 1x Endwert 175 EUR, 2x 257 EUR (-43 %), 3x 319 EUR (-59 %, Ruin 8 % im Bootstrap); Vol-Ziel/DD-Bremse ohne Vorteil gegenueber fest 1-2x.
+- **Vantage-Mindestlot 0,01 BTC = ~8-facher Hebel bei 100 EUR: in der echten Geschichte Konto auf 0, Bootstrap-Ruin 82 %.** Kaufen+Halten 2x: Ruin 62 %.
+  → **Lektion 66: Fuer 100 EUR nur Binance Spot (Bruchteile moeglich), Ichimoku-Long + Chop<50, Hebel 1x (max. 2x). KEIN Vantage-CFD mit 0,01 Lot. Daten immer pruefen: 24/7-Markt nie mit Boersenzeit-Daten testen.**
