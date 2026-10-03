@@ -1,0 +1,6 @@
+Variante,Eval_bestanden,Eval_Versuche,Handelstage_bis_Eval,erste_Ausz,Handelstage_bis_1_Ausz,Kalendertage_bis_1_Ausz,schnellste_25pct_Tage,alle_5_Ausz,mind_3_Ausz,Ausz_Mittel,Netto_Median,Netto_25,PnL_je_Tag,max_Plus_Tage_Serie,max_Einkommen_Serie,max_Minus_Tage_Serie,Plus_Tage_Anteil
+Plan heute (Eval voll / Funded L1 P1),100%,1.7,40.0,92%,61.0,91.0,66.0,42%,67%,3.47,3021,1490,108,5,6431,18,32%
+Plan + NFP,100%,1.63,39.0,95%,61.0,90.0,63.0,69%,88%,4.14,4698,3068,117,5,7038,13,33%
+Ziel 20 + Wiedereinstieg,100%,2.34,57.0,96%,81.5,120.0,80.25,30%,50%,2.93,1989,737,60,6,5348,13,32%
+Mischung: Eval Ziel 20 / Funded Plan,100%,2.34,57.0,98%,79.0,116.5,73.0,49%,76%,3.77,3149,2479,60,6,5348,13,32%
+Mischung: Eval Plan / Funded Ziel 20,100%,1.7,40.0,80%,62.0,92.0,63.0,16%,51%,2.44,1794,376,108,5,6431,18,32%
