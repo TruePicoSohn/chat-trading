@@ -589,3 +589,6 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Groessen (100 EUR): Long+Chop 1x Endwert 175 EUR, 2x 257 EUR (-43 %), 3x 319 EUR (-59 %, Ruin 8 % im Bootstrap); Vol-Ziel/DD-Bremse ohne Vorteil gegenueber fest 1-2x.
 - **Vantage-Mindestlot 0,01 BTC = ~8-facher Hebel bei 100 EUR: in der echten Geschichte Konto auf 0, Bootstrap-Ruin 82 %.** Kaufen+Halten 2x: Ruin 62 %.
   → **Lektion 66: Fuer 100 EUR nur Binance Spot (Bruchteile moeglich), Ichimoku-Long + Chop<50, Hebel 1x (max. 2x). KEIN Vantage-CFD mit 0,01 Lot. Daten immer pruefen: 24/7-Markt nie mit Boersenzeit-Daten testen.**
+- r326b Wochenend-Momentum auf echten 24/7-Minuten (Stop/Ziel auch samstags, Ausstieg nach 5 Kalendertagen): beide Richtungen 1R 8 Bp 1,53/1,51/1,41 (wie r299, haelt);
+  NUR LONG + 50-T-Filter (Binance, 20 Bp) jetzt 0,92/1,53/1,75 (r299c: 1,53/1,63/4,74) -> fuer Binance-Spot deutlich schwaecher als gedacht. Beide Richtungen braucht CFD/Futures
+  (bei 100 EUR Mindestlot-Problem). -> BTC-Empfehlung fuer 100 EUR: Ichimoku-Long + Chop<50 auf Binance Spot, 1x.
