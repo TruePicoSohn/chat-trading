@@ -1,0 +1,52 @@
+MGC 724 Setups 7s
+MGC fertig 88s
+
+################ MGC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze          2840      0.034  0.843  0.920  0.978
+                         mit             2840      0.037  0.852  0.906  0.981
+2 Regime                 Muenze         11120      0.040  0.836  0.908  0.974
+                         mit            11120      0.046  0.839  0.901  0.980
+2 Tagesfilter gegen      Muenze         22124      0.043  0.839  0.911  0.979
+                         mit            22124      0.033  0.790  0.920  0.971
+2 Tagesfilter zustimmend Muenze         22124      0.042  0.837  0.913  0.981
+                         mit            22124      0.065  0.899  0.898  1.001
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.07 (57% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.44 (70% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.06 (53% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.14 (67% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.85 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.59 (77% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.17 (60% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.06 (53% > 1)
+
+  MGC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                           Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                    RSI14 > 50            Sitzungsende  51 3.482 4.265 2.698   16 11158.0
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                5-Tage-Rendite            Sitzungsende  48 3.145 4.009 3.054   17 11721.0
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                   SMA20-Trend            Sitzungsende  52 3.030 3.778 2.745   18 11627.0
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit Ichimoku (Kurs vs. 26T-Mitte)            Sitzungsende  53 2.759 6.172 6.974   18 15496.0
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                  SMA200-Trend            Sitzungsende  48 2.545 2.504 1.819   17  8143.0
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR  53 2.393 2.816 9.717   18 12894.0
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                5-Tage-Rendite            Stop 0,5 ATR  48 3.230 2.322 2.855   17  9180.0
+     2 Tagesfilter gegen               02:00 VWAP-Abstand >0,3 ATR gegen                        Vortag                  60 Min  63 2.715 2.233 1.006   20  1058.0
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                   SMA20-Trend            Stop 0,5 ATR  52 3.112 2.218 4.142   18 10042.0
+2 Tagesfilter zustimmend 18:00 Luecke zum Vortagesschluss >0,2 ATR gegen                5-Tage-Rendite                  60 Min  52 3.068 1.948 1.135   18   885.0
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                    RSI14 > 50            Stop 0,5 ATR  51 3.576 1.922 4.194   16  9104.0
+                1 allein               00:00 VWAP-Abstand >0,3 ATR gegen                             -            Stop 0,5 ATR  58 2.022 1.890 1.445   18  5358.0
+2 Tagesfilter zustimmend               03:00 VWAP-Abstand >0,3 ATR gegen                  SMA200-Trend                  60 Min  60 1.807 1.990 1.449   20  1211.0
+     2 Tagesfilter gegen 18:30 Luecke zum Vortagesschluss >0,2 ATR gegen                        Vortag            Sitzungsende  79 1.716 1.749 1.096   22  4995.0
+     2 Tagesfilter gegen                 13:30 4h-Hoch/Tief Ausbruch mit                        Vortag Stop 0,3 ATR / Ziel 0,6 161 1.700 2.200 1.298   33  2648.0
+                2 Regime                 02:00 VWAP-Abstand >0,3 ATR mit        Vola hoch (ATR5>ATR20)            Stop 0,5 ATR  72 2.185 1.686 2.079   22  8891.0
+     2 Tagesfilter gegen                 05:30 VWAP-Abstand >0,3 ATR mit                5-Tage-Rendite            Sitzungsende 115 1.921 1.671 3.097   20  9421.0
+2 Tagesfilter zustimmend             03:30 Lage 60m-Spanne Viertel gegen                  SMA200-Trend            Stop 0,5 ATR 260 1.695 1.635 2.360   50 17430.0
+     2 Tagesfilter gegen                 05:30 VWAP-Abstand >0,3 ATR mit                5-Tage-Rendite            Stop 0,5 ATR 115 1.628 1.970 1.408   20  6311.0
+2 Tagesfilter zustimmend                 14:30 VWAP-Abstand >0,3 ATR mit               20-Tage-Rendite            Stop 0,5 ATR 269 1.626 2.008 1.914   29  3609.0
+     2 Tagesfilter gegen                 02:30 VWAP-Abstand >0,3 ATR mit                  SMA200-Trend            Sitzungsende  60 1.610 1.945 1.471   18  5785.0
+2 Tagesfilter zustimmend                 13:30 4h-Hoch/Tief Ausbruch mit               20-Tage-Rendite            Sitzungsende 179 1.597 2.192 1.038   21  2252.0
+     2 Tagesfilter gegen                 04:00 VWAP-Abstand >0,3 ATR mit                5-Tage-Rendite            Sitzungsende  99 1.592 1.690 2.969   20  9585.0
+2 Tagesfilter zustimmend             03:30 Lage 60m-Spanne Viertel gegen                  SMA200-Trend            Sitzungsende 260 1.632 1.586 1.506   50 13547.0
+     2 Tagesfilter gegen                 04:30 VWAP-Abstand >0,3 ATR mit                5-Tage-Rendite            Stop 0,5 ATR 118 1.583 1.869 1.584   21  6428.0
+
+  MGC Einzel-Setups bestanden (irgendein Ausstieg): 66 von 710 | Muenze: 89

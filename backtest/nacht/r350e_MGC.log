@@ -1,0 +1,88 @@
+
+################ MGC (2021-09 bis 2026-09, 1290 Tage) | Varianten 116,416
+  bestanden gesamt: Setups 4.8% | Muenze 4.2%
+
+  Je Uhrzeit (Anteil bestanden, alle Ebenen/Ausstiege): Setups vs Muenze
+Kontrolle  Muenze  mit  Vorsprung
+Uhrzeit                          
+00:00         6.0  5.5       -0.4
+00:30         6.5  5.0       -1.5
+01:00         4.7  7.9        3.1
+01:30         6.1  9.9        3.8
+02:00         4.0  5.2        1.2
+02:30         3.8  2.5       -1.3
+03:00         4.7  4.1       -0.7
+03:30         5.5  7.7        2.2
+04:00         4.9  4.8       -0.1
+04:30         4.9  4.6       -0.3
+05:00         3.6  4.5        0.9
+05:30         4.7  4.9        0.1
+06:00         4.9  3.2       -1.7
+06:30         3.6  3.7        0.1
+07:00         5.0  5.3        0.3
+07:30         5.9  4.6       -1.3
+08:00         5.3  7.6        2.3
+08:30         4.6  1.7       -2.9
+09:00         3.7  6.8        3.1
+09:30         3.4  6.3        2.9
+10:00         4.7  5.7        0.9
+10:30         2.6  6.1        3.5
+11:00         2.1  7.8        5.7
+11:30         0.9  5.9        4.9
+12:00         2.1  4.5        2.4
+12:30         1.1  2.7        1.6
+13:00         0.9  3.1        2.2
+13:30         0.9  4.3        3.4
+14:00         0.7  2.0        1.3
+14:30         0.5  2.3        1.8
+18:00         4.7  4.8        0.2
+18:30         4.7  2.3       -2.4
+19:00         5.8  6.1        0.2
+19:30         4.7  1.6       -3.0
+20:00         6.0  4.5       -1.5
+20:30         6.4  4.7       -1.7
+21:00         6.4  4.0       -2.4
+21:30         5.2  4.9       -0.3
+22:00         5.9  3.8       -2.1
+22:30         4.2  3.6       -0.5
+23:00         5.8  5.7       -0.1
+23:30         7.0  4.3       -2.7
+
+  Je Familie:
+Kontrolle                            Muenze  mit  Vorsprung
+Fam                                                        
+Luecke zum Vortagesschluss >0,2 ATR     4.5  8.6        4.2
+VWAP-Abstand >0,3 ATR                   5.6  9.4        3.8
+Lage 60m-Spanne Viertel                 4.8  5.9        1.1
+15m-Spanne Ausbruch                     3.6  4.4        0.9
+4h-Hoch/Tief Ausbruch                   5.1  5.7        0.6
+Momentum 60m                            3.4  3.6        0.2
+immer Long                              3.7  3.6       -0.1
+Momentum 15m                            4.2  3.0       -1.1
+Vortag-Richtung                         3.4  2.1       -1.3
+immer Short                             3.5  0.4       -3.1
+
+  Auswahl-Test (mit): Top 30 nach min(PF Lernen, PF Pruefen) -> PF 2026 Median 1.12, 57% > 1
+                   Ebene                                           Setup                        Filter                Ausstieg            Zeitraum   N  Trades_je_Tag  PF_L  PF_P  PF_T  n_T   Summe  PnL_je_Tag
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                    RSI14 > 50            Sitzungsende 2021-09 bis 2026-09  51          0.040 3.482 4.265 2.698   16 11158.0        8.65
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                5-Tage-Rendite            Sitzungsende 2021-09 bis 2026-09  48          0.037 3.145 4.009 3.054   17 11721.0        9.09
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                   SMA20-Trend            Sitzungsende 2021-09 bis 2026-09  52          0.040 3.030 3.778 2.745   18 11627.0        9.01
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit Ichimoku (Kurs vs. 26T-Mitte)            Sitzungsende 2021-09 bis 2026-09  53          0.041 2.759 6.172 6.974   18 15496.0       12.01
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                  SMA200-Trend            Sitzungsende 2021-09 bis 2026-09  48          0.037 2.545 2.504 1.819   17  8143.0        6.31
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 2021-09 bis 2026-09  53          0.041 2.393 2.816 9.717   18 12894.0       10.00
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                5-Tage-Rendite            Stop 0,5 ATR 2021-09 bis 2026-09  48          0.037 3.230 2.322 2.855   17  9180.0        7.12
+     2 Tagesfilter gegen               02:00 VWAP-Abstand >0,3 ATR gegen                        Vortag                  60 Min 2021-09 bis 2026-09  63          0.049 2.715 2.233 1.006   20  1058.0        0.82
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                   SMA20-Trend            Stop 0,5 ATR 2021-09 bis 2026-09  52          0.040 3.112 2.218 4.142   18 10042.0        7.78
+2 Tagesfilter zustimmend 18:00 Luecke zum Vortagesschluss >0,2 ATR gegen               20-Tage-Rendite                  60 Min 2021-09 bis 2026-09  48          0.037 3.508 2.124 0.279   15  -931.0       -0.72
+2 Tagesfilter zustimmend                 13:30 4h-Hoch/Tief Ausbruch mit                   SMA50-Trend            Stop 0,5 ATR 2021-09 bis 2026-09 169          0.131 2.120 2.258 0.685   21  2014.0        1.56
+2 Tagesfilter zustimmend 18:00 Luecke zum Vortagesschluss >0,2 ATR gegen Ichimoku (Kurs vs. 26T-Mitte)                  60 Min 2021-09 bis 2026-09  51          0.040 2.947 2.077 0.353   16  -597.0       -0.46
+2 Tagesfilter zustimmend 18:00 Luecke zum Vortagesschluss >0,2 ATR gegen                5-Tage-Rendite                  60 Min 2021-09 bis 2026-09  52          0.040 3.068 1.948 1.135   18   885.0        0.69
+     2 Tagesfilter gegen                 02:00 VWAP-Abstand >0,3 ATR mit                    RSI14 > 50            Stop 0,5 ATR 2021-09 bis 2026-09  51          0.040 3.576 1.922 4.194   16  9104.0        7.06
+     2 Tagesfilter gegen 18:30 Luecke zum Vortagesschluss >0,2 ATR gegen                    RSI14 > 50 Stop 0,3 ATR / Ziel 0,6 2021-09 bis 2026-09  72          0.056 1.918 2.216 0.646   20  1683.0        1.30
+     2 Tagesfilter gegen 18:30 Luecke zum Vortagesschluss >0,2 ATR gegen                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 2021-09 bis 2026-09  70          0.054 1.918 2.007 0.456   18   403.0        0.31
+2 Tagesfilter zustimmend 18:00 Luecke zum Vortagesschluss >0,2 ATR gegen                   SMA20-Trend                  60 Min 2021-09 bis 2026-09  53          0.041 2.947 1.907 0.309   18  -965.0       -0.75
+                1 allein               00:00 VWAP-Abstand >0,3 ATR gegen                             -            Stop 0,5 ATR 2021-09 bis 2026-09  58          0.045 2.022 1.890 1.445   18  5358.0        4.15
+2 Tagesfilter zustimmend                 13:30 4h-Hoch/Tief Ausbruch mit                   SMA50-Trend            Sitzungsende 2021-09 bis 2026-09 169          0.131 1.886 2.453 0.717   21  2126.0        1.65
+2 Tagesfilter zustimmend               03:00 VWAP-Abstand >0,3 ATR gegen                  SMA200-Trend                  60 Min 2021-09 bis 2026-09  60          0.047 1.807 1.990 1.449   20  1211.0        0.94
+
+  Auswahl-Test (Muenze): Top 30 nach min(PF Lernen, PF Pruefen) -> PF 2026 Median 0.92, 43% > 1
