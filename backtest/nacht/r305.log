@@ -1,0 +1,112 @@
+MNQ 126 Setups 16s
+MNQ fertig 30s
+BTC 137 Setups 44s
+BTC fertig 67s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           504      0.109  0.976  0.962  0.948
+                         mit              504      0.097  1.002  0.974  0.937
+2 Regime                 Muenze          1988      0.085  0.970  0.955  0.955
+                         mit             1988      0.085  0.990  0.966  0.940
+2 Tagesfilter gegen      Muenze          3972      0.096  0.964  0.958  0.960
+                         mit             3972      0.071  0.960  0.957  0.913
+2 Tagesfilter zustimmend Muenze          3980      0.078  0.959  0.953  0.954
+                         mit             3980      0.104  1.014  0.969  0.986
+3 Paar                   Muenze         27568      0.074  0.951  0.951  0.943
+                         mit            27568      0.102  0.999  0.965  0.906
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.07 (57% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.90 (30% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.77 (27% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.72 (17% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.86 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.80 (27% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.87 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.19 (63% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.75 (23% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 2.12 (30% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                                                           Setup       Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                  3 Paar                              Saison Stunde 11:00 (gelernt) + Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss unteres Drittel            -            Stop 0,5 ATR  65 3.046 2.987 1.901   23  5768.0
+                  3 Paar                              Saison Stunde 13:00 (gelernt) + Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss unteres Drittel            -            Stop 0,5 ATR  65 2.718 4.142 4.014   23  5767.0
+                  3 Paar                              Saison Stunde 11:00 (gelernt) + Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss unteres Drittel            - Stop 0,3 ATR / Ziel 0,6  65 3.233 2.638 1.497   23  4092.0
+                  3 Paar                              Saison Stunde 11:00 (gelernt) + Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss unteres Drittel            -            Sitzungsende  65 2.497 3.821 2.325   23  6365.0
+2 Tagesfilter zustimmend                                                                           Unger 3-Std-Spanne-Ausbruch | 2 Tage hoeherer Schluss SMA200-Trend                  60 Min 121 2.358 2.385 1.972   16  3278.0
+                  3 Paar                                                          MCL Nachzuegler faden 10:00 + Unger 3-Std-Spanne-Ausbruch | Vortag rot            -                  60 Min 102 2.795 2.296 1.361   22  4502.0
+                  3 Paar                                                          MCL Nachzuegler faden 10:00 + Unger 3-Std-Spanne-Ausbruch | Vortag rot            -            Stop 0,5 ATR 102 2.197 2.458 1.763   22  7338.0
+                  3 Paar                              Saison Stunde 13:00 (gelernt) + Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss unteres Drittel            - Stop 0,3 ATR / Ziel 0,6  65 2.138 2.185 2.031   23  2944.0
+                  3 Paar                                                          MCL Nachzuegler faden 10:00 + Unger 3-Std-Spanne-Ausbruch | Vortag rot            -            Sitzungsende 102 2.131 2.471 1.698   22  7206.0
+                  3 Paar                                                          BTC Nachzuegler faden 10:00 + Unger 3-Std-Spanne-Ausbruch | Vortag rot            -            Sitzungsende  66 2.128 2.118 1.651   15  4262.0
+                  3 Paar                                           MCL Nachzuegler faden 10:00 + Unger 3-Std-Spanne-Ausbruch | Vortag weit (> 5T-Mittel)            -                  60 Min 105 2.113 2.222 2.296   28  4511.0
+                  3 Paar                              Saison Stunde 13:00 (gelernt) + Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss unteres Drittel            -            Sitzungsende  65 2.080 4.479 3.643   23  5588.0
+                  3 Paar                                                    ML kNN +30 Min + Unger Vortages-Hoch/Tief-Ausbruch | 2 Tage hoeherer Schluss            - Stop 0,3 ATR / Ziel 0,6 149 2.060 2.467 1.156   29  9099.0
+                  3 Paar                                                          BTC Nachzuegler faden 10:00 + Unger 3-Std-Spanne-Ausbruch | Vortag rot            -            Stop 0,5 ATR  66 2.057 2.235 2.027   15  4510.0
+                  3 Paar                              Saison Stunde 13:00 (gelernt) + Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss unteres Drittel            -                  60 Min  65 2.047 3.684 4.241   23  3193.0
+                  3 Paar                                                          MCL Nachzuegler faden 10:00 + Unger 2-Std-Spanne-Ausbruch | Vortag rot            -            Sitzungsende 120 2.160 2.004 1.792   24  7923.0
+                  3 Paar     Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss oberes Drittel + Unger 3-Std-Spanne-Ausbruch | Vortag weit (> 5T-Mittel)            -            Stop 0,5 ATR  92 2.003 2.290 2.007   16  3681.0
+                  3 Paar     Unger Vortages-Hoch/Tief-Ausbruch | Vortag weit (> 5T-Mittel) + Unger 3-Std-Spanne-Ausbruch | Vortag Schluss oberes Drittel            -            Stop 0,5 ATR  92 2.003 2.290 2.007   16  3681.0
+                  3 Paar                                 Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss oberes Drittel + Unger 3-Std-Spanne-Ausbruch            -            Stop 0,5 ATR 214 1.996 2.075 1.005   32  6669.0
+                  3 Paar                                 Unger Vortages-Hoch/Tief-Ausbruch + Unger 3-Std-Spanne-Ausbruch | Vortag Schluss oberes Drittel            -            Stop 0,5 ATR 214 1.996 2.075 1.005   32  6669.0
+                  3 Paar Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss oberes Drittel + Unger 3-Std-Spanne-Ausbruch | Vortag Schluss oberes Drittel            -            Stop 0,5 ATR 214 1.996 2.075 1.005   32  6669.0
+                  3 Paar                                               ES Uebernacht -> mitgehen + Unger 3-Std-Spanne-Ausbruch | 2 Tage hoeherer Schluss            -            Stop 0,5 ATR 117 1.990 3.651 1.171   16  5364.0
+                  3 Paar                                                  ML Logit +30 Min + Unger Vortages-Hoch/Tief-Ausbruch | 2 Tage hoeherer Schluss            - Stop 0,3 ATR / Ziel 0,6 191 2.086 1.982 2.938   30 12605.0
+                  3 Paar     Unger Vortages-Hoch/Tief-Ausbruch | Vortag weit (> 5T-Mittel) + Unger 3-Std-Spanne-Ausbruch | Vortag Schluss oberes Drittel            -            Sitzungsende  93 1.981 2.540 2.093   16  3829.0
+                  3 Paar     Unger Vortages-Hoch/Tief-Ausbruch | Vortag Schluss oberes Drittel + Unger 3-Std-Spanne-Ausbruch | Vortag weit (> 5T-Mittel)            -            Sitzungsende  93 1.981 2.540 2.093   16  3829.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 29 von 126 | Muenze: 47
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           548      0.011  0.846  0.831  0.798
+                         mit              548      0.009  0.855  0.844  0.784
+2 Regime                 Muenze          2168      0.023  0.866  0.833  0.803
+                         mit             2168      0.021  0.867  0.834  0.774
+2 Tagesfilter gegen      Muenze          4316      0.017  0.858  0.835  0.792
+                         mit             4316      0.013  0.865  0.870  0.701
+2 Tagesfilter zustimmend Muenze          4320      0.024  0.847  0.849  0.798
+                         mit             4320      0.019  0.847  0.817  0.869
+3 Paar                   Muenze         32972      0.022  0.842  0.828  0.773
+                         mit            32972      0.018  0.853  0.821  0.715
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.85 (27% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.93 (20% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.20 (43% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.95 (30% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.82 (33% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.75 (17% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.72 (23% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.21 (63% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.85 (30% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.75 (33% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                               Setup         Filter     Ausstieg   N  PF_L  PF_P  PF_T  n_T  Summe
+2 Tagesfilter zustimmend                                        Saison Wochentag 3 (gelernt)   SMA200-Trend Stop 0,5 ATR  66 2.004 2.307 1.567   33 2910.0
+                  3 Paar                     Saison Wochentag 3 (gelernt) + ML Logit +30 Min              - Sitzungsende 136 2.025 1.927 1.520   22 5732.0
+                  3 Paar Saison Stunde 20:00 (gelernt) + ML Random Forest +30 Min nur sicher              -       60 Min  68 6.860 1.821 1.552   42  792.0
+                  3 Paar                  MNQ Vortag -> faden + Saison Wochentag 3 (gelernt)              - Sitzungsende 105 1.814 1.850 1.065   17 3959.0
+                  3 Paar                  MNQ Vortag -> faden + Saison Wochentag 3 (gelernt)              - Stop 0,5 ATR 105 2.219 1.768 1.053   17 3806.0
+                  3 Paar                  Saison Wochentag 3 (gelernt) + ML Logit Eroeffnung              - Sitzungsende 129 1.871 1.748 1.731   19 5200.0
+2 Tagesfilter zustimmend                                        Saison Wochentag 3 (gelernt) 5-Tage-Rendite Sitzungsende  83 1.729 1.796 3.191   16 4473.0
+                  3 Paar           MGC Uebernacht -> mitgehen + Saison Wochentag 3 (gelernt)              - Sitzungsende  89 2.727 1.725 1.630   19 3809.0
+                  3 Paar                   ES Vortag -> faden + Saison Wochentag 0 (gelernt)              - Stop 0,5 ATR  88 1.854 1.718 1.232   19 2973.0
+                  3 Paar                  MNQ Vortag -> faden + Saison Wochentag 0 (gelernt)              - Stop 0,5 ATR  90 1.715 2.148 1.306   20 3903.0
+                  3 Paar            ETH erste 15 Min -> faden + Saison Wochentag 0 (gelernt)              - Sitzungsende 104 1.912 1.709 3.211   18 4827.0
+                  3 Paar            MNQ erste 15 Min -> faden + Saison Wochentag 0 (gelernt)              - Stop 0,5 ATR  98 1.820 1.704 1.947   20 4367.0
+2 Tagesfilter zustimmend                                        Saison Wochentag 3 (gelernt)    SMA20-Trend Sitzungsende  83 2.203 1.701 3.113   17 4798.0
+                  3 Paar           MGC Uebernacht -> mitgehen + Saison Wochentag 3 (gelernt)              - Stop 0,5 ATR  89 1.778 1.691 1.467   19 2924.0
+                  3 Paar           ETH Uebernacht -> mitgehen + Saison Wochentag 3 (gelernt)              - Sitzungsende  98 2.178 1.679 1.647   21 3976.0
+                  3 Paar         MGC erste 30 Min -> mitgehen + Saison Wochentag 3 (gelernt)              - Sitzungsende 100 1.670 1.780 1.898   18 4101.0
+2 Tagesfilter zustimmend                                        Saison Wochentag 3 (gelernt)    SMA20-Trend Stop 0,5 ATR  83 3.023 1.666 2.819   17 4951.0
+2 Tagesfilter zustimmend                                        Saison Wochentag 3 (gelernt) 5-Tage-Rendite Stop 0,5 ATR  83 2.151 1.654 3.336   16 4536.0
+                  3 Paar              MNQ Uebernacht -> faden + Saison Wochentag 3 (gelernt)              - Stop 0,5 ATR 111 1.647 1.717 2.532   17 4391.0
+                  3 Paar                     Saison Wochentag 3 (gelernt) + ML Logit +30 Min              - Stop 0,5 ATR 136 1.642 1.834 1.489   22 4711.0
+                  3 Paar             ES erste 15 Min -> faden + Saison Wochentag 0 (gelernt)              - Sitzungsende  91 2.047 1.641 1.898   18 4176.0
+                  3 Paar               SOL Vortag -> mitgehen + Saison Wochentag 3 (gelernt)              - Sitzungsende  93 1.640 1.906 1.675   21 4506.0
+                  3 Paar            SOL erste 15 Min -> faden + Saison Wochentag 0 (gelernt)              - Sitzungsende 104 2.230 1.623 2.261   19 4565.0
+                  3 Paar           MNQ Nachzuegler-Aufholen 10:00 + ES erste 15 Min -> faden              - Stop 0,5 ATR 103 1.722 1.580 1.591   17 4342.0
+                  3 Paar               ES Uebernacht -> faden + Saison Wochentag 3 (gelernt)              - Stop 0,5 ATR 115 1.849 1.580 1.790   20 4158.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 4 von 137 | Muenze: 6

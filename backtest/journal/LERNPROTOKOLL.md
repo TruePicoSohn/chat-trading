@@ -436,3 +436,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - BTC (8 Bp, Einstieg 13:30 UTC): ueberall UNTER Muenze (1-3 %), Auswahl-Test 0,35-0,72 -> Tages-Setups intraday zahlen die Kosten nicht.
 - Beste Paare (z. B. Varianz-Verhaeltnis + Mesfin-GMM, 53 Trades) sind Einzelfaelle aus ~16.000 Varianten.
   → **Lektion 45: Die klassischen Buch-Setups (Crabel, Raschke, Williams, Connors, Dalton) haben auf MNQ 2021-26 und BTC keinen Vorteil mehr - weder allein, noch gefiltert, noch gepaart.**
+
+# Runde 305 (Zyklus 2): ~130 Setups aus neuen Quellen - Intermarket (ES/Gold/Oel/BTC -> MNQ; ETH/SOL/MNQ/ES/Gold -> BTC), gelernte Saisonalitaet (walk-forward),
+# Maschinelles Lernen walk-forward (Logit, Random Forest, Gradient Boosting, kNN; je Jahr nur mit frueheren Jahren trainiert), Andrea-Unger-Methode (3 Ausbrueche x 10 Tagesmuster)
+- MNQ allein 9,7 % vs. Muenze 10,9 %. Je Familie: Intermarket 6 % (Muenze 11 %), Saison 12 % (13 %), ML 6 % (7 %), Unger 15 % (11 %).
+  ML schlaegt den Zufall NICHT (Median-PF 2026 0,80). Unger 2-/3-Std-Spanne-Ausbruch: Lernen/Pruefen ~1,15-1,25, 2026 aber 0,73-0,97.
+- Tagesfilter zustimmend: 10,4 % vs. 7,8 %, Auswahl 1,19 vs. 0,87 (leicht); Paare 10,2 % vs. 7,4 %, Auswahl-Median 2,12 aber nur 30 % > 1 (Ausreisser, ~60 Trades).
+- BTC: alles unter/gleich Muenze (1-2 %). Einziger Ausreisser "gelernter Donnerstag" (Einstieg 13:30 UTC bis 24:00: 1,68/1,39/1,49, 191 Trades) - 1 von 137, r299 fand bei Wochentagen nichts -> nur beobachten.
+  → **Lektion 46: Weder andere Maerkte (Intermarket) noch Machine Learning noch gelernte Uhrzeiten liefern MNQ/BTC-intraday einen Vorteil ueber Zufall. ML lernt auf 1.000 Tagen nur Rauschen.**

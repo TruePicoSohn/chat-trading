@@ -8,14 +8,19 @@ import numpy as np, pandas as pd, numba, markt
 CFG = {"MNQ": dict(M=1320, r0=930, end=1320, asia=(0, 480), london=(540, 870), on=(0, 930), kost=1.74, usd=2.0),
        "BTC": dict(M=1440, r0=810, end=1440, asia=(0, 420), london=(420, 750), on=(0, 810), kost=8.0, usd=None)}
 
-def matrizen(mk):
+def matrizen(mk, raster=None):
     # BTC: Binance BTCUSDT 24/7 inkl. Taker-Kauf/-Verkauf (m1_BTC ist auf CME-Zeiten beschnitten -> hier die vollen Daten aus den Monats-Zips)
-    d = markt.lade(mk).reset_index(drop=True) if mk == "MNQ" else pd.read_parquet("daten/btc_binance_1m_247.parquet")
-    if mk == "MNQ":
-        sid = d.tag.to_numpy(); idx = ((d.nymin.to_numpy() - 1080) % 1440)
+    krypto = mk in ("BTC", "ETH", "SOL"); raster = raster or ("utc" if krypto else "ny"); cfg = dict(CFG["BTC" if raster == "utc" else "MNQ"])
+    cfg["kost"] = 8.0 if krypto else 1.74
+    d = pd.read_parquet(f"daten/{mk.lower()}_binance_1m_247.parquet") if krypto else markt.lade(mk).reset_index(drop=True)
+    if raster == "ny":
+        ny = pd.to_datetime(d.t.to_numpy(), unit="s", utc=True).tz_convert("America/New_York"); nym = (ny.hour * 60 + ny.minute).to_numpy()
+        sd = (ny + pd.Timedelta(hours=6)).tz_localize(None).normalize()            # Sitzungsdatum: 18:00 NY -> naechster Tag
+        sid = np.asarray((sd - pd.Timestamp("1970-01-01")) // pd.Timedelta("1D"), np.int64)
+        idx = (nym - 1080) % 1440
     else:
         sid = d.t.to_numpy() // 86400; idx = (d.t.to_numpy() % 86400) // 60
-    M = CFG[mk]["M"]; ok = idx < M; d = d[ok]; sid = sid[ok]; idx = idx[ok]
+    M = cfg["M"]; ok = idx < M; d = d[ok]; sid = sid[ok]; idx = idx[ok]
     tage, s = np.unique(sid, return_inverse=True); S = len(tage)
     def mat(col, fill):
         A = np.full((S, M), np.nan); A[s, idx] = d[col].to_numpy(float); return A
@@ -25,10 +30,10 @@ def matrizen(mk):
     Cf = pd.DataFrame(C.T).ffill().bfill().to_numpy().T
     leer = np.isnan(C); O[leer] = Cf[leer]; H[leer] = Cf[leer]; L[leer] = Cf[leer]; C = Cf
     anz = (~leer).sum(1)
-    datum = pd.to_datetime(tage, unit="D") if mk == "MNQ" else pd.to_datetime(tage * 86400, unit="s")
-    behalten = anz > (300 if mk == "MNQ" else 1200)
-    X = dict(mk=mk, O=O[behalten], H=H[behalten], L=L[behalten], C=C[behalten], V=V[behalten], B=B[behalten], SE=SE[behalten], datum=datum[behalten], **CFG[mk])
-    if mk == "BTC":
+    datum = pd.to_datetime(tage, unit="D") if raster == "ny" else pd.to_datetime(tage * 86400, unit="s")
+    behalten = anz > (1200 if (krypto and raster == "utc") else 300)
+    X = dict(mk=mk, raster=raster, O=O[behalten], H=H[behalten], L=L[behalten], C=C[behalten], V=V[behalten], B=B[behalten], SE=SE[behalten], datum=datum[behalten], **cfg)
+    if krypto:
         X["P"] = np.log(X["C"]) * 1e4; X["PH"] = np.log(X["H"]) * 1e4; X["PL"] = np.log(X["L"]) * 1e4
     else:
         X["P"], X["PH"], X["PL"] = X["C"], X["H"], X["L"]
@@ -36,14 +41,14 @@ def matrizen(mk):
 
 def tagesdaten(X):
     r0, e = X["r0"], X["end"]; O, H, L, C = X["O"], X["H"], X["L"], X["C"]
-    a = 0 if X["mk"] == "BTC" else r0                       # Tageskerze: BTC ganzer UTC-Tag, MNQ 09:30-16:00
+    a = 0 if X["raster"] == "utc" else r0                       # Tageskerze: BTC ganzer UTC-Tag, MNQ 09:30-16:00
     D = pd.DataFrame(dict(o=O[:, a], h=H[:, a:e].max(1), l=L[:, a:e].min(1), c=C[:, e - 1], v=X["V"][:, a:e].sum(1)), index=X["datum"])
     D["ro"] = O[:, r0]                                      # Kurs bei "Eroeffnung" r0
     tr = np.maximum(D.h - D.l, np.maximum(abs(D.h - D.c.shift(1)), abs(D.l - D.c.shift(1))))
     D["atr"] = tr.rolling(14).mean().shift(1)               # nur Vortage
     X["D"] = D; X["jahr"] = X["datum"].year.to_numpy()
     X["per"] = np.where(X["jahr"] <= 2023, 0, np.where(X["jahr"] <= 2025, 1, 2))
-    X["atrU"] = (D.atr / D.c.shift(1) * 1e4).to_numpy() if X["mk"] == "BTC" else D.atr.to_numpy()
+    X["atrU"] = (D.atr / D.c.shift(1) * 1e4).to_numpy() if X["mk"] in ("BTC", "ETH", "SOL") else D.atr.to_numpy()
 
 def erste(mask, lo, hi):
     """erster Minutenindex in [lo, hi) mit mask True, sonst -1 (je Sitzung). lo/hi Skalare oder Arrays."""
@@ -100,3 +105,52 @@ def bericht(R, titel, gruppe=("Ebene",)):
         y = g.assign(s=np.minimum(g.PF_L, g.PF_P)).sort_values("s", ascending=False).head(30)
         print(f"  Auswahl-Test {keys}: Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median {y.PF_T.median():.2f} ({(y.PF_T > 1).mean():.0%} > 1)")
     return R
+
+def ausrichten(Xz, Xq):
+    """Quell-Markt Xq auf die Sitzungen von Xz legen (gleiches Datum); fehlende Sitzungen = NaN"""
+    pos = pd.Index(Xq["datum"]).get_indexer(Xz["datum"]); ok = pos >= 0; A = {}
+    for k in ("O", "H", "L", "C", "V", "B", "SE"):
+        Z = np.full(Xz["C"].shape, np.nan); Z[ok] = Xq[k][pos[ok]]; A[k] = Z
+    return A, ok
+
+def filter_tag(X):
+    import talib
+    D = X["D"]; c = D.c
+    ri = lambda s: np.sign(s).shift(1).to_numpy()
+    F = {"SMA20-Trend": ri(c - c.rolling(20).mean()), "SMA50-Trend": ri(c - c.rolling(50).mean()), "SMA200-Trend": ri(c - c.rolling(200).mean()),
+         "Vortag": ri(c - D.o), "5-Tage-Rendite": ri(c - c.shift(5)), "20-Tage-Rendite": ri(c - c.shift(20)),
+         "Ichimoku (Kurs vs. 26T-Mitte)": ri(c - (D.h.rolling(26).max() + D.l.rolling(26).min()) / 2), "RSI14 > 50": ri(pd.Series(talib.RSI(c.to_numpy(), 14), index=D.index) - 50)}
+    vk = ((D.h - D.l).rolling(5).mean() / (D.h - D.l).rolling(20).mean()).shift(1).to_numpy(); am = (D.atr / D.atr.rolling(250, min_periods=60).median()).to_numpy()
+    R = {"Vola hoch (ATR5>ATR20)": vk > 1, "Vola niedrig (ATR5<ATR20)": vk < 1, "ATR ueber 1-Jahres-Median": am > 1, "ATR unter 1-Jahres-Median": am < 1}
+    return F, R
+
+def lauf(runde, maerkte, setupfn, paare=True, seed=0):
+    import itertools
+    t0 = time.time(); rows = []; rng = np.random.default_rng(seed)
+    for mk in maerkte:
+        X = matrizen(mk); T = setupfn(X); F, R = filter_tag(X); print(mk, len(T), "Setups", f"{time.time() - t0:.0f}s", flush=True)
+        T = {k: (np.asarray(e_, np.int64), np.where(np.asarray(e_) >= 0, np.nan_to_num(np.asarray(d_, float)), 0).astype(np.int64)) for k, (e_, d_) in T.items()}
+        T = {k: (np.where((e_ >= X["end"] - 1), -1, e_), d_) for k, (e_, d_) in T.items()}
+        for nm, (en, dr) in T.items():
+            for z in bewerte(X, en, dr, rng): rows.append(dict(Markt=mk, Ebene="1 allein", Setup=nm, Filter="-", **z))
+            for fn, f in F.items():
+                for modus, m in (("zustimmend", f == dr), ("gegen", f == -dr)):
+                    for z in bewerte(X, np.where(m, en, -1), np.where(m, dr, 0), rng): rows.append(dict(Markt=mk, Ebene=f"2 Tagesfilter {modus}", Setup=nm, Filter=fn, **z))
+            for fn, m in R.items():
+                for z in bewerte(X, np.where(m, en, -1), np.where(m, dr, 0), rng): rows.append(dict(Markt=mk, Ebene="2 Regime", Setup=nm, Filter=fn, **z))
+        if paare:
+            for a_, b_ in itertools.combinations(list(T), 2):
+                ea, da = T[a_]; eb, db = T[b_]; m = (ea >= 0) & (eb >= 0) & (da == db) & (da != 0)
+                if m.sum() < 40: continue
+                for z in bewerte(X, np.where(m, np.maximum(ea, eb), -1), np.where(m, da, 0), rng): rows.append(dict(Markt=mk, Ebene="3 Paar", Setup=a_ + " + " + b_, Filter="-", **z))
+        print(mk, "fertig", f"{time.time() - t0:.0f}s", flush=True)
+    Xr = pd.DataFrame(rows); Xr.to_csv(f"nacht/{runde}_ergebnisse.csv.gz", index=False)
+    pd.set_option("display.width", 250); pd.set_option("display.max_rows", 200); pd.set_option("display.max_colwidth", 80)
+    for mk in maerkte:
+        Y = bericht(Xr[Xr.Markt == mk], f"{mk}: alle Ebenen")
+        m = Y[(Y.Kontrolle == "mit") & Y.besteht & (Y.n_T >= 15)].assign(s=lambda q: np.minimum(q.PF_L, q.PF_P)).sort_values("s", ascending=False)
+        print(f"\n  {mk} beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):")
+        print(m.head(25)[["Ebene", "Setup", "Filter", "Ausstieg", "N", "PF_L", "PF_P", "PF_T", "n_T", "Summe"]].to_string(index=False))
+        a1 = Y[(Y.Ebene == "1 allein") & (Y.Kontrolle == "mit")]; a0 = Y[(Y.Ebene == "1 allein") & (Y.Kontrolle == "Muenze")]
+        print(f"\n  {mk} Einzel-Setups bestanden (irgendein Ausstieg): {a1.groupby('Setup').besteht.any().sum()} von {a1.Setup.nunique()} | Muenze: {a0.groupby('Setup').besteht.any().sum()}")
+    return Xr
