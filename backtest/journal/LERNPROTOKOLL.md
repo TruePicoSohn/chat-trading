@@ -468,3 +468,10 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Schwaechen: long 2026 0,82, short 2021-23 1,07; Grossteil 09:30-10:00; Sharpe allein 0,99 (SMA20: 1,48). Mit Plan: Korrelation 0,16-0,19; Plan 2,52 -> Plan + SMA20-Variante 2,71 (+18k $ / 5 J.).
   Gefunden in einer Nacht mit ~600 Setups x Filtern -> Mehrfachtest-Risiko; Plateau + asymmetrische Gegenprobe sprechen dafuer. Status: BEOBACHTEN / Papier-Vorwaertstest, nicht live.
   → **Lektion 49: ICT-SMT als Umkehrsignal ist auf MNQ falsch herum. Wenn der Nasdaq ein Vortages-Extrem VOR dem S&P bricht, laeuft er eher weiter (Fuehrung, nicht Divergenz).**
+
+# Runde 309 (Zyklus 6): VORAB FESTGELEGTER FAMILIENTEST "Fuehrung MNQ vs. ES" (10 Level x 4 Regeln x Beruehrung/Schluss = 80) + 14 Spread-/Rel.-Staerke-Setups
+- "MNQ fuehrt -> MIT MNQ": 31 % bestanden (alle Ausstiege) vs. Muenze 7,5 %; Median-PF 1,13/1,18/1,04; ALLE 20 Level-Varianten mit positiver Summe (+2k bis +22k $, 1 MNQ).
+  Staerkste: Vortag (Schluss 1,54/1,62/1,28, Beruehrung 1,28/1,52/1,18), London 02-08:30, IB 60, Asien. Schwaecher: OR 15/30, P-Box (2026 < 1).
+- "MNQ fuehrt -> gegen MNQ" (= ICT-SMT als Umkehr): 0 % bestanden, Median 0,87/0,77/0,89. "ES fuehrt -> MNQ mit ES": 6 % (< Muenze). Spread-/Rel.-Staerke-Tagesideen: = Muenze.
+  → **Lektion 50: Der r308-Kandidat ist KEIN Einzeltreffer: Die ganze vorab definierte Familie "Nasdaq bricht ein Level vor dem S&P -> mitgehen" schlaegt den Zufall deutlich,
+  die ICT-Lehrmeinung (Divergenz = Umkehr) ist auf MNQ systematisch falsch. Beste Umsetzung: Vortages-Hoch/-Tief + Tagestrend (SMA20) -> Plan-Sharpe 2,52 -> 2,71.**
