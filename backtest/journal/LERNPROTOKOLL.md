@@ -632,3 +632,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Kapitalkurven-Filter (10/20/50 Tage) senkt die Sharpe von 2,74 auf 1,80-2,63; Pausen nach 2-4 Verlusttagen 1,49-2,03 -> schaedlich (der Plan erholt sich schnell, Pausen verpassen die Erholung).
 - ATR-Regime-Groesse, Wochentag weglassen, nach Gewinn/Verlust kleiner: Sharpe 2,08-2,85, kein klares Muster; Lucid-Mediane springen zufaellig (ohne Mo 6.025 $, ohne Mi 462 $) -> Rauschen.
   → **Lektion 71: Den Plan NICHT nach seiner eigenen Kapitalkurve oder nach Verlustserien an-/abschalten. Einziger robuster Groessen-Hebel bleibt: Funded kleiner (r325b).**
+
+# Runde 335: r301 (BTC-Indikator-Bibliothek, 21 Regeln x 5 Filter x 1h/4h/1D) NEU auf echten 24/7-Daten
+- L/S Vantage: 18 % bestanden vs. Muenze 3 % / gegen 2 %, Auswahl 1,19 (90 % > 1); nur Tageskerzen (34 %) und 4h (20 %), 1h 0 %. Beste: Vortex/Keltner/Ichimoku 1D + Chop<50.
+- Long Binance: 14 % vs. Muenze 7 %; Filter SMA200-Richtung 41 %. Viele Regeln + SMA200 ~1,3-1,5 / 1,1-1,3 / (2026 wenige Trades).
+  → Das Grundergebnis "BTC belohnt nur langsame Tages-Trendfolge" HAELT auf korrekten Daten; die Hoehe der r301-Gewinne nicht. Empfehlung bleibt: Long-only Tagestrend
+    mit Filter (Ichimoku + Chop<50 oder ueber SMA200), Binance Spot, 1x.
