@@ -1,0 +1,50 @@
+//@version=6
+// ============================================================================
+//  BTC ICHIMOKU NUR LONG + CHOPPINESS-FILTER  (Tageskerzen, Binance Spot, fuer kleines Eigengeld z. B. 100 EUR)
+//
+//  Regel (auf FERTIGER Tageskerze, UTC-Tag wie Binance):
+//    KAUFEN  wenn  Schluss ueber der Wolke (Senkou A und B)  UND  Tenkan > Kijun  UND  Choppiness(14) < 50
+//    VERKAUFEN (flach) sobald eine der Bedingungen nicht mehr gilt.  Kein Short, kein Hebel.
+//  Backtest auf echten 24/7-Binance-Daten 09/2021-09/2026 (Runden 326/327, Kosten 0,1 % je Seite):
+//    PF 1,25 / 1,25 / 1,63 (2021-23 / 2024-25 / 2026), 100 EUR -> 188 EUR, max. Rueckgang -21 % (Kaufen+Halten: -77 %),
+//    nur ~17 % der Zeit investiert, ~15 Kaeufe/Jahr. Nachbar-Einstellungen bestehen zu 67 % (1D) bzw. 100 % (2D) - stabil.
+//  Hinweise: Vantage-CFD mit 0,01 BTC Mindestlot = ca. 8-facher Hebel bei 100 EUR -> im Test Konto auf 0. NUR Binance Spot.
+//  TradingView: Chart BINANCE:BTCUSDT, Zeitebene 1 Tag. Alarm auf "Kaufen"/"Verkaufen" (einmal pro Kerzenschluss) -> manuell in der Binance-App ausfuehren.
+// ============================================================================
+strategy("BTC Ichimoku Long + Chop (1D)", overlay = true, initial_capital = 100, default_qty_type = strategy.percent_of_equity, default_qty_value = 100,
+         commission_type = strategy.commission.percent, commission_value = 0.1, process_orders_on_close = true, pyramiding = 0)
+
+tenkanLen = input.int(9, "Tenkan", minval = 1)
+kijunLen  = input.int(26, "Kijun (auch Verschiebung)", minval = 1)
+senkouLen = input.int(52, "Senkou B", minval = 1)
+chopLen   = input.int(14, "Choppiness Laenge", minval = 2)
+chopMax   = input.float(50, "Choppiness unter", minval = 1, maxval = 100)
+
+mitte(n) => (ta.highest(high, n) + ta.lowest(low, n)) / 2
+tenkan = mitte(tenkanLen)
+kijun  = mitte(kijunLen)
+spanA  = (tenkan + kijun) / 2
+spanB  = mitte(senkouLen)
+wolkeOben  = math.max(spanA[kijunLen], spanB[kijunLen])       // Wolke, die HEUTE unter dem Kurs liegt (um kijunLen verschoben)
+chop = 100 * math.log10(math.sum(ta.tr(true), chopLen) / (ta.highest(high, chopLen) - ta.lowest(low, chopLen))) / math.log10(chopLen)
+
+kaufZustand = close > wolkeOben and tenkan > kijun and chop < chopMax
+kaufen    = kaufZustand and not kaufZustand[1]
+verkaufen = not kaufZustand and kaufZustand[1]
+
+if barstate.isconfirmed and kaufZustand and strategy.position_size == 0
+    strategy.entry("Long", strategy.long)
+if barstate.isconfirmed and not kaufZustand and strategy.position_size > 0
+    strategy.close("Long")
+
+alertcondition(kaufen, "BTC Kaufen", "BTC Ichimoku+Chop: KAUFEN (Tagesschluss) - Binance Spot")
+alertcondition(verkaufen, "BTC Verkaufen", "BTC Ichimoku+Chop: VERKAUFEN (Tagesschluss) - Binance Spot")
+
+plot(tenkan, "Tenkan", color.new(color.blue, 0))
+plot(kijun, "Kijun", color.new(color.maroon, 0))
+pA = plot(spanA, "Senkou A", color.new(color.green, 60), offset = kijunLen - 1)
+pB = plot(spanB, "Senkou B", color.new(color.red, 60), offset = kijunLen - 1)
+fill(pA, pB, spanA > spanB ? color.new(color.green, 88) : color.new(color.red, 88))
+bgcolor(kaufZustand ? color.new(color.green, 92) : na)
+plotshape(kaufen, "Kaufen", shape.triangleup, location.belowbar, color.lime, size = size.small)
+plotshape(verkaufen, "Verkaufen", shape.triangledown, location.abovebar, color.red, size = size.small)

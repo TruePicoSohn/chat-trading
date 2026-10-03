@@ -592,3 +592,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - r326b Wochenend-Momentum auf echten 24/7-Minuten (Stop/Ziel auch samstags, Ausstieg nach 5 Kalendertagen): beide Richtungen 1R 8 Bp 1,53/1,51/1,41 (wie r299, haelt);
   NUR LONG + 50-T-Filter (Binance, 20 Bp) jetzt 0,92/1,53/1,75 (r299c: 1,53/1,63/4,74) -> fuer Binance-Spot deutlich schwaecher als gedacht. Beide Richtungen braucht CFD/Futures
   (bei 100 EUR Mindestlot-Problem). -> BTC-Empfehlung fuer 100 EUR: Ichimoku-Long + Chop<50 auf Binance Spot, 1x.
+
+# Runde 327: Robustheit BTC "Ichimoku NUR LONG + Choppiness" auf echten 24/7-Daten (Binance Spot, 20 Bp)
+- Bestanden (alle 3 Zeitraeume > 1): 12h 46 %, 1D 67 %, 2D 100 % der Nachbarn; laengere Ichimoku (10/30/60, 12/36/72) und Chop < 45 am stabilsten (92 %).
+- Standard 9/26/52, Chop 14 < 50: PF 1,25/1,25/1,63, 100 EUR -> 188 EUR (5 J.), max. Rueckgang -21 %, 17 % der Zeit investiert, ~15 Kaeufe/Jahr.
+  -> pine/btc-ichimoku-long-chop.pine (Tageschart BINANCE:BTCUSDT, Alarme Kaufen/Verkaufen fuer manuelle Ausfuehrung).
