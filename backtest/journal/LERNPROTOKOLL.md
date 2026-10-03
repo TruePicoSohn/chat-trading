@@ -406,3 +406,22 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Long Binance + Choppiness<50: +118 %, Rueckgang -23 %, 8 Trades/Jahr. Keltner-Ausbruch 1D + Chop<50 aehnlich (+113 %, -21 %).
 - Bollinger-Squeeze sah in der Breite gut aus, im Detail nicht (Summe -21 bis +46 %).
   → **Lektion 42: BTC belohnt nur langsame Trendfolge auf Tagesbasis (wenige Trades). Ichimoku 1D ist der robusteste Kandidat (1 von 315 Varianten - Mehrfachtest beachten, aber Cluster stimmt mit r248/r299 ueberein).**
+
+---
+# Runde 302: je ~100 neue Strategien (TA-Lib inkl. 61 Kerzenmuster) und ~150 Filter fuer MNQ und BTC
+- r302a Strategien: MNQ 5m/15m bestanden 4,5 % vs. Muenze 4,7 %, Auswahl-Test 1,14 vs. 1,00; BTC 4h/1D 11,3 % vs. 9 %, Auswahl 0,95 vs. Muenze 1,11 -> nichts Neues.
+- r302b Filter auf Sitzungsplan: 21 % "verbessern" vs. Zufallsfilter 10 %. Spitzenreiter "Uebernachtspanne ueber Median" (PF 2,06/1,94/2,04).
+- **r302c EIGENER FEHLER:** Uebernachtspanne nach KALENDERtag gruppiert -> enthielt den Abend NACH der Sitzung (Blick in die Zukunft). Richtig (Sitzungstag 18:00-09:29,
+  Schwelle nur aus Vergangenheit): kein Vorteil mehr (Summe 124k -> 80-119k, PF in Lernen/Pruefen nicht besser). Gap in Trade-Richtung: nur 2026 besser, Summe 124k -> 88k.
+  BTC-Ichimoku-Filter: 11 % = Zufall 11 %.
+  → **Lektion 43: Tagesmerkmale IMMER ueber das Sitzungsdatum (18:00-Wechsel) bilden, nie ueber das Kalenderdatum. Ein Filter, der "zu gut" ist, ist fast immer ein Leck. Am Plan wird nichts geaendert.**
+
+---
+# Runde 303: Multi-Timeframe kreuz und quer (25 HTF-Zustaende x 25 LTF-Ausloeser x Haltedauern, zustimmend/widersprechend/allein, Muenze)
+- MNQ (LTF 1m/5m, HTF 15m/60m/4h/1D, nur 09:30-15:30, flat 16:00): zustimmend 4,1 % vs. Muenze 3,6 %, Auswahl-Test 1,09 vs. Muenze 1,25 -> NICHTS.
+  Spitzen sind 3-Soldaten-Muster mit ~45 Trades in 5 Jahren (PF 2026 "699" = 1-2 Trades) - Zufall.
+- BTC (LTF 15m/1h, HTF 4h/1D/1W, 1-3 Tage halten, 8 Bp): zustimmend 8 % vs. Muenze 5 % vs. widersprechend 4 %, Auswahl 1,36 vs. 0,94; 1D-Filter am besten (11 %).
+- r303b Kontrolle ZUFALLSZEIT in HTF-Richtung: 1D 7 % bestanden, Median-PF 0,95/0,97/1,07 = praktisch gleich wie mit Ausloeser (11 %, 0,98/0,97/1,07).
+  Der kleine Vorteil kommt vom Tagestrend, nicht vom Einstiegsmuster; Tagestrend allein mit 1 Tag Halten ist nach 8 Bp ~ Null.
+  → **Lektion 44: "Indikator auf hoeherer Zeitebene, Einstieg auf kleinerer" erzeugt keinen neuen Vorteil - es verteilt nur den vorhandenen (oder fehlenden) Trendvorteil auf mehr Trades
+  und mehr Kosten. Bei BTC bleibt Ichimoku 1D (langes Halten) besser; bei MNQ bleibt der Sitzungsplan unveraendert.**

@@ -1,0 +1,30 @@
+Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
+{'HG': (9398, 289), 'LW': (19986, 557), 'NA': (17826, 727), 'K': (3841, 203), 'VP': (15170, 699), 'POC': (12857, 522)}
+W: exakt nachgerechnet N 566 PF 1.43 Summe +9,368 $
+N3: exakt nachgerechnet N 150 PF 2.16 Summe +5,055 $
+R: exakt nachgerechnet N 489 PF 1.27 Summe +5,995 $
+Pruefung Sitzungsdatum: 2026-09-23 2026-09-23 10:00:00-04:00
+Basis: PF 1.56/1.42/1.86  Summe +123,776  N 2902
+
+Uebernachtspanne ALT (mit Abend danach = Fehler), Schwelle = Rang unter den letzten 250 Tagen:
+  Rang > 10%                                       behalten  92%  PF 1.60/1.48/1.90  Summe  +123,524  besser
+  Rang > 20%                                       behalten  87%  PF 1.67/1.60/1.96  Summe  +131,522  besser
+  Rang > 30%                                       behalten  81%  PF 1.76/1.67/2.03  Summe  +135,179  besser
+  Rang > 40%                                       behalten  74%  PF 1.88/1.73/1.90  Summe  +129,364  besser
+  Rang > 50%                                       behalten  67%  PF 1.96/1.83/1.99  Summe  +127,424  besser
+  Rang > 60%                                       behalten  61%  PF 2.10/2.03/2.07  Summe  +130,770  besser
+
+Uebernachtspanne RICHTIG (18:00 Vortag - 09:29), Schwelle = Rang unter den letzten 250 Tagen:
+  Rang > 10%                                       behalten  92%  PF 1.57/1.45/1.90  Summe  +118,699  besser
+  Rang > 20%                                       behalten  87%  PF 1.60/1.50/1.90  Summe  +118,974  besser
+  Rang > 30%                                       behalten  81%  PF 1.54/1.51/1.71  Summe  +101,514  
+  Rang > 40%                                       behalten  75%  PF 1.48/1.56/1.82  Summe   +96,042  
+  Rang > 50%                                       behalten  69%  PF 1.34/1.58/1.82  Summe   +81,291  
+  Rang > 60%                                       behalten  62%  PF 1.39/1.61/1.93  Summe   +79,243  
+
+Gap in Trade-Richtung:
+  Gap in Trade-Richtung                            behalten  67%  PF 1.56/1.43/2.39  Summe   +87,975  besser
+  Gap gegen Trade-Richtung                         behalten  65%  PF 1.52/1.44/1.54  Summe   +71,145  
+
+Je Baustein (Uebernachtspanne RICHTIG, Rang > 50 %):
+Spalten TR: ['s', 'dt', 'ein', 'aus', 'dr', 'usd', 'mae']

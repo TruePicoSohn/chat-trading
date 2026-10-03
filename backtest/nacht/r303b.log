@@ -1,0 +1,13 @@
+Zufallszeit in HTF-Richtung, 1 Tag halten:
+     besteht  PF_L  PF_P  PF_T  bestanden
+HTF                                      
+1D       0.0  0.95  0.97  1.07      0.072
+1W       0.0  0.93  1.01  0.86      0.022
+4h       0.0  0.94  0.92  0.96      0.038
+
+Zum Vergleich r303 (Ausloeser 15m + HTF zustimmend, 1 Tag):
+    bestanden  PF_L  PF_P  PF_T
+h                              
+1D      0.112  0.98  0.97  1.07
+1W      0.034  0.97  0.99  0.86
+4h      0.067  0.96  0.93  0.97
