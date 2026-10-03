@@ -652,3 +652,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 
 # Runde 337 (Zyklus 28): ZEITPUNKT DES TAGESEXTREMS ("Tief/Hoch steht schon" nach 15/30/60 Min, Pruefung +60/+90/+150, mit VWAP/Abstand)
 - MNQ allein 9,4 % vs. Muenze 10,9 %; mit Tagestrend 17,7 % vs. 8,3 %, aber Auswahl 0,96 vs. 1,00. BTC 3,6 % vs. 4,5 %. -> nichts Neues (nur Tagestrend).
+
+# Runde 338 (Zyklus 29): beste EVAL-Aufstellung bei Funded = L1 P1 C1 B1 W1 N1 I1
+- Eval voll (L2 P2 ...): Eval 8,1 Wochen, 1,70 Versuche, erstes Geld nach 13,0 Wochen, Netto Median 3.021 $.
+- Kleinere Evals (L1 P1 ...): Netto Median 2.779-3.944 $, aber erstes Geld erst nach 16-23 Wochen; Jahres-Mediane springen (Rauschen). Groessere Evals (P3/L3, C2 B2): 2,05-2,28 Versuche, kein Vorteil.
+  → **Empfehlung bleibt: Eval mit vollem Plan (schnellstes Geld), Funded L1 P1.**
