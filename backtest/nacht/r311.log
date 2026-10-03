@@ -1,0 +1,168 @@
+MNQ 62 Setups 2s
+MNQ fertig 4s
+MGC 62 Setups 5s
+MGC fertig 6s
+MCL 62 Setups 7s
+MCL fertig 8s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           248      0.117  1.000  0.993  0.996
+                         mit              248      0.109  0.980  0.982  0.950
+2 Regime                 Muenze           512      0.092  0.990  1.015  0.893
+                         mit              512      0.092  0.963  0.976  0.953
+2 Tagesfilter gegen      Muenze          1064      0.083  0.972  0.976  0.960
+                         mit             1064      0.068  0.981  0.927  0.902
+2 Tagesfilter zustimmend Muenze          1064      0.084  0.986  0.968  0.948
+                         mit             1064      0.116  0.974  1.035  1.019
+3 Paar                   Muenze          1120      0.062  0.974  0.983  0.933
+                         mit             1120      0.042  0.992  0.978  0.942
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.16 (43% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.04 (47% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.86 (40% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.08 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.99 (40% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (7% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.97 (30% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.09 (23% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.85 (20% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.59 (13% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                 Setup                    Filter     Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                2 Regime                                                                   Gap 0.6-9 ATR faden ATR ueber 1-Jahres-Median Stop 0,5 ATR 103 1.708 1.931 1.085   27  9801.0
+                  3 Paar Erstantraege Do 08:30: 5-Min-Reaktion faden + Schock 3x im Block 09:30-10:30 mitgehen                         -       60 Min  86 1.686 1.688 1.302   18  3462.0
+                2 Regime                                                                   Gap 0.6-9 ATR faden Vola niedrig (ATR5<ATR20) Stop 0,5 ATR 105 1.642 2.108 1.962   25  9456.0
+                  3 Paar                         Schock 3x im Block 09:30-10:30 mitgehen + Gap 0.6-9 ATR faden                         - Sitzungsende 105 1.600 2.573 1.031   20  9622.0
+2 Tagesfilter zustimmend                                               EIA Oel Mi 10:30: 15-Min-Reaktion faden            5-Tage-Rendite Sitzungsende 132 1.522 2.007 1.082   24  6617.0
+2 Tagesfilter zustimmend                                                  Schock 3x im Block 14:00-15:30 faden                    Vortag Stop 0,5 ATR 186 1.876 1.506 1.120   17  7009.0
+                  3 Paar                       Schock 3x im Block 09:30-10:30 mitgehen + Gap 0.3-0.6 ATR faden                         -       60 Min 126 1.506 3.092 1.165   25  5154.0
+2 Tagesfilter zustimmend                                               EIA Oel Mi 10:30: 15-Min-Reaktion faden                    Vortag Sitzungsende 125 1.505 2.189 1.094   20  7240.0
+2 Tagesfilter zustimmend                                         Schock 5x im Block Nacht 18:00-09:30 mitgehen              SMA200-Trend Stop 0,5 ATR  83 1.482 1.585 1.246   15  5153.0
+                2 Regime                                                  Schock 3x im Block 14:00-15:30 faden    Vola hoch (ATR5>ATR20) Stop 0,5 ATR 224 1.561 1.447 1.257   21  7302.0
+                2 Regime                                           Erstantraege Do 08:30: 5-Min-Reaktion faden ATR ueber 1-Jahres-Median Stop 0,5 ATR 129 1.854 1.422 1.565   31 10841.0
+2 Tagesfilter zustimmend                                                                   Gap 0.6-9 ATR faden               SMA20-Trend Stop 0,5 ATR 115 1.419 1.793 1.015   24  6774.0
+                  3 Paar                    Schock 3x im Block 09:30-10:30 mitgehen + Gap 0.1-0.3 ATR mitgehen                         - Sitzungsende 169 1.403 2.120 2.154   23 12076.0
+     2 Tagesfilter gegen                                               Schock 5x im Block 09:30-10:30 mitgehen              SMA200-Trend       60 Min 185 1.446 1.399 1.233   24  4493.0
+                  3 Paar                    Schock 3x im Block 09:30-10:30 mitgehen + Gap 0.1-0.3 ATR mitgehen                         - Stop 0,5 ATR 169 1.385 1.542 1.450   23  7947.0
+                  3 Paar     Schock 3x im Block 09:30-10:30 mitgehen + Schock 3x im Block 10:30-12:00 mitgehen                         - Sitzungsende 290 1.381 1.645 1.426   33 14612.0
+2 Tagesfilter zustimmend                                             EIA Oel Mi 10:30: 5-Min-Reaktion mitgehen               SMA20-Trend       60 Min 124 1.514 1.360 2.169   18  2387.0
+2 Tagesfilter zustimmend                                                                   Gap 0.6-9 ATR faden               SMA50-Trend Stop 0,5 ATR  95 1.351 2.164 1.409   22  7295.0
+                  3 Paar        Schock 3x im Block 09:30-10:30 mitgehen + Schock 3x im Block 14:00-15:30 faden                         -       60 Min 164 1.370 1.346 1.952   17  3850.0
+2 Tagesfilter zustimmend                                                  Schock 3x im Block 14:00-15:30 faden                    Vortag Sitzungsende 186 1.687 1.341 1.066   17  5837.0
+                1 allein                                                  Schock 3x im Block 14:00-15:30 faden                         - Stop 0,5 ATR 361 1.338 1.336 1.043   31  7528.0
+                  3 Paar     Schock 3x im Block 09:30-10:30 mitgehen + Schock 3x im Block 10:30-12:00 mitgehen                         - Stop 0,5 ATR 288 1.335 1.616 1.300   33 12852.0
+2 Tagesfilter zustimmend                                                                   Gap 0.6-9 ATR faden                    Vortag Stop 0,5 ATR 107 1.332 1.576 1.532   24  6122.0
+2 Tagesfilter zustimmend                                               Schock 3x im Block 10:30-12:00 mitgehen                RSI14 > 50 Stop 0,5 ATR 278 1.523 1.321 1.352   29 10400.0
+     2 Tagesfilter gegen                                               Schock 3x im Block 09:30-10:30 mitgehen              SMA200-Trend       60 Min 408 1.338 1.312 1.246   63  8335.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 16 von 62 | Muenze: 22
+
+################ MGC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           232      0.047  0.907  0.885  1.005
+                         mit              232      0.073  0.894  0.925  0.995
+2 Regime                 Muenze           432      0.046  0.870  0.927  0.976
+                         mit              432      0.042  0.878  0.918  0.990
+2 Tagesfilter gegen      Muenze           908      0.048  0.865  0.920  0.978
+                         mit              908      0.084  0.891  0.994  0.997
+2 Tagesfilter zustimmend Muenze           908      0.059  0.874  0.903  0.972
+                         mit              908      0.053  0.878  0.836  0.992
+3 Paar                   Muenze           672      0.021  0.862  0.890  1.004
+                         mit              672      0.012  0.871  0.893  1.011
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (37% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.04 (53% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.93 (30% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.13 (40% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.91 (30% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.23 (70% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.01 (47% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.67 (70% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.80 (27% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.01 (10% > 1)
+
+  MGC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                        Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T  Summe
+2 Tagesfilter zustimmend       EIA Oel Mi 10:30: 5-Min-Reaktion faden               20-Tage-Rendite            Sitzungsende 116 1.827 2.294 3.637   20 6147.0
+                2 Regime                       Gap 0.6-9 ATR mitgehen        Vola hoch (ATR5>ATR20)            Stop 0,5 ATR 174 1.796 1.891 1.220   32 6943.0
+2 Tagesfilter zustimmend       EIA Oel Mi 10:30: 5-Min-Reaktion faden                   SMA50-Trend            Sitzungsende 113 1.793 2.476 1.712   20 4661.0
+                2 Regime                       Gap 0.6-9 ATR mitgehen        Vola hoch (ATR5>ATR20)            Sitzungsende 174 2.098 1.729 1.356   32 7574.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen                   SMA20-Trend            Stop 0,5 ATR 197 1.699 1.732 1.664   23 5939.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen                    RSI14 > 50            Stop 0,5 ATR 185 1.671 1.733 1.752   19 5387.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 197 1.638 1.782 1.550   23 5782.0
+2 Tagesfilter zustimmend       EIA Oel Mi 10:30: 5-Min-Reaktion faden               20-Tage-Rendite            Stop 0,5 ATR 116 1.607 1.947 3.767   20 5612.0
+2 Tagesfilter zustimmend       EIA Oel Mi 10:30: 5-Min-Reaktion faden                   SMA20-Trend            Sitzungsende 118 1.591 3.010 3.003   18 6097.0
+                2 Regime                     Gap 0.1-0.3 ATR mitgehen     ATR ueber 1-Jahres-Median            Sitzungsende 248 1.523 1.637 1.133   36 5917.0
+                2 Regime                     Gap 0.1-0.3 ATR mitgehen     ATR ueber 1-Jahres-Median            Stop 0,5 ATR 248 1.513 1.521 1.659   36 7513.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen                    RSI14 > 50 Stop 0,3 ATR / Ziel 0,6 185 1.506 1.797 2.121   19 5648.0
+2 Tagesfilter zustimmend       EIA Oel Mi 10:30: 5-Min-Reaktion faden                   SMA50-Trend            Stop 0,5 ATR 113 1.501 2.272 1.812   20 4275.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen                5-Tage-Rendite            Sitzungsende 194 1.485 2.375 1.271   17 5622.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 191 1.479 1.951 1.759   24 6015.0
+2 Tagesfilter zustimmend                       Gap 0.6-9 ATR mitgehen                  SMA200-Trend            Sitzungsende 179 1.460 1.821 1.131   33 5450.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen                5-Tage-Rendite            Stop 0,5 ATR 194 1.450 2.051 1.896   17 5958.0
+     2 Tagesfilter gegen                       Gap 0.6-9 ATR mitgehen                   SMA50-Trend            Sitzungsende 153 1.466 1.448 1.744   24 4762.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen                    RSI14 > 50            Sitzungsende 185 1.446 2.287 1.175   19 4842.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen Ichimoku (Kurs vs. 26T-Mitte) Stop 0,3 ATR / Ziel 0,6 191 1.422 1.842 1.686   24 5678.0
+                2 Regime                     Gap 0.1-0.3 ATR mitgehen     ATR ueber 1-Jahres-Median Stop 0,3 ATR / Ziel 0,6 248 1.602 1.413 1.706   36 6995.0
+                2 Regime                     Gap 0.1-0.3 ATR mitgehen     Vola niedrig (ATR5<ATR20)            Stop 0,5 ATR 201 1.400 1.450 2.304   23 5766.0
+                2 Regime Erstantraege Do 08:30: 15-Min-Reaktion faden        Vola hoch (ATR5>ATR20)            Stop 0,5 ATR 117 1.611 1.385 1.583   18 3990.0
+                2 Regime                     Gap 0.1-0.3 ATR mitgehen     Vola niedrig (ATR5<ATR20)            Sitzungsende 201 1.384 1.594 2.354   23 6206.0
+     2 Tagesfilter gegen                     Gap 0.1-0.3 ATR mitgehen                   SMA50-Trend Stop 0,3 ATR / Ziel 0,6 162 1.382 1.394 1.216   20 2597.0
+
+  MGC Einzel-Setups bestanden (irgendein Ausstieg): 11 von 58 | Muenze: 11
+
+################ MCL: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           240      0.038  0.888  0.820  0.823
+                         mit              240      0.033  0.900  0.856  0.886
+2 Regime                 Muenze           480      0.054  0.906  0.849  0.861
+                         mit              480      0.029  0.876  0.832  0.870
+2 Tagesfilter gegen      Muenze           924      0.039  0.902  0.812  0.855
+                         mit              924      0.056  0.872  0.916  0.845
+2 Tagesfilter zustimmend Muenze           924      0.052  0.905  0.824  0.852
+                         mit              924      0.028  0.905  0.768  0.895
+3 Paar                   Muenze           704      0.027  0.920  0.823  0.880
+                         mit              704      0.021  0.899  0.814  0.864
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.91 (40% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.72 (30% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.91 (30% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.87 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.82 (40% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.78 (27% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.97 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.55 (13% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.59 (10% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.73 (3% > 1)
+
+  MCL beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                         Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T  Summe
+     2 Tagesfilter gegen     EIA Oel Mi 10:30: 5-Min-Reaktion mitgehen                    RSI14 > 50                  60 Min 124 1.763 1.522 1.208   22 1147.0
+     2 Tagesfilter gegen     EIA Oel Mi 10:30: 5-Min-Reaktion mitgehen Ichimoku (Kurs vs. 26T-Mitte)                  60 Min 126 1.405 1.535 1.455   24 1004.0
+2 Tagesfilter zustimmend Schock 5x im Block Nacht 18:00-09:30 mitgehen Ichimoku (Kurs vs. 26T-Mitte)                  60 Min  93 1.391 1.358 1.441   18  977.0
+                2 Regime Schock 5x im Block Nacht 18:00-09:30 mitgehen     ATR ueber 1-Jahres-Median                  60 Min  96 1.311 2.031 1.671   41 1973.0
+                2 Regime Schock 5x im Block Nacht 18:00-09:30 mitgehen     ATR ueber 1-Jahres-Median            Stop 0,5 ATR  96 1.620 1.299 1.074   41 2297.0
+                2 Regime                        Gap 0.6-9 ATR mitgehen     ATR ueber 1-Jahres-Median                  60 Min 140 1.623 1.299 1.331   54 1769.0
+                2 Regime     EIA Oel Mi 10:30: 5-Min-Reaktion mitgehen     Vola niedrig (ATR5<ATR20)                  60 Min 134 1.291 1.292 1.590   17  873.0
+     2 Tagesfilter gegen Schock 5x im Block Nacht 18:00-09:30 mitgehen                   SMA50-Trend            Stop 0,5 ATR  91 2.022 1.252 1.148   29 2679.0
+2 Tagesfilter zustimmend   Erstantraege Do 08:30: 5-Min-Reaktion faden                  SMA200-Trend            Sitzungsende 107 1.442 1.234 1.370   19 1547.0
+     2 Tagesfilter gegen Schock 5x im Block Nacht 18:00-09:30 mitgehen                  SMA200-Trend            Sitzungsende  82 1.416 1.222 1.510   25 2030.0
+2 Tagesfilter zustimmend   Erstantraege Do 08:30: 5-Min-Reaktion faden                   SMA50-Trend            Sitzungsende 116 1.218 1.522 1.766   18 2100.0
+     2 Tagesfilter gegen Schock 5x im Block Nacht 18:00-09:30 mitgehen                5-Tage-Rendite            Stop 0,5 ATR  97 1.549 1.217 1.096   25 1914.0
+     2 Tagesfilter gegen Schock 5x im Block Nacht 18:00-09:30 mitgehen                    RSI14 > 50            Stop 0,5 ATR 100 1.703 1.204 1.362   26 2973.0
+                2 Regime Schock 3x im Block Nacht 18:00-09:30 mitgehen     ATR ueber 1-Jahres-Median                  60 Min 301 1.584 1.196 1.311   99 3088.0
+     2 Tagesfilter gegen     EIA Oel Mi 10:30: 5-Min-Reaktion mitgehen                5-Tage-Rendite                  60 Min 117 1.193 1.660 1.309   20  757.0
+     2 Tagesfilter gegen Schock 5x im Block Nacht 18:00-09:30 mitgehen                        Vortag            Sitzungsende  88 1.485 1.182 1.263   20 2066.0
+2 Tagesfilter zustimmend Schock 5x im Block Nacht 18:00-09:30 mitgehen                   SMA20-Trend                  60 Min  90 1.182 1.370 1.929   20  980.0
+     2 Tagesfilter gegen Schock 5x im Block Nacht 18:00-09:30 mitgehen                   SMA50-Trend            Sitzungsende  91 1.447 1.166 1.456   29 2617.0
+     2 Tagesfilter gegen Schock 5x im Block Nacht 18:00-09:30 mitgehen                  SMA200-Trend                  60 Min  82 1.536 1.156 1.355   25  892.0
+     2 Tagesfilter gegen Schock 3x im Block Nacht 18:00-09:30 mitgehen               20-Tage-Rendite            Sitzungsende 372 1.229 1.154 1.100   65 4264.0
+2 Tagesfilter zustimmend       Schock 3x im Block 12:00-14:00 mitgehen                    RSI14 > 50 Stop 0,3 ATR / Ziel 0,6 131 1.151 1.185 1.237   16  594.0
+     2 Tagesfilter gegen    EIA Oel Mi 10:30: 15-Min-Reaktion mitgehen                   SMA20-Trend                  60 Min 134 1.603 1.150 1.182   24  933.0
+                2 Regime Schock 3x im Block Nacht 18:00-09:30 mitgehen     ATR ueber 1-Jahres-Median            Sitzungsende 301 1.285 1.145 1.208   99 5923.0
+     2 Tagesfilter gegen Schock 5x im Block Nacht 18:00-09:30 mitgehen                   SMA20-Trend            Stop 0,5 ATR 101 1.614 1.140 1.004   26 1593.0
+     2 Tagesfilter gegen    EIA Oel Mi 10:30: 15-Min-Reaktion mitgehen                        Vortag                  60 Min 140 1.201 1.138 1.164   24  490.0
+
+  MCL Einzel-Setups bestanden (irgendein Ausstieg): 5 von 60 | Muenze: 8

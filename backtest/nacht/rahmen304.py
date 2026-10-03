@@ -11,7 +11,9 @@ CFG = {"MNQ": dict(M=1320, r0=930, end=1320, asia=(0, 480), london=(540, 870), o
 def matrizen(mk, raster=None):
     # BTC: Binance BTCUSDT 24/7 inkl. Taker-Kauf/-Verkauf (m1_BTC ist auf CME-Zeiten beschnitten -> hier die vollen Daten aus den Monats-Zips)
     krypto = mk in ("BTC", "ETH", "SOL"); raster = raster or ("utc" if krypto else "ny"); cfg = dict(CFG["BTC" if raster == "utc" else "MNQ"])
-    cfg["kost"] = 8.0 if krypto else 1.74
+    KOSTEN = {"MNQ": (1.74, 2.0), "ES": (1.0, 5.0), "MGC": (0.45, 10.0), "MCL": (0.045, 100.0)}   # Punkte je Runde (2,48 $ + 1 Tick je Seite), $ je Punkt
+    cfg["kost"] = 8.0 if krypto else KOSTEN.get(mk, (1.74, 2.0))[0]
+    if not krypto: cfg["usd"] = KOSTEN.get(mk, (1.74, 2.0))[1]
     d = pd.read_parquet(f"daten/{mk.lower()}_binance_1m_247.parquet") if krypto else markt.lade(mk).reset_index(drop=True)
     if raster == "ny":
         ny = pd.to_datetime(d.t.to_numpy(), unit="s", utc=True).tz_convert("America/New_York"); nym = (ny.hour * 60 + ny.minute).to_numpy()

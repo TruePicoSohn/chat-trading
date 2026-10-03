@@ -485,3 +485,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   alle 24 Nachbarn (Fenster 2-30 Min x Halten 60 Min/09:30/16:00 x Stop) mit positiver Summe; Spiegel "mitgehen" 0,32/0,24/0,31. ABER nur 59 Trades (12/Jahr). CPI: uneinheitlich (Lernen < 1).
 - Verfall-Freitag "Eroeffnung mitgehen": Gegenprobe (andere Freitage) aehnlich -> kein Verfallseffekt. Montag long 1,35/1,56/1,73 (2021-22 negativ; 1 von 5 Wochentagen) -> nur Beobachtung.
   → **Lektion 51: Termine schlagen Muster: Der erste NFP-Ausschlag wird auf MNQ ueberwiegend wieder abverkauft/-gekauft. Kleine Stichprobe (59) -> Papier/Vorwaertstest.**
+
+# Runde 311 (Zyklus 8): Wirtschaftsdaten 2.0 (Erstantraege, ISM, Conference Board, UMich, EIA, NFP/CPI/FOMC) + Schock-Kerzen + Gap-Klassen auf MNQ, Gold, Oel (richtige Kosten je Markt)
+- MNQ allein 10,9 % vs. Muenze 11,7 %; Gold 7,3 % vs. 4,7 %; Oel 3,3 % vs. 3,8 % -> nichts.
+- NFP-Fade gilt NUR fuer MNQ: Gold eher mitgehen (1,66/0,97/1,68), Oel uneinheitlich -> keine allgemeine "Ueberreaktion", MNQ-spezifisch (Beobachtung).
+  → **Lektion 52: Regelbasierte Wirtschaftsdaten-Termine und Schock-Kerzen haben weder auf MNQ noch auf Gold/Oel einen Vorteil. Effekte uebertragen sich nicht zwischen Maerkten.**
