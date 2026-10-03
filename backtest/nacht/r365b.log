@@ -1,0 +1,39 @@
+NY-Vormittag 276
+NY-Nachmittag 190
+London 191
+Asien 153
+
+Median je Ausstieg (alle Sitzungen/Steine/Swings):
+                               Trades_je_Tag  Brutto_Pkt    PF  PnL_je_Tag
+Ausstieg                                                                  
+1. Gegenkerze                          575.4      -0.250  0.51    -1470.15
+Stop unter Swing-Tief + CHoCH           33.6      -0.435  0.81     -104.05
+nur CHoCH                               27.6      -0.575  0.82      -98.10
+
+Median je Ausstieg x Renko:
+Ausstieg  1. Gegenkerze  Stop unter Swing-Tief + CHoCH  nur CHoCH
+Renko                                                            
+6                  0.36                           0.76       0.77
+8                  0.44                           0.78       0.78
+12                 0.53                           0.84       0.86
+16                 0.59                           0.86       0.86
+
+PF > 1: 1.8% | Brutto > 0: 3.9%
+
+Top 15 nach PF Lernen -> PF Test Median 1.02
+      Sitzung  Renko  Umkehr  Swing                      Ausstieg  Trades_je_Tag Winrate  Brutto_Pkt   PF  PF_L  PF_T  PnL_je_Tag  schlechtester_Tag  max_Rueckgang
+       London     12       1     12                     nur CHoCH            6.1     33%        1.22 1.01  1.01  1.02         2.7               -972          -3332
+       London     12       2     12                     nur CHoCH            5.7     35%        1.22 1.01  1.00  1.02         2.5               -996          -3502
+       London     16       2      8                     nur CHoCH            6.7     33%        1.26 1.01  0.99  1.05         3.4               -942          -2525
+       London     12       2     12 Stop unter Swing-Tief + CHoCH            6.7     31%        1.04 1.00  0.99  1.02         0.5               -971          -3522
+       London     12       1     12 Stop unter Swing-Tief + CHoCH            7.7     27%        0.95 1.00  0.99  1.00        -0.7               -951          -3452
+       London     16       2      8 Stop unter Swing-Tief + CHoCH            8.0     30%        1.04 1.00  0.98  1.04         0.6               -950          -2714
+       London     16       1      8                     nur CHoCH            7.2     33%        0.88 0.99  0.97  1.04        -1.8              -1012          -3158
+       London     16       1      8 Stop unter Swing-Tief + CHoCH            9.4     27%        0.63 0.98  0.96  1.02        -7.0              -1009          -3830
+NY-Nachmittag     16       1     12                     nur CHoCH            3.4     33%       -1.20 0.92  0.96  0.82       -15.1               -982          -5283
+NY-Nachmittag     16       2      5                     nur CHoCH           13.5     31%       -0.43 0.90  0.95  0.79       -38.4              -1002          -8064
+NY-Nachmittag     16       1     12 Stop unter Swing-Tief + CHoCH            4.3     27%       -0.94 0.91  0.95  0.82       -16.6               -976          -5380
+NY-Nachmittag     16       2      5 Stop unter Swing-Tief + CHoCH           16.7     29%       -0.27 0.90  0.94  0.81       -42.5               -942          -8096
+NY-Nachmittag      8       2     12                     nur CHoCH           11.5     32%       -0.53 0.91  0.94  0.83       -35.1               -862          -7308
+NY-Nachmittag      8       2     12 Stop unter Swing-Tief + CHoCH           13.5     29%       -0.35 0.91  0.94  0.83       -36.4               -878          -7524
+       London     16       2     12 Stop unter Swing-Tief + CHoCH            3.7     32%        1.98 1.04  0.94  1.25         7.2               -849          -3025

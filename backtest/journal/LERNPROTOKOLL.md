@@ -790,3 +790,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Plan heute 107,8 -> 112,9 $/Tag (PF 1,64 -> 1,69), Funded L1 P1 72,6 -> 75,8, Plan+NFP 116,8 -> 121,8, Ziel 20 + Wiedereinstieg 60,0 -> 83,2 $/Tag (PF 1,15 -> 1,21).
 - Renko 6 bleibt negativ: PF bei 1,0 Pkt Kosten 0,26-0,46 (reale Fuellung), selbst ideal + ohne Schlupf 0,58-0,80.
   → **Lektion 95: Kosten immer gegen die echte Gebuehrenliste pruefen. Ab jetzt MNQ-Standard: 1,00 $ Gebuehr + 1 Tick Schlupf je Seite (= 1,0 Pkt je Runde).**
+### Runde 365/365b: Visuelle Kontrolle Renko-Trenderkennung + "im Trend drinbleiben"
+- Bilder (nacht/bilder/r365_*): Zickzack-Struktur (>= 5 Steine) erkennt die grossen Trends sauber; Farbwechsel-Struktur wechselt 10-19x je Vormittag.
+- Eigentliches Leck: raus bei jeder roten Kerze + Wiedereinstieg bei gruener kostet je Ruecksetzer ~2 Steine raus + 2 Steine rein (Umkehr 2) plus Kosten.
+- 365b drinbleiben (Stop unter Swing-Tief nachgezogen / nur CHoCH): PF 0,51 -> ~0,8, Trades 575 -> ~30/Tag, Brutto je Trade trotzdem -0,4 bis -0,6 Pkt; nur 1,8 % der Varianten PF > 1, beste ~1,0 (London, Renko 12-16).
+  → **Lektion 96: Trenderkennung war nicht der Fehler. MNQ ist auf diesen Skalen innerhalb des Tages eher rueckkehrend als trendfolgend - Renko-Trendfolge hat brutto keine Kante.**
