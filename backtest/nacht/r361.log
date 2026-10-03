@@ -1,0 +1,89 @@
+NY-Vormittag 276 Tage 93s
+NY-Nachmittag 190 Tage 134s
+London 191 Tage 164s
+Asien 153 Tage 180s
+
+######## Renko 6, Umkehr 1: je Filter (Median ueber Sitzungen) - Trades/Tag | Winrate | PF nach Kosten | PF ohne Kosten | Brutto-Pkt je Trade (Kosten = 1,74)
+                                 Trades_Tag  Winrate     PF  PF_ohne_Kosten  Brutto_Pkt   PnL_Tag
+BOS   Filter                                                                                     
+False 60m-Trend                    1062.545     13.0  0.145           0.755      -0.224  -4105.55
+      Delta 5 Min                  2690.570     13.0  0.145           0.755      -0.238 -10398.25
+      EMA21 + VWAP                 2008.720     13.0  0.145           0.760      -0.231  -7796.30
+      EMA21 + VWAP + Kum. Delta    1570.930     13.0  0.145           0.760      -0.226  -6082.10
+      EMA21 1m                     2712.400     13.0  0.145           0.765      -0.220 -10475.80
+      EMA50 5m                     2673.340     13.0  0.145           0.765      -0.219 -10315.60
+      Kum. Delta Sitzung           2711.855     13.0  0.145           0.760      -0.232 -10453.55
+      VWAP + Kum. Delta            2132.265     13.0  0.145           0.760      -0.230  -8212.00
+      VWAP Sitzung                 2721.695     13.0  0.145           0.755      -0.233 -10497.25
+      kein Filter                  5436.000     13.0  0.145           0.755      -0.234 -20969.65
+True  60m-Trend                     481.060     13.5  0.145           0.745      -0.244  -1866.05
+      Delta 5 Min                  1302.105     13.0  0.140           0.730      -0.262  -5089.40
+      EMA21 + VWAP                 1007.920     13.0  0.145           0.750      -0.246  -3942.00
+      EMA21 + VWAP + Kum. Delta     782.785     13.0  0.135           0.745      -0.246  -3058.50
+      EMA21 1m                     1371.330     13.0  0.145           0.750      -0.236  -5345.50
+      EMA50 5m                     1256.530     13.5  0.145           0.765      -0.228  -4871.80
+      Kum. Delta Sitzung           1242.335     13.5  0.145           0.745      -0.244  -4816.10
+      VWAP + Kum. Delta             999.900     13.0  0.145           0.750      -0.242  -3873.25
+      VWAP Sitzung                 1284.990     13.5  0.145           0.745      -0.245  -4980.25
+      kein Filter                  2451.400     13.5  0.145           0.745      -0.246  -9508.55
+
+######## Renko 6, Umkehr 2: je Filter (Median ueber Sitzungen) - Trades/Tag | Winrate | PF nach Kosten | PF ohne Kosten | Brutto-Pkt je Trade (Kosten = 1,74)
+                                 Trades_Tag  Winrate     PF  PF_ohne_Kosten  Brutto_Pkt  PnL_Tag
+BOS   Filter                                                                                    
+False 60m-Trend                     375.245     20.0  0.295           0.855      -0.218 -1483.95
+      Delta 5 Min                   936.195     20.0  0.290           0.830      -0.260 -3703.15
+      EMA21 + VWAP                  710.135     20.0  0.295           0.840      -0.245 -2827.00
+      EMA21 + VWAP + Kum. Delta     552.400     20.0  0.290           0.840      -0.244 -2179.00
+      EMA21 1m                      958.705     20.0  0.295           0.850      -0.226 -3787.20
+      EMA50 5m                      944.995     20.0  0.295           0.850      -0.226 -3723.25
+      Kum. Delta Sitzung            954.500     20.0  0.290           0.830      -0.262 -3748.80
+      VWAP + Kum. Delta             749.735     20.0  0.290           0.830      -0.258 -2929.00
+      VWAP Sitzung                  961.750     20.0  0.290           0.830      -0.262 -3783.25
+      kein Filter                  1919.315     20.0  0.290           0.830      -0.258 -7553.05
+True  60m-Trend                     158.900     20.0  0.275           0.815      -0.280  -638.15
+      Delta 5 Min                   456.890     20.0  0.275           0.800      -0.311 -1845.05
+      EMA21 + VWAP                  357.735     20.0  0.275           0.815      -0.289 -1448.60
+      EMA21 + VWAP + Kum. Delta     276.420     20.0  0.280           0.810      -0.289 -1113.40
+      EMA21 1m                      486.985     20.0  0.280           0.825      -0.267 -1956.75
+      EMA50 5m                      428.605     20.0  0.285           0.830      -0.263 -1719.90
+      Kum. Delta Sitzung            416.095     20.0  0.275           0.810      -0.300 -1672.05
+      VWAP + Kum. Delta             339.465     20.0  0.280           0.805      -0.301 -1357.15
+      VWAP Sitzung                  438.580     20.0  0.280           0.810      -0.302 -1756.95
+      kein Filter                   807.520     20.0  0.280           0.810      -0.290 -3242.95
+
+######## Renko 12, Umkehr 2: je Filter (Median ueber Sitzungen) - Trades/Tag | Winrate | PF nach Kosten | PF ohne Kosten | Brutto-Pkt je Trade (Kosten = 1,74)
+                                 Trades_Tag  Winrate     PF  PF_ohne_Kosten  Brutto_Pkt  PnL_Tag
+BOS   Filter                                                                                    
+False 60m-Trend                      99.135     30.0  0.505           0.910      -0.265  -425.60
+      Delta 5 Min                   237.835     29.0  0.500           0.890      -0.318 -1060.65
+      EMA21 + VWAP                  189.745     29.0  0.495           0.885      -0.320  -849.00
+      EMA21 + VWAP + Kum. Delta     146.630     29.0  0.490           0.885      -0.340  -641.25
+      EMA21 1m                      256.915     29.0  0.500           0.900      -0.277 -1130.60
+      EMA50 5m                      250.575     29.0  0.505           0.905      -0.268 -1089.95
+      Kum. Delta Sitzung            250.475     29.0  0.495           0.885      -0.338 -1076.85
+      VWAP + Kum. Delta             197.580     29.0  0.495           0.890      -0.324  -843.10
+      VWAP Sitzung                  255.290     29.0  0.505           0.895      -0.304 -1106.55
+      kein Filter                   507.785     29.0  0.500           0.890      -0.310 -2202.10
+True  60m-Trend                      40.965     29.5  0.490           0.890      -0.306  -178.05
+      Delta 5 Min                   135.710     29.0  0.485           0.865      -0.386  -627.10
+      EMA21 + VWAP                  106.235     29.0  0.480           0.870      -0.378  -489.80
+      EMA21 + VWAP + Kum. Delta      81.675     29.0  0.480           0.860      -0.410  -366.85
+      EMA21 1m                      145.290     29.0  0.485           0.880      -0.354  -654.50
+      EMA50 5m                      119.175     29.0  0.490           0.885      -0.326  -540.40
+      Kum. Delta Sitzung            111.885     29.0  0.485           0.865      -0.393  -514.20
+      VWAP + Kum. Delta              93.775     29.0  0.485           0.865      -0.394  -422.30
+      VWAP Sitzung                  121.820     29.0  0.495           0.880      -0.342  -561.35
+      kein Filter                   210.925     29.5  0.495           0.880      -0.347  -974.75
+
+Beste 10 nach Brutto-Pkt je Trade:
+                                                               Strategie  Trades_je_Tag Winrate  Profitfaktor  PF_ohne_Kosten  Brutto_Pkt_vor_Kosten  PF_Lernen  PF_Test  PnL_je_Tag
+         NY-Nachmittag | Renko 6 Umkehr 1 | ohne BOS | Filter: 60m-Trend        1118.23     13%          0.15            0.84                 -0.145       0.15     0.14     -4215.4
+        NY-Nachmittag | Renko 6 Umkehr 1 | BOS/CHoCH | Filter: 60m-Trend         500.64     14%          0.15            0.83                 -0.148       0.15     0.14     -1890.3
+         NY-Nachmittag | Renko 6 Umkehr 2 | ohne BOS | Filter: 60m-Trend         388.83     20%          0.30            0.90                 -0.151       0.31     0.29     -1470.4
+        NY-Nachmittag | Renko 6 Umkehr 2 | BOS/CHoCH | Filter: 60m-Trend         162.65     21%          0.30            0.90                 -0.152       0.30     0.29      -615.4
+       NY-Nachmittag | Renko 6 Umkehr 1 | ohne BOS | Filter: Delta 5 Min        2634.41     13%          0.15            0.83                 -0.156       0.16     0.14     -9988.7
+       NY-Nachmittag | Renko 6 Umkehr 1 | ohne BOS | Filter: kein Filter        5309.48     13%          0.15            0.83                 -0.156       0.16     0.14    -20130.0
+      NY-Nachmittag | Renko 6 Umkehr 1 | ohne BOS | Filter: VWAP Sitzung        2657.88     13%          0.15            0.83                 -0.157       0.16     0.14    -10081.8
+NY-Nachmittag | Renko 6 Umkehr 1 | ohne BOS | Filter: Kum. Delta Sitzung        2647.87     13%          0.15            0.82                 -0.157       0.15     0.14    -10044.5
+       NY-Nachmittag | Renko 6 Umkehr 2 | ohne BOS | Filter: kein Filter        1848.96     20%          0.30            0.89                 -0.158       0.31     0.29     -7017.2
+          NY-Nachmittag | Renko 6 Umkehr 1 | ohne BOS | Filter: EMA50 5m        2581.08     13%          0.15            0.82                 -0.158       0.16     0.14     -9795.7

@@ -776,3 +776,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Renko 6: NY-Vormittag 1.200 (Umkehr 2) bis 3.800 (Umkehr 1) Trades/Tag, Winrate 13-22 %, PF 0,14-0,29, schon VOR Kosten ~0 (brutto -0,7 Pkt/Trade inkl. Schlupf).
   Alle Sitzungen gleich; 4-12 Ticks PF 0,06-0,46; Trendfilter BOS/CHoCH aendert nichts (= ohne Filter); Stop nachziehen schlechter.
   → **Lektion 92: Renko-Trendfolge mit Einstieg je Ruecksetzer auf kleinen Steinen = Hunderte Trades/Tag im Rauschen; nach MNQ-Kosten nicht handelbar.**
+### Runde 361: Renko-6-System mit Richtungsfiltern (EMA21 1m, EMA50 5m, Sitzungs-VWAP, kum. Delta, Delta 5 Min, 60m-Trend, Kombinationen), Trade-Zahl hoch halten
+- Kein Filter aendert den Brutto-Ertrag je Trade: alle -0,15 bis -0,41 Pkt VOR Kosten (Kostenschwelle 1,74 Pkt). PF ohne Kosten 0,73-0,91, nach Kosten 0,14-0,51.
+- Filter halbieren nur die Trade-Zahl (und damit den Verlust), Winrate bleibt 13/20/29 % (Renko 6 U1 / 6 U2 / 12 U2). Bester: 60m-Trend im NY-Nachmittag, brutto -0,15 Pkt.
+  → **Lektion 93: Bei Hunderten Trades/Tag muss jeder Trade brutto > 1,74 Pkt bringen - kein Trendfilter schafft auch nur > 0. Hohe Frequenz auf MNQ ist mit diesen Kosten nicht machbar.**
