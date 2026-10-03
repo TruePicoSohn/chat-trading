@@ -17,3 +17,41 @@ WF_Perm_95                                          1.256
 WF_p                                               0.6368
 WF_Wahl         R28/Z4 R32/Z3 R28/Z2 R28/Z3 R32/Z3 R28/Z4
 Minuten                                              10.5
+Sitzung                                            London
+Tage                                                  190
+IS_Zeitraum                        2026-01-05..2026-06-29
+IS_beste                              R32 Sw5 3 Steine Z4
+IS_PF                                               1.137
+IS_Trades_Tag                                         9.4
+IS_Perm_Median                                      0.994
+IS_Perm_95                                          1.084
+IS_p                                               0.0075
+WF_Zeitraum                              2026-04..2026-09
+WF_PF                                               1.099
+WF_Trades_Tag                                        11.9
+WF_Winrate                                            70%
+WF_PnL_Tag                                           31.0
+WF_Perm_Median                                      0.954
+WF_Perm_95                                          1.048
+WF_p                                               0.0149
+WF_Wahl         R32/Z2 R32/Z2 R32/Z2 R32/Z4 R32/Z4 R32/Z4
+Minuten                                              20.9
+Sitzung                                     NY-Nachmittag
+Tage                                                  189
+IS_Zeitraum                        2026-01-05..2026-06-30
+IS_beste                              R32 Sw5 3 Steine Z4
+IS_PF                                               0.998
+IS_Trades_Tag                                         9.4
+IS_Perm_Median                                      0.997
+IS_Perm_95                                          1.079
+IS_p                                               0.4776
+WF_Zeitraum                              2026-04..2026-09
+WF_PF                                                0.94
+WF_Trades_Tag                                        11.6
+WF_Winrate                                            66%
+WF_PnL_Tag                                          -20.6
+WF_Perm_Median                                      0.936
+WF_Perm_95                                          1.053
+WF_p                                               0.4876
+WF_Wahl         R32/Z4 R32/Z4 R32/Z4 R28/Z2 R32/Z2 R32/Z2
+Minuten                                              18.5
