@@ -1,7 +1,7 @@
 # Runde 370: Renko-Limit-Ruecksetzer (r367/r369) – Fehlerpruefung + neue Einstiege/Ausstiege + Indikator-Merkmale je Trade fuer Filter.
 # FEHLER GEFUNDEN: Asien-Dateien (18-24 Uhr NY) kreuzen 0 Uhr UTC; an Rolltagen (2026-03-18, 06-16, 09-16) wechselt der Datensatz um 20:00 NY auf den neuen
 #   Kontrakt -> Sprung 211-316 Pkt = falsche Renko-Bewegung. Korrektur: Sprung > 100 Pkt innerhalb einer Sitzung -> Ticks davor um den Sprung verschieben (rueckwaerts angepasst).
-# Neu: Einstieg em 0 = 1 Tick unter Ruecksetzer-Stein (wie r369) | Retracement r (0,382/0,5/0,618) der letzten Bewegung (Swing-Tief -> Hoch).
+# Neu: Einstieg em 0 = 1 Tick unter Ruecksetzer-Stein (wie r369 L1) | em 2 = 3 Steine unter Hoch (wie r369 L3) | Retracement r (0,382/0,5/0,618) der letzten Bewegung (Swing-Tief -> Hoch).
 #   Ziel: z Steine oder 0 = Test des letzten Hochs. Break-even nach be Steinen (0 = aus). Stop unter Swing-Tief, raus beim CHoCH. richt -1 = Kontrolle gegen den Trend.
 # Merkmale beim Einstieg (fuer Filter, nur Vergangenheit): Delta im Ruecksetzer / 60 s / 5 min / seit Strukturbruch, Abstand VWAP, EMA20/EMA50 (1m, Vorminute),
 #   Steine je 5 min (Tempo), Volumen-Schub 60 s, Minute in Sitzung, Trendalter (Steine), wievielter Ruecksetzer, Bewegungsgroesse, Renko-RSI(14), Effizienz(30).
@@ -61,6 +61,7 @@ def maschine(px, ts, box_t, zz, em, rr, z_st, be_st, richt, ft, t_ende):
                         ref = hoch if trend == 1 else tief
                         lo_leg = sl_ if trend == 1 else sh
                         if em == 0: lim = p - trend * TK
+                        elif em == 2: lim = ref - trend * rr * box
                         else: lim = ref - trend * rr * abs(ref - lo_leg)
                         if (trend == 1 and lim >= p) or (trend == -1 and lim <= p): lim = p - trend * TK
                         lim = np.round(lim / TK) * TK; ld = trend; ia = i
@@ -105,7 +106,7 @@ def merkmale(o, px, ts, T, box, I):
                             trd * (px[i_in] - vw[i_in]) / box, trd * (px[i_in] - vm) / box, trd * (px[i_in] - vm50) / box, nb5, (cv[i_in] - cv[i60]) / vol_schnitt, m,
                             o[:, 8], o[:, 9], o[:, 10], o[:, 11], o[:, 12]])
 BOX = ("20", "24", "28", "32", "q1", "q1.25")
-CFG = list(itertools.product(BOX, (5, 6), ((0, 0.0), (1, 0.382), (1, 0.5), (1, 0.618)), (0, 2, 3, 4, 6), (0, 2)))
+CFG = list(itertools.product(BOX, (5, 6), ((0, 0.0), (2, 3.0), (1, 0.382), (1, 0.5), (1, 0.618)), (0, 2, 3, 4, 6), (0, 2)))
 def sitzung(sn):
     reihen = []; liste = []
     for di, (tg, px, ts, sz, sg, ts0, te, vor) in enumerate(tage(sn)):
