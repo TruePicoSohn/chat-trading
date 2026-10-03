@@ -710,3 +710,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Grund: der Gewinn steckt im LETZTEN Wiedereinstieg, der den grossen Original-Lauf mitnimmt; enger Stop / Limit nimmt genau den weg.
 - Tagesgrenze -400/-600/-1000 $: wirkungslos (schlechte Tage = ein grosser Verlust). Wiedereinstiege nur 1 Kontrakt: schlechtester Tag -858 statt -1.237 $, 40 statt 60 $/Tag.
   → **Lektion 79: Risiko kleiner machen geht hier nur ueber kleinere Groesse. Der Original-Plan (108 $/Tag, Sharpe 2,6/3,45) bleibt besser als jede Ziel-20-Variante.**
+### Runde 348: Teilgewinne (MNQ, 1-4 Kontrakte, Stufen 1R..5R, mit/ohne Einstand) auf 500t und 2-Min
+- 500t: ALLES negativ, -33 bis -49 $ je Tag und Kontrakt (PF 0,7-0,88). Kleine Kerzen -> kleines Risiko (wenige Pkt) -> 1,24 Pkt MNQ-Kosten je Kontrakt fressen alles. Teilgewinne aendern daran nichts.
+- 2-Min: je Kontrakt 11-18 $/Tag, Teilgewinne NICHT besser als 1 MNQ mit 1:3 (17,8 $). Einstand nach 1. Ziel: Treffer 43 % -> 61 %, aber PF Test 2,0 -> 1,7.
+  → **Lektion 80: Teilgewinne/Einstand machen die Kurve ruhiger, nicht profitabler. Auf 500t-MNQ ist das Absorptions-Setup nach Kosten negativ.**
