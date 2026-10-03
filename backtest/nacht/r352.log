@@ -1,0 +1,10 @@
+/home/user/chat-trading/backtest/nacht/r352.py:128: RuntimeWarning: invalid value encountered in cast
+  flip = lambda s: np.where((s != np.r_[0, s[:-1]]) & (s != 0) & (np.r_[0, s[:-1]] != 0), s, 0).astype(np.int8)
+MNQ 5min Supertrend 10/3 Wechsel 28s, Zeilen 8220
+MNQ 5min UT Bot 1/10 Wechsel 37s, Zeilen 16448
+MNQ 5min HalfTrend (vereinf.) Wechsel 47s, Zeilen 24676
+MNQ 5min SSL-Kanal 10 Wechsel 55s, Zeilen 32904
+MNQ 5min QQE (RSI6-EMA5 vs 50) Wechsel 64s, Zeilen 41132
+MNQ 5min Hull 55 Wechsel 73s, Zeilen 49360
+MNQ 5min WaveTrend Wechsel 84s, Zeilen 57588
+MNQ 5min Chandelier 22/3 Wechsel 93s, Zeilen 65816
