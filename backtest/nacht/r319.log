@@ -1,0 +1,104 @@
+MNQ 84 Setups 2s
+MNQ fertig 6s
+BTC 50 Setups 7s
+BTC fertig 15s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           336      0.074  0.960  0.960  0.982
+                         mit              336      0.107  0.953  0.991  0.962
+2 Regime                 Muenze          1344      0.086  0.946  0.978  0.960
+                         mit             1344      0.069  0.958  0.978  0.958
+2 Tagesfilter gegen      Muenze          2688      0.080  0.956  0.970  0.957
+                         mit             2688      0.070  0.926  0.978  0.951
+2 Tagesfilter zustimmend Muenze          2688      0.092  0.951  0.973  0.973
+                         mit             2688      0.101  1.003  0.959  0.976
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.99 (50% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (33% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (43% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.77 (13% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.13 (70% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.07 (57% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.05 (57% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.42 (20% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                          Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 136 1.753 1.937 1.590   32 12622.0
+     2 Tagesfilter gegen                        Asien: grosser Lauf (>1 Sigma) -> ab London-Start faden                        Vortag            Stop 0,5 ATR 152 1.709 1.860 1.279   23 15420.0
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden                        Vortag            Stop 0,5 ATR 129 1.585 2.306 1.096   25 11993.0
+2 Tagesfilter zustimmend                     NY-Vormittag: grosser Lauf (>1 Sigma) -> ab 12:00 mitgehen                  SMA200-Trend                  60 Min 148 1.603 1.580 3.009   26  2923.0
+2 Tagesfilter zustimmend                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden                5-Tage-Rendite            Stop 0,5 ATR 159 1.954 1.547 1.525   33 14663.0
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden                        Vortag            Sitzungsende 129 1.513 2.088 1.104   25 11513.0
+2 Tagesfilter zustimmend                              London: grosser Lauf (>1 Sigma) -> ab 12:00 faden Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 156 1.995 1.501 1.048   25  6031.0
+2 Tagesfilter zustimmend                              London: grosser Lauf (>1 Sigma) -> ab 12:00 faden                    RSI14 > 50            Sitzungsende 168 1.911 1.488 1.084   30  6493.0
+2 Tagesfilter zustimmend                              London: grosser Lauf (>1 Sigma) -> ab 12:00 faden                    RSI14 > 50 Stop 0,3 ATR / Ziel 0,6 168 1.904 1.473 1.202   30  6355.0
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden                  SMA200-Trend            Stop 0,5 ATR 118 1.516 1.471 1.053   30  5779.0
+2 Tagesfilter zustimmend                              London: grosser Lauf (>1 Sigma) -> ab 09:30 faden                  SMA200-Trend            Stop 0,5 ATR 141 1.466 1.532 1.305   27  7459.0
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden                    RSI14 > 50                  60 Min 138 1.459 1.821 1.775   34  6423.0
+2 Tagesfilter zustimmend                              London: grosser Lauf (>1 Sigma) -> ab 09:30 faden                5-Tage-Rendite            Stop 0,5 ATR 175 1.484 1.441 1.014   32  7949.0
+2 Tagesfilter zustimmend                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden                   SMA20-Trend            Stop 0,5 ATR 162 1.472 1.441 1.045   32  8583.0
+     2 Tagesfilter gegen                           Vor-NY: grosser Lauf (>1 Sigma) -> ab 12:00 mitgehen                  SMA200-Trend Stop 0,3 ATR / Ziel 0,6 123 1.463 1.437 2.345   34  6170.0
+     2 Tagesfilter gegen                        Asien: grosser Lauf (>1 Sigma) -> ab London-Start faden                        Vortag            Sitzungsende 152 1.428 2.255 1.810   23 19457.0
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden               20-Tage-Rendite                  60 Min 137 1.426 1.500 1.925   30  5923.0
+2 Tagesfilter zustimmend                              London: grosser Lauf (>1 Sigma) -> ab 12:00 faden                    RSI14 > 50            Stop 0,5 ATR 168 2.198 1.417 1.153   30  6926.0
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden                  SMA200-Trend            Sitzungsende 118 1.409 1.527 1.293   30  7261.0
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden Ichimoku (Kurs vs. 26T-Mitte) Stop 0,3 ATR / Ziel 0,6 136 1.408 1.618 1.138   32  5900.0
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden                   SMA50-Trend                  60 Min 138 1.588 1.372 1.436   36  5180.0
+                2 Regime NY-Vormittag: Ausbruch der Vor-NY-Spanne (nur eine Seite) -> ab 12:00 mitgehen     ATR unter 1-Jahres-Median Stop 0,3 ATR / Ziel 0,6 263 1.363 1.507 1.151   20  5341.0
+     2 Tagesfilter gegen                              Vor-NY: grosser Lauf (>1 Sigma) -> ab 09:30 faden Ichimoku (Kurs vs. 26T-Mitte)                  60 Min 136 1.362 2.362 2.335   32  8530.0
+                2 Regime                       Vor-NY: Schluss am Extrem (Viertel) -> ab 09:30 mitgehen     Vola niedrig (ATR5<ATR20)            Sitzungsende 355 1.396 1.360 1.728   64 18069.0
+     2 Tagesfilter gegen NY-Vormittag: Ausbruch der Vor-NY-Spanne (nur eine Seite) -> ab 12:00 mitgehen                    RSI14 > 50            Stop 0,5 ATR 273 1.356 1.412 1.261   38  7908.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 17 von 84 | Muenze: 23
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           350      0.037  0.883  0.860  0.830
+                         mit              350      0.026  0.900  0.851  0.895
+2 Regime                 Muenze          1400      0.039  0.880  0.846  0.843
+                         mit             1400      0.052  0.879  0.862  0.859
+2 Tagesfilter gegen      Muenze          2800      0.053  0.878  0.858  0.851
+                         mit             2800      0.016  0.901  0.878  0.752
+2 Tagesfilter zustimmend Muenze          2800      0.036  0.880  0.863  0.856
+                         mit             2800      0.063  0.865  0.842  0.986
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.02 (53% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.97 (43% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (47% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.95 (47% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.09 (60% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.57 (13% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.95 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.43 (90% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                   Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 20:00 mitgehen                  SMA200-Trend           3 Tage halten 171 2.048 1.518 1.248   36 14922.0
+                2 Regime                     Asien: grosser Lauf (>1 Sigma) -> ab 13:30 mitgehen        Vola hoch (ATR5>ATR20)            Sitzungsende 173 1.586 1.423 1.814   24  8080.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                  SMA200-Trend           3 Tage halten 171 2.100 1.411 1.780   36 18338.0
+                2 Regime                          USA: grosser Lauf (>1 Sigma) -> ab 20:00 faden        Vola hoch (ATR5>ATR20)           3 Tage halten 205 1.405 1.425 1.292   21 12713.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                   SMA20-Trend           3 Tage halten 200 1.478 1.402 1.649   32 16198.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                  SMA200-Trend Stop 0,3 ATR / Ziel 0,6 171 1.531 1.391 1.674   36  5050.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen               20-Tage-Rendite            Stop 0,5 ATR 213 1.492 1.368 2.333   33  9011.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 13:30 mitgehen                  SMA200-Trend      3 Tage, Stop 1 ATR 171 1.350 1.375 1.451   36 10199.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen Ichimoku (Kurs vs. 26T-Mitte) Stop 0,3 ATR / Ziel 0,6 200 1.333 1.405 1.628   31  4933.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                   SMA20-Trend            Stop 0,5 ATR 200 1.350 1.332 2.660   32  7624.0
+                2 Regime                    Europa: grosser Lauf (>1 Sigma) -> ab 13:30 mitgehen     ATR unter 1-Jahres-Median           3 Tage halten 217 1.388 1.329 1.152   41 11143.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 13:30 mitgehen                  SMA200-Trend           3 Tage halten 171 2.004 1.322 1.412   36 14301.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                   SMA50-Trend            Stop 0,5 ATR 204 1.319 1.526 2.179   30  7968.0
+                2 Regime                          USA: grosser Lauf (>1 Sigma) -> ab 20:00 faden        Vola hoch (ATR5>ATR20)            1 Tag halten 205 1.317 1.554 1.474   21  9081.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 13:30 mitgehen                   SMA50-Trend      3 Tage, Stop 1 ATR 204 1.337 1.313 1.191   30 10735.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                  SMA200-Trend      3 Tage, Stop 1 ATR 171 1.312 1.388 1.978   36 12112.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 20:00 mitgehen                    RSI14 > 50           3 Tage halten 201 1.320 1.302 1.181   29  9832.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                   SMA50-Trend Stop 0,3 ATR / Ziel 0,6 204 1.299 1.427 1.498   30  4824.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                    RSI14 > 50 Stop 0,3 ATR / Ziel 0,6 201 1.434 1.299 1.641   29  5132.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 13:30 mitgehen               20-Tage-Rendite      3 Tage, Stop 1 ATR 213 1.314 1.292 1.203   33 10589.0
+                2 Regime Europa: Ausbruch der Asien-Spanne (nur eine Seite) -> ab 20:00 mitgehen     ATR unter 1-Jahres-Median      3 Tage, Stop 1 ATR 645 1.291 1.488 1.077  134 24585.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                    RSI14 > 50            Stop 0,5 ATR 201 1.438 1.287 2.491   29  7744.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen                    RSI14 > 50           3 Tage halten 201 1.484 1.286 1.750   29 15136.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 20:00 mitgehen                  SMA200-Trend      3 Tage, Stop 1 ATR 171 1.766 1.285 1.381   36 12049.0
+2 Tagesfilter zustimmend                     Asien: grosser Lauf (>1 Sigma) -> ab 08:00 mitgehen Ichimoku (Kurs vs. 26T-Mitte)            Stop 0,5 ATR 200 1.285 1.436 2.633   31  7367.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 6 von 50 | Muenze: 12

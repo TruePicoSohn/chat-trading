@@ -529,3 +529,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Runde 318 (Zyklus 15): SPREAD-HANDEL MIT ZWEI BEINEN (MNQ/MES und BTC/ETH, beta-neutral, z-Score 30/60/120 Min / seit Eroeffnung, |z| 1,5-3, faden/mitgehen, 3 Ausstiege)
 - 0 von 192 Varianten bestanden; Median-PF MNQ/MES 0,41-0,61, BTC/ETH 0,26-0,43. Spread-Bewegung je Trade (1-2 Bp) < Kosten beider Beine (3,2 Bp MNQ/MES, 13 Bp BTC/ETH).
   → **Lektion 59: Intraday-Paarhandel zwischen eng verwandten Maerkten ist nach Kosten chancenlos - die Abweichungen sind zu klein.**
+
+# Runde 319 (Zyklus 16): RASTER "Sitzung A -> Sitzung B" (MNQ: Asien/London/Vor-NY/NY-Vormittag -> London-Start/08:30/09:30/12:00; BTC: Asien/Europa/USA -> 08:00/13:30/20:00)
+- MNQ allein 10,7 % vs. Muenze 7,4 %, Auswahl 0,89 vs. 0,99; zustimmend Auswahl 0,42 (!). BTC allein 2,6 % vs. 3,7 %; nur mit Tagestrend Auswahl 1,43 (wieder der Tagestrend).
+  → **Lektion 60: Was eine Sitzung tut, sagt die naechste nicht voraus (weder mitgehen noch faden) - ausser ueber den ohnehin bekannten Tagestrend.**
