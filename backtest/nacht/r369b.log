@@ -1,0 +1,21 @@
+Asien Monate: [-244, -585, -642, 602, 1733, 953, 2647, 708, 507]
+London Monate: [1121, -282, 2043, 886, 469, -996, 1604, 212, 778]
+Nacht-Paket Asien+London Monate: [877, -867, 1400, 1488, 2202, -43, 4251, 921, 1285]
+
+Gemeinsame Tage: 152 (2026-01-06 bis 2026-09-25)
+
+               Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+                   Asien 2026-01 bis 2026-09    1462           9.62     64%          1.15               3.9        37.4               15                 8         826               -950                    6                 1886                     5          -1472
+                  London 2026-01 bis 2026-09    1768          11.63     56%          1.09               3.3        38.4               13                 8        1056               -914                    7                 1170                     4          -1668
+Nacht-Paket Asien+London 2026-01 bis 2026-09    3230          21.25     60%          1.11               3.6        75.8               15                10        1104              -1283                    9                 1723                     3          -1304
+
+ MNQ Eval_bestanden  Tage_bis_Eval erste_Ausz  Tage_bis_1_Ausz  Ausz_Mittel  Netto_Median  Netto_25                Strategie
+   1            86%           41.0        60%             79.0         0.70           644      -150                    Asien
+   2            90%           24.0        83%             33.5         1.36           705       520                    Asien
+   3            98%           21.0        86%             28.5         2.14          2872      1080                    Asien
+   1            37%           47.0        27%             88.5         0.71          -150      -150                   London
+   2            99%           26.0        44%             35.0         0.80          -150      -300                   London
+   3           100%           19.0        29%             24.0         0.53          -150      -488                   London
+   1            91%           33.5        85%             49.0         2.78          1707      1076 Nacht-Paket Asien+London
+   2           100%           18.0        61%             26.0         0.89           987      -150 Nacht-Paket Asien+London
+   3           100%           13.0        61%             21.5         1.90          1374      -150 Nacht-Paket Asien+London

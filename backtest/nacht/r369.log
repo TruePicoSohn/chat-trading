@@ -1,0 +1,132 @@
+NY-Vormittag 275
+NY-Nachmittag 189
+London 190
+Asien 152
+
+Varianten 2400 | PF > 1: 30.0% | Lernen & Test > 1: 12.2%
+
+Median PF je Renko x Sitzung:
+Sitzung  Asien  London  NY-Nachmittag  NY-Vormittag
+Renko                                              
+16        0.88    0.88           0.86          0.88
+20        0.93    0.93           0.89          0.91
+24        0.95    0.98           0.91          0.92
+28        1.02    0.99           0.92          0.94
+32        0.95    1.04           0.94          0.94
+40        0.95    1.07           0.95          0.94
+q0.75     0.93    0.97           0.96          1.03
+q1        0.96    1.00           0.99          1.03
+q1.25     0.97    1.01           1.08          1.10
+q1.5      0.98    0.97           0.98          1.23
+
+Regeln, die auf ALLEN Steinen 20/24/28/32 PF > 1 haben (robust), WR >= 55, >= 8 Trades/Tag:
+Sitzung  Swing  Limit  Ziel  Stop  PF_Median  PF_Min  PF_T_Min    WR   TpT   PnL
+  Asien      6      1     3 Swing      1.115    1.05      1.11 76.80  8.45 24.95
+ London      6      3     6 Swing      1.075    1.02      1.07 55.45  9.80 23.60
+  Asien      5      1     3 Swing      1.065    1.04      1.01 72.00 10.60 17.65
+  Asien      5      3     4 Swing      1.060    1.02      1.06 62.75  8.05 15.00
+  Asien      5      1     4 Swing      1.055    1.02      0.99 65.10  8.45 14.80
+ London      6      3     4 Swing      1.055    1.02      1.07 65.35 12.80 22.60
+  Asien      6      3     2 Swing      1.040    1.01      1.12 80.25 10.50  7.55
+ London      5      3     4 Swing      1.035    1.01      1.05 60.25 15.75 15.45
+
+Regeln robust ueber 20-32 (ohne Winrate-Grenze), Top 15:
+Sitzung  Swing  Limit  Ziel  Stop  PF_Median  PF_Min  PF_T_Min    WR   TpT   PnL
+  Asien      6      1     3 Swing      1.115    1.05      1.11 76.80  8.45 24.95
+  Asien      6      1     4 Swing      1.095    1.02      1.10 70.55  6.65 20.10
+  Asien      6      3     4 Swing      1.095    1.06      1.17 68.75  6.35 20.00
+ London      6      3     6 Swing      1.075    1.02      1.07 55.45  9.80 23.60
+  Asien      6      3     3 Swing      1.070    1.02      1.16 74.00  7.65 13.15
+  Asien      6      1     6 Swing      1.065    1.02      1.10 59.70  4.75 10.50
+  Asien      5      1     3 Swing      1.065    1.04      1.01 72.00 10.60 17.65
+  Asien      5      3     4 Swing      1.060    1.02      1.06 62.75  8.05 15.00
+  Asien      6      3     6 Swing      1.060    1.03      1.15 57.80  4.65 11.00
+  Asien      5      1     4 Swing      1.055    1.02      0.99 65.10  8.45 14.80
+ London      6      3     4 Swing      1.055    1.02      1.07 65.35 12.80 22.60
+  Asien      6      3     2 Swing      1.040    1.01      1.12 80.25 10.50  7.55
+ London      5      3     6 Swing      1.035    1.02      1.06 50.00 12.20 17.10
+ London      5      3     4 Swing      1.035    1.01      1.05 60.25 15.75 15.45
+/home/user/chat-trading/backtest/nacht/r369.py:104: RuntimeWarning: All-NaN slice encountered
+  return dict(MNQ=mnq, Eval_bestanden=f"{np.mean(~np.isnan(o[:, 0])):.0%}", Tage_bis_Eval=np.nanmedian(o[:, 0]), erste_Ausz=f"{np.mean(~np.isnan(o[:, 1])):.0%}", Tage_bis_1_Ausz=np.nanmedian(o[:, 1]),
+/home/user/chat-trading/backtest/nacht/r369.py:104: RuntimeWarning: All-NaN slice encountered
+  return dict(MNQ=mnq, Eval_bestanden=f"{np.mean(~np.isnan(o[:, 0])):.0%}", Tage_bis_Eval=np.nanmedian(o[:, 0]), erste_Ausz=f"{np.mean(~np.isnan(o[:, 1])):.0%}", Tage_bis_1_Ausz=np.nanmedian(o[:, 1]),
+/home/user/chat-trading/backtest/nacht/r369.py:104: RuntimeWarning: All-NaN slice encountered
+  return dict(MNQ=mnq, Eval_bestanden=f"{np.mean(~np.isnan(o[:, 0])):.0%}", Tage_bis_Eval=np.nanmedian(o[:, 0]), erste_Ausz=f"{np.mean(~np.isnan(o[:, 1])):.0%}", Tage_bis_1_Ausz=np.nanmedian(o[:, 1]),
+/home/user/chat-trading/backtest/nacht/r369.py:104: RuntimeWarning: All-NaN slice encountered
+  return dict(MNQ=mnq, Eval_bestanden=f"{np.mean(~np.isnan(o[:, 0])):.0%}", Tage_bis_Eval=np.nanmedian(o[:, 0]), erste_Ausz=f"{np.mean(~np.isnan(o[:, 1])):.0%}", Tage_bis_1_Ausz=np.nanmedian(o[:, 1]),
+/home/user/chat-trading/backtest/nacht/r369.py:104: RuntimeWarning: All-NaN slice encountered
+  return dict(MNQ=mnq, Eval_bestanden=f"{np.mean(~np.isnan(o[:, 0])):.0%}", Tage_bis_Eval=np.nanmedian(o[:, 0]), erste_Ausz=f"{np.mean(~np.isnan(o[:, 1])):.0%}", Tage_bis_1_Ausz=np.nanmedian(o[:, 1]),
+/home/user/chat-trading/backtest/nacht/r369.py:104: RuntimeWarning: All-NaN slice encountered
+  return dict(MNQ=mnq, Eval_bestanden=f"{np.mean(~np.isnan(o[:, 0])):.0%}", Tage_bis_Eval=np.nanmedian(o[:, 0]), erste_Ausz=f"{np.mean(~np.isnan(o[:, 1])):.0%}", Tage_bis_1_Ausz=np.nanmedian(o[:, 1]),
+/home/user/chat-trading/backtest/nacht/r369.py:104: RuntimeWarning: All-NaN slice encountered
+  return dict(MNQ=mnq, Eval_bestanden=f"{np.mean(~np.isnan(o[:, 0])):.0%}", Tage_bis_Eval=np.nanmedian(o[:, 0]), erste_Ausz=f"{np.mean(~np.isnan(o[:, 1])):.0%}", Tage_bis_1_Ausz=np.nanmedian(o[:, 1]),
+
+Kennzahlen Kandidaten (1 MNQ, $, Lucid-Kosten):
+                                               Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+                          Asien Renko 24 Sw6 L1 Z3 Swing 2026-01 bis 2026-09    1530          10.07     76%          1.05               1.2        12.2               26                 6         630              -1176                    7                 1544                     5          -1958
+ Asien Renko 24 Sw6 L1 Z3 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09    1483           9.76     75%          1.01               0.2         2.3               26                 6         594              -1176                    7                 1378                     5          -2132
+                          Asien Renko q1 Sw6 L1 Z3 Swing 2026-01 bis 2026-09     761           5.01     76%          1.08               2.3        11.4               19                 7         622               -773                    7                 1363                     5          -2464
+ Asien Renko q1 Sw6 L1 Z3 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09     744           4.89     76%          1.05               1.6         7.7               19                 7         622               -773                    7                 1363                     5          -2630
+                         London Renko 24 Sw6 L3 Z6 Swing 2026-01 bis 2026-09    2176          11.45     56%          1.09               3.1        35.8               13                10        1056               -914                    7                 1330                     5          -2029
+London Renko 24 Sw6 L3 Z6 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09    2149          11.31     56%          1.06               2.3        26.1               13                10        1043               -914                    7                 1268                     5          -2100
+                         London Renko q1 Sw6 L3 Z6 Swing 2026-01 bis 2026-09    1115           5.87     54%          1.07               2.7        16.1               10                 8         656               -622                   11                 1737                     5          -1160
+London Renko q1 Sw6 L3 Z6 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09    1106           5.82     54%          1.05               2.1        12.3               10                 8         676               -736                   11                 1737                     5          -1588
+                          Asien Renko 24 Sw5 L1 Z3 Swing 2026-01 bis 2026-09    1915          12.60     72%          1.12               2.6        33.0               23                 7         786              -1260                    6                 1138                     5          -1422
+ Asien Renko 24 Sw5 L1 Z3 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09    1862          12.25     72%          1.08               1.8        22.0               23                 8         680              -1294                    6                 1106                     5          -1630
+                          Asien Renko q1 Sw5 L1 Z3 Swing 2026-01 bis 2026-09    1022           6.72     72%          1.07               1.8        11.9               19                 7         622               -852                    7                 1676                     6          -1713
+ Asien Renko q1 Sw5 L1 Z3 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09     999           6.57     71%          1.04               1.0         6.6               19                 7         622               -852                    7                 1676                     7          -1950
+                          Asien Renko 24 Sw5 L3 Z4 Swing 2026-01 bis 2026-09    1462           9.62     64%          1.15               3.9        37.4               15                 8         826               -950                    6                 1886                     5          -1472
+ Asien Renko 24 Sw5 L3 Z4 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09    1439           9.47     63%          1.12               3.2        30.7               15                 8         778               -950                    6                 1181                     5          -1612
+                          Asien Renko q1 Sw5 L3 Z4 Swing 2026-01 bis 2026-09     769           5.06     62%          1.05               1.5         7.8               15                 8         445               -853                    7                 1646                     7          -1430
+ Asien Renko q1 Sw5 L3 Z4 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09     747           4.91     61%          1.01               0.4         2.0               15                 8         445               -853                    7                 1548                     7          -1595
+                          Asien Renko 24 Sw5 L1 Z4 Swing 2026-01 bis 2026-09    1516           9.97     66%          1.10               2.9        28.5               17                 8         976              -1380                    6                 1214                     5          -1588
+ Asien Renko 24 Sw5 L1 Z4 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09    1487           9.78     65%          1.08               2.2        21.2               17                 8         929              -1427                    6                 1178                     5          -1748
+                          Asien Renko q1 Sw5 L1 Z4 Swing 2026-01 bis 2026-09     812           5.34     65%          1.06               2.1        11.1               15                 8         771               -852                    7                 1648                     7          -1840
+ Asien Renko q1 Sw5 L1 Z4 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09     794           5.22     64%          1.04               1.2         6.3               15                 8         771               -852                    7                 1648                     7          -2040
+                         London Renko 24 Sw6 L3 Z4 Swing 2026-01 bis 2026-09    2870          15.11     66%          1.08               2.2        33.6               21                10         900              -1074                    7                 1441                     6          -2163
+London Renko 24 Sw6 L3 Z4 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09    2808          14.78     65%          1.04               1.3        19.2               21                10         711              -1109                    7                 1358                     6          -2386
+                         London Renko q1 Sw6 L3 Z4 Swing 2026-01 bis 2026-09    1441           7.58     64%          1.06               1.9        14.3               13                 8         570               -633                    8                 1448                     5          -1544
+London Renko q1 Sw6 L3 Z4 Swing | Fuellung 2 Ticks durch 2026-01 bis 2026-09    1420           7.47     63%          1.03               1.2         9.0               13                 8         570               -736                    8                 1448                     5          -1970
+
+Monate (1 MNQ, $):
+                                 2026-01-31  2026-02-28  2026-03-31  2026-04-30  2026-05-31  2026-06-30  2026-07-31  2026-08-31  2026-09-30
+Asien Renko 24 Sw6 L1 Z3 Swing       -328.0      -204.0      -835.0        86.0      1476.0       283.0      1447.0      -142.0        79.0
+Asien Renko q1 Sw6 L1 Z3 Swing       -277.0     -1078.0      -944.0       548.0       512.0       713.0       958.0       498.0       809.0
+London Renko 24 Sw6 L3 Z6 Swing       907.0       229.0      2178.0       524.0       696.0      -376.0      1390.0       320.0       924.0
+London Renko q1 Sw6 L3 Z6 Swing        70.0       -98.0       558.0       172.0      -566.0       -62.0      1763.0      -282.0      1509.0
+Asien Renko 24 Sw5 L1 Z3 Swing       -296.0      -442.0      -292.0       706.0      1518.0       980.0      2128.0       496.0       225.0
+Asien Renko q1 Sw5 L1 Z3 Swing       -298.0      -904.0      -347.0       552.0       467.0       575.0      1148.0       126.0       491.0
+Asien Renko 24 Sw5 L3 Z4 Swing       -244.0      -585.0      -481.0       436.0      1736.0       948.0      2652.0       760.0       456.0
+Asien Renko q1 Sw5 L3 Z4 Swing       -306.0      -562.0      -430.0       354.0       239.0       199.0      1014.0         0.0       677.0
+Asien Renko 24 Sw5 L1 Z4 Swing       -240.0      -662.0      -520.0       536.0      1912.0       602.0      2196.0        90.0       415.0
+Asien Renko q1 Sw5 L1 Z4 Swing       -268.0     -1077.0      -324.0       497.0       636.0       466.0      1345.0        58.0       356.0
+London Renko 24 Sw6 L3 Z4 Swing       446.0       544.0      1592.0       668.0       240.0      -791.0      1753.0       431.0      1502.0
+London Renko q1 Sw6 L3 Z4 Swing      -130.0      -252.0       641.0       182.0      -800.0        94.0      1753.0       -92.0      1324.0
+
+Lucid 50K Flex (Eval + Funded):
+ MNQ Eval_bestanden  Tage_bis_Eval erste_Ausz  Tage_bis_1_Ausz  Ausz_Mittel  Netto_Median  Netto_25                       Strategie
+   1             0%            NaN         0%              NaN         0.00          -300      -300  Asien Renko 24 Sw6 L1 Z3 Swing
+   2            83%           31.0         8%             31.0         0.17          -150      -450  Asien Renko 24 Sw6 L1 Z3 Swing
+   1            49%           93.0         0%              NaN         0.00          -150      -150  Asien Renko q1 Sw6 L1 Z3 Swing
+   2            87%           46.0        79%             62.0         2.11          1812       527  Asien Renko q1 Sw6 L1 Z3 Swing
+   1            35%           53.0        26%             84.5         0.40          -150      -300 London Renko 24 Sw6 L3 Z6 Swing
+   2            96%           33.0        36%             43.0         0.58          -150      -450 London Renko 24 Sw6 L3 Z6 Swing
+   1            43%          137.0         0%              NaN         0.00          -150      -150 London Renko q1 Sw6 L3 Z6 Swing
+   2            93%           58.0        78%             89.0         0.91           143        -7 London Renko q1 Sw6 L3 Z6 Swing
+   1            74%           46.5        61%             77.0         0.92           559      -150  Asien Renko 24 Sw5 L1 Z3 Swing
+   2            89%           23.0        69%             40.0         1.02           524      -150  Asien Renko 24 Sw5 L1 Z3 Swing
+   1             8%           69.5         0%              NaN         0.00          -150      -150  Asien Renko q1 Sw5 L1 Z3 Swing
+   2            83%           59.0        73%             80.5         1.39           496      -150  Asien Renko q1 Sw5 L1 Z3 Swing
+   1            86%           41.0        60%             79.0         0.70           644      -150  Asien Renko 24 Sw5 L3 Z4 Swing
+   2            90%           24.0        83%             33.5         1.36           705       520  Asien Renko 24 Sw5 L3 Z4 Swing
+   1             0%            NaN         0%              NaN         0.00          -150      -150  Asien Renko q1 Sw5 L3 Z4 Swing
+   2            84%           61.0        63%            105.0         0.63             5      -150  Asien Renko q1 Sw5 L3 Z4 Swing
+   1            72%           52.0        48%             74.0         0.71          -150      -150  Asien Renko 24 Sw5 L1 Z4 Swing
+   2            87%           28.0        70%             47.5         0.90           698      -150  Asien Renko 24 Sw5 L1 Z4 Swing
+   1            20%          102.5         0%              NaN         0.00          -150      -150  Asien Renko q1 Sw5 L1 Z4 Swing
+   2            83%           51.0        76%             65.5         0.76           461       305  Asien Renko q1 Sw5 L1 Z4 Swing
+   1            81%           77.5        15%            101.5         0.15          -150      -300 London Renko 24 Sw6 L3 Z4 Swing
+   2           100%           35.0        38%             44.0         0.69          -150      -300 London Renko 24 Sw6 L3 Z4 Swing
+   1            39%          136.5         0%              NaN         0.00          -150      -150 London Renko q1 Sw6 L3 Z4 Swing
+   2            92%           57.5        79%             85.5         0.86           -61      -150 London Renko q1 Sw6 L3 Z4 Swing
+FERTIG 0

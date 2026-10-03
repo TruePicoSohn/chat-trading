@@ -814,3 +814,10 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Nachbau MNQ 1m (277 Tage), Video-Einstellung 3m: 1,3 Trades/Tag, 38 % Winrate, PF 0,99, -0,7 $/Tag. 5m: PF 1,11, Test-PF 0,70.
 - Top 15 nach Lernen -> Test-PF Median 0,51: klassische Ueberoptimierung.
   → **Lektion 99: Bestwert aus tausenden Parametersaetzen ohne Testzeitraum ist kein Beweis. Risiko hochdrehen aendert die Kante nicht, nur die Ruingefahr.**
+
+### Runde 369 / 369b – Robustheit Renko-Limit-Ruecksetzer + Nacht-Paket
+- 2.400 Varianten; robust = PF > 1 auf ALLEN Steinen 20/24/28/32. Alle robusten Regeln: Stop unter Swing, Swing 5-6, Asien/London. NY bleibt ohne robuste Regel (nur adaptive Steine q1.25-1.5 auffaellig).
+- Asien Renko 24 Sw5 L3 Z4: 9,6 Trades/Tag, 64 %, PF 1,15 (Stress 2 Ticks: 1,12), +37 $/Tag je MNQ; Jan-Maerz negativ, ab April stark.
+- London Renko 24 Sw6 L3 Z6: 11,6 Trades/Tag, 56 %, PF 1,09, +38 $/Tag; 7/9 Monate plus.
+- Nacht-Paket Asien+London: 21 Trades/Tag, 60 %, PF 1,11, +76 $/Tag je MNQ, Rueckgang -1.304, 7/9 Monate plus. Lucid 1 MNQ: Eval 91 %, 1. Auszahlung 85 % nach Median 49 Handelstagen, Netto Median +1.707 $.
+  → **Lektion 100: Zwei schwach-positive, wenig korrelierte Sitzungen zusammen glaetten die Kurve (Rueckgang kleiner als jede allein). Vorbehalt: nur 152 Tage, aus vielen Varianten gewaehlt, Limit-Fuellung entscheidend.**
