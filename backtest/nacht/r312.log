@@ -1,0 +1,229 @@
+/home/user/chat-trading/backtest/nacht/r312.py:128: RuntimeWarning: invalid value encountered in cast
+  flip = lambda s: np.where((s != np.r_[0, s[:-1]]) & (s != 0) & (np.r_[0, s[:-1]] != 0), s, 0).astype(np.int8)
+MNQ 5min Supertrend 10/3 Wechsel 22s, Zeilen 1122
+MNQ 5min UT Bot 1/10 Wechsel 23s, Zeilen 2244
+MNQ 5min HalfTrend (vereinf.) Wechsel 24s, Zeilen 3366
+MNQ 5min SSL-Kanal 10 Wechsel 25s, Zeilen 4488
+MNQ 5min QQE (RSI6-EMA5 vs 50) Wechsel 26s, Zeilen 5610
+MNQ 5min Hull 55 Wechsel 26s, Zeilen 6732
+MNQ 5min WaveTrend Wechsel 28s, Zeilen 7854
+MNQ 5min Chandelier 22/3 Wechsel 28s, Zeilen 8976
+MNQ 5min Range Filter 100/3 Wechsel 29s, Zeilen 10098
+MNQ 5min Squeeze-Momentum Wechsel 30s, Zeilen 11220
+MNQ 5min McGinley 14 Wechsel 31s, Zeilen 12342
+MNQ 5min Schaff Trend Cycle Wechsel 31s, Zeilen 13464
+MNQ 5min Ehlers Fisher Wechsel 32s, Zeilen 14586
+MNQ 5min KST Wechsel 33s, Zeilen 15708
+MNQ 5min TSI Wechsel 34s, Zeilen 16830
+MNQ 5min Laguerre-RSI Wechsel 35s, Zeilen 17952
+MNQ 5min SMI Wechsel 36s, Zeilen 19074
+MNQ 5min Vortex Wechsel 36s, Zeilen 20196
+MNQ 5min Elder Impulse Wechsel 37s, Zeilen 21318
+MNQ 5min Alligator Wechsel 37s, Zeilen 21354
+MNQ 5min ALMA 9/21 Wechsel 38s, Zeilen 22476
+MNQ 5min ZLEMA 21 Wechsel 39s, Zeilen 23598
+MNQ 5min VWMA 20 Wechsel 40s, Zeilen 24720
+MNQ 5min Coppock Wechsel 41s, Zeilen 25842
+MNQ 5min DPO 20 Wechsel 41s, Zeilen 26964
+MNQ 5min Klinger Wechsel 42s, Zeilen 28086
+MNQ 5min Force Index 13 Wechsel 43s, Zeilen 29208
+MNQ 5min RVI 10 Wechsel 45s, Zeilen 30330
+MNQ 5min Connors-RSI Wechsel 46s, Zeilen 31452
+MNQ 5min Effizienz > 0,3 mit Richtung Wechsel 46s, Zeilen 31458
+MNQ 5min Nadaraya-Watson Wechsel 47s, Zeilen 32580
+MNQ 5min WaveTrend Kreuz in Extremzone (+-53) 48s, Zeilen 33696
+MNQ 5min Squeeze-Ausloesung 48s, Zeilen 34818
+MNQ 5min STC 25/75 Rueckkehr 49s, Zeilen 35940
+MNQ 5min Laguerre 0,2/0,8 Rueckkehr 49s, Zeilen 37062
+MNQ 5min Connors-RSI 10/90 Rueckkehr 50s, Zeilen 38184
+MNQ 5min Nadaraya-Watson-Huelle Beruehrung -> Umkehr 51s, Zeilen 39306
+MNQ 5min Williams-Fraktal-Ausbruch 52s, Zeilen 40428
+MNQ 5min Camarilla H3/L3 faden 52s, Zeilen 41550
+MNQ 5min Camarilla H4/L4 Ausbruch 52s, Zeilen 42672
+/home/user/chat-trading/backtest/nacht/r312.py:128: RuntimeWarning: invalid value encountered in cast
+  flip = lambda s: np.where((s != np.r_[0, s[:-1]]) & (s != 0) & (np.r_[0, s[:-1]] != 0), s, 0).astype(np.int8)
+MNQ 15min Supertrend 10/3 Wechsel 54s, Zeilen 43794
+MNQ 15min UT Bot 1/10 Wechsel 54s, Zeilen 44916
+MNQ 15min HalfTrend (vereinf.) Wechsel 55s, Zeilen 46038
+MNQ 15min SSL-Kanal 10 Wechsel 55s, Zeilen 47160
+MNQ 15min QQE (RSI6-EMA5 vs 50) Wechsel 56s, Zeilen 48282
+MNQ 15min Hull 55 Wechsel 56s, Zeilen 49404
+MNQ 15min WaveTrend Wechsel 57s, Zeilen 50526
+MNQ 15min Chandelier 22/3 Wechsel 57s, Zeilen 51648
+MNQ 15min Range Filter 100/3 Wechsel 58s, Zeilen 52770
+MNQ 15min Squeeze-Momentum Wechsel 58s, Zeilen 53892
+MNQ 15min McGinley 14 Wechsel 58s, Zeilen 55014
+MNQ 15min Schaff Trend Cycle Wechsel 59s, Zeilen 56136
+MNQ 15min Ehlers Fisher Wechsel 59s, Zeilen 57258
+MNQ 15min KST Wechsel 60s, Zeilen 58380
+MNQ 15min TSI Wechsel 60s, Zeilen 59502
+MNQ 15min Laguerre-RSI Wechsel 61s, Zeilen 60624
+MNQ 15min SMI Wechsel 61s, Zeilen 61746
+MNQ 15min Vortex Wechsel 62s, Zeilen 62868
+MNQ 15min Elder Impulse Wechsel 62s, Zeilen 63990
+MNQ 15min ALMA 9/21 Wechsel 63s, Zeilen 65112
+MNQ 15min ZLEMA 21 Wechsel 63s, Zeilen 66234
+MNQ 15min VWMA 20 Wechsel 64s, Zeilen 67356
+MNQ 15min Coppock Wechsel 64s, Zeilen 68478
+MNQ 15min DPO 20 Wechsel 65s, Zeilen 69600
+MNQ 15min Klinger Wechsel 65s, Zeilen 70722
+MNQ 15min Force Index 13 Wechsel 66s, Zeilen 71844
+MNQ 15min RVI 10 Wechsel 67s, Zeilen 72966
+MNQ 15min Connors-RSI Wechsel 68s, Zeilen 74088
+MNQ 15min Nadaraya-Watson Wechsel 68s, Zeilen 75210
+MNQ 15min WaveTrend Kreuz in Extremzone (+-53) 69s, Zeilen 76212
+MNQ 15min Squeeze-Ausloesung 69s, Zeilen 77334
+MNQ 15min STC 25/75 Rueckkehr 69s, Zeilen 78456
+MNQ 15min Laguerre 0,2/0,8 Rueckkehr 69s, Zeilen 79578
+MNQ 15min Connors-RSI 10/90 Rueckkehr 70s, Zeilen 80700
+MNQ 15min Nadaraya-Watson-Huelle Beruehrung -> Umkehr 70s, Zeilen 81822
+MNQ 15min Williams-Fraktal-Ausbruch 71s, Zeilen 82944
+MNQ 15min Camarilla H3/L3 faden 71s, Zeilen 84066
+MNQ 15min Camarilla H4/L4 Ausbruch 71s, Zeilen 85182
+/home/user/chat-trading/backtest/nacht/r312.py:128: RuntimeWarning: invalid value encountered in cast
+  flip = lambda s: np.where((s != np.r_[0, s[:-1]]) & (s != 0) & (np.r_[0, s[:-1]] != 0), s, 0).astype(np.int8)
+BTC 1h Supertrend 10/3 Wechsel 75s, Zeilen 85930
+BTC 1h UT Bot 1/10 Wechsel 76s, Zeilen 86678
+BTC 1h HalfTrend (vereinf.) Wechsel 77s, Zeilen 87426
+BTC 1h SSL-Kanal 10 Wechsel 79s, Zeilen 88174
+BTC 1h QQE (RSI6-EMA5 vs 50) Wechsel 80s, Zeilen 88922
+BTC 1h Hull 55 Wechsel 81s, Zeilen 89670
+BTC 1h WaveTrend Wechsel 82s, Zeilen 90418
+BTC 1h Chandelier 22/3 Wechsel 83s, Zeilen 91166
+BTC 1h Range Filter 100/3 Wechsel 84s, Zeilen 91914
+BTC 1h Squeeze-Momentum Wechsel 85s, Zeilen 92662
+BTC 1h McGinley 14 Wechsel 87s, Zeilen 93410
+BTC 1h Schaff Trend Cycle Wechsel 88s, Zeilen 94158
+BTC 1h Ehlers Fisher Wechsel 89s, Zeilen 94906
+BTC 1h KST Wechsel 90s, Zeilen 95654
+BTC 1h TSI Wechsel 91s, Zeilen 96402
+BTC 1h Laguerre-RSI Wechsel 92s, Zeilen 97150
+BTC 1h SMI Wechsel 94s, Zeilen 97898
+BTC 1h Vortex Wechsel 95s, Zeilen 98646
+BTC 1h Elder Impulse Wechsel 96s, Zeilen 99394
+BTC 1h ALMA 9/21 Wechsel 97s, Zeilen 100142
+BTC 1h ZLEMA 21 Wechsel 99s, Zeilen 100890
+BTC 1h VWMA 20 Wechsel 100s, Zeilen 101638
+BTC 1h Coppock Wechsel 101s, Zeilen 102386
+BTC 1h DPO 20 Wechsel 102s, Zeilen 103134
+BTC 1h Klinger Wechsel 103s, Zeilen 103882
+BTC 1h Force Index 13 Wechsel 104s, Zeilen 104630
+BTC 1h RVI 10 Wechsel 106s, Zeilen 105378
+BTC 1h Connors-RSI Wechsel 108s, Zeilen 106126
+BTC 1h Effizienz > 0,3 mit Richtung Wechsel 108s, Zeilen 106150
+BTC 1h Nadaraya-Watson Wechsel 109s, Zeilen 106898
+BTC 1h WaveTrend Kreuz in Extremzone (+-53) 110s, Zeilen 107582
+BTC 1h Squeeze-Ausloesung 110s, Zeilen 108330
+BTC 1h STC 25/75 Rueckkehr 111s, Zeilen 109078
+BTC 1h Laguerre 0,2/0,8 Rueckkehr 113s, Zeilen 109826
+BTC 1h Connors-RSI 10/90 Rueckkehr 113s, Zeilen 110574
+BTC 1h Nadaraya-Watson-Huelle Beruehrung -> Umkehr 114s, Zeilen 111322
+BTC 1h Williams-Fraktal-Ausbruch 116s, Zeilen 112070
+BTC 1h Camarilla H3/L3 faden 117s, Zeilen 112818
+BTC 1h Camarilla H4/L4 Ausbruch 117s, Zeilen 113566
+/home/user/chat-trading/backtest/nacht/r312.py:128: RuntimeWarning: invalid value encountered in cast
+  flip = lambda s: np.where((s != np.r_[0, s[:-1]]) & (s != 0) & (np.r_[0, s[:-1]] != 0), s, 0).astype(np.int8)
+BTC 4h Supertrend 10/3 Wechsel 118s, Zeilen 114210
+BTC 4h UT Bot 1/10 Wechsel 118s, Zeilen 114946
+BTC 4h HalfTrend (vereinf.) Wechsel 119s, Zeilen 115682
+BTC 4h SSL-Kanal 10 Wechsel 120s, Zeilen 116410
+BTC 4h QQE (RSI6-EMA5 vs 50) Wechsel 120s, Zeilen 117146
+BTC 4h Hull 55 Wechsel 121s, Zeilen 117874
+BTC 4h WaveTrend Wechsel 122s, Zeilen 118618
+BTC 4h Chandelier 22/3 Wechsel 122s, Zeilen 119358
+BTC 4h Range Filter 100/3 Wechsel 123s, Zeilen 120084
+BTC 4h Squeeze-Momentum Wechsel 123s, Zeilen 120820
+BTC 4h McGinley 14 Wechsel 124s, Zeilen 121560
+BTC 4h Schaff Trend Cycle Wechsel 124s, Zeilen 122296
+BTC 4h Ehlers Fisher Wechsel 125s, Zeilen 123040
+BTC 4h KST Wechsel 126s, Zeilen 123780
+BTC 4h TSI Wechsel 126s, Zeilen 124516
+BTC 4h Laguerre-RSI Wechsel 127s, Zeilen 125256
+BTC 4h SMI Wechsel 128s, Zeilen 126000
+BTC 4h Vortex Wechsel 129s, Zeilen 126744
+BTC 4h Elder Impulse Wechsel 129s, Zeilen 127480
+BTC 4h ALMA 9/21 Wechsel 130s, Zeilen 128224
+BTC 4h ZLEMA 21 Wechsel 131s, Zeilen 128964
+BTC 4h VWMA 20 Wechsel 132s, Zeilen 129700
+BTC 4h Coppock Wechsel 132s, Zeilen 130436
+BTC 4h DPO 20 Wechsel 133s, Zeilen 131172
+BTC 4h Klinger Wechsel 134s, Zeilen 131916
+BTC 4h Force Index 13 Wechsel 134s, Zeilen 132652
+BTC 4h RVI 10 Wechsel 135s, Zeilen 133396
+BTC 4h Connors-RSI Wechsel 137s, Zeilen 134140
+BTC 4h Nadaraya-Watson Wechsel 137s, Zeilen 134876
+BTC 4h WaveTrend Kreuz in Extremzone (+-53) 138s, Zeilen 135420
+BTC 4h Squeeze-Ausloesung 138s, Zeilen 136116
+BTC 4h STC 25/75 Rueckkehr 138s, Zeilen 136848
+BTC 4h Laguerre 0,2/0,8 Rueckkehr 139s, Zeilen 137592
+BTC 4h Connors-RSI 10/90 Rueckkehr 140s, Zeilen 138264
+BTC 4h Nadaraya-Watson-Huelle Beruehrung -> Umkehr 140s, Zeilen 138940
+BTC 4h Williams-Fraktal-Ausbruch 141s, Zeilen 139660
+BTC 4h Camarilla H3/L3 faden 142s, Zeilen 140408
+BTC 4h Camarilla H4/L4 Ausbruch 142s, Zeilen 141132
+
+################ MNQ: 42591 Kombinationen
+                            Var  bestanden  PF_L  PF_P  PF_T
+Modus          Kontrolle                                    
+alle           Muenze       234      0.034  0.93  0.94  0.95
+               mit          234      0.056  0.94  0.96  0.92
+widersprechend Muenze     21201      0.039  0.94  0.94  0.95
+               mit        21201      0.024  0.92  1.01  0.90
+zustimmend     Muenze     21156      0.043  0.93  0.94  0.96
+               mit        21156      0.032  0.96  0.90  0.96
+  Auswahl-Test alle            Muenze : Top-50 -> PF 2026 Median 0.94 (32% > 1)
+  Auswahl-Test alle            mit    : Top-50 -> PF 2026 Median 0.95 (38% > 1)
+  Auswahl-Test widersprechend  Muenze : Top-50 -> PF 2026 Median 1.01 (52% > 1)
+  Auswahl-Test widersprechend  mit    : Top-50 -> PF 2026 Median 0.95 (44% > 1)
+  Auswahl-Test zustimmend      Muenze : Top-50 -> PF 2026 Median 1.09 (60% > 1)
+  Auswahl-Test zustimmend      mit    : Top-50 -> PF 2026 Median 1.19 (80% > 1)
+  Ausloeser allein, bestanden je Ausloeser (Top 12): {'Alligator Wechsel': 0.33, 'Camarilla H4/L4 Ausbruch': 0.33, 'Williams-Fraktal-Ausbruch': 0.33, 'Squeeze-Ausloesung': 0.33, 'Range Filter 100/3 Wechsel': 0.33, 'Schaff Trend Cycle Wechsel': 0.17, 'Coppock Wechsel': 0.17, 'STC 25/75 Rueckkehr': 0.17, 'VWMA 20 Wechsel': 0.17, 'Connors-RSI Wechsel': 0.0, 'Chandelier 22/3 Wechsel': 0.0, 'Camarilla H3/L3 faden': 0.0}
+  LTF                Ausloeser              HTF_Filter          Modus  Halten   N  PF_L  PF_P  PF_T  besteht
+15min          Coppock Wechsel     60min Elder Impulse widersprechend    7200 160  1.49  3.00  1.32     True
+15min Squeeze-Momentum Wechsel     60min Elder Impulse widersprechend    7200 180  1.60  1.46  1.50     True
+15min          Coppock Wechsel            60min RVI 10 widersprechend    7200 266  1.42  1.41  1.27     True
+15min          Coppock Wechsel               60min SMI widersprechend       0 428  1.46  1.39  1.11     True
+ 5min Camarilla H4/L4 Ausbruch 1D HalfTrend (vereinf.) widersprechend       0 421  1.38  1.48  1.06     True
+ 5min Camarilla H4/L4 Ausbruch      1D Nadaraya-Watson widersprechend       0 406  1.40  1.36  1.15     True
+15min       Squeeze-Ausloesung       60min UT Bot 1/10 widersprechend       0 177  1.43  1.36  1.03     True
+ 5min Camarilla H4/L4 Ausbruch      1D Chandelier 22/3 widersprechend       0 414  1.35  1.36  1.54     True
+ 5min Camarilla H4/L4 Ausbruch 240min Squeeze-Momentum widersprechend       0 392  1.34  1.48  1.15     True
+ 5min Camarilla H4/L4 Ausbruch      1D Supertrend 10/3 widersprechend       0 396  1.39  1.33  1.55     True
+ 5min Camarilla H4/L4 Ausbruch                  1D KST widersprechend       0 424  1.33  1.37  1.14     True
+15min          Coppock Wechsel            60min RVI 10 widersprechend       0 258  1.33  1.41  1.10     True
+15min Camarilla H4/L4 Ausbruch 1D HalfTrend (vereinf.) widersprechend       0 387  1.33  1.38  1.06     True
+ 5min Camarilla H4/L4 Ausbruch              1D VWMA 20 widersprechend       0 419  1.33  1.34  1.04     True
+ 5min Camarilla H4/L4 Ausbruch       60min Connors-RSI     zustimmend       0 621  1.34  1.32  1.14     True
+
+################ BTC: 27975 Kombinationen
+                            Var  bestanden  PF_L  PF_P   PF_T
+Modus          Kontrolle                                     
+alle           Muenze       154      0.019  0.93  0.92  0.890
+               mit          154      0.019  0.87  0.88  0.935
+widersprechend Muenze     13895      0.058  0.93  0.93  0.930
+               mit        13895      0.022  0.90  0.85  0.940
+zustimmend     Muenze     13926      0.059  0.94  0.93  0.930
+               mit        13926      0.056  0.94  0.95  0.970
+  Auswahl-Test alle            Muenze : Top-50 -> PF 2026 Median 0.90 (28% > 1)
+  Auswahl-Test alle            mit    : Top-50 -> PF 2026 Median 0.93 (34% > 1)
+  Auswahl-Test widersprechend  Muenze : Top-50 -> PF 2026 Median 0.95 (46% > 1)
+  Auswahl-Test widersprechend  mit    : Top-50 -> PF 2026 Median 0.69 (28% > 1)
+  Auswahl-Test zustimmend      Muenze : Top-50 -> PF 2026 Median 0.98 (44% > 1)
+  Auswahl-Test zustimmend      mit    : Top-50 -> PF 2026 Median 0.80 (24% > 1)
+  Ausloeser allein, bestanden je Ausloeser (Top 12): {'Williams-Fraktal-Ausbruch': 0.25, 'Squeeze-Ausloesung': 0.25, 'RVI 10 Wechsel': 0.25, 'Chandelier 22/3 Wechsel': 0.0, 'ALMA 9/21 Wechsel': 0.0, 'Camarilla H3/L3 faden': 0.0, 'Camarilla H4/L4 Ausbruch': 0.0, 'Coppock Wechsel': 0.0, 'Connors-RSI Wechsel': 0.0, 'Connors-RSI 10/90 Rueckkehr': 0.0, 'DPO 20 Wechsel': 0.0, 'Force Index 13 Wechsel': 0.0}
+LTF                  Ausloeser                      HTF_Filter          Modus  Halten   N  PF_L  PF_P  PF_T  besteht
+ 1h Range Filter 100/3 Wechsel                 4h Laguerre-RSI     zustimmend  259200 248  1.45  1.40  1.17     True
+ 4h                KST Wechsel              1W Supertrend 10/3     zustimmend  259200 246  1.38  1.35  1.03     True
+ 1h Laguerre 0,2/0,8 Rueckkehr                4h Elder Impulse     zustimmend  259200 168  1.34  1.52  1.26     True
+ 4h   Camarilla H4/L4 Ausbruch                1W Elder Impulse     zustimmend   86400 198  1.34  1.60  1.01     True
+ 4h            Coppock Wechsel                       4h DPO 20 widersprechend   86400 189  1.47  1.34  1.41     True
+ 1h Range Filter 100/3 Wechsel                      4h VWMA 20     zustimmend  259200 285  1.33  1.48  1.06     True
+ 1h        STC 25/75 Rueckkehr                          4h TSI     zustimmend  259200 345  1.33  1.51  1.04     True
+ 4h          WaveTrend Wechsel               1D Force Index 13     zustimmend  259200 328  1.33  1.32  1.54     True
+ 1h        STC 25/75 Rueckkehr                1W Ehlers Fisher     zustimmend  259200 404  1.32  1.34  1.14     True
+ 1h        STC 25/75 Rueckkehr 4h Effizienz > 0,3 mit Richtung     zustimmend  259200 209  1.31  1.35  1.14     True
+ 4h Range Filter 100/3 Wechsel                      1D Klinger widersprechend  259200 169  1.30  1.32  1.07     True
+ 4h   Squeeze-Momentum Wechsel                    1W ALMA 9/21 widersprechend  259200 220  1.50  1.30  1.27     True
+ 4h         Squeeze-Ausloesung               1W Force Index 13     zustimmend   86400 150  1.30  1.31  2.12     True
+ 4h                SMI Wechsel             1D Squeeze-Momentum widersprechend  259200 402  1.29  1.31  1.01     True
+ 4h            VWMA 20 Wechsel 4h Effizienz > 0,3 mit Richtung     zustimmend  259200 165  1.29  1.38  2.53     True

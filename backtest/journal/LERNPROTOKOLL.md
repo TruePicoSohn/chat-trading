@@ -490,3 +490,10 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - MNQ allein 10,9 % vs. Muenze 11,7 %; Gold 7,3 % vs. 4,7 %; Oel 3,3 % vs. 3,8 % -> nichts.
 - NFP-Fade gilt NUR fuer MNQ: Gold eher mitgehen (1,66/0,97/1,68), Oel uneinheitlich -> keine allgemeine "Ueberreaktion", MNQ-spezifisch (Beobachtung).
   → **Lektion 52: Regelbasierte Wirtschaftsdaten-Termine und Schock-Kerzen haben weder auf MNQ noch auf Gold/Oel einen Vorteil. Effekte uebertragen sich nicht zwischen Maerkten.**
+
+# Runde 312 (Zyklus 9): 34 TradingView-Community-Indikatoren (Supertrend, UT Bot, HalfTrend, SSL, QQE, Hull, WaveTrend, Chandelier, Range Filter, Squeeze, McGinley, STC,
+# Fisher, KST, TSI, Laguerre, SMI, Vortex, Elder Impulse, Alligator/Fraktale, ALMA, ZLEMA, VWMA, Coppock, DPO, Klinger, Force, RVI, Connors-RSI, Nadaraya-Watson, Camarilla)
+# als Ausloeser (MNQ 5/15m, BTC 1h/4h) x Zustaende hoeherer Zeitebenen (MNQ 60m/4h/1D, BTC 4h/1D/1W) - ~70.000 Kombinationen
+- MNQ: allein 5,6 % vs. Muenze 3,4 %; zustimmend 3,2 % vs. 4,3 %; widersprechend 2,4 % vs. 3,9 %; Auswahl zustimmend 1,19 vs. 1,09 -> nichts.
+- BTC: allein 1,9 % = Muenze; zustimmend 5,6 % vs. 5,9 % -> nichts. Camarilla H4/L4-Ausbruch MNQ bis 16:00 ~1,3/1,15/1,13 = bekannter Tagestrend-Effekt.
+  → **Lektion 53: Die beliebten TradingView-Indikatoren (UT Bot, Supertrend, Squeeze, WaveTrend, QQE ...) sind - allein und mit Trendfilter hoeherer Zeitebene - Muenzwurf.**
