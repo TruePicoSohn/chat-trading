@@ -873,3 +873,12 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - MBT: 1 Tick = 5 Pkt = 0,50 $; Kurs springt zwischen Abschluessen oft 10-35 Pkt (duenner Markt). Schon VOR Gebuehr verliert jede Renko-2-10-Variante ~1,7-2,2 $ je Trade (Spruenge/Schlupf).
 - Renko 2-6: PF 0,00-0,55 (Gebuehr 2 $/Seite) bzw. 0,12-0,64 (1 $/Seite), 50-360 Trades/Tag, -100 bis -2.200 $/Tag je Kontrakt. Kein Lernergebnis > 1. Renko 20/40: ~PF 0,7-1,0, kaum Trades.
   → **Lektion 107: Auf MBT sind Kosten + Kursspruenge groesser als ein Renko-2-6-Stein; BTC-Scalping auf kleinen Steinen ist mathematisch ausgeschlossen.**
+
+### Runde 379 – Umfassende Pruefung (5 Familien x 4 MNQ-Sitzungen) nach Masters + Runde 378 BTC (Vantage)
+- Neustart des Rechners brach Download/Wartejob ab -> neu gestartet. Eigener Fehler: Wartejob mit pgrep -f (fand sich selbst) -> per PID beendet, jetzt Warten auf PID.
+- BESTANDEN (IS p <= 0,01 und WF p < 0,05): London F1 Renko 20-32 Limit-Ruecksetzer: WF PF 1,10, 11,9 Trades/Tag, 70 %, +31 $/Tag (p 0,010 / 0,010).
+- KNAPP: London F3 Renko 32 bis Trendende (Stop unter Swing): WF PF 1,16, 5/Tag, 33 %, +33 $/Tag (p 0,03 / 0,04). NY-Vormittag F4 Tick 2000 (Swing 3 ATR, Limit 1 Tick, Ziel 3 ATR): WF PF 1,12, 4,5/Tag, 64 %, +25 $/Tag (p 0,05 / 0,06).
+- Vorsicht: p-Wert heisst nur "besser als Zufall", nicht "profitabel": NY-Vormittag F2 Renko 4/6 "knapp" bei PF 0,79 (-708 $/Tag) = verliert trotzdem. Asien F4/F5 PF 1,6, aber Zufallsdaten 1,7 -> Gewinn aus Mikrostruktur/Limit-Annahme, nicht aus Muster.
+- Renko 4/6 (Nutzer-Auswahl) in ALLEN Sitzungen PF 0,76-0,80, 165-370 Trades/Tag.
+- BTC Vantage (CME-BTC-Renko 2/4/6 = 10/20/30 $, Binance-Ticks Mrz-Sep 2026): schon vor Spread -12 bis -13 $ je Trade; mit Spread 12 $ PF 0,31-0,79, -300 bis -3.500 $/Tag je BTC. Grosse Steine (60-240 $) kaum Trades, kein Vorteil.
+  → **Lektion 108: Nach ehrlicher Pruefung bleibt genau EIN belastbarer Vorteil: MNQ London, Trend + Limit im Ruecksetzer auf grossen Renko-Steinen. Bewertung immer: p-Wert UND Profitfaktor > 1.**

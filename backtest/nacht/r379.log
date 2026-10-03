@@ -1,0 +1,44 @@
+London         F1 Renko 20-32 Limit       IS PF 1.137 (Zufall 0.983) p 0.010 | WF PF 1.099 11.9/Tag +31.0$ p 0.009900990099009901 | JA | 9.0 min
+London         F2 Renko 4/6 Limit         IS PF 0.771 (Zufall 0.760) p 0.119 | WF PF 0.764 249.6/Tag -551.7$ p - | nein | 3.2 min
+London         F3 Renko 24/32 Trendende   IS PF 1.162 (Zufall 0.996) p 0.030 | WF PF 1.161 5.0/Tag +32.7$ p 0.039603960396039604 | knapp | 5.0 min
+London         F4 Tick-Kerzen Limit       IS PF 1.120 (Zufall 1.154) p 0.574 | WF PF 1.009 5.1/Tag +2.1$ p - | nein | 1.9 min
+London         F5 Minuten-Kerzen Limit    IS PF 1.088 (Zufall 1.101) p 0.545 | WF PF 1.060 4.3/Tag +11.6$ p - | nein | 2.2 min
+Asien          F1 Renko 20-32 Limit       IS PF 1.120 (Zufall 1.170) p 0.703 | WF PF 1.025 8.9/Tag +5.8$ p - | nein | 2.1 min
+Asien          F2 Renko 4/6 Limit         IS PF 0.800 (Zufall 0.781) p 0.119 | WF PF 0.783 165.7/Tag -331.9$ p - | nein | 1.6 min
+Asien          F3 Renko 24/32 Trendende   IS PF 0.879 (Zufall 0.783) p 0.109 | WF PF 1.016 5.8/Tag +2.9$ p - | nein | 1.2 min
+Asien          F4 Tick-Kerzen Limit       IS PF 1.614 (Zufall 1.679) p 0.564 | WF PF 1.584 2.1/Tag +42.1$ p - | nein | 0.9 min
+Asien          F5 Minuten-Kerzen Limit    IS PF 1.750 (Zufall 1.804) p 0.574 | WF PF 1.593 1.4/Tag +31.4$ p - | nein | 1.1 min
+NY-Nachmittag  F1 Renko 20-32 Limit       IS PF 0.998 (Zufall 0.986) p 0.426 | WF PF 0.940 11.6/Tag -20.6$ p - | nein | 7.0 min
+NY-Nachmittag  F2 Renko 4/6 Limit         IS PF 0.798 (Zufall 0.791) p 0.238 | WF PF 0.788 235.3/Tag -460.6$ p - | nein | 4.5 min
+NY-Nachmittag  F3 Renko 24/32 Trendende   IS PF 1.035 (Zufall 1.034) p 0.495 | WF PF 0.885 4.5/Tag -23.2$ p - | nein | 4.0 min
+NY-Nachmittag  F4 Tick-Kerzen Limit       IS PF 1.029 (Zufall 1.042) p 0.564 | WF PF 0.912 5.0/Tag -20.3$ p - | nein | 3.1 min
+NY-Nachmittag  F5 Minuten-Kerzen Limit    IS PF 1.323 (Zufall 1.162) p 0.248 | WF PF 0.881 1.7/Tag -10.6$ p - | nein | 3.2 min
+NY-Vormittag   F1 Renko 20-32 Limit       IS PF 0.983 (Zufall 1.014) p 0.782 | WF PF 0.980 24.6/Tag -14.0$ p - | nein | 14.0 min
+NY-Vormittag   F2 Renko 4/6 Limit         IS PF 0.796 (Zufall 0.786) p 0.050 | WF PF 0.793 371.8/Tag -708.5$ p 0.0297029702970297 | knapp | 18.3 min
+NY-Vormittag   F3 Renko 24/32 Trendende   IS PF 0.916 (Zufall 1.072) p 0.970 | WF PF 0.911 8.9/Tag -34.3$ p - | nein | 8.1 min
+NY-Vormittag   F4 Tick-Kerzen Limit       IS PF 1.233 (Zufall 1.081) p 0.050 | WF PF 1.123 4.5/Tag +24.6$ p 0.0594059405940594 | knapp | 12.0 min
+NY-Vormittag   F5 Minuten-Kerzen Limit    IS PF 1.216 (Zufall 1.177) p 0.416 | WF PF 0.892 0.7/Tag -4.4$ p - | nein | 6.1 min
+
+=== Zusammenfassung ===
+      Sitzung                  Familie                     IS_beste  IS_PF  IS_Trades_Tag  IS_Zufall_Median  IS_Zufall_95  IS_p  WF_PF  WF_Trades_Tag WF_Winrate  WF_PnL_Tag                          WF_p Bestanden  Minuten
+       London     F1 Renko 20-32 Limit               R32 Sw5 3St Z4  1.137            9.4             0.983         1.056 0.010  1.099           11.9        70%        31.0                          0.01        JA      9.0
+       London       F2 Renko 4/6 Limit                 R6 Sw6 1T Z4  0.771          240.9             0.760         0.775 0.119  0.764          249.6        65%      -551.7 nicht geprueft (IS p >= 0,05)      nein      3.2
+       London F3 Renko 24/32 Trendende       R32 Sw5 3St Swing-Stop  1.162            4.3             0.996         1.156 0.030  1.161            5.0        33%        32.7                          0.04     knapp      5.0
+       London     F4 Tick-Kerzen Limit T1000 Sw2.0ATR R.382 Z3.0ATR  1.120            5.0             1.154         1.453 0.574  1.009            5.1        53%         2.1 nicht geprueft (IS p >= 0,05)      nein      1.9
+       London  F5 Minuten-Kerzen Limit    M2 Sw3.0ATR R.382 Z3.0ATR  1.088            5.4             1.101         1.256 0.545  1.060            4.3        51%        11.6 nicht geprueft (IS p >= 0,05)      nein      2.2
+        Asien     F1 Renko 20-32 Limit                R28 Sw6 1T Z3  1.120            6.4             1.170         1.361 0.703  1.025            8.9        73%         5.8 nicht geprueft (IS p >= 0,05)      nein      2.1
+        Asien       F2 Renko 4/6 Limit                 R6 Sw6 1T Z4  0.800          139.0             0.781         0.802 0.119  0.783          165.7        66%      -331.9 nicht geprueft (IS p >= 0,05)      nein      1.6
+        Asien F3 Renko 24/32 Trendende           R24 Sw5 3St Trail8  0.879            5.6             0.783         0.926 0.109  1.016            5.8        29%         2.9 nicht geprueft (IS p >= 0,05)      nein      1.2
+        Asien     F4 Tick-Kerzen Limit    T1500 Sw3.0ATR 1T Z1.5ATR  1.614            1.0             1.679         2.436 0.564  1.584            2.1        85%        42.1 nicht geprueft (IS p >= 0,05)      nein      0.9
+        Asien  F5 Minuten-Kerzen Limit       M3 Sw3.0ATR 1T Z2.0ATR  1.750            1.1             1.804         2.653 0.574  1.593            1.4        78%        31.4 nicht geprueft (IS p >= 0,05)      nein      1.1
+NY-Nachmittag     F1 Renko 20-32 Limit               R32 Sw5 3St Z4  0.998            9.4             0.986         1.082 0.426  0.940           11.6        66%       -20.6 nicht geprueft (IS p >= 0,05)      nein      7.0
+NY-Nachmittag       F2 Renko 4/6 Limit                 R6 Sw6 1T Z4  0.798          244.0             0.791         0.804 0.238  0.788          235.3        66%      -460.6 nicht geprueft (IS p >= 0,05)      nein      4.5
+NY-Nachmittag F3 Renko 24/32 Trendende       R32 Sw5 3St Swing-Stop  1.035            4.7             1.034         1.222 0.495  0.885            4.5        31%       -23.2 nicht geprueft (IS p >= 0,05)      nein      4.0
+NY-Nachmittag     F4 Tick-Kerzen Limit T1500 Sw3.0ATR R.382 Z2.0ATR  1.029            4.0             1.042         1.239 0.564  0.912            5.0        46%       -20.3 nicht geprueft (IS p >= 0,05)      nein      3.1
+NY-Nachmittag  F5 Minuten-Kerzen Limit       M2 Sw3.0ATR 1T Z3.0ATR  1.323            1.8             1.162         1.489 0.248  0.881            1.7        50%       -10.6 nicht geprueft (IS p >= 0,05)      nein      3.2
+ NY-Vormittag     F1 Renko 20-32 Limit               R28 Sw6 3St Z4  0.983           11.9             1.014         1.094 0.782  0.980           24.6        67%       -14.0 nicht geprueft (IS p >= 0,05)      nein     14.0
+ NY-Vormittag       F2 Renko 4/6 Limit                 R6 Sw6 1T Z4  0.796          273.6             0.786         0.796 0.050  0.793          371.8        66%      -708.5                          0.03     knapp     18.3
+ NY-Vormittag F3 Renko 24/32 Trendende            R32 Sw6 1T Trail8  0.916            6.8             1.072         1.206 0.970  0.911            8.9        31%       -34.3 nicht geprueft (IS p >= 0,05)      nein      8.1
+ NY-Vormittag     F4 Tick-Kerzen Limit    T2000 Sw3.0ATR 1T Z3.0ATR  1.233            3.4             1.081         1.210 0.050  1.123            4.5        64%        24.6                         0.059     knapp     12.0
+ NY-Vormittag  F5 Minuten-Kerzen Limit       M2 Sw2.0ATR 1T Z1.5ATR  1.216            1.2             1.177         1.520 0.416  0.892            0.7        48%        -4.4 nicht geprueft (IS p >= 0,05)      nein      6.1
+FERTIG 0

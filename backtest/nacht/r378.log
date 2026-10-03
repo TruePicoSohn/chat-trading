@@ -1,0 +1,80 @@
+/home/user/chat-trading/backtest/nacht/r378.py:38: RuntimeWarning: Mean of empty slice
+  WR_T=round((v[~Lm] > 0).mean() * 100, 1), PF_T=pf(~Lm), PnL_T=round(v[~Lm].sum() / (len(tage) - nL)), Zeitraum=f"{tage[0]}..{tage[-1]}", Test_ab=grenze))
+/usr/local/lib/python3.11/dist-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/chat-trading/backtest/nacht/r378.py:36: RuntimeWarning: Mean of empty slice
+  rows.append(dict(Sitzung=sn, Renko_USD=b, Renko_ATAS=f"{b // 5}REN", Swing=zz, Einstieg="1 $" if em == 0 else "3 Steine", Ziel=z, Spread=sp, Brutto_je_Trade=round(g.mean(), 1),
+/home/user/chat-trading/backtest/nacht/r378.py:37: RuntimeWarning: Mean of empty slice
+  TpT_L=round(Lm.sum() / nL, 1), WR_L=round((v[Lm] > 0).mean() * 100, 1), PF_L=pf(Lm), PnL_L=round(v[Lm].sum() / nL), TpT_T=round((~Lm).sum() / (len(tage) - nL), 1),
+Zeitraum 2026-03-02..2026-09-23 | Test ab 2026-07-16
+
+Median je Stein x Spread (alle Varianten/Sitzungen): Brutto $/Trade (1 BTC), PF Lernen, PF Test, Trades/Tag
+                             Brutto   PF_L   PF_T     TpT PF_L_ueber_1
+Renko_ATAS Renko_USD Spread                                           
+12REN      60        12      -17.45  0.760  0.770    4.90          14%
+                     20      -17.45  0.710  0.725    4.90           6%
+                     30      -17.45  0.660  0.660    4.90           3%
+                     50      -17.45  0.535  0.550    4.90           0%
+24REN      120       12       -5.30  0.810  1.155    0.55           0%
+                     20       -5.30  0.770  1.100    0.55           0%
+                     30       -5.30  0.730  1.035    0.55           0%
+                     50       -5.30  0.650  0.900    0.55           0%
+2REN       10        12      -13.25  0.315  0.310  117.35           0%
+                     20      -13.25  0.160  0.160  117.35           0%
+                     30      -13.25  0.000  0.000  117.35           0%
+                     50      -13.25  0.000  0.000  117.35           0%
+48REN      240       12      -47.35  0.000  0.000    0.00          28%
+                     20      -47.35  0.000  0.000    0.00          28%
+                     30      -47.35  0.000  0.000    0.00          28%
+                     50      -47.35  0.000  0.000    0.00          25%
+4REN       20        12      -12.90  0.550  0.580   41.75           0%
+                     20      -12.90  0.440  0.460   41.75           0%
+                     30      -12.90  0.310  0.330   41.75           0%
+                     50      -12.90  0.090  0.100   41.75           0%
+6REN       30        12      -12.85  0.680  0.665   20.45           0%
+                     20      -12.85  0.590  0.580   20.45           0%
+                     30      -12.85  0.480  0.485   20.45           0%
+                     50      -12.85  0.300  0.300   20.45           0%
+
+Beste LERN-Variante je Sitzung x Stein (Spread 12 $) -> Test:
+          Sitzung  Renko_USD Renko_ATAS  Swing Einstieg  Ziel  Spread  Brutto_je_Trade  TpT_L  WR_L         PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+Abend 16:00-24:00         10       2REN      6      1 $     4      12            -13.8   73.4  62.5 4.100000e-01  -1879   53.8  61.9  0.40  -1410
+Abend 16:00-24:00         20       4REN      5      1 $     4      12            -11.6   29.4  59.9 6.200000e-01   -729   22.2  60.7  0.67   -454
+Abend 16:00-24:00         30       6REN      5 3 Steine     4      12            -12.9   13.2  57.9 7.500000e-01   -275    9.5  53.5  0.62   -339
+Abend 16:00-24:00         60      12REN      6      1 $     4      12             24.1    2.9  65.3 1.160000e+00     55    1.6  56.1  0.91    -20
+Abend 16:00-24:00        120      24REN      5      1 $     3      12             12.2    0.5  62.5 9.700000e-01     -3    0.3  64.3  1.19      7
+Abend 16:00-24:00        240      48REN      5      1 $     2      12              NaN    0.0   NaN 0.000000e+00      0    0.0   NaN  0.00      0
+  Nacht 0:00-9:30         10       2REN      6      1 $     4      12            -12.7   96.9  63.2 4.200000e-01  -2376   79.3  63.0  0.41  -1993
+  Nacht 0:00-9:30         20       4REN      6      1 $     4      12             -8.3   32.6  66.5 7.000000e-01   -615   25.8  65.9  0.65   -616
+  Nacht 0:00-9:30         30       6REN      5      1 $     4      12             -8.0   18.3  62.1 7.700000e-01   -364   15.2  62.6  0.77   -305
+  Nacht 0:00-9:30         60      12REN      5      1 $     4      12            -13.9    4.8  58.6 8.300000e-01   -128    3.8  58.4  0.84    -91
+  Nacht 0:00-9:30        120      24REN      5      1 $     3      12             29.4    0.8  59.5 1.000000e+00      0    0.6  67.7  1.37     37
+  Nacht 0:00-9:30        240      48REN      5 3 Steine     2      12            313.0    0.0 100.0 6.020000e+11      6    0.0   NaN  0.00      0
+    US 9:30-16:00         10       2REN      6      1 $     4      12            -13.6  136.0  62.3 4.000000e-01  -3537  109.7  63.2  0.42  -2683
+    US 9:30-16:00         20       4REN      6 3 Steine     4      12            -12.9   43.1  62.5 6.200000e-01  -1107   35.5  62.4  0.65   -822
+    US 9:30-16:00         30       6REN      6      1 $     4      12            -12.0   22.0  64.1 7.200000e-01   -584   18.5  65.5  0.79   -339
+    US 9:30-16:00         60      12REN      5 3 Steine     4      12            -24.7    6.2  53.8 7.600000e-01   -230    5.0  55.2  0.77   -175
+    US 9:30-16:00        120      24REN      5      1 $     4      12            -63.3    1.1  53.6 8.300000e-01    -47    1.0  37.5  0.48   -149
+    US 9:30-16:00        240      48REN      6 3 Steine     3      12            -23.0    0.0  50.0 1.770000e+00      3    0.0   0.0  0.00     -8
+
+Beste LERN-Variante je Sitzung x Stein (Spread 30 $) -> Test:
+          Sitzung  Renko_USD Renko_ATAS  Swing Einstieg  Ziel  Spread  Brutto_je_Trade  TpT_L  WR_L         PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+Abend 16:00-24:00         10       2REN      6      1 $     4      30            -13.8   73.4  62.4 1.300000e-01  -3200   53.8  61.6  0.12  -2378
+Abend 16:00-24:00         20       4REN      6      1 $     4      30            -15.1   24.7  62.8 4.100000e-01  -1129   18.2  64.2  0.43   -784
+Abend 16:00-24:00         30       6REN      6 3 Steine     4      30            -14.6   11.1  61.1 5.700000e-01   -461    7.7  58.3  0.49   -409
+Abend 16:00-24:00         60      12REN      6      1 $     4      30             24.1    2.9  64.6 1.010000e+00      3    1.6  53.7  0.79    -49
+Abend 16:00-24:00        120      24REN      5      1 $     3      30             12.2    0.5  60.4 8.800000e-01    -12    0.3  50.0  1.05      2
+Abend 16:00-24:00        240      48REN      5      1 $     2      30              NaN    0.0   NaN 0.000000e+00      0    0.0   NaN  0.00      0
+  Nacht 0:00-9:30         10       2REN      6      1 $     4      30            -12.7   96.9  63.1 1.300000e-01  -4120   79.3  62.9  0.13  -3419
+  Nacht 0:00-9:30         20       4REN      6      1 $     4      30             -8.3   32.6  66.3 4.700000e-01  -1201   25.8  65.6  0.44  -1080
+  Nacht 0:00-9:30         30       6REN      5      1 $     4      30             -8.0   18.3  61.8 5.900000e-01   -694   15.2  62.3  0.59   -578
+  Nacht 0:00-9:30         60      12REN      5      1 $     4      30            -13.9    4.8  58.0 7.200000e-01   -215    3.8  56.8  0.73   -160
+  Nacht 0:00-9:30        120      24REN      5 3 Steine     4      30             29.1    0.5  54.7 9.100000e-01    -10    0.4  59.1  1.24     19
+  Nacht 0:00-9:30        240      48REN      5 3 Steine     2      30            313.0    0.0 100.0 5.660000e+11      6    0.0   NaN  0.00      0
+    US 9:30-16:00         10       2REN      6      1 $     4      30            -13.6  136.0  62.3 1.200000e-01  -5985  109.7  63.2  0.13  -4658
+    US 9:30-16:00         20       4REN      6 3 Steine     4      30            -12.9   43.1  62.4 4.200000e-01  -1883   35.5  62.3  0.43  -1461
+    US 9:30-16:00         30       6REN      6 3 Steine     4      30            -11.0   20.9  62.1 5.600000e-01   -915   17.6  64.2  0.62   -609
+    US 9:30-16:00         60      12REN      6 3 Steine     4      30            -30.8    5.1  55.6 6.600000e-01   -297    3.6  57.8  0.64   -238
+    US 9:30-16:00        120      24REN      5      1 $     4      30            -63.3    1.1  51.8 7.600000e-01    -68    1.0  37.5  0.45   -166
+    US 9:30-16:00        240      48REN      6 3 Steine     3      30            -23.0    0.0  50.0 1.650000e+00      3    0.0   0.0  0.00     -9
+FERTIG 0
