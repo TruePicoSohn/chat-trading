@@ -755,3 +755,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Einziges stabiles Buendel: 18-20 Uhr NY (Globex-Start), Supertrend 10/3 (5m) Wechsel bzw. Squeeze-Ausloesung (15m) GEGEN den Tagestrend-Zustand, 2 h halten:
   PF 1,6-2,2 / 1,8-2,4 / 1,1-1,5 ueber viele verschiedene Tagesfilter (Laguerre, Force, SSL, TSI, ZLEMA, VWMA ...), ~45 Trades/Jahr -> Kandidat, nur Beobachtung.
   → **Lektion 88: TV-Indikatoren sind zu keiner Uhrzeit allgemein besser als Muenze. Kandidat: Gegentrend-Supertrend zum Globex-Start (18-20 NY).**
+### Runde 355: Key-Level-Filter auf Absorption + 19 Indikator-Scalps, 9 Charts, alle Sitzungen (MNQ-Ticks 01-09/2026)
+- Median PF ohne/mit Level-Filter praktisch gleich (Absorption voll 0,82 -> 0,85 bei <=4 Pkt; Indikatoren 0,77 -> 0,76 = Muenze 0,76).
+  Verluste je Tag kleiner nur weil viel weniger Trades (7,5 -> 1,2/Tag). Kein Level-Typ hebt den PF ueber 1 (alle Mediane 0,58-0,85).
+- Auswahl-Test Top 12 mit Level-Filter je Sitzung ~ Muenze-Niveau.
+  → **Lektion 89: Key-Level machen Scalps nicht profitabel - weder Absorption noch Indikatoren, in keiner Sitzung.**
+- Runde 346d (NY-Vormittag Kreuztest volles Jahr) auf Wunsch des Nutzers abgebrochen (3x Speicherabbruch).

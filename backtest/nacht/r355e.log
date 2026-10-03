@@ -1,0 +1,127 @@
+Felder 67,486
+
+GESAMT je Filter und Gruppe: Anteil bestanden | Median PF | Median Winrate | Median PnL/Tag (1 MNQ) | Median Trades/Tag
+                                              bestanden    PF  Winrate  PnL_Tag  Trades_Tag     n
+Filter                 Gruppe                                                                    
+alle Trades            Absorption jede Kerze        3.0  0.87     31.0   -79.19       31.87   864
+                       Absorption voll              4.1  0.82     31.0   -29.93        7.54   864
+                       Indikator                    0.2  0.77     48.0   -58.18       16.61  3230
+                       Muenze                       0.1  0.77     48.0   -59.98       16.64  3230
+an Level <=1,5 Pkt     Absorption jede Kerze        6.5  0.84     31.0    -4.78        1.61   835
+                       Absorption voll              5.8  0.79     30.0    -2.94        0.68   567
+                       Indikator                    1.4  0.75     48.0    -3.62        0.93  2766
+                       Muenze                       1.1  0.76     48.0    -3.42        0.93  2768
+an Level <=4 Pkt       Absorption jede Kerze        3.7  0.83     31.0   -10.79        3.72   864
+                       Absorption voll              5.6  0.85     31.0    -3.72        1.16   750
+                       Indikator                    0.5  0.76     48.0    -7.57        2.05  3023
+                       Muenze                       0.7  0.76     48.0    -7.44        2.04  3020
+kein Level             Absorption jede Kerze        2.8  0.87     31.0   -68.96       27.93   864
+                       Absorption voll              3.7  0.81     31.0   -27.61        6.56   864
+                       Indikator                    0.0  0.77     48.0   -51.25       14.78  3218
+                       Muenze                       0.1  0.77     48.0   -53.35       14.79  3218
+nur PDH (<=4)          Absorption jede Kerze        6.0  0.77     31.0    -2.83        0.77   547
+                       Absorption voll              9.3  0.76     32.0    -2.05        0.74   236
+                       Indikator                    2.3  0.76     48.0    -1.66        0.42  1472
+                       Muenze                       2.2  0.74     48.0    -1.72        0.42  1476
+nur PDL (<=4)          Absorption jede Kerze        8.9  0.80     32.0    -2.20        0.89   481
+                       Absorption voll              1.7  0.68     29.0    -3.11        0.78   232
+                       Indikator                    1.0  0.75     48.0    -1.73        0.46  1333
+                       Muenze                       2.5  0.74     48.0    -1.75        0.45  1345
+nur POC (<=4)          Absorption jede Kerze        2.5  0.74     29.0    -3.61        0.85   630
+                       Absorption voll              1.6  0.74     30.0    -2.22        0.73   315
+                       Indikator                    2.6  0.76     48.0    -1.80        0.47  1868
+                       Muenze                       2.5  0.74     48.0    -1.98        0.47  1861
+nur VAH (<=4)          Absorption jede Kerze        5.4  0.75     31.0    -3.04        0.78   593
+                       Absorption voll              1.4  0.72     31.0    -2.64        0.54   285
+                       Indikator                    2.5  0.74     48.0    -1.71        0.44  1671
+                       Muenze                       2.3  0.75     48.0    -1.73        0.44  1669
+nur VAL (<=4)          Absorption jede Kerze        4.5  0.77     31.0    -3.13        0.83   578
+                       Absorption voll              3.1  0.68     28.0    -3.09        0.61   289
+                       Indikator                    2.6  0.75     48.0    -1.79        0.45  1630
+                       Muenze                       3.0  0.75     49.0    -1.65        0.45  1642
+nur VWAP Sitzung (<=4) Absorption jede Kerze        7.4  0.82     31.0    -3.92        1.25   784
+                       Absorption voll              3.1  0.84     32.0    -1.48        0.52   518
+                       Indikator                    1.7  0.76     48.0    -2.68        0.67  2432
+                       Muenze                       1.6  0.75     48.0    -2.57        0.67  2430
+nur VWAP Woche (<=4)   Absorption jede Kerze        8.5  0.79     32.0    -2.27        0.76   503
+                       Absorption voll             10.4  0.72     32.0    -2.24        0.61   230
+                       Indikator                    1.9  0.72     48.0    -1.70        0.41  1207
+                       Muenze                       1.9  0.73     48.0    -1.61        0.41  1207
+nur pwPOC (<=4)        Absorption jede Kerze        2.9  0.67     31.0    -2.79        0.62   408
+                       Absorption voll              0.0  0.69     31.0    -1.75        0.51   177
+                       Indikator                    2.3  0.76     49.0    -1.13        0.34   949
+                       Muenze                       4.6  0.75     49.0    -1.21        0.34   942
+nur pwVAH (<=4)        Absorption jede Kerze        3.1  0.66     30.0    -2.93        0.61   417
+                       Absorption voll              1.4  0.58     27.0    -2.78        0.61   147
+                       Indikator                    2.0  0.74     48.0    -1.34        0.34   862
+                       Muenze                       3.7  0.73     48.0    -1.34        0.35   854
+nur pwVAL (<=4)        Absorption jede Kerze        5.5  0.71     31.0    -2.56        0.71   398
+                       Absorption voll              5.1  0.65     31.0    -2.62        0.60   175
+                       Indikator                    2.9  0.72     48.0    -1.48        0.37   874
+                       Muenze                       2.3  0.74     48.0    -1.42        0.37   874
+
+Je Sitzung (Absorption voll / Indikator / Muenze): bestanden alle Trades -> an Level <=4 -> an Level <=1,5
+  asien   Absorption voll: 1.9% -> 12.0% -> 8.3% | Absorption jede Kerze: 6.0% -> 4.2% -> 5.1% | Indikator: 0.1% -> 1.1% -> 2.0% | Muenze: 0.1% -> 0.7% -> 1.0%
+  london  Absorption voll: 2.8% -> 5.3% -> 2.5% | Absorption jede Kerze: 5.6% -> 7.9% -> 9.3% | Indikator: 0.0% -> 0.0% -> 0.7% | Muenze: 0.0% -> 0.5% -> 1.7%
+  nyam    Absorption voll: 11.6% -> 4.8% -> 11.1% | Absorption jede Kerze: 0.5% -> 2.3% -> 6.9% | Indikator: 0.4% -> 0.5% -> 2.0% | Muenze: 0.1% -> 0.9% -> 0.8%
+  nypm    Absorption voll: 0.0% -> 0.0% -> 0.8% | Absorption jede Kerze: 0.0% -> 0.5% -> 4.4% | Indikator: 0.3% -> 0.3% -> 1.0% | Muenze: 0.0% -> 0.5% -> 0.9%
+
+=== asien: Top 12 (mit Level-Filter) nach PF Lernen -> PF Test Median 0.98 | gleiche Auswahl Muenze 0.86
+   Chart                                    Regel               Filter                  Zeitraum  Trades_je_Tag  Winrate  PF_L  PF_T  PnL_je_Tag
+Tick 500 Absorption jede Kerze | E2 Stop 16 CRV 2        nur VAL (<=4) 2026-01-01 bis 2026-09-24           0.28     0.58  4.54  1.58        8.71
+Tick 500  Absorption jede Kerze | E2 Stop 8 CRV 2        nur VAL (<=4) 2026-01-01 bis 2026-09-24           0.30     0.47  4.40  0.76        4.49
+   Min 2  Absorption jede Kerze | E2 Stop 3 CRV 1        nur VAL (<=4) 2026-01-01 bis 2026-09-24           0.31     0.55  3.84  0.43        3.06
+   Min 5  Absorption jede Kerze | E3 Stop 3 CRV 2        nur VAH (<=4) 2026-01-01 bis 2026-09-24           0.24     0.43  2.87  1.15        2.39
+Renko 16                  Engulfing mit | Z20/S12        nur POC (<=4) 2026-01-01 bis 2026-09-24           0.66     0.57  2.84  0.97        6.13
+   Min 2                   3 Kerzen mit | Z12/S20        nur VAH (<=4) 2026-01-01 bis 2026-09-24           0.34     0.73  2.84  0.89        2.23
+Renko 16                  3 Kerzen Fade | Z12/S20      nur pwPOC (<=4) 2026-01-01 bis 2026-09-24           0.21     0.69  2.63  0.40        0.73
+   Min 5  Absorption jede Kerze | E3 Stop 8 CRV 2        nur VAH (<=4) 2026-01-01 bis 2026-09-24           0.26     0.41  2.61  0.99        1.94
+Renko 16  Absorption jede Kerze | E2 Stop 8 CRV 4        nur VAL (<=4) 2026-01-01 bis 2026-09-24           0.25     0.39  2.58  1.66        4.22
+   Min 1  Absorption jede Kerze | E2 Stop 8 CRV 3 nur VWAP Woche (<=4) 2026-01-01 bis 2026-09-24           0.22     0.41  2.55  0.83        3.93
+   Min 2  Absorption jede Kerze | E2 Stop 8 CRV 1        nur VAH (<=4) 2026-01-01 bis 2026-09-24           0.25     0.58  2.49  1.50        2.71
+Renko 16                  Engulfing mit | Z20/S20        nur POC (<=4) 2026-01-01 bis 2026-09-24           0.58     0.66  2.48  1.09        5.83
+
+=== london: Top 12 (mit Level-Filter) nach PF Lernen -> PF Test Median 0.52 | gleiche Auswahl Muenze 0.80
+    Chart                                    Regel                 Filter                  Zeitraum  Trades_je_Tag  Winrate  PF_L  PF_T  PnL_je_Tag
+    Min 2       Absorption voll | E2 Stop 16 CRV 4 nur VWAP Sitzung (<=4) 2026-01-02 bis 2026-09-25           0.17     0.38  3.65  0.09        4.90
+    Min 1 Absorption jede Kerze | E2 Stop 16 CRV 2          nur VAL (<=4) 2026-01-02 bis 2026-09-25           0.31     0.49  3.32  1.06        7.16
+Tick 2000        Absorption voll | E2 Stop 8 CRV 1       an Level <=4 Pkt 2026-01-02 bis 2026-09-25           0.21     0.55  3.27  0.45        1.05
+ Tick 500  Absorption jede Kerze | E2 Stop 3 CRV 4          nur PDL (<=4) 2026-01-02 bis 2026-09-25           0.17     0.33  3.17  0.83        4.94
+Tick 2000       Absorption voll | E2 Stop 16 CRV 1       an Level <=4 Pkt 2026-01-02 bis 2026-09-25           0.20     0.55  3.10  0.52        1.59
+Tick 2000  Absorption jede Kerze | E2 Stop 8 CRV 1          nur VAH (<=4) 2026-01-02 bis 2026-09-25           0.19     0.61  2.94  0.85        2.93
+ Tick 500 Absorption jede Kerze | E2 Stop 16 CRV 2          nur PDL (<=4) 2026-01-02 bis 2026-09-25           0.20     0.45  2.80  0.80        4.88
+    Min 2 Absorption jede Kerze | E3 Stop 16 CRV 2   nur VWAP Woche (<=4) 2026-01-02 bis 2026-09-25           0.27     0.29  2.79  0.18        1.36
+ Tick 500  Absorption jede Kerze | E2 Stop 3 CRV 2          nur PDL (<=4) 2026-01-02 bis 2026-09-25           0.33     0.49  2.61  0.92        3.31
+    Min 2       Absorption voll | E2 Stop 16 CRV 3 nur VWAP Sitzung (<=4) 2026-01-02 bis 2026-09-25           0.18     0.38  2.58  0.31        3.13
+Tick 2000        Absorption voll | E2 Stop 3 CRV 1       an Level <=4 Pkt 2026-01-02 bis 2026-09-25           0.22     0.55  2.57  0.52        0.90
+    Min 2                Donchian 20 mit | Z12/S20          nur VAH (<=4) 2026-01-02 bis 2026-09-25           0.43     0.65  2.52  0.44       -0.12
+
+=== nyam: Top 12 (mit Level-Filter) nach PF Lernen -> PF Test Median 0.82 | gleiche Auswahl Muenze 1.04
+    Chart                                    Regel             Filter                  Zeitraum  Trades_je_Tag  Winrate  PF_L  PF_T  PnL_je_Tag
+ Tick 500            Momentum-Kerze Fade | Z20/S20         kein Level 2026-01-02 bis 2026-09-24           0.20     0.70  5.22  0.87        2.67
+ Tick 500            Momentum-Kerze Fade | Z12/S20         kein Level 2026-01-02 bis 2026-09-24           0.20     0.76  5.01  0.64        1.26
+Tick 1000  Absorption jede Kerze | E2 Stop 3 CRV 4      nur VAL (<=4) 2026-01-02 bis 2026-09-24           0.18     0.38  4.73  0.14        5.54
+Tick 2000                  3 Kerzen Fade | Z20/S20    nur pwPOC (<=4) 2026-01-02 bis 2026-09-24           0.19     0.83  4.58  3.93        4.62
+Tick 1000                  3 Kerzen Fade | Z20/S20    nur pwPOC (<=4) 2026-01-02 bis 2026-09-24           0.32     0.67  2.99  1.07        3.41
+ Tick 500            Momentum-Kerze Fade | Z20/S12         kein Level 2026-01-02 bis 2026-09-24           0.20     0.61  2.90  1.39        2.41
+    Min 2                      RSI2 Fade | Z12/S12      nur POC (<=4) 2026-01-02 bis 2026-09-24           0.18     0.64  2.71  0.46        0.68
+    Min 5  Absorption jede Kerze | E3 Stop 8 CRV 4 an Level <=1,5 Pkt 2026-01-02 bis 2026-09-24           0.16     0.40  2.70  0.48        6.26
+    Min 5 Absorption jede Kerze | E3 Stop 16 CRV 3 an Level <=1,5 Pkt 2026-01-02 bis 2026-09-24           0.18     0.47  2.70  0.77        7.93
+Tick 1000                 Bollinger Fade | Z20/S20      nur VAL (<=4) 2026-01-02 bis 2026-09-24           0.18     0.74  2.62  2.18        2.93
+ Tick 500            Momentum-Kerze Fade | Z12/S12         kein Level 2026-01-02 bis 2026-09-24           0.20     0.68  2.61  1.02        1.22
+Tick 2000              EMA20-Ruecksetzer | Z20/S20      nur VAL (<=4) 2026-01-02 bis 2026-09-24           0.26     0.60  2.49  0.65        1.44
+
+=== nypm: Top 12 (mit Level-Filter) nach PF Lernen -> PF Test Median 1.22 | gleiche Auswahl Muenze 0.68
+    Chart                                    Regel             Filter                  Zeitraum  Trades_je_Tag  Winrate  PF_L  PF_T  PnL_je_Tag
+Tick 2000                  3 Kerzen Fade | Z20/S20      nur POC (<=4) 2026-01-02 bis 2026-09-25           0.16     0.77  4.98  1.15        2.86
+    Min 1       Absorption voll | E3 Stop 16 CRV 1 an Level <=1,5 Pkt 2026-01-02 bis 2026-09-25           0.16     0.61  4.61  0.32        0.68
+Tick 2000 Absorption jede Kerze | E3 Stop 16 CRV 1    nur pwVAL (<=4) 2026-01-02 bis 2026-09-25           0.22     0.63  2.91  1.24        2.70
+ Renko 16        15-Kerzen-Sweep zurueck | Z20/S20      nur VAH (<=4) 2026-01-02 bis 2026-09-25           0.23     0.70  2.73  0.97        3.12
+  Renko 8             Innenstab-Ausbruch | Z12/S20      nur POC (<=4) 2026-01-02 bis 2026-09-25           0.18     0.71  2.72  0.17        0.42
+    Min 1        Absorption voll | E3 Stop 3 CRV 1 an Level <=1,5 Pkt 2026-01-02 bis 2026-09-25           0.19     0.54  2.60  0.32       -0.05
+Tick 1000  Absorption jede Kerze | E2 Stop 3 CRV 1    nur pwVAL (<=4) 2026-01-02 bis 2026-09-25           0.20     0.73  2.43 11.65        3.54
+Tick 2000                  3 Kerzen Fade | Z12/S20      nur POC (<=4) 2026-01-02 bis 2026-09-25           0.19     0.80  2.38  1.41        1.54
+  Renko 8        Absorption voll | E3 Stop 8 CRV 3    nur pwVAL (<=4) 2026-01-02 bis 2026-09-25           0.21     0.42  2.27  1.20        1.87
+Tick 1000  Absorption jede Kerze | E2 Stop 8 CRV 1    nur pwVAL (<=4) 2026-01-02 bis 2026-09-25           0.20     0.66  2.26  1.84        2.40
+ Tick 500                  Engulfing mit | Z12/S20      nur VAL (<=4) 2026-01-02 bis 2026-09-25           0.25     0.85  2.20  4.51        2.98
+Tick 1000  Absorption jede Kerze | E2 Stop 8 CRV 1      nur VAL (<=4) 2026-01-02 bis 2026-09-25           0.35     0.68  2.20  1.56        4.36
