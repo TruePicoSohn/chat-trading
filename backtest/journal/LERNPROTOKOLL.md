@@ -696,3 +696,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Grund: C/B haben weite Stops (~86 Pkt) und sind die besten Bausteine -> risikobasiert werden sie verkleinert.
 - Lucid: keine Kombination schlaegt "Eval wie heute / Funded L1 P1" robust (92 %, Median 3.021 $, 25 % 1.490 $); 300/100 hat hoeheren Median (4.022) aber 25 % nur 233 $.
   → **Lektion 77: Feste Kontrakte je Baustein beibehalten; risikobasierte Groesse bringt hier nichts.**
+### Runde 346/346b (Nutzer-Setup): Absorptions-Scalp NQ, NY Kill Zone, echte Ticks mit Aggressor-Seite (09/2025-09/2026)
+- Woertlich (Limit 1 Tick ueber POC, Stop 3 Ticks unter POC, 1:3): PF 0,2-0,7, Treffer ~18 % - Stop zu eng fuer NQ.
+- E2 (Stop-Kauf 1 Tick ueber Hoch der Bestaetigung, Stop 3 Ticks unter Tief der Signal-Kerze), 2-Min, Docht-Delta 5 %, POC unter Koerper, Kill Zone, 1:3:
+  165 Trades, 0,6 je Tag, 43 % Treffer, PF 1,66 (Lernen 1,51 / Test 2,08), ~190 $/Tag mit 1 NQ, ~18 $/Tag mit 1 MNQ.
+- Nicht robust: 1 Min 1,05 | 1,5 Min 0,73 | 2,5 Min 0,87 | 3 Min 0,97. Orderflow-Bedingungen helfen etwas (ohne alle: PF ~1,1).
+  → **Lektion 78: Footprint-Absorption ist der erste Scalping-Ansatz ueber der Muenze, aber nur auf 2-Min-Kerzen und 1 Jahr -> Paper-Test, mehr Tick-Historie noetig.**
