@@ -475,3 +475,13 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - "MNQ fuehrt -> gegen MNQ" (= ICT-SMT als Umkehr): 0 % bestanden, Median 0,87/0,77/0,89. "ES fuehrt -> MNQ mit ES": 6 % (< Muenze). Spread-/Rel.-Staerke-Tagesideen: = Muenze.
   → **Lektion 50: Der r308-Kandidat ist KEIN Einzeltreffer: Die ganze vorab definierte Familie "Nasdaq bricht ein Level vor dem S&P -> mitgehen" schlaegt den Zufall deutlich,
   die ICT-Lehrmeinung (Divergenz = Umkehr) ist auf MNQ systematisch falsch. Beste Umsetzung: Vortages-Hoch/-Tief + Tagestrend (SMA20) -> Plan-Sharpe 2,52 -> 2,71.**
+- r309b LUCID-Pruefung (konservativ: Zwischentief des neuen Bausteins zeitgleich mit Plan-Tal): Plan netto je Pfad Median 1.923 $ -> Plan + 1 MNQ neu 1.314 $, + 2 MNQ 1.392 $;
+  mehr Eval-Versuche (1,70 -> 1,89/2,08), erste Auszahlung kaum schneller (11,7 -> 11,0/10,0 Wochen). -> Fuer das Lucid-Konto KEIN Gewinn. Bleibt Beobachtung.
+
+# Runde 310 (Zyklus 7): Termine & Kalender 2.0 (NFP/CPI 08:30, FOMC, Feiertage, Monats-/Quartalsende, Verfall, VIX-Mittwoch, Wochentag x Uhrzeit, Saison; BTC: Deribit-/CME-Verfall)
+- MNQ allein 14,9 % vs. Muenze 7,5 % (aber Long-only-Setups profitieren vom Aufwaertstrend; Muenze ist hier zu streng). BTC: unter Muenze.
+- Bestaetigt die Plan-News-Regel: ORB 30 an News-Tagen 0,80/0,65/0,73, an Nicht-News-Tagen 1,15/1,24/1,02.
+- **r310b KANDIDAT "NFP-Spitze faden":** Bewegung 08:30-08:45 am NFP-Tag -> Gegenrichtung ab 08:45, bis 16:00: PF 2,80/4,10/2,87, JEDES Jahr im Plus (+0,8k bis +4,0k $/Jahr, 1 MNQ),
+  alle 24 Nachbarn (Fenster 2-30 Min x Halten 60 Min/09:30/16:00 x Stop) mit positiver Summe; Spiegel "mitgehen" 0,32/0,24/0,31. ABER nur 59 Trades (12/Jahr). CPI: uneinheitlich (Lernen < 1).
+- Verfall-Freitag "Eroeffnung mitgehen": Gegenprobe (andere Freitage) aehnlich -> kein Verfallseffekt. Montag long 1,35/1,56/1,73 (2021-22 negativ; 1 von 5 Wochentagen) -> nur Beobachtung.
+  → **Lektion 51: Termine schlagen Muster: Der erste NFP-Ausschlag wird auf MNQ ueberwiegend wieder abverkauft/-gekauft. Kleine Stichprobe (59) -> Papier/Vorwaertstest.**
