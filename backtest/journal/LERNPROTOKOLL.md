@@ -525,3 +525,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Kandidaten-Gegenprobe: NFP-Fade auf ES 1,47/2,92/2,90 (traegt bei Aktienindizes, bei Gold nicht); Montag long auf ES 1,21/1,51/1,56 (Aktien-Montagseffekt, Gold nicht);
   Brooks Ausbruch-Ruecklauf auf ES 2026 0,44-0,85, auf Gold 0,59-0,93 in Pruefen -> NUR MNQ -> herabgestuft.
   → **Lektion 58: Echte Effekte sollten auf verwandten Maerkten (MNQ <-> ES) wenigstens in die gleiche Richtung zeigen. NFP-Fade und Montag tun das, Brooks-Ruecklauf nicht.**
+
+# Runde 318 (Zyklus 15): SPREAD-HANDEL MIT ZWEI BEINEN (MNQ/MES und BTC/ETH, beta-neutral, z-Score 30/60/120 Min / seit Eroeffnung, |z| 1,5-3, faden/mitgehen, 3 Ausstiege)
+- 0 von 192 Varianten bestanden; Median-PF MNQ/MES 0,41-0,61, BTC/ETH 0,26-0,43. Spread-Bewegung je Trade (1-2 Bp) < Kosten beider Beine (3,2 Bp MNQ/MES, 13 Bp BTC/ETH).
+  → **Lektion 59: Intraday-Paarhandel zwischen eng verwandten Maerkten ist nach Kosten chancenlos - die Abweichungen sind zu klein.**
