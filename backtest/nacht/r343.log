@@ -1,0 +1,200 @@
+EMA20-Ruecksetzer im Trend (1m) | ohne | RTH 09:30-15:30  (2s)
+EMA20-Ruecksetzer im Trend (1m) | ohne | Morgen 09:30-11:30  (2s)
+EMA20-Ruecksetzer im Trend (1m) | 60m-Trend >=3 | RTH 09:30-15:30  (3s)
+EMA20-Ruecksetzer im Trend (1m) | 60m-Trend >=3 | Morgen 09:30-11:30  (3s)
+EMA20-Ruecksetzer im Trend (1m) | 15m-EMA20-Seite | RTH 09:30-15:30  (3s)
+EMA20-Ruecksetzer im Trend (1m) | 15m-EMA20-Seite | Morgen 09:30-11:30  (4s)
+VWAP-Band 2s Fade | ohne | RTH 09:30-15:30  (4s)
+VWAP-Band 2s Fade | ohne | Morgen 09:30-11:30  (4s)
+VWAP-Band 2s Fade | 60m-Trend >=3 | RTH 09:30-15:30  (5s)
+VWAP-Band 2s Fade | 60m-Trend >=3 | Morgen 09:30-11:30  (5s)
+VWAP-Band 2s Fade | 15m-EMA20-Seite | RTH 09:30-15:30  (6s)
+VWAP-Band 2s Fade | 15m-EMA20-Seite | Morgen 09:30-11:30  (6s)
+VWAP-Band 3s Fade | ohne | RTH 09:30-15:30  (6s)
+VWAP-Band 3s Fade | ohne | Morgen 09:30-11:30  (6s)
+VWAP-Band 3s Fade | 60m-Trend >=3 | RTH 09:30-15:30  (7s)
+VWAP-Band 3s Fade | 60m-Trend >=3 | Morgen 09:30-11:30  (7s)
+VWAP-Band 3s Fade | 15m-EMA20-Seite | RTH 09:30-15:30  (7s)
+VWAP-Band 3s Fade | 15m-EMA20-Seite | Morgen 09:30-11:30  (7s)
+VWAP-Band 2s Ausbruch mit | ohne | RTH 09:30-15:30  (8s)
+VWAP-Band 2s Ausbruch mit | ohne | Morgen 09:30-11:30  (8s)
+VWAP-Band 2s Ausbruch mit | 60m-Trend >=3 | RTH 09:30-15:30  (8s)
+VWAP-Band 2s Ausbruch mit | 60m-Trend >=3 | Morgen 09:30-11:30  (9s)
+VWAP-Band 2s Ausbruch mit | 15m-EMA20-Seite | RTH 09:30-15:30  (9s)
+VWAP-Band 2s Ausbruch mit | 15m-EMA20-Seite | Morgen 09:30-11:30  (9s)
+VWAP-Kreuz mit | ohne | RTH 09:30-15:30  (10s)
+VWAP-Kreuz mit | ohne | Morgen 09:30-11:30  (10s)
+VWAP-Kreuz mit | 60m-Trend >=3 | RTH 09:30-15:30  (10s)
+VWAP-Kreuz mit | 60m-Trend >=3 | Morgen 09:30-11:30  (11s)
+VWAP-Kreuz mit | 15m-EMA20-Seite | RTH 09:30-15:30  (11s)
+VWAP-Kreuz mit | 15m-EMA20-Seite | Morgen 09:30-11:30  (11s)
+RSI2 Extrem Fade | ohne | RTH 09:30-15:30  (12s)
+RSI2 Extrem Fade | ohne | Morgen 09:30-11:30  (12s)
+RSI2 Extrem Fade | 60m-Trend >=3 | RTH 09:30-15:30  (13s)
+RSI2 Extrem Fade | 60m-Trend >=3 | Morgen 09:30-11:30  (13s)
+RSI2 Extrem Fade | 15m-EMA20-Seite | RTH 09:30-15:30  (13s)
+RSI2 Extrem Fade | 15m-EMA20-Seite | Morgen 09:30-11:30  (14s)
+Bollinger 20/2 Fade | ohne | RTH 09:30-15:30  (14s)
+Bollinger 20/2 Fade | ohne | Morgen 09:30-11:30  (14s)
+Bollinger 20/2 Fade | 60m-Trend >=3 | RTH 09:30-15:30  (15s)
+Bollinger 20/2 Fade | 60m-Trend >=3 | Morgen 09:30-11:30  (15s)
+Bollinger 20/2 Fade | 15m-EMA20-Seite | RTH 09:30-15:30  (15s)
+Bollinger 20/2 Fade | 15m-EMA20-Seite | Morgen 09:30-11:30  (16s)
+Bollinger 20/2 Ausbruch mit | ohne | RTH 09:30-15:30  (16s)
+Bollinger 20/2 Ausbruch mit | ohne | Morgen 09:30-11:30  (17s)
+Bollinger 20/2 Ausbruch mit | 60m-Trend >=3 | RTH 09:30-15:30  (17s)
+Bollinger 20/2 Ausbruch mit | 60m-Trend >=3 | Morgen 09:30-11:30  (17s)
+Bollinger 20/2 Ausbruch mit | 15m-EMA20-Seite | RTH 09:30-15:30  (18s)
+Bollinger 20/2 Ausbruch mit | 15m-EMA20-Seite | Morgen 09:30-11:30  (18s)
+Innenstab-Ausbruch | ohne | RTH 09:30-15:30  (18s)
+Innenstab-Ausbruch | ohne | Morgen 09:30-11:30  (19s)
+Innenstab-Ausbruch | 60m-Trend >=3 | RTH 09:30-15:30  (19s)
+Innenstab-Ausbruch | 60m-Trend >=3 | Morgen 09:30-11:30  (19s)
+Innenstab-Ausbruch | 15m-EMA20-Seite | RTH 09:30-15:30  (20s)
+Innenstab-Ausbruch | 15m-EMA20-Seite | Morgen 09:30-11:30  (20s)
+Momentum-Kerze (>3x Spanne) mit | ohne | RTH 09:30-15:30  (21s)
+Momentum-Kerze (>3x Spanne) mit | ohne | Morgen 09:30-11:30  (21s)
+Momentum-Kerze (>3x Spanne) mit | 60m-Trend >=3 | RTH 09:30-15:30  (21s)
+Momentum-Kerze (>3x Spanne) mit | 60m-Trend >=3 | Morgen 09:30-11:30  (21s)
+Momentum-Kerze (>3x Spanne) mit | 15m-EMA20-Seite | RTH 09:30-15:30  (21s)
+Momentum-Kerze (>3x Spanne) mit | 15m-EMA20-Seite | Morgen 09:30-11:30  (21s)
+Momentum-Kerze (>3x Spanne) Fade | ohne | RTH 09:30-15:30  (22s)
+Momentum-Kerze (>3x Spanne) Fade | ohne | Morgen 09:30-11:30  (22s)
+Momentum-Kerze (>3x Spanne) Fade | 60m-Trend >=3 | RTH 09:30-15:30  (22s)
+Momentum-Kerze (>3x Spanne) Fade | 60m-Trend >=3 | Morgen 09:30-11:30  (22s)
+Momentum-Kerze (>3x Spanne) Fade | 15m-EMA20-Seite | RTH 09:30-15:30  (22s)
+Momentum-Kerze (>3x Spanne) Fade | 15m-EMA20-Seite | Morgen 09:30-11:30  (23s)
+3 Kerzen gleiche Richtung mit | ohne | RTH 09:30-15:30  (23s)
+3 Kerzen gleiche Richtung mit | ohne | Morgen 09:30-11:30  (24s)
+3 Kerzen gleiche Richtung mit | 60m-Trend >=3 | RTH 09:30-15:30  (24s)
+3 Kerzen gleiche Richtung mit | 60m-Trend >=3 | Morgen 09:30-11:30  (24s)
+3 Kerzen gleiche Richtung mit | 15m-EMA20-Seite | RTH 09:30-15:30  (25s)
+3 Kerzen gleiche Richtung mit | 15m-EMA20-Seite | Morgen 09:30-11:30  (25s)
+3 Kerzen gleiche Richtung Fade | ohne | RTH 09:30-15:30  (26s)
+3 Kerzen gleiche Richtung Fade | ohne | Morgen 09:30-11:30  (26s)
+3 Kerzen gleiche Richtung Fade | 60m-Trend >=3 | RTH 09:30-15:30  (26s)
+3 Kerzen gleiche Richtung Fade | 60m-Trend >=3 | Morgen 09:30-11:30  (27s)
+3 Kerzen gleiche Richtung Fade | 15m-EMA20-Seite | RTH 09:30-15:30  (27s)
+3 Kerzen gleiche Richtung Fade | 15m-EMA20-Seite | Morgen 09:30-11:30  (28s)
+Vortages-Hoch/Tief Beruehrung Fade | ohne | RTH 09:30-15:30  (28s)
+Vortages-Hoch/Tief Beruehrung Fade | ohne | Morgen 09:30-11:30  (28s)
+Vortages-Hoch/Tief Beruehrung Fade | 60m-Trend >=3 | RTH 09:30-15:30  (28s)
+Vortages-Hoch/Tief Beruehrung Fade | 60m-Trend >=3 | Morgen 09:30-11:30  (28s)
+Vortages-Hoch/Tief Beruehrung Fade | 15m-EMA20-Seite | RTH 09:30-15:30  (29s)
+Vortages-Hoch/Tief Beruehrung Fade | 15m-EMA20-Seite | Morgen 09:30-11:30  (29s)
+Vortages-Hoch/Tief Durchbruch mit | ohne | RTH 09:30-15:30  (29s)
+Vortages-Hoch/Tief Durchbruch mit | ohne | Morgen 09:30-11:30  (30s)
+Vortages-Hoch/Tief Durchbruch mit | 60m-Trend >=3 | RTH 09:30-15:30  (30s)
+Vortages-Hoch/Tief Durchbruch mit | 60m-Trend >=3 | Morgen 09:30-11:30  (30s)
+Vortages-Hoch/Tief Durchbruch mit | 15m-EMA20-Seite | RTH 09:30-15:30  (31s)
+Vortages-Hoch/Tief Durchbruch mit | 15m-EMA20-Seite | Morgen 09:30-11:30  (31s)
+Runde 100er Kreuz Fade | ohne | RTH 09:30-15:30  (31s)
+Runde 100er Kreuz Fade | ohne | Morgen 09:30-11:30  (32s)
+Runde 100er Kreuz Fade | 60m-Trend >=3 | RTH 09:30-15:30  (32s)
+Runde 100er Kreuz Fade | 60m-Trend >=3 | Morgen 09:30-11:30  (32s)
+Runde 100er Kreuz Fade | 15m-EMA20-Seite | RTH 09:30-15:30  (33s)
+Runde 100er Kreuz Fade | 15m-EMA20-Seite | Morgen 09:30-11:30  (33s)
+15-Min-Sweep zurueck (Stop-Run-Umkehr) | ohne | RTH 09:30-15:30  (34s)
+15-Min-Sweep zurueck (Stop-Run-Umkehr) | ohne | Morgen 09:30-11:30  (34s)
+15-Min-Sweep zurueck (Stop-Run-Umkehr) | 60m-Trend >=3 | RTH 09:30-15:30  (34s)
+15-Min-Sweep zurueck (Stop-Run-Umkehr) | 60m-Trend >=3 | Morgen 09:30-11:30  (35s)
+15-Min-Sweep zurueck (Stop-Run-Umkehr) | 15m-EMA20-Seite | RTH 09:30-15:30  (35s)
+15-Min-Sweep zurueck (Stop-Run-Umkehr) | 15m-EMA20-Seite | Morgen 09:30-11:30  (36s)
+Donchian 20 Ausbruch mit | ohne | RTH 09:30-15:30  (36s)
+Donchian 20 Ausbruch mit | ohne | Morgen 09:30-11:30  (36s)
+Donchian 20 Ausbruch mit | 60m-Trend >=3 | RTH 09:30-15:30  (37s)
+Donchian 20 Ausbruch mit | 60m-Trend >=3 | Morgen 09:30-11:30  (37s)
+Donchian 20 Ausbruch mit | 15m-EMA20-Seite | RTH 09:30-15:30  (37s)
+Donchian 20 Ausbruch mit | 15m-EMA20-Seite | Morgen 09:30-11:30  (38s)
+Donchian 20 Ausbruch Fade | ohne | RTH 09:30-15:30  (38s)
+Donchian 20 Ausbruch Fade | ohne | Morgen 09:30-11:30  (38s)
+Donchian 20 Ausbruch Fade | 60m-Trend >=3 | RTH 09:30-15:30  (39s)
+Donchian 20 Ausbruch Fade | 60m-Trend >=3 | Morgen 09:30-11:30  (39s)
+Donchian 20 Ausbruch Fade | 15m-EMA20-Seite | RTH 09:30-15:30  (39s)
+Donchian 20 Ausbruch Fade | 15m-EMA20-Seite | Morgen 09:30-11:30  (40s)
+ORB 5 Min mit (Wiederholung erlaubt) | ohne | RTH 09:30-15:30  (40s)
+ORB 5 Min mit (Wiederholung erlaubt) | ohne | Morgen 09:30-11:30  (41s)
+ORB 5 Min mit (Wiederholung erlaubt) | 60m-Trend >=3 | RTH 09:30-15:30  (41s)
+ORB 5 Min mit (Wiederholung erlaubt) | 60m-Trend >=3 | Morgen 09:30-11:30  (42s)
+ORB 5 Min mit (Wiederholung erlaubt) | 15m-EMA20-Seite | RTH 09:30-15:30  (42s)
+ORB 5 Min mit (Wiederholung erlaubt) | 15m-EMA20-Seite | Morgen 09:30-11:30  (43s)
+Engulfing 1m mit | ohne | RTH 09:30-15:30  (43s)
+Engulfing 1m mit | ohne | Morgen 09:30-11:30  (43s)
+Engulfing 1m mit | 60m-Trend >=3 | RTH 09:30-15:30  (44s)
+Engulfing 1m mit | 60m-Trend >=3 | Morgen 09:30-11:30  (44s)
+Engulfing 1m mit | 15m-EMA20-Seite | RTH 09:30-15:30  (44s)
+Engulfing 1m mit | 15m-EMA20-Seite | Morgen 09:30-11:30  (45s)
+EMA9/20 Kreuz mit | ohne | RTH 09:30-15:30  (45s)
+EMA9/20 Kreuz mit | ohne | Morgen 09:30-11:30  (46s)
+EMA9/20 Kreuz mit | 60m-Trend >=3 | RTH 09:30-15:30  (46s)
+EMA9/20 Kreuz mit | 60m-Trend >=3 | Morgen 09:30-11:30  (46s)
+EMA9/20 Kreuz mit | 15m-EMA20-Seite | RTH 09:30-15:30  (46s)
+EMA9/20 Kreuz mit | 15m-EMA20-Seite | Morgen 09:30-11:30  (47s)
+/home/user/chat-trading/backtest/nacht/r343.py:115: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  R["min_LP"] = R[["PF_L", "PF_P"]].min(1); R["M_min_LP"] = R[["M_PF_L", "M_PF_P"]].min(1)
+/home/user/chat-trading/backtest/nacht/r343.py:115: Pandas4Warning: Starting with pandas version 4.0 all arguments of min will be keyword-only.
+  R["min_LP"] = R[["PF_L", "PF_P"]].min(1); R["M_min_LP"] = R[["M_PF_L", "M_PF_P"]].min(1)
+
+Regeln: 1999 | bestehen (PF_L>1,1 und PF_P>1,1): 0.0% | Muenze besteht: 0.0%
+Brutto-Punkte je Trade (vor Gebuehr/Schlupf) Median -1.96, netto -3.20
+
+Top 30 nach min(PF Lernen, PF Pruefen) -> Test 2026:
+                              Signal          Filter            Fenster  Ziel  Stop  n_L  Trades_je_Tag  Treffer  Pkt_je_Trade  PF_L  PF_P  PF_T  M_PF_L  M_PF_P  M_PF_T
+           VWAP-Band 2s Ausbruch mit   60m-Trend >=3 Morgen 09:30-11:30    20    20  445           0.91    0.493         -1.56 0.923 0.911 0.659   0.662   0.714   0.749
+                    Engulfing 1m mit   60m-Trend >=3    RTH 09:30-15:30    20    20 1972           3.68    0.499         -1.32 0.884 0.880 0.830   0.757   0.778   0.754
+   Vortages-Hoch/Tief Durchbruch mit 15m-EMA20-Seite    RTH 09:30-15:30    20    20 1079           1.90    0.490         -1.68 0.882 0.867 0.698   0.780   0.782   0.793
+   Vortages-Hoch/Tief Durchbruch mit   60m-Trend >=3    RTH 09:30-15:30    20    20  321           0.62    0.477         -2.43 0.881 0.857 0.522   0.752   0.804   0.598
+                 Bollinger 20/2 Fade   60m-Trend >=3    RTH 09:30-15:30    20    20 2018           3.51    0.495         -1.56 0.852 0.863 0.821   0.826   0.759   0.694
+           Donchian 20 Ausbruch Fade   60m-Trend >=3    RTH 09:30-15:30    20    20 2279           4.05    0.491         -1.66 0.861 0.851 0.791   0.768   0.801   0.780
+     EMA20-Ruecksetzer im Trend (1m)   60m-Trend >=3    RTH 09:30-15:30    20    20 2282           4.32    0.490         -1.70 0.885 0.849 0.730   0.846   0.808   0.745
+   Vortages-Hoch/Tief Durchbruch mit 15m-EMA20-Seite Morgen 09:30-11:30    20    20  548           1.01    0.485         -1.93 0.858 0.848 0.710   0.861   0.732   0.676
+                    Engulfing 1m mit   60m-Trend >=3 Morgen 09:30-11:30    20    20  583           1.16    0.502         -1.23 0.847 0.986 0.777   0.912   0.682   0.737
+                      VWAP-Kreuz mit   60m-Trend >=3    RTH 09:30-15:30    20    20  801           1.50    0.495         -1.67 0.931 0.840 0.694   0.762   0.744   0.649
+                  Innenstab-Ausbruch   60m-Trend >=3    RTH 09:30-15:30    20    20 1938           3.42    0.486         -1.87 0.839 0.842 0.735   0.800   0.801   0.796
+                   EMA9/20 Kreuz mit   60m-Trend >=3    RTH 09:30-15:30    20    20 1458           2.52    0.481         -2.04 0.848 0.839 0.660   0.872   0.887   0.737
+      3 Kerzen gleiche Richtung Fade   60m-Trend >=3    RTH 09:30-15:30    20    20 3679           6.92    0.491         -1.64 0.865 0.836 0.819   0.806   0.789   0.733
+            Donchian 20 Ausbruch mit   60m-Trend >=3 Morgen 09:30-11:30    20    20  764           1.41    0.485         -1.98 0.834 0.832 0.758   0.825   0.840   0.677
+                    Engulfing 1m mit   60m-Trend >=3 Morgen 09:30-11:30    20    12  619           1.22    0.369         -1.63 0.848 0.830 0.702   0.967   0.601   0.721
+                      VWAP-Kreuz mit 15m-EMA20-Seite Morgen 09:30-11:30    20    20 1824           3.26    0.487         -1.84 0.895 0.825 0.694   0.743   0.770   0.585
+                      VWAP-Kreuz mit   60m-Trend >=3 Morgen 09:30-11:30    20    20  469           0.88    0.492         -1.74 0.927 0.825 0.703   0.792   0.724   0.736
+                   VWAP-Band 3s Fade 15m-EMA20-Seite Morgen 09:30-11:30    20    20  423           0.71    0.458         -3.04 0.827 0.824 0.357   0.750   0.672   0.526
+   Vortages-Hoch/Tief Durchbruch mit 15m-EMA20-Seite    RTH 09:30-15:30    20    12 1269           2.17    0.368         -1.71 0.841 0.823 0.628   0.737   0.758   0.675
+     Momentum-Kerze (>3x Spanne) mit 15m-EMA20-Seite Morgen 09:30-11:30    20    20  237           0.40    0.464         -2.81 0.821 0.833 0.409   0.741   0.636   0.823
+                      VWAP-Kreuz mit 15m-EMA20-Seite    RTH 09:30-15:30    20    20 2752           4.93    0.488         -1.81 0.899 0.820 0.703   0.805   0.810   0.678
+ORB 5 Min mit (Wiederholung erlaubt)   60m-Trend >=3    RTH 09:30-15:30    20    20 6198          12.98    0.486         -1.94 0.867 0.820 0.752   0.792   0.836   0.776
+           VWAP-Band 2s Ausbruch mit   60m-Trend >=3    RTH 09:30-15:30    20    20 1063           2.07    0.489         -1.69 0.915 0.818 0.752   0.759   0.741   0.675
+            Donchian 20 Ausbruch mit 15m-EMA20-Seite Morgen 09:30-11:30    20    20 3246           5.84    0.479         -2.16 0.836 0.815 0.709   0.857   0.799   0.709
+       3 Kerzen gleiche Richtung mit 15m-EMA20-Seite Morgen 09:30-11:30    20    20 4503           8.06    0.476         -2.29 0.815 0.816 0.697   0.822   0.757   0.691
+     EMA20-Ruecksetzer im Trend (1m) 15m-EMA20-Seite Morgen 09:30-11:30    20    20 3890           7.13    0.473         -2.43 0.818 0.814 0.657   0.792   0.770   0.701
+ORB 5 Min mit (Wiederholung erlaubt)   60m-Trend >=3 Morgen 09:30-11:30    20    20 1774           4.02    0.472         -2.50 0.840 0.810 0.659   0.780   0.756   0.614
+     Momentum-Kerze (>3x Spanne) mit 15m-EMA20-Seite Morgen 09:30-11:30    20    12  242           0.40    0.355         -2.01 0.810 0.863 0.420   0.690   0.682   0.528
+                    Engulfing 1m mit            ohne Morgen 09:30-11:30    20    20 4070           7.47    0.476         -2.29 0.832 0.809 0.681   0.788   0.807   0.675
+            Donchian 20 Ausbruch mit 15m-EMA20-Seite    RTH 09:30-15:30    20    20 7777          13.67    0.477         -2.23 0.813 0.809 0.714   0.809   0.792   0.770
+
+Auswahl-Test: Top 30 PF 2026 Median 0.70 (Muenze gleicher Regeln 0.70); Anteil Top 30 mit PF_T>1: 0%
+
+Je Signal-Familie: beste Variante (min_LP) und Median aller Varianten:
+                                        beste  median  test_der_besten
+Signal                                                                
+VWAP-Band 2s Ausbruch mit               0.911  0.4925            0.659
+Engulfing 1m mit                        0.880  0.5375            0.830
+Vortages-Hoch/Tief Durchbruch mit       0.867  0.5015            0.698
+Bollinger 20/2 Fade                     0.852  0.5010            0.821
+Donchian 20 Ausbruch Fade               0.851  0.5075            0.791
+EMA20-Ruecksetzer im Trend (1m)         0.849  0.5215            0.730
+VWAP-Kreuz mit                          0.840  0.5025            0.694
+EMA9/20 Kreuz mit                       0.839  0.5185            0.660
+Innenstab-Ausbruch                      0.839  0.5205            0.735
+3 Kerzen gleiche Richtung Fade          0.836  0.5060            0.819
+Donchian 20 Ausbruch mit                0.832  0.5025            0.758
+VWAP-Band 3s Fade                       0.824  0.3700            0.357
+Momentum-Kerze (>3x Spanne) mit         0.821  0.4045            0.409
+ORB 5 Min mit (Wiederholung erlaubt)    0.820  0.5050            0.752
+3 Kerzen gleiche Richtung mit           0.815  0.5125            0.697
+RSI2 Extrem Fade                        0.805  0.4880            0.836
+Bollinger 20/2 Ausbruch mit             0.800  0.4780            0.735
+15-Min-Sweep zurueck (Stop-Run-Umkehr)  0.795  0.5120            0.851
+Vortages-Hoch/Tief Beruehrung Fade      0.795  0.4715            0.658
+Runde 100er Kreuz Fade                  0.782  0.4275            0.721
+Momentum-Kerze (>3x Spanne) Fade        0.767  0.3715            0.476
+VWAP-Band 2s Fade                       0.752  0.4340            0.589

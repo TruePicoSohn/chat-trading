@@ -682,3 +682,17 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Bester Fall Ziel 30 % Tagesspanne + Wiedereinstieg: Sharpe 2,42 / 3,30, Summe 122 k $ - knapp UNTER dem Plan (2,61 / 3,45, 132 k $), Auszahlungen je Monat gleich (0,88 vs 0,87).
 - Achtung: Tages-Tal = Summe der MAE ist bei vielen Wiedereinstiegen zu pessimistisch -> Lucid-Zahlen dieser Varianten zu schlecht; Sharpe/Summe zeigen aber ebenfalls keinen Vorteil.
   → **Lektion 75: Die grossen Gewinner tragen den Plan (26 % Treffer, PF 1,6-2,5). Gewinne kappen + oefter handeln bringt nichts; Ausstiege so lassen.**
+
+### Runde 343/344 (Nutzerwunsch): Scalping-Forschung
+- r343: 22 Scalping-Signale (1m) x 3 HTF-Filter x 2 Zeitfenster x 16 Ziel/Stop = 1.999 Regeln: KEINE besteht (bester PF 0,93), Muenze gleich schlecht.
+- r344a: 1m-Kerzen sind fuer kleine Klammern ZU STRENG (Stop vor Ziel in derselben Minute; Minutenspanne 2025/26 15-55 Pkt). Auf echten Ticks (277 Tage):
+  1m -4,4 Pkt/Trade vs Tick -1,7 Pkt/Trade - aber auch auf Ticks ALLES negativ; brutto ~0 (= kein Vorteil), Kosten ~1,7 Pkt je Runde fressen alles. Muenze gleich gut.
+- r344b: Scalping je Tagesart (Luecke, Nacht-Spanne, Vortag, ATR, Trend, Wochentag, Verfall, News) umschalten: nicht besser als Muenze. 21.09.2026 (Montag nach Verfall, grosse Luecke):
+  kein besonderer Scalping-Tag (45 % der Regeln positiv); nur ORB-Mitlaufen +500 $, die gleichen Regeln verlieren uebers Jahr 10-45 k$.
+- r344c: Plan-Bausteine an "schlechten" Tagesarten aussetzen (in Lernen UND Pruefen negativ): 10 von 12 Feldern im Test 2026 POSITIV -> Sharpe 2026 3,45 -> 2,27 (Zufall 2,55).
+  → **Lektion 76: Scalping auf Kerzen-Signalen hat bei MNQ-Kosten keine Kante. Tagesart-Umschalten ist Kurvenanpassung. Sonderfaelle wie "der 21.09." sind Rueckschau.**
+### Runde 345 (Nutzerwunsch): Risiko pro Trade statt fester Kontrakte
+- Kontrakte = Risiko $ / (Stop-Abstand x 2 $): Sharpe 21-25 schlechter (2,0-2,6 statt 2,61), 2026 nur bei 60-100 $ besser (3,7 vs 3,45) - bei weniger Gewinn.
+  Grund: C/B haben weite Stops (~86 Pkt) und sind die besten Bausteine -> risikobasiert werden sie verkleinert.
+- Lucid: keine Kombination schlaegt "Eval wie heute / Funded L1 P1" robust (92 %, Median 3.021 $, 25 % 1.490 $); 300/100 hat hoeheren Median (4.022) aber 25 % nur 233 $.
+  → **Lektion 77: Feste Kontrakte je Baustein beibehalten; risikobasierte Groesse bringt hier nichts.**

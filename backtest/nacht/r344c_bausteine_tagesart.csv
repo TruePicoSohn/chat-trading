@@ -1,0 +1,197 @@
+Baustein,Merkmal,Wert,Lernen,Pruefen,Test,Tage_L,Tage_P,Tage_T
+L,Luecke/ATR,niedrig,-3738,-3022,-1134,44,38,9
+L,Luecke/ATR,mittel,-312,-876,3862,48,33,15
+L,Luecke/ATR,hoch,12587,12348,6261,58,77,38
+L,Nacht-Spanne/ATR,niedrig,-2941,-2536,1272,37,31,8
+L,Nacht-Spanne/ATR,mittel,2457,397,521,53,38,6
+L,Nacht-Spanne/ATR,hoch,9020,10589,7195,60,79,48
+L,Vortags-Spanne/ATR,niedrig,-698,-2520,4956,42,48,25
+L,Vortags-Spanne/ATR,mittel,1468,7233,1030,42,52,12
+L,Vortags-Spanne/ATR,hoch,7768,3737,3002,66,48,25
+L,Vortag Schluss-Lage,niedrig,2411,-486,-171,65,39,11
+L,Vortag Schluss-Lage,mittel,3354,4998,5591,32,55,32
+L,Vortag Schluss-Lage,hoch,2772,3938,3568,53,54,19
+L,ATR vs 120T-Median,niedrig,-1670,-644,4867,35,26,10
+L,ATR vs 120T-Median,mittel,9096,5871,-1008,44,42,8
+L,ATR vs 120T-Median,hoch,1757,3223,5129,39,80,44
+L,60m-Trend |w|,niedrig,528,6249,1216,92,95,36
+L,60m-Trend |w|,hoch,8009,2201,7772,58,53,26
+L,Wochentag,Mo,-1355,-694,2454,27,29,16
+L,Wochentag,Di,984,270,3098,32,19,15
+L,Wochentag,Mi,445,3724,2715,21,31,6
+L,Wochentag,Do,7439,25,-1260,41,34,10
+L,Wochentag,Fr,1024,5124,1982,29,35,15
+L,Verfall-Woche,nein,6907,5848,3776,113,118,46
+L,Verfall-Woche,ja,1630,2602,5213,37,30,16
+L,Montag nach Verfall,nein,8909,8275,7076,142,142,57
+L,Montag nach Verfall,ja,-372,175,1912,8,6,5
+L,News-Tag,nein,8250,2829,3805,136,130,55
+L,News-Tag,ja,287,5621,5183,14,18,7
+P,Luecke/ATR,niedrig,7693,-4121,1038,182,160,43
+P,Luecke/ATR,mittel,10168,7743,4345,182,140,53
+P,Luecke/ATR,hoch,7447,12841,5870,182,196,86
+P,Nacht-Spanne/ATR,niedrig,10221,-4402,4588,182,138,27
+P,Nacht-Spanne/ATR,mittel,10861,5441,1700,182,145,29
+P,Nacht-Spanne/ATR,hoch,4226,15425,4965,182,213,126
+P,Vortags-Spanne/ATR,niedrig,15022,187,-968,182,183,61
+P,Vortags-Spanne/ATR,mittel,3166,14779,3669,182,154,63
+P,Vortags-Spanne/ATR,hoch,7120,1496,8552,182,159,58
+P,Vortag Schluss-Lage,niedrig,-988,1191,43,182,118,44
+P,Vortag Schluss-Lage,mittel,6724,11515,5068,182,230,86
+P,Vortag Schluss-Lage,hoch,19572,3757,6142,182,148,52
+P,ATR vs 120T-Median,niedrig,-301,3983,2497,146,86,31
+P,ATR vs 120T-Median,mittel,6735,3030,6319,145,147,36
+P,ATR vs 120T-Median,hoch,11172,9450,2437,146,263,115
+P,60m-Trend |w|,niedrig,19361,11076,769,414,375,127
+P,60m-Trend |w|,hoch,5948,5387,10484,132,121,55
+P,Wochentag,Mo,-765,1854,4069,99,96,34
+P,Wochentag,Di,3813,2132,3184,113,104,38
+P,Wochentag,Mi,3404,2768,-900,114,100,38
+P,Wochentag,Do,11770,6640,1892,111,97,37
+P,Wochentag,Fr,7087,3069,3008,109,99,35
+P,Verfall-Woche,nein,19769,12312,9678,423,383,140
+P,Verfall-Woche,ja,5540,4151,1576,123,113,42
+P,Montag nach Verfall,nein,25894,14759,9143,524,474,174
+P,Montag nach Verfall,ja,-585,1704,2110,22,22,8
+P,News-Tag,nein,25802,14536,8455,477,436,159
+P,News-Tag,ja,-493,1926,2798,69,60,23
+C,Luecke/ATR,niedrig,1545,1309,-364,33,19,4
+C,Luecke/ATR,mittel,1895,293,-1006,40,27,5
+C,Luecke/ATR,hoch,2775,642,2614,56,57,19
+C,Nacht-Spanne/ATR,niedrig,2833,1082,-507,40,22,3
+C,Nacht-Spanne/ATR,mittel,2245,1199,138,39,30,3
+C,Nacht-Spanne/ATR,hoch,1136,-37,1613,50,51,22
+C,Vortags-Spanne/ATR,niedrig,3650,3373,936,50,53,11
+C,Vortags-Spanne/ATR,mittel,2326,-808,34,43,29,9
+C,Vortags-Spanne/ATR,hoch,239,-321,273,36,21,8
+C,Vortag Schluss-Lage,niedrig,1405,53,-476,38,23,5
+C,Vortag Schluss-Lage,mittel,2784,1534,1109,55,57,17
+C,Vortag Schluss-Lage,hoch,2026,656,610,36,23,6
+C,ATR vs 120T-Median,niedrig,2659,229,895,40,18,7
+C,ATR vs 120T-Median,mittel,-180,-96,256,38,40,9
+C,ATR vs 120T-Median,hoch,933,2111,92,28,45,12
+C,60m-Trend |w|,niedrig,2622,-40,-794,41,35,7
+C,60m-Trend |w|,hoch,3592,2284,2038,88,68,21
+C,Wochentag,Mo,1245,-230,572,24,24,5
+C,Wochentag,Di,1157,1559,591,33,22,8
+C,Wochentag,Mi,624,510,534,22,16,3
+C,Wochentag,Do,1799,521,-147,27,23,6
+C,Wochentag,Fr,1388,-117,-306,23,18,6
+C,Verfall-Woche,nein,4274,3223,1293,99,70,21
+C,Verfall-Woche,ja,1940,-979,-50,30,33,7
+C,Montag nach Verfall,nein,5657,2180,384,123,96,26
+C,Montag nach Verfall,ja,557,64,860,6,7,2
+C,News-Tag,nein,6214,2244,1244,129,103,28
+C,News-Tag,ja,0,0,0,0,0,0
+B,Luecke/ATR,niedrig,1378,150,-237,17,15,2
+B,Luecke/ATR,mittel,3625,1570,2017,32,22,7
+B,Luecke/ATR,hoch,1269,2098,1021,61,49,14
+B,Nacht-Spanne/ATR,niedrig,524,806,200,20,15,1
+B,Nacht-Spanne/ATR,mittel,4209,2167,1175,37,24,2
+B,Nacht-Spanne/ATR,hoch,1539,845,1426,53,47,20
+B,Vortags-Spanne/ATR,niedrig,3694,2884,32,44,41,5
+B,Vortags-Spanne/ATR,mittel,2435,796,1844,38,28,10
+B,Vortags-Spanne/ATR,hoch,142,138,926,28,17,8
+B,Vortag Schluss-Lage,niedrig,1844,392,1844,38,11,4
+B,Vortag Schluss-Lage,mittel,2972,3324,1499,45,52,15
+B,Vortag Schluss-Lage,hoch,1456,103,-541,27,23,4
+B,ATR vs 120T-Median,niedrig,2260,971,-67,30,17,6
+B,ATR vs 120T-Median,mittel,2037,-1349,605,31,30,7
+B,ATR vs 120T-Median,hoch,922,4196,2264,30,39,10
+B,60m-Trend |w|,niedrig,1217,174,271,5,6,1
+B,60m-Trend |w|,hoch,5055,3644,2530,105,80,22
+B,Wochentag,Mo,530,1148,290,13,15,3
+B,Wochentag,Di,2439,1463,-363,31,20,3
+B,Wochentag,Mi,597,372,804,20,11,5
+B,Wochentag,Do,1668,29,1030,24,29,7
+B,Wochentag,Fr,1037,805,1041,22,11,5
+B,Verfall-Woche,nein,4420,2464,1136,77,66,15
+B,Verfall-Woche,ja,1852,1354,1666,33,20,8
+B,Montag nach Verfall,nein,5587,3295,2801,105,82,23
+B,Montag nach Verfall,ja,685,523,0,5,4,0
+B,News-Tag,nein,6272,3818,2801,110,86,23
+B,News-Tag,ja,0,0,0,0,0,0
+W,Luecke/ATR,niedrig,-45,1181,1794,76,63,17
+W,Luecke/ATR,mittel,184,1109,-487,87,59,25
+W,Luecke/ATR,hoch,2395,653,2612,88,95,40
+W,Nacht-Spanne/ATR,niedrig,929,965,493,71,52,6
+W,Nacht-Spanne/ATR,mittel,-504,-1029,233,91,56,13
+W,Nacht-Spanne/ATR,hoch,2108,3008,3193,89,109,63
+W,Vortags-Spanne/ATR,niedrig,1238,2074,1865,69,71,34
+W,Vortags-Spanne/ATR,mittel,130,652,1196,90,71,25
+W,Vortags-Spanne/ATR,hoch,1165,217,858,92,75,23
+W,Vortag Schluss-Lage,niedrig,5273,1735,1945,83,59,24
+W,Vortag Schluss-Lage,mittel,-1196,2260,1849,83,93,42
+W,Vortag Schluss-Lage,hoch,-1543,-1052,126,85,65,16
+W,ATR vs 120T-Median,niedrig,958,3239,-728,67,43,17
+W,ATR vs 120T-Median,mittel,1179,-99,-548,61,64,14
+W,ATR vs 120T-Median,hoch,-1279,-196,5196,73,110,51
+W,60m-Trend |w|,niedrig,-665,3586,3957,188,161,60
+W,60m-Trend |w|,hoch,3199,-643,-38,63,56,22
+W,Wochentag,Mo,-13,-529,565,47,52,19
+W,Wochentag,Di,-94,177,-216,49,50,11
+W,Wochentag,Mi,161,3683,-156,50,42,17
+W,Wochentag,Do,2521,423,4826,50,39,19
+W,Wochentag,Fr,-42,-810,-1100,55,34,16
+W,Verfall-Woche,nein,1604,1018,4736,201,166,62
+W,Verfall-Woche,ja,930,1925,-816,50,51,20
+W,Montag nach Verfall,nein,2514,3383,4341,245,205,76
+W,Montag nach Verfall,ja,19,-440,-421,6,12,6
+W,News-Tag,nein,2468,2198,2468,213,191,70
+W,News-Tag,ja,66,746,1452,38,26,12
+N3,Luecke/ATR,niedrig,882,1295,-364,19,24,4
+N3,Luecke/ATR,mittel,445,-239,34,21,16,3
+N3,Luecke/ATR,hoch,913,1169,971,21,27,12
+N3,Nacht-Spanne/ATR,niedrig,326,1089,-89,21,22,3
+N3,Nacht-Spanne/ATR,mittel,819,-131,-67,18,20,1
+N3,Nacht-Spanne/ATR,hoch,1095,1267,797,22,25,15
+N3,Vortags-Spanne/ATR,niedrig,1336,1340,313,40,49,12
+N3,Vortags-Spanne/ATR,mittel,1017,271,-101,14,14,3
+N3,Vortags-Spanne/ATR,hoch,-112,614,429,7,4,4
+N3,Vortag Schluss-Lage,niedrig,1056,878,-54,17,10,6
+N3,Vortag Schluss-Lage,mittel,794,1126,377,25,41,8
+N3,Vortag Schluss-Lage,hoch,390,222,317,19,16,5
+N3,ATR vs 120T-Median,niedrig,337,352,173,18,12,5
+N3,ATR vs 120T-Median,mittel,19,646,457,20,18,3
+N3,ATR vs 120T-Median,hoch,627,1227,10,15,37,11
+N3,60m-Trend |w|,niedrig,1983,1101,290,43,43,13
+N3,60m-Trend |w|,hoch,258,1124,350,18,24,6
+N3,Wochentag,Mo,1002,563,90,8,16,4
+N3,Wochentag,Di,-7,601,662,22,20,7
+N3,Wochentag,Mi,117,-69,-114,10,13,3
+N3,Wochentag,Do,1084,789,-75,15,8,3
+N3,Wochentag,Fr,44,341,79,6,10,2
+N3,Verfall-Woche,nein,1417,1347,850,44,51,16
+N3,Verfall-Woche,ja,824,878,-210,17,16,3
+N3,Montag nach Verfall,nein,1983,2226,630,59,62,17
+N3,Montag nach Verfall,ja,258,-1,10,2,5,2
+N3,News-Tag,nein,1988,2118,469,53,60,14
+N3,News-Tag,ja,253,107,172,8,7,5
+I,Luecke/ATR,niedrig,1799,1139,-14,24,12,4
+I,Luecke/ATR,mittel,274,983,-137,19,11,2
+I,Luecke/ATR,hoch,243,1328,2200,16,17,10
+I,Nacht-Spanne/ATR,niedrig,1415,724,198,27,11,1
+I,Nacht-Spanne/ATR,mittel,1089,105,-212,15,10,3
+I,Nacht-Spanne/ATR,hoch,-187,2621,2063,17,19,12
+I,Vortags-Spanne/ATR,niedrig,598,1480,-516,30,17,5
+I,Vortags-Spanne/ATR,mittel,1490,1623,491,14,14,4
+I,Vortags-Spanne/ATR,hoch,229,347,2075,15,9,7
+I,Vortag Schluss-Lage,niedrig,-30,1733,177,19,7,2
+I,Vortag Schluss-Lage,mittel,1221,2206,353,24,23,9
+I,Vortag Schluss-Lage,hoch,1125,-488,1519,16,10,5
+I,ATR vs 120T-Median,niedrig,946,285,505,19,5,3
+I,ATR vs 120T-Median,mittel,838,221,1189,15,16,3
+I,ATR vs 120T-Median,hoch,88,2944,355,14,19,10
+I,60m-Trend |w|,niedrig,2518,2683,-184,45,28,10
+I,60m-Trend |w|,hoch,-202,768,2233,14,12,6
+I,Wochentag,Mo,1095,133,239,13,4,6
+I,Wochentag,Di,-296,707,1149,12,8,5
+I,Wochentag,Mi,1419,1931,-249,13,8,3
+I,Wochentag,Do,262,291,-100,9,11,1
+I,Wochentag,Fr,-163,389,1011,12,9,1
+I,Verfall-Woche,nein,1466,3002,1595,47,33,11
+I,Verfall-Woche,ja,851,448,454,12,7,5
+I,Montag nach Verfall,nein,2214,3450,1443,56,40,14
+I,Montag nach Verfall,ja,103,0,606,3,0,2
+I,News-Tag,nein,2428,3382,1134,51,37,14
+I,News-Tag,ja,-111,69,915,8,3,2

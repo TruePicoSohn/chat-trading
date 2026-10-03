@@ -1,0 +1,63 @@
+Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
+{'HG': (9398, 289), 'LW': (19986, 557), 'NA': (17826, 727), 'K': (3841, 203), 'VP': (15170, 699), 'POC': (12857, 522)}
+W: exakt nachgerechnet N 566 PF 1.43 Summe +9,368 $
+N3: exakt nachgerechnet N 150 PF 2.16 Summe +5,055 $
+R: exakt nachgerechnet N 489 PF 1.27 Summe +5,995 $
+Kontrolle: Trade-Zeilen mit Stop-Abstand = Original (alle Bausteine) {'L': (360, np.float64(30.0)), 'P': (1224, np.float64(30.0)), 'C': (260, np.float64(86.8)), 'B': (219, np.float64(86.2)), 'W': (566, np.float64(16.6)), 'N3': (150, np.float64(41.6)), 'I': (123, np.float64(30.5))}
+                               Variante        Zeitraum  Trades  Trades_je_Tag  PnL_je_Tag  PF_L  PF_P  PF_T  Sharpe_21_25  Sharpe_2026  Summe  maxDD  schl_Tag
+    Heute: feste Kontrakte L2 P2 Rest 1 2021-10-2026-09    2902           2.37         108  1.84  1.56  2.47          2.61         3.45 131998  -4507      -816
+         Risiko 60 $ je Trade (mind. 1) 2021-10-2026-09    2902           2.37          75  1.86  1.62  2.64          2.56         3.76  91761  -4967      -690
+ Risiko 60 $ je Trade (sonst auslassen) 2021-10-2026-09    2165           1.77          42  1.52  1.60  1.80          2.01         2.38  51575  -3480      -241
+        Risiko 100 $ je Trade (mind. 1) 2021-10-2026-09    2902           2.37          80  1.76  1.65  2.55          2.21         3.68  97535  -6611      -690
+Risiko 100 $ je Trade (sonst auslassen) 2021-10-2026-09    2336           1.91          53  1.55  1.61  1.89          1.77         2.56  64782  -4363      -427
+        Risiko 150 $ je Trade (mind. 1) 2021-10-2026-09    2902           2.37         130  1.73  1.67  2.36          2.20         3.33 158920  -8912      -878
+Risiko 150 $ je Trade (sonst auslassen) 2021-10-2026-09    2567           2.10         108  1.59  1.67  1.97          1.96         2.67 132141  -7582      -684
+        Risiko 200 $ je Trade (mind. 1) 2021-10-2026-09    2902           2.37         174  1.70  1.63  2.21          2.19         3.13 212635 -11253     -1066
+Risiko 200 $ je Trade (sonst auslassen) 2021-10-2026-09    2717           2.22         157  1.63  1.61  1.96          2.06         2.70 191702 -11164      -994
+        Risiko 300 $ je Trade (mind. 1) 2021-10-2026-09    2902           2.37         277  1.68  1.64  2.15          2.20         3.00 339538 -16530     -1575
+Risiko 300 $ je Trade (sonst auslassen) 2021-10-2026-09    2901           2.37         277  1.68  1.64  2.15          2.19         3.00 338899 -16530     -1575
+        Risiko 400 $ je Trade (mind. 1) 2021-10-2026-09    2902           2.37         346  1.69  1.65  2.12          2.15         2.97 423160 -21508     -2148
+Risiko 400 $ je Trade (sonst auslassen) 2021-10-2026-09    2902           2.37         346  1.69  1.65  2.12          2.15         2.97 423160 -21508     -2148
+{'Eval': 'heute', 'Funded': 'heute L1 P1', 'erste_Ausz': '92%', 'Auszahl': np.float64(3.47), 'Ausz_je_Monat': np.float64(0.87), 'Dollar_je_Monat': 1008, 'Netto_Med': 3021, 'Netto_25': 1490}
+{'Eval': '100 $', 'Funded': '60 $', 'erste_Ausz': '81%', 'Auszahl': np.float64(3.03), 'Ausz_je_Monat': np.float64(0.94), 'Dollar_je_Monat': 1280, 'Netto_Med': 3783, 'Netto_25': 452}
+{'Eval': '100 $', 'Funded': '100 $', 'erste_Ausz': '82%', 'Auszahl': np.float64(2.5), 'Ausz_je_Monat': np.float64(0.86), 'Dollar_je_Monat': 1208, 'Netto_Med': 2125, 'Netto_25': 276}
+{'Eval': '100 $', 'Funded': '150 $', 'erste_Ausz': '70%', 'Auszahl': np.float64(2.08), 'Ausz_je_Monat': np.float64(0.83), 'Dollar_je_Monat': 1357, 'Netto_Med': 2412, 'Netto_25': -150}
+{'Eval': '100 $', 'Funded': '200 $', 'erste_Ausz': '50%', 'Auszahl': np.float64(1.59), 'Ausz_je_Monat': np.float64(0.92), 'Dollar_je_Monat': 1620, 'Netto_Med': -150, 'Netto_25': -150}
+{'Eval': '150 $', 'Funded': '60 $', 'erste_Ausz': '77%', 'Auszahl': np.float64(2.62), 'Ausz_je_Monat': np.float64(0.88), 'Dollar_je_Monat': 1115, 'Netto_Med': 1829, 'Netto_25': 152}
+{'Eval': '150 $', 'Funded': '100 $', 'erste_Ausz': '69%', 'Auszahl': np.float64(2.34), 'Ausz_je_Monat': np.float64(0.89), 'Dollar_je_Monat': 1229, 'Netto_Med': 893, 'Netto_25': -300}
+{'Eval': '150 $', 'Funded': '150 $', 'erste_Ausz': '60%', 'Auszahl': np.float64(1.88), 'Ausz_je_Monat': np.float64(0.94), 'Dollar_je_Monat': 1505, 'Netto_Med': 304, 'Netto_25': -300}
+{'Eval': '150 $', 'Funded': '200 $', 'erste_Ausz': '41%', 'Auszahl': np.float64(1.6), 'Ausz_je_Monat': np.float64(0.98), 'Dollar_je_Monat': 1689, 'Netto_Med': -150, 'Netto_25': -450}
+{'Eval': '200 $', 'Funded': '60 $', 'erste_Ausz': '71%', 'Auszahl': np.float64(2.36), 'Ausz_je_Monat': np.float64(0.78), 'Dollar_je_Monat': 1012, 'Netto_Med': 1417, 'Netto_25': -300}
+{'Eval': '200 $', 'Funded': '100 $', 'erste_Ausz': '71%', 'Auszahl': np.float64(2.3), 'Ausz_je_Monat': np.float64(0.82), 'Dollar_je_Monat': 1087, 'Netto_Med': 736, 'Netto_25': -300}
+{'Eval': '200 $', 'Funded': '150 $', 'erste_Ausz': '47%', 'Auszahl': np.float64(1.65), 'Ausz_je_Monat': np.float64(0.77), 'Dollar_je_Monat': 1257, 'Netto_Med': -153, 'Netto_25': -750}
+{'Eval': '200 $', 'Funded': '200 $', 'erste_Ausz': '48%', 'Auszahl': np.float64(1.48), 'Ausz_je_Monat': np.float64(0.83), 'Dollar_je_Monat': 1385, 'Netto_Med': -150, 'Netto_25': -600}
+{'Eval': '300 $', 'Funded': '60 $', 'erste_Ausz': '93%', 'Auszahl': np.float64(3.73), 'Ausz_je_Monat': np.float64(0.94), 'Dollar_je_Monat': 1366, 'Netto_Med': 3605, 'Netto_25': 1046}
+{'Eval': '300 $', 'Funded': '100 $', 'erste_Ausz': '92%', 'Auszahl': np.float64(3.61), 'Ausz_je_Monat': np.float64(0.99), 'Dollar_je_Monat': 1487, 'Netto_Med': 4022, 'Netto_25': 233}
+{'Eval': '300 $', 'Funded': '150 $', 'erste_Ausz': '76%', 'Auszahl': np.float64(3.12), 'Ausz_je_Monat': np.float64(0.81), 'Dollar_je_Monat': 1356, 'Netto_Med': 3900, 'Netto_25': -195}
+{'Eval': '300 $', 'Funded': '200 $', 'erste_Ausz': '67%', 'Auszahl': np.float64(2.09), 'Ausz_je_Monat': np.float64(0.74), 'Dollar_je_Monat': 1234, 'Netto_Med': -268, 'Netto_25': -1335}
+{'Eval': '400 $', 'Funded': '60 $', 'erste_Ausz': '92%', 'Auszahl': np.float64(3.23), 'Ausz_je_Monat': np.float64(0.8), 'Dollar_je_Monat': 1130, 'Netto_Med': 1658, 'Netto_25': -142}
+{'Eval': '400 $', 'Funded': '100 $', 'erste_Ausz': '80%', 'Auszahl': np.float64(2.88), 'Ausz_je_Monat': np.float64(0.87), 'Dollar_je_Monat': 1291, 'Netto_Med': 1045, 'Netto_25': -900}
+{'Eval': '400 $', 'Funded': '150 $', 'erste_Ausz': '63%', 'Auszahl': np.float64(2.35), 'Ausz_je_Monat': np.float64(0.67), 'Dollar_je_Monat': 1137, 'Netto_Med': 514, 'Netto_25': -1200}
+{'Eval': '400 $', 'Funded': '200 $', 'erste_Ausz': '74%', 'Auszahl': np.float64(2.34), 'Ausz_je_Monat': np.float64(0.74), 'Dollar_je_Monat': 1223, 'Netto_Med': 15, 'Netto_25': -1200}
+ Eval      Funded erste_Ausz  Auszahl  Ausz_je_Monat  Dollar_je_Monat  Netto_Med  Netto_25
+heute heute L1 P1        92%     3.47           0.87             1008       3021      1490
+100 $        60 $        81%     3.03           0.94             1280       3783       452
+100 $       100 $        82%     2.50           0.86             1208       2125       276
+100 $       150 $        70%     2.08           0.83             1357       2412      -150
+100 $       200 $        50%     1.59           0.92             1620       -150      -150
+150 $        60 $        77%     2.62           0.88             1115       1829       152
+150 $       100 $        69%     2.34           0.89             1229        893      -300
+150 $       150 $        60%     1.88           0.94             1505        304      -300
+150 $       200 $        41%     1.60           0.98             1689       -150      -450
+200 $        60 $        71%     2.36           0.78             1012       1417      -300
+200 $       100 $        71%     2.30           0.82             1087        736      -300
+200 $       150 $        47%     1.65           0.77             1257       -153      -750
+200 $       200 $        48%     1.48           0.83             1385       -150      -600
+300 $        60 $        93%     3.73           0.94             1366       3605      1046
+300 $       100 $        92%     3.61           0.99             1487       4022       233
+300 $       150 $        76%     3.12           0.81             1356       3900      -195
+300 $       200 $        67%     2.09           0.74             1234       -268     -1335
+400 $        60 $        92%     3.23           0.80             1130       1658      -142
+400 $       100 $        80%     2.88           0.87             1291       1045      -900
+400 $       150 $        63%     2.35           0.67             1137        514     -1200
+400 $       200 $        74%     2.34           0.74             1223         15     -1200

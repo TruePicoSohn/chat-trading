@@ -1,0 +1,31 @@
+
+Tick-Tage 277 (Lernen 184, Test 93) | Regeln 330
+Regeln: Summe je Regel Median -3779 $, Anteil positiv 2%, bester +153 $
+Muenze: Summe je Regel Median -4140 $, Anteil positiv 5%, bester +422 $
+(a) Regeln: Regel x Tagesart mit PF Lernen > 1,5: 57 von 7814 (0.7%); davon Test PF > 1: 32%, Test-Summe Median -71 $
+(a) Muenze: Regel x Tagesart mit PF Lernen > 1,5: 77 von 7823 (1.0%); davon Test PF > 1: 23%, Test-Summe Median -127 $
+
+(b) UMSCHALTEN je Tagesart (beste Regel je Tagesart aus Lernen) vs. beste Einzelregel immer:
+  beste Einzelregel Lernen: Momentum-Kerze (>3x Spanne) mit | 60m-Trend >=3 | Z20/S20: Lernen +80 $, Test -103 $
+  Luecke/ATR             Test   -1499 $ | Muenze-Umschalten   -1314 $ | niedrig: Vortages-Hoch/Tief Durchbruc Z20/S12; mittel: 15-Min-Sweep zurueck (Stop-R Z20/S20; hoch: VWAP-Kreuz mit Z20/S12
+  Nacht-Spanne/ATR       Test    -130 $ | Muenze-Umschalten   -1139 $ | niedrig: Donchian 20 Ausbruch mit Z12/S20; mittel: Momentum-Kerze (>3x Spanne)  Z20/S20; hoch: 15-Min-Sweep zurueck (Stop-R Z20/S20
+  Vortags-Spanne/ATR     Test    +234 $ | Muenze-Umschalten     -51 $ | niedrig: VWAP-Kreuz mit Z20/S20; mittel: 15-Min-Sweep zurueck (Stop-R Z20/S20; hoch: Engulfing 1m mit Z20/S12
+  Vortag Schluss-Lage    Test   -1346 $ | Muenze-Umschalten     -99 $ | niedrig: Bollinger 20/2 Fade Z20/S12; mittel: 15-Min-Sweep zurueck (Stop-R Z20/S20; hoch: VWAP-Kreuz mit Z20/S20
+  ATR vs 120T-Median     Test    -658 $ | Muenze-Umschalten   -1848 $ | niedrig: VWAP-Kreuz mit Z20/S20; mittel: 15-Min-Sweep zurueck (Stop-R Z20/S20; hoch: VWAP-Kreuz mit Z20/S20
+  60m-Trend |w|          Test    -991 $ | Muenze-Umschalten    -679 $ | niedrig: VWAP-Band 2s Fade Z20/S20; hoch: 15-Min-Sweep zurueck (Stop-R Z20/S20
+  Wochentag              Test   -1291 $ | Muenze-Umschalten    -864 $ | Mo: 15-Min-Sweep zurueck (Stop-R Z20/S20; Di: VWAP-Band 2s Fade Z12/S20; Mi: 15-Min-Sweep zurueck (Stop-R Z20/S20; Do: Momentum-Kerze (>3x Spanne)  Z20/S20; Fr: RSI2 Extrem Fade Z20/S20
+  Verfall-Woche          Test    -629 $ | Muenze-Umschalten   -1298 $ | niedrig: VWAP-Band 3s Fade Z20/S20; mittel: 15-Min-Sweep zurueck (Stop-R Z20/S20
+  Montag nach Verfall    Test    +284 $ | Muenze-Umschalten    -443 $ | niedrig: Momentum-Kerze (>3x Spanne)  Z20/S20; mittel: Engulfing 1m mit Z12/S20
+  News-Tag               Test    +244 $ | Muenze-Umschalten    -513 $ | niedrig: VWAP-Kreuz mit Z20/S20; mittel: Bollinger 20/2 Fade Z20/S20
+
+2026-09-21: Merkmale Luecke/ATR=2, Nacht-Spanne/ATR=2, Vortags-Spanne/ATR=1, Vortag Schluss-Lage=2, ATR vs 120T-Median=0, 60m-Trend |w|=2, Wochentag=0.0, Verfall-Woche=1.0, Montag nach Verfall=1.0, News-Tag=0.0 | Luecke/ATR 1.15, Nacht/ATR 1.41
+  Regeln an diesem Tag: 45% positiv, Median +0 $ (Muenze 46% positiv, Median +0 $)
+   ORB 5 Min mit (Wiederholung erlaubt) | 60m-Trend >=3 | Z20/S20: +509 $ an diesem Tag, ganzes Jahr -9910 $
+   ORB 5 Min mit (Wiederholung erlaubt) | ohne | Z20/S20: +509 $ an diesem Tag, ganzes Jahr -35785 $
+   ORB 5 Min mit (Wiederholung erlaubt) | ohne | Z12/S20: +452 $ an diesem Tag, ganzes Jahr -44699 $
+   ORB 5 Min mit (Wiederholung erlaubt) | 60m-Trend >=3 | Z12/S20: +452 $ an diesem Tag, ganzes Jahr -10577 $
+   ORB 5 Min mit (Wiederholung erlaubt) | 60m-Trend >=3 | Z20/S12: +416 $ an diesem Tag, ganzes Jahr -12515 $
+   ORB 5 Min mit (Wiederholung erlaubt) | ohne | Z20/S12: +416 $ an diesem Tag, ganzes Jahr -47519 $
+   ORB 5 Min mit (Wiederholung erlaubt) | 15m-EMA20-Seite | Z20/S20: +396 $ an diesem Tag, ganzes Jahr -29981 $
+   ORB 5 Min mit (Wiederholung erlaubt) | 15m-EMA20-Seite | Z12/S20: +366 $ an diesem Tag, ganzes Jahr -37959 $
+  Rang des Tages (Median aller Regeln) unter 277 Tagen: 63% | Bewegung 09:30-11:30: siehe Log

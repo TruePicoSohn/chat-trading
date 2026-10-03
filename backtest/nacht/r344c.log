@@ -1,0 +1,25 @@
+Signale: P 1224 C 347 L 360 B 309 I 124 M 180 HG-Tage 294
+{'HG': (9398, 289), 'LW': (19986, 557), 'NA': (17826, 727), 'K': (3841, 203), 'VP': (15170, 699), 'POC': (12857, 522)}
+W: exakt nachgerechnet N 566 PF 1.43 Summe +9,368 $
+N3: exakt nachgerechnet N 150 PF 2.16 Summe +5,055 $
+R: exakt nachgerechnet N 489 PF 1.27 Summe +5,995 $
+Baustein x Tagesart: 196 Felder; in Lernen UND Pruefen negativ: 12; davon im Test 2026 ebenfalls negativ: 2 (positiv 10, 0 = 0)
+Baustein             Merkmal    Wert  Lernen  Pruefen  Test  Tage_L  Tage_P  Tage_T
+       L          Luecke/ATR niedrig   -3738    -3022 -1134      44      38       9
+       W           Wochentag      Fr     -42     -810 -1100      55      34      16
+       W Vortag Schluss-Lage    hoch   -1543    -1052   126      85      65      16
+       W    Nacht-Spanne/ATR  mittel    -504    -1029   233      91      56      13
+       C  ATR vs 120T-Median  mittel    -180      -96   256      38      40       9
+       W           Wochentag      Mo     -13     -529   565      47      52      19
+       L    Nacht-Spanne/ATR niedrig   -2941    -2536  1272      37      31       8
+       L           Wochentag      Mo   -1355     -694  2454      27      29      16
+       L          Luecke/ATR  mittel    -312     -876  3862      48      33      15
+       L  ATR vs 120T-Median niedrig   -1670     -644  4867      35      26      10
+       L  Vortags-Spanne/ATR niedrig    -698    -2520  4956      42      48      25
+       W  ATR vs 120T-Median    hoch   -1279     -196  5196      73     110      51
+
+Plan heute:             {'Sharpe_21_25': np.float64(2.61), 'Sharpe_2026': np.float64(3.45), 'Summe_21_25': 97154, 'Summe_2026': 34844, 'maxDD': -4507, 'schl_Tag': -816}
+Plan mit 12 Aussetz-Regeln: {'Sharpe_21_25': np.float64(2.88), 'Sharpe_2026': np.float64(2.27), 'Summe_21_25': 101142, 'Summe_2026': 17218, 'maxDD': -3105, 'schl_Tag': -711}
+Zufaellig gleich viele Tage aussetzen: Sharpe 2026 Median 2.55 (10-90 %: 2.31-2.87); Anteil ausgesetzter Tage je Baustein: L 84%, P 0%, C 27%, B 0%, W 83%, N3 0%, I 0%
+
+Felder in Lernen UND Pruefen positiv: 144 von 196; im Test positiv: 78% (alle Felder im Test positiv: 77%)
