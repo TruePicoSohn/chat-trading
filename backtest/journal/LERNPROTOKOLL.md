@@ -730,3 +730,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Alle anderen Charts verschlechtern den Plan: 500t 1 MNQ 62 % / 533 $; Tick 250-3000 meist schlechter; Range 4/8/16 und Renko 4/8 = 50-320 Trades/Tag,
   -34 bis -1.146 $/Tag je MNQ, Eval nie bestanden. Einzig Tick 1500 1 MNQ (80 % / 3.028 $) knapp besser - Nachbarn nicht.
   → **Lektion 83: Fuer Lucid nur Absorption 2-Min mit 1-2 MNQ als Zusatz denkbar (Papier zuerst). 500t/Range/Renko-Scalping nach MNQ-Kosten schaedlich.**
+### Runde 348c: Nutzer-Teilgewinne (2 Lots: Haelfte 1,5R + Ziel 3R; Ziel 3R + Runner) - Absorption, MNQ-Ticks 09/2025-09/2026
+- 2-Min: 2 Lots am Ziel 3R = 35,6 $/Tag (max. Rueckgang -2.195). Haelfte 1,5R + 3R: 35,2 $/Tag, Rueckgang -1.195 (fast halbiert), Treffer 43->53 %.
+  Ziel 3R + Runner offen mit Stop auf +1R: 40,7 $/Tag (+14 %), Rueckgang -1.721. Nachziehen 1R bringt nichts.
+- 1-Min und 500t: alle Varianten ~0 bzw. negativ (500t -57 bis -80 $/Tag mit 2 Lots).
+  → **Lektion 84: Bei einem positiven Setup glaetten Teilgewinne die Kurve (Haelfte+Ziel) bzw. Runner mit Stop +1R holt etwas mehr. Aus einem negativen Setup machen sie nichts.**
