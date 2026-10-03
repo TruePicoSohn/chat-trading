@@ -1,0 +1,112 @@
+MNQ 48 Setups 5s
+MNQ fertig 7s
+BTC 48 Setups 8s
+BTC fertig 15s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           168      0.095  0.964  0.946  0.938
+                         mit              168      0.107  0.970  0.935  0.941
+2 Regime                 Muenze           600      0.060  0.954  0.944  0.887
+                         mit              600      0.078  0.966  0.929  0.930
+2 Tagesfilter gegen      Muenze          1212      0.064  0.966  0.915  0.946
+                         mit             1212      0.054  0.934  0.945  0.755
+2 Tagesfilter zustimmend Muenze          1212      0.077  0.961  0.940  0.951
+                         mit             1212      0.146  0.988  0.946  1.158
+3 Paar                   Muenze          1400      0.076  0.950  0.936  0.942
+                         mit             1400      0.091  0.933  0.950  0.928
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.01 (53% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.00 (47% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.76 (23% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (27% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.06 (40% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.22 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.12 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 2.20 (73% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.73 (17% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.92 (30% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                           Setup                        Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T  Summe
+                2 Regime                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit     ATR ueber 1-Jahres-Median                  60 Min 114 2.208 1.874 2.021   22 3989.0
+                1 allein                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                             -                  60 Min 229 1.864 1.882 2.331   27 5968.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                   SMA50-Trend                  60 Min 122 2.268 1.859 3.739   19 3942.0
+2 Tagesfilter zustimmend                                                         Brooks H2/L2 15m -> mit                   SMA20-Trend            Sitzungsende 129 1.845 1.911 2.749   15 6127.0
+2 Tagesfilter zustimmend                                                         Brooks H2/L2 15m -> mit                   SMA50-Trend            Sitzungsende 136 2.036 1.843 2.226   19 6786.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                    RSI14 > 50                  60 Min 126 1.912 1.806 2.846   17 3401.0
+2 Tagesfilter zustimmend                                                         Brooks H2/L2 15m -> mit Ichimoku (Kurs vs. 26T-Mitte)            Sitzungsende 131 1.759 1.825 3.155   17 6182.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                   SMA20-Trend                  60 Min 130 2.363 1.752 3.420   15 4002.0
+     2 Tagesfilter gegen                           Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 5m -> mit                5-Tage-Rendite            Stop 0,5 ATR 187 1.689 1.939 1.264   25 8821.0
+                  3 Paar Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 5m -> mit + Brooks H1/L1 15m -> mit                             -            Stop 0,5 ATR 206 1.686 1.856 1.179   24 9280.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                   SMA20-Trend Stop 0,3 ATR / Ziel 0,6 130 1.814 1.664 2.269   15 4855.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit Ichimoku (Kurs vs. 26T-Mitte)                  60 Min 126 2.636 1.654 2.763   18 3775.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                5-Tage-Rendite Stop 0,3 ATR / Ziel 0,6 124 1.651 1.691 1.599   19 3655.0
+     2 Tagesfilter gegen                           Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 5m -> mit                5-Tage-Rendite            Sitzungsende 189 1.638 2.280 1.219   25 9297.0
+2 Tagesfilter zustimmend                                                         Brooks H2/L2 15m -> mit                   SMA50-Trend Stop 0,3 ATR / Ziel 0,6 136 1.729 1.621 2.291   19 5760.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit               20-Tage-Rendite                  60 Min 127 1.915 1.610 2.339   15 2970.0
+                  3 Paar Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 5m -> mit + Brooks H1/L1 15m -> mit                             -            Sitzungsende 207 2.008 1.609 1.166   24 9672.0
+2 Tagesfilter zustimmend                                   Brooks Spike (3 starke Trendkerzen) 5m -> mit               20-Tage-Rendite            Stop 0,5 ATR 132 1.769 1.603 1.267   15 5387.0
+2 Tagesfilter zustimmend                                                         Brooks H2/L2 15m -> mit                   SMA50-Trend            Stop 0,5 ATR 136 1.584 1.863 2.138   19 5889.0
+                  3 Paar              Brooks Erste EMA-Luecken-Kerze 5m -> mit + Brooks H1/L1 15m -> mit                             -            Sitzungsende  92 2.031 1.576 1.107   17 2823.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                5-Tage-Rendite            Stop 0,5 ATR 124 1.697 1.575 2.169   19 3863.0
+                1 allein                                      Brooks Final-Flag-Fehlausbruch 5m -> gegen                             -                  60 Min 135 1.569 1.583 1.217   18 2015.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                5-Tage-Rendite                  60 Min 124 2.251 1.551 3.178   19 3310.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                   SMA20-Trend            Stop 0,5 ATR 130 1.763 1.546 7.199   15 4892.0
+2 Tagesfilter zustimmend                          Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                   SMA50-Trend Stop 0,3 ATR / Ziel 0,6 122 1.604 1.521 1.830   19 3659.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 9 von 42 | Muenze: 16
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           280      0.036  0.895  0.919  0.872
+                         mit              280      0.036  0.908  0.888  0.836
+2 Regime                 Muenze          1008      0.050  0.900  0.884  0.846
+                         mit             1008      0.071  0.891  0.890  0.834
+2 Tagesfilter gegen      Muenze          2016      0.052  0.892  0.882  0.828
+                         mit             2016      0.021  0.895  0.881  0.724
+2 Tagesfilter zustimmend Muenze          2016      0.051  0.890  0.874  0.832
+                         mit             2016      0.088  0.904  0.885  0.955
+3 Paar                   Muenze          3346      0.045  0.890  0.860  0.844
+                         mit             3346      0.051  0.890  0.868  0.802
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.94 (33% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.88 (33% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.78 (33% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.10 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.05 (53% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.74 (30% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.88 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.38 (80% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.88 (23% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.13 (30% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                                       Setup                    Filter           Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+     2 Tagesfilter gegen                                                    Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 60m -> gegen           20-Tage-Rendite 3 Tage, Stop 1 ATR 148 1.782 1.831 1.213   16 12367.0
+                  3 Paar Brooks H2/L2 nach EMA-Beruehrung 15m -> gegen + Brooks Zweiter Versuch am Sitzungsextrem faden 15m -> gegen                         -       Stop 0,5 ATR 101 1.723 1.781 3.087   18  4486.0
+                2 Regime                                                                 Brooks Final-Flag-Fehlausbruch 15m -> gegen ATR unter 1-Jahres-Median       Sitzungsende 107 1.794 1.612 1.201   21  2706.0
+                  3 Paar                            Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit + Brooks H1/L1 60m -> mit                         - 3 Tage, Stop 1 ATR 230 1.587 1.647 1.011   32 16148.0
+2 Tagesfilter zustimmend                                                                 Brooks Final-Flag-Fehlausbruch 15m -> gegen            5-Tage-Rendite 3 Tage, Stop 1 ATR  81 1.560 2.013 1.974   17  8463.0
+                  3 Paar                   Brooks Spike (3 starke Trendkerzen) 15m -> gegen + Brooks Major Trend Reversal 15m -> mit                         -      3 Tage halten 112 1.785 1.529 1.143   23  6539.0
+                  3 Paar Brooks H2/L2 nach EMA-Beruehrung 15m -> gegen + Brooks Zweiter Versuch am Sitzungsextrem faden 15m -> gegen                         -       Sitzungsende 102 1.512 1.574 2.395   18  3994.0
+2 Tagesfilter zustimmend                                                                 Brooks Final-Flag-Fehlausbruch 15m -> gegen               SMA20-Trend       Sitzungsende  88 1.513 1.493 1.409   15  2117.0
+2 Tagesfilter zustimmend                                                                 Brooks Final-Flag-Fehlausbruch 15m -> gegen           20-Tage-Rendite       Stop 0,5 ATR  87 1.459 1.570 1.507   15  1901.0
+                1 allein                                                                 Brooks Final-Flag-Fehlausbruch 15m -> gegen                         -       Sitzungsende 178 1.619 1.433 1.334   27  3405.0
+                  3 Paar            Brooks H3+/L3+ (Keil-Flagge) 15m -> mit + Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                         -       Stop 0,5 ATR 170 1.580 1.422 2.057   17  5513.0
+     2 Tagesfilter gegen                                                               Brooks H2/L2 nach EMA-Beruehrung 15m -> gegen                    Vortag       1 Tag halten 243 1.402 1.419 1.172   35  7534.0
+                2 Regime                                                                     Brooks H3+/L3+ (Keil-Flagge) 15m -> mit    Vola hoch (ATR5>ATR20)      3 Tage halten 348 1.396 1.588 1.746   42 23820.0
+                  3 Paar                                Brooks H2/L2 15m -> gegen + Brooks Spike (3 starke Trendkerzen) 15m -> gegen                         -       1 Tag halten  91 1.643 1.373 1.327   18  2647.0
+2 Tagesfilter zustimmend                                                                 Brooks Final-Flag-Fehlausbruch 15m -> gegen           20-Tage-Rendite       Sitzungsende  87 1.356 1.643 1.261   15  1785.0
+                  3 Paar                          Brooks Major Trend Reversal 15m -> gegen + Brooks H3+/L3+ (Keil-Flagge) 60m -> mit                         -       Sitzungsende 166 1.348 1.493 1.757   23  3352.0
+2 Tagesfilter zustimmend                                                               Brooks H2/L2 nach EMA-Beruehrung 15m -> gegen              SMA200-Trend       1 Tag halten 240 1.342 1.504 1.020   36  7169.0
+                2 Regime                                                                                     Brooks H2/L2 60m -> mit ATR unter 1-Jahres-Median 3 Tage, Stop 1 ATR 276 1.339 1.360 1.210   45 12300.0
+2 Tagesfilter zustimmend                                                                 Brooks Final-Flag-Fehlausbruch 15m -> gegen            5-Tage-Rendite       Sitzungsende  82 1.940 1.337 1.830   17  2542.0
+                2 Regime                                                                     Brooks H3+/L3+ (Keil-Flagge) 15m -> mit    Vola hoch (ATR5>ATR20) 3 Tage, Stop 1 ATR 348 1.323 1.366 1.375   42 16915.0
+2 Tagesfilter zustimmend                                                                 Brooks Final-Flag-Fehlausbruch 15m -> gegen               SMA20-Trend       Stop 0,5 ATR  88 1.564 1.318 1.702   15  2028.0
+                2 Regime                                                                             Brooks ii-Ausbruch 60m -> gegen    Vola hoch (ATR5>ATR20)       1 Tag halten 139 1.591 1.314 1.051   18  4651.0
+2 Tagesfilter zustimmend                                                                 Brooks Final-Flag-Fehlausbruch 15m -> gegen            5-Tage-Rendite       Stop 0,5 ATR  81 1.873 1.312 1.942   17  2385.0
+                  3 Paar                                           Brooks H3+/L3+ (Keil-Flagge) 15m -> mit + Brooks H1/L1 60m -> mit                         - 3 Tage, Stop 1 ATR 324 1.306 1.342 1.084   41 13069.0
+                  3 Paar            Brooks H3+/L3+ (Keil-Flagge) 15m -> mit + Brooks Ausbruch-Ruecklauf (6-Kerzen-Spanne) 15m -> mit                         -       Sitzungsende 172 1.306 1.612 2.150   17  5195.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 6 von 40 | Muenze: 9

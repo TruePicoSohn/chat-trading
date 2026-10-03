@@ -501,3 +501,11 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Runde 313 (Zyklus 10): META-STRATEGIEN ueber alle 687 MNQ-Setups der Nacht (Rotation zu den zuletzt besten / schlechtesten, Ensemble "alle mit positiver Bilanz")
 - Rotation: 13 % bestanden vs. Zufallsportfolios 5-9 %; beste Sharpe 0,75 (Plan: 2,52), max. Rueckgang bis -21k $. Anti-Rotation 6 %. Ensemble: 0 %, -265k bis -716k $.
   → **Lektion 54: "Immer die Strategie handeln, die zuletzt lief" holt aus vielen Null-Strategien keinen brauchbaren Vorteil heraus; Ensembles aus Null-Strategien verlieren die Kosten.**
+
+# Runde 314 (Zyklus 11): AL-BROOKS-PRICE-ACTION (H1/H2, Keil-Flagge, EMA-Ruecklauf, Ausbruch-Ruecklauf, Trend from the Open, Spike, MTR, zweiter Versuch, ii, EMA-Luecke, Final Flag)
+- MNQ allein 10,7 % vs. Muenze 9,5 %; zustimmend 14,6 % vs. 7,7 %, Auswahl 2,20 (73 % > 1) vs. 1,12. BTC: zustimmend 8,8 % vs. 5,1 %, Auswahl 1,38 vs. 0,88 (wieder Tagestrend).
+- **r314b KANDIDAT "Brooks Ausbruch-Ruecklauf" (MNQ):** Eroeffnungsspanne 09:30-11:00 (6 x 15 Min), Schluss ausserhalb, erste Ruecklaufkerze (tieferes Hoch UND tieferes Tief) bleibt
+  ausserhalb -> Stop-Einstieg ueber/unter ihr, 60 Min halten: 1,86/1,88/2,33 (229 Trades), doppelte Kosten 1,68/1,74/2,16, p < 0,002 gegen 500 Muenzen, long 1,82 / short 2,03.
+  Plateau bei 15- und 30-Min-Kerzen (alle Spannen 30-120 Min meist > 1), NICHT bei 5/10 Min. Klein: +6k $ in 5 J. (1 MNQ), Rueckgang nur -0,7k; Korrelation Plan 0,11;
+  Plan-Sharpe 2,52 -> 2,61 (1 MNQ) / 2,69 (2 MNQ). Status: Beobachtung.
+  → **Lektion 55: Bei Brooks traegt nur der "Ausbruch-Ruecklauf" auf 15/30-Min-Kerzen; H1/H2-Zaehlen, Keile, MTR, Spikes sind allein Muenzwurf.**
