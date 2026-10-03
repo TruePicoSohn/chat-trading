@@ -391,3 +391,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   → **Lektion 40: Bei BTC fuer kleines Eigengeld entscheiden die Gebuehren (> 0,3 % je Runde = alles weg) und ob man shorten kann. Wochenend-Momentum ist der einzige brauchbare Kandidat - erst klein/papier.**
 - r299c: Binance Spot (DE, nur Long, 0,1 %/Seite): ohne Filter 2021-23 Verlust; MIT Trendfilter (50-Tage-Rendite > 0) 1R: PF 1,53/1,63/4,74 (20 Bp), Rueckgang -8 %, aber nur ~13 Trades/Jahr
   (Filter nach Sichtung gewaehlt -> leichtes Datenschnueffeln). Vantage-CFD beide Richtungen (8 Bp + Swap): 1R 1,53/1,51/1,41, 2R 1,76/1,35/1,48; Problem: Mindestgroesse 0,01 BTC (~840 $) = Hebel bei 100 EUR.
+
+---
+# Runde 300: BTC "10 Trades am Tag" - neue Familien (MNQ->BTC, ETH->BTC Lead-Lag, Funding-Termine, runde 1.000-$-Marken, Kurzzeit-Extreme, Wochenende)
+- Brutto-Vorteil je Trade ueberall nur -4 bis +4 Bp (Mittel ~0); Kosten Vantage ~8 Bp -> PF mit Kosten 0,16-0,89, NICHTS > 1 bei >= 1 Trade/Tag.
+- Einzige Ausnahme: Wochenende 60-Min-Bewegung > 2 Sigma MITgehen, 60 Min (+11,6 Bp, PF 1,15) - nur 0,1 Trades/Tag, 206 Trades.
+  → **Lektion 41: Fuer viele Trades am Tag braucht man > Kosten an Vorteil je Trade (hier > 8 Bp). BTC liefert intraday ~0 Bp. Viele Trades = sicherer Verlust.**
