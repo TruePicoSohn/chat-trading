@@ -638,3 +638,14 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Long Binance: 14 % vs. Muenze 7 %; Filter SMA200-Richtung 41 %. Viele Regeln + SMA200 ~1,3-1,5 / 1,1-1,3 / (2026 wenige Trades).
   → Das Grundergebnis "BTC belohnt nur langsame Tages-Trendfolge" HAELT auf korrekten Daten; die Hoehe der r301-Gewinne nicht. Empfehlung bleibt: Long-only Tagestrend
     mit Filter (Ichimoku + Chop<50 oder ueber SMA200), Binance Spot, 1x.
+
+# Runde 336: Mehrere Lucid-Konten (wie r288) mit Funded VOLL vs. Funded KLEIN (L1 P1, Rest gleich), 12-Monats-Fenster
+| Konten | Funded | Auszahlungen/Jahr | Monate mit Auszahlung | laengste Luecke | Netto/Jahr Median | schlechteste 10 % |
+|---|---|---|---|---|---|---|
+| 1 | voll | 5 | 4 | 24,6 Wo | 4.868 $ | 1.642 $ |
+| 1 | klein | 5 | 5 | 22,2 Wo | 5.393 $ | 2.569 $ |
+| 3 | voll | 13 | 4 | 22,3 Wo | 14.599 $ | 3.892 $ |
+| 3 | klein | 15 | 5 | 19,4 Wo | 14.380 $ | 6.752 $ |
+| 5 | voll | 20 | 5 | 21,6 Wo | 23.041 $ | 5.451 $ |
+| 5 | klein | 23 | 6 | 19,0 Wo | 21.043 $ | 9.178 $ |
+  → Im Median ~gleich viel Geld, aber schlechte Jahre deutlich besser (+56-74 %), mehr Monate mit Auszahlung, kuerzere Luecken. Bestaetigt Lektion 65.
