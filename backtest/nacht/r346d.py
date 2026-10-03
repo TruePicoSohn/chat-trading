@@ -86,6 +86,7 @@ def kerzen_ci(x, ci):
 NL = int(len(TAGE) * 2 / 3); ST = (3, 8, 16); RR = (1.0, 2.0, 3.0, 4.0); KOM_NQ, KOM_MNQ = 0.25, 1.24
 if os.environ.get("TEST"): TAGE, FILES = TAGE[100:103], FILES[100:103]
 ACC = np.zeros((len(CHARTS), len(SETS), 2, 3, 4, 2, 3, 3, 3, 2, 7))   # Stat: n, Summe brutto, NQ +, NQ -, MNQ +, MNQ -, NQ Gewinner
+from footprint import kerzen_ci          # speicherarm, identische Werte (geprueft)
 REC = []; t0 = time.time(); ntage = 0
 for tix, (tag, f) in enumerate(zip(TAGE, FILES)):
     x = pd.read_parquet(f, columns=["price", "size", "side", "t"])

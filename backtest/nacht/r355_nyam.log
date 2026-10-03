@@ -1,2 +1,22 @@
 nyam 2026-01-02 24s
 nyam 2026-01-16 114s
+nyam 2026-01-30 180s
+nyam 2026-02-13 252s
+nyam 2026-02-27 417s
+nyam 2026-03-13 464s
+nyam 2026-03-27 502s
+nyam 2026-04-10 538s
+nyam 2026-04-24 576s
+nyam 2026-05-08 611s
+nyam 2026-05-22 645s
+nyam 2026-06-05 678s
+nyam 2026-06-19 716s
+nyam 2026-07-03 758s
+nyam 2026-07-17 796s
+nyam 2026-07-31 835s
+nyam 2026-08-14 869s
+nyam 2026-08-28 903s
+nyam 2026-09-11 934s
+/home/user/chat-trading/backtest/nacht/r355.py:30: RuntimeWarning: All-NaN slice encountered
+  off = np.nanmedian(mc.to_numpy() - c1.to_numpy())
+fertig nyam 188 Tage 27031903 Trades

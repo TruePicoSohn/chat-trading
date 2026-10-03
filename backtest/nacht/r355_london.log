@@ -3,3 +3,22 @@ london 2026-01-16 84s
 london 2026-01-30 148s
 london 2026-02-13 192s
 london 2026-02-27 288s
+london 2026-03-13 355s
+london 2026-03-27 410s
+london 2026-04-10 465s
+london 2026-04-24 617s
+london 2026-05-08 650s
+london 2026-05-22 687s
+london 2026-06-05 723s
+london 2026-06-19 761s
+london 2026-07-03 799s
+london 2026-07-17 829s
+london 2026-07-31 857s
+london 2026-08-14 882s
+london 2026-08-28 909s
+london 2026-09-11 936s
+/home/user/chat-trading/backtest/nacht/r355.py:30: RuntimeWarning: All-NaN slice encountered
+  off = np.nanmedian(mc.to_numpy() - c1.to_numpy())
+/home/user/chat-trading/backtest/nacht/r355.py:30: RuntimeWarning: All-NaN slice encountered
+  off = np.nanmedian(mc.to_numpy() - c1.to_numpy())
+fertig london 189 Tage 18302159 Trades

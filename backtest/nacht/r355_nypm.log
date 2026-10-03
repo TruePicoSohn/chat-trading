@@ -1,2 +1,24 @@
 nypm 2026-01-02 21s
 nypm 2026-01-16 106s
+nypm 2026-01-30 169s
+nypm 2026-02-13 231s
+nypm 2026-02-27 287s
+nypm 2026-03-13 436s
+nypm 2026-03-27 473s
+nypm 2026-04-13 509s
+nypm 2026-04-27 545s
+nypm 2026-05-11 580s
+nypm 2026-05-25 611s
+nypm 2026-06-08 641s
+nypm 2026-06-22 675s
+nypm 2026-07-06 707s
+nypm 2026-07-20 738s
+nypm 2026-08-03 769s
+nypm 2026-08-17 796s
+nypm 2026-08-31 823s
+nypm 2026-09-14 848s
+/home/user/chat-trading/backtest/nacht/r355.py:30: RuntimeWarning: All-NaN slice encountered
+  off = np.nanmedian(mc.to_numpy() - c1.to_numpy())
+/home/user/chat-trading/backtest/nacht/r355.py:30: RuntimeWarning: All-NaN slice encountered
+  off = np.nanmedian(mc.to_numpy() - c1.to_numpy())
+fertig nypm 188 Tage 15984465 Trades

@@ -4,3 +4,16 @@ asien 2026-02-05 135s
 asien 2026-02-24 179s
 asien 2026-03-12 242s
 asien 2026-03-31 311s
+asien 2026-04-16 359s
+asien 2026-05-05 404s
+asien 2026-05-21 451s
+asien 2026-06-09 609s
+asien 2026-06-25 643s
+asien 2026-07-14 678s
+asien 2026-07-30 713s
+asien 2026-08-18 744s
+asien 2026-09-03 774s
+asien 2026-09-22 803s
+/home/user/chat-trading/backtest/nacht/r355.py:30: RuntimeWarning: All-NaN slice encountered
+  off = np.nanmedian(mc.to_numpy() - c1.to_numpy())
+fertig asien 152 Tage 9030820 Trades
