@@ -1,0 +1,112 @@
+MNQ 44 Setups 2s
+MNQ fertig 5s
+BTC 44 Setups 7s
+BTC fertig 15s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           176      0.114  0.974  0.968  1.014
+                         mit              176      0.097  0.994  0.983  0.965
+2 Regime                 Muenze           640      0.084  0.980  0.960  0.988
+                         mit              640      0.077  0.996  0.981  0.949
+2 Tagesfilter gegen      Muenze          1280      0.090  0.972  0.972  0.972
+                         mit             1280      0.098  0.962  1.025  0.894
+2 Tagesfilter zustimmend Muenze          1208      0.101  0.972  0.970  0.988
+                         mit             1208      0.096  1.025  0.938  1.043
+3 Paar                   Muenze          2484      0.103  0.973  0.969  0.997
+                         mit             2484      0.092  0.994  0.960  0.979
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.98 (43% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.08 (53% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.83 (40% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (27% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.91 (47% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.03 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.95 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.13 (67% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.13 (37% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.45 (57% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                                                   Setup                    Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                  3 Paar       AVWAP letzter FOMC-Tag: erster Test -> Durchbruch + AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch                         -            Sitzungsende  79 4.445 2.499 3.064   18  8911.0
+                  3 Paar               AVWAP letzter FOMC-Tag: erster Test -> Durchbruch + AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch                         -            Sitzungsende  64 7.298 2.380 2.284   20  8621.0
+     2 Tagesfilter gegen                                                                   AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch              SMA200-Trend            Stop 0,5 ATR 107 1.903 1.955 2.190   26 11724.0
+                  3 Paar                   AVWAP Wochenbeginn: erster Test -> Durchbruch + AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch                         -            Stop 0,5 ATR 133 2.166 1.810 1.451   32 14002.0
+                  3 Paar                    AVWAP letzter FOMC-Tag: erster Test -> Durchbruch + AVWAP letzter NFP-Tag: erster Test -> Durchbruch                         -            Sitzungsende  83 5.910 1.809 3.403   15  9454.0
+                  3 Paar           AVWAP Jahresbeginn: weit entfernt (>1 ATR) -> zurueck + AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch                         -            Stop 0,5 ATR 109 1.723 1.912 1.758   24 10591.0
+                  3 Paar                   AVWAP Monatsbeginn: erster Test -> Durchbruch + AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch                         -                  60 Min  63 2.702 1.667 1.236   18  2712.0
+     2 Tagesfilter gegen                                                                   AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch              SMA200-Trend            Sitzungsende 107 2.185 1.666 1.643   26 10424.0
+2 Tagesfilter zustimmend                                                                       AVWAP letzter FOMC-Tag: erster Test -> Durchbruch           20-Tage-Rendite            Sitzungsende 113 2.005 1.648 1.063   18  6250.0
+                  3 Paar       AVWAP letzter FOMC-Tag: erster Test -> Durchbruch + AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch                         -            Stop 0,5 ATR  79 2.750 1.637 2.702   18  6383.0
+                  3 Paar    AVWAP Wochenbeginn: Eroeffnung darueber/darunter -> mitgehen + AVWAP letztes 20-Tage-Hoch: erster Test -> Durchbruch                         -            Sitzungsende 131 1.602 2.044 1.658   19  6412.0
+                  3 Paar               AVWAP letzter FOMC-Tag: erster Test -> Durchbruch + AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch                         -            Stop 0,5 ATR  64 3.379 1.544 1.822   20  6083.0
+                  3 Paar       AVWAP letzter FOMC-Tag: erster Test -> Durchbruch + AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch                         -                  60 Min  79 1.533 2.127 1.329   18  3643.0
+                  3 Paar                 AVWAP Wochenbeginn: erster Test -> Durchbruch + AVWAP 52-Wochen-Hoch: weit entfernt (>1 ATR) -> zurueck                         -            Stop 0,5 ATR 116 1.674 1.511 1.605   30  7159.0
+                  3 Paar                AVWAP letzter NFP-Tag: erster Test -> Durchbruch + AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch                         -                  60 Min  76 1.509 1.709 1.368   27  3572.0
+2 Tagesfilter zustimmend                                                                       AVWAP letzter FOMC-Tag: erster Test -> Durchbruch                    Vortag            Sitzungsende 123 1.504 1.931 2.068   21  7890.0
+                  3 Paar       AVWAP letzter FOMC-Tag: erster Test -> Durchbruch + AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch                         - Stop 0,3 ATR / Ziel 0,6  79 1.477 1.956 2.178   18  5752.0
+2 Tagesfilter zustimmend                                                           AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch               SMA50-Trend            Stop 0,5 ATR 104 1.731 1.455 1.055   21  5116.0
+2 Tagesfilter zustimmend                                                           AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch           20-Tage-Rendite            Sitzungsende  99 3.236 1.450 1.008   24  6347.0
+                  3 Paar AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch + AVWAP 52-Wochen-Tief: weit entfernt (>1 ATR) -> zurueck                         -            Sitzungsende 115 1.445 1.536 1.121   26  4612.0
+                  3 Paar                   AVWAP Wochenbeginn: erster Test -> Durchbruch + AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch                         -            Sitzungsende 133 1.788 1.442 1.057   32  9783.0
+                  3 Paar           AVWAP Jahresbeginn: weit entfernt (>1 ATR) -> zurueck + AVWAP letztes 20-Tage-Tief: erster Test -> Durchbruch                         -            Sitzungsende 109 1.432 1.872 1.389   24  8564.0
+                  3 Paar           AVWAP Wochenbeginn: erster Test -> Durchbruch + AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch                         -            Stop 0,5 ATR 120 1.574 1.430 1.159   28  5360.0
+                2 Regime                                                                       AVWAP letzter FOMC-Tag: erster Test -> Durchbruch ATR ueber 1-Jahres-Median                  60 Min 140 2.476 1.425 1.121   35  4188.0
+2 Tagesfilter zustimmend                                                           AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch           20-Tage-Rendite            Stop 0,5 ATR  99 2.942 1.415 1.149   24  6146.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 10 von 44 | Muenze: 17
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           308      0.032  0.891  0.904  0.898
+                         mit              308      0.042  0.901  0.918  0.866
+2 Regime                 Muenze          1176      0.043  0.903  0.894  0.895
+                         mit             1176      0.066  0.899  0.908  0.880
+2 Tagesfilter gegen      Muenze          2401      0.041  0.908  0.883  0.852
+                         mit             2401      0.028  0.894  0.917  0.746
+2 Tagesfilter zustimmend Muenze          2317      0.042  0.904  0.887  0.874
+                         mit             2317      0.057  0.902  0.895  0.998
+3 Paar                   Muenze          4676      0.043  0.906  0.889  0.875
+                         mit             4676      0.063  0.913  0.910  0.877
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.86 (33% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.96 (43% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.98 (37% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.87 (30% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.02 (43% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.77 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.78 (23% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.06 (43% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (27% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.40 (50% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                                                                Setup                 Filter           Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+2 Tagesfilter zustimmend                                                                              AVWAP 52-Wochen-Hoch: weit entfernt (>1 ATR) -> zurueck            SMA50-Trend      3 Tage halten 159 4.159 6.262 1.051  109  9078.0
+2 Tagesfilter zustimmend                                                                              AVWAP 52-Wochen-Hoch: weit entfernt (>1 ATR) -> zurueck            SMA50-Trend 3 Tage, Stop 1 ATR 159 3.446 3.429 1.065  109  8277.0
+                  3 Paar           AVWAP letzter FOMC-Tag: Eroeffnung darueber/darunter -> mitgehen + AVWAP 52-Wochen-Hoch: weit entfernt (>1 ATR) -> zurueck                      -      3 Tage halten 183 4.886 2.052 1.152  112 10914.0
+                  3 Paar           AVWAP letzter FOMC-Tag: Eroeffnung darueber/darunter -> mitgehen + AVWAP 52-Wochen-Hoch: weit entfernt (>1 ATR) -> zurueck                      - 3 Tage, Stop 1 ATR 183 3.544 1.975 1.198  112 10867.0
+                  3 Paar         AVWAP Monatsbeginn: Eroeffnung darueber/darunter -> mitgehen + AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch                      - 3 Tage, Stop 1 ATR 135 2.210 1.929 1.096   16 14845.0
+     2 Tagesfilter gegen                                                                                     AVWAP letzter FOMC-Tag: erster Test -> Abprallen        20-Tage-Rendite       Sitzungsende 128 1.785 1.690 3.466   17  4887.0
+                  3 Paar                               AVWAP Monatsbeginn: erster Test -> Abprallen + AVWAP 52-Wochen-Hoch: weit entfernt (>1 ATR) -> zurueck                      -       Sitzungsende  81 1.663 1.846 1.591   30  2700.0
+     2 Tagesfilter gegen                                                                                     AVWAP letzter FOMC-Tag: erster Test -> Abprallen        20-Tage-Rendite       1 Tag halten 128 1.891 1.550 2.004   17  7627.0
+                  3 Paar          AVWAP letztes 20-Tage-Hoch: erster Test -> Abprallen + AVWAP letztes 20-Tage-Tief: Eroeffnung darueber/darunter -> mitgehen                      -       1 Tag halten 241 1.865 1.548 1.418   25 10432.0
+                  3 Paar              AVWAP letzter FOMC-Tag: erster Test -> Abprallen + AVWAP letztes 20-Tage-Tief: Eroeffnung darueber/darunter -> mitgehen                      -       1 Tag halten 208 1.576 1.541 1.436   23  8394.0
+     2 Tagesfilter gegen                                                                                     AVWAP letzter FOMC-Tag: erster Test -> Abprallen        20-Tage-Rendite 3 Tage, Stop 1 ATR 128 2.233 1.528 1.311   17 13066.0
+2 Tagesfilter zustimmend                                                                                 AVWAP letztes 20-Tage-Hoch: erster Test -> Abprallen                 Vortag       1 Tag halten 309 1.534 1.507 1.070   32 10871.0
+     2 Tagesfilter gegen                                                                                     AVWAP letzter NFP-Tag: erster Test -> Durchbruch         5-Tage-Rendite 3 Tage, Stop 1 ATR 206 1.497 1.573 1.140   23 12802.0
+                  3 Paar                       AVWAP Monatsbeginn: erster Test -> Durchbruch + AVWAP 52-Wochen-Hoch: Eroeffnung darueber/darunter -> mitgehen                      -      3 Tage halten 152 2.122 1.490 1.529   30 10146.0
+                  3 Paar            AVWAP letzter NFP-Tag: Eroeffnung darueber/darunter -> mitgehen + AVWAP 52-Wochen-Hoch: weit entfernt (>1 ATR) -> zurueck                      -      3 Tage halten 277 3.078 1.484 1.117  128 14657.0
+                  3 Paar AVWAP Wochenbeginn: Eroeffnung darueber/darunter -> mitgehen + AVWAP letzter Luecken-Tag (>1 ATR): weit entfernt (>1 ATR) -> zurueck                      -       Sitzungsende 179 1.481 1.589 1.163   26  4591.0
+                  3 Paar                      AVWAP Monatsbeginn: erster Test -> Durchbruch + AVWAP letzter NFP-Tag: Eroeffnung darueber/darunter -> mitgehen                      -      3 Tage halten 148 1.690 1.480 1.808   23 11281.0
+                  3 Paar AVWAP Wochenbeginn: Eroeffnung darueber/darunter -> mitgehen + AVWAP letzter Luecken-Tag (>1 ATR): weit entfernt (>1 ATR) -> zurueck                      -       Stop 0,5 ATR 179 1.458 1.592 1.086   26  4212.0
+                  3 Paar                  AVWAP Wochenbeginn: Eroeffnung darueber/darunter -> mitgehen + AVWAP letztes 20-Tage-Hoch: erster Test -> Abprallen                      -       1 Tag halten 321 1.441 1.587 1.816   32 11943.0
+                  3 Paar                     AVWAP Monatsbeginn: erster Test -> Durchbruch + AVWAP letzter FOMC-Tag: Eroeffnung darueber/darunter -> mitgehen                      -      3 Tage halten 141 2.023 1.440 1.321   24 11196.0
+                  3 Paar         AVWAP Monatsbeginn: Eroeffnung darueber/darunter -> mitgehen + AVWAP letzter Luecken-Tag (>1 ATR): erster Test -> Durchbruch                      -       1 Tag halten 136 3.167 1.428 1.055   17  9084.0
+2 Tagesfilter zustimmend                                                                              AVWAP 52-Wochen-Hoch: weit entfernt (>1 ATR) -> zurueck            SMA50-Trend       Sitzungsende 159 1.423 1.667 1.175  109  1756.0
+                  3 Paar                             AVWAP Wochenbeginn: erster Test -> Abprallen + AVWAP letzter FOMC-Tag: weit entfernt (>1 ATR) -> zurueck                      -       1 Tag halten 132 1.416 1.573 1.507   16  5158.0
+                2 Regime                                                                                        AVWAP Monatsbeginn: erster Test -> Durchbruch Vola hoch (ATR5>ATR20) 3 Tage, Stop 1 ATR 149 1.845 1.414 2.307   16 12964.0
+2 Tagesfilter zustimmend                                                                            AVWAP letzter FOMC-Tag: weit entfernt (>1 ATR) -> zurueck           SMA200-Trend      3 Tage halten 189 1.504 1.413 1.099   49 10742.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 7 von 44 | Muenze: 9

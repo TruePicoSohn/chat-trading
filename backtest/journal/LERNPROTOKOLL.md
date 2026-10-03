@@ -618,3 +618,6 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - 100 EUR -> BTC 188 / ETH 155 / SOL 133 EUR (Kaufen+Halten 183 / 84 / 74); max. Rueckgang -21 / -32 / -55 % (Halten -77 / -79 / -96 %).
   PF ETH 0,97/1,30/1,05, SOL 1,10/0,98/1,28 -> auf ETH/SOL nicht in jedem Zeitraum > 1, aber ueberall positiv und viel geringere Rueckgaenge.
   → Die Regel ist vor allem ein RISIKO-Filter (weniger Absturz) mit leicht positivem Ertrag - passend fuer kleines Eigengeld, kein Renditewunder.
+
+# Runde 332 (Zyklus 25): ANCHORED VWAP (Anker: Woche, Monat, Jahr, FOMC, NFP, Luecken-Tag, 20-T-Hoch/-Tief, 52-W-Hoch/-Tief, Vortag; Eroeffnung-Seite, erster Test Abprallen/Durchbruch, weit weg -> zurueck)
+- MNQ allein 9,7 % vs. Muenze 11,4 %; BTC 4,2 % vs. 3,2 % -> nichts. → **Lektion 69: Anchored VWAPs sind auf MNQ/BTC keine besseren Level als Zufall.**
