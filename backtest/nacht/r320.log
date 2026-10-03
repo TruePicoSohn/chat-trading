@@ -1,0 +1,56 @@
+BTC 79 Setups 6s
+BTC fertig 23s
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           553      0.047  0.904  0.892  0.903
+                         mit              553      0.067  0.889  0.901  0.928
+2 Regime                 Muenze          2072      0.067  0.892  0.896  0.925
+                         mit             2072      0.065  0.881  0.890  0.904
+2 Tagesfilter gegen      Muenze          3955      0.054  0.891  0.903  0.913
+                         mit             3955      0.036  0.834  0.909  0.753
+2 Tagesfilter zustimmend Muenze          3955      0.052  0.880  0.889  0.904
+                         mit             3955      0.101  0.944  0.880  1.116
+3 Paar                   Muenze         12670      0.055  0.884  0.889  0.910
+                         mit            12670      0.064  0.875  0.887  0.912
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.89 (33% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.21 (53% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.22 (50% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.43 (50% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.92 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.19 (27% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.80 (33% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.44 (13% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.67 (13% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.21 (47% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                     Setup                    Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                  3 Paar          OI-Aenderung 1 T Extrem 10 %: gegen + Top-Trader L/S Konten 3-T-Aenderung: gegen                         -            1 Tag halten 110 2.499 2.169 1.096   24  7108.0
+                  3 Paar          OI-Aenderung 1 T Extrem 10 %: gegen + Top-Trader L/S Konten 3-T-Aenderung: gegen                         -            Sitzungsende 110 2.503 2.144 1.105   24  7073.0
+                  3 Paar  OI-Aenderung 7 T z>1.0: gegen die Masse + Top-Trader L/S Positionen z>1.0: mit der Masse                         -           3 Tage halten 102 2.056 2.140 1.225   29  8823.0
+                  3 Paar                        Top-Trader L/S Konten 3-T-Aenderung: mit + Funding negativ -> long                         -                  60 Min  64 6.255 1.979 1.477   32   779.0
+                  3 Paar                        Top-Trader L/S Konten 3-T-Aenderung: mit + Funding negativ -> long                         -           3 Tage halten  64 4.091 1.890 4.395   32  9352.0
+                  3 Paar                           OI-Aenderung 7 T 3-T-Aenderung: gegen + Funding negativ -> long                         -           3 Tage halten 112 1.788 2.510 1.218   31 10223.0
+                  3 Paar    OI-Aenderung 1 T z>1.0: gegen die Masse + Top-Trader L/S Konten z>1.0: gegen die Masse                         -            Stop 0,5 ATR  77 3.781 1.765 1.751   16  5336.0
+                  3 Paar                           Taker L/S z>2.0: gegen die Masse + Taker L/S Extrem 10 %: gegen                         -            1 Tag halten  86 2.113 1.730 1.480   17  4083.0
+                  3 Paar                           Taker L/S z>2.0: gegen die Masse + Taker L/S Extrem 10 %: gegen                         -            Stop 0,5 ATR  86 2.179 1.729 1.935   17  4244.0
+                  3 Paar                           Taker L/S z>2.0: gegen die Masse + Taker L/S Extrem 10 %: gegen                         -            Sitzungsende  86 2.128 1.723 1.420   17  4008.0
+                  3 Paar     Taker L/S 3-T-Aenderung: mit + Quadrant OI runter + Preis runter: Preisrichtung gegen                         -           3 Tage halten 181 2.686 1.721 1.512   26 18064.0
+                  3 Paar          OI-Aenderung 1 T Extrem 10 %: gegen + Top-Trader L/S Konten 3-T-Aenderung: gegen                         -            Stop 0,5 ATR 110 3.033 1.712 1.252   24  6627.0
+                2 Regime                                                     Funding 7-T-Mittel Extrem 10 %: gegen ATR unter 1-Jahres-Median           3 Tage halten 206 1.711 1.922 1.378   48 15565.0
+                  3 Paar         Funding 3-T-Aenderung: gegen + Quadrant OI runter + Preis hoch: Preisrichtung mit                         -           3 Tage halten 165 1.698 1.875 1.273   25 11617.0
+2 Tagesfilter zustimmend                                          Top-Trader L/S Positionen z>1.0: gegen die Masse               SMA50-Trend      3 Tage, Stop 1 ATR 238 1.692 2.214 1.184   67 22201.0
+                  3 Paar          OI-Aenderung 1 T Extrem 10 %: gegen + Top-Trader L/S Konten 3-T-Aenderung: gegen                         - Stop 0,3 ATR / Ziel 0,6 110 2.161 1.619 1.121   24  3729.0
+                  3 Paar                   OI-Aenderung 1 T 3-T-Aenderung: gegen + Globales L/S Extrem 10 %: gegen                         -            Stop 0,5 ATR 184 1.637 1.617 2.296   17  8400.0
+     2 Tagesfilter gegen                                                            Taker L/S z>1.0: mit der Masse            5-Tage-Rendite           3 Tage halten 197 1.718 1.577 1.398   23 14290.0
+                  3 Paar                       Globales L/S Extrem 10 %: gegen + Globales L/S 3-T-Aenderung: gegen                         -            Stop 0,5 ATR 277 1.595 1.572 1.458   25 11569.0
+                  3 Paar OI-Aenderung 7 T z>1.0: gegen die Masse + Globales L/S gegen Preis (Divergenz): mit Preis                         -           3 Tage halten 148 1.562 2.537 1.227   33 12953.0
+                  3 Paar          Funding negativ -> long + Globales L/S gegen Preis (Divergenz): mit Globales L/S                         -            Sitzungsende  76 1.550 2.236 1.454   26  3530.0
+                  3 Paar             Funding Extrem 10 %: mit + Quadrant OI hoch + Preis hoch: Preisrichtung gegen                         -            Sitzungsende  69 1.546 2.030 1.220   17  2163.0
+                  3 Paar          Funding negativ -> long + Globales L/S gegen Preis (Divergenz): mit Globales L/S                         -            1 Tag halten  76 1.542 2.176 1.498   26  3538.0
+                  3 Paar                           Taker L/S z>2.0: gegen die Masse + Taker L/S Extrem 10 %: gegen                         - Stop 0,3 ATR / Ziel 0,6  86 1.675 1.541 1.582   17  2217.0
+                  3 Paar    OI-Aenderung 1 T z>1.0: gegen die Masse + Top-Trader L/S Konten z>1.0: gegen die Masse                         -            Sitzungsende  77 2.564 1.537 1.350   16  4125.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 15 von 79 | Muenze: 20

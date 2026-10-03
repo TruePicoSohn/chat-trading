@@ -533,3 +533,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 # Runde 319 (Zyklus 16): RASTER "Sitzung A -> Sitzung B" (MNQ: Asien/London/Vor-NY/NY-Vormittag -> London-Start/08:30/09:30/12:00; BTC: Asien/Europa/USA -> 08:00/13:30/20:00)
 - MNQ allein 10,7 % vs. Muenze 7,4 %, Auswahl 0,89 vs. 0,99; zustimmend Auswahl 0,42 (!). BTC allein 2,6 % vs. 3,7 %; nur mit Tagestrend Auswahl 1,43 (wieder der Tagestrend).
   → **Lektion 60: Was eine Sitzung tut, sagt die naechste nicht voraus (weder mitgehen noch faden) - ausser ueber den ohnehin bekannten Tagestrend.**
+
+# Runde 320 (Zyklus 17): BTC-DERIVATE 2.0 (Funding, OI, Top-Trader-L/S Konten/Positionen, globales L/S, Taker-L/S; z-Score/Extrem/Aenderung/Quadranten/Divergenz; Halten bis 3 Tage)
+- allein 6,7 % vs. Muenze 4,7 % (Einzel-Setups mit irgendeinem Ausstieg 15 vs. Muenze 20); zustimmend Auswahl-Test 0,44 vs. 0,80; Paare Auswahl 1,21 vs. 0,67 (aber nur 47 % > 1).
+  → **Lektion 61: Auch Positionierungsdaten der Futures-Haendler (Funding, OI, Long/Short) sagen BTC ueber 1-3 Tage nicht verlaesslich voraus (bestaetigt r299 mit mehr Varianten).**
