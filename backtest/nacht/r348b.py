@@ -73,6 +73,7 @@ def kerzen_ci(x, ci):
     lev = pmin + np.arange(K) * TK; poc = lev[vol.argmax(1)]; V = vol.sum(1); D = dl.sum(1); bo, bu = np.maximum(O, Cc), np.minimum(O, Cc)
     du = (dl * (lev[None, :] < bu[:, None])).sum(1); do = (dl * (lev[None, :] > bo[:, None])).sum(1)
     return dict(O=O, H=H, L=L, C=Cc, V=V, D=D, poc=poc, du=du, do=do, ok=ok & (V > 0), ende=t[last] + 1, start=t[first]), t, p
+from footprint import kerzen_ci, kerzen_t, kerzen          # speicherarm, identische Werte (geprueft)
 CHARTS = [("Min", n) for n in (1, 2, 3, 5, 10, 15)] + [("Tick", n) for n in (250, 500, 750, 1000, 1500, 2000, 3000)] + [("Range", n) for n in (4, 8, 12, 16, 24)] + [("Renko", n) for n in (4, 8, 12, 16)]
 erg = {}; t0 = time.time(); ntage = 0; TI = []
 for ti, (tag, f) in enumerate(zip(TAGE, FILES)):

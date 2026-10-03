@@ -66,6 +66,7 @@ def kerzen_ci(x, ci):
     du = (dl * (lev[None, :] < bu[:, None])).sum(1); do = (dl * (lev[None, :] > bo[:, None])).sum(1)
     return dict(O=O, H=H, L=L, C=Cc, V=V, D=D, poc=poc, du=du, do=do, ok=ok & (V > 0), ende=t[last] + 1, start=t[first]), t, p
 exec("def kerzen_t(" + open("nacht/r346c.py").read().split("def kerzen_t(")[1].split("NT = (")[0])
+from footprint import kerzen_ci, kerzen_t, kerzen          # speicherarm, identische Werte (geprueft)
 CHARTS = [("Min", n) for n in (1, 2, 3, 5)] + [("Tick", n) for n in (250, 500, 750, 1000, 1500, 2000, 3000)] + [("Range", n) for n in (4, 8, 16)] + [("Renko", n) for n in (4, 8, 16)]
 VAR0 = {"1 MNQ 1:3": [3.0], "2 MNQ 1:3": [3.0, 3.0], "4 MNQ 1:3": [3.0] * 4, "2 MNQ 1R+3R": [1.0, 3.0]}
 VAR = {f"{t} {n} | {v}": (t, n, zl) for t, n in CHARTS for v, zl in VAR0.items()}

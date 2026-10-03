@@ -85,6 +85,7 @@ def kerzen_ci(x, ci):
     du = (dl * (lev[None, :] < bu[:, None])).sum(1); do = (dl * (lev[None, :] > bo[:, None])).sum(1)
     return dict(O=O, H=H, L=L, C=Cc, V=V, D=D, poc=poc, du=du, do=do, ok=ok & (V > 0), ende=t[last] + 1, start=t[first]), t, p
 
+from footprint import kerzen_ci, kerzen_t, kerzen          # speicherarm, identische Werte (geprueft)
 # ---------------- Sitzung waehlen (Argument): asien 18-24, london 00-09:14, nyam 09:30-12:00, nypm 12:00-16:00 (NY-Zeit)
 SITZ = {"asien": ("trades_asien", 18 * 60, 24 * 60), "london": ("trades_london", 0, 9 * 60 + 14), "nyam": ("trades", 9 * 60 + 30, 12 * 60), "nypm": ("trades_nachmittag", 12 * 60, 16 * 60)}
 sn = sys.argv[1]; ordner, m0, m1 = SITZ[sn]
