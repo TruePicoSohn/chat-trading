@@ -1,0 +1,76 @@
+NY-Vormittag 09:30-12:00 276 Tage 48s
+NY-Nachmittag 12:00-16:00 190 Tage 69s
+London 00:00-09:14 191 Tage 85s
+Asien 18:00-24:00 153 Tage 92s
+
+######## NY-Vormittag 09:30-12:00
+                                                                          Strategie            Zeitraum  Trades_je_Tag Winrate  Profitfaktor  PF_Lernen  PF_Test  Schnitt_je_Trade  PnL_je_Tag  PnL_Long_je_Tag  PnL_Short_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+ NY-Vormittag 09:30-12:00 | Renko 4 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2025-09 bis 2026-09        1634.13     20%          0.19       0.19     0.19              -3.9     -6399.4          -3191.4           -3208.0                8               101        -257             -30753                    0                    0                   276       -1765926
+ NY-Vormittag 09:30-12:00 | Renko 6 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2025-09 bis 2026-09         749.64     22%          0.30       0.31     0.30              -3.9     -2923.1          -1459.1           -1463.9                7                87        -122             -14253                    0                    0                   276        -806597
+ NY-Vormittag 09:30-12:00 | Renko 8 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2025-09 bis 2026-09         428.89     28%          0.39       0.39     0.39              -3.9     -1683.2           -852.1            -831.1                8                53         -81              -8646                    0                    0                   276        -464484
+NY-Vormittag 09:30-12:00 | Renko 12 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2025-09 bis 2026-09         193.60     31%          0.52       0.51     0.53              -3.9      -754.7           -381.9            -372.8                9                31         121              -3407                    1                  121                   262        -208317
+NY-Vormittag 09:30-12:00 | Renko 16 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2025-09 bis 2026-09         110.08     31%          0.61       0.60     0.61              -3.8      -422.6           -204.7            -217.9                8                30         299              -1443                    1                  299                    53        -116653
+NY-Vormittag 09:30-12:00 | Renko 24 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2025-09 bis 2026-09          49.33     30%          0.70       0.68     0.71              -4.1      -200.0           -104.6             -95.4                9                34         852              -1291                    3                  852                    21         -55188
+NY-Vormittag 09:30-12:00 | Renko 32 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2025-09 bis 2026-09          27.13     31%          0.77       0.75     0.80              -3.9      -104.6            -51.2             -53.4                7                27         554               -754                    4                 1214                    23         -28968
+  Vergleich je Steingroesse (Ruecksetzer >= 1): PF streng | nur BOS | ohne Struktur | GEGEN Struktur
+     4 Ticks: [0.19] | [0.19] | [0.18] | [0.57]
+     6 Ticks: [0.3] | [0.3] | [0.29] | [0.68]
+     8 Ticks: [0.39] | [0.38] | [0.37] | [0.75]
+    12 Ticks: [0.52] | [0.51] | [0.49] | [0.82]
+    16 Ticks: [0.61] | [0.6] | [0.58] | [0.85]
+    24 Ticks: [0.7] | [0.68] | [0.67] | [0.92]
+    32 Ticks: [0.77] | [0.75] | [0.72] | [0.92]
+
+######## NY-Nachmittag 12:00-16:00
+                                                                           Strategie            Zeitraum  Trades_je_Tag Winrate  Profitfaktor  PF_Lernen  PF_Test  Schnitt_je_Trade  PnL_je_Tag  PnL_Long_je_Tag  PnL_Short_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+ NY-Nachmittag 12:00-16:00 | Renko 4 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09        1060.43     21%          0.20       0.20     0.19              -3.8     -3998.2          -2007.6           -1990.6                7                57        -123             -23356                    0                    0                   190        -757082
+ NY-Nachmittag 12:00-16:00 | Renko 6 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09         493.93     22%          0.31       0.31     0.30              -3.8     -1880.0           -934.2            -945.8                7                48         -36             -11138                    0                    0                   190        -355836
+ NY-Nachmittag 12:00-16:00 | Renko 8 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09         284.65     28%          0.39       0.40     0.36              -3.9     -1096.2           -545.8            -550.4                7                39         -50              -6592                    0                    0                   190        -207496
+NY-Nachmittag 12:00-16:00 | Renko 12 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09         128.92     31%          0.51       0.51     0.49              -4.0      -514.2           -256.0            -258.1                9                27         134              -3059                    1                  134                    73         -97319
+NY-Nachmittag 12:00-16:00 | Renko 16 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          72.96     31%          0.59       0.61     0.52              -4.1      -299.7           -143.3            -156.3                8                20         199              -2386                    1                  199                   110         -56528
+NY-Nachmittag 12:00-16:00 | Renko 24 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          32.14     29%          0.66       0.69     0.57              -4.7      -150.6            -60.9             -89.8                7                15        1079              -1086                    3                 1079                    24         -28445
+NY-Nachmittag 12:00-16:00 | Renko 32 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          17.87     29%          0.73       0.75     0.67              -4.7       -84.4            -27.0             -57.4                7                17         956               -956                    3                  956                     7         -16170
+  Vergleich je Steingroesse (Ruecksetzer >= 1): PF streng | nur BOS | ohne Struktur | GEGEN Struktur
+     4 Ticks: [0.2] | [0.2] | [0.2] | [0.52]
+     6 Ticks: [0.31] | [0.31] | [0.31] | [0.65]
+     8 Ticks: [0.39] | [0.39] | [0.39] | [0.73]
+    12 Ticks: [0.51] | [0.52] | [0.51] | [0.83]
+    16 Ticks: [0.59] | [0.58] | [0.58] | [0.89]
+    24 Ticks: [0.66] | [0.68] | [0.67] | [0.97]
+    32 Ticks: [0.73] | [0.71] | [0.68] | [0.98]
+
+######## London 00:00-09:14
+                                                                    Strategie            Zeitraum  Trades_je_Tag Winrate  Profitfaktor  PF_Lernen  PF_Test  Schnitt_je_Trade  PnL_je_Tag  PnL_Long_je_Tag  PnL_Short_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+ London 00:00-09:14 | Renko 4 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09        1116.99     20%          0.20       0.20     0.19              -3.9     -4381.4          -2184.8           -2196.6                8                78        -999             -29460                    0                    0                   191        -835759
+ London 00:00-09:14 | Renko 6 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09         526.34     23%          0.30       0.30     0.30              -4.0     -2101.8          -1044.3           -1057.5                7                88        -388             -16965                    0                    0                   191        -400962
+ London 00:00-09:14 | Renko 8 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09         306.50     27%          0.37       0.38     0.37              -4.1     -1268.8           -616.3            -652.5                8                91        -260             -11683                    0                    0                   191        -242041
+London 00:00-09:14 | Renko 12 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09         141.03     29%          0.45       0.46     0.45              -4.8      -670.8           -327.4            -343.4                9                67          25              -6231                    1                   25                   189        -128024
+London 00:00-09:14 | Renko 16 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          80.41     29%          0.52       0.54     0.49              -5.0      -405.1           -190.0            -215.1                9                52         194              -3976                    1                  194                    57         -77242
+London 00:00-09:14 | Renko 24 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          36.61     28%          0.58       0.57     0.60              -6.0      -220.7           -105.0            -115.7                7                44         272              -1885                    3                  272                    17         -42070
+London 00:00-09:14 | Renko 32 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          20.07     28%          0.64       0.62     0.68              -6.6      -131.6            -65.0             -66.6                7                24         628               -912                    4                  628                    22         -25392
+  Vergleich je Steingroesse (Ruecksetzer >= 1): PF streng | nur BOS | ohne Struktur | GEGEN Struktur
+     4 Ticks: [0.2] | [0.19] | [0.2] | [0.58]
+     6 Ticks: [0.3] | [0.29] | [0.29] | [0.71]
+     8 Ticks: [0.37] | [0.36] | [0.35] | [0.8]
+    12 Ticks: [0.45] | [0.43] | [0.44] | [0.96]
+    16 Ticks: [0.52] | [0.5] | [0.48] | [1.01]
+    24 Ticks: [0.58] | [0.55] | [0.54] | [1.11]
+    32 Ticks: [0.64] | [0.59] | [0.57] | [1.12]
+
+######## Asien 18:00-24:00
+                                                                   Strategie            Zeitraum  Trades_je_Tag Winrate  Profitfaktor  PF_Lernen  PF_Test  Schnitt_je_Trade  PnL_je_Tag  PnL_Long_je_Tag  PnL_Short_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+ Asien 18:00-24:00 | Renko 4 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09         701.69     19%          0.18       0.19     0.18              -4.0     -2800.7          -1399.9           -1400.9                7                58        -479             -13210                    0                    0                   153        -427821
+ Asien 18:00-24:00 | Renko 6 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09         322.46     22%          0.30       0.30     0.30              -4.0     -1285.6           -633.3            -652.3                6                43        -176              -7912                    0                    0                   153        -196448
+ Asien 18:00-24:00 | Renko 8 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09         185.22     27%          0.39       0.39     0.40              -3.9      -728.6           -348.4            -380.2               10                29          91              -5513                    1                   91                   147        -111306
+Asien 18:00-24:00 | Renko 12 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          84.14     31%          0.51       0.52     0.50              -4.0      -339.6           -153.5            -186.1               11                32         126              -3353                    2                  210                    85         -51865
+Asien 18:00-24:00 | Renko 16 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          47.15     30%          0.59       0.60     0.57              -4.2      -195.8            -78.7            -117.1                6                31         408              -2208                    2                  408                    50         -30079
+Asien 18:00-24:00 | Renko 24 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          20.58     30%          0.74       0.76     0.70              -3.6       -73.2            -29.4             -43.7                6                20         563               -714                    4                  652                    13         -11651
+Asien 18:00-24:00 | Renko 32 Ticks | BOS + HH/HL (streng) | Ruecksetzer >= 1 2026-01 bis 2026-09          11.01     29%          0.77       0.86     0.62              -4.0       -44.0            -18.9             -25.0                6                17         506               -426                    4                  551                    12          -7227
+  Vergleich je Steingroesse (Ruecksetzer >= 1): PF streng | nur BOS | ohne Struktur | GEGEN Struktur
+     4 Ticks: [0.18] | [0.18] | [0.19] | [0.59]
+     6 Ticks: [0.3] | [0.3] | [0.3] | [0.7]
+     8 Ticks: [0.39] | [0.39] | [0.38] | [0.76]
+    12 Ticks: [0.51] | [0.51] | [0.5] | [0.84]
+    16 Ticks: [0.59] | [0.58] | [0.58] | [0.89]
+    24 Ticks: [0.74] | [0.72] | [0.68] | [0.88]
+    32 Ticks: [0.77] | [0.8] | [0.7] | [0.93]

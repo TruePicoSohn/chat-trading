@@ -761,3 +761,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Auswahl-Test Top 12 mit Level-Filter je Sitzung ~ Muenze-Niveau.
   → **Lektion 89: Key-Level machen Scalps nicht profitabel - weder Absorption noch Indikatoren, in keiner Sitzung.**
 - Runde 346d (NY-Vormittag Kreuztest volles Jahr) auf Wunsch des Nutzers abgebrochen (3x Speicherabbruch).
+### Runde 357: Renko-Marktstruktur (Nutzer): BOS + HH/HL, Ruecksetzer, erste gruene/rote Kerze rein, Stop hinter letzter Gegenkerze, Trail 1 Stein je Kerze (MNQ-Ticks)
+- Erster Lauf hatte einen Fehler (keine Shorts, Filter wirkungslos) -> Logik neu geschrieben (Steine erst bauen, dann Strategie je Stein, Stop tick-genau), am Einzeltag geprueft.
+- Ergebnis alle Sitzungen, Steine 4-32 Ticks: PF 0,18-0,80, Winrate 19-31 %, z. B. NY-Vormittag 32 Ticks: 27 Trades/Tag, PF 0,77, -105 $/Tag je MNQ; 16 Ticks: 110 Trades/Tag, PF 0,61.
+- Strukturfilter wirkungslos (streng = nur BOS = ohne Struktur). Gegen die Struktur PF bis 1,12 (London 24-32 Ticks), Test 0,94-1,09 -> Zufall.
+  → **Lektion 90: Renko-Trendfolge mit Ruecksetzer-Einstieg ist bei MNQ nach Kosten klar negativ; Renko-Steine sind im Rauschen zu klein, die Struktur hilft nicht.**
