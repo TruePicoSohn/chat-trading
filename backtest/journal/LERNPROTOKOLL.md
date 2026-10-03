@@ -802,3 +802,15 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Ziel bei Beruehrung statt 1 Tick durch: +2 bis +4 Prozentpunkte Winrate, aendert das Gesamtbild nicht.
 - Mean Reversion auf Renko (960 Varianten): nur 5,8 % PF > 1, Renko 6 Median PF 0,44-0,50, 48er 0,94-0,96. Beste mit >= 55 % Winrate und >= 10 Trades/Tag: Test-PF Median 0,94. Einziger knapper Kandidat London Renko 24, nach 3 Steinen gegen, Ziel 2 / Stop 4 Steine: 64 Trades/Tag, 68,6 % Winrate, PF 1,02/1,04, +24 $/Tag, Rueckgang -5.319 $ -> nicht handelbar.
   → **Lektion 97: Kein Rechenfehler in der Maschine. Hohe Winrate ist billig (kleines Ziel, grosser Stop), Gewinn nicht: jeder Trade kostet ~1 Pkt (Spread + Schlupf + Gebuehr). Sehr viele Trades brauchen eine Brutto-Kante > 1 Pkt je Trade, die es auf MNQ-Tick-Skalen nicht gibt.**
+
+### Runde 367 – Renko-Trend mit LIMIT-Einstieg im Ruecksetzer
+- 3.024 Varianten, alle Sitzungen, Lucid-Kosten, Limit 'durch' (1 Tick durch): erstmals 36 % Varianten brutto > 0 (Markteinstieg vorher ~0 %). Limit spart den Spread.
+- Renko 6 bleibt tot (Median PF 0,56), 24/48/adaptiv q1-q2 um PF 1,0.
+- Kandidaten >= 55 % Winrate, >= 10 Trades/Tag, Lernen UND Test > 1: Asien Renko 24, Swing 5, Ziel 4 Steine, Stop unter Swing: 10 Trades/Tag, 65,7 %, PF 1,10 (1,06/1,18), +28,5 $/Tag je MNQ, Rueckgang -1.588. London Renko 24 Ziel 4: 18,5 Trades/Tag, 60,6 %, PF 1,05.
+  → **Lektion 98: Einstieg per Limit statt Markt dreht Renko-Trend von klar negativ auf knapp positiv. Kante duenn (PF 1,05-1,10), Robustheit (Nachbar-Steine, Monate, Lucid) noch pruefen.**
+
+### Runde 368 – Instagram-Reel "VWAP-Durchbruch + EMA-Ausstieg" (Roboquant) auf MNQ
+- Video: MES 3m, 395 Trades in 3,7 Jahren (0,3/Tag), 56,5 % Winrate, PF 1,69 – ausgewaehlt aus 2.520 Parametersaetzen ohne Testzeitraum; Risiko verdreifacht fuer 74 % "Bestehensquote".
+- Nachbau MNQ 1m (277 Tage), Video-Einstellung 3m: 1,3 Trades/Tag, 38 % Winrate, PF 0,99, -0,7 $/Tag. 5m: PF 1,11, Test-PF 0,70.
+- Top 15 nach Lernen -> Test-PF Median 0,51: klassische Ueberoptimierung.
+  → **Lektion 99: Bestwert aus tausenden Parametersaetzen ohne Testzeitraum ist kein Beweis. Risiko hochdrehen aendert die Kante nicht, nur die Ruingefahr.**
