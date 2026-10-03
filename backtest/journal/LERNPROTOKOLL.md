@@ -821,3 +821,12 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - London Renko 24 Sw6 L3 Z6: 11,6 Trades/Tag, 56 %, PF 1,09, +38 $/Tag; 7/9 Monate plus.
 - Nacht-Paket Asien+London: 21 Trades/Tag, 60 %, PF 1,11, +76 $/Tag je MNQ, Rueckgang -1.304, 7/9 Monate plus. Lucid 1 MNQ: Eval 91 %, 1. Auszahlung 85 % nach Median 49 Handelstagen, Netto Median +1.707 $.
   → **Lektion 100: Zwei schwach-positive, wenig korrelierte Sitzungen zusammen glaetten die Kurve (Rueckgang kleiner als jede allein). Vorbehalt: nur 152 Tage, aus vielen Varianten gewaehlt, Limit-Fuellung entscheidend.**
+
+### Runde 370 / 370e / 370f – Fehlerpruefung, ehrliche Auswahl, Filter, Psychologie
+- FEHLER gefunden: Asien-Dateien kreuzen 0 Uhr UTC; an Rolltagen (03-18, 06-16, 09-16) Kontraktwechsel um 20:00 NY -> Sprung 211-316 Pkt. Wirkung r369-Gewinner: 06-16 -328 $ statt -2 $. Korrigiert (Rueckwaerts-Anpassung bei Sprung > 100 Pkt).
+- Unabhaengige Tick-Pruefung von 600 Trades (Einstieg durchgehandelt, Ziel nicht uebersehen, Stop-Fuellung, Ueberlappung, PnL): 0 Fehler.
+- Ehrliche Auswahl NUR im Lernzeitraum (Jan-Jun): 0 Regeln streng robust. r369 war geschoent, weil der starke Zeitraum Apr-Sep mit in die Auswahl floss. Test (Jun-Sep) ist fuer fast alles besser (PF_T > 1: 43 % vs PF_L 27 %) -> Marktphase.
+- Kontrolle gegen den Trend: London mit Trend 1,06 / gegen 0,84 (echter Trendeffekt); Asien 1,06 / 1,03 (Vorteil kommt v. a. aus Limit + kleinem Ziel in ruhiger Sitzung).
+- Psychologie-Tabelle: nur "ruhiger Ruecksetzer" (wenig Steine je 5 min) in Lernen UND Test besser (PF 1,21|1,31 vs hektisch 0,90|0,94); Panik-Volumen schlecht. Delta/Absorption, VWAP, "erster Ruecksetzer" NICHT stabil.
+- Nacht v2 (nur Lern-Entscheidungen): Asien R24 Sw5 1 Tick Z3 + London R24 Sw5 Retr 0,382 Z4 + ruhig (Tempo <= Lern-60%-Quantil): ~18 Trades/Tag, 63 %, PF Lernen 1,08 -> Test 1,23, +54 $/Tag je MNQ, Lucid 1 MNQ: Eval 87 %, 1. Auszahlung 83 %, Netto Median +3.668 $.
+  → **Lektion 101: Erst ehrlich trennen (Auswahl nur im Lernen), dann pruefen. Psychologie bestaetigt sich nur dort, wo sie in beiden Zeitraeumen gilt: Ruhe schlaegt Hektik.**

@@ -7,3 +7,282 @@ Asien 152 Tage | Lernen bis 2026-06-29 | Test ab 2026-06-30
 2026-03-18: mit Fehler 4 Trades -18 $ | korrigiert 4 Trades -18 $
 2026-06-16: mit Fehler 10 Trades -328 $ | korrigiert 6 Trades -2 $
 2026-09-16: mit Fehler 9 Trades +230 $ | korrigiert 9 Trades +242 $
+
+=== 3) Grundregeln: 2400 Varianten | PF_L > 1: 26.8% | PF_T > 1: 43.0% | beide: 13.2%
+Median PF Lernen / Test je Einstieg:
+            PF_L  PF_T
+Einstieg              
+1 Tick      0.96  1.01
+3 Steine    0.96  1.04
+Retr 0.382  0.95  0.99
+Retr 0.5    0.96  0.96
+Retr 0.618  0.94  0.94
+Median PF Lernen / Test je Ziel:
+           PF_L  PF_T
+Ziel                 
+2          0.96  0.97
+3          0.96  0.98
+4          0.96  0.99
+6          0.95  0.98
+Hoch-Test  0.94  0.98
+Median PF Lernen / Test je Break-even:
+    PF_L  PF_T
+BE            
+0   0.97  1.00
+2   0.93  0.97
+Streng robust im Lernen (alle Steine 20-32 PF>1, WR>=55, >=8/Tag): 0 Regeln
+
+Gelockert: Top-Regeln nach Median-PF Lernen (>=5/Tag); Top 40 -> im TEST Median-PF > 1: 88%
+Sitzung  Swing   Einstieg      Ziel  BE  PF_L_med  PF_L_min  WR_L  TpT_L  PF_T_med  PF_T_min  WR_T  PnL_T
+  Asien      6     1 Tick         3   0     1.080      1.03 76.85   7.95     1.190      1.11 76.30  44.60
+  Asien      6     1 Tick         4   0     1.070      1.00 70.80   6.20     1.175      1.10 69.75  36.70
+  Asien      5     1 Tick         3   0     1.070      0.97 71.90  10.10     1.165      1.01 71.90  37.45
+  Asien      6     1 Tick         3   2     1.065      0.99 57.30  10.50     1.155      1.08 53.90  35.95
+  Asien      5     1 Tick         4   0     1.060      0.95 65.45   7.95     1.150      0.99 65.05  33.90
+  Asien      6   3 Steine         4   0     1.055      1.01 68.70   5.90     1.230      1.16 68.60  46.50
+ London      5   Retr 0.5         6   0     1.055      0.96 40.70  10.40     1.025      0.95 40.30   8.70
+ London      5 Retr 0.382         6   0     1.055      0.95 45.60  11.10     1.115      1.03 47.20  36.20
+ London      5 Retr 0.382         4   0     1.050      0.95 55.70  14.25     1.085      1.04 56.45  32.20
+  Asien      5     1 Tick         6   0     1.050      0.92 54.05   5.85     1.095      0.97 52.15  18.90
+ London      5 Retr 0.382 Hoch-Test   0     1.050      0.93 57.10  14.30     1.075      1.02 57.40  25.60
+ London      5   Retr 0.5 Hoch-Test   0     1.045      0.97 46.70  11.45     1.000      0.94 46.50   1.90
+  Asien      5     1 Tick         3   2     1.045      0.96 53.30  13.10     1.135      0.98 50.80  33.55
+  Asien      5   3 Steine         4   0     1.040      0.98 62.35   7.50     1.175      1.06 62.85  34.40
+ London      5 Retr 0.382         3   0     1.030      0.94 62.05  17.00     1.055      1.04 62.50  22.40
+  Asien      5   3 Steine         6   0     1.030      0.89 51.45   5.70     1.095      1.03 50.70  19.05
+ London      6   Retr 0.5         6   0     1.025      0.99 43.65   7.75     1.015      1.01 43.90   4.40
+ London      6 Retr 0.618 Hoch-Test   0     1.025      0.97 37.25   6.60     0.995      0.89 36.85  -0.30
+ London      5     1 Tick         6   0     1.025      0.95 51.50  12.55     1.070      1.03 52.75  41.15
+  Asien      6   3 Steine         3   0     1.020      0.96 73.70   7.05     1.210      1.16 74.20  41.25
+ London      5     1 Tick         4   0     1.020      0.95 62.45  16.55     1.080      1.04 63.70  49.60
+ London      6 Retr 0.382         4   0     1.020      0.97 58.50  11.00     1.095      1.03 60.10  28.10
+ London      6 Retr 0.618         6   0     1.020      0.96 38.45   6.90     1.035      0.92 38.50   5.15
+ London      6   3 Steine         4   0     1.015      0.97 64.60  12.50     1.145      1.07 66.65  56.10
+ London      6 Retr 0.382 Hoch-Test   0     1.015      0.98 56.40  10.00     1.080      1.02 57.05  21.75
+
+=== 4) NY-Vormittag | Renko 24 Sw6 Retr 0.5 Ziel 6 BE 0 | ohne Filter: Lernen PF 0.99 (10.5/Tag, 44 %) -> Test PF 0.97 (18.1/Tag, 43 %, -17 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 0.94
+           Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+   ema50 >= -0.49    7.0  46.9  1.07   15.1   11.5  43.7  0.96  -13.3
+   alter >= 37.00    5.3  45.0  1.06    9.6    9.7  41.0  0.90  -29.1
+effizienz >= 0.20    4.7  49.0  1.06    9.3    7.6  48.9  1.04    9.8
+    ema50 >= 1.69    5.2  45.6  1.05    7.7    9.5  42.7  0.92  -23.9
+    vwap >= -3.35    8.4  45.9  1.04   10.8   13.0  43.5  0.95  -22.8
+    vwap >= -0.24    7.0  45.9  1.04    9.2   11.0  43.2  0.93  -25.6
+     vwap >= 2.31    5.3  45.8  1.04    7.0    8.8  42.6  0.91  -25.0
+   tempo <= 23.00    5.3  44.9  1.04    5.7    4.5  44.4  1.03    4.1
+ d_5min >= 257.50    5.3  45.6  1.03    4.2   10.4  43.3  0.91  -30.0
+ d_60s >= -357.50    5.3  41.3  1.03    4.4   10.0  41.5  0.97   -9.0
+
+=== 4) NY-Vormittag | Renko 24 Sw6 Retr 0.5 Ziel 4 BE 0 | ohne Filter: Lernen PF 0.96 (12.8/Tag, 53 %) -> Test PF 0.99 (22.7/Tag, 53 %, -6 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 0.94
+           Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+    ema50 >= 4.25    4.2  56.1  1.08    8.6    9.2  53.6  0.97   -6.0
+ d_60s <= -593.83    4.2  59.8  1.04    5.0    6.6  57.5  1.02    3.1
+   ema50 >= -0.38    8.6  55.9  1.04    7.6   14.5  53.6  0.98   -8.8
+    ema50 >= 1.73    6.4  55.4  1.04    5.6   12.0  52.8  0.94  -18.1
+   alter >= 65.00    4.3  53.6  1.04    3.8    8.4  51.1  0.95  -11.4
+nr_rueck >= 10.00    4.4  54.2  1.04    4.4    8.9  51.6  0.93  -15.7
+vol_schub <= 0.69    4.2  51.7  1.04    3.8    7.7  49.3  0.91  -17.0
+     vwap >= 2.52    6.4  54.8  1.03    4.2   11.0  53.1  0.94  -16.2
+  minute >= 81.00    4.3  55.0  1.03    3.5    6.2  56.3  1.07   10.4
+   alter >= 40.00    6.6  53.8  1.03    4.5   12.4  51.4  0.93  -21.7
+
+=== 4) NY-Vormittag | Renko 24 Sw6 3 Steine Ziel 4 BE 0 | ohne Filter: Lernen PF 0.93 (16.4/Tag, 64 %) -> Test PF 1.01 (29.5/Tag, 65 %, +8 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 0.98
+           Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+ nr_rueck >= 5.00    6.4  67.2  1.06   10.7   12.2  65.4  0.97  -12.1
+bewegung >= 16.04    5.4  73.7  1.06    9.8   10.3  72.5  1.03   10.9
+   alter >= 52.00    5.5  65.8  1.04    7.0   10.4  64.3  0.98   -8.0
+    ema50 >= 9.63    5.4  70.6  1.03    5.0   11.0  68.7  0.97  -12.8
+   alter >= 28.00    8.3  65.3  1.01    3.5   15.3  64.2  0.99   -4.1
+  d_60s <= 253.50    8.2  63.9  1.01    2.1   11.3  60.7  1.01    2.0
+   tempo <= 16.00    5.7  64.4  1.01    2.1    5.3  65.2  1.14   19.5
+     rsi <= 64.29    7.1  59.8  1.01    2.1   12.6  58.0  0.92  -29.3
+   tempo <= 22.00    8.3  64.3  1.00   -1.0    7.7  64.3  1.05   11.4
+    ema50 >= 6.26    8.2  69.3  1.00   -0.9   15.0  67.8  0.97  -16.5
+
+=== 4) NY-Nachmittag | Renko 24 Sw5 Retr 0.5 Ziel 6 BE 0 | ohne Filter: Lernen PF 1.02 (12.1/Tag, 41 %) -> Test PF 0.91 (8.8/Tag, 37 %, -22 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 0.84
+            Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+ vol_schub >= 1.21    4.0  46.7  1.22   22.1    3.0  41.2  1.00   -0.1
+d_rueck >= -148.00    4.0  33.1  1.17   13.7    3.1  30.6  0.85  -11.4
+ d_15min >= 939.36    4.0  44.3  1.16   17.0    2.6  36.0  0.83  -13.6
+  bewegung <= 8.00    4.4  36.1  1.13   12.5    3.7  31.0  0.86  -12.7
+ d_15min >= 355.00    6.0  44.4  1.13   21.9    4.0  35.4  0.81  -23.5
+    alter <= 26.00    6.1  44.1  1.12   19.3    4.7  37.8  0.93   -9.7
+      rsi <= 56.95    4.0  35.1  1.12   10.3    2.9  31.1  0.82  -12.9
+ effizienz <= 0.08    4.0  35.5  1.12   10.8    3.3  30.2  0.76  -20.8
+      rsi <= 57.14    6.7  38.4  1.11   18.1    4.8  33.4  0.86  -17.4
+      rsi <= 50.00    4.0  35.0  1.11    9.7    2.9  31.1  0.82  -12.9
+
+=== 4) NY-Nachmittag | Renko 24 Sw5 Retr 0.5 Ziel 4 BE 0 | ohne Filter: Lernen PF 1.02 (15.0/Tag, 50 %) -> Test PF 0.88 (10.6/Tag, 47 %, -30 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 0.89
+            Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+d_rueck >= -128.37    5.0  42.0  1.16   13.7    3.6  37.1  0.79  -16.1
+ vol_schub >= 1.19    5.0  55.0  1.16   17.1    3.6  49.1  0.93   -6.0
+   d_60s >= -72.00    5.0  48.6  1.10   10.6    3.0  38.0  0.67  -25.0
+    alter <= 30.00    7.6  53.4  1.10   17.8    5.8  47.5  0.93  -10.2
+ d_15min >= 354.50    7.5  54.1  1.10   17.4    4.9  46.1  0.84  -19.3
+      rsi <= 57.14    9.0  47.8  1.09   16.9    6.1  44.2  0.93   -9.6
+  nr_rueck <= 3.00    5.4  53.1  1.09   11.3    3.9  48.2  0.93   -6.4
+ d_15min >= 918.00    5.0  53.6  1.08    9.3    3.3  45.0  0.81  -16.1
+  bewegung <= 7.04    5.0  43.4  1.08    7.9    3.6  41.1  0.92   -6.2
+   minute >= 83.00   10.1  52.0  1.08   17.8    7.1  45.5  0.86  -24.1
+
+=== 4) NY-Nachmittag | Renko 24 Sw6 Retr 0.5 Ziel 2 BE 0 | ohne Filter: Lernen PF 1.01 (17.2/Tag, 70 %) -> Test PF 0.92 (13.0/Tag, 67 %, -18 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 0.94
+            Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+    alter <= 26.00    5.7  73.4  1.19   15.3    4.6  67.4  0.92   -5.9
+    ema20 <= -1.50    5.7  70.2  1.16   12.4    4.3  70.6  1.15    9.3
+d_rueck <= -312.00    5.7  77.6  1.14   12.3    4.2  77.5  1.26   15.7
+  nr_rueck <= 5.00    6.3  71.7  1.13   11.5    5.1  66.0  0.91   -7.8
+    ema20 <= -0.70    8.6  70.5  1.12   15.3    6.7  67.9  1.01    0.8
+    tempo <= 14.00    9.1  70.7  1.10   13.3    8.8  66.0  0.87  -19.7
+ effizienz >= 0.20    4.6  76.6  1.10    7.0    3.0  76.1  1.15    7.0
+  minute <= 164.90   11.5  71.6  1.09   15.1    8.3  67.4  0.95   -7.2
+ vol_schub <= 0.75    5.7  69.6  1.09    7.7    4.3  64.1  0.86  -10.7
+  nr_rueck <= 8.00    9.4  70.8  1.08   10.7    7.4  67.0  0.94   -7.4
+
+=== 4) London | Renko 24 Sw5 Retr 0.5 Ziel 6 BE 0 | ohne Filter: Lernen PF 1.05 (12.2/Tag, 41 %) -> Test PF 1.08 (12.4/Tag, 41 %, +26 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 1.13
+           Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+ minute <= 276.00    4.0  45.1  1.27   27.5    5.1  39.8  1.00   -0.6
+    tempo <= 6.00    6.2  44.3  1.26   38.6    7.4  46.7  1.39   67.4
+vol_schub <= 1.18    4.0  41.2  1.22   20.9    5.2  47.3  1.52   59.9
+    tempo <= 4.00    4.4  43.6  1.22   23.9    5.1  47.8  1.46   53.1
+ minute <= 378.00    6.1  43.5  1.21   32.2    6.8  42.1  1.11   20.3
+vol_schub <= 1.53    6.1  42.4  1.19   29.3    7.1  45.4  1.34   57.8
+ d_60s >= -111.00    6.1  40.2  1.15   22.5    5.6  39.1  1.14   18.4
+    vwap >= -0.59    8.2  43.7  1.14   29.4    8.1  42.9  1.13   27.8
+   alter <= 13.00    4.0  42.9  1.13   14.1    3.9  43.3  1.10   10.4
+ nr_rueck <= 5.00    6.9  42.7  1.12   21.2    7.0  41.9  1.07   13.6
+
+=== 4) London | Renko 24 Sw5 Retr 0.382 Ziel 6 BE 0 | ohne Filter: Lernen PF 1.05 (13.1/Tag, 46 %) -> Test PF 1.1 (13.4/Tag, 47 %, +38 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 1.15
+           Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+ minute <= 274.00    4.3  49.6  1.23   28.9    5.4  46.8  1.09   14.3
+ minute <= 373.00    6.6  48.7  1.21   39.0    7.6  48.3  1.16   36.0
+    alter <= 9.00    4.5  49.3  1.17   21.6    4.2  47.6  1.08   10.5
+vol_schub <= 1.19    4.3  46.2  1.15   18.2    5.5  51.4  1.38   54.7
+ nr_rueck <= 2.00    5.3  47.5  1.15   22.3    5.0  47.0  1.11   16.6
+     rsi <= 57.14    5.5  42.3  1.13   18.1    5.9  43.4  1.24   34.5
+   alter <= 40.00    8.8  47.3  1.12   30.3    8.6  48.7  1.15   38.3
+    ema20 <= 0.13    6.6  46.3  1.11   21.3    7.6  48.3  1.18   37.4
+  d_5min <= 17.00    6.6  47.1  1.11   21.2    7.9  49.3  1.15   35.1
+    tempo <= 4.00    4.5  46.9  1.11   14.7    5.5  50.9  1.30   44.0
+
+=== 4) London | Renko 24 Sw5 Retr 0.382 Ziel 4 BE 0 | ohne Filter: Lernen PF 1.03 (16.6/Tag, 55 %) -> Test PF 1.1 (17.3/Tag, 57 %, +43 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 1.15
+           Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+ minute <= 275.00    5.5  59.7  1.20   25.3    7.1  57.0  1.06   10.8
+    tempo <= 3.00    4.3  57.3  1.18   17.8    5.5  63.0  1.42   47.2
+ minute <= 373.00    8.3  58.9  1.17   33.4    9.6  59.0  1.17   38.9
+vol_schub <= 1.16    5.5  55.9  1.12   15.2    6.8  61.8  1.42   58.9
+     rsi <= 57.14    7.9  51.9  1.11   18.2    8.3  53.1  1.14   25.3
+    tempo <= 4.00    5.8  56.5  1.10   13.8    7.1  61.6  1.32   48.7
+ nr_rueck <= 2.00    5.4  56.8  1.10   12.6    5.2  56.2  1.05    6.9
+vol_schub <= 1.51    8.3  56.1  1.09   17.9    9.8  61.2  1.32   68.7
+  d_60s <= -85.00    8.3  59.3  1.09   18.8   10.3  59.4  1.08   20.4
+ minute <= 449.00   11.2  57.2  1.08   21.0   11.8  58.6  1.14   39.3
+
+=== 4) Asien | Renko 24 Sw6 1 Tick Ziel 3 BE 0 | ohne Filter: Lernen PF 1.03 (9.5/Tag, 76 %) -> Test PF 1.11 (11.1/Tag, 75 %, +30 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 1.13
+           Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+ minute >= 163.00    4.8  79.1  1.35   34.4    6.2  77.2  1.22   30.2
+ minute >= 126.00    6.4  78.4  1.26   35.8    8.7  76.1  1.15   30.0
+ d_rueck <= -7.00    4.9  78.0  1.19   20.9    6.5  77.0  1.28   37.9
+effizienz <= 0.20    4.1  71.6  1.15   13.4    4.7  65.3  0.85  -19.0
+    tempo <= 8.00    5.0  75.9  1.14   16.3    7.1  73.9  1.11   18.2
+   d_60s <= 20.00    4.8  76.1  1.14   15.7    6.0  75.6  1.25   31.7
+vol_schub <= 2.00    6.4  75.2  1.12   17.4    7.5  75.9  1.25   40.4
+    ema20 <= 3.52    4.7  73.3  1.12   13.4    6.5  70.7  1.02    3.6
+     rsi <= 78.57    8.2  76.2  1.11   20.9    9.5  73.3  1.04   10.2
+    ema20 <= 5.45    6.3  74.4  1.11   16.6    8.7  73.3  1.10   19.7
+
+=== 4) Asien | Renko 24 Sw6 1 Tick Ziel 4 BE 0 | ohne Filter: Lernen PF 1.0 (7.4/Tag, 70 %) -> Test PF 1.1 (8.8/Tag, 69 %, +27 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 1.09
+           Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+ minute >= 123.00    5.0  72.4  1.21   28.7    7.0  70.0  1.16   31.5
+    ema20 <= 5.66    4.9  68.4  1.12   16.7    7.0  66.0  1.03    7.2
+effizienz <= 0.33    5.2  68.3  1.10   14.7    6.3  65.1  1.04    7.9
+effizienz <= 0.40    6.1  68.7  1.07   12.0    7.3  67.1  1.09   18.4
+     rsi <= 78.57    6.2  69.1  1.06   10.6    7.5  65.9  1.00    0.1
+     rsi <= 78.57    6.2  69.1  1.06   10.6    7.5  65.9  1.00    0.1
+vol_schub <= 2.73    5.9  69.1  1.05    9.2    7.1  69.4  1.17   33.9
+bewegung <= 17.00    5.2  66.9  1.05    7.7    6.5  66.5  1.09   17.0
+d_15min >= 294.80    5.9  72.7  1.05   10.1    7.1  71.7  1.12   26.1
+ d_rueck <= -4.00    5.1  70.0  1.05    8.4    6.5  70.9  1.19   34.7
+
+=== 4) Asien | Renko 24 Sw5 1 Tick Ziel 3 BE 0 | ohne Filter: Lernen PF 1.1 (11.9/Tag, 72 %) -> Test PF 1.18 (13.8/Tag, 72 %, +53 $/Tag)
+Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median 1.22
+           Filter  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+ minute >= 198.00    4.0  75.2  1.40   29.5    5.3  73.5  1.25   27.4
+    tempo <= 5.00    4.1  73.0  1.33   26.5    5.8  71.5  1.19   23.6
+ minute >= 156.00    6.0  74.0  1.28   33.6    7.9  73.8  1.24   39.3
+d_rueck <= -11.00    4.0  74.0  1.25   20.5    5.3  75.8  1.38   38.7
+ d_5min <= 245.00    4.0  69.4  1.24   18.5    4.9  68.9  1.23   22.3
+ minute >= 122.00    8.0  73.2  1.21   35.8   10.8  72.5  1.19   43.2
+  d_60s <= 185.00    8.0  72.3  1.21   34.7   10.2  72.0  1.20   43.0
+bewegung >= 14.00    4.2  80.0  1.19   19.0    5.1  79.8  1.30   33.0
+  d_60s <= 352.20    9.5  72.1  1.18   36.5   11.7  71.7  1.17   41.8
+   d_60s <= 19.00    6.0  72.0  1.18   23.4    7.7  71.6  1.21   33.2
+
+=== Zusammenfassung Filter (Auswahl im Lernen, Ergebnis im TEST) ===
+      Sitzung                     Regel  ohne_PF_L  ohne_PF_T  ohne_TpT_T  ohne_PnL_T            Filter1  F1_PF_L  F1_PF_T  F1_TpT_T  F1_PnL_T                            Filter2  F2_PF_L  F2_PF_T  F2_TpT_T  F2_PnL_T
+ NY-Vormittag   R24 Sw6 Retr 0.5 Z6 BE0       0.99       0.97        18.1       -16.7     ema50 >= -0.49     1.07     0.96      11.5     -13.3   vwap >= -3.35 & d_5min >= 257.50     1.14     0.88       7.7     -32.5
+ NY-Vormittag   R24 Sw6 Retr 0.5 Z4 BE0       0.96       0.99        22.7        -5.7      ema50 >= 4.25     1.08     0.97       9.2      -6.0                                  -      NaN      NaN       NaN       NaN
+ NY-Vormittag   R24 Sw6 3 Steine Z4 BE0       0.93       1.01        29.5         7.6   nr_rueck >= 5.00     1.06     0.97      12.2     -12.1  nr_rueck >= 5.00 & alter >= 52.00     1.09     0.99       9.3      -3.0
+NY-Nachmittag   R24 Sw5 Retr 0.5 Z6 BE0       1.02       0.91         8.8       -22.4  vol_schub >= 1.21     1.22     1.00       3.0      -0.1                                  -      NaN      NaN       NaN       NaN
+NY-Nachmittag   R24 Sw5 Retr 0.5 Z4 BE0       1.02       0.88        10.6       -30.0 d_rueck >= -128.37     1.16     0.79       3.6     -16.1      alter <= 30.00 & rsi <= 57.14     1.25     0.94       3.1      -3.8
+NY-Nachmittag   R24 Sw6 Retr 0.5 Z2 BE0       1.01       0.92        13.0       -18.1     alter <= 26.00     1.19     0.92       4.6      -5.9  alter <= 26.00 & nr_rueck <= 5.00     1.17     0.86       4.3     -10.6
+       London   R24 Sw5 Retr 0.5 Z6 BE0       1.05       1.08        12.4        26.3   minute <= 276.00     1.27     1.00       5.1      -0.6   d_60s >= -111.00 & vwap >= -0.59     1.33     1.33       3.6      26.4
+       London R24 Sw5 Retr 0.382 Z6 BE0       1.05       1.10        13.4        38.2   minute <= 274.00     1.23     1.09       5.4      14.3   alter <= 9.00 & nr_rueck <= 2.00     1.16     1.06       3.9       7.7
+       London R24 Sw5 Retr 0.382 Z4 BE0       1.03       1.10        17.3        43.3   minute <= 275.00     1.20     1.06       7.1      10.8                                  -      NaN      NaN       NaN       NaN
+        Asien     R24 Sw6 1 Tick Z3 BE0       1.03       1.11        11.1        29.8   minute >= 163.00     1.35     1.22       6.2      30.2 d_60s <= 20.00 & vol_schub <= 2.00     1.17     1.40       5.4      41.6
+        Asien     R24 Sw6 1 Tick Z4 BE0       1.00       1.10         8.8        27.2   minute >= 123.00     1.21     1.16       7.0      31.5    minute >= 123.00 & rsi <= 78.57     1.32     1.09       5.9      15.7
+        Asien     R24 Sw5 1 Tick Z3 BE0       1.10       1.18        13.8        53.0   minute >= 198.00     1.40     1.25       5.3      27.4                                  -      NaN      NaN       NaN       NaN
+
+=== 2) Unabhaengige Tick-Pruefung (je 25 Tage) ===
+NY-Vormittag ('24', 6, (1, 0.5), 6, 0): 85 Trades geprueft, Fehler: keine
+NY-Nachmittag ('24', 5, (1, 0.5), 6, 0): 191 Trades geprueft, Fehler: keine
+London ('24', 5, (1, 0.5), 6, 0): 191 Trades geprueft, Fehler: keine
+Asien ('24', 6, (0, 0.0), 3, 0): 133 Trades geprueft, Fehler: keine
+
+=== 5) Kontrolle: gleiche Mechanik GEGEN den Trend ===
+NY-Vormittag ('24', 6, (1, 0.5), 6, 0): mit Trend PF 0.98 WR 44 % | gegen Trend PF 0.98 WR 52 %
+NY-Nachmittag ('24', 5, (1, 0.5), 6, 0): mit Trend PF 0.99 WR 40 % | gegen Trend PF 0.93 WR 49 %
+London ('24', 5, (1, 0.5), 6, 0): mit Trend PF 1.06 WR 41 % | gegen Trend PF 0.84 WR 47 %
+Asien ('24', 6, (0, 0.0), 3, 0): mit Trend PF 1.06 WR 76 % | gegen Trend PF 1.03 WR 69 %
+
+=== 6) Paket (je Sitzung beste Lern-Regel; mit/ohne bestem Lern-Filter) ===
+<string>:21: RuntimeWarning: All-NaN slice encountered
+                   Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+           Paket ohne Filter 2026-01 bis 2026-09    8815          46.39     48%          1.02               0.6        29.9               26                15        1535              -2374                    8                 2280                     6          -4166
+Paket ohne Filter | nur TEST 2026-06 bis 2026-09    2917          45.58     48%          1.03               0.7        32.0               11                14         990               -595                    4                 2108                     6          -4166
+            Paket mit Filter 2026-01 bis 2026-09    4198          22.09     51%          1.12               3.1        69.4               22                13        1887               -706                    8                 2760                    10          -2518
+ Paket mit Filter | nur TEST 2026-06 bis 2026-09    1455          22.73     49%          1.01               0.3         7.7               11                11         902               -657                    7                 1903                    10          -2518
+
+ MNQ Eval_bestanden  Tage_bis_Eval erste_Ausz  Tage_bis_1_Ausz  Ausz_Mittel  Netto_Median  Netto_25         Strategie
+   1            82%           42.5         0%              NaN         0.00          -300      -450 Paket ohne Filter
+   2           100%           15.0        24%             27.0         0.24          -150      -450 Paket ohne Filter
+   1            69%           26.0        67%             40.0         2.42          1422      -300  Paket mit Filter
+   2            85%           17.5        41%             22.0         1.37          -150      -450  Paket mit Filter
+
+=== 7) Psychologie-Tabelle: PF je Fuenftel (Q1 = kleinste Werte ... Q5 = groesste), Lernen | Test ===
+                                                    Merkmal          Q1          Q2          Q3          Q4          Q5                         Grenzen
+Delta im Ruecksetzer (+ = Gegenseite absorbiert/erschoepft) 0.96 | 1.13 1.06 | 0.84 1.01 | 1.09 1.13 | 1.07 0.94 | 0.89 -606.0 / -281.0 / -99.0 / -10.0
+                         Delta letzte 60 s in Trendrichtung 1.01 | 1.07 0.99 | 0.90 0.98 | 1.28 1.11 | 0.96 1.00 | 0.90 -556.0 / -224.0 / -77.0 / 182.0
+                               Delta 5 min in Trendrichtung 0.96 | 1.06 1.10 | 1.13 1.03 | 0.98 0.94 | 0.96 1.06 | 0.93  -555.8 / -89.0 / 306.0 / 898.8
+                              Delta 15 min in Trendrichtung 1.03 | 1.06 1.00 | 0.97 1.03 | 1.05 1.05 | 1.08 0.98 | 0.90 -458.8 / 175.0 / 732.6 / 1687.8
+       Abstand VWAP in Trendrichtung (Steine; - = 'Rabatt') 0.91 | 1.03 1.05 | 0.99 1.13 | 0.90 0.97 | 1.09 1.03 | 0.99         -3.6 / 1.2 / 5.5 / 13.0
+                                     Abstand EMA20 (Steine) 1.05 | 1.06 1.00 | 0.97 1.00 | 0.98 1.06 | 0.95 0.98 | 1.05         -2.2 / -0.6 / 1.0 / 3.7
+                                     Abstand EMA50 (Steine) 0.93 | 1.06 1.02 | 1.02 1.07 | 0.96 1.13 | 0.94 0.95 | 1.04          -2.0 / 0.4 / 2.9 / 7.1
+                              Steine je 5 min (Hektik/FOMO) 1.21 | 1.31 0.98 | 1.01 1.01 | 0.89 1.04 | 1.00 0.90 | 0.94         5.0 / 9.0 / 17.0 / 33.0
+                        Volumen 60 s / Schnitt (Panik/Gier) 1.01 | 1.04 1.06 | 0.96 0.99 | 0.99 1.05 | 1.18 0.97 | 0.88           0.7 / 0.9 / 1.2 / 1.9
+                                          Minute in Sitzung 0.97 | 0.86 0.99 | 1.04 1.00 | 1.02 1.12 | 1.05 1.01 | 1.15     44.0 / 94.0 / 158.0 / 265.0
+                             Trendalter (Steine seit Bruch) 1.05 | 0.99 1.01 | 0.99 0.97 | 1.19 0.96 | 1.07 1.09 | 0.84        6.0 / 21.0 / 40.0 / 76.0
+                            Wievielter Ruecksetzer im Trend 0.97 | 0.97 1.19 | 1.05 0.98 | 1.05 0.97 | 1.08 1.04 | 0.90          2.0 / 3.0 / 6.0 / 10.0
+                      Groesse der letzten Bewegung (Steine) 1.10 | 1.00 0.99 | 0.89 1.00 | 0.93 0.94 | 0.94 1.07 | 1.21         7.0 / 9.0 / 11.0 / 15.0
+                             Renko-RSI(14) in Trendrichtung 0.99 | 1.14 1.14 | 0.92 1.07 | 0.92 0.94 | 0.91 1.00 | 1.13       50.0 / 57.1 / 64.3 / 71.4
+                                        Effizienz 30 Steine 0.97 | 0.98 1.04 | 1.02 0.98 | 0.83 1.07 | 0.89 1.02 | 1.18           0.1 / 0.1 / 0.2 / 0.3

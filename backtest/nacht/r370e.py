@@ -10,7 +10,7 @@ pd.set_option("display.width", 400); pd.set_option("display.max_rows", 400); pd.
 def pf(v): v = np.asarray(v); return round(v[v > 0].sum() / max(-v[v <= 0].sum(), 1e-9), 2) if len(v) else np.nan
 DAT = {}
 for sn in SITZ:
-    z = np.load(f"nacht/r370_daten/{sn}.npz"); A = z["A"]; tg = list(z["tage"]); cfg = [eval(c) for c in z["cfg"]]
+    z = np.load(f"nacht/r370_daten/{sn}.npz"); A = z["A"]; tg = [str(t) for t in z["tage"]]; cfg = [eval(c) for c in z["cfg"]]
     nL = int(len(tg) * 2 / 3); DAT[sn] = dict(A=A, tage=tg, cfg=cfg, nL=nL)
     print(sn, len(tg), "Tage | Lernen bis", tg[nL - 1], "| Test ab", tg[nL], flush=True)
 def teil(sn, ci, mask=None):
@@ -47,8 +47,10 @@ print("Median PF Lernen / Test je Break-even:"); print(G.groupby("BE")[["PF_L", 
 F_ = G[G.Renko.isin(["20", "24", "28", "32"])]
 N = F_.groupby(["Sitzung", "Swing", "Einstieg", "Ziel", "BE"]).agg(PF_L_med=("PF_L", "median"), PF_L_min=("PF_L", "min"), WR_L=("WR_L", "median"), TpT_L=("TpT_L", "median"),
                                                                   PF_T_med=("PF_T", "median"), PF_T_min=("PF_T", "min"), WR_T=("WR_T", "median"), PnL_T=("PnL_T", "median")).reset_index()
-wahl = N[(N.PF_L_min > 1) & (N.WR_L >= 55) & (N.TpT_L >= 8)].sort_values("PF_L_med", ascending=False)
-print(f"\nRobust im LERNEN (alle Steine 20-32 PF>1, WR>=55, >=8 Trades/Tag): {len(wahl)} Regeln -> davon im TEST Median-PF > 1: {(wahl.PF_T_med > 1).mean():.0%}")
+wahl0 = N[(N.PF_L_min > 1) & (N.WR_L >= 55) & (N.TpT_L >= 8)]
+print(f"Streng robust im Lernen (alle Steine 20-32 PF>1, WR>=55, >=8/Tag): {len(wahl0)} Regeln")
+wahl = N[N.TpT_L >= 5].sort_values("PF_L_med", ascending=False)   # gelockert: beste Lern-Regeln je Sitzung (Median ueber Steine 20-32), >= 5 Trades/Tag
+print(f"\nGelockert: Top-Regeln nach Median-PF Lernen (>=5/Tag); Top 40 -> im TEST Median-PF > 1: {(wahl.head(40).PF_T_med > 1).mean():.0%}")
 print(wahl.head(25).to_string(index=False))
 # ---------- 2) Unabhaengige Pruefung gegen Roh-Ticks
 def pruefe(sn, c, ntage=25):
@@ -94,15 +96,15 @@ for sn in SITZ:
     for r in W.itertuples():
         ci = G[(G.Sitzung == sn) & (G.Renko == "24") & (G.Swing == r.Swing) & (G.Einstieg == r.Einstieg) & (G.Ziel == r.Ziel) & (G.BE == r.BE)].ci.iloc[0]
         c = DAT[sn]["cfg"][ci]; basis = (stats(teil(sn, ci), sn, "L"), stats(teil(sn, ci), sn, "T"))
-        FS = filtersuche(sn, ci, basis); ok = FS[(FS.TpT_L >= 6) & (FS.WR_L >= 55)].sort_values("PF_L", ascending=False)
+        FS = filtersuche(sn, ci, basis); ok = FS[(FS.TpT_L >= 4)].sort_values("PF_L", ascending=False)
         print(f"\n=== 4) {sn} | Renko 24 Sw{r.Swing} {r.Einstieg} Ziel {r.Ziel} BE {r.BE} | ohne Filter: Lernen PF {basis[0]['pf']} ({basis[0]['tpd']:.1f}/Tag, {basis[0]['wr']:.0f} %) -> Test PF {basis[1]['pf']} ({basis[1]['tpd']:.1f}/Tag, {basis[1]['wr']:.0f} %, {basis[1]['pnl']:+.0f} $/Tag)")
-        print(f"Einzelfilter (Top 10 nach Lernen, >= 6 Trades/Tag, WR >= 55) -> Test-PF Median {ok.head(10).PF_T.median():.2f}"); print(ok.head(10).drop(columns=["fi", "col", "th", "rich"]).to_string(index=False))
+        print(f"Einzelfilter (Top 10 nach Lernen, >= 4 Trades/Tag) -> Test-PF Median {ok.head(10).PF_T.median():.2f}"); print(ok.head(10).drop(columns=["fi", "col", "th", "rich"]).to_string(index=False))
         A = teil(sn, ci); best2 = None
         top = ok.drop_duplicates("fi").head(6)
         for (_, f1), (_, f2) in itertools.combinations(top.iterrows(), 2):
             m = ((A[:, f1.col] >= f1.th) if f1.rich == ">=" else (A[:, f1.col] <= f1.th)) & ((A[:, f2.col] >= f2.th) if f2.rich == ">=" else (A[:, f2.col] <= f2.th))
             sL = stats(A[m], sn, "L"); sT = stats(A[m], sn, "T")
-            if sL["tpd"] >= 6 and sL["wr"] >= 55 and (best2 is None or sL["pf"] > best2[2]["pf"]): best2 = (f1.Filter + " & " + f2.Filter, m, sL, sT)
+            if sL["tpd"] >= 4 and (best2 is None or sL["pf"] > best2[2]["pf"]): best2 = (f1.Filter + " & " + f2.Filter, m, sL, sT)
         b1 = ok.iloc[0] if len(ok) else None
         ERG.append(dict(Sitzung=sn, Regel=f"R24 Sw{r.Swing} {r.Einstieg} Z{r.Ziel} BE{r.BE}", ohne_PF_L=basis[0]["pf"], ohne_PF_T=basis[1]["pf"], ohne_TpT_T=round(basis[1]["tpd"], 1), ohne_PnL_T=round(basis[1]["pnl"], 1),
                         Filter1=b1.Filter if b1 is not None else "-", F1_PF_L=b1.PF_L if b1 is not None else np.nan, F1_PF_T=b1.PF_T if b1 is not None else np.nan, F1_TpT_T=b1.TpT_T if b1 is not None else np.nan, F1_PnL_T=b1.PnL_T if b1 is not None else np.nan,
