@@ -1,0 +1,151 @@
+Asien 152
+London 190
+NY-Nachmittag 189
+NY-Vormittag 275
+
+=== Nacht (Asien+London): neue Psychologie-Merkmale, PF je Fuenftel (Lernen | Test) ===
+rund50             Q1 1.02|1.09  Q2 1.20|0.96  Q3 1.10|1.14  Q4 1.11|1.13  Q5 0.88|1.36   Grenzen 21.0 / 40.0 / 61.0 / 81.0
+rund100            Q1 1.11|0.91  Q2 1.11|1.10  Q3 0.89|1.34  Q4 1.08|1.21  Q5 1.11|1.15   Grenzen 41.0 / 81.0 / 119.0 / 161.0
+rund_im_weg        nein: 1.06 | 1.17   ja: 1.04 | 1.08   (Anteil ja 40%)
+rund_stuetze       nein: 1.03 | 1.15   ja: 1.14 | 1.08   (Anteil ja 24%)
+stopjagd           nein: 1.05 | 1.15   ja: 1.05 | 0.99   (Anteil ja 11%)
+abst_hoch          Q1 1.04|1.06  Q2 1.16|1.48  Q3 1.00|0.95  Q4 1.07|1.04  Q5 1.00|1.18   Grenzen 2.9 / 5.0 / 9.7 / 21.3
+aufwand_ergebnis   Q1 1.08|0.96  Q2 0.96|1.17  Q3 1.05|1.13  Q4 1.15|1.05  Q5 1.03|1.29   Grenzen 1.0 / 2.1 / 3.5 / 5.5
+kaufdruck60        Q1 1.07|1.22  Q2 1.34|1.16  Q3 0.98|1.11  Q4 0.97|1.08  Q5 0.95|1.05   Grenzen -0.2 / -0.1 / -0.0 / 0.1
+spanne             Q1 1.11|1.16  Q2 0.99|0.98  Q3 1.11|1.16  Q4 0.98|0.98  Q5 1.08|1.52   Grenzen 19.5 / 28.1 / 38.5 / 52.2
+
+=== New York (Vormittag+Nachmittag): neue Psychologie-Merkmale, PF je Fuenftel (Lernen | Test) ===
+rund50             Q1 0.94|1.04  Q2 0.97|0.95  Q3 0.97|1.11  Q4 0.97|1.08  Q5 0.92|0.84   Grenzen 20.0 / 39.0 / 60.0 / 80.0
+rund100            Q1 0.95|1.00  Q2 0.95|1.02  Q3 0.92|0.86  Q4 1.00|1.18  Q5 0.94|0.96   Grenzen 41.0 / 83.0 / 123.0 / 162.0
+rund_im_weg        nein: 0.92 | 0.99   ja: 1.00 | 1.01   (Anteil ja 37%)
+rund_stuetze       nein: 0.96 | 0.98   ja: 0.92 | 1.04   (Anteil ja 24%)
+stopjagd           nein: 0.96 | 0.96   ja: 0.90 | 1.17   (Anteil ja 14%)
+abst_hoch          Q1 0.95|0.90  Q2 1.00|1.07  Q3 0.97|1.05  Q4 1.05|0.96  Q5 0.82|1.03   Grenzen 3.6 / 6.1 / 10.8 / 21.3
+aufwand_ergebnis   Q1 0.95|0.98  Q2 0.95|0.95  Q3 0.91|1.04  Q4 0.96|0.95  Q5 1.00|1.08   Grenzen 2.7 / 5.2 / 7.9 / 12.0
+kaufdruck60        Q1 1.11|1.37  Q2 0.86|0.97  Q3 1.07|0.92  Q4 0.95|1.02  Q5 0.84|0.95   Grenzen -0.1 / -0.0 / 0.0 / 0.1
+spanne             Q1 0.90|0.92  Q2 1.08|0.96  Q3 1.03|0.91  Q4 0.93|1.05  Q5 0.85|1.06   Grenzen 20.9 / 30.5 / 39.8 / 57.2
+
+=== Asien: neue Psychologie-Merkmale, PF je Fuenftel (Lernen | Test) ===
+rund50             Q1 1.16|1.17  Q2 1.37|0.94  Q3 1.11|1.50  Q4 1.10|0.94  Q5 0.87|1.42   Grenzen 22.0 / 41.0 / 63.0 / 81.0
+rund100            Q1 1.38|0.84  Q2 1.11|1.48  Q3 0.97|1.31  Q4 0.94|1.11  Q5 1.16|1.31   Grenzen 41.8 / 79.0 / 116.0 / 161.0
+rund_im_weg        nein: 1.08 | 1.23   ja: 1.13 | 1.09   (Anteil ja 33%)
+rund_stuetze       nein: 1.07 | 1.16   ja: 1.17 | 1.26   (Anteil ja 24%)
+stopjagd           nein: 1.11 | 1.23   ja: 1.01 | 0.90   (Anteil ja 14%)
+abst_hoch          Q1 1.14|1.18  Q2 1.00|1.19  Q3 1.05|1.23  Q4 1.00|1.00  Q5 1.38|1.31   Grenzen 2.3 / 2.7 / 4.7 / 15.4
+aufwand_ergebnis   Q1 1.16|0.98  Q2 0.96|0.90  Q3 1.08|1.17  Q4 1.09|1.34  Q5 1.18|1.34   Grenzen 1.0 / 1.7 / 3.0 / 5.3
+kaufdruck60        Q1 1.28|1.50  Q2 1.05|1.08  Q3 1.42|0.97  Q4 1.10|1.38  Q5 0.81|1.08   Grenzen -0.2 / -0.0 / 0.1 / 0.2
+spanne             Q1 0.91|1.08  Q2 1.11|1.03  Q3 0.97|1.55  Q4 1.11|1.04  Q5 1.54|1.56   Grenzen 18.2 / 25.9 / 35.1 / 51.2
+
+=== London: neue Psychologie-Merkmale, PF je Fuenftel (Lernen | Test) ===
+rund50             Q1 0.92|1.02  Q2 1.19|0.98  Q3 1.05|1.04  Q4 1.18|1.15  Q5 0.86|1.34   Grenzen 20.0 / 39.0 / 60.0 / 80.0
+rund100            Q1 0.96|0.94  Q2 1.08|0.96  Q3 0.92|1.35  Q4 1.11|1.27  Q5 1.10|1.06   Grenzen 40.0 / 82.0 / 122.0 / 162.0
+rund_im_weg        nein: 1.05 | 1.12   ja: 1.01 | 1.08   (Anteil ja 45%)
+rund_stuetze       nein: 1.00 | 1.15   ja: 1.12 | 0.99   (Anteil ja 24%)
+stopjagd           nein: 1.02 | 1.11   ja: 1.08 | 1.05   (Anteil ja 10%)
+abst_hoch          Q1 1.12|1.40  Q2 1.02|0.91  Q3 1.11|1.26  Q4 0.92|0.92  Q5 0.98|1.22   Grenzen 4.4 / 6.6 / 12.0 / 25.5
+aufwand_ergebnis   Q1 1.04|0.95  Q2 0.92|1.26  Q3 1.09|1.13  Q4 1.13|0.96  Q5 0.97|1.23   Grenzen 1.0 / 2.3 / 3.7 / 5.6
+kaufdruck60        Q1 1.08|1.30  Q2 1.10|0.92  Q3 1.12|1.36  Q4 0.85|1.06  Q5 1.01|0.92   Grenzen -0.3 / -0.2 / -0.1 / 0.0
+spanne             Q1 1.24|1.13  Q2 1.05|1.04  Q3 1.06|1.03  Q4 0.86|0.96  Q5 0.98|1.49   Grenzen 20.6 / 30.6 / 40.9 / 52.8
+
+=== Modelle (trainiert NUR im Lernen; Schwelle im Lernen; TEST entscheidet) ===
+                         Gruppe             Modell behalten  TpT_L  WR_L  PF_L  PnL_L  TpT_T  WR_T  PF_T  PnL_T
+           Nacht (Asien+London) ohne Modell (alle)    100 %   14.5  61.5  1.05   18.3   15.8  63.3  1.13   47.6
+           Nacht (Asien+London)         Logistisch     40 %    5.8  73.1  1.09   13.2    6.8  73.4  1.15   24.6
+           Nacht (Asien+London)         Logistisch     50 %    7.3  71.1  1.09   15.8    8.3  71.0  1.10   20.4
+           Nacht (Asien+London)         Logistisch     60 %    8.7  68.9  1.07   14.9   10.0  69.1  1.09   22.5
+           Nacht (Asien+London)         Logistisch     70 %   10.2  67.6  1.08   20.1   11.6  68.2  1.12   34.8
+           Nacht (Asien+London)           Boosting     40 %    5.8  78.5  1.43   53.3    6.9  74.0  1.21   33.5
+           Nacht (Asien+London)           Boosting     50 %    7.3  74.6  1.28   47.3    8.6  70.9  1.13   27.7
+           Nacht (Asien+London)           Boosting     60 %    8.7  73.1  1.27   54.9   10.2  69.7  1.13   33.2
+           Nacht (Asien+London)           Boosting     70 %   10.2  70.6  1.21   51.7   11.5  68.3  1.12   33.9
+           Nacht (Asien+London)       Punkte-Score     40 %    5.8  67.1  1.43   49.5    7.3  64.2  1.14   24.3
+           Nacht (Asien+London)       Punkte-Score     50 %    7.3  66.3  1.38   56.3    8.9  65.0  1.19   37.6
+           Nacht (Asien+London)       Punkte-Score     60 %    8.7  65.0  1.26   48.7   10.2  64.4  1.15   35.2
+           Nacht (Asien+London)       Punkte-Score     70 %   10.2  63.9  1.21   46.9   11.9  63.9  1.15   40.7
+New York (Vormittag+Nachmittag) ohne Modell (alle)    100 %   16.8  66.3  0.95  -20.0   22.8  65.8  1.00   -2.8
+New York (Vormittag+Nachmittag)         Logistisch     40 %    6.7  75.8  1.05    8.8    7.9  73.7  1.03    7.4
+New York (Vormittag+Nachmittag)         Logistisch     50 %    8.4  74.5  1.04    7.2   10.2  72.9  1.02    6.9
+New York (Vormittag+Nachmittag)         Logistisch     60 %   10.1  73.1  1.00   -0.3   12.4  71.8  1.01    4.3
+New York (Vormittag+Nachmittag)         Logistisch     70 %   11.7  72.1  0.98   -5.3   14.8  71.2  1.02    8.1
+New York (Vormittag+Nachmittag)           Boosting     40 %    6.7  79.4  1.26   37.6    8.7  75.0  1.10   22.9
+New York (Vormittag+Nachmittag)           Boosting     50 %    8.4  77.6  1.18   34.2   10.7  73.5  1.06   17.1
+New York (Vormittag+Nachmittag)           Boosting     60 %   10.1  75.8  1.13   31.3   12.7  72.3  1.02    7.4
+New York (Vormittag+Nachmittag)           Boosting     70 %   11.7  73.8  1.07   18.7   15.1  71.5  1.03   12.1
+New York (Vormittag+Nachmittag)       Punkte-Score     40 %    6.7  70.5  1.20   24.9    6.8  65.5  0.99   -1.1
+New York (Vormittag+Nachmittag)       Punkte-Score     50 %    8.4  70.0  1.18   28.8    8.7  64.8  0.99   -2.2
+New York (Vormittag+Nachmittag)       Punkte-Score     60 %   10.1  68.9  1.12   25.6   10.8  64.4  0.99   -1.9
+New York (Vormittag+Nachmittag)       Punkte-Score     70 %   11.7  68.3  1.09   22.1   13.1  64.6  1.00   -1.2
+                          Asien ohne Modell (alle)    100 %   11.9  72.1  1.10   26.4   13.8  72.5  1.18   53.0
+                          Asien         Logistisch     40 %    4.8  82.0  1.41   39.8    5.8  80.3  1.41   46.8
+                          Asien         Logistisch     50 %    6.0  80.4  1.32   41.2    7.4  79.5  1.36   54.0
+                          Asien         Logistisch     60 %    7.2  78.7  1.24   38.4    8.6  78.2  1.30   54.0
+                          Asien         Logistisch     70 %    8.3  77.6  1.20   37.5   10.1  77.3  1.28   59.9
+                          Asien           Boosting     40 %    4.8  84.6  1.59   52.6    6.0  80.7  1.44   51.5
+                          Asien           Boosting     50 %    6.0  83.1  1.48   56.6    7.3  79.2  1.30   47.0
+                          Asien           Boosting     60 %    7.2  81.3  1.37   54.9    8.8  78.1  1.27   50.6
+                          Asien           Boosting     70 %    8.3  78.8  1.24   44.5   10.2  76.7  1.22   49.3
+                          Asien       Punkte-Score     40 %    4.8  78.4  2.06   67.4    5.6  70.2  1.10   12.5
+                          Asien       Punkte-Score     50 %    6.0  76.0  1.63   61.2    6.9  70.9  1.11   16.5
+                          Asien       Punkte-Score     60 %    7.2  75.1  1.50   63.1    8.3  70.0  1.07   13.1
+                          Asien       Punkte-Score     70 %    8.3  74.9  1.43   65.9    9.5  70.2  1.07   14.8
+                         London ohne Modell (alle)    100 %   16.6  55.4  1.03   11.7   17.3  57.4  1.10   43.3
+                         London         Logistisch     40 %    6.7  62.7  1.03    6.5    7.5  62.9  1.04    8.1
+                         London         Logistisch     50 %    8.3  62.9  1.07   16.2    8.9  63.3  1.09   22.5
+                         London         Logistisch     60 %   10.0  62.2  1.08   22.5   10.6  62.5  1.10   27.3
+                         London         Logistisch     70 %   11.6  61.6  1.10   30.4   12.6  61.2  1.08   27.4
+                         London           Boosting     40 %    6.7  70.7  1.47   70.3    7.3  64.2  1.10   19.2
+                         London           Boosting     50 %    8.3  69.0  1.41   77.4    9.2  61.4  1.02    6.0
+                         London           Boosting     60 %   10.0  66.3  1.29   69.3   10.7  61.1  1.04   10.2
+                         London           Boosting     70 %   11.6  65.0  1.27   73.7   12.4  61.0  1.06   19.9
+                         London       Punkte-Score     40 %    6.7  64.8  1.49   66.0    7.6  59.0  1.09   16.9
+                         London       Punkte-Score     50 %    8.3  62.2  1.33   60.1    9.7  60.2  1.17   40.3
+                         London       Punkte-Score     60 %   10.0  60.9  1.27   60.4   11.5  59.5  1.17   45.3
+                         London       Punkte-Score     70 %   11.6  60.5  1.24   64.3   13.2  59.1  1.12   38.6
+
+=== WARUM: Gewichte der logistischen Regression (+ = erhoeht Gewinnchance, standardisiert) ===
+                  Nacht (Asien+London)  New York (Vormittag+Nachmittag)  Asien  London
+d_rueck                         -0.036                           -0.134 -0.100  -0.053
+d_60s                           -0.025                           -0.011 -0.172   0.045
+d_5min                           0.111                            0.023  0.073   0.111
+d_15min                         -0.072                            0.109 -0.010  -0.080
+vwap                            -0.049                            0.019 -0.151   0.018
+ema20                            0.087                           -0.063 -0.049   0.087
+ema50                           -0.087                           -0.038  0.034  -0.099
+tempo                           -0.030                            0.045  0.157  -0.089
+vol_schub                        0.008                           -0.034  0.044   0.030
+minute                          -0.094                           -0.030  0.194  -0.142
+alter                           -0.040                            0.008  0.017  -0.102
+nr_rueck                         0.010                            0.004 -0.056   0.062
+bewegung                         0.166                            0.227  0.144   0.170
+rsi                              0.175                            0.158  0.240   0.135
+effizienz                        0.155                            0.192  0.098   0.163
+rund50                          -0.016                            0.007 -0.064   0.007
+rund100                         -0.019                            0.020 -0.104   0.013
+rund_im_weg                     -0.021                            0.051 -0.052  -0.012
+rund_stuetze                     0.001                            0.002 -0.057   0.024
+stopjagd                        -0.015                            0.006 -0.060  -0.006
+abst_hoch                       -0.100                           -0.049 -0.189  -0.008
+aufwand_ergebnis                 0.011                           -0.073 -0.007  -0.036
+kaufdruck60                     -0.058                           -0.022  0.051  -0.075
+spanne                           0.070                           -0.002  0.086   0.027
+Sitzung                         -0.196                            0.385  0.000   0.000
+
+=== Nacht-Paket mit Modell (60 % behalten), 1 MNQ ===
+                           Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+  Nacht + Logistisch (60 %) | LERNEN 2026-01 bis 2026-06    1958          15.54     69%          1.07               1.7        26.0               24                 7         693              -1310                    5                  950                     7          -1436
+    Nacht + Logistisch (60 %) | TEST 2026-06 bis 2026-09    1177          18.39     69%          1.09               2.3        42.0               21                 7         670               -398                    8                 1192                     6          -1629
+  Nacht + Logistisch (60 %) | GESAMT 2026-01 bis 2026-09    3135          16.50     69%          1.08               1.9        31.4               24                 7         693              -1310                    8                 1192                     7          -1629
+    Nacht + Boosting (60 %) | LERNEN 2026-01 bis 2026-06    1960          15.56     73%          1.27               6.3        97.9               22                 6         986               -694                    6                 1563                     5           -694
+      Nacht + Boosting (60 %) | TEST 2026-06 bis 2026-09    1191          18.61     70%          1.14               3.3        61.7               15                 6         916               -512                    6                 1624                     3          -1070
+    Nacht + Boosting (60 %) | GESAMT 2026-01 bis 2026-09    3151          16.58     72%          1.22               5.2        85.7               22                 6         986               -694                    6                 1624                     5          -1070
+Nacht + Punkte-Score (60 %) | LERNEN 2026-01 bis 2026-06     883           7.01     67%          1.33               7.1        49.7               18                 6         484               -333                   11                 1534                     3           -492
+  Nacht + Punkte-Score (60 %) | TEST 2026-06 bis 2026-09     515           8.05     64%          1.10               2.4        18.9               15                 7         470               -300                    4                  793                     5           -784
+Nacht + Punkte-Score (60 %) | GESAMT 2026-01 bis 2026-09    1398           7.36     66%          1.24               5.3        39.3               18                 7         484               -333                   11                 1534                     5           -838
+
+ MNQ Eval_bestanden  Tage_bis_Eval erste_Ausz  Tage_bis_1_Ausz  Ausz_Mittel  Netto_Median  Netto_25            Strategie
+   1            82%           60.0        64%             91.5         1.21           566      -150   Nacht + Logistisch
+   2            87%           28.0        24%             25.0         0.55          -300      -300   Nacht + Logistisch
+   1            82%           29.0        74%             45.0         3.12          4568      -150     Nacht + Boosting
+   2            85%           13.0        76%             24.0         3.16          5033      1004     Nacht + Boosting
+   1            64%           68.0        53%             91.0         1.22           303      -150 Nacht + Punkte-Score
+   2            87%           31.0        60%             40.5         2.22          1605      -150 Nacht + Punkte-Score

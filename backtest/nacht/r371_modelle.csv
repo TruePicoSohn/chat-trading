@@ -1,0 +1,53 @@
+Gruppe,Modell,behalten,TpT_L,WR_L,PF_L,PnL_L,TpT_T,WR_T,PF_T,PnL_T
+Nacht (Asien+London),ohne Modell (alle),100 %,14.5,61.5,1.05,18.3,15.8,63.3,1.13,47.6
+Nacht (Asien+London),Logistisch,40 %,5.8,73.1,1.09,13.2,6.8,73.4,1.15,24.6
+Nacht (Asien+London),Logistisch,50 %,7.3,71.1,1.09,15.8,8.3,71.0,1.1,20.4
+Nacht (Asien+London),Logistisch,60 %,8.7,68.9,1.07,14.9,10.0,69.1,1.09,22.5
+Nacht (Asien+London),Logistisch,70 %,10.2,67.6,1.08,20.1,11.6,68.2,1.12,34.8
+Nacht (Asien+London),Boosting,40 %,5.8,78.5,1.43,53.3,6.9,74.0,1.21,33.5
+Nacht (Asien+London),Boosting,50 %,7.3,74.6,1.28,47.3,8.6,70.9,1.13,27.7
+Nacht (Asien+London),Boosting,60 %,8.7,73.1,1.27,54.9,10.2,69.7,1.13,33.2
+Nacht (Asien+London),Boosting,70 %,10.2,70.6,1.21,51.7,11.5,68.3,1.12,33.9
+Nacht (Asien+London),Punkte-Score,40 %,5.8,67.1,1.43,49.5,7.3,64.2,1.14,24.3
+Nacht (Asien+London),Punkte-Score,50 %,7.3,66.3,1.38,56.3,8.9,65.0,1.19,37.6
+Nacht (Asien+London),Punkte-Score,60 %,8.7,65.0,1.26,48.7,10.2,64.4,1.15,35.2
+Nacht (Asien+London),Punkte-Score,70 %,10.2,63.9,1.21,46.9,11.9,63.9,1.15,40.7
+New York (Vormittag+Nachmittag),ohne Modell (alle),100 %,16.8,66.3,0.95,-20.0,22.8,65.8,1.0,-2.8
+New York (Vormittag+Nachmittag),Logistisch,40 %,6.7,75.8,1.05,8.8,7.9,73.7,1.03,7.4
+New York (Vormittag+Nachmittag),Logistisch,50 %,8.4,74.5,1.04,7.2,10.2,72.9,1.02,6.9
+New York (Vormittag+Nachmittag),Logistisch,60 %,10.1,73.1,1.0,-0.3,12.4,71.8,1.01,4.3
+New York (Vormittag+Nachmittag),Logistisch,70 %,11.7,72.1,0.98,-5.3,14.8,71.2,1.02,8.1
+New York (Vormittag+Nachmittag),Boosting,40 %,6.7,79.4,1.26,37.6,8.7,75.0,1.1,22.9
+New York (Vormittag+Nachmittag),Boosting,50 %,8.4,77.6,1.18,34.2,10.7,73.5,1.06,17.1
+New York (Vormittag+Nachmittag),Boosting,60 %,10.1,75.8,1.13,31.3,12.7,72.3,1.02,7.4
+New York (Vormittag+Nachmittag),Boosting,70 %,11.7,73.8,1.07,18.7,15.1,71.5,1.03,12.1
+New York (Vormittag+Nachmittag),Punkte-Score,40 %,6.7,70.5,1.2,24.9,6.8,65.5,0.99,-1.1
+New York (Vormittag+Nachmittag),Punkte-Score,50 %,8.4,70.0,1.18,28.8,8.7,64.8,0.99,-2.2
+New York (Vormittag+Nachmittag),Punkte-Score,60 %,10.1,68.9,1.12,25.6,10.8,64.4,0.99,-1.9
+New York (Vormittag+Nachmittag),Punkte-Score,70 %,11.7,68.3,1.09,22.1,13.1,64.6,1.0,-1.2
+Asien,ohne Modell (alle),100 %,11.9,72.1,1.1,26.4,13.8,72.5,1.18,53.0
+Asien,Logistisch,40 %,4.8,82.0,1.41,39.8,5.8,80.3,1.41,46.8
+Asien,Logistisch,50 %,6.0,80.4,1.32,41.2,7.4,79.5,1.36,54.0
+Asien,Logistisch,60 %,7.2,78.7,1.24,38.4,8.6,78.2,1.3,54.0
+Asien,Logistisch,70 %,8.3,77.6,1.2,37.5,10.1,77.3,1.28,59.9
+Asien,Boosting,40 %,4.8,84.6,1.59,52.6,6.0,80.7,1.44,51.5
+Asien,Boosting,50 %,6.0,83.1,1.48,56.6,7.3,79.2,1.3,47.0
+Asien,Boosting,60 %,7.2,81.3,1.37,54.9,8.8,78.1,1.27,50.6
+Asien,Boosting,70 %,8.3,78.8,1.24,44.5,10.2,76.7,1.22,49.3
+Asien,Punkte-Score,40 %,4.8,78.4,2.06,67.4,5.6,70.2,1.1,12.5
+Asien,Punkte-Score,50 %,6.0,76.0,1.63,61.2,6.9,70.9,1.11,16.5
+Asien,Punkte-Score,60 %,7.2,75.1,1.5,63.1,8.3,70.0,1.07,13.1
+Asien,Punkte-Score,70 %,8.3,74.9,1.43,65.9,9.5,70.2,1.07,14.8
+London,ohne Modell (alle),100 %,16.6,55.4,1.03,11.7,17.3,57.4,1.1,43.3
+London,Logistisch,40 %,6.7,62.7,1.03,6.5,7.5,62.9,1.04,8.1
+London,Logistisch,50 %,8.3,62.9,1.07,16.2,8.9,63.3,1.09,22.5
+London,Logistisch,60 %,10.0,62.2,1.08,22.5,10.6,62.5,1.1,27.3
+London,Logistisch,70 %,11.6,61.6,1.1,30.4,12.6,61.2,1.08,27.4
+London,Boosting,40 %,6.7,70.7,1.47,70.3,7.3,64.2,1.1,19.2
+London,Boosting,50 %,8.3,69.0,1.41,77.4,9.2,61.4,1.02,6.0
+London,Boosting,60 %,10.0,66.3,1.29,69.3,10.7,61.1,1.04,10.2
+London,Boosting,70 %,11.6,65.0,1.27,73.7,12.4,61.0,1.06,19.9
+London,Punkte-Score,40 %,6.7,64.8,1.49,66.0,7.6,59.0,1.09,16.9
+London,Punkte-Score,50 %,8.3,62.2,1.33,60.1,9.7,60.2,1.17,40.3
+London,Punkte-Score,60 %,10.0,60.9,1.27,60.4,11.5,59.5,1.17,45.3
+London,Punkte-Score,70 %,11.6,60.5,1.24,64.3,13.2,59.1,1.12,38.6

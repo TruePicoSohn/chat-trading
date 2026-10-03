@@ -830,3 +830,12 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Psychologie-Tabelle: nur "ruhiger Ruecksetzer" (wenig Steine je 5 min) in Lernen UND Test besser (PF 1,21|1,31 vs hektisch 0,90|0,94); Panik-Volumen schlecht. Delta/Absorption, VWAP, "erster Ruecksetzer" NICHT stabil.
 - Nacht v2 (nur Lern-Entscheidungen): Asien R24 Sw5 1 Tick Z3 + London R24 Sw5 Retr 0,382 Z4 + ruhig (Tempo <= Lern-60%-Quantil): ~18 Trades/Tag, 63 %, PF Lernen 1,08 -> Test 1,23, +54 $/Tag je MNQ, Lucid 1 MNQ: Eval 87 %, 1. Auszahlung 83 %, Netto Median +3.668 $.
   → **Lektion 101: Erst ehrlich trennen (Auswahl nur im Lernen), dann pruefen. Psychologie bestaetigt sich nur dort, wo sie in beiden Zeitraeumen gilt: Ruhe schlaegt Hektik.**
+
+### Runde 371 – Mathematik + Psychologie kombiniert (Modelle nur im Lernen trainiert)
+- 24 Merkmale je Trade (15 aus r370 + runde Zahlen, Stop-Jagd, Abstand Sitzungs-Extrem, Aufwand/Ergebnis, Kaufdruck 60 s, Tagesspanne).
+- Neue Psychologie-Merkmale einzeln NICHT stabil (runde Zahlen, Stop-Jagd: in Asien sogar schlechter 1,01|0,90).
+- Was ueberall traegt (logistische Gewichte, alle Gruppen gleiches Vorzeichen): grosse letzte Bewegung, hoher Renko-RSI, hohe Effizienz (+) = Ruecksetzer in STARKEM, sauberem Trend kaufen;
+  Delta im Ruecksetzer (-) = kaufen, wenn die Gegenseite aggressiv verkauft (Limit nimmt ihre Panik auf).
+- Asien + logistisches Modell (60 % behalten): Lernen PF 1,24 -> Test 1,30, 8,6 Trades/Tag, 78 % Winrate, +54 $/Tag; ohne Modell Test 1,18. Lernen ~ Test = nicht ueberangepasst.
+- Nacht + Boosting (60 %): Test PF 1,14, 18,6 Trades/Tag, 70 %, +62 $/Tag. NY bleibt um PF 1,0 (auch mit Modell).
+  → **Lektion 102: Einzelne Psychologie-Regeln sind schwach; die Kombination traegt dort, wo sie eine klare Geschichte erzaehlt: starker Trend + Panik der Gegenseite im Ruecksetzer + eigene Limit-Order.**
