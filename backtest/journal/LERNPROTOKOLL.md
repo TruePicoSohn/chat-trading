@@ -425,3 +425,14 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   Der kleine Vorteil kommt vom Tagestrend, nicht vom Einstiegsmuster; Tagestrend allein mit 1 Tag Halten ist nach 8 Bp ~ Null.
   → **Lektion 44: "Indikator auf hoeherer Zeitebene, Einstieg auf kleinerer" erzeugt keinen neuen Vorteil - es verteilt nur den vorhandenen (oder fehlenden) Trendvorteil auf mehr Trades
   und mehr Kosten. Bei BTC bleibt Ichimoku 1D (langes Halten) besser; bei MNQ bleibt der Sitzungsplan unveraendert.**
+
+---
+# NACHT-ZYKLEN (Nutzer schlaeft; je 100 neue Ideen recherchieren -> kreuz und quer testen). Rahmen: nacht/rahmen304.py
+# Sitzungs-Matrizen, 4 Ausstiege (Sitzungsende / 60 Min / Stop 0,3 ATR + Ziel 0,6 / Stop 0,5 ATR), Muenze, Auswahl-Test. BTC ab jetzt Binance 24/7 mit Taker-Volumen
+# (m1_BTC ist auf CME-Handelszeiten beschnitten!). POSITIV-KONTROLLE: P-Baustein im Rahmen nachgebaut -> PF 1,43/1,34/1,43 (wie bekannt) -> Rahmen misst richtig.
+
+# Runde 304 (Zyklus 1): 100 benannte Setups (Crabel, Raschke/Connors, Williams, Connors-RSI2, Dalton/Market Profile, Sitzungen, VWAP, Regime, Kim-Hansen 2026, Mesfin-GMM 2026, Kalender)
+- MNQ allein 8,5 % bestanden vs. Muenze 9,0 %; mit Tagesfilter zustimmend 11 % vs. 8 %, aber Auswahl-Test 0,76 vs. Muenze 0,86; Paare 9,7 % vs. 8,5 %, Auswahl 0,88 vs. 1,13 -> NICHTS.
+- BTC (8 Bp, Einstieg 13:30 UTC): ueberall UNTER Muenze (1-3 %), Auswahl-Test 0,35-0,72 -> Tages-Setups intraday zahlen die Kosten nicht.
+- Beste Paare (z. B. Varianz-Verhaeltnis + Mesfin-GMM, 53 Trades) sind Einzelfaelle aus ~16.000 Varianten.
+  → **Lektion 45: Die klassischen Buch-Setups (Crabel, Raschke, Williams, Connors, Dalton) haben auf MNQ 2021-26 und BTC keinen Vorteil mehr - weder allein, noch gefiltert, noch gepaart.**

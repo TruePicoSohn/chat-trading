@@ -1,0 +1,134 @@
+/home/user/chat-trading/backtest/nacht/r304.py:150: RuntimeWarning: invalid value encountered in cast
+  T["Uebernacht-Richtung mitgehen"] = (np.where(onr != 0, r0, -1), np.sign(onr).astype(int))
+/home/user/chat-trading/backtest/nacht/r304.py:158: RuntimeWarning: invalid value encountered in cast
+  T["Kleines Gap schliessen"] = (np.where(klein & (gap != 0), r0, -1), -np.sign(gap).astype(int) * klein)
+/home/user/chat-trading/backtest/nacht/r304.py:159: RuntimeWarning: invalid value encountered in cast
+  T["Grosses Gap (>0,5 ATR) mitgehen"] = (np.where(abs(gap) > 0.5 * a, r0, -1), np.sign(gap).astype(int) * (abs(gap) > 0.5 * a))
+MNQ 102 Setups 4s
+MNQ Einzeln+Filter fertig 8s
+MNQ Paare fertig 11s
+/home/user/chat-trading/backtest/nacht/r304.py:158: RuntimeWarning: invalid value encountered in cast
+  T["Kleines Gap schliessen"] = (np.where(klein & (gap != 0), r0, -1), -np.sign(gap).astype(int) * klein)
+/home/user/chat-trading/backtest/nacht/r304.py:159: RuntimeWarning: invalid value encountered in cast
+  T["Grosses Gap (>0,5 ATR) mitgehen"] = (np.where(abs(gap) > 0.5 * a, r0, -1), np.sign(gap).astype(int) * (abs(gap) > 0.5 * a))
+BTC 102 Setups 15s
+BTC Einzeln+Filter fertig 20s
+BTC Paare fertig 25s
+
+################ MNQ: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           388      0.090  0.976  0.958  0.935
+                         mit              388      0.085  0.973  0.988  0.915
+2 Regime                 Muenze          1420      0.084  0.975  0.972  0.930
+                         mit             1420      0.072  0.964  0.984  0.912
+2 Tagesfilter gegen      Muenze          2748      0.086  0.973  0.970  0.959
+                         mit             2748      0.075  0.950  0.990  0.856
+2 Tagesfilter zustimmend Muenze          2612      0.081  0.968  0.954  0.952
+                         mit             2612      0.110  1.003  0.980  1.031
+3 Paar                   Muenze         11436      0.085  0.967  0.957  0.945
+                         mit            11436      0.097  0.973  0.972  0.924
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.04 (60% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.95 (43% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.91 (30% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.78 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.93 (40% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.71 (13% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.86 (30% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.76 (17% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 1.13 (40% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.88 (27% > 1)
+
+  MNQ beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                                      Setup       Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T   Summe
+                  3 Paar              Varianz-Verhaeltnis > 1: ORB 30 mitgehen + Mesfin London-GMM Baer->Bulle long            -            Sitzungsende  53 2.301 2.292 4.173   18  4815.0
+                  3 Paar                     Gap unter Bollinger-Band long + Uebernacht-Hoch/Tief erster Test faden            -                  60 Min  98 2.153 2.385 1.232   18  4068.0
+                  3 Paar               2-Perioden-ROC Wende -> Erste Stunde in Richtung + Kurs vs. Monatseroeffnung            -            Sitzungsende 117 2.376 2.087 1.320   16  8119.0
+                  3 Paar                                      Williams Smash-Tag Umkehr + Kurs vs. Monatseroeffnung            - Stop 0,3 ATR / Ziel 0,6  74 2.086 1.970 1.097   15  4610.0
+2 Tagesfilter zustimmend                                                             Montag nach rotem Freitag long SMA200-Trend            Stop 0,5 ATR  73 2.278 1.836 1.977   16  5442.0
+                  3 Paar              Varianz-Verhaeltnis > 1: ORB 30 mitgehen + Mesfin London-GMM Baer->Bulle long            -            Stop 0,5 ATR  53 2.409 1.823 1.375   18  2588.0
+                  3 Paar                                80-%-Regel (zurueck in Wertbereich) + VWAP-Kreuz nach 10:00            -                  60 Min  91 1.797 2.280 2.489   15  3991.0
+2 Tagesfilter zustimmend                                                        80-%-Regel (zurueck in Wertbereich)  SMA20-Trend                  60 Min 126 1.753 2.103 1.251   19  5105.0
+                  3 Paar                     Open Drive (30 Min ohne Ruecklauf) + Spannen-Expansions-Kerze mitgehen            -            Sitzungsende 193 1.733 1.858 1.306   28 12011.0
+                  3 Paar                    Uebernacht-Richtung mitgehen + Varianz-Verhaeltnis > 1: ORB 30 mitgehen            -            Sitzungsende 139 1.685 1.808 1.719   33  8515.0
+                  3 Paar              Varianz-Verhaeltnis > 1: ORB 30 mitgehen + Mesfin London-GMM Baer->Bulle long            - Stop 0,3 ATR / Ziel 0,6  53 1.630 2.010 1.424   18  2221.0
+                  3 Paar                             Williams Smash-Tag Umkehr + Orderfluss letzte Stunde vor Start            -            Sitzungsende 103 1.741 1.621 1.007   15  5717.0
+                  3 Paar                                   Crabel WR7 -> ORB-Stretch Fade + VWAP 2-Sigma-Band faden            -                  60 Min 107 1.679 1.590 1.486   15  3391.0
+                  3 Paar                             Monatswechsel long + Nachmittags-Ausbruch (11:30-13:30-Spanne)            -                  60 Min 124 1.774 1.577 1.066   19  2203.0
+                  3 Paar                                                             ORB 5 Min + %b < 0,2 drei Tage            -            Stop 0,5 ATR 169 1.589 1.559 1.038   22  8553.0
+                  3 Paar                    Varianz-Verhaeltnis > 1: ORB 30 mitgehen + Runde Zahl erster Test faden            -            Stop 0,5 ATR  96 1.901 1.556 1.235   31  4430.0
+                  3 Paar                     Williams Vola-Ausbruch 0.25 x Vortagesspanne + Freitag Schwaeche short            -            Sitzungsende 109 1.954 1.548 2.372   17  6924.0
+                  3 Paar            2-Perioden-ROC Wende -> Erste Stunde in Richtung + Vorwochen-Hoch/Tief Ausbruch            -            Sitzungsende 100 1.703 1.540 1.163   19  4139.0
+                  3 Paar                    Varianz-Verhaeltnis > 1: ORB 30 mitgehen + Runde Zahl erster Test faden            -            Sitzungsende  96 1.746 1.523 1.274   31  4444.0
+                  3 Paar                          Open Drive (30 Min ohne Ruecklauf) + 5 gleiche 5-Min-Kerzen faden            -            Sitzungsende 102 1.518 2.130 1.874   15  6812.0
+                  3 Paar                          Open Drive (30 Min ohne Ruecklauf) + 5 gleiche 5-Min-Kerzen faden            -            Stop 0,5 ATR 102 1.495 2.216 1.668   15  6703.0
+                  3 Paar                                 Williams Vola-Ausbruch 0.5 x Vortagesspanne + 10:00-Umkehr            -            Sitzungsende 183 1.486 1.482 2.935   21  8441.0
+                  3 Paar    Williams Vola-Ausbruch 1.0 x Vortagesspanne + Ruecksetzer > 1,5 ATR vom 20T-Hoch kaufen            -            Sitzungsende  89 1.478 1.695 1.186   17  3078.0
+                  3 Paar                                                            ORB 60 Min + Monatswechsel long            - Stop 0,3 ATR / Ziel 0,6 134 1.475 1.553 1.998   22  5315.0
+                  3 Paar                                              Runde Zahl Ausbruch + Freitag Schwaeche short            -            Sitzungsende 132 1.817 1.469 1.232   22  6046.0
+                  3 Paar              London-Richtung zum Start mitgehen + Varianz-Verhaeltnis > 1: ORB 30 mitgehen            -            Sitzungsende 142 1.980 1.466 1.289   31  5873.0
+                  3 Paar Williams Vola-Ausbruch 0.5 x Vortagesspanne + 3 tiefere Tiefs long / 3 hoehere Hochs short            -                  60 Min  87 1.552 1.460 2.138   15  2799.0
+                  3 Paar                                     Monatswechsel long + Spannen-Expansions-Kerze mitgehen            -            Sitzungsende 115 1.458 2.118 1.259   16  8074.0
+                  3 Paar              IB-Fehlausbruch zurueck (Fade) + 3 tiefere Tiefs long / 3 hoehere Hochs short            -                  60 Min 117 1.454 1.474 1.685   16  2178.0
+2 Tagesfilter zustimmend                                                        80-%-Regel (zurueck in Wertbereich)  SMA20-Trend            Sitzungsende 126 1.753 1.445 1.137   19  7983.0
+
+  MNQ Einzel-Setups bestanden (irgendein Ausstieg): 21 von 97
+
+################ BTC: alle Ebenen
+                                    Varianten  bestanden   PF_L   PF_P   PF_T
+Ebene                    Kontrolle                                           
+1 allein                 Muenze           380      0.026  0.876  0.865  0.812
+                         mit              380      0.008  0.859  0.905  0.740
+2 Regime                 Muenze          1376      0.023  0.876  0.849  0.821
+                         mit             1376      0.025  0.855  0.883  0.765
+2 Tagesfilter gegen      Muenze          2800      0.022  0.867  0.846  0.818
+                         mit             2800      0.010  0.854  0.920  0.678
+2 Tagesfilter zustimmend Muenze          2560      0.023  0.854  0.847  0.822
+                         mit             2560      0.014  0.857  0.838  0.839
+3 Paar                   Muenze         11236      0.031  0.865  0.840  0.804
+                         mit            11236      0.022  0.849  0.892  0.699
+  Auswahl-Test ('1 allein', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.97 (33% > 1)
+  Auswahl-Test ('1 allein', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.65 (3% > 1)
+  Auswahl-Test ('2 Regime', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.98 (33% > 1)
+  Auswahl-Test ('2 Regime', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.72 (17% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.94 (37% > 1)
+  Auswahl-Test ('2 Tagesfilter gegen', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.35 (0% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.83 (23% > 1)
+  Auswahl-Test ('2 Tagesfilter zustimmend', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.66 (10% > 1)
+  Auswahl-Test ('3 Paar', 'Muenze'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.87 (23% > 1)
+  Auswahl-Test ('3 Paar', 'mit'): Top-30 nach min(Lernen,Pruefen) -> PF 2026 Median 0.46 (0% > 1)
+
+  BTC beste bestandene (min. 15 Trades 2026), sortiert nach min(Lernen, Pruefen):
+                   Ebene                                                                               Setup                    Filter                Ausstieg   N  PF_L  PF_P  PF_T  n_T  Summe
+                  3 Paar                           Williams Oops + Ruecksetzer > 1,5 ATR vom 20T-Hoch kaufen                         -            Sitzungsende  86 1.787 2.089 1.148   17 3516.0
+                  3 Paar  Williams Vola-Ausbruch 0.5 x Vortagesspanne + Autokorrelation > 0: Vortag mitgehen                         -            Sitzungsende 113 3.022 1.473 1.020   23 5272.0
+                  3 Paar                               IB-Ausbruch nur schmale IB (<0,5 ATR) + Williams Oops                         -            Stop 0,5 ATR 159 2.123 1.422 1.359   19 5208.0
+                2 Regime                                                              Open Rejection Reverse Vola niedrig (ATR5<ATR20)            Sitzungsende  88 2.148 1.415 1.211   22 2823.0
+                  3 Paar                               IB-Ausbruch nur schmale IB (<0,5 ATR) + Williams Oops                         - Stop 0,3 ATR / Ziel 0,6 159 2.162 1.406 1.067   19 4902.0
+                2 Regime                                                                     The Anti (3-10) ATR unter 1-Jahres-Median                  60 Min  71 1.395 2.201 1.146   18  652.0
+                  3 Paar       Williams Vola-Ausbruch 0.5 x Vortagesspanne + Grosses Gap (>0,5 ATR) mitgehen                         -            Sitzungsende 107 1.449 1.393 2.028   18 3245.0
+                  3 Paar                                                          ORB 60 Min + Williams Oops                         -            Stop 0,5 ATR 176 1.918 1.389 1.568   22 5256.0
+                  3 Paar                                                          ORB 60 Min + Williams Oops                         - Stop 0,3 ATR / Ziel 0,6 176 1.837 1.388 1.302   22 4727.0
+                2 Regime                                                  Turtle Soup (20-Tage-Fehlausbruch) Vola niedrig (ATR5<ATR20) Stop 0,3 ATR / Ziel 0,6 121 1.370 1.567 1.854   16 2731.0
+                  3 Paar                Gap unter Bollinger-Band long + Power Hour (15:00 mit Tagesrichtung)                         -            Sitzungsende 130 1.477 1.343 1.240   21 1880.0
+                  3 Paar                     IB-Fehlausbruch zurueck (Fade) + Vola-Expansion -> ORB 30 faden                         -            Sitzungsende 101 1.804 1.342 1.799   15 3499.0
+                  3 Paar IB-Ausbruch nur schmale IB (<0,5 ATR) + Williams Vola-Ausbruch 0.5 x Vortagesspanne                         -            Sitzungsende 597 1.364 1.330 1.129   69 9996.0
+                  3 Paar                               IB-Ausbruch nur schmale IB (<0,5 ATR) + Williams Oops                         -            Sitzungsende 159 2.024 1.330 1.695   19 5165.0
+                  3 Paar                                Momentum Pinball + Spannen-Expansions-Kerze mitgehen                         -            Stop 0,5 ATR 144 1.328 1.466 1.243   20 2910.0
+                  3 Paar                          Turtle Soup (20-Tage-Fehlausbruch) + VWAP-Kreuz nach 10:00                         - Stop 0,3 ATR / Ziel 0,6 141 1.319 1.418 1.427   16 2551.0
+                  3 Paar                                Momentum Pinball + Spannen-Expansions-Kerze mitgehen                         - Stop 0,3 ATR / Ziel 0,6 144 1.312 1.555 1.140   20 2511.0
+                  3 Paar                                                          ORB 60 Min + Williams Oops                         -            Sitzungsende 176 1.745 1.306 1.904   22 4975.0
+                  3 Paar                      RSI2 beidseitig (ohne Trend) + Asien-Spanne Ausbruch in London                         -            Stop 0,5 ATR 158 1.299 1.339 1.593   22 3255.0
+                  3 Paar                            Williams Aussenstab Gegenschluss + VWAP-Kreuz nach 10:00                         -                  60 Min 120 1.283 1.500 1.560   15 1083.0
+2 Tagesfilter zustimmend                                                              Open Rejection Reverse           20-Tage-Rendite            Stop 0,5 ATR  93 1.677 1.282 1.250   16 2293.0
+                  3 Paar       Williams Vola-Ausbruch 0.5 x Vortagesspanne + Grosses Gap (>0,5 ATR) mitgehen                         -            Stop 0,5 ATR 107 1.395 1.279 1.825   18 2644.0
+                2 Regime                                                                 Vortages-POC Magnet ATR ueber 1-Jahres-Median            Stop 0,5 ATR 343 1.278 1.404 1.433   21 8053.0
+2 Tagesfilter zustimmend                                                     Grosses Gap (>0,5 ATR) mitgehen              SMA200-Trend            Sitzungsende 156 2.023 1.274 1.469   39 7042.0
+                  3 Paar                          Williams Vola-Ausbruch 0.5 x Vortagesspanne + 10:00-Umkehr                         -            Stop 0,5 ATR 308 1.267 1.314 1.367   30 4727.0
+                2 Regime                                                     Grosses Gap (>0,5 ATR) mitgehen ATR unter 1-Jahres-Median            Stop 0,5 ATR 192 1.248 2.629 1.229   56 4758.0
+                2 Regime                                        3 tiefere Tiefs long / 3 hoehere Hochs short Vola niedrig (ATR5<ATR20)            Sitzungsende  80 1.276 1.248 1.002   18 1402.0
+                  3 Paar      Williams Vola-Ausbruch 0.25 x Vortagesspanne + Grosses Gap (>0,5 ATR) mitgehen                         -            Sitzungsende 143 1.243 1.377 1.237   30 2494.0
+                  3 Paar                   Asien-Spanne Ausbruch in London + Grosses Gap (>0,5 ATR) mitgehen                         -            Sitzungsende 222 1.235 1.656 1.378   45 5854.0
+                2 Regime                                        3 tiefere Tiefs long / 3 hoehere Hochs short Vola niedrig (ATR5<ATR20)                  60 Min  80 1.228 1.284 1.119   18  438.0
+
+  BTC Einzel-Setups bestanden (irgendein Ausstieg): 3 von 95
