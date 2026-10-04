@@ -1,1 +1,39 @@
 Tage 190 2026-01-02 .. 2026-09-24 | Lernen bis 2026-06-26
+
+NUTZER-REGEL (Ziel 3 + Wende am Einstiegs-Docht), alle Steingroessen:
+ Renko  Ruecksetzer_m  Ziel  Einstieg  TpT_L  WR_L  PF_L  Zufall     p  TpT_T  WR_T  PF_T   PnL_T
+     4              2     3   nur BOS 2306.4  31.4 0.406   0.407 0.751 2528.9  30.8 0.399 -5873.0
+     4              2     3 BOS+CHoCH 3075.6  31.5 0.407   0.407 0.388 3377.7  30.9 0.401 -7809.2
+     4              3     3   nur BOS 1521.3  31.4 0.404   0.404 0.637 1641.1  30.7 0.394 -3879.2
+     4              3     3 BOS+CHoCH 2239.3  31.5 0.406   0.405 0.433 2417.0  31.0 0.398 -5646.6
+     6              2     3   nur BOS 1106.8  30.9 0.519   0.517 0.169 1188.5  30.3 0.505 -2823.5
+     6              2     3 BOS+CHoCH 1508.9  30.9 0.519   0.518 0.234 1621.3  30.4 0.507 -3830.2
+     6              3     3   nur BOS  728.4  30.8 0.513   0.514 0.577  771.7  30.2 0.497 -1885.1
+     6              3     3 BOS+CHoCH 1095.3  30.7 0.512   0.516 0.910 1158.4  30.3 0.502 -2783.0
+    12              2     3   nur BOS  309.6  29.4 0.673   0.684 0.925  318.4  29.4 0.662  -813.8
+    12              2     3 BOS+CHoCH  425.3  29.6 0.680   0.685 0.801  446.4  29.5 0.671 -1100.6
+    12              3     3   nur BOS  202.6  29.7 0.678   0.682 0.642  218.2  28.9 0.640  -602.2
+    12              3     3 BOS+CHoCH  308.5  29.7 0.681   0.682 0.572  335.0  29.2 0.658  -863.5
+    24              2     3   nur BOS   84.3  28.5 0.788   0.798 0.741   93.7  27.6 0.740  -318.3
+    24              2     3 BOS+CHoCH  117.7  28.4 0.781   0.800 0.886  130.0  27.8 0.756  -406.6
+    24              3     3   nur BOS   54.7  27.4 0.747   0.789 0.970   60.9  27.4 0.738  -207.8
+    24              3     3 BOS+CHoCH   83.9  27.8 0.758   0.793 0.985   95.6  27.5 0.745  -313.6
+    32              2     3   nur BOS   48.9  27.1 0.777   0.835 0.995   52.0  27.7 0.806  -162.5
+    32              2     3 BOS+CHoCH   67.5  27.8 0.802   0.834 0.940   72.5  27.6 0.795  -242.6
+    32              3     3   nur BOS   32.4  26.7 0.756   0.830 1.000   36.1  26.9 0.760  -144.1
+    32              3     3 BOS+CHoCH   48.3  27.9 0.805   0.832 0.881   54.7  26.9 0.765  -212.9
+    40              2     3   nur BOS   30.8  27.2 0.813   0.860 0.955   30.7  29.1 0.896   -60.9
+    40              2     3 BOS+CHoCH   43.5  27.5 0.827   0.864 0.930   45.8  28.0 0.831  -154.2
+    40              3     3   nur BOS   21.1  26.3 0.766   0.858 1.000   20.5  29.6 0.915   -33.4
+    40              3     3 BOS+CHoCH   32.8  26.7 0.793   0.858 0.985   33.2  28.2 0.843  -103.1
+
+OPTIMIERT (beste von 72 im Lernen): p 0.995 (Zufall-Bestwert Median 0.900)
+ Renko  Ruecksetzer_m  Ziel  Einstieg  TpT_L  WR_L  PF_L  Zufall     p  TpT_T  WR_T  PF_T  PnL_T
+    32              3     4 BOS+CHoCH   48.4  22.6 0.836   0.841 0.567   55.6  21.1 0.771 -219.7
+
+Varianten PF_L > 1: 0% | PF_T > 1: 0% | p < 0,05: 0%
+
+                    Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+ Wende-Regel Renko 6, NY 7-11 2026-01 bis 2026-09  212150        1116.58     31%          0.51              -2.4     -2638.1               11                32        -186             -15246                    0                    0                   190        -499750
+Wende-Regel Renko 40, NY 7-11 2026-01 bis 2026-09    6258          32.94     27%          0.81              -3.8      -123.8                8                25         480              -1294                    3                  610                    11         -23400
+FERTIG 0
