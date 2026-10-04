@@ -25,3 +25,16 @@ WF_p                                                                            
 Bestanden                                                                                                                                                                                                                                                                                      nein
 WF_Wahl           R48 Umkehr1.5x Sw6 3St Z4 | R48 Umkehr1.5x Sw6 3St Z4 | R48 Umkehr1.5x Sw6 1T Z4 | R48 Umkehr1.5x Sw6 1T Z4 | R48 Umkehr1.0x Sw6 1T Z4 | R48 Umkehr4.0x Sw6 3St Z2 | R48 Umkehr4.0x Sw6 3St Z2 | R48 Umkehr1.5x Sw6 1T Z4 | R48 Umkehr1.5x Sw6 3St Z4 | R48 Umkehr1.5x Sw6 3St Z4
 Minuten                                                                                                                                                                                                                                                                                        95.2
+
+=== NY-Nachmittag: Matrix Median-PF Lernen | Test (Zeilen Steingroesse in Ticks, Spalten Umkehr-Faktor) ===
+Umkehr                1.0                1.5                2.0                3.0                4.0
+Renko                                                                                                
+4       0.60|0.59 (702/T)  0.60|0.59 (645/T)  0.59|0.58 (667/T)  0.59|0.58 (611/T)  0.57|0.55 (520/T)
+6       0.71|0.70 (339/T)  0.72|0.70 (308/T)  0.71|0.69 (322/T)  0.70|0.69 (294/T)  0.69|0.69 (248/T)
+12       0.86|0.85 (92/T)   0.87|0.87 (81/T)   0.85|0.86 (85/T)   0.85|0.87 (77/T)   0.84|0.86 (64/T)
+16       0.89|0.90 (51/T)   0.90|0.90 (45/T)   0.89|0.90 (48/T)   0.89|0.91 (43/T)   0.90|0.91 (36/T)
+24       0.91|0.91 (22/T)   0.93|0.95 (19/T)   0.92|0.91 (21/T)   0.93|0.98 (18/T)   0.97|0.99 (15/T)
+32       0.95|0.91 (12/T)   0.92|0.95 (10/T)   0.97|0.89 (11/T)   0.97|0.95 (10/T)    0.92|0.97 (8/T)
+40        0.92|1.04 (7/T)    0.91|1.07 (6/T)    0.91|1.07 (6/T)    0.92|1.03 (5/T)    0.87|1.18 (4/T)
+48        0.92|1.20 (4/T)    0.93|1.19 (4/T)    0.93|1.30 (4/T)    0.91|1.35 (3/T)    0.92|1.23 (3/T)
+  nacht/r381_perm/NY-Nachmittag: 0 aus Speicher, 100 offen
