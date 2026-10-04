@@ -954,3 +954,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 123 (05.10.2026) – r404 CHoCH-Trend + Limit-Ruecksetzer (Tick-Renko), alle Sitzungen
 - London: In-Sample-Zufallstest BESTANDEN (p 0,0099 = Minimum bei N=100, Zufall-Bestwert Median 1,04 vs echt 1,23); 22 von 96 Varianten in Lernen UND Test > 1. Beste Lernvariante Renko 10 Pkt L10 Limit -3 Ziel 3 Stop 2 im Test aber PF 0,93 -> Walk-Forward noetig (r405).
 - Asien p 0,27, NY p 0,50 (alle NY-Varianten < 1), ganzer Tag p 0,03 aber PF ~1,02. Bestaetigt r376b: Limit-Ruecksetzer im Trend funktioniert nur in London.
+
+## Lektion 124 (05.10.2026) – N gleichfarbige Kerzen = Trend, Wende nach N Gegenkerzen (r406)
+- Renko 1-Min/Tick 2-20 Pkt, Zeit-Kerzen 1/3/5 Min, N 3/4/5, echte Fuellung: ganzer Tag beste PF 1,05 (3-Min-Kerzen N5, 6,7 Trades/Tag, +25 $/Tag), NY 0 von 45 > 1.
+- London: Renko 10 Pkt N4 PF 1,16 (5,6 Trades/Tag, +46 $/Tag; Lernen 1,06 / Test 1,37). Asien 12 von 45 in beiden Zeitraeumen > 1. Keine Variante mit >= 20 Trades/Tag profitabel. Ohne Zufallstest.

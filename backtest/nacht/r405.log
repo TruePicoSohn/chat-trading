@@ -11,3 +11,14 @@ WALK-FORWARD London: PF 1.077 | 8.2 Trades/Tag | Winrate 60% | +14.4 $/Tag je MN
 London WF CHoCH+Limit 2026-04 bis 2026-09    1034           8.21     60%          1.08               1.8        14.4               17                 7         472               -336                    4                  604                     6           -638
 Zufallslaeufe: 0 fertig aus Speicher, 100 offen
 NEUSTART 23:05 UTC nach Container-Neustart
+Tage 189 | Handelsmonate 2026-04..2026-09 (126 Tage)
+WALK-FORWARD London: PF 1.077 | 8.2 Trades/Tag | Winrate 60% | +14.4 $/Tag je MNQ | Summe +1812 $
+  2026-04: Renko 40T (10 Pkt) L10 Limit -3 Ziel 2 Stop 2
+  2026-05: Renko 40T (10 Pkt) L10 Limit -3 Ziel 2 Stop 2
+  2026-06: Renko 40T (10 Pkt) L10 Limit -2 Ziel 2 Stop 3
+  2026-07: Renko 40T (10 Pkt) L10 Limit -2 Ziel 2 Stop 3
+  2026-08: Renko 40T (10 Pkt) L10 Limit -2 Ziel 2 Stop 3
+  2026-09: Renko 40T (10 Pkt) L10 Limit -3 Ziel 4 Stop 3
+            Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+London WF CHoCH+Limit 2026-04 bis 2026-09    1034           8.21     60%          1.08               1.8        14.4               17                 7         472               -336                    4                  604                     6           -638
+Zufallslaeufe: 6 fertig aus Speicher, 94 offen

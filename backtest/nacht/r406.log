@@ -1,0 +1,103 @@
+START 23:08 UTC
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 2.0, 'N': 3, 'Trades_Tag': 202.4, 'WR': '34%', 'PF_L': np.float64(0.86), 'PF_T': np.float64(0.84), 'PF': np.float64(0.85), 'PnL_Tag': np.float64(-513.9)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 2.0, 'N': 4, 'Trades_Tag': 166.6, 'WR': '34%', 'PF_L': np.float64(0.87), 'PF_T': np.float64(0.86), 'PF': np.float64(0.87), 'PnL_Tag': np.float64(-423.6)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 2.0, 'N': 5, 'Trades_Tag': 139.6, 'WR': '34%', 'PF_L': np.float64(0.87), 'PF_T': np.float64(0.87), 'PF': np.float64(0.87), 'PnL_Tag': np.float64(-373.2)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 3.0, 'N': 3, 'Trades_Tag': 136.7, 'WR': '34%', 'PF_L': np.float64(0.88), 'PF_T': np.float64(0.88), 'PF': np.float64(0.88), 'PnL_Tag': np.float64(-349.5)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 3.0, 'N': 4, 'Trades_Tag': 107.8, 'WR': '35%', 'PF_L': np.float64(0.89), 'PF_T': np.float64(0.9), 'PF': np.float64(0.89), 'PnL_Tag': np.float64(-274.7)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 3.0, 'N': 5, 'Trades_Tag': 86.5, 'WR': '35%', 'PF_L': np.float64(0.92), 'PF_T': np.float64(0.9), 'PF': np.float64(0.91), 'PnL_Tag': np.float64(-210.4)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 5.0, 'N': 3, 'Trades_Tag': 74.9, 'WR': '35%', 'PF_L': np.float64(0.91), 'PF_T': np.float64(0.88), 'PF': np.float64(0.9), 'PnL_Tag': np.float64(-214.8)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 5.0, 'N': 4, 'Trades_Tag': 55.8, 'WR': '35%', 'PF_L': np.float64(0.95), 'PF_T': np.float64(0.9), 'PF': np.float64(0.93), 'PnL_Tag': np.float64(-121.3)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 5.0, 'N': 5, 'Trades_Tag': 43.1, 'WR': '36%', 'PF_L': np.float64(0.96), 'PF_T': np.float64(0.94), 'PF': np.float64(0.95), 'PnL_Tag': np.float64(-75.0)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 8.0, 'N': 3, 'Trades_Tag': 39.4, 'WR': '36%', 'PF_L': np.float64(0.94), 'PF_T': np.float64(0.97), 'PF': np.float64(0.95), 'PnL_Tag': np.float64(-75.9)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 8.0, 'N': 4, 'Trades_Tag': 28.3, 'WR': '37%', 'PF_L': np.float64(0.94), 'PF_T': np.float64(0.99), 'PF': np.float64(0.96), 'PnL_Tag': np.float64(-56.1)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 8.0, 'N': 5, 'Trades_Tag': 20.9, 'WR': '37%', 'PF_L': np.float64(0.97), 'PF_T': np.float64(1.0), 'PF': np.float64(0.98), 'PnL_Tag': np.float64(-24.9)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 10.0, 'N': 3, 'Trades_Tag': 28.3, 'WR': '36%', 'PF_L': np.float64(0.95), 'PF_T': np.float64(0.97), 'PF': np.float64(0.95), 'PnL_Tag': np.float64(-60.4)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 10.0, 'N': 4, 'Trades_Tag': 19.8, 'WR': '37%', 'PF_L': np.float64(0.97), 'PF_T': np.float64(1.11), 'PF': np.float64(1.01), 'PnL_Tag': np.float64(11.3)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 10.0, 'N': 5, 'Trades_Tag': 14.6, 'WR': '38%', 'PF_L': np.float64(0.94), 'PF_T': np.float64(1.17), 'PF': np.float64(1.0), 'PnL_Tag': np.float64(3.3)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 15.0, 'N': 3, 'Trades_Tag': 15.1, 'WR': '38%', 'PF_L': np.float64(0.95), 'PF_T': np.float64(1.11), 'PF': np.float64(1.0), 'PnL_Tag': np.float64(2.3)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 15.0, 'N': 4, 'Trades_Tag': 10.7, 'WR': '38%', 'PF_L': np.float64(0.86), 'PF_T': np.float64(1.13), 'PF': np.float64(0.93), 'PnL_Tag': np.float64(-53.4)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 15.0, 'N': 5, 'Trades_Tag': 7.8, 'WR': '37%', 'PF_L': np.float64(0.8), 'PF_T': np.float64(1.14), 'PF': np.float64(0.9), 'PnL_Tag': np.float64(-73.5)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 20.0, 'N': 3, 'Trades_Tag': 10.0, 'WR': '36%', 'PF_L': np.float64(0.81), 'PF_T': np.float64(1.03), 'PF': np.float64(0.87), 'PnL_Tag': np.float64(-103.3)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 20.0, 'N': 4, 'Trades_Tag': 6.7, 'WR': '38%', 'PF_L': np.float64(0.84), 'PF_T': np.float64(1.2), 'PF': np.float64(0.94), 'PnL_Tag': np.float64(-38.9)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko 1-Min-Close (TV)', 'Box_oder_Min': 20.0, 'N': 5, 'Trades_Tag': 4.8, 'WR': '38%', 'PF_L': np.float64(0.87), 'PF_T': np.float64(1.15), 'PF': np.float64(0.95), 'PnL_Tag': np.float64(-28.8)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 5.0, 'N': 3, 'Trades_Tag': 225.8, 'WR': '32%', 'PF_L': np.float64(0.81), 'PF_T': np.float64(0.79), 'PF': np.float64(0.81), 'PnL_Tag': np.float64(-813.6)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 5.0, 'N': 4, 'Trades_Tag': 136.4, 'WR': '33%', 'PF_L': np.float64(0.85), 'PF_T': np.float64(0.79), 'PF': np.float64(0.83), 'PnL_Tag': np.float64(-538.1)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 5.0, 'N': 5, 'Trades_Tag': 84.5, 'WR': '34%', 'PF_L': np.float64(0.9), 'PF_T': np.float64(0.83), 'PF': np.float64(0.88), 'PnL_Tag': np.float64(-293.7)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 8.0, 'N': 3, 'Trades_Tag': 85.6, 'WR': '33%', 'PF_L': np.float64(0.91), 'PF_T': np.float64(0.85), 'PF': np.float64(0.89), 'PnL_Tag': np.float64(-272.6)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 8.0, 'N': 4, 'Trades_Tag': 51.5, 'WR': '34%', 'PF_L': np.float64(0.93), 'PF_T': np.float64(0.89), 'PF': np.float64(0.92), 'PnL_Tag': np.float64(-147.3)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 8.0, 'N': 5, 'Trades_Tag': 32.1, 'WR': '36%', 'PF_L': np.float64(0.97), 'PF_T': np.float64(0.89), 'PF': np.float64(0.94), 'PnL_Tag': np.float64(-81.9)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 10.0, 'N': 3, 'Trades_Tag': 54.8, 'WR': '33%', 'PF_L': np.float64(0.92), 'PF_T': np.float64(0.86), 'PF': np.float64(0.9), 'PnL_Tag': np.float64(-195.7)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 10.0, 'N': 4, 'Trades_Tag': 32.7, 'WR': '34%', 'PF_L': np.float64(0.95), 'PF_T': np.float64(0.92), 'PF': np.float64(0.94), 'PnL_Tag': np.float64(-83.6)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 10.0, 'N': 5, 'Trades_Tag': 20.6, 'WR': '35%', 'PF_L': np.float64(0.97), 'PF_T': np.float64(0.92), 'PF': np.float64(0.96), 'PnL_Tag': np.float64(-49.3)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 15.0, 'N': 3, 'Trades_Tag': 23.8, 'WR': '34%', 'PF_L': np.float64(0.99), 'PF_T': np.float64(0.99), 'PF': np.float64(0.99), 'PnL_Tag': np.float64(-13.2)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 15.0, 'N': 4, 'Trades_Tag': 14.9, 'WR': '35%', 'PF_L': np.float64(0.95), 'PF_T': np.float64(1.02), 'PF': np.float64(0.97), 'PnL_Tag': np.float64(-29.7)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 15.0, 'N': 5, 'Trades_Tag': 9.6, 'WR': '37%', 'PF_L': np.float64(0.94), 'PF_T': np.float64(1.02), 'PF': np.float64(0.96), 'PnL_Tag': np.float64(-28.6)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 20.0, 'N': 3, 'Trades_Tag': 13.9, 'WR': '34%', 'PF_L': np.float64(0.93), 'PF_T': np.float64(0.97), 'PF': np.float64(0.94), 'PnL_Tag': np.float64(-53.3)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 20.0, 'N': 4, 'Trades_Tag': 8.7, 'WR': '35%', 'PF_L': np.float64(0.85), 'PF_T': np.float64(0.95), 'PF': np.float64(0.88), 'PnL_Tag': np.float64(-89.5)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Renko Ticks', 'Box_oder_Min': 20.0, 'N': 5, 'Trades_Tag': 5.6, 'WR': '35%', 'PF_L': np.float64(0.82), 'PF_T': np.float64(0.96), 'PF': np.float64(0.87), 'PnL_Tag': np.float64(-81.7)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Zeit-Kerzen 1 Min', 'Box_oder_Min': 1, 'N': 3, 'Trades_Tag': 85.7, 'WR': '37%', 'PF_L': np.float64(0.87), 'PF_T': np.float64(0.91), 'PF': np.float64(0.88), 'PnL_Tag': np.float64(-233.0)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Zeit-Kerzen 1 Min', 'Box_oder_Min': 1, 'N': 4, 'Trades_Tag': 39.3, 'WR': '38%', 'PF_L': np.float64(0.93), 'PF_T': np.float64(0.94), 'PF': np.float64(0.93), 'PnL_Tag': np.float64(-95.8)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Zeit-Kerzen 1 Min', 'Box_oder_Min': 1, 'N': 5, 'Trades_Tag': 18.8, 'WR': '39%', 'PF_L': np.float64(0.96), 'PF_T': np.float64(0.95), 'PF': np.float64(0.96), 'PnL_Tag': np.float64(-37.0)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Zeit-Kerzen 3 Min', 'Box_oder_Min': 3, 'N': 3, 'Trades_Tag': 29.4, 'WR': '38%', 'PF_L': np.float64(0.88), 'PF_T': np.float64(1.04), 'PF': np.float64(0.93), 'PnL_Tag': np.float64(-76.2)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Zeit-Kerzen 3 Min', 'Box_oder_Min': 3, 'N': 4, 'Trades_Tag': 13.7, 'WR': '40%', 'PF_L': np.float64(0.87), 'PF_T': np.float64(1.12), 'PF': np.float64(0.95), 'PnL_Tag': np.float64(-41.5)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Zeit-Kerzen 3 Min', 'Box_oder_Min': 3, 'N': 5, 'Trades_Tag': 6.7, 'WR': '43%', 'PF_L': np.float64(1.04), 'PF_T': np.float64(1.05), 'PF': np.float64(1.05), 'PnL_Tag': np.float64(24.8)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Zeit-Kerzen 5 Min', 'Box_oder_Min': 5, 'N': 3, 'Trades_Tag': 17.7, 'WR': '40%', 'PF_L': np.float64(0.98), 'PF_T': np.float64(1.07), 'PF': np.float64(1.01), 'PnL_Tag': np.float64(7.6)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Zeit-Kerzen 5 Min', 'Box_oder_Min': 5, 'N': 4, 'Trades_Tag': 8.2, 'WR': '41%', 'PF_L': np.float64(0.97), 'PF_T': np.float64(0.92), 'PF': np.float64(0.95), 'PnL_Tag': np.float64(-28.2)}
+{'Sitzung': 'ganzer Tag', 'Kerzen': 'Zeit-Kerzen 5 Min', 'Box_oder_Min': 5, 'N': 5, 'Trades_Tag': 4.2, 'WR': '45%', 'PF_L': np.float64(1.1), 'PF_T': np.float64(0.85), 'PF': np.float64(1.0), 'PnL_Tag': np.float64(1.0)}
+
+===== ganzer Tag: Top 10 nach PF =====
+   Sitzung                 Kerzen  Box_oder_Min  N  Trades_Tag  WR  PF_L  PF_T   PF  PnL_Tag
+ganzer Tag      Zeit-Kerzen 3 Min           3.0  5         6.7 43%  1.04  1.05 1.05     24.8
+ganzer Tag Renko 1-Min-Close (TV)          10.0  4        19.8 37%  0.97  1.11 1.01     11.3
+ganzer Tag      Zeit-Kerzen 5 Min           5.0  3        17.7 40%  0.98  1.07 1.01      7.6
+ganzer Tag Renko 1-Min-Close (TV)          10.0  5        14.6 38%  0.94  1.17 1.00      3.3
+ganzer Tag Renko 1-Min-Close (TV)          15.0  3        15.1 38%  0.95  1.11 1.00      2.3
+ganzer Tag      Zeit-Kerzen 5 Min           5.0  5         4.2 45%  1.10  0.85 1.00      1.0
+ganzer Tag            Renko Ticks          15.0  3        23.8 34%  0.99  0.99 0.99    -13.2
+ganzer Tag Renko 1-Min-Close (TV)           8.0  5        20.9 37%  0.97  1.00 0.98    -24.9
+ganzer Tag            Renko Ticks          15.0  4        14.9 35%  0.95  1.02 0.97    -29.7
+ganzer Tag Renko 1-Min-Close (TV)           8.0  4        28.3 37%  0.94  0.99 0.96    -56.1
+PF_L > 1 UND PF_T > 1: 1 von 45 | davon mit >= 20 Trades/Tag: 0
+
+===== Asien 18-24: Top 10 nach PF =====
+    Sitzung                 Kerzen  Box_oder_Min  N  Trades_Tag  WR  PF_L  PF_T   PF  PnL_Tag
+Asien 18-24 Renko 1-Min-Close (TV)          15.0  3         2.2 44%  1.42  1.35 1.39     42.6
+Asien 18-24      Zeit-Kerzen 5 Min           5.0  5         1.2 46%  1.38  1.32 1.36     32.8
+Asien 18-24 Renko 1-Min-Close (TV)          10.0  4         2.8 43%  1.47  1.10 1.32     41.2
+Asien 18-24            Renko Ticks           8.0  5         3.9 40%  1.32  1.23 1.29     46.4
+Asien 18-24            Renko Ticks          15.0  3         3.1 39%  1.41  1.02 1.26     37.4
+Asien 18-24 Renko 1-Min-Close (TV)           8.0  5         3.0 42%  1.41  1.01 1.25     34.3
+Asien 18-24            Renko Ticks          15.0  4         2.0 39%  1.21  1.22 1.21     25.0
+Asien 18-24 Renko 1-Min-Close (TV)          10.0  3         4.1 41%  1.39  0.94 1.20     32.6
+Asien 18-24 Renko 1-Min-Close (TV)          15.0  4         1.6 42%  1.20  1.20 1.20     20.3
+Asien 18-24 Renko 1-Min-Close (TV)           8.0  3         5.8 38%  1.29  0.97 1.16     32.0
+PF_L > 1 UND PF_T > 1: 12 von 45 | davon mit >= 20 Trades/Tag: 0
+
+===== London 0-9:30: Top 10 nach PF =====
+      Sitzung                 Kerzen  Box_oder_Min  N  Trades_Tag  WR  PF_L  PF_T   PF  PnL_Tag
+London 0-9:30 Renko 1-Min-Close (TV)          10.0  4         5.6 38%  1.06  1.37 1.16     46.4
+London 0-9:30 Renko 1-Min-Close (TV)          10.0  5         4.0 39%  0.99  1.45 1.13     32.0
+London 0-9:30            Renko Ticks          15.0  3         5.9 35%  1.06  1.24 1.12     35.0
+London 0-9:30 Renko 1-Min-Close (TV)          15.0  3         4.2 37%  0.99  1.31 1.09     23.3
+London 0-9:30            Renko Ticks          15.0  4         3.9 38%  0.90  1.63 1.09     20.7
+London 0-9:30      Zeit-Kerzen 3 Min           3.0  5         3.0 41%  1.08  1.10 1.09     22.3
+London 0-9:30            Renko Ticks          10.0  5         5.3 37%  1.04  1.15 1.08     23.3
+London 0-9:30            Renko Ticks          20.0  3         3.7 36%  0.95  1.33 1.07     16.6
+London 0-9:30 Renko 1-Min-Close (TV)           8.0  4         8.4 38%  1.07  1.08 1.07     25.5
+London 0-9:30 Renko 1-Min-Close (TV)           8.0  5         5.9 36%  1.05  1.09 1.06     19.7
+PF_L > 1 UND PF_T > 1: 9 von 45 | davon mit >= 20 Trades/Tag: 0
+
+===== NY 9:30-16: Top 10 nach PF =====
+   Sitzung                 Kerzen  Box_oder_Min  N  Trades_Tag  WR  PF_L  PF_T   PF  PnL_Tag
+NY 9:30-16      Zeit-Kerzen 5 Min           5.0  4         2.3 46%  1.32  0.89 1.16     29.3
+NY 9:30-16      Zeit-Kerzen 3 Min           3.0  5         1.9 50%  0.91  1.42 1.03      4.4
+NY 9:30-16      Zeit-Kerzen 5 Min           5.0  3         5.1 44%  0.93  1.09 0.98     -8.3
+NY 9:30-16      Zeit-Kerzen 3 Min           3.0  3         8.7 40%  0.86  1.28 0.97    -14.1
+NY 9:30-16 Renko 1-Min-Close (TV)          20.0  5         2.6 41%  0.88  1.23 0.96    -11.3
+NY 9:30-16            Renko Ticks          15.0  5         5.6 38%  0.92  1.05 0.95    -20.0
+NY 9:30-16      Zeit-Kerzen 1 Min           1.0  4        12.5 38%  0.92  1.02 0.95    -29.3
+NY 9:30-16 Renko 1-Min-Close (TV)           5.0  4        29.0 36%  0.95  0.89 0.93    -73.2
+NY 9:30-16 Renko 1-Min-Close (TV)          10.0  5         8.4 37%  0.87  1.04 0.92    -46.0
+NY 9:30-16 Renko 1-Min-Close (TV)           3.0  4        51.1 35%  0.92  0.92 0.92   -111.2
+PF_L > 1 UND PF_T > 1: 0 von 45 | davon mit >= 20 Trades/Tag: 0
+FERTIG 0
