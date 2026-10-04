@@ -939,3 +939,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Gefundener Fehler im VERGLEICH: Nutzer-Chart ist B-ADJ (rueckwaerts angepasst), unsere Ticks nicht -> vor dem Roll 16.09. Preise ~250-285 Pkt versetzt -> Fehlpaare. Bereinigt: 120 gepaarte Trades.
 - Einstieg echt im Schnitt 6,3 Pkt (Median 4,75) schlechter als TV-Steinpreis, NIE besser (0 %): bei Long schliesst der Stein erst, wenn der Minutenschluss >= Steinpreis ist -> echter Kurs zwangslaeufig >= TV-Preis. Kein Programmierfehler, sondern Mechanik.
 - Auf diesen 120 Trades: TV +10,4 Pkt/Trade, echt +2,0 Pkt/Trade (alle 217 Nachbau-Trades: -0,07).
+
+## Lektion 120 (05.10.2026) – Jeder CHoCH, >= 20 Trades/Tag, alle Zeiten (r401)
+- 46 Einstellungen mit >= 20 Trades/Tag (1-Min-Renko 2-5 Pkt, Tick-Renko 2-5 Pkt, L2/3/5, kein Stop+BE5 / Stop2+BE5), echte Fuellung: 0 mit PF > 1. Beste PF 0,94 (Box 5 L2, 23,5 Trades/Tag, -48 $/Tag je MNQ).
+- Grund: bei kleinen Boxen fressen Kosten (~1 Pkt) + Einstiegsnachteil den Vorteil; mehr Trades = mehr Verlust. (L2 und L3 identisch: Renko-Geometrie.)

@@ -1,0 +1,49 @@
+Renko,Box,Laenge,Ausstieg,Trades_Tag,WR,PF_L,PF_T,PF,PnL_Tag
+1-Min-Close (TV),2.0,2,kein Stop+BE5,60.7,17%,0.88,0.84,0.87,-129.8
+1-Min-Close (TV),2.0,2,Stop2+BE5,60.7,6%,0.66,0.71,0.68,-145.7
+1-Min-Close (TV),2.0,3,kein Stop+BE5,60.7,17%,0.88,0.84,0.87,-129.8
+1-Min-Close (TV),2.0,3,Stop2+BE5,60.7,6%,0.66,0.71,0.68,-145.7
+1-Min-Close (TV),2.0,5,kein Stop+BE5,49.6,15%,0.91,0.81,0.87,-103.3
+1-Min-Close (TV),2.0,5,Stop2+BE5,49.6,6%,0.64,0.74,0.67,-121.5
+1-Min-Close (TV),3.0,2,kein Stop+BE5,41.8,20%,0.92,0.88,0.91,-84.0
+1-Min-Close (TV),3.0,2,Stop2+BE5,41.8,8%,0.75,0.89,0.8,-85.7
+1-Min-Close (TV),3.0,3,kein Stop+BE5,41.8,20%,0.92,0.88,0.91,-84.0
+1-Min-Close (TV),3.0,3,Stop2+BE5,41.8,8%,0.75,0.89,0.8,-85.7
+1-Min-Close (TV),3.0,5,kein Stop+BE5,32.8,18%,0.9,0.9,0.9,-73.4
+1-Min-Close (TV),3.0,5,Stop2+BE5,32.8,7%,0.78,0.92,0.83,-57.0
+1-Min-Close (TV),4.0,2,kein Stop+BE5,30.3,21%,0.94,0.91,0.93,-59.8
+1-Min-Close (TV),4.0,2,Stop2+BE5,30.3,9%,0.86,0.83,0.85,-59.8
+1-Min-Close (TV),4.0,3,kein Stop+BE5,30.3,21%,0.94,0.91,0.93,-59.8
+1-Min-Close (TV),4.0,3,Stop2+BE5,30.3,9%,0.86,0.83,0.85,-59.8
+1-Min-Close (TV),4.0,5,kein Stop+BE5,23.3,19%,0.93,0.97,0.94,-39.2
+1-Min-Close (TV),4.0,5,Stop2+BE5,23.3,8%,0.82,0.98,0.87,-39.3
+1-Min-Close (TV),5.0,2,kein Stop+BE5,23.5,22%,0.96,0.91,0.94,-48.2
+1-Min-Close (TV),5.0,2,Stop2+BE5,23.5,10%,0.86,1.05,0.92,-29.7
+1-Min-Close (TV),5.0,3,kein Stop+BE5,23.5,22%,0.96,0.91,0.94,-48.2
+1-Min-Close (TV),5.0,3,Stop2+BE5,23.5,10%,0.86,1.05,0.92,-29.7
+1-Min-Close (TV),5.0,5,kein Stop+BE5,17.5,21%,0.88,1.05,0.94,-39.6
+1-Min-Close (TV),5.0,5,Stop2+BE5,17.5,8%,0.8,0.94,0.85,-43.2
+Ticks (sofort),2.0,2,kein Stop+BE5,525.3,30%,0.77,0.72,0.75,-1483.1
+Ticks (sofort),2.0,2,Stop2+BE5,525.3,16%,0.65,0.62,0.64,-1387.4
+Ticks (sofort),2.0,3,kein Stop+BE5,525.3,30%,0.77,0.72,0.75,-1483.1
+Ticks (sofort),2.0,3,Stop2+BE5,525.3,16%,0.65,0.62,0.64,-1387.4
+Ticks (sofort),2.0,5,kein Stop+BE5,352.4,28%,0.8,0.73,0.77,-1019.1
+Ticks (sofort),2.0,5,Stop2+BE5,352.4,14%,0.66,0.63,0.65,-930.5
+Ticks (sofort),3.0,2,kein Stop+BE5,236.1,30%,0.83,0.75,0.8,-763.9
+Ticks (sofort),3.0,2,Stop2+BE5,236.1,17%,0.72,0.7,0.71,-692.5
+Ticks (sofort),3.0,3,kein Stop+BE5,236.1,30%,0.83,0.75,0.8,-763.9
+Ticks (sofort),3.0,3,Stop2+BE5,236.1,17%,0.72,0.7,0.71,-692.5
+Ticks (sofort),3.0,5,kein Stop+BE5,158.8,28%,0.84,0.74,0.81,-565.4
+Ticks (sofort),3.0,5,Stop2+BE5,158.8,13%,0.71,0.66,0.69,-507.9
+Ticks (sofort),4.0,2,kein Stop+BE5,133.6,30%,0.86,0.74,0.82,-508.0
+Ticks (sofort),4.0,2,Stop2+BE5,133.6,16%,0.75,0.68,0.73,-477.9
+Ticks (sofort),4.0,3,kein Stop+BE5,133.6,30%,0.86,0.74,0.82,-508.0
+Ticks (sofort),4.0,3,Stop2+BE5,133.6,16%,0.75,0.68,0.73,-477.9
+Ticks (sofort),4.0,5,kein Stop+BE5,89.4,28%,0.88,0.73,0.83,-371.8
+Ticks (sofort),4.0,5,Stop2+BE5,89.4,14%,0.75,0.67,0.72,-332.1
+Ticks (sofort),5.0,2,kein Stop+BE5,85.4,30%,0.91,0.77,0.86,-308.5
+Ticks (sofort),5.0,2,Stop2+BE5,85.4,17%,0.79,0.74,0.77,-311.2
+Ticks (sofort),5.0,3,kein Stop+BE5,85.4,30%,0.91,0.77,0.86,-308.5
+Ticks (sofort),5.0,3,Stop2+BE5,85.4,17%,0.79,0.74,0.77,-311.2
+Ticks (sofort),5.0,5,kein Stop+BE5,56.0,28%,0.91,0.8,0.87,-214.1
+Ticks (sofort),5.0,5,Stop2+BE5,56.0,14%,0.8,0.83,0.81,-173.9
