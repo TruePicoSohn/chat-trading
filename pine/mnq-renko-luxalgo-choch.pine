@@ -1,7 +1,7 @@
 //@version=6
 // MNQ Renko CHoCH (Struktur-Logik wie Smart Money Concepts [LuxAlgo]) - direkt auf den Renko-Chart legen.
 // Einstieg: naechste Kerze nach CHoCH. Stop: 2 Renko-Steine. Break-even: nach 5 Steinen. Ziel: naechster Gegen-CHoCH (Wende).
-strategy("MNQ Renko CHoCH", overlay = true, default_qty_type = strategy.fixed, default_qty_value = 1,
+strategy("MNQ Renko CHoCH", overlay = true, initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1)
 
 string groesse    = input.string("Feste Kontrakte", "Positionsgroesse", options = ["Feste Kontrakte", "% Risiko vom Kapital", "% vom Kapital (Positionswert)"])
