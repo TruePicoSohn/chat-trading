@@ -14,6 +14,7 @@
 //      "Bestaetigung" = nach der Beruehrung die erste 1m-Kerze, die wieder jenseits der Kante schliesst
 //                       -> Stop-Order 1 Tick ueber ihrem Hoch (Long) / unter ihrem Tief (Short), 3 Kerzen gueltig.
 //      "Limit"        = Limit-Order direkt an der gebrochenen Kante, solange das Retest-Fenster laeuft.
+//      "Direkt beim Break" = KEIN Retest: Market-Einstieg beim Schluss der Break-Kerze (Stop "Retest-Extrem" = Gegenseite der Break-Kerze).
 //   5) Stop: "Retest-Extrem" (2 Ticks jenseits des tiefsten/hoechsten Kurses seit der Beruehrung),
 //            "Range-Mitte" oder "Gegenseite" (2 Ticks jenseits der anderen Range-Seite).
 //            (Bei "Limit" + "Retest-Extrem" wird die Range-Mitte genommen, weil das Retest-Extrem beim Fill noch nicht feststeht.)
@@ -37,8 +38,9 @@ string tz          = input.string("America/New_York", "Zeitzone")
 string rangeSess   = input.session("0700-0730", "Range (NY)")
 string breakTF     = input.string("5 Minuten", "Break-Kerze", options = ["5 Minuten", "1 Minute"])
 int    retestMin   = input.int(60, "Retest-Fenster (Minuten nach dem Break)", minval = 1)
-string einMode     = input.string("Bestaetigung", "Einstieg", options = ["Bestaetigung", "Limit"])
+string einMode     = input.string("Bestaetigung", "Einstieg", options = ["Bestaetigung", "Limit", "Direkt beim Break"])
 string stopMode    = input.string("Retest-Extrem", "Stop", options = ["Retest-Extrem", "Range-Mitte", "Gegenseite"])
+// Bei "Direkt beim Break" bedeutet "Retest-Extrem": Gegenseite der Break-Kerze (5m bzw. 1m) +-2 Ticks.
 float  zielR       = input.float(2.0, "Ziel (R)", minval = 0.25, step = 0.25)
 int    letzterEinH = input.int(11, "Letzter Einstieg (Stunde NY)", minval = 8, maxval = 15)
 int    ausH        = input.int(11, "Ausstieg spaetestens (Stunde NY)", minval = 8, maxval = 16)
@@ -59,6 +61,8 @@ bool neuerTag  = nyDatum != nyDatum[1]
 bool vorLetztem = nyMin < letzterEinH * 60
 bool ausZeit   = nyMin >= ausH * 60
 bool breakKerze = breakTF == "1 Minute" or nyMin % 5 == 4      // Schluss einer 5m-Kerze
+float bkHoch = breakTF == "1 Minute" ? high : ta.highest(high, 5)
+float bkTief = breakTF == "1 Minute" ? low : ta.lowest(low, 5)
 
 // === WEBHOOK ===
 kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
@@ -127,7 +131,18 @@ if barstate.isconfirmed and rangeFertig and not getradet and not gesperrt and no
         else if close < rl and allowShort
             dir := -1
             breakZeit := time
-    else if dir != 0 and strategy.position_size == 0
+        if dir != 0 and einMode == "Direkt beim Break"
+            float e2 = close
+            float sl2 = stopMode == "Retest-Extrem" ? (dir == 1 ? bkTief - 2 * syminfo.mintick : bkHoch + 2 * syminfo.mintick) : stopMode == "Range-Mitte" ? mid : (dir == 1 ? rl - 2 * syminfo.mintick : rh + 2 * syminfo.mintick)
+            float d2 = math.max(math.abs(e2 - sl2), 2 * syminfo.mintick)
+            planE := e2
+            planSL := e2 - dir * d2
+            planZ := e2 + dir * zielR * d2
+            if dir == 1
+                strategy.entry("Long", strategy.long, qty = kontrakte, alert_message = tpEin(true, e2, planSL, planZ))
+            else
+                strategy.entry("Short", strategy.short, qty = kontrakte, alert_message = tpEin(false, e2, planSL, planZ))
+    else if dir != 0 and strategy.position_size == 0 and einMode != "Direkt beim Break"
         float kante = dir == 1 ? rh : rl
         bool fensterAus = (time - breakZeit) > retestMin * 60000 or not vorLetztem
         // Ungueltig: Schluss jenseits der Range-Mitte vor dem Einstieg
