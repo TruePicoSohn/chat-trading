@@ -8,6 +8,9 @@
 //     oder um 16:00, geht ein "exit" an TradersPost (TradersPost selbst kennt kein Trailing mit Startschwelle).
 //   - Symbol: leer = aktueller Kontrakt automatisch (statt fest "MNQM6", der ist abgelaufen).
 //  TradingView: Alarm auf diese Strategie, "Order fills only", Nachricht {{strategy.order.alert_message}}, Webhook-URL von TradersPost.
+//  NEU (Nutzerwunsch): Kontomodus Eval/Funded. Eval: erreicht der Tagesgewinn (realisiert + offen, nach Gebuehr) den Deckel (Standard 500 $),
+//   wird geschlossen ("exit" an TradersPost) und fuer den Rest des NY-Tages nicht mehr gehandelt. Funded: kein Deckel.
+//   Pruefung bei Kerzenschluss (1m) -> der Tagesgewinn kann den Deckel leicht ueberschreiten.
 //  Achtung (frueherer Test r122/r192): Der Backtest-Gewinn kommt fast nur aus dem engen Trailing; live verzoegert der Webhook den
 //  Trailing-Ausstieg um Sekunden. Erst im Demokonto testen.
 // ============================================================================
@@ -42,6 +45,10 @@ string whTicker = input.string("", "TradersPost Symbol (leer = aktueller Kontrak
 
 // ✅ FIXE CONTRACTS (Prop Firm Style)
 int fixedContracts = input.int(8, "Feste Kontraktanzahl", minval = 1)
+
+// ✅ KONTOMODUS (Prop Firm): Eval mit Tagesgewinn-Deckel, Funded ohne Deckel
+string kontoModus = input.string("Eval", "Kontomodus", options = ["Eval", "Funded"])
+float evalDeckel = input.float(500.0, "Eval: Tagesgewinn-Deckel in $ (0 = aus)", minval = 0.0)
 
 // === RISK PARAMETER ===
 float pointsPerPricePoint = input.float(10.0, "Umrechnung: 10 Punkte = 1 Preis-Punkt", minval = 1.0)
@@ -101,8 +108,21 @@ if inOrb
 if not inOrb and inOrb[1] and not na(orbHigh) and not na(orbLow)
     orbLocked := true
 
+// === EVAL-TAGESDECKEL ===
+var float startNetto = 0.0
+var bool deckelGesperrt = false
+if newNyDay
+    startNetto := strategy.netprofit
+    deckelGesperrt := false
+float tagPnl = strategy.netprofit - startNetto + strategy.openprofit
+bool deckelErreicht = kontoModus == "Eval" and evalDeckel > 0 and tagPnl >= evalDeckel
+if deckelErreicht and barstate.isconfirmed and not deckelGesperrt
+    deckelGesperrt := true
+    if strategy.position_size != 0
+        strategy.close_all("Eval-Tagesdeckel", alert_message = exitAlertMsg)
+
 bool confirmedBar = barstate.isconfirmed
-bool canTrade = confirmedBar and orbLocked and inTradeSession and strategy.position_size == 0 and (not oneTradePerDay or not tradedToday)
+bool canTrade = confirmedBar and orbLocked and inTradeSession and strategy.position_size == 0 and (not oneTradePerDay or not tradedToday) and not deckelGesperrt
 
 bool longBreak = useCloseBreak ? close > orbHigh : high > orbHigh
 bool shortBreak = useCloseBreak ? close < orbLow : low < orbLow
@@ -126,7 +146,7 @@ if closeEod and not inTradeSession and inTradeSession[1]
 plot(orbHigh, "ORB High", color = color.new(color.lime, 0), linewidth = 2, style = plot.style_linebr)
 plot(orbLow, "ORB Low", color = color.new(color.red, 0), linewidth = 2, style = plot.style_linebr)
 
-bgcolor(inOrb ? color.new(color.yellow, 85) : na)
+bgcolor(inOrb ? color.new(color.yellow, 85) : deckelGesperrt ? color.new(color.gray, 85) : na)
 
 plotshape(canTrade and allowLong and longBreak, title = "Long", style = shape.triangleup, location = location.belowbar, color = color.lime, size = size.tiny)
 plotshape(canTrade and allowShort and shortBreak, title = "Short", style = shape.triangledown, location = location.abovebar, color = color.red, size = size.tiny)
