@@ -947,3 +947,6 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 121 (05.10.2026) – Renko-Farbwechsel (r403) und BTC-CHoCH (r402)
 - r403 Trend = Steinfarbe, Wende bei Farbwechsel (1-3 Steine Bestaetigung), 1-Min- und Tick-Renko 2-15 Pkt, echte Fuellung: 0 von 36 mit PF > 1; bei >= 20 Trades/Tag PF 0,57-0,97, -34 bis -10.000 $/Tag. Mehr Trades = mehr Verlust.
 - r402 BTC (Binance-Ticks, Vantage-Spread 20 $, 207 Tage): 0 von 32 Varianten PF > 1 (beste 0,94). Ohne Spread PF 0,97-1,49 -> der Spread frisst alles.
+
+## Lektion 122 (05.10.2026) – r400 CHoCH + Trendfilter (Swing L50), alle Sitzungen
+- Nicht bestanden: ganzer Tag p 0,38, Asien p 0,14, London p 0,98, NY p 0,40. Der vorlaeufig gute Box 10 L10 Trendfilter (PF 1,60) ist nicht von Zufall zu unterscheiden (Zufall-Bestwert Median 1,74).
