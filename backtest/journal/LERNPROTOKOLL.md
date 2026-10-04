@@ -891,3 +891,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 
 ### Nutzer-Regel (04.10.2026)
 - KEIN London und KEIN Asien mehr testen, bis der Nutzer es ausdruecklich sagt. Nur New-York-Zeiten (NY-Zeitzone). Runde 381 deshalb auf NY-Vormittag/-Nachmittag umgestellt (London-Teil gesichert in r381_teil_london.log).
+
+### Runde 383/384 – Marktstruktur nach SMC (Nutzer bestaetigt) + YouTube-Renko-Video neu, NY 07-11
+- Struktur-Fehler im alten Zickzack: interne Ruecksetzer als Swing, LL/LH im Aufwaertstrend moeglich. Neu (r383): gueltiger Ruecksetzer >= m Steine, BOS = Bruch in Trendrichtung, CHoCH = Bruch des GESCHUETZTEN HL/LH; Pruefung 806 Tage / 8.656 Labels: 0 Verstoesse. Nutzer: "die neuen Bilder sehen richtig aus".
+- Video-Regel mit korrekter Struktur, NY 07:00-11:00 (190 Tage): alle 120 Varianten PF < 1 im Lernen; Renko 6 PF 0,62 (-945 $/Tag), Renko 40 PF 0,84 (-55 $/Tag); Zufallsdaten gleich gut (p 0,05-1,0).
+  → **Lektion 110: Auch mit richtig gelesener Struktur ist "Einstieg beim Strukturbruch, Ziel = Stop" auf MNQ ein Muenzwurf minus Kosten.**
