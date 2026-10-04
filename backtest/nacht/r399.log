@@ -22,3 +22,7 @@ TV-Export Pkt/Trade +10.40 | echte Fuellung Pkt/Trade +1.96 | Unterschied +8.45
   TV-Ausstiegsart gleich wie echt: 79%
   TV-Gewinntrades (34): TV +48.65 Pkt, gleiche Trades echt +20.29 Pkt; davon echt im Stop/BE: 74%
 Verteilung Einstiegs-Nachteil (10/25/50/75/90 %): [ 1.5   3.25  4.75  8.75 12.5 ]
+
+=== Wo gehen die Punkte verloren? (Renko 3 Pkt, 1-Min-Schluss, 14.-24.09.) ===
+Abstand Steinpreis -> Minutenschluss (Kurs ist schon WEITER, bevor der Stein existiert): Schnitt 1.21 Pkt, Median 1.25
+Abstand Minutenschluss -> naechster Tick (das, was 1 ms Geschwindigkeit sparen kann):  Schnitt 0.52 Pkt, Median 0.25
