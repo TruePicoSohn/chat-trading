@@ -1,0 +1,208 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// ============================================================================
+//  NAS100 / MNQ  ORB 07:00-07:30 NY (EST)  -  BREAK & RETEST  (1-Minuten-Chart)
+//
+//  Regeln:
+//   1) Range = Hoch/Tief 07:00-07:30 New York.
+//   2) Break = erste 1m-Kerze ab 07:30, die UEBER dem Range-Hoch (Long) bzw. UNTER dem Range-Tief (Short) SCHLIESST.
+//      Nur der erste Break des Tages zaehlt.
+//   3) Retest = Kurs beruehrt die gebrochene Kante wieder, innerhalb von "Retest-Fenster" Minuten.
+//      Ungueltig, wenn vorher eine 1m-Kerze jenseits der Range-Mitte schliesst.
+//   4) Einstieg:
+//      "Bestaetigung" = nach der Beruehrung die erste 1m-Kerze, die wieder jenseits der Kante schliesst
+//                       -> Stop-Order 1 Tick ueber ihrem Hoch (Long) / unter ihrem Tief (Short), 3 Kerzen gueltig.
+//      "Limit"        = Limit-Order direkt an der gebrochenen Kante, solange das Retest-Fenster laeuft.
+//   5) Stop: "Retest-Extrem" (2 Ticks jenseits des tiefsten/hoechsten Kurses seit der Beruehrung),
+//            "Range-Mitte" oder "Gegenseite" (2 Ticks jenseits der anderen Range-Seite).
+//            (Bei "Limit" + "Retest-Extrem" wird die Range-Mitte genommen, weil das Retest-Extrem beim Fill noch nicht feststeht.)
+//   6) Ziel = R-Vielfaches des Stopabstands. Ausstieg spaetestens zur "Ausstiegszeit". Max. 1 Trade pro Tag.
+//  Kontomodus: Eval = Tagesgewinn-Deckel (Standard 500 $), Funded = kein Deckel.
+//  WEBHOOK (TradersPost): Alarm auf die Strategie, "Order fills only", Nachricht {{strategy.order.alert_message}}.
+//   Einstieg mit Stop-Loss und Take-Profit beim Broker; Zeit-Ausstieg/Deckel als "exit".
+//  Hinweis: Ueber den Webhook wird der Einstieg beim Broker als Market-Order ausgefuehrt, sobald TradingView fuellt
+//   -> live etwas schlechterer Preis als im Backtest. Erst im Paper-/Demokonto testen.
+//  Backtest Runde 387 (MNQ-Ticks 2026, siehe Kommentar unten) ersetzt keinen eigenen Test.
+// ============================================================================
+strategy("NAS100 ORB 7:00 Break & Retest", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.50,
+     slippage = 1, pyramiding = 0, process_orders_on_close = false,
+     calc_on_every_tick = false, calc_on_order_fills = false, margin_long = 0, margin_short = 0)
+
+// === EINSTELLUNGEN ===
+string tz          = input.string("America/New_York", "Zeitzone")
+string rangeSess   = input.session("0700-0730", "Range (NY)")
+int    retestMin   = input.int(60, "Retest-Fenster (Minuten nach dem Break)", minval = 1)
+string einMode     = input.string("Bestaetigung", "Einstieg", options = ["Bestaetigung", "Limit"])
+string stopMode    = input.string("Retest-Extrem", "Stop", options = ["Retest-Extrem", "Range-Mitte", "Gegenseite"])
+float  zielR       = input.float(2.0, "Ziel (R)", minval = 0.25, step = 0.25)
+int    letzterEinH = input.int(11, "Letzter Einstieg (Stunde NY)", minval = 8, maxval = 15)
+int    ausH        = input.int(11, "Ausstieg spaetestens (Stunde NY)", minval = 8, maxval = 16)
+bool   allowLong   = input.bool(true, "Long erlauben")
+bool   allowShort  = input.bool(true, "Short erlauben")
+int    kontrakte   = input.int(1, "Kontrakte", minval = 1)
+string kontoModus  = input.string("Eval", "Kontomodus", options = ["Eval", "Funded"])
+float  evalDeckel  = input.float(500.0, "Eval: Tagesgewinn-Deckel in $ (0 = aus)", minval = 0.0)
+string whTicker    = input.string("", "TradersPost Symbol (leer = aktueller Kontrakt, z. B. MNQZ2026 / NAS100)")
+
+// === ZEIT ===
+int  nyH       = hour(time, tz)
+int  nyM       = minute(time, tz)
+int  nyMin     = nyH * 60 + nyM
+bool inRange   = not na(time(timeframe.period, rangeSess, tz))
+int  nyDatum   = year(time, tz) * 10000 + month(time, tz) * 100 + dayofmonth(time, tz)
+bool neuerTag  = nyDatum != nyDatum[1]
+bool vorLetztem = nyMin < letzterEinH * 60
+bool ausZeit   = nyMin >= ausH * 60
+
+// === WEBHOOK ===
+kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTl  = str.split(kRoh, ":")
+string symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+tpEin(bool lang, float e, float sl, float zi) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(kontrakte) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(zi) + '}}'
+string exitMsg = '{"ticker":"' + symB + '","action":"exit"}'
+
+// === TAGESZUSTAND ===
+var float rh = na
+var float rl = na
+var int   dir = 0            // 0 kein Break, 1 Long, -1 Short
+var int   breakZeit = 0
+var bool  ungueltig = false
+var bool  beruehrt = false
+var float retExt = na
+var int   beruehrtBar = 0
+var bool  getradet = false
+var float planE = na
+var float planSL = na
+var float planZ = na
+var int   orderBisBar = 0
+var float startNetto = 0.0
+var int   gesperrtAm = 0
+
+if neuerTag
+    rh := na
+    rl := na
+    dir := 0
+    ungueltig := false
+    beruehrt := false
+    retExt := na
+    getradet := false
+    planE := na
+    startNetto := strategy.netprofit
+    strategy.cancel_all()
+
+if inRange
+    rh := na(rh) ? high : math.max(rh, high)
+    rl := na(rl) ? low : math.min(rl, low)
+
+float mid = (rh + rl) / 2
+bool rangeFertig = not inRange and not na(rh) and nyMin >= 7 * 60 + 30
+
+// === EVAL-DECKEL ===
+float tagPnl = strategy.netprofit - startNetto + strategy.openprofit
+bool evalAktiv = kontoModus == "Eval" and evalDeckel > 0
+if evalAktiv and barstate.isconfirmed and tagPnl >= evalDeckel and gesperrtAm != nyDatum
+    gesperrtAm := nyDatum
+    strategy.cancel_all()
+    if strategy.position_size != 0
+        strategy.close_all("Eval-Tagesdeckel", alert_message = exitMsg)
+bool gesperrt = evalAktiv and gesperrtAm == nyDatum
+
+// === LOGIK (bei Kerzenschluss) ===
+if barstate.isconfirmed and rangeFertig and not getradet and not gesperrt and not ungueltig
+    // Break
+    if dir == 0 and vorLetztem
+        if close > rh and allowLong
+            dir := 1
+            breakZeit := time
+        else if close < rl and allowShort
+            dir := -1
+            breakZeit := time
+    else if dir != 0 and strategy.position_size == 0
+        float kante = dir == 1 ? rh : rl
+        bool fensterAus = (time - breakZeit) > retestMin * 60000 or not vorLetztem
+        // Ungueltig: Schluss jenseits der Range-Mitte vor dem Einstieg
+        if (dir == 1 and close < mid) or (dir == -1 and close > mid)
+            ungueltig := true
+            strategy.cancel_all()
+        else if einMode == "Limit"
+            if fensterAus and na(planE)
+                ungueltig := true
+                strategy.cancel_all()
+            else if na(planE)
+                float sl0 = stopMode == "Gegenseite" ? (dir == 1 ? rl - 2 * syminfo.mintick : rh + 2 * syminfo.mintick) : mid
+                float e0 = kante
+                float d0 = math.max(math.abs(e0 - sl0), 2 * syminfo.mintick)
+                float z0 = e0 + dir * zielR * d0
+                planE := e0
+                planSL := sl0
+                planZ := z0
+                if dir == 1
+                    strategy.entry("Long", strategy.long, qty = kontrakte, limit = e0, alert_message = tpEin(true, e0, sl0, z0))
+                else
+                    strategy.entry("Short", strategy.short, qty = kontrakte, limit = e0, alert_message = tpEin(false, e0, sl0, z0))
+        else
+            // Bestaetigung
+            if not beruehrt
+                if fensterAus
+                    ungueltig := true
+                else if (dir == 1 and low <= kante) or (dir == -1 and high >= kante)
+                    beruehrt := true
+                    retExt := dir == 1 ? low : high
+                    beruehrtBar := bar_index
+            if beruehrt
+                retExt := dir == 1 ? math.min(retExt, low) : math.max(retExt, high)
+                bool signal = (dir == 1 and close > kante) or (dir == -1 and close < kante)
+                if na(planE) and signal and bar_index - beruehrtBar <= 5
+                    float e1 = dir == 1 ? high + syminfo.mintick : low - syminfo.mintick
+                    float sl1 = stopMode == "Retest-Extrem" ? retExt - dir * 2 * syminfo.mintick : stopMode == "Range-Mitte" ? mid : (dir == 1 ? rl - 2 * syminfo.mintick : rh + 2 * syminfo.mintick)
+                    float d1 = math.max(math.abs(e1 - sl1), 2 * syminfo.mintick)
+                    sl1 := e1 - dir * d1
+                    float z1 = e1 + dir * zielR * d1
+                    planE := e1
+                    planSL := sl1
+                    planZ := z1
+                    orderBisBar := bar_index + 3
+                    if dir == 1
+                        strategy.entry("Long", strategy.long, qty = kontrakte, stop = e1, alert_message = tpEin(true, e1, sl1, z1))
+                    else
+                        strategy.entry("Short", strategy.short, qty = kontrakte, stop = e1, alert_message = tpEin(false, e1, sl1, z1))
+                else if not na(planE) and bar_index >= orderBisBar and strategy.position_size == 0
+                    strategy.cancel_all()
+                    ungueltig := true
+                else if na(planE) and bar_index - beruehrtBar > 5
+                    ungueltig := true
+
+// Schutz-Orders, sobald die Position steht
+if strategy.position_size > 0
+    strategy.exit("L Exit", "Long", stop = planSL, limit = planZ, alert_message = exitMsg)
+    getradet := true
+if strategy.position_size < 0
+    strategy.exit("S Exit", "Short", stop = planSL, limit = planZ, alert_message = exitMsg)
+    getradet := true
+
+// Zeit-Ausstieg
+if ausZeit and barstate.isconfirmed
+    strategy.cancel_all()
+    if strategy.position_size != 0
+        strategy.close_all("Zeit-Ausstieg", alert_message = exitMsg)
+
+// === ANZEIGE ===
+plot(rangeFertig ? rh : na, "Range-Hoch", color = color.lime, style = plot.style_linebr, linewidth = 2)
+plot(rangeFertig ? rl : na, "Range-Tief", color = color.red, style = plot.style_linebr, linewidth = 2)
+plot(rangeFertig ? mid : na, "Range-Mitte", color = color.gray, style = plot.style_linebr)
+bgcolor(inRange ? color.new(color.yellow, 88) : gesperrt ? color.new(color.gray, 85) : na)
+var table info = table.new(position.top_right, 2, 3, bgcolor = color.new(color.black, 20), border_width = 1)
+if barstate.islast
+    table.cell(info, 0, 0, "Modus", text_color = color.white)
+    table.cell(info, 1, 0, kontoModus + (evalAktiv ? " (Deckel " + str.tostring(evalDeckel, "#") + " $)" : ""), text_color = color.white)
+    table.cell(info, 0, 1, "Tages-PnL", text_color = color.white)
+    table.cell(info, 1, 1, str.tostring(tagPnl, "#.##") + " $", text_color = tagPnl >= 0 ? color.lime : color.red)
+    table.cell(info, 0, 2, "Status", text_color = color.white)
+    table.cell(info, 1, 2, gesperrt ? "Deckel erreicht" : getradet ? "heute gehandelt" : dir == 0 ? "warte auf Break" : beruehrt ? "Retest beruehrt" : "warte auf Retest", text_color = color.white)
