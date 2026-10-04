@@ -1,3 +1,155 @@
 NEUSTART 11:11 UTC (mit Zwischenspeicher)
 Tage 189 2026-01-02 .. 2026-09-24 | Lernen bis 2026-06-29 | mit Asien: 151
 Zufallslaeufe: 0 fertig aus Speicher, 100 offen
+
+===== ganzer Tag =====
+NUTZER-REGEL (Stop 2 Steine, BE nach 5, Ziel Gegen-CHoCH):
+   Sitzung  Renko  Pkt  Laenge                    Stop  TpT_L  WR_L  PF_L  Zufall     p  TpT_T  WR_T  PF_T  PnL_T_Tag
+ganzer Tag     40 10.0       5 2 Steine + BE5 (Nutzer)   13.5    15 0.867   0.944 0.802   13.2    15 0.882      -47.0
+ganzer Tag     40 10.0      10 2 Steine + BE5 (Nutzer)    6.4    10 0.826   0.965 0.832    5.5    13 0.912      -14.3
+ganzer Tag     40 10.0      20 2 Steine + BE5 (Nutzer)    3.5    10 1.032   0.952 0.376    2.8    11 0.792      -15.6
+ganzer Tag     40 10.0      50 2 Steine + BE5 (Nutzer)    1.1     6 1.124   0.904 0.317    1.0     2 0.007      -31.0
+ganzer Tag     48 12.0       5 2 Steine + BE5 (Nutzer)    9.3    14 0.805   0.978 0.941    8.3    16 0.800      -61.1
+ganzer Tag     48 12.0      10 2 Steine + BE5 (Nutzer)    4.4    11 1.050   0.965 0.317    3.7    14 1.115       14.6
+ganzer Tag     48 12.0      20 2 Steine + BE5 (Nutzer)    2.2    12 1.186   0.964 0.208    1.8     9 0.670      -22.0
+ganzer Tag     48 12.0      50 2 Steine + BE5 (Nutzer)    0.7     9 1.793   0.893 0.109    0.5     0 0.000      -18.0
+ganzer Tag     56 14.0       5 2 Steine + BE5 (Nutzer)    6.5    15 0.898   0.952 0.683    5.8    14 0.872      -31.1
+ganzer Tag     56 14.0      10 2 Steine + BE5 (Nutzer)    3.2    12 0.824   0.982 0.752    2.7    13 0.711      -30.4
+ganzer Tag     56 14.0      20 2 Steine + BE5 (Nutzer)    1.3    12 1.095   1.023 0.396    1.2     4 0.147      -41.4
+ganzer Tag     56 14.0      50 2 Steine + BE5 (Nutzer)    0.4    10 1.233   0.931 0.347    0.3     0 0.000      -12.0
+ganzer Tag     64 16.0       5 2 Steine + BE5 (Nutzer)    4.8    16 0.979   0.987 0.525    4.2    19 1.021        4.0
+ganzer Tag     64 16.0      10 2 Steine + BE5 (Nutzer)    2.2    13 1.017   0.983 0.426    1.9     9 0.319      -60.9
+ganzer Tag     64 16.0      20 2 Steine + BE5 (Nutzer)    1.0     7 1.152   0.932 0.297    0.9     4 0.143      -34.0
+ganzer Tag     64 16.0      50 2 Steine + BE5 (Nutzer)    0.2    11 0.583   0.832 0.673    0.2     0 0.000       -8.4
+ganzer Tag     80 20.0       5 2 Steine + BE5 (Nutzer)    2.8    18 0.935   1.035 0.673    2.5    18 0.908      -12.5
+ganzer Tag     80 20.0      10 2 Steine + BE5 (Nutzer)    1.2    15 1.027   0.966 0.436    1.0     5 0.251      -45.8
+ganzer Tag     80 20.0      20 2 Steine + BE5 (Nutzer)    0.5    10 0.448   0.917 0.861    0.3     9 0.227      -17.0
+ganzer Tag     80 20.0      50 2 Steine + BE5 (Nutzer)    0.1    20 1.479   0.701 0.257    0.1     0 0.000       -5.2
+ganzer Tag    100 25.0       5 2 Steine + BE5 (Nutzer)    1.6    20 0.927   0.946 0.564    1.6    15 0.461      -63.5
+ganzer Tag    100 25.0      10 2 Steine + BE5 (Nutzer)    0.6    16 1.101   0.914 0.327    0.4    15 0.579      -15.6
+ganzer Tag    100 25.0      20 2 Steine + BE5 (Nutzer)    0.2    15 0.490   0.819 0.782    0.1    22 2.177       11.4
+ganzer Tag    100 25.0      50 2 Steine + BE5 (Nutzer)    0.0    33 2.956   0.000 0.168    0.0    33 0.486       -1.7
+ganzer Tag    120 30.0       5 2 Steine + BE5 (Nutzer)    1.0    21 1.098   0.998 0.426    0.9    24 0.845      -12.7
+ganzer Tag    120 30.0      10 2 Steine + BE5 (Nutzer)    0.3    18 0.776   0.941 0.634    0.2    29 1.957       16.7
+ganzer Tag    120 30.0      20 2 Steine + BE5 (Nutzer)    0.1    29 1.213   0.667 0.287    0.1    50 3.016       11.7
+ganzer Tag    120 30.0      50 2 Steine + BE5 (Nutzer)    0.0    50 3.004   0.000 0.139    0.0    50 0.901       -0.2
+Optimiert (beste von 56): p 0.416 (Zufall-Bestwert Median 2.424) -> 120 L50 2 Steine + BE5 (Nutzer) PF_L 3.004 PF_T 0.901
+Varianten PF_L>1: 46% | PF_T>1: 21% | p<0,05: 0%
+
+===== Asien 18-24 =====
+NUTZER-REGEL (Stop 2 Steine, BE nach 5, Ziel Gegen-CHoCH):
+    Sitzung  Renko  Pkt  Laenge                    Stop  TpT_L  WR_L         PF_L  Zufall     p  TpT_T  WR_T  PF_T  PnL_T_Tag
+Asien 18-24     40 10.0       5 2 Steine + BE5 (Nutzer)    1.1    14 8.850000e-01   0.890 0.515    1.4    14 0.803       -9.0
+Asien 18-24     40 10.0      10 2 Steine + BE5 (Nutzer)    0.4     6 7.840000e-01   0.749 0.465    0.4     7 1.731        8.8
+Asien 18-24     40 10.0      20 2 Steine + BE5 (Nutzer)    0.2     5 1.160000e-01   0.099 0.495    0.1     0 0.000       -4.0
+Asien 18-24     40 10.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000000e+00   0.000 1.000    0.0     0 0.000       -1.3
+Asien 18-24     48 12.0       5 2 Steine + BE5 (Nutzer)    0.7    19 1.170000e+00   0.915 0.327    0.7     9 0.606      -11.3
+Asien 18-24     48 12.0      10 2 Steine + BE5 (Nutzer)    0.2     7 9.630000e-01   0.796 0.406    0.2    15 1.334        2.4
+Asien 18-24     48 12.0      20 2 Steine + BE5 (Nutzer)    0.1     7 1.880000e+00   0.000 0.228    0.1     0 0.000       -2.4
+Asien 18-24     48 12.0      50 2 Steine + BE5 (Nutzer)    0.0    33 1.271600e+01   0.000 0.020    0.0     0 0.000       -0.8
+Asien 18-24     56 14.0       5 2 Steine + BE5 (Nutzer)    0.4    12 9.590000e-01   0.795 0.376    0.5    13 0.566       -9.1
+Asien 18-24     56 14.0      10 2 Steine + BE5 (Nutzer)    0.1     6 1.132000e+00   0.523 0.356    0.1     0 0.000       -4.6
+Asien 18-24     56 14.0      20 2 Steine + BE5 (Nutzer)    0.0    17 2.727000e+00   0.000 0.099    0.0     0 0.000       -1.0
+Asien 18-24     56 14.0      50 2 Steine + BE5 (Nutzer)    0.0   100 6.455000e+11   0.000 0.010    0.0     0 0.000        0.0
+Asien 18-24     64 16.0       5 2 Steine + BE5 (Nutzer)    0.2    10 8.410000e-01   0.736 0.475    0.3    12 0.890       -1.4
+Asien 18-24     64 16.0      10 2 Steine + BE5 (Nutzer)    0.1    20 2.635000e+00   0.229 0.238    0.1     0 0.000       -3.1
+Asien 18-24     64 16.0      20 2 Steine + BE5 (Nutzer)    0.0    25 4.781000e+00   0.000 0.069    0.0     0 0.000       -2.1
+Asien 18-24     64 16.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000000e+00   0.000 1.000    0.0     0 0.000        0.0
+Asien 18-24     80 20.0       5 2 Steine + BE5 (Nutzer)    0.1    12 1.407000e+00   0.824 0.337    0.1    12 0.629       -1.5
+Asien 18-24     80 20.0      10 2 Steine + BE5 (Nutzer)    0.0    17 2.657000e+00   0.000 0.168    0.0     0 0.000       -1.3
+Asien 18-24     80 20.0      20 2 Steine + BE5 (Nutzer)    0.0   100 6.575000e+11   0.000 0.010    0.0     0 0.000       -2.6
+Asien 18-24     80 20.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000000e+00   0.000 1.000    0.0     0 0.000        0.0
+Asien 18-24    100 25.0       5 2 Steine + BE5 (Nutzer)    0.1    38 2.706000e+00   0.000 0.139    0.1     0 0.000       -6.5
+Asien 18-24    100 25.0      10 2 Steine + BE5 (Nutzer)    0.0    33 6.092000e+00   0.000 0.050    0.0     0 0.000       -3.2
+Asien 18-24    100 25.0      20 2 Steine + BE5 (Nutzer)    0.0     0 0.000000e+00   0.000 1.000    0.0     0 0.000        0.0
+Asien 18-24    100 25.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000000e+00   0.000 1.000    0.0     0 0.000        0.0
+Asien 18-24    120 30.0       5 2 Steine + BE5 (Nutzer)    0.0    33 5.183000e+00   0.000 0.109    0.0     0 0.000       -3.9
+Asien 18-24    120 30.0      10 2 Steine + BE5 (Nutzer)    0.0   100 6.375000e+11   0.000 0.010    0.0     0 0.000       -1.9
+Asien 18-24    120 30.0      20 2 Steine + BE5 (Nutzer)    0.0     0 0.000000e+00   0.000 1.000    0.0     0 0.000        0.0
+Asien 18-24    120 30.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000000e+00   0.000 1.000    0.0     0 0.000        0.0
+Optimiert (beste von 56): p 0.139 (Zufall-Bestwert Median 4.112) -> 80 L20 2 Steine + BE5 (Nutzer) PF_L 657500000000.0 PF_T 0.0
+Varianten PF_L>1: 55% | PF_T>1: 9% | p<0,05: 14%
+
+===== London 0-9:30 =====
+NUTZER-REGEL (Stop 2 Steine, BE nach 5, Ziel Gegen-CHoCH):
+      Sitzung  Renko  Pkt  Laenge                    Stop  TpT_L  WR_L  PF_L  Zufall     p  TpT_T  WR_T  PF_T  PnL_T_Tag
+London 0-9:30     40 10.0       5 2 Steine + BE5 (Nutzer)    3.3    14 0.921   0.897 0.446    3.4    17 1.234       21.6
+London 0-9:30     40 10.0      10 2 Steine + BE5 (Nutzer)    1.5    10 0.580   0.985 0.921    1.5    12 1.411       16.8
+London 0-9:30     40 10.0      20 2 Steine + BE5 (Nutzer)    0.8     3 0.238   0.988 0.921    0.6     3 0.420       -8.3
+London 0-9:30     40 10.0      50 2 Steine + BE5 (Nutzer)    0.2     4 0.066   0.493 0.624    0.2     0 0.000       -4.7
+London 0-9:30     48 12.0       5 2 Steine + BE5 (Nutzer)    2.2    13 0.719   0.979 0.911    2.2    21 1.105        7.5
+London 0-9:30     48 12.0      10 2 Steine + BE5 (Nutzer)    1.0     4 0.339   0.936 0.960    0.9    11 2.047       28.4
+London 0-9:30     48 12.0      20 2 Steine + BE5 (Nutzer)    0.4     4 0.276   0.996 0.842    0.4     8 0.727       -3.7
+London 0-9:30     48 12.0      50 2 Steine + BE5 (Nutzer)    0.1     0 0.000   0.000 1.000    0.1     0 0.000       -2.4
+London 0-9:30     56 14.0       5 2 Steine + BE5 (Nutzer)    1.5    13 0.495   0.979 0.970    1.7    19 1.856       52.2
+London 0-9:30     56 14.0      10 2 Steine + BE5 (Nutzer)    0.7     5 0.141   1.077 0.970    0.6     8 0.672       -6.7
+London 0-9:30     56 14.0      20 2 Steine + BE5 (Nutzer)    0.2     9 0.211   1.288 0.812    0.2     0 0.000       -8.3
+London 0-9:30     56 14.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000   0.000 1.000    0.0     0 0.000       -0.9
+London 0-9:30     64 16.0       5 2 Steine + BE5 (Nutzer)    1.1    10 0.695   1.035 0.851    1.0    20 1.598       26.3
+London 0-9:30     64 16.0      10 2 Steine + BE5 (Nutzer)    0.4     7 0.306   1.164 0.901    0.4     7 0.400      -11.3
+London 0-9:30     64 16.0      20 2 Steine + BE5 (Nutzer)    0.1     0 0.000   0.415 1.000    0.1     0 0.000       -4.3
+London 0-9:30     64 16.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000   0.000 1.000    0.0     0 0.000       -1.1
+London 0-9:30     80 20.0       5 2 Steine + BE5 (Nutzer)    0.7     7 0.212   1.066 1.000    0.6    25 1.960       28.7
+London 0-9:30     80 20.0      10 2 Steine + BE5 (Nutzer)    0.2     4 0.021   0.956 0.881    0.2     8 0.362       -6.7
+London 0-9:30     80 20.0      20 2 Steine + BE5 (Nutzer)    0.0     0 0.000   0.000 1.000    0.0    50 2.920        2.5
+London 0-9:30     80 20.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000   0.000 1.000    0.0     0 0.000        0.0
+London 0-9:30    100 25.0       5 2 Steine + BE5 (Nutzer)    0.2     6 0.093   1.078 0.950    0.3    24 0.682       -7.7
+London 0-9:30    100 25.0      10 2 Steine + BE5 (Nutzer)    0.1     0 0.000   0.114 1.000    0.1    25 0.648       -1.7
+London 0-9:30    100 25.0      20 2 Steine + BE5 (Nutzer)    0.0     0 0.000   0.000 1.000    0.0    50 4.330        5.4
+London 0-9:30    100 25.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000   0.000 1.000    0.0     0 0.000        0.0
+London 0-9:30    120 30.0       5 2 Steine + BE5 (Nutzer)    0.1     0 0.000   0.981 1.000    0.2    27 1.251        3.9
+London 0-9:30    120 30.0      10 2 Steine + BE5 (Nutzer)    0.0     0 0.000   0.000 1.000    0.0    50 3.700        5.2
+London 0-9:30    120 30.0      20 2 Steine + BE5 (Nutzer)    0.0     0 0.000   0.000 1.000    0.0     0 0.000        0.0
+London 0-9:30    120 30.0      50 2 Steine + BE5 (Nutzer)    0.0     0 0.000   0.000 1.000    0.0     0 0.000        0.0
+Optimiert (beste von 56): p 0.990 (Zufall-Bestwert Median 3.989) -> 40 L5 2 Steine ohne BE PF_L 0.987 PF_T 1.27
+Varianten PF_L>1: 0% | PF_T>1: 46% | p<0,05: 0%
+
+===== NY 9:30-16 =====
+NUTZER-REGEL (Stop 2 Steine, BE nach 5, Ziel Gegen-CHoCH):
+   Sitzung  Renko  Pkt  Laenge                    Stop  TpT_L  WR_L  PF_L  Zufall     p  TpT_T  WR_T  PF_T  PnL_T_Tag
+NY 9:30-16     40 10.0       5 2 Steine + BE5 (Nutzer)    9.2    15 0.845   0.966 0.802    8.4    15 0.771      -59.5
+NY 9:30-16     40 10.0      10 2 Steine + BE5 (Nutzer)    4.6    10 0.908   0.957 0.614    3.5    14 0.634      -39.9
+NY 9:30-16     40 10.0      20 2 Steine + BE5 (Nutzer)    2.5    12 1.369   0.938 0.079    2.1    14 0.942       -3.3
+NY 9:30-16     40 10.0      50 2 Steine + BE5 (Nutzer)    0.9     7 1.451   0.869 0.168    0.8     2 0.009      -24.9
+NY 9:30-16     48 12.0       5 2 Steine + BE5 (Nutzer)    6.4    14 0.794   0.972 0.911    5.4    14 0.721      -57.2
+NY 9:30-16     48 12.0      10 2 Steine + BE5 (Nutzer)    3.2    14 1.279   0.954 0.040    2.6    15 0.825      -16.1
+NY 9:30-16     48 12.0      20 2 Steine + BE5 (Nutzer)    1.7    14 1.369   0.944 0.079    1.4     9 0.686      -15.9
+NY 9:30-16     48 12.0      50 2 Steine + BE5 (Nutzer)    0.6     9 1.785   0.844 0.089    0.4     0 0.000      -14.7
+NY 9:30-16     56 14.0       5 2 Steine + BE5 (Nutzer)    4.6    16 1.033   0.946 0.307    3.6    12 0.537      -74.2
+NY 9:30-16     56 14.0      10 2 Steine + BE5 (Nutzer)    2.3    15 1.030   0.920 0.376    2.0    15 0.762      -19.1
+NY 9:30-16     56 14.0      20 2 Steine + BE5 (Nutzer)    1.1    13 1.171   0.955 0.287    0.9     5 0.182      -32.1
+NY 9:30-16     56 14.0      50 2 Steine + BE5 (Nutzer)    0.4     9 0.964   0.914 0.446    0.3     0 0.000      -11.1
+NY 9:30-16     64 16.0       5 2 Steine + BE5 (Nutzer)    3.5    19 1.072   0.983 0.267    2.9    19 0.847      -20.9
+NY 9:30-16     64 16.0      10 2 Steine + BE5 (Nutzer)    1.7    14 1.096   0.942 0.287    1.4    10 0.312      -46.4
+NY 9:30-16     64 16.0      20 2 Steine + BE5 (Nutzer)    0.8     8 1.273   0.905 0.218    0.7     5 0.170      -27.6
+NY 9:30-16     64 16.0      50 2 Steine + BE5 (Nutzer)    0.2    12 0.617   0.851 0.653    0.1     0 0.000       -7.3
+NY 9:30-16     80 20.0       5 2 Steine + BE5 (Nutzer)    2.1    22 1.173   0.966 0.198    1.8    17 0.613      -39.7
+NY 9:30-16     80 20.0      10 2 Steine + BE5 (Nutzer)    0.9    18 1.227   0.986 0.178    0.7     4 0.235      -37.9
+NY 9:30-16     80 20.0      20 2 Steine + BE5 (Nutzer)    0.4     9 0.313   0.917 0.960    0.3     6 0.068      -16.9
+NY 9:30-16     80 20.0      50 2 Steine + BE5 (Nutzer)    0.1    20 1.479   0.729 0.277    0.1     0 0.000       -5.2
+NY 9:30-16    100 25.0       5 2 Steine + BE5 (Nutzer)    1.3    22 1.042   0.975 0.327    1.2    14 0.433      -49.3
+NY 9:30-16    100 25.0      10 2 Steine + BE5 (Nutzer)    0.5    17 1.133   0.897 0.287    0.3    14 0.632      -10.7
+NY 9:30-16    100 25.0      20 2 Steine + BE5 (Nutzer)    0.2    16 0.519   0.830 0.733    0.1    14 1.748        6.0
+NY 9:30-16    100 25.0      50 2 Steine + BE5 (Nutzer)    0.0    33 2.956   0.000 0.168    0.0    33 0.486       -1.7
+NY 9:30-16    120 30.0       5 2 Steine + BE5 (Nutzer)    0.8    24 1.263   0.972 0.198    0.7    24 0.797      -12.7
+NY 9:30-16    120 30.0      10 2 Steine + BE5 (Nutzer)    0.3    16 0.644   0.925 0.733    0.2    27 1.988       13.4
+NY 9:30-16    120 30.0      20 2 Steine + BE5 (Nutzer)    0.1    29 1.213   0.673 0.287    0.1    50 3.016       11.7
+NY 9:30-16    120 30.0      50 2 Steine + BE5 (Nutzer)    0.0    50 3.004   0.000 0.139    0.0    50 0.901       -0.2
+Optimiert (beste von 56): p 0.396 (Zufall-Bestwert Median 2.392) -> 120 L50 2 Steine + BE5 (Nutzer) PF_L 3.004 PF_T 0.901
+Varianten PF_L>1: 70% | PF_T>1: 16% | p<0,05: 2%
+
+=== Kennzahlen (ganzer Zeitraum, 1 MNQ) ===
+                                        Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+   ganzer Tag Renko 40 L5 2 Steine + BE5 (Nutzer) 2026-01 bis 2026-09    2537          13.42     15%          0.87              -3.9       -51.9                3                52        1548              -1215                    5                 2146                    11         -13872
+   ganzer Tag Renko 64 L5 2 Steine + BE5 (Nutzer) 2026-01 bis 2026-09     869           4.60     17%          0.99              -0.4        -1.8                5                19        2146               -862                    5                 2654                     9          -4162
+ ganzer Tag Renko 120 L50 2 Steine + BE5 (Nutzer) 2026-06 bis 2026-07       4           0.02     50%          1.95              57.9         1.2                1                 1         365               -122                    1                  365                     1           -122
+  Asien 18-24 Renko 40 L5 2 Steine + BE5 (Nutzer) 2026-01 bis 2026-09     228           1.21     14%          0.85              -4.6        -5.5                2                32         615               -563                    3                 1079                    12          -1257
+  Asien 18-24 Renko 64 L5 2 Steine + BE5 (Nutzer) 2026-01 bis 2026-09      47           0.25     11%          0.86              -7.0        -1.7                1                10         924               -328                    1                  924                    11           -688
+ Asien 18-24 Renko 80 L20 2 Steine + BE5 (Nutzer) 2026-04 bis 2026-07       3           0.02     33%          4.03             164.8         2.6                1                 2         658                -82                    1                  658                     2           -163
+London 0-9:30 Renko 40 L5 2 Steine + BE5 (Nutzer) 2026-01 bis 2026-09     623           3.30     15%          1.02               0.6         2.1                3                30        1218               -415                    5                 1516                    11          -3718
+       London 0-9:30 Renko 40 L5 2 Steine ohne BE 2026-01 bis 2026-09     623           3.30     19%          1.08               2.6         8.6                3                26        1218               -415                    5                 2524                    12          -2866
+London 0-9:30 Renko 64 L5 2 Steine + BE5 (Nutzer) 2026-01 bis 2026-09     200           1.06     14%          0.98              -1.0        -1.0                3                21        1051               -329                    3                 1051                    10          -2848
+   NY 9:30-16 Renko 40 L5 2 Steine + BE5 (Nutzer) 2026-01 bis 2026-09    1686           8.92     15%          0.82              -5.4       -48.4                3                33        1598               -750                    5                 1936                    20         -11518
+   NY 9:30-16 Renko 64 L5 2 Steine + BE5 (Nutzer) 2026-01 bis 2026-09     622           3.29     19%          1.01               0.3         0.9                5                17        1974               -731                    5                 1974                    11          -3060
+ NY 9:30-16 Renko 120 L50 2 Steine + BE5 (Nutzer) 2026-06 bis 2026-07       4           0.02     50%          1.95              57.9         1.2                1                 1         365               -122                    1                  365                     1           -122
+FERTIG 0

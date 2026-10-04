@@ -909,3 +909,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Kein Bestehen: optimiert p 0,65 (ganzer Tag), 0,45 (NY), 0,74 (Asien), 1,00 (London); Test-PF nur bei 34 % der Varianten > 1.
 - Winrate 5-16 %, Verlustserien 23-92 Trades. Einzelne "gute" Zeilen (NY 5 Pkt L50: PF 2,1 Lernen, 1,09 Test) kommen von wenigen Ausreissertagen (bester Tag 3.790 $) = Mehrfachtest-Zufall.
 - Nutzer-Standard (5 Pkt, L5, ganzer Tag): 17,5 Trades/Tag, PF 0,85, -43 $/Tag je MNQ.
+
+## Lektion 113 (04.10.2026) – dieselbe CHoCH-Regel auf Tick-Renko 40-120 Ticks, ganzer Tag (r391)
+- Kein Bestehen: optimiert p 0,42 (ganzer Tag), 0,40 (NY), 0,99 (London); Test-PF > 1 nur bei 16-46 % der Varianten.
+- Asien "p 0,01"-Zeilen sind Artefakte: 1-2 Trades ohne Verlust im Lernzeitraum (PF unendlich), im Test 0 Trades.
+- Renko 40 L5: 13,4 Trades/Tag, Winrate 15 %, PF 0,87, -52 $/Tag je MNQ. Renko 64 L5: PF 0,99. Gleiches Bild wie r392 (1-Min-Renko).
