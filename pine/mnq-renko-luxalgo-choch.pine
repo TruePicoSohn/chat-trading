@@ -4,7 +4,9 @@
 strategy("MNQ Renko CHoCH", overlay = true, default_qty_type = strategy.fixed, default_qty_value = 1,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1)
 
-int   kontrakte  = input.int(1, "Kontrakte", minval = 1)
+string groesse    = input.string("Feste Kontrakte", "Positionsgroesse", options = ["Feste Kontrakte", "% Risiko vom Kapital", "% vom Kapital (Positionswert)"])
+int   kontrakte  = input.int(1, "Kontrakte (bei Feste Kontrakte)", minval = 1)
+float prozent    = input.float(1.0, "Prozent (bei % Risiko / % vom Kapital)", minval = 0.01, step = 0.1)
 int   laenge     = input.int(5, "Struktur-Laenge (LuxAlgo: 5 Internal, 50 Swing)", minval = 2)
 float stopSteine = input.float(2.0, "Stop (Steine)")
 float beSteine   = input.float(5.0, "Break-even nach (Steine)")
@@ -46,10 +48,16 @@ if not botX and close < bot and close[1] >= bot
         signal := -1
     bias := -1
 
+// Kontrakte: fest | Verlust am Stop = Prozent vom Kapital | Positionswert = Prozent vom Kapital (mind. 1)
+float einsatz = strategy.equity * prozent / 100
+float riskJeK = stopSteine * box * syminfo.pointvalue
+float wertJeK = close * syminfo.pointvalue
+int menge = groesse == "Feste Kontrakte" ? kontrakte : groesse == "% Risiko vom Kapital" ? math.max(1, math.floor(einsatz / riskJeK)) : math.max(1, math.floor(einsatz / wertJeK))
+
 if signal == 1
-    strategy.entry("Long", strategy.long, qty = kontrakte)
+    strategy.entry("Long", strategy.long, qty = menge)
 if signal == -1
-    strategy.entry("Short", strategy.short, qty = kontrakte)
+    strategy.entry("Short", strategy.short, qty = menge)
 
 var float stopLvl = na
 var float boxE = na
