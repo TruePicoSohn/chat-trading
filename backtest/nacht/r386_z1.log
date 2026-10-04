@@ -1,0 +1,11 @@
+MIN_Z 1 | Tage 185 2026-01-05 .. 2026-09-24 | Trades 136
+Setup  Trades  Trades_je_Tag Winrate   PF  Schnitt_R  Summe_R  PnL_je_Tag_1MNQ
+   S1       0            NaN     NaN  NaN        NaN      NaN              NaN
+   S2      45           0.24     13% 0.53      -0.27    -12.1             -3.5
+   S3       0            NaN     NaN  NaN        NaN      NaN              NaN
+   S4      68           0.37     19% 1.14       0.19     12.7              0.9
+   S5      23           0.12     43% 1.39      -0.07     -1.6              2.3
+ ALLE     136           0.74     21% 0.99      -0.01     -1.0             -0.2
+
+                  Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+Winkler S1-S5 gesamt, 1 MNQ 2026-01 bis 2026-09     136           0.74     21%          0.99              -0.3        -0.2                3                19         426               -200                    3                  659                    15          -1439
