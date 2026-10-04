@@ -28,7 +28,7 @@ def choch_handel2(px, mi, basis, box, L, sl_m, be_st, t0, t1):
         if mi[i] >= t1: break
         if pend != 0:                                                     # Order aus dem Signal der Vorkerze, naechster Tick
             if pos == -pend: out[k] = (p - pos * TK - e) * pos; em[k] = e_m; k += 1; pos = 0
-            if pos == 0 and mi[i] >= t0: pos = pend; e = p + pend * TK; e_m = mi[i]; stp = e - pend * 2 * box
+            if pos == 0 and mi[i] >= t0: pos = pend; e = p + pend * TK; e_m = mi[i]; stp = e - pend * 2 * box if sl_m == 1 else e - pend * 1e9   # sl_m 2: kein Anfangsstop, nur Break-even
             pend = 0
         if pos != 0 and be_st > 0 and (p - e) * pos >= be_st * box: stp = max(stp, e) if pos == 1 else min(stp, e)
         if pos != 0 and sl_m > 0 and ((pos == 1 and p <= stp) or (pos == -1 and p >= stp)):
