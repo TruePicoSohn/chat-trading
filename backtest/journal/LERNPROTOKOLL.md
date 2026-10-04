@@ -929,3 +929,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 117 (04.10.2026) – Nutzer-Regel CHoCH-Wende ohne Stop, BE nach 5 Steinen (r395-r397, echte Fuellung, 1-Min-Renko)
 - Optimiert nicht bestanden: p 0,88 (ganzer Tag), 0,84 (NY). Box 10 L10 ganzer Tag: Lernen PF 1,01 (Gewinn nur im Testzeitraum Jul-Sep, PF 1,79).
 - Einzig auffaellig: NY 9:30-16, Box 10 L10, BE5: Lernen PF 1,32 (Einzel-p 0,05), Test PF 1,61, gesamt 1,9 Trades/Tag, WR 28 %, PF 1,38, +40 $/Tag je MNQ, schlechtester Tag -1.202 $. Nach Mehrfachtest kein Beweis -> nur Paper-Vorwaertstest.
+
+## Lektion 118 (04.10.2026) – TradingView-Export des Nutzers nachgerechnet (r398)
+- Export: Renko Traditional 3, L5, Stop 2, BE5, 13.-24.09.: 259 Trades, PF 3,95, +12,4 Pkt/Trade.
+- Nachbau mit TradingView-Fuellung trifft das (PF 4,05, +12,8 Pkt/Trade; 171/259 Einstiege gefunden, 112 exakt gleicher Preis) -> Nachbau stimmt.
+- Gleiche Signale mit echter Fuellung: PF 0,90, Winrate 6 %, -0,07 Pkt/Trade, -246 $ statt +5.324 $ je 1 MNQ. Der gesamte TradingView-Gewinn ist Fuellungs-Artefakt.
