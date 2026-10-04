@@ -924,3 +924,4 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 
 ## Lektion 116 (04.10.2026) – Limit-Order auf den TradingView-Steinpreis (r394)
 - Limit auf Schluss des CHoCH-Steins: 89-95 % gefuellt, PF trotzdem 0,71-1,20 (meist < 1), gleich schlecht wie Market. Gefuellt wird gerade dann, wenn der Kurs zurueckkommt (negative Auswahl). Der TradingView-Preis ist live nicht erreichbar, ausser der Kurs kehrt um.
+- Beispiel 15.07.2026, Box 5, L5, NY: bei allen 12 Signalen lag der echte Kurs beim Signal 1,5-15,5 Pkt (Schnitt ~7,6) schlechter als der TradingView-Steinpreis.
