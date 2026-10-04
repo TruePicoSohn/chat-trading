@@ -10,3 +10,4 @@ WALK-FORWARD London: PF 1.077 | 8.2 Trades/Tag | Winrate 60% | +14.4 $/Tag je MN
             Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
 London WF CHoCH+Limit 2026-04 bis 2026-09    1034           8.21     60%          1.08               1.8        14.4               17                 7         472               -336                    4                  604                     6           -638
 Zufallslaeufe: 0 fertig aus Speicher, 100 offen
+NEUSTART 23:05 UTC nach Container-Neustart
