@@ -1,10 +1,10 @@
 # Runde 381: Nutzer "nach wie vielen Punkten formt sich ein Renko-Stein? – in dieser Matrix rumbasteln".
-# Bisher klassisch: Fortsetzung 1 Stein, Umkehr 2 Steine. Jetzt Umkehr-Faktor rv = 1 / 1,5 / 2 / 3 / 4 x Steingroesse, Steine 4/6/12/16/24/32 Ticks.
+# Bisher klassisch: Fortsetzung 1 Stein, Umkehr 2 Steine. Jetzt Umkehr-Faktor rv = 1 / 1,5 / 2 / 3 / 4 x Steingroesse, Steine 4/6/12/16/24/32/40/48 Ticks (40 = 10 Pkt, Nutzerwunsch).
 # Strategie = London-Familie (Limit-Ruecksetzer im Zickzack-Trend, Stop unter Swing, Ziel z Steine). Pruefung wie r379: Lernen 2/3, In-Sample-Permutation (N=100),
 # Walk-Forward (3 Monate, monatlich), WF-Permutation (N=100, wenn IS p < 0,05). Zusaetzlich Matrix Steingroesse x Umkehr (Median PF Lernen/Test).
 import sys, itertools, time; sys.argv = ["x"]
 exec(open("nacht/r370.py").read().split("\nif __name__ == ")[0].split("BOX = (")[0]); exec(open("nacht/r381_maschine.py").read())
-GRID = list(itertools.product((4, 6, 12, 16, 24, 32), (1.0, 1.5, 2.0, 3.0, 4.0), (5, 6), ((0, 0.0), (2, 3.0)), (2, 4)))
+GRID = list(itertools.product((4, 6, 12, 16, 24, 32, 40, 48), (1.0, 1.5, 2.0, 3.0, 4.0), (5, 6), ((0, 0.0), (2, 3.0)), (2, 4)))
 DATA = []
 def tag_grid(px, ts, te): return [(maschine_r(px, ts, b, rv, zz, em, rr, z, 0, 1, 1, te)[:, 0] - 0.5) * 2 for b, rv, zz, (em, rr), z in GRID]
 def perm(px, ts, rng):
