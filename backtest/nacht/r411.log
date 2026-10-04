@@ -1,3 +1,31 @@
 START 23:29 UTC
 Tage 189 | Lernen 126
 Zufallslaeufe: 0 fertig aus Speicher, 100 offen
+                                   Variante  Trades_Tag  PF_L  Zufall     p  PF_T  PnL_Tag
+    Box 15 L10 Versatz +1 Stop 3 ganzer Tag         0.8 2.379   0.852 0.040 1.025     46.2
+     Box 15 L5 Versatz +1 Stop 3 ganzer Tag         1.4 1.628   1.043 0.079 1.115     43.9
+   Box 15 L5 Versatz +1 Stop 3 Asien+London         0.5 1.554   0.802 0.168 1.523     11.8
+  Box 15 L10 Versatz +0.5 Stop 3 ganzer Tag         1.5 1.408   0.946 0.139 1.361     34.7
+    Box 12 L10 Versatz +1 Stop 3 ganzer Tag         1.7 1.177   1.043 0.356 0.649      3.8
+   Box 12 L5 Versatz +1 Stop 3 Asien+London         0.8 1.125   0.979 0.406 1.782     10.8
+ Box 15 L5 Versatz +0.5 Stop 3 Asien+London         1.0 1.117   0.954 0.327 1.317      8.9
+     Box 12 L5 Versatz +1 Stop 3 ganzer Tag         2.3 1.097   0.990 0.317 0.984      8.0
+    Box 10 L10 Versatz +1 Stop 3 ganzer Tag         2.3 1.095   0.985 0.366 0.411     -7.0
+     Box 10 L5 Versatz +1 Stop 3 ganzer Tag         3.7 1.084   0.969 0.267 1.364     24.9
+   Box 12 L5 Versatz +0.5 Stop 3 ganzer Tag         4.4 1.056   0.995 0.347 0.887      1.5
+ Box 12 L5 Versatz +0.5 Stop 3 Asien+London         1.7 1.055   0.969 0.396 1.470     12.3
+  Box 12 L10 Versatz +0.5 Stop 3 ganzer Tag         2.6 1.045   1.062 0.515 0.720     -6.0
+   Box 15 L5 Versatz +0.5 Stop 3 ganzer Tag         2.8 1.045   1.058 0.535 0.740     -5.8
+   Box 10 L5 Versatz +0.5 Stop 3 ganzer Tag         6.4 0.993   0.988 0.485 1.113      7.7
+   Box 10 L5 Versatz +1 Stop 3 Asien+London         1.2 0.990   0.907 0.446 0.967     -0.8
+Box 15 L10 Versatz +0.5 Stop 3 Asien+London         0.6 0.983   0.908 0.465 2.285     10.0
+  Box 15 L10 Versatz +1 Stop 3 Asien+London         0.3 0.955   0.652 0.376 2.452      4.4
+  Box 10 L10 Versatz +0.5 Stop 3 ganzer Tag         3.6 0.888   0.985 0.663 1.186     -4.5
+ Box 10 L5 Versatz +0.5 Stop 3 Asien+London         2.5 0.878   1.015 0.703 0.965     -7.9
+  Box 12 L10 Versatz +1 Stop 3 Asien+London         0.6 0.738   0.916 0.644 1.704     -1.0
+  Box 10 L10 Versatz +1 Stop 3 Asien+London         0.8 0.679   0.815 0.594 0.805     -8.3
+Box 10 L10 Versatz +0.5 Stop 3 Asien+London         1.4 0.562   0.896 0.851 1.419    -10.3
+Box 12 L10 Versatz +0.5 Stop 3 Asien+London         1.0 0.543   0.862 0.851 1.582     -8.4
+
+OPTIMIERT: Box 15 L10 Versatz +1 Stop 3 ganzer Tag PF_L 2.379 PF_T 1.025 -> p 0.188 (Zufall-Bestwert Median 1.715) nicht bestanden
+FERTIG 0

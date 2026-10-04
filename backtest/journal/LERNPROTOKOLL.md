@@ -967,3 +967,6 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 126 (05.10.2026) – EIGENER FEHLER gefunden: Stop-Order-Fuellung bei Kurssprung (r409/r410)
 - Fuellung war zum Orderpreis, auch wenn der Kurs darueber sprang (Sessionstart 18:00, Wochenende) -> zu gut. Jetzt max(Kurs, Order).
 - Korrigiert: r409 Stop-Order auf der Grenze PF 0,85-0,89 (vorher faelschlich 1,00-1,05). r410: Versatz +1 Box hilft: z.B. Box 15 L5 +1 Stop 3 ganzer Tag PF 1,53 (L 1,59/T 1,33, 1,4 Trades/Tag, +46 $/Tag); 23 von 96 in beiden > 1. Zufallstest r411.
+
+## Lektion 127 (05.10.2026) – r411 Zufallstest Stop-Order mit Versatz
+- Nicht bestanden: beste Box 15 L10 +1 Box Stop 3 ganzer Tag PF_L 2,38 / PF_T 1,03, p 0,19 (Zufall-Bestwert Median 1,72; nur 0,8 Trades/Tag). Box 15 L5 +1: PF_L 1,63 (Einzel-p 0,08), PF_T 1,12, 1,4 Trades/Tag, +44 $/Tag.
