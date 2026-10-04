@@ -903,3 +903,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
   → **Lektion 111: Stop-und-Wende am Kerzen-Docht vervielfacht Trades und Kosten, ohne Vorteil – der Docht ist im Rauschen.**
 
 - 04.10.2026 Nutzer: Asien und London fuer Renko-CHoCH-Tests wieder ausdruecklich erlaubt ("ueber den ganzen tag nicht nur ny auch asia und london"). ORB/IB/Winkler pausiert, Renko hat Vorrang.
+
+## Lektion 112 (04.10.2026) – LuxAlgo-CHoCH auf Renko (1-Min-Basis wie TradingView), Stop 2 Steine, BE 5, Ziel Gegen-CHoCH (r392)
+- 56 Varianten (Box 5/8/10/12/15/20 Pkt + ATR Vortag, Laenge 5/10/20/50, mit/ohne BE) x 4 Sitzungen, 189 Tage, Zufallstest N=100.
+- Kein Bestehen: optimiert p 0,65 (ganzer Tag), 0,45 (NY), 0,74 (Asien), 1,00 (London); Test-PF nur bei 34 % der Varianten > 1.
+- Winrate 5-16 %, Verlustserien 23-92 Trades. Einzelne "gute" Zeilen (NY 5 Pkt L50: PF 2,1 Lernen, 1,09 Test) kommen von wenigen Ausreissertagen (bester Tag 3.790 $) = Mehrfachtest-Zufall.
+- Nutzer-Standard (5 Pkt, L5, ganzer Tag): 17,5 Trades/Tag, PF 0,85, -43 $/Tag je MNQ.
