@@ -934,3 +934,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Export: Renko Traditional 3, L5, Stop 2, BE5, 13.-24.09.: 259 Trades, PF 3,95, +12,4 Pkt/Trade.
 - Nachbau mit TradingView-Fuellung trifft das (PF 4,05, +12,8 Pkt/Trade; 171/259 Einstiege gefunden, 112 exakt gleicher Preis) -> Nachbau stimmt.
 - Gleiche Signale mit echter Fuellung: PF 0,90, Winrate 6 %, -0,07 Pkt/Trade, -246 $ statt +5.324 $ je 1 MNQ. Der gesamte TradingView-Gewinn ist Fuellungs-Artefakt.
+
+## Lektion 119 (04.10.2026) – Fehlersuche im Nachbau (r399)
+- Gefundener Fehler im VERGLEICH: Nutzer-Chart ist B-ADJ (rueckwaerts angepasst), unsere Ticks nicht -> vor dem Roll 16.09. Preise ~250-285 Pkt versetzt -> Fehlpaare. Bereinigt: 120 gepaarte Trades.
+- Einstieg echt im Schnitt 6,3 Pkt (Median 4,75) schlechter als TV-Steinpreis, NIE besser (0 %): bei Long schliesst der Stein erst, wenn der Minutenschluss >= Steinpreis ist -> echter Kurs zwangslaeufig >= TV-Preis. Kein Programmierfehler, sondern Mechanik.
+- Auf diesen 120 Trades: TV +10,4 Pkt/Trade, echt +2,0 Pkt/Trade (alle 217 Nachbau-Trades: -0,07).
