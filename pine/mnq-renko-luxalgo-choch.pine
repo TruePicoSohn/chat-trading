@@ -4,6 +4,7 @@
 strategy("MNQ Renko CHoCH", overlay = true, default_qty_type = strategy.fixed, default_qty_value = 1,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1)
 
+int   kontrakte  = input.int(1, "Kontrakte", minval = 1)
 int   laenge     = input.int(5, "Struktur-Laenge (LuxAlgo: 5 Internal, 50 Swing)", minval = 2)
 float stopSteine = input.float(2.0, "Stop (Steine)")
 float beSteine   = input.float(5.0, "Break-even nach (Steine)")
@@ -46,9 +47,9 @@ if not botX and close < bot and close[1] >= bot
     bias := -1
 
 if signal == 1
-    strategy.entry("Long", strategy.long)
+    strategy.entry("Long", strategy.long, qty = kontrakte)
 if signal == -1
-    strategy.entry("Short", strategy.short)
+    strategy.entry("Short", strategy.short, qty = kontrakte)
 
 var float stopLvl = na
 var float boxE = na
