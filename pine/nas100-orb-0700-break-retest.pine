@@ -5,7 +5,7 @@
 //
 //  Regeln:
 //   1) Range = Hoch/Tief 07:00-07:30 New York.
-//   2) Break = erste 5-Minuten-Kerze (Standard, umschaltbar auf 1 Minute) ab 07:30, die UEBER dem Range-Hoch (Long) bzw. UNTER dem
+//   2) Break = erste 5-Minuten-Kerze (Standard, umschaltbar auf 15 Minuten / 1 Minute) ab 07:30, die UEBER dem Range-Hoch (Long) bzw. UNTER dem
 //      Range-Tief (Short) SCHLIESST. Auf dem 1m-Chart ist das der Schluss der letzten 1m-Kerze jedes 5m-Blocks (07:34, 07:39, ...).
 //      Nur der erste Break des Tages zaehlt.
 //   3) Retest = Kurs beruehrt die gebrochene Kante wieder, innerhalb von "Retest-Fenster" Minuten.
@@ -36,7 +36,7 @@ strategy("NAS100 ORB 7:00 Break & Retest", overlay = true,
 // === EINSTELLUNGEN ===
 string tz          = input.string("America/New_York", "Zeitzone")
 string rangeSess   = input.session("0700-0730", "Range (NY)")
-string breakTF     = input.string("5 Minuten", "Break-Kerze", options = ["5 Minuten", "1 Minute"])
+string breakTF     = input.string("5 Minuten", "Break-Kerze", options = ["5 Minuten", "15 Minuten", "1 Minute"])
 int    retestMin   = input.int(60, "Retest-Fenster (Minuten nach dem Break)", minval = 1)
 string einMode     = input.string("Bestaetigung", "Einstieg", options = ["Bestaetigung", "Limit", "Direkt beim Break"])
 string stopMode    = input.string("Retest-Extrem", "Stop", options = ["Retest-Extrem", "Range-Mitte", "Gegenseite"])
@@ -60,9 +60,9 @@ int  nyDatum   = year(time, tz) * 10000 + month(time, tz) * 100 + dayofmonth(tim
 bool neuerTag  = nyDatum != nyDatum[1]
 bool vorLetztem = nyMin < letzterEinH * 60
 bool ausZeit   = nyMin >= ausH * 60
-bool breakKerze = breakTF == "1 Minute" or nyMin % 5 == 4      // Schluss einer 5m-Kerze
-float bkHoch = breakTF == "1 Minute" ? high : ta.highest(high, 5)
-float bkTief = breakTF == "1 Minute" ? low : ta.lowest(low, 5)
+bool breakKerze = breakTF == "1 Minute" or (breakTF == "5 Minuten" and nyMin % 5 == 4) or (breakTF == "15 Minuten" and nyMin % 15 == 14)   // Schluss einer 5m-/15m-Kerze
+float bkHoch = breakTF == "1 Minute" ? high : breakTF == "5 Minuten" ? ta.highest(high, 5) : ta.highest(high, 15)
+float bkTief = breakTF == "1 Minute" ? low : breakTF == "5 Minuten" ? ta.lowest(low, 5) : ta.lowest(low, 15)
 
 // === WEBHOOK ===
 kRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
