@@ -914,3 +914,6 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Kein Bestehen: optimiert p 0,42 (ganzer Tag), 0,40 (NY), 0,99 (London); Test-PF > 1 nur bei 16-46 % der Varianten.
 - Asien "p 0,01"-Zeilen sind Artefakte: 1-2 Trades ohne Verlust im Lernzeitraum (PF unendlich), im Test 0 Trades.
 - Renko 40 L5: 13,4 Trades/Tag, Winrate 15 %, PF 0,87, -52 $/Tag je MNQ. Renko 64 L5: PF 0,99. Gleiches Bild wie r392 (1-Min-Renko).
+
+## Lektion 114 (04.10.2026) – r381 Renko-Umkehrfaktor NY-Vormittag
+- Beste Variante R48 (12 Pkt) Umkehr 1,5x: IS-PF 1,14, aber Zufall-Median 1,12 -> p 0,42, nicht bestanden. WF-PF 1,09 (4,8 Trades/Tag, 67 % WR, +20 $/Tag) ist damit kein belegter Vorteil.
