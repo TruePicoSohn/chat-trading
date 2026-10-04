@@ -26,3 +26,6 @@ backtest/daten/*_binance_1m_247.parquet
 backtest/nacht/r349e_alle.parquet
 backtest/nacht/r370_daten/
 backtest/daten/ticks_BTCUSDT/
+
+# Zwischenspeicher der Zufallslaeufe (Cache, wird waehrend Laeufen laufend geschrieben)
+backtest/nacht/*_perm/
