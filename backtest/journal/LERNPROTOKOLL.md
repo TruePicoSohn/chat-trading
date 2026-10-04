@@ -943,3 +943,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 120 (05.10.2026) – Jeder CHoCH, >= 20 Trades/Tag, alle Zeiten (r401)
 - 46 Einstellungen mit >= 20 Trades/Tag (1-Min-Renko 2-5 Pkt, Tick-Renko 2-5 Pkt, L2/3/5, kein Stop+BE5 / Stop2+BE5), echte Fuellung: 0 mit PF > 1. Beste PF 0,94 (Box 5 L2, 23,5 Trades/Tag, -48 $/Tag je MNQ).
 - Grund: bei kleinen Boxen fressen Kosten (~1 Pkt) + Einstiegsnachteil den Vorteil; mehr Trades = mehr Verlust. (L2 und L3 identisch: Renko-Geometrie.)
+
+## Lektion 121 (05.10.2026) – Renko-Farbwechsel (r403) und BTC-CHoCH (r402)
+- r403 Trend = Steinfarbe, Wende bei Farbwechsel (1-3 Steine Bestaetigung), 1-Min- und Tick-Renko 2-15 Pkt, echte Fuellung: 0 von 36 mit PF > 1; bei >= 20 Trades/Tag PF 0,57-0,97, -34 bis -10.000 $/Tag. Mehr Trades = mehr Verlust.
+- r402 BTC (Binance-Ticks, Vantage-Spread 20 $, 207 Tage): 0 von 32 Varianten PF > 1 (beste 0,94). Ohne Spread PF 0,97-1,49 -> der Spread frisst alles.
