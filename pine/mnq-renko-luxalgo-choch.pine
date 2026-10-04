@@ -14,6 +14,7 @@ float prozent    = input.float(1.0, "Prozent vom aktuellen Kapital (= Verlust am
 int   kontrakte  = input.int(1, "Kontrakte (bei Feste Kontrakte)", minval = 1)
 float startKap   = input.float(0, "Startkapital ($) (0 = Anfangskapital aus Eigenschaften)", minval = 0, step = 1000)
 int   maxK       = input.int(100, "Max. Kontrakte (Limit deines Kontos)", minval = 1)
+float marginK    = input.float(100, "Margin je Kontrakt ($) - Intraday-Margin deines Brokers", minval = 0, step = 10)
 int   startAb    = input.time(timestamp("2026-01-01 00:00"), "Start ab (Live: heute)")
 int   laenge     = input.int(5, "Struktur-Laenge (LuxAlgo: 5 Internal, 50 Swing)", minval = 2)
 float stopSteine = input.float(2.0, "Stop (Steine)")
@@ -64,7 +65,8 @@ float kapital = basisKap + strategy.netprofit
 float einsatz = kapital * prozent / 100
 float riskJeK = stopSteine * box * syminfo.pointvalue
 int roh = groesse == "Feste Kontrakte" ? kontrakte : int(math.floor(einsatz / riskJeK))
-int menge = math.min(maxK, math.max(1, roh))
+int margMax = marginK > 0 ? int(math.floor(kapital / marginK)) : maxK      // nicht mehr Kontrakte als das Konto an Margin hergibt
+int menge = math.max(0, math.min(math.min(maxK, margMax), math.max(1, roh)))
 
 // Webhook-Texte
 kTl = str.split(na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract, ":")
@@ -76,9 +78,9 @@ string exitMsg = '{"ticker":"' + symB + '","action":"exit"}'
 bool aktiv = time >= startAb
 if aktiv and signal != 0 and strategy.position_size != 0 and math.sign(strategy.position_size) != signal
     strategy.close_all("Gegen-CHoCH", alert_message = exitMsg)
-if aktiv and signal == 1
+if aktiv and signal == 1 and menge > 0
     strategy.order("Long", strategy.long, qty = menge, alert_message = ein(true, menge))
-if aktiv and signal == -1
+if aktiv and signal == -1 and menge > 0
     strategy.order("Short", strategy.short, qty = menge, alert_message = ein(false, menge))
 
 var float stopLvl = na
@@ -110,4 +112,4 @@ if barstate.islast
     table.cell(tb, 0, 1, "Einsatz " + str.tostring(prozent) + " %", text_color = color.white)
     table.cell(tb, 1, 1, str.tostring(einsatz, "#,###") + " $", text_color = color.white)
     table.cell(tb, 0, 2, "Kontrakte", text_color = color.white)
-    table.cell(tb, 1, 2, str.tostring(menge) + (roh > maxK ? " (Max!)" : ""), text_color = roh > maxK ? color.orange : color.white)
+    table.cell(tb, 1, 2, str.tostring(menge) + (roh > math.min(maxK, margMax) ? (margMax < maxK ? " (Margin!)" : " (Max!)") : ""), text_color = roh > math.min(maxK, margMax) ? color.orange : color.white)
