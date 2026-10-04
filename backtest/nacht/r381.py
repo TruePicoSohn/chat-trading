@@ -28,6 +28,12 @@ def wf(G, mon):
 def job(a):
     art, seed, idx = a; G = alle(set(idx), seed); return beste(G, idx)[0] if art == "IS" else wf(G, MON)[0]
 def nm(c): b, rv, zz, (em, rr), z = GRID[c]; return f"R{b} Umkehr{rv}x Sw{zz} {'1T' if em == 0 else '3St'} Z{z}"
+def cp_map(pool, args, ordner):
+    # Zwischenspeicher je Zufallslauf (Container-Neustarts): fertige Laeufe aus Datei, nur der Rest wird gerechnet
+    os.makedirs(ordner, exist_ok=True); f = lambda a: f"{ordner}/{a[0]}_{a[1]}.npy"
+    offen = [a for a in args if not os.path.exists(f(a))]; print(f"  {ordner}: {len(args) - len(offen)} aus Speicher, {len(offen)} offen", flush=True)
+    for a, r in zip(offen, pool.imap(job, offen)): np.save(f(a), np.array(r))
+    return np.array([float(np.load(f(a))) for a in args])
 if __name__ == "__main__":
     import multiprocessing as mp
     pd.set_option("display.width", 400); pd.set_option("display.max_columns", 30); ERG = []
@@ -45,8 +51,8 @@ if __name__ == "__main__":
         print(P.x.unstack().to_string(), flush=True)
         pis, cis = beste(G, L); pwf, vwf, w = wf(G, MON)
         with mp.Pool(4) as pool:
-            p_is = np.array(pool.map(job, [("IS", 100 + k, L) for k in range(100)])); pv = (np.sum(p_is >= pis) + 1) / 101
-            p_wf = np.array(pool.map(job, [("WF", 900 + k, nach) for k in range(100)])) if pv < 0.05 else np.array([])
+            p_is = cp_map(pool, [("IS", 100 + k, L) for k in range(100)], f"nacht/r381_perm/{sn}"); pv = (np.sum(p_is >= pis) + 1) / 101
+            p_wf = cp_map(pool, [("WF", 900 + k, nach) for k in range(100)], f"nacht/r381_perm/{sn}") if pv < 0.05 else np.array([])
         pvw = (np.sum(p_wf >= pwf) + 1) / (len(p_wf) + 1) if len(p_wf) else np.nan
         ERG.append(dict(Sitzung=sn, IS_beste=nm(cis), IS_PF=round(pis, 3), IS_Zufall_Median=round(np.median(p_is), 3), IS_p=round(pv, 3), WF_PF=round(pwf, 3),
                         WF_Trades_Tag=round(len(vwf) / len(nach), 1), WF_Winrate=f"{(vwf > 0).mean():.0%}", WF_PnL_Tag=round(vwf.sum() / len(nach), 1), WF_p=round(pvw, 3) if len(p_wf) else "-",
