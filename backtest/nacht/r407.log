@@ -1,1 +1,45 @@
 START 23:10 UTC
+Tage 189 | Lernen bis 2026-06-29 | Varianten 33
+Zufallslaeufe: 0 fertig aus Speicher, 100 offen
+                         Variante  Trades_Tag  WR  PF_L  Zufall     p  PF_T    PF  PnL_Tag
+            Zeit-Kerzen 5 Min N=5         3.0 47% 1.241   0.955 0.050 0.816 1.052     11.6
+Renko 1-Min-Close (TV) 12 Pkt N=4         6.2 44% 1.237   0.982 0.020 1.303 1.260     83.0
+Renko 1-Min-Close (TV) 10 Pkt N=4         8.5 42% 1.198   0.983 0.020 1.216 1.204     79.5
+ Renko 1-Min-Close (TV) 8 Pkt N=5         8.9 41% 1.195   0.984 0.040 1.042 1.137     57.2
+Renko 1-Min-Close (TV) 15 Pkt N=3         6.4 43% 1.190   0.984 0.050 1.336 1.239     78.0
+           Renko Ticks 15 Pkt N=3         9.0 38% 1.181   0.975 0.030 1.134 1.164     67.9
+           Renko Ticks 10 Pkt N=5         7.9 39% 1.152   0.980 0.040 1.010 1.099     38.8
+            Renko Ticks 8 Pkt N=5        11.9 39% 1.148   0.993 0.030 1.080 1.123     60.5
+ Renko 1-Min-Close (TV) 8 Pkt N=4        12.5 40% 1.148   0.971 0.030 1.028 1.102     51.8
+           Renko Ticks 10 Pkt N=4        12.2 37% 1.146   0.976 0.040 0.998 1.090     45.7
+Renko 1-Min-Close (TV) 12 Pkt N=3         9.2 40% 1.139   0.978 0.069 1.146 1.141     60.1
+           Renko Ticks 20 Pkt N=5         2.4 42% 1.135   1.005 0.287 1.004 1.083     16.8
+Renko 1-Min-Close (TV) 10 Pkt N=3        12.6 39% 1.131   0.980 0.030 0.994 1.079     40.9
+Renko 1-Min-Close (TV) 10 Pkt N=5         6.1 43% 1.104   0.995 0.119 1.208 1.139     47.1
+ Renko 1-Min-Close (TV) 8 Pkt N=3        18.0 38% 1.077   0.953 0.050 0.981 1.041     25.7
+            Zeit-Kerzen 3 Min N=5         4.8 44% 1.071   0.980 0.238 0.886 0.997     -0.8
+           Renko Ticks 15 Pkt N=5         4.1 39% 1.057   1.002 0.287 0.906 1.001      0.4
+            Zeit-Kerzen 5 Min N=3        12.6 40% 1.038   0.942 0.139 1.017 1.030     14.3
+           Renko Ticks 20 Pkt N=3         5.6 39% 1.030   0.998 0.356 1.093 1.052     17.2
+Renko 1-Min-Close (TV) 12 Pkt N=5         4.7 42% 1.024   0.986 0.366 1.126 1.058     17.6
+Renko 1-Min-Close (TV) 15 Pkt N=4         4.6 43% 1.022   1.002 0.416 1.184 1.076     22.5
+           Renko Ticks 15 Pkt N=4         5.8 41% 1.011   0.998 0.485 1.392 1.122     40.3
+            Zeit-Kerzen 3 Min N=4         9.4 41% 0.997   0.960 0.277 1.066 1.021      8.6
+            Renko Ticks 8 Pkt N=4        19.5 36% 0.995   0.938 0.139 1.034 1.009      5.8
+Renko 1-Min-Close (TV) 20 Pkt N=5         2.2 40% 0.947   1.004 0.594 0.975 0.957     -9.0
+           Renko Ticks 10 Pkt N=3        20.7 34% 0.945   0.939 0.475 0.990 0.961    -28.7
+Renko 1-Min-Close (TV) 15 Pkt N=5         3.4 42% 0.941   0.998 0.683 1.165 1.015      3.8
+Renko 1-Min-Close (TV) 20 Pkt N=4         3.0 41% 0.938   0.985 0.663 1.104 0.994     -1.4
+            Zeit-Kerzen 3 Min N=3        20.8 37% 0.934   0.922 0.376 0.865 0.909    -58.7
+           Renko Ticks 20 Pkt N=4         3.7 41% 0.933   0.993 0.673 1.035 0.967     -9.1
+Renko 1-Min-Close (TV) 20 Pkt N=3         4.4 40% 0.926   0.996 0.673 1.058 0.970     -9.2
+            Zeit-Kerzen 5 Min N=4         5.9 41% 0.908   0.967 0.713 0.954 0.924    -25.9
+            Renko Ticks 8 Pkt N=3        32.8 33% 0.893   0.908 0.673 0.917 0.902    -93.1
+
+OPTIMIERT: Zeit-Kerzen 5 Min N=5 PF_L 1.241 PF_T 0.816 3.0/Tag -> p 0.267 (Zufall-Bestwert Median 1.170) nicht bestanden
+Varianten PF_L>1 UND PF_T>1: 16 von 33 | Einzel-p < 0,05: 9
+
+                                     Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+Renko 1-Min-Close (TV) 10 Pkt N=4 Asien+London 2026-01 bis 2026-09    1601           8.47     42%          1.20               9.4        79.5                7                10        1278               -942                    7                 2246                     4          -2336
+            Zeit-Kerzen 5 Min N=5 Asien+London 2026-01 bis 2026-09     565           2.99     47%          1.05               3.9        11.6               10                 8        1038              -1082                    5                 1834                     6          -7760
+FERTIG 0

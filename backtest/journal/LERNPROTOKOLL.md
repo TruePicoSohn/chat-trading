@@ -958,3 +958,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 124 (05.10.2026) – N gleichfarbige Kerzen = Trend, Wende nach N Gegenkerzen (r406)
 - Renko 1-Min/Tick 2-20 Pkt, Zeit-Kerzen 1/3/5 Min, N 3/4/5, echte Fuellung: ganzer Tag beste PF 1,05 (3-Min-Kerzen N5, 6,7 Trades/Tag, +25 $/Tag), NY 0 von 45 > 1.
 - London: Renko 10 Pkt N4 PF 1,16 (5,6 Trades/Tag, +46 $/Tag; Lernen 1,06 / Test 1,37). Asien 12 von 45 in beiden Zeitraeumen > 1. Keine Variante mit >= 20 Trades/Tag profitabel. Ohne Zufallstest.
+
+## Lektion 125 (05.10.2026) – 2. TV-Export (Jan-Aug, PF 2,79) + Stop-Order-Ansatz (r408/r409) + r407
+- Nachbau Box 10 L5 mit TV-Fuellung PF 2,77 (Export 2,79). Gleiche Signale Market echt: PF 0,80, -45 $/Tag.
+- Naeheste echte Umsetzung des TV-Preises: Stop-Order VORAB auf der CHoCH-Steingrenze. 44 % Fehlausloesungen (Kurs beruehrt Grenze, Minute schliesst darunter). Ergebnis L5: sofort raus PF 1,00 (+1 $/Tag), drin bleiben PF 1,05 (+15 $/Tag). L10: 0,96/0,97.
+- r407 N-Kerzen nur Asien+London: optimiert p 0,27 nicht bestanden (16 von 33 in Lernen+Test > 1).
