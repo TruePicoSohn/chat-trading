@@ -10,7 +10,7 @@
 //  TradingView: Alarm auf diese Strategie, "Order fills only", Nachricht {{strategy.order.alert_message}}, Webhook-URL von TradersPost.
 //  NEU (Nutzerwunsch): Kontomodus Eval/Funded. Eval: erreicht der Tagesgewinn (realisiert + offen, nach Gebuehr) den Deckel (Standard 500 $),
 //   wird geschlossen ("exit" an TradersPost) und fuer den Rest des NY-Tages nicht mehr gehandelt. Funded: kein Deckel.
-//   Pruefung bei Kerzenschluss (1m) -> der Tagesgewinn kann den Deckel leicht ueberschreiten.
+//   Pruefung bei Kerzenschluss (1m) -> der Tagesgewinn kann den Deckel leicht ueberschreiten. Sperre gilt nur fuer den laufenden NY-Kalendertag.
 //  Achtung (frueherer Test r122/r192): Der Backtest-Gewinn kommt fast nur aus dem engen Trailing; live verzoegert der Webhook den
 //  Trailing-Ausstieg um Sekunden. Erst im Demokonto testen.
 // ============================================================================
@@ -108,18 +108,21 @@ if inOrb
 if not inOrb and inOrb[1] and not na(orbHigh) and not na(orbLow)
     orbLocked := true
 
-// === EVAL-TAGESDECKEL ===
+// === EVAL-TAGESDECKEL (nur Modus Eval) ===
+// Tageswechsel ueber das New-Yorker Kalenderdatum (unabhaengig von Sitzungs-Einstellungen).
+int nyDatum = year(time, tz) * 10000 + month(time, tz) * 100 + dayofmonth(time, tz)
+bool neuerNyTag = nyDatum != nyDatum[1]
 var float startNetto = 0.0
-var bool deckelGesperrt = false
-if newNyDay
-    startNetto := strategy.netprofit
-    deckelGesperrt := false
+var int gesperrtAm = 0                       // Datum, an dem der Deckel erreicht wurde (0 = nie)
+if neuerNyTag
+    startNetto := strategy.netprofit         // Gewinn bis gestern = Startwert fuer heute
 float tagPnl = strategy.netprofit - startNetto + strategy.openprofit
-bool deckelErreicht = kontoModus == "Eval" and evalDeckel > 0 and tagPnl >= evalDeckel
-if deckelErreicht and barstate.isconfirmed and not deckelGesperrt
-    deckelGesperrt := true
+bool evalAktiv = kontoModus == "Eval" and evalDeckel > 0
+if evalAktiv and barstate.isconfirmed and tagPnl >= evalDeckel and gesperrtAm != nyDatum
+    gesperrtAm := nyDatum
     if strategy.position_size != 0
         strategy.close_all("Eval-Tagesdeckel", alert_message = exitAlertMsg)
+bool deckelGesperrt = evalAktiv and gesperrtAm == nyDatum   // gilt NUR fuer den heutigen NY-Tag
 
 bool confirmedBar = barstate.isconfirmed
 bool canTrade = confirmedBar and orbLocked and inTradeSession and strategy.position_size == 0 and (not oneTradePerDay or not tradedToday) and not deckelGesperrt
@@ -150,3 +153,13 @@ bgcolor(inOrb ? color.new(color.yellow, 85) : deckelGesperrt ? color.new(color.g
 
 plotshape(canTrade and allowLong and longBreak, title = "Long", style = shape.triangleup, location = location.belowbar, color = color.lime, size = size.tiny)
 plotshape(canTrade and allowShort and shortBreak, title = "Short", style = shape.triangledown, location = location.abovebar, color = color.red, size = size.tiny)
+
+// === ANZEIGE: Modus, Tagesgewinn, Sperre ===
+var table info = table.new(position.top_right, 2, 3, bgcolor = color.new(color.black, 20), border_width = 1)
+if barstate.islast
+    table.cell(info, 0, 0, "Modus", text_color = color.white)
+    table.cell(info, 1, 0, kontoModus + (evalAktiv ? " (Deckel " + str.tostring(evalDeckel, "#") + " $)" : ""), text_color = color.white)
+    table.cell(info, 0, 1, "Tages-PnL", text_color = color.white)
+    table.cell(info, 1, 1, str.tostring(tagPnl, "#.##") + " $", text_color = tagPnl >= 0 ? color.lime : color.red)
+    table.cell(info, 0, 2, "Heute gesperrt", text_color = color.white)
+    table.cell(info, 1, 2, deckelGesperrt ? "JA" : "nein", text_color = deckelGesperrt ? color.orange : color.white)
