@@ -92,6 +92,14 @@ DATA = []; NL = 0
 def job(seed):
     rng = np.random.default_rng(seed); G = [grid_tag(perm(px, mi, rng), mi) for tg, px, mi in DATA[:NL]]
     return [[pf(np.concatenate([teil(g[c], sn) for g in G])) for c in range(len(GRID))] for sn in SITZ]
+def perm_mit_speicher(job, n, ordner, pool_n):
+    # Zwischenspeicher: jeder fertige Zufallslauf als Datei -> nach Container-Neustart nur der Rest
+    import multiprocessing as mp
+    os.makedirs(ordner, exist_ok=True); offen = [k for k in range(n) if not os.path.exists(f"{ordner}/{k}.npy")]
+    print(f"Zufallslaeufe: {n - len(offen)} fertig aus Speicher, {len(offen)} offen", flush=True)
+    with mp.Pool(pool_n) as pool:
+        for k, r in zip(offen, pool.imap(job, offen)): np.save(f"{ordner}/{k}.npy", np.array(r))
+    return np.array([np.load(f"{ordner}/{k}.npy") for k in range(n)])
 if __name__ == "__main__":
     import multiprocessing as mp
     for f in sorted(glob.glob(P + "trades_london/*.parquet")):
@@ -99,7 +107,7 @@ if __name__ == "__main__":
         if r: DATA.append((tg, *r))
     NL = int(len(DATA) * 2 / 3); print("Tage", len(DATA), DATA[0][0], "..", DATA[-1][0], "| Lernen bis", DATA[NL - 1][0], "| mit Asien:", sum(d[2].min() < 0 for d in DATA), flush=True)
     G = [grid_tag(px, mi) for tg, px, mi in DATA]
-    with mp.Pool(3) as pool: PP = np.array(pool.map(job, range(100)))      # [perm, sitzung, grid]
+    PP = perm_mit_speicher(job, 100, "nacht/r391_perm", 2)      # [perm, sitzung, grid]
     pd.set_option("display.width", 300); pd.set_option("display.max_rows", 400); rows = []; K = []
     for si, sn in enumerate(SITZ):
         for c, (b, L, v) in enumerate(GRID):

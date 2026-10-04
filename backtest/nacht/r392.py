@@ -72,16 +72,25 @@ DATA = []; NL = 0
 SITZ = {"ganzer Tag": (-360, 960), "Asien 18-24": (-360, 0), "London 0-9:30": (0, 570), "NY 9:30-16": (570, 960)}
 VAR = ((1, 5), (1, 0)); VN = {(1, 5): "2 Steine + BE5 (Nutzer)", (1, 0): "2 Steine ohne BE"}
 BN = {0: "Ticks", 1: "1m-Close (TradingView)"}
-GRID = [(ba, bx, L, v) for ba in (1, 0) for bx in ("5 Pkt", "10 Pkt", "ATR Vortag") for L in (5, 10, 20, 50) for v in VAR]
+BOXEN = {"5 Pkt": 5.0, "8 Pkt": 8.0, "10 Pkt": 10.0, "12 Pkt": 12.0, "15 Pkt": 15.0, "20 Pkt": 20.0}
+GRID = [(1, bx, L, v) for bx in list(BOXEN) + ["ATR Vortag"] for L in (5, 10, 20, 50) for v in VAR]   # Nutzer: Renko auf 1-Min-Basis (Traditional-Boxen)
 def grid_tag(pxi, mi, atr):
     px = pxi.astype(np.float64) * TK; out = []
     for ba, bx, L, v in GRID:
-        box = {"5 Pkt": 5.0, "10 Pkt": 10.0, "ATR Vortag": atr}[bx]
+        box = atr if bx == "ATR Vortag" else BOXEN[bx]
         r, m = choch_handel2(px, mi, ba, box, L, v[0], v[1], -360, 960); out.append(((r - GEB) * 2, m))
     return out
 def job(seed):
     rng = np.random.default_rng(seed); G = [grid_tag(perm(px, mi, rng), mi, at) for tg, px, mi, at in DATA[:NL]]
     return [[pf(np.concatenate([teil(g[c], sn) for g in G])) for c in range(len(GRID))] for sn in SITZ]
+def perm_mit_speicher(job, n, ordner, pool_n):
+    # Zwischenspeicher: jeder fertige Zufallslauf als Datei -> nach Container-Neustart nur der Rest
+    import multiprocessing as mp
+    os.makedirs(ordner, exist_ok=True); offen = [k for k in range(n) if not os.path.exists(f"{ordner}/{k}.npy")]
+    print(f"Zufallslaeufe: {n - len(offen)} fertig aus Speicher, {len(offen)} offen", flush=True)
+    with mp.Pool(pool_n) as pool:
+        for k, r in zip(offen, pool.imap(job, offen)): np.save(f"{ordner}/{k}.npy", np.array(r))
+    return np.array([np.load(f"{ordner}/{k}.npy") for k in range(n)])
 if __name__ == "__main__":
     import multiprocessing as mp
     vor = None
@@ -92,7 +101,7 @@ if __name__ == "__main__":
     NL = int(len(DATA) * 2 / 3); A = np.array([d[3] for d in DATA])
     print("Tage", len(DATA), DATA[0][0], "..", DATA[-1][0], "| Lernen bis", DATA[NL - 1][0], f"| ATR14-Box Vortag: Median {np.median(A):.2f} Pkt, 10-90% {np.quantile(A, .1):.2f}-{np.quantile(A, .9):.2f}", flush=True)
     G = [grid_tag(px, mi, at) for tg, px, mi, at in DATA]
-    with mp.Pool(2) as pool: PP = np.array(pool.map(job, range(100)))
+    PP = perm_mit_speicher(job, 100, "nacht/r392_perm", 2)
     pd.set_option("display.width", 300); pd.set_option("display.max_rows", 400); rows = []; K = []
     for si, sn in enumerate(SITZ):
         for c, (ba, bx, L, v) in enumerate(GRID):
@@ -106,7 +115,7 @@ if __name__ == "__main__":
         bL = int(np.argmax(Q.PF_L.values)); p_opt = (np.sum(PP[:, si, :].max(axis=1) >= Q.PF_L.values[bL]) + 1) / 101
         print(f"Optimiert (beste von {len(GRID)}): p {p_opt:.3f} (Zufall-Bestwert Median {np.median(PP[:, si, :].max(axis=1)):.3f}) -> {Q.iloc[bL].Basis} {Q.iloc[bL].Box} L{Q.iloc[bL].Laenge} {Q.iloc[bL].Stop} PF_L {Q.iloc[bL].PF_L} PF_T {Q.iloc[bL].PF_T}")
         print(f"Varianten PF_L>1: {(Q.PF_L > 1).mean():.0%} | PF_T>1: {(Q.PF_T > 1).mean():.0%} | p<0,05: {(Q.p < 0.05).mean():.0%}", flush=True)
-        for c in sorted({bL, GRID.index((1, "5 Pkt", 5, (1, 5))), GRID.index((1, "5 Pkt", 50, (1, 5))), GRID.index((1, "ATR Vortag", 5, (1, 5)))}):
+        for c in sorted({bL, GRID.index((1, "5 Pkt", 5, (1, 5))), GRID.index((1, "10 Pkt", 5, (1, 5))), GRID.index((1, "12 Pkt", 5, (1, 5)))}):
             v = []; dd = []
             for (tg, *_), g in zip(DATA, G): x = teil(g[c], sn); v += list(x); dd += [tg] * len(x)
             ba, bx, L, vv = GRID[c]; K.append(kennzahlen(v, dd, [d[0] for d in DATA], f"{sn} {BN[ba]} {bx} L{L} {VN[vv]}"))
