@@ -901,3 +901,5 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Einstieg SMC-Strukturbruch, Ziel 3 Steine, Wende am Docht der Einstiegs-Kerze (Kette). 72 Varianten: alle PF < 1 im Lernen UND Test, Zufall gleich (p 0,17-1,0).
 - Winrate faellt auf 27-31 % (Docht ist naeher als 3 Steine -> viele Wenden); Renko 6: 1.117 Trades/Tag, -2.638 $/Tag; Renko 40: 33/Tag, PF 0,81, -124 $/Tag. Schlechter als fester Stop 3 Steine (r384).
   → **Lektion 111: Stop-und-Wende am Kerzen-Docht vervielfacht Trades und Kosten, ohne Vorteil – der Docht ist im Rauschen.**
+
+- 04.10.2026 Nutzer: Asien und London fuer Renko-CHoCH-Tests wieder ausdruecklich erlaubt ("ueber den ganzen tag nicht nur ny auch asia und london"). ORB/IB/Winkler pausiert, Renko hat Vorrang.
