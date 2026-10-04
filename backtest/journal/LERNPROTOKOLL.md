@@ -975,3 +975,6 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - In-Sample-Zufallstest p 0,0099 (r404) UND Walk-Forward-Zufallstest p 0,030 (Zufall Median 0,92, 95 % 1,06) -> Standard erfuellt (IS p < 0,01, WF p < 0,05, PF > 1).
 - WF Apr-Sep 2026: 1.034 Trades, 8,2/Tag, WR 60 %, PF 1,08, +14,4 $/Tag je MNQ, max. Verlustserie 7, schlechtester Tag -336 $, max. Rueckgang -638 $.
 - Regeln: Tick-Renko 32-40 Ticks (8-10 Pkt), LuxAlgo-Struktur L5/L10 -> Trend; im Trend nach jedem neuen Stein-Hoch Limit 2-3 Steine darunter, Ziel 2-4 / Stop 2-3 Steine, raus bei Gegen-CHoCH. Nur Einstiege 0:00-9:30 NY. Zweiter bestandener Fund nach r376b, beide London + Limit-Ruecksetzer.
+
+## Lektion 129 (05.10.2026) – r412 Delta-/VWAP-Filter fuer Stop-Order-Ansatz
+- Filter helfen nicht: Lernen UND Test > 1: ohne Filter 7/18, Delta 5 Min 2/18, VWAP 2/18, Delta+VWAP 4/18.

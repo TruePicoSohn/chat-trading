@@ -1,0 +1,102 @@
+Tage 189
+{'Box': 10.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'ohne Filter', 'Trades_Tag': 8.7, 'WR': '15%', 'PF_L': np.float64(0.95), 'PF_T': np.float64(1.12), 'PF': np.float64(1.0), 'PnL_Tag': np.float64(1.6)}
+{'Box': 10.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 8.2, 'WR': '15%', 'PF_L': np.float64(0.94), 'PF_T': np.float64(1.02), 'PF': np.float64(0.97), 'PnL_Tag': np.float64(-10.7)}
+{'Box': 10.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'VWAP', 'Trades_Tag': 5.1, 'WR': '15%', 'PF_L': np.float64(1.08), 'PF_T': np.float64(1.05), 'PF': np.float64(1.07), 'PnL_Tag': np.float64(13.8)}
+{'Box': 10.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 4.9, 'WR': '15%', 'PF_L': np.float64(1.08), 'PF_T': np.float64(1.04), 'PF': np.float64(1.07), 'PnL_Tag': np.float64(13.4)}
+{'Box': 10.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'ohne Filter', 'Trades_Tag': 6.4, 'WR': '14%', 'PF_L': np.float64(1.0), 'PF_T': np.float64(1.08), 'PF': np.float64(1.03), 'PnL_Tag': np.float64(7.0)}
+{'Box': 10.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'Delta 5 Min', 'Trades_Tag': 6.0, 'WR': '13%', 'PF_L': np.float64(0.99), 'PF_T': np.float64(0.98), 'PF': np.float64(0.99), 'PnL_Tag': np.float64(-2.9)}
+{'Box': 10.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'VWAP', 'Trades_Tag': 3.7, 'WR': '14%', 'PF_L': np.float64(1.11), 'PF_T': np.float64(1.08), 'PF': np.float64(1.1), 'PnL_Tag': np.float64(15.1)}
+{'Box': 10.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'Delta + VWAP', 'Trades_Tag': 3.6, 'WR': '14%', 'PF_L': np.float64(1.09), 'PF_T': np.float64(1.06), 'PF': np.float64(1.08), 'PnL_Tag': np.float64(11.8)}
+{'Box': 10.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'ohne Filter', 'Trades_Tag': 3.7, 'WR': '12%', 'PF_L': np.float64(1.1), 'PF_T': np.float64(1.31), 'PF': np.float64(1.16), 'PnL_Tag': np.float64(24.6)}
+{'Box': 10.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 3.5, 'WR': '12%', 'PF_L': np.float64(1.12), 'PF_T': np.float64(1.21), 'PF': np.float64(1.15), 'PnL_Tag': np.float64(20.7)}
+{'Box': 10.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'VWAP', 'Trades_Tag': 2.1, 'WR': '12%', 'PF_L': np.float64(1.4), 'PF_T': np.float64(0.71), 'PF': np.float64(1.18), 'PnL_Tag': np.float64(15.3)}
+{'Box': 10.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 2.1, 'WR': '12%', 'PF_L': np.float64(1.4), 'PF_T': np.float64(0.65), 'PF': np.float64(1.18), 'PnL_Tag': np.float64(14.4)}
+{'Box': 10.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'ohne Filter', 'Trades_Tag': 4.7, 'WR': '10%', 'PF_L': np.float64(0.79), 'PF_T': np.float64(1.26), 'PF': np.float64(0.93), 'PnL_Tag': np.float64(-13.3)}
+{'Box': 10.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 4.5, 'WR': '10%', 'PF_L': np.float64(0.77), 'PF_T': np.float64(1.23), 'PF': np.float64(0.91), 'PnL_Tag': np.float64(-16.4)}
+{'Box': 10.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'VWAP', 'Trades_Tag': 3.2, 'WR': '9%', 'PF_L': np.float64(0.75), 'PF_T': np.float64(1.08), 'PF': np.float64(0.85), 'PnL_Tag': np.float64(-18.7)}
+{'Box': 10.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 3.1, 'WR': '9%', 'PF_L': np.float64(0.76), 'PF_T': np.float64(1.09), 'PF': np.float64(0.87), 'PnL_Tag': np.float64(-16.4)}
+{'Box': 10.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'ohne Filter', 'Trades_Tag': 3.6, 'WR': '9%', 'PF_L': np.float64(0.85), 'PF_T': np.float64(1.24), 'PF': np.float64(0.96), 'PnL_Tag': np.float64(-5.6)}
+{'Box': 10.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'Delta 5 Min', 'Trades_Tag': 3.4, 'WR': '9%', 'PF_L': np.float64(0.81), 'PF_T': np.float64(1.2), 'PF': np.float64(0.92), 'PnL_Tag': np.float64(-11.0)}
+{'Box': 10.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'VWAP', 'Trades_Tag': 2.4, 'WR': '8%', 'PF_L': np.float64(0.78), 'PF_T': np.float64(1.18), 'PF': np.float64(0.9), 'PnL_Tag': np.float64(-9.2)}
+{'Box': 10.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'Delta + VWAP', 'Trades_Tag': 2.3, 'WR': '8%', 'PF_L': np.float64(0.77), 'PF_T': np.float64(1.19), 'PF': np.float64(0.9), 'PnL_Tag': np.float64(-9.4)}
+{'Box': 10.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'ohne Filter', 'Trades_Tag': 2.3, 'WR': '8%', 'PF_L': np.float64(1.05), 'PF_T': np.float64(0.52), 'PF': np.float64(0.91), 'PnL_Tag': np.float64(-8.3)}
+{'Box': 10.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 2.1, 'WR': '8%', 'PF_L': np.float64(1.02), 'PF_T': np.float64(0.55), 'PF': np.float64(0.89), 'PnL_Tag': np.float64(-9.1)}
+{'Box': 10.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'VWAP', 'Trades_Tag': 1.5, 'WR': '8%', 'PF_L': np.float64(1.16), 'PF_T': np.float64(0.41), 'PF': np.float64(0.93), 'PnL_Tag': np.float64(-4.0)}
+{'Box': 10.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 1.5, 'WR': '8%', 'PF_L': np.float64(1.17), 'PF_T': np.float64(0.41), 'PF': np.float64(0.94), 'PnL_Tag': np.float64(-3.6)}
+{'Box': 12.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'ohne Filter', 'Trades_Tag': 6.2, 'WR': '16%', 'PF_L': np.float64(0.93), 'PF_T': np.float64(1.36), 'PF': np.float64(1.06), 'PnL_Tag': np.float64(16.2)}
+{'Box': 12.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 5.8, 'WR': '16%', 'PF_L': np.float64(0.95), 'PF_T': np.float64(1.32), 'PF': np.float64(1.06), 'PnL_Tag': np.float64(17.0)}
+{'Box': 12.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'VWAP', 'Trades_Tag': 3.9, 'WR': '16%', 'PF_L': np.float64(1.0), 'PF_T': np.float64(1.28), 'PF': np.float64(1.09), 'PnL_Tag': np.float64(15.6)}
+{'Box': 12.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 3.7, 'WR': '16%', 'PF_L': np.float64(1.06), 'PF_T': np.float64(1.27), 'PF': np.float64(1.12), 'PnL_Tag': np.float64(21.0)}
+{'Box': 12.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'ohne Filter', 'Trades_Tag': 4.4, 'WR': '14%', 'PF_L': np.float64(1.04), 'PF_T': np.float64(0.91), 'PF': np.float64(1.0), 'PnL_Tag': np.float64(0.3)}
+{'Box': 12.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'Delta 5 Min', 'Trades_Tag': 4.2, 'WR': '14%', 'PF_L': np.float64(1.07), 'PF_T': np.float64(0.94), 'PF': np.float64(1.03), 'PnL_Tag': np.float64(5.6)}
+{'Box': 12.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'VWAP', 'Trades_Tag': 2.8, 'WR': '14%', 'PF_L': np.float64(1.2), 'PF_T': np.float64(0.81), 'PF': np.float64(1.08), 'PnL_Tag': np.float64(11.2)}
+{'Box': 12.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'Delta + VWAP', 'Trades_Tag': 2.7, 'WR': '14%', 'PF_L': np.float64(1.24), 'PF_T': np.float64(0.83), 'PF': np.float64(1.12), 'PnL_Tag': np.float64(15.3)}
+{'Box': 12.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'ohne Filter', 'Trades_Tag': 2.4, 'WR': '10%', 'PF_L': np.float64(1.06), 'PF_T': np.float64(1.03), 'PF': np.float64(1.06), 'PnL_Tag': np.float64(6.8)}
+{'Box': 12.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 2.2, 'WR': '9%', 'PF_L': np.float64(1.1), 'PF_T': np.float64(0.69), 'PF': np.float64(0.99), 'PnL_Tag': np.float64(-1.6)}
+{'Box': 12.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'VWAP', 'Trades_Tag': 1.4, 'WR': '10%', 'PF_L': np.float64(1.2), 'PF_T': np.float64(0.42), 'PF': np.float64(0.99), 'PnL_Tag': np.float64(-0.4)}
+{'Box': 12.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 1.4, 'WR': '10%', 'PF_L': np.float64(1.25), 'PF_T': np.float64(0.44), 'PF': np.float64(1.04), 'PnL_Tag': np.float64(2.8)}
+{'Box': 12.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'ohne Filter', 'Trades_Tag': 3.5, 'WR': '12%', 'PF_L': np.float64(1.08), 'PF_T': np.float64(1.31), 'PF': np.float64(1.15), 'PnL_Tag': np.float64(23.9)}
+{'Box': 12.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 3.3, 'WR': '11%', 'PF_L': np.float64(1.09), 'PF_T': np.float64(1.1), 'PF': np.float64(1.09), 'PnL_Tag': np.float64(14.0)}
+{'Box': 12.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'VWAP', 'Trades_Tag': 2.5, 'WR': '11%', 'PF_L': np.float64(1.0), 'PF_T': np.float64(1.18), 'PF': np.float64(1.05), 'PnL_Tag': np.float64(6.0)}
+{'Box': 12.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 2.5, 'WR': '11%', 'PF_L': np.float64(1.02), 'PF_T': np.float64(1.14), 'PF': np.float64(1.06), 'PnL_Tag': np.float64(6.6)}
+{'Box': 12.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'ohne Filter', 'Trades_Tag': 2.6, 'WR': '10%', 'PF_L': np.float64(1.01), 'PF_T': np.float64(0.79), 'PF': np.float64(0.94), 'PnL_Tag': np.float64(-7.2)}
+{'Box': 12.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'Delta 5 Min', 'Trades_Tag': 2.5, 'WR': '10%', 'PF_L': np.float64(1.04), 'PF_T': np.float64(0.66), 'PF': np.float64(0.93), 'PnL_Tag': np.float64(-8.5)}
+{'Box': 12.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'VWAP', 'Trades_Tag': 1.9, 'WR': '10%', 'PF_L': np.float64(0.98), 'PF_T': np.float64(0.68), 'PF': np.float64(0.89), 'PnL_Tag': np.float64(-10.6)}
+{'Box': 12.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'Delta + VWAP', 'Trades_Tag': 1.9, 'WR': '10%', 'PF_L': np.float64(1.0), 'PF_T': np.float64(0.69), 'PF': np.float64(0.9), 'PnL_Tag': np.float64(-9.0)}
+{'Box': 12.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'ohne Filter', 'Trades_Tag': 1.7, 'WR': '8%', 'PF_L': np.float64(1.12), 'PF_T': np.float64(0.78), 'PF': np.float64(1.03), 'PnL_Tag': np.float64(2.5)}
+{'Box': 12.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 1.5, 'WR': '8%', 'PF_L': np.float64(1.17), 'PF_T': np.float64(0.56), 'PF': np.float64(1.01), 'PnL_Tag': np.float64(0.5)}
+{'Box': 12.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'VWAP', 'Trades_Tag': 1.1, 'WR': '8%', 'PF_L': np.float64(1.2), 'PF_T': np.float64(0.35), 'PF': np.float64(0.98), 'PnL_Tag': np.float64(-1.1)}
+{'Box': 12.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 1.1, 'WR': '8%', 'PF_L': np.float64(1.21), 'PF_T': np.float64(0.36), 'PF': np.float64(0.99), 'PnL_Tag': np.float64(-0.3)}
+{'Box': 15.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'ohne Filter', 'Trades_Tag': 4.4, 'WR': '17%', 'PF_L': np.float64(1.15), 'PF_T': np.float64(1.08), 'PF': np.float64(1.13), 'PnL_Tag': np.float64(33.9)}
+{'Box': 15.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 4.1, 'WR': '17%', 'PF_L': np.float64(1.12), 'PF_T': np.float64(0.99), 'PF': np.float64(1.08), 'PnL_Tag': np.float64(19.0)}
+{'Box': 15.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'VWAP', 'Trades_Tag': 3.0, 'WR': '17%', 'PF_L': np.float64(1.21), 'PF_T': np.float64(0.95), 'PF': np.float64(1.13), 'PnL_Tag': np.float64(21.6)}
+{'Box': 15.0, 'L': 5, 'Versatz': 0.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 2.9, 'WR': '17%', 'PF_L': np.float64(1.21), 'PF_T': np.float64(0.93), 'PF': np.float64(1.13), 'PnL_Tag': np.float64(21.3)}
+{'Box': 15.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'ohne Filter', 'Trades_Tag': 2.8, 'WR': '14%', 'PF_L': np.float64(1.02), 'PF_T': np.float64(0.79), 'PF': np.float64(0.96), 'PnL_Tag': np.float64(-7.2)}
+{'Box': 15.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'Delta 5 Min', 'Trades_Tag': 2.6, 'WR': '13%', 'PF_L': np.float64(1.04), 'PF_T': np.float64(0.61), 'PF': np.float64(0.92), 'PnL_Tag': np.float64(-12.4)}
+{'Box': 15.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'VWAP', 'Trades_Tag': 1.8, 'WR': '14%', 'PF_L': np.float64(1.22), 'PF_T': np.float64(0.68), 'PF': np.float64(1.06), 'PnL_Tag': np.float64(6.5)}
+{'Box': 15.0, 'L': 5, 'Versatz': 0.5, 'Filter': 'Delta + VWAP', 'Trades_Tag': 1.8, 'WR': '14%', 'PF_L': np.float64(1.23), 'PF_T': np.float64(0.65), 'PF': np.float64(1.06), 'PnL_Tag': np.float64(6.0)}
+{'Box': 15.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'ohne Filter', 'Trades_Tag': 1.4, 'WR': '12%', 'PF_L': np.float64(1.59), 'PF_T': np.float64(1.33), 'PF': np.float64(1.53), 'PnL_Tag': np.float64(45.5)}
+{'Box': 15.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 1.3, 'WR': '11%', 'PF_L': np.float64(1.67), 'PF_T': np.float64(0.62), 'PF': np.float64(1.4), 'PnL_Tag': np.float64(32.2)}
+{'Box': 15.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'VWAP', 'Trades_Tag': 0.9, 'WR': '12%', 'PF_L': np.float64(1.83), 'PF_T': np.float64(0.52), 'PF': np.float64(1.5), 'PnL_Tag': np.float64(27.2)}
+{'Box': 15.0, 'L': 5, 'Versatz': 1.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 0.9, 'WR': '12%', 'PF_L': np.float64(1.83), 'PF_T': np.float64(0.52), 'PF': np.float64(1.5), 'PnL_Tag': np.float64(27.2)}
+{'Box': 15.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'ohne Filter', 'Trades_Tag': 2.4, 'WR': '13%', 'PF_L': np.float64(1.15), 'PF_T': np.float64(1.31), 'PF': np.float64(1.2), 'PnL_Tag': np.float64(26.8)}
+{'Box': 15.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 2.2, 'WR': '13%', 'PF_L': np.float64(1.13), 'PF_T': np.float64(0.91), 'PF': np.float64(1.06), 'PnL_Tag': np.float64(7.6)}
+{'Box': 15.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'VWAP', 'Trades_Tag': 1.8, 'WR': '13%', 'PF_L': np.float64(0.91), 'PF_T': np.float64(0.96), 'PF': np.float64(0.92), 'PnL_Tag': np.float64(-8.3)}
+{'Box': 15.0, 'L': 10, 'Versatz': 0.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 1.8, 'WR': '13%', 'PF_L': np.float64(0.94), 'PF_T': np.float64(0.92), 'PF': np.float64(0.93), 'PnL_Tag': np.float64(-7.1)}
+{'Box': 15.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'ohne Filter', 'Trades_Tag': 1.5, 'WR': '13%', 'PF_L': np.float64(1.35), 'PF_T': np.float64(1.44), 'PF': np.float64(1.38), 'PnL_Tag': np.float64(33.3)}
+{'Box': 15.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'Delta 5 Min', 'Trades_Tag': 1.4, 'WR': '12%', 'PF_L': np.float64(1.36), 'PF_T': np.float64(0.78), 'PF': np.float64(1.19), 'PnL_Tag': np.float64(15.7)}
+{'Box': 15.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'VWAP', 'Trades_Tag': 1.2, 'WR': '12%', 'PF_L': np.float64(1.19), 'PF_T': np.float64(0.97), 'PF': np.float64(1.13), 'PnL_Tag': np.float64(9.3)}
+{'Box': 15.0, 'L': 10, 'Versatz': 0.5, 'Filter': 'Delta + VWAP', 'Trades_Tag': 1.2, 'WR': '12%', 'PF_L': np.float64(1.2), 'PF_T': np.float64(0.93), 'PF': np.float64(1.12), 'PnL_Tag': np.float64(8.8)}
+{'Box': 15.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'ohne Filter', 'Trades_Tag': 0.8, 'WR': '10%', 'PF_L': np.float64(2.29), 'PF_T': np.float64(1.0), 'PF': np.float64(1.86), 'PnL_Tag': np.float64(42.1)}
+{'Box': 15.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'Delta 5 Min', 'Trades_Tag': 0.8, 'WR': '9%', 'PF_L': np.float64(2.45), 'PF_T': np.float64(0.05), 'PF': np.float64(1.64), 'PnL_Tag': np.float64(29.3)}
+{'Box': 15.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'VWAP', 'Trades_Tag': 0.6, 'WR': '9%', 'PF_L': np.float64(2.2), 'PF_T': np.float64(0.06), 'PF': np.float64(1.54), 'PnL_Tag': np.float64(22.2)}
+{'Box': 15.0, 'L': 10, 'Versatz': 1.0, 'Filter': 'Delta + VWAP', 'Trades_Tag': 0.6, 'WR': '9%', 'PF_L': np.float64(2.2), 'PF_T': np.float64(0.06), 'PF': np.float64(1.54), 'PnL_Tag': np.float64(22.2)}
+
+Mittel je Filter (PF Lernen | Test | Trades/Tag):
+              PF_L  PF_T  Trades_Tag
+Filter                              
+Delta + VWAP  1.18  0.88        2.00
+Delta 5 Min   1.08  0.92        2.95
+VWAP          1.17  0.88        2.00
+ohne Filter   1.06  1.10        3.15
+
+Top 15 nach PF:
+ Box  L  Versatz       Filter  Trades_Tag  WR  PF_L  PF_T   PF  PnL_Tag  beide>1
+15.0 10      1.0  ohne Filter         0.8 10%  2.29  1.00 1.86     42.1    False
+15.0 10      1.0  Delta 5 Min         0.8  9%  2.45  0.05 1.64     29.3    False
+15.0 10      1.0 Delta + VWAP         0.6  9%  2.20  0.06 1.54     22.2    False
+15.0 10      1.0         VWAP         0.6  9%  2.20  0.06 1.54     22.2    False
+15.0  5      1.0  ohne Filter         1.4 12%  1.59  1.33 1.53     45.5     True
+15.0  5      1.0         VWAP         0.9 12%  1.83  0.52 1.50     27.2    False
+15.0  5      1.0 Delta + VWAP         0.9 12%  1.83  0.52 1.50     27.2    False
+15.0  5      1.0  Delta 5 Min         1.3 11%  1.67  0.62 1.40     32.2    False
+15.0 10      0.5  ohne Filter         1.5 13%  1.35  1.44 1.38     33.3     True
+15.0 10      0.0  ohne Filter         2.4 13%  1.15  1.31 1.20     26.8     True
+15.0 10      0.5  Delta 5 Min         1.4 12%  1.36  0.78 1.19     15.7    False
+10.0  5      1.0 Delta + VWAP         2.1 12%  1.40  0.65 1.18     14.4    False
+10.0  5      1.0         VWAP         2.1 12%  1.40  0.71 1.18     15.3    False
+10.0  5      1.0  ohne Filter         3.7 12%  1.10  1.31 1.16     24.6     True
+12.0 10      0.0  ohne Filter         3.5 12%  1.08  1.31 1.15     23.9     True
+
+Lernen UND Test > 1: ohne Filter: 7/18, Delta 5 Min: 2/18, VWAP: 2/18, Delta + VWAP: 4/18
+FERTIG 0
