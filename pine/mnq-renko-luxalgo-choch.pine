@@ -1,0 +1,70 @@
+//@version=6
+// MNQ Renko CHoCH (Struktur-Logik wie Smart Money Concepts [LuxAlgo]) - direkt auf den Renko-Chart legen.
+// Einstieg: naechste Kerze nach CHoCH. Stop: 2 Renko-Steine. Break-even: nach 5 Steinen. Ziel: naechster Gegen-CHoCH (Wende).
+strategy("MNQ Renko CHoCH", overlay = true, default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1)
+
+int   laenge     = input.int(5, "Struktur-Laenge (LuxAlgo: 5 Internal, 50 Swing)", minval = 2)
+float stopSteine = input.float(2.0, "Stop (Steine)")
+float beSteine   = input.float(5.0, "Break-even nach (Steine)")
+
+float box = math.abs(close - open)          // Renko-Kerze = 1 Box
+float kH  = math.max(open, close)
+float kL  = math.min(open, close)
+
+// Swing-Hoch/-Tief wie LuxAlgo leg(): Kerze vor "laenge" Kerzen gegen die Kerzen danach
+var int leg = -1
+var float top = na
+var float bot = na
+var bool topX = true
+var bool botX = true
+var int bias = 0
+int nl = leg
+if kH[laenge] > ta.highest(kH, laenge)
+    nl := 0
+else if kL[laenge] < ta.lowest(kL, laenge)
+    nl := 1
+if nl != leg
+    if nl == 0
+        top := kH[laenge]
+        topX := false
+    else
+        bot := kL[laenge]
+        botX := false
+    leg := nl
+
+int signal = 0
+if not topX and close > top and close[1] <= top
+    topX := true
+    if bias == -1
+        signal := 1
+    bias := 1
+if not botX and close < bot and close[1] >= bot
+    botX := true
+    if bias == 1
+        signal := -1
+    bias := -1
+
+if signal == 1
+    strategy.entry("Long", strategy.long)
+if signal == -1
+    strategy.entry("Short", strategy.short)
+
+var float stopLvl = na
+var float boxE = na
+float pos = strategy.position_size
+if pos != 0 and (pos[1] == 0 or math.sign(pos) != math.sign(pos[1]))
+    boxE := box[1]
+    stopLvl := strategy.position_avg_price - math.sign(pos) * stopSteine * boxE
+if pos > 0 and high >= strategy.position_avg_price + beSteine * boxE
+    stopLvl := math.max(stopLvl, strategy.position_avg_price)
+if pos < 0 and low <= strategy.position_avg_price - beSteine * boxE
+    stopLvl := math.min(stopLvl, strategy.position_avg_price)
+if pos > 0
+    strategy.exit("SL L", "Long", stop = stopLvl)
+if pos < 0
+    strategy.exit("SL S", "Short", stop = stopLvl)
+
+plotshape(signal == 1, "CHoCH hoch", shape.labelup, location.belowbar, color.green, text = "CHoCH", textcolor = color.white)
+plotshape(signal == -1, "CHoCH runter", shape.labeldown, location.abovebar, color.red, text = "CHoCH", textcolor = color.white)
+plot(pos != 0 ? stopLvl : na, "Stop", color.red, style = plot.style_linebr)
