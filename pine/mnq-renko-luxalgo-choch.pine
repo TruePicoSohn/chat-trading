@@ -1,15 +1,23 @@
 //@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
 // MNQ Renko CHoCH (Struktur-Logik wie Smart Money Concepts [LuxAlgo]) - direkt auf den Renko-Chart legen.
 // Einstieg: naechste Kerze nach CHoCH. Stop: 2 Renko-Steine. Break-even: nach 5 Steinen. Ziel: naechster Gegen-CHoCH (Wende).
+// Zinseszins: "% Risiko vom Kapital" rechnet mit Startkapital (Eigenschaften) + Gewinn/Verlust der Strategie ab "Start ab".
+//   Live: Startkapital = echter Kontostand, "Start ab" = heute.
+// Webhook (TradersPost): Alarm auf die Strategie, "Order fills only", Nachricht {{strategy.order.alert_message}}.
 strategy("MNQ Renko CHoCH", overlay = true, initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
-     commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1)
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1,
+     margin_long = 0, margin_short = 0)
 
-string groesse    = input.string("Feste Kontrakte", "Positionsgroesse", options = ["Feste Kontrakte", "% Risiko vom Kapital", "% vom Kapital (Positionswert)"])
+string groesse    = input.string("% Risiko vom Kapital", "Positionsgroesse", options = ["Feste Kontrakte", "% Risiko vom Kapital", "% vom Kapital (Positionswert)"])
 int   kontrakte  = input.int(1, "Kontrakte (bei Feste Kontrakte)", minval = 1)
 float prozent    = input.float(1.0, "Prozent (bei % Risiko / % vom Kapital)", minval = 0.01, step = 0.1)
+int   maxK       = input.int(20, "Max. Kontrakte (Limit deines Kontos)", minval = 1)
+int   startAb    = input.time(timestamp("2026-01-01 00:00"), "Start ab (Live: heute)")
 int   laenge     = input.int(5, "Struktur-Laenge (LuxAlgo: 5 Internal, 50 Swing)", minval = 2)
 float stopSteine = input.float(2.0, "Stop (Steine)")
 float beSteine   = input.float(5.0, "Break-even nach (Steine)")
+string whTicker  = input.string("", "TradersPost Symbol (leer = aktueller Kontrakt)")
 
 float box = math.abs(close - open)          // Renko-Kerze = 1 Box
 float kH  = math.max(open, close)
@@ -48,16 +56,27 @@ if not botX and close < bot and close[1] >= bot
         signal := -1
     bias := -1
 
-// Kontrakte: fest | Verlust am Stop = Prozent vom Kapital | Positionswert = Prozent vom Kapital (mind. 1)
+// Kontrakte: fest | Verlust am Stop = Prozent vom Kapital | Positionswert = Prozent vom Kapital; mind. 1, hoechstens Max.
 float einsatz = strategy.equity * prozent / 100
 float riskJeK = stopSteine * box * syminfo.pointvalue
 float wertJeK = close * syminfo.pointvalue
-int menge = groesse == "Feste Kontrakte" ? kontrakte : groesse == "% Risiko vom Kapital" ? math.max(1, math.floor(einsatz / riskJeK)) : math.max(1, math.floor(einsatz / wertJeK))
+int roh = groesse == "Feste Kontrakte" ? kontrakte : groesse == "% Risiko vom Kapital" ? int(math.floor(einsatz / riskJeK)) : int(math.floor(einsatz / wertJeK))
+int menge = math.min(maxK, math.max(1, roh))
 
-if signal == 1
-    strategy.entry("Long", strategy.long, qty = menge)
-if signal == -1
-    strategy.entry("Short", strategy.short, qty = menge)
+// Webhook-Texte
+kTl = str.split(na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract, ":")
+string symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+ein(bool lang, int q) => '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) + ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") + '"}'
+string exitMsg = '{"ticker":"' + symB + '","action":"exit"}'
+
+// Gegen-CHoCH: erst alte Position schliessen (Take-Profit), dann neue eroeffnen (beides naechste Kerze)
+bool aktiv = time >= startAb
+if aktiv and signal != 0 and strategy.position_size != 0 and math.sign(strategy.position_size) != signal
+    strategy.close_all("Gegen-CHoCH", alert_message = exitMsg)
+if aktiv and signal == 1
+    strategy.order("Long", strategy.long, qty = menge, alert_message = ein(true, menge))
+if aktiv and signal == -1
+    strategy.order("Short", strategy.short, qty = menge, alert_message = ein(false, menge))
 
 var float stopLvl = na
 var float boxE = na
@@ -70,9 +89,9 @@ if pos > 0 and high >= strategy.position_avg_price + beSteine * boxE
 if pos < 0 and low <= strategy.position_avg_price - beSteine * boxE
     stopLvl := math.min(stopLvl, strategy.position_avg_price)
 if pos > 0
-    strategy.exit("SL L", "Long", stop = stopLvl)
+    strategy.exit("SL L", "Long", stop = stopLvl, alert_message = exitMsg)
 if pos < 0
-    strategy.exit("SL S", "Short", stop = stopLvl)
+    strategy.exit("SL S", "Short", stop = stopLvl, alert_message = exitMsg)
 
 plotshape(signal == 1, "CHoCH hoch", shape.labelup, location.belowbar, color.green, text = "CHoCH", textcolor = color.white)
 plotshape(signal == -1, "CHoCH runter", shape.labeldown, location.abovebar, color.red, text = "CHoCH", textcolor = color.white)
