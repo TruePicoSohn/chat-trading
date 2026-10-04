@@ -39,3 +39,6 @@ Tage 189
 {'Renko': 'Ticks (sofort)', 'Box': 4.0, 'Laenge': 2, 'Ausstieg': 'Stop2+BE5', 'Trades_Tag': 133.6, 'WR': '16%', 'PF_L': np.float64(0.75), 'PF_T': np.float64(0.68), 'PF': np.float64(0.73), 'PnL_Tag': np.float64(-477.9)}
 {'Renko': 'Ticks (sofort)', 'Box': 4.0, 'Laenge': 3, 'Ausstieg': 'kein Stop+BE5', 'Trades_Tag': 133.6, 'WR': '30%', 'PF_L': np.float64(0.86), 'PF_T': np.float64(0.74), 'PF': np.float64(0.82), 'PnL_Tag': np.float64(-508.0)}
 {'Renko': 'Ticks (sofort)', 'Box': 4.0, 'Laenge': 3, 'Ausstieg': 'Stop2+BE5', 'Trades_Tag': 133.6, 'WR': '16%', 'PF_L': np.float64(0.75), 'PF_T': np.float64(0.68), 'PF': np.float64(0.73), 'PnL_Tag': np.float64(-477.9)}
+{'Renko': 'Ticks (sofort)', 'Box': 4.0, 'Laenge': 5, 'Ausstieg': 'kein Stop+BE5', 'Trades_Tag': 89.4, 'WR': '28%', 'PF_L': np.float64(0.88), 'PF_T': np.float64(0.73), 'PF': np.float64(0.83), 'PnL_Tag': np.float64(-371.8)}
+{'Renko': 'Ticks (sofort)', 'Box': 4.0, 'Laenge': 5, 'Ausstieg': 'Stop2+BE5', 'Trades_Tag': 89.4, 'WR': '14%', 'PF_L': np.float64(0.75), 'PF_T': np.float64(0.67), 'PF': np.float64(0.72), 'PnL_Tag': np.float64(-332.1)}
+{'Renko': 'Ticks (sofort)', 'Box': 5.0, 'Laenge': 2, 'Ausstieg': 'kein Stop+BE5', 'Trades_Tag': 85.4, 'WR': '30%', 'PF_L': np.float64(0.91), 'PF_T': np.float64(0.77), 'PF': np.float64(0.86), 'PnL_Tag': np.float64(-308.5)}
