@@ -917,3 +917,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 
 ## Lektion 114 (04.10.2026) – r381 Renko-Umkehrfaktor NY-Vormittag
 - Beste Variante R48 (12 Pkt) Umkehr 1,5x: IS-PF 1,14, aber Zufall-Median 1,12 -> p 0,42, nicht bestanden. WF-PF 1,09 (4,8 Trades/Tag, 67 % WR, +20 $/Tag) ist damit kein belegter Vorteil.
+
+## Lektion 115 (04.10.2026) – Warum TradingView auf Renko PF ~4-6 zeigt (r393)
+- Gleiche Regel, gleiche Steine (1-Min-Close): TradingView-Fuellung (Steinpreise, Stop exakt) PF 2,4-5,1, echte Fuellung (naechster Tick) PF 0,73-1,43 (meist < 1).
+- Ursache: bei Box 5 Pkt entstehen 49 % der Steine in derselben Minute wie der vorige (Box 10: 28 %, Box 12: 23 %). TradingView fuellt zu Zwischen-Steinpreisen, die real schon ueberschritten waren -> erfundener Gewinn (Box 5 L5: +581 $/Tag statt -43 $/Tag).

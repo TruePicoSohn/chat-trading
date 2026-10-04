@@ -1,0 +1,21 @@
+Tage 189
+{'Box': 5.0, 'Laenge': 5, 'Steine_gleiche_Minute': '49%', 'TV_Trades': 3317, 'TV_WR': '28%', 'TV_PF': np.float64(3.86), 'TV_PnL_Tag': np.float64(581.3), 'Echt_Trades': 3314, 'Echt_WR': '8%', 'Echt_PF': np.float64(0.85), 'Echt_PnL_Tag': np.float64(-43.2)}
+{'Box': 5.0, 'Laenge': 10, 'Steine_gleiche_Minute': '49%', 'TV_Trades': 1822, 'TV_WR': '23%', 'TV_PF': np.float64(4.09), 'TV_PnL_Tag': np.float64(334.7), 'Echt_Trades': 1817, 'Echt_WR': '6%', 'Echt_PF': np.float64(0.85), 'Echt_PnL_Tag': np.float64(-22.7)}
+{'Box': 5.0, 'Laenge': 50, 'Steine_gleiche_Minute': '49%', 'TV_Trades': 377, 'TV_WR': '14%', 'TV_PF': np.float64(5.07), 'TV_PnL_Tag': np.float64(87.5), 'Echt_Trades': 377, 'Echt_WR': '5%', 'Echt_PF': np.float64(1.43), 'Echt_PnL_Tag': np.float64(13.7)}
+{'Box': 10.0, 'Laenge': 5, 'Steine_gleiche_Minute': '28%', 'TV_Trades': 1158, 'TV_WR': '27%', 'TV_PF': np.float64(2.7), 'TV_PnL_Tag': np.float64(251.7), 'Echt_Trades': 1158, 'Echt_WR': '13%', 'Echt_PF': np.float64(0.9), 'Echt_PnL_Tag': np.float64(-18.4)}
+{'Box': 10.0, 'Laenge': 10, 'Steine_gleiche_Minute': '28%', 'TV_Trades': 547, 'TV_WR': '21%', 'TV_PF': np.float64(2.8), 'TV_PnL_Tag': np.float64(120.7), 'Echt_Trades': 548, 'Echt_WR': '9%', 'Echt_PF': np.float64(0.86), 'Echt_PnL_Tag': np.float64(-11.7)}
+{'Box': 10.0, 'Laenge': 50, 'Steine_gleiche_Minute': '28%', 'TV_Trades': 77, 'TV_WR': '17%', 'TV_PF': np.float64(2.74), 'TV_PnL_Tag': np.float64(16.3), 'Echt_Trades': 77, 'Echt_WR': '6%', 'Echt_PF': np.float64(0.73), 'Echt_PnL_Tag': np.float64(-3.6)}
+{'Box': 12.0, 'Laenge': 5, 'Steine_gleiche_Minute': '23%', 'TV_Trades': 848, 'TV_WR': '27%', 'TV_PF': np.float64(2.44), 'TV_PnL_Tag': np.float64(185.0), 'Echt_Trades': 852, 'Echt_WR': '14%', 'Echt_PF': np.float64(0.98), 'Echt_PnL_Tag': np.float64(-3.6)}
+{'Box': 12.0, 'Laenge': 10, 'Steine_gleiche_Minute': '23%', 'TV_Trades': 417, 'TV_WR': '22%', 'TV_PF': np.float64(2.38), 'TV_PnL_Tag': np.float64(84.8), 'Echt_Trades': 419, 'Echt_WR': '11%', 'Echt_PF': np.float64(0.79), 'Echt_PnL_Tag': np.float64(-17.1)}
+{'Box': 12.0, 'Laenge': 50, 'Steine_gleiche_Minute': '23%', 'TV_Trades': 38, 'TV_WR': '26%', 'TV_PF': np.float64(3.81), 'TV_PnL_Tag': np.float64(17.7), 'Echt_Trades': 38, 'Echt_WR': '8%', 'Echt_PF': np.float64(1.17), 'Echt_PnL_Tag': np.float64(1.2)}
+
+ Box  Laenge Steine_gleiche_Minute  TV_Trades TV_WR  TV_PF  TV_PnL_Tag  Echt_Trades Echt_WR  Echt_PF  Echt_PnL_Tag
+ 5.0       5                   49%       3317   28%   3.86       581.3         3314      8%     0.85         -43.2
+ 5.0      10                   49%       1822   23%   4.09       334.7         1817      6%     0.85         -22.7
+ 5.0      50                   49%        377   14%   5.07        87.5          377      5%     1.43          13.7
+10.0       5                   28%       1158   27%   2.70       251.7         1158     13%     0.90         -18.4
+10.0      10                   28%        547   21%   2.80       120.7          548      9%     0.86         -11.7
+10.0      50                   28%         77   17%   2.74        16.3           77      6%     0.73          -3.6
+12.0       5                   23%        848   27%   2.44       185.0          852     14%     0.98          -3.6
+12.0      10                   23%        417   22%   2.38        84.8          419     11%     0.79         -17.1
+12.0      50                   23%         38   26%   3.81        17.7           38      8%     1.17           1.2
