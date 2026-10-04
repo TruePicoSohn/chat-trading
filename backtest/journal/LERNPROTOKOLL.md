@@ -925,3 +925,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 116 (04.10.2026) – Limit-Order auf den TradingView-Steinpreis (r394)
 - Limit auf Schluss des CHoCH-Steins: 89-95 % gefuellt, PF trotzdem 0,71-1,20 (meist < 1), gleich schlecht wie Market. Gefuellt wird gerade dann, wenn der Kurs zurueckkommt (negative Auswahl). Der TradingView-Preis ist live nicht erreichbar, ausser der Kurs kehrt um.
 - Beispiel 15.07.2026, Box 5, L5, NY: bei allen 12 Signalen lag der echte Kurs beim Signal 1,5-15,5 Pkt (Schnitt ~7,6) schlechter als der TradingView-Steinpreis.
+
+## Lektion 117 (04.10.2026) – Nutzer-Regel CHoCH-Wende ohne Stop, BE nach 5 Steinen (r395-r397, echte Fuellung, 1-Min-Renko)
+- Optimiert nicht bestanden: p 0,88 (ganzer Tag), 0,84 (NY). Box 10 L10 ganzer Tag: Lernen PF 1,01 (Gewinn nur im Testzeitraum Jul-Sep, PF 1,79).
+- Einzig auffaellig: NY 9:30-16, Box 10 L10, BE5: Lernen PF 1,32 (Einzel-p 0,05), Test PF 1,61, gesamt 1,9 Trades/Tag, WR 28 %, PF 1,38, +40 $/Tag je MNQ, schlechtester Tag -1.202 $. Nach Mehrfachtest kein Beweis -> nur Paper-Vorwaertstest.
