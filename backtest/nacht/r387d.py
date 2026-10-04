@@ -33,7 +33,7 @@ def tag(tg, px, ts):
     kb = None
     for k in range(len(minuten)):
         if minuten[k] >= 660: break
-        if (minuten[k] + 1) % 15 != 0: continue                     # nur Schluss einer 5-Minuten-Kerze (letzte 1m-Kerze des 5m-Blocks)
+        if (minuten[k] + 1) % 15 != 0: continue                     # nur Schluss einer 15-Minuten-Kerze (letzte 1m-Kerze des 15m-Blocks)
         if C[k] > RH: kb, d = k, 1; break
         if C[k] < RL: kb, d = k, -1; break
     out = []
