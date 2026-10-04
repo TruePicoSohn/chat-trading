@@ -1,1 +1,58 @@
 Tage 190 2026-01-02 .. 2026-09-24 | Lernen bis 2026-06-26
+
+VIDEO-REGEL (Ziel 3 / Stop 3, Einstieg bei jedem Strukturbruch) mit SMC-Struktur:
+ Renko  Ruecksetzer_m Ziel_Stop  Einstieg Video  TpT_L  WR_L  PF_L  Zufall     p  TpT_T  WR_T  PF_T   PnL_T
+     4              2       3/3 BOS+CHoCH    JA 1323.4  44.2 0.502   0.500 0.095 1433.7  43.4 0.489 -3254.2
+     4              3       3/3 BOS+CHoCH    JA  889.7  44.3 0.500   0.497 0.055  942.9  43.3 0.483 -2188.2
+     6              2       3/3 BOS+CHoCH    JA  604.4  45.9 0.623   0.620 0.204  640.8  45.1 0.602 -1526.0
+     6              3       3/3 BOS+CHoCH    JA  404.2  46.1 0.624   0.620 0.184  423.9  45.1 0.597 -1032.7
+    12              2       3/3 BOS+CHoCH    JA  156.3  47.2 0.762   0.778 0.975  163.7  45.9 0.722  -491.0
+    12              3       3/3 BOS+CHoCH    JA  106.0  47.3 0.761   0.778 0.920  114.2  45.2 0.700  -375.3
+    24              2       3/3 BOS+CHoCH    JA   40.5  48.2 0.859   0.886 0.846   43.4  46.8 0.815  -161.2
+    24              3       3/3 BOS+CHoCH    JA   26.4  47.8 0.847   0.882 0.851   29.7  44.8 0.750  -155.0
+    32              2       3/3 BOS+CHoCH    JA   22.3  47.8 0.865   0.908 0.900   24.3  46.9 0.837  -104.3
+    32              3       3/3 BOS+CHoCH    JA   15.2  47.9 0.865   0.912 0.876   17.0  45.2 0.780  -101.8
+    40              2       3/3 BOS+CHoCH    JA   14.3  48.3 0.893   0.931 0.776   15.9  45.4 0.796  -109.2
+    40              3       3/3 BOS+CHoCH    JA   10.0  47.0 0.847   0.928 0.960   10.8  46.2 0.822   -63.9
+
+Nur BOS (Fortsetzung), Ziel 3 / Stop 3:
+ Renko  Ruecksetzer_m Ziel_Stop Einstieg Video  TpT_L  WR_L  PF_L  Zufall     p  TpT_T  WR_T  PF_T   PnL_T
+     4              2       3/3  nur BOS        873.1  44.4 0.506   0.506 0.383  940.2  43.7 0.496 -2088.1
+     4              3       3/3  nur BOS        564.7  44.6 0.507   0.504 0.139  596.8  43.4 0.486 -1371.8
+     6              2       3/3  nur BOS        396.2  46.1 0.629   0.628 0.483  419.2  45.0 0.602  -997.0
+     6              3       3/3  nur BOS        256.3  46.1 0.625   0.627 0.612  267.2  45.1 0.599  -645.5
+    12              2       3/3  nur BOS        101.8  46.8 0.752   0.786 1.000  105.6  45.7 0.720  -319.3
+    12              3       3/3  nur BOS         66.7  47.7 0.775   0.786 0.746   71.2  44.9 0.694  -240.1
+    24              2       3/3  nur BOS         26.3  47.6 0.842   0.886 0.935   28.0  46.2 0.795  -116.6
+    24              3       3/3  nur BOS         16.5  47.6 0.840   0.881 0.900   18.3  44.0 0.727  -106.0
+    32              2       3/3  nur BOS         14.6  47.0 0.836   0.914 0.990   15.7  48.0 0.873   -51.3
+    32              3       3/3  nur BOS          9.5  47.4 0.849   0.919 0.915   10.7  45.2 0.779   -64.6
+    40              2       3/3  nur BOS          9.3  46.9 0.847   0.939 0.955    9.9  46.7 0.838   -52.5
+    40              3       3/3  nur BOS          6.2  46.0 0.815   0.928 0.975    6.8  49.4 0.937   -13.5
+
+OPTIMIERT (beste von 120 im Lernen): p 0.935 (Zufall-Bestwert Median 0.998)
+ Renko  Ruecksetzer_m Ziel_Stop  Einstieg Video  TpT_L  WR_L  PF_L  Zufall     p  TpT_T  WR_T  PF_T  PnL_T
+    32              3       4/4 BOS+CHoCH         12.7  49.7 0.946   0.933 0.408   14.2  45.7 0.809  -96.7
+
+Varianten PF_L > 1: 0% | PF_T > 1: 1% | p < 0,05: 7%
+
+Median je Renko x Einstieg (PF Lernen | Test):
+                    L     T        n
+Renko Einstieg                      
+4     BOS+CHoCH  0.43  0.41  1006.15
+      nur BOS    0.43  0.42   670.95
+6     BOS+CHoCH  0.56  0.54   460.30
+      nur BOS    0.56  0.54   305.15
+12    BOS+CHoCH  0.72  0.68   119.85
+      nur BOS    0.73  0.68    79.10
+24    BOS+CHoCH  0.85  0.76    30.45
+      nur BOS    0.83  0.73    20.20
+32    BOS+CHoCH  0.86  0.79    17.35
+      nur BOS    0.85  0.81    11.40
+40    BOS+CHoCH  0.88  0.81    11.10
+      nur BOS    0.85  0.84     7.15
+
+                        Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+ Video-Regel SMC Renko 6, NY 7-11 2026-01 bis 2026-09   78056         410.82     46%          0.61              -2.3      -944.6               15                29         -46              -7490                    0                    0                   190        -179020
+Video-Regel SMC Renko 40, NY 7-11 2026-01 bis 2026-09    1956          10.29     47%          0.84              -5.3       -54.9                9                10         367               -584                    4                  464                     7         -10706
+FERTIG 0
