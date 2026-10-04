@@ -896,3 +896,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Struktur-Fehler im alten Zickzack: interne Ruecksetzer als Swing, LL/LH im Aufwaertstrend moeglich. Neu (r383): gueltiger Ruecksetzer >= m Steine, BOS = Bruch in Trendrichtung, CHoCH = Bruch des GESCHUETZTEN HL/LH; Pruefung 806 Tage / 8.656 Labels: 0 Verstoesse. Nutzer: "die neuen Bilder sehen richtig aus".
 - Video-Regel mit korrekter Struktur, NY 07:00-11:00 (190 Tage): alle 120 Varianten PF < 1 im Lernen; Renko 6 PF 0,62 (-945 $/Tag), Renko 40 PF 0,84 (-55 $/Tag); Zufallsdaten gleich gut (p 0,05-1,0).
   → **Lektion 110: Auch mit richtig gelesener Struktur ist "Einstieg beim Strukturbruch, Ziel = Stop" auf MNQ ein Muenzwurf minus Kosten.**
+
+### Runde 385 – Nutzer-Wende-Regel (Bruch des Einstiegs-Dochts -> sofort drehen), NY 07-11
+- Einstieg SMC-Strukturbruch, Ziel 3 Steine, Wende am Docht der Einstiegs-Kerze (Kette). 72 Varianten: alle PF < 1 im Lernen UND Test, Zufall gleich (p 0,17-1,0).
+- Winrate faellt auf 27-31 % (Docht ist naeher als 3 Steine -> viele Wenden); Renko 6: 1.117 Trades/Tag, -2.638 $/Tag; Renko 40: 33/Tag, PF 0,81, -124 $/Tag. Schlechter als fester Stop 3 Steine (r384).
+  → **Lektion 111: Stop-und-Wende am Kerzen-Docht vervielfacht Trades und Kosten, ohne Vorteil – der Docht ist im Rauschen.**
