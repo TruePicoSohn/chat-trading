@@ -31,7 +31,7 @@ def nm(c): b, rv, zz, (em, rr), z = GRID[c]; return f"R{b} Umkehr{rv}x Sw{zz} {'
 if __name__ == "__main__":
     import multiprocessing as mp
     pd.set_option("display.width", 400); pd.set_option("display.max_columns", 30); ERG = []
-    for sn in ("London", "Asien", "NY-Nachmittag", "NY-Vormittag"):
+    for sn in ("NY-Vormittag", "NY-Nachmittag"):   # Nutzer: kein London/Asien, bis ausdruecklich gewuenscht
         t0 = time.time(); DATA.clear(); DATA.extend((tg, px, ts, te) for tg, px, ts, sz, sg, ts0, te, vor in tage(sn)); MON = [d[0][:7] for d in DATA]
         nL = int(len(DATA) * 2 / 3); L = list(range(nL)); um = sorted(set(MON)); nach = [d for d, m in enumerate(MON) if m not in um[:3]]
         G = alle(set(), 0)

@@ -888,3 +888,6 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - MNQ 9:30-10:30, 275 Tage, Lucid-Kosten: Video-Regel PF 0,48 (Renko 4) ... 0,86 (Renko 24/32), Winrate 43-48 %; Zufallsdaten liefern exakt denselben PF (p 0,30-0,85).
   Renko 6: 480 Trades/Stunde, -1.153 $/Tag. Alle 75 Varianten PF < 1 (Lernen UND Test); Optimum aus Raster p 0,96.
   → **Lektion 109: Strukturbruch-Einstieg mit 1:1-Ziel ist auf MNQ reiner Muenzwurf minus Kosten – genau wie die Wellen-Analyse (r374/375) vorhersagte.**
+
+### Nutzer-Regel (04.10.2026)
+- KEIN London und KEIN Asien mehr testen, bis der Nutzer es ausdruecklich sagt. Nur New-York-Zeiten (NY-Zeitzone). Runde 381 deshalb auf NY-Vormittag/-Nachmittag umgestellt (London-Teil gesichert in r381_teil_london.log).
