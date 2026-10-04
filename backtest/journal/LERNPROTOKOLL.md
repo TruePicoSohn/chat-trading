@@ -970,3 +970,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 
 ## Lektion 127 (05.10.2026) – r411 Zufallstest Stop-Order mit Versatz
 - Nicht bestanden: beste Box 15 L10 +1 Box Stop 3 ganzer Tag PF_L 2,38 / PF_T 1,03, p 0,19 (Zufall-Bestwert Median 1,72; nur 0,8 Trades/Tag). Box 15 L5 +1: PF_L 1,63 (Einzel-p 0,08), PF_T 1,12, 1,4 Trades/Tag, +44 $/Tag.
+
+## Lektion 128 (05.10.2026) – BESTANDEN: London CHoCH-Trend + Limit-Ruecksetzer (r404 + r405)
+- In-Sample-Zufallstest p 0,0099 (r404) UND Walk-Forward-Zufallstest p 0,030 (Zufall Median 0,92, 95 % 1,06) -> Standard erfuellt (IS p < 0,01, WF p < 0,05, PF > 1).
+- WF Apr-Sep 2026: 1.034 Trades, 8,2/Tag, WR 60 %, PF 1,08, +14,4 $/Tag je MNQ, max. Verlustserie 7, schlechtester Tag -336 $, max. Rueckgang -638 $.
+- Regeln: Tick-Renko 32-40 Ticks (8-10 Pkt), LuxAlgo-Struktur L5/L10 -> Trend; im Trend nach jedem neuen Stein-Hoch Limit 2-3 Steine darunter, Ziel 2-4 / Stop 2-3 Steine, raus bei Gegen-CHoCH. Nur Einstiege 0:00-9:30 NY. Zweiter bestandener Fund nach r376b, beide London + Limit-Ruecksetzer.
