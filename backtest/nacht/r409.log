@@ -2,11 +2,11 @@
 === Box 10, Laenge 5, Stop 2 + BE 5, Jan-Aug 2026, 1 MNQ ===
 TradingView-Fuellung (Backtest)                 1243 Trades  WR  25%  PF 2.77  +22.60 Pkt/Trade  Summe   +54937 $  (+321 $/Tag)
 Market nach Signal (echt)                       1243 Trades  WR  11%  PF 0.80   -2.63 Pkt/Trade  Summe    -7777 $  (-45 $/Tag)
-STOP-ORDER vorab, Fehlausloesung -> sofort raus  2404 Trades  WR   9%  PF 1.00   +0.53 Pkt/Trade  Summe     +133 $  (+1 $/Tag)  | Ausloesungen bestaetigt 1190, Fehlausloesungen 947 (44%)
-STOP-ORDER vorab, Fehlausloesung -> drin bleiben  1697 Trades  WR  12%  PF 1.05   +1.28 Pkt/Trade  Summe    +2646 $  (+15 $/Tag)  | Ausloesungen bestaetigt 820, Fehlausloesungen 664 (45%)
+STOP-ORDER vorab, Fehlausloesung -> sofort raus  2404 Trades  WR   8%  PF 0.85   -1.21 Pkt/Trade  Summe    -8222 $  (-48 $/Tag)  | Ausloesungen bestaetigt 1188, Fehlausloesungen 947 (44%)
+STOP-ORDER vorab, Fehlausloesung -> drin bleiben  1697 Trades  WR  11%  PF 0.89   -1.16 Pkt/Trade  Summe    -5637 $  (-33 $/Tag)  | Ausloesungen bestaetigt 818, Fehlausloesungen 664 (45%)
 
 === Box 10, Laenge 10, Stop 2 + BE 5, Jan-Aug 2026, 1 MNQ ===
 TradingView-Fuellung (Backtest)                  658 Trades  WR  19%  PF 3.03  +24.41 Pkt/Trade  Summe   +31470 $  (+184 $/Tag)
 Market nach Signal (echt)                        658 Trades  WR   7%  PF 0.63   -5.48 Pkt/Trade  Summe    -7876 $  (-46 $/Tag)
-STOP-ORDER vorab, Fehlausloesung -> sofort raus  1256 Trades  WR   6%  PF 0.96   +0.05 Pkt/Trade  Summe    -1140 $  (-7 $/Tag)  | Ausloesungen bestaetigt 636, Fehlausloesungen 466 (42%)
-STOP-ORDER vorab, Fehlausloesung -> drin bleiben   925 Trades  WR   9%  PF 0.97   +0.09 Pkt/Trade  Summe     -758 $  (-4 $/Tag)  | Ausloesungen bestaetigt 467, Fehlausloesungen 338 (42%)
+STOP-ORDER vorab, Fehlausloesung -> sofort raus  1256 Trades  WR   6%  PF 0.78   -2.14 Pkt/Trade  Summe    -6630 $  (-39 $/Tag)  | Ausloesungen bestaetigt 634, Fehlausloesungen 466 (42%)
+STOP-ORDER vorab, Fehlausloesung -> drin bleiben   925 Trades  WR   8%  PF 0.79   -2.87 Pkt/Trade  Summe    -6236 $  (-36 $/Tag)  | Ausloesungen bestaetigt 465, Fehlausloesungen 338 (42%)

@@ -1,3 +1,4 @@
+# FEHLER BEHOBEN (05.10.): Stop-Order-Fuellung bei Kurssprung war zum Orderpreis -> jetzt max(Kurs, Order) bzw. min.
 # Runde 409 (Nutzer: "wie musst du handeln, um diese Ergebnisse zu bekommen?"): TradingView fuellt zum Steinpreis. Live erreichbar nur mit einer VORAB liegenden
 #   STOP-ORDER genau auf der Steingrenze, deren Schluss den CHoCH ausloesen wuerde. Ist der Kurs dort, Fuellung zum gleichen Preis wie TradingView (+1 Tick Schlupf).
 #   Fehlausloesung: Kurs beruehrt die Grenze, Minute schliesst darunter -> kein Stein/kein CHoCH. Modus A: dann sofort raus (naechster Tick). Modus B: drin bleiben (Stop/BE).
@@ -22,11 +23,11 @@ def stop_order_sim(px, am, box, L, be_st, modus):
         p = px[i]
         # Stop-Orders (vorab im Markt): CHoCH hoch nur wenn Trend abwaerts und Hoch ungebrochen; runter spiegelbildlich
         if not np.isnan(up) and pos != 1 and p >= up:
-            if pos == -1: out[k] = (up + TK - e) * pos; k += 1
-            pos = 1; e = up + TK; stp = e - 2 * box; offen_min = am[i]; pruef = 1; up = np.nan
+            if pos == -1: out[k] = (max(p, up) + TK - e) * pos; k += 1
+            pos = 1; e = max(p, up) + TK; stp = e - 2 * box; offen_min = am[i]; pruef = 1; up = np.nan
         elif not np.isnan(dn) and pos != -1 and p <= dn:
-            if pos == 1: out[k] = (dn - TK - e) * pos; k += 1
-            pos = -1; e = dn - TK; stp = e + 2 * box; offen_min = am[i]; pruef = 1; dn = np.nan
+            if pos == 1: out[k] = (min(p, dn) - TK - e) * pos; k += 1
+            pos = -1; e = min(p, dn) - TK; stp = e + 2 * box; offen_min = am[i]; pruef = 1; dn = np.nan
         if pos != 0 and (p - e) * pos >= be_st * box: stp = max(stp, e) if pos == 1 else min(stp, e)
         if pos != 0 and ((pos == 1 and p <= stp) or (pos == -1 and p >= stp)):
             out[k] = ((min(p, stp) if pos == 1 else max(p, stp)) - pos * TK - e) * pos; k += 1; pos = 0; pruef = 0

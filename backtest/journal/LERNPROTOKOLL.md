@@ -963,3 +963,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Nachbau Box 10 L5 mit TV-Fuellung PF 2,77 (Export 2,79). Gleiche Signale Market echt: PF 0,80, -45 $/Tag.
 - Naeheste echte Umsetzung des TV-Preises: Stop-Order VORAB auf der CHoCH-Steingrenze. 44 % Fehlausloesungen (Kurs beruehrt Grenze, Minute schliesst darunter). Ergebnis L5: sofort raus PF 1,00 (+1 $/Tag), drin bleiben PF 1,05 (+15 $/Tag). L10: 0,96/0,97.
 - r407 N-Kerzen nur Asien+London: optimiert p 0,27 nicht bestanden (16 von 33 in Lernen+Test > 1).
+
+## Lektion 126 (05.10.2026) – EIGENER FEHLER gefunden: Stop-Order-Fuellung bei Kurssprung (r409/r410)
+- Fuellung war zum Orderpreis, auch wenn der Kurs darueber sprang (Sessionstart 18:00, Wochenende) -> zu gut. Jetzt max(Kurs, Order).
+- Korrigiert: r409 Stop-Order auf der Grenze PF 0,85-0,89 (vorher faelschlich 1,00-1,05). r410: Versatz +1 Box hilft: z.B. Box 15 L5 +1 Stop 3 ganzer Tag PF 1,53 (L 1,59/T 1,33, 1,4 Trades/Tag, +46 $/Tag); 23 von 96 in beiden > 1. Zufallstest r411.
