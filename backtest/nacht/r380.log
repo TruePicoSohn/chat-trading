@@ -1,1 +1,28 @@
 Tage 275 Lernen bis 2026-05-19
+
+VIDEO-REGEL (Swing an Farbwechsel, Ziel 3 / Stop 3) je Steingroesse:
+ Renko  Swing_k Ziel_Stop Video_Regel  TpT_L  WR_L  PF_L  Zufall_Median  p_fest  TpT_T  WR_T  PF_T   PnL_T
+     4        1       3/3          JA  850.8  42.9 0.478          0.479   0.846 1487.9  43.0 0.481 -3455.6
+     6        1       3/3          JA  382.9  44.5 0.590          0.592   0.796  673.4  45.3 0.610 -1561.1
+    12        1       3/3          JA   95.6  46.9 0.760          0.755   0.299  169.2  47.4 0.773  -401.4
+    24        1       3/3          JA   22.6  48.4 0.873          0.867   0.413   41.8  47.8 0.851  -122.5
+    32        1       3/3          JA   12.1  47.7 0.864          0.887   0.826   23.0  46.7 0.828  -104.7
+
+OPTIMIERT (beste von 75 im Lernen): (24, 1, (4, 4)) PF_L 0.890 | Zufall-Bestwert Median 0.956 | p 0.955
+ Renko  Swing_k Ziel_Stop Video_Regel  TpT_L  WR_L  PF_L  Zufall_Median  p_fest  TpT_T  WR_T  PF_T  PnL_T
+    24        1       4/4               17.2  48.4  0.89          0.889   0.493   32.3  47.9  0.87 -108.4
+
+Anteil Varianten PF_L > 1: 0% | PF_T > 1: 0% | Median PF_L 0.703 | Median Winrate 47 %
+
+Median je Renko:
+       TpT_L  WR_L   PF_L  Zufall_Median   PF_T
+Renko                                          
+4      538.7  42.9  0.400          0.399  0.409
+6      242.8  44.5  0.522          0.523  0.546
+12      60.4  46.9  0.703          0.707  0.730
+24      14.3  47.9  0.839          0.839  0.804
+32       7.5  47.4  0.842          0.878  0.848
+
+                         Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+ Video-Regel Renko 6, 1. NY-Stunde 2025-09 bis 2026-09  132014         480.05     45%          0.60              -2.4     -1153.2               14                72         -10              -7397                    0                    0                   275        -315852
+Video-Regel Renko 24, 1. NY-Stunde 2025-09 bis 2026-09    7979          29.01     48%          0.86              -2.7       -78.0               11                17         564               -798                    7                 1414                     9         -21707

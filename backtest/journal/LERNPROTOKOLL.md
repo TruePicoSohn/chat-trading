@@ -882,3 +882,9 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Renko 4/6 (Nutzer-Auswahl) in ALLEN Sitzungen PF 0,76-0,80, 165-370 Trades/Tag.
 - BTC Vantage (CME-BTC-Renko 2/4/6 = 10/20/30 $, Binance-Ticks Mrz-Sep 2026): schon vor Spread -12 bis -13 $ je Trade; mit Spread 12 $ PF 0,31-0,79, -300 bis -3.500 $/Tag je BTC. Grosse Steine (60-240 $) kaum Trades, kein Vorteil.
   → **Lektion 108: Nach ehrlicher Pruefung bleibt genau EIN belastbarer Vorteil: MNQ London, Trend + Limit im Ruecksetzer auf grossen Renko-Steinen. Bewertung immer: p-Wert UND Profitfaktor > 1.**
+
+### Runde 380 – YouTube "The Simplest Renko Trading Strategy EVER!" (Renko Trader) auf MNQ
+- Video (nur Untertitel, Videodownload von YouTube geblockt): Gold, Renko 50 Pips, 1. NY-Stunde, Einstieg beim Strukturbruch, Ziel 3 / Stop 3 Steine; 20 Gewinne/10 Verluste an EINEM Tag, ohne Kosten, im Nachhinein gezaehlt.
+- MNQ 9:30-10:30, 275 Tage, Lucid-Kosten: Video-Regel PF 0,48 (Renko 4) ... 0,86 (Renko 24/32), Winrate 43-48 %; Zufallsdaten liefern exakt denselben PF (p 0,30-0,85).
+  Renko 6: 480 Trades/Stunde, -1.153 $/Tag. Alle 75 Varianten PF < 1 (Lernen UND Test); Optimum aus Raster p 0,96.
+  → **Lektion 109: Strukturbruch-Einstieg mit 1:1-Ziel ist auf MNQ reiner Muenzwurf minus Kosten – genau wie die Wellen-Analyse (r374/375) vorhersagte.**
