@@ -1,3 +1,26 @@
 START 22:03
 5 Jahre: 1769649 Kerzen, 1291 Tage 2021-09-24 .. 2026-09-23
 Teil 1 bis 2024-06-25, Teil 2 bis 2025-06-25, Endtest bis 2026-09-23
+
+=== ECHT 5 Jahre: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.15 | Teil 2 Median 0.97 | Endtest Median 0.98, Anteil > 1 37%, >= 1,5: 0, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 0 Regeln, Endtest Median nan, Anteil > 1 0%
+ Insel  Fitness  PF1  PF1_Blockmittel  T1_Tag  PF2  PF3  T3_Tag  USD3_Tag                                                                                                                                       Regel
+   310     5.85 1.11             1.11    4.43 1.07 0.97    3.98     -7.82  LONG [alle] wenn eth_z1 < Q76 UND nacht_tief_ab > Q25 UND vwap_ab > Q29 UND docht_u < Q32 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   310     5.82 1.11             1.11    4.45 1.05 0.97    4.00     -7.35  LONG [alle] wenn nacht_tief_ab > Q25 UND vwap_ab > Q29 UND docht_u < Q33 UND eth_z1 < Q76 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   310     5.82 1.11             1.11    4.45 1.05 0.97    4.00     -7.35  LONG [alle] wenn eth_z1 < Q76 UND nacht_tief_ab > Q25 UND vwap_ab > Q29 UND docht_u < Q33 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   310     5.70 1.11             1.11    4.47 1.05 0.96    4.00    -10.06  LONG [alle] wenn vwap_ab > Q29 UND eth_z1 < Q76 UND nacht_tief_ab > Q25 UND docht_u < Q34 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   310     5.70 1.11             1.11    4.47 1.05 0.96    4.00    -10.06  LONG [alle] wenn nacht_tief_ab > Q25 UND eth_z1 < Q76 UND docht_u < Q34 UND vwap_ab > Q29 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   310     5.70 1.11             1.11    4.47 1.05 0.96    4.00    -10.06  LONG [alle] wenn docht_u < Q34 UND eth_z1 < Q76 UND nacht_tief_ab > Q25 UND vwap_ab > Q29 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   310     5.70 1.11             1.11    4.47 1.05 0.96    4.00    -10.06  LONG [alle] wenn nacht_tief_ab > Q25 UND vwap_ab > Q29 UND docht_u < Q34 UND eth_z1 < Q76 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   310     5.70 1.11             1.11    4.47 1.05 0.96    4.00    -10.06  LONG [alle] wenn nacht_tief_ab > Q25 UND eth_z1 < Q76 UND vwap_ab > Q29 UND docht_u < Q34 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   310     5.70 1.11             1.11    4.47 1.05 0.96    4.00    -10.06  LONG [alle] wenn eth_z1 < Q76 UND nacht_tief_ab > Q25 UND vwap_ab > Q29 UND docht_u < Q34 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   307     6.36 1.13             1.13    4.15 1.04 1.00    4.15      0.92 LONG [NY] wenn ema60_ab > Q24 UND mnq_z5 < Q72 UND vol_rel > Q45 UND seit_tagesbeginn > Q8 | Limit 1.0 ATR | Stop 4.0 Ziel 8.0 ATR, 120 Min
+   307     6.36 1.13             1.13    4.15 1.04 1.00    4.15      0.92 LONG [NY] wenn vol_rel > Q45 UND seit_tagesbeginn > Q8 UND mnq_z5 < Q72 UND ema60_ab > Q24 | Limit 1.0 ATR | Stop 4.0 Ziel 8.0 ATR, 120 Min
+   307     6.37 1.13             1.13    4.28 1.04 1.05    4.23     12.81 LONG [NY] wenn ema60_ab > Q24 UND mnq_z5 < Q77 UND vol_rel > Q40 UND seit_tagesbeginn > Q8 | Limit 1.0 ATR | Stop 4.0 Ziel 8.0 ATR, 120 Min
+   307     6.38 1.14             1.13    4.13 1.04 1.03    4.11      7.27 LONG [NY] wenn ema60_ab > Q24 UND mnq_z5 < Q70 UND vol_rel > Q44 UND seit_tagesbeginn > Q8 | Limit 1.0 ATR | Stop 4.0 Ziel 8.0 ATR, 120 Min
+   310     5.61 1.10             1.10    4.55 1.04 0.96    4.09    -12.14  LONG [alle] wenn nacht_tief_ab > Q25 UND vwap_ab > Q29 UND eth_z1 < Q79 UND docht_u < Q37 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+   310     5.61 1.10             1.10    4.55 1.04 0.96    4.09    -12.14  LONG [alle] wenn docht_u < Q37 UND eth_z1 < Q79 UND vwap_ab > Q29 UND nacht_tief_ab > Q25 | Limit 0.5 ATR | Stop 4.0 Ziel 5.0 ATR, 240 Min
+
+=== ZUFALL 5 Jahre (Kerzen je Tag gemischt): 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.07 | Teil 2 Median 0.95 | Endtest Median 0.97, Anteil > 1 29%, >= 1,5: 0, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 0 Regeln, Endtest Median nan, Anteil > 1 0%
+FERTIG 0

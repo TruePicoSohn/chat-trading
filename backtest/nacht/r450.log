@@ -1,0 +1,44 @@
+Kontrakt-Abschnitte: 21, Ersatz-Ticks: 7,081,116
+
+=== (a) S2-Kern Box 6 L7 Limit Stop 2 auf 1-Min-Schluss BE aus je Jahr (1 MNQ) ===
+  2021:   233 Trades (3.4/Tag), WR 11%, PF 0.51, -51.3 $/Tag, Summe -3538 $
+  2022:  1215 Trades (4.4/Tag), WR 15%, PF 0.95, -6.6 $/Tag, Summe -1818 $
+  2023:   722 Trades (2.9/Tag), WR 15%, PF 0.88, -9.9 $/Tag, Summe -2470 $
+  2024:   996 Trades (3.8/Tag), WR 15%, PF 0.94, -7.4 $/Tag, Summe -1948 $
+  2025:  1502 Trades (5.3/Tag), WR 14%, PF 0.77, -44.4 $/Tag, Summe -12513 $
+  2026:  1611 Trades (7.3/Tag), WR 18%, PF 1.07, +18.3 $/Tag, Summe +4027 $
+
+=== Alle 24 r417-Varianten: PF je Jahr ===
+                                      Variante  2021  2022  2023  2024  2025  2026
+Box 5 L5 Limit Stop 2 auf 1-Min-Schluss BE aus  0.83  0.79  0.87  0.92  0.77  0.87
+  Box 5 L5 Limit Stop 2 auf 1-Min-Schluss BE 5  0.80  0.78  0.83  0.94  0.76  0.90
+Box 5 L5 Limit Stop 3 auf 1-Min-Schluss BE aus  0.85  0.88  0.93  0.91  0.84  0.91
+  Box 5 L5 Limit Stop 3 auf 1-Min-Schluss BE 5  0.81  0.87  0.90  0.93  0.84  0.96
+Box 5 L7 Limit Stop 2 auf 1-Min-Schluss BE aus  1.01  0.85  0.94  0.79  0.81  0.90
+  Box 5 L7 Limit Stop 2 auf 1-Min-Schluss BE 5  0.97  0.82  0.88  0.79  0.80  0.92
+Box 5 L7 Limit Stop 3 auf 1-Min-Schluss BE aus  1.01  0.93  1.03  0.85  0.85  0.93
+  Box 5 L7 Limit Stop 3 auf 1-Min-Schluss BE 5  0.99  0.91  0.99  0.86  0.88  0.97
+Box 6 L5 Limit Stop 2 auf 1-Min-Schluss BE aus  0.78  0.90  0.81  0.87  0.74  1.01
+  Box 6 L5 Limit Stop 2 auf 1-Min-Schluss BE 5  0.72  0.88  0.80  0.87  0.74  1.00
+Box 6 L5 Limit Stop 3 auf 1-Min-Schluss BE aus  0.78  0.99  0.85  0.95  0.82  1.01
+  Box 6 L5 Limit Stop 3 auf 1-Min-Schluss BE 5  0.75  0.96  0.87  0.96  0.82  1.01
+Box 6 L7 Limit Stop 2 auf 1-Min-Schluss BE aus  0.51  0.95  0.88  0.94  0.77  1.07
+  Box 6 L7 Limit Stop 2 auf 1-Min-Schluss BE 5  0.56  0.96  0.86  0.95  0.77  1.05
+Box 6 L7 Limit Stop 3 auf 1-Min-Schluss BE aus  0.59  1.03  0.88  0.94  0.81  1.10
+  Box 6 L7 Limit Stop 3 auf 1-Min-Schluss BE 5  0.61  1.01  0.86  0.97  0.84  1.12
+Box 8 L5 Limit Stop 2 auf 1-Min-Schluss BE aus  0.70  0.95  0.96  1.04  0.84  0.87
+  Box 8 L5 Limit Stop 2 auf 1-Min-Schluss BE 5  0.75  0.90  0.99  1.10  0.86  0.87
+Box 8 L5 Limit Stop 3 auf 1-Min-Schluss BE aus  1.06  1.03  0.95  1.07  0.89  0.97
+  Box 8 L5 Limit Stop 3 auf 1-Min-Schluss BE 5  1.07  0.92  0.93  1.12  0.87  0.97
+Box 8 L7 Limit Stop 2 auf 1-Min-Schluss BE aus  0.76  0.98  0.87  1.24  0.79  0.82
+  Box 8 L7 Limit Stop 2 auf 1-Min-Schluss BE 5  0.57  0.99  0.90  1.23  0.82  0.84
+Box 8 L7 Limit Stop 3 auf 1-Min-Schluss BE aus  1.15  1.03  0.90  1.34  0.91  0.95
+  Box 8 L7 Limit Stop 3 auf 1-Min-Schluss BE 5  1.07  0.98  0.82  1.39  0.94  0.96
+
+=== (b) Walk-Forward 2021-12..2026-09: 5543 Trades, PF 1.012, WR 19%, Summe +2522 $ ===
+  2021: 139 Trades, PF 0.62, -1506 $
+  2022: 1018 Trades, PF 1.00, +108 $
+  2023: 762 Trades, PF 0.96, -902 $
+  2024: 725 Trades, PF 1.29, +8100 $
+  2025: 1300 Trades, PF 0.84, -8309 $
+  2026: 1599 Trades, PF 1.09, +5031 $

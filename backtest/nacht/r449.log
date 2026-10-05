@@ -38,3 +38,9 @@ Abdeckung: {'btc': '99%', 'eth': '99%', 'sol': '99%'}
                  5           NY        SOL 1-Min  487870       0.0018
                  5           NY MNQ selbst 1-Min  494315       0.0003
 <string>:40: RuntimeWarning: Mean of empty slice
+  ECHT 5 Jahre: 1440 Varianten | >= 0,5 Trades/Tag: 1440 | bester PF1 0.99 | PF1&PF2 >= 1,1: 0
+<string>:40: RuntimeWarning: Mean of empty slice
+  ZUFALL (Krypto 47 Tage versetzt): 1440 Varianten | >= 0,5 Trades/Tag: 1440 | bester PF1 0.96 | PF1&PF2 >= 1,1: 0
+<string>:40: RuntimeWarning: Mean of empty slice
+  ZUFALL (Krypto 6 Tage versetzt): 1440 Varianten | >= 0,5 Trades/Tag: 1440 | bester PF1 1.00 | PF1&PF2 >= 1,1: 0
+FERTIG 0

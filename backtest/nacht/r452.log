@@ -1,0 +1,16 @@
+Tage 1244 2021-09-24 .. 2026-09-23
+
+=== A) Richtung erste Stunde, Stop Gegenseite: ohne Filter (Testzeitraum 2023-01-03..): 926 Trades, PF 1.161 ===
+  P > 0.50: 408 Trades (0.44/Tag), WR 49%, PF 1.05, +5.7 $/Trade | je Jahr: 2023 1.50, 2024 0.94, 2025 0.96, 2026 0.98
+  P > 0.55: 324 Trades (0.35/Tag), WR 49%, PF 1.03, +3.4 $/Trade | je Jahr: 2023 1.49, 2024 1.01, 2025 0.88, 2026 0.89
+  P > 0.60: 248 Trades (0.27/Tag), WR 47%, PF 0.94, -7.1 $/Trade | je Jahr: 2023 1.43, 2024 0.81, 2025 0.73, 2026 0.90
+  P > 0.65: 169 Trades (0.18/Tag), WR 44%, PF 0.93, -8.4 $/Trade | je Jahr: 2023 1.27, 2024 0.70, 2025 0.67, 2026 1.13
+  P > 0.70: 114 Trades (0.12/Tag), WR 48%, PF 0.87, -14.4 $/Trade | je Jahr: 2023 1.37, 2024 0.69, 2025 0.76, 2026 0.53
+
+=== B) Richtung gelernt (bis 16:00), Stop 1x Spanne erste Stunde ===
+  |P-0,5| > 0.05: 746 Trades, WR 50%, PF 1.06, +6.3 $/Trade | je Jahr: 2023 1.45, 2024 1.02, 2025 0.97, 2026 0.94
+  |P-0,5| > 0.10: 565 Trades, WR 48%, PF 1.02, +2.5 $/Trade | je Jahr: 2023 1.35, 2024 0.89, 2025 0.90, 2026 1.09
+  |P-0,5| > 0.15: 390 Trades, WR 49%, PF 1.04, +4.7 $/Trade | je Jahr: 2023 1.44, 2024 1.01, 2025 1.10, 2026 0.72
+  |P-0,5| > 0.20: 229 Trades, WR 47%, PF 1.00, +0.5 $/Trade | je Jahr: 2023 1.00, 2024 0.83, 2025 1.47, 2026 0.73
+
+  Eichung A (Ziele im Training zufaellig vertauscht, 10 Laeufe): PF bei P>0,55/0,60/0,65 Median 1.21/1.12/1.20, max 1.46/1.36/1.85

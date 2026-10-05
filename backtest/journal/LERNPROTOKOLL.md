@@ -1081,3 +1081,20 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Nutzer-Standard: IS-Permutation p = 0,73 (Lernteil 2021-25 = alte Phase) -> NICHT bestanden; WF (nur "gegen") PF 1,13, WF-p 0,010.
 - r447 anpassend (WF waehlt monatlich mit/gegen aus 120 Varianten): 2016-21 WF PF 1,34 (p 0,010) besteht, 2021-26 WF PF 1,18 (p 0,11) besteht nicht. ~0,4 Trades/Tag.
   -> Beobachtung: Der Schlusseffekt ist echt, wechselt aber das Vorzeichen (vermutlich Optionshaendler-Gamma, 0DTE ab 2022/23). Kein PF-4-Kandidat; hoechstens Baustein.
+
+## Lektion 149 (05.10.2026) – 5 Jahre echte MNQ-Daten (2021-09..2026-09) gefunden und genutzt (r448, r449, r452, r453)
+- Im Arbeitsordner lagen Databento-1-Min-Daten MNQ/ES/MGC/MCL 2021-09..2026-09 (+ NAS100-Ersatz 2016-21) aus frueheren Runden -> kopiert nach daten/hist (gitignored).
+- r448 robuste GP auf 5 Jahren (12 Inseln, Fitness = schlechtester von 3 Jahresbloecken): beste Regeln = reine LONG-Drift-Regeln (PF1 1,10-1,14), Teil 2 Median 0,97, Endtest 0,98; Zufall 0,95/0,97. Nichts.
+- r449 Krypto-Vorlauf auf 5 Jahren: Korrelation BTC->MNQ (Asien+London) 0,0056 (noch kleiner als 2026); bester PF1 0,99 vs. Zufall 0,96-1,00. Nichts.
+- r452 Tagestyp-Vorhersage (Gradient Boosting um 10:30 aus Nacht, Luecke, erster Stunde, Vortag, BTC-Nacht; Walk-Forward je Quartal): Grundregel "Richtung erste Stunde,
+  Stop Gegenseite" PF 1,16 (2023-26, bekanntes MNQ-Momentum); der Lernfilter verschlechtert eher (0,87-1,05), vertauschte Trainingsziele liefern Median 1,12-1,21 -> Modell bringt nichts.
+- r453 Nasdaq/S&P-Spread (z der MNQ-ES-Rendite-Differenz, Ruecklauf/Folge, nur MNQ gehandelt): echt Median 0,87/0,91/0,91 = ES-versetzt 0,87/0,91/0,91. Nichts.
+
+## Lektion 150 (05.10.2026) – WICHTIG: S2 haelt ueber 5 Jahre NICHT; S1 vermutlich auch nicht (r450, r451)
+- Ersatz-Tickstrom aus 1-Min-Kerzen (O,L,H,C bzw. O,H,L,C = Annahme des TradingView-Broker-Emulators), getrennt je Kontrakt.
+- r450 S2 (CHoCH 1-Min-Renko, Limit Steinpreis, Stop 1-Min-Schluss + Notstop): Kern Box 6 L7 PF je Jahr 2021 0,51 | 2022 0,95 | 2023 0,88 | 2024 0,94 | 2025 0,77 | 2026 1,07;
+  alle 24 r417-Varianten: kaum ein Jahr > 1 ausser 2026; Walk-Forward 2021-12..2026-09 PF 1,01 (2025: -8.309 $). -> S2 war ein 2026-Effekt. NICHT handeln.
+- r451 S1 (Asien+London, Tick-Renko 36T, Limit-Ruecksetzer): Ersatz-Ticks bilden die echten 2026-Ticks NICHT nach (WF Apr-Sep 0,84 statt 1,116) -> fuer S1 ist die Naeherung ungeeignet,
+  kein endgueltiges Urteil moeglich. Unter gleicher Naeherung war 2026 aber das BESTE Jahr (Kern 0,83 vs. 2021-25 0,60-0,80; Raster-Median 0,67 vs. 0,49-0,64; 0 % der Varianten in allen Jahren > 1).
+  -> S1 vor jedem Einsatz mit echten Tickdaten 2021-25 pruefen (Databento, kostenpflichtig - nur mit Zustimmung des Nutzers).
+- Lehre: Ein Fund auf 9 Monaten (auch mit WF + Zufallstest bestanden) kann ein Regime-Effekt sein. Mehrjahres-Pruefung ist Pflicht, bevor etwas empfohlen wird.
