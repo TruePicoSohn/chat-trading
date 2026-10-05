@@ -1,0 +1,27 @@
+START 21:03 UTC
+Kerzen 234569, gueltig 223418, Monate [np.str_('2026-01'), np.str_('2026-02'), np.str_('2026-03'), np.str_('2026-04'), np.str_('2026-05'), np.str_('2026-06'), np.str_('2026-07')]
+Horizont 5 fertig
+Horizont 15 fertig
+Horizont 30 fertig
+
+WALK-FORWARD Chart-Lerner (nur ungesehene Monate Apr-Sep):
+ Horizont   Sicherheit  Trades_Tag   PF  PnL_Tag
+        5  oberste 1 %        17.2 0.78    -60.0
+        5 oberste 10 %       141.7 0.78   -473.1
+        5  oberste 2 %        34.0 0.79   -111.2
+        5  oberste 5 %        85.7 0.79   -282.7
+       15  oberste 1 %        10.4 0.88    -21.7
+       15 oberste 10 %        92.0 0.84   -297.6
+       15  oberste 2 %        19.9 0.82    -73.1
+       15  oberste 5 %        48.3 0.86   -144.5
+       30  oberste 1 %         9.0 0.96     -6.4
+       30 oberste 10 %        82.7 0.86   -239.7
+       30  oberste 2 %        16.3 0.92    -23.2
+       30  oberste 5 %        40.9 0.90    -83.5
+
+je Monat (Horizont 15, oberste 2 %):
+  Monat  Trades   PF        Summe
+2026-04     854 0.80 -4837.535714
+2026-05     266 0.99   -48.410714
+2026-06     648 0.75 -1887.910714
+2026-07     243 0.77  -611.000000

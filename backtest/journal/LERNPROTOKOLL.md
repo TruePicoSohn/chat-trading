@@ -1028,3 +1028,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 140 (05.10.2026) – Ideen-Generator 1.206 Ideen, 10 Familien weg von Renko (r425)
 - Ausbruch/Fehlausbruch, Bollinger, VWAP, Delta-Divergenz, Volumen-Explosion, N-Kerzen, Session-ORB, Uhrzeit x 18 Ausstiege, echte Ausfuehrung, Jan-Sep.
 - PF >= 4 in Lernen UND Test: 0. Sogar > 1,5 in beiden: 0. Bestes min(PF_L,PF_T) 1,24 (Uhrzeit-Muster, < 2 Trades/Tag); bei >= 5 Trades/Tag max. 1,04.
+
+## Lektion 141 (05.10.2026) – Chart-Lerner: Modell lernt Chartformen selbst (r426)
+- Eingabe: Form der letzten 30 Min (Renditen in ATR), Koerper/Dochte/Delta der letzten 10 Kerzen, Volumen, Uhrzeit; Ziel Richtung in 5/15/30 Min; Walk-Forward.
+- Alle Stufen PF < 1 (0,78-0,96), auch nur die sichersten 1 %. (Monatsgrenzen ueber Tages-Index, nicht Kalender - grob, aendert das Bild nicht.)
+- Fazit nach > 2.700 Varianten/Ideen mit echter Ausfuehrung: PF >= 1,5 nirgends stabil; PF 4 mit vielen Trades nicht erreichbar.
