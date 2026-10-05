@@ -30,3 +30,5 @@ backtest/daten/ticks_BTCUSDT/
 # Zwischenspeicher der Zufallslaeufe (Cache, wird waehrend Laeufen laufend geschrieben)
 backtest/nacht/*_perm/
 backtest/nacht/r416_erg/
+backtest/nacht/r418_erg/
+backtest/nacht/r417_perm/
