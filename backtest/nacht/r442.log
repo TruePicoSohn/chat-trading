@@ -1,0 +1,69 @@
+=== (a) Uebernacht-Fenster (1 Trade je Tag, 1 MNQ) ===
+Start_NY       Ende_NY Richt  Tage   WR  PF1  PF2  PF3  PF_ges  USD_je_Tag
+   18:00         03:00  LONG   151 0.51 1.40 0.68 1.53    1.15       16.05
+   18:00         03:00 SHORT   151 0.47 0.68 1.43 0.63    0.84      -20.05
+   18:00         08:00  LONG   189 0.54 1.36 0.86 1.21    1.16       22.67
+   18:00         08:00 SHORT   189 0.46 0.71 1.14 0.81    0.84      -26.67
+   18:00         09:30  LONG   189 0.55 1.36 0.86 1.14    1.15       23.28
+   18:00         09:30 SHORT   189 0.45 0.72 1.14 0.86    0.85      -27.28
+   18:00         16:00  LONG   189 0.53 1.64 0.66 1.18    1.18       44.49
+   18:00         16:00 SHORT   189 0.46 0.60 1.49 0.83    0.83      -48.49
+   20:00         03:00  LONG   151 0.56 1.01 0.84 1.06    0.97       -3.43
+   20:00         03:00 SHORT   151 0.44 0.95 1.16 0.91    0.99       -0.57
+   20:00         08:00  LONG   189 0.57 1.12 1.00 0.99    1.05        7.11
+   20:00         08:00 SHORT   189 0.42 0.86 0.98 0.99    0.92      -11.11
+   20:00         09:30  LONG   189 0.57 1.15 1.00 0.96    1.05        7.72
+   20:00         09:30 SHORT   189 0.43 0.85 0.98 1.02    0.93      -11.72
+   20:00         16:00  LONG   189 0.54 1.49 0.72 1.06    1.12       28.93
+   20:00         16:00 SHORT   189 0.46 0.66 1.38 0.93    0.88      -32.93
+   00:00         03:00  LONG   189 0.59 1.16 0.96 1.44    1.16        9.45
+   00:00         03:00 SHORT   189 0.40 0.80 0.99 0.66    0.81      -13.45
+   00:00         08:00  LONG   189 0.55 1.21 1.06 1.06    1.13       13.96
+   00:00         08:00 SHORT   189 0.44 0.79 0.91 0.91    0.85      -17.96
+   00:00         09:30  LONG   189 0.54 1.22 1.05 1.02    1.12       14.57
+   00:00         09:30 SHORT   189 0.45 0.79 0.93 0.95    0.87      -18.57
+   00:00         16:00  LONG   189 0.52 1.54 0.72 1.11    1.16       35.78
+   00:00         16:00 SHORT   189 0.48 0.64 1.38 0.88    0.85      -39.78
+   03:00         08:00  LONG   189 0.53 1.13 1.11 0.82    1.03        2.49
+   03:00         08:00 SHORT   189 0.46 0.84 0.87 1.17    0.93       -6.49
+   03:00         09:30  LONG   189 0.51 1.14 1.08 0.81    1.03        3.11
+   03:00         09:30 SHORT   189 0.48 0.84 0.90 1.19    0.94       -7.11
+   03:00         16:00  LONG   189 0.51 1.50 0.69 0.99    1.11       24.32
+   03:00         16:00 SHORT   189 0.49 0.65 1.42 0.99    0.88      -28.32
+   09:30 16:00 (Kassa)  LONG   189 0.50 1.47 0.64 1.12    1.10       19.15
+  Kontrolle Buy&Hold-Drift: +5296 Pkt ueber 189 Tage (+56.0 $/Tag je MNQ)
+/usr/local/lib/python3.11/dist-packages/numpy/lib/_function_base_impl.py:576: RuntimeWarning: Mean of empty slice
+  avg = a.mean(axis, **keepdims_kw)
+Traceback (most recent call last):
+  File "/home/user/chat-trading/backtest/nacht/r442_uebernacht_wochenende.py", line 39, in <module>
+    print(f"\n=== (b) Wochenende ({len(W)} Wochen) ===\n  Korrelation BTC-Wochenende mit: " + ", ".join(f"{c} {np.corrcoef(W.BTC_Wochenende_bp, W[c])[0, 1]:+.2f}" for c in W.columns[2:]), flush=True)
+                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/chat-trading/backtest/nacht/r442_uebernacht_wochenende.py", line 39, in <genexpr>
+    print(f"\n=== (b) Wochenende ({len(W)} Wochen) ===\n  Korrelation BTC-Wochenende mit: " + ", ".join(f"{c} {np.corrcoef(W.BTC_Wochenende_bp, W[c])[0, 1]:+.2f}" for c in W.columns[2:]), flush=True)
+                                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/numpy/lib/_function_base_impl.py", line 3015, in corrcoef
+    c = cov(x, y, rowvar, dtype=dtype)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/numpy/lib/_function_base_impl.py", line 2864, in cov
+    avg, w_sum = average(X, axis=1, weights=w, returned=True)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/numpy/lib/_function_base_impl.py", line 576, in average
+    avg = a.mean(axis, **keepdims_kw)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/numpy/_core/_methods.py", line 134, in _mean
+    ret = um.true_divide(
+          ^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+
+=== (b) Wochenende - Sonntagabend-Ticks fehlen in den Daten (keine So-Dateien) -> fruehester MNQ-Preis Mo 00:00 NY ===
+Wochen: 37 (2026-01-05 .. 2026-09-21)
+Korrelation BTC_Fr17_So18_bp mit: MNQ_Fr_bis_Mo00 +0.53, Mo00_bis_03 +0.01, Mo00_bis_08 -0.31, Mo00_bis_0930 -0.40, Mo00_bis_16 -0.42
+  Handel Mo 00:00 in BTC-Richtung, Mo00_bis_03: 37 Trades, WR 41%, PF 1.11 (1. Haelfte 0.94 / 2. 1.26), +6 $/Trade
+  Handel Mo 00:00 in BTC-Richtung, Mo00_bis_08: 37 Trades, WR 41%, PF 0.74 (1. Haelfte 0.43 / 2. 1.33), -29 $/Trade
+  Handel Mo 00:00 in BTC-Richtung, Mo00_bis_0930: 37 Trades, WR 32%, PF 0.59 (1. Haelfte 0.34 / 2. 1.11), -68 $/Trade
+  Handel Mo 00:00 in BTC-Richtung, Mo00_bis_16: 37 Trades, WR 38%, PF 0.46 (1. Haelfte 0.15 / 2. 1.28), -145 $/Trade
+Korrelation BTC_Fr17_Mo00_bp mit: MNQ_Fr_bis_Mo00 +0.59, Mo00_bis_03 -0.07, Mo00_bis_08 -0.18, Mo00_bis_0930 -0.25, Mo00_bis_16 -0.25
+  Handel Mo 00:00 in BTC-Richtung, Mo00_bis_03: 37 Trades, WR 49%, PF 1.21 (1. Haelfte 0.32 / 2. 3.82), +12 $/Trade
+  Handel Mo 00:00 in BTC-Richtung, Mo00_bis_08: 37 Trades, WR 49%, PF 1.02 (1. Haelfte 0.29 / 2. 5.01), +2 $/Trade
+  Handel Mo 00:00 in BTC-Richtung, Mo00_bis_0930: 37 Trades, WR 41%, PF 0.75 (1. Haelfte 0.32 / 2. 2.10), -37 $/Trade
+  Handel Mo 00:00 in BTC-Richtung, Mo00_bis_16: 37 Trades, WR 46%, PF 0.74 (1. Haelfte 0.37 / 2. 1.77), -57 $/Trade
