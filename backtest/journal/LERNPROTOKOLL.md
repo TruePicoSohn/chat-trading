@@ -1037,3 +1037,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 142 (05.10.2026) – Portfolio statt PF-4-Jagd (r427)
 - S1 Asien+London (r413, bestanden) und S2 Renko6 (r417): Tages-Korrelation -0,12. Je 1 MNQ: S1 +31 $/Tag, max. Rueckgang -805 $; S2 +54 $/Tag, -2.596 $; S1+S2 +86 $/Tag, Sharpe 3,2, -2.386 $.
 - Prop 50K/2.000 $ (MC 60 Tage, Tagesgrenze -150 $/Kontrakt): S1 x1 0,5 % gesprengt (Median +1.866 $), S1 x2 13 % (+3.572 $), S1 x3 30 %; S1+S2 je 1: 9-22 % (je nach Tagesgrenzen-Definition). -> Fuer Prop: S1 mit 1-2 MNQ.
+
+## Lektion 143 (05.10.2026) – Grosssuche ~221.000 Varianten (r428: 48 Bausteine, 2er/3er-Kombinationen, Long/Short, 3 Ausstiege; MNQ 1-Min + BTC)
+- MNQ: Teil 1 529 Kandidaten (bester PF 1,80), Teil 2 63, Endtest Top 20 Median PF 0,74 (25 % > 1). ZUFALLS-Eichung auf gemischten Kursen: 346 Kandidaten, bester PF 1,75, Endtest Median 0,78 -> echte Kurse nicht besser als Zufall.
+- BTC (Vantage 20 $ Spread): nur 1 Kandidat (PF 1,23), Teil 2: 0; Zufall identisch (1, PF 1,21). Spread frisst jeden Minuten-Vorteil.
+- Fazit: kombinatorisches Mischen erzeugt nur Rauschen; kein "krasserer Bot".
