@@ -40,3 +40,13 @@ START 21:10 UTC
 
 ################ BTC: 298080 1-Min-Kerzen, 207 Tage ################
     BTC: 1/47 Pakete
+    BTC: 11/47 Pakete
+    BTC: 21/47 Pakete
+    BTC: 31/47 Pakete
+    BTC: 41/47 Pakete
+  Varianten gerechnet: 110544
+  BTC ECHT: Kandidaten Teil 1 (PF >= 1,2, >= 1 Trade/Tag): 1 | davon Teil 2 bestaetigt (PF >= 1,2): 0 | bester PF Teil 1: 1.23
+Empty DataFrame
+Columns: [Regel, Richtung, Ausstieg, T1_Tag, PF1, PF2, T2_Tag, PF3, T3_Tag, PnL3_Tag]
+Index: []
+    BTC: 1/47 Pakete
