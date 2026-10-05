@@ -36,3 +36,4 @@ backtest/nacht/r425_bars.npz
 backtest/nacht/r428_btc_bars.npz
 backtest/nacht/r436_perm/
 backtest/nacht/r446_perm_*/
+backtest/daten/hist/
