@@ -996,3 +996,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Walk-Forward Apr-Sep: PF 1,06, 8,8 Trades/Tag, WR 18 %, +17,8 $/Tag je MNQ. 285 von 648 Varianten PF > 1 ueber alles.
 - Klar beste Familie: Box 6 Pkt, L7, LIMIT auf den Steinpreis, Stop 2 Steine nur auf 1-Min-Schlusskurs (+ Notstop), kein BE: PF 1,18 gesamt, 1.502 Trades (~8/Tag), +8.820 $ Jan-Sep je MNQ. WF waehlte sie in 5 von 6 Monaten.
 - Erste Variante der Nutzer-Strategie (CHoCH auf TradingView-Renko), die mit echten Preisen im Plus ist. WF-Zufallstest folgt (r417).
+
+## Lektion 134 (05.10.2026) – Kontraktzahl / Konto (r419, WF-Trades r417 Apr-Sep, 1.003 Trades)
+- Je 1 MNQ: +54,6 $/Tag, aber max. Rueckgang -2.596 $, 54 % Minus-Tage, Monate +1836/+303/+3788/+1408/-1446/+942.
+- Prop 50K / 2.000 $ DD (EOD-Trailing, fest ab Start): 1 MNQ historisch +6.831 $ ok, Monte-Carlo 60 Tage 34 % gesprengt; 2+ MNQ 61-86 % gesprengt. Tagesverlust-Grenze -150 $ je MNQ: 16 % gesprengt, Eval +3.000 $ in 75 % (Grenze aus 5 Werten gewaehlt = leicht optimistisch).
+- Live 1.000 $: jede Groesse > 50 % Ruin (Rueckgang je MNQ > Konto). Prozent-Risiko (Zinseszins) erhoeht Ruin (3 %: 76 %, 5 %: 96 %).

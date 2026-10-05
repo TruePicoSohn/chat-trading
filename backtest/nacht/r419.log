@@ -1,0 +1,41 @@
+Walk-Forward-Trades 1003 an 125 Handelstagen (2026-04-01..2026-09-24) | PF 1.206 | +54.6 $/Tag je MNQ | Risiko je Trade (Stop) 12-18 Pkt
+
+=== PROP-FIRM 50K, max. Drawdown 2.000 $ (nachlaufend vom hoechsten Tagesschluss, fest ab Start+100 $) ===
+ MNQ | historisch Apr-Sep: Gewinn / gesprengt? | Monte-Carlo 60 Handelstage: Gesprengt-Quote, Median-Gewinn, 10%-schlechtester | Eval-Ziel +3.000 $: erreicht vor Sprengung
+   1 |     +6831 $ ok        (tiefster Ruecksetzer -2712 $) | 35.6% gesprengt, Median   +2537 $, 10%   -1841 $ | 62.4%
+   2 |    +13662 $ ok        (tiefster Ruecksetzer -5423 $) | 60.9% gesprengt, Median     +43 $, 10%   -2032 $ | 47.0%
+   3 |    +20493 $ ok        (tiefster Ruecksetzer -8134 $) | 69.5% gesprengt, Median    -103 $, 10%   -2076 $ | 42.2%
+   4 |    +27324 $ ok        (tiefster Ruecksetzer -10846 $) | 76.7% gesprengt, Median    -781 $, 10%   -2124 $ | 40.2%
+   5 |    +34155 $ ok        (tiefster Ruecksetzer -13558 $) | 79.5% gesprengt, Median   -1021 $, 10%   -2170 $ | 38.6%
+   6 |    +40986 $ ok        (tiefster Ruecksetzer -16269 $) | 81.8% gesprengt, Median   -1422 $, 10%   -2229 $ | 34.2%
+   8 |      -752 $ GESPRENGT (tiefster Ruecksetzer -1788 $) | 85.2% gesprengt, Median   -1666 $, 10%   -2252 $ | 32.5%
+  10 |      -480 $ GESPRENGT (tiefster Ruecksetzer -1865 $) | 86.0% gesprengt, Median   -2020 $, 10%   -2360 $ | 29.8%
+
+=== LIVE-KONTO 1.000 $ Start (Margin 100 $ je MNQ, max. 50 MNQ, Ruin = Konto < 200 $) ===
+ Variante | historisch Apr-Sep: Endkonto, max. Rueckgang, Kontrakte min-max | Monte-Carlo 126 Tage: Ruin-Quote, Median-Endkonto, 10%-schlechtester, 90%-bester
+ fest 1 MNQ           |      7831 $        -43% 1-1 | 51.9% Ruin, Median       198 $, 10%      160 $, 90%     13017 $
+ fest 2 MNQ           |     14662 $        -51% 2-2 | 71.9% Ruin, Median       177 $, 10%      106 $, 90%     21573 $
+ 1 % Risiko je Trade  |      5256 $        -62% 1-4 | 51.0% Ruin, Median       199 $, 10%      160 $, 90%     16541 $
+ 2 % Risiko je Trade  |      2868 $        -89% 1-12 | 62.2% Ruin, Median       192 $, 10%      158 $, 90%     20192 $
+ 3 % Risiko je Trade  |       178 $ RUIN   -98% 1-10 | 76.0% Ruin, Median       186 $, 10%      155 $, 90%     20654 $
+ 5 % Risiko je Trade  |       162 $ RUIN   -96% 1-5 | 95.5% Ruin, Median       180 $, 10%      146 $, 90%       198 $
+
+=== Zusatz: Tagesverlust-Grenze (dann fuer den Tag aufhoeren), 1 MNQ, Prop 50K / 2.000 $ ===
+ Grenze | PF | $/Tag | max. Rueckgang | Monte-Carlo 60 Tage gesprengt | Median-Gewinn | Eval +3.000 $ vor Sprengung (120 Tage)
+  keine | 1.21 | +54.6 |   -2596 $ | 34.4% |  +2688 $ | 61.7%
+ -100 $ | 1.16 | +23.4 |   -2450 $ | 24.3% |  +1161 $ | 50.2%
+ -150 $ | 1.26 | +51.2 |   -2280 $ | 16.2% |  +2856 $ | 75.3%
+ -200 $ | 1.25 | +54.8 |   -1910 $ | 21.1% |  +2895 $ | 72.7%
+ -300 $ | 1.21 | +50.2 |   -2312 $ | 30.4% |  +2561 $ | 66.1%
+
+=== Zusatz 2: Live mit Tagesverlust-Grenze -150 $ je MNQ, Monte-Carlo 126 Handelstage (2.000 Laeufe) ===
+ Start | Groesse | Ruin-Quote | Median-Endkonto | 10%-schlechtester | 90%-bester
+  1000 | fest 1 MNQ        | 39.6% |      5214 $ |      170 $ |     12167 $
+  1000 | 1 MNQ je 3.000 $  | 41.4% |      4380 $ |      169 $ |     19618 $
+  1000 | 1 MNQ je 5.000 $  | 35.4% |      6042 $ |      171 $ |     13439 $
+  3000 | fest 1 MNQ        |  3.8% |      9182 $ |     4039 $ |     14572 $
+  3000 | 1 MNQ je 3.000 $  |  3.2% |     10578 $ |     4186 $ |     36816 $
+  3000 | 1 MNQ je 5.000 $  |  2.9% |      9229 $ |     4525 $ |     18499 $
+  5000 | fest 1 MNQ        |  0.1% |     11068 $ |     6449 $ |     16387 $
+  5000 | 1 MNQ je 3.000 $  |  0.2% |     16082 $ |     5458 $ |     63608 $
+  5000 | 1 MNQ je 5.000 $  |  0.2% |     11001 $ |     6618 $ |     24735 $
