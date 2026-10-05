@@ -1024,3 +1024,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - TradingView-Exporte: PF in JEDER Sitzung, jedem Wochentag, jeder Richtung 2,5-5 -> Artefakt wirkt gleichmaessig, nicht bei bestimmten Trades. Top-10 % der Trades = 75 % des Bruttogewinns (seltene grosse Trendlaeufe, Median-Gewinner 33 bzw. 99 Pkt).
 - Echte Fuellung: Gewinner und Verlierer haben beim Einstieg fast identische Merkmale (Delta, Volumen, Spanne, Swing, Tempo, Uhrzeit). Entscheidungsbaum: Box 6 L7 Test PF 1,25 (5,6/Tag), Box 3 Test PF 1,12 (7/Tag).
 - Gefundene Regel "ruhiger Bruch" (kleines 1-Min-Delta) haelt ueber Boxen NICHT: im Test oft "Schub" besser (Box 6: 1,27 vs 1,14). -> Gewinner beim Einstieg nicht erkennbar.
+
+## Lektion 140 (05.10.2026) – Ideen-Generator 1.206 Ideen, 10 Familien weg von Renko (r425)
+- Ausbruch/Fehlausbruch, Bollinger, VWAP, Delta-Divergenz, Volumen-Explosion, N-Kerzen, Session-ORB, Uhrzeit x 18 Ausstiege, echte Ausfuehrung, Jan-Sep.
+- PF >= 4 in Lernen UND Test: 0. Sogar > 1,5 in beiden: 0. Bestes min(PF_L,PF_T) 1,24 (Uhrzeit-Muster, < 2 Trades/Tag); bei >= 5 Trades/Tag max. 1,04.

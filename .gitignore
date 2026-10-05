@@ -32,3 +32,4 @@ backtest/nacht/*_perm/
 backtest/nacht/r416_erg/
 backtest/nacht/r418_erg/
 backtest/nacht/r417_perm/
+backtest/nacht/r425_bars.npz

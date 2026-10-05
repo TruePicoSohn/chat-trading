@@ -1,0 +1,35 @@
+START 21:02 UTC
+Kerzen 234569, Tage 189
+Signal-Varianten 67 x 18 Ausstiege = 1206 Ideen
+
+Ideen getestet: 1206
+ERFOLG (PF >= 4 in Lernen UND Test, >= 5 Trades/Tag): 0
+  keine
+>=  0.5 Trades/Tag: 1152 Ideen | in Lernen UND Test > 1:   21 | > 1,5:   0 | >= 4: 0 | bestes min(PF_L,PF_T): 1.24 (F10 Uhrzeit Asien+15 Short)
+>=    2 Trades/Tag:  720 Ideen | in Lernen UND Test > 1:    4 | > 1,5:   0 | >= 4: 0 | bestes min(PF_L,PF_T): 1.04 (F7 Volumen-Explosion Fortsetzung 5.0)
+>=    5 Trades/Tag:  720 Ideen | in Lernen UND Test > 1:    4 | > 1,5:   0 | >= 4: 0 | bestes min(PF_L,PF_T): 1.04 (F7 Volumen-Explosion Fortsetzung 5.0)
+>=   10 Trades/Tag:  594 Ideen | in Lernen UND Test > 1:    1 | > 1,5:   0 | >= 4: 0 | bestes min(PF_L,PF_T): 1.01 (F3 Bollinger-Rueckkehr 60/2.5)
+>=   20 Trades/Tag:  542 Ideen | in Lernen UND Test > 1:    1 | > 1,5:   0 | >= 4: 0 | bestes min(PF_L,PF_T): 1.01 (F3 Bollinger-Rueckkehr 60/2.5)
+
+Top 20 nach min(PF Lernen, PF Test), >= 2 Trades/Tag:
+                                Idee  Stop_ATR  Ziel_R  Zeitstopp  Trades_Tag  WR  PF_L  PF_T   PF  PnL_Tag  min_PF
+F7 Volumen-Explosion Fortsetzung 5.0       2.0     2.0         60        5.39  38  1.15  1.04 1.11     21.2    1.04
+     F8 7 gleiche Kerzen Fortsetzung       2.0     3.0         60        6.92  31  1.02  1.03 1.02      5.8    1.02
+F7 Volumen-Explosion Fortsetzung 5.0       2.0     3.0         60        5.01  32  1.11  1.01 1.08     14.9    1.01
+       F3 Bollinger-Rueckkehr 60/2.5       2.0     3.0         60       20.01  31  1.02  1.01 1.02     13.4    1.01
+     F8 7 gleiche Kerzen Fortsetzung       2.0     2.0         60        7.12  35  1.01  1.00 1.01      2.3    1.00
+     F7 Volumen-Explosion Umkehr 5.0       2.0     2.0         60        5.84  36  1.06  1.00 1.04      8.8    1.00
+     F7 Volumen-Explosion Umkehr 5.0       2.0     2.0         15        5.88  41  1.02  0.99 1.01      2.6    0.99
+       F3 Bollinger-Rueckkehr 20/3.0       2.0     2.0         60        5.77  36  0.99  1.20 1.05      8.3    0.99
+       F3 Bollinger-Rueckkehr 20/3.0       2.0     3.0         60        5.66  32  0.99  1.27 1.06     12.6    0.99
+       F3 Bollinger-Rueckkehr 20/3.0       2.0     2.0         15        5.85  42  1.02  0.98 1.01      0.9    0.98
+       F3 Bollinger-Rueckkehr 60/2.5       2.0     2.0         60       20.80  36  1.01  0.97 1.00      0.8    0.97
+       F3 Bollinger-Rueckkehr 20/3.0       2.0     3.0         15        5.84  40  0.99  0.97 0.98     -2.9    0.97
+     F7 Volumen-Explosion Umkehr 5.0       1.0     3.0         15        7.01  28  0.96  0.98 0.97     -5.4    0.96
+       F3 Bollinger-Rueckkehr 60/3.0       2.0     2.0         60        8.90  35  0.97  0.95 0.97    -11.4    0.95
+F7 Volumen-Explosion Fortsetzung 5.0       2.0     3.0         15        5.15  37  1.03  0.94 1.00     -0.5    0.94
+          F8 3 gleiche Kerzen Umkehr       2.0     2.0         60       46.36  35  0.97  0.94 0.96    -58.5    0.94
+                   F5 VWAP-Trend 2.0       2.0     3.0         60       42.13  30  0.94  0.93 0.94    -95.8    0.93
+     F7 Volumen-Explosion Umkehr 5.0       1.0     3.0         60        7.00  26  0.93  0.98 0.95     -8.9    0.93
+F7 Volumen-Explosion Fortsetzung 5.0       2.0     2.0         15        5.43  39  1.09  0.93 1.04      6.4    0.93
+     F7 Volumen-Explosion Umkehr 5.0       2.0     3.0         15        5.59  39  1.01  0.93 0.98     -3.2    0.93
