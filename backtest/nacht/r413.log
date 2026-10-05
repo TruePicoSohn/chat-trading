@@ -1,1 +1,22 @@
 START 06:52 UTC
+
+WALK-FORWARD London 0-9:30: PF 1.062 | 7.3 Trades/Tag | WR 53% | +10.2 $/Tag je MNQ
+  2026-04: Renko 36T (9 Pkt) L12 Limit -3 Ziel 2 Stop 2
+  2026-05: Renko 36T (9 Pkt) L12 Limit -3 Ziel 2 Stop 2
+  2026-06: Renko 40T (10 Pkt) L12 Limit -2 Ziel 2 Stop 3
+  2026-07: Renko 40T (10 Pkt) L12 Limit -3 Ziel 3 Stop 2
+  2026-08: Renko 36T (9 Pkt) L10 Limit -2 Ziel 3 Stop 3
+  2026-09: Renko 44T (11 Pkt) L10 Limit -3 Ziel 3 Stop 2
+       Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+WF London 0-9:30 2026-04 bis 2026-09     925           7.34     53%          1.06               1.4        10.2               19                10         590               -252                    5                  709                     9           -880
+
+WALK-FORWARD Asien+London 18-9:30: PF 1.116 | 11.8 Trades/Tag | WR 57% | +31.4 $/Tag je MNQ
+  2026-04: Renko 36T (9 Pkt) L10 Limit -3 Ziel 2 Stop 2
+  2026-05: Renko 36T (9 Pkt) L12 Limit -3 Ziel 2 Stop 2
+  2026-06: Renko 40T (10 Pkt) L12 Limit -2 Ziel 2 Stop 3
+  2026-07: Renko 36T (9 Pkt) L12 Limit -2 Ziel 3 Stop 3
+  2026-08: Renko 36T (9 Pkt) L12 Limit -2 Ziel 3 Stop 3
+  2026-09: Renko 36T (9 Pkt) L10 Limit -2 Ziel 3 Stop 3
+              Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
+WF Asien+London 18-9:30 2026-04 bis 2026-09    1490          11.83     57%          1.12               2.7        31.4               19                 7         544               -510                    9                 1430                     9           -805
+Zufallslaeufe: 0 fertig aus Speicher, 100 offen
