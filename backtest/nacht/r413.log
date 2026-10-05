@@ -20,3 +20,6 @@ WALK-FORWARD Asien+London 18-9:30: PF 1.116 | 11.8 Trades/Tag | WR 57% | +31.4 $
               Strategie            Zeitraum  Trades  Trades_je_Tag Winrate  Profitfaktor  Schnitt_je_Trade  PnL_je_Tag  max_Gewinnserie  max_Verlustserie  bester_Tag  schlechtester_Tag  max_Plus_Tage_Serie  max_Einkommen_Serie  max_Minus_Tage_Serie  max_Rueckgang
 WF Asien+London 18-9:30 2026-04 bis 2026-09    1490          11.83     57%          1.12               2.7        31.4               19                 7         544               -510                    9                 1430                     9           -805
 Zufallslaeufe: 0 fertig aus Speicher, 100 offen
+WF-Zufallstest London 0-9:30: p 0.059 (Zufall Median 0.929, 95 % 1.061) -> nicht bestanden
+WF-Zufallstest Asien+London 18-9:30: p 0.010 (Zufall Median 0.928, 95 % 1.058) -> BESTANDEN
+FERTIG 0

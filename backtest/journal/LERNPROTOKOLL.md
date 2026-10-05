@@ -978,3 +978,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 
 ## Lektion 129 (05.10.2026) – r412 Delta-/VWAP-Filter fuer Stop-Order-Ansatz
 - Filter helfen nicht: Lernen UND Test > 1: ohne Filter 7/18, Delta 5 Min 2/18, VWAP 2/18, Delta+VWAP 4/18.
+
+## Lektion 130 (05.10.2026) – BESTANDEN und BESSER: Asien+London CHoCH-Trend + Limit-Ruecksetzer (r413)
+- WF-Zufallstest Asien+London 18:00-9:30: p 0,010 (Zufall Median 0,93, 95 % 1,06) -> bestanden. WF Apr-Sep: 1.490 Trades, 11,8/Tag, WR 57 %, PF 1,12, +31,4 $/Tag je MNQ, max. Verlustserie 7, schlechtester Tag -510 $.
+- Meist gewaehlt: Tick-Renko 36 Ticks (9 Pkt), L12, Limit -2 Steine, Ziel 3, Stop 3; BE nach 1 Stein nie gewaehlt.
+- London allein mit feinem Raster: p 0,059 (knapp nicht). Asien+London ist robuster (mehr Trades, staerkerer Abstand zum Zufall).
