@@ -31,3 +31,9 @@ START 21:10 UTC
         Hoch10 & Lage Mitte & Volumen x2     Long Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.77 1.32 1.37    1.84 0.71    2.23    -17.07
   Lage Mitte & Innenstab & Session-Start     Long Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.88 1.32 1.21    1.87 0.62    1.67    -25.52
     MNQ: 1/47 Pakete
+    MNQ: 11/47 Pakete
+    MNQ: 21/47 Pakete
+    MNQ: 31/47 Pakete
+    MNQ: 41/47 Pakete
+  MNQ ZUFALL 1: Kandidaten Teil 1 (PF >= 1,2, >= 1 Trade/Tag): 346 | davon Teil 2 bestaetigt (PF >= 1,2): 30 | bester PF Teil 1: 1.75
+    Top 20 (nach Teil 1, Teil 2 bestaetigt) in Teil 3 (EINMALIG): Median PF3 0.78, bester PF3 1.27, Anteil PF3 > 1: 15%
