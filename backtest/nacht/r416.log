@@ -3,3 +3,22 @@ Varianten 648, offen 648
   0/648
   50/648
   100/648
+  150/648
+  200/648
+  250/648
+  300/648
+  350/648
+  400/648
+  450/648
+  500/648
+  550/648
+  600/648
+Traceback (most recent call last):
+  File "/home/user/chat-trading/backtest/nacht/r416_ideenfabrik.py", line 87, in <module>
+    tage_je_monat = {m: len(set(((AM // 1440)[np.array([(Z + pd.Timedelta(days=int(d))).strftime('%Y-%m') == m for d in (AM[::200000] // 1440)])]).tolist())) for m in um}
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/user/chat-trading/backtest/nacht/r416_ideenfabrik.py", line 87, in <dictcomp>
+    tage_je_monat = {m: len(set(((AM // 1440)[np.array([(Z + pd.Timedelta(days=int(d))).strftime('%Y-%m') == m for d in (AM[::200000] // 1440)])]).tolist())) for m in um}
+                                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+IndexError: boolean index did not match indexed array along axis 0; size of axis is 208021144 but size of corresponding boolean axis is 1041
+FERTIG 1

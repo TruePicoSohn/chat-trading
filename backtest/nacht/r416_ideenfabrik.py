@@ -84,7 +84,6 @@ if __name__ == "__main__":
     for c in range(len(GRID)):
         z = np.load(f"nacht/r416_erg/{c}.npz"); RES.append((z["r"] * 2 - 1.0, monat(z["t"])))
     um = sorted(set(np.concatenate([m for _, m in RES]))); nT = len(set((AM // 1440).tolist()))
-    tage_je_monat = {m: len(set(((AM // 1440)[np.array([(Z + pd.Timedelta(days=int(d))).strftime('%Y-%m') == m for d in (AM[::200000] // 1440)])]).tolist())) for m in um}
     gesamt = pd.DataFrame([dict(Variante=gname(g), Trades=len(RES[c][0]), PF=round(pf(RES[c][0]), 3), Summe=round(RES[c][0].sum())) for c, g in enumerate(GRID)])
     gesamt.to_csv("nacht/r416_alle_varianten.csv", index=False)
     v = []; wahl = []

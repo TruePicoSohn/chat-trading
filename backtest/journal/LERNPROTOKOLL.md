@@ -991,3 +991,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 132 (05.10.2026) – Zerlegung TradingView vs Realitaet (r415)
 - Box 3 L5: TV PF 5,28 -> Market-Einstieg (Stop weiter an Steinen) 2,49 -> harter Tick-Stop 0,80. Groesster Verlust durch STOPS: TradingView sieht auf Renko keine Dochte innerhalb der Minute.
 - Gegenmittel Stop auf 1-Min-Schlusskurs + Notstop: Box 5 L5 Market PF 1,03 (+17 $/Tag, L 0,98/T 1,14), Box 5 Limit 1,02. Box 3 bleibt < 1. -> r416 Ideen-Fabrik.
+
+## Lektion 133 (05.10.2026) – Ideen-Fabrik r416 (648 Varianten, CHoCH auf 1-Min-Renko wie TradingView, ECHTE Fuellung)
+- Walk-Forward Apr-Sep: PF 1,06, 8,8 Trades/Tag, WR 18 %, +17,8 $/Tag je MNQ. 285 von 648 Varianten PF > 1 ueber alles.
+- Klar beste Familie: Box 6 Pkt, L7, LIMIT auf den Steinpreis, Stop 2 Steine nur auf 1-Min-Schlusskurs (+ Notstop), kein BE: PF 1,18 gesamt, 1.502 Trades (~8/Tag), +8.820 $ Jan-Sep je MNQ. WF waehlte sie in 5 von 6 Monaten.
+- Erste Variante der Nutzer-Strategie (CHoCH auf TradingView-Renko), die mit echten Preisen im Plus ist. WF-Zufallstest folgt (r417).
