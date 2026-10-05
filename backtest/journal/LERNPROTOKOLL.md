@@ -1102,3 +1102,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 ## Lektion 151 (05.10.2026) – Robuste GP auf GOLD (MGC) 5 Jahre (r454)
 - Erste GP auf Gold; MGC-Kosten (1 Tick 0,1, 1 $ Gebuehr). Fitness = schlechtester von 3 Lernbloecken, >= 3 Trades/Tag: selbst die besten Regeln PF1 0,93 (Fitness negativ),
   Teil 2 Median 0,90, Endtest 0,94 (Zufall 0,87). Trotz Gold-Hausse 1.746 -> 4.324 $ traegt keine haeufige Regel die Kosten ueber mehrere Jahre.
+
+## Lektion 152 (05.10.2026) – Grenze PF gegen Trade-Zahl + erster Mehrjahres-Kandidat "HOCHZONEN-DIP" (r455-r458)
+- r455 robuste GP 5 Jahre MNQ mit nur >= 0,3 Trades/Tag: echt Endtest-Median 1,20 (88 % > 1), nach Teil-2-Filter 67 Regeln Median 1,33 (100 % > 1);
+  Zufall 1,13 (55 %) bzw. 1,13 (62 %). -> Mit WENIG Trades gibt es echte Struktur; mit >= 3 Trades/Tag (r448) nicht.
+- Kandidat "Hochzonen-Dip" (LONG, nur ab 09:30): Kurs nahe Nachthoch (nacht_hoch_ab < Q11) UND nahe Vortageshoch (vortag_hoch_ab < Q29) UND ruhige Volatilitaet
+  (vol_verh < Q74) UND 5-Min-Ruecksetzer (r5 < Q14) -> Markt naechste Kerze, Stop 4 ATR(1 Min), Ziel 8 ATR, max 240 Min. ~0,5 Trades/Tag.
+- r456: PF je Jahr 2021 1,65 | 2022 (Baerenjahr) 2,47 | 2023 1,84 | 2024 1,97 | 2025 1,60 | 2026 1,60; 81 Nachbarn (+-5 Quantile) in ALLEN Jahren > 1; Short-Spiegel uneinheitlich.
+- r457 NUTZER-STANDARD (5 Jahre): Lernen 2/3 PF 2,00 / Test 1/3 PF 1,66 (Familie im Test 100 % > 1); IS-Permutation bestes-aus-81 echt 2,08 vs. Zufall max 1,56 -> p = 0,0099 BESTANDEN;
+  Walk-Forward 529 Trades PF 1,79 (+8.915 $ je MNQ in ~4,75 Jahren), WF-Permutation p = 0,0099 BESTANDEN.
+- r458: 2 Ticks Schlupf je Seite: PF 1,78 gesamt. UNABHAENGIG NAS100-Ersatz 2016-21 mit unveraenderten Schwellen: PF 1,18 (1 Tick) / 1,07 (2 Ticks), Jahre 0,90-1,48;
+  Familie 100 % > 1 (Median 1,12); gemischte Kerzen 0,88 (max 1,11). -> Effekt existiert auch dort, aber schwaecher (dort Kosten relativ zur Bewegung ~4x hoeher).
+- Vorbehalte: Regel stammt aus einer GP-Suche (Mehrfachtest), Teil 2 (2024-07..2025-06) diente der Auswahl; wirklich unberuehrt nur 2025-07..2026-09 (PF 1,58) und 2016-21 (1,18).
+  Kein PF 4, nur ~2-3 Trades/Woche, ~+7-18 $ je Trade und MNQ. Naechster Schritt: Pine-Umsetzung + Paper-Trading.

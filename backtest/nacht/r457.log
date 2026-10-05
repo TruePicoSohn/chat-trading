@@ -1,0 +1,8 @@
+START 22:37
+Lernen bis 2025-01-23 | Familie 81 Varianten
+Kern (Schwellen aus Lernteil): Lernen PF 2.005 (411 Trades) | Test PF 1.656 (194 Trades, +18.1 $/Trade)
+Familie im Test: Median PF 1.634, Anteil > 1: 100%
+Bestes der Familie im Lernteil: PF 2.080 | Walk-Forward: 529 Trades, PF 1.786, WR 51%, +8915 $
+IS-Permutation: echt 2.080 vs Zufall Median 1.147 / 95 % 1.355 / max 1.564 -> p = 0.010 (< 0,01 BESTANDEN)
+WF-Permutation: echt 1.786 vs Zufall Median 0.998 / 95 % 1.139 -> p = 0.010 (< 0,05 BESTANDEN)
+FERTIG 0

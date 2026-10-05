@@ -1,1 +1,21 @@
 START 22:25
+
+=== ECHT 5 Jahre, >= 0,3 Trades/Tag: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.78 | Teil 2 Median 1.09 | Endtest Median 1.20, Anteil > 1 88%, >= 1,5: 21, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 67 Regeln, Endtest Median 1.33, Anteil > 1 100%
+ Insel  Fitness  PF1  PF1_Blockmittel  T1_Tag  PF2  PF3  T3_Tag  USD3_Tag                                                                                                                                               Regel
+   711    19.81 2.16             2.15    0.48 1.61 1.58    0.51      7.66              LONG [alle] wenn nacht_hoch_ab < Q11 UND vortag_hoch_ab < Q29 UND vol_verh < Q74 UND r5 < Q14 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   711    20.49 2.24             2.24    0.46 1.57 1.55    0.47      6.85              LONG [alle] wenn nacht_hoch_ab < Q11 UND vortag_hoch_ab < Q21 UND vol_verh < Q74 UND r5 < Q14 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   711    21.20 2.28             2.29    0.46 1.57 1.54    0.48      6.99              LONG [alle] wenn vol_verh < Q74 UND r5 < Q14 UND nacht_hoch_ab < Q11 UND vortag_hoch_ab < Q23 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   711    21.20 2.28             2.29    0.46 1.57 1.54    0.48      6.99              LONG [alle] wenn vol_verh < Q74 UND nacht_hoch_ab < Q11 UND vortag_hoch_ab < Q23 UND r5 < Q14 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   702    16.15 2.10             2.10    0.37 1.40 1.16    0.51      3.09          LONG [NY] wenn mnq_z5 < Q78 UND seit_tagesbeginn > Q84 UND vol_rel < Q12 UND eth_z1 > Q22 | Limit 2.0 ATR | Stop 3.0 Ziel 8.0 ATR, 240 Min
+   702    16.39 2.25             2.25    0.35 1.38 1.21    0.49      3.85          LONG [NY] wenn mnq_z5 < Q78 UND seit_tagesbeginn > Q84 UND vol_rel < Q12 UND eth_z1 > Q26 | Limit 2.0 ATR | Stop 3.0 Ziel 8.0 ATR, 240 Min
+   702    17.36 2.21             2.21    0.35 1.36 1.20    0.49      3.65          LONG [NY] wenn mnq_z5 < Q77 UND seit_tagesbeginn > Q84 UND vol_rel < Q12 UND eth_z1 > Q24 | Limit 2.0 ATR | Stop 3.0 Ziel 8.0 ATR, 240 Min
+   706    16.16 1.92             1.93    0.52 1.36 1.40    0.52      6.04 LONG [alle] wenn mnq_z1 < Q59 UND vortag_hoch_ab < Q14 UND nacht_hoch_ab < Q10 UND ema20_ab > Q19 | Limit 0.25 ATR | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   706    16.16 1.90             1.91    0.53 1.34 1.33    0.53      5.37 LONG [alle] wenn mnq_z1 < Q61 UND vortag_hoch_ab < Q14 UND nacht_hoch_ab < Q10 UND ema20_ab > Q11 | Limit 0.25 ATR | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   706    16.16 1.89             1.91    0.53 1.34 1.33    0.53      5.37 LONG [alle] wenn mnq_z1 < Q61 UND vortag_hoch_ab < Q14 UND nacht_hoch_ab < Q10 UND ema20_ab > Q11 | Limit 0.25 ATR | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   702    16.46 2.20             2.20    0.35 1.33 1.21    0.49      3.85          LONG [NY] wenn mnq_z5 < Q78 UND seit_tagesbeginn > Q84 UND vol_rel < Q12 UND eth_z1 > Q25 | Limit 2.0 ATR | Stop 3.0 Ziel 8.0 ATR, 240 Min
+   702    15.63 1.97             1.97    0.41 1.32 1.17    0.58      3.75          LONG [NY] wenn vol_rel < Q12 UND mnq_z5 < Q77 UND seit_tagesbeginn > Q84 UND mnq_z5 < Q85 | Limit 2.0 ATR | Stop 3.0 Ziel 8.0 ATR, 240 Min
+
+=== ZUFALL 5 Jahre, >= 0,3 Trades/Tag: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.54 | Teil 2 Median 1.02 | Endtest Median 1.13, Anteil > 1 55%, >= 1,5: 28, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 52 Regeln, Endtest Median 1.13, Anteil > 1 62%
+FERTIG 0
