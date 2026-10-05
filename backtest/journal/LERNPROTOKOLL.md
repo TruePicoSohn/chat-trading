@@ -1005,3 +1005,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 135 (05.10.2026) – r418 Limit-Ausstieg beim Gegen-CHoCH + Asien/London-Filter (CHoCH-Renko-Fund)
 - Limit-Ausstieg bringt nichts (Median PF 0,944 vs 0,940 Market). Asien+London: Lernen besser, Test schlechter (Median PF_T 0,81) -> WF PF 1,13, 3,7 Trades/Tag, +16 $/Tag = schlechter als ganzer Tag (r417 WF PF 1,21, +54 $/Tag).
 - Box 6 dominiert die Bestenliste (L6 = L7 identisch, Renko-Geometrie) -> Abhaengigkeit von genau dieser Box beachten; Zufallstest r417 laeuft.
+
+## Lektion 136 (05.10.2026) – Grenze des Erreichbaren mit ECHTER Fuellung (r420)
+- Nutzer-Ziel: PF >= 4 bei ~8-30 Trades/Tag. Ueber 744 gespeicherte Varianten (r416/r418), in-sample herausgepickt (optimistisch): bester PF 1,24 (3,3/Tag), >= 8/Tag max. 1,10, >= 15/Tag 1,06, >= 30/Tag 1,00. Keine einzige Variante >= 1,5.
+- r417-Zufallstest auf Nutzerwunsch gestoppt (erst PF >= 4 finden).
