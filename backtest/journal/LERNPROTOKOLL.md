@@ -1009,3 +1009,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 ## Lektion 136 (05.10.2026) – Grenze des Erreichbaren mit ECHTER Fuellung (r420)
 - Nutzer-Ziel: PF >= 4 bei ~8-30 Trades/Tag. Ueber 744 gespeicherte Varianten (r416/r418), in-sample herausgepickt (optimistisch): bester PF 1,24 (3,3/Tag), >= 8/Tag max. 1,10, >= 15/Tag 1,06, >= 30/Tag 1,00. Keine einzige Variante >= 1,5.
 - r417-Zufallstest auf Nutzerwunsch gestoppt (erst PF >= 4 finden).
+
+## Lektion 137 (05.10.2026) – Meta-Labeling mit maschinellem Lernen (r421)
+- CHoCH-Signale (1-Min-Renko, Market, Schlusskurs-Stop) + Gradient-Boosting-Filter (Orderflow-Delta, Volumen, Spanne, VWAP-/Eroeffnungs-Abstand, Swing, Tempo, Uhrzeit), Walk-Forward je Monat.
+- Ergebnis: kein Durchbruch. Box 3 L5: alle 34/Tag PF 0,98 -> oberste 10 % 3,2/Tag PF 1,23. Box 5: oberste 5 % PF 2,01 bei 0,5 Trades/Tag (zu wenig). Box 6 L7 ungefiltert 11,8/Tag PF 1,18 (+70 $/Tag), Filter max 1,40 bei 2/Tag. Box 10: Filter verschlechtert.
+- Filter erhoeht PF nur bei stark sinkender Trade-Zahl und nicht stabil ueber Boxen -> PF 4 bei vielen Trades auch mit ML nicht erreichbar.
