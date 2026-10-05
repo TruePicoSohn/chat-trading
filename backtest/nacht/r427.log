@@ -1,0 +1,30 @@
+START 21:05 UTC
+S1 Asien+London: 1490 Trades PF 1.116 | S2 Renko6: 1003 Trades PF 1.206
+Handelstage 126 (2026-04-01..2026-09-24) | Korrelation der Tages-PnL: -0.12
+
+                   Strategie  PnL_Tag  Std_Tag  Sharpe_Jahr  max_Rueckgang Plus_Tage  schlechtester_Tag  Gewinn_zu_Rueckgang
+     S1 Asien+London (1 MNQ)     31.4    163.1         3.05           -805       45%               -510                 4.91
+S2 Renko6 ganzer Tag (1 MNQ)     54.2    415.7         2.07          -2596       46%               -708                 2.63
+  Portfolio S1+S2 (je 1 MNQ)     85.6    427.4         3.18          -2386       52%               -634                 4.52
+
+Prop 50K / 2.000 $ (Monte-Carlo 60 Handelstage, 3.000 Laeufe), je Strategie 1 MNQ:
+  S1     Tagesgrenze   keine: gesprengt  1.5% | Median-Gewinn  +1985 $ | 10%   +295 $
+  S1     Tagesgrenze  -150 $: gesprengt  0.4% | Median-Gewinn  +1906 $ | 10%   +374 $
+  S1     Tagesgrenze  -250 $: gesprengt  2.0% | Median-Gewinn  +1714 $ | 10%    +76 $
+  S2     Tagesgrenze   keine: gesprengt 33.6% | Median-Gewinn  +2764 $ | 10%  -1732 $
+  S2     Tagesgrenze  -150 $: gesprengt 17.5% | Median-Gewinn  +2754 $ | 10%  -1231 $
+  S2     Tagesgrenze  -250 $: gesprengt 22.7% | Median-Gewinn  +3147 $ | 10%  -1403 $
+  S1+S2  Tagesgrenze   keine: gesprengt 21.9% | Median-Gewinn  +4683 $ | 10%  -1122 $
+  S1+S2  Tagesgrenze  -150 $: gesprengt  8.9% | Median-Gewinn  +4089 $ | 10%    +72 $
+  S1+S2  Tagesgrenze  -250 $: gesprengt 18.8% | Median-Gewinn  +4294 $ | 10%  -1005 $
+
+Zusatz: Prop 50K / 2.000 $, Tagesgrenze -150 $ je Kontrakt, Monte-Carlo 60 Handelstage (3.000 Laeufe), dazu historischer Verlauf Apr-Sep:
+  S1 x1 + S2 x0: gesprengt  0.5% | Median-Gewinn/60 Tage  +1866 $ | 10%   +324 $ | historisch  +3892 $ ok, max. Rueckgang -702 $
+  S1 x2 + S2 x0: gesprengt 13.2% | Median-Gewinn/60 Tage  +3572 $ | 10%   -558 $ | historisch  +7785 $ ok, max. Rueckgang -1403 $
+  S1 x3 + S2 x0: gesprengt 30.1% | Median-Gewinn/60 Tage  +4967 $ | 10%  -1461 $ | historisch +11678 $ ok, max. Rueckgang -2104 $
+  S1 x4 + S2 x0: gesprengt 43.1% | Median-Gewinn/60 Tage  +4946 $ | 10%  -1992 $ | historisch +15570 $ ok, max. Rueckgang -2806 $
+  S1 x1 + S2 x1: gesprengt 21.5% | Median-Gewinn/60 Tage  +4057 $ | 10%  -1125 $ | historisch  +9269 $ ok, max. Rueckgang -2553 $
+  S1 x2 + S2 x1: gesprengt 25.9% | Median-Gewinn/60 Tage  +5825 $ | 10%  -1250 $ | historisch +13349 $ ok, max. Rueckgang -2574 $
+  S1 x3 + S2 x1: gesprengt 33.1% | Median-Gewinn/60 Tage  +6899 $ | 10%  -1565 $ | historisch +17225 $ ok, max. Rueckgang -3028 $
+
+S1 je Monat (1 MNQ): 2026-04 +916, 2026-05 -48, 2026-06 +356, 2026-07 +2590, 2026-08 +231, 2026-09 -92

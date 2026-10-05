@@ -1033,3 +1033,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Eingabe: Form der letzten 30 Min (Renditen in ATR), Koerper/Dochte/Delta der letzten 10 Kerzen, Volumen, Uhrzeit; Ziel Richtung in 5/15/30 Min; Walk-Forward.
 - Alle Stufen PF < 1 (0,78-0,96), auch nur die sichersten 1 %. (Monatsgrenzen ueber Tages-Index, nicht Kalender - grob, aendert das Bild nicht.)
 - Fazit nach > 2.700 Varianten/Ideen mit echter Ausfuehrung: PF >= 1,5 nirgends stabil; PF 4 mit vielen Trades nicht erreichbar.
+
+## Lektion 142 (05.10.2026) – Portfolio statt PF-4-Jagd (r427)
+- S1 Asien+London (r413, bestanden) und S2 Renko6 (r417): Tages-Korrelation -0,12. Je 1 MNQ: S1 +31 $/Tag, max. Rueckgang -805 $; S2 +54 $/Tag, -2.596 $; S1+S2 +86 $/Tag, Sharpe 3,2, -2.386 $.
+- Prop 50K/2.000 $ (MC 60 Tage, Tagesgrenze -150 $/Kontrakt): S1 x1 0,5 % gesprengt (Median +1.866 $), S1 x2 13 % (+3.572 $), S1 x3 30 %; S1+S2 je 1: 9-22 % (je nach Tagesgrenzen-Definition). -> Fuer Prop: S1 mit 1-2 MNQ.
