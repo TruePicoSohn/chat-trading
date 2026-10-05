@@ -1,0 +1,24 @@
+START 21:39
+
+=== ECHT: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.62 | Teil 2 Median 0.89 | Endtest Median 0.93, Anteil > 1 21%, >= 1,5: 0, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 0 Regeln, Endtest Median nan, Anteil > 1 0%
+ Insel  Fitness  PF1  PF1_Blockmittel  T1_Tag  PF2  PF3  T3_Tag  USD3_Tag                                                                                                                         Regel
+   101    13.34 1.67             1.67    4.46 1.15 0.93    4.00     -8.62                   LONG [NY] wenn r60 > Q18 UND delta15 > Q19 UND rsi14 > Q11 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 240 Min
+   101    13.39 1.65             1.65    4.49 1.14 0.93    4.00     -8.62                   LONG [NY] wenn r60 > Q18 UND rsi14 > Q11 UND delta15 > Q19 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42 LONG [NY] wenn r60 > Q18 UND delta15 > Q18 UND delta15 > Q18 UND rsi14 > Q11 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42                   LONG [NY] wenn rsi14 > Q11 UND r60 > Q18 UND delta15 > Q18 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42     LONG [NY] wenn delta15 > Q18 UND r60 > Q18 UND r60 > Q18 UND rsi14 > Q11 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42                   LONG [NY] wenn delta15 > Q18 UND rsi14 > Q11 UND r60 > Q18 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42     LONG [NY] wenn r60 > Q18 UND r60 > Q18 UND delta15 > Q18 UND rsi14 > Q11 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42     LONG [NY] wenn r60 > Q18 UND delta15 > Q18 UND rsi14 > Q11 UND r60 > Q18 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42                   LONG [NY] wenn r60 > Q18 UND delta15 > Q18 UND rsi14 > Q11 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42                   LONG [NY] wenn r60 > Q18 UND rsi14 > Q11 UND delta15 > Q18 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42 LONG [NY] wenn delta15 > Q18 UND r60 > Q18 UND rsi14 > Q11 UND delta15 > Q18 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42 LONG [NY] wenn delta15 > Q18 UND rsi14 > Q11 UND r60 > Q18 UND delta15 > Q18 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42   LONG [NY] wenn r60 > Q18 UND rsi14 > Q11 UND rsi14 > Q11 UND delta15 > Q18 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42     LONG [NY] wenn r60 > Q18 UND r60 > Q16 UND delta15 > Q18 UND rsi14 > Q11 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+   101    13.20 1.67             1.67    4.53 1.13 0.93    4.02     -9.42     LONG [NY] wenn r60 > Q17 UND r60 > Q18 UND delta15 > Q18 UND rsi14 > Q11 | Limit 2.0 ATR | Stop 4.0 Ziel 1.5 ATR, 120 Min
+
+=== ZUFALL (Kerzen je Tag gemischt): 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.44 | Teil 2 Median 0.87 | Endtest Median 0.98, Anteil > 1 45%, >= 1,5: 0, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 0 Regeln, Endtest Median nan, Anteil > 1 0%
+FERTIG 0

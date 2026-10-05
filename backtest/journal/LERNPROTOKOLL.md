@@ -1042,3 +1042,25 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - MNQ: Teil 1 529 Kandidaten (bester PF 1,80), Teil 2 63, Endtest Top 20 Median PF 0,74 (25 % > 1). ZUFALLS-Eichung auf gemischten Kursen: 346 Kandidaten, bester PF 1,75, Endtest Median 0,78 -> echte Kurse nicht besser als Zufall.
 - BTC (Vantage 20 $ Spread): nur 1 Kandidat (PF 1,23), Teil 2: 0; Zufall identisch (1, PF 1,21). Spread frisst jeden Minuten-Vorteil.
 - Fazit: kombinatorisches Mischen erzeugt nur Rauschen; kein "krasserer Bot".
+
+## Lektion 144 (05.10.2026) – 2-Stunden-Suche ohne Vorgaben, Teil 1: neue Richtungen (r429-r434)
+Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit echter Fuellung, 3-Teil-Pruefung (55/20/25 % der Tage) und Zufalls-Eichung.
+- r429 Limit-Fabrik (3.456 Varianten: Umfeld x Sitzung x Limit-Platz x Ziel/Stop/Zeit): echt bester PF1 1,29, 0 bestaetigt; Zufall gleich (1,29). Nichts.
+- r430 Uhrzeit-Landkarte (5/15/30/60-Min-Fenster je Wochentag, 8.760 Fenster x Richtung): echt Endtest-Median PF 0,59 vs. Zufall (Tage gespiegelt) 0,61-1,11. Keine wiederkehrende Tageszeit-Richtung.
+- r431 Krypto-Vorlauf (BTC/ETH/SOL Binance 1 Min -> MNQ): Korrelation Asien+London 0,013 (t ~ 5) ECHT, aber winzig; Handel PF1 1,25 vs. Zufall 1,10, nichts besteht Teil 2.
+- r432 "Maschine entscheidet alles" (Gradient Boosting schaetzt Netto-Ertrag von 6 Aktionen je Minute, Walk-Forward): PF 0,92-1,00 bei jeder Schwelle = Zufall (0,88-0,95).
+- r433 nie benutzte Werkzeuge (Varianz-Verhaeltnis/Hurst, Kalman-Steigung, Permutations-Entropie, Fourier-Zyklus, kNN-Analogsuche, neuronales Netz): Endtest-Median 0,76 vs. Zufall 1,01; kNN/Netz max. PF 1,08.
+- r434 Fussabdruecke grosser Auftraege in Ticks (Sweeps >= 5/8/12 Preisstufen in derselben Millisekunde, Bloecke >= 30/80 Kontrakte; mit/gegen; 0,2 s / 1 s Latenz): bester PF1 0,93 - alles negativ.
+
+## Lektion 145 (05.10.2026) – Genetische Programmierung (r435-r437): findet Zufallsspitzen, keine Kante
+- r435 GP (6 Inseln x 240 x 35 Gen.): ein Fund "LONG NY, 15-Min-Trend hoch -> Limit 1,5 ATR unter Schluss, 5 Min halten" PF 2,3/1,2/2,0-2,2 (2,8/Tag).
+- r436 Pruefung nach Nutzer-Standard: Nachbarschaft nur 1 % in allen 3 Teilen > 1; Short-Spiegel verliert ueberall (= Aufwaertsmarkt 2026); Kernregel ganzer Zeitraum PF 1,13 (Monate 0,84-1,81);
+  IS-Permutation p = 0,069 (> 0,01), Walk-Forward PF 1,05, WF-Permutation p = 0,26 -> DURCHGEFALLEN.
+- r437 GP robust (Fitness = schlechtester von 3 Zeitbloecken, >= 4 Trades/Tag, 12 Inseln x 300 x 40 Gen., 42 Merkmale): echt Endtest-Median 0,93, 0 Regeln mit PF2 >= 1,2; Zufall 0,98.
+- Lehre: Evolution/Optimierer finden immer etwas im Lernteil; ohne Nachbarschafts- und Zufallspruefung waere r435 ein falscher "PF-2-Bot" gewesen.
+
+## Lektion 146 (05.10.2026) – Sekunden-Vorlauf zwischen Maerkten (r438-r440): alles gleichzeitig
+- r438 BTC (Binance-Ticks) -> MNQ: bei BTC-Sprung >= 10 bp in 3 s ist MNQ IM SELBEN MOMENT schon 7,2 Pkt mitgelaufen, danach +0,03 (1 s) ... -0,42 (60 s). Handel: Endtest Top 20 Median PF 0,43.
+- r439 MNQ -> BTC (Vantage 20 $ Spread): BTC laeuft im selben Moment 34,6 $ mit, danach nur +3-5 $ < 20 $ Kosten. Endtest Median 0,37.
+- r440 Binance -> CME-MBT (realistische Fuellung zum naechsten Ask/Bid-Trade): MBT macht 90 von 97 $ im selben 3-s-Fenster mit; Rest 0,3-0,8 $ je Kontrakt < Kosten.
+- Lehre: Maerkte werden von Algorithmen in Millisekunden angeglichen; mit Retail-Latenz (>= 1 s) gibt es keinen handelbaren Vorlauf.

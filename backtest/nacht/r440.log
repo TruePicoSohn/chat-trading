@@ -1,0 +1,17 @@
+START 21:47
+
+ECHT: Ereignisstudie Binance-Sprung >= 10 bp in 3 s (76/Tag), Bewegung in Sprungrichtung, $ je BTC, ab Sprungsekunde:
+  MBT (letzter Trade): -3s -90, +1s +3, +2s +4, +5s +6, +10s +8, +30s +4, +60s +3, +300s -2
+  Binance:             -3s -97, +1s +1, +2s +2, +5s +1, +10s +1, +30s -2, +60s -5, +300s -10
+  ECHT, Kosten 2 $/Runde: 149 Tage, 582 Varianten | bester PF1 1.80 | PF1&PF2 >= 1,1: 2 | Endtest Top 20: Median PF3 1.50, bester 1.67, Anteil > 1 100%, >= 4: 0
+ w_s  thr_bp      Sitzung  Latenz_s  Halten_s Modus  T1_Tag  WR1  USD1_je_Kontrakt  PF1  PF2  PF3  T3_Tag  USD3_Tag
+  10      40           NY         2        30   mit    0.33 0.56              1.26 1.33 1.44 1.33    0.21      1.14
+   1      20 Asien+London         1       300   mit    0.32 0.35              2.12 1.16 1.20 1.67    0.32      2.59
+  ECHT, Kosten 5 $/Runde: 149 Tage, 582 Varianten | bester PF1 1.44 | PF1&PF2 >= 1,1: 0
+
+ZUFALL (Binance um 19 Tage versetzt): Ereignisstudie Binance-Sprung >= 10 bp in 3 s (62/Tag), Bewegung in Sprungrichtung, $ je BTC, ab Sprungsekunde:
+  MBT (letzter Trade): -3s +0, +1s +0, +2s +0, +5s +1, +10s -0, +30s -2, +60s -1, +300s +1
+  Binance:             -3s -98, +1s +1, +2s +2, +5s +1, +10s +1, +30s -4, +60s -7, +300s -20
+  ZUFALL (Binance um 19 Tage versetzt), Kosten 2 $/Runde: 135 Tage, 459 Varianten | bester PF1 1.59 | PF1&PF2 >= 1,1: 0
+  ZUFALL (Binance um 19 Tage versetzt), Kosten 5 $/Runde: 135 Tage, 459 Varianten | bester PF1 0.94 | PF1&PF2 >= 1,1: 0
+FERTIG 0
