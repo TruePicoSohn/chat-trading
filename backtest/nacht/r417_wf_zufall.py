@@ -30,6 +30,6 @@ if __name__ == "__main__":
         TP.append(r[0]); TM.append(r[1]); TD.append((pd.Timestamp(tg_) - Z).days); TMON.append(tg_[:7])
     p_wf, v = wf(lauf_alle(TP, TM)); nW = sum(1 for m in TMON if m not in sorted(set(TMON))[:3])
     print(f"WALK-FORWARD (24 Varianten): PF {p_wf:.3f} | {len(v) / nW:.1f} Trades/Tag | WR {(v > 0).mean():.0%} | {v.sum() / nW:+.1f} $/Tag je MNQ", flush=True)
-    PP = perm_mit_speicher(job, 100, "nacht/r417_perm", 3)
+    PP = perm_mit_speicher(job, 100, "nacht/r417_perm", 2)   # 2 statt 3 Prozesse (Speicher)
     pv = (np.sum(PP >= p_wf) + 1) / 101
     print(f"WF-Zufallstest: p {pv:.3f} (Zufall Median {np.median(PP):.3f}, 95 % {np.quantile(PP, 0.95):.3f}) -> {'BESTANDEN' if pv < 0.05 and p_wf > 1 else 'nicht bestanden'}", flush=True)
