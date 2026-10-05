@@ -1019,3 +1019,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - A) Renko aus 30/15/5-s-Schluss statt 60 s: schlechter (mehr Rauschen, mehr Trades): Box 5: 60 s PF 1,02 -> 5 s 0,89; Box 6 L7: 60 s 1,09 -> 5 s 0,94.
 - B) Endspurt-Stop-Order nur letzte 10/20/30 s der Minute: 28-38 % Fehlausloesungen, PF ~ gleich (Box 6 L7: 1,05-1,06; Box 3: 0,88-0,89).
 - Fazit: Der TradingView-Vorteil haengt am Wissen ueber den Minutenschluss; jede echte Annaeherung (schneller, frueher, per Order) verliert ihn wieder.
+
+## Lektion 139 (05.10.2026) – CSV-Analyse: kann man die Gewinner-Trades vorher erkennen? (r423/r424)
+- TradingView-Exporte: PF in JEDER Sitzung, jedem Wochentag, jeder Richtung 2,5-5 -> Artefakt wirkt gleichmaessig, nicht bei bestimmten Trades. Top-10 % der Trades = 75 % des Bruttogewinns (seltene grosse Trendlaeufe, Median-Gewinner 33 bzw. 99 Pkt).
+- Echte Fuellung: Gewinner und Verlierer haben beim Einstieg fast identische Merkmale (Delta, Volumen, Spanne, Swing, Tempo, Uhrzeit). Entscheidungsbaum: Box 6 L7 Test PF 1,25 (5,6/Tag), Box 3 Test PF 1,12 (7/Tag).
+- Gefundene Regel "ruhiger Bruch" (kleines 1-Min-Delta) haelt ueber Boxen NICHT: im Test oft "Schub" besser (Box 6: 1,27 vs 1,14). -> Gewinner beim Einstieg nicht erkennbar.

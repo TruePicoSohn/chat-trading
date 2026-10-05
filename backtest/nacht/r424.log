@@ -1,0 +1,63 @@
+START 20:54 UTC
+{'Box': 3.0, 'L': 5, 'Regel': 'alle CHoCH', 'Lernen_Tag': np.float64(33.0), 'PF_L': np.float64(0.92), 'Test_Tag': np.float64(34.1), 'PF_T': np.float64(0.98), 'WR_T': '17%', 'PnL_T_Tag': np.float64(-15.2)}
+{'Box': 3.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,05', 'Lernen_Tag': np.float64(4.8), 'PF_L': np.float64(0.95), 'Test_Tag': np.float64(5.8), 'PF_T': np.float64(0.84), 'WR_T': '16%', 'PnL_T_Tag': np.float64(-21.9)}
+{'Box': 3.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10', 'Lernen_Tag': np.float64(10.9), 'PF_L': np.float64(0.96), 'Test_Tag': np.float64(12.6), 'PF_T': np.float64(1.0), 'WR_T': '17%', 'PnL_T_Tag': np.float64(1.1)}
+{'Box': 3.0, 'L': 5, 'Regel': 'Schub: delta1 > 0,10', 'Lernen_Tag': np.float64(22.1), 'PF_L': np.float64(0.89), 'Test_Tag': np.float64(21.5), 'PF_T': np.float64(0.96), 'WR_T': '17%', 'PnL_T_Tag': np.float64(-16.2)}
+{'Box': 3.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10 + Spanne15 <= Median', 'Lernen_Tag': np.float64(3.7), 'PF_L': np.float64(1.03), 'Test_Tag': np.float64(4.9), 'PF_T': np.float64(0.95), 'WR_T': '14%', 'PnL_T_Tag': np.float64(-4.6)}
+{'Box': 4.0, 'L': 5, 'Regel': 'alle CHoCH', 'Lernen_Tag': np.float64(24.1), 'PF_L': np.float64(0.94), 'Test_Tag': np.float64(24.3), 'PF_T': np.float64(1.08), 'WR_T': '17%', 'PnL_T_Tag': np.float64(51.4)}
+{'Box': 4.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,05', 'Lernen_Tag': np.float64(3.2), 'PF_L': np.float64(1.11), 'Test_Tag': np.float64(3.6), 'PF_T': np.float64(0.7), 'WR_T': '15%', 'PnL_T_Tag': np.float64(-31.1)}
+{'Box': 4.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10', 'Lernen_Tag': np.float64(7.6), 'PF_L': np.float64(0.99), 'Test_Tag': np.float64(8.6), 'PF_T': np.float64(1.0), 'WR_T': '15%', 'PnL_T_Tag': np.float64(-0.0)}
+{'Box': 4.0, 'L': 5, 'Regel': 'Schub: delta1 > 0,10', 'Lernen_Tag': np.float64(16.5), 'PF_L': np.float64(0.92), 'Test_Tag': np.float64(15.7), 'PF_T': np.float64(1.14), 'WR_T': '18%', 'PnL_T_Tag': np.float64(51.5)}
+{'Box': 4.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10 + Spanne15 <= Median', 'Lernen_Tag': np.float64(2.8), 'PF_L': np.float64(1.22), 'Test_Tag': np.float64(3.5), 'PF_T': np.float64(1.12), 'WR_T': '15%', 'PnL_T_Tag': np.float64(9.2)}
+{'Box': 5.0, 'L': 5, 'Regel': 'alle CHoCH', 'Lernen_Tag': np.float64(17.9), 'PF_L': np.float64(0.96), 'Test_Tag': np.float64(18.6), 'PF_T': np.float64(1.15), 'WR_T': '19%', 'PnL_T_Tag': np.float64(79.7)}
+{'Box': 5.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,05', 'Lernen_Tag': np.float64(2.2), 'PF_L': np.float64(0.86), 'Test_Tag': np.float64(2.6), 'PF_T': np.float64(0.81), 'WR_T': '19%', 'PnL_T_Tag': np.float64(-15.6)}
+{'Box': 5.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10', 'Lernen_Tag': np.float64(5.6), 'PF_L': np.float64(1.03), 'Test_Tag': np.float64(6.4), 'PF_T': np.float64(1.16), 'WR_T': '19%', 'PnL_T_Tag': np.float64(31.5)}
+{'Box': 5.0, 'L': 5, 'Regel': 'Schub: delta1 > 0,10', 'Lernen_Tag': np.float64(12.3), 'PF_L': np.float64(0.92), 'Test_Tag': np.float64(12.2), 'PF_T': np.float64(1.14), 'WR_T': '19%', 'PnL_T_Tag': np.float64(48.1)}
+{'Box': 5.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10 + Spanne15 <= Median', 'Lernen_Tag': np.float64(2.1), 'PF_L': np.float64(1.25), 'Test_Tag': np.float64(2.9), 'PF_T': np.float64(1.35), 'WR_T': '19%', 'PnL_T_Tag': np.float64(25.6)}
+{'Box': 6.0, 'L': 7, 'Regel': 'alle CHoCH', 'Lernen_Tag': np.float64(11.4), 'PF_L': np.float64(1.02), 'Test_Tag': np.float64(11.5), 'PF_T': np.float64(1.22), 'WR_T': '19%', 'PnL_T_Tag': np.float64(82.0)}
+{'Box': 6.0, 'L': 7, 'Regel': 'ruhig: delta1 <= 0,05', 'Lernen_Tag': np.float64(1.4), 'PF_L': np.float64(1.43), 'Test_Tag': np.float64(1.6), 'PF_T': np.float64(1.14), 'WR_T': '16%', 'PnL_T_Tag': np.float64(7.2)}
+{'Box': 6.0, 'L': 7, 'Regel': 'ruhig: delta1 <= 0,10', 'Lernen_Tag': np.float64(3.7), 'PF_L': np.float64(1.45), 'Test_Tag': np.float64(4.0), 'PF_T': np.float64(1.14), 'WR_T': '19%', 'PnL_T_Tag': np.float64(19.0)}
+{'Box': 6.0, 'L': 7, 'Regel': 'Schub: delta1 > 0,10', 'Lernen_Tag': np.float64(7.7), 'PF_L': np.float64(0.81), 'Test_Tag': np.float64(7.5), 'PF_T': np.float64(1.27), 'WR_T': '19%', 'PnL_T_Tag': np.float64(63.0)}
+{'Box': 6.0, 'L': 7, 'Regel': 'ruhig: delta1 <= 0,10 + Spanne15 <= Median', 'Lernen_Tag': np.float64(1.5), 'PF_L': np.float64(2.24), 'Test_Tag': np.float64(1.8), 'PF_T': np.float64(1.29), 'WR_T': '18%', 'PnL_T_Tag': np.float64(16.7)}
+{'Box': 8.0, 'L': 5, 'Regel': 'alle CHoCH', 'Lernen_Tag': np.float64(9.8), 'PF_L': np.float64(0.99), 'Test_Tag': np.float64(10.0), 'PF_T': np.float64(1.01), 'WR_T': '20%', 'PnL_T_Tag': np.float64(2.2)}
+{'Box': 8.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,05', 'Lernen_Tag': np.float64(1.1), 'PF_L': np.float64(0.94), 'Test_Tag': np.float64(1.3), 'PF_T': np.float64(0.84), 'WR_T': '20%', 'PnL_T_Tag': np.float64(-8.0)}
+{'Box': 8.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10', 'Lernen_Tag': np.float64(3.3), 'PF_L': np.float64(1.06), 'Test_Tag': np.float64(3.2), 'PF_T': np.float64(0.94), 'WR_T': '21%', 'PnL_T_Tag': np.float64(-8.2)}
+{'Box': 8.0, 'L': 5, 'Regel': 'Schub: delta1 > 0,10', 'Lernen_Tag': np.float64(6.6), 'PF_L': np.float64(0.94), 'Test_Tag': np.float64(6.8), 'PF_T': np.float64(1.04), 'WR_T': '19%', 'PnL_T_Tag': np.float64(10.4)}
+{'Box': 8.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10 + Spanne15 <= Median', 'Lernen_Tag': np.float64(1.3), 'PF_L': np.float64(1.65), 'Test_Tag': np.float64(1.3), 'PF_T': np.float64(1.12), 'WR_T': '23%', 'PnL_T_Tag': np.float64(6.0)}
+{'Box': 10.0, 'L': 5, 'Regel': 'alle CHoCH', 'Lernen_Tag': np.float64(7.2), 'PF_L': np.float64(0.84), 'Test_Tag': np.float64(7.0), 'PF_T': np.float64(1.14), 'WR_T': '20%', 'PnL_T_Tag': np.float64(43.5)}
+{'Box': 10.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,05', 'Lernen_Tag': np.float64(0.9), 'PF_L': np.float64(1.02), 'Test_Tag': np.float64(0.9), 'PF_T': np.float64(0.84), 'WR_T': '19%', 'PnL_T_Tag': np.float64(-6.7)}
+{'Box': 10.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10', 'Lernen_Tag': np.float64(2.6), 'PF_L': np.float64(0.98), 'Test_Tag': np.float64(2.3), 'PF_T': np.float64(1.25), 'WR_T': '23%', 'PnL_T_Tag': np.float64(25.7)}
+{'Box': 10.0, 'L': 5, 'Regel': 'Schub: delta1 > 0,10', 'Lernen_Tag': np.float64(4.7), 'PF_L': np.float64(0.75), 'Test_Tag': np.float64(4.6), 'PF_T': np.float64(1.09), 'WR_T': '19%', 'PnL_T_Tag': np.float64(17.8)}
+{'Box': 10.0, 'L': 5, 'Regel': 'ruhig: delta1 <= 0,10 + Spanne15 <= Median', 'Lernen_Tag': np.float64(1.0), 'PF_L': np.float64(1.3), 'Test_Tag': np.float64(0.9), 'PF_T': np.float64(0.87), 'WR_T': '21%', 'PnL_T_Tag': np.float64(-5.2)}
+
+ Box  L                                      Regel  Lernen_Tag  PF_L  Test_Tag  PF_T WR_T  PnL_T_Tag
+ 3.0  5                                 alle CHoCH        33.0  0.92      34.1  0.98  17%      -15.2
+ 3.0  5                      ruhig: delta1 <= 0,05         4.8  0.95       5.8  0.84  16%      -21.9
+ 3.0  5                      ruhig: delta1 <= 0,10        10.9  0.96      12.6  1.00  17%        1.1
+ 3.0  5                       Schub: delta1 > 0,10        22.1  0.89      21.5  0.96  17%      -16.2
+ 3.0  5 ruhig: delta1 <= 0,10 + Spanne15 <= Median         3.7  1.03       4.9  0.95  14%       -4.6
+ 4.0  5                                 alle CHoCH        24.1  0.94      24.3  1.08  17%       51.4
+ 4.0  5                      ruhig: delta1 <= 0,05         3.2  1.11       3.6  0.70  15%      -31.1
+ 4.0  5                      ruhig: delta1 <= 0,10         7.6  0.99       8.6  1.00  15%       -0.0
+ 4.0  5                       Schub: delta1 > 0,10        16.5  0.92      15.7  1.14  18%       51.5
+ 4.0  5 ruhig: delta1 <= 0,10 + Spanne15 <= Median         2.8  1.22       3.5  1.12  15%        9.2
+ 5.0  5                                 alle CHoCH        17.9  0.96      18.6  1.15  19%       79.7
+ 5.0  5                      ruhig: delta1 <= 0,05         2.2  0.86       2.6  0.81  19%      -15.6
+ 5.0  5                      ruhig: delta1 <= 0,10         5.6  1.03       6.4  1.16  19%       31.5
+ 5.0  5                       Schub: delta1 > 0,10        12.3  0.92      12.2  1.14  19%       48.1
+ 5.0  5 ruhig: delta1 <= 0,10 + Spanne15 <= Median         2.1  1.25       2.9  1.35  19%       25.6
+ 6.0  7                                 alle CHoCH        11.4  1.02      11.5  1.22  19%       82.0
+ 6.0  7                      ruhig: delta1 <= 0,05         1.4  1.43       1.6  1.14  16%        7.2
+ 6.0  7                      ruhig: delta1 <= 0,10         3.7  1.45       4.0  1.14  19%       19.0
+ 6.0  7                       Schub: delta1 > 0,10         7.7  0.81       7.5  1.27  19%       63.0
+ 6.0  7 ruhig: delta1 <= 0,10 + Spanne15 <= Median         1.5  2.24       1.8  1.29  18%       16.7
+ 8.0  5                                 alle CHoCH         9.8  0.99      10.0  1.01  20%        2.2
+ 8.0  5                      ruhig: delta1 <= 0,05         1.1  0.94       1.3  0.84  20%       -8.0
+ 8.0  5                      ruhig: delta1 <= 0,10         3.3  1.06       3.2  0.94  21%       -8.2
+ 8.0  5                       Schub: delta1 > 0,10         6.6  0.94       6.8  1.04  19%       10.4
+ 8.0  5 ruhig: delta1 <= 0,10 + Spanne15 <= Median         1.3  1.65       1.3  1.12  23%        6.0
+10.0  5                                 alle CHoCH         7.2  0.84       7.0  1.14  20%       43.5
+10.0  5                      ruhig: delta1 <= 0,05         0.9  1.02       0.9  0.84  19%       -6.7
+10.0  5                      ruhig: delta1 <= 0,10         2.6  0.98       2.3  1.25  23%       25.7
+10.0  5                       Schub: delta1 > 0,10         4.7  0.75       4.6  1.09  19%       17.8
+10.0  5 ruhig: delta1 <= 0,10 + Spanne15 <= Median         1.0  1.30       0.9  0.87  21%       -5.2

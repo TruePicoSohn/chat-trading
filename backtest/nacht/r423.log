@@ -1,0 +1,195 @@
+START 20:53 UTC (Fix)
+
+######## Teil 1: ChatGPT Direct Break, Renko 3 (554 Trades, TradingView-Fuellung, je 1 MNQ) ########
+Gewinner 27% | Median-Gewinn 32.5 Pkt | Median-Verlust -6.2 Pkt | Top-10 %% der Trades bringen 75% des Bruttogewinns
+-- nach sitzung:
+         Trades    WR    PF   Summe
+sitzung                            
+16-18        15  0.07  0.69   -47.0
+Asien       140  0.26  3.51  2675.5
+London      142  0.25  2.66  1833.0
+NY          257  0.30  5.17  7232.0
+-- nach wtag:
+           Trades    WR    PF   Summe
+wtag                                 
+Friday         98  0.31  3.73  1854.0
+Monday        115  0.29  4.73  2942.5
+Sunday         24  0.38  7.95   823.5
+Thursday      124  0.25  3.39  2252.5
+Tuesday        94  0.28  3.38  1586.0
+Wednesday      99  0.21  3.60  2235.0
+-- nach dir:
+     Trades    WR    PF   Summe
+dir                            
+-1      277  0.27  3.42  4995.0
+ 1      277  0.27  4.37  6698.5
+-- nach vorverluste:
+             Trades    WR    PF   Summe
+vorverluste                            
+0               151  0.25  4.48  3720.5
+1               113  0.27  3.47  2227.0
+2                81  0.27  2.78  1085.0
+3                59  0.24  2.90   810.5
+4                45  0.18  2.62   576.5
+5                37  0.27  5.17  1019.5
+6                68  0.40  6.06  2254.5
+
+######## Teil 1: Export 2, Renko 10 (1431 Trades, TradingView-Fuellung, je 1 MNQ) ########
+Gewinner 24% | Median-Gewinn 99.5 Pkt | Median-Verlust -20.2 Pkt | Top-10 %% der Trades bringen 76% des Bruttogewinns
+-- nach sitzung:
+         Trades    WR    PF    Summe
+sitzung                             
+16-18       285  0.25  2.51  10376.0
+Asien       511  0.24  3.02  25431.5
+London      187  0.25  2.55   6816.0
+NY          448  0.23  2.79  19734.0
+-- nach wtag:
+           Trades    WR            PF    Summe
+wtag                                          
+Friday        242  0.24  3.100000e+00  11527.0
+Monday        279  0.26  2.780000e+00  12624.0
+Sunday          1  1.00  2.580000e+11    258.0
+Thursday      335  0.23  2.590000e+00  13258.5
+Tuesday       271  0.25  3.140000e+00  14778.5
+Wednesday     303  0.22  2.400000e+00   9911.5
+-- nach dir:
+     Trades    WR    PF    Summe
+dir                             
+-1      715  0.23  2.56  27545.5
+ 1      716  0.25  3.01  34812.0
+-- nach vorverluste:
+             Trades    WR    PF    Summe
+vorverluste                             
+0               347  0.24  2.47  12976.0
+1               264  0.26  3.18  13789.5
+2               195  0.29  3.81  12678.5
+3               138  0.19  1.70   2480.0
+4               111  0.25  3.32   5819.0
+5                83  0.13  1.29    650.0
+6               293  0.25  3.01  13964.5
+
+######## Teil 2: Box 3 L5, ECHTE Fuellung: 6336 Trades | Lernen Jan-Jun PF 0.92 | Test Jul-Sep PF 0.98 ########
+Median der Merkmale (Lernzeitraum):
+             Gewinner  Verlierer
+uhrzeit        642.00     641.00
+wochentag        2.00       2.00
+richtung         1.00      -1.00
+delta1           0.13       0.14
+delta5           0.06       0.06
+vol5          9522.00    9076.00
+delta15          0.02       0.02
+spanne15        17.75      17.42
+delta60          0.00       0.00
+spanne60        34.58      35.33
+vol_schub        1.18       1.14
+abst_vwap        2.64       1.37
+abst_eroeff      3.00       0.33
+swing            8.00       8.00
+seit_choch      36.00      40.00
+tempo3           1.00       1.00
+
+-- Entscheidungsbaum (min. 150 Trades je Blatt): Blaetter mit Ø > +0,5 $ im Lernen -> nur diese handeln
+   Lernen: 6.5 Trades/Tag PF 1.53 | TEST (ungesehen): 7.0 Trades/Tag PF 1.12 WR 18% +19.3 $/Tag
+   Regeln:
+   |--- spanne15 <= 26.62
+   |   |--- delta1 <= 0.02
+   |   |   |--- value: [16.80]
+   |   |--- delta1 >  0.02
+   |   |   |--- abst_eroeff <= 93.17
+   |   |   |   |--- value: [-2.01]
+   |   |   |--- abst_eroeff >  93.17
+   |   |   |   |--- value: [12.47]
+   |--- spanne15 >  26.62
+   |   |--- delta5 <= 0.02
+   |   |   |--- delta5 <= -0.00
+   |   |   |   |--- value: [-10.62]
+   |   |   |--- delta5 >  -0.00
+   |   |   |   |--- value: [13.26]
+   |   |--- delta5 >  0.02
+   |   |   |--- delta15 <= -0.01
+   |   |   |   |--- value: [2.05]
+   |   |   |--- delta15 >  -0.01
+   |   |   |   |--- value: [-18.48]
+   
+
+-- Entscheidungsbaum (min. 300 Trades je Blatt): Blaetter mit Ø > +0,5 $ im Lernen -> nur diese handeln
+   Lernen: 19.8 Trades/Tag PF 1.14 | TEST (ungesehen): 21.5 Trades/Tag PF 1.04 WR 16% +17.5 $/Tag
+
+######## Teil 2: Box 10 L5, ECHTE Fuellung: 1323 Trades | Lernen Jan-Jun PF 0.84 | Test Jul-Sep PF 1.14 ########
+Median der Merkmale (Lernzeitraum):
+             Gewinner  Verlierer
+uhrzeit        634.00     644.00
+wochentag        2.00       2.00
+richtung         1.00      -1.00
+delta1           0.13       0.13
+delta5           0.08       0.08
+vol5         13657.00   15537.00
+delta15          0.05       0.04
+spanne15         7.92       8.22
+delta60          0.01       0.01
+spanne60        11.72      12.12
+vol_schub        1.34       1.36
+abst_vwap        2.21       2.86
+abst_eroeff      1.68       1.90
+swing            7.00       7.00
+seit_choch      31.00      33.00
+tempo3           6.00       5.00
+
+-- Entscheidungsbaum (min. 150 Trades je Blatt): Blaetter mit Ø > +0,5 $ im Lernen -> nur diese handeln
+   Lernen: 3.1 Trades/Tag PF 1.16 | TEST (ungesehen): 2.7 Trades/Tag PF 1.38 WR 23% +46.4 $/Tag
+   Regeln:
+   |--- delta60 <= 0.04
+   |   |--- delta1 <= 0.09
+   |   |   |--- value: [2.10]
+   |   |--- delta1 >  0.09
+   |   |   |--- delta5 <= 0.07
+   |   |   |   |--- value: [-35.94]
+   |   |   |--- delta5 >  0.07
+   |   |   |   |--- value: [-11.80]
+   |--- delta60 >  0.04
+   |   |--- value: [16.54]
+   
+
+-- Entscheidungsbaum (min. 300 Trades je Blatt): Blaetter mit Ø > +0,5 $ im Lernen -> nur diese handeln
+   Lernen: 3.8 Trades/Tag PF 1.04 | TEST (ungesehen): 3.8 Trades/Tag PF 1.00 WR 18% -0.6 $/Tag
+
+######## Teil 2: Box 6 L7, ECHTE Fuellung: 2155 Trades | Lernen Jan-Jun PF 1.02 | Test Jul-Sep PF 1.22 ########
+Median der Merkmale (Lernzeitraum):
+             Gewinner  Verlierer
+uhrzeit        640.50     647.00
+wochentag        2.00       2.00
+richtung         1.00      -1.00
+delta1           0.12       0.14
+delta5           0.08       0.08
+vol5         12585.00   13331.50
+delta15          0.04       0.04
+spanne15        11.15      11.96
+delta60          0.01       0.01
+spanne60        17.48      18.60
+vol_schub        1.26       1.30
+abst_vwap        1.76       2.88
+abst_eroeff      1.27       1.85
+swing            9.00       9.00
+seit_choch      42.00      45.00
+tempo3           3.00       2.00
+
+-- Entscheidungsbaum (min. 150 Trades je Blatt): Blaetter mit Ø > +0,5 $ im Lernen -> nur diese handeln
+   Lernen: 6.0 Trades/Tag PF 1.57 | TEST (ungesehen): 5.6 Trades/Tag PF 1.25 WR 19% +46.3 $/Tag
+   Regeln:
+   |--- delta1 <= 0.09
+   |   |--- spanne15 <= 10.94
+   |   |   |--- value: [51.92]
+   |   |--- spanne15 >  10.94
+   |   |   |--- value: [2.89]
+   |--- delta1 >  0.09
+   |   |--- vol5 <= 3561.00
+   |   |   |--- value: [24.06]
+   |   |--- vol5 >  3561.00
+   |   |   |--- abst_eroeff <= 34.17
+   |   |   |   |--- value: [-19.30]
+   |   |   |--- abst_eroeff >  34.17
+   |   |   |   |--- value: [9.59]
+   
+
+-- Entscheidungsbaum (min. 300 Trades je Blatt): Blaetter mit Ø > +0,5 $ im Lernen -> nur diese handeln
+   Lernen: 8.0 Trades/Tag PF 1.31 | TEST (ungesehen): 8.1 Trades/Tag PF 1.15 WR 18% +37.8 $/Tag
