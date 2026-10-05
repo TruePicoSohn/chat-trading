@@ -6,3 +6,28 @@ START 21:10 UTC
     MNQ: 21/47 Pakete
     MNQ: 31/47 Pakete
     MNQ: 41/47 Pakete
+  Varianten gerechnet: 110544
+  MNQ ECHT: Kandidaten Teil 1 (PF >= 1,2, >= 1 Trade/Tag): 529 | davon Teil 2 bestaetigt (PF >= 1,2): 63 | bester PF Teil 1: 1.80
+    Top 20 (nach Teil 1, Teil 2 bestaetigt) in Teil 3 (EINMALIG): Median PF3 0.74, bester PF3 1.46, Anteil PF3 > 1: 25%
+                                   Regel Richtung                        Ausstieg  T1_Tag  PF1  PF2  T2_Tag  PF3  T3_Tag  PnL3_Tag
+         30min +3ATR & Innenstab & 3 rot     Long Stop 1.0 ATR, Ziel 2.0R, 30 Min    1.56 1.69 1.27    1.16 0.54    1.62    -12.73
+  EMA20>EMA60 & 5min -1ATR & Delta1 Kauf    Short Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.76 1.55 2.05    1.11 0.68    1.44     -7.83
+             C>VWAP & 5min +1ATR & 3 rot     Long Stop 1.0 ATR, Ziel 2.0R, 30 Min    1.20 1.54 1.51    1.11 1.46    0.98      5.84
+5min +1ATR & 15min -2ATR & Koerper gruen    Short Stop 0.5 ATR, Ziel 3.0R, 15 Min    1.19 1.53 1.20    1.18 0.54    1.25     -6.97
+       C>VWAP & 5min -1ATR & Delta1 Kauf    Short Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.90 1.46 1.55    1.05 0.41    1.56    -19.70
+ C>VWAP & Session-Start & Bollinger z<-2     Long Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.33 1.41 1.21    1.74 0.72    1.31    -11.28
+           Hoch60 & Docht unten & RSI>70    Short Stop 1.0 ATR, Ziel 2.0R, 30 Min    1.33 1.39 2.08    1.34 0.84    1.31     -3.72
+5min +1ATR & 15min -2ATR & Koerper gruen    Short Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.15 1.38 1.47    1.16 1.34    1.17      8.50
+            Hoch30 & Vola tief & 3 gruen    Short Stop 1.0 ATR, Ziel 2.0R, 30 Min    1.04 1.37 1.47    1.34 0.59    1.46    -10.88
+     15min +2ATR & 3 rot & Session-Start     Long Stop 1.0 ATR, Ziel 2.0R, 30 Min    1.04 1.37 1.30    1.05 1.25    0.85      4.47
+            C>EMA20 & 5min +1ATR & 3 rot     Long Stop 1.0 ATR, Ziel 2.0R, 30 Min    1.50 1.36 1.46    1.34 0.97    1.52     -0.81
+    Docht unten & Asien & Bollinger z<-2    Short Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.16 1.36 1.37    1.39 0.88    1.69     -4.23
+       C<EMA20 & 30min +3ATR & Innenstab     Long Stop 1.0 ATR, Ziel 2.0R, 30 Min    2.03 1.35 1.37    1.84 0.76    2.33     -8.80
+             Lage Mitte & Vola hoch & NY     Long Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.64 1.34 1.22    1.53 0.68    1.48    -31.99
+               Hoch30 & Docht unten & NY    Short Stop 1.0 ATR, Ziel 2.0R, 30 Min    1.03 1.34 1.95    1.08 1.17    0.77      2.84
+ 30min +3ATR & Vola hoch & Koerper gruen    Short Stop 1.0 ATR, Ziel 2.0R, 30 Min    1.63 1.34 1.40    1.29 0.51    1.52    -26.05
+  Lage oben & Volumen /2 & Session-Start    Short Stop 0.5 ATR, Ziel 3.0R, 15 Min    1.28 1.33 1.74    1.21 0.91    1.69     -1.58
+ EMA20>EMA60 & 30min -3ATR & Docht unten    Short Stop 1.0 ATR, Ziel 2.0R, 30 Min    1.82 1.32 1.41    1.42 1.41    1.71      9.02
+        Hoch10 & Lage Mitte & Volumen x2     Long Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.77 1.32 1.37    1.84 0.71    2.23    -17.07
+  Lage Mitte & Innenstab & Session-Start     Long Stop 2.0 ATR, Ziel 1.0R, 60 Min    1.88 1.32 1.21    1.87 0.62    1.67    -25.52
+    MNQ: 1/47 Pakete
