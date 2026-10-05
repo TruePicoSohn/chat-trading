@@ -1,0 +1,28 @@
+START 22:00
+
+##### MNQ echt 2021-09..2026-09: 1244 Tage 2021-09-24 .. 2026-09-23 | Lernen bis 2025-01-23 #####
+              PF_Lernen  PF_Test  PF_ges
+Richt Bezug                             
+gegen 09:30       0.763    1.271   0.949
+      Vortag      0.839    1.231   0.985
+mit   09:30       1.138    0.720   0.938
+      Vortag      1.048    0.745   0.910
+  'gegen', Bezug 09:30, je Einstieg (Median ueber Mindestbewegung): 15:00 0.84, 15:15 0.97, 15:30 0.97, 15:40 0.97, 15:45 0.95, 15:50 0.93
+  Bestes aus 60 'gegen'-Varianten im Lernteil: PF 0.921 ('Vortag', 930, 0.005, 'gegen') -> Test PF 1.239 (258 Trades, +10.5 $/Trade)
+  Walk-Forward (3 Monate Training, monatlich): 592 Trades, PF 1.128, WR 52%, +4.8 $/Trade, +2840 $ gesamt
+  Kernregel (09:30, 15:45, Mindest 0,5 %, gegen) je Jahr: 2021: PF 0.50 (40), 2022: PF 0.55 (199), 2023: PF 1.19 (148), 2024: PF 1.03 (127), 2025: PF 1.10 (136), 2026: PF 1.93 (105)
+  IS-Permutation: echt 0.921 vs Zufall Median 0.954 / 95 % 1.135 -> p = 0.733 | WF-Permutation: echt 1.128 vs Zufall Median 0.848 / 95 % 0.997 -> p = 0.010
+
+##### NAS100-Ersatz 2016..2021 (unabhaengig): 1373 Tage 2016-01-04 .. 2021-09-23 | Lernen bis 2019-10-02 #####
+              PF_Lernen  PF_Test  PF_ges
+Richt Bezug                             
+gegen 09:30       0.651    0.775   0.716
+      Vortag      0.730    0.947   0.864
+mit   09:30       1.057    1.105   1.121
+      Vortag      0.901    0.909   0.904
+  'gegen', Bezug 09:30, je Einstieg (Median ueber Mindestbewegung): 15:00 0.70, 15:15 0.72, 15:30 0.76, 15:40 0.76, 15:45 0.64, 15:50 0.71
+  Bestes aus 60 'gegen'-Varianten im Lernteil: PF 0.897 ('Vortag', 915, 0.0, 'gegen') -> Test PF 0.857 (458 Trades, -4.5 $/Trade)
+  Walk-Forward (3 Monate Training, monatlich): 582 Trades, PF 0.811, WR 49%, -3.4 $/Trade, -1994 $ gesamt
+  Kernregel (09:30, 15:45, Mindest 0,5 %, gegen) je Jahr: 2016: PF 0.66 (99), 2017: PF 1.18 (62), 2018: PF 0.56 (127), 2019: PF 0.52 (93), 2020: PF 0.50 (143), 2021: PF 1.15 (93)
+  IS-Permutation: echt 0.897 vs Zufall Median 0.931 / 95 % 1.103 -> p = 0.644 | WF-Permutation: echt 0.811 vs Zufall Median 0.826 / 95 % 1.005 -> p = 0.634
+FERTIG 0

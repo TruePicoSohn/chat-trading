@@ -1,0 +1,7 @@
+Metriken: 86400 5-Min-Werte 2025-12-01 00:05:00 .. 2026-09-27 00:00:00
+  ECHT: 150 Varianten | Median PF 1/2/3 0.861/0.885/0.873 | bester PF1 1.05 | PF1&PF2 >= 1,1: 0
+Empty DataFrame
+Columns: [Merkmal, Modus, Sitzung, Stop_ATR, Ziel_ATR, Zeit, T1_Tag, WR1, PF1, PF2, PF3, T3_Tag, USD3_Tag]
+Index: []
+  ZUFALL (Metriken 23 Tage versetzt): 150 Varianten | Median PF 1/2/3 0.872/0.890/0.854 | bester PF1 1.02 | PF1&PF2 >= 1,1: 0
+  ZUFALL (Metriken 41 Tage versetzt): 150 Varianten | Median PF 1/2/3 0.865/0.901/0.858 | bester PF1 1.03 | PF1&PF2 >= 1,1: 0

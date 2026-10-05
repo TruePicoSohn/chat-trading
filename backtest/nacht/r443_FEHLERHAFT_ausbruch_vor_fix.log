@@ -1,0 +1,9 @@
+  ECHT (runde Marken): 3240 Varianten (>= 0,3/Tag) | Median PF ges. Teil 1/2/3 0.435/0.331/0.411 | bester PF1 1.02 | PF1&PF2 >= 1,1: 0
+   je Modus/Schritt Median PF (alle 3 Teile zusammen gemittelt): Abprall 50: 0.602, Abprall 100: 0.588, Abprall 250: 0.568, Abprall 500: 0.574, Abprall 1000: 0.594, Ausbruch 50: 0.229, Ausbruch 100: 0.214, Ausbruch 250: 0.210, Ausbruch 500: 0.207, Ausbruch 1000: 0.217
+Empty DataFrame
+Columns: [Schritt, Modus, k_Ticks, Ziel, Stop, Zeit, Naehe_ATR, Sitzung, T1_Tag, WR1, PF1, PF2, PF3, T3_Tag, USD3_Tag]
+Index: []
+  VERSCHOBEN um 37% der Schrittweite: 3240 Varianten (>= 0,3/Tag) | Median PF ges. Teil 1/2/3 0.446/0.341/0.433 | bester PF1 1.12 | PF1&PF2 >= 1,1: 0
+   je Modus/Schritt Median PF (alle 3 Teile zusammen gemittelt): Abprall 50: 0.626, Abprall 100: 0.611, Abprall 250: 0.593, Abprall 500: 0.623, Abprall 1000: 0.588, Ausbruch 50: 0.228, Ausbruch 100: 0.218, Ausbruch 250: 0.216, Ausbruch 500: 0.224, Ausbruch 1000: 0.208
+  VERSCHOBEN um 61% der Schrittweite: 3240 Varianten (>= 0,3/Tag) | Median PF ges. Teil 1/2/3 0.443/0.342/0.448 | bester PF1 1.09 | PF1&PF2 >= 1,1: 0
+   je Modus/Schritt Median PF (alle 3 Teile zusammen gemittelt): Abprall 50: 0.621, Abprall 100: 0.616, Abprall 250: 0.584, Abprall 500: 0.615, Abprall 1000: 0.636, Ausbruch 50: 0.230, Ausbruch 100: 0.216, Ausbruch 250: 0.219, Ausbruch 500: 0.212, Ausbruch 1000: 0.228

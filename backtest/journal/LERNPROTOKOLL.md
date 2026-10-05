@@ -1064,3 +1064,20 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - r439 MNQ -> BTC (Vantage 20 $ Spread): BTC laeuft im selben Moment 34,6 $ mit, danach nur +3-5 $ < 20 $ Kosten. Endtest Median 0,37.
 - r440 Binance -> CME-MBT (realistische Fuellung zum naechsten Ask/Bid-Trade): MBT macht 90 von 97 $ im selben 3-s-Fenster mit; Rest 0,3-0,8 $ je Kontrakt < Kosten.
 - Lehre: Maerkte werden von Algorithmen in Millisekunden angeglichen; mit Retail-Latenz (>= 1 s) gibt es keinen handelbaren Vorlauf.
+
+## Lektion 147 (05.10.2026) – 2-Stunden-Suche, Teil 2: Mikrostruktur, runde Zahlen, Krypto-Stimmung (r441-r444)
+- r441 Mikrostruktur-Kennzahlen (Kyle-Lambda, Amihud, VPIN-Naeherung, Roll-Spread; oberes/unteres Drittel -> mit/gegen 5-Min-Bewegung bzw. 15-Min-Delta; Markt/Limit):
+  echt bester PF1 1,34 (Zufall 1,01-1,09), 9 bestehen Teil 2, aber Endtest Top 20 Median 0,70. Nichts.
+- r442 Uebernacht-Fenster (Wiederholung von r330 - eigenes Versehen, Stichwort nicht gefunden): Long-Nacht PF 1,03-1,16 = allgemeine Aufwaertsdrift 2026 (Buy&Hold +56 $/Tag). Kein eigener Effekt.
+  Wochenende: BTC-Wochenendbewegung steckt bis Mo 00:00 in der MNQ-Luecke (Korr. +0,53/+0,59), danach eher Ruecklauf (-0,25..-0,42 bis Mo 09:30/16:00) - nur 37 Wochen, Haelften widerspruechlich -> Beobachtung.
+- r443 runde Zahlen (Osler: Stops hinter runden Marken; Ausbruch per Stop-Order / Abprall per Limit; 50/100/250/500/1000 Pkt): echt = verschobene Marken (Median PF 0,66 vs. 0,66-0,68). Keine Sonderwirkung.
+  EIGENER FEHLER im 1. Lauf: Ausbruch-Stop in der Einstiegskerze gegen das Kerzentief geprueft (lag VOR dem Einstieg) -> Median 0,21 falsch; behoben (Schlusskurs), altes Log r443_FEHLERHAFT_ausbruch_vor_fix.log.
+- r444 Binance-Futures-Stimmung (OI-Aenderung, Taker-Verhaeltnis, Top-Trader-/Masse-Long/Short, 5 Min, mit Veroeffentlichungsverzug) -> MNQ: echt Median 0,86-0,89 = versetzt 0,85-0,90.
+  (Eigener Fehler: Zeitstempel zuerst in falscher Einheit -> 1970; behoben vor der Auswertung.)
+
+## Lektion 148 (05.10.2026) – Schlusseffekt kippt mit dem Regime (r445-r447)
+- r445 Gamma-Hedging (Baltussen 2021: Tagesrendite setzt sich in den letzten 15-30 Min fort): verliert 2026; die UMKEHR (15:45 gegen die Bewegung seit 09:30, bis 15:59) gewinnt 2026 (PF bis 1,9).
+- r446 Pruefung auf 5 Jahren echter MNQ-Daten (2021-26) + NAS100-Ersatz 2016-21: "gegen" 2021/22 PF 0,50/0,55, 2023-26 1,03-1,93; 2016-21 gewann dagegen "mit" (PF 1,12).
+  Nutzer-Standard: IS-Permutation p = 0,73 (Lernteil 2021-25 = alte Phase) -> NICHT bestanden; WF (nur "gegen") PF 1,13, WF-p 0,010.
+- r447 anpassend (WF waehlt monatlich mit/gegen aus 120 Varianten): 2016-21 WF PF 1,34 (p 0,010) besteht, 2021-26 WF PF 1,18 (p 0,11) besteht nicht. ~0,4 Trades/Tag.
+  -> Beobachtung: Der Schlusseffekt ist echt, wechselt aber das Vorzeichen (vermutlich Optionshaendler-Gamma, 0DTE ab 2022/23). Kein PF-4-Kandidat; hoechstens Baustein.
