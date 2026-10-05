@@ -1,2 +1,22 @@
 START 22:17
 MGC 5 Jahre: 1755896 Kerzen, 1290 Tage 2021-09-24 .. 2026-09-23
+
+=== GOLD ECHT 5 Jahre: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 0.94 | Teil 2 Median 0.90 | Endtest Median 0.94, Anteil > 1 0%, >= 1,5: 0, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 0 Regeln, Endtest Median nan, Anteil > 1 0%
+ Insel  Fitness  PF1  PF1_Blockmittel  T1_Tag  PF2  PF3  T3_Tag  USD3_Tag                                                                                                                                                  Regel
+   508    -4.39 0.93             0.93    4.10 0.97 0.92    3.65    -24.11                            LONG [NY] wenn eth_z1 > Q1 UND wochentag > Q8 UND r30 > Q1 UND nacht_hoch_ab < Q87 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   508    -4.36 0.93             0.93    4.05 0.96 0.91    3.62    -24.71                       LONG [NY] wenn wochentag > Q9 UND nacht_hoch_ab < Q84 UND vol_verh > Q7 UND eth_z1 > Q1 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   508    -4.36 0.93             0.93    4.05 0.96 0.91    3.62    -24.71                       LONG [NY] wenn nacht_hoch_ab < Q84 UND wochentag > Q7 UND vol_verh > Q7 UND eth_z1 > Q1 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   508    -4.36 0.93             0.93    4.05 0.96 0.91    3.62    -24.71                       LONG [NY] wenn eth_z1 > Q1 UND nacht_hoch_ab < Q84 UND wochentag > Q7 UND vol_verh > Q7 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   508    -4.36 0.93             0.93    4.05 0.96 0.91    3.62    -24.71                       LONG [NY] wenn vol_verh > Q7 UND eth_z1 > Q1 UND wochentag > Q7 UND nacht_hoch_ab < Q84 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   508    -4.36 0.93             0.93    4.05 0.96 0.91    3.62    -24.71                       LONG [NY] wenn wochentag > Q7 UND vol_verh > Q7 UND eth_z1 > Q1 UND nacht_hoch_ab < Q84 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   508    -4.36 0.93             0.93    4.05 0.96 0.91    3.62    -24.71                       LONG [NY] wenn nacht_hoch_ab < Q84 UND vol_verh > Q7 UND eth_z1 > Q1 UND wochentag > Q7 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   510    -3.25 0.94             0.94    4.26 0.96 0.93    3.88    -20.22                  LONG [NY] wenn vortag_hoch_ab < Q70 UND eth_z1 > Q65 UND nacht_hoch_ab > Q1 UND eth_z1 > Q65 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   510    -3.25 0.94             0.94    4.26 0.96 0.93    3.88    -20.22                                   LONG [NY] wenn vortag_hoch_ab < Q70 UND eth_z1 > Q65 UND nacht_hoch_ab > Q1 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+   509    -2.84 0.95             0.95    4.30 0.96 0.96    3.73     -9.06                         LONG [alle] wenn vortag_hoch_ab < Q86 UND nacht_hoch_ab < Q61 UND min_seit_hoch < Q81 | Markt | Stop 4.0 Ziel 8.0 ATR, 120 Min
+   509    -2.84 0.95             0.95    4.30 0.96 0.96    3.73     -9.06 LONG [alle] wenn vortag_hoch_ab < Q86 UND min_seit_hoch < Q81 UND nacht_hoch_ab < Q61 UND min_seit_hoch < Q81 | Markt | Stop 4.0 Ziel 8.0 ATR, 120 Min
+   509    -2.84 0.95             0.95    4.30 0.96 0.96    3.73     -9.06                         LONG [alle] wenn min_seit_hoch < Q81 UND vortag_hoch_ab < Q86 UND nacht_hoch_ab < Q61 | Markt | Stop 4.0 Ziel 8.0 ATR, 120 Min
+
+=== GOLD ZUFALL 5 Jahre (Kerzen je Tag gemischt): 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 0.92 | Teil 2 Median 0.90 | Endtest Median 0.87, Anteil > 1 0%, >= 1,5: 0, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 0 Regeln, Endtest Median nan, Anteil > 1 0%
+FERTIG 0

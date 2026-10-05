@@ -1098,3 +1098,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   kein endgueltiges Urteil moeglich. Unter gleicher Naeherung war 2026 aber das BESTE Jahr (Kern 0,83 vs. 2021-25 0,60-0,80; Raster-Median 0,67 vs. 0,49-0,64; 0 % der Varianten in allen Jahren > 1).
   -> S1 vor jedem Einsatz mit echten Tickdaten 2021-25 pruefen (Databento, kostenpflichtig - nur mit Zustimmung des Nutzers).
 - Lehre: Ein Fund auf 9 Monaten (auch mit WF + Zufallstest bestanden) kann ein Regime-Effekt sein. Mehrjahres-Pruefung ist Pflicht, bevor etwas empfohlen wird.
+
+## Lektion 151 (05.10.2026) – Robuste GP auf GOLD (MGC) 5 Jahre (r454)
+- Erste GP auf Gold; MGC-Kosten (1 Tick 0,1, 1 $ Gebuehr). Fitness = schlechtester von 3 Lernbloecken, >= 3 Trades/Tag: selbst die besten Regeln PF1 0,93 (Fitness negativ),
+  Teil 2 Median 0,90, Endtest 0,94 (Zufall 0,87). Trotz Gold-Hausse 1.746 -> 4.324 $ traegt keine haeufige Regel die Kosten ueber mehrere Jahre.
