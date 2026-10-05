@@ -1,0 +1,24 @@
+START 21:33
+
+=== ECHT: 6 Inseln x 35 Generationen x 240 | beste 20 je Insel ===
+  Teil 1 PF Median 2.20 (max 2.39) | Teil 2 Median 0.94 | Endtest Teil 3 Median 1.00, Anteil > 1: 40%, PF3 >= 1,5: 21, PF3 >= 4: 0 | Teil 2 & 3 >= 1,2: 0 von 120
+ Insel  Fitness  PF1  T1_Tag  PF2  PF3  T3_Tag  USD3_Tag                                                                                                                              Regel
+     5    17.45 2.04    2.73 1.30 0.86    1.15     -2.73 LONG [NY] wenn r30 > Q78 UND docht_u < Q70 UND eth_z5 > Q64 UND tageshoch_ab < Q18 | Limit 1.0 ATR | Stop 4.0 Ziel 0.5 ATR, 15 Min
+     6    23.52 2.31    3.11 1.20 2.03    2.83     54.73           LONG [NY] wenn r15 > Q45 UND uhrzeit < Q80 UND docht_u < Q99 UND r5 < Q84 | Limit 1.5 ATR | Stop 4.0 Ziel 5.0 ATR, 5 Min
+     6    23.68 2.33    3.07 1.19 2.20    2.73     61.53           LONG [NY] wenn r5 < Q84 UND r15 > Q44 UND delta15 < Q78 UND uhrzeit < Q80 | Limit 1.5 ATR | Stop 4.0 Ziel 5.0 ATR, 5 Min
+     5    16.38 2.03    2.48 1.17 0.90    1.27     -4.52 LONG [NY] wenn eth_z5 > Q64 UND r30 > Q82 UND tageshoch_ab < Q40 UND docht_u < Q65 | Limit 1.0 ATR | Stop 4.0 Ziel 1.5 ATR, 15 Min
+     5    16.56 2.04    2.45 1.17 0.96    1.25     -1.62 LONG [NY] wenn eth_z5 > Q64 UND r30 > Q82 UND tageshoch_ab < Q38 UND docht_u < Q65 | Limit 1.0 ATR | Stop 4.0 Ziel 1.5 ATR, 15 Min
+     6    22.89 2.28    3.11 1.17 2.16    2.77     61.46           LONG [NY] wenn delta15 < Q80 UND r5 < Q84 UND r15 > Q44 UND uhrzeit < Q80 | Limit 1.5 ATR | Stop 4.0 Ziel 5.0 ATR, 5 Min
+     6    22.89 2.28    3.11 1.17 2.16    2.77     61.46           LONG [NY] wenn r5 < Q84 UND r15 > Q44 UND delta15 < Q80 UND uhrzeit < Q80 | Limit 1.5 ATR | Stop 4.0 Ziel 5.0 ATR, 5 Min
+     6    22.89 2.28    3.11 1.17 2.16    2.77     61.46           LONG [NY] wenn r15 > Q44 UND delta15 < Q80 UND r5 < Q84 UND uhrzeit < Q80 | Limit 1.5 ATR | Stop 4.0 Ziel 5.0 ATR, 5 Min
+     5    18.32 2.17    2.38 1.14 0.79    1.06     -9.38 LONG [NY] wenn r30 > Q78 UND docht_u < Q65 UND eth_z5 > Q64 UND tageshoch_ab < Q25 | Limit 1.0 ATR | Stop 4.0 Ziel 1.5 ATR, 30 Min
+     2    19.12 2.13    2.77 1.11 1.41    2.65     39.23                        LONG [NY] wenn koerper < Q86 UND mnq_z1 > Q85 UND r30 > Q42 | Limit 1.5 ATR | Stop 4.0 Ziel 5.0 ATR, 15 Min
+     2    19.16 2.15    2.70 1.11 0.98    1.69     -1.18       LONG [NY] wenn koerper < Q85 UND eth_z5 > Q17 UND mnq_z1 > Q85 UND r60 < Q82 | Limit 1.5 ATR | Stop 4.0 Ziel 8.0 ATR, 15 Min
+     2    19.16 2.15    2.70 1.11 0.98    1.69     -1.18       LONG [NY] wenn mnq_z1 > Q85 UND eth_z5 > Q17 UND r60 < Q82 UND koerper < Q85 | Limit 1.5 ATR | Stop 4.0 Ziel 8.0 ATR, 15 Min
+     5    16.56 2.06    2.36 1.11 0.85    1.15     -6.41 LONG [NY] wenn eth_z5 > Q64 UND r30 > Q82 UND tageshoch_ab < Q34 UND docht_u < Q65 | Limit 1.0 ATR | Stop 4.0 Ziel 1.5 ATR, 15 Min
+     2    18.60 2.12    2.70 1.10 0.98    1.69     -1.18       LONG [NY] wenn koerper < Q85 UND mnq_z1 > Q85 UND r60 < Q82 UND eth_z5 > Q17 | Limit 1.5 ATR | Stop 4.0 Ziel 5.0 ATR, 15 Min
+     2    18.60 2.12    2.70 1.10 0.98    1.69     -1.18       LONG [NY] wenn mnq_z1 > Q85 UND koerper < Q85 UND r60 < Q82 UND eth_z5 > Q17 | Limit 1.5 ATR | Stop 4.0 Ziel 5.0 ATR, 15 Min
+
+=== ZUFALL (Kerzen je Tag gemischt): 6 Inseln x 35 Generationen x 240 | beste 20 je Insel ===
+  Teil 1 PF Median 1.83 (max 2.10) | Teil 2 Median 1.05 | Endtest Teil 3 Median 0.87, Anteil > 1: 25%, PF3 >= 1,5: 0, PF3 >= 4: 0 | Teil 2 & 3 >= 1,2: 0 von 120
+FERTIG 0

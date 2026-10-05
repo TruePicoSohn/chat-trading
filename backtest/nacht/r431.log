@@ -1,0 +1,51 @@
+START 21:25
+Abdeckung Krypto: {'btc': '90%', 'eth': '90%', 'sol': '90%'}
+
+=== Korrelation Signal -> spaetere MNQ-Bewegung (ab Eroeffnung naechste Kerze) ===
+ MNQ_vorwaerts_Min      Sitzung Signal (1-Min-z)      n  Korrelation
+                 1         alle        BTC 1-Min 212033       0.0027
+                 1         alle        ETH 1-Min 212033       0.0044
+                 1         alle        SOL 1-Min 212033       0.0036
+                 1         alle MNQ selbst 1-Min 233992      -0.0020
+                 1 Asien+London        BTC 1-Min 146414       0.0132
+                 1 Asien+London        ETH 1-Min 146414       0.0139
+                 1 Asien+London        SOL 1-Min 146414       0.0138
+                 1 Asien+London MNQ selbst 1-Min 161551      -0.0042
+                 1           NY        BTC 1-Min  65619      -0.0057
+                 1           NY        ETH 1-Min  65619      -0.0033
+                 1           NY        SOL 1-Min  65619      -0.0048
+                 1           NY MNQ selbst 1-Min  72441      -0.0004
+                 2         alle        BTC 1-Min 211862       0.0048
+                 2         alle        ETH 1-Min 211862       0.0047
+                 2         alle        SOL 1-Min 211862       0.0059
+                 2         alle MNQ selbst 1-Min 233803      -0.0029
+                 2 Asien+London        BTC 1-Min 146414       0.0087
+                 2 Asien+London        ETH 1-Min 146414       0.0100
+                 2 Asien+London        SOL 1-Min 146414       0.0113
+                 2 Asien+London MNQ selbst 1-Min 161551      -0.0074
+                 2           NY        BTC 1-Min  65448       0.0018
+                 2           NY        ETH 1-Min  65448       0.0004
+                 2           NY        SOL 1-Min  65448       0.0013
+                 2           NY MNQ selbst 1-Min  72252       0.0001
+                 5         alle        BTC 1-Min 211349      -0.0008
+                 5         alle        ETH 1-Min 211349       0.0006
+                 5         alle        SOL 1-Min 211349       0.0018
+                 5         alle MNQ selbst 1-Min 233236      -0.0068
+                 5 Asien+London        BTC 1-Min 146414       0.0047
+                 5 Asien+London        ETH 1-Min 146414       0.0053
+                 5 Asien+London        SOL 1-Min 146414       0.0062
+                 5 Asien+London MNQ selbst 1-Min 161551      -0.0054
+                 5           NY        BTC 1-Min  64935      -0.0053
+                 5           NY        ETH 1-Min  64935      -0.0033
+                 5           NY        SOL 1-Min  64935      -0.0020
+                 5           NY MNQ selbst 1-Min  71685      -0.0077
+/home/user/chat-trading/backtest/nacht/r431_krypto_vorlauf.py:40: RuntimeWarning: Mean of empty slice
+  KZ = dict(KZ); KZ["Krypto-Mittel"] = {k: np.nanmean(np.vstack([KZ[a][k] for a in ("btc", "eth", "sol")]), axis=0) for k in (1, 2, 5)}
+  ECHT: 1440 Varianten | >= 0,5 Trades/Tag: 1440 | bester PF1 1.25 | PF1&PF2 >= 1,1: 0
+Zufall 1: Krypto um 47 Tage versetzt
+  ZUFALL 1: 1440 Varianten | >= 0,5 Trades/Tag: 1440 | bester PF1 1.09 | PF1&PF2 >= 1,1: 0
+Zufall 2: Krypto um 6 Tage versetzt
+/home/user/chat-trading/backtest/nacht/r431_krypto_vorlauf.py:40: RuntimeWarning: Mean of empty slice
+  KZ = dict(KZ); KZ["Krypto-Mittel"] = {k: np.nanmean(np.vstack([KZ[a][k] for a in ("btc", "eth", "sol")]), axis=0) for k in (1, 2, 5)}
+  ZUFALL 2: 1440 Varianten | >= 0,5 Trades/Tag: 1440 | bester PF1 1.10 | PF1&PF2 >= 1,1: 0
+FERTIG 0

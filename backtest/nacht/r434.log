@@ -1,0 +1,8 @@
+START 21:32
+Tage 124 | Sweeps >= 5 Stufen je Tag: 4188 (>= 8: 949, >= 12: 291)
+  ECHT: 1296 Varianten (>= 0,5/Tag) | bester PF1 0.93 | PF1&PF2 >= 1,1: 0
+Empty DataFrame
+Columns: [min_Stufen, min_Kontr, Modus, Latenz_ms, Sitzung, Stop_T, Ziel_T, Halten_s, T1_Tag, WR1, PF1, PF2, PF3, T3_Tag, USD3_Tag]
+Index: []
+  ZUFALL (Zufallszeitpunkte): 1296 Varianten (>= 0,5/Tag) | bester PF1 0.91 | PF1&PF2 >= 1,1: 0
+FERTIG 0
