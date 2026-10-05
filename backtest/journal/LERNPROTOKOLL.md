@@ -1014,3 +1014,8 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - CHoCH-Signale (1-Min-Renko, Market, Schlusskurs-Stop) + Gradient-Boosting-Filter (Orderflow-Delta, Volumen, Spanne, VWAP-/Eroeffnungs-Abstand, Swing, Tempo, Uhrzeit), Walk-Forward je Monat.
 - Ergebnis: kein Durchbruch. Box 3 L5: alle 34/Tag PF 0,98 -> oberste 10 % 3,2/Tag PF 1,23. Box 5: oberste 5 % PF 2,01 bei 0,5 Trades/Tag (zu wenig). Box 6 L7 ungefiltert 11,8/Tag PF 1,18 (+70 $/Tag), Filter max 1,40 bei 2/Tag. Box 10: Filter verschlechtert.
 - Filter erhoeht PF nur bei stark sinkender Trade-Zahl und nicht stabil ueber Boxen -> PF 4 bei vielen Trades auch mit ML nicht erreichbar.
+
+## Lektion 138 (05.10.2026) – Ueberschiessen innerhalb der Minute angreifen (r422)
+- A) Renko aus 30/15/5-s-Schluss statt 60 s: schlechter (mehr Rauschen, mehr Trades): Box 5: 60 s PF 1,02 -> 5 s 0,89; Box 6 L7: 60 s 1,09 -> 5 s 0,94.
+- B) Endspurt-Stop-Order nur letzte 10/20/30 s der Minute: 28-38 % Fehlausloesungen, PF ~ gleich (Box 6 L7: 1,05-1,06; Box 3: 0,88-0,89).
+- Fazit: Der TradingView-Vorteil haengt am Wissen ueber den Minutenschluss; jede echte Annaeherung (schneller, frueher, per Order) verliert ihn wieder.
