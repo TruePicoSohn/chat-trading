@@ -1001,3 +1001,7 @@ Lektion 12: Mehr unabhängige Bausteine = mehr Tage mit ≥ 150 $ = schnellere A
 - Je 1 MNQ: +54,6 $/Tag, aber max. Rueckgang -2.596 $, 54 % Minus-Tage, Monate +1836/+303/+3788/+1408/-1446/+942.
 - Prop 50K / 2.000 $ DD (EOD-Trailing, fest ab Start): 1 MNQ historisch +6.831 $ ok, Monte-Carlo 60 Tage 34 % gesprengt; 2+ MNQ 61-86 % gesprengt. Tagesverlust-Grenze -150 $ je MNQ: 16 % gesprengt, Eval +3.000 $ in 75 % (Grenze aus 5 Werten gewaehlt = leicht optimistisch).
 - Live 1.000 $: jede Groesse > 50 % Ruin (Rueckgang je MNQ > Konto). Prozent-Risiko (Zinseszins) erhoeht Ruin (3 %: 76 %, 5 %: 96 %).
+
+## Lektion 135 (05.10.2026) – r418 Limit-Ausstieg beim Gegen-CHoCH + Asien/London-Filter (CHoCH-Renko-Fund)
+- Limit-Ausstieg bringt nichts (Median PF 0,944 vs 0,940 Market). Asien+London: Lernen besser, Test schlechter (Median PF_T 0,81) -> WF PF 1,13, 3,7 Trades/Tag, +16 $/Tag = schlechter als ganzer Tag (r417 WF PF 1,21, +54 $/Tag).
+- Box 6 dominiert die Bestenliste (L6 = L7 identisch, Renko-Geometrie) -> Abhaengigkeit von genau dieser Box beachten; Zufallstest r417 laeuft.
