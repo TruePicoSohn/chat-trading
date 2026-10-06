@@ -1,0 +1,63 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// MNQ VWAP-Band-Fade "nur im ausgeglichenen Markt" (nach Reel Andrea Cimi / Deepcharts) - 1-Minuten-Chart MNQ1!.
+// ACHTUNG - eigener 5-Jahres-Test (Runde 464, echte MNQ-Daten 2021-09..2026-09, echte Fuellung): ALLE Varianten PF 0,83-0,92 (Verlust).
+//   Der Balance-Filter (flacher VWAP, mehrere VWAP-Kreuzungen) hilft nicht. Cimis Orderflow-Heatmap-Bestaetigung kann Pine nicht sehen.
+//   -> Nur zum Anschauen/Paper-Trading, nicht live.
+// Regel: VWAP ab 09:30 NY mit Std.-Abw.-Band. Kerze sticht durch +-Band und SCHLIESST wieder innerhalb (Ablehnung) -> gegen die Bewegung,
+//   nur wenn Markt ausgeglichen (VWAP-Steigung 60 Min klein UND Kurs hat VWAP heute mind. N-mal gekreuzt). Stop hinter dem Kerzen-Extrem + m Sigma, Ziel VWAP.
+strategy("MNQ VWAP-Band-Fade (Cimi)", overlay = true, initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1, pyramiding = 0, margin_long = 0, margin_short = 0)
+
+float kSig    = input.float(2.0, "Band (Sigma)", step = 0.25)
+float stopSig = input.float(1.0, "Stop hinter dem Extrem (Sigma)", step = 0.25)
+float slopeMx = input.float(0.25, "Balance: max. VWAP-Steigung 60 Min (x Bandbreite), 0 = aus", step = 0.05)
+int   kreuzMn = input.int(2, "Balance: mind. VWAP-Kreuzungen heute", minval = 0)
+int   qty     = input.int(1, "Kontrakte", minval = 1)
+string whTicker = input.string("", "TradersPost Symbol (leer = aktueller Kontrakt)")
+
+int  tod   = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+bool rth   = tod >= 570 and tod < 960
+bool start = tod == 570
+[vw, oben, unten] = ta.vwap(hlc3, start, kSig)
+float sig  = (oben - vw) / kSig
+bool  ok   = rth and not na(vw) and sig > 0
+
+var int kreuz = 0
+if start
+    kreuz := 0
+else if rth and not na(vw[1]) and math.sign(close - vw) != math.sign(close[1] - vw[1]) and math.sign(close - vw) != 0
+    kreuz += 1
+float steig = vw - vw[60]
+bool balance = (slopeMx == 0 or (not na(steig) and math.abs(steig) <= slopeMx * 2 * kSig * sig)) and kreuz >= kreuzMn
+
+bool fenster = tod >= 600 and tod < 940
+bool shortSig = ok and fenster and balance and high >= oben and close < oben and strategy.position_size == 0
+bool longSig  = ok and fenster and balance and low <= unten and close > unten and strategy.position_size == 0
+
+kTl = str.split(na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract, ":")
+string symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+string exitMsg = '{"ticker":"' + symB + '","action":"exit"}'
+ein(bool lang) => '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(qty) + ',"orderType":"market"}'
+
+var float stopL = na
+var float zielL = na
+if shortSig
+    stopL := high + stopSig * sig
+    zielL := vw
+    strategy.entry("Short", strategy.short, qty = qty, alert_message = ein(false))
+if longSig
+    stopL := low - stopSig * sig
+    zielL := vw
+    strategy.entry("Long", strategy.long, qty = qty, alert_message = ein(true))
+if strategy.position_size != 0
+    strategy.exit("SL/TP", stop = stopL, limit = zielL, alert_message = exitMsg)
+    if tod >= 955 and tod < 960
+        strategy.close_all("15:55", alert_message = exitMsg)
+
+plot(rth ? vw : na, "VWAP", color.yellow, 2, plot.style_linebr)
+plot(rth ? oben : na, "+Band", color.red, 1, plot.style_linebr)
+plot(rth ? unten : na, "-Band", color.green, 1, plot.style_linebr)
+plotshape(shortSig, "Short", shape.triangledown, location.abovebar, color.red, size = size.tiny)
+plotshape(longSig, "Long", shape.triangleup, location.belowbar, color.green, size = size.tiny)
+bgcolor(rth and balance ? color.new(color.blue, 94) : na, title = "ausgeglichen")
