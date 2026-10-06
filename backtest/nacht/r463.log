@@ -1,1 +1,18 @@
 START 13:37
+
+=== ECHT LONG: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.59 | Teil 2 Median 1.05 | Endtest Median 1.11, Anteil > 1 99%, >= 1,5: 3, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 41 Regeln, Endtest Median 1.16, Anteil > 1 98%
+ Insel  Fitness  PF1  PF1_Blockmittel  T1_Tag  PF2  PF3  T3_Tag  USD3_Tag                                                                                                                                                Regel
+  1110    16.84 1.97             1.97    0.46 1.79 1.14    0.52      2.40 LONG [alle] wenn vortag_hoch_ab < Q20 UND nacht_hoch_ab < Q10 UND nacht_hoch_ab < Q10 UND r5 < Q18 | Limit 0.25 ATR | Stop 4.0 Ziel 8.0 ATR, 240 Min
+  1110    16.80 1.97             1.96    0.46 1.77 1.16    0.53      2.74 LONG [alle] wenn vortag_hoch_ab < Q22 UND nacht_hoch_ab < Q10 UND nacht_hoch_ab < Q10 UND r5 < Q18 | Limit 0.25 ATR | Stop 4.0 Ziel 8.0 ATR, 240 Min
+  1110    17.04 1.99             2.00    0.46 1.73 1.12    0.52      2.17                         LONG [alle] wenn nacht_hoch_ab < Q10 UND r5 < Q18 UND vortag_hoch_ab < Q21 | Limit 0.25 ATR | Stop 4.0 Ziel 8.0 ATR, 240 Min
+  1103    16.09 1.90             1.90    0.53 1.43 1.51    0.55      8.22                LONG [alle] wenn mnq_z1 > Q13 UND nacht_hoch_ab < Q11 UND r15 < Q52 UND vortag_hoch_ab < Q17 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+  1103    17.23 1.96             1.96    0.54 1.39 1.56    0.57      9.28                LONG [alle] wenn mnq_z1 > Q13 UND nacht_hoch_ab < Q11 UND r15 < Q62 UND vortag_hoch_ab < Q17 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+  1103    16.52 1.98             1.99    0.53 1.39 1.52    0.57      8.23                LONG [alle] wenn mnq_z1 > Q13 UND nacht_hoch_ab < Q11 UND r15 < Q58 UND vortag_hoch_ab < Q17 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+  1103    16.20 1.91             1.92    0.54 1.36 1.48    0.56      7.59                LONG [alle] wenn mnq_z1 > Q10 UND nacht_hoch_ab < Q11 UND r15 < Q58 UND vortag_hoch_ab < Q17 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+  1103    16.71 1.85             1.85    0.61 1.34 1.39    0.67      7.20                LONG [alle] wenn mnq_z1 > Q10 UND nacht_hoch_ab < Q11 UND r15 < Q58 UND vortag_hoch_ab < Q17 | Markt | Stop 4.0 Ziel 8.0 ATR, 120 Min
+  1103    16.40 1.96             1.98    0.56 1.30 1.45    0.62      8.06                LONG [alle] wenn mnq_z1 > Q13 UND nacht_hoch_ab < Q11 UND r15 < Q58 UND vortag_hoch_ab < Q23 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+  1103    15.99 1.82             1.82    0.67 1.25 1.35    0.70      7.68                        LONG [alle] wenn mnq_z1 > Q13 UND r15 < Q61 UND nacht_hoch_ab < Q11 UND mnq_z5 < Q84 | Markt | Stop 4.0 Ziel 8.0 ATR, 240 Min
+
+=== ZUFALL LONG: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.51 | Teil 2 Median 1.20 | Endtest Median 1.24, Anteil > 1 99%, >= 1,5: 11, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 112 Regeln, Endtest Median 1.20, Anteil > 1 100%
