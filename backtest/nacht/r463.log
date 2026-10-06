@@ -16,3 +16,21 @@ START 13:37
 
 === ZUFALL LONG: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
   Teil 1 PF Median 1.51 | Teil 2 Median 1.20 | Endtest Median 1.24, Anteil > 1 99%, >= 1,5: 11, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 112 Regeln, Endtest Median 1.20, Anteil > 1 100%
+
+=== ECHT SHORT: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.65 | Teil 2 Median 0.92 | Endtest Median 0.98, Anteil > 1 32%, >= 1,5: 0, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 57 Regeln, Endtest Median 0.96, Anteil > 1 11%
+ Insel  Fitness  PF1  PF1_Blockmittel  T1_Tag  PF2  PF3  T3_Tag  USD3_Tag                                                                                                                                              Regel
+  1003    11.01 1.79             1.75    0.42 1.72 0.63    0.35     -4.10                    SHORT [NY] wenn r15 > Q1 UND docht_o < Q17 UND r5 < Q91 UND nacht_tief_ab < Q17 | Limit 2.0 ATR | Stop 4.0 Ziel 1.0 ATR, 15 Min
+  1003    11.29 1.73             1.71    0.42 1.66 0.67    0.37     -3.84                             SHORT [NY] wenn docht_o < Q17 UND vwap_ab > Q1 UND nacht_tief_ab < Q17 | Limit 2.0 ATR | Stop 4.0 Ziel 1.0 ATR, 15 Min
+  1003    11.93 1.79             1.76    0.41 1.65 0.61    0.35     -4.45             SHORT [NY] wenn vwap_ab > Q1 UND nacht_tief_ab < Q17 UND docht_o < Q17 UND btc_z1 > Q1 | Limit 2.0 ATR | Stop 4.0 Ziel 1.0 ATR, 15 Min
+  1003    11.30 1.81             1.84    0.46 1.56 0.64    0.38     -4.43   SHORT [alle] wenn nacht_tief_ab < Q18 UND nacht_tief_ab < Q17 UND tag_pos > Q1 UND docht_o < Q17 | Limit 2.0 ATR | Stop 4.0 Ziel 1.0 ATR, 30 Min
+  1005    10.42 1.74             1.75    0.37 1.54 0.96    0.50     -0.83 SHORT [NY] wenn vortag_tief_ab < Q54 UND vol_verh > Q94 UND nacht_hoch_ab > Q56 UND vwap_ab < Q19 | Limit 0.5 ATR | Stop 1.0 Ziel 5.0 ATR, 240 Min
+  1003    12.85 2.06             2.24    0.40 1.54 0.65    0.35     -3.86          SHORT [alle] wenn vwap_ab > Q1 UND tag_pos > Q1 UND nacht_tief_ab < Q17 UND docht_o < Q17 | Limit 2.0 ATR | Stop 4.0 Ziel 1.0 ATR, 15 Min
+  1003    11.21 1.74             1.71    0.48 1.54 0.61    0.40     -4.65                  SHORT [alle] wenn docht_o < Q17 UND nacht_tief_ab < Q17 UND r5 < Q91 UND r15 > Q1 | Limit 2.0 ATR | Stop 4.0 Ziel 1.0 ATR, 15 Min
+  1003    11.70 1.74             1.71    0.49 1.53 0.61    0.41     -4.73                  SHORT [alle] wenn r5 < Q94 UND nacht_tief_ab < Q17 UND docht_o < Q17 UND r15 > Q1 | Limit 2.0 ATR | Stop 4.0 Ziel 1.0 ATR, 15 Min
+  1005    10.44 1.76             1.77    0.37 1.51 0.94    0.50     -1.33 SHORT [NY] wenn vwap_ab < Q19 UND nacht_hoch_ab > Q55 UND vortag_tief_ab < Q54 UND vol_verh > Q94 | Limit 0.5 ATR | Stop 1.0 Ziel 5.0 ATR, 240 Min
+  1003    11.39 1.84             1.97    0.45 1.51 0.59    0.36     -4.64           SHORT [alle] wenn tag_pos > Q1 UND docht_o < Q17 UND btc_z1 > Q1 UND nacht_tief_ab < Q17 | Limit 2.0 ATR | Stop 4.0 Ziel 1.0 ATR, 15 Min
+
+=== ZUFALL SHORT: 12 Inseln x 40 Gen. x 300 | 240 beste Regeln ===
+  Teil 1 PF Median 1.35 | Teil 2 Median 1.16 | Endtest Median 0.94, Anteil > 1 28%, >= 1,5: 0, >= 4: 0 | nach Teil-2-Filter (PF2 >= 1,2): 59 Regeln, Endtest Median 0.85, Anteil > 1 2%
+FERTIG 0

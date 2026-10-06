@@ -1,0 +1,70 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// MNQ NFP-Fade - 1-Minuten-Chart MNQ1! (Session Electronic, "Adjust for contract changes" an).
+// Test (Runde 461/462, echte MNQ-Daten 2021-09..2026-09): 52 Trades (~1 je Monat), PF 2,33, +96 $/Trade je MNQ, jedes Jahr PF > 1,2,
+//   gegen 200 Zufalls-Freitage p = 0,015. Wenige Trades -> Zusatzbaustein, kein Haupt-Bot.
+// Regel: Am NFP-Tag (Arbeitsmarktbericht, 08:30 NY) erste Reaktion messen: Schluss 08:34 minus Schluss 08:29.
+//   Ist sie >= 5 % der durchschnittlichen Tagesspanne (20 Tage): um 08:35 GEGEN die Reaktion einsteigen.
+//   Stop = 2 x Reaktion (mind. 4 Pkt) vom Einstieg, Ausstieg nach 120 Minuten (10:35 NY).
+strategy("MNQ NFP-Fade", overlay = true, initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1, pyramiding = 0, margin_long = 0, margin_short = 0)
+
+string nfpTage = input.string("2026-10-02,2026-11-06,2026-12-04,2027-01-08,2027-02-05,2027-03-05", "NFP-Tage JJJJ-MM-TT (Komma, BLS-Kalender)",
+     tooltip = "Termine des Employment Situation Reports. Monatlich pruefen/ergaenzen - der MNQ-Desk meldet neue Termine.")
+int   qty      = input.int(1, "Kontrakte", minval = 1)
+int   reaktMin = input.int(5, "Reaktion messen (Minuten nach 08:30)", minval = 1)
+float stopX    = input.float(2.0, "Stop (x Reaktion)", step = 0.5)
+int   haltMin  = input.int(120, "Haltedauer (Minuten)", minval = 1)
+float mindAnt  = input.float(0.05, "Mindest-Reaktion (Anteil Tagesspanne)", step = 0.01)
+string whTicker = input.string("", "TradersPost Symbol (leer = aktueller Kontrakt)")
+
+int tod = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+string heute = str.format_time(time, "yyyy-MM-dd", "America/New_York")
+bool nfp = str.contains(nfpTage, heute)
+
+// durchschnittliche Tagesspanne (Sitzung 18:00-17:00), letzte 20 Tage
+string sitzung = str.format_time(time + 6 * 3600000, "yyyy-MM-dd", "America/New_York")
+var float sH = na
+var float sL = na
+var array<float> spannen = array.new_float()
+if sitzung != sitzung[1]
+    if not na(sH)
+        spannen.push(sH - sL)
+        if spannen.size() > 20
+            spannen.shift()
+    sH := high
+    sL := low
+else
+    sH := math.max(sH, high)
+    sL := math.min(sL, low)
+float spanne = spannen.size() >= 5 ? spannen.avg() : na
+
+var float vor = na
+if tod == 509
+    vor := close
+bool messen = nfp and tod == 509 + reaktMin and not na(vor) and not na(spanne)
+float reakt = messen ? close - vor : na
+
+kTl = str.split(na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract, ":")
+string symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+string exitMsg = '{"ticker":"' + symB + '","action":"exit"}'
+ein(bool lang) => '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(qty) + ',"orderType":"market"}'
+
+var float stopAbst = na
+var int   einBar = na
+if messen and reakt != 0 and math.abs(reakt) >= mindAnt * spanne and strategy.position_size == 0
+    stopAbst := math.max(stopX * math.abs(reakt), 4.0)
+    if reakt > 0
+        strategy.entry("Short", strategy.short, qty = qty, alert_message = ein(false))
+    else
+        strategy.entry("Long", strategy.long, qty = qty, alert_message = ein(true))
+if strategy.position_size != 0 and strategy.position_size[1] == 0
+    einBar := bar_index
+if strategy.position_size != 0
+    float e = strategy.position_avg_price
+    strategy.exit("Stop", stop = strategy.position_size > 0 ? e - stopAbst : e + stopAbst, alert_message = exitMsg)
+    if not na(einBar) and bar_index - einBar >= haltMin
+        strategy.close_all("Zeit", alert_message = exitMsg)
+
+bgcolor(nfp ? color.new(color.orange, 92) : na, title = "NFP-Tag")
+plotshape(messen, "Messung 08:34", shape.circle, location.abovebar, color.orange, size = size.tiny)
