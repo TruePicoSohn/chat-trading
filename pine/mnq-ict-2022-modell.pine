@@ -1,0 +1,167 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// MNQ ICT-2022-Kernmodell (Lernbuch Kap. 25): Liquidity Sweep -> Displacement + MSS -> FVG im Discount/Premium -> Limit im FVG -> Ziel.
+// 1-Minuten-Chart MNQ1! (Session Electronic, "Adjust for contract changes" an).
+// Eigener 5-Jahres-Test (Runde 465, echte MNQ-Daten 2021-09..2026-09, 264 Varianten): im Mittel KEIN Vorteil (Median-PF 0,74-0,88).
+//   Beste Variante = diese Standard-Einstellung (60-Min-Liquiditaet, NY AM 08:30-11:00, Displacement >= 1 ATR, Einstieg FVG-Rand, Ziel 3R):
+//   PF 1,25 (Lernen) / 1,30 (Test), ~28 Trades/Jahr, +8,8 $/Trade je MNQ - beste aus 264, Zufall nicht ausgeschlossen. Nur Paper-Trading!
+strategy("MNQ ICT 2022 Modell", overlay = true, initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1, pyramiding = 0, margin_long = 0, margin_short = 0)
+
+string liqArt = input.string("60-Min-Hoch/Tief", "Liquiditaet", options = ["60-Min-Hoch/Tief", "Vortageshoch/-tief", "Nachthoch/-tief"])
+string kzArt  = input.string("NY AM 08:30-11:00", "Killzone", options = ["London 02:00-05:00", "NY AM 08:30-11:00", "NY PM 13:30-15:00"])
+int    W      = input.int(30, "MSS binnen (Minuten nach Sweep)", minval = 1)
+float  dispA  = input.float(1.0, "Displacement: Kerzenkoerper >= x ATR(14)", step = 0.25)
+string einArt = input.string("FVG-Rand", "Einstieg", options = ["FVG-Rand", "FVG-Mitte (CE)"])
+float  zielR  = input.float(3.0, "Ziel (R)", step = 0.5)
+int    limGlt = input.int(30, "Limit gueltig (Minuten)", minval = 1)
+int    qty    = input.int(1, "Kontrakte", minval = 1)
+string whTicker = input.string("", "TradersPost Symbol (leer = aktueller Kontrakt)")
+
+int tod = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+int kz0 = kzArt == "London 02:00-05:00" ? 120 : kzArt == "NY AM 08:30-11:00" ? 510 : 810
+int kz1 = kzArt == "London 02:00-05:00" ? 300 : kzArt == "NY AM 08:30-11:00" ? 660 : 900
+bool inKZ = tod >= kz0 and tod < kz1
+bool kzStart = inKZ and not inKZ[1]
+float atr = ta.sma(ta.tr(true), 14)
+
+// Liquiditaets-Referenzen
+string sitzung = str.format_time(time + 6 * 3600000, "yyyy-MM-dd", "America/New_York")
+bool neuerTag = sitzung != sitzung[1]
+var float tH = na
+var float tL = na
+var float vH = na
+var float vL = na
+var float nH = na
+var float nL = na
+if neuerTag
+    vH := tH
+    vL := tL
+    tH := high
+    tL := low
+    nH := high
+    nL := low
+else
+    tH := math.max(tH, high)
+    tL := math.min(tL, low)
+    if tod >= 1080 or tod < 570
+        nH := math.max(nH, high)
+        nL := math.min(nL, low)
+float refH = liqArt == "60-Min-Hoch/Tief" ? ta.highest(high, 60)[1] : liqArt == "Vortageshoch/-tief" ? vH : nH
+float refL = liqArt == "60-Min-Hoch/Tief" ? ta.lowest(low, 60)[1] : liqArt == "Vortageshoch/-tief" ? vL : nL
+
+// letztes 3-Kerzen-Swinghoch/-tief (bestaetigt eine Kerze spaeter)
+var float swH = na
+var float swL = na
+if high[1] > high[2] and high[1] > high
+    swH := high[1]
+if low[1] < low[2] and low[1] < low
+    swL := low[1]
+
+kTl = str.split(na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract, ":")
+string symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+string exitMsg = '{"ticker":"' + symB + '","action":"exit"}'
+ein(bool lang) => '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(qty) + ',"orderType":"limit"}'
+
+// Zustand je Richtung: 0 = frei, 1 = Sweep erkannt (warte auf MSS), 2 = Limit liegt, 3 = fertig fuer diese Killzone
+var int stL = 0
+var int stS = 0
+var int swpL = na
+var int swpS = na
+var float extL = na
+var float extS = na
+var float levL = na
+var float levS = na
+var float topL = na
+var float botS = na
+var int  limBar = na
+var float slv = na
+var float tpv = na
+if kzStart
+    stL := 0
+    stS := 0
+
+// LONG: Sweep unter SSL
+if inKZ and stL == 0 and not na(refL) and low <= refL - syminfo.mintick and not na(swH) and strategy.position_size == 0
+    stL := 1
+    swpL := bar_index
+    extL := low
+    levL := swH
+    topL := high
+else if stL == 1
+    extL := math.min(extL, low)
+    topL := math.max(topL, high)
+    if bar_index - swpL > W or not inKZ
+        stL := 3
+    else if close > levL
+        int k = -1
+        for j = 0 to 2
+            if bar_index - j > swpL and low[j] > high[j + 2]
+                k := j
+                break
+        if math.abs(close - open) >= dispA * atr and k >= 0
+            float fo = low[k]
+            float fu = high[k + 2]
+            float lim = einArt == "FVG-Rand" ? fo : (fo + fu) / 2
+            float r = lim - (extL - syminfo.mintick)
+            if lim <= (extL + topL) / 2 and r > 2 * syminfo.mintick and strategy.position_size == 0
+                slv := extL - syminfo.mintick
+                tpv := lim + zielR * r
+                strategy.entry("Long", strategy.long, qty = qty, limit = lim, alert_message = ein(true))
+                limBar := bar_index
+                stL := 2
+            else
+                stL := 3
+        else
+            stL := 3
+
+// SHORT: Sweep ueber BSL (gespiegelt)
+if inKZ and stS == 0 and not na(refH) and high >= refH + syminfo.mintick and not na(swL) and strategy.position_size == 0
+    stS := 1
+    swpS := bar_index
+    extS := high
+    levS := swL
+    botS := low
+else if stS == 1
+    extS := math.max(extS, high)
+    botS := math.min(botS, low)
+    if bar_index - swpS > W or not inKZ
+        stS := 3
+    else if close < levS
+        int k = -1
+        for j = 0 to 2
+            if bar_index - j > swpS and high[j] < low[j + 2]
+                k := j
+                break
+        if math.abs(close - open) >= dispA * atr and k >= 0
+            float fo = high[k]
+            float fu = low[k + 2]
+            float lim = einArt == "FVG-Rand" ? fo : (fo + fu) / 2
+            float r = (extS + syminfo.mintick) - lim
+            if lim >= (extS + botS) / 2 and r > 2 * syminfo.mintick and strategy.position_size == 0
+                slv := extS + syminfo.mintick
+                tpv := lim - zielR * r
+                strategy.entry("Short", strategy.short, qty = qty, limit = lim, alert_message = ein(false))
+                limBar := bar_index
+                stS := 2
+            else
+                stS := 3
+        else
+            stS := 3
+
+// nicht gefuelltes Limit loeschen
+if not na(limBar) and strategy.position_size == 0 and bar_index - limBar >= limGlt
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+    limBar := na
+if strategy.position_size != 0
+    limBar := na
+    strategy.exit("SL/TP", stop = slv, limit = tpv, alert_message = exitMsg)
+    if tod >= 955 and tod < 960
+        strategy.close_all("15:55", alert_message = exitMsg)
+
+plot(inKZ ? refH : na, "BSL (Liquiditaet oben)", color.new(color.red, 40), 1, plot.style_linebr)
+plot(inKZ ? refL : na, "SSL (Liquiditaet unten)", color.new(color.green, 40), 1, plot.style_linebr)
+plot(strategy.position_size != 0 ? slv : na, "Stop", color.red, 2, plot.style_linebr)
+plot(strategy.position_size != 0 ? tpv : na, "Ziel", color.green, 2, plot.style_linebr)
+bgcolor(inKZ ? color.new(color.purple, 94) : na, title = "Killzone")

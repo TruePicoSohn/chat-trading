@@ -1,1 +1,34 @@
 START 14:32
+264 Varianten | Lernen bis 2025-01-23
+                                       PF_Lernen  PF_Test  je_Tag
+Liquiditaet            Killzone                                  
+60-Min                 London 02-05         0.88     1.18    0.12
+                       NY AM 08:30-11       0.85     1.15    0.14
+                       NY PM 13:30-15       0.75     0.91    0.07
+Nacht                  NY AM 08:30-11       0.74     1.06    0.22
+                       NY PM 13:30-15       0.82     0.82    0.33
+OHNE Sweep (Kontrolle) London 02-05         0.80     0.80    1.30
+                       NY AM 08:30-11       0.85     0.82    1.24
+                       NY PM 13:30-15       0.82     0.93    0.80
+Vortag                 London 02-05         0.75     0.83    0.21
+                       NY AM 08:30-11       0.75     0.92    0.31
+                       NY PM 13:30-15       0.85     0.74    0.26
+
+Lernen PF >= 1,2: 6 | davon Test > 1: 50%, Test >= 1,2: 3
+Liquiditaet       Killzone  MSS_binnen  Displacement_ATR  Einstieg              Ziel  Trades  je_Tag   WR  PF_Lernen  PF_Test  PF_ges  USD_je_Trade  schlechtestes_Jahr
+     Vortag   London 02-05          30               1.0  FVG-Rand Gegen-Liquiditaet     165    0.13 0.08       1.60     0.82    1.24          4.02                0.22
+     Vortag   London 02-05          30               1.0 FVG-Mitte Gegen-Liquiditaet     178    0.14 0.07       1.44     0.24    0.88         -1.91                0.00
+     Vortag   London 02-05          30               1.0  FVG-Rand                2R     165    0.13 0.40       1.27     1.57    1.40          4.34                0.20
+     60-Min NY AM 08:30-11          30               1.0  FVG-Rand                3R     145    0.11 0.32       1.25     1.30    1.27          8.79                0.98
+     Vortag NY PM 13:30-15          10               1.0  FVG-Rand                3R     210    0.16 0.29       1.25     1.28    1.26          4.39                0.78
+     Vortag NY PM 13:30-15          10               1.0  FVG-Rand                2R     210    0.16 0.34       1.22     0.87    1.10          1.55                0.88
+     Vortag NY PM 13:30-15          10               1.0 FVG-Mitte                2R     229    0.18 0.33       1.19     0.65    1.00         -0.05                0.30
+     Vortag   London 02-05          10               1.0  FVG-Rand Gegen-Liquiditaet     193    0.15 0.07       1.18     0.81    1.02          0.28                0.00
+     60-Min   London 02-05          30               1.0 FVG-Mitte Gegen-Liquiditaet     184    0.14 0.12       1.17     1.36    1.26          4.41                0.42
+     60-Min NY PM 13:30-15          10               0.0 FVG-Mitte                2R     183    0.14 0.35       1.16     0.91    1.06          1.24                0.59
+     Vortag NY PM 13:30-15          10               1.0 FVG-Mitte Gegen-Liquiditaet     229    0.18 0.14       1.16     0.54    0.95         -1.06                0.24
+      Nacht NY PM 13:30-15          10               1.0  FVG-Rand Gegen-Liquiditaet     256    0.20 0.12       1.16     0.54    0.95         -1.15                0.18
+     Vortag   London 02-05          30               1.0  FVG-Rand                3R     165    0.13 0.28       1.15     1.42    1.27          3.53                0.31
+     60-Min NY PM 13:30-15          10               1.0 FVG-Mitte                2R      94    0.07 0.33       1.14     0.83    1.01          0.28                0.34
+     60-Min   London 02-05          10               0.0 FVG-Mitte Gegen-Liquiditaet     292    0.23 0.12       1.13     1.52    1.32          5.11                0.63
+FERTIG 0
