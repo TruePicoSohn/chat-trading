@@ -1,0 +1,28 @@
+Lernen bis 2025-01-23 | 432 Varianten
+Median PF je Termin/Modus (Lernen/Test/Kontrolle):
+              PF_Lernen  PF_Test  PF_Kontrolle
+Termin Modus                                  
+CPI    gegen       0.70     2.48          0.82
+       mit         1.23     0.32          0.99
+FOMC   gegen       0.99     1.16          0.86
+       mit         0.73     0.29          0.98
+NFP    gegen       1.29     1.04          0.82
+       mit         0.69     0.78          0.99
+
+Lernen PF >= 1,3: 108 Varianten, davon Test > 1: 45%, Test >= 1,3: 22
+Termin  Reaktion_Min Modus  Halten  Stop_xReaktion  Mindest_ATR  Trades   WR  PF_Lernen  PF_Test  PF_ges  USD_je_Trade  PF_Kontrolle
+   NFP             5 gegen     120             2.0         0.10      44 0.59       3.07     2.26    2.71        116.77          1.20
+   NFP             5 gegen     120             2.0         0.05      52 0.54       2.99     1.64    2.33         96.24          0.89
+   NFP            15 gegen      60             2.0         0.05      51 0.59       2.86     1.33    2.19         53.27          0.93
+   NFP            15 gegen     120             2.0         0.10      42 0.55       2.85     2.24    2.59        107.05          0.82
+   NFP             5 gegen     120             2.0         0.00      59 0.47       2.83     1.59    2.23         82.08          0.85
+   NFP            15 gegen      60             2.0         0.10      42 0.62       2.78     1.31    2.14         52.63          0.86
+   NFP            15 gegen      60             1.0         0.10      42 0.52       2.64     0.63    1.59         33.10          0.92
+   NFP            15 gegen      60             2.0         0.00      59 0.51       2.58     1.22    1.99         42.19          0.92
+   NFP            15 gegen      60             1.0         0.05      51 0.47       2.45     0.75    1.63         33.14          0.88
+   NFP            15 gegen     120             2.0         0.05      51 0.51       2.44     2.64    2.52        101.30          0.96
+   NFP             5 gegen     120             1.0         0.05      52 0.44       2.39     1.91    2.20         76.09          0.78
+   CPI             1   mit      15             1.0         0.10      47 0.51       2.38     0.33    1.21         10.30          1.09
+   CPI             1   mit      30             1.0         0.10      47 0.53       2.37     0.28    1.30         15.67          0.97
+   NFP             5 gegen     120             1.0         0.00      59 0.39       2.32     1.87    2.14         65.46          0.73
+   NFP            15 gegen      60             1.0         0.00      59 0.41       2.31     0.73    1.56         26.42          0.90
