@@ -1,0 +1,108 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// MNQ "Hochzonen-Dip" - NORMALER 1-Minuten-Chart (MNQ1!), Zeitzone egal (rechnet intern in New York).
+// Einzige Strategie, die die 5-Jahres-Pruefung bestanden hat (r455-r458, echte MNQ-Daten 2021-09..2026-09, echte Fuellung):
+//   PF je Jahr 1,65 / 2,47 / 1,84 / 1,97 / 1,60 / 1,60 | Walk-Forward PF 1,79 (IS- und WF-Zufallstest p 0,0099) | ~0,5 Trades/Tag | ~+7..18 $ je Trade und MNQ.
+//   Unabhaengig 2016-21 (NAS100) nur PF 1,18. KEIN PF-4-System. Erst Paper-Trading!
+// Regel (nur LONG, nur ab 09:30 NY, Signal am Kerzenschluss, Einstieg Market naechste Kerze):
+//   1) Kurs liegt mehr als 12,2 ATR UEBER dem Nachthoch (18:00-09:29)  -> starker Aufwaertstag
+//   2) Kurs hoechstens 7,7 ATR unter dem Vortageshoch
+//   3) ruhige Volatilitaet: ATR(14) / ATR(60) < 1,099
+//   4) Ruecksetzer: Kurs in den letzten 5 Minuten um mehr als 1,45 ATR gefallen
+//   Ausstieg: Stop 4 ATR, Ziel 8 ATR (ATR der Signalkerze), spaetestens nach 240 Min, sonst 16:59 NY.
+strategy("MNQ Hochzonen-Dip", overlay = true, initial_capital = 5000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1, commission_type = strategy.commission.cash_per_contract,
+     commission_value = 0.50, slippage = 1, pyramiding = 0, margin_long = 0, margin_short = 0)
+
+// ---------- Eingaben ----------
+string gP = "Position"
+string posMode = input.string("Feste Kontrakte", "Positionsgroesse", options = ["Feste Kontrakte", "% vom aktuellen Kapital"], group = gP)
+int    fixQty  = input.int(1, "Feste Kontrakte", minval = 1, group = gP)
+float  riskPct = input.float(1.0, "Risiko je Trade (% vom Kapital)", minval = 0.01, step = 0.1, group = gP)
+int    maxQty  = input.int(10, "Max. Kontrakte", minval = 1, group = gP)
+float  marginK = input.float(100, "Margin je Kontrakt ($), 0 = aus", minval = 0, step = 10, group = gP)
+float  dayLoss = input.float(300, "Tagesverlust-Limit ($), 0 = aus", minval = 0, step = 10, group = gP)
+
+string gR = "Regel (Werte aus der 5-Jahres-Pruefung - nicht optimieren!)"
+float  thNacht = input.float(-12.2284, "1) (Nachthoch - Kurs)/ATR <", step = 0.1, group = gR)
+float  thVortag = input.float(7.7029, "2) (Vortageshoch - Kurs)/ATR <", step = 0.1, group = gR)
+float  thVol   = input.float(1.0989, "3) ATR14/ATR60 <", step = 0.01, group = gR)
+float  thR5    = input.float(-1.4528, "4) 5-Min-Bewegung/ATR <", step = 0.05, group = gR)
+float  stopAtr = input.float(4.0, "Stop (ATR)", step = 0.5, group = gR)
+float  zielAtr = input.float(8.0, "Ziel (ATR)", step = 0.5, group = gR)
+int    maxMin  = input.int(240, "Max. Haltedauer (Minuten)", minval = 1, group = gR)
+
+string gS = "Sonstiges"
+int    startAb  = input.time(timestamp("2026-01-01 00:00"), "Start ab", group = gS)
+string whTicker = input.string("", "TradersPost Symbol (leer = aktueller Kontrakt)", group = gS)
+
+// ---------- Zeit (New York) ----------
+int  tod      = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+bool nacht    = tod >= 1080 or tod < 570               // 18:00-09:29
+bool neuerTag = tod >= 1080 and (tod[1] < 1080 or na(tod[1]))
+bool tagEnde  = tod >= 1018 and tod < 1080             // ab 16:58 Schlusskerze -> Ausstieg 16:59
+
+// ---------- Nachthoch / Vortageshoch ----------
+var float tagHoch    = na
+var float vortagHoch = na
+var float nachtHoch  = na
+if neuerTag
+    vortagHoch := tagHoch
+    tagHoch := high
+    nachtHoch := high
+else
+    tagHoch := na(tagHoch) ? high : math.max(tagHoch, high)
+    if nacht
+        nachtHoch := na(nachtHoch) ? high : math.max(nachtHoch, high)
+
+// ---------- Merkmale ----------
+float tr    = ta.tr(true)
+float atr14 = ta.sma(tr, 14)
+float atr60 = ta.sma(tr, 60)
+bool  ok    = atr14 > 0 and not na(nachtHoch) and not na(vortagHoch) and not na(close[5])
+bool  c1 = ok and (nachtHoch - close) / atr14 < thNacht
+bool  c2 = ok and (vortagHoch - close) / atr14 < thVortag
+bool  c3 = ok and atr14 / atr60 < thVol
+bool  c4 = ok and (close - close[5]) / atr14 < thR5
+bool  signal = barstate.isconfirmed and not nacht and not tagEnde and time >= startAb and c1 and c2 and c3 and c4 and strategy.position_size == 0
+
+// ---------- Groesse ----------
+float kapital = strategy.initial_capital + strategy.netprofit
+float riskJeK = stopAtr * atr14 * syminfo.pointvalue
+int   rohQty  = riskJeK > 0 ? int(math.floor(kapital * riskPct / 100 / riskJeK)) : 0
+int   margMax = marginK > 0 ? int(math.floor(kapital / marginK)) : maxQty
+int   qty     = posMode == "Feste Kontrakte" ? fixQty : rohQty
+qty := math.max(0, math.min(qty, math.min(maxQty, margMax)))
+
+strategy.risk.max_intraday_loss(dayLoss > 0 ? dayLoss : 1e9, strategy.cash)
+
+// ---------- Webhook ----------
+kTl = str.split(na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract, ":")
+string symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+string exitMsg = '{"ticker":"' + symB + '","action":"exit"}'
+einMsg(int q) => '{"ticker":"' + symB + '","action":"buy","quantity":' + str.tostring(q) + ',"orderType":"market","sentiment":"bullish"}'
+
+// ---------- Handel ----------
+var float sigAtr = na
+var int   einBar = na
+if signal and qty > 0
+    sigAtr := atr14
+    strategy.entry("Long", strategy.long, qty = qty, alert_message = einMsg(qty))
+
+float pos = strategy.position_size
+if pos > 0 and pos[1] == 0
+    einBar := bar_index
+if pos > 0 and not na(sigAtr)
+    float e = strategy.position_avg_price
+    strategy.exit("SL/TP", "Long", stop = e - stopAtr * sigAtr, limit = e + zielAtr * sigAtr, alert_message = exitMsg)
+    if (not na(einBar) and bar_index - einBar >= maxMin) or tagEnde
+        strategy.close("Long", comment = tagEnde ? "Tagesende" : "Zeit", alert_message = exitMsg)
+if pos == 0 and pos[1] > 0
+    einBar := na
+
+// ---------- Anzeige ----------
+plot(nachtHoch, "Nachthoch", color.new(color.orange, 40), style = plot.style_stepline)
+plot(vortagHoch, "Vortageshoch", color.new(color.blue, 40), style = plot.style_stepline)
+plotshape(signal, "Signal", shape.triangleup, location.belowbar, color.green, size = size.small)
+plot(pos > 0 ? strategy.position_avg_price - stopAtr * sigAtr : na, "Stop", color.red, 1, plot.style_linebr)
+plot(pos > 0 ? strategy.position_avg_price + zielAtr * sigAtr : na, "Ziel", color.green, 1, plot.style_linebr)
