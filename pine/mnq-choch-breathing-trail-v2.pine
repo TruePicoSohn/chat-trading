@@ -138,8 +138,8 @@ int   margMax  = marginK > 0 ? int(math.floor(kapital / marginK)) : maxQty
 int   qty      = posMode == "Feste Kontrakte" ? fixQty : (minOne ? math.max(1, rohQty) : rohQty)
 qty := math.max(0, math.min(qty, math.min(maxQty, margMax)))
 
-if dayLoss > 0
-    strategy.risk.max_intraday_loss(dayLoss, strategy.cash)
+// Tagesverlust-Limit (muss auf oberster Ebene stehen; 0 = aus -> praktisch unbegrenzt)
+strategy.risk.max_intraday_loss(dayLoss > 0 ? dayLoss : 1e9, strategy.cash)
 
 // ---------- Webhook ----------
 kTl = str.split(na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract, ":")
