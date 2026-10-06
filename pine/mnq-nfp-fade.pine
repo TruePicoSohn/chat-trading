@@ -9,7 +9,7 @@
 strategy("MNQ NFP-Fade", overlay = true, initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.50, slippage = 1, pyramiding = 0, margin_long = 0, margin_short = 0)
 
-string nfpTage = input.string("2026-10-02,2026-11-06,2026-12-04,2027-01-08,2027-02-05,2027-03-05", "NFP-Tage JJJJ-MM-TT (Komma, BLS-Kalender)",
+string nfpTage = input.string("2026-10-02,2026-11-06,2026-12-04", "NFP-Tage JJJJ-MM-TT (Komma, BLS-Kalender)",
      tooltip = "Termine des Employment Situation Reports. Monatlich pruefen/ergaenzen - der MNQ-Desk meldet neue Termine.")
 int   qty      = input.int(1, "Kontrakte", minval = 1)
 int   reaktMin = input.int(5, "Reaktion messen (Minuten nach 08:30)", minval = 1)
