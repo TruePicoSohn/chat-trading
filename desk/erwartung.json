@@ -1,0 +1,8 @@
+{
+  "_quelle": "5-Jahres-Tests 2021-09..2026-09, echte Fuellung. Hochzonen-Dip: r457 (1 MNQ). Sitzungsplan: r252 (Pine-genaue Zweit-Umsetzung, Standard-Kontrakte L2 P2 C1 B1 W1 N1 I1).",
+  "Hochzonen-Dip": {"pf": 1.86, "wr": 0.517, "trades_je_tag": 0.47, "max_verlustserie": 7, "max_dd_je_mnq": -610, "schlechtester_tag_je_mnq": -378,
+                     "pf30_p5": 0.95, "max_tage_ohne_signal": 15, "max_kontrakte_50k": 2},
+  "Sitzungsplan": {"pf": 1.58, "wr": 0.269, "trades_je_tag": 2.31, "max_verlustserie": 25, "max_dd": -3495, "schlechtester_tag": -693,
+                   "pf50_p5": 0.64, "max_tage_ohne_signal": 3, "max_einstiege_je_tag": 8,
+                   "bausteine": {"L": 1.67, "P": 1.39, "C": 1.64, "B": 1.71, "W": 1.51, "N": 2.62, "I": 2.5}}
+}
