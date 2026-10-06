@@ -6,6 +6,7 @@
 #   3) Einstieg Limit am FVG-Rand (oberer Rand) oder FVG-Mitte (CE), gueltig 30 Min; nur im Discount: Einstieg unter 50 % der Range Sweep-Tief..MSS-Hoch.
 #   4) Stop = Sweep-Extrem - 1 Tick; Ziel = 2R | 3R | gegenueberliegende Liquiditaet (Nacht-/Vortageshoch); Ausstieg spaetestens 15:55 (NY-Killzones) bzw. Killzone-Ende+3h.
 #   Killzones NY: London 02:00-05:00, NY AM 08:30-11:00, NY PM 13:30-15:00. Kosten 0,5 Pkt, Limit 1 Tick durch, Stop +1 Tick. Lernen 2/3 / Test 1/3.
+#   FIX: FVG muss NACH der Sweep-Kerze liegen (vorher Endlosschleife, wenn FVG-Kerze <= Sweep-Kerze).
 #   Kontrolle: identisch, aber OHNE Sweep-Bedingung (MSS+FVG irgendwo in der Killzone) -> zeigt, ob der Liquiditaets-Teil etwas bringt.
 import sys, itertools; _s = open("nacht/r448_genetik_5jahre.py").read(); exec(_s[:_s.rindex('\nif __name__')])
 @numba.njit
@@ -33,7 +34,7 @@ def ict(O, H, L, C, tag, tod, atr, refL, refH, opL, opH, kz0, kz1, W, dmin, ein,
             ext = min(ext, L[j]) if d == 1 else max(ext, H[j])
             if (d == 1 and C[j] > lev) or (d == -1 and C[j] < lev):
                 if abs(C[j] - O[j]) >= dmin * atr[j]:
-                    for k in range(j, j - 3, -1):
+                    for k in range(j, max(j - 3, i), -1):
                         if (d == 1 and L[k] > H[k - 2]) or (d == -1 and H[k] < L[k - 2]):
                             gef = k; break
                 break
@@ -44,11 +45,11 @@ def ict(O, H, L, C, tag, tod, atr, refL, refH, opL, opH, kz0, kz1, W, dmin, ein,
         for k in range(i, gef + 1): hoch = max(hoch, H[k]) if d == 1 else max(hoch, -L[k])
         top = hoch if d == 1 else -hoch
         mitte = (ext + top) / 2
-        if (d == 1 and lim > mitte) or (d == -1 and lim < mitte): i = gef + 1; continue       # nur Discount/Premium
+        if (d == 1 and lim > mitte) or (d == -1 and lim < mitte): i = max(gef, i) + 1; continue       # nur Discount/Premium
         st = ext - d * TK; r = (lim - st) * d
-        if r <= 2 * TK: i = gef + 1; continue
+        if r <= 2 * TK: i = max(gef, i) + 1; continue
         zi = lim + d * ziel * r if ziel > 0 else (opH[gef] if d == 1 else opL[gef])
-        if (zi - lim) * d <= r * 0.5: i = gef + 1; continue
+        if (zi - lim) * d <= r * 0.5: i = max(gef, i) + 1; continue
         pos = 0; e = 0.0; j = gef + 1; ende = -1
         while j < n - 1 and tag[j] == tag[i] and j <= gef + 30:
             if (d == 1 and L[j] <= lim - TK) or (d == -1 and H[j] >= lim + TK):
