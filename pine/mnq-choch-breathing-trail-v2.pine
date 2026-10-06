@@ -1,0 +1,227 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// MNQ CHoCH "Breathing Trail" v2 - auf den NORMALEN 1-Minuten-Chart legen (NICHT Renko).
+// Renko-Steine werden intern aus den 1-Min-Schlusskursen gebaut (wie Renko "Source Close", Umkehr 2 Steine), CHoCH-Logik wie LuxAlgo.
+// Verbesserungen gegenueber v1 (Renko-Chart):
+//  - Fuellung zu ECHTEN Kursen (naechste 1-Min-Eroeffnung bzw. Limit), kein Kauf zum Steinpreis, kein process_orders_on_close.
+//  - Einstieg wahlweise Market oder Limit auf den Steinpreis des CHoCH (in Tests der einzige Hebel mit echtem Vorteil).
+//  - Stop/Trailing werden am 1-Min-SCHLUSS geprueft (Dochte stoppen nicht aus) + echter Notstop als Order (3x Stop-Abstand).
+//  - Sitzung waehlbar (Alle / Asien+London / NY / eigene), ein einziges Kapitalfeld, Margin-Grenze, Tagesverlust-Limit.
+strategy("MNQ CHoCH Breathing Trail v2", overlay = true, initial_capital = 500, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1, commission_type = strategy.commission.cash_per_contract,
+     commission_value = 0.50, slippage = 1, pyramiding = 0, margin_long = 0, margin_short = 0, max_labels_count = 500)
+
+// ---------- Eingaben ----------
+string gP = "Position"
+string posMode   = input.string("Feste Kontrakte", "Positionsgroesse", options = ["Feste Kontrakte", "% vom aktuellen Kapital"], group = gP)
+int    fixQty    = input.int(1, "Feste Kontrakte", minval = 1, group = gP)
+float  riskPct   = input.float(1.0, "Risiko je Trade (% vom Kapital)", minval = 0.01, step = 0.1, group = gP)
+bool   minOne    = input.bool(false, "%-Modus: immer mind. 1 MNQ", group = gP)
+int    maxQty    = input.int(20, "Max. Kontrakte", minval = 1, group = gP)
+float  marginK   = input.float(100, "Margin je Kontrakt ($), 0 = aus", minval = 0, step = 10, group = gP)
+float  dayLoss   = input.float(150, "Tagesverlust-Limit ($), 0 = aus", minval = 0, step = 10, group = gP)
+// Startkapital = Eigenschaften -> Anfangskapital (EIN Feld, keine doppelte Angabe)
+
+string gR = "Renko / Struktur"
+float  box       = input.float(6.0, "Renko-Box (Punkte)", minval = 0.25, step = 0.25, group = gR)
+int    laenge    = input.int(5, "Strukturlaenge (LuxAlgo internal 5)", minval = 2, group = gR)
+
+string gE = "Einstieg / Ausstieg"
+string entryMode = input.string("Limit auf Steinpreis", "Einstieg", options = ["Limit auf Steinpreis", "Market naechste Kerze"], group = gE)
+int    limBars   = input.int(15, "Limit gueltig (Minuten)", minval = 1, group = gE)
+float  stopSt    = input.float(2.0, "Initial-Stop (Steine)", minval = 0.5, step = 0.5, group = gE)
+float  trailStart = input.float(5.0, "Trailing aktiv ab Gewinn (Steine)", minval = 0.5, step = 0.5, group = gE)
+float  trailSt   = input.float(2.0, "Trailing-Abstand (Steine)", minval = 0.5, step = 0.5, group = gE)
+float  notF      = input.float(3.0, "Notstop (x Stop-Abstand, echte Order)", minval = 1.0, step = 0.5, group = gE)
+bool   reverse   = input.bool(true, "Gegen-CHoCH: raus und drehen", group = gE)
+
+string gS = "Zeit"
+string sessMode  = input.string("Asien+London 18:00-09:30", "Handelszeit (NY)", options = ["Alle Zeiten", "Asien+London 18:00-09:30", "NY 09:30-16:00", "Eigene"], group = gS)
+string ownSess   = input.session("0930-1600", "Eigene Sitzung (NY)", group = gS)
+int    startAb   = input.time(timestamp("2026-01-01 00:00"), "Start ab", group = gS)
+string whTicker  = input.string("", "TradersPost Symbol (leer = aktueller Kontrakt)", group = gS)
+
+// ---------- Sitzung ----------
+string sessStr = sessMode == "Asien+London 18:00-09:30" ? "1800-0930" : sessMode == "NY 09:30-16:00" ? "0930-1600" : sessMode == "Eigene" ? ownSess : "0000-0000"
+bool inSess = sessMode == "Alle Zeiten" or not na(time(timeframe.period, sessStr, "America/New_York"))
+bool allowed = time >= startAb and inSess
+
+// ---------- Renko aus 1-Min-Schluss + CHoCH ----------
+var array<float> bH = array.new_float()
+var array<float> bL = array.new_float()
+var array<float> bC = array.new_float()
+var float basis = na
+var int   richt = 0
+var int   leg   = -1
+var float top   = na
+var float bot   = na
+var bool  topX  = true
+var bool  botX  = true
+var int   bias  = 0
+int   signal   = 0
+float sigPrice = na
+
+if barstate.isconfirmed
+    if na(basis)
+        basis := math.round(close / box) * box
+    for _i = 0 to 200
+        float o = na
+        float c = na
+        if richt >= 0 and close >= basis + box
+            o := basis
+            c := basis + box
+            richt := 1
+        else if richt <= 0 and close <= basis - box
+            o := basis
+            c := basis - box
+            richt := -1
+        else if richt == 1 and close <= basis - 2 * box
+            o := basis - box
+            c := basis - 2 * box
+            richt := -1
+        else if richt == -1 and close >= basis + 2 * box
+            o := basis + box
+            c := basis + 2 * box
+            richt := 1
+        else
+            break
+        basis := c
+        bH.push(math.max(o, c))
+        bL.push(math.min(o, c))
+        bC.push(c)
+        if bH.size() > 400
+            bH.shift()
+            bL.shift()
+            bC.shift()
+        int n = bH.size()
+        int j = n - 1
+        if n > laenge
+            float hh = bH.get(j)
+            float ll = bL.get(j)
+            for q = j - laenge + 1 to j
+                hh := math.max(hh, bH.get(q))
+                ll := math.min(ll, bL.get(q))
+            int nl = leg
+            if bH.get(j - laenge) > hh
+                nl := 0
+            else if bL.get(j - laenge) < ll
+                nl := 1
+            if nl != leg
+                if nl == 0
+                    top := bH.get(j - laenge)
+                    topX := false
+                else
+                    bot := bL.get(j - laenge)
+                    botX := false
+                leg := nl
+        if n >= 2
+            float cv = bC.get(j - 1)
+            // je Stein hoechstens EIN Bruch (v1 pruefte beide nacheinander -> stiller Fehler bei Doppelbruch)
+            if not topX and c > top and cv <= top
+                topX := true
+                if bias == -1
+                    signal := 1
+                    sigPrice := c
+                bias := 1
+            else if not botX and c < bot and cv >= bot
+                botX := true
+                if bias == 1
+                    signal := -1
+                    sigPrice := c
+                bias := -1
+
+// ---------- Kapital / Groesse ----------
+float kapital  = strategy.initial_capital + strategy.netprofit
+float riskJeK  = stopSt * box * syminfo.pointvalue
+int   rohQty   = int(math.floor(kapital * riskPct / 100 / riskJeK))
+int   margMax  = marginK > 0 ? int(math.floor(kapital / marginK)) : maxQty
+int   qty      = posMode == "Feste Kontrakte" ? fixQty : (minOne ? math.max(1, rohQty) : rohQty)
+qty := math.max(0, math.min(qty, math.min(maxQty, margMax)))
+
+if dayLoss > 0
+    strategy.risk.max_intraday_loss(dayLoss, strategy.cash)
+
+// ---------- Webhook ----------
+kTl = str.split(na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract, ":")
+string symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+ein(bool lang, int q) => '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) + ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") + '"}'
+string exitMsg = '{"ticker":"' + symB + '","action":"exit"}'
+
+// ---------- Einstieg ----------
+float pos = strategy.position_size
+var int limBar = na
+if signal != 0 and allowed
+    if pos != 0 and math.sign(pos) != signal and reverse
+        strategy.close_all("Gegen-CHoCH", alert_message = exitMsg)
+    if qty > 0 and (pos == 0 or (math.sign(pos) != signal and reverse))
+        strategy.cancel("Long")
+        strategy.cancel("Short")
+        string id = signal == 1 ? "Long" : "Short"
+        if entryMode == "Market naechste Kerze"
+            strategy.entry(id, signal == 1 ? strategy.long : strategy.short, qty = qty, alert_message = ein(signal == 1, qty))
+        else
+            strategy.entry(id, signal == 1 ? strategy.long : strategy.short, qty = qty, limit = sigPrice, alert_message = ein(signal == 1, qty))
+            limBar := bar_index
+// nicht gefuelltes Limit nach X Minuten loeschen
+if not na(limBar) and bar_index - limBar >= limBars and strategy.position_size == 0
+    strategy.cancel("Long")
+    strategy.cancel("Short")
+    limBar := na
+
+// ---------- Stop / Breathing Trail (am 1-Min-Schluss) + Notstop ----------
+var float eP    = na
+var float stopL = na
+var float best  = na
+var bool  trail = false
+bool neu = pos != 0 and (pos[1] == 0 or math.sign(pos) != math.sign(pos[1]))
+if neu
+    eP := strategy.position_avg_price
+    stopL := eP - math.sign(pos) * stopSt * box
+    best := close
+    trail := false
+    limBar := na
+if pos > 0 and barstate.isconfirmed
+    best := math.max(best, close)
+    if best - eP >= trailStart * box
+        trail := true
+    if trail
+        stopL := math.max(stopL, best - trailSt * box)
+    if close <= stopL
+        strategy.close("Long", comment = trail ? "Trail" : "Stop", alert_message = exitMsg)
+if pos < 0 and barstate.isconfirmed
+    best := math.min(best, close)
+    if eP - best >= trailStart * box
+        trail := true
+    if trail
+        stopL := math.min(stopL, best + trailSt * box)
+    if close >= stopL
+        strategy.close("Short", comment = trail ? "Trail" : "Stop", alert_message = exitMsg)
+if pos > 0
+    strategy.exit("Notstop L", "Long", stop = eP - notF * stopSt * box, alert_message = exitMsg)
+if pos < 0
+    strategy.exit("Notstop S", "Short", stop = eP + notF * stopSt * box, alert_message = exitMsg)
+if pos == 0
+    eP := na
+    stopL := na
+    best := na
+    trail := false
+
+// ---------- Anzeige ----------
+plot(basis, "Renko-Schluss (intern)", color.new(color.gray, 30), style = plot.style_stepline)
+plot(pos != 0 ? stopL : na, "Stop / Trail", color.red, 2, plot.style_linebr)
+plotshape(signal == 1, "CHoCH hoch", shape.labelup, location.belowbar, color.green, text = "CHoCH", textcolor = color.white)
+plotshape(signal == -1, "CHoCH runter", shape.labeldown, location.abovebar, color.red, text = "CHoCH", textcolor = color.white)
+bgcolor(inSess ? na : color.new(color.gray, 92))
+
+var table tb = table.new(position.top_right, 2, 5, bgcolor = color.new(color.black, 20))
+if barstate.islast
+    table.cell(tb, 0, 0, "Kapital", text_color = color.white)
+    table.cell(tb, 1, 0, str.tostring(kapital, "#,###") + " $", text_color = color.white)
+    table.cell(tb, 0, 1, "Kontrakte", text_color = color.white)
+    table.cell(tb, 1, 1, str.tostring(qty), text_color = color.white)
+    table.cell(tb, 0, 2, "Risiko/MNQ", text_color = color.white)
+    table.cell(tb, 1, 2, str.tostring(riskJeK, "#.##") + " $", text_color = color.white)
+    table.cell(tb, 0, 3, "Trail", text_color = color.white)
+    table.cell(tb, 1, 3, trail ? "AKTIV" : "-", text_color = trail ? color.green : color.white)
+    table.cell(tb, 0, 4, "Bias", text_color = color.white)
+    table.cell(tb, 1, 4, bias == 1 ? "BULLISH" : bias == -1 ? "BEARISH" : "-", text_color = bias == 1 ? color.green : bias == -1 ? color.red : color.white)
