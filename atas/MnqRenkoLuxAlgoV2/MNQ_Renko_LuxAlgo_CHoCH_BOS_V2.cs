@@ -491,9 +491,11 @@ namespace MNQStrategies
         [OFT.Attributes.Parameter]
         public bool ShowInternalStructure { get; set; } = true;
 
-        [Display(Name = "Swing CHoCH/BOS anzeigen", GroupName = "7 Anzeige", Order = 20)]
+        // Swing-Struktur (Laenge 50) wird nicht gehandelt; standardmaessig ausgeblendet,
+        // damit nur die CHoCH/BOS im Chart stehen, auf die der Bot reagiert.
+        [Display(Name = "Swing CHoCH/BOS anzeigen (nicht gehandelt)", GroupName = "7 Anzeige", Order = 20)]
         [OFT.Attributes.Parameter]
-        public bool ShowSwingStructure { get; set; } = true;
+        public bool ShowSwingStructure { get; set; }
 
         [Display(Name = "Max. Marken im Chart", GroupName = "7 Anzeige", Order = 30)]
         [OFT.Attributes.Parameter]

@@ -4,9 +4,10 @@ MNQ Renko | LuxAlgo CHoCH/BOS V2  (ATAS Windows)
 Neuaufbau des FIX7-Bots. Die CHoCH/BOS-Erkennung ist 1:1 die LuxAlgo-Funktion
 (leg, getCurrentStructure, Bruchlogik aus displayStructure; intern 5, Swing 50).
 CHoCH und BOS werden wie bei LuxAlgo im Chart gezeichnet:
-  intern = gestrichelte Linie + kleines Label, Swing = durchgezogen + groesseres Label,
-  gruen = bullish, rot = bearish.
-Gehandelt wird nur die INTERNE Struktur.
+  intern = gestrichelte Linie + kleines Label, gruen = bullish, rot = bearish.
+Gehandelt wird nur die INTERNE Struktur. Die Swing-Struktur (Laenge 50, grosse
+durchgezogene Linien) ist standardmaessig ausgeblendet; sie wird nur intern fuer die
+LuxAlgo-Bedingung "internes Level != Swing-Level" gebraucht.
 
 
 1. BAUEN UND INSTALLIEREN
@@ -85,7 +86,7 @@ FIX7 vorher stoppen und entfernen - nie beide gleichzeitig auf einem Konto.
 5 Management  BOS-Trail an, Nachkauf an (+2), nach Nachkauf Stop auf neuen Einstand an,
               Einstand nach 6 Bricks, +1 Tick
 6 Sicherheit  Position schliessen beim Stoppen an, Popups an
-7 Anzeige     intern an, Swing an, max. 400 Marken, Signal-Brick einfaerben aus
+7 Anzeige     intern an, Swing aus, max. 400 Marken, Signal-Brick einfaerben aus
 
 Wichtig zur Brick-Groesse: Bei grossen Bricks liegen die Strukturstops weit weg.
 Dann passt bei 300 $ Risiko oft nicht mal 1 Kontrakt -> kein Trade (Popup
