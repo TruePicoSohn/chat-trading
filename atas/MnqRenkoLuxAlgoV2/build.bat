@@ -12,6 +12,7 @@ set "ATAS=C:\Program Files\ATAS Platform"
 if exist "%ATAS%\ATAS.Strategies.dll" goto gefunden
 echo ATAS-Programmordner nicht gefunden.
 echo Bitte so aufrufen: build.bat "C:\Pfad\zu\ATAS Platform"
+pause
 exit /b 1
 
 :gefunden
@@ -30,16 +31,20 @@ if errorlevel 1 goto zielfehler
 echo.
 echo Fertig. DLL liegt in "%ZIEL%"
 echo ATAS neu starten, dann Strategie "MNQ Renko | LuxAlgo CHoCH/BOS V2" auf den Renko-Chart.
+pause
 exit /b 0
 
 :kopierfehler
 echo Konnte die ATAS-DLLs nicht nach lib kopieren.
+pause
 exit /b 1
 
 :baufehler
 echo Build fehlgeschlagen - bitte die Fehlermeldung oben schicken.
+pause
 exit /b 1
 
 :zielfehler
 echo DLL konnte nicht nach "%ZIEL%" kopiert werden (ATAS offen?). ATAS schliessen und erneut starten.
+pause
 exit /b 1
