@@ -1,15 +1,14 @@
 //@version=6
 //@strategy_alert_message {{strategy.order.alert_message}}
-// MNQ Sweep + Volume Imbalance 1:5 - NORMALER 1-Minuten-Chart (MNQ1!), Zeitzone egal (rechnet intern in New York).
-// Laeuft 24 Stunden (Standard 18:00-16:55 NY), flat um 16:55 NY vor der CME-Tagespause. Nur NY-Session: "Setups nur in" = 0930-1600, Flat 15:55.
-// Regeln (Auszaehlung r466 nur fuer 09:30-16:00 NY, MNQ 2026 Jan-Sep: 28 ausgeloest, 8x +5R, 19x -1R, Summe +22R; 24h nicht ausgezaehlt):
+// MNQ Sweep + Volume Imbalance 1:5 - NORMALER 1-Minuten-Chart (MNQ1!). Kein Zeitfilter: handelt rund um die Uhr, kein Flat zu einer Uhrzeit.
+// Regeln (Auszaehlung r466 lief nur 09:30-16:00 NY: MNQ 2026 Jan-Sep 28 ausgeloest, 8x +5R, 19x -1R, Summe +22R; ohne Zeitfilter nicht ausgezaehlt):
 //   1) Liquiditaet: juengstes Pivot-Hoch/-Tief (5 Kerzen links/rechts), max. 120 Kerzen alt, seitdem nicht ueberschritten
-//   2) Sweep (innerhalb "Setups nur in"): Kerze sticht mit dem Docht darueber (darunter) und schliesst wieder zurueck
+//   2) Sweep: Kerze sticht mit dem Docht darueber (darunter) und schliesst wieder zurueck
 //   3) innerhalb von 10 Kerzen: Volume Imbalance gegen die Sweep-Richtung (Koerper beruehren sich nicht, Dochte schon),
 //      mind. 0,75 Punkte; die zweite Kerze ist mind. 1,5x so gross wie der Schnitt der letzten 20 Kerzen und laeuft in Gegenrichtung
 //   4) Entry per Limit an der Kante der Luecke (Short: untere Kante, Long: obere Kante), 30 Kerzen gueltig.
 //      Erreicht der Kurs vorher das Ziel -> Setup verworfen.
-//   5) Stop 1 Tick hinter dem Docht der Luecken-Kerze naeher am Sweep, Ziel 5x Risiko, spaetestens flat zur Flat-Zeit (16:55 NY).
+//   5) Stop 1 Tick hinter dem Docht der Luecken-Kerze naeher am Sweep, Ziel 5x Risiko.
 // KEIN validierter Test (nur 2026, 28 Trades, ohne Pruefung auf ungesehenen Daten). Erst Paper/SIM!
 // WEBHOOK (TradersPost): Alarm auf diese Strategie, "Order fills only", Nachricht {{strategy.order.alert_message}}.
 //   Beim Fill der Limit-Order geht eine Market-Order mit Stop und Ziel (Bracket) an TradersPost.
@@ -36,23 +35,10 @@ float  strongK   = input.float(1.5, "Starke Kerze: Groesse >= x * Schnitt (20)",
 int    validBars = input.int(30, "Limit-Order gueltig (Kerzen)", minval = 1, group = gR)
 float  rr        = input.float(5.0, "Ziel (Vielfaches vom Risiko)", minval = 0.5, step = 0.5, group = gR)
 
-string gZ = "Zeit (New York)"
-string sess  = input.session("1800-1655", "Setups nur in (NY-Zeit)", group = gZ, tooltip = "1800-1655 = 24 Stunden ohne CME-Pause, 0930-1600 = nur NY-Session")
-int    flatH = input.int(16, "Flat um (Stunde NY)", minval = 0, maxval = 23, group = gZ)
-int    flatM = input.int(55, "Flat um (Minute)", minval = 0, maxval = 59, group = gZ)
-
 string gA = "Anzeige / Automatisierung"
 bool   showAll  = input.bool(false, "Auch Sweeps ohne Setup zeigen", group = gA)
 bool   showTab  = input.bool(true, "Statistik-Tabelle", group = gA)
 string whTicker = input.string("", "TradersPost Symbol (leer = aktueller Kontrakt)", group = gA)
-
-// ---------- Zeit (New York) ----------
-int  tod     = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
-int  tfMin   = math.max(1, int(timeframe.in_seconds() / 60))
-int  flatTod = flatH * 60 + flatM
-bool inSess  = not na(time(timeframe.period, sess, "America/New_York"))
-bool flatNow = tod < 1080 and tod + tfMin >= flatTod          // ab der letzten Kerze vor der Flat-Zeit bis 18:00
-bool setupOk = inSess and not flatNow
 
 strategy.risk.max_intraday_loss(dayLoss > 0 ? dayLoss : 1e9, strategy.cash)
 
@@ -184,11 +170,11 @@ if state >= 1 and pos == 0 and strategy.closedtrades > closedBefore
     freed := true
 closedBefore := strategy.closedtrades
 
-// offene Limit-Order: verwerfen, wenn Ziel zuerst erreicht, abgelaufen oder Flat-Zeit
+// offene Limit-Order: verwerfen, wenn Ziel zuerst erreicht oder abgelaufen
 if state == 1 and pos == 0 and not freed
     bool tpFirst = dir == -1 ? low <= tPx : high >= tPx
     bool expired = bar_index >= setupBar + validBars
-    if tpFirst or expired or flatNow
+    if tpFirst or expired
         strategy.cancel(dir == -1 ? "S" : "L")
         strategy.cancel(dir == -1 ? "S-X" : "L-X")
         label.new(bar_index, dir == -1 ? low : high, tpFirst ? "Ziel vor Einstieg - verworfen" : "nicht gefuellt",
@@ -197,14 +183,10 @@ if state == 1 and pos == 0 and not freed
         state := 0
         freed := true
 
-// Flat zur Flat-Zeit
-if flatNow and pos != 0
-    strategy.close_all(comment = "Flat " + str.tostring(flatH) + ":" + str.tostring(flatM, "00"), alert_message = jsonAus())
-
 // ---------- neues Setup ----------
-bool shortSig = state == 0 and not freed and setupOk and allowShort and not na(swHBar) and
+bool shortSig = state == 0 and not freed and allowShort and not na(swHBar) and
      bar_index - 1 >= swHBar and bar_index - swHBar <= viWin and viDn
-bool longSig  = state == 0 and not freed and setupOk and allowLong and not na(swLBar) and
+bool longSig  = state == 0 and not freed and allowLong and not na(swLBar) and
      bar_index - 1 >= swLBar and bar_index - swLBar <= viWin and viUp and not shortSig
 
 if shortSig or longSig
@@ -256,7 +238,7 @@ if shortSig or longSig
 if freed
     swHBar := na
     swLBar := na
-if state == 0 and not freed and inSess
+if state == 0 and not freed
     if sweepH
         swHBar := bar_index
         swHLvl := liqH
