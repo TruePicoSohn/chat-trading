@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Utils.Common</AssemblyName>
+    <DefineConstants>$(DefineConstants);STUB_UTILS</DefineConstants>
+    <OutputPath>../../build/stubdlls/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <NoWarn>CS0067;CS8618</NoWarn>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="../stubs/AtasStubs.cs" /></ItemGroup>
+  <ItemGroup></ItemGroup>
+</Project>

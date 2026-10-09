@@ -1,0 +1,137 @@
+MNQ Renko | LuxAlgo CHoCH/BOS V2  (ATAS Windows)
+=================================================
+
+Neuaufbau des FIX7-Bots. Die CHoCH/BOS-Erkennung ist 1:1 die LuxAlgo-Funktion
+(leg, getCurrentStructure, Bruchlogik aus displayStructure; intern 5, Swing 50).
+CHoCH und BOS werden wie bei LuxAlgo im Chart gezeichnet:
+  intern = gestrichelte Linie + kleines Label, Swing = durchgezogen + groesseres Label,
+  gruen = bullish, rot = bearish.
+Gehandelt wird nur die INTERNE Struktur.
+
+
+1. BAUEN UND INSTALLIEREN
+-------------------------
+Voraussetzung: .NET 8 SDK (hattest du fuer FIX7 schon).
+
+Einfach:   Ordner entpacken, Doppelklick auf  build.bat
+           (holt die 5 ATAS-DLLs aus "C:\Program Files (x86)\ATAS Platform",
+            baut, kopiert die DLL nach %APPDATA%\ATAS\Strategies)
+           Anderer ATAS-Ordner:  build.bat "D:\ATAS Platform"
+
+Von Hand (wie FIX7):
+   lib\ anlegen und dorthin kopieren: OFT.Attributes.dll, ATAS.Strategies.dll,
+   ATAS.Indicators.dll, ATAS.DataFeedsCore.dll, Utils.Common.dll
+   dotnet build -c Release
+   DLL: bin\Release\net8.0-windows\MNQ_Renko_LuxAlgo_CHoCH_BOS_V2.dll
+   in denselben Strategien-Ordner wie FIX7 kopieren (meist %APPDATA%\ATAS\Strategies).
+
+ATAS neu starten. Strategie heisst:  MNQ Renko | LuxAlgo CHoCH/BOS V2
+FIX7 vorher stoppen und entfernen - nie beide gleichzeitig auf einem Konto.
+
+
+2. WAS DER BOT MACHT
+--------------------
+- Wertet jeden geschlossenen Renko-Brick aus (auch Historie, nur fuer die Struktur/Anzeige).
+- Handelt NUR auf der Live-Bar (ATAS CanProcess). Neuberechnung, Reconnect,
+  Parameter aendern: es werden keine alten Signale gehandelt.
+- Interner CHoCH:
+    flat           -> Einstieg Market auf dem naechsten Tick (nur im selben Brick,
+                      sonst verfaellt das Signal)
+    Gegenposition  -> sofort Ausstieg, danach Umkehr (wenn Session offen)
+- Anfangs-Stop: Long unter dem letzten internen Tief, Short ueber dem internen Hoch.
+- Groesse: Risiko je Trade ($) / (Stopabstand x 2 $ + Gebuehr), max. 10, gesamt max. 20.
+  Ist der Stop so weit, dass nicht mal 1 Kontrakt ins Budget passt -> kein Trade.
+- Interner BOS in Trade-Richtung (Bruchlevel jenseits Einstand):
+    Stop auf Einstand +1 Tick oder aufs interne Tief/Hoch, wenn das besser ist;
+    Nachkauf +2 (nur in der Session, nur wenn der neue Einstand-Stop gueltig ist),
+    danach Stop auf den NEUEN Einstand.
+- Nach 6 geschlossenen Bricks: Stop auf Einstand +1 Tick - nur wenn der Kurs
+  schon darueber liegt, sonst naechster Brick.
+- Jeder Stop wird gegen den Kurs geprueft (Mindestabstand 4 Ticks). Liegt der Kurs
+  schon jenseits des Stops -> Ausstieg Market. Wird ein Stop 3x abgelehnt -> Ausstieg.
+- Session (NY-Zeit, korrekt aus UTC): Einstiege 09:30-15:45, flat um 15:55.
+- Tagesverlust-Limit 500 $ (inkl. offener Verluste) -> alles zu, Rest des Tages Pause.
+- Tagesziel 300 $ (abschaltbar) -> alles zu, Pause.
+- Handelstag beginnt 18:00 NY (CME).
+- Beim Start: hat das Konto schon eine Position, steigt der Bot nicht ein und
+  laesst alte Orders stehen. Ist das Konto flat, werden alte Bot-Orders
+  (Kennung LXV2| und MNQ|PINE| von FIX7) storniert.
+
+
+3. PARAMETER (Standard)
+-----------------------
+1 Risiko      Risiko je Trade 300 $ (0 = feste Groesse = Max. Kontrakte beim Einstieg)
+              Max. Kontrakte beim Einstieg 10, gesamt 20 (hart 20)
+              Tagesverlust-Limit 500 $, Tagesziel aktiv / 300 $ / inkl. offener Gewinne
+              Dollar je Punkt 2 (MNQ), Gebuehr je Kontrakt und Seite 0,50 $
+2 Session     Filter an, Start 09:30, letzter Einstieg 15:45, flat um 15:55 (NY)
+3 Struktur    intern 5, Swing 50 (LuxAlgo), Confluence-Filter aus,
+              Renko-Dochte ignorieren: aus (siehe Punkt 5)
+4 Handel      Long/Short an, Umkehr bei Gegen-CHoCH an, Stop-Puffer 0 Ticks,
+              Mindestabstand Stop 4 Ticks, max. Kursabweichung beim Einstieg 10 Ticks,
+              Not-Stop 30 Punkte (nur falls keine Struktur vorhanden)
+5 Management  BOS-Trail an, Nachkauf an (+2), nach Nachkauf Stop auf neuen Einstand an,
+              Einstand nach 6 Bricks, +1 Tick
+6 Sicherheit  Position schliessen beim Stoppen an, Popups an
+7 Anzeige     intern an, Swing an, max. 400 Marken, Signal-Brick einfaerben aus
+
+Wichtig zur Brick-Groesse: Bei grossen Bricks liegen die Strukturstops weit weg.
+Dann passt bei 300 $ Risiko oft nicht mal 1 Kontrakt -> kein Trade (Popup
+"Stop zu weit"). Risiko je Trade passend zur Brick-Groesse einstellen.
+
+
+4. BEHOBENE FEHLER GEGENUEBER FIX7
+----------------------------------
+ 1  Zeitzone: Kerzenzeit ist UTC, FIX7 rechnete sie als deutsche Ortszeit
+    (Session war 11:30-18:00 NY statt 09:30-16:00).
+ 2  Historie: FIX7 hatte kein CanProcess - bei Neuberechnung konnten alte
+    CHoCH/BOS die echte Position schliessen oder nachkaufen.
+ 3  FIX7 stornierte seine eigenen Trail-Stops ("Internal BOS" im Kommentar wurde
+    als Einstiegs-Order erkannt) und blockierte damit auch das Nachkaufen.
+ 4  Einstand nach 6 Bricks auch im Verlust -> Stop auf der falschen Marktseite,
+    Ablehnungs-Schleife. Jetzt nur wenn der Kurs ueber Einstand liegt.
+ 5  Kein Flat zum Session-Ende -> jetzt 15:55 NY.
+ 6  Kein Verlust-Limit, feste 10 Kontrakte -> jetzt Risiko je Trade + Tagesverlust-Limit.
+ 7  GetCandle(CurrentBar) ausserhalb der Daten, Einstand-Zaehlung um 2 Bricks verschoben.
+ 8  Einstiege bis 3 Bricks verspaetet -> jetzt nur im Signal-Brick.
+ 9  Keine Thread-Sicherheit -> jetzt Sperre + Order-Aufrufe ausserhalb der Sperre.
+10  Nach Nachkauf lag der Stop unter dem neuen Durchschnitt -> jetzt neuer Einstand.
+11  Struktur-Zustand wurde bei Neuberechnung nicht zurueckgesetzt -> jetzt Reset bei Bar 0.
+
+
+5. ERST IM SIM PRUEFEN (Checkliste)
+-----------------------------------
+[ ] Start-Popup: "NY jetzt HH:mm" muss die echte New-York-Uhrzeit zeigen.
+[ ] CHoCH/BOS-Marken mit LuxAlgo SMC in TradingView auf derselben Renko-Groesse
+    vergleichen. Weichen sie ab, zuerst "Renko-Dochte ignorieren" umschalten
+    (TradingView-Renko hat je nach Einstellung keine Dochte).
+[ ] Ein Einstieg: Popup EINSTIEG -> POSITION ... | Stop ...; im DOM genau EIN Stop.
+[ ] Stop-Nachziehen (BOS / Einstand): im DOM wandert derselbe Stop, kein zweiter.
+[ ] Gegen-CHoCH: AUSSTIEG, dann FLAT, dann EINSTIEG in die Gegenrichtung.
+[ ] FLAT-Popup zeigt "Tages-P&L" - mit ATAS vergleichen (Tageslimit rechnet damit).
+[ ] 15:55 NY: Position wird geschlossen.
+Log: ATAS-Logfenster, alle Zeilen beginnen mit "LXV2".
+
+
+6. WAS HIER GETESTET WURDE (ohne echtes ATAS)
+---------------------------------------------
+- Kompiliert gegen ATAS-Platzhalter mit net8.0-windows (WPF/WinForms) ohne
+  Fehler und Warnungen. Die echten ATAS-DLLs gibt es nur auf deinem PC -
+  falls dort ein Build-Fehler kommt: Meldung schicken.
+- CHoCH/BOS-Erkennung gegen eine unabhaengige Nachbildung der Pine-Logik
+  (test/pine_reference.py) auf echten MNQ-Daten Jun-Sep 2026, Renko 5/10/20/30 Pkt:
+  alle Marken identisch (z. B. 8.902 von 8.902). Auch die im Chart gezeichneten
+  Marken nach Neuberechnung und Stop/Start: identisch.
+- Simulation mit Platzhalter-Broker (asynchrone Rueckmeldungen in zufaelliger
+  Reihenfolge, Stop-Aenderung als Ersetzen ODER am selben Objekt, Ablehnungen,
+  Neuberechnung und Neustart mitten im Lauf), 3 Monate, mehrere Seeds:
+  0 Regelverstoesse (Groesse, Session, Flat-Zeit), 0 zurueckgesetzte Stops,
+  0 unerwartete Positionen.
+- Ehrlich: Der Simulations-Gewinn war bei kleinen Bricks negativ. Das ist kein
+  validierter Backtest, passt aber zu unseren frueheren Tests (CHoCH auf Renko ohne
+  belegten Vorteil). Erst SIM, dann echtes Konto mit wenig Kontrakten.
+
+Tests nachbauen (Linux/Mac, .NET 8):
+   test/stubbuild/*.csproj bauen, dann
+   dotnet build MNQ_Renko_LuxAlgo_CHoCH_BOS_V2.csproj -p:AtasLib=build/stubdlls
+   test/sim:  dotnet run -c Release -- sim <minuten.csv> <boxTicks> <ausgabe> [seed] [dochte]
