@@ -8,11 +8,11 @@ cd "$(dirname "$0")"
 
 VOL="${VOLUMES_ROOT:-/Volumes}"   # nur zum Testen umstellbar
 DLLS="OFT.Attributes ATAS.Strategies ATAS.Indicators ATAS.DataFeedsCore Utils.Common"
-OUT="bin/Release/net8.0-windows/MNQ_Renko_LuxAlgo_CHoCH_BOS_V2.dll"
+OUT="bin/Release/net10.0-windows/MNQ_Renko_LuxAlgo_CHoCH_BOS_V2.dll"
 
 if ! command -v dotnet >/dev/null 2>&1; then
   echo ".NET SDK fehlt. Installieren mit:  brew install --cask dotnet-sdk"
-  echo "(oder https://dotnet.microsoft.com/download -> .NET 8 SDK, macOS)"
+  echo "(oder https://dotnet.microsoft.com/download -> .NET 10 SDK, macOS)"
   exit 1
 fi
 

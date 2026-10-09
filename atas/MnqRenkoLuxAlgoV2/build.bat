@@ -26,7 +26,7 @@ if errorlevel 1 goto baufehler
 
 set "ZIEL=%APPDATA%\ATAS\Strategies"
 if not exist "%ZIEL%" mkdir "%ZIEL%"
-copy /y "bin\Release\net8.0-windows\MNQ_Renko_LuxAlgo_CHoCH_BOS_V2.dll" "%ZIEL%\" >nul
+copy /y "bin\Release\net10.0-windows\MNQ_Renko_LuxAlgo_CHoCH_BOS_V2.dll" "%ZIEL%\" >nul
 if errorlevel 1 goto zielfehler
 echo.
 echo Fertig. DLL liegt in "%ZIEL%"
