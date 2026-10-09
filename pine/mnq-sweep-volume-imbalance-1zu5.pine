@@ -1,0 +1,286 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// MNQ Sweep + Volume Imbalance 1:5 - NORMALER 1-Minuten-Chart (MNQ1!), Zeitzone egal (rechnet intern in New York).
+// Regeln (identisch zur Auszaehlung r466, MNQ 2026 Jan-Sep: 52 Setups, 28 ausgeloest, 8x +5R, 19x -1R, 1x Sessionende, Summe +22R):
+//   1) Liquiditaet: juengstes Pivot-Hoch/-Tief (5 Kerzen links/rechts), max. 120 Kerzen alt, seitdem nicht ueberschritten
+//   2) Sweep (nur 09:30-16:00 NY): Kerze sticht mit dem Docht darueber (darunter) und schliesst wieder zurueck
+//   3) innerhalb von 10 Kerzen: Volume Imbalance gegen die Sweep-Richtung (Koerper beruehren sich nicht, Dochte schon),
+//      mind. 0,75 Punkte; die zweite Kerze ist mind. 1,5x so gross wie der Schnitt der letzten 20 Kerzen und laeuft in Gegenrichtung
+//   4) Entry per Limit an der Kante der Luecke (Short: untere Kante, Long: obere Kante), 30 Kerzen gueltig.
+//      Erreicht der Kurs vorher das Ziel -> Setup verworfen.
+//   5) Stop 1 Tick hinter dem Docht der Luecken-Kerze naeher am Sweep, Ziel 5x Risiko, spaetestens flat 15:55 NY.
+// KEIN validierter Test (nur 2026, 28 Trades, ohne Pruefung auf ungesehenen Daten). Erst Paper/SIM!
+// WEBHOOK (TradersPost): Alarm auf diese Strategie, "Order fills only", Nachricht {{strategy.order.alert_message}}.
+//   Beim Fill der Limit-Order geht eine Market-Order mit Stop und Ziel (Bracket) an TradersPost.
+strategy("MNQ Sweep + Volume Imbalance 1:5", overlay = true, initial_capital = 5000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1, commission_type = strategy.commission.cash_per_contract,
+     commission_value = 0.50, slippage = 1, pyramiding = 0, margin_long = 0, margin_short = 0,
+     max_boxes_count = 500, max_lines_count = 500, max_labels_count = 500)
+
+// ---------- Eingaben ----------
+string gP = "Position"
+float  riskUsd = input.float(0, "Risiko je Trade ($), 0 = feste Kontrakte", minval = 0, step = 10, group = gP)
+int    fixQty  = input.int(1, "Feste Kontrakte", minval = 1, group = gP)
+int    maxQty  = input.int(5, "Max. Kontrakte", minval = 1, group = gP)
+float  dayLoss = input.float(0, "Tagesverlust-Limit ($), 0 = aus", minval = 0, step = 10, group = gP)
+
+string gR = "Regel (Werte der Auszaehlung r466)"
+bool   allowLong  = input.bool(true, "Long-Setups", group = gR)
+bool   allowShort = input.bool(true, "Short-Setups", group = gR)
+int    pivLen    = input.int(5, "Liquiditaet: Pivot-Kerzen links/rechts", minval = 1, group = gR)
+int    pivAge    = input.int(120, "Liquiditaet: max. Alter (Kerzen)", minval = 10, group = gR)
+int    viWin     = input.int(10, "Volume Imbalance innerhalb von x Kerzen nach dem Sweep", minval = 1, group = gR)
+float  viMin     = input.float(0.75, "Volume Imbalance mind. (Punkte)", minval = 0.25, step = 0.25, group = gR)
+float  strongK   = input.float(1.5, "Starke Kerze: Groesse >= x * Schnitt (20)", minval = 0, step = 0.1, group = gR)
+int    validBars = input.int(30, "Limit-Order gueltig (Kerzen)", minval = 1, group = gR)
+float  rr        = input.float(5.0, "Ziel (Vielfaches vom Risiko)", minval = 0.5, step = 0.5, group = gR)
+
+string gZ = "Zeit (New York)"
+string sess  = input.session("0930-1600", "Setups nur in", group = gZ)
+int    flatH = input.int(15, "Flat um (Stunde NY)", minval = 0, maxval = 23, group = gZ)
+int    flatM = input.int(55, "Flat um (Minute)", minval = 0, maxval = 59, group = gZ)
+
+string gA = "Anzeige / Automatisierung"
+bool   showAll  = input.bool(false, "Auch Sweeps ohne Setup zeigen", group = gA)
+bool   showTab  = input.bool(true, "Statistik-Tabelle", group = gA)
+string whTicker = input.string("", "TradersPost Symbol (leer = aktueller Kontrakt)", group = gA)
+
+// ---------- Zeit (New York) ----------
+int  tod     = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+int  tfMin   = math.max(1, int(timeframe.in_seconds() / 60))
+int  flatTod = flatH * 60 + flatM
+bool inSess  = not na(time(timeframe.period, sess, "America/New_York"))
+bool flatNow = tod < 1080 and tod + tfMin >= flatTod          // letzte Kerze vor der Flat-Zeit (bis 18:00)
+bool setupOk = inSess and tod + tfMin < flatTod
+
+strategy.risk.max_intraday_loss(dayLoss > 0 ? dayLoss : 1e9, strategy.cash)
+
+// ---------- Webhook ----------
+kTl = str.split(na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract, ":")
+string symB = whTicker != "" ? whTicker : array.get(kTl, array.size(kTl) - 1)
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(bool lang, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(q) +
+      ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+      '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+jsonAus() => '{"ticker":"' + symB + '","action":"exit"}'
+
+// ---------- Liquiditaet (Pivots) ----------
+var array<float> phLvl = array.new<float>()
+var array<int>   phBar = array.new<int>()
+var array<float> plLvl = array.new<float>()
+var array<int>   plBar = array.new<int>()
+
+float hiWin   = ta.highest(high, 2 * pivLen + 1)
+float hiRight = ta.highest(high, pivLen)
+float loWin   = ta.lowest(low, 2 * pivLen + 1)
+float loRight = ta.lowest(low, pivLen)
+float avgRng  = ta.sma(high - low, 20)[1]
+
+// juengste noch nicht genommene Liquiditaet (Stand bis zur Vorkerze)
+float liqH    = na
+int   liqHBar = na
+if phLvl.size() > 0
+    if phBar.last() >= bar_index - pivAge
+        liqH    := phLvl.last()
+        liqHBar := phBar.last()
+float liqL    = na
+int   liqLBar = na
+if plLvl.size() > 0
+    if plBar.last() >= bar_index - pivAge
+        liqL    := plLvl.last()
+        liqLBar := plBar.last()
+
+bool sweepH = not na(liqH) and high > liqH and close < liqH
+bool sweepL = not na(liqL) and low < liqL and close > liqL
+
+// ueberschrittene Liquiditaet entfernen (die Pivots bilden eine Treppe: aeltere liegen hoeher bzw. tiefer)
+while phLvl.size() > 0 and phLvl.last() <= high
+    phLvl.pop()
+    phBar.pop()
+while plLvl.size() > 0 and plLvl.last() >= low
+    plLvl.pop()
+    plBar.pop()
+// neues Pivot bestaetigt (pivLen Kerzen spaeter)
+if not na(hiWin) and high[pivLen] >= hiWin and high[pivLen] > hiRight
+    phLvl.push(high[pivLen])
+    phBar.push(bar_index - pivLen)
+if not na(loWin) and low[pivLen] <= loWin and low[pivLen] < loRight
+    plLvl.push(low[pivLen])
+    plBar.push(bar_index - pivLen)
+if phLvl.size() > 300
+    phLvl.shift()
+    phBar.shift()
+if plLvl.size() > 300
+    plLvl.shift()
+    plBar.shift()
+
+// ---------- Volume Imbalance mit starker Kerze ----------
+float bt1 = math.max(open[1], close[1])
+float bb1 = math.min(open[1], close[1])
+float bt2 = math.max(open, close)
+float bb2 = math.min(open, close)
+bool  bigBar = not na(avgRng) and (high - low) >= strongK * avgRng
+bool  viDn   = bt2 < bb1 and high >= low[1] and bb1 - bt2 >= viMin and close < open and bigBar
+bool  viUp   = bb2 > bt1 and low <= high[1] and bb2 - bt1 >= viMin and close > open and bigBar
+
+// ---------- Zustand ----------
+var int   state    = 0          // 0 frei, 1 Limit-Order offen, 2 in Position
+var int   dir      = 0
+var int   setupBar = na
+var float ePx      = na
+var float sPx      = na
+var float tPx      = na
+var float riskTrade = na        // $-Risiko des laufenden Trades
+var int   swHBar = na
+var float swHLvl = na
+var int   swHPiv = na
+var int   swLBar = na
+var float swLLvl = na
+var int   swLPiv = na
+var box   viBox   = na
+var box   riskBox = na
+var box   rewBox  = na
+var int   nSetups = 0
+var int   nFills  = 0
+var int   nWin    = 0
+var int   nLoss   = 0
+var float sumR    = 0.0
+var int   closedBefore = 0
+
+float pos   = strategy.position_size
+bool  freed = false
+
+// Boxen mitziehen, solange das Setup lebt
+if state >= 1
+    if not na(viBox)
+        box.set_right(viBox, bar_index)
+    if not na(riskBox)
+        box.set_right(riskBox, bar_index)
+    if not na(rewBox)
+        box.set_right(rewBox, bar_index)
+
+// Limit-Order gefuellt
+if state == 1 and pos != 0
+    state  := 2
+    nFills += 1
+
+// Trade beendet (auch Fill und Ausstieg in derselben Kerze)
+if state >= 1 and pos == 0 and strategy.closedtrades > closedBefore
+    if state == 1
+        nFills += 1
+    float pr = strategy.closedtrades.profit(strategy.closedtrades - 1)
+    float r  = riskTrade > 0 ? pr / riskTrade : 0.0
+    sumR += r
+    if r > 0
+        nWin += 1
+    else
+        nLoss += 1
+    label.new(bar_index, dir == -1 ? low : high, (r >= 0 ? "+" : "") + str.tostring(r, "#.#") + "R",
+         style = dir == -1 ? label.style_label_up : label.style_label_down,
+         color = r > 0 ? color.new(color.green, 10) : color.new(color.red, 10), textcolor = color.white, size = size.normal)
+    state := 0
+    freed := true
+closedBefore := strategy.closedtrades
+
+// offene Limit-Order: verwerfen, wenn Ziel zuerst erreicht, abgelaufen oder Flat-Zeit
+if state == 1 and pos == 0 and not freed
+    bool tpFirst = dir == -1 ? low <= tPx : high >= tPx
+    bool expired = bar_index >= setupBar + validBars
+    if tpFirst or expired or flatNow
+        strategy.cancel(dir == -1 ? "S" : "L")
+        strategy.cancel(dir == -1 ? "S-X" : "L-X")
+        label.new(bar_index, dir == -1 ? low : high, tpFirst ? "Ziel vor Einstieg - verworfen" : "nicht gefuellt",
+             style = dir == -1 ? label.style_label_up : label.style_label_down,
+             color = color.new(color.gray, 30), textcolor = color.white, size = size.tiny)
+        state := 0
+        freed := true
+
+// Flat zur Flat-Zeit
+if flatNow and pos != 0
+    strategy.close_all(comment = "Flat " + str.tostring(flatH) + ":" + str.tostring(flatM, "00"), alert_message = jsonAus())
+
+// ---------- neues Setup ----------
+bool shortSig = state == 0 and not freed and setupOk and allowShort and not na(swHBar) and
+     bar_index - 1 >= swHBar and bar_index - swHBar <= viWin and viDn
+bool longSig  = state == 0 and not freed and setupOk and allowLong and not na(swLBar) and
+     bar_index - 1 >= swLBar and bar_index - swLBar <= viWin and viUp and not shortSig
+
+if shortSig or longSig
+    int   sd = shortSig ? -1 : 1
+    float en = sd == -1 ? bt2 : bb2                                        // Kante der Luecke
+    float st = sd == -1 ? high[1] + syminfo.mintick : low[1] - syminfo.mintick  // hinter dem Docht der Kerze naeher am Sweep
+    float rk = math.abs(st - en)
+    float tp = en + sd * rr * rk
+    int   q  = riskUsd > 0 ? int(math.floor(riskUsd / (rk * syminfo.pointvalue))) : fixQty
+    q := math.min(q, maxQty)
+    nSetups += 1
+    int   swB  = sd == -1 ? swHBar : swLBar
+    float swLv = sd == -1 ? swHLvl : swLLvl
+    int   swP  = sd == -1 ? swHPiv : swLPiv
+    line.new(swP, swLv, swB, swLv, color = color.new(color.yellow, 0), style = line.style_dotted, width = 2)
+    label.new(swB, sd == -1 ? high[bar_index - swB] : low[bar_index - swB], "Sweep",
+         style = sd == -1 ? label.style_label_down : label.style_label_up,
+         color = color.new(color.yellow, 20), textcolor = color.black, size = size.small)
+    viBox := box.new(bar_index - 1, sd == -1 ? bb1 : bb2, bar_index, sd == -1 ? bt2 : bt1,
+         border_color = color.new(color.orange, 20), bgcolor = color.new(color.orange, 60))
+    if q >= 1
+        dir       := sd
+        setupBar  := bar_index
+        ePx       := en
+        sPx       := st
+        tPx       := tp
+        riskTrade := rk * syminfo.pointvalue * q
+        riskBox := box.new(bar_index, math.max(en, st), bar_index, math.min(en, st),
+             border_color = color.new(color.red, 40), bgcolor = color.new(color.red, 82))
+        rewBox  := box.new(bar_index, math.max(en, tp), bar_index, math.min(en, tp),
+             border_color = color.new(color.green, 40), bgcolor = color.new(color.green, 85))
+        label.new(bar_index, sd == -1 ? high : low,
+             (sd == -1 ? "Short" : "Long") + "-Limit " + px(en) + "\nSL " + px(st) + " | Ziel " + px(tp) + "\n" + str.tostring(q) + " Kontr. | Risiko " + str.tostring(riskTrade, "#") + " $",
+             style = sd == -1 ? label.style_label_down : label.style_label_up,
+             color = color.new(color.blue, 20), textcolor = color.white, size = size.small)
+        if sd == -1
+            strategy.entry("S", strategy.short, qty = q, limit = en, alert_message = jsonEin(false, st, tp, q))
+            strategy.exit("S-X", "S", stop = st, limit = tp, alert_message = jsonAus())
+        else
+            strategy.entry("L", strategy.long, qty = q, limit = en, alert_message = jsonEin(true, st, tp, q))
+            strategy.exit("L-X", "L", stop = st, limit = tp, alert_message = jsonAus())
+        state := 1
+    else
+        label.new(bar_index, sd == -1 ? high : low, "Setup, aber Stop zu weit fuer das Risiko-Budget",
+             style = sd == -1 ? label.style_label_down : label.style_label_up,
+             color = color.new(color.gray, 30), textcolor = color.white, size = size.tiny)
+
+// ---------- Sweeps merken (nur wenn frei) ----------
+if freed
+    swHBar := na
+    swLBar := na
+if state == 0 and not freed and inSess
+    if sweepH
+        swHBar := bar_index
+        swHLvl := liqH
+        swHPiv := liqHBar
+        if showAll
+            line.new(liqHBar, liqH, bar_index, liqH, color = color.new(color.yellow, 50), style = line.style_dotted)
+    if sweepL
+        swLBar := bar_index
+        swLLvl := liqL
+        swLPiv := liqLBar
+        if showAll
+            line.new(liqLBar, liqL, bar_index, liqL, color = color.new(color.yellow, 50), style = line.style_dotted)
+
+// ---------- Statistik ----------
+var table tb = table.new(position.top_right, 2, 6, bgcolor = color.new(color.black, 25), border_width = 1)
+if showTab and barstate.islast
+    table.cell(tb, 0, 0, "Setups", text_color = color.white)
+    table.cell(tb, 1, 0, str.tostring(nSetups), text_color = color.white)
+    table.cell(tb, 0, 1, "ausgeloest", text_color = color.white)
+    table.cell(tb, 1, 1, str.tostring(nFills), text_color = color.white)
+    table.cell(tb, 0, 2, "Gewinner", text_color = color.white)
+    table.cell(tb, 1, 2, str.tostring(nWin), text_color = color.green)
+    table.cell(tb, 0, 3, "Verlierer", text_color = color.white)
+    table.cell(tb, 1, 3, str.tostring(nLoss), text_color = color.red)
+    table.cell(tb, 0, 4, "Summe R", text_color = color.white)
+    table.cell(tb, 1, 4, str.tostring(sumR, "#.#"), text_color = sumR >= 0 ? color.green : color.red)
+    table.cell(tb, 0, 5, "Schnitt R", text_color = color.white)
+    table.cell(tb, 1, 5, nWin + nLoss > 0 ? str.tostring(sumR / (nWin + nLoss), "#.##") : "-", text_color = color.white)
