@@ -18,6 +18,18 @@ Einfach:   Ordner entpacken, Doppelklick auf  build.bat
             baut, kopiert die DLL nach %APPDATA%\ATAS\Strategies)
            Anderer ATAS-Ordner:  build.bat "D:\ATAS Platform"
 
+Auf dem Mac (ATAS in Windows unter Parallels), im Terminal:
+   1. Einmalig .NET SDK:   brew install --cask dotnet-sdk
+   2. Einmalig in Parallels: VM-Konfiguration -> Optionen -> Freigabe ->
+      "Windows freigeben" -> "Auf Windows-Ordner vom Mac aus zugreifen" an.
+      Das Windows-Laufwerk erscheint dann unter /Volumes (z. B. "[C] Windows 11").
+   3. ATAS in Windows schliessen, dann:
+        cd ~/Downloads/MNQ_Renko_LuxAlgo_V2
+        bash build_mac.sh
+      Das Skript holt die 5 ATAS-DLLs vom Windows-Laufwerk, baut und kopiert die DLL
+      nach C:\Users\<du>\AppData\Roaming\ATAS\Strategies.
+      ATAS woanders installiert:  bash build_mac.sh "/Volumes/[C] Windows 11/Pfad/ATAS Platform"
+
 Von Hand (wie FIX7):
    lib\ anlegen und dorthin kopieren: OFT.Attributes.dll, ATAS.Strategies.dll,
    ATAS.Indicators.dll, ATAS.DataFeedsCore.dll, Utils.Common.dll
