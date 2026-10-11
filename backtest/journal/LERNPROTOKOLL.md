@@ -1115,3 +1115,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Familie 100 % > 1 (Median 1,12); gemischte Kerzen 0,88 (max 1,11). -> Effekt existiert auch dort, aber schwaecher (dort Kosten relativ zur Bewegung ~4x hoeher).
 - Vorbehalte: Regel stammt aus einer GP-Suche (Mehrfachtest), Teil 2 (2024-07..2025-06) diente der Auswahl; wirklich unberuehrt nur 2025-07..2026-09 (PF 1,58) und 2016-21 (1,18).
   Kein PF 4, nur ~2-3 Trades/Woche, ~+7-18 $ je Trade und MNQ. Naechster Schritt: Pine-Umsetzung + Paper-Trading.
+
+## Lektion 153 (11.10.2026) – Gold-Crabel auf MNQ (r467) + neue Kennzahl Geld je Monat (r467b)
+- Gold-Regel unveraendert auf MNQ (Vortag < 0,6 ATR20 + Trend >= 3, erster Schluss ausserhalb der Vortagesspanne 00-14 NY, Stop andere Vortagesseite, 2R):
+  2021-26: 54 Trades, WR 54 %, PF 1,89 ($) / 1,39 (R), +4.697 $, Schnitt +82 $/Monat (bester +973, schlechtester -408), Stop Median 365 $.
+  NAS100 2016-21: 89 Trades, WR 47 %, PF 1,13 / 1,06, +546 $. Nachbarn (NR7/Innenstab) auf MNQ 2021-26 im Minus (PF 0,88 $). Ziel 1R/2R/3R fast gleich (meist Tagesschluss).
+  Nur RTH 09:30-14:00 in beiden Epochen PF_R 1,24 / 1,42, aber nur ~+20 $/Monat. -> Kein MNQ-Bot (bestaetigt Runde 2/4: Crabel versagt auf Aktienindizes).
+- Gold neu gerechnet (rollover-bereinigt): 66 Trades, WR 71 %, PF 3,38 ($) / 2,79 (R), +7.822 $, Schnitt +135 $/Monat; alter Wert WR 75 %/PF 3,48 stammt von vor Runde 74.
+  Gold-CFD 2016-21: 73 Trades, WR 45 %, PF 0,70 / 0,89, -1.095 $ -> durchgefallen.
+- Geld je Monat (1 MNQ, 2021-26): Hochzonen-Dip Kernregel Schnitt +178 $ (bester +1.355, schlechtester -577, 74 % Plus-Monate);
+  Sitzungsplan mit Plan-Groessen (L2 P2, Rest 1) Schnitt +2.065 $ (bester +8.856, schlechtester -2.748, 77 %); je 1 Kontrakt +1.449 $; NFP-Fade +85 $ (bester +742, schlechtester -401).

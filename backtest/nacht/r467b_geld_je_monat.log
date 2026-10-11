@@ -1,0 +1,15 @@
+Sitzungsplan Baustein L (1 Kt)         Monate  61 | Schnitt     +206 $ | bester   +2,314 $ (2026-03) | schlechtester     -635 $ (2024-05) | Plus-Monate 52% | Summe +12,594 $
+Sitzungsplan Baustein P (1 Kt)         Monate  61 | Schnitt     +409 $ | bester   +3,064 $ (2025-02) | schlechtester   -1,330 $ (2025-01) | Plus-Monate 62% | Summe +24,975 $
+Sitzungsplan Baustein C (1 Kt)         Monate  61 | Schnitt     +189 $ | bester   +1,271 $ (2022-02) | schlechtester     -622 $ (2025-01) | Plus-Monate 67% | Summe +11,558 $
+Sitzungsplan Baustein B (1 Kt)         Monate  61 | Schnitt     +209 $ | bester   +1,699 $ (2025-03) | schlechtester     -793 $ (2024-10) | Plus-Monate 61% | Summe +12,724 $
+Sitzungsplan Baustein W (1 Kt)         Monate  61 | Schnitt     +195 $ | bester   +3,214 $ (2026-06) | schlechtester     -679 $ (2025-03) | Plus-Monate 52% | Summe +11,869 $
+Sitzungsplan Baustein N (1 Kt)         Monate  59 | Schnitt     +119 $ | bester   +1,264 $ (2025-04) | schlechtester     -204 $ (2023-12) | Plus-Monate 59% | Summe +7,027 $
+Sitzungsplan Baustein I (1 Kt)         Monate  60 | Schnitt     +128 $ | bester   +1,241 $ (2024-07) | schlechtester     -328 $ (2025-05) | Plus-Monate 45% | Summe +7,661 $
+Sitzungsplan alle 7 (je 1 Kt)          Monate  61 | Schnitt   +1,449 $ | bester   +6,879 $ (2026-06) | schlechtester   -1,609 $ (2023-10) | Plus-Monate 77% | Summe +88,408 $
+Sitzungsplan Plan-Groessen (L2 P2 Rest 1) Monate  61 | Schnitt   +2,065 $ | bester   +8,856 $ (2024-07) | schlechtester   -2,748 $ (2023-10) | Plus-Monate 77% | Summe +125,977 $
+Traceback (most recent call last):
+  File "/home/user/chat-trading/backtest/nacht/r467b_geld_je_monat.py", line 23, in <module>
+    _body = _m[_m.index("    B, t, DATEN"):_m.index("    fr = sorted")]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+EXIT 1
