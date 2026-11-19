@@ -59,3 +59,10 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r492 MFFU Monte-Carlo (Testwochen-Bootstrap, 26 Wo.): 250 $ Risiko -> 92 % mind. 1 Auszahlung, Median 3 Auszahlungen, 12 % Wochen, erste nach ~67 Tagen,
   netto Median +4.200 $ / 26 Wo. Woechentliche Auszahlung NICHT realistisch (eher alle 4-6 Wochen nach ~2 Monaten).
 - Naechstes: r493 rollierender Walk-Forward (monatliche Neuwahl aus Vormonaten) ueber alle Gold/Silber-Varianten -> ~8 echte Vorwaertsmonate.
+- 22:20 Berlin: r493 Walk-Forward (monatliche Neuwahl der besten K aus 4.017 Varianten, Lernfenster 3 Monate, Gold+Silber, Maerz-Nov 2026):
+  K=5 PF 1,08 (+10 R), K=10 PF 1,06 (+16 R), K=20 PF 1,06 (+41 R, 29 Trades/Woche); Zufallsauswahl deutlich schlechter (p 0,003-0,013), Wochen im Plus 53-55 %.
+  => Ehrlichster Wert: Auswahl-Prozess bringt nur PF ~1,06-1,08 vorwaerts.
+- 22:45 Berlin: r494 Familien-Walk-Forward (Parameter gemittelt, Fenster 3/6 Monate): PF 0,80-1,05 -> auch kein Vorwaerts-Vorteil.
+  r495: Asien-Stunden-Drift erklaert Gold-Asien-Fund nicht (Regel PF 0,90). Gold-Familien parametergemittelt ueber das Jahr PF 1,18-1,29 (ICT Asien FVG/MSS/BOS,
+  AsienRange NY, Vortag LondonOpen), 7-9/12 Monate plus, Oktober fuer fast alle negativ (nur In-Sample-Aussage).
+- Naechstes: r496 David-V2 (nicht von mir auf diesen Daten gewaehlt, r468: PF 1,87) in MFFU- und Vantage-Simulation.
