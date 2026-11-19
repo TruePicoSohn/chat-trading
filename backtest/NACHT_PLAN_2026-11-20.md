@@ -115,3 +115,11 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
      Passt zum ehrlichen Walk-Forward (PF ~1,06). Empfehlung: NICHT echt handeln; hoechstens Demo.
 - Naechstes: r506 mit 4 Jahren Gold-Ticks neu suchen: alle 4.017 Varianten (wie r493) auf 2023/2024/2025 erzeugen;
   Lernen 2023-2024, Pruefen 2025, Test 2026 (Binance). Nur Familien, die in JEDEM Jahr PF>1 haben, zaehlen.
+- 23:28 Berlin: r506 Gold auf 4 JAHREN echter Ticks (HistData 2023-25 + Binance 2026), alle 2.028 Varianten (ICT/Indikatoren/MSNR):
+  (1) PF>1 in allen 4 Jahren: nur 15 von 2.013 (0,7 %). Median-PF je Jahr: 2023 0,72 | 2024 0,83 | 2025 0,91 | 2026 0,96.
+  (2) Auswahl NUR nach 2023-24 -> 2025 PF 0,96-0,99 (Verlust), 2026 PF 1,04-1,28 (guenstige Phase).
+  (3) Rollierender Walk-Forward 4 Jahre: PF 0,77-0,98 (Auswahl schlaegt Zufall, p 0,005, verliert aber trotzdem).
+  (4) BRUTTO (ohne Kosten) Median-PF in jedem Jahr 1,00-1,05. Kosten je Trade: 2023 0,22 R, 2024 0,16 R, 2025 0,09 R, 2026 0,05 R
+      (Stop-Abstand 1,57 -> 2,25 -> 4,02 -> 7,15 $). => Der "Vorteil 2026" ist hauptsaechlich die hohe Gold-Volatilitaet (Kosten relativ klein)
+      plus Auswahl-Glueck, keine stabile Marktstruktur. Nach Kosten-Eimern: kein Eimer mit stabil Netto-PF > 1.
+- Naechstes: r507 Nutzer-Bots (Haupt, David-V2, Divergenz) auf Gold/Silber-Ticks 2023-2025 (fuer mich unberuehrte Daten), r508 groessere Zeiteinheiten (1h/4h, Kosten relativ klein) ueber 4 Jahre.
