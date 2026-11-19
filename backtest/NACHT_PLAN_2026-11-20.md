@@ -175,3 +175,13 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Divergenz H1: 2013-15 PF 0,83 (0,68/0,75/1,16), 2021-22 0,92 (0,67/1,18) -> nur im Bullenmarkt gut, DURCHGEFALLEN.
   Divergenz H4: 2013-15 0,77, 2021-22 1,49, 2023-25 3,09, 2026 0,66 -> unstet (wenige Trades).
   Haupt Gold+Silber H1: 2013-15 1,11, 2021-22 0,77 -> Silber schadet. => Es bleibt NUR Haupt-Logik auf Gold H1.
+- 00:57 Berlin: r515 SITZUNGSPLAN (MNQ-Plan L2 P2 C1 B1 W1 N3 I1, Signal-Logik 1:1 aus r252/Pine) erstmals auf TICKS:
+  HistData NAS100-CFD-Ticks 2021-01..2025-11, 1-min-Kerzen aus Ticks, Ausfuehrung SEKUNDENGENAU, MNQ-Kosten (2,48 $ + 1 Tick Einstieg/Stop/flat).
+  (Fehler gefunden und behoben: Sitzungs-Nummer mit asi8 -> Einheit Sekunden statt ns -> nur 1 Sitzung; jetzt einheitenunabhaengig.)
+  Plan: 2.885 Trades, PF 1,24, +56.900 $ (5 J.), Schnitt +964 $/Monat, 59 % Monate plus, max. Rueckgang 8.000 $.
+  JEDES Jahr plus: 2021 1,07 | 2022 1,56 | 2023 1,07 | 2024 1,38 | 2025 1,08. Bausteine: C 1,53, N 1,45, B 1,35, L 1,22, P 1,22, W 1,04, I 0,83.
+  r515b: gleiche Signale mit alter Minuten-OHLC-Ausfuehrung PF 1,28 -> Ausfuehrung erklaert wenig; Abstand zu frueher (MNQ-Future 1m: PF 1,81)
+  kommt von den Daten (CFD statt Future) und davon, dass der Plan damals auf den Future-Daten ausgewaehlt wurde.
+  MFFU Builder (Plan-Groessen, 252 Tage): Auszahlungen Median 2/Jahr, erste nach ~145 Tagen, 4 Evals, netto Median +2.620 $/Jahr (25 % -430 / 75 % +4.490).
+  => Bester MFFU-Kandidat (intraday, flat 16:00), aber auf fremdem Datenstrom deutlich schwaecher als frueher gemessen.
+- Naechstes: NAS100-Ticks 2017-2020 laden (nie fuer den Plan benutzt) und Plan dort pruefen.
