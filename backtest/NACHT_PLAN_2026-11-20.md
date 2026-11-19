@@ -66,3 +66,9 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   r495: Asien-Stunden-Drift erklaert Gold-Asien-Fund nicht (Regel PF 0,90). Gold-Familien parametergemittelt ueber das Jahr PF 1,18-1,29 (ICT Asien FVG/MSS/BOS,
   AsienRange NY, Vortag LondonOpen), 7-9/12 Monate plus, Oktober fuer fast alle negativ (nur In-Sample-Aussage).
 - Naechstes: r496 David-V2 (nicht von mir auf diesen Daten gewaehlt, r468: PF 1,87) in MFFU- und Vantage-Simulation.
+- 23:05 Berlin: r496 David-V2 auf Vantage 300 EUR: Gold-H4-Stops ~62 $/0,01 Lot (19 % des Kontos) -> ohne Filter Ruin; nur EUR: winzige Entnahmen
+  (23-83 $ in 6-13/28 Wochen). MFFU fuer David nicht zulaessig (haelt ueber Nacht).
+- r497 Einzahlung fuer Wochen-Entnahmen (Gold-Kern-Testwochen, 1 % Risiko, 50 % Entnahme): 300 EUR ~5 EUR/Woche, 3.000 ~49, 10.000 ~160 EUR/Woche
+  (vorsichtig, Vorteil halbiert: 10.000 -> ~69 EUR/Woche); Entnahme in 63 % (vorsichtig 35 %) der Wochen.
+- Naechstes: Gold-Kern (marktbasierte Familien: MSS Asien+Trend, AsienRange NY+Trend+ADX, Vortag LondonOpen+ADX) als strategy.py fuer das MT5-Geruest
+  des Nutzers (Demo-Vorwaertstest), Signale gegen r493-Tick-Backtest abgleichen.
