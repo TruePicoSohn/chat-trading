@@ -72,3 +72,9 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   (vorsichtig, Vorteil halbiert: 10.000 -> ~69 EUR/Woche); Entnahme in 63 % (vorsichtig 35 %) der Wochen.
 - Naechstes: Gold-Kern (marktbasierte Familien: MSS Asien+Trend, AsienRange NY+Trend+ADX, Vortag LondonOpen+ADX) als strategy.py fuer das MT5-Geruest
   des Nutzers (Demo-Vorwaertstest), Signale gegen r493-Tick-Backtest abgleichen.
+- 23:15 Berlin: Gold-Kern als MT5-Modul (backtest/mt5_bots/4_gold_kern, David-V2-Geruest): Signale 1:1 mit Tick-Backtest (r498: 58/58, 94/94, 43/43).
+  r499 exakte Bot-Einstellung (3 Familien je 2R, Tagesstopp -2R): Jahr PF 1,81 (+68 R, 3,5/Woche, DD 5,9 R), Lernteil 2,06, Testteil 1,44 (+15 R, 59 % Wochen plus).
+  (Familien wurden mit Kenntnis des ganzen Jahres gewaehlt -> Testteil nicht rein vorwaerts.)
+- r500 Gegenprobe auf nie benutzten Maerkten: Silber PF 1,25/1,47/1,52 (1R/2R/3R, alle 3 Familien plus) -> stuetzt; Platin 0,73, EUR 0,68, BTC 0,66 -> verliert.
+  => Vorteil nur bei Edelmetallen Gold/Silber 2026 (vermutlich Regime), keine allgemeine Struktur.
+- Naechstes: Pine-Version Gold-Kern fuer MFFU (MGC) via TradingView/TradersPost; danach Morgenbericht vorbereiten.
