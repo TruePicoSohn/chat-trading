@@ -97,3 +97,12 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Break-even/Trailing ohne klaren Nutzen. Silber: Lern-Wahl uebertraegt sich schlecht (MSS Basis Test 1,04).
   => Gold-Kern v2 = MSS Asien (3R) + AsienRange NY (2R), Vortag London raus (r502). Nur ~140 Trades/Jahr (~2,7/Woche).
 - Naechstes: r504 Konten fuer v2 vs v1 (eine Position gleichzeitig, Tagesstopp -2R): MFFU-Bootstrap (Jahr / nur Testwochen, Risiko 150-500 $), Vantage 300/1.000/3.000 EUR.
+- 23:14 Berlin: r504 Konten (eine Position gleichzeitig, Tagesstopp -2R, MGC 1-40 Kontrakte, 26-Wochen-Bootstrap):
+  v1 (3 Familien 2R): 165 Trades/Jahr (3,4/Woche), PF 1,82, Testteil 1,44. v2 (MSS 3R + AR 2R): 129 Trades (2,6/Woche), PF 2,13, Testteil 1,70.
+  MFFU v2, 250 $ Risiko: alle Wochen 81 % mind. 1 Auszahlung, Median 2 Auszahlungen/26 Wo., erste nach ~107 Tagen, netto Median +1.900 $;
+    nur Testwochen 75 %, +1.660 $; VORSICHTIG (Vorteil halbiert) nur 42 %, Median -107 $ (nur Eval-Gebuehr verloren).
+  MFFU v2, 400 $ Risiko: 89 % / Median 3 Auszahlungen / +3.460 $ (Testwochen +2.020 $, vorsichtig +210 $, Median 3 Evals).
+  Vantage 1 % Risiko: 325 $ -> KEIN Trade moeglich (0,01 Lot = 1 oz, Stop ~10-20 $ > 1 % von 325 $); 1.100 $ ~3 $/Woche; 3.300 $ ~32 $/Woche; 11.000 $ ~150 $/Woche.
+  => Engpass ist die Haeufigkeit (2-3 Trades/Woche): woechentliche Auszahlungen sind mit diesem Kern nicht erreichbar.
+- Naechstes: r505 ECHTER Aussertest: HistData-TICKS (Bid/Ask, keine Minuten!) Gold 2023-01..2025-11 laden (vor den Binance-Daten, nie benutzt)
+  und Gold-Kern v1/v2 + Nachbarschaft unveraendert darauf testen.
