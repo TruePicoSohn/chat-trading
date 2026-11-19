@@ -158,3 +158,16 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   bei -0,25 R/Trade -2.200 $; mit Listenpreis 153 $ deutlich schlechter. => Haengt voll an Regeldetails (Auszahlungs-Ablehnung, Regelaenderungen,
   "Gluecksspiel"-Klauseln nicht modelliert). KEINE Empfehlung, nur Einordnung: Prop-Firmen-Regeln wirken wie eine Option, woechentlich zahlt es nie.
 - Naechstes: Stress-Test der Long-Bots in FALLENDEN/seitlichen Gold-Jahren: HistData-Ticks 2013-2015 (Gold -40 %) und 2021-2022 laden.
+- 00:21 Berlin: STRESS-TEST Long-Bots in fallenden/seitlichen Gold-Jahren (HistData-Ticks, unveraendert):
+  Haupt Gold H1: 2013 (Gold -29 %) PF 3,30 | 2014 0,74 | 2015 (-18 %) 1,11 | 2021 1,13 | 2022 1,06  -> zusammen mit 2023-26: 8 von 9 Jahren plus,
+    153 Trades, +38,5 R (~4-5 R/Jahr, ~17 Trades/Jahr). David Gold H1: 2013-15 PF 1,00, 2021 0,66, 2022 1,14.
+  r512 Kontrolle zufaellige Longs im Aufwaertstrend (gleiche Ausstiege 2 ATR / 2R): Rang des Haupt-Signals je Jahr 100/28/88/70/42/98/66/47/90 %
+    (Mittel 70 %, Zufall 50 %, grob p ~ 0,02). In fallenden Jahren verlieren Zufalls-Longs (PF 0,55), Haupt bleibt plus -> echtes Timing + Trendfilter.
+  => Robustester Fund der Nacht: Haupt-Logik (EMA150-Aufwaertstrend + RSI14 kreuzt 35 nach oben, Stop 2 ATR, Ziel 2R, nur Long) auf Gold H1.
+     Aber kleine Ertraege (~4-5 R/Jahr) und Haltedauer ~1 Tag (63 % ueber Nacht).
+- Naechstes: r513 Nachbarschaft der Haupt-Logik ueber 9 Jahre (TF/EMA/RSI/Stop/RR) inkl. Variante "flat 16:50 NY" fuer MFFU.
+- 00:22 Berlin: r513 Nachbarschaft Haupt-Logik ueber 9 Jahre (225 Nachbarn je Variante):
+  Basis H1 frei halten (Vektor-Nachbau): 3,04/0,93/1,15/1,14/1,20/2,93/1,61/1,61/2,48 -> 8/9 Jahre plus, +45 R.
+  Nachbarn frei halten: nur 10 % mit >= 7/9 Jahren plus, 60 % Gewinn ueber 9 Jahre (Median +3,3 R). Nach Kerzenlaenge: H1 94 % plus (Median +21 R),
+  30 min 32 % (-10 R), 2 h 57 % (+1,5 R). => Haupt-Einstellung liegt an einer guenstigen Stelle; H1 robust, Nachbar-Zeiteinheiten nicht.
+  Variante flat 16:50 NY (MFFU): Basis +5,9 R in 9 Jahren, Nachbarn nur 32 % plus -> fuer MFFU (kein Uebernacht) UNBRAUCHBAR.
