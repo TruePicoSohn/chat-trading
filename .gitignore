@@ -44,3 +44,4 @@ backtest/daten/duka_tmp.bi5
 backtest/daten/tardis_*/
 backtest/daten/hf/
 backtest/daten/histdata/
+backtest/daten/histdata_ticks/
