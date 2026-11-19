@@ -140,3 +140,21 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - Gold-Kern MT5-Modul und Pine-Skript mit deutlicher WARNUNG "im Aussertest durchgefallen" versehen.
 - Naechstes: r510 Tageszeit-Drift Gold ueber 4 Jahre (gibt es Stunden mit stabil positiver/negativer Rendite > Kosten?),
   r511 MFFU-Regeln als "Option": Erwartungswert je Eval OHNE Vorteil (Zufallshandel) bei verschiedenen Risiko-Groessen.
+- 23:49 Berlin: r510 Tageszeit-Drift Gold 4 Jahre (878 Handelstage, 253 Halte-Fenster x Long/Short, netto 0,35 $):
+  Stunden-Renditen wechseln von Jahr zu Jahr das Vorzeichen. Nur 4 von 506 Fenstern in allen 4 Jahren netto plus, bestes "Long 18-24 Uhr NY"
+  mit t = 0,74 (nicht signifikant), Short-Fenster keines. => Keine nutzbare Tageszeit-Struktur.
+- 00:01 Berlin: r507 komplett (Nutzer-Bots unveraendert, HistData-Ticks 2023-01..2025-11):
+  DURCHGEFALLEN: David Original EUR/GBP/JPY H1 + Gold H4 PF 0,86 (-41 R; 2025 0,55), David XAU H4 0,43, XAG H1 0,54, EUR H1 0,91; Haupt XAG H1 0,98, EUR H1 0,89.
+  IN 4 JAHREN POSITIV (2023/2024/2025 | 2026 aus r468):
+    Haupt Gold H1:            PF 2,10 / 1,32 / 1,79 | 1,98  (62 + 10 Trades, nur ~1,7/Monat)
+    Divergenz Gold/Silber H1: PF 1,08 / 1,17 / 1,74 | 1,25  (149 + 35 Trades)
+    David Gold H1:            PF 1,12 / 1,70 / 1,36 | 1,48  (Long 1,76, Short 0,90)
+    Divergenz H4: 1,82 / 2,49 / 5,03 | 0,66 (2026 nur 8 Trades)
+  ABER: Haupt und Divergenz handeln NUR LONG; Gold stieg 2023-2026 von ~1.820 auf >4.000 $. Kontrolle (r509) zufaellige Longs im Aufwaertstrend:
+  PF 1,13 / 1,32 / 1,51 / 0,89 -> die Bots liegen nur teils darueber. => Ueberwiegend Gold-Bullenmarkt-Beta; Haltedauer 15-72 h, 50-90 % ueber Nacht (nicht MFFU).
+  (Unbekannt, ob die Bots vom Ersteller auf 2023-2025 entwickelt wurden -> dann waere es fuer sie kein Aussertest.)
+- r511 MFFU als "Option" (Zufallshandel, 252 Tage): OHNE Vorteil (-0,07 R/Trade) bei 900 $ Risiko, RR 2, 1 Trade/Tag rechnerisch +3.200 $/Jahr Mittel,
+  aber ~35 Evals (3.700 $ Gebuehren), 27 % der Jahre Verlust, nur ~9 % der Wochen mit Auszahlung. r511b Empfindlichkeit: bei -0,15 R/Trade ~0 $,
+  bei -0,25 R/Trade -2.200 $; mit Listenpreis 153 $ deutlich schlechter. => Haengt voll an Regeldetails (Auszahlungs-Ablehnung, Regelaenderungen,
+  "Gluecksspiel"-Klauseln nicht modelliert). KEINE Empfehlung, nur Einordnung: Prop-Firmen-Regeln wirken wie eine Option, woechentlich zahlt es nie.
+- Naechstes: Stress-Test der Long-Bots in FALLENDEN/seitlichen Gold-Jahren: HistData-Ticks 2013-2015 (Gold -40 %) und 2021-2022 laden.

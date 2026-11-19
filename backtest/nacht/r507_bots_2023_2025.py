@@ -4,7 +4,8 @@
 import sys, json, numpy as np, pandas as pd
 sys.path.insert(0, "nacht")
 import r468_mt5_bots_ticks as b
-b.ASSETS.update({"XAU": ("daten/ticks_XAUUSD_hd", "metall", 0.30), "XAG": ("daten/ticks_XAGUSD_hd", "metall", 0.03), "EUR": ("daten/ticks_EURUSD_hd", "fx", 0.00010)})
+b.ASSETS.update({"XAU": ("daten/ticks_XAUUSD_hd", "metall", 0.30), "XAG": ("daten/ticks_XAGUSD_hd", "metall", 0.03), "EUR": ("daten/ticks_EURUSD_hd", "fx", 0.00010),
+                 "GBP": ("daten/ticks_GBPUSD_hd", "fx", 0.00012), "JPY": ("daten/ticks_USDJPY_hd", "fx", 0.012)})
 bot, tf = sys.argv[1], sys.argv[3]
 tfs = {a.split(":")[0]: (a.split(":")[1] if ":" in a else tf) for a in sys.argv[2].split(",")}; assets = list(tfs)
 cfg, st = b.lade_bot(bot); kurse = {a: b.lade_ticks(a) for a in assets}
