@@ -44,7 +44,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - ACHTUNG: r252_trades.pkl (Sitzungsplan) ging beim Container-Neustart verloren (*.pkl gitignored) -> Trade-Listen ab jetzt als CSV committen.
   r486 MFFU-Simulator fertig (nacht/r486_mffu_builder.py), braucht Trade-Listen (Sitzungsplan ggf. mit NSXUSD-Ersatz neu erzeugen).
 - 22:20 Berlin: Nutzer: nur Tickdaten -> r488 (HistData) gestrichen. Weiter mit r483 (Indikatoren) auf Ticks.
-- 23:40 Berlin: r483 Indikatoren auf Ticks: Gold 49/1.086 bestanden (AsienRange in NY, Vortag LondonOpen, EMA9/21 Asien, BB-Umkehr NY, Supertrend).
+- 22:05 Berlin (korrigiert): r483 Indikatoren auf Ticks: Gold 49/1.086 bestanden (AsienRange in NY, Vortag LondonOpen, EMA9/21 Asien, BB-Umkehr NY, Supertrend).
 - r485 Portfolio 8 Kandidaten (Gold+Silber): im Auswahljahr PF 1,94, 11 Trades/Woche, 73 % Wochen plus (OPTIMISTISCH, gleiche Daten).
 - r486/487 Konten im Auswahljahr: MFFU 250 $ ~2.000 $/Monat, Wochen mit Auszahlung 29 %; Vantage 300 EUR: Mindestlot 0,01 => 4-6 % echtes Risiko.
 - r489 EHRLICH (Auswahl nur Lernteil, Test ab 28.07.2026 unberuehrt): Lernteil-Selektion -> Test: alle Maerkte Median PF 0,99 (Gold 1,18, 65 % > 1).
@@ -52,3 +52,10 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   MFFU im Test: Auszahlungen Median 0, netto leicht negativ (Evals); Vantage 300 EUR im Test: RUIN (Mindestlot, Rueckgang).
 - Naechstes: (a) r484 Malaysian SnR, (b) r490 Rueckgang-Begrenzung (Tagesstopp, max. gleichzeitige Positionen, nur Gold-Kern) im Testteil,
   (c) Vantage-Variante mit Cent-Konto/kleineren Lots pruefen (0,01 Lot = 1 oz zu gross fuer 300 EUR).
+- 22:25 Berlin: r484 Malaysian SnR Gold: 19/570 bestanden, aber Familie ohne Vorteil (27 % PF>1, Median 0,90) -> Einzeltreffer = Zufall.
+- r490 Rueckgang-Regeln im Testteil: Tagesstopp -2R PF 1,55 (DD 21R), Gold-Kern PF 1,53 (DD 14,7R), Kombi max2+Tag-2R+Woche-4R PF 1,55 (DD 18R).
+- r491 Konten im Testteil: MFFU 75-150 $ keine Auszahlung in 17 Wochen (zu wenig Gewinn fuer 3.000 + 2.600); Vantage 300 EUR (nur Trades <= 4 % Risiko):
+  kein Ruin, Entnahme in 12/17 Wochen, aber nur ~10 $/Woche.
+- r492 MFFU Monte-Carlo (Testwochen-Bootstrap, 26 Wo.): 250 $ Risiko -> 92 % mind. 1 Auszahlung, Median 3 Auszahlungen, 12 % Wochen, erste nach ~67 Tagen,
+  netto Median +4.200 $ / 26 Wo. Woechentliche Auszahlung NICHT realistisch (eher alle 4-6 Wochen nach ~2 Monaten).
+- Naechstes: r493 rollierender Walk-Forward (monatliche Neuwahl aus Vormonaten) ueber alle Gold/Silber-Varianten -> ~8 echte Vorwaertsmonate.

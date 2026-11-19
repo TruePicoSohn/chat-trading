@@ -1,0 +1,25 @@
+XAU 15 fertig
+XAU 60 fertig
+XAU: 570 Varianten | bestanden 19 | Median PF 0.90 | Anteil PF>1 27%
+Familien (Einstieg x Trend): Anteil PF>1 / Median PF:
+einstieg   trend
+Abpraller  False    20% / 0.88
+           True     27% / 0.90
+RBS/SBR    False    31% / 0.92
+           True     30% / 0.93
+asset  tf  w  einstieg  trend         kz  puffer  rr   n  je_Woche   WR   PF  PF_L  PF_T     R  Wochen_plus  p_zufall
+  XAU  60  2   RBS/SBR   True         NY     0.6 3.0 201      4.19 0.37 1.41  1.27  1.72 52.52         0.67      0.01
+  XAU  60  2 Abpraller   True      Asien     0.6 1.0  86      1.83 0.59 1.36  1.39  1.31 13.11         0.43      0.01
+  XAU  60  3   RBS/SBR   True         NY     0.6 3.0 184      3.83 0.36 1.36  1.22  1.68 43.55         0.58      0.01
+  XAU  60  3   RBS/SBR   True LondonOpen     0.6 1.0 102      2.12 0.59 1.33  1.26  1.48 14.35         0.48      0.01
+  XAU  60  3 Abpraller   True       alle     0.3 3.0 335      6.98 0.33 1.30  1.25  1.40 70.83         0.62      0.01
+  XAU  60  2 Abpraller   True      Asien     0.3 1.0  89      1.89 0.60 1.29  1.12  1.72 11.04         0.47      0.01
+  XAU  60  5   RBS/SBR  False       alle     0.6 3.0 336      7.15 0.33 1.27  1.35  1.11 59.85         0.55      0.01
+  XAU  60  2 Abpraller   True      Asien     0.3 2.0  88      1.87 0.41 1.25  1.20  1.37 14.08         0.47      0.01
+  XAU  60  5   RBS/SBR   True         NY     0.6 3.0 144      3.06 0.33 1.22  1.11  1.47 21.54         0.57      0.01
+  XAU  60  2   RBS/SBR  False LondonOpen     0.6 1.0 179      3.73 0.56 1.20  1.20  1.20 16.47         0.50      0.01
+  XAU  60  3 Abpraller  False LondonOpen     0.6 3.0  83      1.77 0.30 1.19  1.22  1.13 11.40         0.38      0.01
+  XAU  60  3   RBS/SBR  False LondonOpen     0.6 1.0 148      3.08 0.56 1.19  1.20  1.17 12.62         0.46      0.01
+  XAU  60  3   RBS/SBR   True         NY     0.3 3.0 196      4.08 0.31 1.18  1.13  1.29 26.24         0.50      0.01
+  XAU  60  2   RBS/SBR  False LondonOpen     0.3 2.0 189      3.94 0.40 1.18  1.19  1.16 22.14         0.52      0.01
+  XAU  15  2   RBS/SBR   True LondonOpen     0.6 3.0 329      6.71 0.30 1.18  1.12  1.30 44.18         0.59      0.01
