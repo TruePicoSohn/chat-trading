@@ -84,3 +84,10 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   (robust gegen Kosten/Latenz). Silber mit Gold-Kern-Regeln: Jahr PF 1,46-1,59, aber Testteil nur 0,99-1,09.
   Gold+Silber-Kern zusammen: 347 Trades (7,1/Woche), PF 1,67, +117 R, 65 % Wochen plus, Testteil PF 1,23.
 - Naechstes: r502 Nachbarschaft der 3 Gold-Kern-Familien (Fenster +-30/60 min, ADX 15/20/25, Stop 1,0/1,5/2,0 ATR, EMA 100/200/300) Lern-/Testteil getrennt.
+- 23:50 Berlin: r502 Nachbarschaft (Kerze 10/15/20 min, Zickzack 4/5/6, Fenster +-60 min, ADX 15/20/25, Stop 1,0/1,5/2,0 ATR, EMA 100/200/300; 2R, echte Ticks):
+  Gold MSS Asien: 729 Nachbarn, Jahr 87 % PF>1 (Median 1,28), TESTTEIL 84 % PF>1 (Median 1,35) -> robusteste Familie.
+  Gold AsienRange NY: Jahr 90 % (Median 1,22), Testteil nur 54 % (Median 1,03) -> Basis (PF 2,09) ist ein Glueckspunkt, echte Groesse eher PF ~1,1-1,2.
+  Gold Vortag London: Jahr 58 % (Median 1,04), Testteil 21 % (Median 0,63) -> FAELLT DURCH, sollte raus.
+  Silber: Lernteil stark (81-99 %), Testteil MSS 40 %, Vortag 27 %, AsienRange 66 % -> Silber nur bedingt.
+  (Hinweis: Familien-Streichung nach Testteil ist selbst eine Auswahl -> der Testteil ist danach nicht mehr unberuehrt.)
+- Naechstes: r503 Ausstiegsvarianten (Ziel 1-3R, Break-even, Zeitstopp, Trailing) fuer Gold MSS Asien + AsienRange NY, Wahl NUR im Lernteil, Testteil bestaetigen.
