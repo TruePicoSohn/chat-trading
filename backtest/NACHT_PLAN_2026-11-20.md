@@ -78,3 +78,9 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r500 Gegenprobe auf nie benutzten Maerkten: Silber PF 1,25/1,47/1,52 (1R/2R/3R, alle 3 Familien plus) -> stuetzt; Platin 0,73, EUR 0,68, BTC 0,66 -> verliert.
   => Vorteil nur bei Edelmetallen Gold/Silber 2026 (vermutlich Regime), keine allgemeine Struktur.
 - Naechstes: Pine-Version Gold-Kern fuer MFFU (MGC) via TradingView/TradersPost; danach Morgenbericht vorbereiten.
+- 23:05 Berlin: Pine-Version fertig: pine/gold-kern-mffu.pine (MGC 15 min, 3 Familien, 2R, Tagesstopp -2R, flat 16:50 NY, TradersPost-JSON).
+  NICHT in TradingView kompiliert (kein Zugang) -> vor Nutzung im Pine-Editor pruefen.
+- r501 Belastungstest Gold-Kern (echte Ticks): Kosten 0,35/0,50/0,70 $ je oz und Verzoegerung 0/5/30/60 s -> Jahr PF 1,67-1,77, Testteil 1,37-1,50
+  (robust gegen Kosten/Latenz). Silber mit Gold-Kern-Regeln: Jahr PF 1,46-1,59, aber Testteil nur 0,99-1,09.
+  Gold+Silber-Kern zusammen: 347 Trades (7,1/Woche), PF 1,67, +117 R, 65 % Wochen plus, Testteil PF 1,23.
+- Naechstes: r502 Nachbarschaft der 3 Gold-Kern-Familien (Fenster +-30/60 min, ADX 15/20/25, Stop 1,0/1,5/2,0 ATR, EMA 100/200/300) Lern-/Testteil getrennt.
