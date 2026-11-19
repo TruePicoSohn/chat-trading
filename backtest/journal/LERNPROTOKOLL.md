@@ -1125,3 +1125,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Gold-CFD 2016-21: 73 Trades, WR 45 %, PF 0,70 / 0,89, -1.095 $ -> durchgefallen.
 - Geld je Monat (1 MNQ, 2021-26): Hochzonen-Dip Kernregel Schnitt +178 $ (bester +1.355, schlechtester -577, 74 % Plus-Monate);
   Sitzungsplan mit Plan-Groessen (L2 P2, Rest 1) Schnitt +2.065 $ (bester +8.856, schlechtester -2.748, 77 %); je 1 Kontrakt +1.449 $; NFP-Fade +85 $ (bester +742, schlechtester -401).
+
+## Lektion 154 (19.11.2026) – Die drei MT5-Bots des Nutzers auf echten Ticks (r468)
+- Daten (kostenlos, Binance): Gold/Silber/Platin-Perpetuals, EUR/USDT, BTC; CFD-Handelszeiten nachgebildet, Kerzen auf MT5-Serverzeit, Einstieg erster Tick
+  der Folgekerze, Stop/Ziel Tick fuer Tick, Kosten je Runde (Gold 0,30, Silber 0,03, Platin 2,00, EUR 1 Pip, BTC 20 $), kein Swap. Zeitraum nur ~12/2025-11/2026.
+- Signale mit den unveraenderten strategy.py/config.py der Bots (Kerze fuer Kerze, letzte BARS_HISTORY-1 Kerzen wie live).
+- Haupt-Bot (konfig. Metalle H1, max 3 Pos.): 26 Trades, WR 38 %, PF 1,19, +3,2 R. Gold H1 PF 1,98 (10 Tr.), Silber 1,16, Platin 0,60, BTC 0,86.
+- David-V2 (Gold H4 + EUR H1, Long+Short, Gewinnsicherung, Tageslimits): 46 Trades, WR 54 %, PF 1,87, +19,2 R (+9,6 % Konto bei 0,5 % Risiko), MaxDD 5,5 R.
+  Einzeln: EUR H1 1,95 (37 Tr.), Gold H1 1,48, Silber H1 1,41, Platin H1 0,70, BTC H1 1,16.
+- Divergenz Gold/Silber H4: nur 8 Trades, PF 0,66 (-2 R); H1 35 Trades PF 1,25.
+- Vorbehalt: ein Jahr, 8-46 Trades je Test -> statistisch schwach; Bots wurden 08/2026 gebaut (Teil von 2026 evtl. in ihrer Entwicklung enthalten);
+  Binance-Perps statt MT5-CFD. Kein Zufalls-/Permutationstest gemacht.
