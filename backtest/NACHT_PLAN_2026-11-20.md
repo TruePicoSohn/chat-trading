@@ -171,3 +171,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Nachbarn frei halten: nur 10 % mit >= 7/9 Jahren plus, 60 % Gewinn ueber 9 Jahre (Median +3,3 R). Nach Kerzenlaenge: H1 94 % plus (Median +21 R),
   30 min 32 % (-10 R), 2 h 57 % (+1,5 R). => Haupt-Einstellung liegt an einer guenstigen Stelle; H1 robust, Nachbar-Zeiteinheiten nicht.
   Variante flat 16:50 NY (MFFU): Basis +5,9 R in 9 Jahren, Nachbarn nur 32 % plus -> fuer MFFU (kein Uebernacht) UNBRAUCHBAR.
+- 00:32 Berlin: (Worker-Neustart, Daten erhalten.) Divergenz/Haupt mit Silber in fallenden/seitlichen Jahren:
+  Divergenz H1: 2013-15 PF 0,83 (0,68/0,75/1,16), 2021-22 0,92 (0,67/1,18) -> nur im Bullenmarkt gut, DURCHGEFALLEN.
+  Divergenz H4: 2013-15 0,77, 2021-22 1,49, 2023-25 3,09, 2026 0,66 -> unstet (wenige Trades).
+  Haupt Gold+Silber H1: 2013-15 1,11, 2021-22 0,77 -> Silber schadet. => Es bleibt NUR Haupt-Logik auf Gold H1.
