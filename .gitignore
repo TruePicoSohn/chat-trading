@@ -41,3 +41,5 @@ backtest/nacht/r457_perm/
 backtest/daten/*.log
 backtest/daten/duka_ticks_*/
 backtest/daten/duka_tmp.bi5
+backtest/daten/tardis_*/
+backtest/daten/hf/

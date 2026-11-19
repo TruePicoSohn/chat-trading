@@ -1136,3 +1136,20 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Divergenz Gold/Silber H4: nur 8 Trades, PF 0,66 (-2 R); H1 35 Trades PF 1,25.
 - Vorbehalt: ein Jahr, 8-46 Trades je Test -> statistisch schwach; Bots wurden 08/2026 gebaut (Teil von 2026 evtl. in ihrer Entwicklung enthalten);
   Binance-Perps statt MT5-CFD. Kein Zufalls-/Permutationstest gemacht.
+
+## Lektion 155 (19.11.2026) – Hochfrequenz 10 s bis 5 min: kein Vorteil ueber den Kosten (r469-r477, echte Ticks)
+- Daten: 1-Sekunden-Balken aus Binance-Ticks (Gold/Silber/Platin-Perpetual, EUR/USDT, BTC; CFD-Handelszeiten), Orderbuch Gold (Tardis, 11 Monatserste),
+  MNQ nur 1-Minute (mnq_1m_delta). Kosten CFD-typisch je Runde: Gold 0,25 $, Silber 0,025 $, Platin 1,5 $, EUR 0,8 Pip, BTC 15 $; MNQ 1 Pkt.
+- r470 Breitensuche (Orderflow-Ungleichgewicht, Kurzfrist-Momentum/Umkehr, Volumen-Spitzen, grosse Trades, Ausbrueche, VWAP; ~376 Varianten je Markt,
+  Lernen bis 06/2026, Test ab 07/2026, Zufallskontrolle): Silber/Platin/BTC/EUR 0 Varianten ueber den Kosten. Gold 6 (Zufall 0) = "nach Extrem-Sturz kaufen".
+- EIGENER FEHLER (r471) gefunden und behoben: Kurssprung ueber die taegliche Pause 17-18 NY zaehlte als "Sturz" (Haeufung um 18:00:00). Jetzt Signale erst 15 Min nach Pausen.
+- r472 Gold-Sturz als Strategie auf Ticks (Dollar-Schwellen 2-12 $, Verzoegerung 0,5 s, 80 Varianten): brutto meist <= 0; 1 von 80 besteht (8 $ / 5 Min) = Zufallsniveau,
+  Nachbarn negativ. Mittelwerte haengen an wenigen Nachrichten-Spitzen (z. B. 06.11. 08:30). Nur 14 % der Gold-Stuerze mit Silber -> viele Binance-eigene Dochte.
+- r473/r477 Orderbuch: Ungleichgewicht Bid/Ask ist ECHT (Korrelation 0,03-0,07 in Lernen UND Test, Richtung stabil), aber brutto nur 0,08-0,18 $ je Trade
+  (< 0,15 $ selbst optimistisch) -> Effekt kleiner als die Kosten.
+- r475/r476 Eroeffnungs-Impulse (02:00-14:00 NY): "Gold 09:30, 60 s Richtung, 5 Min mit" netto +0,63/+0,52 $ (L/T), aber unter 1.365 Tagesminuten sind 73 ebenso gut
+  (Zufallsniveau), Nachbarn w=30/90 negativ -> kein Fund.
+- r474 MNQ 1-5 Min (1-Min-Daten): echt 14 / Zufall 9 Varianten ueber Kosten -> nichts.
+- EUR "Umkehr nach Bewegung" besteht bei 1/4 der Kosten (72 vs 0) = Bid-Ask-Bounce (84 % der Kursschritte kehren um, Tick = Spread) -> Messartefakt der Trade-Preise.
+  → **Lektion 155: Auf 10 s - 5 min gibt es echte Mikrostruktur (Orderbuch-Ungleichgewicht, Kurzfrist-Momentum), aber sie ist 2-5x kleiner als Retail-Kosten.
+  Hochfrequenz lohnt nur mit Kosten nahe Null (Maker-Rabatte, institutionell). Bestaetigt Lektion 97/230/434. Trade-Preise auf duennen Paaren immer auf Bounce pruefen.**

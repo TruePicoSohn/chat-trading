@@ -1,0 +1,17 @@
+XPT ECHT: 372 Varianten | Lernen>Kosten UND Test>Kosten: 0 | Median edge_T (in Kosten): 0.000
+XPT ZUFALL: 380 Varianten | Lernen>Kosten UND Test>Kosten: 0 | Median edge_T (in Kosten): 0.000
+Empty DataFrame
+Columns: [asset, merkmal, lage, h_s, modus, n_L, n_T, edge_L, edge_T, treffer_T]
+Index: []
+Beste nach Lernteil:
+asset merkmal   lage  h_s modus  n_L  n_T  edge_L  edge_T  treffer_T
+  XPT Ret_60s <-17.8  300 gegen  532  894    0.29    0.09       0.14
+  XPT Ret_60s <-17.8  120 gegen  555  945    0.20    0.08       0.08
+  XPT Ret_60s <-17.8   60 gegen  568  973    0.15    0.05       0.04
+  XPT OFI_60s  >5.58  300   mit  397  733    0.15    0.07       0.16
+  XPT Ret_15s <-21.3  300 gegen 1310 2063    0.14    0.05       0.14
+  XPT OFI_15s  >14.5  300   mit 1045 1646    0.10   -0.03       0.15
+  XPT Ret_15s <-21.3  120 gegen 1396 2247    0.09    0.03       0.07
+  XPT Ret_60s  >18.7   60 gegen  521  730    0.08   -0.02       0.04
+  XPT OFI_60s  >5.58  120   mit  407  750    0.07    0.06       0.09
+  XPT OFI_60s  >5.58   60   mit  416  779    0.07    0.03       0.06

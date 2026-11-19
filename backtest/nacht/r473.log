@@ -1,0 +1,66 @@
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-01-01 6673 Sekunden, Spread Median 0.69
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-02-01 86050 Sekunden, Spread Median 0.01
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-03-01 86182 Sekunden, Spread Median 0.01
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-04-01 85994 Sekunden, Spread Median 0.01
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-05-01 85793 Sekunden, Spread Median 0.01
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-06-01 86117 Sekunden, Spread Median 0.01
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-07-01 86280 Sekunden, Spread Median 0.01
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-08-01 79228 Sekunden, Spread Median 0.01
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-09-01 86364 Sekunden, Spread Median 0.01
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-10-01 86057 Sekunden, Spread Median 0.01
+/home/user/chat-trading/backtest/nacht/r473_gold_dom.py:12: PerformanceWarning: DataFrame is highly fragmented.  This is usually the result of calling `frame.insert` many times, which has poor performance.  Consider joining all columns at once using pd.concat(axis=1) instead. To get a de-fragmented frame, use `newframe = frame.copy()`
+  d["s"] = d.timestamp // 1_000_000; d = d.groupby("s").last()
+2026-11-01 84635 Sekunden, Spread Median 0.01
+                 brutto_$          korr       
+teil               Lernen   Test Lernen   Test
+merkmal      h_s                              
+Imb_1        10     0.091  0.080  0.057  0.072
+             30     0.099  0.110  0.036  0.056
+             60     0.115  0.131  0.025  0.050
+             120    0.143  0.159  0.016  0.044
+             300    0.050  0.146  0.011  0.028
+Imb_10       10     0.084  0.064  0.052  0.068
+             30     0.069  0.088  0.035  0.056
+             60     0.076  0.127  0.023  0.052
+             120   -0.013  0.110  0.012  0.046
+             300    0.020  0.211  0.005  0.027
+Imb_25       10     0.074  0.074  0.045  0.066
+             30     0.081  0.105  0.031  0.055
+             60     0.067  0.135  0.018  0.053
+             120   -0.080  0.114  0.006  0.045
+             300   -0.225  0.355 -0.002  0.025
+Imb_5        10     0.093  0.064  0.057  0.070
+             30     0.085  0.085  0.038  0.056
+             60     0.095  0.118  0.026  0.052
+             120    0.066  0.136  0.016  0.046
+             300   -0.016  0.045  0.007  0.028
+Micro        10     0.008  0.080 -0.004  0.070
+             30    -0.059 -0.062 -0.009  0.053
+             60    -0.090 -0.317 -0.010  0.046
+             120   -0.095 -0.500 -0.008  0.041
+             300    0.048 -1.260 -0.009  0.024
+TradeImb_10s 10     0.021  0.010  0.018  0.017
+             30     0.028  0.019  0.015  0.017
+             60     0.047  0.036  0.014  0.015
+             120    0.016  0.032  0.011  0.011
+             300   -0.107  0.021 -0.005  0.005
