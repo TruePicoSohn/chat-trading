@@ -123,3 +123,12 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
       (Stop-Abstand 1,57 -> 2,25 -> 4,02 -> 7,15 $). => Der "Vorteil 2026" ist hauptsaechlich die hohe Gold-Volatilitaet (Kosten relativ klein)
       plus Auswahl-Glueck, keine stabile Marktstruktur. Nach Kosten-Eimern: kein Eimer mit stabil Netto-PF > 1.
 - Naechstes: r507 Nutzer-Bots (Haupt, David-V2, Divergenz) auf Gold/Silber-Ticks 2023-2025 (fuer mich unberuehrte Daten), r508 groessere Zeiteinheiten (1h/4h, Kosten relativ klein) ueber 4 Jahre.
+- 23:44 Berlin: r508 Silber 2023-2025 (HistData-Ticks, Gold-Kern-Regeln): v1 PF 0,57/0,63/0,82, v2 0,65/0,63/1,00 -> klar negativ
+  (Silber-Kosten 0,03 $ bei kleinen 15-min-Stops = sehr teuer in R).
+- r507 Nutzer-Bots auf HistData-Ticks 2023-01..2025-11 (unveraendert, Mechanik wie r468; laeuft noch):
+  David-V2 Original-Kombi XAU H4 + EUR H1: PF 0,82 (-21,8 R; 2023 0,62 / 2024 1,74 / 2025 0,47) -> haelt nicht.
+  David-V2 NUR Gold H1: 125 Trades, PF 1,39, +26,4 R, JEDES Jahr plus (2023 1,12 / 2024 1,70 / 2025 1,36); 2026 (r468) PF 1,48
+    -> einziger Kandidat, der in 4 Jahren positiv ist. Kostenrobust (Stop Median 9,4 $ = 0,03 R Kosten; Kosten 0,70 $: PF 1,29),
+    Swap-Annahme 0,02 %/Nacht: PF 1,31. ABER: Vorteil fast nur Long (Long PF 1,76, Short 0,90) in einem Gold-Bullenmarkt 2023-26
+    -> teils "Gold steigt"-Effekt; 47 % der Trades ueber 17 Uhr NY gehalten -> so NICHT MFFU-tauglich (kein Uebernacht).
+- Lade GBPUSD/USDJPY-Ticks, um Davids volle Original-Konfiguration (EUR/GBP/JPY H1 + Gold H4) zu pruefen.
