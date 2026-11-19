@@ -1157,3 +1157,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   aber nur 15-23 % der Kosten. ML (Gradient Boosting, monatlicher Walk-Forward, alle Merkmale + Silber/Platin + Uhrzeit): brutto 0,03-0,13 $ je Trade, 0-3/10 Monate netto plus.
   Orderbuch-Ungleichgewicht Stufe 1 (staerkste 1-5 %, 30-120 s): brutto 0,12-0,15 $ je Trade, an 10-11 von 11 Tagen positiv = stabilster Effekt;
   Gewinnschwelle bei ~0,13-0,15 $ Kosten je Runde (CFD real ~0,16-0,25 $). Nur mit Kosten <= 0,10 $ und schneller Ausfuehrung denkbar (ca. 500 Signale/Tag, nur 11 Tage Belege).
+
+## Lektion 156 (20.11.2026) – Ein Jahr Ticks reicht nicht: Gold-Kern faellt im echten Aussertest (r481-r514)
+- ICT (LuxAlgo-Bausteine), 13 Indikatoren und Malaysian SnR auf Binance-Ticks 2026: Gold/Silber-Familien wirkten robust (Nachbarschaft, Kosten, Latenz,
+  Testteil PF 1,4-1,7). Auf HistData-TICKS 2023-2025 (vorher nie benutzt): Gold-Kern PF 0,88-0,99, 2023 klar negativ.
+- Ursache: Kosten relativ zum Stop. Brutto-Median-PF aller 2.028 Gold-Intraday-Varianten in JEDEM Jahr 1,00-1,05; Kosten je Trade 0,22 R (2023) ->
+  0,05 R (2026, hohe Volatilitaet). Ein "Vorteil" in einem Hochvolatilitaets-Jahr ist meist nur niedrige relative Kosten + Auswahl-Glueck.
+- Regel: Intraday-Funde IMMER auf mehreren Jahren mit anderer Volatilitaet pruefen (HistData-Ticks Gold ab 2013 kostenlos, dl_histdata_ticks.py).
+- Long-only-Systeme im Gold-Bullenmarkt 2023-26 sehen gut aus -> Kontrolle mit zufaelligen Longs im Aufwaertstrend und Baerenjahre (2013-15) Pflicht.
+  Ueberlebt hat nur die Haupt-Bot-Logik auf Gold H1 (EMA150 + RSI14 kreuzt 35, Stop 2 ATR, 2R): 8/9 Jahre plus, PF 1,42, aber nur ~4-5 R/Jahr.
+- MFFU (kein Uebernacht): keine mehrjaehrig haltbare Intraday-Strategie gefunden. Woechentliche Auszahlungen: mit keinem Ansatz realistisch.
