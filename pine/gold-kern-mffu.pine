@@ -11,6 +11,8 @@
 //  Ziel 2R, Tagesstopp nach -2R, alles flat 16:50 NY (MFFU: nichts ueber Nacht). Kontrakte = Risiko $ / (Stop x 10 $), 1..40.
 //  EHRLICH: Tick-Jahr PF ~1,8 (Familien mit Kenntnis des Jahres gewaehlt), Testteil 1,44, ehrlicher Walk-Forward nur ~1,06.
 //  Nur Gold/Silber positiv (Platin/EUR/BTC negativ) -> Vorteil evtl. Regime 2026. ZUERST SIM/DEMO.
+//  !!! NACHTRAG r505/r506: Im echten Aussertest auf Gold-Ticks 2023-2025 DURCHGEFALLEN (PF 0,88-0,99, 2023 klar negativ).
+//  !!! Nicht mit echtem Geld / bezahlter Eval handeln. Vorteil 2026 = Volatilitaets-Phase, keine stabile Struktur.
 //  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}.
 // ============================================================================
 strategy("Gold-Kern MGC", overlay = true, initial_capital = 50000, currency = currency.USD, default_qty_type = strategy.fixed, default_qty_value = 1,

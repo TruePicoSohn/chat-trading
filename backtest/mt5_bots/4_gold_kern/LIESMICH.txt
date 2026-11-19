@@ -1,3 +1,8 @@
+!!! WARNUNG (Nachtrag 20.11.2026, Runden r505/r506): IM ECHTEN AUSSERTEST DURCHGEFALLEN !!!
+Auf Gold-TICKS 2023-01..2025-11 (HistData Bid/Ask, nie zur Auswahl benutzt) bringt dieser Kern PF 0,88 (3 Familien) bzw.
+PF 0,99 (MSS 3R + AsienRange 2R; bei realistischen Kosten 0,91). 2023 klar negativ. Der Vorteil 2026 war Marktphase
+(hohe Gold-Volatilitaet -> Kosten relativ klein) und Auswahl-Glueck. NICHT MIT ECHTEM GELD HANDELN. Hoechstens Demo zum Lernen.
+
 GOLD-KERN (MT5, nur DEMO) - Ergebnis der Nachtforschung 19./20.11.2026
 =====================================================================
 Was: drei Gold-Muster auf M15 (XAUUSD), Signale 1:1 wie im Tick-Backtest (Abgleich r498: 58/58, 94/94, 43/43 Signale identisch):

@@ -136,3 +136,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Basis H1 im Nachbau: 2023 PF 0,87 / 2024 1,35 / 2025 1,32 / 2026 1,42 (Bot-Original 2023 1,12 -> Ergebnis haengt an Details der Umsetzung).
   Long PF 1,88/1,58/1,36/2,31, Short 0,34/1,00/1,20/0,95. KONTROLLE zufaellige Long-Einstiege im Aufwaertstrend: PF 1,13/1,32/1,51/0,89.
   Nachbarn PF>1 in allen 4 Jahren nur 12 %; Median-PF je Jahr ~0,96-1,30. => David-H1-Gold ist ueberwiegend "Gold steigt" (Beta), keine stabile Kante.
+- r507 weitere Bots 2023-25: David XAU H4 PF 0,43 | XAG H1 0,54 | XAG H4 0,70 | EUR H1 0,91 (2024 2,04, 2025 0,41) | EUR H4 0,66 -> David haelt nur auf Gold H1 (Beta).
+- Gold-Kern MT5-Modul und Pine-Skript mit deutlicher WARNUNG "im Aussertest durchgefallen" versehen.
+- Naechstes: r510 Tageszeit-Drift Gold ueber 4 Jahre (gibt es Stunden mit stabil positiver/negativer Rendite > Kosten?),
+  r511 MFFU-Regeln als "Option": Erwartungswert je Eval OHNE Vorteil (Zufallshandel) bei verschiedenen Risiko-Groessen.
