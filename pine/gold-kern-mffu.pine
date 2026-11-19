@@ -1,0 +1,126 @@
+//@version=6
+//@strategy_alert_message {{strategy.order.alert_message}}
+// ============================================================================
+//  GOLD-KERN (MGC, 15-Minuten-Chart MGC1!, Sitzung ETH)  -  Nachtforschung 19./20.11.2026 (Runden r481-r500, echte Ticks)
+//  Drei Muster, Logik 1:1 wie Tick-Backtest / MT5-Modul (backtest/mt5_bots/4_gold_kern):
+//   1) MSS Asien + Trend   : Market Structure Shift (LuxAlgo-Zickzack, Pivot 5/1) 20:00-24:00 NY, nur in Richtung EMA200,
+//                            Stop = letztes Swing-Tief/-Hoch, mind. 0,5 ATR(10 SMA), max 6 ATR
+//   2) Asien-Range in NY   : Schluss ueber/unter Hoch/Tief 20:00-24:00 NY (Handelstag ab 18:00) zwischen 07:00 und 11:30 NY,
+//                            Trend (EMA200) + ADX(14) > 20, Stop 1,5 ATR(14)
+//   3) Vortag London       : Schluss ueber Vortageshoch / unter Vortagestief 02:00-05:00 NY, ADX > 20, Stop 1,5 ATR(14)
+//  Ziel 2R, Tagesstopp nach -2R, alles flat 16:50 NY (MFFU: nichts ueber Nacht). Kontrakte = Risiko $ / (Stop x 10 $), 1..40.
+//  EHRLICH: Tick-Jahr PF ~1,8 (Familien mit Kenntnis des Jahres gewaehlt), Testteil 1,44, ehrlicher Walk-Forward nur ~1,06.
+//  Nur Gold/Silber positiv (Platin/EUR/BTC negativ) -> Vorteil evtl. Regime 2026. ZUERST SIM/DEMO.
+//  WEBHOOK (TradersPost): Alarm "Order fills only", Nachricht {{strategy.order.alert_message}}.
+// ============================================================================
+strategy("Gold-Kern MGC", overlay = true, initial_capital = 50000, currency = currency.USD, default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62, slippage = 1, pyramiding = 0, process_orders_on_close = false, max_bars_back = 1000)
+
+risikoUsd = input.float(250, "Risiko je Trade ($)", minval = 10)
+maxKt     = input.int(40, "Max. Kontrakte (MFFU: 40 Micros)", minval = 1)
+rr        = input.float(2.0, "Ziel (R)", minval = 0.5, step = 0.5)
+tagStopR  = input.float(2.0, "Tagesstopp nach -R", minval = 0.5, step = 0.5)
+f1        = input.bool(true, "1) MSS Asien + Trend")
+f2        = input.bool(true, "2) Asien-Range in NY + Trend + ADX")
+f3        = input.bool(true, "3) Vortag London + ADX")
+whTicker  = input.string("", "Broker-Symbol (leer = aktuelles, z. B. MGCG2027)")
+punktwert = syminfo.pointvalue   // MGC: 10 $ je 1 $ Goldpreis
+
+// ---------------------------------------------------------------- Zeit (New York)
+nyH = hour(time, "America/New_York"), nyM = minute(time, "America/New_York"), mi = nyH * 60 + nyM
+handelstag = str.format_time(time + 6 * 3600000, "yyyy-MM-dd", "America/New_York")
+neuerTag   = handelstag != handelstag[1]
+
+// ---------------------------------------------------------------- Indikatoren
+ema200 = ta.ema(close, 200)
+atr10  = ta.sma(ta.tr(true), 10)
+atr14  = ta.atr(14)
+[diP, diM, adx] = ta.dmi(14, 14)
+
+// ---------------------------------------------------------------- Zickzack + MSS (LuxAlgo ICT Concepts, len 5)
+var array<int>   zd = array.new_int(50, 0)
+var array<float> zy = array.new_float(50, na)
+var int richtung = 0
+ph = ta.pivothigh(high, 5, 1)
+pl = ta.pivotlow(low, 5, 1)
+if not na(ph)
+    if array.get(zd, 0) < 1
+        array.unshift(zd, 1), array.unshift(zy, high[1]), array.pop(zd), array.pop(zy)
+    else if high[1] > array.get(zy, 0)
+        array.set(zy, 0, high[1])
+if not na(pl)
+    if array.get(zd, 0) > -1
+        array.unshift(zd, -1), array.unshift(zy, low[1]), array.pop(zd), array.pop(zy)
+    else if low[1] < array.get(zy, 0)
+        array.set(zy, 0, low[1])
+iH = array.get(zd, 2) == 1 ? 2 : 1
+iL = array.get(zd, 2) == -1 ? 2 : 1
+swingH = array.get(zd, iH) == 1 ? array.get(zy, iH) : na
+swingL = array.get(zd, iL) == -1 ? array.get(zy, iL) : na
+mss = 0
+if array.get(zd, iH) == 1 and close > array.get(zy, iH) and richtung < 1
+    richtung := 1, mss := 1
+else if array.get(zd, iL) == -1 and close < array.get(zy, iL) and richtung > -1
+    richtung := -1, mss := -1
+
+// ---------------------------------------------------------------- Asien-Range (20:00-24:00 NY) und Vortag (Handelstag ab 18:00 NY)
+var float asH = na, var float asL = na, var float tagH = na, var float tagL = na, var float vorH = na, var float vorL = na
+if neuerTag
+    vorH := tagH, vorL := tagL, tagH := high, tagL := low, asH := na, asL := na
+else
+    tagH := math.max(tagH, high), tagL := math.min(tagL, low)
+asienJetzt = mi >= 1200
+asH_alt = asH, asL_alt = asL      // Stand vor dieser Kerze (Range ist "fertig", wenn wir ausserhalb des Fensters sind)
+if asienJetzt
+    asH := na(asH) ? high : math.max(asH, high), asL := na(asL) ? low : math.min(asL, low)
+
+// ---------------------------------------------------------------- Tagesstopp in R
+var float tagR = 0.0
+var float letzteR = na
+if neuerTag
+    tagR := 0.0
+if strategy.closedtrades > nz(strategy.closedtrades[1]) and not na(letzteR)
+    tagR += strategy.closedtrades.profit(strategy.closedtrades - 1) / letzteR
+
+// ---------------------------------------------------------------- Signale (auf Kerzenschluss)
+up = close > ema200
+sig = 0, stopPx = float(na)
+if f1 and asienJetzt and mss != 0 and ((mss == 1) == up)
+    sw = mss == 1 ? swingL : swingH
+    if not na(sw)
+        st = mss == 1 ? math.min(sw, close - 0.5 * atr10) : math.max(sw, close + 0.5 * atr10)
+        if math.abs(close - st) > 0 and math.abs(close - st) <= 6 * atr10
+            sig := mss, stopPx := st
+if sig == 0 and f2 and adx > 20 and mi >= 420 and mi < 690 and not na(asH)
+    if close > asH and close[1] <= asH and up
+        sig := 1, stopPx := close - 1.5 * atr14
+    else if close < asL and close[1] >= asL and not up
+        sig := -1, stopPx := close + 1.5 * atr14
+if sig == 0 and f3 and adx > 20 and mi >= 120 and mi < 300 and not na(vorH)
+    if close > vorH and close[1] <= vorH
+        sig := 1, stopPx := close - 1.5 * atr14
+    else if close < vorL and close[1] >= vorL
+        sig := -1, stopPx := close + 1.5 * atr14
+
+// ---------------------------------------------------------------- Auftraege + TradersPost
+symB = whTicker != "" ? whTicker : syminfo.ticker
+px(float x) => str.tostring(math.round_to_mintick(x))
+jsonEin(int d, float sl, float tp, int q) =>
+    '{"ticker":"' + symB + '","action":"' + (d > 0 ? "buy" : "sell") + '","quantity":' + str.tostring(q) + ',"orderType":"market","sentiment":"' +
+      (d > 0 ? "bullish" : "bearish") + '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '},"takeProfit":{"limitPrice":' + px(tp) + '}}'
+flatJetzt = mi >= 16 * 60 + 50 and mi < 18 * 60
+erlaubt = strategy.position_size == 0 and tagR > -tagStopR and not flatJetzt and mi < 16 * 60 + 35
+if sig != 0 and erlaubt
+    risikoPkt = math.abs(close - stopPx)
+    q = math.min(maxKt, math.max(1, math.floor(risikoUsd / (risikoPkt * punktwert))))
+    if q * risikoPkt * punktwert <= 1.5 * risikoUsd
+        tp = close + sig * rr * risikoPkt
+        letzteR := q * risikoPkt * punktwert
+        strategy.entry(sig > 0 ? "L" : "S", sig > 0 ? strategy.long : strategy.short, qty = q, alert_message = jsonEin(sig, stopPx, tp, q))
+        strategy.exit(sig > 0 ? "xL" : "xS", from_entry = sig > 0 ? "L" : "S", stop = stopPx, limit = tp, alert_message = "")
+if flatJetzt and strategy.position_size != 0
+    strategy.close_all(comment = "flat 16:50", alert_message = '{"ticker":"' + symB + '","action":"exit"}')
+
+plotshape(sig == 1 and erlaubt, "Long", shape.triangleup, location.belowbar, color.new(color.lime, 0), size = size.tiny)
+plotshape(sig == -1 and erlaubt, "Short", shape.triangledown, location.abovebar, color.new(color.red, 0), size = size.tiny)
+plot(ema200, "EMA200", color.new(color.gray, 40))

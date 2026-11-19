@@ -28,7 +28,8 @@ ALLOW_REAL_ACCOUNT = False
 # Bot beim Start mit einer Warnung — Namen ggf. im MT5-Marktfenster
 # nachschlagen und hier anpassen.
 MARKETS = {
-    "XAUUSD": "M15",   # Gold-Kern laeuft nur auf Gold M15 (Symbolname brokerabhaengig, z. B. "XAUUSD" oder "GOLD")
+    "XAUUSD": "M15",   # Gold-Kern auf Gold M15 (Symbolname brokerabhaengig, z. B. "XAUUSD" oder "GOLD")
+    # "XAGUSD": "M15", # optional Silber: gleiche Regeln unveraendert im Tick-Jahr PF 1,47 (r500) - erst nach Gold-Demo zuschalten
 }
 
 # ----------------------------------------------------------------------
