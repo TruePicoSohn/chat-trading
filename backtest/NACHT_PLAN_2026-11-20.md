@@ -106,3 +106,12 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   => Engpass ist die Haeufigkeit (2-3 Trades/Woche): woechentliche Auszahlungen sind mit diesem Kern nicht erreichbar.
 - Naechstes: r505 ECHTER Aussertest: HistData-TICKS (Bid/Ask, keine Minuten!) Gold 2023-01..2025-11 laden (vor den Binance-Daten, nie benutzt)
   und Gold-Kern v1/v2 + Nachbarschaft unveraendert darauf testen.
+- 23:24 Berlin: r505 ECHTER AUSSERTEST auf HistData-TICKS Gold (Bid/Ask, ms; 2023-01..2025-11, vor allen bisher benutzten Daten;
+  Zeitstempel NY-Ortszeit geprueft: Tagespause 17-18 Uhr auch im Sommer; Median-Spread 2023 0,33 $, 2024 0,35-0,44 $, 2025 0,51-0,70 $):
+  Gold-Kern v1: PF 0,88 (2023 0,69 / 2024 1,03 / 2025 0,96), Kosten 0,60: 0,81.
+  Gold-Kern v2: PF 0,99 (2023 0,84 / 2024 1,07 / 2025 1,05), Kosten 0,60: 0,91.
+  Nachbarschaft: MSS Asien 2023 0 % PF>1, 2024 87 %, 2025 40 %; AsienRange 16/58/71 %; Vortag 1/37/81 %.
+  => DER GOLD-KERN-VORTEIL HAELT AUSSERHALB VON 2026 NICHT. Er war Marktphase (Edelmetall-Rallye 2026) bzw. Auswahl-Glueck.
+     Passt zum ehrlichen Walk-Forward (PF ~1,06). Empfehlung: NICHT echt handeln; hoechstens Demo.
+- Naechstes: r506 mit 4 Jahren Gold-Ticks neu suchen: alle 4.017 Varianten (wie r493) auf 2023/2024/2025 erzeugen;
+  Lernen 2023-2024, Pruefen 2025, Test 2026 (Binance). Nur Familien, die in JEDEM Jahr PF>1 haben, zaehlen.
