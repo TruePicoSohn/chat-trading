@@ -132,3 +132,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
     Swap-Annahme 0,02 %/Nacht: PF 1,31. ABER: Vorteil fast nur Long (Long PF 1,76, Short 0,90) in einem Gold-Bullenmarkt 2023-26
     -> teils "Gold steigt"-Effekt; 47 % der Trades ueber 17 Uhr NY gehalten -> so NICHT MFFU-tauglich (kein Uebernacht).
 - Lade GBPUSD/USDJPY-Ticks, um Davids volle Original-Konfiguration (EUR/GBP/JPY H1 + Gold H4) zu pruefen.
+- 23:47 Berlin: r509 David-Logik auf Gold 4 Jahre (Vektor-Nachbau, 1.782 Nachbarn: TF 30/60/120/240, RSI, ATR-Stop, RR, Puffer, Absicherung, EMA):
+  Basis H1 im Nachbau: 2023 PF 0,87 / 2024 1,35 / 2025 1,32 / 2026 1,42 (Bot-Original 2023 1,12 -> Ergebnis haengt an Details der Umsetzung).
+  Long PF 1,88/1,58/1,36/2,31, Short 0,34/1,00/1,20/0,95. KONTROLLE zufaellige Long-Einstiege im Aufwaertstrend: PF 1,13/1,32/1,51/0,89.
+  Nachbarn PF>1 in allen 4 Jahren nur 12 %; Median-PF je Jahr ~0,96-1,30. => David-H1-Gold ist ueberwiegend "Gold steigt" (Beta), keine stabile Kante.
