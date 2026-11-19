@@ -5,8 +5,8 @@ aus Marktanalyse), Ziel **jede Woche eine Auszahlung**. Zwei Richtungen: **MFFU 
 Nicht stoppen; jede Stunde weckt eine Routine die Sitzung. Ab 05:00 UTC: Morgenbericht schreiben, Routine abschalten.
 
 ## Regeln (Standard des Nutzers)
+- **NUR TICKDATEN** (Nutzer 19.11. 22:20): keine HistData-/Minuten-Tests. Mehrjahres-Pruefung entfaellt -> bei jedem Ergebnis Hinweis "nur ~1 Jahr".
 - Echte Ticks (Binance, ~12/2025-11/2026): Gold XAU, Silber XAG, Platin XPT, EUR/USDT, BTC; 1-s-Raster `daten/hf/<A>_1s.parquet` (r469, neu bauen falls weg).
-- Mehrjahres-Gegenprobe: HistData 1-Min 2018-2026 `daten/histdata/{XAUUSD,NSXUSD,EURUSD}.parquet` (nacht/histdata_laden2.py).
 - Lernen 2/3 / Test 1/3, Zufallskontrolle (Richtung), danach Walk-Forward + Permutation; PF > 1; Kosten konservativ.
 - Keine selbst-findenden pgrep/pkill (PID-basiert), Speicher: grosse Laeufe nacheinander.
 - Commit-Footer: Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com> / Claude-Session: https://claude.ai/code/session_013DmwdFTrkYuff9tK3M4yhY; push nur auf claude/pensive-gauss-geekvj.
@@ -34,7 +34,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 5. [ ] r486: MFFU-Builder-Simulation (Eval + Funded-Zyklen 48 h) fuer das Portfolio und fuer bekannte MNQ-Strategien (Sitzungsplan-Trades r252_trades.pkl,
        Hochzonen-Dip ueber NSXUSD-Ersatz) -> Wochen mit Auszahlung, Kosten der Evals, Netto/Monat.
 6. [ ] r487: Vantage-300-EUR-Simulation (Mindestlot, Risiko je Trade, woechentliche Entnahme, Ruin-Wahrscheinlichkeit).
-7. [ ] r488: Mehrjahres-Gegenprobe der besten Kandidaten auf HistData 2018-2026.
+7. [-] r488 entfaellt (Nutzer: nur Tickdaten). Stattdessen: Stabilitaet je Monat/Quartal und Halbjahr innerhalb der Tickdaten.
 8. [ ] Morgenbericht (Deutsch) + Lernprotokoll + Commit/Push.
 
 ## Fortschritts-Log
@@ -43,4 +43,4 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Gold MSS Asien+Trend 96 % (Median 1,42); Silber FVG+Trend 92 % (1,24, n~140); Silber VI 100 % (n 30); Sweep+MSS 54 %, EUR FVG LC 25 % -> raus.
 - ACHTUNG: r252_trades.pkl (Sitzungsplan) ging beim Container-Neustart verloren (*.pkl gitignored) -> Trade-Listen ab jetzt als CSV committen.
   r486 MFFU-Simulator fertig (nacht/r486_mffu_builder.py), braucht Trade-Listen (Sitzungsplan ggf. mit NSXUSD-Ersatz neu erzeugen).
-- Als naechstes: r488 Mehrjahres-Gegenprobe Gold FVG/MSS Asien+Trend auf HistData 2018-2026 (vorgezogen, wichtigste Pruefung).
+- 22:20 Berlin: Nutzer: nur Tickdaten -> r488 (HistData) gestrichen. Weiter mit r483 (Indikatoren) auf Ticks.
