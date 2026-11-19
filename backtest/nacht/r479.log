@@ -1,0 +1,34 @@
+60 202602 fertig
+60 202603 fertig
+60 202604 fertig
+60 202605 fertig
+60 202606 fertig
+60 202607 fertig
+60 202608 fertig
+60 202609 fertig
+60 202610 fertig
+60 202611 fertig
+
+=== h = 60 s (Walk-Forward 202602..202611, Kosten 0,25 $ je Trade) ===
+         Trades  brutto_je_Trade_$  netto_gesamt_$ Monate_netto_plus
+quantil                                                             
+0.0005     9065              0.130        -1086.47              2/10
+0.0020    25401              0.060        -4823.64              1/10
+0.0100    75093              0.032       -16358.78              0/10
+300 202602 fertig
+300 202603 fertig
+300 202604 fertig
+300 202605 fertig
+300 202606 fertig
+300 202607 fertig
+300 202608 fertig
+300 202609 fertig
+300 202610 fertig
+300 202611 fertig
+
+=== h = 300 s (Walk-Forward 202602..202611, Kosten 0,25 $ je Trade) ===
+         Trades  brutto_je_Trade_$  netto_gesamt_$ Monate_netto_plus
+quantil                                                             
+0.0005     3700              0.046         -756.52              3/10
+0.0020     8897              0.047        -1805.85              2/10
+0.0100    19968              0.053        -3942.50              1/10

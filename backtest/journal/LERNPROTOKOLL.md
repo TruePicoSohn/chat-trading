@@ -1153,3 +1153,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - EUR "Umkehr nach Bewegung" besteht bei 1/4 der Kosten (72 vs 0) = Bid-Ask-Bounce (84 % der Kursschritte kehren um, Tick = Spread) -> Messartefakt der Trade-Preise.
   → **Lektion 155: Auf 10 s - 5 min gibt es echte Mikrostruktur (Orderbuch-Ungleichgewicht, Kurzfrist-Momentum), aber sie ist 2-5x kleiner als Retail-Kosten.
   Hochfrequenz lohnt nur mit Kosten nahe Null (Maker-Rabatte, institutionell). Bestaetigt Lektion 97/230/434. Trade-Preise auf duennen Paaren immer auf Bounce pruefen.**
+- Nachtrag r478-r480: Gold laeuft Silber (~1 s) und Platin (1-3 s) voraus (Korrelation 0,06 bzw. 0,11 bei 1 s Verzoegerung, stabil), Handel im Nachlaeufer
+  aber nur 15-23 % der Kosten. ML (Gradient Boosting, monatlicher Walk-Forward, alle Merkmale + Silber/Platin + Uhrzeit): brutto 0,03-0,13 $ je Trade, 0-3/10 Monate netto plus.
+  Orderbuch-Ungleichgewicht Stufe 1 (staerkste 1-5 %, 30-120 s): brutto 0,12-0,15 $ je Trade, an 10-11 von 11 Tagen positiv = stabilster Effekt;
+  Gewinnschwelle bei ~0,13-0,15 $ Kosten je Runde (CFD real ~0,16-0,25 $). Nur mit Kosten <= 0,10 $ und schneller Ausfuehrung denkbar (ca. 500 Signale/Tag, nur 11 Tage Belege).

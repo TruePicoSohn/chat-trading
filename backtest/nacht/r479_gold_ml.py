@@ -5,13 +5,17 @@ import sys, numpy as np, pandas as pd
 from sklearn.ensemble import HistGradientBoostingRegressor
 sys.path.insert(0, "nacht")
 from r470_hf_signale import raster, merkmale, nicht_ueberlappend
+import gc
 s0, c, hi, lo, vb, vs, mb, ms, luecke = raster("XAU"); f = merkmale(c, hi, lo, vb, vs, mb, ms); n = len(c)
+f = {k: v.astype(np.float32) for k, v in f.items()}; del hi, lo, vb, vs, mb, ms; gc.collect()   # Speicher sparen
 for ref in ("XAG", "XPT"):
     s0r, cr, *_r, lr = raster(ref); x = np.full(n, np.nan); j = np.arange(n) + s0 - s0r; ok = (j >= 5) & (j < len(cr))
-    x[ok] = np.log(cr[j[ok]]) - np.log(cr[j[ok] - 5]); f[f"{ref}_Ret_5s"] = x
+    x[ok] = np.log(cr[j[ok]]) - np.log(cr[j[ok] - 5]); f[f"{ref}_Ret_5s"] = x.astype(np.float32); del cr, _r, lr, x, j, ok; gc.collect()
 ny = pd.to_datetime(np.arange(n) + s0, unit="s", utc=True).tz_convert("America/New_York")
-f["Stunde"] = (ny.hour.to_numpy() + ny.minute.to_numpy() / 60.0); monat = ny.strftime("%Y-%m").to_numpy()
-X = np.column_stack([f[k] for k in f]).astype(np.float32); namen = list(f)
+f["Stunde"] = (ny.hour.to_numpy() + ny.minute.to_numpy() / 60.0).astype(np.float32); monat = (ny.year.to_numpy() * 100 + ny.month.to_numpy()).astype(np.int32); del ny; gc.collect()
+namen = list(f); X = np.empty((n, len(namen)), np.float32)
+for i, k in enumerate(namen): X[:, i] = f[k]
+del f; gc.collect()
 for h in (60, 300):
     y = np.full(n, np.nan); y[: n - h - 2] = c[1 + h: n - 1] - c[1: n - h - 1]; y[luecke] = np.nan
     gueltig = np.isfinite(y) & ~luecke; monate = sorted(set(monat)); ergebnis = []
