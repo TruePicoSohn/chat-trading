@@ -26,7 +26,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Nur ~1 Trade/Woche je Variante, Wochen im Plus 30-56 % -> fuer woechentliche Auszahlung Portfolio noetig.
 
 ## Offen (der Reihe nach)
-1. [ ] r482: Kandidaten aus r481 robust? Nachbarschaft (Stop-Puffer, Pivot-Laenge 3/5/7, Gueltigkeit), Walk-Forward je Monat, Zufall 200x.
+1. [x] r482: Kandidaten aus r481 robust? Nachbarschaft (Stop-Puffer, Pivot-Laenge 3/5/7, Gueltigkeit), Walk-Forward je Monat, Zufall 200x.
 2. [ ] r483: Bekannte Indikatoren als Filter/Einstieg (RSI, MACD, Bollinger, Supertrend, ADX, VWAP, Donchian, EMA-Kreuz, Sitzungs-ORB, Asien-Range,
        Vortageshoch/-tief) auf Ticks, gleiche Pruefung.
 3. [ ] r484: Echte "Malaysian SnR" (A-/V-Level aus Schlusskursen an Wendepunkten, Gap-Level, frische/unberuehrte Level) als Key-Level: Abpraller/Bruch.
@@ -39,3 +39,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 
 ## Fortschritts-Log
 - 21:57 Berlin: Plan angelegt, r481 fertig.
+- 22:15 Berlin: r482 Robustheit: Gold FVG-Ruecklauf Asien+Trend 100 % der 216 Nachbarn PF>1 (Median 1,89), 10/12 Monate plus, p 0,005;
+  Gold MSS Asien+Trend 96 % (Median 1,42); Silber FVG+Trend 92 % (1,24, n~140); Silber VI 100 % (n 30); Sweep+MSS 54 %, EUR FVG LC 25 % -> raus.
+- ACHTUNG: r252_trades.pkl (Sitzungsplan) ging beim Container-Neustart verloren (*.pkl gitignored) -> Trade-Listen ab jetzt als CSV committen.
+  r486 MFFU-Simulator fertig (nacht/r486_mffu_builder.py), braucht Trade-Listen (Sitzungsplan ggf. mit NSXUSD-Ersatz neu erzeugen).
+- Als naechstes: r488 Mehrjahres-Gegenprobe Gold FVG/MSS Asien+Trend auf HistData 2018-2026 (vorgezogen, wichtigste Pruefung).

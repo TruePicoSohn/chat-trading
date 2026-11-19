@@ -1,0 +1,14 @@
+XAU MSS Asien fertig
+XAU FVG-Ruecklauf Asien fertig
+XAU Sweep+MSS Asien fertig
+XAG VI-Ruecklauf alle fertig
+XAG FVG-Ruecklauf alle fertig
+EUR FVG-Ruecklauf LondonClose fertig
+
+Nachbarschaft je Kandidat: Anteil Varianten mit PF > 1 | Median PF | Kernvariante (15m, Pivot 5, Puffer 0,5) je RR mit p_zufall:
+EUR FVG-Ruecklauf LondonClose Trend=False: 234 Var., PF>1: 25%, Median 0.83 || 1R PF 0.68 n 33 p 0.090 Mon+ 5/12 | 2R PF 0.66 n 33 p 0.159 Mon+ 4/12 | 3R PF 0.68 n 33 p 0.179 Mon+ 4/12
+XAG FVG-Ruecklauf alle Trend=True: 243 Var., PF>1: 92%, Median 1.24 || 1R PF 1.19 n 145 p 0.005 Mon+ 6/11 | 2R PF 1.36 n 140 p 0.005 Mon+ 7/11 | 3R PF 1.37 n 137 p 0.005 Mon+ 6/11
+XAG VI-Ruecklauf alle Trend=False: 207 Var., PF>1: 100%, Median 1.41 || 1R PF 1.70 n 30 p 0.005 Mon+ 8/11 | 2R PF 1.45 n 30 p 0.005 Mon+ 5/11 | 3R PF 1.73 n 30 p 0.005 Mon+ 4/11
+XAU FVG-Ruecklauf Asien Trend=True: 216 Var., PF>1: 100%, Median 1.89 || 1R PF 1.74 n 41 p 0.005 Mon+ 10/12 | 2R PF 2.40 n 40 p 0.005 Mon+ 10/12 | 3R PF 2.00 n 39 p 0.005 Mon+ 7/12
+XAU MSS Asien Trend=True: 81 Var., PF>1: 96%, Median 1.42 || 1R PF 1.88 n 58 p 0.015 Mon+ 9/12 | 2R PF 1.69 n 58 p 0.050 Mon+ 8/12 | 3R PF 2.06 n 58 p 0.015 Mon+ 7/12
+XAU Sweep+MSS Asien Trend=True: 72 Var., PF>1: 54%, Median 1.04 || 1R PF 1.83 n 32 p 0.045 Mon+ 7/10 | 2R PF 1.02 n 32 p 0.129 Mon+ 4/10 | 3R PF 1.35 n 32 p 0.055 Mon+ 4/10
