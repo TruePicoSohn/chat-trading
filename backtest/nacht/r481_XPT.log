@@ -1,0 +1,6 @@
+XPT 5 fertig
+XPT 15 fertig
+XPT: 300 Varianten | PF Lernen>1,1 UND Test>1,1 UND p<=0,05: 0 | Median PF 0.71
+Empty DataFrame
+Columns: [asset, tf, einstieg, killzone, trend, rr, n, je_Woche, WR, PF, PF_L, PF_T, R_Summe, Wochen_plus, p_zufall]
+Index: []

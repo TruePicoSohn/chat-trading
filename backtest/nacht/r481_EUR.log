@@ -1,0 +1,7 @@
+EUR 5 fertig
+EUR 15 fertig
+EUR: 239 Varianten | PF Lernen>1,1 UND Test>1,1 UND p<=0,05: 3 | Median PF 0.60
+asset  tf      einstieg    killzone  trend  rr  n  je_Woche   WR   PF  PF_L  PF_T  R_Summe  Wochen_plus  p_zufall
+  EUR   5 FVG-Ruecklauf LondonClose  False 3.0 55       1.1 0.55 1.47  1.29  1.82    10.39         0.44      0.03
+  EUR   5 FVG-Ruecklauf LondonClose   True 3.0 40       0.8 0.55 1.54  1.63  1.43     7.13         0.36      0.03
+  EUR   5 FVG-Ruecklauf LondonClose  False 2.0 55       1.1 0.56 1.41  1.42  1.40     8.35         0.46      0.03
