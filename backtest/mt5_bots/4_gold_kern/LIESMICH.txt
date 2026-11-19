@@ -1,0 +1,13 @@
+GOLD-KERN (MT5, nur DEMO) - Ergebnis der Nachtforschung 19./20.11.2026
+=====================================================================
+Was: drei Gold-Muster auf M15 (XAUUSD), Signale 1:1 wie im Tick-Backtest (Abgleich r498: 58/58, 94/94, 43/43 Signale identisch):
+  1) MSS Asien + Trend      (20:00-24:00 New York, nur in Richtung EMA200, Stop am letzten Swing)
+  2) Asien-Range in NY      (Ausbruch aus Hoch/Tief 20-24 Uhr, 07:00-11:30 NY, Trend + ADX>20, Stop 1,5 ATR)
+  3) Vortag London          (Ausbruch Vortageshoch/-tief 02:00-05:00 NY, ADX>20, Stop 1,5 ATR)
+Bot-Geruest: David-V2 (bot.py unveraendert), Ziel 2R, Risiko 0,5 % je Trade, Tageslimit -1 % (~ -2R), max. 3 Positionen.
+
+EHRLICH: Im Tick-Jahr 12/2025-11/2026 parametergemittelt PF ~1,2; im ehrlichen Walk-Forward (Auswahl nur aus Vormonaten) nur PF ~1,06.
+Der Vorteil ist unsicher -> mindestens 6-8 Wochen auf DEMO laufen lassen und Ergebnis mit dem Backtest vergleichen, bevor echtes Geld.
+
+Start: MetaTrader 5 laufen lassen (Algo-Handel an), dann start_bot.bat. Serverzeit = New York + 7 h angenommen (Vantage GMT+2/+3);
+falls anders: SERVER_MINUS_NY_H in strategy.py anpassen. Symbolname ggf. in config.py (MARKETS) anpassen.
