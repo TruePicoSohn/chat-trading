@@ -1,0 +1,35 @@
+XAU MSS Asien fertig
+XAU FVG-Ruecklauf Asien fertig
+XAU Sweep+MSS Asien fertig
+XAG VI-Ruecklauf alle fertig
+XAG FVG-Ruecklauf alle fertig
+EUR FVG-Ruecklauf LondonClose fertig
+
+Nachbarschaft je Kandidat: Anteil Varianten mit PF > 1 | Median PF | Kernvariante (15m, Pivot 5, Puffer 0,5) je RR mit p_zufall:
+EUR FVG-Ruecklauf LondonClose Trend=False: 234 Var., PF>1: 25%, Median 0.83 || 1R PF 0.68 n 33 p 0.090 Mon+ 5/12 | 2R PF 0.66 n 33 p 0.159 Mon+ 4/12 | 3R PF 0.68 n 33 p 0.179 Mon+ 4/12
+XAG FVG-Ruecklauf alle Trend=True: 243 Var., PF>1: 92%, Median 1.24 || 1R PF 1.19 n 145 p 0.005 Mon+ 6/11 | 2R PF 1.36 n 140 p 0.005 Mon+ 7/11 | 3R PF 1.37 n 137 p 0.005 Mon+ 6/11
+XAG VI-Ruecklauf alle Trend=False: 207 Var., PF>1: 100%, Median 1.41 || 1R PF 1.70 n 30 p 0.005 Mon+ 8/11 | 2R PF 1.45 n 30 p 0.005 Mon+ 5/11 | 3R PF 1.73 n 30 p 0.005 Mon+ 4/11
+XAU FVG-Ruecklauf Asien Trend=True: 216 Var., PF>1: 100%, Median 1.89 || 1R PF 1.74 n 41 p 0.005 Mon+ 10/12 | 2R PF 2.40 n 40 p 0.005 Mon+ 10/12 | 3R PF 2.00 n 39 p 0.005 Mon+ 7/12
+XAU MSS Asien Trend=True: 81 Var., PF>1: 96%, Median 1.42 || 1R PF 1.88 n 58 p 0.015 Mon+ 9/12 | 2R PF 1.69 n 58 p 0.050 Mon+ 8/12 | 3R PF 2.06 n 58 p 0.015 Mon+ 7/12
+XAU Sweep+MSS Asien Trend=True: 72 Var., PF>1: 54%, Median 1.04 || 1R PF 1.83 n 32 p 0.045 Mon+ 7/10 | 2R PF 1.02 n 32 p 0.129 Mon+ 4/10 | 3R PF 1.35 n 32 p 0.055 Mon+ 4/10
+Gold FVG Asien+Trend 2R: 40 Trades, PF 2.40, WR 52%, +22.5 R
+Gold MSS Asien+Trend 1R: 58 Trades, PF 1.88, WR 64%, +17.0 R
+Gold AsienRange in NY +Trend+ADX 2R: 84 Trades, PF 2.09, WR 55%, +40.5 R
+Gold Vortag LondonOpen +ADX 1R: 36 Trades, PF 2.47, WR 72%, +15.1 R
+Gold EMA9/21 Asien +ADX 3R: 83 Trades, PF 2.24, WR 47%, +55.9 R
+Gold BB-Umkehr NY +Trend+ADX 2R: 65 Trades, PF 2.05, WR 54%, +29.9 R
+Silber FVG +Trend 2R: 140 Trades, PF 1.36, WR 49%, +19.9 R
+Silber VI 1R: 30 Trades, PF 1.70, WR 67%, +7.0 R
+
+PORTFOLIO: 536 Trades (10.9/Woche), PF 1.94, +207.9 R, Wochen im Plus 73% (36/49), Monate im Plus 12/12, max. Rueckgang 11.4 R, schlechteste Woche -5.9 R
+Korrelation der Strategien (Wochen-R):
+strategie                            Gold AsienRange in NY +Trend+ADX 2R  Gold BB-Umkehr NY +Trend+ADX 2R  Gold EMA9/21 Asien +ADX 3R  Gold FVG Asien+Trend 2R  Gold MSS Asien+Trend 1R  Gold Vortag LondonOpen +ADX 1R  Silber FVG +Trend 2R  Silber VI 1R
+strategie                                                                                                                                                                                                                                                  
+Gold AsienRange in NY +Trend+ADX 2R                                 1.00                            -0.03                       -0.12                    -0.06                     0.19                           -0.07                  0.23          0.04
+Gold BB-Umkehr NY +Trend+ADX 2R                                    -0.03                             1.00                        0.32                     0.05                     0.05                            0.07                  0.04         -0.16
+Gold EMA9/21 Asien +ADX 3R                                         -0.12                             0.32                        1.00                     0.18                     0.33                            0.05                 -0.08         -0.12
+Gold FVG Asien+Trend 2R                                            -0.06                             0.05                        0.18                     1.00                     0.39                            0.33                  0.02          0.18
+Gold MSS Asien+Trend 1R                                             0.19                             0.05                        0.33                     0.39                     1.00                            0.29                  0.29          0.23
+Gold Vortag LondonOpen +ADX 1R                                     -0.07                             0.07                        0.05                     0.33                     0.29                            1.00                  0.04          0.10
+Silber FVG +Trend 2R                                                0.23                             0.04                       -0.08                     0.02                     0.29                            0.04                  1.00          0.24
+Silber VI 1R                                                        0.04                            -0.16                       -0.12                     0.18                     0.23                            0.10                  0.24          1.00

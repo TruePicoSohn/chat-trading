@@ -27,13 +27,13 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 
 ## Offen (der Reihe nach)
 1. [x] r482: Kandidaten aus r481 robust? Nachbarschaft (Stop-Puffer, Pivot-Laenge 3/5/7, Gueltigkeit), Walk-Forward je Monat, Zufall 200x.
-2. [ ] r483: Bekannte Indikatoren als Filter/Einstieg (RSI, MACD, Bollinger, Supertrend, ADX, VWAP, Donchian, EMA-Kreuz, Sitzungs-ORB, Asien-Range,
+2. [x] r483: Bekannte Indikatoren als Filter/Einstieg (RSI, MACD, Bollinger, Supertrend, ADX, VWAP, Donchian, EMA-Kreuz, Sitzungs-ORB, Asien-Range,
        Vortageshoch/-tief) auf Ticks, gleiche Pruefung.
 3. [ ] r484: Echte "Malaysian SnR" (A-/V-Level aus Schlusskursen an Wendepunkten, Gap-Level, frische/unberuehrte Level) als Key-Level: Abpraller/Bruch.
-4. [ ] r485: Portfolio aus den robusten Bausteinen ueber alle Maerkte -> Trades/Woche, Anteil Wochen im Plus.
-5. [ ] r486: MFFU-Builder-Simulation (Eval + Funded-Zyklen 48 h) fuer das Portfolio und fuer bekannte MNQ-Strategien (Sitzungsplan-Trades r252_trades.pkl,
+4. [x] r485: Portfolio aus den robusten Bausteinen ueber alle Maerkte -> Trades/Woche, Anteil Wochen im Plus.
+5. [x] r486: MFFU-Builder-Simulation (Eval + Funded-Zyklen 48 h) fuer das Portfolio und fuer bekannte MNQ-Strategien (Sitzungsplan-Trades r252_trades.pkl,
        Hochzonen-Dip ueber NSXUSD-Ersatz) -> Wochen mit Auszahlung, Kosten der Evals, Netto/Monat.
-6. [ ] r487: Vantage-300-EUR-Simulation (Mindestlot, Risiko je Trade, woechentliche Entnahme, Ruin-Wahrscheinlichkeit).
+6. [x] r487: Vantage-300-EUR-Simulation (Mindestlot, Risiko je Trade, woechentliche Entnahme, Ruin-Wahrscheinlichkeit).
 7. [-] r488 entfaellt (Nutzer: nur Tickdaten). Stattdessen: Stabilitaet je Monat/Quartal und Halbjahr innerhalb der Tickdaten.
 8. [ ] Morgenbericht (Deutsch) + Lernprotokoll + Commit/Push.
 
@@ -44,3 +44,11 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - ACHTUNG: r252_trades.pkl (Sitzungsplan) ging beim Container-Neustart verloren (*.pkl gitignored) -> Trade-Listen ab jetzt als CSV committen.
   r486 MFFU-Simulator fertig (nacht/r486_mffu_builder.py), braucht Trade-Listen (Sitzungsplan ggf. mit NSXUSD-Ersatz neu erzeugen).
 - 22:20 Berlin: Nutzer: nur Tickdaten -> r488 (HistData) gestrichen. Weiter mit r483 (Indikatoren) auf Ticks.
+- 23:40 Berlin: r483 Indikatoren auf Ticks: Gold 49/1.086 bestanden (AsienRange in NY, Vortag LondonOpen, EMA9/21 Asien, BB-Umkehr NY, Supertrend).
+- r485 Portfolio 8 Kandidaten (Gold+Silber): im Auswahljahr PF 1,94, 11 Trades/Woche, 73 % Wochen plus (OPTIMISTISCH, gleiche Daten).
+- r486/487 Konten im Auswahljahr: MFFU 250 $ ~2.000 $/Monat, Wochen mit Auszahlung 29 %; Vantage 300 EUR: Mindestlot 0,01 => 4-6 % echtes Risiko.
+- r489 EHRLICH (Auswahl nur Lernteil, Test ab 28.07.2026 unberuehrt): Lernteil-Selektion -> Test: alle Maerkte Median PF 0,99 (Gold 1,18, 65 % > 1).
+  Portfolio 10 Kandidaten im Test: PF 1,38, +38,8 R, 59 % Wochen plus, ABER max. Rueckgang 25,6 R (Lernteil 6,6 R).
+  MFFU im Test: Auszahlungen Median 0, netto leicht negativ (Evals); Vantage 300 EUR im Test: RUIN (Mindestlot, Rueckgang).
+- Naechstes: (a) r484 Malaysian SnR, (b) r490 Rueckgang-Begrenzung (Tagesstopp, max. gleichzeitige Positionen, nur Gold-Kern) im Testteil,
+  (c) Vantage-Variante mit Cent-Konto/kleineren Lots pruefen (0,01 Lot = 1 oz zu gross fuer 300 EUR).

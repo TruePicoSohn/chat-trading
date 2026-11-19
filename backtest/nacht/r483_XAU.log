@@ -1,0 +1,24 @@
+XAU 5 fertig
+XAU 15 fertig
+XAU: 1086 Varianten | bestanden: 49 | Median PF 0.97
+asset  tf      einstieg         kz  trend   adx  rr   n  je_Woche   WR   PF  PF_L  PF_T     R  Wochen_plus  p_zufall
+  XAU  15        Vortag LondonOpen  False  True 1.0  36      0.82 0.72 2.47  3.61  1.32 15.12         0.41      0.01
+  XAU  15        Vortag LondonOpen   True  True 1.0  36      0.82 0.72 2.47  3.61  1.32 15.12         0.41      0.02
+  XAU  15       EMA9/21      Asien  False  True 3.0  83      1.80 0.47 2.24  1.83  3.21 55.92         0.46      0.03
+  XAU  15    AsienRange         NY   True  True 2.0  84      1.71 0.55 2.09  2.26  1.81 40.53         0.59      0.02
+  XAU  15     BB-Umkehr         NY   True  True 3.0  65      1.41 0.49 2.09  1.48  3.84 34.37         0.50      0.01
+  XAU  15     BB-Umkehr         NY   True  True 2.0  65      1.41 0.54 2.05  1.51  3.66 29.89         0.52      0.01
+  XAU  15       EMA9/21      Asien  False  True 2.0  83      1.80 0.51 1.92  1.79  2.21 38.84         0.50      0.02
+  XAU  15    AsienRange         NY   True  True 3.0  81      1.65 0.46 1.87  1.84  1.92 37.37         0.51      0.01
+  XAU  15    AsienRange         NY   True  True 1.0  87      1.78 0.67 1.87  2.06  1.55 25.79         0.55      0.02
+  XAU  15    Supertrend         NY   True  True 1.0  44      0.96 0.64 1.83  2.01  1.51 12.05         0.39      0.02
+  XAU  15    Supertrend      Asien  False  True 3.0  74      1.61 0.41 1.71  1.46  2.26 32.27         0.39      0.02
+  XAU   5        Vortag LondonOpen  False False 2.0  69      1.50 0.48 1.70  2.04  1.18 26.68         0.50      0.02
+  XAU   5        Vortag LondonOpen   True False 2.0  67      1.46 0.48 1.70  2.05  1.18 25.77         0.48      0.01
+  XAU  15     BB-Umkehr LondonOpen   True False 1.0  47      1.00 0.64 1.66  1.99  1.21 11.63         0.34      0.05
+  XAU  15    AsienRange         NY  False  True 2.0 111      2.27 0.49 1.66  1.79  1.44 36.33         0.49      0.02
+  XAU   5        Vortag LondonOpen   True False 1.0  70      1.52 0.64 1.63  1.71  1.49 16.63         0.46      0.04
+  XAU   5        Vortag LondonOpen  False False 1.0  72      1.57 0.64 1.61  1.67  1.49 16.54         0.46      0.05
+  XAU   5 RSI-Ruecklauf         NY   True False 3.0  92      1.84 0.37 1.58  1.49  1.76 35.20         0.44      0.01
+  XAU  15    Supertrend      Asien  False  True 2.0  74      1.61 0.46 1.57  1.47  1.76 23.28         0.41      0.04
+  XAU   5 RSI-Ruecklauf         NY   True  True 3.0  78      1.56 0.37 1.57  1.48  1.75 28.98         0.40      0.02

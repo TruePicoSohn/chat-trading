@@ -1,0 +1,6 @@
+XPT 5 fertig
+XPT 15 fertig
+XPT: 1086 Varianten | bestanden: 2 | Median PF 0.61
+asset  tf einstieg         kz  trend  adx  rr  n  je_Woche   WR   PF  PF_L  PF_T     R  Wochen_plus  p_zufall
+  XPT  15     MACD LondonOpen  False True 2.0 88      2.15 0.45 1.19  1.13  1.33 11.43         0.54      0.03
+  XPT  15     MACD LondonOpen  False True 3.0 87      2.12 0.34 1.15  1.11  1.25 10.94         0.56      0.05

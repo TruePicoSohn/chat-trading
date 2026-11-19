@@ -1,0 +1,49 @@
+Gewaehlt (nur Lernteil):
+asset art      einstieg    killzone         kz  trend  adx  tf  rr     PF_L
+  XAU ind        Vortag         NaN LondonOpen   True True  15 1.0 3.613836
+  XAU ict FVG-Ruecklauf       Asien        NaN   True  NaN  15 2.0 3.222319
+  XAG ict           BOS LondonClose        NaN   True  NaN   5 2.0 2.480411
+  XAU ict     Sweep+MSS       Asien        NaN   True  NaN  15 1.0 2.419182
+  XAG ict FVG-Ruecklauf       Asien        NaN   True  NaN  15 3.0 2.400549
+  XAU ict           MSS       Asien        NaN   True  NaN  15 3.0 2.285219
+  XAU ind    AsienRange         NaN         NY   True True  15 2.0 2.263496
+  XAU ict           BOS       Asien        NaN   True  NaN  15 2.0 2.185557
+  XAU ict           BOS  LondonOpen        NaN  False  NaN  15 3.0 2.145673
+  XAG ind    AsienRange         NaN LondonOpen   True True  15 2.0 2.063502
+
+LERNTEIL (zur Auswahl benutzt): 313 Trades (9.5/Woche), PF 2.40, +167.2 R, Wochen im Plus 82% (27/33), max. Rueckgang 6.6 R
+                                  n      R    PF
+strategie                                       
+XAG AsienRange LondonOpen T1 2R  31  18.28  2.24
+XAG BOS LondonClose T1 2R        37  14.25  2.29
+XAG FVG-Ruecklauf Asien T1 3R    25  16.04  2.66
+XAU AsienRange NY T1 2R          52  31.86  2.60
+XAU BOS Asien T1 2R              32  19.07  2.57
+XAU BOS LondonOpen T0 3R         33  13.31  1.98
+XAU FVG-Ruecklauf Asien T1 2R    22  14.38  2.89
+XAU MSS Asien T1 3R              36  21.93  2.25
+XAU Sweep+MSS Asien T1 1R        16   5.78  2.14
+XAU Vortag LondonOpen T1 1R      29  12.32  2.50
+
+TESTTEIL (unberuehrt): 196 Trades (11.5/Woche), PF 1.38, +38.8 R, Wochen im Plus 59% (10/17), max. Rueckgang 25.6 R
+                                  n      R    PF
+strategie                                       
+XAG AsienRange LondonOpen T1 2R  21   0.84  1.06
+XAG BOS LondonClose T1 2R        27   5.03  1.58
+XAG FVG-Ruecklauf Asien T1 3R    14  -1.59  0.85
+XAU AsienRange NY T1 2R          32   8.67  1.50
+XAU BOS Asien T1 2R              24  -5.26  0.65
+XAU BOS LondonOpen T0 3R         15   5.90  1.80
+XAU FVG-Ruecklauf Asien T1 2R    18   8.10  1.96
+XAU MSS Asien T1 3R              22  10.72  1.80
+XAU Sweep+MSS Asien T1 1R        16   3.58  1.58
+XAU Vortag LondonOpen T1 1R       7   2.80  2.36
+
+MFFU Builder 50K im Testteil:
+  Risiko 150 $: Starts 8 | Prüfung bestanden+Auszahlung in 0% | Auszahlungen Median 0 | Evals Median 2 | Netto/Monat Median -77 $ (25 % -91 $)
+  Risiko 250 $: Starts 15 | Prüfung bestanden+Auszahlung in 33% | Auszahlungen Median 0 | Evals Median 2 | Netto/Monat Median -76 $ (25 % -114 $)
+  Risiko 400 $: Starts 17 | Prüfung bestanden+Auszahlung in 29% | Auszahlungen Median 0 | Evals Median 5 | Netto/Monat Median -232 $ (25 % -260 $)
+
+Vantage 300 EUR im Testteil (Mindestlot 0,01, Entnahme 50 % des Gewinns jeden Freitag):
+  Risiko 2 %: Ruin True | Endkapital 43 $ | entnommen 879 $ in 6 von 17 Wochen
+  Risiko 5 %: Ruin True | Endkapital 37 $ | entnommen 986 $ in 6 von 17 Wochen
