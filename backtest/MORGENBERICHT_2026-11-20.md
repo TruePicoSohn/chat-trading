@@ -54,9 +54,9 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 | r517 | Haupt-Logik auf Nasdaq H1 | nur Markt-Beta; flat 16:00 ≈ 0 |
 | **r518** | **Gold 2016–2020 nachgeladen** | **Haupt Gold H1 PF 0,89 → ueber 14 Jahre nur PF 1,20, 9/14 Jahre** |
 | r519 | Tages-Trendfolge (SMA/Momentum) Gold 13 J., Nasdaq 9 J. | weniger Rueckgang, aber weniger Ertrag als Kaufen+Halten |
+| r520 | Datenquellen-Pruefung 2026 (HistData vs Binance / CFD vs Future) | gleiche Richtung → Ausfall in anderen Jahren ist echt, kein Daten-Artefakt; Sitzungsplan CFD 2026 PF 1,69 |
 | r521 | Sitzungsplan-Baustein P einzeln, 10 Jahre Nasdaq-Ticks, 96 Nachbarn | 8/10 Jahre plus; ohne Ziel 100 % der Nachbarn mit Gewinn (Zufall 38 %) |
 | r522 | P-Idee auf Gold 14 Jahre | kein Effekt (nur Aktienindex) |
-| r520 | Datenquellen-Pruefung 2026 (HistData vs Binance / CFD vs Future) | gleiche Richtung → Ausfall in anderen Jahren ist echt, kein Daten-Artefakt; Sitzungsplan CFD 2026 PF 1,69 |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
 
@@ -94,7 +94,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 ## Dateien
 
 - Nachtprotokoll mit allen Zahlen: `backtest/NACHT_PLAN_2026-11-20.md`
-- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r518_…`
+- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r523_…`
 - Haupt Gold H1, alle 14 Jahre, Trade für Trade: `backtest/nacht/r518_haupt_gold_h1_14jahre.csv`
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
 - Neue Datenlader: `backtest/nacht/dl_histdata_ticks.py` (HistData-Ticks, kostenlos), `r505_histdata_sekunden.py` (1-s-Balken), `r507_histdata_tickordner.py` (für die MT5-Bot-Tests). Die Tickdaten liegen nur lokal (gitignored) und lassen sich in Minuten neu laden, z. B. `python nacht/dl_histdata_ticks.py xauusd 201301 202511`.
