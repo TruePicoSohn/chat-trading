@@ -1178,4 +1178,5 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   2013-26 +0,18..+0,45 %/Trade, 9-10/14 Jahre plus, Rang 99-100 % gegen Zufallsfenster; ECHTER Aussertest 2009-12 (nie benutzt): +0,35..+0,58 %/Trade,
   4/4 Jahre (k=1), Rang 89-98 %. Mittel = Median (keine Ausreisser). Silber bestaetigt nicht, Indizes schwach; als MFFU-Einzelsitzung schwaecher (Rang 89 %).
   Nur ~12 Trades/Jahr, haelt ueber Nacht -> kleine, aber echte Kante; keine Auszahlungsmaschine.
+  Einschraenkung (r534): 2013-18 (Gold fallend/seitwaerts) schwach (Tag 1 +0,01 %, Rang 73 %) -> auch dieser Effekt ist teils Marktphase.
 - Eigener Fehler: Jahres-Stuecke mit Luecke (Silber 2016-20 fehlt) zusammengefuegt -> ein "Trade" ueber 5 Jahre (+96 %). Bei Luecken immer Spannen pruefen.

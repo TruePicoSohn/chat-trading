@@ -268,3 +268,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - 04:05 Berlin: r534 Gegenprobe "Gold oder Dollar?": EURUSD-Monatswechsel 2023-25 Tag 1 +0,02 % (Rang 66 %), Tag 3 +0,19 % (95 %);
   Gold gleiche Jahre Tag 1 +0,47 % (Rang 99 %) -> Tag-1-Effekt ist ueberwiegend Gold, nicht Dollar-Schwaeche. XAUEUR 2013-26 laedt (Gold in Euro).
   Pine-Skript pine/gold-monatswechsel.pine zum Selbsttest (Jahre vor 2009) erstellt.
+- 05:01 Berlin: r534b XAUEUR (HistData bietet Gold-in-Euro-Ticks nur 2013-2018): Monatswechsel Tag 1-4 +0,02..+0,06 %/Trade, Rang 76-82 %.
+  Gold in Dollar GLEICHE Jahre 2013-18: Tag 1 +0,01 % (Rang 73 %), Tag 2 +0,01 %, Tag 3 +0,12 % (90 %), Tag 4 +0,15 % (92 %).
+  => EINSCHRAENKUNG: Der Gold-Monatswechsel war 2013-18 (Gold fallend/seitwaerts) schwach; stark in 2009-12 und 2019-26 (Gold-Aufwaertsphasen).
+     Also teils ebenfalls Marktphase. Euro-Gegenprobe in diesen Jahren nicht aussagekraeftig (Effekt dort in beiden Waehrungen klein).

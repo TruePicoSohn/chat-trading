@@ -13,6 +13,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 2. **Für Intraday-Handel und MFFU habe ich keine belastbare Kante gefunden.** Alles, was in einem Jahr glänzte, ist auf anderen Jahren eingebrochen.
    Der einzige Fund, der einen echten Außertest bestanden hat, ist der **Gold-Monatswechsel**: kaufen am letzten Handelstag, 1–4 Tage halten.
    - 2013–2026 gefunden, auf 2009–2012 bestätigt.
+   - **Einschränkung:** 2013–2018, als Gold fiel oder seitwärts lief, war er schwach. Stark war er in den Gold-Aufwärtsphasen 2009–12 und 2019–26. Also teils ebenfalls Marktphase.
    - Nur ~12 Trades pro Jahr mit Übernacht-Halten, also keine Auszahlungsmaschine (siehe Nebenfunde unten).
    - **Mein „Gold-Kern“** (ICT-Asien-MSS, Asien-Range, Vortag) kam 2026 auf PF 1,8. Auf Gold-Ticks 2023–2025 kam er nur auf **PF 0,88–0,99**.
    - Der Grund: Ohne Kosten liegt fast jede Gold-Intraday-Variante in jedem Jahr bei PF ≈ 1,00–1,05. 2026 sind die Kosten wegen der hohen Volatilität nur ~0,05 R je Trade, 2023 waren es ~0,22 R. Die günstige Phase hat einen Vorteil vorgetäuscht.
@@ -74,6 +75,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 | r530 | Monatswechsel als Regel (Gold, Nasdaq, S&P) | **Gold: Rang 99–100 % gegen Zufall, 9–10/14 Jahre plus**; Indizes schwach |
 | r531 | Monatswechsel als MFFU-Einzel-Sitzung (Gold) | Sitzung 1/3 plus, Monatsende minus; Rang nur 89 %, 2026 negativ → schwach |
 | **r532** | **Gold 2009–2012 nachgeladen (echter Aussertest)** | **Gold-Monatswechsel bestaetigt (4/4 Jahre, Rang 89–98 %); Haupt-Logik dort ohne Timing (−8 R)** |
+| r534 | Gegenproben Monatswechsel: EURUSD 2023–25, Gold in Euro 2013–18 | Effekt ist Gold, nicht Dollar; aber 2013–18 auch in Gold-USD schwach → phasenabhaengig |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
 
@@ -99,7 +101,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
    Das lohnt sich nur mit kleiner Hebelung und viel Geduld. Wöchentliche Auszahlungen sind auch damit nicht möglich.
 5. **Vantage 300 €:** Für Gold ist das Konto zu klein. Möglich wären mehr Kapital oder ein Konto mit kleineren Kontrakten, sofern Vantage so etwas für dich anbietet (Spread und Bedingungen selbst prüfen).
 
-## Zwei Nebenfunde (nachträglich gefunden; einer davon im Außertest bestätigt)
+## Zwei Nebenfunde (nachträglich gefunden; einer hält im Außertest, aber nicht in jeder Marktphase)
 
 - **Rohöl nur Short:** Im Abwärtstrend (unter EMA150) shorten, wenn der RSI14 von oben unter 65 fällt. Stop 2 ATR, Ziel 2R, H1.
   - 2017–2023 war das jedes Jahr im Plus, mit Zufalls-Rang 81 %, und es ist robust gegen verschobene Stundenkerzen.
@@ -108,6 +110,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 - **Gold-Monatswechsel:** Gold zum Schluss des letzten Handelstags kaufen und 1–4 Handelstage später verkaufen.
   - **Echter Außertest auf Gold 2009–2012** (nie benutzt): +0,35 bis +0,58 % pro Trade, 4 von 4 Jahren im Plus (1 Tag Haltedauer), Rang 89–98 % gegen Zufall → **bestätigt**.
     Auf Binance-Gold 2026 mit nur 11 Trades ist das Bild gemischt.
+  - **Aber:** 2013–2018 war er schwach (Tag 1 +0,01 %, Rang 73 %; erst Tag 3–4 Rang 90–92 %). Gold in Euro zeigt in diesen Jahren dasselbe. Er hängt also auch an der Marktphase (Gold-Aufwärtstrend).
   - 2013–2026: +0,18 bis +0,45 % pro Trade, 9–10 von 14 Jahren im Plus. Das schlägt 99–100 % zufälliger gleich langer Haltefenster.
   - Nur ~1 Trade pro Monat, mit Übernacht-Halten. Für ein großes Vantage-Konto denkbar, nicht für 300 €: Ein Gold-Rückgang von 4 % in drei Tagen wäre bei 0,01 Lot über ein Drittel des Kontos.
   - Als MFFU-taugliche Einzel-Sitzung (18:00–16:50) ist er schwächer (Rang 89 %), und 2026 auf Binance-Gold war er negativ.
@@ -136,7 +139,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 ## Dateien
 
 - Nachtprotokoll mit allen Zahlen: `backtest/NACHT_PLAN_2026-11-20.md`
-- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r532_…`
+- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r534_…`
 - Haupt Gold H1, alle 14 Jahre, Trade für Trade: `backtest/nacht/r518_haupt_gold_h1_14jahre.csv`
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
 - Gold-Monatswechsel: `backtest/nacht/r530_monatswechsel.py`, `r531_…`, `r533_…`, Pine zum Selbsttest: `pine/gold-monatswechsel.pine` (nicht in TradingView kompiliert)
