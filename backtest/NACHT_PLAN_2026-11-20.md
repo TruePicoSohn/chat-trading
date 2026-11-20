@@ -272,3 +272,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Gold in Dollar GLEICHE Jahre 2013-18: Tag 1 +0,01 % (Rang 73 %), Tag 2 +0,01 %, Tag 3 +0,12 % (90 %), Tag 4 +0,15 % (92 %).
   => EINSCHRAENKUNG: Der Gold-Monatswechsel war 2013-18 (Gold fallend/seitwaerts) schwach; stark in 2009-12 und 2019-26 (Gold-Aufwaertsphasen).
      Also teils ebenfalls Marktphase. Euro-Gegenprobe in diesen Jahren nicht aussagekraeftig (Effekt dort in beiden Waehrungen klein).
+- 05:05 Berlin: r535 Gold-Monatswechsel in GELD je 0,01 Lot (1 oz), 2009-2026 (211 Monate), Kosten + Finanzierung:
+  k=1: Schnitt +3,6 $/Monat (Median +2,3), bester +91, schlechtester -237 $, max. Rueckgang 262 $, 14/18 Jahre plus.
+  k=3: Schnitt +8,7 $/Monat (Median +5,4), bester +231, schlechtester -141 $, max. Rueckgang 340 $, 12/18 Jahre plus (2025 allein +905 $).
+  => Mit 300 EUR und 0,01 Lot: ~3-9 $/Monat bei bis zu ~260-340 $ Rueckgang (= fast das ganze Konto) -> nicht sinnvoll. Sinnvoll erst ab ~10.000 $+.

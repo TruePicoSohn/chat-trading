@@ -113,7 +113,10 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
   - **Aber:** 2013–2018 war er schwach (Tag 1 +0,01 %, Rang 73 %; erst Tag 3–4 Rang 90–92 %), Gold in Euro ebenso. Er wirkt vor allem in Gold-Aufwärtsphasen. Binance-Gold 2026 mit 11 Trades ist gemischt.
   - Silber bestätigt ihn nicht (Median ≈ 0). Ein scheinbarer Silber-Treffer war mein eigenes Artefakt, eine Datenlücke 2016–2020. Auch der Dollar erklärt ihn nicht (EURUSD-Effekt winzig).
   - Nur ~1 Trade pro Monat, mit Übernacht-Halten. Als MFFU-taugliche Einzel-Sitzung (18:00–16:50) ist er schwächer (Rang 89 %).
-  - Für ein großes Vantage-Konto denkbar, nicht für 300 €: Ein Gold-Rückgang von 4 % in drei Tagen wäre bei 0,01 Lot über ein Drittel des Kontos.
+  - **In Geld je 0,01 Lot (1 Unze), 2009–2026:**
+    - 1 Tag halten: im Schnitt **+3,6 $ pro Monat**, schlechtester Monat −237 $, größter Rückgang 262 $.
+    - 3 Tage halten: **+8,7 $ pro Monat**, größter Rückgang 340 $.
+    - → Mit 300 € wäre der Rückgang fast das ganze Konto, und das für ein paar Dollar im Monat. Sinnvoll erst mit deutlich mehr Kapital, etwa 10.000 $ aufwärts.
   - **Selbst nachprüfen:** `pine/gold-monatswechsel.pine` (Tageschart Gold) im TradingView-Strategietester auf den Jahren **vor 2009** laufen lassen. Das wäre ein weiterer unabhängiger Test, den ich mangels Daten nicht machen konnte.
 
 ## Sinnvolle nächste Schritte (wenn du willst)
@@ -138,7 +141,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 ## Dateien
 
 - Nachtprotokoll mit allen Zahlen: `backtest/NACHT_PLAN_2026-11-20.md`
-- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r534_…`
+- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r535_…`
 - Haupt Gold H1, alle 14 Jahre, Trade für Trade: `backtest/nacht/r518_haupt_gold_h1_14jahre.csv`
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
 - Gold-Monatswechsel: `backtest/nacht/r530_monatswechsel.py`, `r531_…`, `r533_…`, `r534` (Gegenproben in r530), Pine zum Selbsttest: `pine/gold-monatswechsel.pine` (nicht in TradingView kompiliert)
