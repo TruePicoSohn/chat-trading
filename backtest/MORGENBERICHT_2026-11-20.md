@@ -102,6 +102,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
   - 2013–2026: +0,18 bis +0,45 % pro Trade, 9–10 von 14 Jahren im Plus. Das schlägt 99–100 % zufälliger gleich langer Haltefenster.
   - Nur ~1 Trade pro Monat, mit Übernacht-Halten. Für ein großes Vantage-Konto denkbar, nicht für 300 €: Ein Gold-Rückgang von 4 % in drei Tagen wäre bei 0,01 Lot über ein Drittel des Kontos.
   - Als MFFU-taugliche Einzel-Sitzung (18:00–16:50) ist er schwächer (Rang 89 %), und 2026 auf Binance-Gold war er negativ.
+  - Silber bestätigt ihn nicht: Median ≈ 0. Ein scheinbarer Silber-Treffer war mein eigenes Artefakt, eine Datenlücke 2016–2020. Bei Gold sind Mittelwert und Median gleich (+0,2 %), dort gibt es keine Ausreißer.
 
 ## Sinnvolle nächste Schritte (wenn du willst)
 

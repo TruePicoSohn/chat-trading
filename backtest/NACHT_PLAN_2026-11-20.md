@@ -254,3 +254,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   alle Sitzungen -0,08 $/oz (PF 0,99). Sitzung 1 +2,44 (PF 1,37, 10/14 J.), 2 +0,91 (1,11), 3 +2,74 (1,51); Monatsende -1: -3,56 (PF 0,68), -2: -1,72 (0,78).
   Rang Sitzung 1 gegen Zufalls-Sitzungen nur 89 %; Binance-Gold 2026 Sitzung 1 im Schnitt -14 $/oz -> als Einzel-Sitzung deutlich schwaecher als ueber 1-4 Tage gehalten.
   => Muster (Monatsende schwach, Monatsanfang stark) sichtbar, aber nachtraeglich gesucht und 2026 nicht bestaetigt -> keine MFFU-Empfehlung.
+- 03:44 Berlin: r530b Gegenprobe Monatswechsel auf SILBER (2013-15, 2021-25): erst Rang 94-100 %, ABER ein Ausreisser +96 % ist MEIN Artefakt
+  (Silber-Jahre 2016-20 fehlen -> "Trade" 31.12.2015 -> 04.01.2021). Ohne ihn: Mittel +0,32 %, Median -0,01 % -> Silber schwach/kein Effekt.
+  GOLD sauber: Tag 1 Mittel +0,20 %, Median +0,19 %, 10 %-getrimmt +0,20 %, keine Ausreisser (groesster +3,8 %). Gold-Effekt bleibt, Silber bestaetigt ihn nicht.
