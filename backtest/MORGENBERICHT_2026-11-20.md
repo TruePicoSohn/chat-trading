@@ -84,6 +84,12 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
    - Werkzeuge für weitere Prüfungen stehen bereit: 13 Jahre Gold- und 10 Jahre Nasdaq-Ticks, kostenlos nachladbar.
 4. **Vantage 300 €:** Für Gold ist das Konto zu klein. Möglich wären mehr Kapital oder ein Konto mit kleineren Kontrakten, sofern Vantage so etwas für dich anbietet (Spread und Bedingungen selbst prüfen).
 
+## Sinnvolle nächste Schritte (wenn du willst)
+
+1. **Sitzungsplan auf echten MNQ-Future-Ticks 2017–2020** gegenprüfen. Damit wäre geklärt, ob das CFD-Ergebnis (PF 0,98) auch für den Future gilt. Dafür bräuchte es einen Databento-Zugang. Den Schlüssel bitte nur über die Umgebungsvariable `DBK` setzen, nie in den Chat.
+2. **Dein MFFU-v6-Testprotokoll (PDF):** Sobald ich die zugehörige Strategie bekomme (Pine-Code oder Regeln), teste ich sie mit demselben Mehrjahres-Verfahren.
+3. Ein **neues Projekt** erst dann mit Geld starten, wenn es auf mindestens zwei unberührten Zeiträumen (z. B. 2017–2020 **und** 2026) hält. Die Daten dafür lassen sich jetzt kostenlos laden.
+
 ## Fehler und Korrekturen in dieser Nacht
 
 - **Meine Gold-Kern-Empfehlung vom Abend (Demo-Vorwärtstest) war zu optimistisch.** Ein Jahr Daten reicht nicht, der Außertest hat sie widerlegt. Das MT5-Modul `mt5_bots/4_gold_kern` und `pine/gold-kern-mffu.pine` tragen jetzt eine deutliche Warnung.
