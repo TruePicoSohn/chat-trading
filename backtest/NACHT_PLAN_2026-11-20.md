@@ -304,3 +304,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Nur NQ+SPX: Median 5/12. => Erster Ansatz nahe "monatlich" - aber nur fuer groessere Konten (300 EUR -> ~4 $/Monat bei 1x).
 - 08:27 Berlin: r538 Eroeffnungs-Luecken (Fade bis Vortagesschluss / Fortsetzung, sekundengenau, 96 Varianten): S&P nichts (Median-PF 0,88-0,98);
   NQ nur "Fortsetzung bei Luecke nach oben" 12/12 PF>1, aber Median-PF 1,08 (+7 $/Trade) -> zu duenn (und long-lastig). Kein Kandidat.
+- 08:34 Berlin: r537 Vorab-Filter "nur hohe 20-Tage-Schwankung" hilft nicht (P: beide Haelften PF ~1,22-1,26; MR-Tag: ruhig 1,53 / unruhig 1,31).
+  P + MR-Tageshandel NQ (je 1 MNQ) 2018-26: JEDES Jahr plus (9/9), PF 1,31, +38.500 $. MFFU x5: Median 2 Auszahlungsmonate/Jahr, netto +2.300 $.
+  r543 2-Jahres-MFFU: auch im Jahr 2 nur Median 1-2 Monate mit Auszahlung (6-15 Evals in 2 Jahren) -> Puffer 2.000 $ zu klein fuer die Schwankung.
+  => MFFU monatlich braucht Ertrag/Rueckgang-Verhaeltnis weit ueber dem Gefundenen. Naechstes: mehr Indizes (DAX, FTSE) fuer das Vantage-Portfolio.
