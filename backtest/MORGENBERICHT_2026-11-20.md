@@ -96,8 +96,8 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
    - Das ist im Kern eine Wette auf steigendes Gold, keine Handelskante.
 3. **MFFU:** Wenn überhaupt, dann nur der Sitzungsplan (`pine/mnq-sitzungsplan-50k.pine`), mit **einer** Eval und dem klaren Wissen, dass er 2017–2020 nicht funktioniert hat.
    - Ich würde vorher 4–8 Wochen auf einem Sim-Konto oder per Papierhandel mitlaufen lassen und die Trades mit `backtest/nacht/r515_trades_2026.csv` vergleichen.
-   - Werkzeuge für weitere Prüfungen stehen bereit: 13 Jahre Gold- und 10 Jahre Nasdaq-Ticks, kostenlos nachladbar.
-4. **Vantage, größeres Konto, nur Demo zuerst:** Der Gold-Monatswechsel ist der einzige bestätigte Fund. Er bringt im Schnitt +0,2 bis +0,5 % des Gold-Nominalwerts pro Monat, bei stark schwankenden Einzel-Trades.
+   - Werkzeuge für weitere Prüfungen stehen bereit: 18 Jahre Gold- und 10 Jahre Nasdaq-Ticks, kostenlos nachladbar.
+4. **Vantage, größeres Konto, nur Demo zuerst:** Der Gold-Monatswechsel ist der einzige Fund, der einen Außertest bestanden hat, allerdings abhängig von der Marktphase. Er bringt im Schnitt +0,2 bis +0,5 % des Gold-Nominalwerts pro Monat, bei stark schwankenden Einzel-Trades.
    Das lohnt sich nur mit kleiner Hebelung und viel Geduld. Wöchentliche Auszahlungen sind auch damit nicht möglich.
 5. **Vantage 300 €:** Für Gold ist das Konto zu klein. Möglich wären mehr Kapital oder ein Konto mit kleineren Kontrakten, sofern Vantage so etwas für dich anbietet (Spread und Bedingungen selbst prüfen).
 
@@ -108,14 +108,13 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
   - Auf **Binance-WTI April–Nov. 2026** (unberührt) bringt es je nach Kerzen-Phase PF 0,82 / 1,36 / 1,67 / 0,72 bei nur 10–17 Trades. Das ist **nicht bestätigt**.
   - Die Positionen halten über Nacht, das passt also nicht zu MFFU.
 - **Gold-Monatswechsel:** Gold zum Schluss des letzten Handelstags kaufen und 1–4 Handelstage später verkaufen.
-  - **Echter Außertest auf Gold 2009–2012** (nie benutzt): +0,35 bis +0,58 % pro Trade, 4 von 4 Jahren im Plus (1 Tag Haltedauer), Rang 89–98 % gegen Zufall → **bestätigt**.
-    Auf Binance-Gold 2026 mit nur 11 Trades ist das Bild gemischt.
-  - **Aber:** 2013–2018 war er schwach (Tag 1 +0,01 %, Rang 73 %; erst Tag 3–4 Rang 90–92 %). Gold in Euro zeigt in diesen Jahren dasselbe. Er hängt also auch an der Marktphase (Gold-Aufwärtstrend).
-  - 2013–2026: +0,18 bis +0,45 % pro Trade, 9–10 von 14 Jahren im Plus. Das schlägt 99–100 % zufälliger gleich langer Haltefenster.
-  - Nur ~1 Trade pro Monat, mit Übernacht-Halten. Für ein großes Vantage-Konto denkbar, nicht für 300 €: Ein Gold-Rückgang von 4 % in drei Tagen wäre bei 0,01 Lot über ein Drittel des Kontos.
-  - Als MFFU-taugliche Einzel-Sitzung (18:00–16:50) ist er schwächer (Rang 89 %), und 2026 auf Binance-Gold war er negativ.
+  - **Fund (2013–2026):** +0,18 bis +0,45 % pro Trade, 9–10 von 14 Jahren im Plus. Das schlägt 99–100 % zufälliger gleich langer Haltefenster. Mittelwert und Median sind gleich (+0,2 %), es gibt also keine Ausreißer.
+  - **Echter Außertest auf Gold 2009–2012** (nie benutzt): +0,35 bis +0,58 % pro Trade, 4 von 4 Jahren im Plus (1 Tag Haltedauer), Rang 89–98 % → **bestätigt**.
+  - **Aber:** 2013–2018 war er schwach (Tag 1 +0,01 %, Rang 73 %; erst Tag 3–4 Rang 90–92 %), Gold in Euro ebenso. Er wirkt vor allem in Gold-Aufwärtsphasen. Binance-Gold 2026 mit 11 Trades ist gemischt.
+  - Silber bestätigt ihn nicht (Median ≈ 0). Ein scheinbarer Silber-Treffer war mein eigenes Artefakt, eine Datenlücke 2016–2020. Auch der Dollar erklärt ihn nicht (EURUSD-Effekt winzig).
+  - Nur ~1 Trade pro Monat, mit Übernacht-Halten. Als MFFU-taugliche Einzel-Sitzung (18:00–16:50) ist er schwächer (Rang 89 %).
+  - Für ein großes Vantage-Konto denkbar, nicht für 300 €: Ein Gold-Rückgang von 4 % in drei Tagen wäre bei 0,01 Lot über ein Drittel des Kontos.
   - **Selbst nachprüfen:** `pine/gold-monatswechsel.pine` (Tageschart Gold) im TradingView-Strategietester auf den Jahren **vor 2009** laufen lassen. Das wäre ein weiterer unabhängiger Test, den ich mangels Daten nicht machen konnte.
-  - Silber bestätigt ihn nicht: Median ≈ 0. Ein scheinbarer Silber-Treffer war mein eigenes Artefakt, eine Datenlücke 2016–2020. Bei Gold sind Mittelwert und Median gleich (+0,2 %), dort gibt es keine Ausreißer.
 
 ## Sinnvolle nächste Schritte (wenn du willst)
 
@@ -142,5 +141,5 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 - Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r534_…`
 - Haupt Gold H1, alle 14 Jahre, Trade für Trade: `backtest/nacht/r518_haupt_gold_h1_14jahre.csv`
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
-- Gold-Monatswechsel: `backtest/nacht/r530_monatswechsel.py`, `r531_…`, `r533_…`, Pine zum Selbsttest: `pine/gold-monatswechsel.pine` (nicht in TradingView kompiliert)
+- Gold-Monatswechsel: `backtest/nacht/r530_monatswechsel.py`, `r531_…`, `r533_…`, `r534` (Gegenproben in r530), Pine zum Selbsttest: `pine/gold-monatswechsel.pine` (nicht in TradingView kompiliert)
 - Neue Datenlader: `backtest/nacht/dl_histdata_ticks.py` (HistData-Ticks, kostenlos), `r505_histdata_sekunden.py` (1-s-Balken), `r507_histdata_tickordner.py` (für die MT5-Bot-Tests). Die Tickdaten liegen nur lokal (gitignored) und lassen sich in Minuten neu laden, z. B. `python nacht/dl_histdata_ticks.py xauusd 201301 202511`.
