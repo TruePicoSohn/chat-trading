@@ -308,3 +308,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   P + MR-Tageshandel NQ (je 1 MNQ) 2018-26: JEDES Jahr plus (9/9), PF 1,31, +38.500 $. MFFU x5: Median 2 Auszahlungsmonate/Jahr, netto +2.300 $.
   r543 2-Jahres-MFFU: auch im Jahr 2 nur Median 1-2 Monate mit Auszahlung (6-15 Evals in 2 Jahren) -> Puffer 2.000 $ zu klein fuer die Schwankung.
   => MFFU monatlich braucht Ertrag/Rueckgang-Verhaeltnis weit ueber dem Gefundenen. Naechstes: mehr Indizes (DAX, FTSE) fuer das Vantage-Portfolio.
+- 08:45 Berlin: r545 (Probelauf) Gold "3 Down" (Kauf naechste Eroeffnung, raus erster hoeherer Schluss) 2009-26: 114 Tr, +0,21 %, 72 % Treffer, PF 1,71, Rang 100 %;
+  Portfolio NQ+SPX+Gold-Monatswechsel+Gold-3-Down Hebel 1x: Median 6/12 Monate Entnahme, 149 $/Monat je 10.000 $, Rueckgang 10 %.
+  r546 Mean-Reversion SHORT unter SMA200 (Fueller fuer Baissejahre): wenige Trades (12-34 in 9 J.), Gewinn fast nur 2022 (+6..+13 %); ohne Trendfilter Verlust -> nur schwacher Zusatz.
+  DAX/FTSE/Nikkei-Tageswerte aus Ticks werden gebaut (r544).
