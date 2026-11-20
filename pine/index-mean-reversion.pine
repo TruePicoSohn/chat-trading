@@ -1,0 +1,39 @@
+//@version=6
+// ============================================================================
+//  INDEX-MEAN-REVERSION (Connors-RSI2)  -  Tageschart NAS100 / US500 (auch SPX, NDX, ES1!, NQ1!)  -  Forschung 20.11.2026, Runden r539-r545
+//  Regel: nur Long, nur wenn Schluss > SMA(200). Signal: RSI(2) < Schwelle (15). Kauf zum Schluss (MOC) bzw. naechste Eroeffnung.
+//         Verkauf, sobald der Schluss ueber SMA(5) liegt, spaetestens nach 10 Handelstagen.
+//  Tick-Backtest 2017/18-2026 (Kosten + 4 %/Jahr Finanzierung):
+//    NAS100: RSI2<15 Kauf naechste Eroeffnung PF 1,85 (69 % Treffer, 8/10 Jahre plus, Rang gegen Zufall 92 %); Kauf zum Schluss PF 2,12.
+//    US500 : PF 2,09 (79 % Treffer, 7/9 Jahre plus, Rang 99 %); Kauf zum Schluss PF 1,90.
+//    Nachbarschaft (270 Einstellungen je Index): 92-93 % mit Gewinn. DAX PF 1,40; FTSE 0,73 (nicht nehmen); Nikkei 1,13.
+//  EHRLICH: haelt UEBER NACHT (Vantage/CFD, nicht MFFU). 2022 (Index unter SMA200) kaum Trades. Regel 2008 veroeffentlicht -> 2017-26 = Daten danach.
+//  SELBST PRUEFEN: im Strategietester auf Jahren VOR 2017 (z. B. SPX ab 1990) = weiterer unabhaengiger Test.
+//  NICHT in TradingView kompiliert (kein Zugang) -> vor Nutzung im Pine-Editor pruefen.
+// ============================================================================
+strategy("Index-Mean-Reversion RSI2", overlay = true, initial_capital = 10000, currency = currency.USD,
+     default_qty_type = strategy.percent_of_equity, default_qty_value = 100, pyramiding = 0,
+     process_orders_on_close = true, commission_type = strategy.commission.percent, commission_value = 0.01)
+
+schwelle = input.float(15, "RSI(2) unter", minval = 1, maxval = 50)
+trendLen = input.int(200, "Trendfilter SMA (0 = aus)", minval = 0)
+ausLen   = input.int(5, "Ausstieg: Schluss ueber SMA", minval = 2)
+maxTage  = input.int(10, "Max. Haltedauer (Tage)", minval = 1)
+nurAb    = input.time(timestamp("1990-01-01"), "Nur Trades ab")
+
+r2      = ta.rsi(close, 2)
+trendOk = trendLen == 0 ? true : close > ta.sma(close, trendLen)
+smaAus  = ta.sma(close, ausLen)
+
+var int tage = 0
+if strategy.position_size > 0
+    tage += 1
+    if close > smaAus or tage >= maxTage
+        strategy.close("L", comment = close > smaAus ? "Schluss>SMA" + str.tostring(ausLen) : "Zeit")
+
+if strategy.position_size == 0 and r2 < schwelle and trendOk and time >= nurAb and timeframe.isdaily
+    strategy.entry("L", strategy.long, comment = "RSI2 " + str.tostring(r2, "#.0"))
+    tage := 0
+
+plot(trendLen == 0 ? na : ta.sma(close, trendLen), "SMA Trend", color.new(color.gray, 30))
+plot(smaAus, "SMA Ausstieg", color.new(color.orange, 30))

@@ -312,3 +312,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Portfolio NQ+SPX+Gold-Monatswechsel+Gold-3-Down Hebel 1x: Median 6/12 Monate Entnahme, 149 $/Monat je 10.000 $, Rueckgang 10 %.
   r546 Mean-Reversion SHORT unter SMA200 (Fueller fuer Baissejahre): wenige Trades (12-34 in 9 J.), Gewinn fast nur 2022 (+6..+13 %); ohne Trendfilter Verlust -> nur schwacher Zusatz.
   DAX/FTSE/Nikkei-Tageswerte aus Ticks werden gebaut (r544).
+- 09:32 Berlin: r545 Mean-Reversion auf weiteren Indizes (Kassasitzung aus HistData-Ticks 2017-26): DAX PF 1,40 (70 % Treffer, 7/10 J., Rang 83 %),
+  FTSE PF 0,73 (Rang 16 % -> durchgefallen), Nikkei PF 1,13 (Rang 66 %). Alle 5 Indizes zusammen verschlechtern das Konto (gleichzeitige Verluste, Rueckgang 27 %).
+  Bestes Vantage-Portfolio bleibt NQ + SPX + Gold-Monatswechsel (+ Gold-3-Down): Entnahme in 6-7/12 Monaten, ~134-149 $/Monat je 10.000 $ bei Hebel 1x, Rueckgang 10-12 %.
+  Pine zum Selbsttest: pine/index-mean-reversion.pine (Jahre vor 2017, z. B. SPX ab 1990).

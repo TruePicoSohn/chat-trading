@@ -71,6 +71,11 @@ Realistisch sind eher 1–2 Auszahlungen pro Jahr, nicht 12.
   - Hebel 1×: etwa 134 $ pro Monat bei 12 % größtem Rückgang.
   - Hebel 2×: etwa 266 $ pro Monat bei 22 % größtem Rückgang.
   - Mit 300 € wären es nur ein paar Dollar im Monat.
+- **Weitere Indizes:**
+  - DAX trägt schwächer (PF 1,40), FTSE fällt durch (PF 0,73), Nikkei ist schwach (PF 1,13).
+  - Mehr Indizes verschlechtern das Konto, weil alle gleichzeitig fallen.
+  - Am besten bleibt **Nasdaq + S&P + Gold-Monatswechsel (+ Gold „3 Tage runter“)**.
+- **Selbst prüfen:** `pine/index-mean-reversion.pine` (Tageschart) im TradingView-Strategietester auf den Jahren **vor 2017** laufen lassen, z. B. beim S&P ab 1990. Das Skript ist nicht kompiliert, bitte vorher im Pine-Editor prüfen.
 
 ## Was die Nacht im Einzelnen ergab
 
