@@ -198,3 +198,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - 01:15 Berlin: r517 Haupt-Logik auf NAS100 H1, 9 Jahre Ticks (Kosten 2 Pkt): frei halten PF 1,15/0,61/1,29/1,28/1,20/0,34/1,57/1,45/1,23
   (7/9 Jahre plus, ~+14 R), ABER Rang gegen Zufalls-Longs im Mittel nur 57 % (2018/2022 = Index-Baisse -> Verlust) -> auf Nasdaq reines Markt-Beta.
   flat 16:00 (MFFU): ~0 R ueber 9 Jahre. => Haupt-Logik ist vor allem "im Aufwaertstrend long sein"; der Gold-Timing-Rang (70 %) kann auch Glueck sein.
+- 01:39 Berlin: r518 Gold 2016-2020 nachgeladen (HistData-Ticks) -> Haupt Gold H1: PF 0,89 (2016 0,57 / 2017 1,68 / 2018 0,80 / 2019 0,82 / 2020 0,63),
+  sogar in den Gold-Bullenjahren 2019-20 negativ. David Gold H1 2016-20: 0,84 (2020: 0,31).
+  Haupt Gold H1 ueber 14 JAHRE (2013-2026): 240 Trades, PF 1,20, +31,6 R (~2,3 R/Jahr), max. Rueckgang 18,1 R, 9/14 Jahre plus, 2018-2020 drei Verlustjahre in Folge.
+  Zufalls-Rang 2016-20: 7/62/47/39/15 % -> ueber 14 Jahre Mittel 57 % (p ~ 0,2) => KEIN signifikantes Timing; Rest ist Gold-Beta.
+  => Auch der "robusteste" Kandidat ist ueber 14 Jahre nicht robust. Ehrliches Gesamtergebnis der Nacht: KEINE belastbare Kante gefunden.
