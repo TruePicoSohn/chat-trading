@@ -203,3 +203,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Haupt Gold H1 ueber 14 JAHRE (2013-2026): 240 Trades, PF 1,20, +31,6 R (~2,3 R/Jahr), max. Rueckgang 18,1 R, 9/14 Jahre plus, 2018-2020 drei Verlustjahre in Folge.
   Zufalls-Rang 2016-20: 7/62/47/39/15 % -> ueber 14 Jahre Mittel 57 % (p ~ 0,2) => KEIN signifikantes Timing; Rest ist Gold-Beta.
   => Auch der "robusteste" Kandidat ist ueber 14 Jahre nicht robust. Ehrliches Gesamtergebnis der Nacht: KEINE belastbare Kante gefunden.
+- 01:45 Berlin: r519 Tages-Trendfolge (SMA 20-200, Momentum 20-250, Long/Short und nur Long; Spread + 4 %/1 % Finanzierung):
+  Gold 2013-26: Kaufen+Halten +122 %; beste nur-Long-Regeln +61..+91 % (Sharpe ~0,3-0,4), Long/Short meist schlechter. NAS100 2017-25: Kaufen+Halten +413 %;
+  SMA200 nur Long +188 % (Sharpe 0,81, 2022 -12 % statt -33 %). => Trendfolge auf Einzelmarkt = weniger Rueckgang, weniger Ertrag; keine Auszahlungs-Maschine.
+- Naechstes: Datenquellen-Pruefung: HistData-Ticks fuer 2026 (Gold, Nasdaq) laden und mit Binance-2026 bzw. frueheren MNQ-Future-Ergebnissen vergleichen.
