@@ -1,0 +1,36 @@
+//@version=6
+// ============================================================================
+//  GOLD-MONATSWECHSEL  (Tageschart XAUUSD oder GC1!/MGC1!)  -  Nachtforschung 20.11.2026, Runden r528-r533
+//  Regel: Kauf zum Schluss des LETZTEN Handelstags im Monat, Verkauf zum Schluss des k-ten Handelstags des neuen Monats (k = 1..4).
+//  Tick-Backtest (HistData-Ticks, Kosten 0,35 $/oz + 4 %/Jahr Finanzierung):
+//    2013-2026: +0,18 % (k=1) bis +0,45 % (k=4) je Trade, 9-10/14 Jahre plus, schlaegt 99-100 % zufaelliger gleich langer Haltefenster.
+//    ECHTER AUSSERTEST 2009-2012 (nie benutzt): +0,35 % (k=1) bis +0,58 % je Trade, 4/4 Jahre plus (k=1), Rang 89-98 %.
+//    Binance-Gold 2026 (nur 11 Trades): gemischt.
+//  EHRLICH: nur ~12 Trades pro Jahr, haelt UEBER NACHT (nicht MFFU-tauglich), einzelne Trades schwanken stark (+-2-4 %).
+//  Zweck dieses Skripts: im TradingView-Strategietester auf Gold-Historie VOR 2009 (z. B. 1990-2008) selbst nachpruefen = weiterer unabhaengiger Test.
+//  Vereinfachung: "letzter Handelstag" = letzter Wochentag (Mo-Fr) des Monats; faellt ein Feiertag darauf, verschiebt sich der Einstieg um einen Tag.
+//  NICHT in TradingView kompiliert (kein Zugang) -> vor Nutzung im Pine-Editor pruefen.
+// ============================================================================
+strategy("Gold-Monatswechsel", overlay = true, initial_capital = 10000, currency = currency.USD,
+     default_qty_type = strategy.percent_of_equity, default_qty_value = 100, pyramiding = 0,
+     process_orders_on_close = true, commission_type = strategy.commission.percent, commission_value = 0.005)
+
+k        = input.int(1, "Haltedauer: Handelstage im neuen Monat", minval = 1, maxval = 4)
+nurAb    = input.time(timestamp("1990-01-01"), "Nur Trades ab")
+
+// naechster Wochentag (Freitag -> Montag)
+tagMs      = 86400000
+naechster  = time + tagMs * (dayofweek == dayofweek.friday ? 3 : 1)
+letzterTag = month(naechster, syminfo.timezone) != month(time, syminfo.timezone)
+
+var int haltTage = 0
+if strategy.position_size > 0
+    haltTage += 1
+    if haltTage >= k
+        strategy.close("L", comment = "Tag " + str.tostring(k))
+
+if letzterTag and strategy.position_size == 0 and time >= nurAb and timeframe.isdaily
+    strategy.entry("L", strategy.long, comment = "Monatsende")
+    haltTage := 0
+
+bgcolor(letzterTag ? color.new(color.teal, 85) : na, title = "Letzter Handelstag")

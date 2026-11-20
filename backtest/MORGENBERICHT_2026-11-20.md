@@ -111,6 +111,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
   - 2013–2026: +0,18 bis +0,45 % pro Trade, 9–10 von 14 Jahren im Plus. Das schlägt 99–100 % zufälliger gleich langer Haltefenster.
   - Nur ~1 Trade pro Monat, mit Übernacht-Halten. Für ein großes Vantage-Konto denkbar, nicht für 300 €: Ein Gold-Rückgang von 4 % in drei Tagen wäre bei 0,01 Lot über ein Drittel des Kontos.
   - Als MFFU-taugliche Einzel-Sitzung (18:00–16:50) ist er schwächer (Rang 89 %), und 2026 auf Binance-Gold war er negativ.
+  - **Selbst nachprüfen:** `pine/gold-monatswechsel.pine` (Tageschart Gold) im TradingView-Strategietester auf den Jahren **vor 2009** laufen lassen. Das wäre ein weiterer unabhängiger Test, den ich mangels Daten nicht machen konnte.
   - Silber bestätigt ihn nicht: Median ≈ 0. Ein scheinbarer Silber-Treffer war mein eigenes Artefakt, eine Datenlücke 2016–2020. Bei Gold sind Mittelwert und Median gleich (+0,2 %), dort gibt es keine Ausreißer.
 
 ## Sinnvolle nächste Schritte (wenn du willst)
@@ -138,4 +139,5 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 - Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r532_…`
 - Haupt Gold H1, alle 14 Jahre, Trade für Trade: `backtest/nacht/r518_haupt_gold_h1_14jahre.csv`
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
+- Gold-Monatswechsel: `backtest/nacht/r530_monatswechsel.py`, `r531_…`, `r533_…`, Pine zum Selbsttest: `pine/gold-monatswechsel.pine` (nicht in TradingView kompiliert)
 - Neue Datenlader: `backtest/nacht/dl_histdata_ticks.py` (HistData-Ticks, kostenlos), `r505_histdata_sekunden.py` (1-s-Balken), `r507_histdata_tickordner.py` (für die MT5-Bot-Tests). Die Tickdaten liegen nur lokal (gitignored) und lassen sich in Minuten neu laden, z. B. `python nacht/dl_histdata_ticks.py xauusd 201301 202511`.
