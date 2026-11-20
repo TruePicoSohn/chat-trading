@@ -10,7 +10,10 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 ## Kurzfassung (ehrlich)
 
 1. **Eine Auszahlung jede Woche ist mit keinem getesteten Ansatz realistisch.** Das gilt für ICT, Malaysian SnR, 13 Indikatoren, Hochfrequenz, Tageszeit-Effekte, deinen Sitzungsplan und deine drei MT5-Bots.
-2. **Ich habe in dieser Nacht keine belastbare Kante gefunden.** Alles, was in einem Jahr glänzte, ist auf anderen Jahren eingebrochen.
+2. **Für Intraday-Handel und MFFU habe ich keine belastbare Kante gefunden.** Alles, was in einem Jahr glänzte, ist auf anderen Jahren eingebrochen.
+   Der einzige Fund, der einen echten Außertest bestanden hat, ist der **Gold-Monatswechsel**: kaufen am letzten Handelstag, 1–4 Tage halten.
+   - 2013–2026 gefunden, auf 2009–2012 bestätigt.
+   - Nur ~12 Trades pro Jahr mit Übernacht-Halten, also keine Auszahlungsmaschine (siehe Nebenfunde unten).
    - **Mein „Gold-Kern“** (ICT-Asien-MSS, Asien-Range, Vortag) kam 2026 auf PF 1,8. Auf Gold-Ticks 2023–2025 kam er nur auf **PF 0,88–0,99**.
    - Der Grund: Ohne Kosten liegt fast jede Gold-Intraday-Variante in jedem Jahr bei PF ≈ 1,00–1,05. 2026 sind die Kosten wegen der hohen Volatilität nur ~0,05 R je Trade, 2023 waren es ~0,22 R. Die günstige Phase hat einen Vorteil vorgetäuscht.
    - Dazu kommt: Gold steigt fast nur außerhalb der US-Tagessitzung. 2013–2026 brachte die Sitzung 08:20–13:30 New York zusammen −42 %, die übrigen Stunden +297 %. Gegen diesen Strom ist Intraday-Long auf Gold schwer. Short in der Sitzung bringt nach Kosten aber auch nichts.
@@ -19,6 +22,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
      - **2017–20, nie benutzt: PF 0,98**. Mit kursskalierten Punkten waren es 0,94.
    - **Dein Haupt-Bot auf Gold H1** sah zuerst am besten aus: 2013–15 und 2021–26 waren 8 von 9 Jahren positiv. Mit 2016–2020 sind es nur **9 von 14 Jahren**, PF 1,20, ~2,3 R pro Jahr, mit **drei Verlustjahren in Folge (2018–2020)**, obwohl Gold 2019/20 stark stieg.
      - Gegen zufällige Long-Einstiege liegt er im Mittel nur auf Rang 57 % (p ≈ 0,2). Das ist kein echtes Timing, der Rest ist „Gold steigt langfristig“.
+     - Der Nachbau auf Gold 2009–2012 lag bei −8 R (Rang 52 / 55 / 17 / 12 %). Das bestätigt: kein Timing.
 3. **MFFU Builder 50K:** Ich habe keine Strategie, die über **alle** Jahre hält **und** abends flach ist (MFFU verbietet Positionen über Nacht).
    - Am nächsten dran ist dein **Sitzungsplan**. Auf unabhängigen CFD-Ticks ist er **2021–2026 jedes Jahr im Plus**: PF 1,07 / 1,56 / 1,07 / 1,38 / 1,08 / 1,69, gesamt +88.900 $ bei Plan-Größen.
    - In der MFFU-Simulation hieße das: in 70 % der Jahre mindestens eine Auszahlung, im Median 2 pro Jahr, die erste nach ~5 Monaten, netto ~+2.600 $ pro Jahr.
@@ -91,7 +95,9 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 3. **MFFU:** Wenn überhaupt, dann nur der Sitzungsplan (`pine/mnq-sitzungsplan-50k.pine`), mit **einer** Eval und dem klaren Wissen, dass er 2017–2020 nicht funktioniert hat.
    - Ich würde vorher 4–8 Wochen auf einem Sim-Konto oder per Papierhandel mitlaufen lassen und die Trades mit `backtest/nacht/r515_trades_2026.csv` vergleichen.
    - Werkzeuge für weitere Prüfungen stehen bereit: 13 Jahre Gold- und 10 Jahre Nasdaq-Ticks, kostenlos nachladbar.
-4. **Vantage 300 €:** Für Gold ist das Konto zu klein. Möglich wären mehr Kapital oder ein Konto mit kleineren Kontrakten, sofern Vantage so etwas für dich anbietet (Spread und Bedingungen selbst prüfen).
+4. **Vantage, größeres Konto, nur Demo zuerst:** Der Gold-Monatswechsel ist der einzige bestätigte Fund. Er bringt im Schnitt +0,2 bis +0,5 % des Gold-Nominalwerts pro Monat, bei stark schwankenden Einzel-Trades.
+   Das lohnt sich nur mit kleiner Hebelung und viel Geduld. Wöchentliche Auszahlungen sind auch damit nicht möglich.
+5. **Vantage 300 €:** Für Gold ist das Konto zu klein. Möglich wären mehr Kapital oder ein Konto mit kleineren Kontrakten, sofern Vantage so etwas für dich anbietet (Spread und Bedingungen selbst prüfen).
 
 ## Zwei Nebenfunde (nachträglich gefunden; einer davon im Außertest bestätigt)
 
