@@ -321,3 +321,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   je 1 Kontrakt 2018-26: +50.800 $, 8/9 Jahre plus, max. Rueckgang 4.200 $, 64 % Monate plus.
   MFFU x2-x4: Monate mit Auszahlung Jahr 1 Median 1-2, Jahr 2 Median 2; netto Median +2.600..+2.900 $/Jahr, 25 %-Quantil +800..+1.100 $ (positiv), 5-9 Evals in 2 J.
   => Bestes MFFU-Ergebnis bisher: positiver Erwartungswert, aber ~2 Auszahlungen/Jahr, nicht monatlich (Rueckgang 4.200 $ > Puffer 2.000 $).
+- 11:31 Berlin: r549 RENKO mehrjaehrig (Prozent-Steine 0,25-2 %, Minutenschluesse aus Ticks; NQ 10 J., SPX 9 J., Gold 18 J.; 576 Varianten):
+  Trend L/S (Kontrolle Zufallsrichtung): nur GOLD 1 % PF 1,20 vs 0,87 (6/6 > 1), aber nur ~9,5/18 Jahre plus; NQ/SPX PF 0,69-0,97 (Indizes laufen zurueck).
+  MR long: schlaegt Zufalls-Long gleicher Haltedauer nur in 50-63 % (Indizes) bzw. 27-42 % (Gold) der Varianten -> kaum Timing ueber den Markt-Drift hinaus.
+  => Renko bringt auf grossen Skalen nichts Neues; die RSI2-Tagesregel (Rang 92-99 %) ist klar besser. (Frueher r353-r370: kleine Renko-Steine nach Kosten negativ.)
