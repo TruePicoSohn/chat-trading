@@ -14,7 +14,7 @@ def flat_hm(sec, h, m):
     ny = pd.DatetimeIndex(pd.to_datetime(sec, unit="s", utc=True)).tz_convert("America/New_York")
     f = ny.normalize() + pd.Timedelta(hours=h, minutes=m); f = f.where(ny < f, f + pd.Timedelta(days=1))
     return ((f.tz_convert("UTC") - pd.Timestamp("1970-01-01", tz="UTC")) // pd.Timedelta(seconds=1)).to_numpy().astype(np.int64)
-for asset in [f"OIL{j}" for j in range(17, 27)]:
+for asset in [f"OIL{j}" for j in range(17, 24)]:   # HistData bietet WTI-Ticks nur bis 11/2023
     jahr = 2000 + int(asset[-2:]); s0, c1, hi, lo, *_ = raster(asset); k = kerzen(asset, 1)
     T = k.index.to_numpy(np.int64); H, L, C = (k[x].to_numpy(np.float64) for x in "hlc")
     ny = pd.to_datetime(T, unit="s", utc=True).tz_convert("America/New_York"); NM = (ny.hour * 60 + ny.minute).to_numpy(); DT = (ny + pd.Timedelta(hours=6)).strftime("%Y-%m-%d").to_numpy()
@@ -48,7 +48,7 @@ for asset in [f"OIL{j}" for j in range(17, 27)]:
 Z = pd.DataFrame(A); Z.to_csv("nacht/r524_oel_box.csv", index=False)
 P = Z.pivot_table(index="par", columns="jahr", values="pf"); S = Z.pivot_table(index="par", columns="jahr", values="R"); Sz = Z.pivot_table(index="par", columns="jahr", values="Rz")
 print(f"\n(a) Oel Box 08:30/08:45-09:00, bis Schluss: {len(P)} Varianten | Median-PF je Jahr: " + " ".join(f"{j}:{P[j].median():.2f}" for j in P.columns))
-print(f"    Jahre plus Median {(P > 1).sum(axis=1).median():.0f}/{P.shape[1]} | Gewinn 10 J.: {(S.sum(axis=1) > 0).mean():.0%} (Zufall {(Sz.sum(axis=1) > 0).mean():.0%}) | Median {S.sum(axis=1).median():+.1f} R")
+print(f"    Jahre plus Median {(P > 1).sum(axis=1).median():.0f}/{P.shape[1]} | Gewinn 7 J.: {(S.sum(axis=1) > 0).mean():.0%} (Zufall {(Sz.sum(axis=1) > 0).mean():.0%}) | Median {S.sum(axis=1).median():+.1f} R")
 Bd = pd.DataFrame(B); Bd.to_csv("nacht/r524_oel_trend.csv", index=False)
 print("\n(b) Oel H1 Trend-Ruecksetzer Long+Short (2 ATR, 2R):"); print(Bd.to_string(index=False, float_format=lambda v: f"{v:.2f}"))
 print(f"    gesamt {Bd.n.sum()} Trades, {Bd.R.sum():+.1f} R, Rang gegen Zufall im Mittel {Bd.rang.mean():.0%}")

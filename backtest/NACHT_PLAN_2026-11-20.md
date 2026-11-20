@@ -227,3 +227,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - 02:25 Berlin: r523 Baustein-P-Idee auf S&P 500 (SPXUSD-Ticks 2017-2026, MES 5 $/Pkt, Stop 8/10/12 Pkt bzw. ATR): Basis 0,65/1,22/0,90/0,60/1,04/1,10/1,13/0,75/1,20/1,03;
   nur 5 % der 96 Nachbarn mit Gewinn ueber 10 Jahre (Zufallsrichtung 1 %) -> auf dem S&P traegt die Idee NICHT (Kosten relativ zur Tagesspanne ~3x hoeher als bei NQ;
   SPX-Ticks 2017-19 duenn). => P ist Nasdaq-spezifisch und nach Ergebnis-Sicht ausgewaehlt -> zerbrechlich.
+- 03:00 Berlin: r524 ROHOEL (WTI-CFD-Ticks HistData 2017-01..2023-11; HistData bietet WTI-Ticks nur bis 11/2023), MCL-Kosten 0,045 $/bbl:
+  (a) Box 08:30/08:45-09:00 bis Schluss: Median-PF je Jahr 0,77-1,13, nur 8 % der Varianten mit Gewinn -> nein.
+  (b) H1 Trend-Ruecksetzer Long+Short (Haupt-Logik gespiegelt): -12,1 R, Rang gegen Zufall 48 % -> kein Timing.
+     Auffaellig: Short-Seite jedes Jahr PF >= 1,02 (3,96/1,02/1,77/2,15/2,33/1,28/1,31), Long-Seite jedes Jahr < 1 -> nachtraeglich gefunden, wird gegengeprueft.
