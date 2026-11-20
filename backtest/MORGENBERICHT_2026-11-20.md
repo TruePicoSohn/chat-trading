@@ -25,6 +25,11 @@ Mit HistData stehen jetzt **9 Jahre Gold-Ticks** zur Verfügung. Damit war zum e
 4. **MFFU Builder 50K:** Ich habe **keine** Strategie gefunden, die mehrjährig hält **und** abends flach ist. MFFU verbietet Positionen über Nacht.
    - Der Haupt-Bot hält ~1 Tag (63 % der Trades über Nacht).
    - Mit „flat 16:50 New York“ bringt er in 9 Jahren nur +5,9 R, und die Nachbar-Einstellungen sind überwiegend negativ.
+   - **Dein MNQ-Sitzungsplan**, jetzt erstmals auf Ticks: Nasdaq-100-CFD-Ticks, sekundengenaue Ausführung, MNQ-Kosten.
+     - 2021–2025, also der Zeitraum, in dem er ausgewählt wurde: PF 1,24, jedes Jahr im Plus. Früher auf Future-Minuten waren es 1,81.
+     - **2017–2020, nie benutzt: PF 0,98** (0,91 / 1,23 / 0,98 / 0,83), auch mit kursskalierten Punkten (0,94).
+     - → Der Plan ist außerhalb seines Auswahl-Zeitraums **nicht bestätigt**.
+   - Einfache Nasdaq-Intraday-Familien über 9 Jahre: ORB 09:30, Intraday-Momentum und die ersten 30 Minuten. Sie wirken nur in Trendjahren (2022, 2024), keine hält.
 5. **Vantage mit 300 €:** zu klein für Gold.
    - Das kleinste Lot ist 0,01 (= 1 Unze). Der typische Stop des Haupt-Bots liegt 2026 bei ~42 $. Das wären **~13 % Risiko pro Trade**.
    - Für 1 % Risiko bräuchte es bei der heutigen Gold-Volatilität **~4.000 $**.
@@ -46,6 +51,9 @@ Mit HistData stehen jetzt **9 Jahre Gold-Ticks** zur Verfügung. Damit war zum e
 | r510 | Tageszeit-Drift Gold 4 Jahre | keine nutzbare Stunde/kein Fenster (bestes t = 0,74) |
 | r511 | MFFU-Regeln als „Option“ (Zufallshandel) | rechnerisch bei sehr hohem Risiko leicht positiv, ABER ~35 Evals/Jahr, haengt voll an Regeldetails → **keine Empfehlung** |
 | **r512–r513** | **Stress-Test 2013–15 (Gold-Crash) und 2021–22 (seitwaerts)** | **Haupt Gold H1 bleibt plus (1,27 / 1,10); Divergenz und Silber fallen durch** |
+| **r515** | **MNQ-Sitzungsplan auf NAS100-Ticks (sekundengenau, MNQ-Kosten)** | **2021–25 PF 1,24 (jedes Jahr plus), 2017–20 (nie benutzt) PF 0,98 → nicht bestaetigt** |
+| r516 | NAS100 9 Jahre: ORB, Intraday-Momentum, erste 30 min (ATR-skaliert) | keine Familie haelt; ORB nur in Trendjahren |
+| r517 | Haupt-Logik auf NAS100 H1 | 7/9 Jahre plus, aber nur Markt-Beta (Rang gegen Zufall 57 %); flat 16:00 ~0 |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
 
@@ -69,7 +77,7 @@ Mit HistData stehen jetzt **9 Jahre Gold-Ticks** zur Verfügung. Damit war zum e
    - Den **Haupt-Bot nur mit `MARKETS = {"XAUUSD": "H1"}`**, zuerst **auf Demo**, mehrere Monate lang. Silber, Platin und die H4-Paare raus.
    - Erwartung: ~1 Trade alle 3 Wochen, ~4–5 % pro Jahr bei 1 % Risiko.
    - Rückgänge von ~10 R (= 10 % bei 1 % Risiko) sind normal.
-3. **MFFU:** Momentan habe ich keinen Kandidaten. Ein Eval-Kauf wäre ohne nachgewiesenen Vorteil ein Glücksspiel. Die Option-Rechnung (r511) zeigt: Das Ergebnis hängt an Regeldetails, die ich nicht vollständig kenne, etwa Auszahlungs-Ablehnungen und „Gambling“-Klauseln.
+3. **MFFU:** Momentan habe ich keinen Kandidaten. Das gilt auch für den Sitzungsplan, der 2017–2020 auf Ticks durchfällt. Ein Eval-Kauf wäre ohne nachgewiesenen Vorteil ein Glücksspiel. Die Option-Rechnung (r511) zeigt: Das Ergebnis hängt an Regeldetails, die ich nicht vollständig kenne, etwa Auszahlungs-Ablehnungen und „Gambling“-Klauseln.
 4. **Vantage 300 €:** Gold ist mit 0,01 Lot zu groß für das Konto. Entweder deutlich mehr Kapital oder ein Cent-/Mikro-Konto mit kleineren Kontrakten (Spread prüfen).
 
 ## Fehler und Korrekturen in dieser Nacht
