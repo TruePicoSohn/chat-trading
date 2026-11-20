@@ -1167,6 +1167,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Long-only-Systeme im Gold-Bullenmarkt 2023-26 sehen gut aus -> Kontrolle mit zufaelligen Longs im Aufwaertstrend und Baerenjahre (2013-15) Pflicht.
   Die Haupt-Bot-Logik auf Gold H1 (EMA150 + RSI14 kreuzt 35, Stop 2 ATR, 2R) sah auf 9 Jahren gut aus (8/9 plus), mit 2016-2020 nur 9/14 Jahre,
   PF 1,20, 3 Verlustjahre in Folge, Zufalls-Rang 57 % -> Gold-Beta. Regel: immer ALLE verfuegbaren Jahre pruefen, Luecken (2016-20) nicht auslassen.
-- Sitzungsplan (MNQ) auf NAS100-Ticks: 2021-25 PF 1,24 (Auswahl-Zeitraum), 2017-20 PF 0,98 -> ausserhalb der Auswahljahre nicht bestaetigt.
+- Sitzungsplan (MNQ) auf NAS100-CFD-Ticks (sekundengenau): 2021-26 jedes Jahr plus (PF 1,07-1,69), 2017-20 PF 0,98 -> ausserhalb der Auswahljahre
+  nicht bestaetigt; MFFU ueber alle 10 Jahre: Median -107 \$/Jahr. Minuten- vs Sekunden-Ausfuehrung aendert wenig (PF 1,28 vs 1,24).
+  Datenquellen-Pruefung 2026 (HistData vs Binance/Future) gleichgerichtet -> Ausfaelle in anderen Jahren sind echt, keine Daten-Artefakte.
+- Baustein P (Vorboersen-Box 09:15-09:30, bis 16:00 halten) auf NQ 10 Jahre 8/10 plus, alle Nachbarn ohne Ziel im Gewinn; aber auf S&P und Gold nicht
+  -> nach Ergebnis-Sicht gewaehlt und marktspezifisch: zerbrechlich. Einfache NQ-Familien (ORB, Intraday-Momentum) halten 9 Jahre nicht.
 - Pandas-Falle (zweimal): .asi8 / Datums-Arithmetik haengen von der Zeitaufloesung ab (s statt ns) -> immer (t - Epoche) // Timedelta(...).
 - MFFU (kein Uebernacht): keine mehrjaehrig haltbare Intraday-Strategie gefunden. Woechentliche Auszahlungen: mit keinem Ansatz realistisch.
