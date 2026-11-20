@@ -45,3 +45,4 @@ backtest/daten/tardis_*/
 backtest/daten/hf/
 backtest/daten/histdata/
 backtest/daten/histdata_ticks/
+backtest/daten/btc_1m.parquet
