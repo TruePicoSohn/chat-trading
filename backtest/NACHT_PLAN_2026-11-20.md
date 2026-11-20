@@ -219,3 +219,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   2024 1,43 | 2025 1,20 | 2026 1,72 -> ~+2.400 $/Jahr je MNQ. Nachbarn OHNE Ziel (48): 100 % Gewinn ueber 10 Jahre (Zufallsrichtung 38 %), Median 8/10 Jahre plus,
   Median-PF je Jahr 0,84-1,49; mit 2R-Ziel nur 42 %. 2017-20 (vor Auswahl): 67 % der Nachbarn plus. => Echter, kleiner Effekt "Trendtag: Box-Ausbruch bis Schluss halten".
   MFFU nur mit P (x4-x10 MNQ): 63-83 % mind. 1 Auszahlung/Jahr, Median 1, netto Median +400..+750 $/Jahr, 37-48 % Verlustjahre -> allein zu duenn.
+- 02:04 Berlin: r522 Gegenprobe P-Idee auf GOLD 14 Jahre (Boxen 02:45-03:00, 08:05-08:20, 09:15-09:30; bis 16:50): alle Varianten Verlust
+  (Median-PF je Jahr meist < 1) -> der Box-Ausbruch-bis-Schluss-Effekt ist aktienindex-spezifisch (bekanntes Intraday-Momentum bei Indizes), nicht Gold.
+- Naechstes: S&P 500 (SPXUSD-Ticks) als zweiter Aktienindex fuer Baustein P (MES waere MFFU-tauglich).
