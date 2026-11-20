@@ -185,3 +185,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   MFFU Builder (Plan-Groessen, 252 Tage): Auszahlungen Median 2/Jahr, erste nach ~145 Tagen, 4 Evals, netto Median +2.620 $/Jahr (25 % -430 / 75 % +4.490).
   => Bester MFFU-Kandidat (intraday, flat 16:00), aber auf fremdem Datenstrom deutlich schwaecher als frueher gemessen.
 - Naechstes: NAS100-Ticks 2017-2020 laden (nie fuer den Plan benutzt) und Plan dort pruefen.
+- 01:12 Berlin: r515c Sitzungsplan auf NIE BENUTZTEN NAS100-Ticks 2017-2020 (ohne News-Filter; Filter aendert 2021-25 praktisch nichts: PF 1,24 vs 1,24):
+  feste Punkte: PF 0,98 (2017 0,91 / 2018 1,23 / 2019 0,98 / 2020 0,83), -2.800 $; MFFU: 0 Auszahlungen (Median).
+  Punkte nach Kursniveau skaliert (SK = Kurs/16.000): 2017-20 PF 0,94 (0,82/1,31/0,99/0,75); 2021-25 PF 1,18 (2025: 0,92).
+  => SITZUNGSPLAN HAELT AUSSERHALB SEINES AUSWAHL-ZEITRAUMS (2021-26) NICHT. Kein bestaetigter MFFU-Kandidat.
+- Naechstes: r516 einfache Intraday-Momentum-Familien (ORB 09:30, Intraday-Momentum letzte halbe Stunde, erste 30 min) auf 9 Jahren NAS100-Ticks, ATR-skaliert.

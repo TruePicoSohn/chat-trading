@@ -8,6 +8,7 @@ import numpy as np, pandas as pd, numba
 from r470_hf_signale import raster
 from ict_bausteine import kerzen
 import kalender
+if os.environ.get("OHNE_NEWS") == "1": kalender.NEWS = set()   # fuer Jahre ohne gepflegten Kalender (2017-2020)
 from r486_mffu_builder import simuliere
 t0 = time.time(); TICK = 0.25; PV = 2.0; FEE = 2.48; JAHRE = os.environ.get("JAHRE", "NQH21,NQH22,NQH23,NQH24,NQH25").split(",")
 d = pd.concat([kerzen(a, 1) for a in JAHRE]); d = d[~d.index.duplicated()].sort_index()
@@ -22,6 +23,12 @@ SRC = open("nacht/r252.py").read()
 teil = SRC.split("# ---------------- Trend-Score wie im Pine-Skript")[1].split("from trend5 import trend_minute")[0]
 exec(teil)
 teil2 = SRC.split("# ---------------- Kerzenmuster")[1].split("print(\"Signale:\"")[0]
+if os.environ.get("SKALIERT") == "1":   # feste Punkte (Stop 30, Box 4-150, I-Grenzen) mit dem Kursniveau skalieren: SK = Mittel Schluss der 20 Vorsitzungen / 16.000
+    _sc = pd.Series(C).groupby(SES).last(); _sk = (_sc.rolling(20).mean().shift(1) / 16000.0).bfill()
+    SK = pd.Series(SES).map(_sk).to_numpy()
+    teil2 = teil2.replace("C[i] - dd * 30.0", "C[i] - dd * 30.0 * SK[i]").replace("4 <= dist <= 150", "4 * SK[i] <= dist <= 150 * SK[i]")
+    teil2 = teil2.replace("4 <= abs(C[k] - sl) <= 200", "4 * SK[k] <= abs(C[k] - sl) <= 200 * SK[k]").replace("0.5 * (hi - lo) - 5)", "0.5 * (hi - lo) - 5 * SK[k])").replace("0.5 * (hi - lo) + 5)", "0.5 * (hi - lo) + 5 * SK[k])")
+    assert teil2.count("SK[") >= 6, teil2.count("SK[")
 exec("# Kerzenmuster" + teil2)
 print("Signale:", {k: len(v) for k, v in sig.items()}, f"({time.time() - t0:.0f}s)", flush=True)
 
@@ -64,7 +71,7 @@ for a in JAHRE:
             zeilen.append(dict(baustein=kb, datum=ein[j].strftime("%Y-%m-%d"), minute=ein[j].hour * 60 + ein[j].minute, dir=int(S[j, 1]),
                                usd=(X[j] - E[j]) * S[j, 1] * PV - FEE, stop_pkt=abs(E[j] - S[j, 2])))
     print(a, "ausgefuehrt", flush=True); del c1, hi, lo
-TR = pd.DataFrame(zeilen); TR["jahr"] = TR.datum.str[:4]; TR.to_csv("nacht/r515_trades.csv", index=False)
+TR = pd.DataFrame(zeilen); TR["jahr"] = TR.datum.str[:4]; TR.to_csv(os.environ.get("AUSGABE", "nacht/r515_trades.csv"), index=False)
 pf = lambda v: v[v > 0].sum() / max(-v[v < 0].sum(), 1e-9)
 print("\nBaustein je Jahr (1 Kontrakt MNQ, $ nach Gebuehr und Schlupf) - PF / Summe:")
 for kb, g in TR.groupby("baustein"):
