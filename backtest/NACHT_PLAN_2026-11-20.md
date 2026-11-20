@@ -265,3 +265,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - 03:59 Berlin: r533 Struktur Gold-Monatswechsel 2009-26 (211 Wechsel): Einstieg Schluss Tag -3/-2/-1 praktisch gleich (+0,22 % bis Tag +1,
   +0,46 % bis Tag +4) -> die letzten Monatstage sind neutral (-0,03 %), der Effekt sitzt in den ersten 1-4 Handelstagen. Nach Monat: 9/12 Monate positiv
   (Jan +0,85, Dez +0,61, Jun +0,54; Mai -0,39, Jul -0,19, Sep -0,10) -> nicht von einem Monat getragen.
+- 04:05 Berlin: r534 Gegenprobe "Gold oder Dollar?": EURUSD-Monatswechsel 2023-25 Tag 1 +0,02 % (Rang 66 %), Tag 3 +0,19 % (95 %);
+  Gold gleiche Jahre Tag 1 +0,47 % (Rang 99 %) -> Tag-1-Effekt ist ueberwiegend Gold, nicht Dollar-Schwaeche. XAUEUR 2013-26 laedt (Gold in Euro).
+  Pine-Skript pine/gold-monatswechsel.pine zum Selbsttest (Jahre vor 2009) erstellt.
