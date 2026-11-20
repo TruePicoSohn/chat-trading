@@ -1,5 +1,6 @@
 # Gemeinsame Werkzeuge fuer die BTC-Runden r554+ (Daten = Binance-Spot-1s-Kerzen 2019-26, UTC)
-# Backtest auf Stundenraster: Position p[t] gilt fuer die Stunde [t, t+1) und darf nur Daten bis zum Schluss der Stunde t-1 nutzen.
+# Backtest auf Stundenraster: p[t] wird am SCHLUSS der Kerze t festgelegt (darf Daten bis Schluss t nutzen) und gilt fuer die NAECHSTE Kerze t+1.
+# Fuer Uhrzeit-Masken ("halte Kerze t") deshalb halte(maske) benutzen (= maske.shift(-1)). Fehler r554 v1: Masken direkt -> um 1 Stunde verschoben.
 import numpy as np, pandas as pd
 KOSTEN = {"V3": 3e-4, "BM4": 4e-4, "BT12": 12e-4}     # Rundturn: Vantage-Perpetual-CFD (~15 $ Spread + Schlupf), Binance Maker, Binance Taker+Schlupf
 _cache = {}
@@ -10,6 +11,10 @@ def kerzen(regel="1h"):
         K = K.resample(regel, label="left", closed="left").agg({"o": "first", "h": "max", "l": "min", "c": "last", "vb": "sum", "vs": "sum", "n": "sum"})
         K["c"] = K.c.ffill(); K["o"] = K.o.fillna(K.c); K["h"] = K.h.fillna(K.c); K["l"] = K.l.fillna(K.c)
     _cache[regel] = K; return K
+def halte(maske, index=None):
+    """Uhrzeit-Maske (True = Kerze t halten) -> Position im Backtest-Sinn."""
+    m = pd.Series(np.asarray(maske, dtype=float), index=index if index is not None else getattr(maske, "index", None))
+    return m.shift(-1).fillna(0.0)
 def funding_stunde(index):
     """Funding-Satz je Stunden-Zeitstempel (positiv = Long zahlt). 2019 ohne Daten -> Mittelwert 0,01 %."""
     f = pd.read_csv("daten/btc_funding.csv", parse_dates=["zeit"]).set_index("zeit").rate

@@ -1,0 +1,52 @@
+BTC-BOT (Vantage MT5)  -  Forschung 20.11.2026, Runden r553-r559
+=====================================================================
+
+WAS ER MACHT (drei Bausteine, Details in strategy.py)
+  T  Tages-Trend NUR LONG: Mittel aus 8 Regeln (Kurs ueber SMA20/50/100, Donchian 10/5, 20/10, 20/20, 55/20,
+     Ichimoku), Groesse nach Volatilitaet (Ziel 50 %/Jahr, hoechstens 2x Konto). Nach jedem UTC-Tagesschluss nachjustiert.
+  W  CME-Wochenende mitgehen: Sonntag 18:00 New York in Richtung der Bewegung seit Freitag 17:00 NY,
+     Stop = Freitagskurs, Ziel = 2R, spaetestens nach 5 Tagen raus.
+  U  Long jeden Tag 21:00-23:00 UTC (Saisonalitaet nach Quantpedia; 2023-26 = echter Aussertest, bestanden).
+
+BACKTEST (Binance-1-Sekunden-Kerzen 2019-01 bis 2026-10, echtes Binance-Funding, ohne Vorgriff)
+  Kosten "V3" = 3 Bp je Rundturn (Vantage-Tabelle 11/2025: BTCUSD-Spread 15 $ bei ~100.000 $ + Schlupf)
+                    CAGR    MaxDD   Sharpe  Jahre 2019..2026 (%)
+  T allein          45 %    -46 %   1,22    +149 +213 +13 -36 +99 +82 -16  +8
+  W allein          15 %    -37 %   0,64      -1   +1 +28 +51 +21 +48 -13  -0
+  U allein          18 %    -29 %   1,11     +36  +56 +39 -22 +13 +32 +21 -10
+  BOT T+W+U         93 %    -39 %   1,49    +225 +373 +93 -24 +160 +247 -12 -4
+  Kaufen+Halten     31 %    -79 %   0,76
+  Mit Binance-Taker-Kosten (12 Bp) ist U VERLUSTBRINGEND -> dort nur T+W (CAGR 56 %, MaxDD -41 %).
+  Robustheit: beide Haelften positiv (2019-22: 118 %/J, 2023-26: 70 %/J), alle 36 Gewichtsmischungen positiv (Sharpe 0,98-1,52),
+  doppelte Kosten: T+W+U noch 69 %/J. W schlaegt 96 % zufaelliger Richtungen.
+
+EHRLICH - DAS MUSST DU WISSEN
+  * 2025 und 2026 waren Minusjahre (-12 %, -4 %). Trendfolge leidet in Seitwaertsphasen. Letzte 12 Monate: +13 %.
+  * Die Monatsrenditen sind sehr schief: Mittel 6,9 %, Median nur 0,9 %. Nur 56 % der Monate im Plus.
+    Ein paar Riesenmonate machen den Gewinn - dazwischen viele kleine Minusmonate.
+  * Live erfahrungsgemaess eher die HAELFTE der Rueckrechnung.
+  * 500 EUR Konto, Hebel 1: im Mittel ca. +34 EUR/Monat (Backtest), realistisch ~+17 EUR. 2.000 EUR/Monat aus 500 EUR ist
+    unmoeglich - auch mit Hebel 10 (dann 6 Totalverlust-Monate in 94).
+  * Fuer 2.000 EUR/Monat IM MITTEL braucht man ~29.000 EUR (Backtest) bzw. ~58.000 EUR (realistisch), fuer 3.000 EUR ~44.000 / ~87.000 EUR.
+    Selbst dann erreichen nur ~37 % der Monate das Ziel; schlechtester Monat ~ -16 % (bzw. -8 % realistisch).
+
+VOR DEM START PRUEFEN (Demo, mind. 4 Wochen)
+  1. Kontotyp mit niedrigem BTC-Spread waehlen. Im Herzschlag-Log steht der Spread in Bp. Bei > 4 Bp laesst der Bot U automatisch aus.
+     Besonders pruefen: Spread um 21:00-23:00 UTC (Rollover-Zeit des Brokers!) und Sonntag 18:00 NY.
+  2. Swap / Funding fuer BTCUSD in der Kontraktspezifikation nachsehen. Hohe Swaps (> ~20 %/Jahr) kosten T viel Rendite.
+  3. Mindest-Lot 0,01 BTC (~800 $): unter ~1.500-2.000 EUR Konto lassen sich die Bausteine nicht sauber abbilden.
+  4. EU-Privatkunden: Krypto-Hebel oft max. 2:1 -> GESAMT_HEBEL_MAX = 2 setzen (Backtest nutzte bis 4x).
+  5. MT5: Extras > Optionen > Charts > "Max. Balken im Chart" hoch (>= 10.000), sonst fehlen T die 130 Tage Historie.
+  6. Journal btc_trades.csv mit den Erwartungen vergleichen.
+
+START
+  pip install MetaTrader5 pandas numpy
+  MT5 starten, einloggen, "Algo-Handel" gruen, dann start_bot.bat doppelklicken.
+  Stopp: Strg + C. ACHTUNG: Trend- und U-Positionen haben keinen Stop beim Broker und bleiben offen.
+
+DATEIEN
+  strategy.py  Signal-Logik (gegen den Backtest geprueft: Trend-Ziel identisch auf allen 2.861 Tagen)
+  bot.py       MT5-Anbindung (Demo-Schutz, Gesamthebel-Grenze, Margen-Pruefung, Tagesverlust-Stopp 15 %)
+  config.py    Einstellungen
+  Forschung:   backtest/nacht/r553..r559, Bericht backtest/BTC_BERICHT_2026-11-20.md
+NICHT im echten MT5 getestet (kein Zugang hier) - nur mit einem nachgebauten MT5-Modul auf echten Kursen. Erst Demo!

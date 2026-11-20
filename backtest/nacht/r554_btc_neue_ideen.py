@@ -7,7 +7,8 @@
 #  F  Trend mit Volatilitaets-Steuerung
 import sys; sys.path.insert(0, "nacht")
 import numpy as np, pandas as pd
-from btc_lib import kerzen, backtest, kennzahlen, KOSTEN
+from btc_lib import kerzen, backtest, kennzahlen, KOSTEN, halte
+# v2: Uhrzeit-Masken mit halte() (v1 war um 1 Stunde verschoben, siehe btc_lib)
 pd.set_option("display.width", 250); pd.set_option("display.max_columns", 30); pd.set_option("display.max_colwidth", 60)
 K = kerzen("1h"); r = K.c.pct_change().fillna(0)
 zeilen = []
@@ -20,23 +21,23 @@ h = r.index.hour; früh = r.index.year <= 2022
 tab = pd.DataFrame({"19-22": r[früh].groupby(h[früh]).mean() * 1e4, "t19-22": r[früh].groupby(h[früh]).apply(lambda x: x.mean() / x.std() * np.sqrt(len(x))),
                     "23-26": r[~früh].groupby(h[~früh]).mean() * 1e4, "t23-26": r[~früh].groupby(h[~früh]).apply(lambda x: x.mean() / x.std() * np.sqrt(len(x)))}).round(2)
 print(tab.T.to_string())
-for a, b in [(21, 23), (22, 24), (21, 24), (20, 23)]:
-    p = pd.Series(((h >= a) & (h < b)).astype(float), index=K.index); lauf(f"A long {a}-{b} UTC", p)
+for a, b in [(21, 23), (22, 24), (21, 24), (20, 23), (20, 24)]:
+    p = halte((h >= a) & (h < b), K.index); lauf(f"A long {a}-{b} UTC", p)
 # nur Tage mit hoher Vola (Vortag-Schwankung > Median der letzten 90 Tage) - Quantpedia-Variante
 tv = r.groupby(r.index.floor("D")).std(); hoch = (tv > tv.rolling(90).median()).shift(1)   # Vortag
 hv = hoch.reindex(K.index.floor("D")).fillna(False).to_numpy()
-p = pd.Series(((h >= 21) & (h < 23) & hv).astype(float), index=K.index); lauf("A long 21-23 UTC nur Hoch-Vola-Tage", p)
+p = halte((h >= 21) & (h < 23) & hv, K.index); lauf("A long 21-23 UTC nur Hoch-Vola-Tage", p)
 # ---------- B / C
-et = K.index.tz_localize("UTC").tz_convert("America/New_York"); wt = et.weekday; eh = et.hour
+et = K.index.tz_localize("UTC").tz_convert("America/New_York"); wt = et.day_of_week; eh = et.hour
 offen = (wt < 5) & (eh >= 10) & (eh < 16)
 print("\nB: Summe Log-Rendite je Jahr (%): NYSE offen 10-16 ET | geschlossen | davon Wochenende")
 lr = np.log1p(r)
 wend = ((wt == 4) & (eh >= 16)) | (wt == 5) | (wt == 6) | ((wt == 0) & (eh < 10))
 print(pd.DataFrame({"offen": lr[offen].groupby(r.index.year[offen]).sum() * 100, "geschlossen": lr[~offen].groupby(r.index.year[~offen]).sum() * 100,
                     "Wochenende": lr[wend].groupby(r.index.year[wend]).sum() * 100}).round(1).T.to_string())
-lauf("B long nur NYSE geschlossen", pd.Series((~offen).astype(float), index=K.index))
-lauf("B long nur NYSE offen", pd.Series(offen.astype(float), index=K.index))
-lauf("C long nur Wochenende", pd.Series(wend.astype(float), index=K.index))
+lauf("B long nur NYSE geschlossen", halte(~offen, K.index))
+lauf("B long nur NYSE offen", halte(offen, K.index))
+lauf("C long nur Wochenende", halte(wend, K.index))
 lauf("Kaufen+Halten", pd.Series(1.0, index=K.index), ("BT12",))
 # ---------- D (30-Minuten-Raster)
 K30 = kerzen("30min"); r30 = K30.c.pct_change()

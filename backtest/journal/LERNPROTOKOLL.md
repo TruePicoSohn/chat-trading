@@ -1180,3 +1180,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Nur ~12 Trades/Jahr, haelt ueber Nacht -> kleine, aber echte Kante; keine Auszahlungsmaschine.
   Einschraenkung (r534): 2013-18 (Gold fallend/seitwaerts) schwach (Tag 1 +0,01 %, Rang 73 %) -> auch dieser Effekt ist teils Marktphase.
 - Eigener Fehler: Jahres-Stuecke mit Luecke (Silber 2016-20 fehlt) zusammengefuegt -> ein "Trade" ueber 5 Jahre (+96 %). Bei Luecken immer Spannen pruefen.
+
+---
+## Lektion 157 (20.11.2026) – BTC: Kombination unkorrelierter Kleinkanten schlaegt jede Einzelne, aber 2.000 EUR/Monat aus 500 EUR bleibt unmoeglich (r553-r559)
+- Daten: Binance-Spot-1s 2019-01..2026-10 + echtes Funding (Long zahlte 11,6 %/J -> bei Perp-Long-Strategien immer einrechnen).
+- Netz-Ideen: Quantpedia 21-23 UTC besteht den echten Aussertest 2023-26 (Stunde 22: t 3,0) - aber nur bei <= ~4 Bp Rundturn. Erste-halbe-Stunde-Momentum: nichts.
+  Funding-Carry in flachen Trendphasen: negativ. Taker-/Liquidations-Ideen: schon frueher widerlegt (Lektion 47).
+- Bot T+W+U (Trend-Ensemble long + CME-Wochenende mitgehen + 21-23 UTC): Korrelationen 0,0-0,2; V3 CAGR 93 %, MaxDD -39 %, Sharpe 1,49 vs. einzeln 0,64-1,22.
+  Robust ueber Haelften, doppelte Kosten, 36 Gewichtsmischungen. Schwaeche: Seitwaertsjahre (2025 -12 %, 2026 -4 %), Monatsrenditen schief (Mittel 6,9 %, Median 0,9 %).
+- Eigene Fehler: (1) DataFrame aus Series + neuer Index = alles NaN; (2) Uhrzeit-Maske vs. Positions-Semantik um 1 h verschoben; (3) Bot haette ohne frischen Tick
+  Serverzeit = UTC angenommen. Immer: Semantik "Position gilt ab wann" explizit pruefen; Zeitversatz nie still auf 0 setzen.
+  → **Lektion 157: Bei BTC entsteht Qualitaet durch das Buendeln unkorrelierter, einzeln bestandener Bausteine (keine Auswahl, Gleichgewichte). Kosten entscheiden,
+  welche Bausteine leben (U nur < 4 Bp). Monatliche Auszahlungen in Hoehe von 2.000-3.000 EUR brauchen ~30-90 kEUR Kapital - Hebel ersetzt kein Kapital.**

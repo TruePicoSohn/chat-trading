@@ -191,3 +191,10 @@ Realistisch sind eher 1–2 Auszahlungen pro Jahr, nicht 12.
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
 - Gold-Monatswechsel: `backtest/nacht/r530_monatswechsel.py`, `r531_…`, `r533_…`, `r534` (Gegenproben in r530), Pine zum Selbsttest: `pine/gold-monatswechsel.pine` (nicht in TradingView kompiliert)
 - Neue Datenlader: `backtest/nacht/dl_histdata_ticks.py` (HistData-Ticks, kostenlos), `r505_histdata_sekunden.py` (1-s-Balken), `r507_histdata_tickordner.py` (für die MT5-Bot-Tests). Die Tickdaten liegen nur lokal (gitignored) und lassen sich in Minuten neu laden, z. B. `python nacht/dl_histdata_ticks.py xauusd 201301 202511`.
+
+
+---
+## Nachtrag 3: Bitcoin-Fokus (r553–r559)
+Siehe **[BTC_BERICHT_2026-11-20.md](BTC_BERICHT_2026-11-20.md)**. Kurz: Bot aus Trend-Ensemble (long) + CME-Wochenende mitgehen + Long 21–23 UTC,
+Backtest 2019–26 CAGR 93 % / MaxDD −39 % (3 Bp Kosten), aber 2025–26 leicht negativ. 2.000 €/Monat brauchen ~29.000–58.000 € Kapital, nicht 500 €.
+Code: `mt5_bots/5_btc_bot/` (erst Demo).

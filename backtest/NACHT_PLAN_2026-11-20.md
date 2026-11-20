@@ -330,3 +330,15 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   => EIGENER FEHLER ERKANNT: r550 stieg zum Schluss des Farbwechsel-Tages aus - dieser Schluss erzeugt den Wechsel erst (Vorgriff). Heikin-Ashi-Funde sind wertlos.
   r552 GLEICHE PRUEFUNG fuer die Index-Mean-Reversion: Ausstieg naechste Eroeffnung NQ PF 2,17 / SPX 2,51; Pruefung+Ausstieg 15:55 NQ 1,80 / SPX 2,26;
   Signal 15:55 + Kauf 16:00 NQ 2,19 / SPX 1,90 -> Mean-Reversion BESTEHT die Vorgriff-Pruefung (kein Artefakt).
+
+## BTC-Fokus 20.11. (Nutzer: "Konzentriere dich auf Bitcoin ... 2.000-3.000 EUR/Monat, Start 500 EUR, Vantage/Binance")
+- r553 Daten: Binance-Spot-1s-Kerzen 2019-01..2026-10 (dl_btc_1s.py; v1-Fehler: alles NaN -> behoben), Minutenkerzen daten/btc_1m.parquet, Funding daten/btc_funding.csv (Long zahlte 11,6 %/J).
+- r554 neue Ideen (Netzrecherche): 21-23 UTC long besteht echten Aussertest 2023-26 (V3 CAGR 18 %, MaxDD -29 %; Taker tot). NYSE-geschlossen/Wochenende: beschreibend ja, Strategie mau.
+  Intraday-TSMOM: erste halbe Stunde nichts; Tagesverlauf -> letzte halbe Stunde +4 Bp, aber geschrumpft. Trend (SMA/Donchian/Vola-Ziel) long stark, Short schwach.
+  Eigener Fehler v1: Uhrzeit-Masken um 1 h verschoben -> halte() in btc_lib.
+- r555 Ueberlebende: CME-Wochenende mitgehen PF 1,34-1,39 (V3), Rang 96 %; Ichimoku 1D long CAGR 40 %; Wochenend-Sprung tot.
+- r556 Bot T (Trend-Ensemble long, Vola-Ziel) + W (Wochenende 2R) + U (21-23 UTC): V3 CAGR 93 %, MaxDD -39 %, Sharpe 1,49; 2025 -12 %, 2026 -4 %.
+- r557 Robustheit: Haelften 118/70 %/J, doppelte Kosten 69 %, 36 Gewichte alle positiv; Funding-Carry in flachen Phasen -2,2 %/J (verworfen).
+- r558 Trend long/short: schlechterer Sharpe -> bleibt nur Long.
+- r559 Kapital fuer 2.000 EUR/Monat im Mittel: ~29k (Backtest) / ~58k EUR (realistisch); aus 500 EUR unmoeglich (Hebel 1: ~34 EUR/Monat).
+- Bot: mt5_bots/5_btc_bot (strategy.py = Backtest, Rauchtest mit Fake-MT5). Bericht: BTC_BERICHT_2026-11-20.md.
