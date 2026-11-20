@@ -207,3 +207,10 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Gold 2013-26: Kaufen+Halten +122 %; beste nur-Long-Regeln +61..+91 % (Sharpe ~0,3-0,4), Long/Short meist schlechter. NAS100 2017-25: Kaufen+Halten +413 %;
   SMA200 nur Long +188 % (Sharpe 0,81, 2022 -12 % statt -33 %). => Trendfolge auf Einzelmarkt = weniger Rueckgang, weniger Ertrag; keine Auszahlungs-Maschine.
 - Naechstes: Datenquellen-Pruefung: HistData-Ticks fuer 2026 (Gold, Nasdaq) laden und mit Binance-2026 bzw. frueheren MNQ-Future-Ergebnissen vergleichen.
+- 01:57 Berlin: r520 DATENQUELLEN-PRUEFUNG 2026 (Jan-Okt, gleicher Zeitraum):
+  Gold-Kern auf HistData-Ticks 2026: v1 PF 1,71 / v2 1,64 (Binance: 1,90 / 2,21) -> HistData zeigt den 2026-Vorteil ebenfalls (etwas kleiner);
+  das Durchfallen 2023-25 ist also Marktphase, KEIN Daten-Artefakt.
+  Sitzungsplan auf NAS100-CFD-Ticks 2026: PF 1,69, +32.000 $ (10 Monate; L 1,90, P 1,66, N 3,80, W 1,51) -> passt zu frueheren MNQ-Future-Werten 2026.
+  Sitzungsplan CFD-Ticks 2021-01..2026-10 gesamt: PF 1,31, +88.900 $, jedes Jahr plus (1,07/1,56/1,07/1,38/1,08/1,69); MFFU Builder: 70 % mind. 1 Auszahlung/Jahr,
+  Median 2 Auszahlungen, erste nach ~150 Tagen, 4 Evals, netto Median +2.620 $/Jahr. ABER 2017-20 PF 0,98 -> entweder Ueberanpassung an 2021-26
+  oder Marktwechsel seit 2021 (nicht unterscheidbar).
