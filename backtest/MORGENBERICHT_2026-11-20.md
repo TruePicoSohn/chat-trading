@@ -63,6 +63,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 | r523 | P-Idee auf S&P 500, 10 Jahre Ticks | kein Effekt (5 % der Nachbarn plus) → nur Nasdaq |
 | r524 | Rohoel (WTI-Ticks 2017–2023): Box-Ausbruch, Trend-Ruecksetzer long+short | Box nein; long+short kein Timing (Rang 48 %), aber Short-Seite jedes Jahr plus |
 | r525–r526 | Rohoel nur Short: Nachbarschaft, Zufalls-Kontrolle, Phasen-Test | Basis Rang 81 % (p ≈ 0,003), in allen Kerzen-Phasen plus; Nachbarschaft nur 59 % → **nachtraeglicher Fund, unbestaetigt** |
+| r527 | Rohoel-Short auf Binance-WTI 04–11/2026 (unberuehrt) | PF 0,72–1,67 je Phase, 10–17 Trades → nicht bestaetigt |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
 
@@ -90,7 +91,8 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 
 0. **Nebenfund Rohöl (nur Short):** „Im Abwärtstrend (unter EMA150) shorten, wenn der RSI14 von oben unter 65 fällt, Stop 2 ATR, Ziel 2R, H1“.
    - 2017–2023 war das jedes Jahr im Plus, mit Zufalls-Rang 81 %, und es ist robust gegen verschobene Stundenkerzen.
-   - Es ist aber nachträglich gefunden, und für 2024–2026 fehlen mir Ticks. Erst mit neuen Daten bestätigen, z. B. MCL-Futures über Databento.
+   - Es ist aber nachträglich gefunden. Eine erste Prüfung auf **Binance-WTI April–Nov. 2026** (unberührt) bringt je nach Kerzen-Phase PF 0,82 / 1,36 / 1,67 / 0,72 bei nur 10–17 Trades.
+     Das ist **nicht bestätigt**. Erst mit mehr neuen Daten prüfen, z. B. MCL-Futures 2024–2026.
    - Die Positionen halten über Nacht, das passt also zu Vantage (Konto groß genug), nicht zu MFFU.
 
 1. **Sitzungsplan auf echten MNQ-Future-Ticks 2017–2020** gegenprüfen. Damit wäre geklärt, ob das CFD-Ergebnis (PF 0,98) auch für den Future gilt. Dafür bräuchte es einen Databento-Zugang. Den Schlüssel bitte nur über die Umgebungsvariable `DBK` setzen, nie in den Chat.
@@ -111,7 +113,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 ## Dateien
 
 - Nachtprotokoll mit allen Zahlen: `backtest/NACHT_PLAN_2026-11-20.md`
-- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r523_…`
+- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r527_…`
 - Haupt Gold H1, alle 14 Jahre, Trade für Trade: `backtest/nacht/r518_haupt_gold_h1_14jahre.csv`
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
 - Neue Datenlader: `backtest/nacht/dl_histdata_ticks.py` (HistData-Ticks, kostenlos), `r505_histdata_sekunden.py` (1-s-Balken), `r507_histdata_tickordner.py` (für die MT5-Bot-Tests). Die Tickdaten liegen nur lokal (gitignored) und lassen sich in Minuten neu laden, z. B. `python nacht/dl_histdata_ticks.py xauusd 201301 202511`.
