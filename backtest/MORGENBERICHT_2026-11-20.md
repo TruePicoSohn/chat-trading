@@ -76,6 +76,10 @@ Realistisch sind eher 1–2 Auszahlungen pro Jahr, nicht 12.
   - Mit je 1 Kontrakt waren 2018–2026 acht von neun Jahren im Plus, insgesamt +50.800 $, größter Rückgang 4.200 $.
   - Bei MFFU mit 2–4 Kontrakten je Strom: netto etwa **+2.600 bis +2.900 $ pro Jahr**, auch das schlechtere Viertel der Jahre noch im Plus. Aber nur **etwa 2 Auszahlungen pro Jahr**, weil der Rückgang größer ist als der 2.000-$-Puffer.
   - Vorbehalt: Baustein P habe ich nach Sicht der Ergebnisse ausgewählt.
+- **Andere Chartarten (Renko, Heikin-Ashi, 3-Linien-Break), 10–18 Jahre:**
+  - Renko mit großen Prozent-Steinen bringt nichts Neues. Nur Gold-Trend mit 1-%-Steinen hat einen schwachen Vorteil (PF 1,20, etwa jedes zweite Jahr im Plus).
+  - Heikin-Ashi sah zuerst stark aus. Das war aber ein **eigener Vorgriff-Fehler**: Ich bin zum Schlusskurs ausgestiegen, der den Farbwechsel erst erzeugt. Streng gerechnet bleibt kein Vorteil.
+- **Dieselbe Vorgriff-Prüfung für die Mean-Reversion:** Mit Ausstieg zur nächsten Eröffnung oder um 15:55 Uhr bleibt der PF bei 1,8–2,5. Sie **besteht**.
 - **Weitere Indizes:**
   - DAX trägt schwächer (PF 1,40), FTSE fällt durch (PF 0,73), Nikkei ist schwach (PF 1,13).
   - Mehr Indizes verschlechtern das Konto, weil alle gleichzeitig fallen.
@@ -174,6 +178,7 @@ Realistisch sind eher 1–2 Auszahlungen pro Jahr, nicht 12.
   - Flat-Zeit in r481.
   - Sitzungsnummer in r515.
 - Beim Silber-Monatswechsel hat mein Zusammenfügen der Jahre eine Lücke (2016–2020) als einen „Trade“ über fünf Jahre gezählt (+96 %). Das habe ich erkannt und herausgerechnet.
+- Heikin-Ashi (r550): Der Ausstieg zum Schlusskurs des Signaltags war ein Vorgriff. Das habe ich in r551 erkannt und den Fund gestrichen. Die Mean-Reversion habe ich daraufhin ebenso streng nachgeprüft (r552), sie hält.
 - Die Zeitstempel im Nachtprotokoll waren zweimal falsch eingetragen. Ich habe sie korrigiert und danach nur noch mit `date` geschrieben.
 - Ein paralleler Lauf ist am Speicher gescheitert, und der Worker wurde einmal neu gestartet. Die Daten blieben erhalten, und ich habe die betroffenen Läufe wiederholt.
 - Ich habe einmal `pgrep -f` benutzt, allerdings nur zum Warten und nicht zum Beenden. Die Regel „kein selbst-treffendes pgrep“ beachte ich wieder strikt.

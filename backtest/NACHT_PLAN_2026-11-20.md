@@ -325,3 +325,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Trend L/S (Kontrolle Zufallsrichtung): nur GOLD 1 % PF 1,20 vs 0,87 (6/6 > 1), aber nur ~9,5/18 Jahre plus; NQ/SPX PF 0,69-0,97 (Indizes laufen zurueck).
   MR long: schlaegt Zufalls-Long gleicher Haltedauer nur in 50-63 % (Indizes) bzw. 27-42 % (Gold) der Varianten -> kaum Timing ueber den Markt-Drift hinaus.
   => Renko bringt auf grossen Skalen nichts Neues; die RSI2-Tagesregel (Rang 92-99 %) ist klar besser. (Frueher r353-r370: kleine Renko-Steine nach Kosten negativ.)
+- 11:37 Berlin: r550 Heikin-Ashi + 3-Linien-Break (Tag): Gold HA-Trend L/S scheinbar PF 1,35 (14/18 J.), SPX HA-MR PF 1,72 usw.
+  r551 STRENG (Ein- UND Ausstieg naechste Eroeffnung): Gold HA L/S PF 0,92, NQ 0,81, SPX 0,86; nur-Long ~1,14 (= Markt-Drift, Rang gegen Zufall 15-60 %).
+  => EIGENER FEHLER ERKANNT: r550 stieg zum Schluss des Farbwechsel-Tages aus - dieser Schluss erzeugt den Wechsel erst (Vorgriff). Heikin-Ashi-Funde sind wertlos.
+  r552 GLEICHE PRUEFUNG fuer die Index-Mean-Reversion: Ausstieg naechste Eroeffnung NQ PF 2,17 / SPX 2,51; Pruefung+Ausstieg 15:55 NQ 1,80 / SPX 2,26;
+  Signal 15:55 + Kauf 16:00 NQ 2,19 / SPX 1,90 -> Mean-Reversion BESTEHT die Vorgriff-Pruefung (kein Artefakt).
