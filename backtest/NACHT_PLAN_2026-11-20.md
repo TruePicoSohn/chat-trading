@@ -289,3 +289,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   S&P 2018-26: RSI2<15 Eroeffnung PF 2,09, 79 % Treffer, 7/9 J., Rang 99 %; RSI2<5 MOC PF 3,20 (Rang 100 %). 3-Down nur mit MOC gut.
   Gold: schwaecher (PF 1,2-1,7; 3-Down Eroeffnung Rang 99 %, 9/15 J.).
   => Erster Kandidat mit mehr Trades und Gegenprobe ueber 2 Indizes; Regel 2008 veroeffentlicht -> 2017-26 komplett nach Veroeffentlichung. Haelt ueber Nacht (Vantage).
+- 08:01 Berlin: r540 Nachbarschaft Index-Mean-Reversion (Einstieg naechste Eroeffnung, 270 Nachbarn je Index):
+  NAS100: 92 % PF>1, 76 % PF>1,3, Median-PF 1,67, Median 7/10 Jahre plus. S&P: 93 % PF>1, 81 % > 1,3, Median-PF 1,65, 6/9 Jahre. Ausstieg SMA5/RSI50/hoeherer Schluss 100 % > 1.
+  MFFU-VARIANTE (Kauf 09:30 nach Signal, Verkauf 16:00 gleicher Tag, ohne Stop): NQ RSI2<15 ohne Trendfilter 318 Tage, +0,19 %/Tag (alle Tage +0,01 %), PF 1,43, 8/10 J.;
+  RSI2<5..<25 ohne Filter alle PF 1,22-1,99. S&P RSI2<15/20 ohne Filter PF 1,31-1,32, 7-8/9 J. Trendfilter SMA200 schadet der Tagesvariante.
+  => ERSTER MFFU-TAUGLICHER KANDIDAT mit Gegenprobe (2 Indizes) und robuster Nachbarschaft.
