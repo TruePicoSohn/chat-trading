@@ -214,3 +214,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Sitzungsplan CFD-Ticks 2021-01..2026-10 gesamt: PF 1,31, +88.900 $, jedes Jahr plus (1,07/1,56/1,07/1,38/1,08/1,69); MFFU Builder: 70 % mind. 1 Auszahlung/Jahr,
   Median 2 Auszahlungen, erste nach ~150 Tagen, 4 Evals, netto Median +2.620 $/Jahr. ABER 2017-20 PF 0,98 -> entweder Ueberanpassung an 2021-26
   oder Marktwechsel seit 2021 (nicht unterscheidbar).
+- 02:01 Berlin: r521 Sitzungsplan-Baustein P einzeln (Vorboersen-Box 09:15-09:30, erster 5-min-Schluss ausserhalb, bis 16:00), 10 Jahre NAS100-CFD-Ticks
+  (NACHPRUEFUNG: P nach Sicht der r515-Bausteine herausgegriffen). Basis: 2017 1,04 | 2018 1,29 | 2019 1,02 | 2020 0,84 | 2021 0,99 | 2022 1,49 | 2023 1,11 |
+  2024 1,43 | 2025 1,20 | 2026 1,72 -> ~+2.400 $/Jahr je MNQ. Nachbarn OHNE Ziel (48): 100 % Gewinn ueber 10 Jahre (Zufallsrichtung 38 %), Median 8/10 Jahre plus,
+  Median-PF je Jahr 0,84-1,49; mit 2R-Ziel nur 42 %. 2017-20 (vor Auswahl): 67 % der Nachbarn plus. => Echter, kleiner Effekt "Trendtag: Box-Ausbruch bis Schluss halten".
+  MFFU nur mit P (x4-x10 MNQ): 63-83 % mind. 1 Auszahlung/Jahr, Median 1, netto Median +400..+750 $/Jahr, 37-48 % Verlustjahre -> allein zu duenn.
