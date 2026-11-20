@@ -240,3 +240,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
     aber NACHTRAEGLICH gefunden, nur 7 Jahre, ein Markt, ~14 Trades/Jahr, haelt ueber Nacht (nicht MFFU). Bestaetigung braucht 2024-26-Daten (z. B. MCL-Futures).
 - 03:12 Berlin: r527 AUSSERTEST Rohoel-Short auf Binance-WTI-Perpetual (CLUSDT-Trades, 04-11/2026, nie benutzt; Bewertung ab 17.04.):
   Short je Phase 0/15/30/45 min: PF 0,82 (10 Tr.) / 1,36 (12) / 1,67 (15) / 0,72 (17); Zufalls-Shorts ~1,0 -> NICHT bestaetigt (zu wenige Trades, gemischt).
+- 03:22 Berlin: r528 Rendite-Zerlegung (aus Ticks, ohne Kosten): NAS100 2017-26 Tag +100 % / Nacht +190 % (Kaufen+Halten +479 %);
+  S&P 2018-26 Tag +43 % / Nacht +97 %; GOLD 2013-26 COMEX-Tag (08:20-13:30) -42 % / Rest +297 % (Nacht > Tag in 12/14 Jahren) = bekannter Gold-Nacht-Effekt
+  -> erklaert, warum US-Intraday-Long auf Gold kaum geht. Monatswechsel (Tag 1-3): Gold +0,14 %/Tag vs. +0,01 % sonst (10/14 Jahre), NAS100/S&P ~2x Durchschnitt.
+- r529 Gold Tagessitzung SHORT als MFFU-Regel (48 Varianten, Kosten 0,35 $/oz): nur 40 % mit Gewinn ueber 14 J., Median 5/14 Jahre plus, Gewinne fast nur 2013-16 und 2026
+  -> Effekt (~70 $/oz/Jahr) ~ Kosten einer taeglichen Runde (~88 $/oz/Jahr) -> nach Kosten nicht nutzbar.

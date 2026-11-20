@@ -12,6 +12,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 1. **Eine Auszahlung jede Woche ist mit keinem getesteten Ansatz realistisch.** Das gilt für ICT, Malaysian SnR, 13 Indikatoren, Hochfrequenz, Tageszeit-Effekte, deinen Sitzungsplan und deine drei MT5-Bots.
 2. **Ich habe in dieser Nacht keine belastbare Kante gefunden.** Alles, was in einem Jahr glänzte, ist auf anderen Jahren eingebrochen.
    - **Mein „Gold-Kern“** (ICT-Asien-MSS, Asien-Range, Vortag) kam 2026 auf PF 1,8. Auf Gold-Ticks 2023–2025 kam er nur auf **PF 0,88–0,99**.
+   - Ein zusätzlicher Grund: Gold steigt fast nur außerhalb der US-Tagessitzung. 2013–2026 brachte die Sitzung 08:20–13:30 New York zusammen −42 %, die übrigen Stunden +297 %. Gegen diesen Strom ist Intraday-Long auf Gold schwer.
    - Der Grund: Ohne Kosten liegt fast jede Gold-Intraday-Variante in jedem Jahr bei PF ≈ 1,00–1,05. 2026 sind die Kosten wegen der hohen Volatilität nur ~0,05 R je Trade, 2023 waren es ~0,22 R. Die günstige Phase hat einen Vorteil vorgetäuscht.
    - **Dein MNQ-Sitzungsplan**, erstmals auf Ticks (Nasdaq-100, sekundengenau, MNQ-Kosten):
      - 2021–25, sein Auswahl-Zeitraum: PF 1,24, jedes Jahr im Plus.
@@ -64,6 +65,8 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 | r524 | Rohoel (WTI-Ticks 2017–2023): Box-Ausbruch, Trend-Ruecksetzer long+short | Box nein; long+short kein Timing (Rang 48 %), aber Short-Seite jedes Jahr plus |
 | r525–r526 | Rohoel nur Short: Nachbarschaft, Zufalls-Kontrolle, Phasen-Test | Basis Rang 81 % (p ≈ 0,003), in allen Kerzen-Phasen plus; Nachbarschaft nur 59 % → **nachtraeglicher Fund, unbestaetigt** |
 | r527 | Rohoel-Short auf Binance-WTI 04–11/2026 (unberuehrt) | PF 0,72–1,67 je Phase, 10–17 Trades → nicht bestaetigt |
+| r528 | Rendite-Zerlegung Tag/Nacht, Monatswechsel | Gold: US-Tagessitzung 2013–26 −42 %, uebrige Stunden +297 % (Gold-Nacht-Effekt); Indizes: Nacht > Tag |
+| r529 | Gold in der US-Tagessitzung short (MFFU-tauglich) | Effekt ≈ Kosten einer taeglichen Runde → nach Kosten nicht nutzbar |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
 
@@ -113,7 +116,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 ## Dateien
 
 - Nachtprotokoll mit allen Zahlen: `backtest/NACHT_PLAN_2026-11-20.md`
-- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r527_…`
+- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r529_…`
 - Haupt Gold H1, alle 14 Jahre, Trade für Trade: `backtest/nacht/r518_haupt_gold_h1_14jahre.csv`
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
 - Neue Datenlader: `backtest/nacht/dl_histdata_ticks.py` (HistData-Ticks, kostenlos), `r505_histdata_sekunden.py` (1-s-Balken), `r507_histdata_tickordner.py` (für die MT5-Bot-Tests). Die Tickdaten liegen nur lokal (gitignored) und lassen sich in Minuten neu laden, z. B. `python nacht/dl_histdata_ticks.py xauusd 201301 202511`.
