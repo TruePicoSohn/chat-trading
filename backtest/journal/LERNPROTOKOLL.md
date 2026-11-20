@@ -1165,5 +1165,8 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   0,05 R (2026, hohe Volatilitaet). Ein "Vorteil" in einem Hochvolatilitaets-Jahr ist meist nur niedrige relative Kosten + Auswahl-Glueck.
 - Regel: Intraday-Funde IMMER auf mehreren Jahren mit anderer Volatilitaet pruefen (HistData-Ticks Gold ab 2013 kostenlos, dl_histdata_ticks.py).
 - Long-only-Systeme im Gold-Bullenmarkt 2023-26 sehen gut aus -> Kontrolle mit zufaelligen Longs im Aufwaertstrend und Baerenjahre (2013-15) Pflicht.
-  Ueberlebt hat nur die Haupt-Bot-Logik auf Gold H1 (EMA150 + RSI14 kreuzt 35, Stop 2 ATR, 2R): 8/9 Jahre plus, PF 1,42, aber nur ~4-5 R/Jahr.
+  Die Haupt-Bot-Logik auf Gold H1 (EMA150 + RSI14 kreuzt 35, Stop 2 ATR, 2R) sah auf 9 Jahren gut aus (8/9 plus), mit 2016-2020 nur 9/14 Jahre,
+  PF 1,20, 3 Verlustjahre in Folge, Zufalls-Rang 57 % -> Gold-Beta. Regel: immer ALLE verfuegbaren Jahre pruefen, Luecken (2016-20) nicht auslassen.
+- Sitzungsplan (MNQ) auf NAS100-Ticks: 2021-25 PF 1,24 (Auswahl-Zeitraum), 2017-20 PF 0,98 -> ausserhalb der Auswahljahre nicht bestaetigt.
+- Pandas-Falle (zweimal): .asi8 / Datums-Arithmetik haengen von der Zeitaufloesung ab (s statt ns) -> immer (t - Epoche) // Timedelta(...).
 - MFFU (kein Uebernacht): keine mehrjaehrig haltbare Intraday-Strategie gefunden. Woechentliche Auszahlungen: mit keinem Ansatz realistisch.
