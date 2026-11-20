@@ -302,3 +302,5 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   raus Schluss>SMA5) + Gold-Monatswechsel (k=3); Entnahme = Gewinn ueber Hoechststand am Monatsende, Start 10.000 $:
   Hebel 1x: Monate mit Entnahme Median 7/12 (min 0), 50 % aller Monate, Schnitt 134 $/Monat, max. Rueckgang 12 %; 2x: 266 $/Monat, 22 %; 3x: 396 $/Monat, 33 %.
   Nur NQ+SPX: Median 5/12. => Erster Ansatz nahe "monatlich" - aber nur fuer groessere Konten (300 EUR -> ~4 $/Monat bei 1x).
+- 08:27 Berlin: r538 Eroeffnungs-Luecken (Fade bis Vortagesschluss / Fortsetzung, sekundengenau, 96 Varianten): S&P nichts (Median-PF 0,88-0,98);
+  NQ nur "Fortsetzung bei Luecke nach oben" 12/12 PF>1, aber Median-PF 1,08 (+7 $/Trade) -> zu duenn (und long-lastig). Kein Kandidat.
