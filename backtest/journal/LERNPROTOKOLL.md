@@ -1174,3 +1174,8 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   -> nach Ergebnis-Sicht gewaehlt und marktspezifisch: zerbrechlich. Einfache NQ-Familien (ORB, Intraday-Momentum) halten 9 Jahre nicht.
 - Pandas-Falle (zweimal): .asi8 / Datums-Arithmetik haengen von der Zeitaufloesung ab (s statt ns) -> immer (t - Epoche) // Timedelta(...).
 - MFFU (kein Uebernacht): keine mehrjaehrig haltbare Intraday-Strategie gefunden. Woechentliche Auszahlungen: mit keinem Ansatz realistisch.
+- EINZIGER bestaetigter Fund der Nacht: Gold-Monatswechsel (Kauf Schluss letzter Handelstag, Verkauf nach 1-4 Handelstagen; r530-r532):
+  2013-26 +0,18..+0,45 %/Trade, 9-10/14 Jahre plus, Rang 99-100 % gegen Zufallsfenster; ECHTER Aussertest 2009-12 (nie benutzt): +0,35..+0,58 %/Trade,
+  4/4 Jahre (k=1), Rang 89-98 %. Mittel = Median (keine Ausreisser). Silber bestaetigt nicht, Indizes schwach; als MFFU-Einzelsitzung schwaecher (Rang 89 %).
+  Nur ~12 Trades/Jahr, haelt ueber Nacht -> kleine, aber echte Kante; keine Auszahlungsmaschine.
+- Eigener Fehler: Jahres-Stuecke mit Luecke (Silber 2016-20 fehlt) zusammengefuegt -> ein "Trade" ueber 5 Jahre (+96 %). Bei Luecken immer Spannen pruefen.
