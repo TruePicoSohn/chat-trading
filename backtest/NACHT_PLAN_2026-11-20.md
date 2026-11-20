@@ -190,3 +190,11 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Punkte nach Kursniveau skaliert (SK = Kurs/16.000): 2017-20 PF 0,94 (0,82/1,31/0,99/0,75); 2021-25 PF 1,18 (2025: 0,92).
   => SITZUNGSPLAN HAELT AUSSERHALB SEINES AUSWAHL-ZEITRAUMS (2021-26) NICHT. Kein bestaetigter MFFU-Kandidat.
 - Naechstes: r516 einfache Intraday-Momentum-Familien (ORB 09:30, Intraday-Momentum letzte halbe Stunde, erste 30 min) auf 9 Jahren NAS100-Ticks, ATR-skaliert.
+- 01:14 Berlin: r516 NAS100 9 Jahre Ticks (2017-25), ATR-skalierte Intraday-Familien, flat 16:00, Kosten 1,74 Pkt:
+  F1 ORB 09:30 (72 Varianten): PF>1 je Jahr 6/33/4/28/57/96/24/97/74 % -> nur Trendjahre 2022/2024; Median 4/9 Jahre plus, 39 % mit Gewinn (Zufallsrichtung 26 %).
+    Beste (30-min-Box, 1R): 7/9 Jahre plus, +42 R, PF je Jahr 0,95-1,35 (ist aber die beste von 72 -> Auswahl).
+  F2 Intraday-Momentum letzte Stunde/halbe Stunde: 0 % mit Gewinn. F3 erste 30 min: schwach (3-4/9 Jahre).
+  => Auch auf 9 Jahren Nasdaq keine robuste MFFU-taugliche Intraday-Kante nach Kosten.
+- 01:15 Berlin: r517 Haupt-Logik auf NAS100 H1, 9 Jahre Ticks (Kosten 2 Pkt): frei halten PF 1,15/0,61/1,29/1,28/1,20/0,34/1,57/1,45/1,23
+  (7/9 Jahre plus, ~+14 R), ABER Rang gegen Zufalls-Longs im Mittel nur 57 % (2018/2022 = Index-Baisse -> Verlust) -> auf Nasdaq reines Markt-Beta.
+  flat 16:00 (MFFU): ~0 R ueber 9 Jahre. => Haupt-Logik ist vor allem "im Aufwaertstrend long sein"; der Gold-Timing-Rang (70 %) kann auch Glueck sein.
