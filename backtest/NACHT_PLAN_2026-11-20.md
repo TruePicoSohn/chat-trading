@@ -282,3 +282,10 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   MFFU Sitzungsplan 2017-26 x1: Median 0 (Mittel 1,1; 53 % der Jahre gar keine), x2: Median 1; nur 2021-26: Median 2 (30 % keine); >= 6 Monate in 0-2 %.
   MFFU Baustein P x4/x8: Median 1. Vantage (Entnahme = Gewinn ueber Startkapital): Gold-Monatswechsel Median 2/12 (5-9 $/Monat je 0,01 Lot; 325 $ Konto
   faellt bis 63 $ bzw. ins Minus), Haupt Gold H1 1 % Risiko Median 0/12. => Auch MONATLICHE Auszahlung ist mit keinem Kandidaten realistisch (eher 1-2 Monate pro Jahr).
+
+## Fortsetzung 20.11. (Nutzer: "such weiter und teste weiter"; Ziel monatliche Auszahlung)
+- 07:55 Berlin: r539 Tages-Mean-Reversion (Connors-Stil, nur Long ueber SMA200), aus Ticks, Kosten + 4 % Finanzierung:
+  NAS100 2017-26: RSI2<15 Einstieg naechste Eroeffnung 107 Tr (11/J), +0,37 %/Tr, 69 % Treffer, PF 1,85, 8/10 J., Rang gegen Zufall 92 %; MOC PF 2,12 (94 %).
+  S&P 2018-26: RSI2<15 Eroeffnung PF 2,09, 79 % Treffer, 7/9 J., Rang 99 %; RSI2<5 MOC PF 3,20 (Rang 100 %). 3-Down nur mit MOC gut.
+  Gold: schwaecher (PF 1,2-1,7; 3-Down Eroeffnung Rang 99 %, 9/15 J.).
+  => Erster Kandidat mit mehr Trades und Gegenprobe ueber 2 Indizes; Regel 2008 veroeffentlicht -> 2017-26 komplett nach Veroeffentlichung. Haelt ueber Nacht (Vantage).
