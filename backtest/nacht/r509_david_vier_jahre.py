@@ -8,9 +8,9 @@ from r470_hf_signale import raster
 pf = lambda r: r[r > 0].sum() / -r[r < 0].sum() if (r < 0).any() else np.nan
 JAHRE = {"XAUH23": 2023, "XAUH24": 2024, "XAUH25": 2025, "XAU": 2026}; KOSTEN = 0.30
 
-def kerzen_srv(asset, tf):
+def kerzen_srv(asset, tf, versatz_min=0):
     k = pd.read_parquet(f"daten/hf/{asset}_1s.parquet", columns=["o", "h", "l", "c"]); s = k.index.to_numpy()
-    srv = pd.to_datetime(s, unit="s", utc=True).tz_convert("America/New_York").tz_localize(None) + pd.Timedelta(hours=7)
+    srv = pd.to_datetime(s, unit="s", utc=True).tz_convert("America/New_York").tz_localize(None) + pd.Timedelta(hours=7) - pd.Timedelta(minutes=versatz_min)
     g = srv.floor(f"{tf}min")
     a = k.groupby(g.to_numpy(), sort=True).agg(o=("o", "first"), h=("h", "max"), l=("l", "min"), c=("c", "last"))
     ende = k.groupby(g.to_numpy(), sort=True).apply(lambda x: x.index[-1]) if False else pd.Series(s).groupby(g.to_numpy()).max()

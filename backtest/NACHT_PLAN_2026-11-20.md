@@ -231,3 +231,10 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   (a) Box 08:30/08:45-09:00 bis Schluss: Median-PF je Jahr 0,77-1,13, nur 8 % der Varianten mit Gewinn -> nein.
   (b) H1 Trend-Ruecksetzer Long+Short (Haupt-Logik gespiegelt): -12,1 R, Rang gegen Zufall 48 % -> kein Timing.
      Auffaellig: Short-Seite jedes Jahr PF >= 1,02 (3,96/1,02/1,77/2,15/2,33/1,28/1,31), Long-Seite jedes Jahr < 1 -> nachtraeglich gefunden, wird gegengeprueft.
+- 03:02 Berlin: r525 Rohoel NUR SHORT (Gegenpruefung): Basis (H1, EMA150, RSI65, 2 ATR, 2R) Rang gegen zufaellige Shorts im Abwaertstrend
+  97/81/88/51/99/76/73 % (Mittel 81 %, grob p ~ 0,003) -> Timing in der Basis. ABER Nachbarschaft (239): nur 59 % mit Gewinn ueber 7 Jahre, Median 3/7 Jahre plus;
+  H1 83 % plus, 30 min 32 %, 2 h 63 % -> wieder nur H1 (wie Gold-Haupt). Verdacht: Stundengrenzen-Zufall -> r526 Phasen-Test.
+- 03:05 Berlin: r526 PHASEN-TEST (Stundenkerzen um 0/15/30/45 min verschoben):
+  A Gold-Haupt long (14 J.): +28,0 / +16,8 / +6,0 / +15,2 R, 8-9/14 Jahre plus -> kein Grenzen-Artefakt, aber schwach (Beta + Rauschen).
+  B Rohoel short (7 J.): +33,0 / +44,2 / +21,4 / +34,5 R, 7/7, 7/7, 5/7, 6/7 Jahre plus -> phasen-robust. Interessantester Nebenfund der Nacht,
+    aber NACHTRAEGLICH gefunden, nur 7 Jahre, ein Markt, ~14 Trades/Jahr, haelt ueber Nacht (nicht MFFU). Bestaetigung braucht 2024-26-Daten (z. B. MCL-Futures).

@@ -61,6 +61,8 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 | r521 | Sitzungsplan-Baustein P einzeln, 10 Jahre Nasdaq-Ticks, 96 Nachbarn | 8/10 Jahre plus; ohne Ziel 100 % der Nachbarn mit Gewinn (Zufall 38 %) |
 | r522 | P-Idee auf Gold 14 Jahre | kein Effekt (nur Aktienindex) |
 | r523 | P-Idee auf S&P 500, 10 Jahre Ticks | kein Effekt (5 % der Nachbarn plus) → nur Nasdaq |
+| r524 | Rohoel (WTI-Ticks 2017–2023): Box-Ausbruch, Trend-Ruecksetzer long+short | Box nein; long+short kein Timing (Rang 48 %), aber Short-Seite jedes Jahr plus |
+| r525–r526 | Rohoel nur Short: Nachbarschaft, Zufalls-Kontrolle, Phasen-Test | Basis Rang 81 % (p ≈ 0,003), in allen Kerzen-Phasen plus; Nachbarschaft nur 59 % → **nachtraeglicher Fund, unbestaetigt** |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
 
@@ -85,6 +87,11 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 4. **Vantage 300 €:** Für Gold ist das Konto zu klein. Möglich wären mehr Kapital oder ein Konto mit kleineren Kontrakten, sofern Vantage so etwas für dich anbietet (Spread und Bedingungen selbst prüfen).
 
 ## Sinnvolle nächste Schritte (wenn du willst)
+
+0. **Nebenfund Rohöl (nur Short):** „Im Abwärtstrend (unter EMA150) shorten, wenn der RSI14 von oben unter 65 fällt, Stop 2 ATR, Ziel 2R, H1“.
+   - 2017–2023 war das jedes Jahr im Plus, mit Zufalls-Rang 81 %, und es ist robust gegen verschobene Stundenkerzen.
+   - Es ist aber nachträglich gefunden, und für 2024–2026 fehlen mir Ticks. Erst mit neuen Daten bestätigen, z. B. MCL-Futures über Databento.
+   - Die Positionen halten über Nacht, das passt also zu Vantage (Konto groß genug), nicht zu MFFU.
 
 1. **Sitzungsplan auf echten MNQ-Future-Ticks 2017–2020** gegenprüfen. Damit wäre geklärt, ob das CFD-Ergebnis (PF 0,98) auch für den Future gilt. Dafür bräuchte es einen Databento-Zugang. Den Schlüssel bitte nur über die Umgebungsvariable `DBK` setzen, nie in den Chat.
 2. **Dein MFFU-v6-Testprotokoll (PDF):** Sobald ich die zugehörige Strategie bekomme (Pine-Code oder Regeln), teste ich sie mit demselben Mehrjahres-Verfahren.
