@@ -224,3 +224,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - Naechstes: S&P 500 (SPXUSD-Ticks) als zweiter Aktienindex fuer Baustein P (MES waere MFFU-tauglich).
 - 02:06 Berlin: Sitzungsplan MFFU ueber ALLE 10 Jahre (CFD-Ticks 2017-2026, Start in jedem Monat 2017-2025): 47 % mind. 1 Auszahlung/Jahr,
   netto Median -107 $ (= 1 Eval-Gebuehr), 53 % Verlustjahre; nach Startjahr Median: 2017 -107 | 2018 +927 | 2019 -642 | 2020 -910 | 2021 +9.054 | 2022 -428 | 2023 -535 | 2024 +3.093 | 2025 +2.950.
+- 02:25 Berlin: r523 Baustein-P-Idee auf S&P 500 (SPXUSD-Ticks 2017-2026, MES 5 $/Pkt, Stop 8/10/12 Pkt bzw. ATR): Basis 0,65/1,22/0,90/0,60/1,04/1,10/1,13/0,75/1,20/1,03;
+  nur 5 % der 96 Nachbarn mit Gewinn ueber 10 Jahre (Zufallsrichtung 1 %) -> auf dem S&P traegt die Idee NICHT (Kosten relativ zur Tagesspanne ~3x hoeher als bei NQ;
+  SPX-Ticks 2017-19 duenn). => P ist Nasdaq-spezifisch und nach Ergebnis-Sicht ausgewaehlt -> zerbrechlich.
