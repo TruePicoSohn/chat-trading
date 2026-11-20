@@ -71,6 +71,11 @@ Realistisch sind eher 1–2 Auszahlungen pro Jahr, nicht 12.
   - Hebel 1×: etwa 134 $ pro Monat bei 12 % größtem Rückgang.
   - Hebel 2×: etwa 266 $ pro Monat bei 22 % größtem Rückgang.
   - Mit 300 € wären es nur ein paar Dollar im Monat.
+- **Bestes MFFU-Ergebnis bisher: vier Intraday-Ströme zusammen**, alle flat zum Sitzungsende:
+  - Die Ströme: Baustein P, Mean-Reversion als Tageshandel auf Nasdaq und S&P, Gold „3 Tage runter“ als eine Sitzung.
+  - Mit je 1 Kontrakt waren 2018–2026 acht von neun Jahren im Plus, insgesamt +50.800 $, größter Rückgang 4.200 $.
+  - Bei MFFU mit 2–4 Kontrakten je Strom: netto etwa **+2.600 bis +2.900 $ pro Jahr**, auch das schlechtere Viertel der Jahre noch im Plus. Aber nur **etwa 2 Auszahlungen pro Jahr**, weil der Rückgang größer ist als der 2.000-$-Puffer.
+  - Vorbehalt: Baustein P habe ich nach Sicht der Ergebnisse ausgewählt.
 - **Weitere Indizes:**
   - DAX trägt schwächer (PF 1,40), FTSE fällt durch (PF 0,73), Nikkei ist schwach (PF 1,13).
   - Mehr Indizes verschlechtern das Konto, weil alle gleichzeitig fallen.

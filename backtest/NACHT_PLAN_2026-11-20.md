@@ -316,3 +316,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   FTSE PF 0,73 (Rang 16 % -> durchgefallen), Nikkei PF 1,13 (Rang 66 %). Alle 5 Indizes zusammen verschlechtern das Konto (gleichzeitige Verluste, Rueckgang 27 %).
   Bestes Vantage-Portfolio bleibt NQ + SPX + Gold-Monatswechsel (+ Gold-3-Down): Entnahme in 6-7/12 Monaten, ~134-149 $/Monat je 10.000 $ bei Hebel 1x, Rueckgang 10-12 %.
   Pine zum Selbsttest: pine/index-mean-reversion.pine (Jahre vor 2017, z. B. SPX ab 1990).
+- 09:44 Berlin: r547 Gold-Mean-Reversion als Einzel-Sitzung (MGC, 18:00-16:50): RSI2-Varianten ~0; "3 Down" ueber SMA200 +32 $/MGC, PF 1,56, 9/15 J.
+  r548 MFFU mit 4 Intraday-Stroemen (P, MR-Tag NQ, MR-Tag SPX, Gold-3-Down-Sitzung; Korrelation P/MR ~0, MR-NQ/MR-SPX 0,82):
+  je 1 Kontrakt 2018-26: +50.800 $, 8/9 Jahre plus, max. Rueckgang 4.200 $, 64 % Monate plus.
+  MFFU x2-x4: Monate mit Auszahlung Jahr 1 Median 1-2, Jahr 2 Median 2; netto Median +2.600..+2.900 $/Jahr, 25 %-Quantil +800..+1.100 $ (positiv), 5-9 Evals in 2 J.
+  => Bestes MFFU-Ergebnis bisher: positiver Erwartungswert, aber ~2 Auszahlungen/Jahr, nicht monatlich (Rueckgang 4.200 $ > Puffer 2.000 $).
