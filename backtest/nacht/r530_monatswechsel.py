@@ -3,7 +3,8 @@
 # + Finanzierung 4 %/Jahr. Kontrolle: gleich lange Halte-Fenster zu Zufallszeitpunkten (2.000x) -> Rang.
 import numpy as np, pandas as pd
 M = {"Gold": ([f"XAUH{j}" for j in (13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26)], 0.35), "NAS100": ([f"NQH{j}" for j in range(17, 27)], 2.0),
-     "SP500": ([f"SPH{j}" for j in range(18, 27)], 0.8), "Silber": ([f"XAGH{j}" for j in (13, 14, 15, 21, 22, 23, 24, 25)], 0.03)}
+     "SP500": ([f"SPH{j}" for j in range(18, 27)], 0.8), "Silber": ([f"XAGH{j}" for j in (13, 14, 15, 21, 22, 23, 24, 25)], 0.03),
+     "Gold2009-12": ([f"XAUH{j:02d}" for j in (9, 10, 11, 12)], 0.35), "GoldBinance26": (["XAU"], 0.35)}
 import os
 if os.environ.get("NUR"): M = {k: v for k, v in M.items() if k == os.environ["NUR"]}
 rng = np.random.default_rng(530)
