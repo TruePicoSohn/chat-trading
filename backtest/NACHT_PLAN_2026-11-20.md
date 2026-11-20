@@ -250,3 +250,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   NAS100: +0,12..+0,30 %/Trade, Rang 51-72 %; S&P: +0,05..+0,24 %, Rang 60-72 % -> bei Indizes schwach.
   => Zweiter Nebenfund (Gold): echter Kalender-Effekt, aber nur ~12 Trades/Jahr, haelt ueber Nacht (nicht MFFU), +~5 %/Jahr auf den Nominalwert.
      Aus der r528-Zerlegung heraus gefunden (3 Maerkte x 4 Haltedauern getestet) -> Mehrfachtest-Vorbehalt, aber konsistent ueber alle k.
+- 03:36 Berlin: r531 Monatswechsel als EINZEL-SITZUNG (CME 18:00-16:50, MFFU-tauglich), Gold 2013-26, Kosten 0,35 $/oz:
+  alle Sitzungen -0,08 $/oz (PF 0,99). Sitzung 1 +2,44 (PF 1,37, 10/14 J.), 2 +0,91 (1,11), 3 +2,74 (1,51); Monatsende -1: -3,56 (PF 0,68), -2: -1,72 (0,78).
+  Rang Sitzung 1 gegen Zufalls-Sitzungen nur 89 %; Binance-Gold 2026 Sitzung 1 im Schnitt -14 $/oz -> als Einzel-Sitzung deutlich schwaecher als ueber 1-4 Tage gehalten.
+  => Muster (Monatsende schwach, Monatsanfang stark) sichtbar, aber nachtraeglich gesucht und 2026 nicht bestaetigt -> keine MFFU-Empfehlung.
