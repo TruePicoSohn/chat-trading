@@ -35,7 +35,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
        Hochzonen-Dip ueber NSXUSD-Ersatz) -> Wochen mit Auszahlung, Kosten der Evals, Netto/Monat.
 6. [x] r487: Vantage-300-EUR-Simulation (Mindestlot, Risiko je Trade, woechentliche Entnahme, Ruin-Wahrscheinlichkeit).
 7. [-] r488 entfaellt (Nutzer: nur Tickdaten). Stattdessen: Stabilitaet je Monat/Quartal und Halbjahr innerhalb der Tickdaten.
-8. [ ] Morgenbericht (Deutsch) + Lernprotokoll + Commit/Push.
+8. [x] Morgenbericht (Deutsch) + Lernprotokoll + Commit/Push -> backtest/MORGENBERICHT_2026-11-20.md (Lektion 156).
 
 ## Fortschritts-Log
 - 21:57 Berlin: Plan angelegt, r481 fertig.
@@ -276,3 +276,5 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   k=1: Schnitt +3,6 $/Monat (Median +2,3), bester +91, schlechtester -237 $, max. Rueckgang 262 $, 14/18 Jahre plus.
   k=3: Schnitt +8,7 $/Monat (Median +5,4), bester +231, schlechtester -141 $, max. Rueckgang 340 $, 12/18 Jahre plus (2025 allein +905 $).
   => Mit 300 EUR und 0,01 Lot: ~3-9 $/Monat bei bis zu ~260-340 $ Rueckgang (= fast das ganze Konto) -> nicht sinnvoll. Sinnvoll erst ab ~10.000 $+.
+- 04:59 UTC (05:59 Berlin): NACHT BEENDET. Morgenbericht final: backtest/MORGENBERICHT_2026-11-20.md. Lernprotokoll Lektion 156 ergaenzt.
+  Stuendliche Routine wird abgeschaltet.
