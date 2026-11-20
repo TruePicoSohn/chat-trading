@@ -23,6 +23,9 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
    - In der MFFU-Simulation hieße das: in 70 % der Jahre mindestens eine Auszahlung, im Median 2 pro Jahr, die erste nach ~5 Monaten, netto ~+2.600 $ pro Jahr.
    - **Aber** 2017–2020 lag er bei PF 0,98. Entweder ist der Plan an 2021–26 angepasst, oder der Markt hat sich seit 2021 geändert (z. B. durch 0DTE-Optionen). Das kann ich nicht unterscheiden.
    - → Höchstens als bewusstes Risiko mit einer einzigen Eval, nicht als sichere Sache.
+   - Über **alle 10 Jahre** gerechnet (Start in jedem Monat 2017–2025, 2017–2020 eingeschlossen): nur in **47 %** der Jahre eine Auszahlung, im Median netto **−107 $**, also eine verlorene Eval-Gebühr, und 53 % Verlustjahre.
+     - Gute Startjahre: 2021 +9.100 $, 2024/25 ~+3.000 $.
+     - Schlechte Startjahre: 2019/20 −600 bis −900 $.
    - **Ein Teil des Plans hält über 10 Jahre:** Baustein **P**, also der Ausbruch aus der Vorbörsen-Box 09:15–09:30, gehalten bis 16:00.
      - Je Jahr: 2017–2026 PF 1,04 / 1,29 / 1,02 / 0,84 / 0,99 / 1,49 / 1,11 / 1,43 / 1,20 / 1,72, im Schnitt ~+2.400 $ pro Jahr je MNQ.
      - Alle 48 Nachbar-Varianten ohne festes Ziel sind über 10 Jahre im Gewinn (mit Zufallsrichtung nur 38 %).

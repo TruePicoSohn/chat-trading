@@ -222,3 +222,5 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - 02:04 Berlin: r522 Gegenprobe P-Idee auf GOLD 14 Jahre (Boxen 02:45-03:00, 08:05-08:20, 09:15-09:30; bis 16:50): alle Varianten Verlust
   (Median-PF je Jahr meist < 1) -> der Box-Ausbruch-bis-Schluss-Effekt ist aktienindex-spezifisch (bekanntes Intraday-Momentum bei Indizes), nicht Gold.
 - Naechstes: S&P 500 (SPXUSD-Ticks) als zweiter Aktienindex fuer Baustein P (MES waere MFFU-tauglich).
+- 02:06 Berlin: Sitzungsplan MFFU ueber ALLE 10 Jahre (CFD-Ticks 2017-2026, Start in jedem Monat 2017-2025): 47 % mind. 1 Auszahlung/Jahr,
+  netto Median -107 $ (= 1 Eval-Gebuehr), 53 % Verlustjahre; nach Startjahr Median: 2017 -107 | 2018 +927 | 2019 -642 | 2020 -910 | 2021 +9.054 | 2022 -428 | 2023 -535 | 2024 +3.093 | 2025 +2.950.
