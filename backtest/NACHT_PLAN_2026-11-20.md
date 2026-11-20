@@ -278,3 +278,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   => Mit 300 EUR und 0,01 Lot: ~3-9 $/Monat bei bis zu ~260-340 $ Rueckgang (= fast das ganze Konto) -> nicht sinnvoll. Sinnvoll erst ab ~10.000 $+.
 - 04:59 UTC (05:59 Berlin): NACHT BEENDET. Morgenbericht final: backtest/MORGENBERICHT_2026-11-20.md. Lernprotokoll Lektion 156 ergaenzt.
   Stuendliche Routine wird abgeschaltet.
+- 07:41 Berlin (Nachfrage "dann monatlich"): r536 Monate mit Auszahlung je 12-Monats-Fenster:
+  MFFU Sitzungsplan 2017-26 x1: Median 0 (Mittel 1,1; 53 % der Jahre gar keine), x2: Median 1; nur 2021-26: Median 2 (30 % keine); >= 6 Monate in 0-2 %.
+  MFFU Baustein P x4/x8: Median 1. Vantage (Entnahme = Gewinn ueber Startkapital): Gold-Monatswechsel Median 2/12 (5-9 $/Monat je 0,01 Lot; 325 $ Konto
+  faellt bis 63 $ bzw. ins Minus), Haupt Gold H1 1 % Risiko Median 0/12. => Auch MONATLICHE Auszahlung ist mit keinem Kandidaten realistisch (eher 1-2 Monate pro Jahr).

@@ -42,6 +42,20 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
    - Das kleinste Lot ist 0,01 (= 1 Unze). Die typischen Stops liegen 2026 bei 20–40 $, also 6–13 % Risiko pro Trade.
    - Für 1 % Risiko bräuchte es bei der heutigen Gold-Volatilität ~2.000–4.000 $. Selbst dann wären die Erträge der getesteten Ansätze klein.
 
+## Nachtrag: Und eine Auszahlung jeden Monat?
+
+Auch das ist nicht realistisch (r536). Gezählt habe ich, in wie vielen der 12 Monate eines Jahres tatsächlich Geld käme:
+
+| Kandidat | Monate mit Auszahlung pro Jahr (Median) | Jahre ganz ohne Auszahlung |
+|---|---|---|
+| MFFU, Sitzungsplan 2017–2026 | 0 (Mittel 1,1) | 53 % |
+| MFFU, Sitzungsplan nur gute Jahre 2021–2026 | 2 | 30 % |
+| MFFU, Baustein P (4–8 MNQ) | 1 | 21–37 % |
+| Vantage, Gold-Monatswechsel 0,01 Lot | 2 (5–9 $ pro Monat) | bei 300 € fällt das Konto zeitweise fast auf null |
+| Vantage, Haupt-Bot Gold H1, 1 % Risiko | 0 | – |
+
+Realistisch sind eher 1–2 Auszahlungen pro Jahr, nicht 12.
+
 ## Was die Nacht im Einzelnen ergab
 
 | Runde | Was | Ergebnis |
