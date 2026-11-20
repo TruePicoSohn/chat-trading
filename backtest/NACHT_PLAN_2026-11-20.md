@@ -294,3 +294,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   MFFU-VARIANTE (Kauf 09:30 nach Signal, Verkauf 16:00 gleicher Tag, ohne Stop): NQ RSI2<15 ohne Trendfilter 318 Tage, +0,19 %/Tag (alle Tage +0,01 %), PF 1,43, 8/10 J.;
   RSI2<5..<25 ohne Filter alle PF 1,22-1,99. S&P RSI2<15/20 ohne Filter PF 1,31-1,32, 7-8/9 J. Trendfilter SMA200 schadet der Tagesvariante.
   => ERSTER MFFU-TAUGLICHER KANDIDAT mit Gegenprobe (2 Indizes) und robuster Nachbarschaft.
+- 08:12 Berlin: r541 MFFU mit Index-Mean-Reversion als TAGESHANDEL (Kauf 09:30, Verkauf 16:00, sekundengenau, MNQ/MES-Kosten):
+  NQ RSI2<15 ohne Stop: 318 Tr, +50 $/Kontrakt, PF 1,40, 8/10 J., schlechtester Tag -1.898 $; mit Stop 1/1,5/2 %: PF 1,22-1,29. SPX RSI2<20: +22 $/MES, PF 1,30 (Stop 1,5 %: 1,23).
+  MFFU (Stop 1,5 %): 2-8 Kontrakte -> Monate mit Auszahlung Median 0 (bei 4 MNQ + 4 MES Median 1), 45-96 % der Jahre ohne Auszahlung, netto Median -430..-5 $.
+  => Tagesvariante ist echt, aber zu duenn fuer MFFU-Regeln (Eval 3.000 + Puffer 2.600 bei ~30 Trades/Jahr). Die Kante steckt v. a. im Halten ueber Nacht.
