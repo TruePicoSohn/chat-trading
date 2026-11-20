@@ -262,3 +262,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Binance-Gold 2026 (11 Trades): k=1/2 -0,28/-0,23 %, k=3/4 +1,0 % -> gemischt (kleine Stichprobe).
   Haupt-Logik Gold H1 2009-12: PF 1,06/1,22/0,95/0,35 (-8,2 R), Rang 52/55/17/12 % -> erneut kein Timing.
   => Gold-Monatswechsel ist der einzige Fund der Nacht, der auf unberuehrten Jahren (2009-12) haelt: 18 Jahre, ~210 Trades. Aber nur ~12 Trades/Jahr, ueber Nacht.
+- 03:59 Berlin: r533 Struktur Gold-Monatswechsel 2009-26 (211 Wechsel): Einstieg Schluss Tag -3/-2/-1 praktisch gleich (+0,22 % bis Tag +1,
+  +0,46 % bis Tag +4) -> die letzten Monatstage sind neutral (-0,03 %), der Effekt sitzt in den ersten 1-4 Handelstagen. Nach Monat: 9/12 Monate positiv
+  (Jan +0,85, Dez +0,61, Jun +0,54; Mai -0,39, Jul -0,19, Sep -0,10) -> nicht von einem Monat getragen.
