@@ -245,3 +245,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   -> erklaert, warum US-Intraday-Long auf Gold kaum geht. Monatswechsel (Tag 1-3): Gold +0,14 %/Tag vs. +0,01 % sonst (10/14 Jahre), NAS100/S&P ~2x Durchschnitt.
 - r529 Gold Tagessitzung SHORT als MFFU-Regel (48 Varianten, Kosten 0,35 $/oz): nur 40 % mit Gewinn ueber 14 J., Median 5/14 Jahre plus, Gewinne fast nur 2013-16 und 2026
   -> Effekt (~70 $/oz/Jahr) ~ Kosten einer taeglichen Runde (~88 $/oz/Jahr) -> nach Kosten nicht nutzbar.
+- 03:32 Berlin: r530 MONATSWECHSEL als Regel (Kauf Schluss letzter Handelstag, Verkauf Schluss Tag k; Spread + 4 % Finanzierung; Kontrolle 2.000 Zufallsfenster):
+  GOLD 2013-26 (165 Trades): k=1 +0,18 %/Trade (10/14 Jahre plus), k=2 +0,28 % (9/14), k=3 +0,38 % (9/14), k=4 +0,45 % (10/14); Rang gegen Zufall 99-100 % bei allen k.
+  NAS100: +0,12..+0,30 %/Trade, Rang 51-72 %; S&P: +0,05..+0,24 %, Rang 60-72 % -> bei Indizes schwach.
+  => Zweiter Nebenfund (Gold): echter Kalender-Effekt, aber nur ~12 Trades/Jahr, haelt ueber Nacht (nicht MFFU), +~5 %/Jahr auf den Nominalwert.
+     Aus der r528-Zerlegung heraus gefunden (3 Maerkte x 4 Haltedauern getestet) -> Mehrfachtest-Vorbehalt, aber konsistent ueber alle k.

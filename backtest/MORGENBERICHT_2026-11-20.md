@@ -67,6 +67,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 | r527 | Rohoel-Short auf Binance-WTI 04–11/2026 (unberuehrt) | PF 0,72–1,67 je Phase, 10–17 Trades → nicht bestaetigt |
 | r528 | Rendite-Zerlegung Tag/Nacht, Monatswechsel | Gold: US-Tagessitzung 2013–26 −42 %, uebrige Stunden +297 % (Gold-Nacht-Effekt); Indizes: Nacht > Tag |
 | r529 | Gold in der US-Tagessitzung short (MFFU-tauglich) | Effekt ≈ Kosten einer taeglichen Runde → nach Kosten nicht nutzbar |
+| r530 | Monatswechsel als Regel (Gold, Nasdaq, S&P) | **Gold: Rang 99–100 % gegen Zufall, 9–10/14 Jahre plus**; Indizes schwach |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
 
@@ -98,6 +99,10 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
      Das ist **nicht bestätigt**. Erst mit mehr neuen Daten prüfen, z. B. MCL-Futures 2024–2026.
    - Die Positionen halten über Nacht, das passt also zu Vantage (Konto groß genug), nicht zu MFFU.
 
+0b. **Nebenfund Gold-Monatswechsel:** Gold zum Schluss des letzten Handelstags im Monat kaufen und 1–4 Handelstage später verkaufen. 2013–2026 brachte das +0,18 bis +0,45 % pro Trade, 9–10 von 14 Jahren im Plus, und es schlägt 99–100 % der zufälligen Haltefenster.
+   - Es ist nur ~1 Trade pro Monat und hält über Nacht. Für Vantage geeignet, aber nicht mit 300 € und 0,01 Lot: Ein Gold-Rückgang von 4 % in drei Tagen wäre bei dieser Hebelung über ein Drittel des Kontos.
+   - Auch das ist aus der Nacht-Analyse heraus gefunden. Ich würde es erst ein paar Monate beobachten.
+
 1. **Sitzungsplan auf echten MNQ-Future-Ticks 2017–2020** gegenprüfen. Damit wäre geklärt, ob das CFD-Ergebnis (PF 0,98) auch für den Future gilt. Dafür bräuchte es einen Databento-Zugang. Den Schlüssel bitte nur über die Umgebungsvariable `DBK` setzen, nie in den Chat.
 2. **Dein MFFU-v6-Testprotokoll (PDF):** Sobald ich die zugehörige Strategie bekomme (Pine-Code oder Regeln), teste ich sie mit demselben Mehrjahres-Verfahren.
 3. Ein **neues Projekt** erst dann mit Geld starten, wenn es auf mindestens zwei unberührten Zeiträumen (z. B. 2017–2020 **und** 2026) hält. Die Daten dafür lassen sich jetzt kostenlos laden.
@@ -116,7 +121,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 ## Dateien
 
 - Nachtprotokoll mit allen Zahlen: `backtest/NACHT_PLAN_2026-11-20.md`
-- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r529_…`
+- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r530_…`
 - Haupt Gold H1, alle 14 Jahre, Trade für Trade: `backtest/nacht/r518_haupt_gold_h1_14jahre.csv`
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
 - Neue Datenlader: `backtest/nacht/dl_histdata_ticks.py` (HistData-Ticks, kostenlos), `r505_histdata_sekunden.py` (1-s-Balken), `r507_histdata_tickordner.py` (für die MT5-Bot-Tests). Die Tickdaten liegen nur lokal (gitignored) und lassen sich in Minuten neu laden, z. B. `python nacht/dl_histdata_ticks.py xauusd 201301 202511`.
