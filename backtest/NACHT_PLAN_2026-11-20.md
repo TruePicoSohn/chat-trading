@@ -298,3 +298,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   NQ RSI2<15 ohne Stop: 318 Tr, +50 $/Kontrakt, PF 1,40, 8/10 J., schlechtester Tag -1.898 $; mit Stop 1/1,5/2 %: PF 1,22-1,29. SPX RSI2<20: +22 $/MES, PF 1,30 (Stop 1,5 %: 1,23).
   MFFU (Stop 1,5 %): 2-8 Kontrakte -> Monate mit Auszahlung Median 0 (bei 4 MNQ + 4 MES Median 1), 45-96 % der Jahre ohne Auszahlung, netto Median -430..-5 $.
   => Tagesvariante ist echt, aber zu duenn fuer MFFU-Regeln (Eval 3.000 + Puffer 2.600 bei ~30 Trades/Jahr). Die Kante steckt v. a. im Halten ueber Nacht.
+- 08:19 Berlin: r542 VANTAGE-Konto (CFD, ueber Nacht) 11/2018-10/2026: NAS100 + US500 Mean-Reversion (RSI2<15 ueber SMA200, Kauf naechste Eroeffnung,
+  raus Schluss>SMA5) + Gold-Monatswechsel (k=3); Entnahme = Gewinn ueber Hoechststand am Monatsende, Start 10.000 $:
+  Hebel 1x: Monate mit Entnahme Median 7/12 (min 0), 50 % aller Monate, Schnitt 134 $/Monat, max. Rueckgang 12 %; 2x: 266 $/Monat, 22 %; 3x: 396 $/Monat, 33 %.
+  Nur NQ+SPX: Median 5/12. => Erster Ansatz nahe "monatlich" - aber nur fuer groessere Konten (300 EUR -> ~4 $/Monat bei 1x).

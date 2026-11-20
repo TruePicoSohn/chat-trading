@@ -56,6 +56,22 @@ Auch das ist nicht realistisch (r536). Gezählt habe ich, in wie vielen der 12 M
 
 Realistisch sind eher 1–2 Auszahlungen pro Jahr, nicht 12.
 
+## Nachtrag 2 (Fortsetzung am Morgen): Index-Mean-Reversion – erster Ansatz nahe „monatlich“ (r539–r542)
+
+- **Regel (Connors-RSI2, 2008 veröffentlicht):** Nasdaq-100 bzw. S&P 500 über dem 200-Tage-Schnitt. Wenn der RSI(2) des Tagesschlusses unter 15 fällt, kaufen zur nächsten Eröffnung. Verkaufen, sobald der Schluss über dem 5-Tage-Schnitt liegt, spätestens nach 10 Tagen.
+- **Ergebnis auf Ticks 2017–2026, also komplett nach der Veröffentlichung:**
+  - Nasdaq: PF 1,85, 69 % Treffer, 8 von 10 Jahren im Plus.
+  - S&P 500: PF 2,09, 79 % Treffer, 7 von 9 Jahren im Plus.
+  - **92–93 % aller 270 Nachbar-Einstellungen sind im Gewinn.**
+- **MFFU (nur intraday, Kauf 09:30, Verkauf 16:00):**
+  - Die Kante ist da: Nasdaq PF 1,40, 8 von 10 Jahren im Plus.
+  - Sie ist aber zu dünn: etwa +50 $ pro MNQ-Trade. Im Median gibt es 0–1 Auszahlungen pro Jahr. Für MFFU reicht das nicht.
+- **Vantage (über Nacht erlaubt):** Nasdaq + S&P + Gold-Monatswechsel, Start 10.000 $:
+  - Entnahme in **7 von 12 Monaten** (Median).
+  - Hebel 1×: etwa 134 $ pro Monat bei 12 % größtem Rückgang.
+  - Hebel 2×: etwa 266 $ pro Monat bei 22 % größtem Rückgang.
+  - Mit 300 € wären es nur ein paar Dollar im Monat.
+
 ## Was die Nacht im Einzelnen ergab
 
 | Runde | Was | Ergebnis |
