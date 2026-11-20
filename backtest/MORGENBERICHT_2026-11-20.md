@@ -118,6 +118,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 - Ich habe zwei Einheiten-Fehler gefunden und behoben, beide mit derselben Ursache: Zeit/Datum-Umrechnung in Pandas, wenn die Zeitauflösung Sekunden statt Nanosekunden ist.
   - Flat-Zeit in r481.
   - Sitzungsnummer in r515.
+- Beim Silber-Monatswechsel hat mein Zusammenfügen der Jahre eine Lücke (2016–2020) als einen „Trade“ über fünf Jahre gezählt (+96 %). Das habe ich erkannt und herausgerechnet.
 - Die Zeitstempel im Nachtprotokoll waren zweimal falsch eingetragen. Ich habe sie korrigiert und danach nur noch mit `date` geschrieben.
 - Ein paralleler Lauf ist am Speicher gescheitert, und der Worker wurde einmal neu gestartet. Die Daten blieben erhalten, und ich habe die betroffenen Läufe wiederholt.
 - Ich habe einmal `pgrep -f` benutzt, allerdings nur zum Warten und nicht zum Beenden. Die Regel „kein selbst-treffendes pgrep“ beachte ich wieder strikt.
