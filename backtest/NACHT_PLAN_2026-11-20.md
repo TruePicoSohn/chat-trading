@@ -238,3 +238,5 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   A Gold-Haupt long (14 J.): +28,0 / +16,8 / +6,0 / +15,2 R, 8-9/14 Jahre plus -> kein Grenzen-Artefakt, aber schwach (Beta + Rauschen).
   B Rohoel short (7 J.): +33,0 / +44,2 / +21,4 / +34,5 R, 7/7, 7/7, 5/7, 6/7 Jahre plus -> phasen-robust. Interessantester Nebenfund der Nacht,
     aber NACHTRAEGLICH gefunden, nur 7 Jahre, ein Markt, ~14 Trades/Jahr, haelt ueber Nacht (nicht MFFU). Bestaetigung braucht 2024-26-Daten (z. B. MCL-Futures).
+- 03:12 Berlin: r527 AUSSERTEST Rohoel-Short auf Binance-WTI-Perpetual (CLUSDT-Trades, 04-11/2026, nie benutzt; Bewertung ab 17.04.):
+  Short je Phase 0/15/30/45 min: PF 0,82 (10 Tr.) / 1,36 (12) / 1,67 (15) / 0,72 (17); Zufalls-Shorts ~1,0 -> NICHT bestaetigt (zu wenige Trades, gemischt).

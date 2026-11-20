@@ -12,9 +12,15 @@ nach einem Neustart sind sie weg. Die kostenlosen Quellen lassen sich jederzeit 
 | Gold-Perpetual XAUUSDT (Binance, ab 11.12.2025) | `daten/ticks_XAUUSDT_um/` | `python3 nacht/dl_binance_ticks.py 2025-12-11 2026-11-18 XAUUSDT um` | ~10 Min |
 | Silber-Perpetual XAGUSDT (Binance, ab 07.01.2026) | `daten/ticks_XAGUSDT_um/` | `python3 nacht/dl_binance_ticks.py 2026-01-07 2026-11-18 XAGUSDT um` | ~5 Min |
 | BTCUSDT 1-Minuten-Kerzen 2019–2026 (Binance) | `daten/binance_1m_BTCUSDT/` | `bash nacht/binance_1m.sh` | ~2 Min |
+| Rohoel-Perpetual CLUSDT (Binance, ab 04/2026) | `daten/ticks_CLUSDT_um/` | `python3 nacht/dl_binance_ticks.py 2026-04-01 2026-11-18 CLUSDT um` (Brent: BZUSDT) | ~3 Min |
+| **HistData-TICKS (Bid/Ask, ms)**: Gold `xauusd` ab 2013, Silber `xagusd`, Nasdaq-100 `nsxusd` ab 2017, S&P 500 `spxusd`, Rohoel `wtiusd` (nur bis 11/2023), EURUSD/GBPUSD/USDJPY | `daten/histdata_ticks/zip/` | `python3 nacht/dl_histdata_ticks.py xauusd 201301 202610` (SYM VON_JJJJMM BIS_JJJJMM) | ~5 s je Monat |
+| 1-s-Balken aus HistData-Ticks (fuer alle Nacht-Tests r505-r527) | `daten/hf/<NAME>_1s.parquet` | `python3 nacht/r505_histdata_sekunden.py xauusd_2024 XAUH24` (Namen: XAUH13..XAUH26, NQH17..NQH26, SPH17..SPH26, OIL17..OIL23, XAGH23..25) | ~1-2 Min je Jahr |
+| Tickordner fuer MT5-Bot-Tests (r507) | `daten/ticks_XAUUSD_hd<PERIODE>/` | `python3 nacht/r507_histdata_tickordner.py "xauusd_201[345]" daten/ticks_XAUUSD_hd1315` | ~2 Min |
 | Nasdaq-100-CFD / Gold / Silber Kurs-Ticks (Dukascopy, Bid/Ask) | `daten/duka_ticks_<SYM>/` | `python3 nacht/dl_duka_ticks.py 2026-01-01 2026-11-17 USATECHIDXUSD XAUUSD XAGUSD` | Stunden (Server bremst) |
 
 Hinweise:
+- HistData-Ticks sind Broker-Kurse (Bid/Ask-Mitte), keine Boersen-Trades; Pruefung r520: auf 2026 gleichgerichtet mit Binance bzw. MNQ-Future.
+  Zeitstempel = New-York-Ortszeit (Tagespause 17-18 Uhr auch im Sommer geprueft). Einige Gold-Monate 2023 haben fehlende Stunden.
 - Dukascopy liefert Broker-Kurse (Bid/Ask), keine Börsen-Trades: Ersatz für MNQ/MGC/SI, nicht identisch
   (keine Futures-Basis, andere Handelszeiten, kein Aggressor). Für Renko und Kursverlauf brauchbar, für Orderflow nicht.
 - Binance-Gold/Silber sind Krypto-Perpetuals auf Gold/Silber (24/7), ebenfalls nicht dieselben Kontrakte wie COMEX.

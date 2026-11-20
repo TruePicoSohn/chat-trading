@@ -4,7 +4,8 @@
 import sys, glob, os, numpy as np, pandas as pd
 sys.path.insert(0, "nacht")
 ASSETS = {"XAU": ("daten/ticks_XAUUSDT_um", "metall"), "XAG": ("daten/ticks_XAGUSDT_um", "metall"), "XPT": ("daten/ticks_XPTUSDT_um", "metall"),
-          "EUR": ("daten/ticks_EURUSDT_spot", "fx"), "BTC": ("daten/ticks_BTCUSDT", "krypto")}
+          "EUR": ("daten/ticks_EURUSDT_spot", "fx"), "BTC": ("daten/ticks_BTCUSDT", "krypto"),
+          "OILB": ("daten/ticks_CLUSDT_um", "metall")}   # Binance WTI-Perpetual (ab 04/2026), CFD-Handelszeiten wie Metalle
 
 def session_ok(t, art):
     if art == "krypto": return np.ones(len(t), bool)
