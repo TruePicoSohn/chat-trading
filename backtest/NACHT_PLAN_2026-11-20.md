@@ -257,3 +257,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - 03:44 Berlin: r530b Gegenprobe Monatswechsel auf SILBER (2013-15, 2021-25): erst Rang 94-100 %, ABER ein Ausreisser +96 % ist MEIN Artefakt
   (Silber-Jahre 2016-20 fehlen -> "Trade" 31.12.2015 -> 04.01.2021). Ohne ihn: Mittel +0,32 %, Median -0,01 % -> Silber schwach/kein Effekt.
   GOLD sauber: Tag 1 Mittel +0,20 %, Median +0,19 %, 10 %-getrimmt +0,20 %, keine Ausreisser (groesster +3,8 %). Gold-Effekt bleibt, Silber bestaetigt ihn nicht.
+- 03:55 Berlin: r532 GOLD 2009-2012 nachgeladen (HistData-Ticks ab 03/2009, NIE benutzt) = echter Aussertest:
+  MONATSWECHSEL Gold: k=1 +0,35 %/Trade, 60 % Treffer, 4/4 Jahre plus, Rang 98 %; k=2 +0,47 % (97 %), k=3 +0,58 % (95 %), k=4 +0,54 % (89 %) -> BESTAETIGT.
+  Binance-Gold 2026 (11 Trades): k=1/2 -0,28/-0,23 %, k=3/4 +1,0 % -> gemischt (kleine Stichprobe).
+  Haupt-Logik Gold H1 2009-12: PF 1,06/1,22/0,95/0,35 (-8,2 R), Rang 52/55/17/12 % -> erneut kein Timing.
+  => Gold-Monatswechsel ist der einzige Fund der Nacht, der auf unberuehrten Jahren (2009-12) haelt: 18 Jahre, ~210 Trades. Aber nur ~12 Trades/Jahr, ueber Nacht.

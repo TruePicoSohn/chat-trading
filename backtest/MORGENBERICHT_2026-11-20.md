@@ -3,7 +3,7 @@
 Alle Tests liefen **nur auf echten Tickdaten** (keine Minutendaten). Es wurde Tick für Tick bzw. Sekunde für Sekunde ausgeführt, mit Kosten.
 Die Datenquellen:
 - **Binance:** Gold, Silber, Platin, EUR und BTC, Dez 2025 – Nov 2026.
-- **HistData-Ticks (Bid/Ask):** Gold 2013–Okt 2026 (~14 Jahre), Silber 2013–15 und 2021–25, Nasdaq-100 2017–Okt 2026 (~10 Jahre), EURUSD, GBPUSD und USDJPY 2023–25.
+- **HistData-Ticks (Bid/Ask):** Gold 2009–Okt 2026 (~18 Jahre), Silber 2013–15 und 2021–25, Nasdaq-100 2017–Okt 2026 (~10 Jahre), EURUSD, GBPUSD und USDJPY 2023–25.
 
 Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also ein Test auf Daten, die bei der Auswahl nie benutzt wurden.
 
@@ -69,6 +69,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 | r529 | Gold in der US-Tagessitzung short (MFFU-tauglich) | Effekt ≈ Kosten einer taeglichen Runde → nach Kosten nicht nutzbar |
 | r530 | Monatswechsel als Regel (Gold, Nasdaq, S&P) | **Gold: Rang 99–100 % gegen Zufall, 9–10/14 Jahre plus**; Indizes schwach |
 | r531 | Monatswechsel als MFFU-Einzel-Sitzung (Gold) | Sitzung 1/3 plus, Monatsende minus; Rang nur 89 %, 2026 negativ → schwach |
+| **r532** | **Gold 2009–2012 nachgeladen (echter Aussertest)** | **Gold-Monatswechsel bestaetigt (4/4 Jahre, Rang 89–98 %); Haupt-Logik dort ohne Timing (−8 R)** |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
 
@@ -92,13 +93,15 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
    - Werkzeuge für weitere Prüfungen stehen bereit: 13 Jahre Gold- und 10 Jahre Nasdaq-Ticks, kostenlos nachladbar.
 4. **Vantage 300 €:** Für Gold ist das Konto zu klein. Möglich wären mehr Kapital oder ein Konto mit kleineren Kontrakten, sofern Vantage so etwas für dich anbietet (Spread und Bedingungen selbst prüfen).
 
-## Zwei Nebenfunde (nachträglich gefunden, noch nicht bestätigt)
+## Zwei Nebenfunde (nachträglich gefunden; einer davon im Außertest bestätigt)
 
 - **Rohöl nur Short:** Im Abwärtstrend (unter EMA150) shorten, wenn der RSI14 von oben unter 65 fällt. Stop 2 ATR, Ziel 2R, H1.
   - 2017–2023 war das jedes Jahr im Plus, mit Zufalls-Rang 81 %, und es ist robust gegen verschobene Stundenkerzen.
   - Auf **Binance-WTI April–Nov. 2026** (unberührt) bringt es je nach Kerzen-Phase PF 0,82 / 1,36 / 1,67 / 0,72 bei nur 10–17 Trades. Das ist **nicht bestätigt**.
   - Die Positionen halten über Nacht, das passt also nicht zu MFFU.
 - **Gold-Monatswechsel:** Gold zum Schluss des letzten Handelstags kaufen und 1–4 Handelstage später verkaufen.
+  - **Echter Außertest auf Gold 2009–2012** (nie benutzt): +0,35 bis +0,58 % pro Trade, 4 von 4 Jahren im Plus (1 Tag Haltedauer), Rang 89–98 % gegen Zufall → **bestätigt**.
+    Auf Binance-Gold 2026 mit nur 11 Trades ist das Bild gemischt.
   - 2013–2026: +0,18 bis +0,45 % pro Trade, 9–10 von 14 Jahren im Plus. Das schlägt 99–100 % zufälliger gleich langer Haltefenster.
   - Nur ~1 Trade pro Monat, mit Übernacht-Halten. Für ein großes Vantage-Konto denkbar, nicht für 300 €: Ein Gold-Rückgang von 4 % in drei Tagen wäre bei 0,01 Lot über ein Drittel des Kontos.
   - Als MFFU-taugliche Einzel-Sitzung (18:00–16:50) ist er schwächer (Rang 89 %), und 2026 auf Binance-Gold war er negativ.
@@ -126,7 +129,7 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 ## Dateien
 
 - Nachtprotokoll mit allen Zahlen: `backtest/NACHT_PLAN_2026-11-20.md`
-- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r531_…`
+- Skripte und Ergebnisse: `backtest/nacht/r481_…` bis `r532_…`
 - Haupt Gold H1, alle 14 Jahre, Trade für Trade: `backtest/nacht/r518_haupt_gold_h1_14jahre.csv`
 - Sitzungsplan auf Ticks: `backtest/nacht/r515_sitzungsplan_nq_ticks.py` und `r515_trades*.csv`
 - Neue Datenlader: `backtest/nacht/dl_histdata_ticks.py` (HistData-Ticks, kostenlos), `r505_histdata_sekunden.py` (1-s-Balken), `r507_histdata_tickordner.py` (für die MT5-Bot-Tests). Die Tickdaten liegen nur lokal (gitignored) und lassen sich in Minuten neu laden, z. B. `python nacht/dl_histdata_ticks.py xauusd 201301 202511`.
