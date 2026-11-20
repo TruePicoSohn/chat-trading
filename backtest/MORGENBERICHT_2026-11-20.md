@@ -12,8 +12,8 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 1. **Eine Auszahlung jede Woche ist mit keinem getesteten Ansatz realistisch.** Das gilt für ICT, Malaysian SnR, 13 Indikatoren, Hochfrequenz, Tageszeit-Effekte, deinen Sitzungsplan und deine drei MT5-Bots.
 2. **Ich habe in dieser Nacht keine belastbare Kante gefunden.** Alles, was in einem Jahr glänzte, ist auf anderen Jahren eingebrochen.
    - **Mein „Gold-Kern“** (ICT-Asien-MSS, Asien-Range, Vortag) kam 2026 auf PF 1,8. Auf Gold-Ticks 2023–2025 kam er nur auf **PF 0,88–0,99**.
-   - Ein zusätzlicher Grund: Gold steigt fast nur außerhalb der US-Tagessitzung. 2013–2026 brachte die Sitzung 08:20–13:30 New York zusammen −42 %, die übrigen Stunden +297 %. Gegen diesen Strom ist Intraday-Long auf Gold schwer.
    - Der Grund: Ohne Kosten liegt fast jede Gold-Intraday-Variante in jedem Jahr bei PF ≈ 1,00–1,05. 2026 sind die Kosten wegen der hohen Volatilität nur ~0,05 R je Trade, 2023 waren es ~0,22 R. Die günstige Phase hat einen Vorteil vorgetäuscht.
+   - Dazu kommt: Gold steigt fast nur außerhalb der US-Tagessitzung. 2013–2026 brachte die Sitzung 08:20–13:30 New York zusammen −42 %, die übrigen Stunden +297 %. Gegen diesen Strom ist Intraday-Long auf Gold schwer. Short in der Sitzung bringt nach Kosten aber auch nichts.
    - **Dein MNQ-Sitzungsplan**, erstmals auf Ticks (Nasdaq-100, sekundengenau, MNQ-Kosten):
      - 2021–25, sein Auswahl-Zeitraum: PF 1,24, jedes Jahr im Plus.
      - **2017–20, nie benutzt: PF 0,98**. Mit kursskalierten Punkten waren es 0,94.
