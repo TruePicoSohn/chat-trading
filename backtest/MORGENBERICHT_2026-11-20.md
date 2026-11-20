@@ -23,6 +23,11 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
    - In der MFFU-Simulation hieße das: in 70 % der Jahre mindestens eine Auszahlung, im Median 2 pro Jahr, die erste nach ~5 Monaten, netto ~+2.600 $ pro Jahr.
    - **Aber** 2017–2020 lag er bei PF 0,98. Entweder ist der Plan an 2021–26 angepasst, oder der Markt hat sich seit 2021 geändert (z. B. durch 0DTE-Optionen). Das kann ich nicht unterscheiden.
    - → Höchstens als bewusstes Risiko mit einer einzigen Eval, nicht als sichere Sache.
+   - **Ein Teil des Plans hält über 10 Jahre:** Baustein **P**, also der Ausbruch aus der Vorbörsen-Box 09:15–09:30, gehalten bis 16:00.
+     - Je Jahr: 2017–2026 PF 1,04 / 1,29 / 1,02 / 0,84 / 0,99 / 1,49 / 1,11 / 1,43 / 1,20 / 1,72, im Schnitt ~+2.400 $ pro Jahr je MNQ.
+     - Alle 48 Nachbar-Varianten ohne festes Ziel sind über 10 Jahre im Gewinn (mit Zufallsrichtung nur 38 %).
+     - Auf Gold funktioniert dieselbe Idee nicht. Es ist ein Aktienindex-Effekt („Trendtag“).
+     - Vorbehalt: Ich habe P nach Sicht der Ergebnisse herausgegriffen. Allein ist P für MFFU-Auszahlungen zu dünn (Median ~1 Auszahlung pro Jahr).
    - **Datenquellen-Prüfung:** Auf denselben Monaten 2026 zeigen HistData und Binance bzw. die Future-Daten ähnliche Ergebnisse. Das Durchfallen in anderen Jahren liegt also an der Marktphase, nicht an den Daten.
 4. **Vantage mit 300 €:** zu klein für Gold.
    - Das kleinste Lot ist 0,01 (= 1 Unze). Die typischen Stops liegen 2026 bei 20–40 $, also 6–13 % Risiko pro Trade.
@@ -49,6 +54,8 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 | r517 | Haupt-Logik auf Nasdaq H1 | nur Markt-Beta; flat 16:00 ≈ 0 |
 | **r518** | **Gold 2016–2020 nachgeladen** | **Haupt Gold H1 PF 0,89 → ueber 14 Jahre nur PF 1,20, 9/14 Jahre** |
 | r519 | Tages-Trendfolge (SMA/Momentum) Gold 13 J., Nasdaq 9 J. | weniger Rueckgang, aber weniger Ertrag als Kaufen+Halten |
+| r521 | Sitzungsplan-Baustein P einzeln, 10 Jahre Nasdaq-Ticks, 96 Nachbarn | 8/10 Jahre plus; ohne Ziel 100 % der Nachbarn mit Gewinn (Zufall 38 %) |
+| r522 | P-Idee auf Gold 14 Jahre | kein Effekt (nur Aktienindex) |
 | r520 | Datenquellen-Pruefung 2026 (HistData vs Binance / CFD vs Future) | gleiche Richtung → Ausfall in anderen Jahren ist echt, kein Daten-Artefakt; Sitzungsplan CFD 2026 PF 1,69 |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
