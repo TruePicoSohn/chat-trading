@@ -3,7 +3,7 @@
 Alle Tests liefen **nur auf echten Tickdaten** (keine Minutendaten). Es wurde Tick für Tick bzw. Sekunde für Sekunde ausgeführt, mit Kosten.
 Die Datenquellen:
 - **Binance:** Gold, Silber, Platin, EUR und BTC, Dez 2025 – Nov 2026.
-- **HistData-Ticks (Bid/Ask):** Gold 2013–2025 (13 Jahre), Silber 2013–15 und 2021–25, Nasdaq-100 2017–2025 (9 Jahre), EURUSD, GBPUSD und USDJPY 2023–25.
+- **HistData-Ticks (Bid/Ask):** Gold 2013–Okt 2026 (~14 Jahre), Silber 2013–15 und 2021–25, Nasdaq-100 2017–Okt 2026 (~10 Jahre), EURUSD, GBPUSD und USDJPY 2023–25.
 
 Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also ein Test auf Daten, die bei der Auswahl nie benutzt wurden.
 
@@ -18,7 +18,12 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
      - **2017–20, nie benutzt: PF 0,98**. Mit kursskalierten Punkten waren es 0,94.
    - **Dein Haupt-Bot auf Gold H1** sah zuerst am besten aus: 2013–15 und 2021–26 waren 8 von 9 Jahren positiv. Mit 2016–2020 sind es nur **9 von 14 Jahren**, PF 1,20, ~2,3 R pro Jahr, mit **drei Verlustjahren in Folge (2018–2020)**, obwohl Gold 2019/20 stark stieg.
      - Gegen zufällige Long-Einstiege liegt er im Mittel nur auf Rang 57 % (p ≈ 0,2). Das ist kein echtes Timing, der Rest ist „Gold steigt langfristig“.
-3. **MFFU Builder 50K:** Ich habe keine Strategie, die mehrjährig hält **und** abends flach ist (MFFU verbietet Positionen über Nacht). Ein Eval-Kauf wäre im Moment ein Glücksspiel.
+3. **MFFU Builder 50K:** Ich habe keine Strategie, die über **alle** Jahre hält **und** abends flach ist (MFFU verbietet Positionen über Nacht).
+   - Am nächsten dran ist dein **Sitzungsplan**. Auf unabhängigen CFD-Ticks ist er **2021–2026 jedes Jahr im Plus**: PF 1,07 / 1,56 / 1,07 / 1,38 / 1,08 / 1,69, gesamt +88.900 $ bei Plan-Größen.
+   - In der MFFU-Simulation hieße das: in 70 % der Jahre mindestens eine Auszahlung, im Median 2 pro Jahr, die erste nach ~5 Monaten, netto ~+2.600 $ pro Jahr.
+   - **Aber** 2017–2020 lag er bei PF 0,98. Entweder ist der Plan an 2021–26 angepasst, oder der Markt hat sich seit 2021 geändert (z. B. durch 0DTE-Optionen). Das kann ich nicht unterscheiden.
+   - → Höchstens als bewusstes Risiko mit einer einzigen Eval, nicht als sichere Sache.
+   - **Datenquellen-Prüfung:** Auf denselben Monaten 2026 zeigen HistData und Binance bzw. die Future-Daten ähnliche Ergebnisse. Das Durchfallen in anderen Jahren liegt also an der Marktphase, nicht an den Daten.
 4. **Vantage mit 300 €:** zu klein für Gold.
    - Das kleinste Lot ist 0,01 (= 1 Unze). Die typischen Stops liegen 2026 bei 20–40 $, also 6–13 % Risiko pro Trade.
    - Für 1 % Risiko bräuchte es bei der heutigen Gold-Volatilität ~2.000–4.000 $. Selbst dann wären die Erträge der getesteten Ansätze klein.
@@ -43,6 +48,8 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 | r516 | Nasdaq 9 Jahre: ORB, Intraday-Momentum, erste 30 min | keine Familie haelt; ORB nur in Trendjahren |
 | r517 | Haupt-Logik auf Nasdaq H1 | nur Markt-Beta; flat 16:00 ≈ 0 |
 | **r518** | **Gold 2016–2020 nachgeladen** | **Haupt Gold H1 PF 0,89 → ueber 14 Jahre nur PF 1,20, 9/14 Jahre** |
+| r519 | Tages-Trendfolge (SMA/Momentum) Gold 13 J., Nasdaq 9 J. | weniger Rueckgang, aber weniger Ertrag als Kaufen+Halten |
+| r520 | Datenquellen-Pruefung 2026 (HistData vs Binance / CFD vs Future) | gleiche Richtung → Ausfall in anderen Jahren ist echt, kein Daten-Artefakt; Sitzungsplan CFD 2026 PF 1,69 |
 
 ### Deine Bots im Überblick (unverändert, Tick-Ausführung, PF je Zeitraum)
 
@@ -61,7 +68,9 @@ Damit war zum ersten Mal ein echter Außertest über viele Jahre möglich, also 
 2. Wenn du trotzdem etwas laufen lassen willst, dann nur auf **Demo** und mit realistischer Erwartung.
    - Kandidat ist der Haupt-Bot nur auf Gold H1. Langfristig entspricht er ungefähr „Gold long in Aufwärtsphasen“: PF ~1,2 und Rückgänge von ~18 R.
    - Das ist im Kern eine Wette auf steigendes Gold, keine Handelskante.
-3. **MFFU:** Erst wieder etwas kaufen, wenn eine Strategie auf **mehreren** unberührten Jahren hält. Die Werkzeuge dafür stehen jetzt bereit: 13 Jahre Gold- und 9 Jahre Nasdaq-Ticks, kostenlos nachladbar.
+3. **MFFU:** Wenn überhaupt, dann nur der Sitzungsplan (`pine/mnq-sitzungsplan-50k.pine`), mit **einer** Eval und dem klaren Wissen, dass er 2017–2020 nicht funktioniert hat.
+   - Ich würde vorher 4–8 Wochen auf einem Sim-Konto oder per Papierhandel mitlaufen lassen und die Trades mit `backtest/nacht/r515_trades_2026.csv` vergleichen.
+   - Werkzeuge für weitere Prüfungen stehen bereit: 13 Jahre Gold- und 10 Jahre Nasdaq-Ticks, kostenlos nachladbar.
 4. **Vantage 300 €:** Für Gold ist das Konto zu klein. Möglich wären mehr Kapital oder ein Konto mit kleineren Kontrakten, sofern Vantage so etwas für dich anbietet (Spread und Bedingungen selbst prüfen).
 
 ## Fehler und Korrekturen in dieser Nacht
