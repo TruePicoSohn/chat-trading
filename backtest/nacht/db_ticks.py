@@ -32,12 +32,16 @@ if __name__ == "__main__":
     MIT_GIT = os.environ.get("GIT", "1") == "1"                 # zweite Instanz (rueckwaerts, REVERSE=1) ohne Git - die erste committet alles
     c = db.Historical(os.environ["DBK"])
     while True:
-        st = [j for j in c.batch.list_jobs(states=["queued", "processing", "done", "expired"], since="2026-11-24") if j["id"] == job]
+        try: st = [j for j in c.batch.list_jobs(states=["queued", "processing", "done", "expired"], since="2026-11-24") if j["id"] == job]
+        except Exception as e:                                            # Server-Aussetzer (z. B. 504) -> spaeter erneut fragen statt abzustuerzen
+            print(time.strftime("%H:%M:%S"), "Statusabfrage-Fehler", str(e)[:120], flush=True); time.sleep(120); continue
         zustand = st[0]["state"] if st else "?"
         if zustand == "done": break
         print(time.strftime("%H:%M:%S"), "Auftrag", job, zustand, flush=True); time.sleep(120)
     print("Auftrag fertig:", {k: st[0].get(k) for k in ("cost_usd", "record_count", "billed_size", "package_size")}, flush=True)
-    dateien = sorted(f["filename"] for f in c.batch.list_files(job) if f["filename"].endswith(".dbn.zst"))
+    for v in range(6):
+        try: dateien = sorted(f["filename"] for f in c.batch.list_files(job) if f["filename"].endswith(".dbn.zst")); break
+        except Exception as e: print("Dateiliste-Fehler", str(e)[:120], flush=True); time.sleep(30 * (v + 1))
     if os.environ.get("REVERSE") == "1": dateien = dateien[::-1]
     off = int(os.environ.get("OFFSET", "0")); dateien = dateien[off:] + dateien[:off]       # weitere Instanz ab der Mitte
     print(len(dateien), "Tagesdateien", flush=True)
