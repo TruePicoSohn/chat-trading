@@ -1,0 +1,2 @@
+Test 2024-26: {'N': 164, 'PF': np.float64(1.134), '$ je Trade': np.float64(53.5), 'Treffer %': np.float64(42.1), '$ gesamt': 8777, 'PF 2024': np.float64(0.95), '$ 2024': -1468, 'PF 2025': np.float64(1.05), '$ 2025': 1162, 'PF 2026': np.float64(1.76), '$ 2026': 9083}
+VORAB-URTEIL: NICHT bestanden (Gewinnjahre 2/3)
