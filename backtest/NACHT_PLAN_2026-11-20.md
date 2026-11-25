@@ -391,3 +391,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Robust: ABPRALLER verlieren bei allen Level-Arten in allen Zeitraeumen (0,60-0,98). Durchbruch: MSNR Tag 1,18/1,50/1,41; Vorwoche 1,28/1,10/1,05; Vortag 1,08/1,00/1,25; Nacht ~1,0.
 - r569 Placebo (Zufalls-Level gleicher Entfernung, jeder Tag): MSNR-Tag-Durchbruch 2010-18 PF 1,13-1,22 vs. Zufall 1,06-1,11 (Rang 70-100 %);
   2019-26 1,24-1,62 vs. 0,97-1,10 (Rang 100 %). Eigener Fehler v1: Placebo nur an Tagen mit spaeterer echter Beruehrung (Zukunftswissen) -> behoben.
+- 25.11. ~13:40: auch das NEUE Databento-Konto gesperrt ("auth_account_locked"), wieder bei 4 parallelen Downloads -> Prozesse gestoppt, Schluesseldatei geloescht.
+  Gesichert 245 von 625 Tick-Tagen. Bezahlt, aber noch nicht geladen: Auftrag R3DCXA88L5 (2025) und WLTF5HXBEV (2026) im neuen Konto, XA8CYG8EJE im alten.
+  Fehlend: ca. 2025-03-17..2025-10-21 und 2026-02-12..2026-09-18. Lehre: nie mehr als 1 Download gleichzeitig; Schluessel nicht ueber den Chat.
