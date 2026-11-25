@@ -1,0 +1,70 @@
+{
+ "20r Fluss+Preis einig 30 Min (oberes Fuenftel) folgen": [
+  0.017331690339015902,
+  0.05214875872418476
+ ],
+ "20r Fluss GEGEN Preis 30 Min (unteres Fuenftel) -> gegen": [
+  0.017331690339015902,
+  0.05214875872418476
+ ],
+ "21r Nach grosser Stunde Druck dreht (unteres Fuenftel) -> gegen": [
+  -0.011937488152444442,
+  0.06324492615784648
+ ],
+ "23r Sweep-Anteil hoch (oberes Fuenftel) folgen": [
+  0.802363262347186,
+  1.0388045557206134
+ ],
+ "23r Sweep-Anteil hoch (oberes Fuenftel) gegen": [
+  0.802363262347186,
+  1.0388045557206134
+ ],
+ "22r Gross-Anteil hoch (oberes Fuenftel) folgen": [
+  0.6694246870900973,
+  1.2031816073683541
+ ],
+ "22r Gross-Anteil hoch (oberes Fuenftel) gegen": [
+  0.6694246870900973,
+  1.2031816073683541
+ ],
+ "14r Abprall vortag-Level (Druck oberes Fuenftel)": [
+  -0.06573414892636623,
+  0.06208498194979552
+ ],
+ "14r Abprall overnight-Level (Druck oberes Fuenftel)": [
+  -0.04319890635680109,
+  0.08939797549280767
+ ],
+ "35 5-Min-Druck folgen (15 Min)": [
+  -0.06869347700596498,
+  0.06534514516270502
+ ],
+ "35 5-Min-Druck gegen (15 Min)": [
+  -0.06869347700596498,
+  0.06534514516270502
+ ],
+ "36 Ruhige Akkumulation folgen": [
+  -0.026597445492710446,
+  0.023861825546338346
+ ],
+ "36 Ruhige Akkumulation gegen": [
+  -0.026597445492710446,
+  0.023861825546338346
+ ],
+ "37 Kleinanleger 30 Min gegen": [
+  -0.009134074808726769,
+  0.02351206748329384
+ ],
+ "37 Kleinanleger 30 Min folgen": [
+  -0.009134074808726769,
+  0.02351206748329384
+ ],
+ "39 Auftraege werden groesser -> Preisrichtung folgen": [
+  0.9836543963555977,
+  1.0526908466089713
+ ],
+ "39 Auftraege werden groesser -> gegen": [
+  0.9836543963555977,
+  1.0526908466089713
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "erstellt": "2026-11-25, VOR jedem Blick dieser Regeln auf Tick-Jahr 2 und auf die 16 Jahre",
+  "regeln_tick": ["01 Eroeffnungs-Druck 09:30-09:45 bis 10:45 folgen", "04 Kleinanleger 1-Lot 09:30-12:00 bis 15:55 folgen",
+                  "05 Overnight-Druck 18:00-09:25 bis 10:30 gegen", "06 Overnight-Druck 18:00-09:25 bis 15:55 gegen",
+                  "07 Schlussauktion 15:50-16:00 bis 16:45 folgen", "09 Grossauftrags-Anteil 09:30-10:00 bis 15:55 folgen"],
+  "tick_jahr2": "Regeln exakt wie r593 (Schwellen aus r593_schwellen.json = Entwicklungsjahr), 10-s-Ausfuehrung wie in der Entwicklung UND echte Tick-Ausfuehrung (r592 tick_trade, Kommission 1,24). Urteil je Regel: BESTAETIGT (Tick-Jahr 2), wenn PF >= 1,10 bei N >= 50 in BEIDEN Ausfuehrungen.",
+  "preis_fassungen_16j": {
+    "01p": "Bewegung 09:30-09:45 (Schluss 09:44 - Schluss 09:29) / ATR14; oberes Fuenftel -> long, unteres -> short; Einstieg Eroeffnung 09:45, Ausstieg Eroeffnung 10:45, Stop 0,25 ATR",
+    "05p": "Bewegung Sitzungsbeginn 18:00 bis Schluss 09:24 / ATR; GEGEN: oberes Fuenftel -> short, unteres -> long; Einstieg Eroeffnung 09:25, Ausstieg 10:30, Stop 0,25 ATR",
+    "06p": "wie 05p, Ausstieg 15:55",
+    "07p": "Bewegung Schluss 15:49 bis Schluss 15:59 / ATR; folgen; Einstieg Eroeffnung 16:00, Ausstieg 16:45, Stop 0,15 ATR"
+  },
+  "preis_schwellen": "Quantile der Preis-Fassung im Entwicklungsjahr (MNQ-Minuten 2024-11-24..2025-11-23)",
+  "preis_nachbarn": "Quantil {0,15; 0,20; 0,30} x Stop-Faktor {0,6; 1,0; 1,6} = 9 Varianten (Haupt = 0,20 / 1,0)",
+  "urteil_16j": "ROBUST, wenn Haupt PF (streng) >= 1,10 in NQ 2010-18, MNQ 2019-22, MNQ 2023-26 (je N >= 100) UND >= 50 % der 9 Varianten PF >= 1,05 in allen drei",
+  "gesamt": "BESTAETIGT nur, wenn Tick-Jahr 2 besteht UND (wo Preis-Fassung vorhanden) 16 J. robust; 04 und 09 haben keine Preis-Fassung -> hoechstens 'vorlaeufig (1 Testjahr)'",
+  "hinweis": "Zulassung mit nachtraeglich gelockerter Huerde (PF >= 1,25, t >= 1) - 6 aus 73 Regeln; unter Zufall erwartet man einige solche. Schutz = unabhaengiger Test."
+}
