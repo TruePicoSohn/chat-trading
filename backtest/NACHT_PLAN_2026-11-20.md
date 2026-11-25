@@ -387,3 +387,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   VA-Abpraller 0,77-0,92, VA-Ausbruch 0,90-0,95, nackter POC 0,93, Volumen-Klimax 0,86-0,91, RVOL-Filter verschlechtert ORB. -> bestaetigt Lektion 19 ueber 16 Jahre.
   Eigene Fehler in r567 vor/waehrend des Laufs behoben: gleichzeitige Limits (Reihenfolge), gestriger POC fehlte, Nacht-Volumen in Klimax-Statistik,
   Kandidaten-Zuordnung None/NaN, und WICHTIG: Klassenbreite + Kostenfaktor aus rueckwaerts angepasstem Kurs (NQ 2010 ~3x zu hoch) -> jetzt Rohkurs.
+- r568 Level-Prinzip (vorab: bestaetigt, wenn >= 3/5 Level-Arten im Durchbruch in NQ 2010-18, MNQ 2019-22, MNQ 2023-26 Median-PF >= 1,10): nur L4 (MSNR Tag) -> NICHT bestaetigt.
+  Robust: ABPRALLER verlieren bei allen Level-Arten in allen Zeitraeumen (0,60-0,98). Durchbruch: MSNR Tag 1,18/1,50/1,41; Vorwoche 1,28/1,10/1,05; Vortag 1,08/1,00/1,25; Nacht ~1,0.
+- r569 Placebo (Zufalls-Level gleicher Entfernung, jeder Tag): MSNR-Tag-Durchbruch 2010-18 PF 1,13-1,22 vs. Zufall 1,06-1,11 (Rang 70-100 %);
+  2019-26 1,24-1,62 vs. 0,97-1,10 (Rang 100 %). Eigener Fehler v1: Placebo nur an Tagen mit spaeterer echter Beruehrung (Zukunftswissen) -> behoben.
