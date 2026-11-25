@@ -609,3 +609,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - TradingView-Export des Nutzers (2-Min-Chart, 02.-19.11.2026, nacht/tv_export/): 7 Trades, alle B; B stimmt mit dem Nachbau r600 ueberein (gleiche Tage, Minuten, Punkte;
   Tageslimit griff am 02.11. korrekt). A fehlte: Bedingung "Kerze schliesst genau 09:45" trifft im 2-Min-Chart nie -> jetzt "Kerze, in der 09:45 liegt" (ebenso 09:30-Pruefung
   und 15:55-Ausstieg); im 1-Min-Chart unveraendert.
+- r601 (Nutzer: "Fassung 3 hatte PF 3,7 auf 2 Min") - Fassung 3 im 2-Min-Chart = nur B. 2 Jahre Ticks, Pine-Regeln, 3 MNQ: NUR B 2-Min PF 1,39 (Halbjahre 1,63/1,14/1,46/1,34),
+  1.203 $/Monat, 71 % Monate positiv, Rueckgang -6.679 $; NUR B 1-Min 1,41 / 1.273 $; NUR A 1,44 / 1.210 $ (Rueckgang -11.214 $); A+B 1-Min 1,39 / 1.950 $ / 88 % positiv /
+  -7.082 $; A+B 2-Min 1,37 / 1.882 $. Fenster 02.-19.11.: nur B 7 Trades PF 2,78 (TV 3,7: Tageslimit mit offenem Verlust) - 3 Wochen sind Zufall.
