@@ -1,0 +1,23 @@
+{
+ "erstellt": "VOR dem Blick auf 2024-2026",
+ "gewinner": [
+  "Trendfilter 20 Tage",
+  "Ziel 3R"
+ ],
+ "aenderungen": {
+  "trend": true,
+  "aZiel": 3.0,
+  "bZiel": 3.0
+ },
+ "basis_entwicklung": {
+  "Trades": 717,
+  "PF": 1.204,
+  "Sharpe": 1.126,
+  "$/Monat": 841,
+  "max. Rueckgang $": -7387,
+  "Sharpe 2021": 1.93,
+  "Sharpe 2022": 0.7,
+  "Sharpe 2023": 1.13
+ },
+ "urteil": "VERBESSERT, wenn Sharpe UND PF 2024-26 hoeher als Basis UND Sharpe in >= 2 von 3 Testjahren hoeher"
+}

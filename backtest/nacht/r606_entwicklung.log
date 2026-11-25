@@ -1,0 +1,32 @@
+BASIS Fassung 5, 2021-23: {'Trades': 717, 'PF': np.float64(1.204), 'Sharpe': np.float64(1.126), '$/Monat': 841, 'max. Rueckgang $': -7387, 'Sharpe 2021': np.float64(1.93), 'Sharpe 2022': np.float64(0.7), 'Sharpe 2023': np.float64(1.13)}
+        Familie                   Aenderung  Trades    PF  Sharpe  $/Monat  max. Rueckgang $  Sharpe 2021  Sharpe 2022  Sharpe 2023  besser gesamt  Jahre besser  Nachbar ok  VERBESSERUNG
+              -             Basis Fassung 5     717 1.204   1.126      841             -7387         1.93         0.70         1.13          False             0        True         False
+     A-Schwelle             A Schwelle 0,10     825 1.176   1.035      842             -9152         1.48         0.99         0.78          False             1       False         False
+     A-Schwelle             A Schwelle 0,20     622 1.128   0.683      472             -9052         1.41         0.35         0.57          False             0       False         False
+     A-Schwelle             A Schwelle 0,25     548 1.148   0.752      480             -8298         1.73         0.14         0.83          False             0       False         False
+      A-Fenster            A Fenster 10 Min     690 1.092   0.524      376            -10570         1.32         0.04         0.54          False             0       False         False
+      A-Fenster            A Fenster 20 Min     773 1.104   0.623      481            -10708         1.52         0.40         0.18          False             0       False         False
+         A-Stop                 A Stop 0,20     718 1.195   1.075      741             -6388         1.58         0.80         1.12          False             1        True         False
+         A-Stop                 A Stop 0,30     714 1.207   1.140      909             -7864         1.90         0.49         1.51           True             1       False         False
+         B-Stop                 B Stop 0,25     723 1.175   0.993      697             -6815         1.61         0.61         1.12          False             0        True         False
+         B-Stop                 B Stop 0,35     714 1.226   1.217      956             -7981         2.03         0.96         0.96           True             2       False         False
+         B-Stop                 B Stop 0,40     708 1.162   0.884      720             -6985         1.65         0.68         0.59          False             0        True         False
+           Ziel                   Ziel 1,5R     717 1.130   0.768      511             -7927         1.38         0.43         0.81          False             0        True         False
+           Ziel                   Ziel 2,5R     717 1.218   1.136      920             -6380         2.11         0.79         0.87           True             2        True          True
+           Ziel                     Ziel 3R     717 1.271   1.331     1152             -6873         2.34         0.98         1.06           True             2        True          True
+   Zeitausstieg              Ausstieg 13:00     717 1.153   0.842      569             -5313         1.09         0.60         1.06          False             0       False         False
+   Zeitausstieg              Ausstieg 14:00     717 1.183   0.997      701             -5151         1.16         0.81         1.22          False             2       False         False
+   Zeitausstieg              Ausstieg 15:00     717 1.160   0.893      654             -6734         1.43         0.59         0.94          False             0       False         False
+     Break-even           Break-even ab +1R     717 1.162   0.817      563             -6702         1.80         0.37         0.67          False             0        True         False
+     Nachziehen   Stop nachziehen 1R ab +1R     717 1.157   0.828      542             -6220         1.44         0.49         0.89          False             0       False         False
+     Nachziehen Stop nachziehen 1,5R ab +1R     717 1.130   0.692      479             -6948         1.52         0.34         0.54          False             0       False         False
+      B-Fenster                 B bis 11:00     672 1.218   1.155      845             -7387         2.00         0.71         1.14           True             3       False         False
+      B-Fenster                 B bis 13:00     739 1.201   1.132      850             -7387         1.69         0.81         1.19          False             2        True         False
+    Tagessperre                Sperre 400 $     699 1.211   1.150      845             -8035         1.68         0.81         1.27           True             2       False         False
+    Tagessperre                Sperre 800 $     719 1.202   1.122      839             -7387         2.00         0.65         1.13          False             1        True         False
+          Trend         Trendfilter 20 Tage     409 1.355   1.355      807             -5553         1.77         1.20         1.40           True             2        True          True
+Overnight-Level B auch Overnight-Hoch/-Tief    1394 1.128   0.868     1087            -12723         1.65         0.36         0.95          False             0        True         False
+        Groesse       Risiko 600 $ je Trade     709 1.206   1.183     1210             -7821         1.94         0.66         0.95           True             1        True         False
+
+KOMBINATION (Entwicklung): ['Trendfilter 20 Tage', 'Ziel 3R'] {'Trades': 409, 'PF': np.float64(1.471), 'Sharpe': np.float64(1.57), '$/Monat': 1104, 'max. Rueckgang $': -5368, 'Sharpe 2021': np.float64(2.17), 'Sharpe 2022': np.float64(1.58), 'Sharpe 2023': np.float64(1.26)}
+VORAB festgeschrieben: ['Trendfilter 20 Tage', 'Ziel 3R'] {'trend': True, 'aZiel': 3.0, 'bZiel': 3.0}
