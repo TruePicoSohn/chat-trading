@@ -24,7 +24,7 @@ for nm in ["V3 Noise-Area", "MSNR-Durchbruch"]:
     for t, p in zip(ST[nm].tag, ST[nm].pkt): _tr.setdefault(int(t), []).append((p * 3, 1.0))
 _i0 = int(np.searchsorted(kal, (pd.Timestamp("2015-03-02") - EPOCHE).days)); _i1 = _i0 + 500
 _m1, _e1, _a1, _ = konto(kal, _tr, _i0, _i1, 2.0); _m2, _e2, _a2, _, _au = konto2(kal, _tr, _i0, _i1, 2.0, 70.0)
-assert (_e1, _a1) == (_e2, _a2) and all(abs(_m1[k][0] - _m2[k][0]) < 1e-9 for k in _m1), "konto2 weicht bei Auszahlungen von konto ab"
+assert (_e1, _a1) == (_e2, _a2) and all(abs(_m1.get(k, [0, 0])[0] - _m2.get(k, [0, 0])[0]) < 1e-9 for k in set(_m1) | set(_m2)), "konto2 weicht bei Auszahlungen von konto ab"
 assert abs(sum(b for _, b in _au) - sum(v[0] for v in _m2.values())) < 1e-6 and abs(sum(v[1] for v in _m2.values()) - 70.0 * _e2) < 1e-6
 print(f"Selbsttest konto2 OK (Evals {_e2}, Auszahlungen {_a2}, Gebuehr = 70 $ x Evals)", flush=True)
 k = 3; tr = {}
