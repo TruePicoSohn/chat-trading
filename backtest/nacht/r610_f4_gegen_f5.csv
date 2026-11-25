@@ -1,0 +1,10 @@
+Variante,Zeitraum,Trades,PF,$/Monat,Monate +,schlechtester Monat $,max. Rueckgang $,Sharpe
+Fassung 4,2021-23 (unberuehrt),675,1.19,732,26/36,-3560,-7569,1.11
+Fassung 4,2024-26 (Auswahljahre),632,1.33,1538,27/35,-3691,-7416,1.81
+Fassung 4,2021-26,1307,1.26,1129,53/71,-3691,-7569,1.48
+Fassung 5,2021-23 (unberuehrt),717,1.2,860,22/36,-3377,-7387,1.13
+Fassung 5,2024-26 (Auswahljahre),668,1.43,2072,25/35,-3362,-7660,2.14
+Fassung 5,2021-26,1385,1.32,1457,47/71,-3377,-7660,1.67
+"Fassung 5, nur eine Position",2021-23 (unberuehrt),600,1.22,787,26/36,-2827,-6836,1.25
+"Fassung 5, nur eine Position",2024-26 (Auswahljahre),561,1.43,1743,26/35,-2946,-7254,2.18
+"Fassung 5, nur eine Position",2021-26,1161,1.33,1259,52/71,-2946,-7479,1.75
