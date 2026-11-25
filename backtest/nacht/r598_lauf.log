@@ -10,3 +10,52 @@
     Tick-Tag 100/514
     Tick-Tag 200/514
     Tick-Tag 300/514
+    Tick-Tag 400/514
+    Tick-Tag 500/514
+Familie                                  Variante Seite    N   PF  Pkt/Trade      t  PF H1        PF H2        PF H3        PF H4  Kandidat
+   r598          FP1 Stapel-Retest 15m Ziel 15:55   mit    6 3.45      11.51   0.67    NaN 9.726000e+10 0.000000e+00 0.000000e+00     False
+   r598          FP1 Stapel-Retest 15m Ziel 15:55 gegen    6 0.00      -5.74 -51.34    NaN 0.000000e+00 0.000000e+00 0.000000e+00     False
+   r598             FP1 Stapel-Retest 15m Ziel 2R   mit    6 0.69      -1.16  -0.41    NaN 8.260000e+09 0.000000e+00 7.260000e+09     False
+   r598             FP1 Stapel-Retest 15m Ziel 2R gegen    6 0.60      -1.53  -0.57    NaN 0.000000e+00 1.250000e+00 0.000000e+00     False
+   r598           FP1 Stapel-Retest 5m Ziel 15:55   mit    6 3.36      11.39   0.66   0.00 9.726000e+10 0.000000e+00 0.000000e+00     False
+   r598           FP1 Stapel-Retest 5m Ziel 15:55 gegen    6 0.27      -3.53  -1.53   0.00 0.000000e+00 0.000000e+00 6.700000e-01     False
+   r598              FP1 Stapel-Retest 5m Ziel 2R   mit    6 0.67      -1.28  -0.45   0.00 8.260000e+09 0.000000e+00 5.900000e-01     False
+   r598              FP1 Stapel-Retest 5m Ziel 2R gegen    6 1.30       0.88   0.29   0.00 0.000000e+00 6.760000e+09 2.790000e+00     False
+   r598          FP2 Stapel folgen 15m Ziel 15:55   mit 1048 1.10       2.73   0.81   1.02 1.090000e+00 1.290000e+00 1.040000e+00     False
+   r598          FP2 Stapel folgen 15m Ziel 15:55 gegen 1048 0.92        NaN    NaN   0.96 1.030000e+00 4.800000e-01 1.190000e+00     False
+   r598             FP2 Stapel folgen 15m Ziel 2R   mit 1237 1.02       0.56   0.31   0.96 9.100000e-01 1.540000e+00 8.400000e-01     False
+   r598             FP2 Stapel folgen 15m Ziel 2R gegen 1237 0.87        NaN    NaN   0.92 9.300000e-01 6.000000e-01 1.020000e+00     False
+   r598           FP2 Stapel folgen 5m Ziel 15:55   mit 1279 1.25       5.39   1.83   1.28 1.390000e+00 1.140000e+00 1.240000e+00     False
+   r598           FP2 Stapel folgen 5m Ziel 15:55 gegen 1279 0.85        NaN    NaN   0.72 7.800000e-01 7.500000e-01 1.080000e+00     False
+   r598              FP2 Stapel folgen 5m Ziel 2R   mit 1497 1.02       0.30   0.25   1.16 9.400000e-01 1.000000e+00 9.900000e-01     False
+   r598              FP2 Stapel folgen 5m Ziel 2R gegen 1497 0.89        NaN    NaN   0.81 8.300000e-01 9.400000e-01 9.600000e-01     False
+   r598 FP3 Erschoepfung am Extrem 15m Ziel 15:55   mit  354 0.82      -6.53  -1.31   0.83 5.100000e-01 9.100000e-01 9.000000e-01     False
+   r598 FP3 Erschoepfung am Extrem 15m Ziel 15:55 gegen  354 0.72     -10.34  -2.05   0.66 7.600000e-01 6.000000e-01 8.500000e-01     False
+   r598    FP3 Erschoepfung am Extrem 15m Ziel 2R   mit  388 1.02       0.65   0.17   1.05 7.100000e-01 1.290000e+00 9.900000e-01     False
+   r598    FP3 Erschoepfung am Extrem 15m Ziel 2R gegen  388 0.86      -4.44  -1.20   0.83 7.200000e-01 8.800000e-01 9.400000e-01     False
+   r598  FP3 Erschoepfung am Extrem 5m Ziel 15:55   mit  856 0.94      -1.35  -0.46   0.69 9.000000e-01 1.070000e+00 1.110000e+00     False
+   r598  FP3 Erschoepfung am Extrem 5m Ziel 15:55 gegen  856 0.99      -0.32  -0.08   1.44 7.900000e-01 7.400000e-01 8.700000e-01     False
+   r598     FP3 Erschoepfung am Extrem 5m Ziel 2R   mit  990 0.97      -0.64  -0.44   0.88 7.900000e-01 1.040000e+00 1.080000e+00     False
+   r598     FP3 Erschoepfung am Extrem 5m Ziel 2R gegen  990 0.84      -3.02  -2.12   0.80 8.600000e-01 8.300000e-01 8.900000e-01     False
+   r598      FP6 POC oben -> short 15m Ziel 15:55   mit 1155 1.00      -0.03  -0.01   1.46 1.010000e+00 7.400000e-01 8.900000e-01     False
+   r598      FP6 POC oben -> short 15m Ziel 15:55 gegen 1155 0.88        NaN    NaN   0.65 1.070000e+00 7.700000e-01 9.800000e-01     False
+   r598         FP6 POC oben -> short 15m Ziel 2R   mit 1287 0.84      -2.27  -2.14   1.12 8.400000e-01 8.000000e-01 7.000000e-01     False
+   r598         FP6 POC oben -> short 15m Ziel 2R gegen 1287 0.93        NaN    NaN   0.60 9.400000e-01 1.170000e+00 1.020000e+00     False
+   r598       FP6 POC oben -> short 5m Ziel 15:55   mit 1431 0.88      -1.80  -0.89   0.87 8.000000e-01 8.800000e-01 9.400000e-01     False
+   r598       FP6 POC oben -> short 5m Ziel 15:55 gegen 1431 0.76        NaN    NaN   0.75 6.400000e-01 7.600000e-01 8.300000e-01     False
+   r598          FP6 POC oben -> short 5m Ziel 2R   mit 1534 0.78      -2.57  -3.77   0.80 6.200000e-01 8.400000e-01 8.100000e-01     False
+   r598          FP6 POC oben -> short 5m Ziel 2R gegen 1534 0.96      -0.43  -0.60   0.87 1.000000e+00 9.000000e-01 1.060000e+00     False
+   r598      FP6b POC oben -> long 15m Ziel 15:55   mit  836 0.94      -2.42  -0.57   1.35 9.100000e-01 7.800000e-01 8.000000e-01     False
+   r598      FP6b POC oben -> long 15m Ziel 15:55 gegen  836 1.00        NaN    NaN   0.93 1.290000e+00 8.300000e-01 9.700000e-01     False
+   r598         FP6b POC oben -> long 15m Ziel 2R   mit  991 0.92      -3.08  -1.09   0.99 8.200000e-01 9.200000e-01 9.400000e-01     False
+   r598         FP6b POC oben -> long 15m Ziel 2R gegen  991 1.00        NaN    NaN   0.98 1.010000e+00 1.030000e+00 9.900000e-01     False
+   r598       FP6b POC oben -> long 5m Ziel 15:55   mit 1136 1.06       2.36   0.67   0.99 1.100000e+00 1.100000e+00 1.080000e+00     False
+   r598       FP6b POC oben -> long 5m Ziel 15:55 gegen 1136 0.94        NaN    NaN   1.09 8.500000e-01 9.800000e-01 8.600000e-01     False
+   r598          FP6b POC oben -> long 5m Ziel 2R   mit 1472 1.00      -0.14  -0.07   0.89 1.000000e+00 9.500000e-01 1.120000e+00     False
+   r598          FP6b POC oben -> long 5m Ziel 2R gegen 1472 0.85        NaN    NaN   0.92 7.900000e-01 9.200000e-01 8.000000e-01     False
+
+TICK-KANDIDATEN: mit 0 | gegen 0 (von je 20)
+Empty DataFrame
+Columns: [Familie, Variante, Seite, N, PF, Pkt/Trade, t, PF H1, PF H2, PF H3, PF H4, Kandidat]
+Index: []
+Laufzeit 299s

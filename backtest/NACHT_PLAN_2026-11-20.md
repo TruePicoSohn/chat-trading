@@ -568,3 +568,18 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Ensemble + Vol 0,94/0,77/0,76 | MSNR 0,42/1,27/0,91 | MSNR + Vol 0,51/1,11/0,99 | Mischung alt V3+MSNR 0,81/1,38/1,25 (gesamt 1,05) | neu 0,93/1,18/1,05.
   -> KEINE Verbesserung in allen 3 Zeitraeumen. Vol-Steuerung senkt schlechtesten Tag (-880 -> -558 $) und max. Rueckgang (-3.434 -> -2.508 $), kostet aber Ertrag.
 - MFFU (70 $ einmalig, 24 Mon.): Mischung alt V3+MSNR k=6: Median 4.485 $, 25 % 2.762 $, schlechteste 5 % +620 $, 1 % Verlustfaelle, Auszahlung in 13 % der Monate.
+
+## NUR-TICK-Pruefbank (25.11.; Nutzer: "teste neue und alte Strategien/Indikatoren nur auf 2 Jahren Tickdaten, nicht mehr auf andere, bis ich wieder ja sage") - r597/r597b/r597c/r598
+- Daten: ausschliesslich 625 MNQ-Tick-Tage (2024-11-24..2026-11-24); Minuten aus Ticks (daten/tick_1m_db.parquet, r597a; einzige Fremdangabe = Roll-Abstand je Kontrakt).
+  Fix: Tagesauswahl "b - a >= 300 RTH-Minuten" in r568/r574 entfernt (Zukunftswissen). Huerde vorab: N >= 100, PF >= 1,15, t >= 2, alle 4 Halbjahre PF >= 1,0.
+- r597: 1.113 alte Varianten (r573 448 Indikator, r574 196 Regel, r568 5 MSNR-Level, r578 464 FVG) x mit/gegen; 315 in Tick-Ausfuehrung -> 15 Tick-Kandidaten
+  (11 FVG, 2 Eroeffnungsimpuls, 1 MSNR-L1-Durchbruch, 1 RSI7-gegen). Zufalls-Eichung r573/r574: 2 "mit" vs 1 "gegen" bestanden = Zufallsniveau.
+- r597c IN R (festes $-Risiko): Eroeffnungsimpuls 15m > 0,15 ATR folgen, 2R: PF-R 1,53 (Halbjahre 1,65/1,97/1,44/1,19, N 248); dito bis 15:55 1,47;
+  MSNR-Level L1 Durchbruch 1,43 (1,69/1,21/1,53/1,40); RSI7 20/80 15m gegen 1,32 (Nachbarn negativ -> Zufall); FVG 1m Kante Ziel MSNR-Tag 1,21; uebrige FVG 1,03-1,27
+  mit Halbjahren < 1 in R. Nachbarn Eroeffnungsimpuls: 15m alle 1,34-1,48, 5m 1,23-1,39, 30m ~1,05. MSNR-Level-Durchbruch: L1/L4/L5 + , L2/L3 -.
+- r597b: V3 auf Tick-Kerzen PF 1,29 (N 427, H2 0,80); VB 85 2,36 (N 71, zu wenig); V1 1,04; V2 0,92. Fluss-Regeln beide Jahre: 09 Grossauftrags-Anteil 1,39-1,41
+  (N ~170, t 1,8, H2 1,05-1,08); 01 Eroeffnungs-Druck 1,35 (H4 0,69); 0 Kandidaten.
+- r598 Footprint (neu): 0 Kandidaten; FP2 gestapelte Imbalancen folgen 5m bis 15:55 PF 1,25 (alle Halbjahre 1,14-1,39, t 1,83); FP1 Retest = Mini-Stops (< 4 Pkt)
+  ausgeschlossen; FP4/FP5 Schwellen zu streng (0 Signale).
+- ROTER FADEN nur aus Ticks: die Richtung der ersten 15-30 Min setzt sich fort - gemessen ueber Preis (Eroeffnungsimpuls), Aggressor-Fluss (01), Grossauftrags-
+  Anteil (09) und gestapelte Imbalancen (FP2). Kein unabhaengiger Test moeglich (beide Tick-Jahre benutzt) -> naechster echter Test = Papierhandel (Forward-Test).

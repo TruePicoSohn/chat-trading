@@ -1330,3 +1330,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Beides verbessert 2010-18 und senkt Extremverluste, verschlechtert aber 2019-26. Die einfache Mischung V3 + MSNR (Sharpe 1,05) bleibt der beste robuste Kern.
   → **Lektion 173: "Verbesserungen", die nur in einem Zeitraum helfen, sind Anpassung. Fuer ein Prop-Konto kann Vol-Steuerung trotzdem sinnvoll sein (kleinere
   Tagesverluste vs. Tagesverlustgrenze) - das ist eine Risiko-, keine Ertragsentscheidung.**
+
+## Lektion 174 (25.11.2026) – Nur auf Ticks: rund 1.200 Varianten, ein roter Faden (r597/r598)
+- Gleiche Messlatte fuer alles (Tick-Ausfuehrung, strenge Kosten, 4 Halbjahre, Gegenrichtung als Zufalls-Eichung). Die meisten alten Erfolge (Indikatoren, Muster)
+  bestehen auf Ticks nur auf Zufallsniveau. Was haelt, ist Eroeffnungs-Momentum - und es zeigt sich aus mehreren unabhaengigen Blickwinkeln.
+- Punkte vs. R entscheidet erneut: FVG sieht in Punkten stark aus (PF bis 1,8), in R oft schwach (1,03-1,27, Halbjahre < 1).
+  → **Lektion 174: Ein Effekt ist glaubwuerdiger, wenn verschiedene Messungen (Preis, Fluss, Grossauftraege, Footprint) dieselbe Richtung zeigen. Ohne frische
+  Daten bleibt der Forward-Test der einzige echte Test.**
