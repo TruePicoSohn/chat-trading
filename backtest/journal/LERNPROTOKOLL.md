@@ -1318,3 +1318,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Gut war das Verfahren: Jahr 2 gesperrt, Regel vorab committet, Minuten-Fassung gegen Tick-Fassung geprueft, 16 Jahre + Nachbarn. Es hat den Zufall sauber entlarvt.
   → **Lektion 171: Aus einem Jahr Tickdaten nur Regeln bauen, deren Effekt t >= 3 hat oder schon in mehrjaehrigen Minutendaten sichtbar ist. Reiner Trade-Fluss
   (ohne Orderbuch) liefert im MNQ keinen handelbaren Vorsprung auf Minuten-Sicht; Robustes kam bisher nur aus einfachen Preis-Strukturen (V3-Rauschband, MSNR-Bruch).**
+
+## Lektion 172 (25.11.2026) – Breite Suche mit sauberem Ablauf findet vor allem: nichts Neues (r593-r595)
+- 103 neue Regeln in 3 Runden (Tick-Fluss + Preis/Volumen), Sieb -> vorab festgelegter Test: 0 voll bestaetigt. Unter Zufall erwartete Zahl gelockerter Zulassungen
+  (6 + 2) und Test-Treffer (3 von 6 im Tick-Jahr 2, 0 von 2 auf MNQ) passt zu "keine Kante".
+- Testdaten sind endlich: Tick-Jahr 2 und MNQ 2019-26 sind jetzt mehrfach benutzt. Weitere Runden darauf verlieren Aussagekraft.
+  → **Lektion 172: Wenn breite, saubere Suche nichts findet, lohnt eher die Verbesserung robuster Kerne (Ensemble, Volatilitaets-Steuerung, Kombination) als
+  die naechste Signal-Runde. Neue Signal-Runden brauchen neue, unbenutzte Daten (z. B. aeltere Tickjahre).**

@@ -549,3 +549,16 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r592 Volumen-Bruch VORAB festgelegt (r592_vorab.json, Commit vor dem Test; Minuten-Fassung = Tick-Fassung 706/707 Brueche): Entwicklung PF 1,48 (Gegenprobe wenig
   Volumen 1,04). TEST Tick-Jahr 2: PF 0,72 (N 130), alle 27 Nachbarn 0,45-1,15 -> NICHT bestaetigt. 16 Jahre Minuten: 0,92 / 0,93 / 0,98, Nachbarn 0 % -> NICHT robust.
   Nur 2025 (= Entwicklungsjahr) PF 1,15. -> Die Volumen-Spur war ein Zufallsfund eines Jahres.
+
+## Breiter Suchlauf (25.11.; Nutzer: "such weiter, nicht nur 1-2 und dann aufhoeren") - r593/r593b/r594/r595
+- r593: 52 Orderflow-Regeln (25 Familien x folgen/gegen) im Tick-Entwicklungsjahr (10-s-Ausfuehrung, strenge Kosten): 0 ueber der Vorab-Huerde (N>=60, PF>=1,20, t>=2,
+  beide Halbjahre). 7 Regeln fehlkalibriert (0-31 Trades).
+- r593b: 21 reparierte/neue Regeln (Quantil-Schwellen; Sweep-/Gross-Anteil, 5-Min-Druck, ruhige Akkumulation, Kleinanleger 30 Min, Auftragsgroesse, Nacht-Spitzen):
+  0 streng. Gelockerte Zulassung (vorab: PF>=1,25, t>=1, beide Halbjahre>=1): 6 Tagesregeln.
+- r594 (vorab r594_vorab.json) Tick-Jahr 2: 09 Grossauftrags-Anteil 09:30-10:00 folgen bis 15:55 PF 1,54 (N 67, long 1,54 / short 1,55; Entwicklung 1,30);
+  01 Eroeffnungs-Druck 09:30-09:45 folgen bis 10:45 PF 1,25 (N 59); 06 Overnight-Druck gegen 1,13; 04/05/07 durchgefallen.
+  16-J.-Preis-Fassungen: 01p 1,06/1,19/1,12 (Nachbarn 44 % -> knapp NICHT robust), 05p/06p/07p NICHT robust. -> nichts voll bestaetigt;
+  09 nur mit aelteren Tickdaten pruefbar (MNQ-Trades ab 2019 kaufen).
+- r595: 30 neue Preis-/Volumen-Regeln, Sieb NUR NQ 2010-18: 0 streng, 2 gelockert (F12 Engulfing folgen, F9 3 Tage + Gap faden) -> Test MNQ 2019-22/2023-26:
+  F12 0,90/1,34, F9 0,95/1,06 -> NICHT bestaetigt. Eigener Fehler vor dem Lauf gefunden: Mindestlaenge des Tages (>= 300 RTH-Min) = Zukunftswissen -> entfernt.
+- Bilanz: > 100 neue Regeln, sauber getrennt geprueft -> keine neue robuste Kante. Robust bleiben V3 Noise-Area und MSNR-Durchbruch.
