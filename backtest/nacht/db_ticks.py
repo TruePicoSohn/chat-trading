@@ -39,6 +39,7 @@ if __name__ == "__main__":
     print("Auftrag fertig:", {k: st[0].get(k) for k in ("cost_usd", "record_count", "billed_size", "package_size")}, flush=True)
     dateien = sorted(f["filename"] for f in c.batch.list_files(job) if f["filename"].endswith(".dbn.zst"))
     if os.environ.get("REVERSE") == "1": dateien = dateien[::-1]
+    off = int(os.environ.get("OFFSET", "0")); dateien = dateien[off:] + dateien[:off]       # weitere Instanz ab der Mitte
     print(len(dateien), "Tagesdateien", flush=True)
     monat_alt = None; n_tag = 0; zeilen = 0
     for name in dateien:
