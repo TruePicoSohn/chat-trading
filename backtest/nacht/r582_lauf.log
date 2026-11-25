@@ -1,0 +1,173 @@
+Mikro-Minuten: 272804 (71s)
+
+=== TEIL 2: MARKTBILD (Block 0+1, RTH 09:30-16:00) ===
+Handelstage 153 | Trades/Tag 628,806 | Kontrakte/Tag 1,179,012 | mittlere Auftragsgroesse 1.88
+Anteil Volumen: 1-Kontrakt-Auftraege 34.4 % | Grossauftraege >= 10: 7.4 % | Sweeps: 26.6 % | Kaeufer-Anteil 49.9 %
+Tagesprofil je 30 Min (Mittel je Minute):
+        trades  kontrakte  groesse  Spanne/Min
+09:30  3694.51    6672.69     1.81       26.58
+10:00  2919.11    5338.38     1.83       22.52
+10:30  2221.95    4159.89     1.87       18.70
+11:00  1770.14    3344.55     1.89       16.10
+11:30  1509.09    2884.40     1.91       14.71
+12:00  1281.22    2447.40     1.91       13.37
+12:30  1153.60    2203.85     1.91       12.76
+13:00  1130.42    2158.11     1.91       12.65
+13:30  1052.14    2006.49     1.91       12.15
+14:00  1077.13    2050.25     1.90       12.39
+14:30  1090.24    2075.75     1.90       12.58
+15:00  1053.21    2007.14     1.91       12.15
+15:30  1392.40    2687.10     1.93       14.66
+Block 0: Rendite-Autokorrelation (gleich lange Folgeabschnitte) 1 Min: -0.000 | 5 Min: -0.026 | 15 Min: +0.021 | Orderflow-Autokorr. Lag 1 +0.104, Lag 5 -0.031 | Preiswirkung 1.79 Pkt je 100 Netto-Kontrakte/Min | Anteil Preisbewegung durch Orderflow (R^2) 0.66
+Block 1: Rendite-Autokorrelation (gleich lange Folgeabschnitte) 1 Min: -0.015 | 5 Min: +0.018 | 15 Min: +0.029 | Orderflow-Autokorr. Lag 1 +0.079, Lag 5 -0.010 | Preiswirkung 1.78 Pkt je 100 Netto-Kontrakte/Min | Anteil Preisbewegung durch Orderflow (R^2) 0.65
+
+=== TEIL 3: EIGENE INDIKATOREN -> Vorhersage (Spearman-IC, nur Block 0 und 1; Block 2 gesperrt) ===  (71s)
+                                     IC B0  IC B1  oben Pkt B0  oben Pkt B1  unten Pkt B0  unten Pkt B1  stabil  Rand > Kosten
+Indikator                        h                                                                                            
+Fluss-Persistenz 15              30 -0.052  0.058       -9.612       10.956         3.158        -8.028   False           True
+                                 15 -0.050  0.034       -5.925        4.754         0.547        -3.748   False           True
+Fluss ohne Preis 60              30 -0.045 -0.058        1.090      -14.079         7.547        -4.012    True           True
+                                 15 -0.045 -0.062        0.961       -6.721         3.811         0.239    True           True
+Fluss-Persistenz 15              60 -0.043  0.078      -11.916       15.608         3.151       -19.271   False           True
+Fluss ohne Preis 15              30 -0.039 -0.012       -4.277      -11.752        -0.777        -4.206   False           True
+                                 15 -0.037 -0.020       -2.609       -7.045        -1.141         0.059    True           True
+                                 60 -0.037 -0.041       -7.662      -27.019        -1.719        -1.480    True           True
+Fluss-Persistenz 15              5  -0.036  0.013       -2.204        0.750         0.432        -1.608   False          False
+Vola-Verhaeltnis 15/60           15 -0.028 -0.021       -5.457       -5.767         0.171         1.449    True           True
+Fluss ohne Preis 60              5  -0.027 -0.038        0.564       -2.433         1.317         0.089    True          False
+1-Lot-Imbalance 60               60 -0.027  0.007       -6.770        7.280       -12.145        -8.210   False          False
+Fluss ohne Preis 15              5  -0.023 -0.027       -0.659       -2.723        -0.807         1.189    True           True
+Tick-Regel 5                     5  -0.020  0.004       -0.727       -0.165         1.347         0.311   False          False
+Fluss ohne Preis 5               15 -0.019 -0.006       -5.268       -2.127        -3.646         1.695   False           True
+                                 60 -0.018 -0.023      -10.413      -12.970        -4.849        -2.049   False           True
+Vola-Verhaeltnis 15/60           30 -0.016 -0.039      -10.225      -14.789        -1.929         3.933   False           True
+Fluss ohne Preis 5               30 -0.016  0.002       -6.466       -4.647        -5.242        -3.723   False          False
+Fluss ohne Preis 60              1  -0.015 -0.013        0.073       -0.505         0.190        -0.088   False          False
+OFI 5                            5  -0.014  0.009       -0.186       -0.543         1.191        -1.084   False          False
+Sweep-Imbalance 5                5  -0.012  0.001        0.062       -0.608         0.777         0.191   False          False
+Vola-Verhaeltnis 15/60           5  -0.012 -0.003       -1.295       -1.575         0.360         0.696   False          False
+Tick-Regel 5                     1  -0.011  0.009       -0.139        0.172         0.288         0.274   False          False
+Fluss ohne Preis 15              1  -0.011 -0.010       -0.008       -0.433        -0.052         0.220   False          False
+Fluss-Persistenz 15              1  -0.011  0.006       -0.185        0.237         0.236        -0.393   False          False
+Vola-Verhaeltnis 15/60           60 -0.010 -0.033      -12.833      -23.172        -5.299         0.206   False           True
+1-Lot-Imbalance 5                5  -0.010  0.016       -0.505       -0.504         0.095        -0.620   False          False
+Preiswirkung 30                  15 -0.010  0.005       -3.645       -0.376        -0.486         2.487   False          False
+Rendite 5                        5  -0.009  0.012       -0.900        0.839         0.357        -0.826   False          False
+Preiswirkung 30                  5  -0.006  0.000       -0.653       -0.263        -0.135         1.057   False          False
+Sweep-Imbalance 5                1  -0.006  0.009       -0.011        0.075         0.113         0.072   False          False
+1-Lot-Imbalance 5                1  -0.005  0.014       -0.032        0.015        -0.068        -0.067   False          False
+OFI 5                            1  -0.005  0.014       -0.021        0.068         0.294        -0.218   False          False
+Preiswirkung 30                  1  -0.004  0.007       -0.095        0.031        -0.113         0.188   False          False
+Fluss ohne Preis 5               1  -0.003 -0.001       -0.175        0.126        -0.396        -0.194   False          False
+Gross-Imbalance 5                5  -0.003  0.009       -0.084        0.732         0.328        -2.223   False          False
+Fluss ohne Preis 5               5  -0.002 -0.009       -0.211       -0.670        -1.339         0.408   False          False
+Rendite 5                        1  -0.001  0.010       -0.371        0.283        -0.006        -0.070   False          False
+Preiswirkung 30                  30 -0.001  0.029       -3.327        1.851        -1.466         2.638   False          False
+Vola-Verhaeltnis 15/60           1  -0.001  0.003       -0.264       -0.396         0.048        -0.040   False          False
+Gross-Imbalance 5                1  -0.000  0.009       -0.194        0.224         0.067        -0.349   False          False
+Fluss ohne Preis 60              60 -0.000 -0.062        4.598      -26.002         4.035       -12.186   False           True
+Max-Auftrag-Ueberraschung 15     15  0.001 -0.004       -6.686       -6.807        -1.809        -1.286   False          False
+Preiswirkung 30                  60  0.002  0.043      -16.268        7.582        -5.592         0.902   False          False
+Tick-Regel 15                    1   0.003  0.010       -0.291        0.133         0.004         0.236   False          False
+Tick-Regel 5                     15  0.004 -0.002       -0.948        1.013        -0.899         1.186   False          False
+Auftragsgroesse-Ueberraschung 15 60  0.004  0.002        1.013       -1.205         1.594         5.992   False          False
+Aktivitaets-Ueberraschung 5      5   0.004 -0.007       -0.735        1.375        -0.610        -0.826   False          False
+Max-Auftrag-Ueberraschung 15     30  0.005  0.008      -10.668      -13.845        -3.630        -1.071   False          False
+Aktivitaets-Ueberraschung 5      15  0.005 -0.020       -2.096        1.558        -1.655         0.124   False          False
+1-Lot-Imbalance 15               1   0.006  0.010        0.138        0.059        -0.158        -0.125   False          False
+Aktivitaets-Ueberraschung 5      1   0.007  0.007        0.280        0.249        -0.152        -0.319   False          False
+Auftragsgroesse-Ueberraschung 15 1   0.007  0.004        0.031        0.084        -0.196        -0.130   False          False
+                                 30  0.007 -0.002       -0.150       -2.324        -2.247        -0.160   False          False
+OFI 15                           1   0.007  0.014       -0.030       -0.018        -0.302        -0.110   False          False
+Max-Auftrag-Ueberraschung 15     1   0.007  0.002       -0.196       -0.161         0.081        -0.125   False          False
+Tick-Regel 5                     30  0.007 -0.026       -1.505       -1.802        -3.384         4.159   False          False
+VWAP-Abstand                     60  0.007  0.004       -4.627       -4.589         1.125        -8.542   False          False
+Tick-Regel 15                    5   0.008  0.011       -0.968        0.245        -0.289         0.722   False          False
+                                 15  0.008 -0.014       -0.123       -1.063        -2.533         2.656   False          False
+Sweep-Imbalance 15               1   0.009  0.007       -0.074        0.075         0.009         0.043   False          False
+Aktivitaets-Ueberraschung 5      30  0.009 -0.011       -2.108       -3.085        -3.427        -0.833   False          False
+Rendite 15                       1   0.009  0.013       -0.025        0.139        -0.227        -0.643   False          False
+Rendite 60                       60  0.009  0.066        2.257      -13.359       -10.134       -30.155   False           True
+Tick-Regel 60                    60  0.009  0.039        3.213       -5.343       -20.609       -11.567   False           True
+Gross-Imbalance 15               1   0.010  0.012       -0.038       -0.057        -0.164        -0.230   False          False
+OFI 5                            15  0.010  0.006       -0.879       -0.321        -0.769         0.446   False          False
+Max-Auftrag-Ueberraschung 15     60  0.010  0.014      -12.092      -21.638       -11.194        -4.717   False          False
+                                 5   0.010 -0.006       -1.665       -1.122         0.117        -0.743   False          False
+Tick-Regel 60                    1   0.010  0.003       -0.029        0.019        -0.299        -0.213   False          False
+VWAP-Abstand                     1   0.010  0.001       -0.007       -0.187        -0.070         0.366   False          False
+OFI 5                            30  0.011 -0.017       -0.257       -3.247        -1.894         1.858   False          False
+Sweep-Imbalance 5                30  0.011 -0.024       -0.370       -2.998        -2.895         4.393   False          False
+Absorption 15                    1   0.011 -0.014       -0.365       -0.447        -0.520         0.346   False          False
+1-Lot-Imbalance 60               1   0.011  0.005        0.044        0.249        -0.445        -0.017   False          False
+Auftragsgroesse-Ueberraschung 15 15  0.012  0.005        1.057       -0.599        -2.541        -0.458   False          False
+Absorption 15                    15  0.012 -0.017       -6.849       -3.582        -5.925         1.931   False          False
+VWAP-Abstand                     5   0.012  0.011        0.202       -0.471         0.114        -0.004   False          False
+1-Lot-Imbalance 5                60  0.012 -0.001       -5.318        1.023        -8.014        -0.046   False          False
+Sweep-Imbalance 5                15  0.013 -0.001        0.191       -0.500        -1.238         1.777   False          False
+OFI 15                           5   0.013  0.017       -0.507       -0.582        -0.570        -0.301   False          False
+Rendite 5                        30  0.014 -0.015       -4.296       -1.824        -5.895        -3.685   False          False
+Gross-Imbalance 5                15  0.014  0.008       -0.394        1.774        -0.923        -2.125   False          False
+Auftragsgroesse-Ueberraschung 15 5   0.014  0.012        0.474        0.001        -0.134        -0.196   False          False
+1-Lot-Imbalance 60               30  0.015 -0.019       -1.274        5.338        -7.759        -3.408   False           True
+Sweep-Imbalance 60               1   0.015  0.001        0.039        0.133        -0.091        -0.079   False          False
+Sweep-Imbalance 15               5   0.016  0.005       -0.322       -0.733        -0.015         0.485   False          False
+Rendite 5                        15  0.016  0.006       -2.927        2.228        -3.935        -2.626   False          False
+Gross-Imbalance 15               5   0.016  0.017       -0.619       -0.534        -1.214        -1.562   False          False
+Rendite 60                       1   0.017  0.012        0.123        0.161        -0.212        -0.655   False          False
+1-Lot-Imbalance 15               60  0.018 -0.000       -6.374        3.436       -10.511        -0.924   False           True
+Tick-Regel 15                    30  0.018 -0.037       -1.886       -3.289        -4.958         6.010   False          False
+Tick-Regel 5                     60  0.018 -0.006       -2.845        0.271        -8.884         1.553   False          False
+OFI 60                           1   0.018  0.009        0.058        0.049        -0.414        -0.543   False          False
+Rendite 15                       5   0.019  0.024       -0.463        1.136        -1.897        -2.100   False          False
+1-Lot-Imbalance 15               5   0.019  0.012        0.418        0.379        -0.477        -0.281   False          False
+OFI 15                           15  0.019 -0.010       -0.087       -1.416        -1.670        -0.694   False          False
+Sweep-Imbalance 15               15  0.019 -0.024        0.004       -2.064        -1.874         2.392   False          False
+Absorption 15                    5   0.020 -0.023       -1.722       -1.384        -3.167         1.315   False          False
+1-Lot-Imbalance 5                15  0.020  0.003        0.347        0.778        -2.387        -0.358   False          False
+Absorption 15                    30  0.021 -0.012       -9.561       -5.635       -10.481         4.319   False          False
+Gross-Imbalance 60               1   0.021  0.007        0.276        0.179        -0.259        -0.381   False          False
+1-Lot-Imbalance 5                30  0.022 -0.013       -0.630       -0.214        -3.995         0.193   False          False
+Tick-Regel 60                    5   0.023  0.003       -0.037        0.173        -1.651        -1.212   False          False
+1-Lot-Imbalance 60               5   0.023 -0.003        0.001        1.400        -1.717        -0.534   False          False
+Gross-Imbalance 5                30  0.023 -0.020        2.581       -2.228        -1.965        -1.422   False          False
+Sweep-Imbalance 15               30  0.024 -0.037       -1.822       -4.227        -1.802         5.758   False          False
+Rendite 5                        60  0.024  0.013       -3.944        2.272        -9.504       -13.655   False           True
+Sweep-Imbalance 5                60  0.025 -0.006       -1.235       -1.512        -8.483         3.539   False          False
+OFI 5                            60  0.025  0.005       -1.806       -1.025        -8.505         0.385   False          False
+OFI 60                           60  0.025  0.050       -2.079       -9.168       -17.633       -25.394    True           True
+VWAP-Abstand                     15  0.027  0.015        0.242       -0.400         0.169        -1.623   False          False
+Tick-Regel 15                    60  0.028  0.004       -2.045        0.173       -15.273         3.122   False          False
+Aktivitaets-Ueberraschung 5      60  0.028 -0.007        1.430       -4.000        -8.270        -5.112   False          False
+Gross-Imbalance 15               15  0.028 -0.019        2.053       -2.955        -1.836        -2.141   False          False
+1-Lot-Imbalance 60               15  0.028 -0.012       -0.914        4.005        -5.003        -0.962   False           True
+Rendite 60                       5   0.030  0.028        0.777        1.537        -0.720        -2.843    True          False
+VWAP-Abstand                     30  0.030  0.007        1.147       -1.866         0.044        -5.814   False          False
+Sweep-Imbalance 60               5   0.030  0.003        0.277       -0.153        -0.500        -0.790   False          False
+Rendite 15                       15  0.030  0.005        0.210        0.566        -4.647        -5.906   False           True
+Tick-Regel 60                    15  0.031  0.014        0.766        0.130        -5.426        -2.364   False          False
+OFI 15                           30  0.031 -0.024       -1.049       -1.992        -3.743        -0.706   False          False
+OFI 60                           5   0.033  0.013        0.261        0.274        -1.303        -3.062   False          False
+1-Lot-Imbalance 15               15  0.034  0.005        0.855        1.198        -2.875        -0.524   False          False
+                                 30  0.035 -0.019        0.018        0.920        -4.619         0.682   False          False
+Gross-Imbalance 60               5   0.035  0.015        0.631        0.900        -1.596        -2.418   False          False
+Sweep-Imbalance 15               60  0.036 -0.004       -2.867       -3.423        -8.382         1.540   False          False
+Gross-Imbalance 5                60  0.037  0.011        2.241       -3.541        -8.640        -8.263   False           True
+Tick-Regel 60                    30  0.037  0.011        2.663       -2.599       -10.648        -4.226   False          False
+Rendite 15                       30  0.037 -0.011       -0.169       -1.955        -7.081        -8.554   False           True
+Absorption 15                    60  0.039 -0.009       -7.237       -9.498       -17.771         7.102   False          False
+OFI 15                           60  0.039  0.014       -2.325       -0.338       -11.063        -6.560   False           True
+Rendite 15                       60  0.039  0.030       -0.408        2.411       -14.264       -24.511    True           True
+Sweep-Imbalance 60               60  0.046  0.027       -5.234      -13.833       -14.784       -12.008    True          False
+                                 15  0.047  0.013        1.002       -0.828        -3.303        -2.995   False          False
+Rendite 60                       15  0.049  0.049        2.342        2.585        -2.067        -7.238    True           True
+Gross-Imbalance 15               30  0.049 -0.028        5.063       -6.572        -5.434        -6.221   False          False
+OFI 60                           15  0.052  0.025        1.084        0.588        -4.435        -7.565    True           True
+Rendite 60                       30  0.053  0.047        5.485       -1.783        -4.006       -14.932    True           True
+Gross-Imbalance 60               60  0.055  0.074        9.740      -11.677       -20.460       -27.668    True           True
+Gross-Imbalance 15               60  0.056  0.022        5.460      -11.312       -15.631       -20.580    True           True
+Sweep-Imbalance 60               30  0.059  0.009        0.836       -4.661        -6.677        -6.131   False          False
+OFI 60                           30  0.060  0.024        2.508       -1.176        -8.231       -14.633    True           True
+Gross-Imbalance 60               15  0.065  0.032        3.163        0.220        -5.008        -7.778    True           True
+                                 30  0.081  0.040        9.066       -3.420       -10.086       -14.874    True           True
+
+STABIL (gleiches Vorzeichen, |IC| >= 0,02 in beiden Bloecken):
