@@ -1,0 +1,34 @@
+Block 0 fertig (18s)
+Block 1 fertig (32s)
+Block 2 fertig (49s)
+
+OF1:
+                         Basis    N  PF ohne  N passt  PF passt  N Gegenteil  PF Gegenteil Block 0 passt/gegen  Block 1 passt/gegen  Block 2 passt/gegen
+      A0 FVG 10m Kante Ziel 2R  424     1.29       58      2.07            8         10.10           2.54/0.70           1.28/30.56            2.24/0.00
+      A0 FVG 15m Kante Ziel 2R  343     1.29       17      0.91            7          3.27           0.92/0.55 1.12/164662381376.48            0.00/1.24
+      A0 FVG 30m Kante Ziel 2R  190     1.56        1      0.00            7          9.42           0.00/0.00  0.00/21783190208.22 0.00/493543109203.58
+ A1 FVG 10m Kante Ziel MSNR-4h  366     1.32       51      1.18            9          2.81           1.02/3.87            1.77/1.29  0.37/99760000000.00
+A1 FVG 10m Kante Ziel MSNR-Tag  325     1.22       40      0.78            9          3.76          0.70/13.97            1.17/1.30  0.04/55760000000.00
+                        alle 5 1648     1.32      167      1.31           40          4.73           1.32/2.09            1.39/3.59           1.01/15.13
+VORAB-URTEIL OF1: passt > Gegenteil in 0/5 Basen, in allen Bloecken: False -> hilft nicht
+
+OF2:
+                         Basis    N  PF ohne  N passt  PF passt  N Gegenteil  PF Gegenteil Block 0 passt/gegen Block 1 passt/gegen Block 2 passt/gegen
+      A0 FVG 10m Kante Ziel 2R  424     1.29       25      1.25          399          1.29           2.31/1.55           0.57/1.15           1.78/1.22
+      A0 FVG 15m Kante Ziel 2R  343     1.29       11      0.45          332          1.33           1.07/1.65 26584208474.78/1.32           0.00/1.00
+      A0 FVG 30m Kante Ziel 2R  190     1.56        5      2.02          185          1.55           0.00/1.24           3.45/1.40 57135563698.83/2.31
+ A1 FVG 10m Kante Ziel MSNR-4h  366     1.32       20      1.22          346          1.33           4.57/1.26           1.41/1.35           0.13/1.38
+A1 FVG 10m Kante Ziel MSNR-Tag  325     1.22       21      1.59          304          1.20           3.80/1.42           2.16/1.10           0.13/1.14
+                        alle 5 1648     1.32       82      1.21         1566          1.32           1.99/1.43           1.47/1.24           0.55/1.31
+VORAB-URTEIL OF2: passt > Gegenteil in 2/5 Basen, in allen Bloecken: False -> hilft nicht
+
+OF3:
+                         Basis    N  PF ohne  N passt  PF passt  N Gegenteil  PF Gegenteil Block 0 passt/gegen Block 1 passt/gegen Block 2 passt/gegen
+      A0 FVG 10m Kante Ziel 2R  424     1.29      406      1.23           17          6.70          1.41/36.89           1.07/2.18           1.26/0.00
+      A0 FVG 15m Kante Ziel 2R  343     1.29      330      1.24           13          5.09           1.56/3.68          1.26/23.82           0.90/0.00
+      A0 FVG 30m Kante Ziel 2R  190     1.56      183      1.59            7          0.74           1.24/0.36           1.44/1.69           2.37/0.00
+ A1 FVG 10m Kante Ziel MSNR-4h  366     1.32      349      1.35           16          0.53           1.31/1.37           1.42/0.21           1.29/0.00
+A1 FVG 10m Kante Ziel MSNR-Tag  325     1.22      312      1.26           13          0.23           1.51/0.71           1.23/0.00           1.07/0.00
+                        alle 5 1648     1.32     1580      1.31           66          1.52           1.41/2.59           1.26/0.88           1.26/0.00
+VORAB-URTEIL OF3: passt > Gegenteil in 3/5 Basen, in allen Bloecken: False -> hilft nicht
+Laufzeit 49s
