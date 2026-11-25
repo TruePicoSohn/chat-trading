@@ -1,0 +1,7 @@
+Regel,N 10s,PF 10s,Pkt/Trade,N Tick,PF Tick,PF long,PF short,Urteil Tick-Jahr 2
+01 Eroeffnungs-Druck 09:30-09:45 bis 10:45 folgen,59,1.25,10.08,59,1.25,1.08,1.36,BESTAETIGT
+04 Kleinanleger 1-Lot 09:30-12:00 bis 15:55 folgen,110,0.79,-10.79,108,0.8,0.97,0.68,nicht bestaetigt
+05 Overnight-Druck 18:00-09:25 bis 10:30 gegen,62,0.95,-2.37,62,0.95,1.26,0.56,nicht bestaetigt
+06 Overnight-Druck 18:00-09:25 bis 15:55 gegen,62,1.13,8.25,61,1.15,1.47,0.75,BESTAETIGT
+07 Schlussauktion 15:50-16:00 bis 16:45 folgen,82,0.78,-3.27,82,0.78,0.54,1.19,nicht bestaetigt
+09 Grossauftrags-Anteil 09:30-10:00 bis 15:55 folgen,67,1.54,27.9,66,1.54,1.54,1.55,BESTAETIGT

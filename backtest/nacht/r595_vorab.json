@@ -1,0 +1,10 @@
+{
+ "erstellt": "2026-11-25, VOR dem Blick auf MNQ 2019-26 fuer diese Regeln",
+ "zulassung": "strenge Huerde (N>=150, PF>=1,15, t>=2, beide Haelften>=1) ODER die schon in r593b definierte gelockerte Huerde (N>=60, PF>=1,25, t>=1,0, beide Haelften>=1,0)",
+ "kandidaten": [
+  "F12 Engulfing Vortag folgen",
+  "F9 3 Tage hoch + Gap hoch faden"
+ ],
+ "urteil": "BESTAETIGT, wenn PF (streng) >= 1,10 in MNQ 2019-22 UND MNQ 2023-26 bei je N >= 50",
+ "hinweis": "30 Regeln gesiebt, 0 streng; unter Zufall erwartet man ~1-2 gelockerte Zulassungen"
+}

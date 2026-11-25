@@ -1,0 +1,31 @@
+Regel,N,PF,Pkt/Trade,t,PF long,PF short,PF 2010-14,PF 2015-18,Kandidat
+F1 zweiter OR-Ausbruch gleiche Richtung,1532,0.934,-2.64,-1.02,0.95,0.92,1.0,0.86,False
+F10 Vortag schliesst am Hoch -> morgens folgen,559,0.948,-1.75,-0.52,1.01,0.87,1.01,0.87,False
+F10b ... faden,559,0.881,-4.48,-1.11,0.92,0.85,0.71,1.09,False
+F12 Engulfing Vortag folgen,148,1.28,11.82,1.13,1.27,1.29,1.53,1.04,False
+F13 erste Stunde stark -> 10:30-11:30 faden,645,0.882,-2.93,-1.27,0.93,0.82,0.75,1.07,False
+F13b ... folgen,645,1.137,2.97,1.28,1.21,1.09,1.37,0.91,False
+F14 VWAP-Kreuz mit Volumen folgen,538,1.208,3.56,1.66,1.14,1.26,1.1,1.36,False
+F14b ... faden,538,0.763,-4.89,-2.54,0.73,0.8,0.85,0.65,False
+F15 Schlussstunde Trend am Extrem folgen,278,1.099,1.93,0.54,0.96,1.32,0.85,1.42,False
+F15b ... faden,278,0.701,-6.3,-2.43,0.6,0.77,0.79,0.61,False
+F17 ON-Level Test ohne Bruch faden,932,0.962,-0.95,-0.47,0.83,1.06,0.98,0.93,False
+"F17b ON-Level Bruch (>0,05 ATR in 5 Min) folgen",985,1.112,4.32,1.26,1.18,1.05,1.06,1.18,False
+F18 Doji-Vortag Bruch folgen,118,0.947,-2.02,-0.23,0.96,0.94,1.0,0.88,False
+F1b nach Fehlausbruch Gegenseite folgen,743,0.857,-6.0,-1.55,0.95,0.76,0.87,0.84,False
+F2 Gap mit 20-Tage-Trend folgen,680,0.835,-8.01,-1.87,0.94,0.69,0.74,0.94,False
+F2b Gap gegen 20-Tage-Trend faden,672,1.03,1.49,0.29,1.12,0.96,1.13,0.92,False
+F3 Range >= 1 ATR um 13:00 faden,283,0.882,-3.65,-0.68,0.81,1.04,1.15,0.64,False
+F3b Range >= 1 ATR um 13:00 folgen,283,1.083,2.24,0.49,0.99,1.12,1.28,0.89,False
+F4 enge Nacht: OR15-Bruch folgen,471,0.679,-12.18,-3.45,0.7,0.66,0.78,0.57,False
+F4b weite Nacht: OR15-Bruch faden,403,0.93,-3.25,-0.51,1.07,0.82,0.77,1.1,False
+F5 Vorwochen-Level Bruch folgen,451,1.014,0.48,0.11,0.8,1.27,0.88,1.17,False
+F5b Vorwochen-Level Bruch faden,451,0.861,-2.99,-1.28,0.8,0.93,1.0,0.73,False
+F6 hohes RVOL: Richtung 09:30-10:00 folgen,185,1.025,1.21,0.14,1.38,0.78,1.03,1.02,False
+F6b niedriges RVOL: Richtung 09:30-10:00 faden,253,0.903,-2.57,-0.65,0.67,1.12,0.95,0.84,False
+F7 OpEx-Freitag VWAP-Rueckkehr,31,0.715,-7.68,-0.86,0.59,0.87,0.78,0.64,False
+F7b normaler Freitag VWAP-Rueckkehr (Kontrolle),130,0.719,-8.2,-1.71,0.85,0.6,0.62,0.86,False
+F8 short 10:30-11:00,2133,0.974,-0.47,-0.47,0.0,0.97,1.04,0.9,False
+F8b long 13:30-14:00,2133,0.886,-1.48,-2.05,0.89,0.0,0.83,0.96,False
+F8c short 15:00-15:30,2133,0.87,-1.94,-2.33,0.0,0.87,0.88,0.85,False
+F9 3 Tage hoch + Gap hoch faden,208,1.317,13.86,1.37,1.81,1.05,1.27,1.39,False
