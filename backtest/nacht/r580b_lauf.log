@@ -1,0 +1,18 @@
+OF1: Grenzen aus Block 0 0.044 / 0.072 | Block 1: oben 1.05 (N 181) vs unten 1.15 (N 273) | Block 2: oben 1.31 (N 49) vs unten 1.38 (N 169) | Basen oben>unten 1/5 -> hilft nicht
+     A0 FVG 10m Kante Ziel 2R         oben 1.29 | unten 0.88
+     A0 FVG 15m Kante Ziel 2R         oben 0.71 | unten 1.04
+     A0 FVG 30m Kante Ziel 2R         oben 0.00 | unten 1.74
+     A1 FVG 10m Kante Ziel MSNR-4h    oben 1.30 | unten 1.47
+     A1 FVG 10m Kante Ziel MSNR-Tag   oben 0.92 | unten 1.23
+OF2: Grenzen aus Block 0 -1683.000 / -797.000 | Block 1: oben 1.39 (N 239) vs unten 1.06 (N 200) | Block 2: oben 1.12 (N 85) vs unten 1.74 (N 136) | Basen oben>unten 2/5 -> hilft nicht
+     A0 FVG 10m Kante Ziel 2R         oben 1.39 | unten 1.16
+     A0 FVG 15m Kante Ziel 2R         oben 1.04 | unten 1.11
+     A0 FVG 30m Kante Ziel 2R         oben 1.43 | unten 1.55
+     A1 FVG 10m Kante Ziel MSNR-4h    oben 1.35 | unten 1.86
+     A1 FVG 10m Kante Ziel MSNR-Tag   oben 1.51 | unten 1.24
+OF3: Grenzen aus Block 0 495.000 / 1035.000 | Block 1: oben 1.24 (N 320) vs unten 1.68 (N 179) | Block 2: oben 1.49 (N 191) vs unten 1.41 (N 72) | Basen oben>unten 2/5 -> hilft nicht
+     A0 FVG 10m Kante Ziel 2R         oben 1.34 | unten 1.51
+     A0 FVG 15m Kante Ziel 2R         oben 1.23 | unten 0.96
+     A0 FVG 30m Kante Ziel 2R         oben 1.54 | unten 5.70
+     A1 FVG 10m Kante Ziel MSNR-4h    oben 1.59 | unten 1.47
+     A1 FVG 10m Kante Ziel MSNR-Tag   oben 1.13 | unten 1.66

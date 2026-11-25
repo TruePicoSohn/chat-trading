@@ -450,3 +450,19 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Der alte Abschneide-Test (Mittag) konnte (1)/(2) nicht finden, weil angeschnittene Tage (< 300 Min) wegfallen -> T9b.
   Neu gerechnet: r574 Bestanden-Listen unveraendert (Z gegen 15:55 1,10/1,09/1,23 statt 1,09/1,09/1,21), r575/r576c nur kleine Verschiebungen, r576 Teil B identisch.
 - Benoetigte Pakete (Container ist fluechtig): pip install TA-Lib holidays
+
+## Nur Nasdaq + Tick-Betrieb (25.11.; Nutzer: "warum wieder Download? nur MNQ", "ICT FVG mit Malaysian SnR als Ziel oder Eintritt", "auch Tages-/Wochen-/Monats-POC/VAL/VAH",
+## "verschiedene Timeframes 1/2/3/5/15/30 min", "benutze erst mal die Tickdaten bis ich OHLCV sage")
+- r577 (MSNR auf S&P/Gold/Oel) NICHT ausgefuehrt: HistData-Downloads auf Nutzerwunsch sofort geloescht; ab jetzt nur Nasdaq (NQ 2010-18 als Vorlauf desselben Index).
+- r578 FVG (3 Kerzen) + Level als Ziel/Einstieg/Durchbruch, Level = MSNR Tag/4h und Volumenprofil Vortag/Vorwoche/Vormonat (POC/VAH/VAL, VA 70 % wie r567),
+  8 Zeitebenen 1-60 Min, 464 Varianten, 16-Jahre-Protokoll: 15 "mit" / 0 "gegen" bestanden, 11 mit Nachbar-Zeitebene -> fast alle Familie A1 "Limit an der nahen
+  FVG-Kante, Ziel = naechstes Level" (5-30 Min, MSNR-Tag/4h, VP-Monat/-Woche), PF 1,11-1,40, ~1-2,5 Trades/Tag. 1-3 Min verlieren (Median 0,73-0,78), B/C schwach.
+  Pruefprogramm test_r578.py: 0 Fehler (VA = r567 exakt, Level-Zuordnung, FVG = pandas, Abschnitt innerhalb des Tages + Gegenprobe).
+- r578b vorab Nachbarschaft (180: 4 TF x 5 Level x Puffer x Gueltigkeit): 49 % (Soll 50 %), Median schwaechster 1,05 -> VORAB-URTEIL knapp NICHT robust.
+  Long und Short positiv; Vertreter 10m MSNR-Tag 15/17 Jahre > 1. Staerkste Teile: MSNR-Tag 75 %, 30m 78 %, Puffer 0,25 68 %, Gueltigkeit 24 72 % (nachtraeglich).
+- r578c Tick-Abgleich (245 Tage): Minute = Tick (Vorzeichen 99-100 %, Korrelation 1,0); 10m MSNR-Tag Tick-PF 1,51 (417 Trades).
+- tick_basis.py: 1-Min-Kerzen + Orderflow (Kaeufer/Verkaeufer, Grossauftraege >= 10) aus den Ticks; = Databento-Minuten zu 99,8-99,99 %.
+- r579 Familie REIN auf Ticks (Kerzen/Level je Block aus Ticks, Anlauf 10 Tage, Tick-Ausfuehrung, 169 Handelstage): A0 FVG-Kante 2R 10m 1,29 / 15m 1,29 / 30m 1,56;
+  A1 10m MSNR-4h 1,32 (alle Bloecke > 1,29), 10m MSNR-Tag 1,22, 15m MSNR-Tag 0,95; VP-Level meist < 1. Gegenrichtung 0,41-0,91.
+- r580/r580b Orderflow-Filter (Delta der Verdraengungskerze, Delta vor dem Fill, Grossauftraege): feste Schwellen -> Gruppen zu ungleich; Drittel mit Grenzen aus
+  Block 0, geprueft in Block 1/2: KEIN Filter hilft (oben > unten nur 1-2/5 Basen). Der Ruecksetzer in die FVG kommt fast immer mit aggressiver Gegenseite.

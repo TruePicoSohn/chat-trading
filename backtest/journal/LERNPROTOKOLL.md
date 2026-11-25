@@ -1257,3 +1257,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   beweist, dass der Test greift.
   → **Lektion 164: Jeder Zukunfts-Test braucht (a) einen Schnitt an der Stelle, an der der Fehler sitzen kann (innerhalb des Tages, nicht nur zwischen Tagen),
   und (b) eine Gegenprobe mit eingebautem Fehler. Sonst beweist "0 Fehler" nichts.**
+
+---
+## Lektion 165 (25.11.2026) – FVG-Kante mit Level-Ziel: bester Kandidat seit MSNR, aber knapp nicht robust; Orderflow hilft nicht (r578-r580)
+- "Limit an der nahen FVG-Kante, Ziel = naechstes MSNR-/Volumen-Level" besteht auf 5-30 Min in allen drei Zeitraeumen (15 von 464, Gegenrichtung 0), die
+  Nachbarschaft haelt mit 49 % knapp nicht (Soll 50 %). Minutenmodell = Tick-Ausfuehrung. Rein auf Ticks (169 Tage) bleibt 10 Min positiv (PF 1,2-1,3).
+- 1-3-Minuten-FVGs verlieren klar (Kosten gegen kleine Stops). Volumenprofil-Level sind als Ziel schwaecher als MSNR-Level.
+- Orderflow an der FVG (Delta, Grossauftraege) trennt gute und schlechte Trades nicht - auch nicht mit fairen Drittel-Gruppen und Pruefung ausserhalb.
+  → **Lektion 165: Ein Filter braucht ausgeglichene Gruppen (Quantile statt Bauchschwellen) und eine Pruefung ausserhalb der Grenzbildung. Feste Schwellen,
+  die 95 % der Faelle in eine Gruppe werfen, erzeugen PF-Fantasiewerte aus 5-20 Trades.**
