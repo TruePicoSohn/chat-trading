@@ -7,6 +7,7 @@
 import sys, itertools, time, warnings; sys.path.insert(0, "nacht"); warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd
 exec(open("nacht/r574_strategien_100.py").read().split("ZR = (")[0])
+ZR = (("NQ 2010-18", "nq", (2010, 2018), True), ("MNQ 2019-22", "mnq", (2019, 2022), False), ("MNQ 2023-26", "mnq", (2023, 2026), False))
 ZEITEN = (585, 600, 615, 630, 645, 660, 690, 720, 750, 780, 810, 840, 870, 900)
 
 def lauf2(D, P, d, sd, rr, jahre, skal):
