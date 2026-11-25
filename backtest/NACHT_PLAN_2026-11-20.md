@@ -583,3 +583,12 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   ausgeschlossen; FP4/FP5 Schwellen zu streng (0 Signale).
 - ROTER FADEN nur aus Ticks: die Richtung der ersten 15-30 Min setzt sich fort - gemessen ueber Preis (Eroeffnungsimpuls), Aggressor-Fluss (01), Grossauftrags-
   Anteil (09) und gestapelte Imbalancen (FP2). Kein unabhaengiger Test moeglich (beide Tick-Jahre benutzt) -> naechster echter Test = Papierhandel (Forward-Test).
+
+## Beste Tick-Bots zusammengefuehrt (25.11.; Nutzer: "die besten Bots zusammenfuehren, wie viel im Monat") - r599 (NUR 2 Jahre Ticks, Auswahl auf denselben Daten!)
+- Einzeln (1 MNQ, streng): A Eroeffnungsimpuls PF 1,46, 422 $/Monat | B MSNR-L1-Durchbruch 1,44, 442 $ | C V3 1,29, 402 $ | D Grossauftrags-Anteil 1,39, 248 $ |
+  E gestapelte Imbalancen 1,25, 575 $. Korrelationen 0,09-0,24 (C-E 0,42).
+- Eigenes Konto KERN A+B: 1 MNQ je Bot Monat Mittel 829 $ (Median 595, schlechtester -1.135, max. Rueckgang -2.486, 84 % Monate positiv, Sharpe 2,34);
+  3 MNQ: 2.486 $ (Median 1.784, schlechtester Monat -3.406, Rueckgang -7.457, 48 % Monate >= 2.000 $). ERWEITERT A-E 1 MNQ: 2.004 $ (Median 1.037, Rueckgang -4.662).
+- MFFU Builder 50K (70 $ einmalig, 12 Starts x 12 Monate): KERN 3 MNQ Netto Median 9.085 $/Jahr (757 $/Monat), schlechtester Start +7.110 $, Auszahlung in 42 % der
+  Monate; 4-6 MNQ ~860-880 $/Monat. ERWEITERT nur 214-382 $/Monat (groessere Tagesschwankung -> mehr Brueche der 2.000-$-Grenze).
+- Vorsicht: In-Sample-Auswahl auf denselben 2 Jahren; live eher die Haelfte oder weniger erwarten. Echter Test = Papierhandel.
