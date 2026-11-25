@@ -1,0 +1,59 @@
+101 Strategien erzeugt (12s)
+Varianten 202, Laufzeit 63s
+
+mit: BESTANDEN 12 von 202
+                      Strategie  Ziel  mit PF NQ 2010-18  mit PF MNQ 2019-22  mit PF MNQ 2023-26  mit N NQ 2010-18  mit N MNQ 2019-22  mit N MNQ 2023-26
+A Eroeffnungsimpuls 30m >0.3ATR    2R               1.17                1.15                1.22               569                267                286
+A Eroeffnungsimpuls 30m >0.3ATR 15:55               1.25                1.23                1.17               569                267                286
+ C Gap+15m-Bestaetigung >0.1ATR 15:55               1.28                1.30                1.25               749                338                383
+C Gap+15m-Bestaetigung >0.25ATR 15:55               1.32                1.41                1.19               485                239                262
+       D Momentum 10:00 >0.2ATR    2R               1.11                1.13                1.14               976                419                451
+       D Momentum 10:00 >0.4ATR    2R               1.12                1.25                1.27               334                137                175
+       D Momentum 10:00 >0.4ATR 15:55               1.24                1.37                1.10               334                137                175
+       D Momentum 10:30 >0.2ATR    2R               1.12                1.30                1.16              1178                513                564
+       D Momentum 10:30 >0.2ATR 15:55               1.16                1.33                1.14              1178                513                564
+       D Momentum 13:00 >0.4ATR    2R               1.18                1.62                1.11               893                389                431
+       D Momentum 13:00 >0.4ATR 15:55               1.19                1.65                1.12               893                389                431
+             R Mo long ab 09:35 15:55               1.17                1.35                1.56               397                169                177
+  beste 15 (mit):
+                      Strategie  Ziel  mit PF NQ 2010-18  mit PF MNQ 2019-22  mit PF MNQ 2023-26  minPF
+ C Gap+15m-Bestaetigung >0.1ATR 15:55               1.28                1.30                1.25   1.25
+C Gap+15m-Bestaetigung >0.25ATR 15:55               1.32                1.41                1.19   1.19
+A Eroeffnungsimpuls 30m >0.3ATR 15:55               1.25                1.23                1.17   1.17
+             R Mo long ab 09:35 15:55               1.17                1.35                1.56   1.17
+A Eroeffnungsimpuls 30m >0.3ATR    2R               1.17                1.15                1.22   1.15
+       D Momentum 10:30 >0.2ATR 15:55               1.16                1.33                1.14   1.14
+       D Momentum 10:30 >0.2ATR    2R               1.12                1.30                1.16   1.12
+       D Momentum 10:00 >0.4ATR    2R               1.12                1.25                1.27   1.12
+       D Momentum 13:00 >0.4ATR 15:55               1.19                1.65                1.12   1.12
+       D Momentum 13:00 >0.4ATR    2R               1.18                1.62                1.11   1.11
+       D Momentum 10:00 >0.2ATR    2R               1.11                1.13                1.14   1.11
+       D Momentum 10:00 >0.4ATR 15:55               1.24                1.37                1.10   1.10
+       Y Camarilla L3 Abpraller    2R               1.09                1.09                1.21   1.09
+ C Gap+15m-Bestaetigung >0.1ATR    2R               1.21                1.18                1.09   1.09
+       D Momentum 10:30 >0.4ATR    2R               1.24                1.63                1.08   1.08
+  Median (mit): {'mit PF NQ 2010-18': 1.0, 'mit PF MNQ 2019-22': 0.98, 'mit PF MNQ 2023-26': 0.97}
+
+gegen: BESTANDEN 3 von 202
+                     Strategie  Ziel  gegen PF NQ 2010-18  gegen PF MNQ 2019-22  gegen PF MNQ 2023-26  gegen N NQ 2010-18  gegen N MNQ 2019-22  gegen N MNQ 2023-26
+           B Gap-Fade >0.75ATR 15:55                 1.14                  1.19                  1.32                 221                  108                  143
+I Vortagesschluss-Magnet 10:00 15:55                 1.14                  1.26                  1.13                1089                  503                  534
+            R Fr long ab 09:35 15:55                 1.12                  1.39                  1.14                 419                  177                  189
+  beste 15 (gegen):
+                             Strategie  Ziel  gegen PF NQ 2010-18  gegen PF MNQ 2019-22  gegen PF MNQ 2023-26  minPF
+                   B Gap-Fade >0.75ATR 15:55                 1.14                  1.19                  1.32   1.14
+        I Vortagesschluss-Magnet 10:00 15:55                 1.14                  1.26                  1.13   1.13
+                    R Fr long ab 09:35 15:55                 1.12                  1.39                  1.14   1.12
+                Z runde Zahl Abpraller 15:55                 1.09                  1.09                  1.21   1.09
+        I Vortagesschluss-Magnet 10:00    2R                 1.07                  1.19                  1.13   1.07
+   AC Gap um 10:00 offen faden >0.6ATR 15:55                 1.04                  1.33                  1.09   1.04
+                    B Gap-Fade >0.5ATR 15:55                 1.04                  1.22                  1.13   1.04
+                Z runde Zahl Abpraller    2R                 1.04                  1.07                  1.15   1.04
+                 Q Turtle Soup 55 (5m) 15:55                 1.05                  1.04                  1.09   1.04
+M VWAP-Rueckkehr 6 Kerzen >1.0ATR (5m) 15:55                 1.11                  1.13                  1.03   1.03
+                 Q Turtle Soup 20 (5m) 15:55                 1.07                  1.07                  1.03   1.03
+                    B Gap-Fade >0.5ATR    2R                 1.04                  1.25                  1.03   1.03
+                    B Gap-Fade >0.1ATR 15:55                 1.02                  1.14                  1.07   1.02
+              Y Camarilla L4 Abpraller 15:55                 1.08                  1.13                  1.02   1.02
+               E Mittagsumkehr >0.2ATR    2R                 1.04                  1.16                  1.02   1.02
+  Median (gegen): {'gegen PF NQ 2010-18': 0.94, 'gegen PF MNQ 2019-22': 0.93, 'gegen PF MNQ 2023-26': 0.93}
