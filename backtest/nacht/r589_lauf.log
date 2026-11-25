@@ -1,0 +1,56 @@
+Stroeme fertig (61s)
+
+EINZELN (je 1 MNQ, strenge Kosten):
+                 Trades/Jahr  $/Jahr je MNQ  Sharpe 2010-18  Sharpe 2019-22  Sharpe 2023-26  Sharpe gesamt  schlechtester Tag $  max. Rueckgang $
+V3 Noise-Area          127.0         1975.0            0.80            0.92            1.01           0.86              -1110.0           -4227.0
+VB 85                   61.0          193.0            0.20            0.10            1.34           0.48               -320.0           -1144.0
+V1 ORB                 182.0         1469.0            0.62            0.53            0.20           0.48               -410.0           -6685.0
+MSNR-Durchbruch         40.0          902.0            0.42            1.27            0.91           0.74               -441.0           -1548.0
+FVG 10m MSNR-4h        528.0         2142.0            0.79            0.91            1.33           0.96               -457.0           -2884.0
+
+KORRELATION der Tagesergebnisse:
+                 V3 Noise-Area  VB 85  V1 ORB  MSNR-Durchbruch  FVG 10m MSNR-4h
+V3 Noise-Area             1.00   0.09    0.32             0.17             0.19
+VB 85                     0.09   1.00    0.07             0.07             0.03
+V1 ORB                    0.32   0.07    1.00             0.17             0.14
+MSNR-Durchbruch           0.17   0.07    0.17             1.00             0.07
+FVG 10m MSNR-4h           0.19   0.03    0.14             0.07             1.00
+
+BESTE MISCHUNGEN (nach Sharpe gesamt):
+                                                          Mischung        Gewichtung  Anzahl  Sharpe 2010-18  Sharpe 2019-22  Sharpe 2023-26  Sharpe gesamt  $/Jahr  max. Rueckgang $
+         V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h   gleiches Risiko       4            0.94            1.49            1.92           1.33    2894             -2702
+         V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h gleiche Kontrakte       4            1.08            1.50            1.67           1.33    5212             -3295
+                 V3 Noise-Area + MSNR-Durchbruch + FVG 10m MSNR-4h   gleiches Risiko       3            1.03            1.58            1.60           1.30    4512             -3036
+                 V3 Noise-Area + MSNR-Durchbruch + FVG 10m MSNR-4h gleiche Kontrakte       3            1.08            1.50            1.58           1.30    5019             -3513
+V3 Noise-Area + VB 85 + V1 ORB + MSNR-Durchbruch + FVG 10m MSNR-4h   gleiches Risiko       5            1.00            1.43            1.68           1.27    3887             -3567
+        V3 Noise-Area + V1 ORB + MSNR-Durchbruch + FVG 10m MSNR-4h   gleiches Risiko       4            1.06            1.50            1.38           1.23    5993             -5239
+                           V3 Noise-Area + VB 85 + FVG 10m MSNR-4h gleiche Kontrakte       3            1.05            1.23            1.54           1.22    4311             -3096
+                           V3 Noise-Area + VB 85 + FVG 10m MSNR-4h   gleiches Risiko       3            0.90            1.12            1.82           1.21    2042             -2340
+                         VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h gleiche Kontrakte       3            0.88            1.38            1.71           1.21    3237             -2537
+                         VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h   gleiches Risiko       3            0.75            1.36            1.95           1.19    1737             -2047
+                                   V3 Noise-Area + FVG 10m MSNR-4h gleiche Kontrakte       2            1.04            1.23            1.45           1.18    4118             -3335
+                VB 85 + V1 ORB + MSNR-Durchbruch + FVG 10m MSNR-4h   gleiches Risiko       4            0.87            1.36            1.68           1.18    2601             -2744
+
+Nur die beiden ROBUSTEN (V3 + MSNR-Durchbruch):
+                       Mischung        Gewichtung  Anzahl  Sharpe 2010-18  Sharpe 2019-22  Sharpe 2023-26  Sharpe gesamt  $/Jahr  max. Rueckgang $
+V3 Noise-Area + MSNR-Durchbruch   gleiches Risiko       2            0.78            1.40            1.26           1.04    2549             -3348
+V3 Noise-Area + MSNR-Durchbruch gleiche Kontrakte       2            0.85            1.31            1.21           1.03    2877             -3689
+
+MFFU Builder 50K (Start jeden Monat 2010-2025, je 12 Monate):
+                                                        Mischung  MNQ je Strom  Monate >= 2.000 $ %  Monate mit Auszahlung %  Netto/Jahr Median $  Netto/Jahr 25 %  Netto/Jahr 75 %
+                                                       V3 allein             1                  0.0                      0.1                -1391            -1391            -1257
+                                                       V3 allein             2                  0.0                      1.8                -1124            -1391             -726
+                                                       V3 allein             3                  0.0                      4.0                 -696            -1391              172
+                                                       V3 allein             4                  0.0                      5.0                 -612            -1284              726
+                                                       V3 allein             6                  0.0                      6.7                 -428            -1391             2023
+                                              V3 + MSNR (robust)             1                  0.0                      1.1                -1284            -1391             -856
+                                              V3 + MSNR (robust)             2                  0.3                      4.0                 -749            -1177               37
+                                              V3 + MSNR (robust)             3                  0.3                      6.7                 -108            -1177             1104
+                                              V3 + MSNR (robust)             4                  1.3                      7.8                  530            -1070             1952
+                                              V3 + MSNR (robust)             6                  0.5                     11.3                 1064             -777             2585
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h             1                  0.0                      5.3                 -637            -1284               63
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h             2                  0.1                     12.0                  765             -963             2673
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h             3                  0.9                     15.5                 2016             -554             4049
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h             4                  0.8                     17.0                 2344             -219             4479
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h             6                  0.7                     18.3                 2558              209             4479
+Laufzeit 64s

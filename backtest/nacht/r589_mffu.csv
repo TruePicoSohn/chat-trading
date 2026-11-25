@@ -1,0 +1,16 @@
+Mischung,MNQ je Strom,Monate >= 2.000 $ %,Monate mit Auszahlung %,Netto/Jahr Median $,Netto/Jahr 25 %,Netto/Jahr 75 %
+V3 allein,1,0.0,0.1,-1391,-1391,-1257
+V3 allein,2,0.0,1.8,-1124,-1391,-726
+V3 allein,3,0.0,4.0,-696,-1391,172
+V3 allein,4,0.0,5.0,-612,-1284,726
+V3 allein,6,0.0,6.7,-428,-1391,2023
+V3 + MSNR (robust),1,0.0,1.1,-1284,-1391,-856
+V3 + MSNR (robust),2,0.3,4.0,-749,-1177,37
+V3 + MSNR (robust),3,0.3,6.7,-108,-1177,1104
+V3 + MSNR (robust),4,1.3,7.8,530,-1070,1952
+V3 + MSNR (robust),6,0.5,11.3,1064,-777,2585
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h,1,0.0,5.3,-637,-1284,63
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h,2,0.1,12.0,765,-963,2673
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h,3,0.9,15.5,2016,-554,4049
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h,4,0.8,17.0,2344,-219,4479
+beste: V3 Noise-Area + VB 85 + MSNR-Durchbruch + FVG 10m MSNR-4h,6,0.7,18.3,2558,209,4479

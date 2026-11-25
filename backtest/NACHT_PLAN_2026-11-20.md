@@ -513,3 +513,10 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   (TV zeigte 2,8 = Kerzen-Simulationsfehler bei Mini-Stops); Standard (SL 100 Ticks) 0,94; erweiterte Fassung 0,75-0,76; nur Cont Fresh A 1:2: 1,14 (5m, N 123) / 1,06 (1m).
   Reversal verliert immer (0,65-0,91), Continuation leicht positiv (1,03-1,14). Hinweis an Nutzer: Basis-Fassung loescht in TV beim 4h-Check ggf. SL/TP einer gerade
   gefuellten Position (in der erweiterten Fassung behoben); MGC-Fassung nur auf MNQ getestet (keine Gold-Daten mehr).
+
+## Bots kombinieren (25.11.; Nutzer: "was denkst du, wenn man die besten Bots kombiniert?") - r589
+- Tages-Korrelationen niedrig (0,03-0,32). Sharpe/Jahr einzeln: V3 0,86 | FVG 10m MSNR-4h 0,96 | MSNR-Durchbruch 0,74 | VB 85 0,48 | V1 ORB 0,48.
+  Mischung V3 + VB 85 + MSNR + FVG: Sharpe 1,33 (2010-18 0,94-1,08, 2019-22 1,50, 2023-26 1,67-1,92); nur robuste V3 + MSNR: 1,04. (Beste aus 26 nachtraeglich gewaehlt.)
+- MFFU Builder 50K mit der Mischung (3-6 MNQ je Strom): Netto/Jahr Median +2.016..2.558 $, Monate mit Auszahlung 15-18 %, Monate >= 2.000 $ < 1 %.
+- Eigenes Konto, 4 MNQ je Strom (16 Micros): Monat Mittel 1.767 $ (2019-26: 2.376 $), Median 1.011 $, 62 % Monate positiv, 39 % >= 2.000 $, schlechtester Monat
+  -8.198 $, max. Rueckgang -13.178 $, 4/17 Jahre leicht negativ (2010-18 auf heutiges Kursniveau skaliert, strenge Kosten).
