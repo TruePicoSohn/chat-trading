@@ -1,0 +1,16 @@
+Variante,Zeitraum,Trades,PF,$/Monat,Monate positiv %,schlechtester Monat $,max. Rueckgang $,Sharpe
+Fassung 5 (Standard),NQ 2010-18 (normiert),2102,1.07,300,50,-8580,-25430,0.38
+Fassung 5 (Standard),MNQ 2019-22,854,1.08,290,61,-8428,-13376,0.43
+Fassung 5 (Standard),MNQ 2023-26,923,1.36,1693,68,-3362,-7660,1.87
+"Fassung 5, nur eine Position",NQ 2010-18 (normiert),1769,1.05,184,50,-9198,-22759,0.28
+"Fassung 5, nur eine Position",MNQ 2019-22,728,1.09,278,66,-7719,-13719,0.49
+"Fassung 5, nur eine Position",MNQ 2023-26,766,1.36,1411,70,-3454,-7479,1.9
+Fassung 4,NQ 2010-18 (normiert),1984,1.0,16,50,-9903,-25507,0.02
+Fassung 4,MNQ 2019-22,817,1.06,212,66,-8321,-13552,0.35
+Fassung 4,MNQ 2023-26,865,1.29,1288,72,-4199,-7416,1.63
+nur A (Fassung-5-Regeln),NQ 2010-18 (normiert),1075,1.03,76,50,-4164,-13901,0.16
+nur A (Fassung-5-Regeln),MNQ 2019-22,450,1.12,220,70,-4094,-5698,0.52
+nur A (Fassung-5-Regeln),MNQ 2023-26,477,1.36,836,66,-5606,-11213,1.47
+nur B (Fassung-5-Regeln),NQ 2010-18 (normiert),1051,1.06,145,47,-7930,-15470,0.26
+nur B (Fassung-5-Regeln),MNQ 2019-22,415,1.03,52,52,-4417,-10030,0.11
+nur B (Fassung-5-Regeln),MNQ 2023-26,460,1.32,787,64,-2558,-5666,1.29

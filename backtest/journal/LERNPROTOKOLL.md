@@ -1344,3 +1344,9 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Eigener Fehler: Tagessperre im Test addierte das Endergebnis eines noch OFFENEN Trades -> zukuenftiges Wissen. Sperren nur mit bis dahin geschlossenen Trades rechnen.
   → **Lektion 175: Jede Regel, die auf "Tagesstand" reagiert, nur mit dem zu diesem Zeitpunkt bekannten Stand pruefen. Verbesserungen nur uebernehmen, wenn auch die
   Nachbarwerte helfen.**
+
+## Lektion 176 (25.11.2026) – Was auf den 2 Tick-Jahren glaenzt, ist ueber 16 Jahre oft nur knapp positiv (r604c)
+- Kern-Bot (auf den Tick-Jahren ausgewaehlt, PF dort 1,54): 16 Jahre PF 1,07 / 1,08 / 1,36; die besten Jahre sind genau die Auswahl-Jahre 2025/26.
+- Die Richtung stimmt (in allen Zeitraeumen > 1, Fassung-5-Aenderungen helfen auch frueher), die Groesse nicht: langfristig ~300 $/Monat statt ~2.700 $ bei 3 MNQ.
+  → **Lektion 176: Erwartung immer am laengsten verfuegbaren Zeitraum festmachen, nicht an den Jahren, auf denen gesucht wurde. "Live die Haelfte" war fuer den
+  Kern-Bot noch zu optimistisch, wenn das Marktumfeld von 2025/26 nicht anhaelt.**

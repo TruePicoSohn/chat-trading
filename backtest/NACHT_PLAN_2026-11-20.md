@@ -629,3 +629,10 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   ~900 $ bei 3 MNQ). Echter Not-Aus inkl. offen (Minute fuer Minute): 950 $ -> 2.085 $/Monat, Sharpe J2 1,59, Rueckgang -11.503 $; 600 $ -> 1.729 $, Sharpe J2 0,95,
   Rueckgang -12.321 $ (schneidet Trades ab, die sich erholt haetten) -> NICHT empfehlenswert. Besser Groesse: 2 MNQ je Bot + Sperre 400: 1.825 $/Monat, gleiche Qualitaet
   (Sharpe 2,85/2,48), schlechtester Tag -1.135 $; 2 MNQ + nur eine Position + Sperre 400: 1.489 $/Monat, schlechtester Tag -853 $, 0 Tage < -1.000 $, Rueckgang -3.829 $.
+
+## Kern-Bot Fassung 5 auf 16 Jahren (25.11.; Nutzer-Freigabe "teste sie mit den 16 Jahre Daten") - r604c
+- Fassung 5 (3 MNQ je Bot, streng, NQ 2010-18 kursproportional): PF NQ 2010-18 1,07 (300 $/Monat, Rueckgang -25.430 $) | MNQ 2019-22 1,08 (290 $, -13.376 $) |
+  MNQ 2023-26 1,36 (1.693 $, -7.660 $) -> 16-JAHRE-PROTOKOLL NICHT bestanden (verlangt >= 1,10 ueberall). Je Jahr: 2015 0,73 (-18.868 $), 2017 0,94, 2020 0,78 (-9.892 $);
+  2025 1,62 / 2026 1,42 = genau die Tick-Jahre der Auswahl. Fassung 4: 1,00 / 1,06 / 1,29 -> die Fassung-5-Aenderungen helfen auch langfristig etwas.
+  Nur A: 1,03 / 1,12 / 1,36; nur B: 1,06 / 1,03 / 1,32; nur eine Position: 1,05 / 1,09 / 1,36.
+- Zum Vergleich robust: V3 + MSNR-Mischung Sharpe 0,81 / 1,38 / 1,25 (r596) vs Kern-Bot 0,38 / 0,43 / 1,87 -> Kern-Bot ist vor allem ein Effekt der lebhaften Jahre 2023-26.
