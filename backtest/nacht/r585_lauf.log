@@ -1,0 +1,26 @@
+VB 85 (30m) fertig (18s)
+V1 5-Min-ORB fertig (100s)
+V2 Gao letzte 30 Min fertig (191s)
+V3 Noise-Area fertig (259s)
+           Strategie                         Daten   Ausfuehrung    N  Treffer %  PF (TV-Kosten)  PF (streng 1,74)  Pkt/Trade  $ je MNQ (TV) Ziel/Stop/Zeit
+         VB 85 (30m) Tick-Zeitraum 11/2024-11/2026         TICKS   93       86.0            1.78              1.65       5.41           1006        79/2/12
+         VB 85 (30m) Tick-Zeitraum 11/2024-11/2026 Minutenmodell   93       86.0            1.78              1.65       5.41           1006        79/2/12
+         VB 85 (30m)                    NQ 2010-18 Minutenmodell  574       88.5            1.23              1.10       1.51           1732      507/16/51
+         VB 85 (30m)                   MNQ 2019-22 Minutenmodell  150       83.3            1.22              1.06       1.15            344       122/6/22
+         VB 85 (30m)                   MNQ 2023-26 Minutenmodell  276       89.9            1.99              1.81       4.92           2713       247/6/23
+        V1 5-Min-ORB Tick-Zeitraum 11/2024-11/2026         TICKS  439       28.7            1.04              1.03       2.05           1803      8/309/122
+        V1 5-Min-ORB Tick-Zeitraum 11/2024-11/2026 Minutenmodell  439       28.7            1.04              1.03       2.06           1805      8/309/122
+        V1 5-Min-ORB                    NQ 2010-18 Minutenmodell 1533       25.1            1.17              1.15       5.77          17680    24/1128/381
+        V1 5-Min-ORB                   MNQ 2019-22 Minutenmodell  620       27.6            1.14              1.12       5.01           6209      6/441/173
+        V1 5-Min-ORB                   MNQ 2023-26 Minutenmodell  832       26.3            1.06              1.04       2.40           3986     10/605/217
+V2 Gao letzte 30 Min Tick-Zeitraum 11/2024-11/2026         TICKS  478       46.2            0.90              0.87      -2.43          -2320        0/0/478
+V2 Gao letzte 30 Min Tick-Zeitraum 11/2024-11/2026 Minutenmodell  478       46.2            0.90              0.87      -2.45          -2339        0/0/478
+V2 Gao letzte 30 Min                    NQ 2010-18 Minutenmodell 2111       50.8            1.00              0.97       0.07            278       0/0/2111
+V2 Gao letzte 30 Min                   MNQ 2019-22 Minutenmodell  912       47.3            0.84              0.81      -2.73          -4980        0/0/912
+V2 Gao letzte 30 Min                   MNQ 2023-26 Minutenmodell  969       47.8            0.92              0.89      -1.54          -2990        0/0/969
+       V3 Noise-Area Tick-Zeitraum 11/2024-11/2026         TICKS  413       39.5            1.25              1.23       9.82           8109        0/0/413
+       V3 Noise-Area Tick-Zeitraum 11/2024-11/2026 Minutenmodell  413       39.5            1.25              1.23       9.82           8108        0/0/413
+       V3 Noise-Area                    NQ 2010-18 Minutenmodell  679       43.3            1.32              1.29       8.10          10995        0/0/679
+       V3 Noise-Area                   MNQ 2019-22 Minutenmodell  586       42.8            1.34              1.30       7.09           8306        0/0/586
+       V3 Noise-Area                   MNQ 2023-26 Minutenmodell  776       41.6            1.30              1.28       9.55          14825        0/0/776
+Laufzeit 259s

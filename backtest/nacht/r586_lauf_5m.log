@@ -1,0 +1,9 @@
+{'Chart': '5m', 'Konfiguration': 'K1 Basis-Standard (SL 100 Ticks, Rev 2R, Cont Range-Extrem)', 'N': 3015, 'Treffer %': np.float64(29.5), 'PF': np.float64(0.94), 'Pkt/Trade': np.float64(-1.03), '$ je MNQ': -6216, 'SL/TP/Flat': '2099/805/111', 'PF Rev': np.float64(0.91), 'PF Cont': np.float64(1.06)} (103s)
+{'Chart': '5m', 'Konfiguration': 'K2 Nutzer: SL 3 Ticks, TP 200 Ticks', 'N': 5715, 'Treffer %': np.float64(1.1), 'PF': np.float64(0.3), 'Pkt/Trade': np.float64(-1.22), '$ je MNQ': -13893, 'SL/TP/Flat': '5653/60/2', 'PF Rev': np.float64(0.3), 'PF Cont': np.float64(0.31)} (204s)
+{'Chart': '5m', 'Konfiguration': 'K3 Erweitert-Standard (SL hinter Extrem, min 20 Ticks)', 'N': 3607, 'Treffer %': np.float64(31.8), 'PF': np.float64(0.76), 'Pkt/Trade': np.float64(-3.94), '$ je MNQ': -28447, 'SL/TP/Flat': '1837/1667/103', 'PF Rev': np.float64(0.66), 'PF Cont': np.float64(1.14)} (309s)
+{'Chart': '5m', 'Konfiguration': 'K4 Erweitert: nur Cont Fresh A, CRV 1:2', 'N': 123, 'Treffer %': np.float64(39.0), 'PF': np.float64(1.14), 'Pkt/Trade': np.float64(2.94), '$ je MNQ': 723, 'SL/TP/Flat': '75/44/4', 'PF Rev': nan, 'PF Cont': np.float64(1.14)} (331s)
+Chart                                               Konfiguration    N  Treffer %   PF  Pkt/Trade  $ je MNQ    SL/TP/Flat  PF Rev  PF Cont
+   5m K1 Basis-Standard (SL 100 Ticks, Rev 2R, Cont Range-Extrem) 3015       29.5 0.94      -1.03     -6216  2099/805/111    0.91     1.06
+   5m                         K2 Nutzer: SL 3 Ticks, TP 200 Ticks 5715        1.1 0.30      -1.22    -13893     5653/60/2    0.30     0.31
+   5m      K3 Erweitert-Standard (SL hinter Extrem, min 20 Ticks) 3607       31.8 0.76      -3.94    -28447 1837/1667/103    0.66     1.14
+   5m                     K4 Erweitert: nur Cont Fresh A, CRV 1:2  123       39.0 1.14       2.94       723       75/44/4     NaN     1.14
