@@ -636,3 +636,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   2025 1,62 / 2026 1,42 = genau die Tick-Jahre der Auswahl. Fassung 4: 1,00 / 1,06 / 1,29 -> die Fassung-5-Aenderungen helfen auch langfristig etwas.
   Nur A: 1,03 / 1,12 / 1,36; nur B: 1,06 / 1,03 / 1,32; nur eine Position: 1,05 / 1,09 / 1,36.
 - Zum Vergleich robust: V3 + MSNR-Mischung Sharpe 0,81 / 1,38 / 1,25 (r596) vs Kern-Bot 0,38 / 0,43 / 1,87 -> Kern-Bot ist vor allem ein Effekt der lebhaften Jahre 2023-26.
+- Warum durchgefallen (Nutzer-Frage): NICHT die Datenquelle - gleicher Zeitraum 12/2024-11/2026: Minutendaten 472 Trades PF 1,52, 2.743 $/Monat vs Tick-Kerzen 461 Trades
+  PF 1,52, 2.696 $/Monat; 473/473 Tick-Signale identisch, Abweichung 0,35 Pkt/Trade (r604d). Ursache = Marktphase + Auswahl: Eroeffnungsimpuls lief 2025/26 in 60/58 %
+  der Faelle weiter (Weiterlauf +0,12 ATR), frueher oft ~44-55 % und ~0 ATR (2016/17, 2010, 2013); Verlustjahre 2015/2017/2020 ohne Weiterlauf. Korrelation PF je Jahr
+  mit Weiterlauf 0,38, mit Tagesspanne 0,28 (r604e).
