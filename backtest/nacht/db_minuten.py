@@ -8,6 +8,7 @@ df = df[["ts_event", "open", "high", "low", "close", "volume", "symbol", "instru
 df = df[~df.symbol.astype(str).str.contains("-| ", regex=True)].copy()
 df["t"] = (df.ts_event - pd.Timestamp("1970-01-01", tz="UTC")) // pd.Timedelta("1s")
 df = df.rename(columns={"open": "o", "high": "h", "low": "l", "close": "c", "volume": "v", "symbol": "sym", "instrument_id": "inst"}).drop(columns="ts_event")
+if df.sym.nunique() == 1: df["sym"] = df.inst.astype(str)        # continuous (v.0): Kontrakt ueber instrument_id erkennen
 print(name, len(df), "Zeilen, Kontrakte", df.sym.nunique(), pd.to_datetime(df.t.min(), unit="s"), "..", pd.to_datetime(df.t.max(), unit="s"))
 jahr = pd.to_datetime(df.t, unit="s").dt.year
 os.makedirs(f"{repo}/databento/{name}_1m", exist_ok=True)
