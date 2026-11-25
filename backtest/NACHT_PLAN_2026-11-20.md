@@ -533,3 +533,19 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   10 Konten = mehrere Firmen mit eigenen Regeln (nicht simuliert). Mischung nachtraeglich als beste von 26 gewaehlt; VB 85/FVG nicht robust -> live weniger erwarten.
 - Eigener Fehler: Code-Ausschnitt aus r575 per index('if __name__ ...') - der Text steht schon in Zeile 15 (split-Aufruf) -> leerer Ausschnitt, NameError.
   Behoben: Suche ab der Definition, jede Ersetzung per assert genau 1x; Selbsttest war zuerst zu streng (Monate nur mit Abo-Gebuehr) -> ueber alle Monate verglichen.
+
+## Tick-Marktbild "wer kauft/verkauft wann und wie" (25.11.; Nutzer: "2 Jahre Tickdaten - warum, wann, wie gekauft/verkauft wird, neue bessere Strategien") - r591/r592
+- r591a: 10-s-Kerzen + Marktauftraege aus 625 Tagen (Fills mit gleichem Zeitstempel + Seite = 1 Auftrag; gegen reine Python-Referenz geprueft, 2 Tage, alle Summen gleich).
+  Eigener Fehler im PRUEFcode: pandas shift() macht ns-Zeitstempel zu float -> benachbarte Zeitpunkte verschmelzen; Referenz daher in reinem Python.
+- r591b Marktbild NUR Entwicklungsjahr (2024-11-24..2025-11-23; Jahr 2 gesperrt):
+  WIE: 63 % der Auftraege sind 1 Lot (29 % des Volumens), 2-9 Lots 52 %, >= 20 Lots nur 0,6 % der Auftraege / 9 % des Volumens; Groesse je Auftrag ~2,0-2,2 rund um die Uhr.
+  WANN: 09:30-10:00 = 12 % des Tagesvolumens, 10:00 9 %, nachts je 30 Min 0,4-1 %. Preiswirkung je 100 Netto-Kontrakte nachts 3-5 Pkt, RTH 1,8-2,4 Pkt (Buch tiefer).
+  Kein verlaessliches Uhrzeit-Muster der Kursrichtung (|t| <= 2 bei 46 Fenstern = Zufallsniveau).
+  WER: gleichzeitig bewegen 2-19-Lot-Auftraege den Kurs am staerksten (2,5 Pkt/100), Grossauftraege 0,95; 1-Lot-Netto NEGATIV (-1,4, t -14: Kleinauftraege
+  kaufen in fallende Kurse). Vorhersage naechste 15 Min: R2 0,1 % (nur 1-Lot +0,38, t 2,3).
+  Grossauftraege kommen NACH der Bewegung (-5 Min: +6,6 Pkt in ihre Richtung, >= 6 in 30 s: +19 Pkt) und danach nur +0,1..0,4 Pkt (>= 100 Lots: ~1-2 Pkt) -> Stops/
+  Hinterherlaufen, kein Informationsvorsprung jenseits der Kosten. Absorption/Erschoepfung: Effekte < Kosten bzw. Zufall.
+  Einzige auffaellige Spur: erster Bruch von OR15/Overnight/Vortages-Level mit viel Volumen +12 Pkt (15 Min) / +20 Pkt (60 Min), t ~2 je Richtung.
+- r592 Volumen-Bruch VORAB festgelegt (r592_vorab.json, Commit vor dem Test; Minuten-Fassung = Tick-Fassung 706/707 Brueche): Entwicklung PF 1,48 (Gegenprobe wenig
+  Volumen 1,04). TEST Tick-Jahr 2: PF 0,72 (N 130), alle 27 Nachbarn 0,45-1,15 -> NICHT bestaetigt. 16 Jahre Minuten: 0,92 / 0,93 / 0,98, Nachbarn 0 % -> NICHT robust.
+  Nur 2025 (= Entwicklungsjahr) PF 1,15. -> Die Volumen-Spur war ein Zufallsfund eines Jahres.

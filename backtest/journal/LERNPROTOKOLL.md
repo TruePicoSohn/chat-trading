@@ -1309,3 +1309,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Eigener Fehler: Code per Textsuche ausschneiden - der Suchtext kam frueher schon vor. → Ausschnitte ab einem eindeutigen Anker, jede Ersetzung mit assert.
   → **Lektion 170: Mehr Konten skalieren den Erwartungswert, nicht die Gleichmaessigkeit. Glatter wird es nur mit verschiedenen (unkorrelierten) Strategien
   oder versetzten Starts je Konto. Vor dem Skalieren die Konto-Hoechstzahlen und Live-Regeln jeder Firma pruefen.**
+
+## Lektion 171 (25.11.2026) – Der Auftragsfluss im MNQ ist in Sekunden eingepreist; ein t-Wert von 2 in einem Jahr ist kein Fund (r591/r592)
+- Wer kauft? Meist 1-9-Lot-Auftraege; Grossauftraege laufen der Bewegung hinterher (Stops), danach kaum Weiterlauf. Kleinauftraege stehen gleichzeitig falsch.
+- Was sagt der Fluss voraus? Fuer 15 Min praktisch nichts (R2 0,1 %) - in Uebereinstimmung mit r582-r584.
+- Der einzige auffaellige Effekt (Level-Bruch mit Volumen, t ~2) hielt weder im Tick-Jahr 2 (PF 0,72) noch in 16 Jahren (0,92-0,98, Nachbarn 0 %).
+  Er stammte aus ~6 Tabellen mit ~100 Zellen in EINEM Jahr - dort sind mehrere t ~2 zu erwarten.
+- Gut war das Verfahren: Jahr 2 gesperrt, Regel vorab committet, Minuten-Fassung gegen Tick-Fassung geprueft, 16 Jahre + Nachbarn. Es hat den Zufall sauber entlarvt.
+  → **Lektion 171: Aus einem Jahr Tickdaten nur Regeln bauen, deren Effekt t >= 3 hat oder schon in mehrjaehrigen Minutendaten sichtbar ist. Reiner Trade-Fluss
+  (ohne Orderbuch) liefert im MNQ keinen handelbaren Vorsprung auf Minuten-Sicht; Robustes kam bisher nur aus einfachen Preis-Strukturen (V3-Rauschband, MSNR-Bruch).**
