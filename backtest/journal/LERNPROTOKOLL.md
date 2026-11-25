@@ -1290,3 +1290,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   geschriebenen Datei, die beim Neustart als "vorhanden" galt.
   → **Lektion 168: (1) Nur frische, unberuehrte Daten entscheiden - und sie entscheiden oft dagegen. (2) Dateien immer atomar schreiben (tmp + umbenennen),
   Fehlerfilter mit Fortschrittszeilen testen, und bei Datenanbietern nie parallel laden - drei gesperrte Konten sind der Beweis.**
+
+---
+## Lektion 169 (25.11.2026) – Fremde Strategien hart pruefen: TradingView-Mini-Stops sind Fantasie, eine veroeffentlichte Idee haelt (r585-r588)
+- Malaysian SnR mit 3-Tick-Stop: TradingView PF 2,8, auf echten Ticks PF 0,29 bei 1 % Treffern - auf Kerzen muss TV raten, ob Stop oder Ziel zuerst kam.
+- V3 Noise-Area (Zarattini/Aziz/Barbon, veroeffentlicht) besteht als erste Fremd-Strategie alles: 16 J. PF 1,25-1,36, 54/54 Nachbarn >= 1,05, Long und Short.
+  Aber Sharpe 0,86 - fuer ein Prop-Konto mit 2.000 $ Verlustgrenze und Ziel 2.000 $/Monat zu schwankend.
+- Eigener Fehler: "Tag hat >= 300 Minuten / eine 16:00-Kerze" vor dem Einstieg zu pruefen ist Zukunftswissen; und ein ps|grep-Stopp mit dem Dateinamen im eigenen
+  Befehlstext beendete die eigene Shell.
+  → **Lektion 169: Mini-Stops (wenige Ticks) nur auf Ticks bewerten. Veroeffentlichte, einfache Ideen mit eigener Logik (Rauschband + Trailing) halten eher als
+  nachtraeglich gefundene Parameter-Kombinationen - Robustheit ist aber nicht gleich Prop-Tauglichkeit (Sharpe entscheidet).**

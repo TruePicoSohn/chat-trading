@@ -1,5 +1,5 @@
 Chart,Konfiguration,N,Treffer %,PF,Pkt/Trade,$ je MNQ,SL/TP/Flat,PF Rev,PF Cont
-5m,"K1 Basis-Standard (SL 100 Ticks, Rev 2R, Cont Range-Extrem)",3015,29.5,0.94,-1.03,-6216,2099/805/111,0.91,1.06
-5m,"K2 Nutzer: SL 3 Ticks, TP 200 Ticks",5715,1.1,0.3,-1.22,-13893,5653/60/2,0.3,0.31
-5m,"K3 Erweitert-Standard (SL hinter Extrem, min 20 Ticks)",3607,31.8,0.76,-3.94,-28447,1837/1667/103,0.66,1.14
-5m,"K4 Erweitert: nur Cont Fresh A, CRV 1:2",123,39.0,1.14,2.94,723,75/44/4,,1.14
+1m,"K1 Basis-Standard (SL 100 Ticks, Rev 2R, Cont Range-Extrem)",3806,28.0,0.94,-1.03,-7843,2712/969/125,0.89,1.09
+1m,"K2 Nutzer: SL 3 Ticks, TP 200 Ticks",12150,1.0,0.29,-1.22,-29653,12023/121/6,0.3,0.25
+1m,"K3 Erweitert-Standard (SL hinter Extrem, min 20 Ticks)",6370,29.5,0.75,-2.71,-34480,3738/2541/91,0.65,1.03
+1m,"K4 Erweitert: nur Cont Fresh A, CRV 1:2",267,38.2,1.06,0.64,343,164/100/3,,1.06

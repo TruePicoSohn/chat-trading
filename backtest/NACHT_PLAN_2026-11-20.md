@@ -497,3 +497,19 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   T2 Momentum 0,96 / 0,78; T4 Mischung 1,02 / 0,91 -> ALLE NICHT bestaetigt. Die eigenen Tick-Indikatoren tragen auf frischen Daten nicht.
   FVG-Familie auf Ticks (nur Praezisionspruefung, Zeitraeume steckten in der Minuten-Auswahl): A0 10m 2R 1,14 / 1,22; A1 10m Ziel MSNR-4h 1,37 / 1,12 (vorab-gemaess
   "bestaetigt"); A1 10m MSNR-Tag 1,04 / 1,00; A1 30m MSNR-Tag 0,95 / 1,46. Achtung: in R gemessen (Konto mit festem Risiko) waren A0/A1-4h ueber 16 J. nur PF 0,98 / 1,02 (r581).
+
+## Nutzer-Pine-Skripte getestet (25.11.; "versuch mal die zu testen") - pine/nutzer/
+- r585 Nachbau 3in1 + VB 85 (Ticks 625 Tage + 16 J. Minuten, TV-Kosten 0,62 $/Seite + 1 Tick bzw. streng 1,74 Pkt); test_pine.py 0 Fehler (unabhaengige V3-Umsetzung
+  193/193 Trades gleich, Abschnitt innerhalb des Tages, Gegenprobe). Eigener Fehler behoben: Tage mit < 300 RTH-Minuten / ohne 16:00-Kerze wurden vor dem Einstieg
+  verworfen (Zukunftswissen) -> jetzt Ausstieg zur letzten vorhandenen Minute; Ergebnisse kaum veraendert.
+  V3 Noise-Area (Zarattini/Aziz/Barbon): Ticks PF 1,26 (412 Trades); 16 J. TV 1,36 / 1,28 / 1,30, streng 1,33 / 1,25 / 1,28 -> besteht das 16-Jahre-Protokoll.
+  VB 85: Ticks 1,83 (96 Trades, ~TV 1,9); aber NQ 2010-18 1,23 (streng 1,10), MNQ 2019-22 1,22 (1,06), 2023-26 2,01 -> Kante v. a. Hausse 2023-26, nur long.
+  V1 5-Min-ORB (Zarattini/Aziz): 1,17 / 1,14 / 1,06, Ticks 1,04 -> laesst nach. V2 Gao (letzte 30 Min): 0,84-1,00 -> verliert.
+- r587 V3 vorab-Nachbarschaft (54: Lookback 10/14/20 x Mult 0,8/1,0/1,2 x VWAP-Trail an/aus x Takt 15/30/60): 100 % >= 1,05 in allen 3 Zeitraeumen (streng),
+  91 % >= 1,10, Median schwaechster 1,15 -> VORAB-URTEIL ROBUST. Long und Short positiv in allen Zeitraeumen; 13/17 Jahre > 1 (2010 0,08, 2011 0,71, 2019 0,83).
+- r588 MFFU Builder 50K mit V3 (feste MNQ-Zahl, streng): Sharpe/Jahr 0,86, ~1.975 $/Jahr je MNQ, schlechtester Tag -1.110 $ je MNQ -> Monate >= 2.000 $: 0 %;
+  Netto/Jahr Median -1.391 (1 MNQ) .. +102 $ (8 MNQ); V3 + VB 85: bis +637 $. -> robust, aber fuer 2.000 $/Monat bei 2.000 $ MLL viel zu schwankend.
+- r586 Malaysian SnR "Rand & Mitte" auf TICKS (5m und 1m Chart, 2 J.): Nutzer-Einstellung SL 3 Ticks / TP 200 Ticks: PF 0,30 (5m) / 0,29 (1m), 1 % Treffer
+  (TV zeigte 2,8 = Kerzen-Simulationsfehler bei Mini-Stops); Standard (SL 100 Ticks) 0,94; erweiterte Fassung 0,75-0,76; nur Cont Fresh A 1:2: 1,14 (5m, N 123) / 1,06 (1m).
+  Reversal verliert immer (0,65-0,91), Continuation leicht positiv (1,03-1,14). Hinweis an Nutzer: Basis-Fassung loescht in TV beim 4h-Check ggf. SL/TP einer gerade
+  gefuellten Position (in der erweiterten Fassung behoben); MGC-Fassung nur auf MNQ getestet (keine Gold-Daten mehr).
