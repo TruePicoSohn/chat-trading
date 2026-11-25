@@ -1350,3 +1350,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Die Richtung stimmt (in allen Zeitraeumen > 1, Fassung-5-Aenderungen helfen auch frueher), die Groesse nicht: langfristig ~300 $/Monat statt ~2.700 $ bei 3 MNQ.
   → **Lektion 176: Erwartung immer am laengsten verfuegbaren Zeitraum festmachen, nicht an den Jahren, auf denen gesucht wurde. "Live die Haelfte" war fuer den
   Kern-Bot noch zu optimistisch, wenn das Marktumfeld von 2025/26 nicht anhaelt.**
+
+## Lektion 177 (25.11.2026) – Was in 3 Entwicklungsjahren klar hilft, kann in den 3 Testjahren schaden (r606)
+- Nur 2021-heute (Nutzer). 26 vorab festgelegte Aenderungen an Fassung 5, Entwicklung 2021-23: Ziel 3R (+2,5R als Nachbar) und Trendfilter 20 Tage bestehen,
+  zusammen Sharpe 1,57 statt 1,13, PF 1,47 statt 1,20. Einmaliger Test 2024-26: Sharpe 1,51 statt 2,14, 1.138 statt 2.039 $/Monat, nur 2024 besser -> NICHT verbessert.
+- Diagnose: einzeln ebenfalls schlechter (Ziel 3R Sharpe 1,77, Trendfilter 1,77 vs 2,14). Der Trendfilter halbiert die Trades; 2025/26 lief der Impuls auch gegen
+  den 20-Tage-Trend weiter. Fassung 5 bleibt unveraendert.
+  → **Lektion 177: Ein Filter, der in ruhigen Jahren die Qualitaet hebt, kostet in starken Jahren die halbe Menge. Ohne getrennten Test haette ich ihn eingebaut.**

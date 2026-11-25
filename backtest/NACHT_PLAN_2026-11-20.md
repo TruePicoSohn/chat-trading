@@ -647,3 +647,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - Ab 2020 (Nutzer: "Markt hat sich nach 2020 geaendert"): Fassung 5, 3 MNQ: 2020-26 PF 1,25, 1.108 $/Monat, 54/83 Monate +, Rueckgang -13.206 $, 6/7 Jahre +;
   2021-26 PF 1,31, 1.434 $/Monat, schlechtester Monat -3.377 $, Rueckgang -7.660 $, 6/6 Jahre +. MFFU-Einstellung (2 MNQ, eine Position, Sperre 400) 2021-26: 816 $/Monat.
   Nicht-Auswahl-Jahre 2021-24 (PF 1,33/1,14/1,16/1,19) im Schnitt ~820 $/Monat bei 3 MNQ = ehrlichste Erwartung, falls das Umfeld seit 2021 anhaelt.
+- r606 Fassung 5 verbessern NUR 2021-heute (Nutzer: "ab 2021 testen, bis heute"): 26 Aenderungen vorab, Entwicklung 2021-23 -> Trendfilter 20 Tage + Ziel 3R
+  (Sharpe 1,57 vs 1,13); Test 2024-26 einmal: Sharpe 1,51 vs 2,14, PF 1,46 vs 1,43, 1.138 vs 2.039 $/Monat, 1/3 Testjahre besser -> NICHT verbessert, Fassung 5 bleibt.
+  r606b Diagnose: Ziel 3R allein 1,77, Trendfilter allein 1,77 (je schlechter als 2,14). Alle anderen Familien (A-Schwelle/-Fenster/-Stop, B-Stop/-Fenster,
+  Zeitausstieg, Break-even, Nachziehen, Sperre, Overnight-Level, Risiko-Groesse) schon in der Entwicklung durchgefallen.
