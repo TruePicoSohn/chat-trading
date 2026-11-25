@@ -398,3 +398,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   grosse Prints, VWAP-Abstand) x 45 Einstellungen x 2 Richtungen, Ausfuehrung auf Ticks (Schlupf + 1,24 Pkt). Zufalls-Einstiege brutto -0,08 (Maschine fair).
   Ergebnis: 0 Kandidaten mit PF >= 2,5; bestes "mit" Such-PF 0,90, bestes "gegen" 1,05 (genau 2 Trades/Tag) -> Test 0,78. Median-PF 0,67.
   -> bestaetigt Lektion 41/155: im Sekunden-/Minutenbereich ist der Brutto-Vorteil kleiner als die Kosten; viele Trades/Tag = sicherer Verlust.
+- r571 Indikator-Bibliothek einzeln (20 Indikatoren x 5m/15m x 3 Ziele, 16-Jahre-Protokoll): 0 von 120 bestehen (mit UND gegen); Median-PF 0,76-1,04 -> Lektion 45 ueber 16 J. bestaetigt.
+- r572 Buendel: A) 6 Filter fuer MSNR-Tagesdurchbruch - keiner hilft vorab-gemaess; NACHTRAEGLICH auffaellig: Durchbruch GEGEN den Tagestrend (Vortag < SMA20 -> long usw.)
+  PF 1,45/1,73/1,97 vs. ohne 1,17/1,63/1,40 vs. mit Trend 0,95/1,55/1,11 (N 160/76/69) -> Hypothese, braucht neue Daten (anderer Markt / spaetere Zeit).
+  B) 20 Indikatoren x 5 Trendfilter: 0 von 100 bestehen. C) Buendel = MSNR-Durchbruch allein: PF 1,17/1,68/1,42, ~+4.200..5.400 $ je MNQ und Zeitraum.
