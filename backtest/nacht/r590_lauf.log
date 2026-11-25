@@ -1,0 +1,9 @@
+Stroeme fertig (56s)
+
+Selbsttest konto2 OK (Evals 5, Auszahlungen 2, Gebuehr = 70 $ x Evals)
+Selbsttest: sofort 10 Konten = genau 10 x 1 Konto (je Start) OK
+            Modus  Netto 24 Mon. Median $  25 %   75 %  schlechteste 5 %  Verlust-Faelle %  Konten am Ende (Median)  Monate >= 2.000 $ %  Monate mit Auszahlung %  Gebuehren Median $  Auszahlung Jahr 2 Median $
+ sofort 10 Konten                   62250 28212  93345             13594                 1                     10.0                   18                       18                4900                       47978
+Schneeball bis 10                   28625 11551  64288              -390                 8                     10.0                   13                       20                4095                       28800
+Schneeball bis 20                   45903 10930 115693             -1741                 9                     20.0                   13                       20                7245                       47814
+          1 Konto                    6225  2821   9334              1359                 1                      1.0                    1                       18                 490                        4798

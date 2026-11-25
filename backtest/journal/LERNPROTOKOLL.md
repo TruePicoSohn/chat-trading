@@ -1300,3 +1300,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Befehlstext beendete die eigene Shell.
   → **Lektion 169: Mini-Stops (wenige Ticks) nur auf Ticks bewerten. Veroeffentlichte, einfache Ideen mit eigener Logik (Rauschband + Trailing) halten eher als
   nachtraeglich gefundene Parameter-Kombinationen - Robustheit ist aber nicht gleich Prop-Tauglichkeit (Sharpe entscheidet).**
+
+## Lektion 170 (25.11.2026) – 10 Konten = 10-facher Gewinn, aber nicht 10-fach glatter; die Gebuehrenart entscheidet (r590)
+- Gleiche Trades auf 10 Konten: Gewinn genau x10 (Selbsttest), Risiko auch x10 - und alle Konten zahlen an denselben Tagen aus (weiter nur 18 % der Monate).
+- 70 $ einmalig statt 107 $/Monat macht aus einem knapp positiven Konto (r589 ~2-2,6 Tsd./Jahr) ~3,1 Tsd./Jahr; die Evaluationsdauer kostet beim Abo am meisten.
+- Schneeball (Gewinne in neue Konten) ist schlechter als gleich alle zu kaufen, wenn das Startgeld da ist - Zeit mit wenigen Konten ist verlorene Rendite.
+- Grenze ist nicht die Mathematik, sondern die Firma: Konto-Hoechstzahl je Firma, Zusammenlegung im Live-Stadium, eigene Regeln je Firma.
+- Eigener Fehler: Code per Textsuche ausschneiden - der Suchtext kam frueher schon vor. → Ausschnitte ab einem eindeutigen Anker, jede Ersetzung mit assert.
+  → **Lektion 170: Mehr Konten skalieren den Erwartungswert, nicht die Gleichmaessigkeit. Glatter wird es nur mit verschiedenen (unkorrelierten) Strategien
+  oder versetzten Starts je Konto. Vor dem Skalieren die Konto-Hoechstzahlen und Live-Regeln jeder Firma pruefen.**

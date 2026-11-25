@@ -520,3 +520,16 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - MFFU Builder 50K mit der Mischung (3-6 MNQ je Strom): Netto/Jahr Median +2.016..2.558 $, Monate mit Auszahlung 15-18 %, Monate >= 2.000 $ < 1 %.
 - Eigenes Konto, 4 MNQ je Strom (16 Micros): Monat Mittel 1.767 $ (2019-26: 2.376 $), Median 1.011 $, 62 % Monate positiv, 39 % >= 2.000 $, schlechtester Monat
   -8.198 $, max. Rueckgang -13.178 $, 4/17 Jahre leicht negativ (2010-18 auf heutiges Kursniveau skaliert, strenge Kosten).
+
+## Mehrere Prop-Konten / Schneeball (25.11.; Nutzer: "mit 10 Accounts das 10-fache", "ein Account kostet 70 $ ... mehrere Konten holen") - r590
+- Alle Konten handeln dieselben Trades (Mischung V3 + VB 85 + MSNR + FVG, je 3 MNQ, strenge Kosten), MFFU-Builder-Regeln je Konto, 70 $ EINMALIG je Versuch
+  (statt 107 $/Monat), Start jeden Monat 2010-08..2024-11, je 24 Monate. Selbsttests: konto2 = konto (r575) bei Auszahlungen; 10 Konten = genau 10 x 1 Konto.
+- 1 Konto: Netto 24 Mon. Median 6.225 $ (25 %: 2.821, schlechteste 5 %: +1.359), Monate mit Auszahlung 18 %, Monate >= 2.000 $: 1 %.
+- Sofort 10 Konten (700 $): Median 62.250 $ (25 %: 28.212, 5 %: +13.594), Gebuehren 4.900 $, Jahr 2 Median 47.978 $ - aber nur 18 % der Monate mit Auszahlung
+  (alle Konten zahlen an denselben Tagen aus -> mehr Konten glaetten NICHTS).
+- Schneeball bis 10 (Start 1 Konto, 50 % jeder Auszahlung in neue Konten): Median 28.625 $ (5 %: -390, 8 % Verlustfaelle); bis 20: Median 45.903 $ (25 %: 10.930).
+  -> Schneeball verliert gegen "sofort 10", weil die ersten Monate nur 1 Konto arbeitet; lohnt nur, wenn die 700 $ fehlen.
+- Grenzen: MFFU Builder 50K vermutlich nur 1 Funded-Konto (Quellen uneinig, 25K: 2); im Live-Stadium werden Sim-Konten zu EINEM Live-Konto zusammengelegt.
+  10 Konten = mehrere Firmen mit eigenen Regeln (nicht simuliert). Mischung nachtraeglich als beste von 26 gewaehlt; VB 85/FVG nicht robust -> live weniger erwarten.
+- Eigener Fehler: Code-Ausschnitt aus r575 per index('if __name__ ...') - der Text steht schon in Zeile 15 (split-Aufruf) -> leerer Ausschnitt, NameError.
+  Behoben: Suche ab der Definition, jede Ersetzung per assert genau 1x; Selbsttest war zuerst zu streng (Monate nur mit Abo-Gebuehr) -> ueber alle Monate verglichen.
