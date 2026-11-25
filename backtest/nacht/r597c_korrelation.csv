@@ -1,0 +1,16 @@
+,"r568 MSNR-Level L1 Limit, Stop 0,3 ATR, 2R [gegen]",r573 RSI7 20/80 | 15m | Ziel 2R [gegen],r574 A Eroeffnungsimpuls 15m >0.15ATR | Ziel 15:55 [mit],r574 A Eroeffnungsimpuls 15m >0.15ATR | Ziel 2R [mit],r578 A0 FVG 10m Kante Ziel 2R [mit],r578 A0 FVG 30m Kante Ziel 2R [mit],r578 A0 FVG 3m Kante Ziel 2R [mit],r578 A1 FVG 10m Kante Ziel MSNR-4h [mit],r578 A1 FVG 1m Kante Ziel MSNR-Tag [mit],r578 A1 FVG 3m Kante Ziel MSNR-4h [mit],r578 A1 FVG 3m Kante Ziel MSNR-Tag [mit],r578 B FVG an VP-Tag 30m Kante Ziel 2R [mit],r578 C Durchbruch VP-Tag + FVG 15m CE Ziel 3R [mit],r578 C Durchbruch VP-Tag + FVG 30m Kante Ziel 2R [mit],r578 C Durchbruch VP-Tag + FVG 30m Kante Ziel 3R [mit]
+"r568 MSNR-Level L1 Limit, Stop 0,3 ATR, 2R [gegen]",1.0,0.2,0.17,0.19,0.09,0.05,0.06,0.06,0.1,0.1,0.13,0.03,-0.0,0.03,0.01
+r573 RSI7 20/80 | 15m | Ziel 2R [gegen],0.2,1.0,0.31,0.2,0.12,0.13,0.04,0.12,0.07,-0.0,0.03,0.07,0.02,0.08,0.1
+r574 A Eroeffnungsimpuls 15m >0.15ATR | Ziel 15:55 [mit],0.17,0.31,1.0,0.72,0.16,0.16,0.14,0.13,0.17,0.02,0.06,0.12,0.05,0.1,0.12
+r574 A Eroeffnungsimpuls 15m >0.15ATR | Ziel 2R [mit],0.19,0.2,0.72,1.0,0.14,0.12,0.17,0.15,0.11,0.06,0.09,0.08,0.05,0.11,0.06
+r578 A0 FVG 10m Kante Ziel 2R [mit],0.09,0.12,0.16,0.14,1.0,0.16,0.05,0.5,0.0,0.07,0.1,0.11,-0.01,0.07,0.08
+r578 A0 FVG 30m Kante Ziel 2R [mit],0.05,0.13,0.16,0.12,0.16,1.0,-0.03,0.14,0.13,-0.0,-0.02,0.41,0.1,0.5,0.46
+r578 A0 FVG 3m Kante Ziel 2R [mit],0.06,0.04,0.14,0.17,0.05,-0.03,1.0,0.02,0.19,0.41,0.37,0.02,0.03,0.04,0.02
+r578 A1 FVG 10m Kante Ziel MSNR-4h [mit],0.06,0.12,0.13,0.15,0.5,0.14,0.02,1.0,0.08,0.1,0.13,0.07,0.0,0.04,0.06
+r578 A1 FVG 1m Kante Ziel MSNR-Tag [mit],0.1,0.07,0.17,0.11,0.0,0.13,0.19,0.08,1.0,0.18,0.3,0.09,0.03,0.11,0.11
+r578 A1 FVG 3m Kante Ziel MSNR-4h [mit],0.1,-0.0,0.02,0.06,0.07,-0.0,0.41,0.1,0.18,1.0,0.73,0.01,-0.07,0.03,0.01
+r578 A1 FVG 3m Kante Ziel MSNR-Tag [mit],0.13,0.03,0.06,0.09,0.1,-0.02,0.37,0.13,0.3,0.73,1.0,0.0,-0.02,0.04,0.02
+r578 B FVG an VP-Tag 30m Kante Ziel 2R [mit],0.03,0.07,0.12,0.08,0.11,0.41,0.02,0.07,0.09,0.01,0.0,1.0,0.16,0.83,0.78
+r578 C Durchbruch VP-Tag + FVG 15m CE Ziel 3R [mit],-0.0,0.02,0.05,0.05,-0.01,0.1,0.03,0.0,0.03,-0.07,-0.02,0.16,1.0,0.21,0.13
+r578 C Durchbruch VP-Tag + FVG 30m Kante Ziel 2R [mit],0.03,0.08,0.1,0.11,0.07,0.5,0.04,0.04,0.11,0.03,0.04,0.83,0.21,1.0,0.88
+r578 C Durchbruch VP-Tag + FVG 30m Kante Ziel 3R [mit],0.01,0.1,0.12,0.06,0.08,0.46,0.02,0.06,0.11,0.01,0.02,0.78,0.13,0.88,1.0
