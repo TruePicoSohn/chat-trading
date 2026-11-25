@@ -380,3 +380,5 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Fortsetzen nach Entsperrung mit NEUEM Schluessel: DBK=... python3 nacht/db_ticks.py GLBX-20261125-XA8CYG8EJE (ueberspringt vorhandene Tage; nur EINE Instanz).
 - r566 Tick-Pruefung (137 Tage): Minutenmodell = Ticks (gleiches Vorzeichen 100 %, Korrelation 1,0). Breaker Tick PF 1,59/1,36 (2R/3R, N 59), MSNR-Durchbruch
   Tick PF 1,30-1,96 (N 15, Stop-Order-Schlupf kostet etwas). Auf echtem MNQ ist das Minutenmodell genau (anders als beim CFD-Ersatz).
+- 25.11. 13:19: neuer Schluessel = ANDERES Databento-Konto (bezahlter Auftrag dort unsichtbar). Nutzer bestaetigt Neukauf der Luecken: 2025-02-01..2025-11-23 (225,35 $,
+  Job GLBX-20261125-R3DCXA88L5) + 2026-01-14..2026-10-15 (291,15 $, Job GLBX-20261125-WLTF5HXBEV) = 516,50 $. 4 parallele Instanzen (Nutzerwunsch, Risiko erneute Sperre benannt).
