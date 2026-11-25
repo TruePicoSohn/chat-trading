@@ -656,3 +656,9 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   r608 8:30-Datentage (Volumen-Erkennung S 5/10, Reaktion m 1/5/15, Ausstieg 9:30/10:00/15:55, mit/gegen, Kosten 2,74): Kandidat S5 m1 gegen 15:55 (Entw. PF 1,57,
   N 190) -> Test 2024-26 PF 1,13, N 164, $ -1.468 / +1.162 / +9.083 -> NICHT bestanden (Huerde 1,15).
   r609 Uhrzeit-Muster (Halbstunden, Tage 5-40 / Wochentag 4-12, t 0/1,5): 14/14 PF < 1 in der Entwicklung -> kein Test.
+- r610 Fassung 4 vs 5 (nur 2021-heute; 2021-23 fuer 4->5 unberuehrt): 2021-23 PF 1,19/1,20/1,22 (F4/F5/F5 eine Position), Sharpe 1,11/1,13/1,25; 2021-26 F5 > F4.
+  Empfehlung Prop-Konto: F5 "nur eine Position" (kleinster schlechtester Monat -2.827 $, Rueckgang -6.836 $).
+- r611 "5 Konten" (MFFU Builder 50K nur 1 Sim-Funded erlaubt, 25K: 2 - offizielles Hilfezentrum; Tradeify laut Dritten bis 5 Funded, Kopieren eigener Konten erlaubt):
+  Konto-Modell r575 (70 $ je Versuch), F5 eine Position, Starts 2021-01..2025-11 je 12 Mon.; 5 Konten = genau 5 x 1 Konto (Selbsttest).
+  3 MNQ: Netto/Konto Median 2.809 $ (nach Trade-Ende) / 1.734 $ (voller Stop); getrennt: Starts 2021-23 nur 935 / 437 $ (5 Konten 390 / 182 $/Monat),
+  Starts 2024-25 11.130 / 7.885 $ (5 Konten 4.638 / 3.286 $/Monat). Groesse nach Risiko 300/400 $ in 2021-23 schlechter (Median <= 0). -> Ergebnis haengt am Marktumfeld.

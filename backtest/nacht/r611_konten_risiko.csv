@@ -1,0 +1,9 @@
+Risiko je Trade $,Pruefung,MNQ Mittel,ohne Kontoregeln $/Monat,Netto 12 Mon. Median $,25 % $,schlechteste 5 % $,Starts mit Verlust %,Versuche Mittel,5 Konten Median $/Monat
+200,nach Trade-Ende,1.2,292,-70,-70,-140,53,1.2,-29
+200,voller Stop,1.2,292,-70,-70,-140,53,1.3,-29
+300,nach Trade-Ende,1.8,647,2662,-140,-280,36,1.9,1109
+300,voller Stop,1.8,647,2662,-140,-280,39,2.2,1109
+400,nach Trade-Ende,2.6,870,4816,100,-350,22,3.3,2007
+400,voller Stop,2.6,870,4370,-350,-560,34,4.4,1821
+600,nach Trade-Ende,4.1,1436,7216,2395,-64,8,6.2,3007
+600,voller Stop,4.1,1436,3275,144,-1260,25,10.6,1364

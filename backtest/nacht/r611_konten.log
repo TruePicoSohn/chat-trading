@@ -1,0 +1,32 @@
+Selbsttest OK: 5 Konten = genau 5 x 1 Konto (gleiche Brueche, gleiche Auszahlungen)
+ MNQ       Verlustlimit-Pruefung  Starts  Netto 12 Mon. Median $  25 % $  schlechteste 5 % $  Starts mit Verlust %  Versuche (Evals) Mittel  Auszahlungen Mittel  Monate mit Auszahlung  5 Konten Median $/Jahr  5 Konten Median $/Monat
+   2             nach Trade-Ende      59                     573    -210                -350                    39                      2.8                  2.9                    2.2                    2867                      239
+   2 voller Stop (pessimistisch)      59                     503    -140                -287                    32                      3.5                  2.9                    2.3                    2517                      210
+   3             nach Trade-Ende      59                    2809     472                -280                     8                      4.4                  3.9                    3.3                   14044                     1170
+   3 voller Stop (pessimistisch)      59                    1734     390                -350                     8                      6.8                  3.4                    2.8                    8670                      723
+
+Groesse nach Risiko (nur Information):
+ Risiko je Trade $        Pruefung  MNQ Mittel  ohne Kontoregeln $/Monat  Netto 12 Mon. Median $  25 % $  schlechteste 5 % $  Starts mit Verlust %  Versuche Mittel  5 Konten Median $/Monat
+               200 nach Trade-Ende         1.2                       292                     -70     -70                -140                    53              1.2                      -29
+               200     voller Stop         1.2                       292                     -70     -70                -140                    53              1.3                      -29
+               300 nach Trade-Ende         1.8                       647                    2662    -140                -280                    36              1.9                     1109
+               300     voller Stop         1.8                       647                    2662    -140                -280                    39              2.2                     1109
+               400 nach Trade-Ende         2.6                       870                    4816     100                -350                    22              3.3                     2007
+               400     voller Stop         2.6                       870                    4370    -350                -560                    34              4.4                     1821
+               600 nach Trade-Ende         4.1                      1436                    7216    2395                 -64                     8              6.2                     3007
+               600     voller Stop         4.1                      1436                    3275     144               -1260                    25             10.6                     1364
+
+Nach Startzeit getrennt:
+           Einstellung           Starts        Pruefung  N  Netto 12 Mon. je Konto Median $  25 % $  Starts mit Verlust %  5 Konten Median $/Monat
+3 MNQ fest, Sperre 600 Starts 2021-2023 nach Trade-Ende 36                              935     320                    14                      390
+3 MNQ fest, Sperre 600 Starts 2021-2023     voller Stop 36                              437     302                    14                      182
+3 MNQ fest, Sperre 600 Starts 2024-2025 nach Trade-Ende 23                            11130   10335                     0                     4638
+3 MNQ fest, Sperre 600 Starts 2024-2025     voller Stop 23                             7885    5328                     0                     3286
+ Risiko 400 $ je Trade Starts 2021-2023 nach Trade-Ende 36                              189    -280                    36                       79
+ Risiko 400 $ je Trade Starts 2021-2023     voller Stop 36                             -315    -420                    56                     -131
+ Risiko 400 $ je Trade Starts 2024-2025 nach Trade-Ende 23                             8427    7042                     0                     3511
+ Risiko 400 $ je Trade Starts 2024-2025     voller Stop 23                             8054    6759                     0                     3356
+ Risiko 300 $ je Trade Starts 2021-2023 nach Trade-Ende 36                              -70    -210                    58                      -29
+ Risiko 300 $ je Trade Starts 2021-2023     voller Stop 36                             -105    -228                    64                      -44
+ Risiko 300 $ je Trade Starts 2024-2025 nach Trade-Ende 23                             6137    5354                     0                     2557
+ Risiko 300 $ je Trade Starts 2024-2025     voller Stop 23                             6137    4467                     0                     2557

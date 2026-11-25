@@ -1,0 +1,5 @@
+MNQ,Verlustlimit-Pruefung,Starts,Netto 12 Mon. Median $,25 % $,schlechteste 5 % $,Starts mit Verlust %,Versuche (Evals) Mittel,Auszahlungen Mittel,Monate mit Auszahlung,5 Konten Median $/Jahr,5 Konten Median $/Monat
+2,nach Trade-Ende,59,573,-210,-350,39,2.8,2.9,2.2,2867,239
+2,voller Stop (pessimistisch),59,503,-140,-287,32,3.5,2.9,2.3,2517,210
+3,nach Trade-Ende,59,2809,472,-280,8,4.4,3.9,3.3,14044,1170
+3,voller Stop (pessimistisch),59,1734,390,-350,8,6.8,3.4,2.8,8670,723
