@@ -1,0 +1,108 @@
+  V3 Noise-Area: 427 Trades (47s)
+  VB 85: 71 Trades (51s)
+  V1 5-Min-ORB: 456 Trades (122s)
+  V2 Gao: 494 Trades (198s)
+  Fluss-Regeln 10-s fertig (227s)
+     Familie                                                              Variante    N           PF  Pkt/Trade     t        PF H1  PF H2  PF H3        PF H4  Kandidat
+ Pine (r585)                                                V3 Noise-Area (streng)  427 1.290000e+00      11.29  1.43 1.820000e+00   0.80   1.01 1.470000e+00     False
+ Pine (r585)                                             V3 Noise-Area (TV-Kosten)  427 1.310000e+00      11.91  1.51 1.850000e+00   0.81   1.03 1.490000e+00     False
+ Pine (r585)                                                        VB 85 (streng)   71 2.360000e+00       7.15  2.38 0.000000e+00   1.51   2.87 3.900000e+00     False
+ Pine (r585)                                                     VB 85 (TV-Kosten)   71 2.540000e+00       7.99  2.65 0.000000e+00   1.65   3.08 4.140000e+00     False
+ Pine (r585)                                                 V1 5-Min-ORB (streng)  456 1.040000e+00       2.05  0.30 1.200000e+00   0.95   1.15 9.200000e-01     False
+ Pine (r585)                                              V1 5-Min-ORB (TV-Kosten)  456 1.050000e+00       2.68  0.39 1.220000e+00   0.97   1.17 9.300000e-01     False
+ Pine (r585)                                                       V2 Gao (streng)  494 9.200000e-01      -1.87 -0.65 7.300000e-01   1.14   0.78 1.180000e+00     False
+ Pine (r585)                                                    V2 Gao (TV-Kosten)  494 9.500000e-01      -1.25 -0.43 7.400000e-01   1.18   0.80 1.210000e+00     False
+Fluss (r593)               01 Eroeffnungs-Druck 09:30-09:45 bis 10:45 folgen [10s]  162 1.350000e+00      11.34  1.52 2.020000e+00   1.12   2.50 6.900000e-01     False
+Fluss (r593)              01 Eroeffnungs-Druck 09:30-09:45 bis 10:45 folgen [Tick]  162 1.350000e+00      11.32  1.52 2.020000e+00   1.12   2.50 6.800000e-01     False
+Fluss (r593)                01 Eroeffnungs-Druck 09:30-09:45 bis 10:45 gegen [10s]  162 7.400000e-01     -11.41 -1.51 5.000000e-01   0.86   0.52 1.180000e+00     False
+Fluss (r593)               02 Eroeffnungs-Druck 09:30-09:45 bis 15:55 folgen [10s]  162 1.290000e+00      14.04  1.21 1.240000e+00   0.84   2.61 1.320000e+00     False
+Fluss (r593)              02 Eroeffnungs-Druck 09:30-09:45 bis 15:55 folgen [Tick]  162 1.290000e+00      13.99  1.20 1.240000e+00   0.84   2.61 1.320000e+00     False
+Fluss (r593)                02 Eroeffnungs-Druck 09:30-09:45 bis 15:55 gegen [10s]  162 9.300000e-01      -4.51 -0.35 1.020000e+00   1.06   0.73 8.000000e-01     False
+Fluss (r593)                03 Vormittags-Druck 09:30-11:00 bis 15:55 folgen [10s]  160 8.600000e-01      -6.27 -0.79 8.600000e-01   0.96   0.80 8.000000e-01     False
+Fluss (r593)                 03 Vormittags-Druck 09:30-11:00 bis 15:55 gegen [10s]  160 1.220000e+00       9.34  0.60 1.880000e+00   0.78   0.94 9.800000e-01     False
+Fluss (r593)                03 Vormittags-Druck 09:30-11:00 bis 15:55 gegen [Tick]  159 1.230000e+00       9.62  0.61 1.910000e+00   0.78   0.94 9.800000e-01     False
+Fluss (r593)              04 Kleinanleger 1-Lot 09:30-12:00 bis 15:55 folgen [10s]  213 1.030000e+00       1.37  0.16 1.530000e+00   1.35   1.02 6.000000e-01     False
+Fluss (r593)               04 Kleinanleger 1-Lot 09:30-12:00 bis 15:55 gegen [10s]  213 1.140000e+00       6.18  0.50 1.550000e+00   0.72   1.14 1.110000e+00     False
+Fluss (r593)              04 Kleinanleger 1-Lot 09:30-12:00 bis 15:55 gegen [Tick]  210 1.150000e+00       6.56  0.53 1.610000e+00   0.72   1.14 1.100000e+00     False
+Fluss (r593)                 05 Overnight-Druck 18:00-09:25 bis 10:30 folgen [10s]  165 8.200000e-01      -8.68 -1.07 1.060000e+00   0.72   0.86 3.900000e-01     False
+Fluss (r593)                  05 Overnight-Druck 18:00-09:25 bis 10:30 gegen [10s]  165 1.170000e+00       6.51  0.81 1.310000e+00   1.36   0.87 1.160000e+00     False
+Fluss (r593)                 05 Overnight-Druck 18:00-09:25 bis 10:30 gegen [Tick]  165 1.160000e+00       6.47  0.80 1.310000e+00   1.36   0.87 1.160000e+00     False
+Fluss (r593)                 06 Overnight-Druck 18:00-09:25 bis 15:55 folgen [10s]  165 9.300000e-01      -4.22 -0.35 8.200000e-01   0.89   1.07 1.060000e+00     False
+Fluss (r593)                  06 Overnight-Druck 18:00-09:25 bis 15:55 gegen [10s]  165 1.240000e+00      13.30  1.13 1.330000e+00   1.33   1.15 1.090000e+00     False
+Fluss (r593)                 06 Overnight-Druck 18:00-09:25 bis 15:55 gegen [Tick]  163 1.250000e+00      13.50  1.13 1.330000e+00   1.30   1.15 1.150000e+00     False
+Fluss (r593)                  07 Schlussauktion 15:50-16:00 bis 16:45 folgen [10s]  181 1.120000e+00       1.55  0.52 1.540000e+00   1.42   1.11 5.300000e-01     False
+Fluss (r593)                 07 Schlussauktion 15:50-16:00 bis 16:45 folgen [Tick]  181 1.120000e+00       1.54  0.52 1.540000e+00   1.42   1.11 5.300000e-01     False
+Fluss (r593)                   07 Schlussauktion 15:50-16:00 bis 16:45 gegen [10s]  181 6.400000e-01      -6.26 -1.98 3.600000e-01   0.55   0.47 1.830000e+00     False
+Fluss (r593)                          08 London 03:00-03:30 bis 06:00 folgen [10s]  177 7.800000e-01      -4.86 -1.32 7.000000e-01   0.84   0.87 6.900000e-01     False
+Fluss (r593)                           08 London 03:00-03:30 bis 06:00 gegen [10s]  177 1.020000e+00       0.49  0.13 1.100000e+00   1.02   0.78 1.390000e+00     False
+Fluss (r593)            09 Grossauftrags-Anteil 09:30-10:00 bis 15:55 folgen [10s]  171 1.410000e+00      18.46  1.85 1.540000e+00   1.05   1.74 1.420000e+00     False
+Fluss (r593)           09 Grossauftrags-Anteil 09:30-10:00 bis 15:55 folgen [Tick]  167 1.390000e+00      17.83  1.75 1.440000e+00   1.08   1.74 1.420000e+00     False
+Fluss (r593)             09 Grossauftrags-Anteil 09:30-10:00 bis 15:55 gegen [10s]  171 5.500000e-01     -29.80 -2.90 2.200000e-01   1.11   0.81 3.700000e-01     False
+Fluss (r593)                           10 Asien 18:00-20:00 bis 02:00 folgen [10s]  188 9.200000e-01      -2.58 -0.41 6.100000e-01   1.51   0.86 8.800000e-01     False
+Fluss (r593)                            10 Asien 18:00-20:00 bis 02:00 gegen [10s]  188 1.160000e+00       4.70  0.76 1.380000e+00   0.60   1.33 1.420000e+00     False
+Fluss (r593)                           10 Asien 18:00-20:00 bis 02:00 gegen [Tick]  188 1.160000e+00       4.67  0.75 1.380000e+00   0.60   1.33 1.420000e+00     False
+Fluss (r593)                           11 Delta-Divergenz am Tageshoch/-tief [10s]  503 8.100000e-01      -3.81 -1.71 8.100000e-01   1.10   0.89 5.800000e-01     False
+Fluss (r593)                  11b Delta-Divergenz (neues Extrem >= 0,02 ATR) [10s]   92 1.120000e+00       2.31  0.41 1.040000e+00   1.11   1.75 6.400000e-01     False
+Fluss (r593)                         12 Grosse kaufen am 30-Min-Tief, 30 Min [10s]  127 1.090000e+00       1.36  0.34 9.900000e-01   0.98   0.80 1.660000e+00     False
+Fluss (r593)                        12 Grosse kaufen am 30-Min-Tief, 30 Min [Tick]  127 1.090000e+00       1.34  0.33 9.900000e-01   0.98   0.80 1.660000e+00     False
+Fluss (r593)                        12b Grosse kaufen am 30-Min-Tief, 60 Min [10s]  123 9.100000e-01      -2.13 -0.37 7.900000e-01   0.89   0.68 1.360000e+00     False
+Fluss (r593)                                 13 Volumen-Spitze folgen 15 Min [10s]  354 8.300000e-01      -2.59 -1.21 1.300000e+00   0.47   1.12 7.500000e-01     False
+Fluss (r593)                                 13 Volumen-Spitze folgen 30 Min [10s]  348 1.080000e+00       1.47  0.48 1.490000e+00   0.73   1.59 7.100000e-01     False
+Fluss (r593)                                13 Volumen-Spitze folgen 30 Min [Tick]  347 1.070000e+00       1.34  0.44 1.490000e+00   0.73   1.57 7.100000e-01     False
+Fluss (r593)                                  13 Volumen-Spitze gegen 15 Min [10s]  359 8.100000e-01      -2.93 -1.50 4.100000e-01   1.29   0.67 8.800000e-01     False
+Fluss (r593)                                  13 Volumen-Spitze gegen 30 Min [10s]  353 7.800000e-01      -4.24 -1.88 5.500000e-01   1.04   0.60 1.040000e+00     False
+Fluss (r593)                       14 Abprall am vortag-Level (Druck >= 0.0) [10s]    6 8.100000e-01      -4.61 -0.21 3.601000e+10   0.00   1.80          NaN     False
+Fluss (r593)                       14 Abprall am vortag-Level (Druck >= 0.3) [10s]    0          NaN        NaN   NaN          NaN    NaN    NaN          NaN     False
+Fluss (r593)                                           15 Judas-Sweep vortag [10s]  170 1.060000e+00       1.63  0.21 1.760000e+00   0.89   1.47 4.500000e-01     False
+Fluss (r593)                                          15 Judas-Sweep vortag [Tick]  170 1.060000e+00       1.63  0.21 1.760000e+00   0.89   1.47 4.500000e-01     False
+Fluss (r593)                    14 Abprall am overnight-Level (Druck >= 0.0) [10s]   13 3.900000e-01     -15.27 -1.38 1.490000e+00   0.00   0.97 2.600000e+08     False
+Fluss (r593)                    14 Abprall am overnight-Level (Druck >= 0.3) [10s]    0          NaN        NaN   NaN          NaN    NaN    NaN          NaN     False
+Fluss (r593)                                        15 Judas-Sweep overnight [10s]  316 9.300000e-01      -1.90 -0.43 7.900000e-01   0.91   1.83 5.200000e-01     False
+Fluss (r593)                                    16 IB-Bruch mit Fluss folgen [10s]  392 1.070000e+00       2.15  0.49 1.100000e+00   1.12   1.26 9.100000e-01     False
+Fluss (r593)                                   16 IB-Bruch mit Fluss folgen [Tick]  392 1.070000e+00       2.13  0.49 1.100000e+00   1.12   1.26 9.100000e-01     False
+Fluss (r593)                                   16b IB-Bruch OHNE Fluss gegen [10s]   23 4.700000e-01     -21.10 -1.38 6.500000e-01   0.07   1.04 2.100000e-01     False
+Fluss (r593)                             17 Kapitulations-Grossauftrag gegen [10s] 1513 9.800000e-01      -0.38 -0.24 1.040000e+00   0.96   0.85 1.060000e+00     False
+Fluss (r593)                           17b Kapitulations-Grossauftrag folgen [10s] 1513 8.100000e-01      -4.86 -3.25 6.800000e-01   0.80   0.84 8.900000e-01     False
+Fluss (r593)                                          18 Mittags-Bruch gegen [10s]  496 6.600000e-01      -7.46 -3.72 5.100000e-01   0.70   0.93 5.900000e-01     False
+Fluss (r593)                                        18b Mittags-Bruch folgen [10s]  524 9.200000e-01      -1.52 -0.67 1.100000e+00   0.52   0.85 1.180000e+00     False
+Fluss (r593)                                   19 Spaeter Trendtag mit Delta [10s]  251 1.160000e+00       3.69  0.84 1.260000e+00   0.84   1.44 1.090000e+00     False
+Fluss (r593)                                  19 Spaeter Trendtag mit Delta [Tick]  251 1.160000e+00       3.66  0.83 1.260000e+00   0.84   1.44 1.090000e+00     False
+Fluss (r593)                                  19b Spaeter Trendtag nur Preis [10s]  260 1.290000e+00       6.84  1.40 1.560000e+00   0.87   1.44 1.240000e+00     False
+Fluss (r593)                                 19b Spaeter Trendtag nur Preis [Tick]  260 1.290000e+00       6.80  1.39 1.560000e+00   0.87   1.44 1.240000e+00     False
+Fluss (r593)                              20 Fluss+Preis einig 30 Min folgen [10s]   37 4.700000e-01      -9.55 -1.76 3.000000e-01   1.08   0.10 1.500000e-01     False
+Fluss (r593)                           20b Fluss gegen Preis 30 Min -> gegen [10s]    1 2.660100e+11     266.01   NaN 2.660100e+11    NaN    NaN          NaN     False
+Fluss (r593)                     21 Nach grosser Stunde Druck dreht -> gegen [10s]    1 0.000000e+00     -43.74   NaN          NaN    NaN    NaN 0.000000e+00     False
+Fluss (r593)                                   22 Grossauftrags-Schub folgen [10s]   77 6.300000e-01      -6.53 -1.48 4.700000e-01   0.38   0.43 1.260000e+00     False
+Fluss (r593)                                    22 Grossauftrags-Schub gegen [10s]   77 1.070000e+00       0.92  0.21 1.200000e+00   1.58   1.59 6.300000e-01     False
+Fluss (r593)                                           23 Sweep-Schub folgen [10s]    0          NaN        NaN   NaN          NaN    NaN    NaN          NaN     False
+Fluss (r593)                                            23 Sweep-Schub gegen [10s]    0          NaN        NaN   NaN          NaN    NaN    NaN          NaN     False
+Fluss (r593)                       24 VWAP-Ueberdehnung, Druck dreht -> VWAP [10s]  616 8.000000e-01      -5.58 -2.18 8.500000e-01   0.65   1.01 7.100000e-01     False
+Fluss (r593)                                        25 08:30-Reaktion folgen [10s]  195 8.700000e-01      -3.12 -0.73 1.090000e+00   0.86   0.97 6.400000e-01     False
+Fluss (r593)                                         25 08:30-Reaktion gegen [10s]  195 1.040000e+00       0.92  0.15 6.800000e-01   0.62   0.82 1.880000e+00     False
+Fluss (r593)           20r Fluss+Preis einig 30 Min (oberes Fuenftel) folgen [10s]  295 7.700000e-01      -4.37 -1.59 9.200000e-01   1.23   0.34 4.900000e-01     False
+Fluss (r593)        20r Fluss GEGEN Preis 30 Min (unteres Fuenftel) -> gegen [10s]  469 1.030000e+00       0.91  0.24 9.700000e-01   1.16   0.81 1.150000e+00     False
+Fluss (r593) 21r Nach grosser Stunde Druck dreht (unteres Fuenftel) -> gegen [10s]  185 9.900000e-01      -0.32 -0.07 8.500000e-01   1.24   0.43 1.630000e+00     False
+Fluss (r593)                  23r Sweep-Anteil hoch (oberes Fuenftel) folgen [10s] 1490 1.000000e+00      -0.05 -0.03 9.100000e-01   0.89   1.00 1.130000e+00     False
+Fluss (r593)                   23r Sweep-Anteil hoch (oberes Fuenftel) gegen [10s] 1493 8.900000e-01      -2.68 -1.57 8.500000e-01   0.94   0.83 9.500000e-01     False
+Fluss (r593)                  22r Gross-Anteil hoch (oberes Fuenftel) folgen [10s] 1515 9.900000e-01      -0.18 -0.11 8.900000e-01   0.95   0.99 1.110000e+00     False
+Fluss (r593)                   22r Gross-Anteil hoch (oberes Fuenftel) gegen [10s] 1519 8.700000e-01      -3.12 -1.99 8.700000e-01   0.88   0.69 1.000000e+00     False
+Fluss (r593)                                 14r Abprall vortag-Level (alle) [10s]   96 1.070000e+00       1.53  0.24 1.050000e+00   0.90   1.18 1.110000e+00     False
+Fluss (r593)                14r Abprall vortag-Level (Druck oberes Fuenftel) [10s]   20 1.370000e+00       6.45  0.50 6.420000e+00   0.22   1.94 5.701000e+10     False
+Fluss (r593)                              14r Abprall overnight-Level (alle) [10s]  133 8.100000e-01      -5.81 -0.79 3.100000e-01   0.30   0.73 1.740000e+00     False
+Fluss (r593)             14r Abprall overnight-Level (Druck oberes Fuenftel) [10s]   22 1.470000e+00       7.77  0.80 1.870000e+00   0.55   0.70 1.927800e+11     False
+Fluss (r593)                                  35 5-Min-Druck folgen (15 Min) [10s] 1532 9.300000e-01      -1.37 -1.14 7.700000e-01   0.94   1.02 9.700000e-01     False
+Fluss (r593)                                   35 5-Min-Druck gegen (15 Min) [10s] 1532 8.700000e-01      -2.44 -2.14 9.800000e-01   0.79   0.95 7.800000e-01     False
+Fluss (r593)                                   36 Ruhige Akkumulation folgen [10s]  407 8.300000e-01      -2.75 -1.35 6.200000e-01   0.91   0.74 1.090000e+00     False
+Fluss (r593)                                    36 Ruhige Akkumulation gegen [10s]  406 8.600000e-01      -2.33 -1.18 1.590000e+00   0.45   0.82 8.400000e-01     False
+Fluss (r593)                                    37 Kleinanleger 30 Min gegen [10s] 1385 9.600000e-01      -0.83 -0.57 9.800000e-01   0.91   0.89 1.030000e+00     False
+Fluss (r593)                                   37 Kleinanleger 30 Min folgen [10s] 1385 8.500000e-01      -3.20 -2.27 8.400000e-01   0.76   0.90 8.800000e-01     False
+Fluss (r593)            39 Auftraege werden groesser -> Preisrichtung folgen [10s] 1214 9.300000e-01      -1.42 -0.91 1.160000e+00   0.97   0.85 8.100000e-01     False
+Fluss (r593)                           39 Auftraege werden groesser -> gegen [10s] 1217 9.800000e-01      -0.49 -0.33 8.000000e-01   0.93   1.07 1.070000e+00     False
+Fluss (r593)                         41 Nacht-Spitze bei wenig Volumen gegen [10s]    0          NaN        NaN   NaN          NaN    NaN    NaN          NaN     False
+Fluss (r593)                        41 Nacht-Spitze bei wenig Volumen folgen [10s]    0          NaN        NaN   NaN          NaN    NaN    NaN          NaN     False
+
+TICK-KANDIDATEN: 0
+Empty DataFrame
+Columns: [Familie, Variante, N, PF, Pkt/Trade, t, PF H1, PF H2, PF H3, PF H4, Kandidat]
+Index: []
+Laufzeit 560s
