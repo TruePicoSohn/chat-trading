@@ -592,3 +592,11 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - MFFU Builder 50K (70 $ einmalig, 12 Starts x 12 Monate): KERN 3 MNQ Netto Median 9.085 $/Jahr (757 $/Monat), schlechtester Start +7.110 $, Auszahlung in 42 % der
   Monate; 4-6 MNQ ~860-880 $/Monat. ERWEITERT nur 214-382 $/Monat (groessere Tagesschwankung -> mehr Brueche der 2.000-$-Grenze).
 - Vorsicht: In-Sample-Auswahl auf denselben 2 Jahren; live eher die Haelfte oder weniger erwarten. Echter Test = Papierhandel.
+
+## Pine-Code Kern-Bot (25.11.; Nutzer: "bau dafuer ein Pine-Code") - pine/kern-bot-mnq-eroeffnung-vortag.pine, Pruefung r600
+- A Eroeffnungsimpuls (09:30-09:45 > 0,15 ATR -> Markt 09:45, Stop 0,25 ATR vom 09:44-Schluss, 2R, 15:55) + B Vortages-Ausbruch (erste Beruehrung Vortages-RTH-Hoch/-Tief
+  09:30-15:00, Stop-Order 1 Tick dahinter, Stop 0,3 ATR, 2R, 15:55); ATR = Mittel der RTH-Spannen 14 Tage; Tagesverlust-Limit; TradersPost/PickMyTrade-Webhook mit Bracket.
+- r600 Nachbau der Pine-Logik (1-Min aus Ticks) vs. Tick-Backtest r599: A 249 vs 248 Trades, PF 1,44 vs 1,46; B 261 vs 254, PF 1,41 vs 1,44 (Stop-Einstieg 1 Tick schlechter).
+- 3 MNQ je Bot, Monat Mittel: unabhaengig 2.483 $ | nur eine Position (Pine-Standard) 1.932 $ (Median 1.998, 88 % Monate positiv, Rueckgang -7.082 $) |
+  gleiche Richtung erlaubt 2.534 $ (Gegenrichtung kommt fast nie vor; braucht getrennte Brackets beim Broker).
+- Eigener Fehler im Pruefcode vor dem Lauf behoben: nach Stop-Einstieg mitten in der Kerze wurde das Stueck Fuellkurs -> Extrem uebersprungen.

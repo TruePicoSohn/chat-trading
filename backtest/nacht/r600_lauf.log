@@ -1,0 +1,9 @@
+NACHBAU der Pine-Logik (1-Min-Kerzen aus Ticks, unabhaengig) vs. r599 Tick-Ausfuehrung:
+  A: Pine-Nachbau 249 Trades, PF 1.44, +19.44 Pkt/Trade | r599 Ticks 248 Trades, PF 1.46, +20.40 Pkt/Trade | gleiche Tage 248
+  B: Pine-Nachbau 261 Trades, PF 1.41, +19.51 Pkt/Trade | r599 Ticks 254 Trades, PF 1.44, +20.87 Pkt/Trade | gleiche Tage 239
+
+                    Variante (3 MNQ je Bot)  Trades   PF  Monat Mittel $  Monat Median $  schlechtester Monat $  Monate positiv %  max. Rueckgang $  schlechtester Tag $
+                 unabhaengig (wie Backtest)     510 1.42            2483            1918                  -3745                88             -7486                -1742
+          nur eine Position (Pine-Standard)     435 1.38            1932            1998                  -4090                88             -7082                -1742
+       nur eine Position + Tageslimit 900 $     433 1.39            1950            1964                  -4090                88             -7082                -1742
+gleiche Richtung erlaubt + Tageslimit 900 $     507 1.44            2534            1918                  -3745                88             -7486                -1742
