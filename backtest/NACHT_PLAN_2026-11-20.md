@@ -342,3 +342,14 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r558 Trend long/short: schlechterer Sharpe -> bleibt nur Long.
 - r559 Kapital fuer 2.000 EUR/Monat im Mittel: ~29k (Backtest) / ~58k EUR (realistisch); aus 500 EUR unmoeglich (Hebel 1: ~34 EUR/Monat).
 - Bot: mt5_bots/5_btc_bot (strategy.py = Backtest, Rauchtest mit Fake-MT5). Bericht: BTC_BERICHT_2026-11-20.md.
+
+## MNQ 1-Minute + ICT/LuxAlgo + Malaysian SnR (25.11.; Nutzer: "1 min chart ok, MNQ 5 Jahre", "ICT mit FVG, IFVG, ORB", "LuxAlgo ICT Concepts", "Malaysian SnR hoehere Zeiten")
+- r560 Daten: echte MNQ-Minuten 5 J. nicht kostenlos (Databento-Schluessel fehlt) -> Nutzer waehlt Ersatz: Nasdaq-100 1-Min-OHLC 2020-01..2026-10 aus HistData-Ticks
+  (daten/nq_1m_hd.parquet; Datenrepo TruePicoSohn/BTC histdata/NAS100_1m/). Abgleich mit echtem MNQ 09/25-09/26: Korrelation 1-Min-Renditen 0,92, Richtung 93 %, kein Zeitversatz.
+- r561 Intraday-Momentum (Gao u. a.: Tag -> letzte halbe Stunde): verliert (PF 0,82-0,93). Nur Vormittag -> Nachmittag PF 1,10 (t 1,7, 3/7 Jahre) -> nichts.
+- r562 Aussertest ICT-Baustein I (Tages-IFVG -> 1m-IFVG, r219/r220, gefunden 08/21-09/26): 01/2020-07/2021 PF 0,30 (N 40) -> faellt durch.
+  ABER: Ersatzdaten erzeugen nur 80/118 gleiche Trades, auf gemeinsamen Trades PF 1,16 statt 2,45 (19 % andere Ausgaenge) -> CFD-Ersatz fuer enge 1-Min-Stops zu ungenau.
+- r563 LuxAlgo "ICT Concepts" nachgebaut (Quelle pine/fremd/ict_concepts_luxalgo.pine, Standardwerte = Nutzer-Einstellungen), 300 Varianten (MSS+FVG, IFVG, ORB+FVG, ORB, OB, Breaker; 1m/5m; Killzones):
+  Median-PF 0,85 (mit) vs 0,80 (gegen); nur Breaker-Retest traegt: 5m, 09:30-12, Stop am Swing: PF 1,07/1,11/1,16 (1R/2R/3R), 6-7/7 Jahre, Gegenrichtung 0,83-0,85.
+- r564 Malaysian SnR (A/V-Level 1h/4h/Tag, fresh/Flip): allein Median-PF 0,90 (gegen 0,79), nichts besteht; als Naehe-Filter zu wenige Trades und richtige Rolle nicht besser
+  als falsche; Storyline-Filter widerspruechlich (4h hilft Breaker 1,25 vs 1,09, 1h umgekehrt 1,09 vs 1,22) -> kein Nutzen.

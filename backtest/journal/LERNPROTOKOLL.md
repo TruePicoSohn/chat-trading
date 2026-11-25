@@ -1192,3 +1192,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Serverzeit = UTC angenommen. Immer: Semantik "Position gilt ab wann" explizit pruefen; Zeitversatz nie still auf 0 setzen.
   → **Lektion 157: Bei BTC entsteht Qualitaet durch das Buendeln unkorrelierter, einzeln bestandener Bausteine (keine Auswahl, Gleichgewichte). Kosten entscheiden,
   welche Bausteine leben (U nur < 4 Bp). Monatliche Auszahlungen in Hoehe von 2.000-3.000 EUR brauchen ~30-90 kEUR Kapital - Hebel ersetzt kein Kapital.**
+
+---
+## Lektion 158 (25.11.2026) – LuxAlgo-ICT und Malaysian SnR: nur der Breaker traegt; CFD-Ersatz taugt nicht fuer enge 1-Min-Stops (r560-r564)
+- Ersatzdaten (Nasdaq-100-CFD 1-Min) bewegen sich wie MNQ (Korrelation 0,92), aber bei ICT-Setups mit engen Stops gehen 19 % der Trades anders aus
+  (gleiche Trades PF 2,45 echt vs. 1,16 Ersatz). Fuer Mikro-Setups braucht es echte Futures-Daten; Familien-Aussagen sind trotzdem moeglich.
+- LuxAlgo ICT Concepts (Standardwerte, 300 Varianten): MSS+FVG, IFVG, ORB+FVG, OB-Retest verlieren; nur Breaker-Retest (5m, NY-Vormittag, Swing-Stop) schlaegt die Gegenrichtung
+  in allen Nachbarn (PF 1,07-1,16 vs. 0,83-0,85), 6-7/7 Jahre. Enge Stops an der Zonenkante verlieren immer (Kosten 1,74 Pkt).
+- Malaysian SnR von 1h/4h/Tag: weder als Abpraller noch als Flip-Retest noch als Filter ein Vorteil; Storyline-Effekte widersprechen sich je Zeitebene (= Zufall).
+  → **Lektion 158: Bestaetigt Lektion 25 auf neuen Jahren (2020-21) und neuem Indikator: nicht die Zone handeln, sondern ihr Scheitern (Breaker). Zusatzfilter aus
+  hoeheren Zeitebenen (MSNR) verbessern nichts. Ein Indikator ohne feste Einstiegsregeln ist kein Handelssystem.**
