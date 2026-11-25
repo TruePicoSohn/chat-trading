@@ -50,7 +50,8 @@ for tag in ("2020-09-14", "2022-11-08", "2024-03-19", "2026-06-10"):
     K[K.t < cu].to_parquet(pt); Dc, LVc = g["laden"](pt); n_c = len(Dc["O"]); Sc = g["setups_alle"](Dc, LVc)
     for nm in set(Sf) | set(Sc):
         A = Sf.get(nm, np.zeros((0, 7))); B = Sc.get(nm, np.zeros((0, 7)))
-        a = sorted(map(tuple, np.round(A[A[:, 0] < n_c], 6))); b = sorted(map(tuple, np.round(B[B[:, 0] < n_c], 6)))
+        kapp = lambda X: np.c_[X[:, :6], np.minimum(X[:, 6], n_c)]          # Ablauf-Index am Datenende gekappt (Limit-Gueltigkeit, keine Zukunftsinformation)
+        a = sorted(map(tuple, np.round(kapp(A[A[:, 0] < n_c]), 6))); b = sorted(map(tuple, np.round(kapp(B[B[:, 0] < n_c]), 6)))
         if a != b: abw.append(f"{tag}:{nm}")
     # Gegenprobe
     Vc = Kc_v = K[K.t < cu].v.to_numpy(np.float64)
@@ -58,7 +59,8 @@ for tag in ("2020-09-14", "2022-11-08", "2024-03-19", "2026-06-10"):
     Sb_f = g["setups_alle"](D, {"VP-Tag": LVb["VP-Tag"]}); Sb_c = g["setups_alle"](Dc, {"VP-Tag": LVcb["VP-Tag"]})
     for nm in Sb_f:
         A = Sb_f[nm]; B = Sb_c.get(nm, np.zeros((0, 7)))
-        if sorted(map(tuple, np.round(A[A[:, 0] < n_c], 6))) != sorted(map(tuple, np.round(B[B[:, 0] < n_c], 6))): boese += 1; break
+        kapp = lambda X: np.c_[X[:, :6], np.minimum(X[:, 6], n_c)]
+        if sorted(map(tuple, np.round(kapp(A[A[:, 0] < n_c]), 6))) != sorted(map(tuple, np.round(kapp(B[B[:, 0] < n_c]), 6))): boese += 1; break
 melde(not abw, f"{len(set(Sf))} Varianten an 4 angeschnittenen Tagen identisch" + (f" - ABWEICHEND: {abw[:8]}" if abw else ""))
 melde(boese >= 1, f"Gegenprobe: zukunftsbehaftete Tages-VP-Level erkannt (an {boese} von 4 Tagen)")
 os.remove(pt); print(f"\nERGEBNIS: {fehler} Fehler")

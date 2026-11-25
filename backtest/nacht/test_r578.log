@@ -1,0 +1,11 @@
+U1 va() gegen r567
+  OK     1885 Tage, max. Abweichung VAL/VAH/POC 0.00e+00
+U2 vp_level() direkt nachgerechnet
+  OK     300 Minuten x 3 Zeitraeume: 0 Abweichungen (Vortag = letzter RTH-Tag davor, Vorwoche/Vormonat = letzte abgeschlossene)
+U3 FVG-Erkennung gegen pandas
+  OK     bullische/baerische 3-Kerzen-FVG auf 1/2/3/5/10/15/30/60 Min identisch
+U4/U5 Abschneide-Test innerhalb des Tages + Gegenprobe
+  OK     464 Varianten an 4 angeschnittenen Tagen identisch
+  OK     Gegenprobe: zukunftsbehaftete Tages-VP-Level erkannt (an 4 von 4 Tagen)
+
+ERGEBNIS: 0 Fehler
