@@ -1,0 +1,7 @@
+Variante,Trades,Not-Aus-Schliessungen,PF,Sharpe J1,Sharpe J2,$/Monat,schlechtester Tag $,Tage < -600 $,Tage < -1.000 $,max. Rueckgang $
+"Fassung 5 (3 MNQ, Tagessperre 600)",455,0,1.54,2.85,2.48,2738,-1703,75,10,-6543
++ Not-Aus 950 $ (MFFU),455,24,1.4,2.62,1.59,2085,-1703,85,8,-11503
++ Not-Aus 600 $,453,87,1.35,2.8,0.95,1729,-1703,101,1,-12321
+"2 MNQ je Bot, Tagessperre 400",455,0,1.54,2.85,2.48,1825,-1135,20,2,-4362
+"2 MNQ, nur eine Position, Sperre 400",383,0,1.52,2.91,2.39,1489,-853,12,0,-3829
+"3 MNQ, nur eine Position, Not-Aus 600",381,50,1.45,2.74,1.88,1859,-910,77,0,-7844

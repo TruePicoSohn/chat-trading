@@ -625,3 +625,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - TradingView-Export Fassung 5 (2-Min, 02.-17.11.2026, nacht/tv_export/kern_mnq_fassung5_2min_2026-11-25.csv): 14 Trades, +11.217 $ - Nachbau (2-Min-Kerzen aus Ticks)
   14/14 identisch (Tag, Bot, Richtung, Einstiegsminute), Summe 11.165 $ (Abweichung nur Kommission/Rundung). Pine setzt die getestete Logik exakt um.
   Zeitraum ausserordentlich gut (PF ~3,9) - 2-Jahres-Mittel bleibt ~2.700 $/Monat bei 3 MNQ.
+- r603 (Nutzer: "die 600 max loss greift nicht?"): Tagessperre = keine NEUEN Einstiege nach 600 $ geschlossenem Verlust (laufende Trades bis zum eigenen Stop, je Trade bis
+  ~900 $ bei 3 MNQ). Echter Not-Aus inkl. offen (Minute fuer Minute): 950 $ -> 2.085 $/Monat, Sharpe J2 1,59, Rueckgang -11.503 $; 600 $ -> 1.729 $, Sharpe J2 0,95,
+  Rueckgang -12.321 $ (schneidet Trades ab, die sich erholt haetten) -> NICHT empfehlenswert. Besser Groesse: 2 MNQ je Bot + Sperre 400: 1.825 $/Monat, gleiche Qualitaet
+  (Sharpe 2,85/2,48), schlechtester Tag -1.135 $; 2 MNQ + nur eine Position + Sperre 400: 1.489 $/Monat, schlechtester Tag -853 $, 0 Tage < -1.000 $, Rueckgang -3.829 $.
