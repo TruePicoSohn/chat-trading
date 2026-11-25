@@ -1202,3 +1202,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Malaysian SnR von 1h/4h/Tag: weder als Abpraller noch als Flip-Retest noch als Filter ein Vorteil; Storyline-Effekte widersprechen sich je Zeitebene (= Zufall).
   → **Lektion 158: Bestaetigt Lektion 25 auf neuen Jahren (2020-21) und neuem Indikator: nicht die Zone handeln, sondern ihr Scheitern (Breaker). Zusatzfilter aus
   hoeheren Zeitebenen (MSNR) verbessern nichts. Ein Indikator ohne feste Einstiegsregeln ist kein Handelssystem.**
+
+---
+## Lektion 159 (25.11.2026) – Testmaschinen selbst testen: 8 Logikfehler, davon einer, der die Gegenprobe systematisch benachteiligte
+- Ohne eigenes Testprogramm haetten die v1-Ergebnisse die Strategie zu gut und die Kontrolle zu schlecht aussehen lassen (Gegen-Stop durch Extrem VOR der Fuellung,
+  Limit-Fuellung bei exakter Beruehrung). Nach der Korrektur stieg der Median-PF der Gegenrichtung (Ersatzdaten) von 0,80 auf 0,90 - der Abstand schrumpfte.
+- Vorgehen, das funktioniert: (1) Handrechnungen fuer Randfaelle, (2) zweiter, unabhaengig geschriebener Simulator - Trade fuer Trade identisch, (3) Abschneide-Test
+  gegen Vorgriff, (4) Indikator gegen unabhaengige Rechnung, (5) Zufalls-Einstiege muessen genau die Kosten verlieren.
+  → **Lektion 159: Jede neue Backtest-Maschine bekommt vor der ersten Auswertung ein Testprogramm mit diesen 5 Pruefungen. Kontrollen (Gegenrichtung) muessen
+  exakt dieselbe Ausfuehrungslogik haben wie die Strategie - sonst misst man die Asymmetrie der Maschine, nicht die Kante.**

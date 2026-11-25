@@ -353,3 +353,20 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Median-PF 0,85 (mit) vs 0,80 (gegen); nur Breaker-Retest traegt: 5m, 09:30-12, Stop am Swing: PF 1,07/1,11/1,16 (1R/2R/3R), 6-7/7 Jahre, Gegenrichtung 0,83-0,85.
 - r564 Malaysian SnR (A/V-Level 1h/4h/Tag, fresh/Flip): allein Median-PF 0,90 (gegen 0,79), nichts besteht; als Naehe-Filter zu wenige Trades und richtige Rolle nicht besser
   als falsche; Storyline-Filter widerspruechlich (4h hilft Breaker 1,25 vs 1,09, 1h umgekehrt 1,09 vs 1,22) -> kein Nutzen.
+
+## Fehler-Audit ICT/MSNR + echte Databento-Daten (25.11.; Nutzer: "schau dass du keine Logikfehler drin hast, auch im Testprogramm")
+- Gefundene Logikfehler in r563/r564 (v1) -> nacht/ict_lib.py (v2):
+  1. Limit gefuellt schon bei exakter Beruehrung (bevorzugt "perfekte" Beruehrungen) -> jetzt erst 1 Tick durch.
+  2. Fuellminute: Gegen-Stop zaehlte auch bei Extrem VOR der Fuellung (Kontrolle benachteiligt), Ziel in Fuellminute nie geprueft -> fester Kerzenpfad fuer mit/gegen.
+  3. Modell A nahm auch gebrochene FVG. 4. Mehrere OB/Breaker je Kerze ueberschrieben sich. 5. Fehlende Nachmittagsminuten -> Uebernacht-Ausstieg.
+  6. Luecke ueber den Stop bei Fuellung verworfen (statt Sofort-Ausstieg). 7. r564: np.maximum(a, b, c) = 3. Argument ist Ausgabepuffer -> ATR zu klein.
+  8. In v2 selbst fand das Testprogramm: Pfad der Fuellkerze fuer "gegen" ueberschrieben -> behoben.
+- Testprogramm nacht/test_ict_lib.py: T1 21 Handrechnungen, T2 unabhaengiger Referenz-Simulator auf 4.000 Zufalls-Setups identisch, T3 Abschneide-Test
+  (kein Vorgriff in lux 1m/5m und msnr), T4 FVG = pandas, T5 Zufalls-Einstiege brutto ~0 -> 0 Fehler (Ersatz- UND echte Daten).
+- Databento (Schluessel nur in geschuetzter Scratch-Datei, nie im Repo): MNQ 1m 2019-05..2026-11 alle Kontrakte (14,87 $), NQ 1m 2010+ (20,38 $, Batch),
+  MNQ-Trades 2 Jahre ganze Sitzung (660,55 $, Batch GLBX-20261125-XA8CYG8EJE) -> Datenrepo TruePicoSohn/BTC databento/. Lokale Alt-Marktdaten geloescht (gesichert/neu ladbar).
+- r563b echter MNQ (v2): Median-PF mit 0,86 / gegen 0,85; 8 von 300 Varianten beide Haelften >= 1,1 (gegen 0). Breaker 5m NY Swing PF 1,15/1,21/1,24, 5-7/7 Jahre,
+  gegen 0,78-0,80. ORB30 Stop Gegenseite PF 1,14-1,17, 6/7 Jahre.
+- r564b echter MNQ: MSNR-Abpraller verliert (0,76-0,92); als Gegenprobe faellt auf: DURCHBRUCH durch fresh Tages-Level (RTH) PF 1,13-1,49, 6-8/8 Jahre -> neue Hypothese.
+  Filter (Naehe/Storyline) uneinheitlich -> kein Nutzen.
+- r565 VORAB festgelegt (Commit 4fdd448): Aussertest NQ 2010-2018 fuer Breaker, ORB30, MSNR-Tag-Durchbruch.
