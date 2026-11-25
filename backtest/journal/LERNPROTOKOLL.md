@@ -1237,3 +1237,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Netto bleibt aber nur PF ~1,05 - nach Schlupf-Streuung nicht handelbar und deutlich schwaecher als der Malaysian-SnR-Tagesdurchbruch.
   → **Lektion 162: Wenn in einer grossen Suche eine ganze Familie oben steht, ist das ein Hinweis auf einen echten Effekt - aber die Einzel-Bestwerte (PF 1,2-1,3)
   ueberschaetzen ihn. Die ehrliche Groesse ist der Familien-Median (hier ~1,05), und erst ein fremder Markt zeigt, ob er traegt.**
+
+---
+## Lektion 163 (25.11.2026) – MFFU Builder 50K: 2.000 $ jeden Monat ist mit den Kontoregeln praktisch unerreichbar (r575)
+- 2.000 $ an den Trader = 2.500 $ brutto pro Monat, bei nur 2.000 $ nachlaufendem Verlustlimit und nur EINEM erlaubten Funded-Konto. Das verlangt eine Jahres-
+  Sharpe von etwa 6 (sonst reisst das Konto meist innerhalb eines Jahres). Die besten 16-Jahre-Kanten liegen bei 0,8-1,0.
+- Simuliert (12-Monats-Fenster 2010-2025): Monate mit >= 2.000 $ Auszahlung 0-1 %, nie 12 von 12. Realistisch: ein paar Auszahlungen im Jahr, Median-Netto
+  je nach Strom -1.400 $ bis +1.500 $ - und das Beste davon nur mit der unbestaetigten Momentum-Variante.
+  → **Lektion 163: Erst rechnen, was das Ziel an Strategie-Qualitaet verlangt (Sharpe gegen Verlustlimit), dann suchen. Bei Prop-Konten entscheidet das
+  Verhaeltnis Monatsziel : Verlustlimit; 1,25 : 1 pro Monat ist nur mit Ausnahme-Kanten zu halten.**

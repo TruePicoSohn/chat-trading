@@ -419,3 +419,13 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r574c S&P-500-Aussertest der Vormittags-Teilfamilie (HistData-CFD 2010-26, voruebergehend geladen und wieder geloescht, MES-Kosten 1 Pkt kursproportional):
   43 % >= 1,05 in beiden Zeitraeumen, Median 1,08/1,06 (gegen 0,89/0,88) -> VORAB-URTEIL knapp NICHT bestaetigt. Ein echter, aber kleiner Effekt
   (brutto klar, netto PF ~1,05) - zu schwach zum Handeln.
+
+## MFFU Builder 50K: jeden Monat 2.000 $? (25.11.; Nutzer: "mffu 50k builder account (eval/funded) jeden Monat Auszahlung von 2k")
+- Websuche 25.11. bestaetigt die Regeln vom 19.11. (Puffer 2.100 $, Auszahlung alle 2 Tage, min 500 $ / max 2.000 $, 50 % Konsistenz, 80/20, Tagesverlust
+  1.000 $ weich, 40 Micros) und NEU: nur EIN Sim-Funded-Konto (50K) gleichzeitig -> kein Hochskalieren ueber mehrere Konten.
+- r575 Konto-Simulation (Eval 107 $ als Monats-Abo angenommen, Start jeden Monat 2010-08..2025-11, je 12 Monate, Risiko 250-1.000 $/Trade):
+  S1 MSNR-Tagesdurchbruch (3,5 Trades/Monat, +0,149 R, PF 1,31): Monate >= 2.000 $: 0-0,1 %; Netto/Jahr Median -1.391..-588 $ (2019-25 bis +851 $).
+  S3 Vormittags-Momentum 10:30 (unbestaetigt, 11,8/Monat, PF 1,17) und S4 = S1+S3 (15,3/Monat): Monate >= 2.000 $: max 1 %; bestes Netto/Jahr Median
+  ~+1.500 $ (S4, 600-1.000 $ Risiko), 25 %-Quantil negativ, 8-12 Evals/Jahr. In KEINEM Startjahr 12 von 12 Monaten >= 2.000 $.
+- r575b Anforderung: 2.000 $ Trader-Anteil = 2.500 $ brutto/Monat bei 2.000 $ nachlaufendem Verlustlimit. Normalmodell: Bruch in 12 Monaten bei Sharpe 1: ~85 %,
+  2: 68 %, 4: 22 %, 6: 2 %. Echte Stroeme: Sharpe/Jahr 0,78 (MSNR), 0,75 (Momentum), 0,98 (beide). -> Ziel braucht etwa die 6-fache Qualitaet jeder gefundenen Kante.
