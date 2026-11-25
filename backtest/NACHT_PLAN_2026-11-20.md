@@ -375,3 +375,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r565b ERGAENZUNG (nicht vorab festgelegt; Grund: feste Punktkosten bei NQ 2.000-7.000 = 3-10x hoehere relative Kosten): Kosten + R-Grenzen kursproportional:
   MSNR-Tag-Durchbruch PF 1,13-1,27 (8/9 J.; brutto 1,18-1,35) | Breaker 1,04-1,07 (6-7/9; brutto 1,09-1,12) | ORB30 0,94 (brutto 0,98) -> nur MSNR-Durchbruch traegt ueber 16 Jahre.
 - Tick-Kette: Fehler im Abholskript (Datum aus falschem Namensteil -> alle Tage gleicher Zielname, nach Tag 1 Abbruch) -> behoben (Regex), 2 Instanzen (vorwaerts mit Git, rueckwaerts ohne).
+- 25.11. ~13:10: Databento sperrt das Konto ("403 auth_account_locked - locked for security reasons") waehrend 4 paralleler Downloads. Alle Prozesse gestoppt,
+  Schluesseldatei geloescht. Gesichert: 137 von 625 Tick-Tagen (2024-11..2025-01, 2025-11..2026-01, 2026-10..11), MNQ 1m 2019-26, NQ 1m 2010-26 - alles im Datenrepo.
+  Fortsetzen nach Entsperrung mit NEUEM Schluessel: DBK=... python3 nacht/db_ticks.py GLBX-20261125-XA8CYG8EJE (ueberspringt vorhandene Tage; nur EINE Instanz).
+- r566 Tick-Pruefung (137 Tage): Minutenmodell = Ticks (gleiches Vorzeichen 100 %, Korrelation 1,0). Breaker Tick PF 1,59/1,36 (2R/3R, N 59), MSNR-Durchbruch
+  Tick PF 1,30-1,96 (N 15, Stop-Order-Schlupf kostet etwas). Auf echtem MNQ ist das Minutenmodell genau (anders als beim CFD-Ersatz).

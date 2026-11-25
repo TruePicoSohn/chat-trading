@@ -26,6 +26,14 @@ Hinweise:
   (keine Futures-Basis, andere Handelszeiten, kein Aggressor). Für Renko und Kursverlauf brauchbar, für Orderflow nicht.
 - Binance-Gold/Silber sind Krypto-Perpetuals auf Gold/Silber (24/7), ebenfalls nicht dieselben Kontrakte wie COMEX.
 
+## Bereits gekauft und gesichert (Datenrepo TruePicoSohn/BTC, Ordner databento/)
+
+| Daten | Datenrepo | lokal herstellen |
+|---|---|---|
+| Echte MNQ-Minuten 2019-05..2026-11, alle Kontrakte | `databento/MNQ_1m/MNQ_1m_<Jahr>.parquet` | Jahre zusammenfuegen -> wie `nacht/db_minuten.py` (Hauptkontrakt + Rueckwaerts-Anpassung) -> `daten/mnq_1m_db.parquet` |
+| E-mini NQ Minuten 2010-06..2026-11 (Hauptkontrakt) | `databento/NQ_1m/NQ_1m_<Jahr>.parquet` | dito -> `daten/nq_1m_db.parquet` |
+| Echte MNQ-Ticks (jeder Trade, Aggressor-Seite), ganze Sitzung | `databento/MNQ_trades/<Jahr>/<Tag>.parquet`, lesen mit `lesen.py` | 137 von 625 Tagen (Rest nach Konto-Entsperrung: `nacht/db_ticks.py GLBX-20261125-XA8CYG8EJE`) |
+
 ## Kostenpflichtig (Databento, Schlüssel als Umgebungsvariable DBK, nie ins Repo)
 
 | Daten | Befehl |
