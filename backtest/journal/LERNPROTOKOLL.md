@@ -1227,3 +1227,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Zufalls-Einstiege verlieren genau die Kosten (brutto -0,08) - die Maschine ist fair, der Markt gibt im Kurzfristbereich nichts her.
   → **Lektion 161: Hohe Trefferzahl und hoher PF schliessen sich bei MNQ mit 1,74 Pkt Kosten je Trade aus. Robuste Kanten (z. B. Malaysian-SnR-Tagesdurchbruch,
   PF 1,2-1,6) handeln selten (~0,3/Tag). Mehr Trades nur durch Buendeln mehrerer unabhaengiger seltener Kanten, nicht durch Hochfrequenz-Signale.**
+
+---
+## Lektion 162 (25.11.2026) – 228 weitere Indikatoren/Strategien: keine neue robuste Kante, nur ein kleiner echter Effekt (r573, r574)
+- r573: 127 TA-Lib-Signale (inkl. 61 Kerzenmuster) x 2 Zeitebenen x 2 Ziele = 508 Varianten: 0 bestehen "mit"; 4 "gegen" (Oszillator-Fortsetzung) halten die
+  vorab festgelegte Nachbarschaftspruefung nicht (24 % statt 50 %). r574: 101 Regel-Strategien: 12 "mit" vs. 3 "gegen" bestehen - die 12 sind eine Familie
+  (Intraday-Momentum am Vormittag). Familien-Pruefung 560 Nachbarn: 27 %, Median 0,99 -> nicht robust; S&P-Aussertest der besten Teilfamilie: 43 %, Median 1,04-1,08.
+- Was echt ist: "Tagesrichtung bis 10:00-11:30 folgen" ist auf Nasdaq UND S&P brutto positiv (Gegenrichtung 0,86-0,89), auch auf der Short-Seite (kein reiner Drift).
+  Netto bleibt aber nur PF ~1,05 - nach Schlupf-Streuung nicht handelbar und deutlich schwaecher als der Malaysian-SnR-Tagesdurchbruch.
+  → **Lektion 162: Wenn in einer grossen Suche eine ganze Familie oben steht, ist das ein Hinweis auf einen echten Effekt - aber die Einzel-Bestwerte (PF 1,2-1,3)
+  ueberschaetzen ihn. Die ehrliche Groesse ist der Familien-Median (hier ~1,05), und erst ein fremder Markt zeigt, ob er traegt.**

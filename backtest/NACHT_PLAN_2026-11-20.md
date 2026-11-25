@@ -408,3 +408,14 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   CMO14 +-50 15:55 1,12/1,44/1,12; ULTOSC 30/70 2R 1,16/1,35/1,13 + 15:55 1,14/1,66/1,12; BOP-SMA14 +-0,3 15:55 1,27/1,23/1,16. Median-PF 0,93-0,97.
 - r573b vorab festgelegte Nachbarschafts-Pruefung dieser Familie (8 Oszillatoren x 3 Schwellen x 10/15/30m x 2 Ziele = 144): nur 24 % >= 1,05 in allen drei
   Zeitraeumen, 15 % >= 1,10, Median schwaechster Zeitraum 0,98 -> VORAB-URTEIL: NICHT robust (Einzeltreffer = Auswahl aus 508). Umkehr-Regel: 0 %.
+- r574 (Nutzer: "100 weitere Strategien"): 101 regelbasierte Strategien (Eroeffnungsimpuls, Gap-Fade/-Fortsetzung, Uhrzeit-Momentum, Mittagsumkehr, Nachtspanne,
+  Inside Day/NR4/NR7, Vortagesschluss-Magnet, Initial Balance, Wochentag, Monatswechsel, Volatilitaetsphase, ORB-Fehlausbruch, Nachmittags-Trendtag, Pivot/Camarilla,
+  runde Zahlen, Gap-Schluss; Kerzen-Regeln 5m/15m: Serien, Expansionskerze, Schluss am Extrem + Volumen, VWAP-Rueckkehr, Ruecksetzer im 60m-Trend, Donchian mit
+  60m-Trend, Turtle Soup, enge Kerze nach Expansion) x 2 Ziele = 202 Varianten, 16-Jahre-Protokoll. "mit" 12 bestanden, "gegen" 3 (Zufall). Die 12 sind fast alle
+  EINE Familie: Intraday-Momentum (Eroeffnungsimpuls 30m, Gap + 15m-Bestaetigung, Momentum 10:00/10:30/13:00) + 1x "Montag long". Median-PF 0,97-1,00.
+- r574b vorab festgelegte Familien-Pruefung (560 Nachbarn: 14 Uhrzeiten x 5 Schwellen x 2 Stops x 2 Ziele x 2 Referenzen): 27 % >= 1,05 in allen drei Zeitraeumen,
+  Median schwaechster Zeitraum 0,99 -> NICHT robust. Mehr als Drift: Short-Seite allein Median 1,03/1,20/1,00. Am besten Vormittag 10:00-11:30 mit Stop 0,25 ATR
+  (nachtraeglich: 60 % >= 1,05). Hauptbeitrag aus MNQ 2019-22 (Median 1,27), sonst 1,03-1,05. Jahre (10:30, k 0,2): 12/17 positiv.
+- r574c S&P-500-Aussertest der Vormittags-Teilfamilie (HistData-CFD 2010-26, voruebergehend geladen und wieder geloescht, MES-Kosten 1 Pkt kursproportional):
+  43 % >= 1,05 in beiden Zeitraeumen, Median 1,08/1,06 (gegen 0,89/0,88) -> VORAB-URTEIL knapp NICHT bestaetigt. Ein echter, aber kleiner Effekt
+  (brutto klar, netto PF ~1,05) - zu schwach zum Handeln.
