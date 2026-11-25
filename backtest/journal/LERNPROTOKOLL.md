@@ -1281,3 +1281,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   nahe Zufall). Vier vorab festgelegte Strategien: Testblock positiv (PF 1,12-1,61), Block 0 aber negativ (0,80-0,95) -> nicht bestaetigt.
   → **Lektion 167: Bei nur 3 Datenbloecken entscheidet ein schlechter Block. Ein "funktioniert in 2 von 3" ist eine Hypothese, kein Ergebnis; den Testblock darf man
   danach nicht zum Nachjustieren nutzen. Neue, unberuehrte Daten sind der einzige faire Richter.**
+
+---
+## Lektion 168 (25.11.2026) – Frische Tick-Daten widerlegen die eigenen Orderflow-Strategien; Parallel-Downloads kosten Konten (r584)
+- T1 Grossauftrags-Fluss und T3 Absorption (aus 2 Bloecken entwickelt, im 3. Block positiv) auf 314 neuen, nie gesehenen Tick-Tagen: PF 1,00/0,77 bzw. 1,20/0,92.
+  Der Test-Block-Erfolg in r583 war Glueck/Phase. Die FVG-Kante mit 4h-MSNR-Ziel bleibt auf Ticks positiv (1,37/1,12), ist aber kein echter Aussertest.
+- Drittes Databento-Konto gesperrt, wieder direkt nach 4 parallelen Downloads; eigener Waechter-Fehlalarm ("403" in einer Trade-Zahl) fuehrte zu einer halb
+  geschriebenen Datei, die beim Neustart als "vorhanden" galt.
+  → **Lektion 168: (1) Nur frische, unberuehrte Daten entscheiden - und sie entscheiden oft dagegen. (2) Dateien immer atomar schreiben (tmp + umbenennen),
+  Fehlerfilter mit Fortschrittszeilen testen, und bei Datenanbietern nie parallel laden - drei gesperrte Konten sind der Beweis.**

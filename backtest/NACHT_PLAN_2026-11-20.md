@@ -485,3 +485,15 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   T1 Grossauftrags-Fluss PF 0,95 / 1,62 / TEST 1,61 (N 67); T2 Momentum 60 0,91 / 1,74 / 1,16; T3 Absorption 0,93 / 1,45 / 1,14; T4 Mischung 0,80 / 1,82 / 1,12.
   -> VORAB-URTEIL: alle NICHT bestaetigt (Block 0 = Nov 2024-Maerz 2025 verliert ueberall); 2 von 3 Bloecken positiv -> moeglicher Regime-Effekt.
   Block 2 ist jetzt verbraucht. Echte Bestaetigung nur mit NEUEN Tick-Tagen: die bezahlten, noch nicht geladenen ~380 Tage (2025-03..10, 2026-02..09) nach Databento-Entsperrung.
+
+## Neue Tick-Tage + Bestaetigungstest r584 (25.11.)
+- Nutzer gab neuen Databento-Schluessel (im Chat -> rotieren!) und "lade mit 4", "hol dir ohne mich zu fragen was dir fehlt": Konto 3, 380 Tage neu bestellt (395,45 $:
+  J1 GLBX-20261125-QDC8UP37RP 2025-03-14..10-22, J2 GLBX-20261125-P4B7HQT9GS 2026-02-11..09-20, J3 GLBX-20261125-LXUPWV5HPU 2026-11-24), 4 Instanzen + Waechter + Committer.
+  Eigene Fehler: (1) Waechter-Muster "403" traf "28,403 Trades" -> Fehlalarm, alle gestoppt, neu gestartet; dabei (2) 2026-09-17 halb geschrieben und beim Neustart
+  uebersprungen -> beschaedigt. Behoben: Waechter ignoriert Fortschrittszeilen (getestet), db_ticks schreibt atomar (tmp + rename), bricht bei 401/403 sofort ab.
+  Danach Konto 3 GESPERRT ("locked for security reasons", ~17:10, kurz nach Ende der 4 parallelen Downloads) -> 3. gesperrtes Konto, jedes Mal nach Parallel-Downloads.
+  Stand: 625 von 626 Tick-Tagen (2024-11-24..2026-11-24, ohne 2026-09-17) im Datenrepo; Nutzer: "die Tage reichen".
+- r584 (vorab festgelegt, Commit vor Datenankunft): T1 Grossauftrags-Fluss (echter Aussertest) PF N1 1,00 / N2 0,77; T3 Absorption (echter Aussertest) 1,20 / 0,92;
+  T2 Momentum 0,96 / 0,78; T4 Mischung 1,02 / 0,91 -> ALLE NICHT bestaetigt. Die eigenen Tick-Indikatoren tragen auf frischen Daten nicht.
+  FVG-Familie auf Ticks (nur Praezisionspruefung, Zeitraeume steckten in der Minuten-Auswahl): A0 10m 2R 1,14 / 1,22; A1 10m Ziel MSNR-4h 1,37 / 1,12 (vorab-gemaess
+  "bestaetigt"); A1 10m MSNR-Tag 1,04 / 1,00; A1 30m MSNR-Tag 0,95 / 1,46. Achtung: in R gemessen (Konto mit festem Risiko) waren A0/A1-4h ueber 16 J. nur PF 0,98 / 1,02 (r581).

@@ -34,6 +34,7 @@ if __name__ == "__main__":
     while True:
         try: st = [j for j in c.batch.list_jobs(states=["queued", "processing", "done", "expired"], since="2026-11-24") if j["id"] == job]
         except Exception as e:                                            # Server-Aussetzer (z. B. 504) -> spaeter erneut fragen statt abzustuerzen
+            if any(x in str(e) for x in ("401", "403", "auth_", "locked")): raise SystemExit(f"ABBRUCH Anmeldung/Sperre: {str(e)[:120]}")   # nie weiter anklopfen
             print(time.strftime("%H:%M:%S"), "Statusabfrage-Fehler", str(e)[:120], flush=True); time.sleep(120); continue
         zustand = st[0]["state"] if st else "?"
         if zustand == "done": break
@@ -65,6 +66,7 @@ if __name__ == "__main__":
             try:
                 pfade = c.batch.download(job_id=job, output_dir=roh, filename_to_download=name); break
             except Exception as e:
+                if any(x in str(e) for x in ("401", "403", "auth_", "locked")): raise SystemExit(f"ABBRUCH Anmeldung/Sperre: {str(e)[:120]}")
                 print("Download-Fehler", name, str(e)[:150], flush=True); time.sleep(10 * (v + 1))
         f = [p for p in glob.glob(f"{roh}/**/{name}", recursive=True)][0]
         df = db.DBNStore.from_file(f).to_df(price_type="fixed", map_symbols=False).reset_index()
@@ -76,7 +78,7 @@ if __name__ == "__main__":
                   and np.array_equal(back["size"].to_numpy(), df["size"].to_numpy()) and np.array_equal(back.inst.to_numpy(), df.instrument_id.to_numpy())
                   and np.array_equal(back.side.to_numpy(), np.where(np.isin(df.side.to_numpy(), ["A", "B"]), df.side.to_numpy(), "N")))
             if not ok: raise SystemExit(f"PRUEFUNG FEHLGESCHLAGEN {tag}")
-            pq.write_table(tab, ziel, compression="zstd", compression_level=19)
+            tmp = ziel + ".tmp"; pq.write_table(tab, tmp, compression="zstd", compression_level=19); os.replace(tmp, ziel)   # atomar: kein halber Tag bei Abbruch
             zeilen += len(df)
         os.remove(f); n_tag += 1
         print(tag, f"{len(df):,} Trades -> {os.path.getsize(ziel) / 1e6 if os.path.exists(ziel) else 0:.1f} MB (geprueft)", flush=True)
