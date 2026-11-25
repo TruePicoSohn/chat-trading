@@ -1,0 +1,11 @@
+{
+  "erstellt": "2026-11-25, VOR jedem Blick auf Tick-Jahr 2 (ab 2025-11-23 23:00 UTC) und auf die 16 Jahre Minutendaten",
+  "regel": "Volumen-Bruch: 09:45-15:30 ET, je Level (OR15 09:30-09:45 Hoch/Tief, Overnight-Hoch/-Tief der CME-Sitzung bis 09:30, Vortages-RTH-Hoch/-Tief) nur der erste Bruch, Level bei 09:45 noch nicht ueberschritten; Volumen-Faktor = Volumen im Messfenster / mittleres Volumen gleicher Laenge in den 30 Min davor; Faktor >= Schwelle -> Einstieg in Bruchrichtung am Ende des Messfensters; Zeitausstieg nach Haltedauer (spaetestens 15:55); Schutzstop k x ATR14 (Vortag) vom Einstieg; eine Position gleichzeitig, max. 3 Trades/Tag; strenge Kosten",
+  "haupt": {"schwelle_quantil_entwicklung": 0.6667, "stop_atr": 0.25, "halte_min": 60},
+  "schwelle_tick_30s_entwicklung": 2.811,
+  "minuten_fassung": "Messfenster = Bruch-Minute, Einstieg Eroeffnung der naechsten Minute; Schwellen = Quantile des Volumen-Faktors der Minuten-Fassung im Entwicklungsjahr (MNQ-Minutendaten 2024-11-24..2025-11-23)",
+  "nachbarn": {"schwelle_quantil_entwicklung": [0.5, 0.6667, 0.8], "stop_atr": [0.15, 0.25, 0.4], "halte_min": [30, 60, 90]},
+  "urteil_tick_jahr2": "BESTAETIGT, wenn Hauptvariante PF (streng, Tick-Ausfuehrung) >= 1,10 bei N >= 100",
+  "urteil_16_jahre": "ROBUST, wenn Hauptvariante PF (streng) >= 1,10 in NQ 2010-18, MNQ 2019-22 und MNQ 2023-26 (je N >= 100) UND >= 50 % der 27 Nachbarn PF >= 1,05 in allen drei Zeitraeumen UND Median des schwaechsten Zeitraums >= 1,05",
+  "hinweise": "Entwicklungsjahr liegt in MNQ 2023-26 (dieser Zeitraum ist nicht unabhaengig). Stop/Haltedauer als beste von 12 im Entwicklungsjahr gewaehlt (Auswahl-Verzerrung, deshalb Nachbarschaft). Ausbruch/Momentum ist auf Nasdaq seit r587 (V3) bekannt - neu ist der Volumen-Filter."
+}

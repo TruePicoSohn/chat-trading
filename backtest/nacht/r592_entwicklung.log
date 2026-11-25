@@ -1,0 +1,17 @@
+Entwicklungsjahr: 707 erste Level-Brueche, Volumen-Faktor-Schwelle (oberes Drittel) = 2.811
+                                              N    PF  Pkt/Trade  Treffer %  PF long  PF short  PF in R  Stop-Anteil %
+Stop 0 ATR / 30 Min                       186.0  1.35       7.54       51.0     2.00      1.13      NaN            0.0
+Stop 0 ATR / 60 Min                       176.0  1.51      14.28       54.0     1.98      1.33      NaN            0.0
+Stop 0 ATR / 90 Min                       170.0  1.20       6.85       51.0     1.36      1.12      NaN            0.0
+Stop 0.1 ATR / 30 Min                     188.0  1.13       2.72       39.0     0.91      1.26     1.17           47.0
+Stop 0.1 ATR / 60 Min                     186.0  1.23       5.52       35.0     0.78      1.53     1.28           59.0
+Stop 0.1 ATR / 90 Min                     184.0  1.24       6.12       34.0     0.83      1.52     1.30           64.0
+Stop 0.15 ATR / 30 Min                    188.0  1.27       5.74       47.0     1.27      1.26     1.25           29.0
+Stop 0.15 ATR / 60 Min                    184.0  1.35       9.16       45.0     1.30      1.37     1.31           41.0
+Stop 0.15 ATR / 90 Min                    181.0  1.30       8.79       44.0     1.24      1.33     1.28           49.0
+Stop 0.25 ATR / 30 Min                    187.0  1.33       6.98       50.0     1.61      1.20     1.28           10.0
+Stop 0.25 ATR / 60 Min                    181.0  1.48      13.04       52.0     1.70      1.37     1.43           19.0
+Stop 0.25 ATR / 90 Min                    178.0  1.38      11.55       51.0     1.63      1.28     1.35           22.0
+OHNE Volumen-Filter, Stop 0,15 / 60       468.0  1.15       4.51       44.0     1.31      1.03     1.18           43.0
+NUR wenig Volumen (Gegenprobe) 0,15 / 60  206.0  1.04       1.26       40.0     1.17      0.89     1.08           45.0
+Laufzeit 56s
