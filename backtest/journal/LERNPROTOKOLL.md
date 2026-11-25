@@ -1266,3 +1266,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Orderflow an der FVG (Delta, Grossauftraege) trennt gute und schlechte Trades nicht - auch nicht mit fairen Drittel-Gruppen und Pruefung ausserhalb.
   → **Lektion 165: Ein Filter braucht ausgeglichene Gruppen (Quantile statt Bauchschwellen) und eine Pruefung ausserhalb der Grenzbildung. Feste Schwellen,
   die 95 % der Faelle in eine Gruppe werfen, erzeugen PF-Fantasiewerte aus 5-20 Trades.**
+
+---
+## Lektion 166 (25.11.2026) – Fuer Prop-Konten in R messen, nicht in Punkten (r581)
+- Mit festem Dollar-Risiko je Trade bekommt ein Trade mit 8-Punkte-Stop doppelt so viele Kontrakte wie einer mit 16 Punkten - die festen Kosten (1,74 Pkt je Kontrakt)
+  fressen bei kleinen Stops einen viel groesseren Anteil des R. FVG-Kante 10m: PF in Punkten 1,14-1,30, in R nur 1,10; FVG 2R: Punkte 1,07, R 0,98.
+- MFFU Builder 50K mit der besten Mischung (FVG-Kante + MSNR-Durchbruch): ~+2.500 $/Jahr Median, Auszahlung in 17-20 % der Monate, 2.000 $ nur in 3-4 % der Monate.
+  → **Lektion 166: Die Bewertung muss zur spaeteren Positionsgroesse passen. Wer mit festem Risiko handelt, muss den PF der R-Vielfachen nach Kosten pruefen;
+  ein Punkte-PF ueber 1,1 kann in R bei 1,0 liegen.**

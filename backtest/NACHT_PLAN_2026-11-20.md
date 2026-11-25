@@ -466,3 +466,10 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   A1 10m MSNR-4h 1,32 (alle Bloecke > 1,29), 10m MSNR-Tag 1,22, 15m MSNR-Tag 0,95; VP-Level meist < 1. Gegenrichtung 0,41-0,91.
 - r580/r580b Orderflow-Filter (Delta der Verdraengungskerze, Delta vor dem Fill, Grossauftraege): feste Schwellen -> Gruppen zu ungleich; Drittel mit Grenzen aus
   Block 0, geprueft in Block 1/2: KEIN Filter hilft (oben > unten nur 1-2/5 Basen). Der Ruecksetzer in die FVG kommt fast immer mit aggressiver Gegenseite.
+- r581 MFFU Builder 50K mit FVG-Familie (Nutzer gab OHLCV frei; 16 J., Start jeden Monat, 12 Monate, konto() aus r575):
+  in R gemessen (feste $-Risiko-Groesse!): F1 10m FVG-Kante Ziel MSNR-Tag 42 Trades/Monat, +0,084 R, PF 1,10, Sharpe/Jahr 0,70; F2 MSNR-4h PF 1,02; F3 FVG 2R PF 0,98 (!);
+  F4 30m MSNR-Tag PF 1,12; K1 F1 + MSNR-Durchbruch Sharpe 0,79; K2 F1 + F4 Sharpe 0,90.
+  Bestes Konto: K1 bei 250-400 $ Risiko: Netto/Jahr Median +2.500..2.600 $ (25 % -142..+391 / 75 % +4.350..4.690), Monate mit Auszahlung 17-20 %, Monate >= 2.000 $ 3-4 %,
+  14-20 Evals/Jahr; F1 allein 400 $: +2.351 $/Jahr Median. 12 x 2.000 $ in keinem Jahr. -> Ziel 2.000 $/Monat weiter unerreichbar (verlangt Sharpe ~6).
+- Mess-Falle: PF in PUNKTEN (r578: 1,14-1,30) ueberschaetzt die Kante fuer ein Konto mit festem $-Risiko je Trade: kleine Stops bekommen mehr Kontrakte, die festen
+  Kosten (1,74 Pkt) wiegen dort mehr -> in R nur PF 1,10 (F1) bzw. 0,98 (F3, in Punkten 1,07).
