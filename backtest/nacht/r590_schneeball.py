@@ -8,12 +8,25 @@ import numpy as np, pandas as pd
 src = open("nacht/r589_kombination.py").read().rsplit('    zeilen = []; kombis = []', 1)[0]
 exec(src.replace('if __name__ == "__main__":', 'if True:').replace('print("EINZELN', 'pass #').replace('print("\\nKORRELATION', 'pass #'))
 # konto() mit Auszahlungsliste und einmaliger Gebuehr (Quelle r575, nur Gebuehren-Takt und Rueckgabe geaendert)
-ksrc = open("nacht/r575_mffu_2k.py").read(); ksrc = ksrc[ksrc.index("def konto("):ksrc.index('if __name__ == "__main__":')]
-ksrc = ksrc.replace("def konto(kal, tr, i0, i1, risiko, preis=107.0):", "def konto2(kal, tr, i0, i1, risiko, preis=70.0):")
-ksrc = ksrc.replace("naechste_gebuehr = kal[i0] + 30", "naechste_gebuehr = kal[i0] + 10**9").replace("naechste_gebuehr = t + 30", "naechste_gebuehr = t + 10**9")
-ksrc = ksrc.replace("    mon = {}; ph = \"eval\"", "    ausz = []; mon = {}; ph = \"eval\"").replace("b = min(bal - 2100.0, 2000.0); bal -= b; buche(t, a=0.8 * b)", "b = min(bal - 2100.0, 2000.0); bal -= b; buche(t, a=0.8 * b); ausz.append((t, 0.8 * b))")
-ksrc = ksrc.replace("    return mon, evals, anz, erste", "    return mon, evals, anz, erste, ausz")
+ksrc = open("nacht/r575_mffu_2k.py").read(); i_def = ksrc.index("def konto("); ksrc = ksrc[i_def:ksrc.index('if __name__ == "__main__":', i_def)]   # Guard NACH der Definition (Zeile 15 enthaelt den Text auch)
+def ersetze(a, b):
+    global ksrc
+    assert ksrc.count(a) == 1, f"Ersetzung nicht eindeutig/fehlt: {a!r} ({ksrc.count(a)}x)"; ksrc = ksrc.replace(a, b)
+ersetze("def konto(kal, tr, i0, i1, risiko, preis=107.0):", "def konto2(kal, tr, i0, i1, risiko, preis=70.0):")
+ersetze("naechste_gebuehr = kal[i0] + 30", "naechste_gebuehr = kal[i0] + 10**9"); ersetze("naechste_gebuehr = t + 30", "naechste_gebuehr = t + 10**9")
+ersetze("    mon = {}; ph = \"eval\"", "    ausz = []; mon = {}; ph = \"eval\"")
+ersetze("b = min(bal - 2100.0, 2000.0); bal -= b; buche(t, a=0.8 * b)", "b = min(bal - 2100.0, 2000.0); bal -= b; buche(t, a=0.8 * b); ausz.append((t, 0.8 * b))")
+ersetze("    return mon, evals, anz, erste", "    return mon, evals, anz, erste, ausz")
 exec(ksrc)
+# Selbsttest: konto2 = konto (r575) bis auf die Gebuehren; Auszahlungsliste = Monatssummen
+_tr = {}
+for nm in ["V3 Noise-Area", "MSNR-Durchbruch"]:
+    for t, p in zip(ST[nm].tag, ST[nm].pkt): _tr.setdefault(int(t), []).append((p * 3, 1.0))
+_i0 = int(np.searchsorted(kal, (pd.Timestamp("2015-03-02") - EPOCHE).days)); _i1 = _i0 + 500
+_m1, _e1, _a1, _ = konto(kal, _tr, _i0, _i1, 2.0); _m2, _e2, _a2, _, _au = konto2(kal, _tr, _i0, _i1, 2.0, 70.0)
+assert (_e1, _a1) == (_e2, _a2) and all(abs(_m1[k][0] - _m2[k][0]) < 1e-9 for k in _m1), "konto2 weicht bei Auszahlungen von konto ab"
+assert abs(sum(b for _, b in _au) - sum(v[0] for v in _m2.values())) < 1e-6 and abs(sum(v[1] for v in _m2.values()) - 70.0 * _e2) < 1e-6
+print(f"Selbsttest konto2 OK (Evals {_e2}, Auszahlungen {_a2}, Gebuehr = 70 $ x Evals)", flush=True)
 k = 3; tr = {}
 for nm in ["V3 Noise-Area", "VB 85", "MSNR-Durchbruch", "FVG 10m MSNR-4h"]:
     for t, p in zip(ST[nm].tag, ST[nm].pkt): tr.setdefault(int(t), []).append((p * k, 1.0))
@@ -52,4 +65,6 @@ for modus, K, anteil in (("sofort 10 Konten", 10, 0.0), ("Schneeball bis 10", 10
                    "schlechteste 5 %": round(D_.netto.quantile(0.05)), "Verlust-Faelle %": round(100 * (D_.netto < 0).mean()), "Konten am Ende (Median)": D_.konten.median(),
                    "Monate >= 2.000 $ %": round(100 * D_.m2000.mean()), "Monate mit Auszahlung %": round(100 * D_.mpos.mean()), "Gebuehren Median $": round(D_.gebuehr.median()),
                    "Auszahlung Jahr 2 Median $": round(D_.jahr2.median())})
+    if modus == "sofort 10 Konten": NET10 = D_.netto.to_numpy()
+    if modus == "1 Konto": assert np.allclose(NET10, 10 * D_.netto.to_numpy()), "10 gleiche Konten != 10 x 1 Konto"; print("Selbsttest: sofort 10 Konten = genau 10 x 1 Konto (je Start) OK")
 R = pd.DataFrame(zeilen); R.to_csv("nacht/r590_schneeball.csv", index=False); pd.set_option("display.width", 260); print(R.to_string(index=False))
