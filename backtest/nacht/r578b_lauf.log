@@ -1,0 +1,43 @@
+  Puffer 0.0 / Gueltig 6 fertig (36s)
+  Puffer 0.0 / Gueltig 12 fertig (56s)
+  Puffer 0.0 / Gueltig 24 fertig (74s)
+  Puffer 0.1 / Gueltig 6 fertig (92s)
+  Puffer 0.1 / Gueltig 12 fertig (108s)
+  Puffer 0.1 / Gueltig 24 fertig (125s)
+  Puffer 0.25 / Gueltig 6 fertig (143s)
+  Puffer 0.25 / Gueltig 12 fertig (160s)
+  Puffer 0.25 / Gueltig 24 fertig (179s)
+
+180 Varianten | alle 3 >= 1,05: 49 % | >= 1,10: 30 % | Median schwaechster 1.05 | Median je Zeitraum {'PF NQ 2010-18': 1.1, 'PF MNQ 2019-22': 1.19, 'PF MNQ 2023-26': 1.09}
+VORAB-URTEIL Familie A1 (FVG-Kante, Ziel naechstes Level): NICHT robust
+Median LONG: {'PF long NQ 2010-18': 1.21, 'PF long MNQ 2019-22': 1.15, 'PF long MNQ 2023-26': 1.02} | Median SHORT: {'PF short NQ 2010-18': 1.04, 'PF short MNQ 2019-22': 1.21, 'PF short MNQ 2023-26': 1.14}
+  je tf:
+    PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+tf                                                                    
+5            1.01            1.07            1.06   1.00          0.38
+10           1.09            1.19            1.09   1.05          0.51
+15           1.13            1.18            1.02   1.01          0.31
+30           1.17            1.37            1.13   1.08          0.78
+  je Satz:
+          PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+Satz                                                                        
+MSNR-4h            1.07            1.21            1.11   1.06          0.53
+MSNR-Tag           1.12            1.27            1.14   1.10          0.75
+VP-Monat           1.19            1.22            1.09   1.09          0.64
+VP-Tag             1.05            1.03            1.00   1.00          0.22
+VP-Woche           1.06            1.19            1.04   1.00          0.33
+  je Puffer:
+        PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+Puffer                                                                    
+0.00             1.01            1.14            1.06   0.99          0.27
+0.10             1.12            1.19            1.08   1.06          0.53
+0.25             1.18            1.24            1.09   1.09          0.68
+  je Gueltig:
+         PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+Gueltig                                                                    
+6                 1.03            1.14            1.02   0.99          0.22
+12                1.11            1.19            1.11   1.06          0.55
+24                1.16            1.26            1.13   1.09          0.72
+
+Vertreter 10m MSNR-Tag Puffer 0,1 / 12 Kerzen: 15/17 Jahre PF > 1 | 2010:0.96 2011:1.15 2012:1.35 2013:0.98 2014:1.41 2015:1.16 2016:1.34 2017:1.04 2018:1.22 2019:1.09 2020:1.22 2021:1.14 2022:1.49 2023:1.04 2024:1.07 2025:1.18 2026:1.21
+Laufzeit 179s
