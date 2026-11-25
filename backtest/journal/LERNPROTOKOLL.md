@@ -1211,3 +1211,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   gegen Vorgriff, (4) Indikator gegen unabhaengige Rechnung, (5) Zufalls-Einstiege muessen genau die Kosten verlieren.
   → **Lektion 159: Jede neue Backtest-Maschine bekommt vor der ersten Auswertung ein Testprogramm mit diesen 5 Pruefungen. Kontrollen (Gegenrichtung) muessen
   exakt dieselbe Ausfuehrungslogik haben wie die Strategie - sonst misst man die Asymmetrie der Maschine, nicht die Kante.**
+
+---
+## Lektion 160 (25.11.2026) – Ueber 16 Jahre geprueft: Was 2019-26 glaenzt, ist oft ein Regime-Effekt (r565, r567)
+- Vorab festgelegte Aussertests auf NQ 2010-2018: Breaker (2019-26 PF 1,2) -> 1,04-1,07; ORB30 (1,15) -> 0,90-0,94; 80-%-Regel (1,23-1,37) -> 1,03-1,07.
+  Einziger Ueberlebender: Malaysian-SnR-Tageslevel-DURCHBRUCH (1,13-1,27, 8/9 Jahre bei kursproportionalen Kosten).
+- Zwei Mess-Fallen: (1) feste Punktkosten benachteiligen Jahre mit niedrigem Kurs -> Kosten/R-Grenzen kursproportional; (2) rueckwaerts angepasste Futures-Kurse
+  sind fuer Prozent-Rechnungen (Klassenbreite, Kostenfaktor) falsch -> dafuer immer den Rohkurs nehmen; fuer Punkt-Differenzen ist die Anpassung richtig.
+  → **Lektion 160: Ein Kandidat zaehlt erst, wenn er auch 2010-2018 (andere Marktphase, vor MNQ) mit kursproportionalen Kosten traegt. Die meisten MNQ-Kanten
+  der letzten Jahre tun das nicht.**

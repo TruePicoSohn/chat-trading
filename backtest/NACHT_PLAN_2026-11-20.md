@@ -382,3 +382,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Tick PF 1,30-1,96 (N 15, Stop-Order-Schlupf kostet etwas). Auf echtem MNQ ist das Minutenmodell genau (anders als beim CFD-Ersatz).
 - 25.11. 13:19: neuer Schluessel = ANDERES Databento-Konto (bezahlter Auftrag dort unsichtbar). Nutzer bestaetigt Neukauf der Luecken: 2025-02-01..2025-11-23 (225,35 $,
   Job GLBX-20261125-R3DCXA88L5) + 2026-01-14..2026-10-15 (291,15 $, Job GLBX-20261125-WLTF5HXBEV) = 516,50 $. 4 parallele Instanzen (Nutzerwunsch, Risiko erneute Sperre benannt).
+- r567 Volumen (Nutzer: "POC, VAL, VAH ... volumen"), gepruefte Maschine, echter MNQ 2019-26 + vorab festgelegter NQ-Aussertest 2010-18 (kursproportionale Kosten):
+  80-%-Regel (1 x 30-Min-Schluss in VA) MNQ PF 1,23/1,37 (gegen 0,78) -> NQ 2010-18 1,03-1,07 (4-6/9 J.) NICHT bestanden; ORB30 MNQ 1,13-1,17 -> NQ 0,90-0,94 nein.
+  VA-Abpraller 0,77-0,92, VA-Ausbruch 0,90-0,95, nackter POC 0,93, Volumen-Klimax 0,86-0,91, RVOL-Filter verschlechtert ORB. -> bestaetigt Lektion 19 ueber 16 Jahre.
+  Eigene Fehler in r567 vor/waehrend des Laufs behoben: gleichzeitige Limits (Reihenfolge), gestriger POC fehlte, Nacht-Volumen in Klimax-Statistik,
+  Kandidaten-Zuordnung None/NaN, und WICHTIG: Klassenbreite + Kostenfaktor aus rueckwaerts angepasstem Kurs (NQ 2010 ~3x zu hoch) -> jetzt Rohkurs.
