@@ -1274,3 +1274,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - MFFU Builder 50K mit der besten Mischung (FVG-Kante + MSNR-Durchbruch): ~+2.500 $/Jahr Median, Auszahlung in 17-20 % der Monate, 2.000 $ nur in 3-4 % der Monate.
   → **Lektion 166: Die Bewertung muss zur spaeteren Positionsgroesse passen. Wer mit festem Risiko handelt, muss den PF der R-Vielfachen nach Kosten pruefen;
   ein Punkte-PF ueber 1,1 kann in R bei 1,0 liegen.**
+
+---
+## Lektion 167 (25.11.2026) – Eigene Tick-Indikatoren: Grossauftrags-Fluss sieht gut aus, haelt aber nicht in allen Bloecken (r582, r583)
+- Auf 245 Tick-Tagen: Orderflow erklaert 2/3 der gleichzeitigen Kursbewegung, sagt die Zukunft aber nur schwach voraus (IC <= 0,08, bei ueberlappenden Horizonten
+  nahe Zufall). Vier vorab festgelegte Strategien: Testblock positiv (PF 1,12-1,61), Block 0 aber negativ (0,80-0,95) -> nicht bestaetigt.
+  → **Lektion 167: Bei nur 3 Datenbloecken entscheidet ein schlechter Block. Ein "funktioniert in 2 von 3" ist eine Hypothese, kein Ergebnis; den Testblock darf man
+  danach nicht zum Nachjustieren nutzen. Neue, unberuehrte Daten sind der einzige faire Richter.**

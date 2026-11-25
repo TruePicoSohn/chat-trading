@@ -473,3 +473,15 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   14-20 Evals/Jahr; F1 allein 400 $: +2.351 $/Jahr Median. 12 x 2.000 $ in keinem Jahr. -> Ziel 2.000 $/Monat weiter unerreichbar (verlangt Sharpe ~6).
 - Mess-Falle: PF in PUNKTEN (r578: 1,14-1,30) ueberschaetzt die Kante fuer ein Konto mit festem $-Risiko je Trade: kleine Stops bekommen mehr Kontrakte, die festen
   Kosten (1,74 Pkt) wiegen dort mehr -> in R nur PF 1,10 (F1) bzw. 0,98 (F3, in Punkten 1,07).
+
+## Eigene MNQ-Tick-Analyse (25.11.; Nutzer: "Tickdaten MNQ-Markt analysieren und selber Sachen, Indikatoren und Strategien entwickeln")
+- r582 Mikro-Minuten aus 245 Tick-Tagen (daten/tick_micro_1m.parquet): 1-Kontrakt-Auftraege, Grossauftraege >= 10, Sweeps, Up/Downticks, VWAP. Entwicklung nur Block 0+1.
+  Marktbild (RTH): ~629.000 Trades und ~1,18 Mio. Kontrakte je Tag, mittlere Auftragsgroesse 1,88; Volumen: 34 % 1-Kontrakt-Auftraege, 7,4 % >= 10, 27 % Sweeps.
+  09:30-10:00 3,5x so viele Trades je Minute wie mittags. Preiswirkung 1,8 Pkt je 100 Netto-Kontrakte/Min; Orderflow erklaert 65 % der Minuten-Kursaenderung (gleichzeitig).
+  Renditen kaum autokorreliert (-0,03..+0,03), Orderflow Lag 1 +0,08..0,10.
+  Vorhersage (IC, 25 eigene Indikatoren x 5 Horizonte): 19/145 "stabil" (= etwa Zufallsniveau bei ueberlappenden Horizonten). Inhaltlich: Grossauftrags-Netto 60 Min
+  -> naechste 15-60 Min gleiche Richtung (IC bis 0,08), OFI 60 und Momentum 60 aehnlich; "Fluss ohne Preis" (Kaufdruck ohne Kursanstieg) -> Gegenrichtung.
+- r583 vier Strategien VORAB (Grenzen nur aus Block 0+1), Block 2 einmal getestet (Tick-Ausfuehrung, 30 Min halten, Kosten):
+  T1 Grossauftrags-Fluss PF 0,95 / 1,62 / TEST 1,61 (N 67); T2 Momentum 60 0,91 / 1,74 / 1,16; T3 Absorption 0,93 / 1,45 / 1,14; T4 Mischung 0,80 / 1,82 / 1,12.
+  -> VORAB-URTEIL: alle NICHT bestaetigt (Block 0 = Nov 2024-Maerz 2025 verliert ueberall); 2 von 3 Bloecken positiv -> moeglicher Regime-Effekt.
+  Block 2 ist jetzt verbraucht. Echte Bestaetigung nur mit NEUEN Tick-Tagen: die bezahlten, noch nicht geladenen ~380 Tage (2025-03..10, 2026-02..09) nach Databento-Entsperrung.
