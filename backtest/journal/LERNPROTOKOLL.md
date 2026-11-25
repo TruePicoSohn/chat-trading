@@ -1337,3 +1337,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Punkte vs. R entscheidet erneut: FVG sieht in Punkten stark aus (PF bis 1,8), in R oft schwach (1,03-1,27, Halbjahre < 1).
   → **Lektion 174: Ein Effekt ist glaubwuerdiger, wenn verschiedene Messungen (Preis, Fluss, Grossauftraege, Footprint) dieselbe Richtung zeigen. Ohne frische
   Daten bleibt der Forward-Test der einzige echte Test.**
+
+## Lektion 175 (25.11.2026) – "In beiden Jahren besser" ist eine schwache Huerde; Tagessperren bergen Zukunftswissen (r602)
+- Unter Zufall verbessert eine wirkungslose Aenderung beide Jahre mit ~25 % Wahrscheinlichkeit -> bei 16 Aenderungen ~4 Zufallstreffer. Deshalb Nachbarn pruefen:
+  B-Ende 11-14 Uhr glatt besser (echt), Tagessperre nur bei 600 $ (zweifelhaft).
+- Eigener Fehler: Tagessperre im Test addierte das Endergebnis eines noch OFFENEN Trades -> zukuenftiges Wissen. Sperren nur mit bis dahin geschlossenen Trades rechnen.
+  → **Lektion 175: Jede Regel, die auf "Tagesstand" reagiert, nur mit dem zu diesem Zeitpunkt bekannten Stand pruefen. Verbesserungen nur uebernehmen, wenn auch die
+  Nachbarwerte helfen.**

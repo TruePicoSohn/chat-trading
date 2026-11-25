@@ -1,0 +1,24 @@
+B-Fenster-Ende (Rest wie Basis):
+  bis 10:30 {'Sharpe J1': np.float64(2.87), 'Sharpe J2': np.float64(1.83), 'Sharpe ges': np.float64(2.25), '$/Monat ges': 1917, 'PF': np.float64(1.48), 'max. Rueckgang $': -9869}
+  bis 11:00 {'Sharpe J1': np.float64(2.61), 'Sharpe J2': np.float64(2.4), 'Sharpe ges': np.float64(2.47), '$/Monat ges': 2158, 'PF': np.float64(1.5), 'max. Rueckgang $': -5488}
+  bis 11:30 {'Sharpe J1': np.float64(2.66), 'Sharpe J2': np.float64(2.33), 'Sharpe ges': np.float64(2.45), '$/Monat ges': 2145, 'PF': np.float64(1.49), 'max. Rueckgang $': -5909}
+  bis 12:00 {'Sharpe J1': np.float64(2.54), 'Sharpe J2': np.float64(2.28), 'Sharpe ges': np.float64(2.37), '$/Monat ges': 2085, 'PF': np.float64(1.47), 'max. Rueckgang $': -5909}
+  bis 12:30 {'Sharpe J1': np.float64(2.73), 'Sharpe J2': np.float64(2.36), 'Sharpe ges': np.float64(2.5), '$/Monat ges': 2229, 'PF': np.float64(1.49), 'max. Rueckgang $': -5697}
+  bis 13:00 {'Sharpe J1': np.float64(2.73), 'Sharpe J2': np.float64(2.34), 'Sharpe ges': np.float64(2.48), '$/Monat ges': 2225, 'PF': np.float64(1.49), 'max. Rueckgang $': -5697}
+  bis 14:00 {'Sharpe J1': np.float64(2.81), 'Sharpe J2': np.float64(2.17), 'Sharpe ges': np.float64(2.42), '$/Monat ges': 2184, 'PF': np.float64(1.46), 'max. Rueckgang $': -6172}
+  bis 15:00 {'Sharpe J1': np.float64(2.46), 'Sharpe J2': np.float64(1.87), 'Sharpe ges': np.float64(2.1), '$/Monat ges': 1931, 'PF': np.float64(1.39), 'max. Rueckgang $': -7082}
+Tageslimit (geschlossene Verluste, Rest wie Basis):
+  Limit  300 $ {'Sharpe J1': np.float64(2.36), 'Sharpe J2': np.float64(1.75), 'Sharpe ges': np.float64(1.99), '$/Monat ges': 1723, 'PF': np.float64(1.39), 'max. Rueckgang $': -8516}
+  Limit  400 $ {'Sharpe J1': np.float64(2.45), 'Sharpe J2': np.float64(1.82), 'Sharpe ges': np.float64(2.07), '$/Monat ges': 1793, 'PF': np.float64(1.41), 'max. Rueckgang $': -8516}
+  Limit  500 $ {'Sharpe J1': np.float64(2.66), 'Sharpe J2': np.float64(1.9), 'Sharpe ges': np.float64(2.21), '$/Monat ges': 1930, 'PF': np.float64(1.43), 'max. Rueckgang $': -8516}
+  Limit  600 $ {'Sharpe J1': np.float64(2.54), 'Sharpe J2': np.float64(2.17), 'Sharpe ges': np.float64(2.31), '$/Monat ges': 2048, 'PF': np.float64(1.44), 'max. Rueckgang $': -7564}
+  Limit  700 $ {'Sharpe J1': np.float64(2.4), 'Sharpe J2': np.float64(2.0), 'Sharpe ges': np.float64(2.15), '$/Monat ges': 1941, 'PF': np.float64(1.4), 'max. Rueckgang $': -7564}
+  Limit  800 $ {'Sharpe J1': np.float64(2.27), 'Sharpe J2': np.float64(2.03), 'Sharpe ges': np.float64(2.11), '$/Monat ges': 1928, 'PF': np.float64(1.39), 'max. Rueckgang $': -6172}
+  Limit  900 $ {'Sharpe J1': np.float64(2.46), 'Sharpe J2': np.float64(1.87), 'Sharpe ges': np.float64(2.1), '$/Monat ges': 1931, 'PF': np.float64(1.39), 'max. Rueckgang $': -7082}
+  Limit    0 $ {'Sharpe J1': np.float64(2.46), 'Sharpe J2': np.float64(1.83), 'Sharpe ges': np.float64(2.07), '$/Monat ges': 1913, 'PF': np.float64(1.38), 'max. Rueckgang $': -7082}
+Kombination je Halbjahr (gleiche Richtung + B bis 12:00 + Limit 600):
+  Basis        PF je Halbjahr: [np.float64(1.54), np.float64(1.41), np.float64(1.56), np.float64(1.15)] | $ je Halbjahr: [13137, 9793, 17457, 6416]
+  Kombination  PF je Halbjahr: [np.float64(1.77), np.float64(1.6), np.float64(1.61), np.float64(1.42)] | $ je Halbjahr: [16952, 14695, 19932, 16676]
+NACH FIX (Tagessperre nur mit geschlossenen Trades):
+  Basis        PF je Halbjahr: [np.float64(1.54), np.float64(1.41), np.float64(1.56), np.float64(1.15)] | $ je Halbjahr: [13137, 9793, 17457, 6416] | Monate positiv 88 % | Median-Monat 1964 $ | schlechtester Monat -4090 $
+  Kombination  PF je Halbjahr: [np.float64(1.68), np.float64(1.56), np.float64(1.61), np.float64(1.39)] | $ je Halbjahr: [15653, 14131, 19932, 15990] | Monate positiv 88 % | Median-Monat 1948 $ | schlechtester Monat -3032 $

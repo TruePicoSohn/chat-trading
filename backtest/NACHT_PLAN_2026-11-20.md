@@ -612,3 +612,13 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r601 (Nutzer: "Fassung 3 hatte PF 3,7 auf 2 Min") - Fassung 3 im 2-Min-Chart = nur B. 2 Jahre Ticks, Pine-Regeln, 3 MNQ: NUR B 2-Min PF 1,39 (Halbjahre 1,63/1,14/1,46/1,34),
   1.203 $/Monat, 71 % Monate positiv, Rueckgang -6.679 $; NUR B 1-Min 1,41 / 1.273 $; NUR A 1,44 / 1.210 $ (Rueckgang -11.214 $); A+B 1-Min 1,39 / 1.950 $ / 88 % positiv /
   -7.082 $; A+B 2-Min 1,37 / 1.882 $. Fenster 02.-19.11.: nur B 7 Trades PF 2,78 (TV 3,7: Tageslimit mit offenem Verlust) - 3 Wochen sind Zufall.
+
+## Kern-Bot verbessern (25.11.; Nutzer: "versuch es noch besser zu machen") - r602 (nur Ticks), Pine Fassung 5
+- 16 vorab festgelegte Aenderungen einzeln; Urteil: Sharpe in JAHR 1 UND JAHR 2 hoeher. Bestanden: M2 gleiche Richtung erlaubt, M8 B nur bis 12:00, M10 Tagessperre 600 $.
+  Nicht bestanden u. a.: Risiko-Positionsgroesse 600 $ (J2 schlechter), Ziele 3R/ohne, Break-even, A-Schwelle 0,10/0,20, B-Stop 0,2/0,4, Trendfilter, max. 1 Trade/Tag.
+- Nachbarn: B-Ende 11:00-14:00 alle besser als 15:00 in beiden Jahren (robust); Tagessperre: 600 Spitze, 500/700 wenig, 300/800 nichts (unsicher).
+- Eigener Fehler im Testcode gefunden und behoben: Tagessperre zaehlte einen offenen Trade mit seinem SPAETEREN Ergebnis (Zukunftswissen; gleicher Fehler in r600
+  mit_regeln, dort kaum Wirkung). Nach Fix: Kombination Sharpe 2,61 (Basis 2,10), 2.711 $/Monat (1.931), PF 1,54 (1,39), Rueckgang -6.543 $ (-7.082),
+  Halbjahre PF 1,68/1,56/1,61/1,39 (Basis 1,54/1,41/1,56/1,15), schlechtester Monat -3.032 $ (-4.090).
+- Pine Fassung 5: Standard "gleiche Richtung erlaubt" (Broker-Brackets je Einstieg, kein "exit" bei Stop/Ziel), B bis 12:00 (Eingabe), Tagessperre 600 $ nach
+  GESCHLOSSENEN Verlusten (keine Zwangsschliessung) + optionaler Not-Aus inkl. offen (ungetestet, fuer MFFU 950 $).
