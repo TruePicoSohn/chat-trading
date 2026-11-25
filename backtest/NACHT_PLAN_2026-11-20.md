@@ -606,3 +606,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - 2. Korrektur (Nutzer-Screenshot: 0 Trades 05.10.-25.11.2026, ATR/Level aber korrekt): TradingView-Standard margin_long/short = 100 % -> 1 MNQ = ~52.000 $ Gegenwert >
   50.000 $ Startkapital -> jede Order abgelehnt. Jetzt margin_long = margin_short = 5 %. Erwartet (Nachbau, 1 Min): 28 Trades 05.10.-19.11. (nur eine Position),
   PF 1,51, +5.233 $ bei 3 MNQ.
+- TradingView-Export des Nutzers (2-Min-Chart, 02.-19.11.2026, nacht/tv_export/): 7 Trades, alle B; B stimmt mit dem Nachbau r600 ueberein (gleiche Tage, Minuten, Punkte;
+  Tageslimit griff am 02.11. korrekt). A fehlte: Bedingung "Kerze schliesst genau 09:45" trifft im 2-Min-Chart nie -> jetzt "Kerze, in der 09:45 liegt" (ebenso 09:30-Pruefung
+  und 15:55-Ausstieg); im 1-Min-Chart unveraendert.
