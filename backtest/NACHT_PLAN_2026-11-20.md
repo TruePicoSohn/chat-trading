@@ -394,3 +394,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - 25.11. ~13:40: auch das NEUE Databento-Konto gesperrt ("auth_account_locked"), wieder bei 4 parallelen Downloads -> Prozesse gestoppt, Schluesseldatei geloescht.
   Gesichert 245 von 625 Tick-Tagen. Bezahlt, aber noch nicht geladen: Auftrag R3DCXA88L5 (2025) und WLTF5HXBEV (2026) im neuen Konto, XA8CYG8EJE im alten.
   Fehlend: ca. 2025-03-17..2025-10-21 und 2026-02-12..2026-09-18. Lehre: nie mehr als 1 Download gleichzeitig; Schluessel nicht ueber den Chat.
+- r570 Tick-Suche (Nutzer: "PF > 2,5 mit > 2 Trades/Tag"): 197 RTH-Tage echte MNQ-Trades, 6 Orderflow-Familien (Delta-Impuls, Sweep, Absorption, Delta-Divergenz,
+  grosse Prints, VWAP-Abstand) x 45 Einstellungen x 2 Richtungen, Ausfuehrung auf Ticks (Schlupf + 1,24 Pkt). Zufalls-Einstiege brutto -0,08 (Maschine fair).
+  Ergebnis: 0 Kandidaten mit PF >= 2,5; bestes "mit" Such-PF 0,90, bestes "gegen" 1,05 (genau 2 Trades/Tag) -> Test 0,78. Median-PF 0,67.
+  -> bestaetigt Lektion 41/155: im Sekunden-/Minutenbereich ist der Brutto-Vorteil kleiner als die Kosten; viele Trades/Tag = sicherer Verlust.

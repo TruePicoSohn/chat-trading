@@ -1220,3 +1220,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   sind fuer Prozent-Rechnungen (Klassenbreite, Kostenfaktor) falsch -> dafuer immer den Rohkurs nehmen; fuer Punkt-Differenzen ist die Anpassung richtig.
   → **Lektion 160: Ein Kandidat zaehlt erst, wenn er auch 2010-2018 (andere Marktphase, vor MNQ) mit kursproportionalen Kosten traegt. Die meisten MNQ-Kanten
   der letzten Jahre tun das nicht.**
+
+---
+## Lektion 161 (25.11.2026) – PF 2,5 bei > 2 Trades/Tag gibt es auf MNQ-Ticks nicht (r570)
+- 270 Orderflow-Varianten x 2 Richtungen auf 197 Tagen echter MNQ-Trades, Tick-genau ausgefuehrt: kein einziger PF > 1,05 bei >= 2 Trades/Tag; Median 0,67.
+  Zufalls-Einstiege verlieren genau die Kosten (brutto -0,08) - die Maschine ist fair, der Markt gibt im Kurzfristbereich nichts her.
+  → **Lektion 161: Hohe Trefferzahl und hoher PF schliessen sich bei MNQ mit 1,74 Pkt Kosten je Trade aus. Robuste Kanten (z. B. Malaysian-SnR-Tagesdurchbruch,
+  PF 1,2-1,6) handeln selten (~0,3/Tag). Mehr Trades nur durch Buendeln mehrerer unabhaengiger seltener Kanten, nicht durch Hochfrequenz-Signale.**
