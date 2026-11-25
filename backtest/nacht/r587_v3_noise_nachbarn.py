@@ -12,10 +12,11 @@ def v3_var(D, X, jahre, tage_lb=14, mult=1.0, vwap_trail=True, takt=30):
     checks = list(range(570 + takt, 960, takt))
     for tag, ii in tage_index(D):
         rth = ii[(MI[ii] >= 570) & (MI[ii] < 960)]
-        if len(rth) < 300 or MI[rth[0]] != 570: continue
+        if len(rth) == 0 or MI[rth[0]] != 570: continue                                 # wie r585-Fix
         vc = letzter_rth; letzter_rth = C[rth[-1]]; d_open = D["O"][rth[0]]; d_open_r = d_open - D["ADJ"][rth[0]]
         aktiv = (jahre[0] <= J[ii[0]] <= jahre[1]) and D["WT"][ii[0]] < 5 and not feiertag(pd.Timestamp("2000-01-01") + pd.Timedelta(days=tag))
         heute = {}; pos = 0; offen = None; ende = minute_ab(D, tag, 960, ii)
+        if ende is None: ende = int(ii[-1])
         hlc3 = (H[rth] + L[rth] + C[rth]) / 3; cpv = np.cumsum(hlc3 * V[rth]); cv = np.cumsum(V[rth])
         for kidx, mi_end in enumerate(checks):
             jj = np.flatnonzero(MI[rth] == mi_end - 1)

@@ -110,12 +110,12 @@ def vb85(D, X, DB, jahre):
     for tag, ii in tage_index(D):
         if not (jahre[0] <= J[ii[0]] <= jahre[1]) or D["WT"][ii[0]] >= 5: continue
         a0 = ii[MI[ii] >= 60]                                                            # ab 01:00 NY = 00:00 CT
-        if len(a0) < 600 or MI[a0[0]] != 60: continue
+        if len(a0) == 0 or MI[a0[0]] != 60: continue                                    # Fix: keine Mindestminuten-Pruefung (waere Zukunftswissen)
         ts = D["TS"][a0[0]]
         if ts not in DB.index or not np.isfinite(DB.at[ts, "atrS15_v"]) or not np.isfinite(DB.at[ts, "sma50_v"]): continue
         atr = DB.at[ts, "atrS15_v"]; sma = DB.at[ts, "sma50_v"]; noise = O[a0[0]] + 0.70 * atr
         key = MI[a0] // 30; cpv = cv = 0.0; frei_ab = -1; n = 0; ende = minute_ab(D, tag, 930, ii)            # 14:30 CT = 15:30 NY
-        if ende is None: continue
+        if ende is None: ende = int(ii[-1])                                             # Fix: fehlt die Schlusskerze -> letzte vorhandene Minute
         for kk in np.unique(key):
             b = a0[key == kk]; t_end = (kk + 1) * 30
             if t_end > 960: break
@@ -138,7 +138,8 @@ def v1_orb(D, X, jahre, f=1.0):
         if not (jahre[0] <= J[ii[0]] <= jahre[1]) or D["WT"][ii[0]] >= 5: continue
         if feiertag(pd.Timestamp("2000-01-01") + pd.Timedelta(days=tag)): continue
         orb = ii[(MI[ii] >= 570) & (MI[ii] < 575)]; ende = minute_ab(D, tag, 960, ii)
-        if len(orb) < 5 or MI[orb[0]] != 570 or ende is None: continue
+        if len(orb) < 5 or MI[orb[0]] != 570: continue
+        if ende is None: ende = int(ii[-1])                                             # Fix: Einstieg haengt nicht vom Tagesende ab
         sig_c = C[orb[-1]]; orO = O[orb[0]]; up = sig_c > orO; dn = sig_c < orO
         if not (up or dn): continue
         d = 1 if up else -1; stop = L[orb].min() if up else H[orb].max(); risk = abs(sig_c - stop)
@@ -157,7 +158,8 @@ def v2_gao(D, X, jahre):
         if not (jahre[0] <= J[ii[0]] <= jahre[1]) or D["WT"][ii[0]] >= 5 or not np.isfinite(vc): continue
         if feiertag(pd.Timestamp("2000-01-01") + pd.Timedelta(days=tag)): continue
         b30 = ii[MI[ii] == 599]; b_ein = ii[MI[ii] == 929]; ende = minute_ab(D, tag, 960, ii)
-        if len(b30) == 0 or len(b_ein) == 0 or ende is None: continue
+        if len(b30) == 0 or len(b_ein) == 0: continue
+        if ende is None: ende = int(ii[-1])
         r1 = C[b30[0]] - vc
         if r1 == 0: continue
         r = X.handel(int(b_ein[0]) + 1, 1 if r1 > 0 else -1, ende=ende)
@@ -170,10 +172,11 @@ def v3_noise(D, X, jahre, tage_lb=14, mult=1.0):
     MI, C, H, L, V, J, CR = D["MI"], D["C"], D["H"], D["L"], D["V"], D["JAHR"], D["CROH"]; erg = []; hist = []; letzter_rth = np.nan
     for tag, ii in tage_index(D):
         rth = ii[(MI[ii] >= 570) & (MI[ii] < 960)]
-        if len(rth) < 300 or MI[rth[0]] != 570: continue
+        if len(rth) == 0 or MI[rth[0]] != 570: continue                                 # Fix: keine Mindestminuten (Zukunftswissen)
         vc = letzter_rth; letzter_rth = C[rth[-1]]; d_open = D["O"][rth[0]]; d_open_r = d_open - D["ADJ"][rth[0]]
         aktiv = (jahre[0] <= J[ii[0]] <= jahre[1]) and D["WT"][ii[0]] < 5 and not feiertag(pd.Timestamp("2000-01-01") + pd.Timedelta(days=tag))
         heute = {}; pos = 0; offen = None; ende = minute_ab(D, tag, 960, ii)
+        if ende is None: ende = int(ii[-1])
         hlc3 = (H[rth] + L[rth] + C[rth]) / 3; cpv = np.cumsum(hlc3 * V[rth]); cv = np.cumsum(V[rth])
         for kidx, mi_end in enumerate(range(600, 960, 30)):
             jj = np.flatnonzero(MI[rth] == mi_end - 1)

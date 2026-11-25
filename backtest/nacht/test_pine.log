@@ -1,0 +1,9 @@
+Q1 V3 gegen unabhaengige pandas-Umsetzung (MNQ 2024)
+  OK     V3 Trades: Original 193, unabhaengig 193, gemeinsam 193
+Q2/Q3 Abschneide-Test innerhalb des Tages (13:00 NY) + Gegenprobe
+  OK     V3: Einstiege vor dem Schnitt identisch an 10 Tagen (Abweichungen: 0, Einstiege am Schnitttag verglichen: 8)
+  OK     VB 85: identisch (Abweichungen: 0, am Schnitttag: 1)
+  OK     V1 ORB: identisch (Abweichungen: 0, am Schnitttag: 10)
+  OK     Gegenprobe (Einstieg nur, wenn spaeterer Tageskurs passt) erkannt an 3/10 Tagen
+
+ERGEBNIS: 0 Fehler
