@@ -370,3 +370,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r564b echter MNQ: MSNR-Abpraller verliert (0,76-0,92); als Gegenprobe faellt auf: DURCHBRUCH durch fresh Tages-Level (RTH) PF 1,13-1,49, 6-8/8 Jahre -> neue Hypothese.
   Filter (Naehe/Storyline) uneinheitlich -> kein Nutzen.
 - r565 VORAB festgelegt (Commit 4fdd448): Aussertest NQ 2010-2018 fuer Breaker, ORB30, MSNR-Tag-Durchbruch.
+- r565 Aussertest NQ 2010-2018 (VORAB festgelegt, feste 1,74 Pkt Kosten): Breaker PF 0,89-0,92 (1/9 J.), ORB30 0,71-0,76 (0/9), MSNR-Tag-Durchbruch 0,81-1,02 -> alle NICHT bestanden.
+  NQ 2019-26 bestaetigt MNQ (1,13-1,38) -> Daten/Maschine ok.
+- r565b ERGAENZUNG (nicht vorab festgelegt; Grund: feste Punktkosten bei NQ 2.000-7.000 = 3-10x hoehere relative Kosten): Kosten + R-Grenzen kursproportional:
+  MSNR-Tag-Durchbruch PF 1,13-1,27 (8/9 J.; brutto 1,18-1,35) | Breaker 1,04-1,07 (6-7/9; brutto 1,09-1,12) | ORB30 0,94 (brutto 0,98) -> nur MSNR-Durchbruch traegt ueber 16 Jahre.
+- Tick-Kette: Fehler im Abholskript (Datum aus falschem Namensteil -> alle Tage gleicher Zielname, nach Tag 1 Abbruch) -> behoben (Regex), 2 Instanzen (vorwaerts mit Git, rueckwaerts ohne).

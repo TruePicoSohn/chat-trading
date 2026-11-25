@@ -2,7 +2,7 @@
 # Schluessel NUR aus Umgebungsvariable DBK (nie im Repo). Aufruf: DBK=... python3 nacht/db_ticks.py JOB_ID [ZIEL]
 # Ablauf je Tagesdatei: herunterladen -> Trades lesen (Festkomma-Preise) -> packen -> entpacken + mit Original vergleichen -> speichern -> Rohdatei loeschen.
 # Nach jedem Monat: git commit + push im Datenrepo.
-import os, sys, json, time, glob, subprocess, numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq, databento as db
+import os, sys, re, json, time, glob, subprocess, numpy as np, pandas as pd, pyarrow as pa, pyarrow.parquet as pq, databento as db
 TICK_FIX = 250_000_000                       # 0,25 Pkt in Databento-Festkomma (1e-9)
 
 def packe(df):
@@ -28,7 +28,8 @@ def git(*a, cwd):
 
 if __name__ == "__main__":
     job = sys.argv[1]; repo = sys.argv[2] if len(sys.argv) > 2 else "/home/user/btc"
-    roh = "daten/databento/roh"; os.makedirs(roh, exist_ok=True)
+    roh = "daten/databento/roh" + os.environ.get("ROH_SUFFIX", ""); os.makedirs(roh, exist_ok=True)
+    MIT_GIT = os.environ.get("GIT", "1") == "1"                 # zweite Instanz (rueckwaerts, REVERSE=1) ohne Git - die erste committet alles
     c = db.Historical(os.environ["DBK"])
     while True:
         st = [j for j in c.batch.list_jobs(states=["queued", "processing", "done", "expired"], since="2026-11-24") if j["id"] == job]
@@ -37,15 +38,17 @@ if __name__ == "__main__":
         print(time.strftime("%H:%M:%S"), "Auftrag", job, zustand, flush=True); time.sleep(120)
     print("Auftrag fertig:", {k: st[0].get(k) for k in ("cost_usd", "record_count", "billed_size", "package_size")}, flush=True)
     dateien = sorted(f["filename"] for f in c.batch.list_files(job) if f["filename"].endswith(".dbn.zst"))
+    if os.environ.get("REVERSE") == "1": dateien = dateien[::-1]
     print(len(dateien), "Tagesdateien", flush=True)
     monat_alt = None; n_tag = 0; zeilen = 0
     for name in dateien:
-        tag = name.split(".")[-3].split("-")[-1] if "-" in name else name     # z. B. glbx-mdp3-20250102.trades.dbn.zst
-        tag = f"{tag[:4]}-{tag[4:6]}-{tag[6:8]}"
+        m8 = re.search(r"(\d{8})", name)                                       # z. B. glbx-mdp3-20250102.trades.dbn.zst
+        if not m8: raise SystemExit(f"kein Datum im Dateinamen: {name}")       # v1-Fehler: falscher Namensteil -> alle Tage gleicher Zielname
+        tag = f"{m8.group(1)[:4]}-{m8.group(1)[4:6]}-{m8.group(1)[6:8]}"
         ziel = f"{repo}/databento/MNQ_trades/{tag[:4]}/{tag}.parquet"
         if os.path.exists(ziel): continue
         monat = tag[:7]
-        if monat_alt and monat != monat_alt:
+        if MIT_GIT and monat_alt and monat != monat_alt:
             git("add", "databento", cwd=repo); r = git("commit", "-q", "-m", f"MNQ-Ticks (Databento trades) {monat_alt}", cwd=repo)
             for v in range(4):
                 p = git("push", "-q", "origin", "HEAD:main", cwd=repo)
@@ -72,7 +75,7 @@ if __name__ == "__main__":
             zeilen += len(df)
         os.remove(f); n_tag += 1
         print(tag, f"{len(df):,} Trades -> {os.path.getsize(ziel) / 1e6 if os.path.exists(ziel) else 0:.1f} MB (geprueft)", flush=True)
-    if monat_alt:
+    if MIT_GIT and monat_alt:
         git("add", "databento", cwd=repo); git("commit", "-q", "-m", f"MNQ-Ticks (Databento trades) {monat_alt}", cwd=repo)
         p = git("push", "-q", "origin", "HEAD:main", cwd=repo); print("gepusht", monat_alt, p.returncode, flush=True)
     print("FERTIG", n_tag, "Tage,", f"{zeilen:,}", "Trades", flush=True)
