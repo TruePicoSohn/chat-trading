@@ -1,0 +1,125 @@
+//@version=6
+// ═══════════════════════════════════════════════════════════════════════════
+//  VB 85 – Vault Break mit Trendfilter, kleinem Ziel und weitem Stop
+//  Gefunden per Python-Suche auf MNQ 30m (Mai 2019 – Okt 2026):
+//   • Noise-Grenze = Session-Eröffnung 00:00 CT + 0,7 × Ø Tages-ATR (15 Tage)
+//   • LONG, wenn Kerze über Noise-Grenze, über VWAP UND über SMA50 (Tag) schließt
+//   • Einstieg 10:00–14:30 CT, max. 3 Trades/Tag, Zeit-Exit 14:30 CT
+//   • Ziel = 0,04 × Tages-ATR (2026 ≈ 19 Punkte), Stop = 0,5 × Tages-ATR (≈ 235 Punkte)
+//  Python (30m-Kerzen, Stop/Ziel in derselben Kerze = Stop):
+//   bis 2023: 256 Trades · 87,9 % · PF 1,54  |  2024–2026: 181 Trades · 88,4 % · PF 1,54
+//  Dieser Deep Backtest mit Bar Magnifier ist die echte Kontrolle.
+// ═══════════════════════════════════════════════════════════════════════════
+strategy("VB 85 (Noise-Ausbruch + SMA50, Mini-Ziel)", shorttitle = "VB 85", overlay = true,
+     initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
+     pyramiding = 0, process_orders_on_close = false,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, margin_long = 0, margin_short = 0, use_bar_magnifier = true)
+
+G1 = "1 · Signal"
+noisePct = input.float(0.70, "Noise: Anteil der Tages-ATR", step = 0.05, group = G1)
+smaLen   = input.int(50, "Trendfilter: SMA (Tage), 0 = aus", minval = 0, group = G1)
+G2 = "2 · Zeiten (Chicago)"
+winS  = input.int(1000, "Einstieg ab (HHMM)", group = G2)
+exitT = input.int(1430, "Einstieg bis + Zeit-Exit (HHMM)", group = G2)
+maxTr = input.int(3, "Max. Trades pro Tag", minval = 1, group = G2)
+qty   = input.int(1, "Kontrakte", minval = 1, group = G2)
+G3 = "3 · Ziel & Stop (Anteil Tages-ATR)"
+tpA = input.float(0.04, "Ziel", step = 0.01, group = G3)
+slA = input.float(0.50, "Stop", step = 0.05, group = G3)
+
+if barstate.isfirst and not timeframe.isintraday
+    runtime.error("Bitte Intraday-Chart (30 Minuten).")
+
+tz = "America/Chicago"
+hm(int v) => int(v / 100) * 60 + v % 100
+int  tEnd   = hour(time_close, tz) * 60 + minute(time_close, tz)
+int  ctDay  = dayofmonth(time, tz)
+bool newDay = not na(ctDay[1]) and ctDay != ctDay[1] and hour(time, tz) < 12
+
+[dAtr, dSma] = request.security(syminfo.tickerid, "D", [ta.sma(ta.atr(14), 15)[1], ta.sma(close, math.max(smaLen, 1))[1]], lookahead = barmerge.lookahead_on)
+
+var float noiseUp = na
+var float atrDay  = na
+var float cPV = 0.0
+var float cV  = 0.0
+var int   nToday = 0
+if newDay
+    atrDay  := dAtr
+    noiseUp := na(dAtr) ? na : open + noisePct * dAtr
+    cPV := 0.0
+    cV  := 0.0
+    nToday := 0
+cPV += hlc3 * nz(volume)
+cV  += nz(volume)
+float vwap = cV > 0 ? cPV / cV : na
+
+// ──── Auswertung je Jahr ────
+var int   nTP = 0
+var int   nSL = 0
+var int   nTO = 0
+var int   nW  = 0
+var float gW  = 0.0
+var float gL  = 0.0
+var map<int, float> yW = map.new<int, float>()
+var map<int, float> yL = map.new<int, float>()
+var map<int, int>   yN = map.new<int, int>()
+var map<int, int>   yP = map.new<int, int>()
+var int lastN = 0
+if strategy.closedtrades > lastN
+    for i = lastN to strategy.closedtrades - 1
+        string ec = strategy.closedtrades.exit_comment(i)
+        float  pl = strategy.closedtrades.profit(i)
+        int    yr = year(strategy.closedtrades.exit_time(i), tz)
+        nTP += ec == "TP" ? 1 : 0
+        nSL += ec == "SL" ? 1 : 0
+        nTO += ec != "TP" and ec != "SL" ? 1 : 0
+        nW  += pl > 0 ? 1 : 0
+        gW  += pl > 0 ? pl : 0
+        gL  += pl < 0 ? -pl : 0
+        yN.put(yr, nz(yN.get(yr)) + 1)
+        yP.put(yr, nz(yP.get(yr)) + (pl > 0 ? 1 : 0))
+        yW.put(yr, nz(yW.get(yr)) + (pl > 0 ? pl : 0))
+        yL.put(yr, nz(yL.get(yr)) + (pl < 0 ? -pl : 0))
+    lastN := strategy.closedtrades
+
+// ──── Einstieg ────
+bool trendOK = smaLen == 0 or (not na(dSma) and close > dSma)
+bool sigOK   = not na(noiseUp) and not na(vwap) and close > noiseUp and close > vwap and trendOK
+bool inWin   = tEnd >= hm(winS) and tEnd < hm(exitT)
+if inWin and strategy.position_size == 0 and nToday < maxTr and sigOK and not na(atrDay)
+    int tpTk = math.max(1, int(math.round(tpA * atrDay / syminfo.mintick)))
+    int slTk = math.max(1, int(math.round(slA * atrDay / syminfo.mintick)))
+    strategy.entry("VB", strategy.long, qty = qty)
+    strategy.exit("VBx", from_entry = "VB", profit = tpTk, loss = slTk, comment_profit = "TP", comment_loss = "SL")
+    nToday += 1
+
+if strategy.position_size != 0 and tEnd >= hm(exitT) and tEnd <= 16 * 60
+    strategy.close_all(comment = "Zeit", immediately = true)
+
+plot(noiseUp, "Noise oben", color.orange, 2, plot.style_cross)
+plot(vwap, "VWAP", color.blue, 1)
+plot(smaLen > 0 ? dSma : na, "SMA Tag", color.gray, 1)
+
+// ──── Tabelle ────
+var table tb = table.new(position.top_right, 4, 14, bgcolor = color.new(color.black, 15), border_width = 1)
+cell(int c, int r, string t, color col) =>
+    table.cell(tb, c, r, t, text_color = col, text_size = size.small)
+if barstate.islast
+    int n = nTP + nSL + nTO
+    cell(0, 0, "Gesamt", color.white)
+    cell(1, 0, str.tostring(n) + " Tr.", color.white)
+    cell(2, 0, n > 0 ? str.tostring(nW * 100.0 / n, "#.#") + " %" : "–", color.white)
+    cell(3, 0, gL > 0 ? "PF " + str.tostring(gW / gL, "#.##") : "–", color.white)
+    cell(0, 1, "Ziel/Stop/Zeit", color.silver)
+    cell(1, 1, str.tostring(nTP) + " / " + str.tostring(nSL) + " / " + str.tostring(nTO), color.silver)
+    int r = 2
+    for y = 2019 to 2026
+        if yN.contains(y)
+            int   yn = yN.get(y)
+            float pf = nz(yL.get(y)) > 0 ? yW.get(y) / yL.get(y) : na
+            cell(0, r, str.tostring(y), color.white)
+            cell(1, r, str.tostring(yn) + " Tr.", color.silver)
+            cell(2, r, str.tostring(yP.get(y) * 100.0 / yn, "#.#") + " %", color.white)
+            cell(3, r, na(pf) ? "kein Verlust" : "PF " + str.tostring(pf, "#.##"), na(pf) or pf >= 1 ? color.lime : color.red)
+            r += 1

@@ -1,0 +1,592 @@
+//@version=6
+// ═══════════════════════════════════════════════════════════════════════════
+//  Malaysian SnR – Rand-Reversal + Mitte-Continuation (Stop-Order-Entry)
+//  Levels: Level-TF (Std. 4h), Classic A/V + Open/Close, Fresh/Unfresh,
+//          Rollenwechsel nach Body-Bruch.
+//  Range:  Hoch/Tief der letzten X Level-TF-Kerzen. Oberer/unterer Rand = die
+//          äußeren X % der Range, dazwischen = Mitte.
+//
+//  [✓] REVERSAL AN DEN RÄNDERN (Beispiel Short am oberen Rand)
+//      1. Preis kommt von unten und sticht durch eine Resistance im oberen Rand
+//      2. Sell-Stop knapp unter dem Level: zurück unter das Level → Short
+//      3. Ungültig: Level-TF schließt über dem Level, zu großer Durchstich, Ablauf
+//
+//  [✓] CONTINUATION IN DER MITTE (Beispiel Long im Aufwärtstrend)
+//      1. Trend aufwärts (Level-TF-Schluss über EMA)
+//      2. Schlusskurs über einer Resistance in der Mitte → Level aktiv
+//      3. Retest an das Level, dann Buy-Stop über dem Hoch der letzten Kerze
+//      4. Ziel: Range-Hoch (Extrem). Ungültig: Schluss zurück unter dem Level
+//
+//  SL fix in Ticks (Std. 100) oder hinter dem Extrem. Long/Short gespiegelt.
+//  Status-Tabelle wertet Reversal/Continuation und Fresh/Unfresh getrennt aus.
+// ═══════════════════════════════════════════════════════════════════════════
+strategy("Malaysian SnR – Rand & Mitte", shorttitle = "Malaysian SnR R&M", overlay = true,
+     initial_capital = 50000, default_qty_type = strategy.fixed, default_qty_value = 1,
+     pyramiding = 0, commission_type = strategy.commission.cash_per_contract,
+     commission_value = 0.62, slippage = 1, margin_long = 0, margin_short = 0,
+     max_bars_back = 500, max_lines_count = 500, max_labels_count = 500)
+
+// ════════════════════════════ INPUTS ════════════════════════════
+CM_COLOR = "Farbwechsel (wie im Video)"
+CM_LINE  = "Linienchart-Swing"
+SL_FIX   = "Fix (Ticks)"
+SL_EXT   = "Hinter dem Extrem + Puffer"
+TP_RR    = "CRV (× Risiko)"
+TP_TICKS = "Fix (Ticks)"
+TP_LVL   = "Nächstes SnR-Level"
+TP_MID   = "Range-Mitte"
+TP_OPP   = "Gegenüberliegendes Range-Extrem"
+TP_EXT   = "Range-Extrem in Trendrichtung"
+
+G1 = "Key Levels (Level-Timeframe)"
+htf         = input.timeframe("240", "Level-Timeframe", group = G1)
+useClassic  = input.bool(true, "Classic SnR (A / V)", group = G1)
+classicMode = input.string(CM_COLOR, "Classic-Erkennung", options = [CM_COLOR, CM_LINE], group = G1)
+pivLen      = input.int(1, "Linienchart-Swing: Kerzen links/rechts", minval = 1, maxval = 10, group = G1)
+useOC       = input.bool(true, "Open/Close-Levels (2 gleichfarbige Kerzen)", group = G1)
+tolMult     = input.float(0.10, "Toleranz / Mindestabstand Levels (× Level-TF-ATR)", minval = 0, step = 0.05, group = G1, tooltip = "Mindestabstand zwischen zwei Levels, Docht-Berührung (unfresh) und Retest-Zone der Continuation.")
+maxBreaks   = input.int(2, "Level löschen nach X Body-Brüchen (0 = nie)", minval = 0, group = G1)
+maxLvls     = input.int(60, "Max. aktive Levels", minval = 10, maxval = 100, group = G1)
+farMult     = input.float(25, "Level löschen, wenn weiter als X × ATR entfernt (0 = aus)", minval = 0, group = G1)
+
+G2 = "Level-Filter"
+tradeFresh   = input.bool(true, "Fresh-Levels handeln", group = G2)
+tradeUnfresh = input.bool(true, "Unfresh-Levels handeln", group = G2)
+maxTouch     = input.int(2, "Unfresh: max. Docht-Berührungen (0 = egal)", minval = 0, group = G2)
+tradeClassic = input.bool(true, "Classic-Levels handeln", group = G2)
+tradeOC      = input.bool(true, "Open/Close-Levels handeln", group = G2)
+
+G3 = "Range (Ränder & Mitte)"
+rngLen  = input.int(30, "Range = Hoch/Tief der letzten X Level-TF-Kerzen", minval = 5, group = G3, tooltip = "30 × 4h ≈ eine Handelswoche.")
+edgePct = input.float(25, "Rand-Zone (% der Range oben und unten)", minval = 5, maxval = 50, step = 5, group = G3)
+
+G4 = "Reversal an den Rändern"
+useRev     = input.bool(true, "Reversal handeln", group = G4)
+revEdge    = input.bool(true, "Nur an den äußeren Rändern", group = G4, tooltip = "Aus = Reversal an jedem Level.")
+revLong    = input.bool(true, "Long am unteren Rand", group = G4)
+revShort   = input.bool(true, "Short am oberen Rand", group = G4)
+penTk      = input.int(2, "Min. Durchstich durch das Level (Ticks)", minval = 0, group = G4)
+maxPenTk   = input.int(0, "Max. Durchstich (Ticks, 0 = aus)", minval = 0, group = G4)
+revTrigTk  = input.int(1, "Stop-Order Abstand zum Level (Ticks)", minval = 0, group = G4)
+revValid   = input.int(12, "Level aktiv für max. Kerzen", minval = 1, group = G4)
+revTp      = input.string(TP_RR, "Ziel", options = [TP_RR, TP_TICKS, TP_LVL, TP_MID, TP_OPP], group = G4)
+
+G5 = "Continuation in der Mitte"
+useCont     = input.bool(true, "Continuation handeln", group = G5)
+contMid     = input.bool(true, "Nur Levels in der Mitte", group = G5, tooltip = "Aus = auch Brüche von Rand-Levels.")
+contLong    = input.bool(true, "Long (Bruch nach oben)", group = G5)
+contShort   = input.bool(true, "Short (Bruch nach unten)", group = G5)
+contTrend   = input.bool(true, "Nur mit dem Trend", group = G5)
+emaLen      = input.int(50, "Trend: EMA-Länge (Level-TF)", minval = 2, group = G5, tooltip = "Aufwärtstrend = Level-TF-Schluss über der EMA.")
+brkClose    = input.bool(true, "Bruch braucht Schlusskurs jenseits des Levels", group = G5)
+brkTk       = input.int(2, "Min. Bruch über das Level (Ticks)", minval = 0, group = G5)
+needRetest  = input.bool(true, "Retest abwarten", group = G5, tooltip = "Aus = Stop-Order sofort über/unter der Bruchkerze.")
+contTrigTk  = input.int(1, "Stop-Order Abstand zum Kerzen-Hoch/-Tief (Ticks)", minval = 0, group = G5)
+contValid   = input.int(12, "Level aktiv für max. Kerzen", minval = 1, group = G5)
+contTp      = input.string(TP_EXT, "Ziel", options = [TP_EXT, TP_RR, TP_TICKS, TP_LVL], group = G5)
+contMinRR   = input.float(1.0, "Min. CRV bis zum Extrem (sonst kein Trade)", minval = 0, step = 0.25, group = G5)
+
+G6 = "Stop-Loss"
+slMode  = input.string(SL_FIX, "Stop-Loss", options = [SL_FIX, SL_EXT], group = G6)
+slTicks = input.int(100, "SL fix (Ticks)", minval = 1, group = G6)
+slBufTk = input.int(5, "SL-Puffer hinter dem Extrem (Ticks)", minval = 0, group = G6)
+rr      = input.float(2.0, "CRV (für Ziel 'CRV' und als Ersatz)", minval = 0.1, step = 0.1, group = G6)
+tpTicks = input.int(200, "TP fix (Ticks)", minval = 1, group = G6)
+lvlMinRR = input.float(1.0, "Ziel 'Nächstes SnR-Level': min. CRV", minval = 0, step = 0.25, group = G6)
+
+G7 = "Zeit & Risiko (NY-Zeit)"
+useWin    = input.bool(false, "Nur Entries im Zeitfenster", inline = "w", group = G7)
+winSess   = input.session("0200-1500", "", inline = "w", group = G7)
+useFlat   = input.bool(true, "Flat bis (NY) Std/Min", inline = "f", group = G7, tooltip = "Schließt offene Positionen und löscht Orders vor dieser Uhrzeit (Prop-Regel).")
+flatH     = input.int(16, "", minval = 0, maxval = 23, inline = "f", group = G7)
+flatM     = input.int(50, "", minval = 0, maxval = 59, inline = "f", group = G7)
+useRisk   = input.bool(false, "Positionsgröße nach Risiko in $ (sonst fixe Kontrakte)", group = G7)
+riskUSD   = input.float(250.0, "R = Risiko pro Trade ($)", minval = 1, group = G7)
+fixQty    = input.int(1, "Kontrakte (fix)", minval = 1, group = G7)
+maxQty    = input.int(20, "Max. Kontrakte", minval = 1, group = G7)
+dayLossR  = input.float(0, "Tages-Verlustlimit in R (0 = aus)", minval = 0, step = 0.5, group = G7)
+maxTrades = input.int(0, "Max. Trades pro Tag (0 = unbegrenzt)", minval = 0, group = G7)
+
+G8 = "Anzeige"
+showLv    = input.bool(true, "Levels zeigen (rot = Resistance, grün = Support, gestrichelt = unfresh)", group = G8)
+showKind  = input.bool(false, "Level-Typ beschriften (A / V / OC)", group = G8)
+showRng   = input.bool(true, "Range und Rand-Zonen zeigen", group = G8)
+showTrig  = input.bool(true, "Stop-Order / SL / TP zeigen", group = G8)
+showTable = input.bool(true, "Status-Tabelle zeigen", group = G8)
+
+// ════════════════════════════ BASIS ════════════════════════════
+if barstate.isfirst and timeframe.in_seconds() >= timeframe.in_seconds(htf)
+    runtime.error("Der Chart-Timeframe muss kleiner als der Level-Timeframe sein.")
+
+tick = syminfo.mintick
+tz   = "America/New_York"
+
+sessStart(string s) => int(str.tonumber(str.substring(s, 0, 2))) * 60 + int(str.tonumber(str.substring(s, 2, 4)))
+sessEnd(string s) => int(str.tonumber(str.substring(s, 5, 7))) * 60 + int(str.tonumber(str.substring(s, 7, 9)))
+inSess(int m, string s) =>
+    int a = sessStart(s)
+    int b = sessEnd(s)
+    a < b ? (m >= a and m < b) : (m >= a or m < b)
+
+minClose  = hour(time_close, tz) * 60 + minute(time_close, tz)
+sessMin   = (minClose - 1080 + 1440) % 1440
+flatSess  = (flatH * 60 + flatM - 1080 + 1440) % 1440
+barMin    = timeframe.in_seconds() / 60
+flatNow   = useFlat and sessMin + barMin > flatSess
+inWin     = not useWin or inSess(minClose, winSess)
+newDay    = timeframe.change("D")
+prevClose = close[1]
+
+// ════════════════════════════ LEVEL-TIMEFRAME ════════════════════════════
+htfData() =>
+    bool  bull2 = close[2] > open[2]
+    bool  bear2 = close[2] < open[2]
+    bool  bull1 = close[1] > open[1]
+    bool  bear1 = close[1] < open[1]
+    float cA = bull2 and bear1 ? close[2] : na
+    float cV = bear2 and bull1 ? close[2] : na
+    float oU = bull2 and bull1 ? close[2] : na
+    float oD = bear2 and bear1 ? close[2] : na
+    float pH = ta.pivothigh(close, pivLen, pivLen)[1]
+    float pL = ta.pivotlow(close, pivLen, pivLen)[1]
+    float a  = ta.atr(14)[1]
+    float rH = ta.highest(high, rngLen)[1]
+    float rL = ta.lowest(low, rngLen)[1]
+    float em = ta.ema(close, emaLen)[1]
+    [high[1], low[1], close[1], time[2], time[pivLen + 1], cA, cV, oU, oD, pH, pL, a, rH, rL, em]
+
+[hH, hL, hC, hT2, hTp, cA, cV, oU, oD, pH, pL, hAtr, rngHi, rngLo, hEma] = request.security(syminfo.tickerid, htf, htfData(), lookahead = barmerge.lookahead_on)
+newHtf = timeframe.change(htf)
+var float htfTol = na
+if not na(hAtr)
+    htfTol := tolMult * hAtr
+
+rngSize = rngHi - rngLo
+edgeHi  = rngHi - rngSize * edgePct / 100     // darüber = oberer Rand
+edgeLo  = rngLo + rngSize * edgePct / 100     // darunter = unterer Rand
+rngMid  = (rngHi + rngLo) / 2
+trendUp = not na(hEma) and hC > hEma
+trendDn = not na(hEma) and hC < hEma
+
+// 1 = oberer Rand, -1 = unterer Rand, 0 = Mitte
+zoneOf(float p) => na(rngSize) or rngSize <= 0 ? 0 : p >= edgeHi ? 1 : p <= edgeLo ? -1 : 0
+
+// ════════════════════════════ LEVELS ════════════════════════════
+type Lvl
+    float  price
+    int    side              // 1 = Support (Preis darüber), -1 = Resistance (Preis darunter)
+    string kind              // "A", "V", "OC"
+    int    t0
+    bool   fresh   = true
+    int    touches = 0
+    int    breaks  = 0
+    line   ln      = na
+    label  lb      = na
+
+var array<Lvl> lvls = array.new<Lvl>()
+
+lvlColor(Lvl l) => l.side == -1 ? color.new(color.red, l.fresh ? 0 : 40) : color.new(color.green, l.fresh ? 0 : 40)
+
+method redraw(Lvl l) =>
+    if not na(l.ln)
+        l.ln.set_color(lvlColor(l))
+        l.ln.set_style(l.fresh ? line.style_solid : line.style_dashed)
+        l.ln.set_width(l.fresh ? 2 : 1)
+    if not na(l.lb)
+        l.lb.set_textcolor(lvlColor(l))
+    true
+
+method kill(Lvl l) =>
+    if not na(l.ln)
+        l.ln.delete()
+    if not na(l.lb)
+        l.lb.delete()
+    true
+
+addLvl(float p, string kind, int t0, float closeRef, float tol) =>
+    bool added = false
+    if not na(p) and not na(tol) and not na(t0)
+        bool dup = false
+        for l in lvls
+            if math.abs(l.price - p) <= tol
+                dup := true
+                break
+        if not dup
+            int side = closeRef > p ? 1 : closeRef < p ? -1 : (kind == "A" ? -1 : 1)
+            Lvl n = Lvl.new(p, side, kind, t0)
+            if showLv
+                n.ln := line.new(t0, p, t0 + 1, p, xloc = xloc.bar_time, extend = extend.right, color = lvlColor(n), width = 2)
+                if showKind
+                    n.lb := label.new(t0, p, kind, xloc = xloc.bar_time, style = label.style_label_right, color = color.new(color.black, 100), textcolor = lvlColor(n), size = size.tiny)
+            lvls.push(n)
+            added := true
+    added
+
+if newHtf and not na(hC) and not na(hAtr)
+    float tol = htfTol
+    int   n   = lvls.size()
+    if n > 0
+        for i = n - 1 to 0
+            Lvl l = lvls.get(i)
+            if l.side == -1
+                if hC > l.price
+                    l.side    := 1
+                    l.fresh   := true
+                    l.touches := 0
+                    l.breaks  += 1
+                else if hH >= l.price - tol
+                    l.touches += 1
+                    l.fresh   := false
+            else
+                if hC < l.price
+                    l.side    := -1
+                    l.fresh   := true
+                    l.touches := 0
+                    l.breaks  += 1
+                else if hL <= l.price + tol
+                    l.touches += 1
+                    l.fresh   := false
+            bool gone = (maxBreaks > 0 and l.breaks >= maxBreaks) or (farMult > 0 and math.abs(l.price - hC) > farMult * hAtr)
+            if gone
+                l.kill()
+                lvls.remove(i)
+            else
+                l.redraw()
+
+    if useClassic
+        if classicMode == CM_COLOR
+            addLvl(cA, "A", hT2, hC, tol)
+            addLvl(cV, "V", hT2, hC, tol)
+        else
+            addLvl(pH, "A", hTp, hC, tol)
+            addLvl(pL, "V", hTp, hC, tol)
+    if useOC
+        addLvl(oU, "OC", hT2, hC, tol)
+        addLvl(oD, "OC", hT2, hC, tol)
+
+    while lvls.size() > maxLvls
+        Lvl o = lvls.shift()
+        o.kill()
+
+lvlOK(Lvl l) =>
+    bool tOK  = maxTouch == 0 or l.touches <= maxTouch
+    bool fOK  = l.fresh ? tradeFresh : (tradeUnfresh and tOK)
+    bool kOK  = l.kind == "OC" ? tradeOC : tradeClassic
+    fOK and kOK
+
+// Level, durch das der Preis auf dieser Kerze geht
+//  side -1: Resistance, von unten kommend · side 1: Support, von oben kommend
+//  typ 0 = Reversal (Docht reicht), 1 = Continuation (optional Schlusskurs)
+//  zoneReq: 1 oberer Rand, -1 unterer Rand, 0 Mitte, 9 = egal
+findThrough(int side, int typ, int zoneReq) =>
+    Lvl best = na
+    float pen   = (typ == 0 ? penTk : brkTk) * tick
+    bool  useCl = typ == 1 and brkClose
+    for l in lvls
+        if l.side == side and lvlOK(l) and (zoneReq == 9 or zoneOf(l.price) == zoneReq)
+            bool thru = side == -1 ? (prevClose < l.price and (useCl ? close : high) >= l.price + pen) : (prevClose > l.price and (useCl ? close : low) <= l.price - pen)
+            if thru and (na(best) or (side == -1 ? l.price > best.price : l.price < best.price))
+                best := l
+    best
+
+nextLvl(bool isL, float e, float minDist) =>
+    float best = na
+    for l in lvls
+        if isL and l.price >= e + minDist and (na(best) or l.price < best)
+            best := l.price
+        else if not isL and l.price <= e - minDist and (na(best) or l.price > best)
+            best := l.price
+    best
+
+qtyFor(float riskPts) =>
+    float rpc = riskPts * syminfo.pointvalue
+    useRisk ? (rpc > 0 ? math.max(1, math.min(maxQty, int(math.floor(riskUSD / rpc)))) : 0) : fixQty
+
+// ════════════════════════════ SETUP ════════════════════════════
+type Setup
+    int    dir                  // Trade-Richtung: 1 Long, -1 Short
+    int    typ                  // 0 Reversal, 1 Continuation
+    string id
+    int    stage    = 0         // 0 wartet, 1 Level aktiv, 2 Stop-Order liegt
+    float  lvl      = na
+    int    t        = 0         // Richtung, in der der Preis durch das Level ging (1 = hoch)
+    string kind     = ""
+    bool   fresh    = true
+    float  ext      = na        // Reversal: Extrem jenseits des Levels · Continuation: Retest-Extrem
+    bool   retest   = false
+    int    startBar = na
+    float  trig     = na
+    float  sl       = na
+    float  tp       = na
+    int    qty      = 0
+    bool   evAct    = false
+    bool   evArm    = false
+    bool   evKill   = false
+
+method clearEv(Setup this) =>
+    this.evAct  := false
+    this.evArm  := false
+    this.evKill := false
+    true
+
+method resetSetup(Setup this) =>
+    this.stage  := 0
+    this.retest := false
+    this.stage
+
+method cancelSetup(Setup this) =>
+    if this.stage == 2
+        strategy.cancel(this.id)
+        strategy.cancel(this.id + " X")
+    this.resetSetup()
+
+var Setup rL = Setup.new(1, 0, "Rev L")
+var Setup rS = Setup.new(-1, 0, "Rev S")
+var Setup cL = Setup.new(1, 1, "Cont L")
+var Setup cS = Setup.new(-1, 1, "Cont S")
+rL.clearEv()
+rS.clearEv()
+cL.clearEv()
+cS.clearEv()
+
+// Level-TF-Kerze geschlossen
+//  Reversal: Schluss jenseits des Levels = echter Bruch → weg
+//  Continuation: Schluss zurück auf der alten Seite = Fehlausbruch → weg
+method htfCheck(Setup this) =>
+    if this.stage >= 1
+        bool bad = this.typ == 0 ? (this.t == 1 ? hC > this.lvl : hC < this.lvl) : (this.t == 1 ? hC < this.lvl : hC > this.lvl)
+        if bad
+            this.cancelSetup()
+            this.evKill := true
+    this.stage
+
+if newHtf and not na(hC)
+    rL.htfCheck()
+    rS.htfCheck()
+    cL.htfCheck()
+    cS.htfCheck()
+
+// ════════════════════════════ FILLS ════════════════════════════
+var float posSL = na
+var float posTP = na
+var float dayStartNet = 0.0
+var int   tradesToday = 0
+if newDay
+    dayStartNet := strategy.netprofit
+    tradesToday := 0
+
+onFill(Setup s) =>
+    rL.cancelSetup()
+    rS.cancelSetup()
+    cL.cancelSetup()
+    cS.cancelSetup()
+    true
+
+var int seenTotal = 0
+int total = strategy.closedtrades + strategy.opentrades
+if total > seenTotal
+    for j = seenTotal to total - 1
+        string fid = j < strategy.closedtrades ? strategy.closedtrades.entry_id(j) : strategy.opentrades.entry_id(j - strategy.closedtrades)
+        for s in array.from(rL, rS, cL, cS)
+            if fid == s.id
+                posSL := s.sl
+                posTP := s.tp
+                s.resetSetup()
+                onFill(s)
+        tradesToday += 1
+    seenTotal := total
+
+// Auswertung: 0 Reversal, 1 Continuation, 2 Fresh, 3 Unfresh
+var array<float> stN = array.new<float>(4, 0)
+var array<float> stW = array.new<float>(4, 0)
+var array<float> stP = array.new<float>(4, 0)
+var int seenClosed = 0
+if strategy.closedtrades > seenClosed
+    for j = seenClosed to strategy.closedtrades - 1
+        string c = strategy.closedtrades.entry_comment(j)
+        float  p = strategy.closedtrades.profit(j)
+        int    a = str.contains(c, "Rev") ? 0 : 1
+        int    b = str.contains(c, "Fresh") ? 2 : 3
+        for k in array.from(a, b)
+            stN.set(k, stN.get(k) + 1)
+            stW.set(k, stW.get(k) + (p > 0 ? 1 : 0))
+            stP.set(k, stP.get(k) + p)
+    seenClosed := strategy.closedtrades
+
+todayNet  = strategy.netprofit - dayStartNet
+dayLocked = dayLossR > 0 and todayNet <= -dayLossR * riskUSD
+canPlace  = strategy.position_size == 0 and not flatNow and not dayLocked and inWin and (maxTrades == 0 or tradesToday < maxTrades)
+
+// ════════════════════════════ STOP-ORDER LEGEN / NACHZIEHEN ════════════════════════════
+method place(Setup this, float trig) =>
+    bool   isL   = this.dir == 1
+    float  slExt = isL ? this.ext - slBufTk * tick : this.ext + slBufTk * tick
+    float  sl    = math.round_to_mintick(slMode == SL_FIX ? (isL ? trig - slTicks * tick : trig + slTicks * tick) : slExt)
+    float  risk  = isL ? trig - sl : sl - trig
+    string tpM   = this.typ == 0 ? revTp : contTp
+    float  tpRR  = math.round_to_mintick(isL ? trig + rr * risk : trig - rr * risk)
+    float  tgt   = na
+    if tpM == TP_LVL and risk > 0
+        tgt := nextLvl(isL, trig, lvlMinRR * risk)
+    else if tpM == TP_MID
+        tgt := rngMid
+    else if tpM == TP_OPP
+        tgt := isL ? rngHi : rngLo
+    else if tpM == TP_EXT
+        tgt := isL ? rngHi : rngLo
+    float tp    = tpM == TP_TICKS ? math.round_to_mintick(isL ? trig + tpTicks * tick : trig - tpTicks * tick) : tpM == TP_RR ? tpRR : not na(tgt) ? math.round_to_mintick(tgt) : tpRR
+    bool  tpOK  = isL ? tp > trig : tp < trig
+    // Continuation zum Extrem: genug Platz?
+    bool  roomOK = tpM != TP_EXT or (tpOK and math.abs(tp - trig) >= contMinRR * risk)
+    int   q     = risk >= tick ? qtyFor(risk) : 0
+    if q >= 1 and canPlace and tpOK and roomOK
+        string cm = (this.typ == 0 ? "Rev" : "Cont") + " · " + (this.fresh ? "Fresh" : "Unfresh") + " · " + this.kind
+        strategy.entry(this.id, isL ? strategy.long : strategy.short, qty = q, stop = trig, oca_name = "SNR", oca_type = strategy.oca.cancel, comment = cm)
+        // Fixer SL und Ziel in Ticks/CRV werden vom echten Fill-Preis gerechnet
+        if slMode == SL_FIX and (tpM == TP_RR or tpM == TP_TICKS)
+            int profTk = tpM == TP_TICKS ? tpTicks : int(math.round(rr * slTicks))
+            strategy.exit(this.id + " X", this.id, loss = slTicks, profit = profTk, comment_loss = "SL", comment_profit = "TP")
+        else
+            strategy.exit(this.id + " X", this.id, stop = sl, limit = tp, comment_loss = "SL", comment_profit = "TP")
+        this.evArm := this.stage != 2
+        this.stage := 2
+        this.trig  := trig
+        this.sl    := sl
+        this.tp    := tp
+        this.qty   := q
+    else if this.stage == 2
+        strategy.cancel(this.id)
+        strategy.cancel(this.id + " X")
+        this.stage := 1
+    this.stage
+
+// ════════════════════════════ SETUP-ABLAUF ════════════════════════════
+method step(Setup this) =>
+    bool isL   = this.dir == 1
+    bool isRev = this.typ == 0
+
+    // ── 1) Aktives Level verwalten
+    if this.stage >= 1
+        bool expired = bar_index - this.startBar > (isRev ? revValid : contValid)
+        if isRev
+            this.ext := this.t == 1 ? math.max(this.ext, high) : math.min(this.ext, low)
+            bool tooFar = maxPenTk > 0 and (this.t == 1 ? this.ext - this.lvl : this.lvl - this.ext) > maxPenTk * tick
+            if expired or tooFar or flatNow or dayLocked
+                this.cancelSetup()
+                this.evKill := true
+            else
+                this.place(math.round_to_mintick(this.t == 1 ? this.lvl - revTrigTk * tick : this.lvl + revTrigTk * tick))
+        else
+            bool failed = this.t == 1 ? close < this.lvl - htfTol : close > this.lvl + htfTol
+            if expired or failed or flatNow or dayLocked
+                this.cancelSetup()
+                this.evKill := true
+            else
+                bool inZone = this.t == 1 ? low <= this.lvl + htfTol : high >= this.lvl - htfTol
+                if not this.retest and (inZone or not needRetest)
+                    this.retest := true
+                    this.ext    := this.t == 1 ? low : high
+                else if this.retest
+                    this.ext := this.t == 1 ? math.min(this.ext, low) : math.max(this.ext, high)
+                if this.retest
+                    this.place(math.round_to_mintick(this.t == 1 ? high + contTrigTk * tick : low - contTrigTk * tick))
+
+    // ── 2) Neues Level aktivieren
+    if this.stage == 0 and not na(htfTol)
+        bool on = isRev ? (useRev and (isL ? revLong : revShort)) : (useCont and (isL ? contLong : contShort) and (not contTrend or (isL ? trendUp : trendDn)))
+        if on
+            // Reversal: Short an Resistance (oberer Rand), Long an Support (unterer Rand)
+            // Continuation: Long durch Resistance, Short durch Support (Mitte)
+            int side    = isRev ? this.dir : -this.dir
+            int zoneReq = isRev ? (revEdge ? (isL ? -1 : 1) : 9) : (contMid ? 0 : 9)
+            Lvl l = findThrough(side, this.typ, zoneReq)
+            if not na(l)
+                this.stage    := 1
+                this.lvl      := l.price
+                this.t        := -side
+                this.kind     := l.kind
+                this.fresh    := l.fresh
+                this.ext      := this.t == 1 ? high : low
+                this.retest   := false
+                this.startBar := bar_index
+                this.evAct    := true
+                if isRev
+                    this.place(math.round_to_mintick(this.t == 1 ? this.lvl - revTrigTk * tick : this.lvl + revTrigTk * tick))
+                else if not needRetest
+                    this.retest := true
+                    this.place(math.round_to_mintick(this.t == 1 ? high + contTrigTk * tick : low - contTrigTk * tick))
+    this.stage
+
+rS.step()
+rL.step()
+cL.step()
+cS.step()
+
+if flatNow and strategy.position_size != 0
+    strategy.close_all(comment = "Flat")
+
+// ════════════════════════════ ZÄHLER & ALERTS ════════════════════════════
+var int cActR = 0
+var int cActC = 0
+var int cArm  = 0
+cActR += (rL.evAct ? 1 : 0) + (rS.evAct ? 1 : 0)
+cActC += (cL.evAct ? 1 : 0) + (cS.evAct ? 1 : 0)
+cArm  += (rL.evArm ? 1 : 0) + (rS.evArm ? 1 : 0) + (cL.evArm ? 1 : 0) + (cS.evArm ? 1 : 0)
+
+alertTxt(Setup s) =>
+    (s.typ == 0 ? "SnR REVERSAL " : "SnR CONTINUATION ") + (s.dir == 1 ? "LONG " : "SHORT ") + syminfo.ticker + " | " + (s.fresh ? "Fresh " : "Unfresh ") + s.kind + "-Level " + str.tostring(s.lvl, format.mintick) + " | " + (s.dir == 1 ? "Buy-Stop " : "Sell-Stop ") + str.tostring(s.trig, format.mintick) + " | SL " + str.tostring(s.sl, format.mintick) + " | TP " + str.tostring(s.tp, format.mintick) + " | Kontrakte " + str.tostring(s.qty)
+
+for s in array.from(rL, rS, cL, cS)
+    if s.evArm
+        alert(alertTxt(s), alert.freq_once_per_bar_close)
+
+// ════════════════════════════ VISUALS ════════════════════════════
+pendBuy  = rL.stage == 2 ? rL.trig : cL.stage == 2 ? cL.trig : na
+pendSell = rS.stage == 2 ? rS.trig : cS.stage == 2 ? cS.trig : na
+inPos    = showTrig and strategy.position_size != 0
+plot(showTrig ? pendBuy : na, "Buy-Stop", color.new(color.teal, 0), 2, plot.style_linebr)
+plot(showTrig ? pendSell : na, "Sell-Stop", color.new(color.maroon, 0), 2, plot.style_linebr)
+plot(inPos ? strategy.position_avg_price : na, "Entry", color.new(color.blue, 0), 2, plot.style_linebr)
+plot(inPos ? posSL : na, "Stop-Loss", color.new(color.red, 0), 1, plot.style_linebr)
+plot(inPos ? posTP : na, "Take-Profit", color.new(color.green, 0), 1, plot.style_linebr)
+
+pRH = plot(showRng ? rngHi : na, "Range-Hoch", color.new(color.gray, 30), 1, plot.style_stepline)
+pEH = plot(showRng ? edgeHi : na, "Rand oben", color.new(color.gray, 100), 1, plot.style_stepline)
+pEL = plot(showRng ? edgeLo : na, "Rand unten", color.new(color.gray, 100), 1, plot.style_stepline)
+pRL = plot(showRng ? rngLo : na, "Range-Tief", color.new(color.gray, 30), 1, plot.style_stepline)
+fill(pRH, pEH, color.new(color.red, 92), "Oberer Rand")
+fill(pEL, pRL, color.new(color.green, 92), "Unterer Rand")
+
+plotshape(rS.evAct, "Reversal aktiv (Short)", shape.triangledown, location.abovebar, color.new(color.red, 20), size = size.tiny)
+plotshape(rL.evAct, "Reversal aktiv (Long)", shape.triangleup, location.belowbar, color.new(color.green, 20), size = size.tiny)
+plotshape(cL.evAct, "Continuation aktiv (Long)", shape.diamond, location.belowbar, color.new(color.blue, 20), size = size.tiny)
+plotshape(cS.evAct, "Continuation aktiv (Short)", shape.diamond, location.abovebar, color.new(color.orange, 20), size = size.tiny)
+
+statusTxt(Setup s) =>
+    string lv = str.tostring(s.lvl, format.mintick) + " " + s.kind + (s.fresh ? " fresh" : " unfresh")
+    s.stage == 2 ? (s.dir == 1 ? "Buy-Stop " : "Sell-Stop ") + str.tostring(s.trig, format.mintick) + " @ " + lv : s.stage == 1 ? (s.typ == 0 ? "aktiv " : (s.retest ? "Retest " : "Bruch, wartet auf Retest ")) + lv : "wartet"
+
+statTxt(int k) =>
+    float n = stN.get(k)
+    n == 0 ? "–" : str.tostring(n, "#") + " | " + str.tostring(stW.get(k) / n * 100, "#") + " % | " + str.tostring(stP.get(k), "#,##0") + " $"
+
+var table tb = table.new(position.top_right, 2, 11, bgcolor = color.new(color.black, 25), border_width = 1)
+cellRow(int r, string a, string b) =>
+    table.cell(tb, 0, r, a, text_color = color.white, text_size = size.small, text_halign = text.align_left)
+    table.cell(tb, 1, r, b, text_color = color.white, text_size = size.small, text_halign = text.align_left)
+    true
+
+if showTable and barstate.islast
+    string pos = strategy.position_size > 0 ? "LONG offen" : strategy.position_size < 0 ? "SHORT offen" : dayLocked ? "Tageslimit erreicht" : "flat"
+    string trd = trendUp ? "aufwärts" : trendDn ? "abwärts" : "–"
+    cellRow(0, "Level-TF → Chart · Trend", htf + " → " + timeframe.period + " · " + trd)
+    cellRow(1, "Position", pos)
+    cellRow(2, "Reversal Long / Short", statusTxt(rL) + " / " + statusTxt(rS))
+    cellRow(3, "Continuation Long", statusTxt(cL))
+    cellRow(4, "Continuation Short", statusTxt(cS))
+    cellRow(5, "Aktiviert Rev · Cont · Stops gelegt", str.tostring(cActR) + " · " + str.tostring(cActC) + " · " + str.tostring(cArm))
+    cellRow(6, "Reversal  (Trades | Treffer | Netto)", statTxt(0))
+    cellRow(7, "Continuation", statTxt(1))
+    cellRow(8, "Fresh-Level", statTxt(2))
+    cellRow(9, "Unfresh-Level", statTxt(3))
+    cellRow(10, "SL", slMode == SL_FIX ? str.tostring(slTicks) + " Ticks" : "hinter Extrem")

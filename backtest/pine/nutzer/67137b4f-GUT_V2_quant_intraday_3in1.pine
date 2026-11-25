@@ -1,0 +1,313 @@
+//@version=6
+strategy("Quant Intraday 3in1 (ORB / Intraday-Momentum / Noise-Area)", shorttitle="Quant 3in1", overlay=true,
+     process_orders_on_close=false, pyramiding=0, use_bar_magnifier=true,
+     default_qty_type=strategy.fixed, default_qty_value=1,
+     initial_capital=50000, margin_long=0, margin_short=0,
+     commission_type=strategy.commission.cash_per_contract, commission_value=0.62, slippage=1)
+// Kosten: 0.62 $ pro Kontrakt/Seite + 1 Tick Slippage → unter "Properties" an deinen Broker anpassen
+//         und die gleichen Werte unten in der Gruppe "Kosten" eintragen (für den Kostenfilter).
+// Chart: NUR 1m oder 5m (die Strategien prüfen exakte Uhrzeiten). Continuous-Kontrakt mit B-ADJ (back-adjusted).
+// Primär für Index-Futures (MNQ/MES) – dort liegt die Forschung. MGC/MCL sind ein Test ohne direkte Evidenz.
+//
+// V1 – 5-Min-ORB (Zarattini & Aziz, "Can Day Trading Really Be Profitable?"):
+//      Richtung der ersten 5-Min-Kerze, Einstieg zur Eröffnung der zweiten, Stop am anderen Ende der ersten Kerze,
+//      Ziel 10R oder Exit zum Sessionende. + Kostenfilter: Kosten dürfen nur x % des Risikos ausmachen.
+// V2 – Intraday-Momentum (Gao, Han, Li & Zhou, Journal of Financial Economics 2018):
+//      Rendite Vortagesschluss → Ende erste halbe Stunde sagt die Richtung der letzten halben Stunde voraus.
+//      Einstieg 30 Min vor Schluss, Exit zum Schluss. 1 Trade/Tag, sehr wenige Parameter.
+// V3 – Noise-Area-Trend (Zarattini, Aziz & Barbon, "Beat the Market", SPY):
+//      Bänder = durchschnittliche Bewegung seit Open zur gleichen Uhrzeit der letzten 14 Tage.
+//      Prüfung nur zur vollen/halben Stunde. Ausbruch aus dem Band = Trend-Trade, Trailing-Stop = Band bzw. VWAP.
+
+// ═════════ INPUTS ═════════
+grpG = "Allgemein"
+V1 = "V1 – 5-Min-ORB (Zarattini/Aziz)"
+V2 = "V2 – Intraday-Momentum letzte 30 Min (Gao et al.)"
+V3 = "V3 – Noise-Area-Trend (Zarattini/Aziz/Barbon)"
+mode       = input.string(V1, "Version", options=[V1, V2, V3], group=grpG)
+allowLong  = input.bool(true, "Long erlaubt", group=grpG)
+allowShort = input.bool(true, "Short erlaubt", group=grpG)
+maxDayLoss = input.float(0, "Max. Tagesverlust in $ (0 = aus) – Prop-Regel", minval=0, group=grpG)
+
+grpQ = "Positionsgröße"
+SZ_FIX  = "Feste Kontrakte"
+SZ_RISK = "Risiko-basiert ($)"
+sizeMode = input.string(SZ_FIX, "Methode", options=[SZ_FIX, SZ_RISK], group=grpQ)
+qtyFix   = input.int(1, "Feste Kontrakte", minval=1, group=grpQ)
+riskUsd  = input.float(200, "Risiko pro Trade ($)", minval=1, group=grpQ)
+atrK     = input.float(0.25, "V2/V3: angenommenes Risiko = x × Tages-ATR", minval=0.05, step=0.05, group=grpQ)
+maxQty   = input.int(10, "Max. Kontrakte", minval=1, group=grpQ)
+
+grpS = "Handelszeiten (New York)"
+P_IDX = "Index (MNQ/MES): 09:30–16:00"
+P_GC  = "Gold (MGC): 08:20–13:30"
+P_CL  = "Öl (MCL): 09:00–14:30"
+P_MAN = "Manuell"
+preset     = input.string(P_IDX, "Markt / Kernsession", options=[P_IDX, P_GC, P_CL, P_MAN], group=grpS)
+manSess    = input.session("0930-1600", "Manuell: Kernsession", group=grpS)
+skipHol    = input.bool(true, "US-Feiertage & Halbtage überspringen", group=grpS)
+extraSkip  = input.string("2024-03-29,2025-04-18,2026-04-03", "Weitere Tage überspringen (yyyy-MM-dd, Komma)", group=grpS)
+
+grpK = "Kosten (gleiche Werte wie unter Properties)"
+costComm     = input.float(0.62, "Gebühr pro Kontrakt und Seite ($)", minval=0, step=0.01, group=grpK)
+costSlipTick = input.int(1, "Slippage pro Seite (Ticks)", minval=0, group=grpK)
+
+grp1 = "V1 – ORB"
+orMin      = input.int(5, "Opening Range (Minuten)", options=[5, 15, 30], group=grp1)
+v1StopMode = input.string("Erste Kerze (Paper)", "Stop", options=["Erste Kerze (Paper)", "x % der Tages-ATR"], group=grp1)
+v1AtrPct   = input.float(10, "  ATR-Stop: % der Tages-ATR", minval=1, step=1, group=grp1)
+v1TargetR  = input.float(10, "Ziel in R (0 = nur Exit zum Sessionende)", minval=0, step=0.5, group=grp1)
+maxCostPct = input.float(5, "Kostenfilter: Kosten max. x % vom Risiko (0 = aus)", minval=0, step=0.5, group=grp1)
+
+grp2 = "V2 – Intraday-Momentum"
+v2Mode    = input.string("Erste Halbstunde", "Signal", options=["Erste Halbstunde", "Erste + vorletzte Halbstunde gleich"], group=grp2)
+v2MinMove = input.float(0, "Mindest-Bewegung erste Halbstunde (% Tages-ATR, 0 = aus)", minval=0, step=5, group=grp2)
+
+grp3 = "V3 – Noise-Area"
+v3Days    = input.int(14, "Lookback (Tage)", minval=5, maxval=30, group=grp3)
+v3Mult    = input.float(1.0, "Band-Multiplikator", minval=0.1, step=0.1, group=grp3)
+v3UseVwap = input.bool(true, "Trailing-Stop = max(Band, VWAP) (Paper-Variante)", group=grp3)
+v3HardAtr = input.float(0, "Notfall-Stop (× Tages-ATR, 0 = aus)", minval=0, step=0.1, group=grp3)
+
+isV1 = mode == V1
+isV2 = mode == V2
+isV3 = mode == V3
+tick = syminfo.mintick
+tz   = "America/New_York"
+
+// ═════════ CHART-CHECK: nur 1m / 5m (exakte Uhrzeiten) ═════════
+if barstate.isfirst and not (timeframe.isminutes and (timeframe.multiplier == 1 or timeframe.multiplier == 5))
+    runtime.error("Quant 3in1: Bitte 1-Minuten- oder 5-Minuten-Chart verwenden. Auf anderen Timeframes stimmen die Signal-Uhrzeiten nicht.")
+
+// ═════════ SESSION-ZEITEN ═════════
+sessStr = preset == P_IDX ? "0930-1600" : preset == P_GC ? "0820-1330" : preset == P_CL ? "0900-1430" : manSess
+openM   = int(str.tonumber(str.substring(sessStr, 0, 2))) * 60 + int(str.tonumber(str.substring(sessStr, 2, 4)))
+closeM  = int(str.tonumber(str.substring(sessStr, 5, 7))) * 60 + int(str.tonumber(str.substring(sessStr, 7, 9)))
+
+bStart = hour(time, tz) * 60 + minute(time, tz)
+bEnd   = hour(time_close, tz) * 60 + minute(time_close, tz)
+isOpenBar  = bStart == openM
+isCloseBar = bEnd == closeM
+inRTH      = bStart >= openM and bEnd <= closeM and bEnd > bStart
+
+dAtr = request.security(syminfo.tickerid, "D", ta.atr(14)[1], lookahead=barmerge.lookahead_on)
+
+// ═════════ FEIERTAGE / HALBTAGE ═════════
+// Globex handelt an US-Feiertagen dünn und schließt früh → kein 16:00-Bar → Positionen würden über Nacht laufen.
+mo  = month(time, tz)
+dom = dayofmonth(time, tz)
+dow = dayofweek(time, tz)
+occ = int(math.floor((dom - 1) / 7)) + 1
+hMLK    = mo == 1 and dow == dayofweek.monday and occ == 3                    // Martin Luther King Day
+hPres   = mo == 2 and dow == dayofweek.monday and occ == 3                    // Presidents Day
+hMem    = mo == 5 and dow == dayofweek.monday and dom > 24                    // Memorial Day
+hJune   = mo == 6 and (dom == 19 or (dom == 18 and dow == dayofweek.friday) or (dom == 20 and dow == dayofweek.monday))  // Juneteenth
+hJuly   = mo == 7 and (dom == 3 or dom == 4 or (dom == 5 and dow == dayofweek.monday))   // Independence Day (+ Vortag)
+hLabor  = mo == 9 and dow == dayofweek.monday and occ == 1                    // Labor Day
+hThx    = mo == 11 and dow == dayofweek.thursday and occ == 4                 // Thanksgiving
+hThxFri = mo == 11 and dow == dayofweek.friday and dom >= 23 and dom <= 29    // Tag nach Thanksgiving
+hXmas   = mo == 12 and dom == 24                                              // Heiligabend
+usHoliday = hMLK or hPres or hMem or hJune or hJuly or hLabor or hThx or hThxFri or hXmas
+dateStr   = str.format_time(time, "yyyy-MM-dd", tz)
+manSkip   = str.length(extraSkip) > 0 and str.contains(extraSkip, dateStr)
+skipToday = skipHol and (usHoliday or manSkip)
+
+// ═════════ POSITIONSGRÖSSE + KOSTEN ═════════
+calcQty(float riskPts) =>
+    int q = qtyFix
+    if sizeMode == SZ_RISK and not na(riskPts) and riskPts > 0
+        q := math.min(maxQty, math.max(1, int(math.floor(riskUsd / (riskPts * syminfo.pointvalue)))))
+    q
+
+costRT = 2 * (costComm + costSlipTick * tick * syminfo.pointvalue)   // Round-Trip-Kosten pro Kontrakt in $
+
+// ═════════ TAGES-STATUS ═════════
+var float dayOpen      = na
+var float prevClose    = na
+var float lastRthClose = na
+var float dayStartEq   = strategy.initial_capital
+var bool  v1Done       = false
+var bool  v2Done       = false
+
+if isOpenBar
+    prevClose  := lastRthClose      // letzter RTH-Schluss des Vortags (vor dem Update unten gelesen)
+    dayOpen    := open
+    dayStartEq := strategy.equity
+    v1Done     := false
+    v2Done     := false
+if inRTH
+    lastRthClose := close           // robust auch an Halbtagen ohne 16:00-Bar
+
+dayLocked = maxDayLoss > 0 and strategy.equity - dayStartEq <= -maxDayLoss
+canEnter  = not dayLocked and not skipToday
+
+// RTH-VWAP (ab Sessionstart, wie im Paper)
+var float sPV = 0.0
+var float sV  = 0.0
+if isOpenBar
+    sPV := 0.0
+    sV  := 0.0
+if inRTH
+    sPV += hlc3 * volume
+    sV  += volume
+rthVwap = sV > 0 ? sPV / sV : na
+
+// ═════════ V1: 5-MIN-ORB ═════════
+var float orH = na
+var float orL = na
+var float orO = na
+var float lastCostShare = na
+inOR   = bStart >= openM and bEnd <= openM + orMin and bEnd > bStart
+lastOR = inOR and bEnd == openM + orMin
+if isOpenBar
+    orH := high
+    orL := low
+    orO := open
+else if inOR
+    orH := math.max(orH, high)
+    orL := math.min(orL, low)
+
+if isV1 and lastOR and not v1Done and canEnter and strategy.position_size == 0 and not na(orO)
+    v1Done := true
+    up = close > orO
+    dn = close < orO
+    if (up and allowLong) or (dn and allowShort)
+        dir    = up ? 1 : -1
+        stopPx = v1StopMode == "Erste Kerze (Paper)" ? (up ? orL : orH) : close - dir * dAtr * v1AtrPct / 100
+        riskPt = math.abs(close - stopPx)
+        costShare = riskPt > 0 ? costRT / (riskPt * syminfo.pointvalue) * 100 : 100.0
+        lastCostShare := costShare
+        if riskPt > 0 and (maxCostPct == 0 or costShare <= maxCostPct)
+            q   = calcQty(riskPt)
+            tgt = v1TargetR > 0 ? close + dir * riskPt * v1TargetR : na
+            if up
+                strategy.entry("V1 Long", strategy.long, qty=q)
+                strategy.exit("V1 Long X", "V1 Long", stop=stopPx, limit=tgt)
+            else
+                strategy.entry("V1 Short", strategy.short, qty=q)
+                strategy.exit("V1 Short X", "V1 Short", stop=stopPx, limit=tgt)
+
+// ═════════ V2: INTRADAY-MOMENTUM ═════════
+var float r1      = na
+var float p12Open = na
+if isOpenBar
+    r1      := na
+    p12Open := na
+if bEnd == openM + 30 and not na(prevClose)
+    r1 := close - prevClose                    // Vortagesschluss → Ende erste Halbstunde
+if bEnd == closeM - 60
+    p12Open := close                           // Start vorletzte Halbstunde
+
+if isV2 and bEnd == closeM - 30 and not v2Done and canEnter and strategy.position_size == 0 and not na(r1)
+    v2Done := true
+    r12 = na(p12Open) ? 0.0 : close - p12Open
+    sig = r1 > 0 ? 1 : r1 < 0 ? -1 : 0
+    if v2Mode == "Erste + vorletzte Halbstunde gleich"
+        sig := (r1 > 0 and r12 > 0) ? 1 : (r1 < 0 and r12 < 0) ? -1 : 0
+    moveOK = v2MinMove == 0 or (not na(dAtr) and math.abs(r1) >= dAtr * v2MinMove / 100)
+    q = calcQty(dAtr * atrK)
+    if moveOK and sig == 1 and allowLong
+        strategy.entry("V2 Long", strategy.long, qty=q)
+    if moveOK and sig == -1 and allowShort
+        strategy.entry("V2 Short", strategy.short, qty=q)
+
+// ═════════ V3: NOISE-AREA-TREND ═════════
+// Ringpuffer mit v3Days + 1 Zeilen: heute + volle v3Days Vortage (σ ohne heutigen Tag).
+MAXK = 24
+var matrix<float> nm = matrix.new<float>(31, 24, na)   // Zeilen = Tage, Spalten = Halbstunden-Checks
+var int row = 0
+if isOpenBar
+    row := (row + 1) % (v3Days + 1)
+    for k = 0 to MAXK - 1
+        matrix.set(nm, row, k, na)
+
+var float upB   = na
+var float loB   = na
+var float v3HSL = na         // Notfall-Stop Long, beim Signal gesetzt
+var float v3HSS = na         // Notfall-Stop Short, beim Signal gesetzt
+if isOpenBar
+    upB := na
+    loB := na
+
+isCheck = inRTH and bEnd > openM and (bEnd - openM) % 30 == 0 and not na(dayOpen)
+kIdx    = int(math.floor((bEnd - openM) / 30)) - 1
+
+if isCheck and kIdx >= 0 and kIdx < MAXK
+    float sumM = 0.0
+    int   n    = 0
+    for rr = 0 to v3Days
+        if rr != row
+            v = matrix.get(nm, rr, kIdx)
+            if not na(v)
+                sumM += v
+                n    += 1
+    sigma = n >= 5 ? sumM / n : na
+    matrix.set(nm, row, kIdx, math.abs(close / dayOpen - 1))
+    refHi = math.max(dayOpen, nz(prevClose, dayOpen))
+    refLo = math.min(dayOpen, nz(prevClose, dayOpen))
+    upB := na(sigma) ? na : refHi * (1 + v3Mult * sigma)
+    loB := na(sigma) ? na : refLo * (1 - v3Mult * sigma)
+
+    if isV3 and not na(upB) and bEnd < closeM
+        q     = calcQty(dAtr * atrK)
+        stopL = v3UseVwap and not na(rthVwap) ? math.max(upB, rthVwap) : upB
+        stopS = v3UseVwap and not na(rthVwap) ? math.min(loB, rthVwap) : loB
+        goLong  = close > upB and allowLong and canEnter
+        goShort = close < loB and allowShort and canEnter
+        if strategy.position_size > 0 and close < stopL
+            if goShort
+                strategy.entry("V3 Short", strategy.short, qty=q)
+                v3HSS := close + v3HardAtr * dAtr
+            else
+                strategy.close("V3 Long", comment="Trail", immediately=true)
+        else if strategy.position_size < 0 and close > stopS
+            if goLong
+                strategy.entry("V3 Long", strategy.long, qty=q)
+                v3HSL := close - v3HardAtr * dAtr
+            else
+                strategy.close("V3 Short", comment="Trail", immediately=true)
+        else if strategy.position_size == 0
+            if goLong
+                strategy.entry("V3 Long", strategy.long, qty=q)
+                v3HSL := close - v3HardAtr * dAtr
+            else if goShort
+                strategy.entry("V3 Short", strategy.short, qty=q)
+                v3HSS := close + v3HardAtr * dAtr
+
+// Notfall-Stop: je Richtung eigener Wert, gilt ab Fill (Exit hängt an der Entry-ID, auch wenn diese noch pending ist)
+if isV3 and v3HardAtr > 0
+    if not na(v3HSL)
+        strategy.exit("V3 Long HS",  "V3 Long",  stop=v3HSL)
+    if not na(v3HSS)
+        strategy.exit("V3 Short HS", "V3 Short", stop=v3HSS)
+
+// ═════════ EXITS: Sessionende + Tageslimit ═════════
+if strategy.position_size != 0 and (isCloseBar or not inRTH)
+    strategy.close_all(comment="Sessionende", immediately=true)
+if dayLocked and strategy.position_size != 0
+    strategy.close_all(comment="Tageslimit", immediately=true)
+if not inRTH
+    strategy.cancel_all()
+
+// ═════════ DARSTELLUNG ═════════
+showOR = isV1 and inRTH and bStart >= openM + orMin
+plot(showOR ? orH : na, "OR Hoch", color=color.new(color.teal, 0), style=plot.style_linebr, linewidth=2)
+plot(showOR ? orL : na, "OR Tief", color=color.new(color.red, 0), style=plot.style_linebr, linewidth=2)
+plot(isV3 and inRTH ? upB : na, "Noise oben", color=color.new(color.green, 20), style=plot.style_stepline_diamond)
+plot(isV3 and inRTH ? loB : na, "Noise unten", color=color.new(color.red, 20), style=plot.style_stepline_diamond)
+plot((isV3 or isV2) and inRTH ? rthVwap : na, "RTH-VWAP", color=color.new(color.orange, 0), style=plot.style_linebr)
+bgcolor(isV2 and inRTH and bEnd > closeM - 30 ? color.new(color.blue, 90) : na, title="V2 Haltefenster")
+bgcolor(inRTH and skipToday ? color.new(color.gray, 85) : na, title="Übersprungener Tag")
+
+var table info = table.new(position.top_right, 2, 4, bgcolor=color.new(color.black, 15), border_width=1, border_color=color.new(color.gray, 70))
+if barstate.islast
+    table.cell(info, 0, 0, "Version", text_color=color.white, text_size=size.small)
+    table.cell(info, 1, 0, isV1 ? "V1 ORB" : isV2 ? "V2 Momentum" : "V3 Noise-Area", text_color=color.white, text_size=size.small)
+    table.cell(info, 0, 1, "Kosten pro Round-Trip", text_color=color.white, text_size=size.small)
+    table.cell(info, 1, 1, str.tostring(costRT, "#.##") + " $", text_color=color.white, text_size=size.small)
+    table.cell(info, 0, 2, "V1 letzte Kosten / Risiko", text_color=color.white, text_size=size.small)
+    table.cell(info, 1, 2, na(lastCostShare) ? "-" : str.tostring(lastCostShare, "#.#") + " %",
+         text_color=na(lastCostShare) or lastCostShare <= maxCostPct ? color.lime : color.orange, text_size=size.small)
+    table.cell(info, 0, 3, "Heute", text_color=color.white, text_size=size.small)
+    table.cell(info, 1, 3, skipToday ? "übersprungen (Feiertag)" : dayLocked ? "Tageslimit erreicht" : "handelbar",
+         text_color=skipToday or dayLocked ? color.orange : color.lime, text_size=size.small)
