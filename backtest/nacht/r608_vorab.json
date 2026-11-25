@@ -1,0 +1,15 @@
+{
+ "erstellt": "VOR dem Blick auf 2024-2026",
+ "S": 5,
+ "m": 1,
+ "Ausstieg": "15:55",
+ "Richtung": "gegen",
+ "Entwicklung": {
+  "N": 190.0,
+  "PF": 1.574,
+  "PF 2021": 1.16,
+  "PF 2022": 2.15,
+  "PF 2023": 1.27
+ },
+ "Urteil": "BESTANDEN, wenn 2024-26 PF >= 1,15 UND N >= 30 UND in >= 2 von 3 Jahren Gewinn"
+}
