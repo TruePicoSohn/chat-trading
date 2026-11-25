@@ -1,0 +1,7 @@
+Variante,Zeitraum,Trades,PF,Ø je Monat $,Median-Monat $,Monate im Plus,schlechtester Monat $,max. Rueckgang $,Jahre im Plus,Sharpe
+"Fassung 5, 3 MNQ je Bot",2020-2026,1625,1.25,1108,1229,54/83,-8428,-13206,6/7,1.32
+"Fassung 5, 3 MNQ je Bot",2021-2026,1406,1.31,1434,1412,47/71,-3377,-7660,6/6,1.63
+"Fassung 5, 3 MNQ, nur eine Position",2020-2026,1365,1.25,939,1083,57/83,-7719,-13719,6/7,1.35
+"Fassung 5, 3 MNQ, nur eine Position",2021-2026,1176,1.32,1224,1267,52/71,-3454,-7479,6/6,1.69
+"Fassung 5, 2 MNQ, nur eine Position, Sperre 400 (MFFU)",2020-2026,1365,1.25,626,722,57/83,-5146,-9146,6/7,1.35
+"Fassung 5, 2 MNQ, nur eine Position, Sperre 400 (MFFU)",2021-2026,1176,1.32,816,844,52/71,-2302,-4986,6/6,1.69

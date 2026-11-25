@@ -644,3 +644,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Quote >= 0,50/0,55/0,60 / Mittel > 0) -> nur 1 von 20 besser als ohne Filter (Mittel > 0, N 60: Sharpe 0,381 vs 0,378, PF 1,073 vs 1,066 = Rauschen), Nachbarn nicht
   besser -> vorab-gemaess KEIN Kandidat, KEIN Test auf 2019-26. Der Filter streicht vor allem Trades; die Weiterlauf-Quote der Vergangenheit sagt die naechsten Tage
   nicht verlaesslich voraus.
+- Ab 2020 (Nutzer: "Markt hat sich nach 2020 geaendert"): Fassung 5, 3 MNQ: 2020-26 PF 1,25, 1.108 $/Monat, 54/83 Monate +, Rueckgang -13.206 $, 6/7 Jahre +;
+  2021-26 PF 1,31, 1.434 $/Monat, schlechtester Monat -3.377 $, Rueckgang -7.660 $, 6/6 Jahre +. MFFU-Einstellung (2 MNQ, eine Position, Sperre 400) 2021-26: 816 $/Monat.
+  Nicht-Auswahl-Jahre 2021-24 (PF 1,33/1,14/1,16/1,19) im Schnitt ~820 $/Monat bei 3 MNQ = ehrlichste Erwartung, falls das Umfeld seit 2021 anhaelt.
