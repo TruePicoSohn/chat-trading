@@ -1,0 +1,25 @@
+Ohne Filter (NQ 2010-18): {'Trades': 2102, 'PF': np.float64(1.066), 'Sharpe': np.float64(0.378), '$/Monat': 300, 'max. Rueckgang $': -25430} | nur A: {'Trades': 1075, 'PF': np.float64(1.034), 'Sharpe': np.float64(0.163), '$/Monat': 76, 'max. Rueckgang $': -13901}
+        Regel   N  Trades    PF  Sharpe  $/Monat  max. Rueckgang $  PF nur A  Sharpe nur A  A-Trades  besser als ohne
+Quote >= 0,50  20    1689 1.030   0.159      112            -21142     0.953        -0.186       651            False
+Quote >= 0,50  40    1680 1.064   0.336      239            -19064     1.045         0.168       641            False
+Quote >= 0,50  60    1692 1.072   0.374      273            -18945     1.048         0.180       655            False
+Quote >= 0,50  90    1716 1.072   0.377      276            -21905     1.049         0.187       682            False
+Quote >= 0,50 120    1724 1.066   0.348      256            -22018     1.036         0.141       689            False
+Quote >= 0,55  20    1545 1.044   0.227      154            -19217     0.987        -0.046       505            False
+Quote >= 0,55  40    1512 1.060   0.307      206            -21666     1.049         0.158       466            False
+Quote >= 0,55  60    1465 1.069   0.343      228            -21920     1.059         0.179       423            False
+Quote >= 0,55  90    1438 1.054   0.266      174            -19448     1.015         0.044       396            False
+Quote >= 0,55 120    1412 1.055   0.270      177            -19341     1.022         0.063       369            False
+Quote >= 0,60  20    1439 1.024   0.119       77            -19300     0.904        -0.308       398            False
+Quote >= 0,60  40    1352 1.067   0.324      205            -18961     1.073         0.188       306            False
+Quote >= 0,60  60    1292 1.052   0.250      154            -16692     0.982        -0.045       249            False
+Quote >= 0,60  90    1241 1.052   0.243      146            -15812     0.997        -0.006       194            False
+Quote >= 0,60 120    1178 1.057   0.262      154            -15470     1.043         0.074       129            False
+   Mittel > 0  20    1662 1.048   0.251      177            -21362     1.000        -0.001       624            False
+   Mittel > 0  40    1684 1.067   0.353      251            -20556     1.048         0.179       646            False
+   Mittel > 0  60    1718 1.073   0.381      278            -20325     1.055         0.211       682             True
+   Mittel > 0  90    1718 1.058   0.307      221            -23591     1.019         0.075       682            False
+   Mittel > 0 120    1718 1.072   0.377      271            -20740     1.066         0.251       679            False
+
+Varianten besser als ohne Filter: 1 von 20
+KEINE Variante mit stabilen Nachbarn besser als ohne Filter -> nichts fuer den Test vorzumerken

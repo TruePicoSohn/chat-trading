@@ -640,3 +640,7 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   PF 1,52, 2.696 $/Monat; 473/473 Tick-Signale identisch, Abweichung 0,35 Pkt/Trade (r604d). Ursache = Marktphase + Auswahl: Eroeffnungsimpuls lief 2025/26 in 60/58 %
   der Faelle weiter (Weiterlauf +0,12 ATR), frueher oft ~44-55 % und ~0 ATR (2016/17, 2010, 2013); Verlustjahre 2015/2017/2020 ohne Weiterlauf. Korrelation PF je Jahr
   mit Weiterlauf 0,38, mit Tagesspanne 0,28 (r604e).
+- r605 Regime-Filter fuer A (Nutzer-Vorschlag; Weiterlauf-Quote/-Mittel der Impuls-Tage in den N Tagen davor; entwickeln NQ 2010-18): 20 Varianten (N 20-120 x
+  Quote >= 0,50/0,55/0,60 / Mittel > 0) -> nur 1 von 20 besser als ohne Filter (Mittel > 0, N 60: Sharpe 0,381 vs 0,378, PF 1,073 vs 1,066 = Rauschen), Nachbarn nicht
+  besser -> vorab-gemaess KEIN Kandidat, KEIN Test auf 2019-26. Der Filter streicht vor allem Trades; die Weiterlauf-Quote der Vergangenheit sagt die naechsten Tage
+  nicht verlaesslich voraus.
