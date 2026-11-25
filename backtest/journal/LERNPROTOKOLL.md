@@ -1357,3 +1357,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Diagnose: einzeln ebenfalls schlechter (Ziel 3R Sharpe 1,77, Trendfilter 1,77 vs 2,14). Der Trendfilter halbiert die Trades; 2025/26 lief der Impuls auch gegen
   den 20-Tage-Trend weiter. Fassung 5 bleibt unveraendert.
   → **Lektion 177: Ein Filter, der in ruhigen Jahren die Qualitaet hebt, kostet in starken Jahren die halbe Menge. Ohne getrennten Test haette ich ihn eingebaut.**
+
+## Lektion 178 (25.11.2026) – Drei komplett andere Ansaetze, alle sauber vorab festgelegt, keiner besteht (r607-r609, nur 2021-heute)
+- r607 Lernmodell (Gradient Boosting, 24 Vergangenheits-Merkmale, Ziel = naechste 15/30/60 Min): Trefferquote 50-52 %, keine der 9 Einstellungen PF >= 1,05 in beiden
+  Pruefjahren (2022, 2023) -> kein Test. Selbsttest 300/300 Merkmale identisch mit Rohminuten.
+- r608 8:30-Datentage (live per Volumen erkannt, 8:30-Minute >= 5x Mittel 8:00-8:29): Entwicklung "erste Minute ausfaden, bis 15:55" PF 1,57 (alle Jahre >= 1,16,
+  Nachbarn 1,51/1,28); Test 2024-26 PF 1,13 (< 1,15), 2024 Verlust -> NICHT bestanden. Positiv, aber zu schwach/unregelmaessig.
+- r609 Uhrzeit-Muster (Halbstunden-Richtung der letzten N Tage/Wochentage): 14/14 Varianten PF 0,84-0,92 schon in der Entwicklung; vor Kosten leicht GEGENlaeufig.
+  → **Lektion 178: MNQ intraday ist nach Kosten fast effizient. Ohne festen Mechanismus (Eroeffnungs-Impuls, Vortages-Level) findet weder ein Lernmodell noch ein
+  Kalender-/Uhrzeit-Muster etwas Handelbares. Ein Entwicklungs-PF von 1,57 auf 190 Trades schrumpft im Test auf 1,13 - typischer Schwund, Huerde richtig gesetzt.**

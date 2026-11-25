@@ -651,3 +651,8 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   (Sharpe 1,57 vs 1,13); Test 2024-26 einmal: Sharpe 1,51 vs 2,14, PF 1,46 vs 1,43, 1.138 vs 2.039 $/Monat, 1/3 Testjahre besser -> NICHT verbessert, Fassung 5 bleibt.
   r606b Diagnose: Ziel 3R allein 1,77, Trendfilter allein 1,77 (je schlechter als 2,14). Alle anderen Familien (A-Schwelle/-Fenster/-Stop, B-Stop/-Fenster,
   Zeitausstieg, Break-even, Nachziehen, Sperre, Overnight-Level, Risiko-Groesse) schon in der Entwicklung durchgefallen.
+- Nutzer: "versuch mal was komplett anders zu machen" (nur 2021-heute, je Entwicklung 2021-23 / einmaliger Test 2024-26, alles vorab committet):
+  r607 Lernmodell (HistGradientBoosting, 24 Merkmale, H 15/30/60, Auswahl alle/20 %/10 %): kein Kandidat (bestes F1/F2 PF 0,92/1,12), kein Test.
+  r608 8:30-Datentage (Volumen-Erkennung S 5/10, Reaktion m 1/5/15, Ausstieg 9:30/10:00/15:55, mit/gegen, Kosten 2,74): Kandidat S5 m1 gegen 15:55 (Entw. PF 1,57,
+  N 190) -> Test 2024-26 PF 1,13, N 164, $ -1.468 / +1.162 / +9.083 -> NICHT bestanden (Huerde 1,15).
+  r609 Uhrzeit-Muster (Halbstunden, Tage 5-40 / Wochentag 4-12, t 0/1,5): 14/14 PF < 1 in der Entwicklung -> kein Test.
