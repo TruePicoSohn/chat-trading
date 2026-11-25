@@ -622,3 +622,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Halbjahre PF 1,68/1,56/1,61/1,39 (Basis 1,54/1,41/1,56/1,15), schlechtester Monat -3.032 $ (-4.090).
 - Pine Fassung 5: Standard "gleiche Richtung erlaubt" (Broker-Brackets je Einstieg, kein "exit" bei Stop/Ziel), B bis 12:00 (Eingabe), Tagessperre 600 $ nach
   GESCHLOSSENEN Verlusten (keine Zwangsschliessung) + optionaler Not-Aus inkl. offen (ungetestet, fuer MFFU 950 $).
+- TradingView-Export Fassung 5 (2-Min, 02.-17.11.2026, nacht/tv_export/kern_mnq_fassung5_2min_2026-11-25.csv): 14 Trades, +11.217 $ - Nachbau (2-Min-Kerzen aus Ticks)
+  14/14 identisch (Tag, Bot, Richtung, Einstiegsminute), Summe 11.165 $ (Abweichung nur Kommission/Rundung). Pine setzt die getestete Logik exakt um.
+  Zeitraum ausserordentlich gut (PF ~3,9) - 2-Jahres-Mittel bleibt ~2.700 $/Monat bei 3 MNQ.
