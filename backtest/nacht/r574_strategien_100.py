@@ -18,7 +18,16 @@ def vorbereiten(pfad):
                       "c": [C[ii[-1]] for _, ii in tage], "c_roh": [D["CROH"][ii[-1]] for _, ii in tage], "wt": [WT[ii[0]] for _, ii in tage]})
     T["atr"] = (T.h - T.l).rolling(14).mean().shift(1)
     datum = pd.Timestamp("2000-01-01") + pd.to_timedelta(T.tag, unit="D"); T["monat"] = datum.dt.month.to_numpy()
-    T["erster_im_monat"] = T.monat != T.monat.shift(1); T["letzter_im_monat"] = T.monat != T.monat.shift(-1)          # Handelskalender ist vorab bekannt
+    T["erster_im_monat"] = T.monat != T.monat.shift(1)
+    # Fix (test_neu T9b): letzter Handelstag aus dem NYSE-Kalender (vorab bekannt), NICHT aus der naechsten Datenzeile (= Zukunftswissen aus den Daten)
+    import holidays; hol = holidays.financial_holidays("NYSE", years=range(2009, 2028))
+    def _letzter(x):
+        d = x + pd.Timedelta(days=1)
+        while d.month == x.month:
+            if d.weekday() < 5 and d.date() not in hol: return False
+            d += pd.Timedelta(days=1)
+        return True
+    T["letzter_im_monat"] = [_letzter(x) for x in datum]
     on_h, on_l = [], []
     for k in range(len(tage)):
         if k == 0: on_h.append(np.nan); on_l.append(np.nan); continue
@@ -136,7 +145,7 @@ def strategien(D, tage, T, TF):
             hit = np.flatnonzero(H[fen] >= lvl) if rolle == -1 else np.flatnonzero(L[fen] <= lvl)
             if len(hit): add(nm, int(fen[hit[0]]) + 1, rolle, sd)
         # Z runde Zahlen (Rohkurs): Schrittweite ~0,4 % -> erste Beruehrung naechster runder Zahl ueber/unter Eroeffnung -> Abpraller
-        roh_off = D["CROH"][ii[0]] - C[ii[0]]; step = min((10, 25, 50, 100, 250, 500), key=lambda s_: abs(s_ - 0.004 * r.c_roh))
+        roh_off = D["CROH"][ii[0]] - C[ii[0]]; step = min((10, 25, 50, 100, 250, 500), key=lambda s_: abs(s_ - 0.004 * pr.c_roh))     # Fix: Vortag (vorher r.c_roh = heutiger Schluss)
         oben = (np.floor((o0 + roh_off) / step) + 1) * step - roh_off; unten = np.floor((o0 + roh_off) / step) * step - roh_off
         for lvl, rolle in ((oben, -1), (unten, 1)):
             hit = np.flatnonzero(H[fen] >= lvl) if rolle == -1 else np.flatnonzero(L[fen] <= lvl)

@@ -1,4 +1,4 @@
-slot,NY-Zeit,Vol-Anteil % NQ 2010-18,Vol-Anteil % MNQ 2019-22,Vol-Anteil % MNQ 2023-26,Spanne MNQ 23-26 (Pkt/5m)
+slot,NY-Zeit,Vol-Anteil % NQ 2010-18,Vol-Anteil % MNQ 2019-22,Vol-Anteil % MNQ 2023-26,"Bewegung MNQ 23-26 (Summe 1-Min-Spannen, Pkt)"
 0,18:00,0.15,0.22,0.28,69.6
 5,18:05,0.06,0.11,0.16,43.0
 10,18:10,0.04,0.09,0.13,35.0

@@ -429,3 +429,24 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   ~+1.500 $ (S4, 600-1.000 $ Risiko), 25 %-Quantil negativ, 8-12 Evals/Jahr. In KEINEM Startjahr 12 von 12 Monaten >= 2.000 $.
 - r575b Anforderung: 2.000 $ Trader-Anteil = 2.500 $ brutto/Monat bei 2.000 $ nachlaufendem Verlustlimit. Normalmodell: Bruch in 12 Monaten bei Sharpe 1: ~85 %,
   2: 68 %, 4: 22 %, 6: 2 %. Echte Stroeme: Sharpe/Jahr 0,78 (MSNR), 0,75 (Momentum), 0,98 (beide). -> Ziel braucht etwa die 6-fache Qualitaet jeder gefundenen Kante.
+
+## Sitzungs-Eroeffnungen + Volumen (25.11.; Nutzer: "ny open, asia open, london open etc ... und co", "wo am meisten volumen ist")
+- r576 Teil A Volumenprofil (echtes Databento-Volumen, Anteil am Tagesvolumen): NY-Kassa 09:30-10:00 = 12-14 % in 30 Min (09:30-09:35 allein 2,8-3,7 %),
+  NY 10:00 ~10 %, London-Schluss (11:00 NY) ~6 %, NY 14:00 ~4 %, US-Daten 08:30 ~2 %, London 08:00 ~1 %, Asien/Frankfurt/CME-Start 0,3-0,9 %.
+- r576 Teil B (vorab, 10 Eroeffnungen x 42 Varianten: ORB folgen/Fehlausbruch, Eroeffnungsimpuls, Vorlauf faden, Vorspanne-Ausbruch; Tagesgrenze 18:00 NY):
+  "mit" 2 von 420, "gegen" 1 von 420 = Zufallsniveau. Median-PF: Asien/Europa 0,71-0,91 (Kosten zu gross gegen die kleinen Bewegungen), NY 09:30/10:00 ~1,0.
+- r576b Nachbarschaft der Treffer: K1 "Vorlauf 240 Min vor 09:30 faden" 29 % (Median je Zeitraum 1,12/1,11/1,09, schwaechster 0,97) -> NICHT robust;
+  K2 "Impuls nach London-Schluss" 10 % -> Zufall.
+- r576c Buendel fuer MFFU (nur beschreibend): MSNR + K1 + Momentum 10:30: 20 Trades/Monat, Sharpe/Jahr 1,10 -> Monate >= 2.000 $: max 1,3 %; Netto/Jahr Median
+  bis ~+2.400 $ (mit zwei unbestaetigten Bausteinen). 12 x 2.000 $ in keinem Jahr.
+
+## Pruefprogramm 2 (Nutzer: "schau dass dein Backtesting-Programm perfekt ist und keine Fehler hat") - nacht/test_neu.py, Ergebnis 0 Fehler
+- T6 sim() auf CME-Tag (Tagesgrenze 18:00) = unabhaengiger Referenz-Simulator (4.500 Zufalls-Setups, alle Uhrzeiten) + Invarianten; T7 Zufallseinstiege Nacht/Tag brutto ~0;
+  T8 MFFU-Kontosimulator gegen 13 Handrechnungen; T9 Abschneide-Tests aller Setup-Generatoren; T9b NEU Abschnitt INNERHALB des Tages (15:00 NY, 8 Tage)
+  mit Gegenprobe (absichtlich falsche Regel wird an 5/8 Tagen erkannt); T10 Sommerzeit der Eroeffnungen; T11 MSNR-R; T12 test_ict_lib.py (T1-T5) 0 Fehler.
+- Gefundene und behobene EIGENE Fehler: (1) r574 Z "runde Zahl": Schrittweite aus dem Schluss des LAUFENDEN Tages (Zukunft) -> Vortag;
+  (2) r574 S "letzter Handelstag im Monat" aus der naechsten Datenzeile (Zukunft aus den Daten) -> NYSE-Kalender (Paket holidays);
+  (3) r575/r576c MSNR: R aus geplantem statt echtem Fuellkurs (bei Eroeffnung durch das Level im Mittel 0,88 R daneben, 2 von 315 Trades).
+  Der alte Abschneide-Test (Mittag) konnte (1)/(2) nicht finden, weil angeschnittene Tage (< 300 Min) wegfallen -> T9b.
+  Neu gerechnet: r574 Bestanden-Listen unveraendert (Z gegen 15:55 1,10/1,09/1,23 statt 1,09/1,09/1,21), r575/r576c nur kleine Verschiebungen, r576 Teil B identisch.
+- Benoetigte Pakete (Container ist fluechtig): pip install TA-Lib holidays

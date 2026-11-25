@@ -1246,3 +1246,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   je nach Strom -1.400 $ bis +1.500 $ - und das Beste davon nur mit der unbestaetigten Momentum-Variante.
   → **Lektion 163: Erst rechnen, was das Ziel an Strategie-Qualitaet verlangt (Sharpe gegen Verlustlimit), dann suchen. Bei Prop-Konten entscheidet das
   Verhaeltnis Monatsziel : Verlustlimit; 1,25 : 1 pro Monat ist nur mit Ausnahme-Kanten zu halten.**
+
+---
+## Lektion 164 (25.11.2026) – Sitzungs-Eroeffnungen: das Volumen ist um 09:30, eine Kante nicht; Abschneide-Tests muessen INNERHALB des Tages schneiden (r576, test_neu)
+- Volumen: 12-14 % des Tagesvolumens in den ersten 30 Min nach 09:30 NY; Asien/Europa < 1 %. 420 vorab festgelegte Eroeffnungs-Strategien: 2 "mit" / 1 "gegen"
+  bestehen (Zufall); nachts verlieren sie, weil Kosten (1,99 Pkt) gegen kleine Spannen gross sind; 09:30/10:00 im Median PF ~1,0. Der beste Treffer
+  (Vorlauf vor 09:30 faden) haelt die Nachbarschaft nicht (29 %).
+- Pruefprogramm: Ein Abschneide-Test, der mittags schneidet, findet KEIN Zukunftswissen auf Tagesebene, wenn unvollstaendige Tage verworfen werden.
+  Erst der Schnitt um 15:00 (Tag bleibt drin) fand zwei eigene Fehler (Tagesschluss bzw. naechste Datenzeile benutzt). Gegenprobe mit absichtlich falscher Regel
+  beweist, dass der Test greift.
+  → **Lektion 164: Jeder Zukunfts-Test braucht (a) einen Schnitt an der Stelle, an der der Fehler sitzen kann (innerhalb des Tages, nicht nur zwischen Tagen),
+  und (b) eine Gegenprobe mit eingebautem Fehler. Sonst beweist "0 Fehler" nichts.**

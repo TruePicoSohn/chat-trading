@@ -1,0 +1,17 @@
+B1 MSNR: 3.5 Trades/Monat | R-Mittel +0.150 | PF 1.31 | Sharpe/Jahr 0.78
+B2 MSNR + NY-Eroeffnung faden: 8.5 Trades/Monat | R-Mittel +0.111 | PF 1.21 | Sharpe/Jahr 0.86
+B3 B2 + Momentum 10:30: 20.3 Trades/Monat | R-Mittel +0.107 | PF 1.19 | Sharpe/Jahr 1.10
+                      Buendel  Risiko $  Monate >= 2.000 $ %  Monate mit Auszahlung %  Auszahlung/Monat Mittel $  Netto/Jahr Median $  Netto/Jahr 25 %  Netto/Jahr 75 %  Jahre 12x >= 2.000 $ %
+                      B1 MSNR       400                  0.0                      0.4                          2                -1284            -1391             -856                     0.0
+                      B1 MSNR       600                  0.0                      2.9                         28                -1070            -1391             -404                     0.0
+                      B1 MSNR       800                  0.0                      4.5                         54                 -856            -1284              238                     0.0
+                      B1 MSNR      1000                  0.1                      5.8                         93                 -642            -1177              941                     0.0
+B2 MSNR + NY-Eroeffnung faden       400                  0.4                      5.5                         55                -1070            -1391               57                     0.0
+B2 MSNR + NY-Eroeffnung faden       600                  0.5                     10.1                        120                 -628            -1498             2112                     0.0
+B2 MSNR + NY-Eroeffnung faden       800                  1.0                     14.2                        210                  379             -970             3730                     0.0
+B2 MSNR + NY-Eroeffnung faden      1000                  0.5                     15.7                        256                 1595             -219             4185                     0.0
+       B3 B2 + Momentum 10:30       400                  0.0                     14.9                        200                 1076             -766             2917                     0.0
+       B3 B2 + Momentum 10:30       600                  1.3                     17.7                        281                 1970               41             4399                     0.0
+       B3 B2 + Momentum 10:30       800                  0.9                     19.7                        317                 2569             -486             4693                     0.0
+       B3 B2 + Momentum 10:30      1000                  0.9                     20.0                        331                 2420              605             4586                     0.0
+Laufzeit 28s

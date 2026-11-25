@@ -24,8 +24,10 @@ def strom_msnr(pfad, jahre, skal, sf):
         f = kurs[y] / 20000.0 if skal else 1.0; R = np.clip(sf * a[m], 4 * f, 150 * f)
         out, fi, ex = I.sim(ei[m], ro[m], np.zeros(m.sum(), np.int64), lv[m], lv[m] - ro[m] * R, np.full(m.sum(), 2.0), ei[m] + 1,
                             D["O"], D["H"], D["L"], D["C"], D["MI"], D["TAG"], 1.74 * f, 955, 4.0 * f, 150.0 * f)
-        ok = (fi >= 0) & ~np.isnan(out[:, 1])
-        z.append(pd.DataFrame({"tag": D["TAG"][fi[ok]], "mi": D["MI"][fi[ok]], "R": out[ok, 1] / R[ok], "Req": R[ok] / f}))
+        ok = (fi >= 0) & ~np.isnan(out[:, 1]); lvm, rom, Om = lv[m][ok], ro[m][ok], D["O"][fi[ok]]
+        gap = ((rom == 1) & (Om <= lvm - I.TICK)) | ((rom == -1) & (Om >= lvm + I.TICK)); e = np.where(gap, Om, lvm)          # wie sim(): Fuellkurs
+        Ra = (e - (lvm - rom * R[ok])) * rom; Ra = np.where(Ra > 0, Ra, R[ok])                                               # Fix: echtes R (vorher geplantes R)
+        z.append(pd.DataFrame({"tag": D["TAG"][fi[ok]], "mi": D["MI"][fi[ok]], "R": out[ok, 1] / Ra, "Req": Ra / f}))
     return pd.concat(z)
 
 def strom_momentum(D, tage, T, jahre, skal):

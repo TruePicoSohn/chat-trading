@@ -1,0 +1,53 @@
+T6 sim() auf CME-Tag (ab 18:00 NY) gegen Referenz-Simulator
+  OK     Ende  240 (Min. seit 18:00): 1.500 Zufalls-Setups gleich der Referenz (gefuellt 910)
+  OK     Ende  240: kein Trade ueber die 18:00-Tagesgrenze, Einstieg vor Ende, Ausstieg spaetestens zur Ende-Minute
+  OK     Ende  900 (Min. seit 18:00): 1.500 Zufalls-Setups gleich der Referenz (gefuellt 1002)
+  OK     Ende  900: kein Trade ueber die 18:00-Tagesgrenze, Einstieg vor Ende, Ausstieg spaetestens zur Ende-Minute
+  OK     Ende 1315 (Min. seit 18:00): 1.500 Zufalls-Setups gleich der Referenz (gefuellt 1121)
+  OK     Ende 1315: kein Trade ueber die 18:00-Tagesgrenze, Einstieg vor Ende, Ausstieg spaetestens zur Ende-Minute
+T7 Zufalls-Einstiege auf verschobener Uhr (Kosten 0 -> Erwartung brutto 0)
+  OK     Nacht 18:00-09:00: 5856 Trades, brutto Mittel -0.136 Pkt (3 SE = 0.403)
+  OK     Tag 09:30-15:00: 5831 Trades, brutto Mittel +0.116 Pkt (3 SE = 0.395)
+T8 MFFU-Kontosimulator gegen Handrechnungen
+  OK     Eval bestanden (3.100 $ an Tag 2), Konsistenz verhindert 1. Auszahlung bei 2.700 $ (bester Tag 1.400 > 50 %), dann 800 $ + 1.200 $ brutto -> 1600 $ an Trader (Soll 1.600), Gebuehr 107 (Soll 107)
+  OK     nachlaufende MLL: +1.500 dann -1.600 (Stand -100 > MLL -500) -> kein Bruch
+  OK     ... dann -450 (Stand -550 < -500) -> Bruch, neue Eval
+  OK     Tagespause 1.000 $: dritter Trade nach -1.200 entfaellt -> Stand -1.900 (sonst -2.500 = Bruch)
+  OK     MLL-Sperre bei +100: Hoch 2.500 -> MLL 100; Stand 150 -> kein Bruch
+  OK     ... Stand 50 < 100 -> Bruch
+  OK     Groesse: 500 $ Risiko / 60 Pkt -> 4 Micros (-4,2 R = -2.016 $ Bruch, -4,1 R = -1.968 $ kein Bruch)
+  OK     40-Micro-Grenze: 10.000 $ Risiko / 50 Pkt -> 40 statt 100 Micros (-0,5 R = -2.000 $ statt -5.000 $, MLL -2.000 nicht unterschritten)
+  OK     Abo: 95 Tage Eval ohne Abschluss -> 4 Gebuehren (428 $, Soll 428)
+  OK     Puffer: Funded-Stand 2.550 < 2.100 + 500 -> keine Auszahlung (Konsistenz waere erfuellt)
+  OK     ... +50 -> 2.600: Auszahlung 500 $ brutto = 400 $ an Trader (Soll 400)
+T9 Abschneide-Tests (Daten bis 01.07.2024 12:00 NY; alles davor muss identisch sein)
+  OK     r574: 101 Strategien vor dem Schnitt identisch
+  OK     r574b Momentum t=630 k=0.2 Eroeffnung: identisch (719/719)
+  OK     r574b Momentum t=585 k=0.1 Vortagesschluss: identisch (1038/1038)
+  OK     r576: 420 Sitzungs-Varianten vor dem Schnitt identisch
+  OK     r576b K1/K2-Familien vor dem Schnitt identisch
+  OK     r568/r575 Level-Ereignisse L1 identisch (701/701)
+  OK     r568/r575 Level-Ereignisse L2 identisch (110/110)
+  OK     r568/r575 Level-Ereignisse L3 identisch (1419/1419)
+  OK     r568/r575 Level-Ereignisse L4 identisch (232/232)
+  OK     r568/r575 Level-Ereignisse L5 identisch (49/49)
+T9b Abschneide-Tests INNERHALB des Tages (Schnitt 15:00 NY, der Tag bleibt drin: 330 RTH-Minuten), 8 Tage 2019-2026 + Gegenprobe
+  OK     r574: alle 101 Strategien an 8 angeschnittenen Tagen identisch
+  OK     r574b Momentum identisch
+  OK     r568/r575 Level-Ereignisse L1-L5 identisch
+  OK     Gegenprobe: absichtlich zukunftsbehaftete Regel wird erkannt (an 5 von 8 Tagen abweichend)
+T10 Sommerzeit der Eroeffnungen (NY-Uhrzeit der gefundenen Eroeffnungs-Minute, MNQ 2019-26)
+  OK     CME-Start 18:00 NY           NY-Minuten {1080: np.int64(1954)} | 261 Tage/Jahr
+  OK     Tokio 09:00 JST              NY-Minuten {1200: np.int64(1316), 1140: np.int64(638)} | 261 Tage/Jahr
+  OK     Hongkong 09:30 HKT           NY-Minuten {1290: np.int64(1316), 1230: np.int64(638)} | 261 Tage/Jahr
+  OK     Frankfurt 08:00 MEZ          NY-Minuten {120: np.int64(1824), 180: np.int64(126)} | 260 Tage/Jahr
+  OK     London 08:00                 NY-Minuten {180: np.int64(1824), 240: np.int64(128)} | 260 Tage/Jahr
+  OK     NY-Kassa 09:30               NY-Minuten {570: np.int64(1950)} | 260 Tage/Jahr
+  OK     London-Schluss 16:00 London  NY-Minuten {660: np.int64(1821), 720: np.int64(129)} | 260 Tage/Jahr
+T11 MSNR-R aus echtem Fuellkurs (Kosten 0, Ziel 2R)
+  OK     neu: max 2.0000 R, Zieltreffer genau 2R (73); Fuellung durch Luecke: 2 von 315
+         (alte Rechnung mit geplantem R: max 2.000 R, mittlere Abweichung bei Lueckentrades 0.880 R)
+T12 bestehendes Testprogramm test_ict_lib.py
+  OK     test_ict_lib.py: ERGEBNIS: 0 Fehler
+
+ERGEBNIS: 0 Fehler

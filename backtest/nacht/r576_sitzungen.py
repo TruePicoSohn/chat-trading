@@ -129,7 +129,7 @@ if __name__ == "__main__":
     for zr, key, jahre, _ in ZR: VP[zr] = volumenprofil(DS[key], jahre)
     A = pd.DataFrame({"NY-Zeit": VP["MNQ 2023-26"]["NY-Zeit"]})
     for zr in VP: A[f"Vol-Anteil % {zr}"] = (100 * VP[zr].anteil).round(2)
-    A["Spanne MNQ 23-26 (Pkt/5m)"] = VP["MNQ 2023-26"].r.round(1); A.to_csv("nacht/r576_volumenprofil.csv")
+    A["Bewegung MNQ 23-26 (Summe 1-Min-Spannen, Pkt)"] = VP["MNQ 2023-26"].r.round(1); A.to_csv("nacht/r576_volumenprofil.csv")
     print("TEIL A - Volumenprofil (Anteil am Tagesvolumen je 5-Min-Fenster), Top 15 nach MNQ 2023-26:")
     print(A.sort_values("Vol-Anteil % MNQ 2023-26", ascending=False).head(15).to_string(index=False))
     print("\nAnteil am Tagesvolumen in den ersten 30 Min nach jeder Eroeffnung (MNQ 2023-26 / NQ 2010-18):")

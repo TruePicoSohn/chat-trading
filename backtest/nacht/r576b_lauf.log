@@ -1,0 +1,57 @@
+
+Vorlauf faden zur NY-Eroeffnung: 144 Varianten | alle 3 >= 1,05: 29 % | >= 1,10: 18 % | Median schwaechster 0.97 | Median je Zeitraum {'PF NQ 2010-18': 1.12, 'PF MNQ 2019-22': 1.11, 'PF MNQ 2023-26': 1.09} -> VORAB-URTEIL: NICHT robust
+  je p1:
+     PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+p1                                                                     
+60            1.19            0.90            0.99   0.83          0.14
+120           1.16            1.33            1.23   1.04          0.47
+240           1.06            1.16            1.10   0.96          0.14
+360           1.07            1.14            1.08   1.03          0.42
+  je thr:
+      PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+thr                                                                     
+0.25           1.16            0.94            1.04   0.94          0.14
+0.50           1.12            1.14            1.15   1.03          0.42
+0.75           0.99            1.30            1.07   0.94          0.25
+1.00           1.15            1.32            1.26   1.01          0.36
+  je k:
+      PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+k                                                                       
+0.25           1.07            1.06            0.94   0.85          0.04
+0.50           1.16            1.19            1.10   1.05          0.50
+0.75           1.08            1.14            1.18   0.99          0.33
+  je Ausstieg:
+          PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+Ausstieg                                                                    
+240m               1.06            1.11            1.08   0.87          0.19
+2R                 1.13            1.19            1.11   0.99          0.42
+60m                1.14            1.06            1.07   0.97          0.27
+
+Impuls nach London-Schluss: 144 Varianten | alle 3 >= 1,05: 10 % | >= 1,10: 6 % | Median schwaechster 0.89 | Median je Zeitraum {'PF NQ 2010-18': 1.03, 'PF MNQ 2019-22': 0.94, 'PF MNQ 2023-26': 0.96} -> VORAB-URTEIL: NICHT robust
+  je p1:
+    PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+p1                                                                    
+3            1.03            0.97            0.94   0.84          0.06
+5            1.10            1.06            1.04   0.98          0.31
+10           1.03            0.94            0.95   0.91          0.03
+15           1.02            0.89            0.93   0.86          0.00
+  je thr:
+     PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+thr                                                                    
+0.1           1.03            0.93            0.89   0.89          0.00
+0.2           1.06            0.98            0.94   0.91          0.08
+0.3           1.05            0.90            0.98   0.87          0.17
+0.4           1.00            1.04            1.15   0.90          0.14
+  je k:
+      PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+k                                                                       
+0.25           1.01            0.92            0.94   0.86          0.12
+0.50           1.03            0.94            0.98   0.90          0.08
+0.75           1.06            0.99            0.96   0.94          0.08
+  je Ausstieg:
+          PF NQ 2010-18  PF MNQ 2019-22  PF MNQ 2023-26  minPF  Anteil>=1,05
+Ausstieg                                                                    
+240m               1.09            1.02            1.14   0.96          0.21
+2R                 1.04            0.97            0.94   0.89          0.06
+60m                0.99            0.88            0.87   0.84          0.02
+Laufzeit 111s

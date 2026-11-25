@@ -1,5 +1,5 @@
-101 Strategien erzeugt (12s)
-Varianten 202, Laufzeit 63s
+101 Strategien erzeugt (11s)
+Varianten 202, Laufzeit 59s
 
 mit: BESTANDEN 12 von 202
                       Strategie  Ziel  mit PF NQ 2010-18  mit PF MNQ 2019-22  mit PF MNQ 2023-26  mit N NQ 2010-18  mit N MNQ 2019-22  mit N MNQ 2023-26
@@ -44,11 +44,11 @@ I Vortagesschluss-Magnet 10:00 15:55                 1.14                  1.26 
                    B Gap-Fade >0.75ATR 15:55                 1.14                  1.19                  1.32   1.14
         I Vortagesschluss-Magnet 10:00 15:55                 1.14                  1.26                  1.13   1.13
                     R Fr long ab 09:35 15:55                 1.12                  1.39                  1.14   1.12
-                Z runde Zahl Abpraller 15:55                 1.09                  1.09                  1.21   1.09
+                Z runde Zahl Abpraller 15:55                 1.10                  1.09                  1.23   1.09
         I Vortagesschluss-Magnet 10:00    2R                 1.07                  1.19                  1.13   1.07
-   AC Gap um 10:00 offen faden >0.6ATR 15:55                 1.04                  1.33                  1.09   1.04
+                Z runde Zahl Abpraller    2R                 1.05                  1.07                  1.16   1.05
                     B Gap-Fade >0.5ATR 15:55                 1.04                  1.22                  1.13   1.04
-                Z runde Zahl Abpraller    2R                 1.04                  1.07                  1.15   1.04
+   AC Gap um 10:00 offen faden >0.6ATR 15:55                 1.04                  1.33                  1.09   1.04
                  Q Turtle Soup 55 (5m) 15:55                 1.05                  1.04                  1.09   1.04
 M VWAP-Rueckkehr 6 Kerzen >1.0ATR (5m) 15:55                 1.11                  1.13                  1.03   1.03
                  Q Turtle Soup 20 (5m) 15:55                 1.07                  1.07                  1.03   1.03
