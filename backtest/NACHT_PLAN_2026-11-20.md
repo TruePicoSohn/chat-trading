@@ -562,3 +562,9 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r595: 30 neue Preis-/Volumen-Regeln, Sieb NUR NQ 2010-18: 0 streng, 2 gelockert (F12 Engulfing folgen, F9 3 Tage + Gap faden) -> Test MNQ 2019-22/2023-26:
   F12 0,90/1,34, F9 0,95/1,06 -> NICHT bestaetigt. Eigener Fehler vor dem Lauf gefunden: Mindestlaenge des Tages (>= 300 RTH-Min) = Zukunftswissen -> entfernt.
 - Bilanz: > 100 neue Regeln, sauber getrennt geprueft -> keine neue robuste Kante. Robust bleiben V3 Noise-Area und MSNR-Durchbruch.
+
+## Robuste Kerne verbessern (25.11.) - r596 (vorab: Verbesserung nur, wenn Sharpe in ALLEN 3 Zeitraeumen hoeher)
+- Sharpe/Jahr NQ 2010-18 / MNQ 2019-22 / MNQ 2023-26: V3 0,80/0,92/1,01 | V3-Ensemble (54 Nachbarn) 0,89/0,97/0,73 | V3 + Vol-Steuerung 0,88/0,79/0,92 |
+  Ensemble + Vol 0,94/0,77/0,76 | MSNR 0,42/1,27/0,91 | MSNR + Vol 0,51/1,11/0,99 | Mischung alt V3+MSNR 0,81/1,38/1,25 (gesamt 1,05) | neu 0,93/1,18/1,05.
+  -> KEINE Verbesserung in allen 3 Zeitraeumen. Vol-Steuerung senkt schlechtesten Tag (-880 -> -558 $) und max. Rueckgang (-3.434 -> -2.508 $), kostet aber Ertrag.
+- MFFU (70 $ einmalig, 24 Mon.): Mischung alt V3+MSNR k=6: Median 4.485 $, 25 % 2.762 $, schlechteste 5 % +620 $, 1 % Verlustfaelle, Auszahlung in 13 % der Monate.

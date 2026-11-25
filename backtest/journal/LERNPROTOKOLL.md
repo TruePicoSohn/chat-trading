@@ -1325,3 +1325,8 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Testdaten sind endlich: Tick-Jahr 2 und MNQ 2019-26 sind jetzt mehrfach benutzt. Weitere Runden darauf verlieren Aussagekraft.
   → **Lektion 172: Wenn breite, saubere Suche nichts findet, lohnt eher die Verbesserung robuster Kerne (Ensemble, Volatilitaets-Steuerung, Kombination) als
   die naechste Signal-Runde. Neue Signal-Runden brauchen neue, unbenutzte Daten (z. B. aeltere Tickjahre).**
+
+## Lektion 173 (25.11.2026) – Ensemble und Volatilitaets-Steuerung glaetten, verbessern V3/MSNR aber nicht verlaesslich (r596)
+- Beides verbessert 2010-18 und senkt Extremverluste, verschlechtert aber 2019-26. Die einfache Mischung V3 + MSNR (Sharpe 1,05) bleibt der beste robuste Kern.
+  → **Lektion 173: "Verbesserungen", die nur in einem Zeitraum helfen, sind Anpassung. Fuer ein Prop-Konto kann Vol-Steuerung trotzdem sinnvoll sein (kleinere
+  Tagesverluste vs. Tagesverlustgrenze) - das ist eine Risiko-, keine Ertragsentscheidung.**

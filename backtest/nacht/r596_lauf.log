@@ -1,0 +1,29 @@
+V3-Varianten fertig (708s)
+Mischung alt: V3 + MSNR: Gewichte (nur 2010-18 geschaetzt) V3 (Original) 0.79 / MSNR 1.21
+Mischung neu: V3-Ens.+Vol + MSNR+Vol: Gewichte (nur 2010-18 geschaetzt) V3-Ensemble + Vol-Steuerung 0.87 / MSNR + Vol-Steuerung 1.13
+                                      Sharpe NQ 2010-18  Sharpe MNQ 2019-22  Sharpe MNQ 2023-26  Sharpe gesamt  $/Jahr je Einheit  max. Rueckgang $  schlechtester Tag $
+V3 (Original)                                      0.80                0.92                1.01           0.86             1975.0           -4227.0              -1110.0
+V3-Ensemble (54)                                   0.89                0.97                0.73           0.80             1678.0           -3116.0               -928.0
+V3 + Vol-Steuerung                                 0.88                0.79                0.92           0.85             1704.0           -4487.0               -754.0
+V3-Ensemble + Vol-Steuerung                        0.94                0.77                0.76           0.80             1449.0           -2921.0               -641.0
+MSNR                                               0.42                1.27                0.91           0.74              902.0           -1548.0               -441.0
+MSNR + Vol-Steuerung                               0.51                1.11                0.99           0.75              832.0           -1247.0               -383.0
+Mischung alt: V3 + MSNR                            0.81                1.38                1.25           1.05             2655.0           -3434.0               -880.0
+Mischung neu: V3-Ens.+Vol + MSNR+Vol               0.93                1.18                1.05           0.99             2201.0           -2508.0               -558.0
+  V3-Ensemble (54) vs V3 (Original): keine Verbesserung in allen 3
+  V3 + Vol-Steuerung vs V3 (Original): keine Verbesserung in allen 3
+  V3-Ensemble + Vol-Steuerung vs V3 (Original): keine Verbesserung in allen 3
+  MSNR + Vol-Steuerung vs MSNR: keine Verbesserung in allen 3
+  Mischung neu: V3-Ens.+Vol + MSNR+Vol vs Mischung alt: V3 + MSNR: keine Verbesserung in allen 3
+
+MFFU Builder 50K (70 $ einmalig je Versuch, 24 Monate):
+                            Mischung  k  Netto 24 Mon. Median $  25 %  schlechteste 5 %  Verlust-Faelle %  Monate mit Auszahlung %
+             Mischung alt: V3 + MSNR  2                    2306  1089              -210                10                        8
+             Mischung alt: V3 + MSNR  3                    1877  1250              -350                 9                        9
+             Mischung alt: V3 + MSNR  4                    2780  1215              -522                 9                        9
+             Mischung alt: V3 + MSNR  6                    4485  2762               620                 1                       13
+Mischung neu: V3-Ens.+Vol + MSNR+Vol  2                    1240   348              -140                15                        7
+Mischung neu: V3-Ens.+Vol + MSNR+Vol  3                    1810   841              -420                16                        9
+Mischung neu: V3-Ens.+Vol + MSNR+Vol  4                    2920  1302               134                 5                       11
+Mischung neu: V3-Ens.+Vol + MSNR+Vol  6                    3841  2126             -1050                10                       12
+Laufzeit 722s
