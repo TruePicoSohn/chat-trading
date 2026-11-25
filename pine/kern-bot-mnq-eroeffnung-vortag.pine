@@ -46,6 +46,7 @@ strategy("Kern-Bot MNQ: Eröffnungsimpuls + Vortages-Ausbruch", shorttitle = "Ke
      default_qty_type = strategy.fixed, default_qty_value = 1,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
      slippage = 1, pyramiding = 2, close_entries_rule = "ANY",
+     margin_long = 5, margin_short = 5,                     // Futures: ~5 % Margin (Standard 100 % = Gegenwert 52.000 $ je MNQ -> jede Order abgelehnt)
      process_orders_on_close = false, max_labels_count = 500)
 
 // ============================================================ Bot A

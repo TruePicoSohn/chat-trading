@@ -603,3 +603,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - Korrektur (Nutzer: "kein Backtesting zu sehen"): 1-Min-Chart in TradingView hat nur ~5.000-20.000 Kerzen (= 3-14 Handelstage), die ATR brauchte 14 volle Tage im Chart
   -> kaum/keine Trades. Jetzt ATR + Vortages-Hoch/-Tief aus 30-Min-Daten (request.security, Werte zum RTH-Ende festgeschrieben) -> ab der ersten Kerze bereit;
   Zeitlogik ueber Kerzen-Schluss -> auch 3/5-Min-Chart moeglich (laengerer TV-Backtest, B grober). Hinweis Rueckrechnung bei MNQ1! (Rolltag).
+- 2. Korrektur (Nutzer-Screenshot: 0 Trades 05.10.-25.11.2026, ATR/Level aber korrekt): TradingView-Standard margin_long/short = 100 % -> 1 MNQ = ~52.000 $ Gegenwert >
+  50.000 $ Startkapital -> jede Order abgelehnt. Jetzt margin_long = margin_short = 5 %. Erwartet (Nachbau, 1 Min): 28 Trades 05.10.-19.11. (nur eine Position),
+  PF 1,51, +5.233 $ bei 3 MNQ.
