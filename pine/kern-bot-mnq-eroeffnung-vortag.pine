@@ -2,7 +2,12 @@
 // ============================================================================
 //  KERN-BOT MNQ:  A Eröffnungsimpuls  +  B Vortages-Ausbruch   (+ Webhook)
 //
-//  NUR AUF 1-MINUTEN-CHART (MNQ1! oder aktueller MNQ-Kontrakt), Zeiten in New York.
+//  GETESTET AUF 1-MINUTEN-CHART (MNQ1! oder aktueller MNQ-Kontrakt), Zeiten in New York.
+//  3- oder 5-Min-Chart geht auch (laengerer Backtest in TradingView), B wird dort aber grober.
+//  ATR und Vortages-Hoch/-Tief kommen aus 30-Min-Daten (request.security) -> sofort bereit,
+//  auch wenn der 1-Min-Chart nur wenige Tage Verlauf hat. Langer Backtest: 'Deep Backtesting'.
+//  MNQ1!: in den Chart-Einstellungen 'Daten bei Kontraktwechsel anpassen' (Rueckrechnung)
+//  einschalten - sonst falsche Vortages-Level am Rolltag (Backtest war rueckgerechnet).
 //
 //  A  EROEFFNUNGSIMPULS: Läuft der Kurs von der 09:30-Eröffnung bis 09:45 mehr als
 //     0,15 x ATR, Einstieg in diese Richtung um 09:45 (Markt). Stop 0,25 x ATR vom
@@ -108,17 +113,40 @@ mi      = hour(time, tz) * 60 + minute(time, tz)            // Minute des Tages,
 istRTH  = mi >= 570 and mi < 960                             // 09:30-16:00
 rthAnf  = istRTH and not istRTH[1]
 rthEnde = not istRTH and istRTH[1]
+tfMin   = int(math.round(timeframe.in_seconds() / 60.0))
+miEnde  = mi + tfMin                                         // Minute des Tages am Kerzen-Schluss
 wt      = dayofweek(time, tz)
 werktag = wt != dayofweek.saturday and wt != dayofweek.sunday
 
 // ============================================================ Tageswerte (nur Vergangenheit)
-var float rH = na                                            // heutige RTH: Hoch, Tief, Eröffnung
-var float rL = na
-var float rO = na
-var float vH = na                                            // Vortages-RTH-Hoch/-Tief
-var float vL = na
-var float atrD = na
-var array<float> spannen = array.new_float()
+// RTH-Spannen und Vortages-Hoch/-Tief auf 30-Min-Kerzen (09:30-16:00 = 13 Kerzen, Grenzen passen genau).
+// Werte werden zum RTH-Ende festgeschrieben und gelten ab dem naechsten Tag (keine Zukunftsdaten).
+rthWerte(int n) =>
+    var float h_ = na
+    var float l_ = na
+    var float vh_ = na
+    var float vl_ = na
+    var float atr_ = na
+    var array<float> sp = array.new_float()
+    int m_ = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+    bool rth_ = m_ >= 570 and m_ < 960
+    bool war_ = rth_[1]
+    if not rth_ and war_ and not na(h_)
+        array.push(sp, h_ - l_)
+        if array.size(sp) > n
+            array.shift(sp)
+        vh_ := h_
+        vl_ := l_
+        atr_ := array.size(sp) == n ? array.avg(sp) : na
+        h_ := na
+        l_ := na
+    if rth_
+        h_ := na(h_) ? high : math.max(h_, high)
+        l_ := na(l_) ? low : math.min(l_, low)
+    [atr_, vh_, vl_]
+[atrD, vH, vL] = request.security(syminfo.tickerid, "30", rthWerte(atrTage), lookahead = barmerge.lookahead_off)
+
+var float rO = na                                            // heutige RTH-Eroeffnung (09:30)
 var float startNetto = 0.0
 var bool  gesperrt = false
 var bool  beruehrtH = false
@@ -133,25 +161,14 @@ var float bSE = na
 var float bSSL = na
 var float bSTP = na
 
-if rthEnde and not na(rH)                                    // Tag abschließen -> Werte für den nächsten Tag
-    array.push(spannen, rH - rL)
-    if array.size(spannen) > atrTage
-        array.shift(spannen)
-    vH := rH
-    vL := rL
-    atrD := array.size(spannen) == atrTage ? array.avg(spannen) : na
+if rthEnde                                                   // Tag abschliessen -> Zaehler fuer den naechsten Tag
     startNetto := strategy.netprofit
     gesperrt := false
     beruehrtH := false
     beruehrtL := false
     nA := 0
 if rthAnf
-    rH := high
-    rL := low
     rO := open
-else if istRTH
-    rH := math.max(rH, high)
-    rL := math.min(rL, low)
 
 // ============================================================ Tagesverlust-Limit
 tagPnl = strategy.netprofit - startNetto + strategy.openprofit
@@ -164,7 +181,7 @@ if tagLimit > 0 and not gesperrt and tagPnl <= -tagLimit
 frei(int d) => einePos ? strategy.position_size == 0 : (strategy.position_size == 0 or math.sign(strategy.position_size) == d)
 
 // ============================================================ A Eröffnungsimpuls
-if aAn and werktag and mi == 570 + aMin - 1 and not na(atrD) and not na(rO) and not gesperrt and nA < 1
+if aAn and werktag and miEnde == 570 + aMin and not na(atrD) and not na(rO) and not gesperrt and nA < 1
     mv = close - rO
     if math.abs(mv) > aK * atrD
         d = mv > 0 ? 1 : -1
@@ -179,7 +196,7 @@ if not na(aSL)
 
 // ============================================================ B Vortages-Ausbruch
 fensterB = mi >= 570 and mi < 900                           // Berührungen 09:30-14:59 zählen
-if mi == 569                                                // 09:29: Level schon überschritten -> heute nicht
+if miEnde == 570                                            // Kerze bis 09:30: Level schon ueberschritten -> heute nicht
     if not na(vH) and close >= vH
         beruehrtH := true
     if not na(vL) and close <= vL
@@ -188,7 +205,7 @@ if fensterB and not na(vH) and high >= vH
     beruehrtH := true                                       // erste Berührung: Ausbruch passiert in DIESER Kerze oder gar nicht
 if fensterB and not na(vL) and low <= vL
     beruehrtL := true
-scharfB = bAn and werktag and mi >= 569 and mi < 899 and not na(atrD) and not gesperrt
+scharfB = bAn and werktag and miEnde >= 570 and miEnde < 900 and not na(atrD) and not gesperrt
 RB = na(atrD) ? na : math.min(math.max(bStop * atrD, rMin), rMax)
 if scharfB and not beruehrtH and frei(1)
     bLE  := vH + syminfo.mintick
@@ -210,7 +227,7 @@ if not na(bSSL)
     strategy.exit("BS-Aus", from_entry = "BS", stop = bSSL, limit = bSTP, alert_message = jsonAus())
 
 // ============================================================ Zeitausstieg 15:55 + Sicherheitsnetz
-if mi == 954                                                // Schluss der 15:54-Kerze -> raus zur 15:55-Eröffnung
+if miEnde == 955                                            // Kerze schliesst 15:55 -> raus zur naechsten Eroeffnung
     strategy.cancel_all()
     if strategy.position_size != 0
         strategy.close_all(comment = "15:55", alert_message = jsonAus())
@@ -233,4 +250,5 @@ if barstate.islast
     table.cell(info, 0, 3, "Tag P&L / Limit", text_color = color.white)
     table.cell(info, 1, 3, str.tostring(tagPnl, "#") + " $ / " + str.tostring(tagLimit, "#") + " $" + (gesperrt ? "  GESPERRT" : ""), text_color = gesperrt ? color.red : color.white)
     table.cell(info, 0, 4, "Chart", text_color = color.white)
-    table.cell(info, 1, 4, timeframe.period == "1" ? "1 Min ok" : "BITTE 1-MIN-CHART!", text_color = timeframe.period == "1" ? color.lime : color.red)
+    string tfTxt = timeframe.period == "1" ? "1 Min (getestet)" : (tfMin <= 5 and aMin % tfMin == 0) ? str.tostring(tfMin) + " Min (nur grobe Kontrolle)" : "1-5-MIN-CHART NOETIG!"
+    table.cell(info, 1, 4, tfTxt, text_color = timeframe.period == "1" ? color.lime : (tfMin <= 5 and aMin % tfMin == 0) ? color.yellow : color.red)

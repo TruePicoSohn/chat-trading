@@ -600,3 +600,6 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - 3 MNQ je Bot, Monat Mittel: unabhaengig 2.483 $ | nur eine Position (Pine-Standard) 1.932 $ (Median 1.998, 88 % Monate positiv, Rueckgang -7.082 $) |
   gleiche Richtung erlaubt 2.534 $ (Gegenrichtung kommt fast nie vor; braucht getrennte Brackets beim Broker).
 - Eigener Fehler im Pruefcode vor dem Lauf behoben: nach Stop-Einstieg mitten in der Kerze wurde das Stueck Fuellkurs -> Extrem uebersprungen.
+- Korrektur (Nutzer: "kein Backtesting zu sehen"): 1-Min-Chart in TradingView hat nur ~5.000-20.000 Kerzen (= 3-14 Handelstage), die ATR brauchte 14 volle Tage im Chart
+  -> kaum/keine Trades. Jetzt ATR + Vortages-Hoch/-Tief aus 30-Min-Daten (request.security, Werte zum RTH-Ende festgeschrieben) -> ab der ersten Kerze bereit;
+  Zeitlogik ueber Kerzen-Schluss -> auch 3/5-Min-Chart moeglich (laengerer TV-Backtest, B grober). Hinweis Rueckrechnung bei MNQ1! (Rolltag).
