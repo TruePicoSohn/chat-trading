@@ -402,3 +402,9 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r572 Buendel: A) 6 Filter fuer MSNR-Tagesdurchbruch - keiner hilft vorab-gemaess; NACHTRAEGLICH auffaellig: Durchbruch GEGEN den Tagestrend (Vortag < SMA20 -> long usw.)
   PF 1,45/1,73/1,97 vs. ohne 1,17/1,63/1,40 vs. mit Trend 0,95/1,55/1,11 (N 160/76/69) -> Hypothese, braucht neue Daten (anderer Markt / spaetere Zeit).
   B) 20 Indikatoren x 5 Trendfilter: 0 von 100 bestehen. C) Buendel = MSNR-Durchbruch allein: PF 1,17/1,68/1,42, ~+4.200..5.400 $ je MNQ und Zeitraum.
+- r573 (Nutzer: "100 weitere Indikatoren"): TA-Lib 0.8.3 installiert, 127 Signale (14 Oszillatoren Zonen-Rueckkehr, 18 Nulllinien-Kreuze, 26 gleitende
+  Durchschnitte x 20/50, Baender, SAR, OBV/AD, Hilbert-Zyklus, NATR, 61 Kerzenmuster) x 5m/15m x Ziel 2R/15:55 = 508 Varianten, 16-Jahre-Protokoll.
+  "mit" 0 von 508 bestanden; "gegen" 4 von 508 (Groessenordnung Zufall), alle "Oszillator verlaesst Extremzone -> FOLGEN" auf 15m:
+  CMO14 +-50 15:55 1,12/1,44/1,12; ULTOSC 30/70 2R 1,16/1,35/1,13 + 15:55 1,14/1,66/1,12; BOP-SMA14 +-0,3 15:55 1,27/1,23/1,16. Median-PF 0,93-0,97.
+- r573b vorab festgelegte Nachbarschafts-Pruefung dieser Familie (8 Oszillatoren x 3 Schwellen x 10/15/30m x 2 Ziele = 144): nur 24 % >= 1,05 in allen drei
+  Zeitraeumen, 15 % >= 1,10, Median schwaechster Zeitraum 0,98 -> VORAB-URTEIL: NICHT robust (Einzeltreffer = Auswahl aus 508). Umkehr-Regel: 0 %.
