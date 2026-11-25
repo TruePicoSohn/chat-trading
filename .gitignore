@@ -47,3 +47,6 @@ backtest/daten/histdata/
 backtest/daten/histdata_ticks/
 backtest/daten/btc_1m.parquet
 backtest/daten/nq_1m_hd.parquet
+backtest/daten/databento/
+backtest/daten/mnq_1m_db.parquet
+backtest/daten/nq_1m_db.parquet

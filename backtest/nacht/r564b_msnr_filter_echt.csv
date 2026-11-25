@@ -1,0 +1,66 @@
+ICT,Filter,N/J,Pkt/Trade,PF,PF 19-22,PF 23-26,Jahre+
+F 5m NY 09:30-12 swing 3R ,ohne,212,8.48,1.24,1.31,1.19,8
+F 5m NY 09:30-12 swing 3R ,S3 1h falsche Rolle,5,-8.86,0.77,0.89,0.68,2
+F 5m NY 09:30-12 swing 3R ,S4 mit 1h-Storyline,136,7.31,1.21,1.38,1.08,7
+F 5m NY 09:30-12 swing 3R ,S4 gegen 1h-Storyline,100,8.84,1.26,1.18,1.34,7
+F 5m NY 09:30-12 swing 3R ,S3 4h falsche Rolle,31,2.32,1.06,1.18,0.96,4
+F 5m NY 09:30-12 swing 3R ,S4 mit 4h-Storyline,107,7.03,1.2,1.28,1.13,8
+F 5m NY 09:30-12 swing 3R ,S4 gegen 4h-Storyline,119,9.36,1.27,1.32,1.23,6
+F 5m NY 09:30-12 swing 3R ,S3 Tag falsche Rolle,44,2.55,1.06,1.26,0.89,5
+F 5m NY 09:30-12 swing 3R ,S4 mit Tag-Storyline,109,9.62,1.28,1.24,1.32,7
+F 5m NY 09:30-12 swing 3R ,S4 gegen Tag-Storyline,110,7.13,1.2,1.36,1.06,6
+F 5m NY 09:30-12 swing 2R ,ohne,215,7.13,1.21,1.25,1.18,8
+F 5m NY 09:30-12 swing 2R ,S3 1h falsche Rolle,5,-5.43,0.86,0.92,0.82,3
+F 5m NY 09:30-12 swing 2R ,S4 mit 1h-Storyline,138,6.5,1.2,1.29,1.12,7
+F 5m NY 09:30-12 swing 2R ,S4 gegen 1h-Storyline,100,6.97,1.21,1.15,1.27,7
+F 5m NY 09:30-12 swing 2R ,S3 4h falsche Rolle,31,1.19,1.03,1.07,1.0,4
+F 5m NY 09:30-12 swing 2R ,S4 mit 4h-Storyline,109,5.48,1.16,1.19,1.14,8
+F 5m NY 09:30-12 swing 2R ,S4 gegen 4h-Storyline,120,8.62,1.26,1.29,1.23,7
+F 5m NY 09:30-12 swing 2R ,S3 Tag falsche Rolle,45,0.17,1.0,1.16,0.87,4
+F 5m NY 09:30-12 swing 2R ,S4 mit Tag-Storyline,111,9.39,1.29,1.23,1.33,7
+F 5m NY 09:30-12 swing 2R ,S4 gegen Tag-Storyline,112,4.89,1.14,1.27,1.03,6
+D 1m ORB gegen 2R 30,ohne,181,5.63,1.16,1.2,1.12,6
+D 1m ORB gegen 2R 30,S3 1h falsche Rolle,33,10.34,1.28,1.67,0.96,5
+D 1m ORB gegen 2R 30,S4 mit 1h-Storyline,124,5.44,1.15,1.23,1.08,5
+D 1m ORB gegen 2R 30,S4 gegen 1h-Storyline,58,6.05,1.17,1.12,1.22,5
+D 1m ORB gegen 2R 30,S3 nahe fresh 4h (richtige Rolle),5,-6.61,0.85,1.19,0.52,5
+D 1m ORB gegen 2R 30,S3 4h falsche Rolle,55,8.19,1.21,1.46,1.0,6
+D 1m ORB gegen 2R 30,S4 mit 4h-Storyline,110,5.96,1.17,1.24,1.1,5
+D 1m ORB gegen 2R 30,S4 gegen 4h-Storyline,71,5.13,1.14,1.13,1.15,5
+D 1m ORB gegen 2R 30,S3 Tag falsche Rolle,35,0.13,1.0,1.19,0.84,5
+D 1m ORB gegen 2R 30,S4 mit Tag-Storyline,93,5.41,1.15,1.11,1.19,4
+D 1m ORB gegen 2R 30,S4 gegen Tag-Storyline,87,5.71,1.16,1.28,1.05,6
+A 5m NY 09:30-12 swing 2R ,ohne,177,0.27,1.01,0.94,1.08,3
+A 5m NY 09:30-12 swing 2R ,S3 nahe fresh 1h (richtige Rolle),13,13.0,1.57,1.84,1.39,6
+A 5m NY 09:30-12 swing 2R ,S4 mit 1h-Storyline,98,0.87,1.03,1.11,0.96,5
+A 5m NY 09:30-12 swing 2R ,S4 gegen 1h-Storyline,83,-0.68,0.98,0.79,1.2,4
+A 5m NY 09:30-12 swing 2R ,S3 nahe fresh 4h (richtige Rolle),3,5.88,1.22,1.64,0.59,5
+A 5m NY 09:30-12 swing 2R ,S4 mit 4h-Storyline,81,2.61,1.08,1.06,1.1,5
+A 5m NY 09:30-12 swing 2R ,S4 gegen 4h-Storyline,102,-2.66,0.92,0.83,1.01,4
+A 5m NY 09:30-12 swing 2R ,S3 nahe fresh Tag (richtige Rolle),4,-3.7,0.8,0.94,0.6,1
+A 5m NY 09:30-12 swing 2R ,S3 Tag falsche Rolle,15,-0.87,0.98,1.21,0.81,3
+A 5m NY 09:30-12 swing 2R ,S4 mit Tag-Storyline,98,4.64,1.15,1.06,1.24,6
+A 5m NY 09:30-12 swing 2R ,S4 gegen Tag-Storyline,86,-5.98,0.83,0.81,0.86,1
+B 5m NY 09:30-12 swing 2R retest,ohne,303,-3.32,0.9,0.96,0.85,1
+B 5m NY 09:30-12 swing 2R retest,S3 1h falsche Rolle,9,-3.87,0.89,1.91,0.51,3
+B 5m NY 09:30-12 swing 2R retest,S4 mit 1h-Storyline,142,-0.8,0.97,0.98,0.97,3
+B 5m NY 09:30-12 swing 2R retest,S4 gegen 1h-Storyline,233,-1.38,0.96,1.01,0.92,5
+B 5m NY 09:30-12 swing 2R retest,S3 nahe fresh 4h (richtige Rolle),3,-10.84,0.49,0.81,0.34,1
+B 5m NY 09:30-12 swing 2R retest,S3 4h falsche Rolle,19,-5.05,0.86,1.03,0.69,4
+B 5m NY 09:30-12 swing 2R retest,S4 mit 4h-Storyline,177,-1.68,0.95,0.99,0.91,2
+B 5m NY 09:30-12 swing 2R retest,S4 gegen 4h-Storyline,208,-3.01,0.91,0.96,0.86,3
+B 5m NY 09:30-12 swing 2R retest,S3 nahe fresh Tag (richtige Rolle),18,4.36,1.17,1.53,0.89,5
+B 5m NY 09:30-12 swing 2R retest,S3 Tag falsche Rolle,21,-5.11,0.85,0.93,0.78,3
+B 5m NY 09:30-12 swing 2R retest,S4 mit Tag-Storyline,196,-0.59,0.98,0.99,0.97,2
+B 5m NY 09:30-12 swing 2R retest,S4 gegen Tag-Storyline,194,-2.98,0.9,1.01,0.82,4
+C 5m ORB mitte 2R 15,ohne,161,-0.89,0.97,0.95,0.98,3
+C 5m ORB mitte 2R 15,S3 nahe fresh 1h (richtige Rolle),6,-2.91,0.91,0.97,0.89,3
+C 5m ORB mitte 2R 15,S4 mit 1h-Storyline,100,0.45,1.02,1.03,1.01,4
+C 5m ORB mitte 2R 15,S4 gegen 1h-Storyline,61,-3.1,0.87,0.8,0.93,2
+C 5m ORB mitte 2R 15,S3 nahe fresh 4h (richtige Rolle),5,24.16,1.98,1.41,2.49,7
+C 5m ORB mitte 2R 15,S3 4h falsche Rolle,3,4.35,1.23,0.6,3.65,6
+C 5m ORB mitte 2R 15,S4 mit 4h-Storyline,95,1.06,1.04,1.08,1.01,4
+C 5m ORB mitte 2R 15,S4 gegen 4h-Storyline,66,-3.66,0.86,0.78,0.94,2
+C 5m ORB mitte 2R 15,S3 Tag falsche Rolle,20,15.67,1.62,2.12,1.28,6
+C 5m ORB mitte 2R 15,S4 mit Tag-Storyline,83,-0.8,0.97,0.83,1.09,3
+C 5m ORB mitte 2R 15,S4 gegen Tag-Storyline,78,-1.06,0.96,1.07,0.87,2
