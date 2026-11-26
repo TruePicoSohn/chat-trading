@@ -1,0 +1,26 @@
+{
+ "erstellt": "VOR dem Blick auf 2024-2026",
+ "Variante": "k 1,00 | Stop unveraendert | +1 MNQ",
+ "pyr": {
+  "k": 1.0,
+  "be": false,
+  "qa": 1
+ },
+ "basis_entwicklung": {
+  "Trades": 717,
+  "PF": 1.204,
+  "Sharpe": 1.126,
+  "$/Monat": 841,
+  "max. Rueckgang $": -7387,
+  "Sharpe 2021": 1.93,
+  "Sharpe 2022": 0.7,
+  "Sharpe 2023": 1.13
+ },
+ "entwicklung": {
+  "PF": 1.217,
+  "Sharpe": 1.184,
+  "$/Monat": 1007.0,
+  "max. Rueckgang $": -8367.0
+ },
+ "urteil": "BESTANDEN, wenn 2024-26 Sharpe UND PF UND $/Monat hoeher UND Sharpe in >= 2/3 Testjahren hoeher UND Rueckgang <= 1,25 x Basis"
+}

@@ -1,0 +1,14 @@
+Variante,k,be,qa,Trades,PF,Sharpe,$/Monat,max. Rueckgang $,Sharpe 2021,Sharpe 2022,Sharpe 2023,besser gesamt,Jahre besser,Nachbar ok,KANDIDAT
+Basis Fassung 5,,False,0,717,1.204,1.126,841,-7387,1.93,0.7,1.13,False,0,False,False
+"k 0,50 | Stop unveraendert | +1 MNQ",0.5,False,1,712,1.208,1.136,1051,-8683,1.97,0.76,1.04,True,2,True,True
+"k 0,75 | Stop unveraendert | +1 MNQ",0.75,False,1,714,1.213,1.162,1029,-8183,1.94,0.89,0.96,True,2,True,True
+"k 1,00 | Stop unveraendert | +1 MNQ",1.0,False,1,715,1.217,1.184,1007,-8367,1.95,0.87,1.06,True,2,True,True
+"k 0,50 | Stop Break-even | +1 MNQ",0.5,True,1,719,1.195,0.843,583,-7680,1.36,0.88,0.38,False,1,False,False
+"k 0,75 | Stop Break-even | +1 MNQ",0.75,True,1,718,1.134,0.659,490,-10251,1.32,0.39,0.54,False,0,False,False
+"k 1,00 | Stop Break-even | +1 MNQ",1.0,True,1,717,1.162,0.839,642,-7701,1.82,0.51,0.52,False,0,False,False
+"k 0,50 | Stop unveraendert | +3 MNQ",0.5,False,3,706,1.206,1.09,1420,-11274,1.95,0.71,0.98,False,2,True,False
+"k 0,75 | Stop unveraendert | +3 MNQ",0.75,False,3,709,1.231,1.206,1425,-9777,1.9,1.13,0.8,True,1,True,False
+"k 1,00 | Stop unveraendert | +3 MNQ",1.0,False,3,711,1.242,1.258,1359,-10327,1.92,1.11,0.99,True,1,True,False
+"k 0,50 | Stop Break-even | +3 MNQ",0.5,True,3,719,1.177,0.796,744,-10487,1.34,0.9,0.2,False,1,False,False
+"k 0,75 | Stop Break-even | +3 MNQ",0.75,True,3,718,1.133,0.667,641,-13144,1.21,0.61,0.31,False,0,False,False
+"k 1,00 | Stop Break-even | +3 MNQ",1.0,True,3,717,1.161,0.848,800,-9994,1.8,0.7,0.28,False,0,False,False
