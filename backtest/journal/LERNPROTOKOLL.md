@@ -1549,3 +1549,17 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - D: Sitzungsfilter (Long nur Asien, Short nur NY) verschlechtert den Kern: 9,6 % statt 24,3 % robust.
   → **Lektion 197: Der Gold-Kern ist eine enge, nicht uebertragbare Spur (nur EMA-Kreuz, nur Gold) - typisch fuer ein Suchartefakt trotz glatter Landschaft.
   Fuer echtes Vertrauen braucht er Daten, die nach seiner Festlegung entstehen (Papierhandel).**
+
+## Lektion 198 (26.11.2026) – NEUER Gold-Befund: grosse Nachtbewegung setzt sich in der NY-Sitzung fort (r649 B, r650, r650b)
+- r649 (Vorab 4390ebe, 4 neue Ideen-Klassen): Tagestrend intraday 0/48 robust, Wochenend-Luecke und Crabel NR4/NR7 + COMEX-Spanne scheitern.
+  B "Nacht -> NY": wenn |Mitte(08:20) - Eroeffnung 18:00| > 0,5 x Tages-ATR20, Fortsetzung 08:20 -> 16:25: N 748, PF 1,28 (MGC), ALLE 5 Bloecke positiv,
+  ueber Placebo-95 (1,20); Umkehr spiegelbildlich PF 0,73. k 1,0: PF 2,22 (N 87).
+- r650 (Vorab 1a2f6e8) Umfeld 288 Varianten (Nachtbeginn 18/20/00 Uhr x Einstieg 08:20-10:00 x Ausstieg 12/14/16:25 x k 0,25-1,0 x Stop): 57 % robust
+  (PF >= 1,15, >= 4/5 Bloecke, > Placebo-95), jede Einstellung mit robusten Varianten; klare Dosis-Wirkung: k 0,25 -> Median-PF 1,10, 0,5 -> 1,15, 0,75 -> 1,57, 1,0 -> 2,10.
+  Beispiel Nacht ab 20:00, 08:20 -> 16:25, k 0,75: N 218, PF 2,32, Bloecke +150/+170/+96/+99/+884 $/oz.
+- r650b Kontrolle: an bewegten Tagen faellt NY ohnehin ("immer Short" PF 1,26-1,77), ABER Fortsetzung schlaegt "immer Short" klar, und nach steigender Nacht
+  verliert Short (PF 0,41-0,95) waehrend Long gewinnt (Nacht ab 20:00: PF 1,14/1,76/2,30 bei k 0,5/0,75/1,0) -> echte Fortsetzung + NY-Abwaertsdrift obendrauf.
+- Uebertragung MNQ (Nacht 18:00 -> 09:30, Handel bis 15:55): k 0,5 PF 1,02 -> goldspezifisch. Datenspread statt MGC: PF 1,23 (k 0,5) - auch mit CFD-Kosten positiv.
+- Schwaechen: wenige Trades (k 0,5: ~41/Jahr, k 0,75: ~12/Jahr); $ dominiert von 2026 (Goldpreis); alles auf denselben 17,8 Jahren (Klasse vorab, Umfeld danach).
+  → **Lektion 198: Bester Gold-Befund aller Runden: vorab festgelegte Klasse, 5/5 Bloecke, breite Flaeche mit Dosis-Wirkung, Placebo und Asymmetrie-Kontrolle
+  bestanden. Naechste Schritte: Bot-Regel festschreiben, Prop-Simulation mit risikobasierter MGC-Groesse, Papierhandel.**
