@@ -1,0 +1,5 @@
+{
+  "runde": "r657: Was ist am besten? F5 mit Kontrakten nach Verlustgrenze (3 x MLL/2000: 50K 3, 100K 4, 150K 7 MNQ, wie r639) allein vs. + GNF Stop 0,5 ATR mit MGC = round(MLL/2000) (50K 1, 100K 2, 150K 2); LucidFlex chronologisch 2 J. + Monte-Carlo 12 Monate; NUR TICKS",
+  "festgelegt_vor_jedem_ergebnis_dieser_runde": true,
+  "rechnung": "wie r656 C (Pruefung Trade-Ende und voller Stop, offenes Gold-Risiko bei F5-Trades mitgerechnet)"
+}
