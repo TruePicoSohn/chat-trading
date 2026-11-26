@@ -1366,3 +1366,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - r609 Uhrzeit-Muster (Halbstunden-Richtung der letzten N Tage/Wochentage): 14/14 Varianten PF 0,84-0,92 schon in der Entwicklung; vor Kosten leicht GEGENlaeufig.
   → **Lektion 178: MNQ intraday ist nach Kosten fast effizient. Ohne festen Mechanismus (Eroeffnungs-Impuls, Vortages-Level) findet weder ein Lernmodell noch ein
   Kalender-/Uhrzeit-Muster etwas Handelbares. Ein Entwicklungs-PF von 1,57 auf 190 Trades schrumpft im Test auf 1,13 - typischer Schwund, Huerde richtig gesetzt.**
+
+## Lektion 179 (26.11.2026) – Pyramiding ist bei Fassung 5 nur mehr Hebel, keine bessere Qualitaet (r612)
+- 12 vorab festgelegte Varianten (Nachkauf bei +0,5/0,75/1R, Stop unveraendert/Break-even, +1/+3 MNQ), nur 2021-heute. Entwicklung 2021-23: nur "Stop unveraendert, +1 MNQ"
+  besteht knapp (Sharpe 1,18 statt 1,13); Break-even-Varianten schaden deutlich (Sharpe 0,66-0,85). Test 2024-26 (k 1R, +1 MNQ): Sharpe 2,04 statt 2,14, PF 1,415 statt
+  1,427, Rueckgang -9.011 statt -7.660 $, nur 2024 besser -> NICHT bestanden. Mehr $/Monat (+203) nur durch mehr Kontrakte.
+  → **Lektion 179: Nachkaufen erhoeht Ertrag UND Risiko etwa im gleichen Mass; dieselbe Wirkung hat schlicht ein Kontrakt mehr. Fuer ein Prop-Konto mit 2.000 $
+  Verlustlimit ist das eher schaedlich.**
