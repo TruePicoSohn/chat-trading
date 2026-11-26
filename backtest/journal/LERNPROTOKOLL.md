@@ -1413,3 +1413,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Ohne beste 5 % Tage PF 1,10. Schlechtester Trade -16,4 % (ohne Stop!). Mit Notfall-Stop 3 % PF 1,24. Kontrolle "nach Anstieg long" 2017-20 PF 0,90 -> hier keine blosse Long-Neigung.
   → **Lektion 184: Der Kapitulations-Kauf ist die erste BTC-Intraday-Regel, die einen nie gesehenen Zeitraum besteht. Er verdient in volatilen Phasen und steht im Baerenmarkt still,
   lebt aber von seltenen grossen Erholungen und hat ohne Stop extreme Einzelverluste -> nur klein und mit Notfall-Stop handeln.**
+
+## Lektion 185 (26.11.2026) – Gold-Grid-Bot (EMA150/RSI5, Grid 1,50 $, Ziel 2,00 $, kein Stop, Equity-Boden): 100 % Gewinn-Stapel, trotzdem Verlust (r630)
+- Daten: HistData XAUUSD-Ticks 2021-01..2026-11 (346 Mio. Ticks, echter Bid/Ask; Spread-Median 0,35 $ 2021-24, 0,60-0,66 $ 2025-26). Simulator tickgenau, Selbsttest ok.
+- Standard (0,01 Lot, 2 Stufen, 10.000 $, Boden 8.000 $, Swap-Annahme L -5 %/S -1 %): 2.162 Stapel, ALLE mit Gewinn (Ø +3,37 $), Summe +7.294 $;
+  aber 3x Boden (2025-04, 2026-01, 2026-03; -10.733 $), Swap -1.809 $ -> NETTO -5.249 $. 2021-24 nur ~+190 $/Jahr. Stapel haengen bis 421 Tage fest.
+- Ohne Neustart: JEDER Start 2021..2026 endet am Boden (8.000 $), zwischen 04/2025 und 10/2026 (Short-Stapel gegen die Gold-Rally).
+- Varianten: 3 Stufen -11.466 $, Martingale x2 -31.419 $, Lot 0,10 -135.661 $ (69x Boden). Nur Long +3.327 $ (= Gold-Aufwaertstrend, kein Grid-Vorteil), nur Short -5.502 $.
+  Halber Spread +92 $ (1x Boden): Ergebnis haengt am Zeitpunkt einzelner Boden-Ereignisse.
+  → **Lektion 185: Grid ohne Stop = viele kleine sichere Gewinne + seltener grosser Verlust. Die 100 % Trefferquote ist eine Illusion; ein Trend gegen den festhaengenden
+  Stapel (Gold 2024-26) holt alles zurueck. Groessere Lots/Martingale beschleunigen nur den Ruin.**

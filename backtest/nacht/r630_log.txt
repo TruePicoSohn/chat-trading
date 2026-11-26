@@ -1,0 +1,65 @@
+Ticks 345,843,245: 2021-01-03 23:00:00.413000 .. 2026-11-13 21:59:59; Spread Median 0.427 $, Mittel 0.506 $
+  2021: Spread Median 0.354 $, Kurs 1905 -> 1829, Ticks 53,026,237
+  2022: Spread Median 0.358 $, Kurs 1829 -> 1823, Ticks 53,850,326
+  2023: Spread Median 0.330 $, Kurs 1827 -> 2063, Ticks 30,629,119
+  2024: Spread Median 0.387 $, Kurs 2063 -> 2624, Ticks 56,200,883
+  2025: Spread Median 0.600 $, Kurs 2625 -> 4319, Ticks 71,311,804
+  2026: Spread Median 0.660 $, Kurs 4324 -> 3883, Ticks 80,824,876
+
+Standard je Jahr:
+      netto_jahr $  Boden im Jahr  min_eq
+jahr                                     
+2021         188.0              0  9661.0
+2022          24.0              0  9317.0
+2023        -186.0              0  8980.0
+2024         724.0              0  8407.0
+2025       -1156.0              1  8000.0
+2026       -4843.0              2  8000.0
+Stapel: 2162 (369 je Jahr), Dauer Median 8 Min, 95 % 16.4 h, max 421 Tage; 2 Stufen benutzt in 62 % der Stapel
+Laengste Stapel (Schliesszeit, Seite, Stufen, Gewinn $, offen Tage):
+  2023-05-03  Long   2  +5.06  421
+  2022-02-24  Long   2  +3.95  414
+  2022-07-21  Short  2  +4.28  346
+  2023-12-01  Long   2  +3.91  212
+  2021-08-08  Short  2  +6.70  153
+  2025-09-02  Long   2  +3.99  133
+  2026-10-30  Short  2  +4.23  105
+  2024-03-05  Long   2  +3.92  92
+  BODEN 2025-04-21 14:00:09.442000: Verlust beim Schliessen -3,599 $ (2 Unzen)
+  BODEN 2026-01-28 20:27:48.789000: Verlust beim Schliessen -4,449 $ (2 Unzen)
+  BODEN 2026-03-23 06:29:55.697000: Verlust beim Schliessen -2,686 $ (2 Unzen)
+
+ohne Swap je Jahr: 2021: +403 $ / Boden 0.0; 2022: +240 $ / Boden 0.0; 2023: +47 $ / Boden 0.0; 2024: +1,004 $ / Boden 0.0; 2025: +2,507 $ / Boden 0.0; 2026: -7,172 $ / Boden 2.0
+
+Kosten +0,20 $ je Unze je Jahr: 2021: +150 $ / Boden 0.0; 2022: +0 $ / Boden 0.0; 2023: -191 $ / Boden 0.0; 2024: +624 $ / Boden 0.0; 2025: -840 $ / Boden 1.0; 2026: -5,100 $ / Boden 2.0
+
+max. 3 Stufen je Jahr: 2021: +307 $ / Boden 0.0; 2022: +62 $ / Boden 0.0; 2023: -277 $ / Boden 0.0; 2024: -1,237 $ / Boden 1.0; 2025: -1,819 $ / Boden 1.0; 2026: -8,503 $ / Boden 4.0
+
+nur Long je Jahr: 2021: -103 $ / Boden 0.0; 2022: -78 $ / Boden 0.0; 2023: -147 $ / Boden 0.0; 2024: +772 $ / Boden 0.0; 2025: +2,167 $ / Boden 0.0; 2026: +717 $ / Boden 0.0
+
+nur Short je Jahr: 2021: +291 $ / Boden 0.0; 2022: +102 $ / Boden 0.0; 2023: -39 $ / Boden 0.0; 2024: -2,096 $ / Boden 1.0; 2025: -2,216 $ / Boden 1.0; 2026: -1,544 $ / Boden 1.0
+
+Martingale x2, 3 Stufen je Jahr: 2021: +681 $ / Boden 0.0; 2022: -1,585 $ / Boden 1.0; 2023: +567 $ / Boden 0.0; 2024: -536 $ / Boden 1.0; 2025: -6,001 $ / Boden 3.0; 2026: -24,545 $ / Boden 13.0
+
+Lot 0,10 (10 Unzen) je Jahr: 2021: -2,302 $ / Boden 2.0; 2022: -2,938 $ / Boden 2.0; 2023: -7,189 $ / Boden 3.0; 2024: -5,210 $ / Boden 4.0; 2025: -43,303 $ / Boden 20.0; 2026: -74,720 $ / Boden 38.0
+
+halber Spread je Jahr: 2021: +279 $ / Boden 0.0; 2022: +42 $ / Boden 0.0; 2023: -182 $ / Boden 0.0; 2024: +847 $ / Boden 0.0; 2025: -1,702 $ / Boden 1.0; 2026: +807 $ / Boden 0.0
+
+                           Variante  Stapel  Gewinn-Stapel %  Ø Stapel $  Stapel-Gewinne $  Boden getroffen  Boden-Verluste $  Swap $  NETTO $ max. Unzen L/S
+Standard (Boden -> neues 10k-Konto)    2162            100.0        3.37              7294                3            -10733   -1809    -5249            2/2
+                          ohne Swap    2028            100.0        3.35              6787                2             -9758       0    -2971            2/2
+             Kosten +0,20 $ je Unze    2071            100.0        3.03              6281                3             -9829   -1809    -5357            2/2
+                      max. 3 Stufen    2975            100.0        4.30             12781                6            -21556   -2692   -11466            3/3
+                           nur Long    1475            100.0        3.28              4832                0                 0   -1505     3327            2/0
+                          nur Short     410            100.0        3.37              1380                3             -6577    -305    -5502            0/2
+            Martingale x2, 3 Stufen    5039            100.0        8.31             41888               18            -67118   -6190   -31419            7/7
+                Lot 0,10 (10 Unzen)    6267            100.0       34.54            216484               69           -334299  -17845  -135661          20/20
+     halber Spread, ohne Kommission    1856            100.0        3.32              6154                1             -4254   -1808       92            2/2
+
+Ohne neues Konto: Start an jedem Jahresanfang mit 10.000 $, laeuft bis Boden oder Datenende
+  Start 2021: Equity Ende 2021 9,660 $ (min 9,660), Boden erreicht: 2025-04-21
+  Start 2022: Equity Ende 2022 9,514 $ (min 9,514), Boden erreicht: 2025-07-24
+  Start 2023: Equity Ende 2023 9,588 $ (min 9,588), Boden erreicht: 2025-10-06
+  Start 2024: Equity Ende 2024 9,311 $ (min 9,311), Boden erreicht: 2025-11-24
+  Start 2025: Equity Ende 2025 8,571 $ (min 8,542), Boden erreicht: 2026-01-27
+  Start 2026: Equity Ende 2026 8,000 $ (min 8,000), Boden erreicht: 2026-10-30

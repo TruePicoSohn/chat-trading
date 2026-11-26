@@ -153,6 +153,6 @@ if __name__ == "__main__":
     print("\nOhne neues Konto: Start an jedem Jahresanfang mit 10.000 $, laeuft bis Boden oder Datenende")
     for j in range(2021, 2027):
         LOG, TAGE, BOD, bal, _, _ = lauf(ts, bid, ask, prep, start=f"{j}-01-01", neustart=False)
-        T3 = pd.DataFrame(TAGE[:, :3], columns=["tag", "eq", "bal"]); T3["d"] = pd.to_datetime(T3.tag * 86400 + 22 * 3600, unit="s")
-        e_j = T3[T3.d.dt.year == j].eq; boden = pd.to_datetime(BOD[0, 0], unit="ms").date() if len(BOD) else None
-        print(f"  Start {j}: Equity Ende {j} {e_j.iloc[-1]:,.0f} $ (min {e_j.min():,.0f}), Boden erreicht: {boden or 'nie'}{'' if boden else f', Ende Daten {T3.eq.iloc[-1]:,.0f} $'}")
+        T3 = pd.DataFrame(TAGE[:, :3], columns=["tag", "equity", "bal"]); T3["d"] = pd.to_datetime(T3.tag * 86400 + 22 * 3600, unit="s")
+        e_j = T3[T3.d.dt.year == j].equity; boden = pd.to_datetime(BOD[0, 0], unit="ms").date() if len(BOD) else None
+        print(f"  Start {j}: Equity Ende {j} {e_j.iloc[-1]:,.0f} $ (min {e_j.min():,.0f}), Boden erreicht: {boden or 'nie'}{'' if boden else f', Ende Daten {T3.equity.iloc[-1]:,.0f} $'}")

@@ -683,3 +683,4 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r627 BTC-Hypothesen (vorab): MNQ-Kern -> BTC, 60-Min-Extrem faden: nicht bestanden. Kapitulations-Kauf z<=-4/60 Min: PF 1,45/1,28 (2 Bp), "wie MNQ" laut Kriterium.
 - r628/r628b: Plateau ja, Ticks 2026 PF 1,73, aber ohne beste 5 % Tage PF 0,99, kein enger Stop moeglich; Korrelation zu MNQ -0,05, als Zusatz Sharpe 1,69 -> 2,00 (0,3 BTC).
 - r629 Kapitulations-Kauf 2017-08..2020-12 (2017-18 nie gesehen, Daten im BTC-Datenrepo): PF 1,73 (2017-18) / 1,27 (2019-20), 4/4 Jahre plus -> BESTANDEN; 2018 ~0, 2017 traegt; Stop 3 % PF 1,24.
+- r630 Gold-Grid-Bot des Nutzers (XAUUSD-Ticks 2021-26): 2.162 Gewinn-Stapel (+7.294 $), aber 3x Equity-Boden, netto -5.249 $; jeder Start 2021-26 endet am Boden; Lot 0,10 -135.661 $.

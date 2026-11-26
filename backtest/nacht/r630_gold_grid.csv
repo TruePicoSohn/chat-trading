@@ -1,0 +1,10 @@
+Variante,Stapel,Gewinn-Stapel %,Ø Stapel $,Stapel-Gewinne $,Boden getroffen,Boden-Verluste $,Swap $,NETTO $,max. Unzen L/S
+Standard (Boden -> neues 10k-Konto),2162,100.0,3.37,7294,3,-10733,-1809,-5249,2/2
+ohne Swap,2028,100.0,3.35,6787,2,-9758,0,-2971,2/2
+"Kosten +0,20 $ je Unze",2071,100.0,3.03,6281,3,-9829,-1809,-5357,2/2
+max. 3 Stufen,2975,100.0,4.3,12781,6,-21556,-2692,-11466,3/3
+nur Long,1475,100.0,3.28,4832,0,0,-1505,3327,2/0
+nur Short,410,100.0,3.37,1380,3,-6577,-305,-5502,0/2
+"Martingale x2, 3 Stufen",5039,100.0,8.31,41888,18,-67118,-6190,-31419,7/7
+"Lot 0,10 (10 Unzen)",6267,100.0,34.54,216484,69,-334299,-17845,-135661,20/20
+"halber Spread, ohne Kommission",1856,100.0,3.32,6154,1,-4254,-1808,92,2/2
