@@ -1,0 +1,12 @@
+1-Min-Kerzen 6,189,798: 2009-03-15 22:00:00 .. 2026-11-13 21:59:00
+Python-Referenz 1 Min: 732 Trades, Treffer 52 %, PF brutto 1.61, mit 0,42 $/oz 1.50
+
+C#-Bot (Simulation): 732 Trades | nur Python 0 | nur Bot 0 | beide 732
+  gleiche Richtung 100.0 %, Einstieg gleich 100.0 %, Ausstieg |Diff| <= 0,1: 100.0 %, max |Diff| 0.00
+  Bot PF brutto 1.61, mit 0,42 $/oz 1.50; Summe Bot +2066.8 vs. Python +2066.8 $/oz
+  Abweichungen (bis 10):
+Empty DataFrame
+Columns: [tag, richtung_py, ein_py, stop, aus_py, grund_py, pnl_py, richtung_bot, ein_bot, aus_bot, grund_bot, pnl_bot, _merge]
+Index: []
+
+1-Min-Referenz vs. 5-s-Backtest (r651/r656): beide 718, nur 1 Min 14, nur 5 s 13; 5-s PF (0,42) 1.51

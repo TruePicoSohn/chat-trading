@@ -1,0 +1,97 @@
+Gold-Nacht-Fortsetzung (GNF)  -  ATAS Windows  (Micro Gold MGC, auch GC)
+=====================================================================
+
+REGEL (Zeiten New York)
+  Nachtbewegung = Schluss der 08:19-Kerze minus Eroeffnung der 20:00-Kerze (Vorabend).
+  Ist sie groesser als 0,5 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt-Order).
+  Stop 0,5 x ATR20 vom Einstiegskurs, KEIN Ziel, Ausstieg spaetestens 16:25.
+  Hoechstens 1 Trade je Tag. Tage darunter: kein Trade (ca. 41 Trades im Jahr).
+  ATR20 = Wilder-ATR (20) der Gold-Handelstage 18:00-16:55 bis einschliesslich Vortag.
+  Sicherheitsnetz: offene Position wird ab 16:25 oder beim Sitzungswechsel (verkuerzte
+  Sitzung, Datenluecke) sofort geschlossen - nie ueber Nacht.
+
+  Deutsche Zeit: 08:20 NY = 14:20, 16:25 NY = 22:25 (ausser in den Wochen, in denen nur
+  eine Seite die Uhr umgestellt hat: dann eine Stunde frueher).
+
+
+1. BAUEN UND INSTALLIEREN  (genau wie beim Kern-Bot F5)
+-----------------------------------------------------
+Voraussetzung: .NET 10 SDK (ATAS 8 laeuft auf .NET 10).
+
+Windows:   Ordner entpacken, Doppelklick auf  build.bat
+           (holt die 5 ATAS-DLLs aus "C:\Program Files (x86)\ATAS Platform", baut und
+            kopiert GoldNachtBot.dll nach %APPDATA%\ATAS\Strategies)
+           Anderer ATAS-Ordner:  build.bat "D:\ATAS Platform"
+
+Mac (ATAS in Windows unter Parallels), im Terminal:
+   1. Einmalig .NET SDK:   brew install --cask dotnet-sdk
+   2. Einmalig in Parallels: VM-Konfiguration -> Optionen -> Freigabe ->
+      "Windows freigeben" -> "Auf Windows-Ordner vom Mac aus zugreifen" an.
+   3. ATAS in Windows schliessen, dann:
+        cd ~/Downloads/GoldNachtBot
+        bash build_mac.sh
+
+
+2. STARTEN
+----------
+1. Chart MGC (aktueller Kontrakt), 1 Minute, ALLE Sitzungen (Globex, nicht nur Tag).
+   Viel Verlauf laden: mindestens 30 Handelstage, besser 120+ (die ATR braucht 20 fertige
+   Handelstage und schwingt sich danach noch ein).
+2. Strategien -> "Gold-Nacht-Fortsetzung (GNF) MGC" -> SIM-/Demo-Konto waehlen.
+3. Zuerst "Handel aktiv" = AUS: der Bot schreibt nur ins Log
+   ("Neuer Handelstag ... ATR20 ...", "SIGNAL LONG/SHORT ...", "Kein Signal ...").
+   Pruefen: Uhrzeiten (Signal nach der 08:19-Kerze) und ATR grob mit TradingView
+   (MGC1!, Tageskerzen, ATR 20) vergleichen. Stimmen die Zeiten nicht: "Kerzenzeit ist UTC"
+   umschalten.
+4. Dann im SIM-Konto "Handel aktiv" einschalten. Echtes Konto erst nach 4-6 Wochen ohne
+   Abweichung (der Bot wurde rueckblickend gefunden - Papierhandel ist der echte Test).
+
+Kontraktwechsel: MGC hat aktive Monate Feb/Apr/Jun/Aug/Okt/Dez. Vor dem ersten
+Andienungstag auf den naechsten aktiven Kontrakt wechseln (neuer Chart, Bot neu starten,
+keine offene Position). Der neue Kontrakt hat genug eigenen Verlauf fuer die ATR.
+
+Laeuft neben dem Kern-Bot F5 auf demselben Konto (anderes Instrument, eigener Chart).
+
+
+3. EINSTELLUNGEN (Standard = getestet)
+--------------------------------------
+  Kontrakte .................. 1 MGC  (150K-Konto zusammen mit F5: 2 MGC)
+  Mindest-Nachtbewegung ...... 0,5 x ATR20
+  Stop ....................... 0,5 x ATR20
+  ATR-Laenge ................. 20 Handelstage (Wilder)
+  Nachtbeginn / Einstieg / Ausstieg ... 20:00 / 08:20 / 16:25 NY
+  Kein Handel an ............. US-Feiertage und Halbtage 2026/27 (vorbelegt; an
+                               Halbtagen schliesst Globex frueh) - jedes Jahr ergaenzen.
+  Dollar je 1,00 ............. 10 (MGC); GC = 100
+
+
+4. GEPRUEFT (Simulation, nicht im echten ATAS)
+----------------------------------------------
+Gegen ATAS-Platzhalter kompiliert und in einer Simulation ueber alle Gold-1-Minuten-
+Kerzen 03/2009-11/2026 (6,19 Mio. Kerzen, aus HistData-Ticks) laufen gelassen (test/, r659):
+  - 732 Bot-Trades, alle 732 identisch mit der unabhaengigen Python-Referenz
+    (Tag, Richtung, Einstieg, Ausstieg; groesste Abweichung 0,00).
+  - PF 1,61 brutto, 1,50 mit 0,42 $/oz Kosten (MGC: Spread 0,10 + Gebuehr 0,12 + Schlupf 0,20).
+  - Gefundener und behobener Fehler: an verkuerzten Sitzungen (Feiertag, Datenluecke ohne
+    16:24-Kerze) hatte die erste Fassung die Position ueber Nacht gehalten -> jetzt
+    Sicherheitsnetz (Schliessen ab 16:25 / beim Sitzungswechsel).
+  Der 1-Minuten-Bot deckt sich mit dem 5-Sekunden-Backtest (718 gleiche Handelstage,
+  PF mit Kosten 1,50 bzw. 1,51).
+
+ERWARTUNG (Backtest 2009-2026, auf heutige Gold-Schwankung skaliert, je 1 MGC):
+  ~41 Trades/Jahr, Trefferquote ~52 %, PF ~1,37, Ertrag Median ~2.300 $ in 12 Monaten,
+  in 5 % der Jahre Verlust > 2.000 $, groesster Rueckgang (95 %) ~4.000 $.
+  2024-2026 war besonders gut (PF 2,16) - nicht als Normalfall einplanen.
+
+
+5. ZUSAMMEN MIT DEM KERN-BOT F5 (Backtest-Empfehlung r657: Lucid 150K)
+-----------------------------------------------------------------------
+  Kern-Bot F5 (MNQ-Chart):   Kontrakte A / B = 7 / 7, Tagessperre = 1.400 $,
+                             "Nur eine Position" = an (wie getestet)
+  Gold-Bot GNF (MGC-Chart):  Kontrakte = 2
+  Kennzahlen (2 J. Ticks 11/2024-11/2026, nach Kosten): 488 Trades, Trefferquote 51 %,
+  PF 1,57, Ø 6.079 $/Monat, groesster Rueckgang 11.659 $, 21 von 25 Monaten im Plus.
+  Achtung: Der groesste Rueckgang ist groesser als die 150K-Verlustgrenze (4.500 $) -
+  das ging im Backtest nur gut, weil vorher Gewinn als Puffer da war. Schlechter Start
+  = Konto weg. Vorsichtig gerechnet (voller Stop) 77 % Chance auf Plus in 12 Monaten.
+  Die beiden Bots wissen nichts voneinander: F5-Tagessperre zaehlt nur F5-Trades.

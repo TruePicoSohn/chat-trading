@@ -1,0 +1,273 @@
+//@version=6
+// ============================================================================
+//  KERN-BOT MNQ:  A Eröffnungsimpuls  +  B Vortages-Ausbruch   (+ Webhook)
+//
+//  GETESTET AUF 1-MINUTEN-CHART (MNQ1! oder aktueller MNQ-Kontrakt), Zeiten in New York.
+//  2-, 3- oder 5-Min-Chart geht auch (laengerer Backtest in TradingView), dort aber nur ungefaehr:
+//  A misst bis zum Schluss der Kerze, in der 09:45 liegt (2 Min: bis 09:46); B wird grober.
+//  ATR und Vortages-Hoch/-Tief kommen aus 30-Min-Daten (request.security) -> sofort bereit,
+//  auch wenn der 1-Min-Chart nur wenige Tage Verlauf hat. Langer Backtest: 'Deep Backtesting'.
+//  MNQ1!: in den Chart-Einstellungen 'Daten bei Kontraktwechsel anpassen' (Rueckrechnung)
+//  einschalten - sonst falsche Vortages-Level am Rolltag (Backtest war rueckgerechnet).
+//
+//  A  EROEFFNUNGSIMPULS: Läuft der Kurs von der 09:30-Eröffnung bis 09:45 mehr als
+//     0,15 x ATR, Einstieg in diese Richtung um 09:45 (Markt). Stop 0,25 x ATR vom
+//     Schluss der 09:44-Kerze, Ziel 2R, sonst raus um 15:55.
+//  B  VORTAGES-AUSBRUCH: Erste Berührung des Vortages-RTH-Hochs bzw. -Tiefs zwischen
+//     09:30 und 12:00 (Fassung 5; spätere Ausbrüche taugten nicht). Geht der Kurs dabei 1 Tick darüber/darunter -> Einstieg in
+//     Ausbruchsrichtung (Stop-Order). Stop 0,3 x ATR, Ziel 2R, sonst raus um 15:55.
+//     Hat der Kurs das Level schon vor 09:30 überschritten oder berührt es ohne
+//     Ausbruch -> an diesem Tag kein Trade auf dieser Seite.
+//  ATR = Mittel der RTH-Spannen (09:30-16:00, Hoch - Tief) der letzten 14 Tage.
+//
+//  BACKTEST (r597-r599, NUR 2 Jahre echte MNQ-Ticks 11/2024-11/2026, Tick für Tick,
+//  strenge Kosten 1,74 Pkt je Trade, je 1 MNQ, beide Bots UNABHÄNGIG):
+//     A: 248 Trades, PF 1,46, PF in R 1,53, alle 4 Halbjahre positiv
+//     B: 254 Trades, PF 1,44, PF in R 1,43, alle 4 Halbjahre positiv
+//     A+B, 3 MNQ je Bot: Monat Ø 2.486 $, Median 1.784 $, schlechtester Monat
+//     -3.406 $, max. Rückgang -7.457 $, 84 % der Monate im Plus.
+//     MFFU Builder 50K (3 MNQ je Bot): Median ~757 $ netto je Monat.
+//  FASSUNG 5 (r602, nur Ticks; jede Änderung musste BEIDE Jahre verbessern):
+//     gleiche Richtung darf dazukommen + B nur bis 12:00 + Tagessperre 600 $:
+//     3 MNQ je Bot: Monat Ø 2.711 $ (Fassung 4: 1.931 $), PF 1,54 (1,39), Sharpe 2,61 (2,10),
+//     max. Rückgang -6.543 $ (-7.082 $), alle 4 Halbjahre besser (PF 1,68/1,56/1,61/1,39).
+//  ACHTUNG: Die Bots wurden auf DENSELBEN 2 Jahren ausgewählt -> live eher die
+//  Hälfte erwarten. Erst 4-6 Wochen auf Papier laufen lassen!
+//
+//  ABWEICHUNGEN ZUM BACKTEST (bewusst, für echten Handel):
+//   - Ein Futures-Konto hält nur EINE Netto-Position. Voreinstellung (Fassung 5): A und B
+//     dürfen in GLEICHER Richtung zusammen laufen, die Gegenrichtung wird ausgelassen.
+//     Dann managt der BROKER Stop/Ziel je Einstieg (Bracket); TradingView schickt bei
+//     Stop/Ziel KEIN "exit" (würde den anderen Bot mit schließen) - nur um 15:55 und beim
+//     Not-Aus. TradersPost: "Zur Position hinzufügen" erlauben; PickMyTrade: pyramid = true.
+//     Kann dein Broker das nicht: "Nur eine Position gleichzeitig" einschalten.
+//   - B steigt per Stop-Order 1 Tick hinter dem Level ein (Backtest: am Level).
+//   - Ziel von A wird vom Schluss der 09:44-Kerze gerechnet (Backtest: vom Fill).
+//   - TradingView rechnet auf 1-Min-Kerzen, nicht Tick für Tick.
+//
+//  WEBHOOK (TradersPost / PickMyTrade): Alarm auf diese Strategie,
+//    Bedingung "Order fills only", Nachricht exakt:  {{strategy.order.alert_message}}
+//    Einstieg schickt Stop und Ziel gleich mit (Bracket beim Broker).
+// ============================================================================
+strategy("Kern-Bot MNQ: Eröffnungsimpuls + Vortages-Ausbruch", shorttitle = "Kern MNQ", overlay = true,
+     initial_capital = 50000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 1, pyramiding = 2, close_entries_rule = "ANY",
+     margin_long = 5, margin_short = 5,                     // Futures: ~5 % Margin (Standard 100 % = Gegenwert 52.000 $ je MNQ -> jede Order abgelehnt)
+     process_orders_on_close = false, max_labels_count = 500)
+
+// ============================================================ Bot A
+grpA = "A – Eröffnungsimpuls (getestet: 15 Min, 0,15 ATR, Stop 0,25 ATR, 2R)"
+aAn   = input.bool(true,   "A aktiv",                           group = grpA)
+aMin  = input.int(15,      "Messfenster ab 09:30 (Minuten)",    minval = 1, maxval = 60, group = grpA)
+aK    = input.float(0.15,  "Mindestbewegung (x ATR)",           step = 0.05, group = grpA)
+aStop = input.float(0.25,  "Stop (x ATR)",                      step = 0.05, group = grpA)
+aZiel = input.float(2.0,   "Ziel (x Risiko, 0 = nur 15:55)",    minval = 0, step = 0.5, group = grpA)
+aQty  = input.int(3,       "Kontrakte A",                       minval = 1, group = grpA)
+
+// ============================================================ Bot B
+grpB = "B – Vortages-Ausbruch (Fassung 5: 09:30–12:00, Stop 0,3 ATR, 2R)"
+bAn   = input.bool(true,   "B aktiv",                           group = grpB)
+bStop = input.float(0.3,   "Stop (x ATR)",                      step = 0.05, group = grpB)
+bZiel = input.float(2.0,   "Ziel (x Risiko)",                   minval = 0.5, step = 0.5, group = grpB)
+bQty  = input.int(3,       "Kontrakte B",                       minval = 1, group = grpB)
+bBisT = input.string("12:00", "B: nur Berührungen bis", options = ["11:00", "11:30", "12:00", "12:30", "13:00", "14:00", "15:00"], group = grpB,
+     tooltip = "Fassung 5: 12:00. Jede Grenze 11:00-14:00 war in beiden Jahren besser als 15:00.")
+bBis  = int(str.tonumber(str.substring(bBisT, 0, 2))) * 60 + int(str.tonumber(str.substring(bBisT, 3, 5)))
+
+// ============================================================ Risiko
+grpR = "Risiko"
+atrTage  = input.int(14,      "ATR = Mittel der RTH-Spannen (Tage)", minval = 2, group = grpR)
+rMin     = input.float(4.0,   "Stop mindestens (Punkte)",            minval = 0, group = grpR)
+rMax     = input.float(150.0, "Stop höchstens (Punkte)",             minval = 1, group = grpR)
+tagLimit = input.float(600,   "Tagessperre: nach geschlossenem Verlust von $ (0 = aus)", minval = 0, group = grpR,
+     tooltip = "Getestet (Fassung 5): Erreichen die GESCHLOSSENEN Verluste des Tages diesen Betrag, gibt es heute keinen neuen Einstieg mehr. Offene Trades laufen mit ihrem Stop weiter.")
+notAus   = input.float(0,     "Not-Aus: Tagesverlust inkl. offen $ (0 = aus)", minval = 0, group = grpR,
+     tooltip = "Nicht getestet, nur Schutz: erreicht der Tagesverlust MIT offenen Trades diesen Betrag -> alles schließen. MFFU 50K: z. B. 950 $ (Tageslimit 1.000 $).")
+einePos  = input.bool(false,  "Nur eine Position gleichzeitig", group = grpR,
+     tooltip = "Aus (Fassung 5, getestet besser): A und B dürfen in gleicher Richtung zusammen laufen; Stop/Ziel managt der Broker je Einstieg. An: ist ein Trade offen, wird das andere Signal ausgelassen (einfacher, für Broker ohne getrennte Brackets).")
+
+// ============================================================ Webhook
+grpW = "Automatisierung (Webhook)"
+whFormat = input.string("TradersPost", "Webhook-Format", options = ["TradersPost", "PickMyTrade"], group = grpW)
+whTicker = input.string("", "Symbol für den Broker (leer = automatisch)", group = grpW,
+     tooltip = "Leer = automatisch: TradersPost bekommt den aktuellen Kontrakt (z. B. MNQZ2026), PickMyTrade das Wurzelsymbol (MNQ).")
+pmtToken = input.string("", "PickMyTrade: Token",      group = grpW, tooltip = "Nur für PickMyTrade. Nie in Screenshots oder Chats zeigen.")
+pmtKonto = input.string("", "PickMyTrade: Account-ID", group = grpW)
+
+kontraktRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTeile      = str.split(kontraktRoh, ":")
+kontrakt    = array.get(kTeile, array.size(kTeile) - 1)
+symB = whTicker != "" ? whTicker : whFormat == "TradersPost" ? kontrakt : syminfo.root
+px(float x) => str.tostring(math.round_to_mintick(x))
+
+jsonEin(bool lang, float sl, float tp, int qty) =>
+    string tpTeil = na(tp) ? "" : ',"takeProfit":{"limitPrice":' + px(tp) + '}'
+    if whFormat == "TradersPost"
+        '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(qty) +
+          ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") +
+          '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '}' + tpTeil + '}'
+    else
+        '{"symbol":"' + symB + '","date":"' + str.format_time(timenow, "yyyy-MM-dd'T'HH:mm:ss", "UTC") +
+          '","data":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(qty) +
+          ',"price":' + px(close) + (na(tp) ? "" : ',"tp":' + px(tp)) + ',"sl":' + px(sl) +
+          ',"token":"' + pmtToken + '","account_id":"' + pmtKonto + '","reverse_order_close":false,"pyramid":' + (einePos ? "false" : "true") + '}'
+
+jsonAus() =>
+    if whFormat == "TradersPost"
+        '{"ticker":"' + symB + '","action":"exit"}'
+    else
+        '{"symbol":"' + symB + '","date":"' + str.format_time(timenow, "yyyy-MM-dd'T'HH:mm:ss", "UTC") +
+          '","data":"close","quantity":' + str.tostring(aQty + bQty) + ',"token":"' + pmtToken + '","account_id":"' + pmtKonto + '"}'
+
+// ============================================================ Zeit (New York)
+tz      = "America/New_York"
+mi      = hour(time, tz) * 60 + minute(time, tz)            // Minute des Tages, Kerzen-Beginn
+istRTH  = mi >= 570 and mi < 960                             // 09:30-16:00
+rthAnf  = istRTH and not istRTH[1]
+rthEnde = not istRTH and istRTH[1]
+tfMin   = int(math.round(timeframe.in_seconds() / 60.0))
+miEnde  = mi + tfMin                                         // Minute des Tages am Kerzen-Schluss
+wt      = dayofweek(time, tz)
+werktag = wt != dayofweek.saturday and wt != dayofweek.sunday
+
+// ============================================================ Tageswerte (nur Vergangenheit)
+// RTH-Spannen und Vortages-Hoch/-Tief auf 30-Min-Kerzen (09:30-16:00 = 13 Kerzen, Grenzen passen genau).
+// Werte werden zum RTH-Ende festgeschrieben und gelten ab dem naechsten Tag (keine Zukunftsdaten).
+rthWerte(int n) =>
+    var float h_ = na
+    var float l_ = na
+    var float vh_ = na
+    var float vl_ = na
+    var float atr_ = na
+    var array<float> sp = array.new_float()
+    int m_ = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+    bool rth_ = m_ >= 570 and m_ < 960
+    bool war_ = rth_[1]
+    if not rth_ and war_ and not na(h_)
+        array.push(sp, h_ - l_)
+        if array.size(sp) > n
+            array.shift(sp)
+        vh_ := h_
+        vl_ := l_
+        atr_ := array.size(sp) == n ? array.avg(sp) : na
+        h_ := na
+        l_ := na
+    if rth_
+        h_ := na(h_) ? high : math.max(h_, high)
+        l_ := na(l_) ? low : math.min(l_, low)
+    [atr_, vh_, vl_]
+[atrD, vH, vL] = request.security(syminfo.tickerid, "30", rthWerte(atrTage), lookahead = barmerge.lookahead_off)
+
+var float rO = na                                            // heutige RTH-Eroeffnung (09:30)
+var float startNetto = 0.0
+var bool  gesperrt = false
+var bool  beruehrtH = false
+var bool  beruehrtL = false
+var int   nA = 0
+var float aSL = na
+var float aTP = na
+var float bLE = na
+var float bLSL = na
+var float bLTP = na
+var float bSE = na
+var float bSSL = na
+var float bSTP = na
+
+if rthEnde                                                   // Tag abschliessen -> Zaehler fuer den naechsten Tag
+    startNetto := strategy.netprofit
+    gesperrt := false
+    beruehrtH := false
+    beruehrtL := false
+    nA := 0
+if rthAnf
+    rO := open
+
+// ============================================================ Tagesverlust-Limit
+tagGeschl = strategy.netprofit - startNetto
+tagPnl    = tagGeschl + strategy.openprofit
+if tagLimit > 0 and not gesperrt and tagGeschl <= -tagLimit                 // Tagessperre: keine neuen Einstiege
+    gesperrt := true
+    strategy.cancel("BL")
+    strategy.cancel("BS")
+if notAus > 0 and tagPnl <= -notAus and strategy.position_size != 0           // Not-Aus: alles schließen
+    gesperrt := true
+    strategy.cancel_all()
+    strategy.close_all(comment = "Not-Aus", alert_message = jsonAus())
+exitMsg = einePos ? jsonAus() : ""                                            // gleiche Richtung: Broker-Bracket schließt, kein "exit" senden
+
+frei(int d) => einePos ? strategy.position_size == 0 : (strategy.position_size == 0 or math.sign(strategy.position_size) == d)
+
+// ============================================================ A Eröffnungsimpuls
+if aAn and werktag and mi < 570 + aMin and miEnde >= 570 + aMin and not na(atrD) and not na(rO) and not gesperrt and nA < 1
+    mv = close - rO
+    if math.abs(mv) > aK * atrD
+        d = mv > 0 ? 1 : -1
+        R = aStop * atrD
+        if R >= rMin and R <= rMax and frei(d)
+            aSL := close - d * R
+            aTP := aZiel > 0 ? close + d * aZiel * R : na
+            strategy.entry("A", d == 1 ? strategy.long : strategy.short, qty = aQty, alert_message = jsonEin(d == 1, aSL, aTP, aQty))
+            nA += 1
+if not na(aSL)
+    strategy.exit("A-Aus", from_entry = "A", stop = aSL, limit = aTP, alert_message = exitMsg)
+
+// ============================================================ B Vortages-Ausbruch
+fensterB = mi >= 570 and mi < bBis                          // Berührungen 09:30 bis B-Ende zählen
+if mi < 570 and miEnde >= 570                               // letzte Kerze vor 09:30: Level schon ueberschritten -> heute nicht
+    if not na(vH) and close >= vH
+        beruehrtH := true
+    if not na(vL) and close <= vL
+        beruehrtL := true
+if fensterB and not na(vH) and high >= vH
+    beruehrtH := true                                       // erste Berührung: Ausbruch passiert in DIESER Kerze oder gar nicht
+if fensterB and not na(vL) and low <= vL
+    beruehrtL := true
+scharfB = bAn and werktag and miEnde >= 570 and miEnde < bBis and not na(atrD) and not gesperrt
+RB = na(atrD) ? na : math.min(math.max(bStop * atrD, rMin), rMax)
+if scharfB and not beruehrtH and frei(1)
+    bLE  := vH + syminfo.mintick
+    bLSL := bLE - RB
+    bLTP := bLE + bZiel * RB
+    strategy.entry("BL", strategy.long, qty = bQty, stop = bLE, alert_message = jsonEin(true, bLSL, bLTP, bQty))
+else
+    strategy.cancel("BL")
+if scharfB and not beruehrtL and frei(-1)
+    bSE  := vL - syminfo.mintick
+    bSSL := bSE + RB
+    bSTP := bSE - bZiel * RB
+    strategy.entry("BS", strategy.short, qty = bQty, stop = bSE, alert_message = jsonEin(false, bSSL, bSTP, bQty))
+else
+    strategy.cancel("BS")
+if not na(bLSL)
+    strategy.exit("BL-Aus", from_entry = "BL", stop = bLSL, limit = bLTP, alert_message = exitMsg)
+if not na(bSSL)
+    strategy.exit("BS-Aus", from_entry = "BS", stop = bSSL, limit = bSTP, alert_message = exitMsg)
+
+// ============================================================ Zeitausstieg 15:55 + Sicherheitsnetz
+if mi < 955 and miEnde >= 955                               // Kerze, in der 15:55 liegt -> raus zur naechsten Eroeffnung
+    strategy.cancel_all()
+    if strategy.position_size != 0
+        strategy.close_all(comment = "15:55", alert_message = jsonAus())
+if not istRTH and strategy.position_size != 0               // z. B. verkürzter Handelstag: nie über Nacht halten
+    strategy.cancel_all()
+    strategy.close_all(comment = "ausserhalb RTH", alert_message = jsonAus())
+
+// ============================================================ Anzeige
+plot(istRTH ? vH : na, "Vortageshoch", color.new(color.red, 0),   2, plot.style_linebr)
+plot(istRTH ? vL : na, "Vortagestief", color.new(color.green, 0), 2, plot.style_linebr)
+plot(istRTH ? rO : na, "Eröffnung 09:30", color.new(color.gray, 30), 1, plot.style_linebr)
+var table info = table.new(position.top_right, 2, 5, bgcolor = color.new(color.black, 80), border_width = 1)
+if barstate.islast
+    table.cell(info, 0, 0, "ATR (14 RTH-Tage)", text_color = color.white)
+    table.cell(info, 1, 0, na(atrD) ? "sammelt Daten…" : str.tostring(atrD, "#.0") + " Pkt", text_color = color.white)
+    table.cell(info, 0, 1, "A Schwelle / Stop", text_color = color.white)
+    table.cell(info, 1, 1, na(atrD) ? "-" : str.tostring(aK * atrD, "#.0") + " / " + str.tostring(aStop * atrD, "#.0") + " Pkt", text_color = color.white)
+    table.cell(info, 0, 2, "B Stop", text_color = color.white)
+    table.cell(info, 1, 2, na(RB) ? "-" : str.tostring(RB, "#.0") + " Pkt", text_color = color.white)
+    table.cell(info, 0, 3, "Tag P&L / Sperre", text_color = color.white)
+    table.cell(info, 1, 3, str.tostring(tagPnl, "#") + " $ / " + str.tostring(tagLimit, "#") + " $" + (gesperrt ? "  GESPERRT" : ""), text_color = gesperrt ? color.red : color.white)
+    table.cell(info, 0, 4, "Chart", text_color = color.white)
+    string tfTxt = timeframe.period == "1" ? "1 Min (getestet)" : tfMin <= 5 ? str.tostring(tfMin) + " Min (nur ungefaehr)" : "1-5-MIN-CHART NOETIG!"
+    table.cell(info, 1, 4, tfTxt, text_color = timeframe.period == "1" ? color.lime : tfMin <= 5 ? color.yellow : color.red)

@@ -1,0 +1,136 @@
+//@version=6
+// ============================================================================
+//  GOLD-NACHT-FORTSETZUNG (GNF)   (+ Webhook)   - fuer MGC1! / GC1! (auch XAUUSD-CFD)
+//
+//  CHART: 1 Minute, ALLE Sitzungen (Globex / erweiterte Handelszeiten AN). Zeiten in New York.
+//
+//  REGEL: Nachtbewegung = Schluss der 08:19-Kerze minus Eroeffnung der 20:00-Kerze (Vorabend).
+//    Ist sie groesser als 0,5 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt).
+//    Stop 0,5 x ATR20 vom Einstieg, kein Ziel, Ausstieg spaetestens 16:25. Max. 1 Trade je Tag.
+//    ATR20 = Wilder-ATR(20) der Tageskerzen bis Vortag (hier aus den Boersen-Tageskerzen
+//    18:00-17:00 per request.security -> sofort bereit; der Backtest nahm 18:00-16:55).
+//
+//  BACKTEST (r649-r659, Gold-Ticks 03/2009-11/2026, je 1 MGC, Kosten 0,42 $/oz):
+//    ~41 Trades/Jahr, Trefferquote ~52 %, PF ~1,37 (auf heutige Schwankung skaliert),
+//    alle 5 Zeitbloecke 2009-12 / 13-16 / 17-20 / 21-23 / 24-26 positiv.
+//    Zusammen mit dem Kern-Bot F5 (MNQ): Korrelation der Tagesergebnisse ~ -0,05.
+//  ACHTUNG: Regel wurde rueckblickend auf denselben Jahren gefunden -> erst 4-6 Wochen Papier.
+//  Dieses Pine-Skript ist NICHT in TradingView getestet (geschrieben nach Pine v6); der
+//  ATAS-Bot (atas/GoldNachtBot) ist Trade fuer Trade gegen den Python-Backtest geprueft.
+//
+//  ABWEICHUNGEN: Der Broker-Stop im Webhook wird vom Schluss der 08:19-Kerze gerechnet (der
+//  Einstieg ist dann noch nicht gefuellt); TradingView korrigiert den eigenen Stop nach der
+//  Fuellung auf "Einstieg +/- 0,5 ATR" (Unterschied meist 0-2 Ticks).
+//
+//  WEBHOOK (TradersPost / PickMyTrade): Alarm auf diese Strategie, Bedingung "Order fills only",
+//    Nachricht exakt:  {{strategy.order.alert_message}}
+//    Einstieg schickt den Stop gleich mit (Stop beim Broker); um 16:25 kommt "exit".
+// ============================================================================
+strategy("Gold-Nacht-Fortsetzung (GNF)", shorttitle = "GNF Gold", overlay = true,
+     initial_capital = 150000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
+     slippage = 2, pyramiding = 1,
+     margin_long = 5, margin_short = 5,                     // Futures: ~5 % Margin
+     process_orders_on_close = false, max_labels_count = 500)
+
+// ============================================================ Einstellungen
+grpR  = "Regel"
+qty   = input.int(1,      "Kontrakte (MGC; 150K-Konto mit F5: 2)", minval = 1, group = grpR)
+schw  = input.float(0.5,  "Mindest-Nachtbewegung (x ATR20)", step = 0.05, group = grpR)
+stopX = input.float(0.5,  "Stop (x ATR20)",                  step = 0.05, group = grpR)
+atrN  = input.int(20,     "ATR-Laenge (Tage, Wilder)",       minval = 2, group = grpR)
+
+grpZ   = "Zeit (New York)"
+nachtS = input.string("20:00", "Nachtbeginn (Vorabend)", group = grpZ)
+einS   = input.string("08:20", "Einstieg",               group = grpZ)
+ausS   = input.string("16:25", "Zeitausstieg",           group = grpZ)
+frei   = input.string("2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24",
+     "Kein Handel an (JJJJ-MM-TT, Komma)", group = grpZ)
+
+grpW     = "Automatisierung (Webhook)"
+whFormat = input.string("TradersPost", "Webhook-Format", options = ["TradersPost", "PickMyTrade"], group = grpW)
+whTicker = input.string("", "Symbol fuer den Broker (leer = automatisch)", group = grpW,
+     tooltip = "Leer = automatisch: TradersPost bekommt den aktuellen Kontrakt (z. B. MGCG2027), PickMyTrade das Wurzelsymbol (MGC).")
+pmtToken = input.string("", "PickMyTrade: Token",      group = grpW, tooltip = "Nur fuer PickMyTrade. Nie in Screenshots oder Chats zeigen.")
+pmtKonto = input.string("", "PickMyTrade: Account-ID", group = grpW)
+
+kontraktRoh = na(syminfo.current_contract) ? syminfo.root : syminfo.current_contract
+kTeile      = str.split(kontraktRoh, ":")
+kontrakt    = array.get(kTeile, array.size(kTeile) - 1)
+symB = whTicker != "" ? whTicker : whFormat == "TradersPost" ? kontrakt : syminfo.root
+px(float x) => str.tostring(math.round_to_mintick(x))
+
+jsonEin(bool lang, float sl, int menge) =>
+    if whFormat == "TradersPost"
+        '{"ticker":"' + symB + '","action":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(menge) +
+          ',"orderType":"market","sentiment":"' + (lang ? "bullish" : "bearish") + '","stopLoss":{"type":"stop","stopPrice":' + px(sl) + '}}'
+    else
+        '{"symbol":"' + symB + '","date":"' + str.format_time(timenow, "yyyy-MM-dd'T'HH:mm:ss", "UTC") +
+          '","data":"' + (lang ? "buy" : "sell") + '","quantity":' + str.tostring(menge) + ',"price":' + px(close) + ',"sl":' + px(sl) +
+          ',"token":"' + pmtToken + '","account_id":"' + pmtKonto + '","reverse_order_close":false,"pyramid":false}'
+
+jsonAus() =>
+    if whFormat == "TradersPost"
+        '{"ticker":"' + symB + '","action":"exit"}'
+    else
+        '{"symbol":"' + symB + '","date":"' + str.format_time(timenow, "yyyy-MM-dd'T'HH:mm:ss", "UTC") +
+          '","data":"close","quantity":' + str.tostring(qty) + ',"token":"' + pmtToken + '","account_id":"' + pmtKonto + '"}'
+
+// ============================================================ Zeit (New York)
+tz = "America/New_York"
+hhmm(string s) => int(str.tonumber(str.substring(s, 0, 2))) * 60 + int(str.tonumber(str.substring(s, 3, 5)))
+tsVon(int m) => ((m - 1080) % 1440 + 1440) % 1440                // Minuten seit 18:00 (Sitzungsbeginn)
+mi     = hour(time, tz) * 60 + minute(time, tz)                   // Minute des Tages, Kerzen-Beginn
+tfMin  = int(math.round(timeframe.in_seconds() / 60.0))
+miEnde = mi + tfMin
+ts     = tsVon(mi)
+nM = hhmm(nachtS), eM = hhmm(einS), aM = hhmm(ausS)
+tTag    = time + 6 * 3600 * 1000                                  // 18:00-Sitzung gehoert zum Folgetag
+tagKey  = year(tTag, tz) * 10000 + month(tTag, tz) * 100 + dayofmonth(tTag, tz)
+neuerTag = tagKey != tagKey[1]
+wtTag   = dayofweek(tTag, tz)
+werktag = wtTag != dayofweek.saturday and wtTag != dayofweek.sunday
+feiertag = str.contains(frei, str.format_time(tTag, "yyyy-MM-dd", tz))
+
+// ============================================================ ATR20 der Vortage (keine Zukunftsdaten)
+atrD = request.security(syminfo.tickerid, "D", ta.atr(atrN)[1], lookahead = barmerge.lookahead_on)
+
+// ============================================================ Regel
+var float nachtO   = na
+var bool  gehandelt = false
+var int   posTag   = na
+var float stopAbst = na
+if neuerTag
+    nachtO    := na
+    gehandelt := false
+if na(nachtO) and ts >= tsVon(nM) and ts < tsVon(eM)
+    nachtO := open
+
+signalKerze = mi < eM and miEnde >= eM and ts > tsVon(nM)
+if signalKerze and not gehandelt and not na(nachtO) and not na(atrD) and atrD > 0
+    gehandelt := true
+    r = close - nachtO
+    if werktag and not feiertag and math.abs(r) > schw * atrD and strategy.position_size == 0
+        d = r > 0 ? 1 : -1
+        stopAbst := stopX * atrD
+        sl = close - d * stopAbst                                 // vorlaeufig vom Schluss der 08:19-Kerze
+        strategy.entry("GNF", d == 1 ? strategy.long : strategy.short, qty = qty, alert_message = jsonEin(d == 1, sl, qty))
+        strategy.exit("GNF-Stop", from_entry = "GNF", stop = sl, comment = "Stop", alert_message = jsonAus())
+        posTag := tagKey
+        label.new(bar_index, d == 1 ? low : high, (d == 1 ? "GNF LONG" : "GNF SHORT") + "\nNacht " + str.tostring(r, "#.0") + " > " + str.tostring(schw * atrD, "#.0"),
+             style = d == 1 ? label.style_label_up : label.style_label_down, color = d == 1 ? color.new(color.teal, 0) : color.new(color.maroon, 0), textcolor = color.white, size = size.small)
+
+// nach der Fuellung: Stop vom echten Einstieg (wie im Backtest)
+if strategy.position_size != 0 and strategy.opentrades > 0 and bar_index == strategy.opentrades.entry_bar_index(0) and not na(stopAbst)
+    dd = strategy.position_size > 0 ? 1 : -1
+    strategy.exit("GNF-Stop", from_entry = "GNF", stop = strategy.opentrades.entry_price(0) - dd * stopAbst, comment = "Stop", alert_message = jsonAus())
+
+// Zeitausstieg 16:25 (Kerze, in deren Schluss 16:25 liegt -> raus zur naechsten Eroeffnung) + Sicherheitsnetz
+if strategy.position_size != 0
+    if mi < aM and miEnde >= aM
+        strategy.close_all(comment = "16:25", alert_message = jsonAus())
+    else if tagKey != posTag or ts >= tsVon(aM)
+        strategy.close_all(comment = "Sicherheit", alert_message = jsonAus())
+
+plot(nachtO, "Nachtbeginn 20:00", color = color.new(color.orange, 30), style = plot.style_linebr)

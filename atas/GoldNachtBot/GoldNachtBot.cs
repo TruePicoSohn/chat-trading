@@ -1,0 +1,422 @@
+#nullable enable
+
+// ============================================================================
+//  GOLD-NACHT-FORTSETZUNG (GNF) fuer ATAS (ChartStrategy) - Micro Gold MGC (oder GC), Zeiten in New York
+//
+//  Regel (Backtest r649-r657, Gold-Ticks 2009-2026):
+//    Nachtbewegung = Schluss der 08:19-Kerze minus Eroeffnung der 20:00-Kerze (Vorabend).
+//    Ist sie groesser als 0,5 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt).
+//    Stop 0,5 x ATR20 vom Einstieg, kein Ziel, Ausstieg spaetestens 16:25. Hoechstens 1 Trade je Tag.
+//    ATR20 = Wilder-ATR (20) der Gold-Handelstage 18:00-16:55 bis einschliesslich Vortag.
+//
+//  EINRICHTEN: Chart MGC (aktueller Kontrakt), 1 Minute, ALLE Sitzungen (Globex), moeglichst viel Verlauf
+//  laden (mind. 30 Handelstage; 120+ empfohlen, damit die ATR eingeschwungen ist).
+//  "Handel aktiv" steht anfangs AUS -> nur Signale im Log. Erst im SIM-Konto einschalten.
+//  Laeuft neben dem Kern-Bot F5 (MNQ) auf demselben Konto (anderes Instrument, eigener Chart).
+//  Simuliert (test/): gegen eine Python-Referenz auf Gold-1-Minuten-Kerzen 2009-2026 verglichen.
+// ============================================================================
+
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
+using ATAS.DataFeedsCore;
+using ATAS.Indicators;
+using ATAS.Strategies.Chart;
+using Utils.Common.Logging;
+
+namespace GoldStrategies
+{
+    [DisplayName("Gold-Nacht-Fortsetzung (GNF) MGC")]
+    public class GoldNachtBot : ChartStrategy
+    {
+        // ------------------------------------------------------------ Einstellungen
+        [Display(Name = "Handel aktiv (sonst nur Signale im Log)", GroupName = "0 Allgemein", Order = 1)]
+        [OFT.Attributes.Parameter]
+        public bool HandelAktiv { get; set; } = false;
+
+        [Display(Name = "Kontrakte (MGC; 150K-Konto: 2)", GroupName = "1 Regel", Order = 10)]
+        [OFT.Attributes.Parameter]
+        public int Kontrakte { get; set; } = 1;
+
+        [Display(Name = "Mindest-Nachtbewegung (x ATR20)", GroupName = "1 Regel", Order = 11)]
+        [OFT.Attributes.Parameter]
+        public decimal Schwelle { get; set; } = 0.5m;
+
+        [Display(Name = "Stop (x ATR20)", GroupName = "1 Regel", Order = 12)]
+        [OFT.Attributes.Parameter]
+        public decimal StopAtr { get; set; } = 0.5m;
+
+        [Display(Name = "ATR-Laenge (Handelstage, Wilder)", GroupName = "1 Regel", Order = 13)]
+        [OFT.Attributes.Parameter]
+        public int AtrTage { get; set; } = 20;
+
+        [Display(Name = "Mindestens fertige Handelstage vor dem ersten Trade", GroupName = "1 Regel", Order = 14)]
+        [OFT.Attributes.Parameter]
+        public int MindestTage { get; set; } = 20;
+
+        [Display(Name = "Nachtbeginn (HH:mm NY, Vorabend)", GroupName = "2 Zeit", Order = 20)]
+        [OFT.Attributes.Parameter]
+        public string NachtBeginn { get; set; } = "20:00";
+
+        [Display(Name = "Einstieg (HH:mm NY)", GroupName = "2 Zeit", Order = 21)]
+        [OFT.Attributes.Parameter]
+        public string EinstiegZeit { get; set; } = "08:20";
+
+        [Display(Name = "Zeitausstieg (HH:mm NY)", GroupName = "2 Zeit", Order = 22)]
+        [OFT.Attributes.Parameter]
+        public string Ausstieg { get; set; } = "16:25";
+
+        [Display(Name = "Handelstag-Ende fuer die ATR (HH:mm NY)", GroupName = "2 Zeit", Order = 23)]
+        [OFT.Attributes.Parameter]
+        public string TagEnde { get; set; } = "16:55";
+
+        [Display(Name = "Kerzenlaenge (Minuten, 1 empfohlen)", GroupName = "2 Zeit", Order = 24)]
+        [OFT.Attributes.Parameter]
+        public int KerzenMinuten { get; set; } = 1;
+
+        [Display(Name = "Kerzenzeit ist UTC", GroupName = "2 Zeit", Order = 25)]
+        [OFT.Attributes.Parameter]
+        public bool KerzenzeitUtc { get; set; } = true;
+
+        [Display(Name = "Kein Handel an (JJJJ-MM-TT, Komma)", GroupName = "2 Zeit", Order = 26)]
+        [OFT.Attributes.Parameter]
+        public string Feiertage { get; set; } = "2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24";
+
+        [Display(Name = "Dollar je 1,00 Kursbewegung und Kontrakt (MGC = 10, GC = 100)", GroupName = "3 Konto", Order = 30)]
+        [OFT.Attributes.Parameter]
+        public decimal DollarJePunkt { get; set; } = 10m;
+
+        [Display(Name = "Gebuehr je Kontrakt und Seite ($, nur fuers Log)", GroupName = "3 Konto", Order = 31)]
+        [OFT.Attributes.Parameter]
+        public decimal GebuehrJeSeite { get; set; } = 0.62m;
+
+        // ------------------------------------------------------------ Zustand
+        private readonly object _sync = new();
+        private readonly TimeZoneInfo _ny = FindeNewYork();
+        private int _letzteFertige = -1;
+        private int _ersteLive = int.MaxValue;
+
+        private DateTime _tag = DateTime.MinValue;                // Handelstag (Sitzung 18:00 -> Datum des Folgetags)
+        private bool _tagDa, _tagKomplett, _nachtDa, _gehandelt;
+        private decimal _tH, _tL, _tC, _nachtO;
+        private decimal _vC;                                       // Schluss des letzten fertigen Handelstags
+        private bool _vCDa;
+        private int _nTage;
+        private decimal _atr;
+
+        private Order? _einstieg, _einstiegRef, _stopOrder;
+        private int _richtung;
+        private decimal _einstiegKurs;
+        private DateTime _posTag;
+        private decimal _buchPos, _buchAvg, _tagRealisiert;
+        private readonly HashSet<Order> _meine = new();
+
+        // ------------------------------------------------------------ ATAS-Einstiegspunkte
+        protected override void OnStarted()
+        {
+            base.OnStarted();
+            lock (_sync)
+            {
+                Log($"Gestartet | Handel {(HandelAktiv ? "AKTIV" : "aus (nur Log)")} | {Kontrakte} Kontrakt(e) | Schwelle {Schwelle} x ATR, Stop {StopAtr} x ATR | " +
+                    $"Nacht {NachtBeginn} -> {EinstiegZeit}, Ausstieg {Ausstieg}");
+                if (CurrentPosition != 0)
+                    Log($"ACHTUNG: auf diesem Instrument liegt schon Position {CurrentPosition}. Der Bot verwaltet nur seine eigenen Trades.");
+            }
+        }
+
+        protected override void OnStopping()
+        {
+            lock (_sync)
+            {
+                if (_buchPos != 0)
+                    Log("Strategie gestoppt - offene Position bleibt mit ihrem Stop beim Broker liegen.");
+            }
+            base.OnStopping();
+        }
+
+        protected override void OnCalculate(int bar, decimal value)
+        {
+            lock (_sync)
+            {
+                try
+                {
+                    bool letzte = bar == CurrentBar - 1;
+                    for (int k = _letzteFertige + 1; k < bar; k++)            // jede fertige Kerze genau einmal
+                        Fertig(k, letzte);
+                    if (!letzte)
+                        return;
+                    if (_ersteLive == int.MaxValue)
+                        _ersteLive = bar;
+                    if (CanProcess(bar))
+                        LiveTick(bar);
+                }
+                catch (Exception ex)
+                {
+                    this.LogError("GNF OnCalculate", ex);
+                }
+            }
+        }
+
+        protected override void OnNewMyTrade(MyTrade myTrade)
+        {
+            base.OnNewMyTrade(myTrade);
+            lock (_sync)
+            {
+                if (myTrade.Order == null || !_meine.Contains(myTrade.Order))
+                    return;
+                bool warLeer = _buchPos == 0;
+                Buchen(myTrade.OrderDirection == OrderDirections.Buy ? myTrade.Volume : -myTrade.Volume, myTrade.Price);
+                if (myTrade.Order == _einstiegRef && _buchPos != 0)
+                {
+                    if (warLeer) _einstiegKurs = myTrade.Price;                 // Stop vom ersten Fuellkurs (wie im Backtest vom Einstieg)
+                    StopSetzen();
+                }
+            }
+        }
+
+        protected override void OnOrderChanged(Order order)
+        {
+            base.OnOrderChanged(order);
+            lock (_sync)
+            {
+                try
+                {
+                    if (order == _einstieg && (order.State == OrderStates.Done || order.State == OrderStates.Failed))
+                        _einstieg = null;
+                    else if (order == _stopOrder && (order.State == OrderStates.Done || order.State == OrderStates.Failed))
+                    {
+                        if (order.State == OrderStates.Done && !order.Canceled) Log("Stop gefuellt");
+                        _stopOrder = null;
+                    }
+                }
+                catch (Exception ex)
+                {
+                    this.LogError("GNF OnOrderChanged", ex);
+                }
+            }
+        }
+
+        protected override void OnOrderRegisterFailed(Order order, string message)
+        {
+            base.OnOrderRegisterFailed(order, message);
+            lock (_sync)
+            {
+                if (order == _einstieg) { _einstieg = null; Log($"Einstieg abgelehnt ({message})"); }
+                else if (order == _stopOrder) { _stopOrder = null; Log($"Stop abgelehnt ({message}) - Position ohne Schutz -> schliessen"); Schliessen("Stop abgelehnt"); }
+            }
+        }
+
+        // ------------------------------------------------------------ fertige Kerze
+        private void Fertig(int k, bool letzte)
+        {
+            _letzteFertige = k;
+            var c = GetCandle(k);
+            DateTime ny = NachNY(c.Time);
+            int m = ny.Hour * 60 + ny.Minute;
+            int ende = m + Math.Max(1, KerzenMinuten);
+            DateTime handelstag = ny.AddHours(6).Date;                       // 18:00-Sitzung gehoert zum Folgetag
+            if (handelstag != _tag)
+                NeuerTag(handelstag);
+            bool live = letzte && k >= _ersteLive && CanProcess(CurrentBar - 1);
+            int nacht = HHMM(NachtBeginn, 1200), ein = HHMM(EinstiegZeit, 500), aus = HHMM(Ausstieg, 985), tagEnde = HHMM(TagEnde, 1015);
+            int ts = Ts(m), tsEnde = Ts(tagEnde);
+
+            // Tageskerze fuer die ATR: 18:00 bis vor 16:55
+            if (ts < tsEnde)
+            {
+                if (!_tagDa) { _tH = c.High; _tL = c.Low; _tagDa = true; }
+                else { _tH = Math.Max(_tH, c.High); _tL = Math.Min(_tL, c.Low); }
+                _tC = c.Close;
+            }
+            else if (_tagDa)
+                _tagKomplett = true;                                           // Kerze ab 16:55 vorhanden -> Tag zaehlt fuer die ATR
+
+            // Nachtbeginn: Eroeffnung der ersten Kerze ab 20:00
+            if (!_nachtDa && ts >= Ts(nacht) && ts < Ts(ein))
+            {
+                _nachtO = c.Open;
+                _nachtDa = true;
+            }
+
+            // Signal: Kerze, in deren Schluss die Einstiegszeit liegt -> Einstieg zur naechsten Eroeffnung
+            if (!_gehandelt && _nachtDa && m < ein && ende >= ein && Ts(m) > Ts(nacht))
+            {
+                _gehandelt = true;
+                bool werktag = handelstag.DayOfWeek != DayOfWeek.Saturday && handelstag.DayOfWeek != DayOfWeek.Sunday;
+                bool feiertag = !string.IsNullOrWhiteSpace(Feiertage) && Feiertage.Contains(handelstag.ToString("yyyy-MM-dd"));
+                decimal r = c.Close - _nachtO;
+                if (_nTage >= Math.Max(2, MindestTage) && werktag && _atr > 0)
+                {
+                    if (Math.Abs(r) > Schwelle * _atr)
+                    {
+                        int d = r > 0 ? 1 : -1;
+                        Log($"SIGNAL {(d > 0 ? "LONG" : "SHORT")} {handelstag:yyyy-MM-dd}: Nacht {r:F2} > {Schwelle * _atr:F2} (ATR {_atr:F2}), Stop {StopAtr * _atr:F2} vom Einstieg" +
+                            (feiertag ? " - Feiertag, kein Handel" : ""));
+                        if (live && !feiertag) Einstieg(d);
+                    }
+                    else
+                        Log($"Kein Signal {handelstag:yyyy-MM-dd}: Nacht {r:F2}, Schwelle {Schwelle * _atr:F2}");
+                }
+            }
+
+            // Zeitausstieg: Kerze, in deren Schluss 16:25 liegt -> raus zur naechsten Eroeffnung
+            if (live && m < aus && ende >= aus)
+                Schliessen("Zeitausstieg");
+        }
+
+        // laufende Kerze: nie ueber die Ausstiegszeit oder in die naechste Sitzung halten (verkuerzte Sitzung, Datenluecke)
+        private void LiveTick(int bar)
+        {
+            if (_buchPos == 0 && _einstieg == null) return;
+            var c = GetCandle(bar);
+            DateTime ny = NachNY(c.Time);
+            int ts = Ts(ny.Hour * 60 + ny.Minute);
+            if (ny.AddHours(6).Date != _posTag) Schliessen("Sitzungswechsel");
+            else if (ts >= Ts(HHMM(Ausstieg, 985))) Schliessen("nach Ausstiegszeit");
+        }
+
+        private void NeuerTag(DateTime handelstag)
+        {
+            if (_tagDa && _tagKomplett)                                        // Vortag in die ATR (Wilder, wie im Backtest)
+            {
+                decimal tr = _vCDa ? Math.Max(_tH - _tL, Math.Max(Math.Abs(_tH - _vC), Math.Abs(_tL - _vC))) : _tH - _tL;
+                _atr = _nTage == 0 ? tr : _atr + (tr - _atr) / Math.Max(2, AtrTage);
+                _nTage++;
+                _vC = _tC;
+                _vCDa = true;
+            }
+            _tag = handelstag;
+            _tagDa = _tagKomplett = _nachtDa = _gehandelt = false;
+            _tagRealisiert = 0m;
+            if (_nTage >= Math.Max(2, MindestTage))
+                Log($"Neuer Handelstag {handelstag:yyyy-MM-dd}: ATR20 {_atr:F2}, Schwelle {Schwelle * _atr:F2}, Stop {StopAtr * _atr:F2}");
+        }
+
+        // ------------------------------------------------------------ Auftraege
+        private void Einstieg(int d)
+        {
+            if (!HandelAktiv) { Log("Handel aus - nur Signal."); return; }
+            if (Kontrakte <= 0 || _buchPos != 0 || _einstieg != null) { Log("Einstieg ausgelassen (Position/Order offen)."); return; }
+            _richtung = d;
+            _posTag = _tag;
+            var o = new Order
+            {
+                Portfolio = Portfolio,
+                Security = Security,
+                Direction = d > 0 ? OrderDirections.Buy : OrderDirections.Sell,
+                Type = OrderTypes.Market,
+                QuantityToFill = Kontrakte,
+                Comment = "GNF Einstieg"
+            };
+            _einstieg = o;
+            _einstiegRef = o;
+            _meine.Add(o);
+            OpenOrder(o);
+        }
+
+        private void StopSetzen()
+        {
+            decimal menge = Math.Abs(_buchPos);
+            if (_stopOrder != null && (_stopOrder.State == OrderStates.Active || _stopOrder.State == OrderStates.None))
+            {
+                if (_stopOrder.QuantityToFill == menge) return;
+                CancelOrder(_stopOrder);                                       // Teilfuellung -> Stop auf neue Menge
+            }
+            decimal sl = Runden(_einstiegKurs - _richtung * StopAtr * _atr);
+            decimal kurs = GetCandle(CurrentBar - 1).Close;
+            if (_richtung > 0 ? kurs <= sl : kurs >= sl)
+            {
+                _stopOrder = null;
+                Markt(-_richtung, menge, "GNF Stop (Luecke)");
+                return;
+            }
+            var stop = new Order
+            {
+                Portfolio = Portfolio,
+                Security = Security,
+                Direction = _richtung > 0 ? OrderDirections.Sell : OrderDirections.Buy,
+                Type = OrderTypes.Stop,
+                TriggerPrice = sl,
+                QuantityToFill = menge,
+                Comment = "GNF Stop"
+            };
+            _stopOrder = stop;
+            _meine.Add(stop);
+            Log($"Einstieg {(_richtung > 0 ? "LONG" : "SHORT")} {menge} @ {_einstiegKurs}, Stop {sl}");
+            OpenOrder(stop);
+        }
+
+        private void Markt(int d, decimal menge, string kommentar)
+        {
+            if (menge <= 0) return;
+            var o = new Order
+            {
+                Portfolio = Portfolio,
+                Security = Security,
+                Direction = d > 0 ? OrderDirections.Buy : OrderDirections.Sell,
+                Type = OrderTypes.Market,
+                QuantityToFill = menge,
+                Comment = kommentar
+            };
+            _meine.Add(o);
+            OpenOrder(o);
+        }
+
+        private void Schliessen(string grund)
+        {
+            if (_stopOrder != null && (_stopOrder.State == OrderStates.Active || _stopOrder.State == OrderStates.None)) CancelOrder(_stopOrder);
+            _stopOrder = null;
+            if (_einstieg != null && (_einstieg.State == OrderStates.Active || _einstieg.State == OrderStates.None)) CancelOrder(_einstieg);
+            if (_buchPos != 0)
+            {
+                Log($"{grund}: schliesse {_buchPos}");
+                Markt(-Math.Sign(_buchPos), Math.Abs(_buchPos), "GNF " + grund);
+            }
+        }
+
+        private void Buchen(decimal q, decimal px)
+        {
+            if (q == 0) return;
+            if (_buchPos == 0 || Math.Sign(_buchPos) == Math.Sign(q))
+            {
+                _buchAvg = (_buchAvg * Math.Abs(_buchPos) + px * Math.Abs(q)) / (Math.Abs(_buchPos) + Math.Abs(q));
+                _buchPos += q;
+                return;
+            }
+            decimal zu = Math.Min(Math.Abs(q), Math.Abs(_buchPos));
+            decimal pnl = (px - _buchAvg) * Math.Sign(_buchPos) * zu * DollarJePunkt - 2m * GebuehrJeSeite * zu;
+            _tagRealisiert += pnl;
+            _buchPos += q;
+            if (Math.Abs(q) > zu) _buchAvg = px;
+            else if (_buchPos == 0) _buchAvg = 0m;
+            Log($"Geschlossen {zu} @ {px}: {pnl:F0} $ | Tag {_tagRealisiert:F0} $");
+        }
+
+        // ------------------------------------------------------------ Hilfen
+        private static int Ts(int minuteNy) => ((minuteNy - 18 * 60) % 1440 + 1440) % 1440;   // Minuten seit 18:00 (Sitzungsbeginn)
+        private decimal Tick() => InstrumentInfo != null && InstrumentInfo.TickSize > 0 ? InstrumentInfo.TickSize : 0.1m;
+        private decimal Runden(decimal p) { decimal t = Tick(); return Math.Round(p / t) * t; }
+
+        private static int HHMM(string s, int standard)
+        {
+            var t = (s ?? "").Split(':');
+            if (t.Length == 2 && int.TryParse(t[0], out int h) && int.TryParse(t[1], out int mm)) return h * 60 + mm;
+            return standard;
+        }
+
+        private DateTime NachNY(DateTime t)
+        {
+            if (!KerzenzeitUtc) return t;
+            return TimeZoneInfo.ConvertTimeFromUtc(DateTime.SpecifyKind(t, DateTimeKind.Utc), _ny);
+        }
+
+        private static TimeZoneInfo FindeNewYork()
+        {
+            try { return TimeZoneInfo.FindSystemTimeZoneById("America/New_York"); }
+            catch { return TimeZoneInfo.FindSystemTimeZoneById("Eastern Standard Time"); }
+        }
+
+        private void Log(string text) => this.LogInfo("GNF " + text);
+    }
+}

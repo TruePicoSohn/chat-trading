@@ -82,3 +82,13 @@ einer Simulation ueber alle MNQ-Minuten 02/2021-11/2026 laufen gelassen (test/, 
     und 1 Fall, in dem der Kurs genau den 1 Tick naeheren Stop erreichte.
   - Ergebnis 3 MNQ je Bot, Kosten 1,74 Pkt: Bot 1.255 $/Monat, Backtest 1.290 $/Monat.
 Mit den echten ATAS-DLLs konnte ich nicht bauen. Fehlermeldungen bitte schicken.
+
+
+5. 150K-KONTO ZUSAMMEN MIT DEM GOLD-BOT (Backtest-Empfehlung r657, 26.11.2026)
+-------------------------------------------------------------------------------
+  Dieser Bot (MNQ-Chart):   Kontrakte A / B = 7 / 7, Tagessperre = 1.400 $, "Nur eine Position" = an
+  Gold-Bot GNF (MGC-Chart): atas/GoldNachtBot, Kontrakte = 2
+  Kennzahlen zusammen (2 J. Ticks 11/2024-11/2026, nach Kosten): PF 1,57, Trefferquote 51 %,
+  Ø 6.079 $/Monat, groesster Rueckgang 11.659 $ (> Verlustgrenze 4.500 $ - nur mit Puffer haltbar),
+  21 von 25 Monaten im Plus. Details: atas/GoldNachtBot/LIESMICH.txt Abschnitt 5.
+  Pine-Skript in TradingView: dort "Nur eine Position gleichzeitig" EINschalten (so getestet).
