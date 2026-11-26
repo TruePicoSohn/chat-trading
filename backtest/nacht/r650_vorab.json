@@ -1,0 +1,16 @@
+{
+  "runde": "r650: Pruefung des r649-Treffers 'Nachtbewegung setzt sich in NY fort' (B, k 0,5, 08:20->16:25, PF 1,28, 5/5 Bloecke) - Einstellungs-Umfeld, Beta-Check, Uebertragung MNQ; NUR TICKS",
+  "festgelegt_vor_jedem_ergebnis_dieser_runde": true,
+  "A_umfeld_gold": {
+    "raster": "Nachtbeginn 18:00 / 20:00 / 00:00 NY x Signal=Einstieg 08:20 / 09:00 / 09:30 / 10:00 x Ausstieg 12:00 / 14:00 / 16:25 x k 0,25 / 0,5 / 0,75 / 1,0 x Stop {keiner, 1 x Tages-ATR20 vom Einstieg} = 288, nur Fortsetzung",
+    "kontrolle": "je Variante Placebo: dieselben Tage mit zufaelliger Richtung, 100 Saaten -> 95-%-Quantil",
+    "robust": "PF (MGC) >= 1,15, >= 4/5 Bloecke netto positiv, PF > Placebo-95",
+    "urteil": "Flaeche echt, wenn >= 25 % der Varianten robust und jeder Wert jeder Dimension mindestens eine robuste Variante hat"
+  },
+  "B_beta_check": "Fuer die r649-Regel: Long- und Short-Haelfte getrennt (beide PF > 1 noetig), alle Tage ohne Schwelle (k=0) zum Vergleich, Jahre, je 1 MGC $ und groesster Rueckgang, Datenspread",
+  "C_uebertragung_mnq": {
+    "daten": "MNQ-Ticks 2024-11..2026-11 (r648a-Raster), Kosten 0,25 Pkt Spread + 0,5 Pkt Kommission",
+    "regel": "Nacht 18:00 -> 09:30 NY; wenn |Bewegung| > k x Tages-ATR20 (Vortag), Fortsetzung 09:30 -> 15:55; k 0,25 / 0,5 / 0,75 / 1,0; Info: Umkehr",
+    "urteil": "uebertraegt sich, wenn k = 0,5 PF >= 1,15 und >= 3/4 Halbjahre positiv"
+  }
+}
