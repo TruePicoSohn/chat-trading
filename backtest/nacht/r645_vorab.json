@@ -1,0 +1,9 @@
+{
+  "runde": "r645 Gold: nachtraeglich gefundene Spur 'Trendfolge nur in ruhigen Phasen' (r644) auf NIE gesehenen Gold-Ticks 2009-2012 pruefen (Nutzer-Erlaubnis: Gold-Tickdaten jederzeit holen)",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "daten": "HistData XAUUSD Ticks 2009-01..2012-12 (soweit vorhanden), gleiches 5-s-Raster/Ausfuehrung wie r643/r644 (Bid/Ask, intraday, flat 16:55)",
+  "hypothese": "Trendfolge-Signale (dieselben 5 Signale x 4 Zeitebenen x 3 Trendfilter x 6 Ausstiege wie r643) sind in ruhigen Phasen (ATR14/ATR100 <= 1) profitabel, in unruhigen nicht, und schlagen Zufallseinstiege in Trendrichtung in ruhigen Phasen",
+  "kontrollen": ["dieselben Varianten in unruhigen Phasen", "Muenze mit Trendfilter NUR in ruhigen Phasen (20 Saaten je Zeitebene/Filter/Ausstieg)"],
+  "urteil": "BESTAETIGT, wenn in 2009-2012: Median-PF 'ruhig' > 1,0 UND mindestens 0,10 ueber 'unruhig' UND Anteil PF >= 1,1 bei 'ruhig' mindestens 5 Prozentpunkte ueber Muenze+Trend+ruhig; sonst VERWORFEN",
+  "info": "die 21 Varianten aus r644 (PF >= 1,1 in allen drei Zeitraeumen) einzeln auf 2009-2012"
+}
