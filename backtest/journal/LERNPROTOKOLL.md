@@ -1492,3 +1492,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   = 5.796 Varianten auf Gold-Ticks: Entwicklung bestanden 0,6 % (Muenze 2,9 %), voll bestanden 6 (Muenze-Erwartung 62,8), Top-10-Paket Test PF 0,93.
   r641 + r642 zusammen: 6.788 echte Varianten, 8 voll bestanden vs. ~51 bei Zufall. Auffaellig nur als Familie: Trendfolge auf 1h/4h MIT EMA200-Filter
   (4h Bollinger-Ausbruch, 4h MACD, 1h EMA 20/50; PF ~1,25-1,32 in beiden Haelften) - moeglicherweise Gold-Aufwaertstrend 2023-26; nur mit anderen Jahren pruefbar.
+
+## Lektion 193 (26.11.2026) – Gold-Trendfolge: in 2021-26 echt besser als Zufall, im echten Aussertest 2013-2020 nicht (r643, r644)
+- r643 (nur 2021-26): Trendfolge-Landschaft 1.080 Varianten, 22 % mit PF >= 1,1 in beiden Haelften vs. 12 % Muenze-mit-Trendfilter; Long und Short tragen.
+  Auswahl mit Nachbar-Regel (30m EMA 20/50, EMA200, ruhig, Stop 1 ATR): Entw. PF 1,67 -> Test PF 1,56. Runde 25-$-Marken: kein Effekt (gleich verschobenen Marken).
+- r644 ECHTER Aussertest (Gold-Ticks 2013-2020 neu geladen, nie gesehen): Auswahl PF 1,03 (3/8 Jahre, Baerenjahre 2013-15 PF 0,76) -> NICHT bestanden.
+  Landschaft 2013-20: 9,5 % PF >= 1,1 vs. Muenze+Trend 8,8 %, Median-PF 0,88 vs. 0,90 -> kein Vorteil mehr. Der 2021-26-Effekt war ein Trendphasen-Effekt.
+  Nachtraeglich auffaellig: 20 der 21 Varianten, die in ALLEN drei Zeitraeumen PF >= 1,1 haben, handeln nur in RUHIGEN Phasen (ATR14/ATR100 <= 1) - nur mit neuen Daten pruefbar.
+  → **Lektion 193: Ohne echten Aussertest haette ich Gold-Trendfolge fuer echt gehalten (Auswahl bestand sogar 2024-26). Erst die nie gesehenen Jahre 2013-2020 zeigen:
+  es war die Marktphase. Fuer jede Gold-Idee: mehrere Jahrzehnte-Phasen pruefen (Bullen- UND Baerenjahre).**
