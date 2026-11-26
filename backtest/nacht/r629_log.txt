@@ -1,0 +1,23 @@
+BTC 1-Min: 4,833,919 Minuten, 2017-08-17 04:00:00 .. 2026-10-31 23:59:00; Luecken 35 (Summe 143 h, groesste 33.5 h)
+SELBSTTEST 2021-26: r627 656 Trades, r629-Code 656 Trades -> IDENTISCH
+
+Kapitulations-Kauf z <= -4, 60 Min:
+  2017-08..2018-12 (NIE gesehen)   2.0 Bp: {'N': 134, 'PF': np.float64(1.73), 'brutto_Bp': np.float64(55.9), 'netto_Bp': np.float64(53.9), 'Treffer': 57, 'Sharpe': np.float64(1.86), 'maxDD_Bp': -2166} | 4.0 Bp: {'N': 134, 'PF': np.float64(1.7), 'brutto_Bp': np.float64(55.9), 'netto_Bp': np.float64(51.9), 'Treffer': 57, 'Sharpe': np.float64(1.79), 'maxDD_Bp': -2278}
+  2019-2020 (in r241 gesehen)      2.0 Bp: {'N': 222, 'PF': np.float64(1.27), 'brutto_Bp': np.float64(21.0), 'netto_Bp': np.float64(19.0), 'Treffer': 64, 'Sharpe': np.float64(0.83), 'maxDD_Bp': -3194} | 4.0 Bp: {'N': 222, 'PF': np.float64(1.24), 'brutto_Bp': np.float64(21.0), 'netto_Bp': np.float64(17.0), 'Treffer': 62, 'Sharpe': np.float64(0.74), 'maxDD_Bp': -3322}
+  2017-08..2020-12 gesamt          2.0 Bp: {'N': 356, 'PF': np.float64(1.45), 'brutto_Bp': np.float64(34.2), 'netto_Bp': np.float64(32.2), 'Treffer': 61, 'Sharpe': np.float64(1.27), 'maxDD_Bp': -3194} | 4.0 Bp: {'N': 356, 'PF': np.float64(1.42), 'brutto_Bp': np.float64(34.2), 'netto_Bp': np.float64(30.2), 'Treffer': 60, 'Sharpe': np.float64(1.2), 'maxDD_Bp': -3322}
+  10 Bp: 2017-08..2018-12 PF 1.6 | 2019-2020 PF 1.15 | 2017-08..2020-12 PF 1.32
+  2017: {'N': 30, 'PF': np.float64(4.76), 'brutto_Bp': np.float64(234.2), 'netto_Bp': np.float64(232.2), 'Treffer': 73, 'Sharpe': np.float64(2.75), 'maxDD_Bp': -351}
+  2018: {'N': 104, 'PF': np.float64(1.03), 'brutto_Bp': np.float64(4.4), 'netto_Bp': np.float64(2.4), 'Treffer': 52, 'Sharpe': np.float64(0.12), 'maxDD_Bp': -2166}
+  2019: {'N': 108, 'PF': np.float64(1.2), 'brutto_Bp': np.float64(14.3), 'netto_Bp': np.float64(12.3), 'Treffer': 65, 'Sharpe': np.float64(0.7), 'maxDD_Bp': -1356}
+  2020: {'N': 114, 'PF': np.float64(1.33), 'brutto_Bp': np.float64(27.4), 'netto_Bp': np.float64(25.4), 'Treffer': 63, 'Sharpe': np.float64(0.95), 'maxDD_Bp': -2873}
+
+URTEIL: BESTANDEN (PF 2 Bp 1.45, PF 4 Bp 1.42, Jahre im Plus 4/4, N 356); streng (2017-18 allein >= 1,15): ja (PF 1.73)
+
+Nur Information (2017-08..2020-12, 2 Bp):
+  nach Anstieg z>=+4 LONG      PF 0.9, netto -6.4 Bp, N 324, Sharpe -0.32
+  nach Anstieg z>=+4 SHORT     PF 1.04, netto 2.4 Bp, N 324, Sharpe 0.12
+  nach Absturz z<=-4 SHORT     PF 0.66, netto -36.2 Bp, N 356, Sharpe -1.43
+  Regel mit Notfall-Stop 3 %   PF 1.24, netto 18.5 Bp, N 356, Sharpe 0.92
+  Klumpen: 356 Trades an 228 Tagen; ohne beste 11 Tage PF 1.10; schlechtester Trade -1639 Bp, bester 2939 Bp
+
+Gesamtbild 2017-08..2026-10 je Jahr (2 Bp): 2017: PF 4.76 (30) | 2018: PF 1.03 (104) | 2019: PF 1.2 (108) | 2020: PF 1.33 (114) | 2021: PF 2.64 (85) | 2022: PF 0.99 (122) | 2023: PF 1.11 (112) | 2024: PF 1.27 (126) | 2025: PF 1.39 (117) | 2026: PF 1.15 (94)

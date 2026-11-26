@@ -1405,3 +1405,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   (Teil ist Long-Neigung). Korrelation zu MNQ F5 -0,05 -> als kleiner Zusatz glaettet er (Sharpe 1,69 -> 2,00 mit 0,3 BTC), ersetzt MNQ aber nicht.
   → **Lektion 183: Tick-Signale bei BTC sind statistisch echt, aber wirtschaftlich wertlos (Bruchteile eines Bp). Was traegt, sind seltene Extrem-Ereignisse
   (Kapitulation) - und die leben von wenigen Tagen und vertragen keinen engen Stop. Kein BTC-Ersatz fuer MNQ; hoechstens ein kleiner, unkorrelierter Zusatz.**
+
+## Lektion 184 (26.11.2026) – Kapitulations-Kauf besteht den echten Aussertest 2017-18 (r629)
+- Daten 2017-08..2018-12 neu (Binance, kostenlos, Pruefsummen ok; gespeichert im Datenrepo TruePicoSohn/BTC). Vorab-JSON 3b50129. Selbsttest: Code trifft r627 auf 2021-26 Trade fuer Trade.
+- z <= -4 / 60 Min / kein Stop: 2017-08..2018-12 (nie gesehen) PF 1,73 (134 Trades), 2019-20 PF 1,27, gesamt 2017-20 PF 1,45 (4 Bp 1,42, 10 Bp 1,32), 4/4 Jahre plus -> BESTANDEN (auch streng).
+- ABER ungleich verteilt: 2017 (Blase) PF 4,76 mit +232 Bp je Trade, 2018 (Baerenmarkt) PF 1,03. Ueber 10 Jahre: kein Jahr unter PF 0,99, Baerenjahre (2018, 2022) ~0.
+  Ohne beste 5 % Tage PF 1,10. Schlechtester Trade -16,4 % (ohne Stop!). Mit Notfall-Stop 3 % PF 1,24. Kontrolle "nach Anstieg long" 2017-20 PF 0,90 -> hier keine blosse Long-Neigung.
+  → **Lektion 184: Der Kapitulations-Kauf ist die erste BTC-Intraday-Regel, die einen nie gesehenen Zeitraum besteht. Er verdient in volatilen Phasen und steht im Baerenmarkt still,
+  lebt aber von seltenen grossen Erholungen und hat ohne Stop extreme Einzelverluste -> nur klein und mit Notfall-Stop handeln.**
