@@ -1,0 +1,11 @@
+{
+  "runde": "r629 Kapitulations-Kauf BTC auf 2017-08..2020-12 (Nutzer 26.11.: 'ja teste 2017-2020')",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "regel_unveraendert": "z = ln(C/C-60min) / (sqrt(60) x Std der 1-Min-Renditen der letzten 30 Tage, ohne aktuelle Minute); z <= -4 -> long zur Eroeffnung der naechsten Minute, genau 60 Min halten, kein Stop, eine Position (identisch r627 H4)",
+  "daten": "Binance BTCUSDT Spot 1-Min-Klines 2017-08..2018-12 kostenlos von data.binance.vision (Pruefsummen geprueft), 2019-01..2020-12 aus dem Datenrepo",
+  "einordnung": {"2017-08..2018-12": "NIE gesehen (echter Aussertest)", "2019-2020": "in r241 schon gesehen (andere Sigma-Definition), in r627 nicht benutzt"},
+  "selbsttest": "derselbe Code muss auf 2021-2026 die r627-H4-Trades exakt treffen (N 319/337, PF 1,45/1,28 bei 2 Bp)",
+  "urteil_bestanden": "2017-08..2020-12 gesamt: PF >= 1,15 bei 2 Bp UND PF > 1,0 bei 4 Bp UND >= 3 von 4 Jahren mit Gewinn UND N >= 100",
+  "urteil_streng": "zusaetzlich 2017-08..2018-12 allein PF >= 1,15 bei 2 Bp",
+  "nur_information": "Kontrollen (nach Anstieg long/short), ohne beste 5 % Tage, Notfall-Stop 3 %, Kosten 10 Bp, je Jahr"
+}
