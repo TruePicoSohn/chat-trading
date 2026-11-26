@@ -1511,3 +1511,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Ertrag je 10 Unzen: ~130-800 $/Jahr (2009-20) bis 1.250-3.800 $/Jahr (2024-26, hoeherer Goldpreis). Enge Stops (1 ATR) und nachgezogener Stop 1,5 ATR scheitern.
   → **Lektion 194: Breite Familien halten nicht, ein enger Kern (Trendfolge mit langem Trendfilter, ruhige Phase, weiter Stop) besteht 4 Zeitraeume ueber 17,8 Jahre -
   bester Gold-Kandidat bisher, aber aus vielen Varianten nachtraeglich ausgewaehlt und duenn (PF 1,1-1,6, ~50 Trades/Jahr) -> Papier-Kandidat, kein fertiger Bot.**
+
+## Lektion 195 (26.11.2026) – Gold 2009-2026 breite Suche: intraday Zufall, Asien-Drift echt aber zu klein, Tages-Trend nur mit Halten ueber Nacht (r646, r646b)
+- Vorab b9c81ca, 5 Bloecke (2009-12/13-16/17-20/21-23/24-26), robust = PF >= 1,1 in >= 4/5 Bloecken.
+- a Intraday (172 Signale x 30m/1h/4h x 3 Filter x 2 Ausstiege = 2.748): robust 6 (0,22 %) vs. Muenze 1,56 % (Erwartung 42,7) -> nicht besser als Zufall.
+- c Sitzungen: Asien 18-02 NY steigt (Mitte) in 5/5 Bloecken, NY 08-12 faellt in 4/5 - fast der ganze Goldanstieg 2009-26 passierte nachts in Asien.
+  Nach Kosten aber duenn: Long Asien je 1 MGC 2009-26 +19.169 $ mit MGC-Kosten (Sharpe 0,51, 5 Verlustjahre, 2025 allein +9.753 $), mit HistData-Spread -4.520 $.
+  Vorab-Regel (netto mit Datenspread) -> nicht bestanden.
+- b Swing (Tageskerzen, Swap): Trendregeln (Kurs/SMA200, SMA 20/100, Momentum 3-6 Monate) gesamt PF ~1,6-2,0, aber 2013-16 (Baerenmarkt) klar negativ und zu wenige Trades
+  fuer das 30-Trades-je-Block-Kriterium (Kriterium passte nicht zu Swing; Kaufen-und-Halten-Kontrolle hatte einen Fehler: kein Trade gebucht).
+- Datenbefund: HistData-Gold beginnt den Handelstag im Sommer ab 2014 erst um 19:00 NY (Feed in fester EST-Zeit) -> erste Asien-Stunde fehlt dann.
+  → **Lektion 195: 17 Jahre Gold bestaetigen: intraday gibt es keine Indikator-Kante. Der einzige stabile Befund ist die Asien-Drift (steigt nachts) - zu klein fuer
+  CFD-Spreads, mit Future-Kosten knapp positiv und schwankend.**
