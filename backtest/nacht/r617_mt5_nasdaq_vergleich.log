@@ -1,0 +1,41 @@
+MT5: 168 Trades (A 94, B 74), Summe 2,995.0 Index-Punkte je 1 Kontrakt/Lot-Einheit (= 59,900.8 Pips bei 0.2 Lots), Treffer 44.6 %
+Python-Backtest 2026 (gleicher Zeitraum): 182 Trades, Summe 4,129.2 Pkt (vor Kosten)
+Gleich (Tag+Bot+Richtung): 164 | nur MT5: 4 | nur Python: 18
+Bei gleichen Trades: MT5 3,087.6 Pkt vs Python 3,162.4 Pkt -> Unterschied -0.46 Pkt je Trade (Spread/Kurs-Unterschied CFD vs MNQ)
+Gleiches Ergebnis (Gewinn/Verlust) bei 98.8 % der gleichen Trades
+
+Nur MT5 (erste 12):
+     datum bot  d        e        x    pkt grund
+2026-02-04   A -1 25330.39 25157.48 172.91    tp
+2026-04-06   A  1 24329.35 24232.78 -96.57    sl
+2026-08-21   A -1 29320.40 29409.73 -89.33    sl
+2026-09-08   B -1 29563.03 29642.60 -79.57    sl
+
+Nur Python (erste 12):
+     datum bot  d      pkt_py
+2026-01-02   B -1  156.932143
+2026-01-09   B  1  129.107143
+2026-01-20   A  1  -68.066964
+2026-01-29   A -1  142.625000
+2026-02-03   A -1  160.937500
+2026-02-03   B -1  193.425000
+2026-02-04   B -1  209.046429
+2026-04-06   B  1   76.000000
+2026-05-13   B  1  204.717857
+2026-05-18   B -1  215.614286
+2026-05-19   B -1 -114.198214
+2026-05-28   B  1  108.250000
+
+MT5 je Monat (Index-Punkte je Kontrakt):
+t
+2026-01     177.0
+2026-02     894.0
+2026-03     108.0
+2026-04     225.0
+2026-05    -112.0
+2026-06    -324.0
+2026-07     572.0
+2026-08     213.0
+2026-09     378.0
+2026-10    -149.0
+2026-11    1012.0
