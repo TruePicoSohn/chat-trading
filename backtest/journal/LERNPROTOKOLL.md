@@ -1423,3 +1423,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Halber Spread +92 $ (1x Boden): Ergebnis haengt am Zeitpunkt einzelner Boden-Ereignisse.
   → **Lektion 185: Grid ohne Stop = viele kleine sichere Gewinne + seltener grosser Verlust. Die 100 % Trefferquote ist eine Illusion; ein Trend gegen den festhaengenden
   Stapel (Gold 2024-26) holt alles zurueck. Groessere Lots/Martingale beschleunigen nur den Ruin.**
+
+## Lektion 186 (26.11.2026) – ORB-Preset des Nutzers (NQ 1m: Trigger 9:59:55, Stop 2,2 ATR / Ziel 0,3 ATR, 8 Min, relVol- und ATR-Regime-Filter) auf MNQ-TICKS (r631)
+- REGEL ab jetzt (Nutzer 26.11.): **nur auf Ticks testen, bis der Nutzer wieder sein Okay gibt** (keine Minuten-Auswertungen berichten).
+- Ticks 2024-11-25..2026-11-24 (Databento, 514 Tage): 182 Trades, 91,2 % Treffer (166 Ziel / 9 Stop / 7 Zeit), PF 1,15 bei 1,74 Pkt, 1,27 bei 1,2 Pkt, 1,42 bei 0,5 Pkt;
+  6 MNQ +1.575 $ in 2 Jahren (64 $/Monat), max. Rueckgang -4.492 $. Jahr 1 PF 3,27, Jahr 2 PF 0,81. Bootstrap P(Summe < 0) 30 %.
+- Gewinner Ø +6,0 Pkt, Verlierer Ø -54,5 Pkt (schlechtester -174,7 = -2.097 $ bei 6 MNQ); noetige Trefferquote 90,0 % vs. erreicht 91,2 % -> hauchduenn.
+- Filter schaden: ohne Filter PF 1,33 (246 Trades); die von den Filtern abgelehnten Trades hatten PF 2,44.
+  → **Lektion 186: Kleines Ziel + grosser Stop = hohe Trefferquote, aber die Kante liegt im Rauschen; ein einziger Stop frisst ~9 Gewinne. Preset-Filter (vermutlich
+  auf NQ-Historie angepasst) helfen auf MNQ-Ticks nicht.**
