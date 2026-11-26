@@ -1,0 +1,15 @@
+{
+  "runde": "r652 Gold: Fortsetzung/Umkehr an weiteren Sitzungsuebergaengen (mehr Handelsgelegenheiten fuer GNF); NUR TICKS 2009-03..2026-11, 5 Bloecke, MGC-Kosten 0,22 $/oz",
+  "festgelegt_vor_jedem_ergebnis_dieser_runde": true,
+  "uebergaenge": {
+    "T1 Asien->London": "Signal 20:00 -> 02:00, Handel 02:00 -> 08:00",
+    "T2 London->NY": "Signal 02:00 -> 08:20, Handel 08:20 -> 16:25",
+    "T3 NY-Vormittag->Nachmittag": "Signal 08:20 -> 12:00, Handel 12:00 -> 16:25",
+    "T4 NY-Tag->naechste Asien-Nacht": "Signal 08:20 -> 16:25, Handel naechster Handelstag 18:00 -> 02:00",
+    "T5 Ganzer Tag->naechste Asien-Nacht": "Signal 18:00 -> 16:25, Handel naechster Handelstag 18:00 -> 02:00"
+  },
+  "raster": "k (|Signalbewegung| > k x Tages-ATR20 Vortag) = 0,25 / 0,5 / 0,75 / 1,0; Fortsetzung und Umkehr; Zeitausstieg ohne Stop -> 40 Varianten",
+  "kontrolle": "je Variante Placebo: dieselben Tage, zufaellige Richtung, 200 Saaten",
+  "robust": "PF (MGC) >= 1,15, >= 4/5 Bloecke netto positiv, PF > Placebo-95",
+  "urteil": "ein Uebergang gilt als echt, wenn >= 2 seiner 4 k-Stufen in derselben Richtung (Fortsetzung oder Umkehr) robust sind"
+}
