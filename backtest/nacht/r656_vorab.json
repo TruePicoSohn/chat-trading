@@ -1,0 +1,10 @@
+{
+  "runde": "r656: F5 (MNQ) + Gold-Bot zusammen (Nutzer 26.11.: 'und wenn man beide an hat? mnq und den'); NUR TICKS; keine Auswahl, alle Kombinationen berichtet",
+  "festgelegt_vor_jedem_ergebnis_dieser_runde": true,
+  "bausteine": {"F5": "Fassung 5 wie r639 ('immer 3 MNQ', Tagessperre 600 $, Kosten wie r603), MNQ-Ticks 2024-11-25..2026-11-24",
+                "Gold": "GNF Stop 0,5 ATR mit 1 MGC und GNF-ORB 08:20-08:35/Gegenseite mit 2 MGC (die beiden Varianten mit bestem Rendite/Rueckgang in r655 - Auswahl aus r655, offen genannt); MGC-Kosten 0,22 + 0,20 Schlupf"},
+  "A_korrelation": "Tages-P&L F5 vs. Gold auf gemeinsamen Handelstagen (alle Tage und Tage mit beiden Trades)",
+  "B_monte_carlo_normal": "12 Monate, 10.000 Pfade: (1) gemeinsamer Block-Bootstrap 20 Tage auf den gemeinsamen 2 Jahren (echte Korrelation, Gold historisch in $); (2) unabhaengig: F5 aus seinen 2 Jahren, Gold aus 17,7 Jahren auf heute skaliert; Kennzahlen Median/5 %/95 %, P(>0), Rueckgang Median/95 %, Median/Rueckgang-95",
+  "C_lucid": "LucidFlex 50K/100K/150K chronologisch auf den 2 gemeinsamen Jahren + Monte-Carlo 12 Monate (3.000 Laeufe, gemeinsamer Block-Bootstrap); Pruefung 'voller Stop' rechnet bei F5-Trades das offene Gold-Risiko mit",
+  "kombinationen": ["F5 allein", "Gold GNF 1 MGC allein", "Gold ORB 2 MGC allein", "F5 + GNF 1 MGC", "F5 + ORB 2 MGC"]
+}
