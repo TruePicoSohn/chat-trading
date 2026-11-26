@@ -1,0 +1,14 @@
+                         Hypothese Spread  E_PF  T_PF  E_usd  T_usd  Jahre_plus
+    H1 Asien-Fehlausbruch ausfaden    50%  0.82  0.71  -2408  -7723           1
+H1b Vortages-Fehlausbruch ausfaden    50%  1.00  0.81     35  -2798           3
+       H1k Asien-Ausbruch mitgehen    50%  0.92  1.24  -2611  13300           2
+         H3 London->NY Fortsetzung    50%  0.85  1.51  -1562   9059           3
+                 H4 COMEX-Momentum    50%  0.82  0.93  -1581  -1666           1
+               H5 Asien-Drift long    50%  0.92  1.19  -1301  11439           5
+                         Hypothese Spread  E_PF  T_PF  E_usd  T_usd  Jahre_plus
+    H1 Asien-Fehlausbruch ausfaden     0%  0.87  0.73  -1698  -6942           1
+H1b Vortages-Fehlausbruch ausfaden     0%  1.06  0.84    413  -2357           3
+       H1k Asien-Ausbruch mitgehen     0%  0.96  1.29  -1205  15393           2
+         H3 London->NY Fortsetzung     0%  0.88  1.55  -1205   9722           3
+                 H4 COMEX-Momentum     0%  0.95  1.01   -383    279           1
+               H5 Asien-Drift long     0%  1.11  1.30   1745  17070           5

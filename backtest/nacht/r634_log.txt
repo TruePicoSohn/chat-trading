@@ -1,0 +1,59 @@
+Handelstage 1515 (2021-01-04 .. 2026-11-13)
+
+H1 Asien-Range-Fehlausbruch ausfaden (b 0,10, w 30)
+  Entwicklung 21-23: {'N': 667, 'PF': np.float64(0.73), 'Sharpe': np.float64(-1.66), 'usd': -3783, 'Treffer': 19} | Stress PF 0.66
+  Test 24-26:        {'N': 453, 'PF': np.float64(0.69), 'Sharpe': np.float64(-1.55), 'usd': -8413, 'Treffer': 25} | Stress PF 0.66
+  Jahre $ (10 oz): {2021: -1756, 2022: -1857, 2023: -171, 2024: -791, 2025: -876, 2026: -6747} -> 0/6 plus
+  Nachbarn PF (Entw./Test): [(np.float64(0.67), np.float64(0.6)), (np.float64(0.73), np.float64(0.62)), (np.float64(0.8), np.float64(0.68)), (np.float64(0.74), np.float64(0.77))] -> 0/4 in beiden > 1
+  URTEIL: nicht bestanden
+
+H1b Vortages-Hoch/-Tief-Fehlausbruch ausfaden (b 0,05 ATR, w 30)
+  Entwicklung 21-23: {'N': 292, 'PF': np.float64(0.96), 'Sharpe': np.float64(-0.15), 'usd': -319, 'Treffer': 32} | Stress PF 0.88
+  Test 24-26:        {'N': 231, 'PF': np.float64(0.71), 'Sharpe': np.float64(-1.05), 'usd': -4516, 'Treffer': 29} | Stress PF 0.68
+  Jahre $ (10 oz): {2021: 77, 2022: -1001, 2023: 605, 2024: -283, 2025: -1284, 2026: -2948} -> 2/6 plus
+  Nachbarn PF (Entw./Test): [(np.float64(0.85), np.float64(0.72)), (np.float64(0.99), np.float64(0.83)), (np.float64(0.99), np.float64(0.64)), (np.float64(0.94), np.float64(0.82))] -> 0/4 in beiden > 1
+  URTEIL: nicht bestanden
+
+H1k Kontrolle: Asien-Ausbruch MITgehen (b 0,10)
+  Entwicklung 21-23: {'N': 957, 'PF': np.float64(0.87), 'Sharpe': np.float64(-0.91), 'usd': -4172, 'Treffer': 29} | Stress PF 0.82
+  Test 24-26:        {'N': 765, 'PF': np.float64(1.2), 'Sharpe': np.float64(0.94), 'usd': 11199, 'Treffer': 40} | Stress PF 1.17
+  Jahre $ (10 oz): {2021: -1289, 2022: -1421, 2023: -1463, 2024: -1748, 2025: -112, 2026: 13059} -> 1/6 plus
+  Nachbarn PF (Entw./Test): [] -> 0/0 in beiden > 1
+  URTEIL: nicht bestanden
+
+H3 London -> NY Fortsetzung (0,25 ATR)
+  Entwicklung 21-23: {'N': 260, 'PF': np.float64(0.82), 'Sharpe': np.float64(-0.71), 'usd': -1895, 'Treffer': 44} | Stress PF 0.78
+  Test 24-26:        {'N': 248, 'PF': np.float64(1.47), 'Sharpe': np.float64(1.08), 'usd': 8470, 'Treffer': 54} | Stress PF 1.43
+  Jahre $ (10 oz): {2021: -583, 2022: -1188, 2023: -124, 2024: 747, 2025: -71, 2026: 7795} -> 2/6 plus
+  Nachbarn PF (Entw./Test): [(np.float64(0.87), np.float64(1.22)), (np.float64(0.79), np.float64(1.49))] -> 0/2 in beiden > 1
+  URTEIL: nicht bestanden
+
+H3 Kontrolle Gegenrichtung (0,25 ATR)
+  Entwicklung 21-23: {'N': 260, 'PF': np.float64(1.05), 'Sharpe': np.float64(0.17), 'usd': 470, 'Treffer': 50} | Stress PF 0.99
+  Test 24-26:        {'N': 248, 'PF': np.float64(0.65), 'Sharpe': np.float64(-1.42), 'usd': -9683, 'Treffer': 42} | Stress PF 0.63
+  Jahre $ (10 oz): {2021: 458, 2022: 55, 2023: -43, 2024: -1544, 2025: 369, 2026: -8508} -> 3/6 plus
+  Nachbarn PF (Entw./Test): [] -> 0/0 in beiden > 1
+  URTEIL: nicht bestanden
+
+H4 COMEX-Momentum 08:20-09:00 -> 12:30-13:30
+  Entwicklung 21-23: {'N': 709, 'PF': np.float64(0.71), 'Sharpe': np.float64(-1.92), 'usd': -2779, 'Treffer': 43} | Stress PF 0.6
+  Test 24-26:        {'N': 740, 'PF': np.float64(0.85), 'Sharpe': np.float64(-0.69), 'usd': -3611, 'Treffer': 46} | Stress PF 0.8
+  Jahre $ (10 oz): {2021: -1063, 2022: -1005, 2023: -710, 2024: -2163, 2025: -1890, 2026: 441} -> 1/6 plus
+  Nachbarn PF (Entw./Test): [(np.float64(0.68), np.float64(0.84)), (np.float64(0.78), np.float64(0.88))] -> 0/2 in beiden > 1
+  URTEIL: nicht bestanden
+
+H5 Asien-Drift long 18:00-02:00 (Beta-Kontrolle)
+  Entwicklung 21-23: {'N': 772, 'PF': np.float64(0.76), 'Sharpe': np.float64(-1.6), 'usd': -4348, 'Treffer': 46} | Stress PF 0.7
+  Test 24-26:        {'N': 742, 'PF': np.float64(1.09), 'Sharpe': np.float64(0.41), 'usd': 5809, 'Treffer': 53} | Stress PF 1.07
+  Jahre $ (10 oz): {2021: -941, 2022: -3589, 2023: 183, 2024: 591, 2025: 7202, 2026: -1984} -> 3/6 plus
+  Nachbarn PF (Entw./Test): [] -> 0/0 in beiden > 1
+  URTEIL: nicht bestanden
+
+                                                       Hypothese  E_PF  T_PF  E_usd  T_usd  E_N  T_N  Jahre_plus Nachbarn_ok  bestanden
+             H1 Asien-Range-Fehlausbruch ausfaden (b 0,10, w 30)  0.73  0.69  -3783  -8413  667  453           0         0/4      False
+H1b Vortages-Hoch/-Tief-Fehlausbruch ausfaden (b 0,05 ATR, w 30)  0.96  0.71   -319  -4516  292  231           2         0/4      False
+                 H1k Kontrolle: Asien-Ausbruch MITgehen (b 0,10)  0.87  1.20  -4172  11199  957  765           1         0/0      False
+                          H3 London -> NY Fortsetzung (0,25 ATR)  0.82  1.47  -1895   8470  260  248           2         0/2      False
+                           H3 Kontrolle Gegenrichtung (0,25 ATR)  1.05  0.65    470  -9683  260  248           3         0/0      False
+                    H4 COMEX-Momentum 08:20-09:00 -> 12:30-13:30  0.71  0.85  -2779  -3611  709  740           1         0/2      False
+                H5 Asien-Drift long 18:00-02:00 (Beta-Kontrolle)  0.76  1.09  -4348   5809  772  742           3         0/0      False

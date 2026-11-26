@@ -1440,3 +1440,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Nur 17 % aller Varianten im Testjahr PF > 1; Ausbruch per Stop-Order 3 %; Rangkorrelation Entwicklung/Test 0,29. Nur 2 von 896 in beiden Jahren PF >= 1,2 (Zufallsniveau);
   nachtraeglich auffaellig: Range 9:45, Momentaufnahme 9:59:55, Stop Gegenseite, Ziel 1R, bis 15:55, Preset-Filter (PF 1,76 / 1,28) -> nur mit neuen Daten pruefbar.
   → **Lektion 187: Das Preset passt auffaellig gut auf 2025 (vermutlich dort eingestellt) und scheitert 2026. Kein ORB-Umbau uebersteht das Testjahr; der Kern-Bot bleibt der Massstab.**
+
+## Lektion 188 (26.11.2026) – Gold XAUUSD auf 6 Jahren Ticks: keine Intraday-Hypothese besteht, auch nicht ohne Spread (r633-r634b)
+- r633 Marktbild (5-s-Raster aus 346 Mio. HistData-Ticks, Bid/Ask): Spread Median 0,34 $ (2021-23) / 0,52-0,60 $ (2024-26) = ~1,6-1,9 Bp; Stunden-Drift meist < 1 Bp;
+  Folgerenditen nach grossen 15/60-Min-Bewegungen 0-4 Bp mit wechselndem Vorzeichen zwischen 2021-23 und 2024-26 -> nahe Zufallspfad.
+  Eigener Fehler: erst Pandas-Falle (asi8 in Sekunden) -> Tabelle leer; behoben mit Sekunden direkt.
+- r634 (Vorab-JSON 3389b33, Hypothesen aus frueheren Gold-Lektionen): Asien-Fehlausbruch ausfaden PF 0,73/0,69 (0/6 Jahre), Vortages-Fehlausbruch 0,96/0,71,
+  Ausbruch mitgehen 0,87/1,20 (nur 2026 +13.059 $), London->NY Fortsetzung 0,82/1,47 (nur 2026), COMEX-Momentum 0,71/0,85, Asien-Drift long 0,76/1,09 -> alle durchgefallen.
+- r634b ohne Spread (Brutto): Entwicklung 2021-23 bei allen PF 0,87-1,11 -> es gibt keine Brutto-Kante, die ein guenstigeres Konto retten koennte. Asien-Drift long 1,11/1,30 = Gold-Beta.
+  → **Lektion 188: Die alte Gold-Regel "Fehlausbrueche kehren um" (Lektion 29) haelt auf echten Ticks 2021-26 nicht. Gold-Intraday ist 2021-23 ein Zufallspfad minus Spread;
+  2024-26 tragen nur Trend-/Ausbruchs-Folger, und das fast ausschliesslich 2026 (Regime, keine Regel).**

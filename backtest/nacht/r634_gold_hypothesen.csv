@@ -1,0 +1,8 @@
+Hypothese,E_PF,T_PF,E_usd,T_usd,E_N,T_N,Jahre_plus,Nachbarn_ok,bestanden
+"H1 Asien-Range-Fehlausbruch ausfaden (b 0,10, w 30)",0.73,0.69,-3783,-8413,667,453,0,0/4,False
+"H1b Vortages-Hoch/-Tief-Fehlausbruch ausfaden (b 0,05 ATR, w 30)",0.96,0.71,-319,-4516,292,231,2,0/4,False
+"H1k Kontrolle: Asien-Ausbruch MITgehen (b 0,10)",0.87,1.2,-4172,11199,957,765,1,0/0,False
+"H3 London -> NY Fortsetzung (0,25 ATR)",0.82,1.47,-1895,8470,260,248,2,0/2,False
+"H3 Kontrolle Gegenrichtung (0,25 ATR)",1.05,0.65,470,-9683,260,248,3,0/0,False
+H4 COMEX-Momentum 08:20-09:00 -> 12:30-13:30,0.71,0.85,-2779,-3611,709,740,1,0/2,False
+H5 Asien-Drift long 18:00-02:00 (Beta-Kontrolle),0.76,1.09,-4348,5809,772,742,3,0/0,False
