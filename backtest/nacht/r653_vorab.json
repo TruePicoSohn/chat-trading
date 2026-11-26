@@ -1,0 +1,14 @@
+{
+  "runde": "r653 Gold: GNF effizienter machen - Nachtrichtung als Filter fuer COMEX-Eroeffnungsausbruch (enger Stop) bzw. engerer Stop; NUR TICKS 2009-03..2026-11, 5 Bloecke, MGC 0,22 $/oz",
+  "festgelegt_vor_jedem_ergebnis_dieser_runde": true,
+  "A_orb_mit_nachtfilter": {
+    "nacht": "r = Mitte(vor 08:20) - Mitte(20:00), Tage mit |r| > k x ATR20, k = 0 (alle) / 0,25 / 0,5 / 0,75",
+    "spanne": "08:20-08:35 und 08:20-08:50 (Mitte Hoch/Tief)",
+    "einstieg": "erster Ausbruch bis 12:00 NUR in Nachtrichtung (Einstieg am Spannenrand, bei Luecke zur Eroeffnung); Kontrolle: nur GEGEN die Nachtrichtung",
+    "stop": "Gegenseite der Spanne bzw. Spannenmitte", "ausstieg": "16:25",
+    "varianten": "4 k x 2 Spannen x 2 Stops = 16 (+16 Gegenrichtung als Kontrolle)",
+    "robust": "PF >= 1,2, >= 4/5 Bloecke positiv",
+    "urteil": "Filter wirkt, wenn >= 4 der 12 Varianten mit k > 0 robust sind UND die Gegenrichtung bei keinem k > 0 robust ist; Effizienz: R = Abstand Einstieg-Stop, Mittel R/Trade und R/Jahr vs. GNF (+0,06 R, +2,5 R/Jahr)"
+  },
+  "B_gnf_engerer_stop": "GNF (20:00/08:20/16:25, k 0,5) mit Stop 0,25 / 0,5 / 0,75 ATR statt 1 ATR: PF, Bloecke, R/Trade und R/Jahr (R = Stopabstand); Info, keine Auswahl ohne neuen Test"
+}

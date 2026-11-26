@@ -1,0 +1,44 @@
+                          Uebergang    k    Richtung    N    PF                       Bloecke  Placebo95  robust
+                   T1 Asien->London 0.25 Fortsetzung  969 0.907        [1, 64, 30, -83, -375]      1.176   False
+                   T1 Asien->London 0.25      Umkehr  969 0.983    [-78, -147, -129, 23, 267]      1.169   False
+                   T1 Asien->London 0.50 Fortsetzung  167 0.834       [43, 32, -80, -3, -174]      1.690   False
+                   T1 Asien->London 0.50      Umkehr  167 1.114       [-55, -45, 64, -3, 148]      1.736   False
+                   T1 Asien->London 0.75 Fortsetzung   38 0.476        [6, 15, -57, 18, -298]      3.362   False
+                   T1 Asien->London 0.75      Umkehr   38 2.015       [-8, -18, 53, -20, 292]      3.087   False
+                   T1 Asien->London 1.00 Fortsetzung   19 0.493         [7, 1, -58, 22, -186]      6.052   False
+                   T1 Asien->London 1.00      Umkehr   19 1.969        [-8, -4, 56, -22, 184]      5.668   False
+                      T2 London->NY 0.25 Fortsetzung 1474 1.118   [-115, 208, 117, -168, 817]      1.107   False
+                      T2 London->NY 0.25      Umkehr 1474 0.821   [-18, -350, -271, 56, -922]      1.115   False
+                      T2 London->NY 0.50 Fortsetzung  376 1.376     [187, 180, -25, -12, 444]      1.339   False
+                      T2 London->NY 0.50      Umkehr  376 0.678  [-217, -218, -17, -15, -473]      1.235   False
+                      T2 London->NY 0.75 Fortsetzung   97 1.278        [42, 146, 87, 16, -71]      1.704   False
+                      T2 London->NY 0.75      Umkehr   97 0.746     [-47, -157, -97, -23, 62]      1.736   False
+                      T2 London->NY 1.00 Fortsetzung   35 1.030      [-22, 137, 29, -70, -60]      2.561   False
+                      T2 London->NY 1.00      Umkehr   35 0.938       [22, -142, -33, 68, 56]      2.384   False
+        T3 NY-Vormittag->Nachmittag 0.25 Fortsetzung 2027 0.923  [88, -174, -140, -112, -100]      1.046   False
+        T3 NY-Vormittag->Nachmittag 0.25      Umkehr 2027 0.920    [-284, -24, -58, -45, -43]      1.055   False
+        T3 NY-Vormittag->Nachmittag 0.50 Fortsetzung  782 1.006      [134, 45, -46, -40, -80]      1.169   False
+        T3 NY-Vormittag->Nachmittag 0.50      Umkehr  782 0.855    [-212, -122, -28, -23, 28]      1.167   False
+        T3 NY-Vormittag->Nachmittag 0.75 Fortsetzung  318 0.956        [35, 5, -43, -26, -18]      1.324   False
+        T3 NY-Vormittag->Nachmittag 0.75      Umkehr  318 0.912        [-63, -38, 13, -2, -3]      1.375   False
+        T3 NY-Vormittag->Nachmittag 1.00 Fortsetzung  144 0.894       [-3, 92, -2, -35, -115]      1.948   False
+        T3 NY-Vormittag->Nachmittag 1.00      Umkehr  144 0.998     [-11, -105, -13, 22, 106]      1.754   False
+    T4 NY-Tag->naechste Asien-Nacht 0.25 Fortsetzung 2323 0.987  [-107, -185, -74, -115, 388]      1.084   False
+    T4 NY-Tag->naechste Asien-Nacht 0.25      Umkehr 2323 0.873  [-127, -32, -165, -60, -545]      1.068   False
+    T4 NY-Tag->naechste Asien-Nacht 0.50 Fortsetzung 1128 1.020  [-184, -122, -11, -150, 538]      1.202   False
+    T4 NY-Tag->naechste Asien-Nacht 0.50      Umkehr 1128 0.850      [62, 18, -101, 67, -614]      1.191   False
+    T4 NY-Tag->naechste Asien-Nacht 0.75 Fortsetzung  533 1.258   [-68, -106, -31, -110, 782]      1.445   False
+    T4 NY-Tag->naechste Asien-Nacht 0.75      Umkehr  533 0.705        [8, 53, -17, 71, -817]      1.457   False
+    T4 NY-Tag->naechste Asien-Nacht 1.00 Fortsetzung  266 1.598      [-31, -83, 29, -77, 724]      1.804   False
+    T4 NY-Tag->naechste Asien-Nacht 1.00      Umkehr  266 0.562       [-1, 60, -53, 56, -739]      1.876   False
+T5 Ganzer Tag->naechste Asien-Nacht 0.25 Fortsetzung 2757 0.980    [-2, -158, -80, -144, 208]      1.080   False
+T5 Ganzer Tag->naechste Asien-Nacht 0.25      Umkehr 2757 0.885 [-262, -107, -202, -53, -412]      1.073   False
+T5 Ganzer Tag->naechste Asien-Nacht 0.50 Fortsetzung 1650 1.091     [29, -128, -65, -68, 700]      1.101   False
+T5 Ganzer Tag->naechste Asien-Nacht 0.50      Umkehr 1650 0.799  [-186, -27, -102, -44, -836]      1.157   False
+T5 Ganzer Tag->naechste Asien-Nacht 0.75 Fortsetzung  927 1.112    [-95, -195, -30, -42, 720]      1.283   False
+T5 Ganzer Tag->naechste Asien-Nacht 0.75      Umkehr  927 0.794      [0, 107, -55, -24, -794]      1.218   False
+T5 Ganzer Tag->naechste Asien-Nacht 1.00 Fortsetzung  520 1.394      [-3, -108, 16, -51, 849]      1.395   False
+T5 Ganzer Tag->naechste Asien-Nacht 1.00      Umkehr  520 0.639      [-47, 60, -65, 12, -890]      1.336   False
+
+URTEIL je Uebergang:
+  (nicht genannte Uebergaenge/Richtungen: 0 robuste Stufen)
