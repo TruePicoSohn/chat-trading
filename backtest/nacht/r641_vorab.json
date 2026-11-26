@@ -1,0 +1,20 @@
+{
+  "runde": "r641 Gold XAUUSD: alle Indikatoren/Strategien einzeln, mit Filtern, kombiniert, als Paket (Nutzer 26.11.: 'versuch alles, mit allen Indikatoren und Strategien, einzeln, zusammen etc.'); NUR TICKS",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "daten": "HistData XAUUSD Ticks Bid/Ask 2021-01..2026-11 -> 5-s-Raster (r633); Kerzen 5m/15m/1h/4h aus der Mitte; Ausfuehrung auf dem 5-s-Raster mit echtem Bid/Ask",
+  "zeitraeume": {"entwicklung": "2021-2023 (Auswahl NUR hier)", "test": "2024-2026"},
+  "prop_tauglich": "nur intraday: Einstieg nicht nach 16:25 NY, alles flat um 16:55 NY (Handelstag 18:00-17:00) -> wie Fassung 5 auf Prop-Konten (MGC) moeglich; kein Swap",
+  "signale": ["EMA-Kreuz 9/21, 20/50, 50/200", "Kurs kreuzt EMA50 / EMA200", "MACD 12/26/9 Kreuz", "Supertrend 10/3 Wechsel", "Donchian-Ausbruch 20 / 55", "Ichimoku Wolken-Ausbruch",
+              "DI-Kreuz mit ADX > 20", "Parabolic SAR Wechsel", "Aroon 25 Kreuz", "Heikin-Ashi Farbwechsel", "RSI14 30/70 zurueck (Umkehr)", "RSI2 10/90 (Umkehr)",
+              "Bollinger 20/2 zurueck in Band (Umkehr)", "Bollinger 20/2 Ausbruch (Folgen)", "Stochastik 14/3 Kreuz in 20/80", "CCI20 +/-100 zurueck", "Williams %R 14 -80/-20 zurueck",
+              "z-Score 20 +/-2 zurueck", "Keltner 20/1,5 Ausbruch", "Bollinger-Squeeze-Ausbruch", "NR7-Ausbruch", "Inside-Bar-Ausbruch", "Engulfing", "Pinbar (Hammer/Shooting Star)",
+              "KOMBI: RSI2-Ruecksetzer im EMA200-Trend", "KOMBI: Donchian20 + ADX > 25", "KOMBI: Squeeze-Ausbruch mit EMA200-Trend"],
+  "zeitebenen": ["5m", "15m", "1h", "4h"],
+  "ausstiege": {"X1": "Stop 1,0 x ATR14, Ziel 2,0 x ATR14, flat 16:55", "X2": "Stop 1,5 x ATR14, kein Ziel, Ausstieg bei Gegensignal oder 16:55"},
+  "filter": ["keiner", "Trend (Long nur ueber EMA200, Short nur darunter)", "ADX14 > 25", "Sitzung 03:00-12:00 NY (London+NY-Vormittag)"],
+  "kontrolle": "Muenzwurf: zufaellige Einstiege (2 % der Kerzen, zufaellige Richtung), je Zeitebene/Ausstieg/Filter 25 Saaten, gleiche Ausfuehrung",
+  "auswertung": ["Anteil 'bestanden Entwicklung' (PF >= 1,2, N >= 100, PF > 1 mit +0,20 $/Unze Stress) echt vs. Muenze",
+                 "davon Test-PF: Median und Anteil >= 1,15, echt vs. Muenze", "Top 10 der Entwicklung (nach PF, N >= 100) einzeln und als gleichgewichtetes Paket im Test",
+                 "voll bestanden: Entwicklung UND Test PF >= 1,15, >= 4/6 Jahre, N >= 100 je Zeitraum, Stress > 1 - Anzahl gegen Muenze vergleichen"],
+  "urteil": "Ein Gold-Baustein gilt nur als echt, wenn (a) mehr Varianten voll bestehen als bei der Muenze (deutlich, nicht 1-2) ODER (b) das Top-10-Paket im Test PF >= 1,15 hat; Einzeltreffer ohne Mehrheit = Zufall"
+}

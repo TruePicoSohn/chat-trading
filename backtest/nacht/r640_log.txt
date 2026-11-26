@@ -1,0 +1,31 @@
+
+G1 New York: Trades 1064 (A 553, B 511)
+  Entwicklung 21-23: {'N': 548, 'PF': np.float64(0.69), 'usd': -5185, 'Sharpe': np.float64(-2.37)} | Stress PF 0.64
+  Test 24-26:        {'N': 516, 'PF': np.float64(0.99), 'usd': -233, 'Sharpe': np.float64(-0.04)} | Stress PF 0.96
+  Jahre $ (10 oz): {2021: -2013, 2022: -1632, 2023: -1540, 2024: -780, 2025: -361, 2026: 908} -> 1/6
+  nur A: 0.74 / 0.86 | nur B: 0.63 / 1.13
+  URTEIL: nicht bestanden
+
+G2 COMEX: Trades 820 (A 271, B 549)
+  Entwicklung 21-23: {'N': 437, 'PF': np.float64(0.7), 'usd': -4155, 'Sharpe': np.float64(-1.93)} | Stress PF 0.65
+  Test 24-26:        {'N': 383, 'PF': np.float64(0.95), 'usd': -1184, 'Sharpe': np.float64(-0.22)} | Stress PF 0.92
+  Jahre $ (10 oz): {2021: -1391, 2022: -1544, 2023: -1221, 2024: 526, 2025: -80, 2026: -1630} -> 1/6
+  nur A: 0.92 / 1.1 | nur B: 0.61 / 0.88
+  URTEIL: nicht bestanden
+
+G3 London: Trades 488 (A 141, B 347)
+  Entwicklung 21-23: {'N': 244, 'PF': np.float64(1.03), 'usd': 232, 'Sharpe': np.float64(0.12)} | Stress PF 0.97
+  Test 24-26:        {'N': 244, 'PF': np.float64(0.97), 'usd': -651, 'Sharpe': np.float64(-0.14)} | Stress PF 0.94
+  Jahre $ (10 oz): {2021: -61, 2022: 3, 2023: 290, 2024: -637, 2025: 75, 2026: -89} -> 3/6
+  nur A: 1.72 / 0.7 | nur B: 0.85 / 1.11
+  URTEIL: nicht bestanden
+
+Nur Information - MGC-artige Kosten (Spread 0,10 $ + Kommission 0,12 $/Unze):
+  G1 New York: PF 0.73 / 1.04, $ -4414 / 1177, Jahre plus 2/6
+  G2 COMEX: PF 0.75 / 1.01, $ -3434 / 127, Jahre plus 2/6
+  G3 London: PF 1.07 / 1.02, $ 516 / 351, Jahre plus 4/6
+
+    Sitzung  E_PF  T_PF  E_usd  T_usd  E_Sharpe  T_Sharpe  Jahre_plus  bestanden
+G1 New York  0.69  0.99  -5185   -233     -2.37     -0.04           1      False
+   G2 COMEX  0.70  0.95  -4155  -1184     -1.93     -0.22           1      False
+  G3 London  1.03  0.97    232   -651      0.12     -0.14           3      False
