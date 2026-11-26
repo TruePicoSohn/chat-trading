@@ -1394,3 +1394,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Gegenprobe mit Backtest-Trades: Kerzenschluss M3 in 2021-23 -> Median -450 $/Jahr (P(>0) 27-37 %); Standard 1 Min Stop-Order 2021-23 -> +244..+1.166 (P(>0) 64-69 %).
   In 2024-26 sind beide gleich (~4.900 $ bei 3 MNQ).
   → **Lektion 182: Eine Monte-Carlo aus 3 guten Jahren verspricht zu viel. Immer auch die schwachen Jahre durchrechnen - dort trennt sich robust (Stop-Order) von zerbrechlich (Kerzenschluss).**
+
+## Lektion 183 (26.11.2026) – BTC-Ticks: Mikrostruktur ist echt, aber 10x zu klein; nur der bekannte Kapitulations-Kauf traegt (r626-r628)
+- r626 Ticks 2026-03..11 (238 Mio. Trades, Sekundenraster): Kaeuferdruck 10 s sagt die naechsten 10-60 s hochsignifikant voraus (t 15-39), aber nur 0,2-0,4 Bp je Seite.
+  Staerkste Signale auf 15-60 Min (60-Min-Bewegung, Grosstrades netto -> Umkehr) 1-3 Bp Spanne oben/unten = unter den Kosten (~2 Bp Vantage). Volatilitaet: 13-15 UTC am hoechsten.
+- r627 (Vorab-JSON 8d80c50, Entw. 2021-23 / Test 2024-26, 2 Bp): MNQ-A -> BTC PF 0,76 / 1,32 (Regimewechsel: erst seit 2024 positiv -> beobachten), MNQ-B -> BTC 0,89 / 1,09,
+  beide 0,87 / 1,24, 60-Min-Extrem faden 0,93 / 0,98 -> nicht bestanden. Kapitulations-Kauf (z <= -4, 60 Min, bekannt aus r241) PF 1,45 / 1,28, Sharpe 1,58 / 1,04, 5/6 Jahre plus.
+- r628 Pruefung: Nachbarn-Plateau (alle 12 Nachbarn PF > 1,09 beidseitig), Ticks 2026 PF 1,73 (78 Trades), 60 s Verzoegerung noch 1,38, Kosten bis 10 Bp > 1.
+  ABER: ohne die besten 5 % Tage PF 0,99; schlechtester Trade -6,7 %; mit Notfall-Stop 3 % nur noch PF 1,12/1,10 (Sharpe 0,80/0,41); auch "nach Anstieg long" leicht positiv
+  (Teil ist Long-Neigung). Korrelation zu MNQ F5 -0,05 -> als kleiner Zusatz glaettet er (Sharpe 1,69 -> 2,00 mit 0,3 BTC), ersetzt MNQ aber nicht.
+  → **Lektion 183: Tick-Signale bei BTC sind statistisch echt, aber wirtschaftlich wertlos (Bruchteile eines Bp). Was traegt, sind seltene Extrem-Ereignisse
+  (Kapitulation) - und die leben von wenigen Tagen und vertragen keinen engen Stop. Kein BTC-Ersatz fuer MNQ; hoechstens ein kleiner, unkorrelierter Zusatz.**

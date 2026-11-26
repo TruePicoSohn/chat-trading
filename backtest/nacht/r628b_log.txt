@@ -1,0 +1,12 @@
+(a) Notfall-Stop (2 Bp Kosten): PF 2021-23 / 2024-26, schlechtester Trade
+  ohne Stop : PF 1.45 / 1.28, Sharpe 1.58 / 1.04, schlechtester Trade -667 Bp
+  Stop 1.5 %: PF 1.05 / 0.92, Sharpe 0.36 / -0.34, schlechtester Trade -152 Bp
+  Stop 2.0 %: PF 1.12 / 1.03, Sharpe 0.71 / 0.12, schlechtester Trade -202 Bp
+  Stop 3.0 %: PF 1.12 / 1.10, Sharpe 0.80 / 0.41, schlechtester Trade -302 Bp
+  Stop 5.0 %: PF 1.13 / 1.13, Sharpe 0.67 / 0.50, schlechtester Trade -502 Bp
+
+(b) Korrelation Tagesergebnis MNQ F5 (3 MNQ) vs. H4 (0,1 BTC), alle Kalendertage 2021-01..2026-10: -0.050; Tage mit beiden Trades: 267
+  MNQ F5 allein     : Sharpe 1.69, $/Monat 1,190, max. Rueckgang -7,479 $
+  H4 0,1 BTC allein : Sharpe 1.26, $/Monat 88, max. Rueckgang -933 $
+  MNQ + H4 0,1 BTC  : Sharpe 1.81, $/Monat 1,278, max. Rueckgang -7,238 $
+  MNQ + H4 0,3 BTC  : Sharpe 2.00, $/Monat 1,455, max. Rueckgang -7,064 $
