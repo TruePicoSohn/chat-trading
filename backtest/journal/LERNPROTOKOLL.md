@@ -1381,3 +1381,9 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   derselbe Code trifft r606 auf MNQ exakt (1.411/1.161 Trades, 89.359 $). BTC: PF 1,01 (2021-23) / 1,12 (2024-26), 3/6 Jahre plus -> NICHT bestanden.
   Die MT5-Einstellung des Nutzers (Stop max. 150 $) ueber 6 Jahre: PF 1,00, +2 $/Monat je BTC. Nur-B 1,11/1,25 ist nachtraeglich gesehen (keine Auswahl).
   → **Lektion 180: Ein Tester-Monat mit 8 Trades ist Zufall plus Trend. Und die Kante des Kern-Bots ist MNQ-spezifisch (wie Lektion 22): auf BTC nach Kosten ~0.**
+
+## Lektion 181 (26.11.2026) – Einstieg zum Kerzenschluss ist auf jedem Zeitrahmen schlechter als die Stop-Order (r618)
+- Nutzer wollte den EA "auf dem Zeitrahmen, den ich einstelle" handeln lassen -> EA v1.20 Schalter "Nur zum Kerzenschluss". r618 (MNQ 2021-heute, eine Position):
+  Standard 1 Min Stop-Order PF 1,225 / 1,429, Sharpe 1,25 / 2,18. Kerzenschluss M1/M2/M3/M5/M6/M10/M15/M30: PF 2021-23 0,98-1,12, 2024-26 1,12-1,47; KEIN Zeitrahmen
+  in beiden Zeitraeumen gleichwertig (M2 2024-26 PF 1,467 aber Sharpe 2,10 und 2021-23 PF 1,00). Je groesser die Kerze, desto schlechter (M10-M30 PF 1,06-1,13 gesamt).
+  → **Lektion 181: Beim Ausbruch zaehlt der Moment. Die Stop-Order nimmt ihn sofort; wer auf den Kerzenschluss wartet, steigt spaeter und schlechter ein und verpasst Tage.**

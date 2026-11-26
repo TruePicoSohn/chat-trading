@@ -1,0 +1,28 @@
+Variante,Zeitraum,Trades,PF,Sharpe,$/Monat,max. Rueckgang $
+"Standard: 1 Min, Stop-Order (getestet)",2021-23,600,1.225,1.245,770,-6836
+"Standard: 1 Min, Stop-Order (getestet)",2024-26,561,1.429,2.183,1715,-7254
+"Standard: 1 Min, Stop-Order (getestet)",2021-26,1161,1.333,1.749,1235,-7479
+Kerzenschluss M1,2021-23,478,1.094,0.492,267,-6904
+Kerzenschluss M1,2024-26,451,1.347,1.644,1141,-12088
+Kerzenschluss M1,2021-26,929,1.228,1.12,697,-12088
+Kerzenschluss M2,2021-23,508,1.002,0.011,6,-9990
+Kerzenschluss M2,2024-26,456,1.467,2.102,1489,-6244
+Kerzenschluss M2,2021-26,964,1.232,1.154,735,-9990
+Kerzenschluss M3,2021-23,480,1.078,0.414,224,-8142
+Kerzenschluss M3,2024-26,457,1.425,1.991,1373,-12137
+Kerzenschluss M3,2021-26,937,1.259,1.273,789,-12137
+Kerzenschluss M5,2021-23,485,1.11,0.587,316,-6109
+Kerzenschluss M5,2024-26,459,1.379,1.777,1252,-9017
+Kerzenschluss M5,2021-26,944,1.252,1.239,776,-9017
+Kerzenschluss M6,2021-23,508,1.106,0.578,321,-9150
+Kerzenschluss M6,2024-26,483,1.276,1.372,985,-11009
+Kerzenschluss M6,2021-26,991,1.196,1.01,647,-11009
+Kerzenschluss M10,2021-23,530,0.982,-0.109,-59,-11014
+Kerzenschluss M10,2024-26,494,1.133,0.725,509,-12775
+Kerzenschluss M10,2021-26,1024,1.063,0.352,220,-12775
+Kerzenschluss M15,2021-23,468,1.121,0.621,326,-5852
+Kerzenschluss M15,2024-26,463,1.133,0.724,482,-14348
+Kerzenschluss M15,2021-26,931,1.128,0.673,402,-14348
+Kerzenschluss M30,2021-23,535,1.028,0.163,88,-7088
+Kerzenschluss M30,2024-26,483,1.119,0.638,443,-10233
+Kerzenschluss M30,2021-26,1018,1.077,0.423,262,-10233
