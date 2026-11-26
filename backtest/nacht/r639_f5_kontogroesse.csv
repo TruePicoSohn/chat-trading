@@ -1,0 +1,17 @@
+Groessen-Regel,Konto,MNQ,Pruefung,Handel $/Monat,Evals,geplatzt,bestanden,Auszahlungen,Ausz. $,Gebuehren $,NETTO 2 J. $,NETTO $/Monat,MC 12 Mon. Median $,MC 5 %,MC P(>0) %
+immer 3 MNQ,25K,3,Trade-Ende,2190,3,2,2,24,21600,225,21375,873,6825,-825,90
+immer 3 MNQ,25K,3,voller Stop,2190,7,6,2,24,21600,525,21075,861,375,-3000,52
+immer 3 MNQ,50K,3,Trade-Ende,2190,13,12,6,19,30177,2275,27902,1140,8025,-297,94
+immer 3 MNQ,50K,3,voller Stop,2190,20,19,9,12,19595,3500,16095,658,2510,-2399,72
+immer 3 MNQ,100K,3,Trade-Ende,2190,9,8,4,16,29811,2655,27156,1109,5548,-781,89
+immer 3 MNQ,100K,3,voller Stop,2190,14,13,6,10,14719,4130,10589,433,2079,-1770,72
+immer 3 MNQ,150K,3,Trade-Ende,2190,5,4,3,14,23070,1725,21345,872,3771,-690,84
+immer 3 MNQ,150K,3,voller Stop,2190,6,5,3,11,21003,2070,18933,774,1439,-1035,75
+Kontrakte mit MLL skaliert,25K,2,Trade-Ende,1460,3,2,3,23,20508,225,20283,829,5745,-163,94
+Kontrakte mit MLL skaliert,25K,2,voller Stop,1460,10,9,6,20,17893,750,17143,700,1575,-1875,69
+Kontrakte mit MLL skaliert,50K,3,Trade-Ende,2190,13,12,6,19,30177,2275,27902,1140,8025,-297,94
+Kontrakte mit MLL skaliert,50K,3,voller Stop,2190,20,19,9,12,19595,3500,16095,658,2510,-2399,72
+Kontrakte mit MLL skaliert,100K,4,Trade-Ende,2920,11,10,5,18,36329,3245,33084,1352,9293,-995,90
+Kontrakte mit MLL skaliert,100K,4,voller Stop,2920,23,22,12,2,3119,6785,-3666,-150,1900,-3540,64
+Kontrakte mit MLL skaliert,150K,7,Trade-Ende,5110,1,0,1,27,71167,345,70822,2893,16830,-1440,91
+Kontrakte mit MLL skaliert,150K,7,voller Stop,5110,11,10,6,16,41901,3795,38106,1557,5297,-5175,69

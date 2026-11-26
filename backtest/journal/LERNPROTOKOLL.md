@@ -1471,3 +1471,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Muster ueber beide Jahre: Reversal an den Raendern verliert fast ueberall (PF 0,59-1,0); Continuation in der Mitte schwankt um PF 1,0-1,26 (Jahr 2: fresh-Level besser, Jahr 1: alle).
   Standard (beide, SL 100) PF 1,00 / 0,90. Nur 27 % der Varianten im Testjahr PF > 1, Rangkorrelation 0,44.
   → **Lektion 190: Auf MNQ laufen Brueche (Continuation), Umkehr am Rand verliert - wie Lektion 29. Die SnR-Continuation ist hoechstens Breakeven-Kandidat, kein Bot.**
+
+## Lektion 191 (26.11.2026) – Fassung 5: groessere Kontogroesse lohnt nur mit mitskalierten Kontrakten (r639, nur Ticks)
+- F5 auf MNQ-Ticks 11/2024-11/2026 (eine Position, Tagessperre 600 $ je 3 MNQ): 2.190 $/Monat Handelsergebnis bei 3 MNQ. LucidFlex-Regeln je Groesse aus dem Hilfezentrum.
+- Immer 3 MNQ: 50K am besten (NETTO 2 J. +27.902 $ Trade-Ende / +16.095 voller Stop; MC-Median 8.025 / 2.510). 100K/150K weniger Brueche, aber Ziel 6.000/9.000 und
+  Auszahlungsgrenzen 2.500/3.000 -> nicht mehr Geld (MC 5.548 / 3.771). 25K billig, aber bei vollem Stop MC-Median nur 375 $ (P 52 %).
+- Mit Verlustgrenze skaliert (25K 2, 50K 3, 100K 4, 150K 7 MNQ): 150K/7 MNQ am staerksten (+70.822 $ Trade-Ende mit 1 Eval / +38.106 $ voller Stop; MC-Median 16.830 / 5.297,
+  P(>0) 91/69 %, 5 %-Schlecht -1.440 / -5.175). 100K/4 MNQ wackelig (voller Stop -3.666 $ chronologisch).
+  → **Lektion 191: Ein groesseres Konto bringt nur mehr, wenn die Kontrakte im gleichen Verhaeltnis zur Verlustgrenze wachsen (MLL/Kontrakt ~ 320-330 Pkt). Mit gleicher Groesse ist
+  es nur ein teurerer Puffer mit hoeherem Ziel. Vorbehalte: nur 2 Jahre, Lucid schickt nach 5 Auszahlungen ins Live-Konto (hier: Funded bleibt Funded).**

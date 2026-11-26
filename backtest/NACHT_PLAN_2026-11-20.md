@@ -689,3 +689,4 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r633/r634/r634b Gold XAUUSD (Ticks 2021-26): Marktbild ~Zufallspfad, Spread 1,6-1,9 Bp; 5 Hypothesen + Kontrollen alle durchgefallen, auch ohne Spread keine Brutto-Kante 2021-23.
 - r635 Grid-Bot-Code (Nutzer) auf MNQ-Ticks: Code-Fehler Endlosschleife nach Equity-Boden; mit Neustart Standard -125.709 $ (61x Boden), keine Einstellung stabil, prop-tauglich auch negativ.
 - r638 Malaysian SnR optimiert (Ticks, 30 Varianten): Auswahl Cont/SL-Extrem PF 1,38 -> Test 1,01; Reversal verliert durchgehend, Continuation ~1,0-1,26.
+- r639 F5 Kontogroessen (Ticks, LucidFlex 25-150K): gleiche 3 MNQ -> 50K am besten; mitskaliert -> 150K/7 MNQ am besten (MC-Median 16.830 / 5.297 $).
