@@ -1,0 +1,18 @@
+{
+  "runde": "r634 Gold XAUUSD neue Strategien (Nutzer 26.11.: 'geh auf XAUUSD und analysiere, teste neue Strategien'); NUR TICKS",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "offenlegung": "Das Marktbild r633 hat Stunden-/Sitzungs-Drift und Folgerenditen nach grossen Bewegungen auch fuer 2024-26 gezeigt. Deshalb kommen die Hypothesen aus FRUEHEREN Gold-Lektionen (29/30/32/156) und Literatur, nicht aus r633; H5 (Asien-Drift) ist in r633 gesehen und nur als Gold-Beta-Kontrolle dabei.",
+  "daten": "HistData XAUUSD Ticks (Bid/Ask) 2021-01..2026-11, 5-Sekunden-Raster aus allen Ticks; Zeiten New York; Handelstag 18:00-17:00",
+  "zeitraeume": {"entwicklung": "2021-2023", "test": "2024-2026"},
+  "ausfuehrung": "Long kauft zum Ask (Eroeffnung der naechsten 5-s-Zeile) und verkauft zum Bid, Short umgekehrt; Stop auf Bid-Tief/Ask-Hoch, Luecke -> Eroeffnung; Ziel auf Bid-Hoch/Ask-Tief; beides in einer Zeile -> Stop; echter Spread aus den Daten, keine Kommission; Stress +0,20 $ je Unze; Groesse 10 Unzen (0,10 Lot = 1 MGC)",
+  "hypothesen": {
+    "H1": "Asien-Range-Fehlausbruch ausfaden: Range 18:00-02:00 (Mitte); 02:00-11:00 Bruch um >= b x Range; schliesst eine 5-s-Zeile innerhalb von w Min wieder innerhalb der Range -> Gegenrichtung; Stop Extrem seit Bruch + 0,1 x Range; kein Ziel, Ausstieg 11:30; je Seite max. 1 Trade/Tag. Haupt b=0,10, w=30; Nachbarn b 0,05/0,20, w 15/60.",
+    "H1b": "wie H1, aber Vortages-Hoch/-Tief (Handelstag 18-17), Fenster 02:00-12:00, Ausstieg 12:30, Puffer in Tages-ATR14: b = 0,05 x ATR, Stop-Puffer 0,05 x ATR. Nachbarn b 0,02/0,10, w 15/60.",
+    "H1k": "Kontrolle zu H1: Ausbruch MITgehen (gleiche Ereignisse, Einstieg beim Bruch in Bruchrichtung, Stop Gegenseite der Range-Mitte, Ausstieg 11:30). Erwartung nach Lektion 29: verliert.",
+    "H3": "London -> NY Fortsetzung: Rendite 02:00->08:20; wenn |R| >= 0,25 x Tages-ATR14 -> 08:20 in dieselbe Richtung, Stop 0,5 x ATR, kein Ziel, Ausstieg 11:30. Nachbarn Schwelle 0,15/0,35. Gegenrichtung nur als Kontrolle.",
+    "H4": "COMEX-Intraday-Momentum: Rendite 08:20->09:00; 12:30 in dieselbe Richtung bis 13:30, kein Stop (Literatur Gao et al.). Nachbarn Signalfenster 08:20->08:50 / 08:20->09:30.",
+    "H5": "Asien-Drift long 18:00->02:00 jeden Tag (Gold-Beta-Kontrolle, in r633 gesehen)"
+  },
+  "urteil_bestanden": "PF >= 1,15 in 2021-23 UND 2024-26, >= 4 von 6 Jahren mit Gewinn, N >= 100 je Zeitraum, PF > 1,0 mit Stress-Kosten in beiden; Hauptwert UND Mehrheit der Nachbarn PF > 1 in beiden Zeitraeumen",
+  "danach": "Ueberlebende: Zufallsrichtung (500x) auf denselben Ereignissen, Long-Neigung pruefen (nur Long vs. nur Short), Jahre einzeln"
+}
