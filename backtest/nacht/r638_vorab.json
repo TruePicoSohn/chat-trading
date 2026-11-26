@@ -1,0 +1,15 @@
+{
+  "runde": "r638 Malaysian SnR R&M optimieren (Nutzer 26.11.: 'versuch mal es zu optimieren'); NUR TICKS",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "motor": "r586-Nachbau des Nutzer-Pine (Basis-Fassung), Ausfuehrung Tick fuer Tick (Stop-Einstieg +1 Tick Schlupf, Stop -1 Tick, Ziel Limit), 0,62 $/Seite, Flat 16:50 NY, 5-Min-Chart, 1 MNQ",
+  "auswahljahr": "2024-11-25..2025-11-30",
+  "testjahr": "2025-12-01..2026-11-24 (genau einmal fuer die gewaehlte Variante)",
+  "raster": {
+    "setup": ["nur Reversal (Raender)", "nur Continuation (Mitte, mit EMA50-Trend)", "beide"],
+    "stop_ziel": ["S1 SL 100 Ticks, Rev 2R, Cont Range-Extrem (Standard)", "S2 SL 40 Ticks, Rev 2R, Cont 2R", "S3 SL 200 Ticks, Rev 2R, Cont Range-Extrem",
+                  "S4 SL hinter dem Extrem + 5 Ticks, Rev 2R, Cont Range-Extrem", "S5 SL 100 Ticks, Rev Ziel Range-Mitte, Cont 2R"],
+    "level": ["alle Level (fresh + unfresh)", "nur fresh"]
+  },
+  "auswahl": "im Auswahljahr N >= 60 und PF >= 1,15; Nachbar-Bedingung: dieselbe Setup/Stop-Ziel-Kombination mit dem anderen Level-Filter hat PF > 1; davon hoechster PF",
+  "urteil": "BRAUCHBAR, wenn gewaehlte Variante im Testjahr PF >= 1,15 und netto > 0; sonst nicht. Vergleich: Nutzer-Datei (SL 3 / TP 200) Testjahr und Standard S1/beide/alle"
+}
