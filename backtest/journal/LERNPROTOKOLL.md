@@ -1464,3 +1464,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   (Lebensdauer ~4-19 Handelstage), Handels-Sharpe -0,01..0,26 -> keine Auszahlungen zu erwarten. Wieder nur eine Einstellung positiv = Rauschen.
 - Nachtrag r637 (Nutzer: Malaysian SnR "2.8PF" SL 3 / TP 200 Ticks mit 50K-Konto): MNQ-Ticks 11/2024-11/2026, 1 Kontrakt: 1-Min-Chart 12.150 Trades, 1 % Treffer, PF 0,29,
   50K -> 20.347 $ (0 von 25 Monaten im Plus); 5-Min-Chart PF 0,30, 50K -> 36.107 $. Prop 50K (MLL 2.000): 14 bzw. 6 Konten verloren, nie +3.000 $ erreicht. (= r586/Lektion 169)
+
+## Lektion 190 (26.11.2026) – Malaysian SnR R&M optimiert (30 Varianten, nur Ticks): Auswahl faellt im Testjahr auf PF 1,01 (r638)
+- Vorab-JSON abbd16b; r586-Motor Tick fuer Tick, 5-Min-Chart, 1 MNQ; Auswahl 12/24-11/25, Test 12/25-11/26.
+- Gewaehlt: nur Continuation, SL hinter dem Extrem, Ziel Range-Extrem, alle Level: Auswahljahr PF 1,38 (+3.927 $), TEST PF 1,01 (+187 $) -> NICHT brauchbar.
+- Muster ueber beide Jahre: Reversal an den Raendern verliert fast ueberall (PF 0,59-1,0); Continuation in der Mitte schwankt um PF 1,0-1,26 (Jahr 2: fresh-Level besser, Jahr 1: alle).
+  Standard (beide, SL 100) PF 1,00 / 0,90. Nur 27 % der Varianten im Testjahr PF > 1, Rangkorrelation 0,44.
+  → **Lektion 190: Auf MNQ laufen Brueche (Continuation), Umkehr am Rand verliert - wie Lektion 29. Die SnR-Continuation ist hoechstens Breakeven-Kandidat, kein Bot.**

@@ -1,0 +1,74 @@
+Auswahljahr (J1) und Testjahr (J2), je 1 MNQ:
+Setup                  StopZiel Level  J1_N  J1_PF  J1_usd
+ Cont S4 SLExtrem Rev2R ContExt  alle   284   1.38    3927
+  Rev  S5 SL100 RevMitte Cont2R fresh   457   1.23    5456
+  Rev  S5 SL100 RevMitte Cont2R  alle   690   1.22    7949
+ Cont    S1 SL100 Rev2R ContExt  alle   252   1.21    2209
+beide  S5 SL100 RevMitte Cont2R  alle   996   1.20    9318
+beide  S5 SL100 RevMitte Cont2R fresh   649   1.17    5224
+ Cont S4 SLExtrem Rev2R ContExt fresh   197   1.13     985
+ Cont    S3 SL200 Rev2R ContExt  alle   203   1.10    1540
+ Cont  S5 SL100 RevMitte Cont2R  alle   353   1.06     700
+ Cont      S2 SL40 Rev2R Cont2R  alle   451   1.06     378
+beide    S3 SL200 Rev2R ContExt  alle   831   1.03    1718
+ Cont      S2 SL40 Rev2R Cont2R fresh   255   1.00      16
+  Rev    S3 SL200 Rev2R ContExt  alle   718   1.00    -202
+  Rev    S3 SL200 Rev2R ContExt fresh   434   1.00      53
+beide    S1 SL100 Rev2R ContExt  alle  1348   1.00     236
+ Cont    S1 SL100 Rev2R ContExt fresh   173   0.97    -201
+  Rev    S1 SL100 Rev2R ContExt  alle  1211   0.96   -1633
+beide    S3 SL200 Rev2R ContExt fresh   546   0.94   -2123
+  Rev    S1 SL100 Rev2R ContExt fresh   660   0.94   -1367
+beide    S1 SL100 Rev2R ContExt fresh   803   0.93   -2003
+beide      S2 SL40 Rev2R Cont2R  alle  2378   0.92   -2552
+ Cont  S5 SL100 RevMitte Cont2R fresh   212   0.92    -550
+beide      S2 SL40 Rev2R Cont2R fresh  1285   0.92   -1540
+  Rev      S2 SL40 Rev2R Cont2R fresh  1035   0.90   -1544
+  Rev      S2 SL40 Rev2R Cont2R  alle  1937   0.89   -2966
+ Cont    S3 SL200 Rev2R ContExt fresh   141   0.85   -1622
+beide S4 SLExtrem Rev2R ContExt fresh  1056   0.75   -7958
+beide S4 SLExtrem Rev2R ContExt  alle  1806   0.75  -12998
+  Rev S4 SLExtrem Rev2R ContExt fresh   900   0.65   -8748
+  Rev S4 SLExtrem Rev2R ContExt  alle  1650   0.59  -18781
+
+Kandidaten (J1: N >= 60, PF >= 1,15, Nachbar PF > 1): 5
+GEWAEHLT: Cont | S4 SLExtrem Rev2R ContExt | alle
+  Auswahljahr: N 284, PF 1.38, +3,927 $
+  TESTJAHR:    N 311, PF 1.01, +187 $
+  URTEIL: NICHT brauchbar
+
+Vergleich Standard (beide, S1, alle): J1 PF 1.0 (+236 $), J2 PF 0.9 (-6,452 $)
+Anteil Varianten mit J2 PF > 1: 27 %; Rangkorrelation J1/J2: 0.44
+
+Alle Varianten im Testjahr (nur Information):
+Setup                  StopZiel Level  J1_PF  J2_N  J2_PF  J2_usd
+ Cont S4 SLExtrem Rev2R ContExt fresh   1.13   186   1.26    2630
+ Cont    S1 SL100 Rev2R ContExt fresh   0.97   183   1.19    1588
+ Cont  S5 SL100 RevMitte Cont2R fresh   0.92   226   1.19    1307
+ Cont    S3 SL200 Rev2R ContExt fresh   0.85   154   1.11    1413
+ Cont  S5 SL100 RevMitte Cont2R  alle   1.06   402   1.03     442
+ Cont S4 SLExtrem Rev2R ContExt  alle   1.38   311   1.01     187
+ Cont    S3 SL200 Rev2R ContExt  alle   1.10   229   1.01     162
+beide  S5 SL100 RevMitte Cont2R  alle   1.20  1199   1.01     312
+  Rev  S5 SL100 RevMitte Cont2R  alle   1.22   851   1.00     -78
+beide S4 SLExtrem Rev2R ContExt fresh   0.75  1031   0.97   -1192
+ Cont    S1 SL100 Rev2R ContExt  alle   1.21   295   0.96    -608
+ Cont      S2 SL40 Rev2R Cont2R fresh   1.00   258   0.95    -178
+beide    S3 SL200 Rev2R ContExt fresh   0.94   618   0.94   -2731
+beide    S1 SL100 Rev2R ContExt fresh   0.93   900   0.93   -2389
+beide    S3 SL200 Rev2R ContExt  alle   1.03  1064   0.92   -6017
+  Rev    S3 SL200 Rev2R ContExt  alle   1.00   923   0.90   -5940
+beide    S1 SL100 Rev2R ContExt  alle   1.00  1667   0.90   -6452
+beide  S5 SL100 RevMitte Cont2R fresh   1.17   726   0.89   -3927
+  Rev    S1 SL100 Rev2R ContExt  alle   0.96  1498   0.87   -7002
+ Cont      S2 SL40 Rev2R Cont2R  alle   1.06   483   0.85   -1049
+  Rev    S1 SL100 Rev2R ContExt fresh   0.94   749   0.84   -4279
+  Rev    S3 SL200 Rev2R ContExt fresh   1.00   489   0.84   -5185
+  Rev S4 SLExtrem Rev2R ContExt fresh   0.65   878   0.83   -4671
+  Rev  S5 SL100 RevMitte Cont2R fresh   1.23   517   0.83   -4935
+beide      S2 SL40 Rev2R Cont2R fresh   0.92  1330   0.82   -3453
+  Rev      S2 SL40 Rev2R Cont2R fresh   0.90  1073   0.79   -3295
+beide      S2 SL40 Rev2R Cont2R  alle   0.92  2627   0.79   -8153
+  Rev      S2 SL40 Rev2R Cont2R  alle   0.89  2151   0.78   -7257
+beide S4 SLExtrem Rev2R ContExt  alle   0.75  1855   0.74  -17997
+  Rev S4 SLExtrem Rev2R ContExt  alle   0.59  1666   0.66  -19312
