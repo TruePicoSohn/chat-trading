@@ -1,0 +1,10 @@
+{
+  "runde": "r651: Bot-Regel 'Gold-Nacht-Fortsetzung' (GNF) fest + Prop-Simulation LucidFlex, 2009-03..2026-11, NUR TICKS; keine Auswahl - beide Varianten werden berichtet",
+  "festgelegt_vor_jedem_ergebnis_dieser_runde": true,
+  "regel": "Nachtbewegung r = Mitte(letzte 5-s-Kerze vor 08:20 NY) - Mitte(Eroeffnung erste Kerze ab 20:00 NY); ATR20 (Wilder) der Handelstage 18:00-16:55 bis Vortag; wenn |r| > 0,5 x ATR: Einstieg naechste 5-s-Kerze ab 08:20 in Richtung r (MGC, Kosten 0,22 $/oz je Runde), Stop 1 x ATR vom Einstieg, Ausstieg 16:25 NY; hoechstens 1 Trade je Tag",
+  "mitte_der_flaeche": "Nachtbeginn 20:00, Einstieg 08:20, Ausstieg 16:25, Stop 1 ATR waren je die Dimensionswerte mit hohem Robust-Anteil in r650; k 0,5 = haeufigste noch robuste Schwelle (nicht die beste Zeile)",
+  "varianten": {"GNF-1": "1 Einheit", "GNF-Stufen": "1 Einheit bei 0,5 < |r|/ATR <= 0,75, 2 Einheiten darueber (Dosis-Wirkung aus r650)"},
+  "groesse": "Einheit = max(1, floor(Risiko / (ATR x 10 oz))) MGC; Risiko 300 $ bei 50K, skaliert mit MLL (25K 150, 100K 450, 150K 675); hoechstens 20 MGC (25K: 10)",
+  "lucid": "Regeln und Rechnung wie r639 (LucidFlex je Groesse, Eval-Konsistenz 40 %, 5 Tage >= Mindestgewinn, Auszahlung min(50 %, Cap), 90 %), chronologisch, Pruefung Trade-Ende und voller Stop",
+  "ausgabe": "R je Jahr (R = Gewinn/ATR), Trefferquote, groesster Rueckgang in R; Lucid: Evals, bestanden, Auszahlungen, Netto gesamt und je Jahr"
+}
