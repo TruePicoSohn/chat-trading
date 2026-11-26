@@ -1,0 +1,22 @@
+{
+  "runde": "r643 Gold weiter suchen (Nutzer 26.11.: 'such weiter nach neuen Sachen und Erkenntnissen, spiel mit Einstellungen'); NUR TICKS, 2021-2026",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "zeitraeume": {"entwicklung": "2021-2023", "test": "2024-2026"},
+  "ausfuehrung": "wie r641: Kerzen aus der Mitte des 5-s-Rasters, Signal am Kerzenschluss, Einstieg naechste Kerze (Ask/Bid), Stops auf dem 5-s-Raster, intraday (kein Einstieg nach 16:25, flat 16:55), 10 Unzen",
+  "A_landschaft": {
+    "zeitebenen": ["30m", "1h", "2h", "4h"],
+    "signale": ["EMA-Kreuz 10/30", "EMA-Kreuz 20/50", "EMA-Kreuz 30/90", "Bollinger-Ausbruch 20/2", "MACD-Kreuz 12/26/9"],
+    "trendfilter": ["EMA100", "EMA200", "EMA400"],
+    "volatilitaet_D": ["egal", "ATR14/ATR100 > 1 (unruhig)", "ATR14/ATR100 <= 1 (ruhig)"],
+    "ausstieg": ["Stop k x ATR14 + Gegensignal, k in {1, 1,5, 2, 3}", "nachgezogener Stop k x ATR14 (Chandelier), k in {1,5, 3}"]
+  },
+  "B_zerlegung": ["Muenze mit Trendfilter: zufaellige Einstiege (2 % der Kerzen) NUR in Trendrichtung, gleiche Ausstiege, 20 Saaten je Zeitebene/Filter/Ausstieg",
+                  "jede A-Variante getrennt nur Long / nur Short"],
+  "C_runde_marken": "erste Beruehrung eines 25-$-Vielfachen je Tag im Fenster 03:00-12:00 NY: ABPRALLER (Gegenrichtung zur Annaeherung, Stop 0,5 x ATR14(1h), Ziel 1R) und DURCHBRUCH (Bruch um 0,1 x ATR in Annaeherungsrichtung, Stop 0,5 ATR, Ziel 1R), Ausstieg spaetestens 12:30; Kontrolle: dieselben Regeln an um 12,50 $ verschobenen Marken",
+  "auswertung": ["Anteil der Landschaft mit PF >= 1,1 in BEIDEN Zeitraeumen; Median-PF je Dimension (Zeitebene, Signal, Filter, Stop, Volatilitaet)",
+                 "Vergleich mit Muenze+Trendfilter: aehnlich -> Effekt kommt vom Trendfilter/Regime, nicht vom Signal",
+                 "Long vs. Short: nur Long positiv -> Gold-Beta",
+                 "Auswahl (nur Entwicklung): bester Entwicklungs-PF unter Varianten, deren direkte Nachbarn (eine Stufe in Stop, Filter, Zeitebene) ebenfalls Entwicklungs-PF >= 1,1 haben; Test einmal",
+                 "C: Abpraller/Durchbruch an runden Marken muss die verschobenen Marken in beiden Zeitraeumen schlagen"],
+  "urteil": "Echte Erkenntnis nur, wenn sie in beiden Zeitraeumen gilt UND die zugehoerige Kontrolle schlaegt"
+}
