@@ -1,0 +1,10 @@
+{
+  "runde": "r654: Bot 'GNF-ORB' fest (k 0,5 - die Stufe, bei der in r653 alle 4 Spannen/Stop-Kombinationen robust waren) + Prop-Simulation; alle 4 Varianten werden berichtet, keine Auswahl; NUR TICKS 2009-03..2026-11",
+  "festgelegt_vor_jedem_ergebnis_dieser_runde": true,
+  "regel": "Nacht r = Mitte(letzte 5-s-Kerze vor 08:20 NY) - Mitte(erste Kerze ab 20:00 NY); ATR20 (Wilder, Handelstage 18:00-16:55) bis Vortag; nur Tage mit |r| > 0,5 x ATR; Spanne 08:20-Ende (Mitte Hoch/Tief); erster Ausbruch bis 12:00 NUR in Nachtrichtung (Stop-Order am Spannenrand, bei Luecke Eroeffnung); Stop Spannenmitte bzw. Gegenseite; Ausstieg 16:25; max. 1 Trade je Tag",
+  "varianten": ["08:20-08:35 / Stop Mitte", "08:20-08:35 / Stop Gegenseite", "08:20-08:50 / Stop Mitte", "08:20-08:50 / Stop Gegenseite"],
+  "kosten": "MGC 0,22 $/oz je Runde; Stress zusaetzlich +0,20 $/oz Schlupf je Runde",
+  "groesse": "Kontrakte = floor(R$ / ((|Einstieg-Stop| + 0,22) x 10)), mind. 1; R$ 150/300/450/675 fuer 25K/50K/100K/150K; Obergrenze (ANNAHME, nicht geprueft) 20/40/60/100 MGC",
+  "lucid": "wie r639/r651 (LucidFlex, chronologisch 2009-2026, Trade-Ende und voller Stop) + Monte-Carlo 12 Monate (Block-Bootstrap 20 Handelstage, 3.000 Laeufe): Median, 5 %, P(>0)",
+  "ausgabe": "Trades/Jahr, Treffer, PF, R/Trade, R/Jahr, groesster Rueckgang in R, R je Jahr; Lucid-Kennzahlen; Anteil Trades an der Kontrakt-Obergrenze"
+}
