@@ -1,0 +1,26 @@
+{'Konto': 'Normal 50K (Boden 40.000)', 'Einstellung (Schritt/Ziel Pkt)': 'Standard 1,5/2', 'Stapel': 13230, 'Konten verloren': 6, 'nachgeschossen $': 60254, 'NETTO 2 Jahre $': -58601, 'Jahr 1 $': -3528, 'Konto Ende $': 51653, 'Sharpe': np.float64(0.03)}
+{'Konto': 'Normal 50K (Boden 40.000)', 'Einstellung (Schritt/Ziel Pkt)': '12,5/17 (Kurs-skaliert)', 'Stapel': 728, 'Konten verloren': 4, 'nachgeschossen $': 40378, 'NETTO 2 Jahre $': -39940, 'Jahr 1 $': -1191, 'Konto Ende $': 50438, 'Sharpe': np.float64(0.01)}
+{'Konto': 'Normal 50K (Boden 40.000)', 'Einstellung (Schritt/Ziel Pkt)': '5/7', 'Stapel': 1571, 'Konten verloren': 3, 'nachgeschossen $': 32605, 'NETTO 2 Jahre $': -18672, 'Jahr 1 $': 2851, 'Konto Ende $': 63933, 'Sharpe': np.float64(0.26)}
+{'Konto': 'Normal 50K (Boden 40.000)', 'Einstellung (Schritt/Ziel Pkt)': '25/33', 'Stapel': 594, 'Konten verloren': 2, 'nachgeschossen $': 20053, 'NETTO 2 Jahre $': 21357, 'Jahr 1 $': 15006, 'Konto Ende $': 91411, 'Sharpe': np.float64(0.79)}
+{'Konto': 'Normal 50K (Boden 40.000)', 'Einstellung (Schritt/Ziel Pkt)': '50/67', 'Stapel': 211, 'Konten verloren': 2, 'nachgeschossen $': 20150, 'NETTO 2 Jahre $': -10028, 'Jahr 1 $': 12626, 'Konto Ende $': 60122, 'Sharpe': np.float64(0.19)}
+{'Konto': 'Normal 50K (Boden 40.000)', 'Einstellung (Schritt/Ziel Pkt)': '12,5/17, 5 Stufen', 'Stapel': 1983, 'Konten verloren': 7, 'nachgeschossen $': 70920, 'NETTO 2 Jahre $': -69004, 'Jahr 1 $': 10090, 'Konto Ende $': 51916, 'Sharpe': np.float64(0.02)}
+{'Konto': 'Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)', 'Einstellung (Schritt/Ziel Pkt)': 'Standard 1,5/2', 'Stapel': 50399, 'Konten verloren': 125, 'nachgeschossen $': 225617, 'NETTO 2 Jahre $': -225805, 'Jahr 1 $': -43, 'Konto Ende $': 49812, 'Sharpe': np.float64(-0.01)}
+{'Konto': 'Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)', 'Einstellung (Schritt/Ziel Pkt)': '12,5/17 (Kurs-skaliert)', 'Stapel': 7823, 'Konten verloren': 44, 'nachgeschossen $': 49008, 'NETTO 2 Jahre $': -40521, 'Jahr 1 $': 5100, 'Konto Ende $': 58488, 'Sharpe': np.float64(0.22)}
+{'Konto': 'Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)', 'Einstellung (Schritt/Ziel Pkt)': '5/7', 'Stapel': 18733, 'Konten verloren': 73, 'nachgeschossen $': 81336, 'NETTO 2 Jahre $': -76580, 'Jahr 1 $': 170, 'Konto Ende $': 54755, 'Sharpe': np.float64(0.15)}
+{'Konto': 'Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)', 'Einstellung (Schritt/Ziel Pkt)': '25/33', 'Stapel': 4015, 'Konten verloren': 26, 'nachgeschossen $': 25628, 'NETTO 2 Jahre $': -15323, 'Jahr 1 $': 11591, 'Konto Ende $': 60306, 'Sharpe': np.float64(0.26)}
+{'Konto': 'Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)', 'Einstellung (Schritt/Ziel Pkt)': '50/67', 'Stapel': 1875, 'Konten verloren': 33, 'nachgeschossen $': 23154, 'NETTO 2 Jahre $': -16198, 'Jahr 1 $': 5909, 'Konto Ende $': 56956, 'Sharpe': np.float64(0.18)}
+{'Konto': 'Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)', 'Einstellung (Schritt/Ziel Pkt)': '12,5/17, 5 Stufen', 'Stapel': 11454, 'Konten verloren': 87, 'nachgeschossen $': 85843, 'NETTO 2 Jahre $': -80322, 'Jahr 1 $': 14848, 'Konto Ende $': 55521, 'Sharpe': np.float64(0.07)}
+
+                                       Konto Einstellung (Schritt/Ziel Pkt)  Stapel  Konten verloren  nachgeschossen $  NETTO 2 Jahre $  Konto Ende $  Sharpe
+                   Normal 50K (Boden 40.000)                 Standard 1,5/2   13230                6             60254           -58601         51653    0.03
+                   Normal 50K (Boden 40.000)        12,5/17 (Kurs-skaliert)     728                4             40378           -39940         50438    0.01
+                   Normal 50K (Boden 40.000)                            5/7    1571                3             32605           -18672         63933    0.26
+                   Normal 50K (Boden 40.000)                          25/33     594                2             20053            21357         91411    0.79
+                   Normal 50K (Boden 40.000)                          50/67     211                2             20150           -10028         60122    0.19
+                   Normal 50K (Boden 40.000)              12,5/17, 5 Stufen    1983                7             70920           -69004         51916    0.02
+Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)                 Standard 1,5/2   50399              125            225617          -225805         49812   -0.01
+Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)        12,5/17 (Kurs-skaliert)    7823               44             49008           -40521         58488    0.22
+Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)                            5/7   18733               73             81336           -76580         54755    0.15
+Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)                          25/33    4015               26             25628           -15323         60306    0.26
+Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)                          50/67    1875               33             23154           -16198         56956    0.18
+Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)              12,5/17, 5 Stufen   11454               87             85843           -80322         55521    0.07

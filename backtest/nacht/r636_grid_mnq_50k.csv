@@ -1,0 +1,13 @@
+Konto,Einstellung (Schritt/Ziel Pkt),Stapel,Konten verloren,nachgeschossen $,NETTO 2 Jahre $,Jahr 1 $,Konto Ende $,Sharpe
+Normal 50K (Boden 40.000),"Standard 1,5/2",13230,6,60254,-58601,-3528,51653,0.03
+Normal 50K (Boden 40.000),"12,5/17 (Kurs-skaliert)",728,4,40378,-39940,-1191,50438,0.01
+Normal 50K (Boden 40.000),5/7,1571,3,32605,-18672,2851,63933,0.26
+Normal 50K (Boden 40.000),25/33,594,2,20053,21357,15006,91411,0.79
+Normal 50K (Boden 40.000),50/67,211,2,20150,-10028,12626,60122,0.19
+Normal 50K (Boden 40.000),"12,5/17, 5 Stufen",1983,7,70920,-69004,10090,51916,0.02
+"Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)","Standard 1,5/2",50399,125,225617,-225805,-43,49812,-0.01
+"Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)","12,5/17 (Kurs-skaliert)",7823,44,49008,-40521,5100,58488,0.22
+"Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)",5/7,18733,73,81336,-76580,170,54755,0.15
+"Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)",25/33,4015,26,25628,-15323,11591,60306,0.26
+"Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)",50/67,1875,33,23154,-16198,5909,56956,0.18
+"Prop 50K (MLL 2.000 nachlaufend, 16:55 flat)","12,5/17, 5 Stufen",11454,87,85843,-80322,14848,55521,0.07
