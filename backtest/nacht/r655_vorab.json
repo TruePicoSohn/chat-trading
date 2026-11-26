@@ -1,0 +1,9 @@
+{
+  "runde": "r655: Monte-Carlo mit Lots fuer GNF und GNF-ORB (Nutzer 26.11.: 'monte carlo bitte mit lots und co'); reine Risikobeschreibung fester Regeln, keine Auswahl; NUR TICKS 2009-03..2026-11",
+  "festgelegt_vor_jedem_ergebnis_dieser_runde": true,
+  "strategien": ["GNF Stop 1 ATR (r651)", "GNF Stop 0,5 ATR (r653 B)", "GNF-ORB 08:20-08:35 / Mitte", "GNF-ORB 08:20-08:35 / Gegenseite", "GNF-ORB 08:20-08:50 / Mitte", "GNF-ORB 08:20-08:50 / Gegenseite"],
+  "skalierung_auf_heute": "jeder historische Trade in ATR-Einheiten (Brutto/ATR20), mal ATR20 von heute; Kosten in $ von heute: CFD = Median-Spread der Einstiege 2026 + 0,20 $/oz Schlupf, MGC = 0,22 + 0,20 $/oz",
+  "lots": "XAUUSD-CFD: 1 Lot = 100 oz; feste Lots 0,01 / 0,1 / 0,5 / 1,0 (1 MGC = 10 oz = 0,1 Lot); Risiko-% 0,5 / 1 / 2 % vom aktuellen Konto, Lots = Risiko / (Stopabstand x 100), auf 0,01 abgerundet, mind. 0,01; Konten 10K / 25K / 50K / 100K",
+  "monte_carlo": "10.000 Pfade, Block-Bootstrap 20 Handelstage aus allen Handelstagen (inkl. Tage ohne Trade), Horizont 12 und 36 Monate (252 / 756 Tage)",
+  "ausgabe": "Gewinn Median / 5 % / 95 %, P(Gewinn > 0), groesster Rueckgang Median / 95 %, P(Rueckgang >= 20 % bzw. 30 %), laengste Verlustserie; Lot-Empfehlung je Konto fuer 95-%-Rueckgang <= 10 % bzw. 20 %"
+}
