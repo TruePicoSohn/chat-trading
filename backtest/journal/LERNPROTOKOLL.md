@@ -1462,3 +1462,5 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Nachtrag r636 (50K-Konto, Nutzer): Normal 50K (Boden 40.000 $, ueber Nacht): Standard 1,5/2 -58.601 $ (6x Boden), kurs-skaliert 12,5/17 -39.940 $, 5/7 -18.672 $,
   25/33 +21.357 $ (2x Boden), 50/67 -10.028 $, 5 Stufen -69.004 $. Prop 50K (MLL 2.000 nachlaufend, 16:55 flat): Konto verloren 125x (Standard) bzw. 26-87x in 2 Jahren
   (Lebensdauer ~4-19 Handelstage), Handels-Sharpe -0,01..0,26 -> keine Auszahlungen zu erwarten. Wieder nur eine Einstellung positiv = Rauschen.
+- Nachtrag r637 (Nutzer: Malaysian SnR "2.8PF" SL 3 / TP 200 Ticks mit 50K-Konto): MNQ-Ticks 11/2024-11/2026, 1 Kontrakt: 1-Min-Chart 12.150 Trades, 1 % Treffer, PF 0,29,
+  50K -> 20.347 $ (0 von 25 Monaten im Plus); 5-Min-Chart PF 0,30, 50K -> 36.107 $. Prop 50K (MLL 2.000): 14 bzw. 6 Konten verloren, nie +3.000 $ erreicht. (= r586/Lektion 169)
