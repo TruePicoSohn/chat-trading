@@ -1,0 +1,28 @@
+{
+  "runde": "r648 (Nutzer 26.11.: 'du kannst es besser, hoer nicht auf'): Aussertest des Gold-Kerns auf fremdem Markt (MNQ-Ticks) + neue Gold-Hypothesen aus Literatur; NUR TICKS, keine neuen Gold-Daten",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "A_transfer_mnq": {
+    "daten": "Databento MNQ trades 2024-11-24..2026-11-24 (Datenrepo), 5-s-Raster aus Tradepreisen, je NY-Handelstag der Kontrakt mit dem meisten Volumen, rueckwaerts verkettet (Rollluecke aus den letzten 30 Min des Vortags, beide Kontrakte)",
+    "ausfuehrung": "identisch zu Gold r647 (Einstieg naechste Kerze, kein Einstieg nach 16:25 NY, flat 16:55); Kauf = Trade +0,125 Pkt, Verkauf = Trade -0,125 Pkt, Kommission 0,5 Pkt je Runde; Stress +0,5 Pkt",
+    "raster": "IDENTISCH zu r647 A: 30m/1h x EMA schnell 10,15,20,25,30 x langsam 40,50,60,80 x Trend-EMA 150,200,300,400 x ruhig 0,8,0,9,1,0,1,1 x Stop 1,5,2,2,5,3 ATR (2.560) + Muenze in Trend+ruhig (Schwelle 1,0), 20 Saaten",
+    "bloecke": "4 Halbjahre ab 2024-11-24; robust = N >= 10 und PF >= 1,1 in >= 3/4 Halbjahren, Gesamt-PF >= 1,15, Stress > 1",
+    "urteil": "Kern uebertraegt sich, wenn Anteil robust >= 5 % UND >= 2x Muenze-Anteil UND Kern-Mitte (30m 20/50, EMA200, ruhig 0,9, Stop 2,5) Gesamt-PF >= 1,1"
+  },
+  "B_mechanismus_gold": {
+    "frage": "Ist es das Einstiegs-Timing in ruhiger Trendphase allgemein (dann tragen auch andere Ausloeser) oder nur das EMA-Kreuz?",
+    "ausloeser": ["Donchian-Ausbruch N = 10, 20, 40 Kerzen (Schluss ueber Hoch/unter Tief der letzten N)", "MACD 12/26/9 Signalkreuz", "RSI14 kreuzt 50"],
+    "rest": "Trend-EMA 200, ruhig 0,9 und 1,0, Stop 2, 2,5, 3 ATR, 30m und 1h, Ausstieg Gegensignal/Stop/16:55 -> 60 Varianten; Gold 2009-26, 5 Bloecke, Kriterium wie r647",
+    "urteil": "Mechanismus allgemein, wenn Anteil robust >= 5 % und >= 5x Muenze-Anteil aus r647 (0,16 %)"
+  },
+  "C_intraday_momentum_gold": {
+    "quelle": "Gao/Han/Li/Zhou 2018 (erste halbe Stunde sagt letzte halbe Stunde voraus), Li u. a. 2022 global",
+    "regeln": ["C1 Richtung 08:20->08:50 NY, Handel 13:00->13:30 (vor COMEX-Settlement)", "C2 Richtung 18:00 (Vortag)->08:50, Handel 13:00->13:30", "C3 Richtung 18:00->16:25, Handel 16:25->16:55"],
+    "kosten": "MGC (Mitte - 0,22 $/oz je Runde); Info: Datenspread",
+    "urteil": "bestanden: PF >= 1,2 (MGC) UND netto in >= 4/5 Bloecken positiv"
+  },
+  "D_sitzungsfilter_kern_gold": {
+    "quelle": "CBS-Arbeit 'Gold price dynamics around the clock' (steigt in Asien, faellt im Westen); r646: Asien 5/5 Bloecke steigend, NY-Vormittag 4/5 fallend",
+    "regel": "r647-Raster (2.560), Long nur wenn Signalkerze vor 08:00 NY endet (Asien/London, ab 18:00), Short nur ab 08:00 NY",
+    "urteil": "besser, wenn Anteil robust hoeher als ohne Filter (r647: 24,3 %) UND Median der gepaarten Differenz Gesamt-PF > 0 UND in >= 4/5 Bloecken Median der gepaarten Block-PF-Differenz > 0"
+  }
+}
