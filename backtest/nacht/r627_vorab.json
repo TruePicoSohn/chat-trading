@@ -1,0 +1,19 @@
+{
+  "runde": "r627 BTC-Hypothesen nach Tickanalyse r626 (Nutzer 26.11.: 'Strategie finden, die wie MNQ ist oder besser')",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "daten": "Binance BTCUSDT Spot 1-Min 2021-01..2026-10; MNQ 1-Min (daten/mnq_1m_db.parquet) fuer die Signale H1/H2",
+  "zeitraeume": {"entwicklung": "2021-2023", "test": "2024-2026"},
+  "parameter": "je Hypothese genau EINE feste Einstellung, keine Suche",
+  "kosten": {"haupt_bp_rundturn": 2.0, "stress_bp_rundturn": 4.0, "begruendung": "Vantage ~12-15 $ je BTC bei 70-100k = 1,2-2 Bp; Stress = doppelt"},
+  "hypothesen": {
+    "H1": "MNQ-Eroeffnungsimpuls -> BTC: an jedem Tag mit Kern-Bot-A-Signal auf MNQ (F5: 09:30->09:44 > 0,15 ATR) BTC 09:45 in dieselbe Richtung, Stop 0,25 x ATR_BTC ab BTC-Schluss 09:44, Ziel 2R, Ausstieg 15:55. ATR_BTC = Mittel der letzten 14 BTC-Spannen 09:30-16:00 (Mo-Fr).",
+    "H2": "MNQ-Vortagesausbruch -> BTC: bei jedem Kern-Bot-B-Ausloeser auf MNQ (09:30-12:00, Vortageshoch/-tief + 1 Tick, F5-Vorpruefung) BTC zur Eroeffnung der FOLGENDEN Minute in dieselbe Richtung, Stop 0,3 x ATR_BTC ab Einstieg, Ziel 2R, Ausstieg 15:55.",
+    "H12": "H1 + H2 zusammen, nur eine BTC-Position, max. 3 Trades/Tag.",
+    "H3": "Extreme 60-Min-Bewegung faden (r626: 60-Min-Bewegung kehrt ueber 15-60 Min in beiden Bloecken leicht um): z = ln(C/C-60min) / (sqrt(60) x Std der 1-Min-Renditen der letzten 30 Tage); |z| >= 3 -> Gegenrichtung zur naechsten Eroeffnung, 60 Min halten, kein Stop, eine Position, 24/7.",
+    "H4": "Gegenprobe bekannter Kandidat (r241 Kapitulations-Kauf): z <= -4 -> long, 60 Min halten (bekannt -> keine echte Entdeckung, nur Kosten-Neubewertung)."
+  },
+  "urteil_bestanden": "PF >= 1,15 in 2021-23 UND 2024-26 bei 2 Bp, PF > 1,0 in beiden bei 4 Bp, >= 4 von 6 Jahren mit Gewinn (2 Bp), N >= 100 je Zeitraum",
+  "urteil_wie_mnq": "bestanden UND Sharpe (Tage, annualisiert) >= 1,0 in beiden Zeitraeumen",
+  "mehrfachtest": "5 Pruefungen; ein einzelnes knappes Bestehen ist mit Vorsicht zu lesen",
+  "danach": "Ueberlebende tickgenau auf 2026-03..11 nachrechnen; nur dann weitere kostenlose Binance-Ticks laden (einzeln, nie parallel)"
+}

@@ -50,3 +50,4 @@ backtest/daten/nq_1m_hd.parquet
 backtest/daten/databento/
 backtest/daten/mnq_1m_db.parquet
 backtest/daten/nq_1m_db.parquet
+backtest/daten/btc_1s_ticks_2026.parquet
