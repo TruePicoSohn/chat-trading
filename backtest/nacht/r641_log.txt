@@ -4,3 +4,35 @@
 15m: 135,746 Kerzen, 31 Signale
   15m fertig (896 Varianten)
 1h: 33,955 Kerzen, 31 Signale
+  1h fertig (1344 Varianten)
+4h: 9,361 Kerzen, 31 Signale
+  4h fertig (1792 Varianten)
+
+ECHT: 992 Varianten | Entwicklung bestanden 8 (0.8 %) | davon Test-PF Median 0.99, Test-PF >= 1,15: 2 | VOLL bestanden: 2 (0.20 %)
+
+MUENZE: 800 Varianten | Entwicklung bestanden 17 (2.1 %) | davon Test-PF Median 0.92, Test-PF >= 1,15: 2 | VOLL bestanden: 2 (0.25 %)
+
+Entwicklung bestanden je Zeitebene (echt / Muenze %): {'5m': '0.0 / 0.0', '15m': '0.0 / 0.5', '1h': '0.8 / 7.0', '4h': '2.4 / 1.0'}
+
+Top 10 der Entwicklung (nach PF, N >= 100) - Test nur zur Information:
+TF          Signal        Filter                 Ausstieg  E_N  E_PF  E_usd  T_N  T_PF  T_usd  Jahre_plus
+4h      MACD-Kreuz Sitzung 03-12 X2 1,5 ATR + Gegensignal  181 1.609   3185  179 0.974   -447           5
+4h      MACD-Kreuz Sitzung 03-12               X1 1/2 ATR  182 1.394   2156  185 0.862  -2438           3
+4h      MACD-Kreuz  Trend EMA200               X1 1/2 ATR  174 1.366   1771  193 1.122   2027           5
+1h EMA-Kreuz 20/50  Trend EMA200 X2 1,5 ATR + Gegensignal  207 1.364   2201  192 1.301   4686           6
+4h      MACD-Kreuz  Trend EMA200 X2 1,5 ATR + Gegensignal  172 1.293   1571  187 1.266   4533           4
+4h   Kurs x EMA200        keiner X2 1,5 ATR + Gegensignal  113 1.205    609  148 0.975   -334           3
+4h   Kurs x EMA200  Trend EMA200 X2 1,5 ATR + Gegensignal  113 1.205    609  148 0.975   -334           3
+1h EMA-Kreuz 20/50  Trend EMA200               X1 1/2 ATR  211 1.200    901  193 1.014    186           4
+4h  Ichimoku Wolke  Trend EMA200 X2 1,5 ATR + Gegensignal  110 1.192    576  125 1.122   1472           5
+4h      MACD-Kreuz        keiner X2 1,5 ATR + Gegensignal  344 1.185   2131  339 1.065   2152           4
+
+TOP-10-PAKET (gleichgewichtet, je 10 oz): Entwicklung PF 1.303 (+15,710 $), TEST PF 1.068 (+11,504 $), Jahre plus 5/6
+
+VOLL bestanden (echt): 2
+TF          Signal       Filter                 Ausstieg  E_N  E_PF  T_N  T_PF  E_usd  T_usd  Jahre_plus
+1h EMA-Kreuz 20/50 Trend EMA200 X2 1,5 ATR + Gegensignal  207 1.364  192 1.301   2201   4686           6
+4h      MACD-Kreuz Trend EMA200 X2 1,5 ATR + Gegensignal  172 1.293  187 1.266   1571   4533           4
+Muenze voll bestanden: 2 von 800 -> erwartete Zufallstreffer bei 992 echten Varianten: 2.5
+
+URTEIL: kein Gold-Baustein (nicht besser als Zufall)

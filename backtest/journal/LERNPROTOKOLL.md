@@ -1480,3 +1480,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   P(>0) 91/69 %, 5 %-Schlecht -1.440 / -5.175). 100K/4 MNQ wackelig (voller Stop -3.666 $ chronologisch).
   → **Lektion 191: Ein groesseres Konto bringt nur mehr, wenn die Kontrakte im gleichen Verhaeltnis zur Verlustgrenze wachsen (MLL/Kontrakt ~ 320-330 Pkt). Mit gleicher Groesse ist
   es nur ein teurerer Puffer mit hoeherem Ziel. Vorbehalte: nur 2 Jahre, Lucid schickt nach 5 Auszahlungen ins Live-Konto (hier: Funded bleibt Funded).**
+
+## Lektion 192 (26.11.2026) – Gold: F5-Uebertragung und ~1.000 Indikator-Varianten auf 6 Jahren Ticks - nicht besser als Muenzwurf (r640, r641)
+- r640 F5-Logik auf Gold (Sitzungen NY 09:30 / COMEX 08:20 / London 03:00, Parameter unveraendert, echtes Bid/Ask): PF 0,69/0,99, 0,70/0,95, 1,03/0,97 -> nicht bestanden;
+  mit MGC-Kosten nur ~1,0.
+- r641 Bibliothek (Vorab b7e8709): 31 Signale (Trend, Umkehr, Ausbruch, Kerzen, 3 Kombis) x 5m/15m/1h/4h x 4 Filter x 2 Ausstiege = 992 Varianten, intraday (flat 16:55), Bid/Ask.
+  Entwicklung bestanden 0,8 % (Muenze 2,1 %), voll bestanden 2 (Muenze-Erwartung 2,5), Top-10-Paket Test PF 1,07.
+  Die zwei "Ueberlebenden" (1h EMA 20/50 + EMA200-Trend, 4h MACD + EMA200-Trend; PF ~1,3 in beiden Haelften) liegen genau auf Zufallsniveau.
+  → **Lektion 192: Auf Gold gibt es 2021-26 intraday keinen Baustein, der Fassung 5 aehnelt - die Trefferzahl entspricht dem Muenzwurf. MNQ bleibt der einzige belastbare Markt.**
