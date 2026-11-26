@@ -687,3 +687,4 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r631 ORB-Preset (Nutzer) auf MNQ-Ticks 11/2024-11/2026: 182 Trades, 91 % Treffer, PF 1,15 (1,74 Pkt), Jahr 2 PF 0,81, Filter schaden. REGEL: nur noch Tick-Tests bis Okay.
 - r632 ORB verbessern (Ticks, 896 Varianten, Entw. 12/24-11/25, Test 12/25-11/26): Auswahl = Preset bis 15:55, Test PF 0,87 (-1.151 $) -> nicht brauchbar; nur 17 % der Varianten im Test PF > 1.
 - r633/r634/r634b Gold XAUUSD (Ticks 2021-26): Marktbild ~Zufallspfad, Spread 1,6-1,9 Bp; 5 Hypothesen + Kontrollen alle durchgefallen, auch ohne Spread keine Brutto-Kante 2021-23.
+- r635 Grid-Bot-Code (Nutzer) auf MNQ-Ticks: Code-Fehler Endlosschleife nach Equity-Boden; mit Neustart Standard -125.709 $ (61x Boden), keine Einstellung stabil, prop-tauglich auch negativ.

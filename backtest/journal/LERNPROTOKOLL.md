@@ -1450,3 +1450,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - r634b ohne Spread (Brutto): Entwicklung 2021-23 bei allen PF 0,87-1,11 -> es gibt keine Brutto-Kante, die ein guenstigeres Konto retten koennte. Asien-Drift long 1,11/1,30 = Gold-Beta.
   → **Lektion 188: Die alte Gold-Regel "Fehlausbrueche kehren um" (Lektion 29) haelt auf echten Ticks 2021-26 nicht. Gold-Intraday ist 2021-23 ein Zufallspfad minus Spread;
   2024-26 tragen nur Trend-/Ausbruchs-Folger, und das fast ausschliesslich 2026 (Regime, keine Regel).**
+
+## Lektion 189 (26.11.2026) – Grid-Bot-Code des Nutzers auf MNQ-Ticks: Endlosschleife nach dem Equity-Boden + Grid verliert (r635)
+- Nachbau exakt nach Code (on_bar 1 Min aus Ticks, Fuellung erster Trade nach Kerzenschluss, nur eine Seite gleichzeitig, TP per Marktschliessung), Kosten 1,74 Pkt.
+- CODE-FEHLER: nach dem Boden oeffnet der Bot neue Grids, der Waechter schliesst sie in der naechsten Kerze -> ~116.000 Schliessungen in 2 Jahren (Konto rechnerisch -384.669 $).
+  Loesung: Merker "gestoppt" setzen und danach nicht mehr handeln.
+- Bot stoppt am Boden: nach 141 Stapeln -2.007 $ (Boden in Jahr 1). Mit neuem 10k-Konto nach jedem Boden: Standard 1,5/2 Pkt 61x Boden, NETTO -125.709 $;
+  ohne Kosten +30.201 $ (Kosten fressen die 2-Pkt-Ziele). Skaliert 12,5/17 -51.401 $ (27x Boden); 5/7 -26.800; 25/33 +19.163 (9x Boden); 50/67 -2.744 -> sprunghaft = Rauschen.
+  Prop-tauglich (16:55 flat) ebenfalls negativ (-36.011 $ / -233.478 $).
+  → **Lektion 189: Ein Equity-Boden ohne Handelsstopp ist schlimmer als keiner. Grid ohne Stop auf MNQ: viele kleine Gewinne, regelmaessig -2.000 $ am Boden; keine Einstellung traegt stabil.**
