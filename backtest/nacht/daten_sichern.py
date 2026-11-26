@@ -19,6 +19,11 @@ def packe(df):
         q = np.round(df["size"].to_numpy(np.float64) * 10 ** dq).astype(np.int64)
         cols = {"dt": np.diff(t, prepend=t[:1]), "dp": np.diff(p, prepend=p[:1]), "q": q, "kauf": (df.side.to_numpy() == "B").astype(np.int8)}
         meta = {"art": "binance", "t0": int(t[0]), "p0": int(p[0]), "dez_p": dp, "dez_q": dq}
+    elif "bv" not in df:   # HistData-Ticks: t (ms UTC), bid, ask (ohne Volumen)
+        dp = max(skala(df.bid), skala(df.ask)); t = df.t.to_numpy(np.int64)
+        b = np.round(df.bid.to_numpy(np.float64) * 10 ** dp).astype(np.int64); a = np.round(df.ask.to_numpy(np.float64) * 10 ** dp).astype(np.int64)
+        cols = {"dt": np.diff(t, prepend=t[:1]), "db": np.diff(b, prepend=b[:1]), "spr": a - b}
+        meta = {"art": "histdata", "t0": int(t[0]), "b0": int(b[0]), "dez_p": dp}
     else:               # Dukascopy: t, bid, ask, bv, av
         dp = max(skala(df.bid), skala(df.ask)); dv = max(skala(df.bv, 6), skala(df.av, 6))
         t = df.t.to_numpy(np.int64); b = np.round(df.bid.to_numpy(np.float64) * 10 ** dp).astype(np.int64)
@@ -38,6 +43,7 @@ def entpacke(tab):
         p = np.cumsum(c["dp"]); p += meta["p0"] - (p[0] if len(p) else 0)
         return pd.DataFrame({"price": p / 10 ** meta["dez_p"], "size": c["q"] / 10 ** meta["dez_q"], "side": np.where(c["kauf"] == 1, "B", "A"), "t": t})
     b = np.cumsum(c["db"]); b += meta["b0"] - (b[0] if len(b) else 0)
+    if meta["art"] == "histdata": return pd.DataFrame({"t": t, "bid": b / 10 ** meta["dez_p"], "ask": (b + c["spr"]) / 10 ** meta["dez_p"]})
     return pd.DataFrame({"t": t, "bid": b / 10 ** meta["dez_p"], "ask": (b + c["spr"]) / 10 ** meta["dez_p"],
                          "bv": c["bv"] / 10 ** meta["dez_v"], "av": c["av"] / 10 ** meta["dez_v"]})
 
