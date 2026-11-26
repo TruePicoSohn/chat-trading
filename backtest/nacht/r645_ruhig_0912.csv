@@ -1,0 +1,2161 @@
+Teil,TF,Signal,Filter,Vol,Ausstieg,N,PF,usd
+A,30m,EMA 10/30,100,ruhig,S1,501,0.873,-1228
+A,30m,EMA 10/30,100,ruhig,"S1,5",488,0.976,-296
+A,30m,EMA 10/30,100,ruhig,S2,465,1.04,548
+A,30m,EMA 10/30,100,ruhig,S3,421,1.002,28
+A,30m,EMA 10/30,100,ruhig,"T1,5",492,0.756,-1847
+A,30m,EMA 10/30,100,ruhig,T3,427,1.043,503
+A,30m,EMA 20/50,100,ruhig,S1,301,0.982,-100
+A,30m,EMA 20/50,100,ruhig,"S1,5",291,0.946,-402
+A,30m,EMA 20/50,100,ruhig,S2,287,1.006,47
+A,30m,EMA 20/50,100,ruhig,S3,265,1.092,788
+A,30m,EMA 20/50,100,ruhig,"T1,5",291,0.811,-822
+A,30m,EMA 20/50,100,ruhig,T3,270,1.164,1091
+A,30m,EMA 30/90,100,ruhig,S1,218,1.007,30
+A,30m,EMA 30/90,100,ruhig,"S1,5",217,0.964,-230
+A,30m,EMA 30/90,100,ruhig,S2,212,1.055,395
+A,30m,EMA 30/90,100,ruhig,S3,203,0.974,-227
+A,30m,EMA 30/90,100,ruhig,"T1,5",217,0.679,-1183
+A,30m,EMA 30/90,100,ruhig,T3,202,0.906,-597
+A,30m,Bollinger-Ausbruch,100,ruhig,S1,1109,0.747,-5512
+A,30m,Bollinger-Ausbruch,100,ruhig,"S1,5",989,0.79,-5604
+A,30m,Bollinger-Ausbruch,100,ruhig,S2,916,0.87,-3842
+A,30m,Bollinger-Ausbruch,100,ruhig,S3,865,0.946,-1804
+A,30m,Bollinger-Ausbruch,100,ruhig,"T1,5",1123,0.669,-5838
+A,30m,Bollinger-Ausbruch,100,ruhig,T3,889,0.93,-1694
+A,30m,MACD,100,ruhig,S1,1014,0.832,-3351
+A,30m,MACD,100,ruhig,"S1,5",949,0.928,-1795
+A,30m,MACD,100,ruhig,S2,886,0.927,-2048
+A,30m,MACD,100,ruhig,S3,806,0.926,-2320
+A,30m,MACD,100,ruhig,"T1,5",1017,0.729,-4399
+A,30m,MACD,100,ruhig,T3,823,0.901,-2244
+A,30m,EMA 10/30,100,unruhig,S1,465,0.678,-3567
+A,30m,EMA 10/30,100,unruhig,"S1,5",457,0.69,-4069
+A,30m,EMA 10/30,100,unruhig,S2,443,0.727,-3767
+A,30m,EMA 10/30,100,unruhig,S3,413,0.794,-2776
+A,30m,EMA 10/30,100,unruhig,"T1,5",460,0.683,-3270
+A,30m,EMA 10/30,100,unruhig,T3,417,0.756,-3116
+A,30m,EMA 20/50,100,unruhig,S1,360,0.709,-2430
+A,30m,EMA 20/50,100,unruhig,"S1,5",357,0.721,-2794
+A,30m,EMA 20/50,100,unruhig,S2,350,0.789,-2195
+A,30m,EMA 20/50,100,unruhig,S3,332,0.77,-2535
+A,30m,EMA 20/50,100,unruhig,"T1,5",356,0.606,-3189
+A,30m,EMA 20/50,100,unruhig,T3,334,0.791,-1996
+A,30m,EMA 30/90,100,unruhig,S1,243,0.738,-1452
+A,30m,EMA 30/90,100,unruhig,"S1,5",241,0.718,-1867
+A,30m,EMA 30/90,100,unruhig,S2,240,0.787,-1551
+A,30m,EMA 30/90,100,unruhig,S3,234,0.976,-180
+A,30m,EMA 30/90,100,unruhig,"T1,5",242,0.714,-1411
+A,30m,EMA 30/90,100,unruhig,T3,236,0.87,-900
+A,30m,Bollinger-Ausbruch,100,unruhig,S1,874,0.781,-4773
+A,30m,Bollinger-Ausbruch,100,unruhig,"S1,5",806,0.849,-3626
+A,30m,Bollinger-Ausbruch,100,unruhig,S2,773,0.842,-4075
+A,30m,Bollinger-Ausbruch,100,unruhig,S3,728,0.892,-2881
+A,30m,Bollinger-Ausbruch,100,unruhig,"T1,5",889,0.787,-3966
+A,30m,Bollinger-Ausbruch,100,unruhig,T3,763,0.918,-1974
+A,30m,MACD,100,unruhig,S1,722,0.766,-4211
+A,30m,MACD,100,unruhig,"S1,5",683,0.863,-2756
+A,30m,MACD,100,unruhig,S2,653,0.869,-2836
+A,30m,MACD,100,unruhig,S3,599,0.913,-1881
+A,30m,MACD,100,unruhig,"T1,5",716,0.79,-3312
+A,30m,MACD,100,unruhig,T3,636,0.89,-2251
+Muenze+Trend+ruhig,30m,Muenze 0,100,ruhig,S1,458,0.756,-2399
+Muenze+Trend+ruhig,30m,Muenze 0,100,ruhig,"S1,5",436,0.845,-1934
+Muenze+Trend+ruhig,30m,Muenze 0,100,ruhig,S2,422,0.849,-2164
+Muenze+Trend+ruhig,30m,Muenze 0,100,ruhig,S3,402,0.818,-3027
+Muenze+Trend+ruhig,30m,Muenze 0,100,ruhig,"T1,5",458,0.649,-2830
+Muenze+Trend+ruhig,30m,Muenze 0,100,ruhig,T3,416,0.827,-2090
+Muenze+Trend+ruhig,30m,Muenze 1,100,ruhig,S1,473,0.681,-3151
+Muenze+Trend+ruhig,30m,Muenze 1,100,ruhig,"S1,5",449,0.732,-3446
+Muenze+Trend+ruhig,30m,Muenze 1,100,ruhig,S2,431,0.701,-4529
+Muenze+Trend+ruhig,30m,Muenze 1,100,ruhig,S3,411,0.749,-4462
+Muenze+Trend+ruhig,30m,Muenze 1,100,ruhig,"T1,5",478,0.737,-2107
+Muenze+Trend+ruhig,30m,Muenze 1,100,ruhig,T3,422,0.786,-2622
+Muenze+Trend+ruhig,30m,Muenze 2,100,ruhig,S1,476,0.861,-1329
+Muenze+Trend+ruhig,30m,Muenze 2,100,ruhig,"S1,5",459,0.876,-1558
+Muenze+Trend+ruhig,30m,Muenze 2,100,ruhig,S2,443,0.847,-2300
+Muenze+Trend+ruhig,30m,Muenze 2,100,ruhig,S3,420,0.866,-2332
+Muenze+Trend+ruhig,30m,Muenze 2,100,ruhig,"T1,5",483,0.699,-2350
+Muenze+Trend+ruhig,30m,Muenze 2,100,ruhig,T3,437,0.835,-2153
+Muenze+Trend+ruhig,30m,Muenze 3,100,ruhig,S1,470,0.762,-2215
+Muenze+Trend+ruhig,30m,Muenze 3,100,ruhig,"S1,5",447,0.894,-1257
+Muenze+Trend+ruhig,30m,Muenze 3,100,ruhig,S2,431,0.958,-572
+Muenze+Trend+ruhig,30m,Muenze 3,100,ruhig,S3,412,1.066,1015
+Muenze+Trend+ruhig,30m,Muenze 3,100,ruhig,"T1,5",481,0.706,-2097
+Muenze+Trend+ruhig,30m,Muenze 3,100,ruhig,T3,426,0.93,-798
+Muenze+Trend+ruhig,30m,Muenze 4,100,ruhig,S1,483,0.677,-3062
+Muenze+Trend+ruhig,30m,Muenze 4,100,ruhig,"S1,5",457,0.759,-2939
+Muenze+Trend+ruhig,30m,Muenze 4,100,ruhig,S2,445,0.838,-2236
+Muenze+Trend+ruhig,30m,Muenze 4,100,ruhig,S3,421,0.784,-3591
+Muenze+Trend+ruhig,30m,Muenze 4,100,ruhig,"T1,5",484,0.871,-911
+Muenze+Trend+ruhig,30m,Muenze 4,100,ruhig,T3,442,0.848,-1762
+Muenze+Trend+ruhig,30m,Muenze 5,100,ruhig,S1,432,0.902,-852
+Muenze+Trend+ruhig,30m,Muenze 5,100,ruhig,"S1,5",409,0.986,-153
+Muenze+Trend+ruhig,30m,Muenze 5,100,ruhig,S2,400,1.043,564
+Muenze+Trend+ruhig,30m,Muenze 5,100,ruhig,S3,394,1.071,1076
+Muenze+Trend+ruhig,30m,Muenze 5,100,ruhig,"T1,5",440,0.981,-118
+Muenze+Trend+ruhig,30m,Muenze 5,100,ruhig,T3,400,1.137,1419
+Muenze+Trend+ruhig,30m,Muenze 6,100,ruhig,S1,454,0.813,-1616
+Muenze+Trend+ruhig,30m,Muenze 6,100,ruhig,"S1,5",433,0.923,-847
+Muenze+Trend+ruhig,30m,Muenze 6,100,ruhig,S2,418,0.948,-667
+Muenze+Trend+ruhig,30m,Muenze 6,100,ruhig,S3,408,0.907,-1488
+Muenze+Trend+ruhig,30m,Muenze 6,100,ruhig,"T1,5",461,0.871,-898
+Muenze+Trend+ruhig,30m,Muenze 6,100,ruhig,T3,418,0.949,-570
+Muenze+Trend+ruhig,30m,Muenze 7,100,ruhig,S1,468,0.892,-995
+Muenze+Trend+ruhig,30m,Muenze 7,100,ruhig,"S1,5",442,1.032,370
+Muenze+Trend+ruhig,30m,Muenze 7,100,ruhig,S2,434,1.04,540
+Muenze+Trend+ruhig,30m,Muenze 7,100,ruhig,S3,418,1.062,994
+Muenze+Trend+ruhig,30m,Muenze 7,100,ruhig,"T1,5",473,0.749,-1869
+Muenze+Trend+ruhig,30m,Muenze 7,100,ruhig,T3,430,1.076,840
+Muenze+Trend+ruhig,30m,Muenze 8,100,ruhig,S1,479,0.889,-1109
+Muenze+Trend+ruhig,30m,Muenze 8,100,ruhig,"S1,5",455,1.032,399
+Muenze+Trend+ruhig,30m,Muenze 8,100,ruhig,S2,439,0.954,-667
+Muenze+Trend+ruhig,30m,Muenze 8,100,ruhig,S3,421,0.867,-2325
+Muenze+Trend+ruhig,30m,Muenze 8,100,ruhig,"T1,5",503,0.953,-376
+Muenze+Trend+ruhig,30m,Muenze 8,100,ruhig,T3,435,1.007,88
+Muenze+Trend+ruhig,30m,Muenze 9,100,ruhig,S1,462,0.775,-2154
+Muenze+Trend+ruhig,30m,Muenze 9,100,ruhig,"S1,5",435,0.867,-1625
+Muenze+Trend+ruhig,30m,Muenze 9,100,ruhig,S2,423,1.047,649
+Muenze+Trend+ruhig,30m,Muenze 9,100,ruhig,S3,409,0.969,-504
+Muenze+Trend+ruhig,30m,Muenze 9,100,ruhig,"T1,5",471,0.849,-1173
+Muenze+Trend+ruhig,30m,Muenze 9,100,ruhig,T3,427,1.136,1546
+Muenze+Trend+ruhig,30m,Muenze 10,100,ruhig,S1,478,0.569,-4201
+Muenze+Trend+ruhig,30m,Muenze 10,100,ruhig,"S1,5",456,0.773,-2826
+Muenze+Trend+ruhig,30m,Muenze 10,100,ruhig,S2,427,0.873,-1745
+Muenze+Trend+ruhig,30m,Muenze 10,100,ruhig,S3,411,0.913,-1376
+Muenze+Trend+ruhig,30m,Muenze 10,100,ruhig,"T1,5",485,0.77,-1772
+Muenze+Trend+ruhig,30m,Muenze 10,100,ruhig,T3,423,1.039,421
+Muenze+Trend+ruhig,30m,Muenze 11,100,ruhig,S1,428,0.517,-4436
+Muenze+Trend+ruhig,30m,Muenze 11,100,ruhig,"S1,5",407,0.627,-4315
+Muenze+Trend+ruhig,30m,Muenze 11,100,ruhig,S2,394,0.791,-2763
+Muenze+Trend+ruhig,30m,Muenze 11,100,ruhig,S3,375,0.728,-4225
+Muenze+Trend+ruhig,30m,Muenze 11,100,ruhig,"T1,5",446,0.729,-2001
+Muenze+Trend+ruhig,30m,Muenze 11,100,ruhig,T3,388,0.842,-1645
+Muenze+Trend+ruhig,30m,Muenze 12,100,ruhig,S1,440,0.726,-2324
+Muenze+Trend+ruhig,30m,Muenze 12,100,ruhig,"S1,5",419,0.781,-2381
+Muenze+Trend+ruhig,30m,Muenze 12,100,ruhig,S2,401,0.892,-1320
+Muenze+Trend+ruhig,30m,Muenze 12,100,ruhig,S3,388,0.836,-2442
+Muenze+Trend+ruhig,30m,Muenze 12,100,ruhig,"T1,5",448,0.827,-1133
+Muenze+Trend+ruhig,30m,Muenze 12,100,ruhig,T3,400,0.854,-1460
+Muenze+Trend+ruhig,30m,Muenze 13,100,ruhig,S1,453,0.721,-2632
+Muenze+Trend+ruhig,30m,Muenze 13,100,ruhig,"S1,5",440,0.821,-2187
+Muenze+Trend+ruhig,30m,Muenze 13,100,ruhig,S2,425,0.831,-2426
+Muenze+Trend+ruhig,30m,Muenze 13,100,ruhig,S3,408,0.868,-2211
+Muenze+Trend+ruhig,30m,Muenze 13,100,ruhig,"T1,5",470,0.788,-1561
+Muenze+Trend+ruhig,30m,Muenze 13,100,ruhig,T3,420,0.783,-2639
+Muenze+Trend+ruhig,30m,Muenze 14,100,ruhig,S1,470,1.037,339
+Muenze+Trend+ruhig,30m,Muenze 14,100,ruhig,"S1,5",447,1.15,1735
+Muenze+Trend+ruhig,30m,Muenze 14,100,ruhig,S2,435,1.197,2602
+Muenze+Trend+ruhig,30m,Muenze 14,100,ruhig,S3,423,1.177,2802
+Muenze+Trend+ruhig,30m,Muenze 14,100,ruhig,"T1,5",482,0.96,-283
+Muenze+Trend+ruhig,30m,Muenze 14,100,ruhig,T3,433,1.164,1837
+Muenze+Trend+ruhig,30m,Muenze 15,100,ruhig,S1,436,0.49,-4741
+Muenze+Trend+ruhig,30m,Muenze 15,100,ruhig,"S1,5",417,0.711,-3347
+Muenze+Trend+ruhig,30m,Muenze 15,100,ruhig,S2,399,0.779,-2940
+Muenze+Trend+ruhig,30m,Muenze 15,100,ruhig,S3,381,0.902,-1464
+Muenze+Trend+ruhig,30m,Muenze 15,100,ruhig,"T1,5",445,0.601,-2954
+Muenze+Trend+ruhig,30m,Muenze 15,100,ruhig,T3,401,0.818,-2055
+Muenze+Trend+ruhig,30m,Muenze 16,100,ruhig,S1,468,0.816,-1716
+Muenze+Trend+ruhig,30m,Muenze 16,100,ruhig,"S1,5",444,1.06,694
+Muenze+Trend+ruhig,30m,Muenze 16,100,ruhig,S2,432,1.106,1409
+Muenze+Trend+ruhig,30m,Muenze 16,100,ruhig,S3,415,1.017,262
+Muenze+Trend+ruhig,30m,Muenze 16,100,ruhig,"T1,5",473,0.796,-1479
+Muenze+Trend+ruhig,30m,Muenze 16,100,ruhig,T3,435,0.938,-700
+Muenze+Trend+ruhig,30m,Muenze 17,100,ruhig,S1,446,0.982,-159
+Muenze+Trend+ruhig,30m,Muenze 17,100,ruhig,"S1,5",416,1.125,1394
+Muenze+Trend+ruhig,30m,Muenze 17,100,ruhig,S2,410,1.093,1240
+Muenze+Trend+ruhig,30m,Muenze 17,100,ruhig,S3,394,0.975,-406
+Muenze+Trend+ruhig,30m,Muenze 17,100,ruhig,"T1,5",441,0.919,-515
+Muenze+Trend+ruhig,30m,Muenze 17,100,ruhig,T3,397,0.977,-252
+Muenze+Trend+ruhig,30m,Muenze 18,100,ruhig,S1,455,0.821,-1594
+Muenze+Trend+ruhig,30m,Muenze 18,100,ruhig,"S1,5",438,0.896,-1204
+Muenze+Trend+ruhig,30m,Muenze 18,100,ruhig,S2,428,0.889,-1519
+Muenze+Trend+ruhig,30m,Muenze 18,100,ruhig,S3,407,0.963,-586
+Muenze+Trend+ruhig,30m,Muenze 18,100,ruhig,"T1,5",466,0.868,-880
+Muenze+Trend+ruhig,30m,Muenze 18,100,ruhig,T3,427,0.905,-1046
+Muenze+Trend+ruhig,30m,Muenze 19,100,ruhig,S1,459,0.827,-1619
+Muenze+Trend+ruhig,30m,Muenze 19,100,ruhig,"S1,5",438,0.862,-1689
+Muenze+Trend+ruhig,30m,Muenze 19,100,ruhig,S2,422,0.831,-2416
+Muenze+Trend+ruhig,30m,Muenze 19,100,ruhig,S3,407,0.945,-903
+Muenze+Trend+ruhig,30m,Muenze 19,100,ruhig,"T1,5",469,0.781,-1672
+Muenze+Trend+ruhig,30m,Muenze 19,100,ruhig,T3,416,1.063,704
+A,30m,EMA 10/30,200,ruhig,S1,431,0.934,-541
+A,30m,EMA 10/30,200,ruhig,"S1,5",422,1.057,601
+A,30m,EMA 10/30,200,ruhig,S2,407,1.078,943
+A,30m,EMA 10/30,200,ruhig,S3,375,1.05,666
+A,30m,EMA 10/30,200,ruhig,"T1,5",424,0.716,-1847
+A,30m,EMA 10/30,200,ruhig,T3,379,1.06,606
+A,30m,EMA 20/50,200,ruhig,S1,210,1.058,222
+A,30m,EMA 20/50,200,ruhig,"S1,5",204,1.137,674
+A,30m,EMA 20/50,200,ruhig,S2,203,1.225,1240
+A,30m,EMA 20/50,200,ruhig,S3,193,1.546,3019
+A,30m,EMA 20/50,200,ruhig,"T1,5",204,0.824,-515
+A,30m,EMA 20/50,200,ruhig,T3,195,1.55,2320
+A,30m,EMA 30/90,200,ruhig,S1,131,0.985,-42
+A,30m,EMA 30/90,200,ruhig,"S1,5",131,0.986,-55
+A,30m,EMA 30/90,200,ruhig,S2,130,1.208,877
+A,30m,EMA 30/90,200,ruhig,S3,128,1.098,519
+A,30m,EMA 30/90,200,ruhig,"T1,5",131,0.543,-1049
+A,30m,EMA 30/90,200,ruhig,T3,128,1.029,108
+A,30m,Bollinger-Ausbruch,200,ruhig,S1,969,0.783,-4060
+A,30m,Bollinger-Ausbruch,200,ruhig,"S1,5",860,0.836,-3719
+A,30m,Bollinger-Ausbruch,200,ruhig,S2,794,0.93,-1765
+A,30m,Bollinger-Ausbruch,200,ruhig,S3,748,0.969,-896
+A,30m,Bollinger-Ausbruch,200,ruhig,"T1,5",978,0.659,-5302
+A,30m,Bollinger-Ausbruch,200,ruhig,T3,766,1.021,429
+A,30m,MACD,200,ruhig,S1,1011,0.827,-3415
+A,30m,MACD,200,ruhig,"S1,5",963,0.923,-1947
+A,30m,MACD,200,ruhig,S2,894,0.908,-2634
+A,30m,MACD,200,ruhig,S3,809,0.927,-2333
+A,30m,MACD,200,ruhig,"T1,5",1020,0.728,-4412
+A,30m,MACD,200,ruhig,T3,835,0.868,-3098
+A,30m,EMA 10/30,200,unruhig,S1,379,0.701,-2713
+A,30m,EMA 10/30,200,unruhig,"S1,5",373,0.697,-3300
+A,30m,EMA 10/30,200,unruhig,S2,359,0.74,-2941
+A,30m,EMA 10/30,200,unruhig,S3,342,0.737,-3087
+A,30m,EMA 10/30,200,unruhig,"T1,5",375,0.663,-2876
+A,30m,EMA 10/30,200,unruhig,T3,343,0.704,-3241
+A,30m,EMA 20/50,200,unruhig,S1,264,0.849,-900
+A,30m,EMA 20/50,200,unruhig,"S1,5",263,0.827,-1260
+A,30m,EMA 20/50,200,unruhig,S2,260,0.879,-938
+A,30m,EMA 20/50,200,unruhig,S3,250,0.795,-1756
+A,30m,EMA 20/50,200,unruhig,"T1,5",263,0.742,-1515
+A,30m,EMA 20/50,200,unruhig,T3,251,0.768,-1789
+A,30m,EMA 30/90,200,unruhig,S1,208,0.738,-1220
+A,30m,EMA 30/90,200,unruhig,"S1,5",207,0.668,-1851
+A,30m,EMA 30/90,200,unruhig,S2,206,0.718,-1742
+A,30m,EMA 30/90,200,unruhig,S3,203,0.771,-1524
+A,30m,EMA 30/90,200,unruhig,"T1,5",207,0.622,-1636
+A,30m,EMA 30/90,200,unruhig,T3,204,0.773,-1404
+A,30m,Bollinger-Ausbruch,200,unruhig,S1,772,0.849,-2898
+A,30m,Bollinger-Ausbruch,200,unruhig,"S1,5",716,0.904,-2035
+A,30m,Bollinger-Ausbruch,200,unruhig,S2,688,0.897,-2355
+A,30m,Bollinger-Ausbruch,200,unruhig,S3,650,0.925,-1776
+A,30m,Bollinger-Ausbruch,200,unruhig,"T1,5",786,0.833,-2750
+A,30m,Bollinger-Ausbruch,200,unruhig,T3,679,0.936,-1362
+A,30m,MACD,200,unruhig,S1,709,0.835,-2859
+A,30m,MACD,200,unruhig,"S1,5",675,0.863,-2831
+A,30m,MACD,200,unruhig,S2,644,0.872,-2852
+A,30m,MACD,200,unruhig,S3,599,0.913,-1984
+A,30m,MACD,200,unruhig,"T1,5",713,0.743,-4032
+A,30m,MACD,200,unruhig,T3,639,0.875,-2682
+Muenze+Trend+ruhig,30m,Muenze 0,200,ruhig,S1,447,0.681,-2949
+Muenze+Trend+ruhig,30m,Muenze 0,200,ruhig,"S1,5",429,0.7,-3673
+Muenze+Trend+ruhig,30m,Muenze 0,200,ruhig,S2,412,0.743,-3693
+Muenze+Trend+ruhig,30m,Muenze 0,200,ruhig,S3,397,0.834,-2734
+Muenze+Trend+ruhig,30m,Muenze 0,200,ruhig,"T1,5",449,0.709,-2158
+Muenze+Trend+ruhig,30m,Muenze 0,200,ruhig,T3,406,0.696,-3598
+Muenze+Trend+ruhig,30m,Muenze 1,200,ruhig,S1,454,0.694,-2852
+Muenze+Trend+ruhig,30m,Muenze 1,200,ruhig,"S1,5",434,0.752,-2996
+Muenze+Trend+ruhig,30m,Muenze 1,200,ruhig,S2,420,0.837,-2295
+Muenze+Trend+ruhig,30m,Muenze 1,200,ruhig,S3,403,0.898,-1715
+Muenze+Trend+ruhig,30m,Muenze 1,200,ruhig,"T1,5",468,0.688,-2403
+Muenze+Trend+ruhig,30m,Muenze 1,200,ruhig,T3,419,0.946,-641
+Muenze+Trend+ruhig,30m,Muenze 2,200,ruhig,S1,443,0.855,-1296
+Muenze+Trend+ruhig,30m,Muenze 2,200,ruhig,"S1,5",425,0.929,-811
+Muenze+Trend+ruhig,30m,Muenze 2,200,ruhig,S2,412,0.97,-395
+Muenze+Trend+ruhig,30m,Muenze 2,200,ruhig,S3,396,1.027,401
+Muenze+Trend+ruhig,30m,Muenze 2,200,ruhig,"T1,5",448,0.907,-631
+Muenze+Trend+ruhig,30m,Muenze 2,200,ruhig,T3,405,0.967,-337
+Muenze+Trend+ruhig,30m,Muenze 3,200,ruhig,S1,401,1.085,666
+Muenze+Trend+ruhig,30m,Muenze 3,200,ruhig,"S1,5",386,1.135,1360
+Muenze+Trend+ruhig,30m,Muenze 3,200,ruhig,S2,381,1.063,766
+Muenze+Trend+ruhig,30m,Muenze 3,200,ruhig,S3,369,1.163,2334
+Muenze+Trend+ruhig,30m,Muenze 3,200,ruhig,"T1,5",409,0.657,-2144
+Muenze+Trend+ruhig,30m,Muenze 3,200,ruhig,T3,378,1.123,1262
+Muenze+Trend+ruhig,30m,Muenze 4,200,ruhig,S1,500,0.816,-1844
+Muenze+Trend+ruhig,30m,Muenze 4,200,ruhig,"S1,5",476,0.895,-1321
+Muenze+Trend+ruhig,30m,Muenze 4,200,ruhig,S2,457,0.89,-1629
+Muenze+Trend+ruhig,30m,Muenze 4,200,ruhig,S3,434,0.97,-507
+Muenze+Trend+ruhig,30m,Muenze 4,200,ruhig,"T1,5",516,0.918,-603
+Muenze+Trend+ruhig,30m,Muenze 4,200,ruhig,T3,449,1.12,1318
+Muenze+Trend+ruhig,30m,Muenze 5,200,ruhig,S1,449,0.943,-514
+Muenze+Trend+ruhig,30m,Muenze 5,200,ruhig,"S1,5",430,1.074,823
+Muenze+Trend+ruhig,30m,Muenze 5,200,ruhig,S2,415,1.015,189
+Muenze+Trend+ruhig,30m,Muenze 5,200,ruhig,S3,401,1.108,1605
+Muenze+Trend+ruhig,30m,Muenze 5,200,ruhig,"T1,5",458,0.889,-730
+Muenze+Trend+ruhig,30m,Muenze 5,200,ruhig,T3,416,1.227,2357
+Muenze+Trend+ruhig,30m,Muenze 6,200,ruhig,S1,472,0.735,-2533
+Muenze+Trend+ruhig,30m,Muenze 6,200,ruhig,"S1,5",449,0.839,-1965
+Muenze+Trend+ruhig,30m,Muenze 6,200,ruhig,S2,435,0.896,-1448
+Muenze+Trend+ruhig,30m,Muenze 6,200,ruhig,S3,414,0.965,-562
+Muenze+Trend+ruhig,30m,Muenze 6,200,ruhig,"T1,5",480,1.021,148
+Muenze+Trend+ruhig,30m,Muenze 6,200,ruhig,T3,431,0.968,-368
+Muenze+Trend+ruhig,30m,Muenze 7,200,ruhig,S1,470,0.84,-1461
+Muenze+Trend+ruhig,30m,Muenze 7,200,ruhig,"S1,5",447,0.972,-326
+Muenze+Trend+ruhig,30m,Muenze 7,200,ruhig,S2,428,0.953,-623
+Muenze+Trend+ruhig,30m,Muenze 7,200,ruhig,S3,410,0.893,-1726
+Muenze+Trend+ruhig,30m,Muenze 7,200,ruhig,"T1,5",481,0.846,-1110
+Muenze+Trend+ruhig,30m,Muenze 7,200,ruhig,T3,424,1.03,332
+Muenze+Trend+ruhig,30m,Muenze 8,200,ruhig,S1,458,0.821,-1649
+Muenze+Trend+ruhig,30m,Muenze 8,200,ruhig,"S1,5",442,0.949,-603
+Muenze+Trend+ruhig,30m,Muenze 8,200,ruhig,S2,428,0.834,-2433
+Muenze+Trend+ruhig,30m,Muenze 8,200,ruhig,S3,410,0.891,-1871
+Muenze+Trend+ruhig,30m,Muenze 8,200,ruhig,"T1,5",476,0.85,-1112
+Muenze+Trend+ruhig,30m,Muenze 8,200,ruhig,T3,427,0.81,-2438
+Muenze+Trend+ruhig,30m,Muenze 9,200,ruhig,S1,466,0.718,-2750
+Muenze+Trend+ruhig,30m,Muenze 9,200,ruhig,"S1,5",450,0.711,-3692
+Muenze+Trend+ruhig,30m,Muenze 9,200,ruhig,S2,428,0.831,-2390
+Muenze+Trend+ruhig,30m,Muenze 9,200,ruhig,S3,418,0.983,-269
+Muenze+Trend+ruhig,30m,Muenze 9,200,ruhig,"T1,5",482,0.645,-2929
+Muenze+Trend+ruhig,30m,Muenze 9,200,ruhig,T3,424,0.956,-518
+Muenze+Trend+ruhig,30m,Muenze 10,200,ruhig,S1,451,0.855,-1226
+Muenze+Trend+ruhig,30m,Muenze 10,200,ruhig,"S1,5",429,0.998,-21
+Muenze+Trend+ruhig,30m,Muenze 10,200,ruhig,S2,411,0.964,-455
+Muenze+Trend+ruhig,30m,Muenze 10,200,ruhig,S3,394,1.06,882
+Muenze+Trend+ruhig,30m,Muenze 10,200,ruhig,"T1,5",463,0.812,-1304
+Muenze+Trend+ruhig,30m,Muenze 10,200,ruhig,T3,405,1.125,1241
+Muenze+Trend+ruhig,30m,Muenze 11,200,ruhig,S1,484,0.683,-3152
+Muenze+Trend+ruhig,30m,Muenze 11,200,ruhig,"S1,5",468,0.778,-2959
+Muenze+Trend+ruhig,30m,Muenze 11,200,ruhig,S2,451,0.837,-2556
+Muenze+Trend+ruhig,30m,Muenze 11,200,ruhig,S3,425,0.815,-3386
+Muenze+Trend+ruhig,30m,Muenze 11,200,ruhig,"T1,5",502,0.772,-1845
+Muenze+Trend+ruhig,30m,Muenze 11,200,ruhig,T3,439,0.908,-1139
+Muenze+Trend+ruhig,30m,Muenze 12,200,ruhig,S1,482,0.832,-1574
+Muenze+Trend+ruhig,30m,Muenze 12,200,ruhig,"S1,5",462,0.838,-1955
+Muenze+Trend+ruhig,30m,Muenze 12,200,ruhig,S2,445,0.839,-2227
+Muenze+Trend+ruhig,30m,Muenze 12,200,ruhig,S3,427,0.868,-2140
+Muenze+Trend+ruhig,30m,Muenze 12,200,ruhig,"T1,5",503,0.841,-1193
+Muenze+Trend+ruhig,30m,Muenze 12,200,ruhig,T3,446,1.035,392
+Muenze+Trend+ruhig,30m,Muenze 13,200,ruhig,S1,440,0.772,-2077
+Muenze+Trend+ruhig,30m,Muenze 13,200,ruhig,"S1,5",422,0.854,-1702
+Muenze+Trend+ruhig,30m,Muenze 13,200,ruhig,S2,408,0.899,-1344
+Muenze+Trend+ruhig,30m,Muenze 13,200,ruhig,S3,394,0.872,-2015
+Muenze+Trend+ruhig,30m,Muenze 13,200,ruhig,"T1,5",451,0.731,-1981
+Muenze+Trend+ruhig,30m,Muenze 13,200,ruhig,T3,406,0.874,-1455
+Muenze+Trend+ruhig,30m,Muenze 14,200,ruhig,S1,469,1.272,2519
+Muenze+Trend+ruhig,30m,Muenze 14,200,ruhig,"S1,5",449,1.316,3764
+Muenze+Trend+ruhig,30m,Muenze 14,200,ruhig,S2,431,1.303,4040
+Muenze+Trend+ruhig,30m,Muenze 14,200,ruhig,S3,421,1.248,3888
+Muenze+Trend+ruhig,30m,Muenze 14,200,ruhig,"T1,5",479,0.862,-1042
+Muenze+Trend+ruhig,30m,Muenze 14,200,ruhig,T3,430,1.424,4405
+Muenze+Trend+ruhig,30m,Muenze 15,200,ruhig,S1,452,0.718,-2553
+Muenze+Trend+ruhig,30m,Muenze 15,200,ruhig,"S1,5",443,0.715,-3426
+Muenze+Trend+ruhig,30m,Muenze 15,200,ruhig,S2,427,0.758,-3349
+Muenze+Trend+ruhig,30m,Muenze 15,200,ruhig,S3,407,0.758,-3832
+Muenze+Trend+ruhig,30m,Muenze 15,200,ruhig,"T1,5",468,0.738,-1953
+Muenze+Trend+ruhig,30m,Muenze 15,200,ruhig,T3,424,0.859,-1752
+Muenze+Trend+ruhig,30m,Muenze 16,200,ruhig,S1,510,0.949,-521
+Muenze+Trend+ruhig,30m,Muenze 16,200,ruhig,"S1,5",492,0.973,-365
+Muenze+Trend+ruhig,30m,Muenze 16,200,ruhig,S2,470,0.959,-632
+Muenze+Trend+ruhig,30m,Muenze 16,200,ruhig,S3,452,0.861,-2612
+Muenze+Trend+ruhig,30m,Muenze 16,200,ruhig,"T1,5",521,0.689,-2606
+Muenze+Trend+ruhig,30m,Muenze 16,200,ruhig,T3,465,0.828,-2306
+Muenze+Trend+ruhig,30m,Muenze 17,200,ruhig,S1,491,1.242,2251
+Muenze+Trend+ruhig,30m,Muenze 17,200,ruhig,"S1,5",471,1.185,2229
+Muenze+Trend+ruhig,30m,Muenze 17,200,ruhig,S2,457,1.042,608
+Muenze+Trend+ruhig,30m,Muenze 17,200,ruhig,S3,439,0.995,-94
+Muenze+Trend+ruhig,30m,Muenze 17,200,ruhig,"T1,5",510,1.051,346
+Muenze+Trend+ruhig,30m,Muenze 17,200,ruhig,T3,451,1.148,1700
+Muenze+Trend+ruhig,30m,Muenze 18,200,ruhig,S1,456,0.969,-288
+Muenze+Trend+ruhig,30m,Muenze 18,200,ruhig,"S1,5",439,1.231,2672
+Muenze+Trend+ruhig,30m,Muenze 18,200,ruhig,S2,427,1.354,4558
+Muenze+Trend+ruhig,30m,Muenze 18,200,ruhig,S3,411,1.382,5537
+Muenze+Trend+ruhig,30m,Muenze 18,200,ruhig,"T1,5",462,0.898,-767
+Muenze+Trend+ruhig,30m,Muenze 18,200,ruhig,T3,425,1.254,2896
+Muenze+Trend+ruhig,30m,Muenze 19,200,ruhig,S1,436,0.763,-2117
+Muenze+Trend+ruhig,30m,Muenze 19,200,ruhig,"S1,5",418,0.76,-2787
+Muenze+Trend+ruhig,30m,Muenze 19,200,ruhig,S2,408,0.859,-1921
+Muenze+Trend+ruhig,30m,Muenze 19,200,ruhig,S3,391,0.921,-1276
+Muenze+Trend+ruhig,30m,Muenze 19,200,ruhig,"T1,5",443,0.692,-2205
+Muenze+Trend+ruhig,30m,Muenze 19,200,ruhig,T3,398,0.941,-652
+A,30m,EMA 10/30,400,ruhig,S1,424,0.87,-1069
+A,30m,EMA 10/30,400,ruhig,"S1,5",414,0.979,-219
+A,30m,EMA 10/30,400,ruhig,S2,397,0.961,-465
+A,30m,EMA 10/30,400,ruhig,S3,373,0.969,-417
+A,30m,EMA 10/30,400,ruhig,"T1,5",416,0.689,-2025
+A,30m,EMA 10/30,400,ruhig,T3,379,1.005,51
+A,30m,EMA 20/50,400,ruhig,S1,191,0.985,-54
+A,30m,EMA 20/50,400,ruhig,"S1,5",185,1.082,371
+A,30m,EMA 20/50,400,ruhig,S2,185,1.193,977
+A,30m,EMA 20/50,400,ruhig,S3,176,1.529,2722
+A,30m,EMA 20/50,400,ruhig,"T1,5",185,0.815,-478
+A,30m,EMA 20/50,400,ruhig,T3,181,1.564,2202
+A,30m,EMA 30/90,400,ruhig,S1,99,0.955,-99
+A,30m,EMA 30/90,400,ruhig,"S1,5",99,0.989,-34
+A,30m,EMA 30/90,400,ruhig,S2,99,1.265,869
+A,30m,EMA 30/90,400,ruhig,S3,96,1.244,957
+A,30m,EMA 30/90,400,ruhig,"T1,5",99,0.537,-885
+A,30m,EMA 30/90,400,ruhig,T3,96,1.174,531
+A,30m,Bollinger-Ausbruch,400,ruhig,S1,886,0.762,-4077
+A,30m,Bollinger-Ausbruch,400,ruhig,"S1,5",785,0.835,-3383
+A,30m,Bollinger-Ausbruch,400,ruhig,S2,726,0.939,-1385
+A,30m,Bollinger-Ausbruch,400,ruhig,S3,681,0.953,-1207
+A,30m,Bollinger-Ausbruch,400,ruhig,"T1,5",891,0.629,-5219
+A,30m,Bollinger-Ausbruch,400,ruhig,T3,700,1.005,97
+A,30m,MACD,400,ruhig,S1,1012,0.842,-3132
+A,30m,MACD,400,ruhig,"S1,5",960,0.929,-1797
+A,30m,MACD,400,ruhig,S2,894,0.948,-1499
+A,30m,MACD,400,ruhig,S3,803,1.001,17
+A,30m,MACD,400,ruhig,"T1,5",1017,0.72,-4552
+A,30m,MACD,400,ruhig,T3,845,0.923,-1808
+A,30m,EMA 10/30,400,unruhig,S1,347,0.728,-2232
+A,30m,EMA 10/30,400,unruhig,"S1,5",344,0.752,-2450
+A,30m,EMA 10/30,400,unruhig,S2,335,0.828,-1760
+A,30m,EMA 10/30,400,unruhig,S3,319,0.818,-1923
+A,30m,EMA 10/30,400,unruhig,"T1,5",344,0.669,-2685
+A,30m,EMA 10/30,400,unruhig,T3,320,0.8,-1957
+A,30m,EMA 20/50,400,unruhig,S1,221,0.843,-757
+A,30m,EMA 20/50,400,unruhig,"S1,5",220,0.819,-1079
+A,30m,EMA 20/50,400,unruhig,S2,218,0.901,-624
+A,30m,EMA 20/50,400,unruhig,S3,209,0.828,-1183
+A,30m,EMA 20/50,400,unruhig,"T1,5",219,0.773,-1075
+A,30m,EMA 20/50,400,unruhig,T3,210,0.762,-1515
+A,30m,EMA 30/90,400,unruhig,S1,153,0.627,-1284
+A,30m,EMA 30/90,400,unruhig,"S1,5",153,0.639,-1486
+A,30m,EMA 30/90,400,unruhig,S2,153,0.68,-1455
+A,30m,EMA 30/90,400,unruhig,S3,153,0.751,-1238
+A,30m,EMA 30/90,400,unruhig,"T1,5",153,0.679,-1038
+A,30m,EMA 30/90,400,unruhig,T3,153,0.759,-1099
+A,30m,Bollinger-Ausbruch,400,unruhig,S1,691,0.807,-3226
+A,30m,Bollinger-Ausbruch,400,unruhig,"S1,5",640,0.889,-2045
+A,30m,Bollinger-Ausbruch,400,unruhig,S2,615,0.897,-2031
+A,30m,Bollinger-Ausbruch,400,unruhig,S3,582,0.945,-1126
+A,30m,Bollinger-Ausbruch,400,unruhig,"T1,5",700,0.827,-2447
+A,30m,Bollinger-Ausbruch,400,unruhig,T3,609,0.991,-159
+A,30m,MACD,400,unruhig,S1,705,0.813,-3232
+A,30m,MACD,400,unruhig,"S1,5",676,0.852,-3072
+A,30m,MACD,400,unruhig,S2,647,0.857,-3188
+A,30m,MACD,400,unruhig,S3,603,0.912,-2003
+A,30m,MACD,400,unruhig,"T1,5",706,0.753,-3803
+A,30m,MACD,400,unruhig,T3,642,0.898,-2135
+Muenze+Trend+ruhig,30m,Muenze 0,400,ruhig,S1,431,1.004,36
+Muenze+Trend+ruhig,30m,Muenze 0,400,ruhig,"S1,5",409,1.161,1737
+Muenze+Trend+ruhig,30m,Muenze 0,400,ruhig,S2,400,1.195,2407
+Muenze+Trend+ruhig,30m,Muenze 0,400,ruhig,S3,388,1.21,3015
+Muenze+Trend+ruhig,30m,Muenze 0,400,ruhig,"T1,5",436,0.793,-1418
+Muenze+Trend+ruhig,30m,Muenze 0,400,ruhig,T3,397,1.141,1460
+Muenze+Trend+ruhig,30m,Muenze 1,400,ruhig,S1,428,0.769,-1989
+Muenze+Trend+ruhig,30m,Muenze 1,400,ruhig,"S1,5",402,0.842,-1705
+Muenze+Trend+ruhig,30m,Muenze 1,400,ruhig,S2,388,0.87,-1619
+Muenze+Trend+ruhig,30m,Muenze 1,400,ruhig,S3,368,0.983,-232
+Muenze+Trend+ruhig,30m,Muenze 1,400,ruhig,"T1,5",436,0.729,-1834
+Muenze+Trend+ruhig,30m,Muenze 1,400,ruhig,T3,384,1.017,165
+Muenze+Trend+ruhig,30m,Muenze 2,400,ruhig,S1,467,0.88,-1083
+Muenze+Trend+ruhig,30m,Muenze 2,400,ruhig,"S1,5",450,0.96,-467
+Muenze+Trend+ruhig,30m,Muenze 2,400,ruhig,S2,433,0.941,-815
+Muenze+Trend+ruhig,30m,Muenze 2,400,ruhig,S3,413,1.083,1288
+Muenze+Trend+ruhig,30m,Muenze 2,400,ruhig,"T1,5",480,0.694,-2339
+Muenze+Trend+ruhig,30m,Muenze 2,400,ruhig,T3,421,0.978,-248
+Muenze+Trend+ruhig,30m,Muenze 3,400,ruhig,S1,449,0.829,-1535
+Muenze+Trend+ruhig,30m,Muenze 3,400,ruhig,"S1,5",430,0.82,-2163
+Muenze+Trend+ruhig,30m,Muenze 3,400,ruhig,S2,418,0.779,-3108
+Muenze+Trend+ruhig,30m,Muenze 3,400,ruhig,S3,406,0.764,-4101
+Muenze+Trend+ruhig,30m,Muenze 3,400,ruhig,"T1,5",456,0.759,-1732
+Muenze+Trend+ruhig,30m,Muenze 3,400,ruhig,T3,412,0.868,-1526
+Muenze+Trend+ruhig,30m,Muenze 4,400,ruhig,S1,451,1.185,1616
+Muenze+Trend+ruhig,30m,Muenze 4,400,ruhig,"S1,5",431,1.307,3352
+Muenze+Trend+ruhig,30m,Muenze 4,400,ruhig,S2,418,1.361,4432
+Muenze+Trend+ruhig,30m,Muenze 4,400,ruhig,S3,401,1.234,3358
+Muenze+Trend+ruhig,30m,Muenze 4,400,ruhig,"T1,5",469,0.712,-2141
+Muenze+Trend+ruhig,30m,Muenze 4,400,ruhig,T3,414,1.138,1513
+Muenze+Trend+ruhig,30m,Muenze 5,400,ruhig,S1,454,0.972,-254
+Muenze+Trend+ruhig,30m,Muenze 5,400,ruhig,"S1,5",435,1.011,127
+Muenze+Trend+ruhig,30m,Muenze 5,400,ruhig,S2,422,1.07,923
+Muenze+Trend+ruhig,30m,Muenze 5,400,ruhig,S3,406,0.979,-347
+Muenze+Trend+ruhig,30m,Muenze 5,400,ruhig,"T1,5",467,0.863,-982
+Muenze+Trend+ruhig,30m,Muenze 5,400,ruhig,T3,428,1.147,1615
+Muenze+Trend+ruhig,30m,Muenze 6,400,ruhig,S1,459,0.941,-527
+Muenze+Trend+ruhig,30m,Muenze 6,400,ruhig,"S1,5",439,0.971,-337
+Muenze+Trend+ruhig,30m,Muenze 6,400,ruhig,S2,423,0.906,-1244
+Muenze+Trend+ruhig,30m,Muenze 6,400,ruhig,S3,404,0.925,-1122
+Muenze+Trend+ruhig,30m,Muenze 6,400,ruhig,"T1,5",472,0.764,-1667
+Muenze+Trend+ruhig,30m,Muenze 6,400,ruhig,T3,421,1.077,792
+Muenze+Trend+ruhig,30m,Muenze 7,400,ruhig,S1,481,0.869,-1240
+Muenze+Trend+ruhig,30m,Muenze 7,400,ruhig,"S1,5",455,0.885,-1417
+Muenze+Trend+ruhig,30m,Muenze 7,400,ruhig,S2,439,0.954,-632
+Muenze+Trend+ruhig,30m,Muenze 7,400,ruhig,S3,417,0.868,-2169
+Muenze+Trend+ruhig,30m,Muenze 7,400,ruhig,"T1,5",489,0.922,-573
+Muenze+Trend+ruhig,30m,Muenze 7,400,ruhig,T3,433,0.945,-626
+Muenze+Trend+ruhig,30m,Muenze 8,400,ruhig,S1,511,0.857,-1398
+Muenze+Trend+ruhig,30m,Muenze 8,400,ruhig,"S1,5",487,0.878,-1536
+Muenze+Trend+ruhig,30m,Muenze 8,400,ruhig,S2,467,0.868,-1922
+Muenze+Trend+ruhig,30m,Muenze 8,400,ruhig,S3,444,0.896,-1775
+Muenze+Trend+ruhig,30m,Muenze 8,400,ruhig,"T1,5",516,0.681,-2630
+Muenze+Trend+ruhig,30m,Muenze 8,400,ruhig,T3,458,0.86,-1707
+Muenze+Trend+ruhig,30m,Muenze 9,400,ruhig,S1,435,1.094,789
+Muenze+Trend+ruhig,30m,Muenze 9,400,ruhig,"S1,5",419,1.185,1975
+Muenze+Trend+ruhig,30m,Muenze 9,400,ruhig,S2,407,1.114,1417
+Muenze+Trend+ruhig,30m,Muenze 9,400,ruhig,S3,392,1.012,189
+Muenze+Trend+ruhig,30m,Muenze 9,400,ruhig,"T1,5",452,0.84,-1088
+Muenze+Trend+ruhig,30m,Muenze 9,400,ruhig,T3,411,0.972,-320
+Muenze+Trend+ruhig,30m,Muenze 10,400,ruhig,S1,470,1.043,387
+Muenze+Trend+ruhig,30m,Muenze 10,400,ruhig,"S1,5",455,1.105,1258
+Muenze+Trend+ruhig,30m,Muenze 10,400,ruhig,S2,443,1.083,1167
+Muenze+Trend+ruhig,30m,Muenze 10,400,ruhig,S3,422,1.042,700
+Muenze+Trend+ruhig,30m,Muenze 10,400,ruhig,"T1,5",478,0.77,-1781
+Muenze+Trend+ruhig,30m,Muenze 10,400,ruhig,T3,432,1.054,645
+Muenze+Trend+ruhig,30m,Muenze 11,400,ruhig,S1,474,0.805,-1776
+Muenze+Trend+ruhig,30m,Muenze 11,400,ruhig,"S1,5",452,0.833,-1975
+Muenze+Trend+ruhig,30m,Muenze 11,400,ruhig,S2,434,0.963,-496
+Muenze+Trend+ruhig,30m,Muenze 11,400,ruhig,S3,416,0.997,-43
+Muenze+Trend+ruhig,30m,Muenze 11,400,ruhig,"T1,5",484,0.759,-1739
+Muenze+Trend+ruhig,30m,Muenze 11,400,ruhig,T3,434,0.867,-1545
+Muenze+Trend+ruhig,30m,Muenze 12,400,ruhig,S1,457,0.836,-1542
+Muenze+Trend+ruhig,30m,Muenze 12,400,ruhig,"S1,5",439,0.834,-2080
+Muenze+Trend+ruhig,30m,Muenze 12,400,ruhig,S2,425,0.86,-2000
+Muenze+Trend+ruhig,30m,Muenze 12,400,ruhig,S3,410,0.916,-1416
+Muenze+Trend+ruhig,30m,Muenze 12,400,ruhig,"T1,5",473,0.816,-1352
+Muenze+Trend+ruhig,30m,Muenze 12,400,ruhig,T3,429,0.842,-1910
+Muenze+Trend+ruhig,30m,Muenze 13,400,ruhig,S1,480,0.88,-1173
+Muenze+Trend+ruhig,30m,Muenze 13,400,ruhig,"S1,5",459,0.974,-325
+Muenze+Trend+ruhig,30m,Muenze 13,400,ruhig,S2,441,1.071,1014
+Muenze+Trend+ruhig,30m,Muenze 13,400,ruhig,S3,427,1.062,1013
+Muenze+Trend+ruhig,30m,Muenze 13,400,ruhig,"T1,5",489,0.795,-1592
+Muenze+Trend+ruhig,30m,Muenze 13,400,ruhig,T3,437,1.044,527
+Muenze+Trend+ruhig,30m,Muenze 14,400,ruhig,S1,432,0.742,-2274
+Muenze+Trend+ruhig,30m,Muenze 14,400,ruhig,"S1,5",415,0.938,-696
+Muenze+Trend+ruhig,30m,Muenze 14,400,ruhig,S2,402,0.992,-99
+Muenze+Trend+ruhig,30m,Muenze 14,400,ruhig,S3,388,0.924,-1218
+Muenze+Trend+ruhig,30m,Muenze 14,400,ruhig,"T1,5",436,0.755,-1698
+Muenze+Trend+ruhig,30m,Muenze 14,400,ruhig,T3,396,1.162,1663
+Muenze+Trend+ruhig,30m,Muenze 15,400,ruhig,S1,420,1.148,1169
+Muenze+Trend+ruhig,30m,Muenze 15,400,ruhig,"S1,5",400,1.077,802
+Muenze+Trend+ruhig,30m,Muenze 15,400,ruhig,S2,388,1.149,1743
+Muenze+Trend+ruhig,30m,Muenze 15,400,ruhig,S3,380,1.107,1557
+Muenze+Trend+ruhig,30m,Muenze 15,400,ruhig,"T1,5",422,0.866,-854
+Muenze+Trend+ruhig,30m,Muenze 15,400,ruhig,T3,388,1.155,1569
+Muenze+Trend+ruhig,30m,Muenze 16,400,ruhig,S1,465,1.062,545
+Muenze+Trend+ruhig,30m,Muenze 16,400,ruhig,"S1,5",444,1.072,802
+Muenze+Trend+ruhig,30m,Muenze 16,400,ruhig,S2,427,1.095,1236
+Muenze+Trend+ruhig,30m,Muenze 16,400,ruhig,S3,407,0.99,-151
+Muenze+Trend+ruhig,30m,Muenze 16,400,ruhig,"T1,5",475,0.9,-704
+Muenze+Trend+ruhig,30m,Muenze 16,400,ruhig,T3,424,1.017,188
+Muenze+Trend+ruhig,30m,Muenze 17,400,ruhig,S1,460,0.83,-1506
+Muenze+Trend+ruhig,30m,Muenze 17,400,ruhig,"S1,5",439,0.927,-828
+Muenze+Trend+ruhig,30m,Muenze 17,400,ruhig,S2,426,0.924,-1004
+Muenze+Trend+ruhig,30m,Muenze 17,400,ruhig,S3,410,1.032,482
+Muenze+Trend+ruhig,30m,Muenze 17,400,ruhig,"T1,5",468,0.684,-2357
+Muenze+Trend+ruhig,30m,Muenze 17,400,ruhig,T3,423,1.046,515
+Muenze+Trend+ruhig,30m,Muenze 18,400,ruhig,S1,426,1.135,1129
+Muenze+Trend+ruhig,30m,Muenze 18,400,ruhig,"S1,5",405,1.096,1008
+Muenze+Trend+ruhig,30m,Muenze 18,400,ruhig,S2,402,1.082,1018
+Muenze+Trend+ruhig,30m,Muenze 18,400,ruhig,S3,383,1.101,1452
+Muenze+Trend+ruhig,30m,Muenze 18,400,ruhig,"T1,5",433,0.9,-661
+Muenze+Trend+ruhig,30m,Muenze 18,400,ruhig,T3,396,1.111,1213
+Muenze+Trend+ruhig,30m,Muenze 19,400,ruhig,S1,461,0.876,-1096
+Muenze+Trend+ruhig,30m,Muenze 19,400,ruhig,"S1,5",441,0.768,-2787
+Muenze+Trend+ruhig,30m,Muenze 19,400,ruhig,S2,425,0.828,-2403
+Muenze+Trend+ruhig,30m,Muenze 19,400,ruhig,S3,413,0.84,-2673
+Muenze+Trend+ruhig,30m,Muenze 19,400,ruhig,"T1,5",470,0.738,-1906
+Muenze+Trend+ruhig,30m,Muenze 19,400,ruhig,T3,422,0.827,-2077
+A,1h,EMA 10/30,100,ruhig,S1,223,1.032,172
+A,1h,EMA 10/30,100,ruhig,"S1,5",220,1.121,787
+A,1h,EMA 10/30,100,ruhig,S2,215,1.155,1075
+A,1h,EMA 10/30,100,ruhig,S3,203,1.113,831
+A,1h,EMA 10/30,100,ruhig,"T1,5",221,0.882,-558
+A,1h,EMA 10/30,100,ruhig,T3,208,1.068,465
+A,1h,EMA 20/50,100,ruhig,S1,162,1.183,706
+A,1h,EMA 20/50,100,ruhig,"S1,5",158,1.328,1527
+A,1h,EMA 20/50,100,ruhig,S2,157,1.319,1588
+A,1h,EMA 20/50,100,ruhig,S3,152,1.284,1552
+A,1h,EMA 20/50,100,ruhig,"T1,5",158,0.968,-105
+A,1h,EMA 20/50,100,ruhig,T3,150,1.199,976
+A,1h,EMA 30/90,100,ruhig,S1,111,0.653,-1136
+A,1h,EMA 30/90,100,ruhig,"S1,5",111,0.972,-105
+A,1h,EMA 30/90,100,ruhig,S2,110,0.916,-356
+A,1h,EMA 30/90,100,ruhig,S3,105,0.822,-806
+A,1h,EMA 30/90,100,ruhig,"T1,5",111,0.877,-287
+A,1h,EMA 30/90,100,ruhig,T3,105,0.96,-144
+A,1h,Bollinger-Ausbruch,100,ruhig,S1,487,0.988,-148
+A,1h,Bollinger-Ausbruch,100,ruhig,"S1,5",455,1.048,672
+A,1h,Bollinger-Ausbruch,100,ruhig,S2,445,0.962,-610
+A,1h,Bollinger-Ausbruch,100,ruhig,S3,435,0.974,-456
+A,1h,Bollinger-Ausbruch,100,ruhig,"T1,5",492,0.948,-515
+A,1h,Bollinger-Ausbruch,100,ruhig,T3,439,1.046,687
+A,1h,MACD,100,ruhig,S1,480,0.934,-822
+A,1h,MACD,100,ruhig,"S1,5",460,0.904,-1470
+A,1h,MACD,100,ruhig,S2,441,0.895,-1768
+A,1h,MACD,100,ruhig,S3,422,0.906,-1721
+A,1h,MACD,100,ruhig,"T1,5",473,0.776,-2350
+A,1h,MACD,100,ruhig,T3,426,0.964,-587
+A,1h,EMA 10/30,100,unruhig,S1,233,1.002,15
+A,1h,EMA 10/30,100,unruhig,"S1,5",231,0.958,-294
+A,1h,EMA 10/30,100,unruhig,S2,223,1.048,322
+A,1h,EMA 10/30,100,unruhig,S3,217,0.996,-27
+A,1h,EMA 10/30,100,unruhig,"T1,5",232,0.885,-655
+A,1h,EMA 10/30,100,unruhig,T3,216,1.013,88
+A,1h,EMA 20/50,100,unruhig,S1,172,1.062,272
+A,1h,EMA 20/50,100,unruhig,"S1,5",171,1.149,730
+A,1h,EMA 20/50,100,unruhig,S2,171,1.238,1247
+A,1h,EMA 20/50,100,unruhig,S3,164,1.195,1060
+A,1h,EMA 20/50,100,unruhig,"T1,5",172,1.031,128
+A,1h,EMA 20/50,100,unruhig,T3,164,1.034,190
+A,1h,EMA 30/90,100,unruhig,S1,122,1.666,1961
+A,1h,EMA 30/90,100,unruhig,"S1,5",122,1.498,1796
+A,1h,EMA 30/90,100,unruhig,S2,119,1.344,1317
+A,1h,EMA 30/90,100,unruhig,S3,118,1.569,2037
+A,1h,EMA 30/90,100,unruhig,"T1,5",121,1.448,1251
+A,1h,EMA 30/90,100,unruhig,T3,116,1.611,2185
+A,1h,Bollinger-Ausbruch,100,unruhig,S1,517,1.085,1193
+A,1h,Bollinger-Ausbruch,100,unruhig,"S1,5",491,1.088,1362
+A,1h,Bollinger-Ausbruch,100,unruhig,S2,484,1.036,606
+A,1h,Bollinger-Ausbruch,100,unruhig,S3,471,1.044,745
+A,1h,Bollinger-Ausbruch,100,unruhig,"T1,5",523,1.044,559
+A,1h,Bollinger-Ausbruch,100,unruhig,T3,478,1.048,793
+A,1h,MACD,100,unruhig,S1,372,1.042,409
+A,1h,MACD,100,unruhig,"S1,5",367,1.015,169
+A,1h,MACD,100,unruhig,S2,357,0.988,-147
+A,1h,MACD,100,unruhig,S3,342,1.019,247
+A,1h,MACD,100,unruhig,"T1,5",368,0.952,-413
+A,1h,MACD,100,unruhig,T3,344,1.001,9
+Muenze+Trend+ruhig,1h,Muenze 0,100,ruhig,S1,217,0.651,-2081
+Muenze+Trend+ruhig,1h,Muenze 0,100,ruhig,"S1,5",214,0.689,-2327
+Muenze+Trend+ruhig,1h,Muenze 0,100,ruhig,S2,214,0.588,-3741
+Muenze+Trend+ruhig,1h,Muenze 0,100,ruhig,S3,210,0.622,-3676
+Muenze+Trend+ruhig,1h,Muenze 0,100,ruhig,"T1,5",220,0.821,-877
+Muenze+Trend+ruhig,1h,Muenze 0,100,ruhig,T3,213,0.631,-3121
+Muenze+Trend+ruhig,1h,Muenze 1,100,ruhig,S1,249,0.643,-2240
+Muenze+Trend+ruhig,1h,Muenze 1,100,ruhig,"S1,5",242,0.63,-3049
+Muenze+Trend+ruhig,1h,Muenze 1,100,ruhig,S2,238,0.604,-3716
+Muenze+Trend+ruhig,1h,Muenze 1,100,ruhig,S3,231,0.628,-3784
+Muenze+Trend+ruhig,1h,Muenze 1,100,ruhig,"T1,5",251,0.63,-1922
+Muenze+Trend+ruhig,1h,Muenze 1,100,ruhig,T3,236,0.575,-3835
+Muenze+Trend+ruhig,1h,Muenze 2,100,ruhig,S1,221,0.692,-1829
+Muenze+Trend+ruhig,1h,Muenze 2,100,ruhig,"S1,5",215,0.633,-2822
+Muenze+Trend+ruhig,1h,Muenze 2,100,ruhig,S2,211,0.663,-2941
+Muenze+Trend+ruhig,1h,Muenze 2,100,ruhig,S3,205,0.732,-2560
+Muenze+Trend+ruhig,1h,Muenze 2,100,ruhig,"T1,5",222,0.88,-598
+Muenze+Trend+ruhig,1h,Muenze 2,100,ruhig,T3,207,0.786,-1706
+Muenze+Trend+ruhig,1h,Muenze 3,100,ruhig,S1,267,0.968,-208
+Muenze+Trend+ruhig,1h,Muenze 3,100,ruhig,"S1,5",263,1.005,37
+Muenze+Trend+ruhig,1h,Muenze 3,100,ruhig,S2,261,1.015,132
+Muenze+Trend+ruhig,1h,Muenze 3,100,ruhig,S3,251,1.048,452
+Muenze+Trend+ruhig,1h,Muenze 3,100,ruhig,"T1,5",273,1.073,368
+Muenze+Trend+ruhig,1h,Muenze 3,100,ruhig,T3,255,1.015,123
+Muenze+Trend+ruhig,1h,Muenze 4,100,ruhig,S1,236,1.179,1023
+Muenze+Trend+ruhig,1h,Muenze 4,100,ruhig,"S1,5",229,1.112,775
+Muenze+Trend+ruhig,1h,Muenze 4,100,ruhig,S2,224,1.035,267
+Muenze+Trend+ruhig,1h,Muenze 4,100,ruhig,S3,221,1.069,566
+Muenze+Trend+ruhig,1h,Muenze 4,100,ruhig,"T1,5",238,1.13,632
+Muenze+Trend+ruhig,1h,Muenze 4,100,ruhig,T3,223,1.067,483
+Muenze+Trend+ruhig,1h,Muenze 5,100,ruhig,S1,257,0.829,-1091
+Muenze+Trend+ruhig,1h,Muenze 5,100,ruhig,"S1,5",245,0.967,-234
+Muenze+Trend+ruhig,1h,Muenze 5,100,ruhig,S2,244,1.012,93
+Muenze+Trend+ruhig,1h,Muenze 5,100,ruhig,S3,240,1.055,462
+Muenze+Trend+ruhig,1h,Muenze 5,100,ruhig,"T1,5",253,1.213,984
+Muenze+Trend+ruhig,1h,Muenze 5,100,ruhig,T3,243,1.069,515
+Muenze+Trend+ruhig,1h,Muenze 6,100,ruhig,S1,231,0.768,-1441
+Muenze+Trend+ruhig,1h,Muenze 6,100,ruhig,"S1,5",226,0.859,-1079
+Muenze+Trend+ruhig,1h,Muenze 6,100,ruhig,S2,223,0.882,-994
+Muenze+Trend+ruhig,1h,Muenze 6,100,ruhig,S3,220,0.871,-1201
+Muenze+Trend+ruhig,1h,Muenze 6,100,ruhig,"T1,5",233,0.959,-189
+Muenze+Trend+ruhig,1h,Muenze 6,100,ruhig,T3,223,0.984,-116
+Muenze+Trend+ruhig,1h,Muenze 7,100,ruhig,S1,269,0.98,-140
+Muenze+Trend+ruhig,1h,Muenze 7,100,ruhig,"S1,5",262,1.016,133
+Muenze+Trend+ruhig,1h,Muenze 7,100,ruhig,S2,258,0.915,-853
+Muenze+Trend+ruhig,1h,Muenze 7,100,ruhig,S3,253,0.813,-2243
+Muenze+Trend+ruhig,1h,Muenze 7,100,ruhig,"T1,5",271,0.791,-1225
+Muenze+Trend+ruhig,1h,Muenze 7,100,ruhig,T3,256,0.914,-824
+Muenze+Trend+ruhig,1h,Muenze 8,100,ruhig,S1,249,0.989,-75
+Muenze+Trend+ruhig,1h,Muenze 8,100,ruhig,"S1,5",245,0.887,-954
+Muenze+Trend+ruhig,1h,Muenze 8,100,ruhig,S2,240,0.848,-1457
+Muenze+Trend+ruhig,1h,Muenze 8,100,ruhig,S3,235,0.838,-1681
+Muenze+Trend+ruhig,1h,Muenze 8,100,ruhig,"T1,5",255,1.003,15
+Muenze+Trend+ruhig,1h,Muenze 8,100,ruhig,T3,239,1.063,539
+Muenze+Trend+ruhig,1h,Muenze 9,100,ruhig,S1,256,1.1,640
+Muenze+Trend+ruhig,1h,Muenze 9,100,ruhig,"S1,5",246,1.016,126
+Muenze+Trend+ruhig,1h,Muenze 9,100,ruhig,S2,242,0.966,-304
+Muenze+Trend+ruhig,1h,Muenze 9,100,ruhig,S3,237,0.912,-877
+Muenze+Trend+ruhig,1h,Muenze 9,100,ruhig,"T1,5",254,1.222,1114
+Muenze+Trend+ruhig,1h,Muenze 9,100,ruhig,T3,241,1.034,285
+Muenze+Trend+ruhig,1h,Muenze 10,100,ruhig,S1,230,0.856,-875
+Muenze+Trend+ruhig,1h,Muenze 10,100,ruhig,"S1,5",221,0.924,-551
+Muenze+Trend+ruhig,1h,Muenze 10,100,ruhig,S2,217,0.896,-862
+Muenze+Trend+ruhig,1h,Muenze 10,100,ruhig,S3,212,0.894,-922
+Muenze+Trend+ruhig,1h,Muenze 10,100,ruhig,"T1,5",231,1.135,624
+Muenze+Trend+ruhig,1h,Muenze 10,100,ruhig,T3,214,0.939,-468
+Muenze+Trend+ruhig,1h,Muenze 11,100,ruhig,S1,233,1.053,291
+Muenze+Trend+ruhig,1h,Muenze 11,100,ruhig,"S1,5",223,0.984,-104
+Muenze+Trend+ruhig,1h,Muenze 11,100,ruhig,S2,219,0.959,-313
+Muenze+Trend+ruhig,1h,Muenze 11,100,ruhig,S3,216,0.824,-1675
+Muenze+Trend+ruhig,1h,Muenze 11,100,ruhig,"T1,5",236,1.142,597
+Muenze+Trend+ruhig,1h,Muenze 11,100,ruhig,T3,217,0.908,-711
+Muenze+Trend+ruhig,1h,Muenze 12,100,ruhig,S1,240,0.867,-753
+Muenze+Trend+ruhig,1h,Muenze 12,100,ruhig,"S1,5",234,0.881,-842
+Muenze+Trend+ruhig,1h,Muenze 12,100,ruhig,S2,233,0.959,-320
+Muenze+Trend+ruhig,1h,Muenze 12,100,ruhig,S3,229,0.972,-235
+Muenze+Trend+ruhig,1h,Muenze 12,100,ruhig,"T1,5",244,1.007,35
+Muenze+Trend+ruhig,1h,Muenze 12,100,ruhig,T3,229,1.08,539
+Muenze+Trend+ruhig,1h,Muenze 13,100,ruhig,S1,242,0.781,-1367
+Muenze+Trend+ruhig,1h,Muenze 13,100,ruhig,"S1,5",234,0.93,-513
+Muenze+Trend+ruhig,1h,Muenze 13,100,ruhig,S2,234,0.939,-503
+Muenze+Trend+ruhig,1h,Muenze 13,100,ruhig,S3,229,0.99,-89
+Muenze+Trend+ruhig,1h,Muenze 13,100,ruhig,"T1,5",241,0.861,-722
+Muenze+Trend+ruhig,1h,Muenze 13,100,ruhig,T3,229,0.832,-1352
+Muenze+Trend+ruhig,1h,Muenze 14,100,ruhig,S1,251,0.973,-176
+Muenze+Trend+ruhig,1h,Muenze 14,100,ruhig,"S1,5",245,0.956,-364
+Muenze+Trend+ruhig,1h,Muenze 14,100,ruhig,S2,243,0.91,-873
+Muenze+Trend+ruhig,1h,Muenze 14,100,ruhig,S3,240,0.962,-391
+Muenze+Trend+ruhig,1h,Muenze 14,100,ruhig,"T1,5",255,0.937,-335
+Muenze+Trend+ruhig,1h,Muenze 14,100,ruhig,T3,243,1.036,318
+Muenze+Trend+ruhig,1h,Muenze 15,100,ruhig,S1,244,0.951,-306
+Muenze+Trend+ruhig,1h,Muenze 15,100,ruhig,"S1,5",239,1.072,547
+Muenze+Trend+ruhig,1h,Muenze 15,100,ruhig,S2,236,0.999,-5
+Muenze+Trend+ruhig,1h,Muenze 15,100,ruhig,S3,233,1.115,1020
+Muenze+Trend+ruhig,1h,Muenze 15,100,ruhig,"T1,5",247,1.106,497
+Muenze+Trend+ruhig,1h,Muenze 15,100,ruhig,T3,238,1.139,1062
+Muenze+Trend+ruhig,1h,Muenze 16,100,ruhig,S1,251,1.086,534
+Muenze+Trend+ruhig,1h,Muenze 16,100,ruhig,"S1,5",243,1.079,615
+Muenze+Trend+ruhig,1h,Muenze 16,100,ruhig,S2,236,1.085,758
+Muenze+Trend+ruhig,1h,Muenze 16,100,ruhig,S3,232,1.105,997
+Muenze+Trend+ruhig,1h,Muenze 16,100,ruhig,"T1,5",255,1.03,142
+Muenze+Trend+ruhig,1h,Muenze 16,100,ruhig,T3,234,1.038,309
+Muenze+Trend+ruhig,1h,Muenze 17,100,ruhig,S1,231,0.609,-2447
+Muenze+Trend+ruhig,1h,Muenze 17,100,ruhig,"S1,5",222,0.688,-2345
+Muenze+Trend+ruhig,1h,Muenze 17,100,ruhig,S2,220,0.713,-2427
+Muenze+Trend+ruhig,1h,Muenze 17,100,ruhig,S3,218,0.705,-2831
+Muenze+Trend+ruhig,1h,Muenze 17,100,ruhig,"T1,5",230,0.873,-612
+Muenze+Trend+ruhig,1h,Muenze 17,100,ruhig,T3,221,0.754,-1896
+Muenze+Trend+ruhig,1h,Muenze 18,100,ruhig,S1,255,0.808,-1278
+Muenze+Trend+ruhig,1h,Muenze 18,100,ruhig,"S1,5",248,0.785,-1859
+Muenze+Trend+ruhig,1h,Muenze 18,100,ruhig,S2,244,0.732,-2702
+Muenze+Trend+ruhig,1h,Muenze 18,100,ruhig,S3,238,0.812,-2089
+Muenze+Trend+ruhig,1h,Muenze 18,100,ruhig,"T1,5",254,0.858,-775
+Muenze+Trend+ruhig,1h,Muenze 18,100,ruhig,T3,239,0.854,-1453
+Muenze+Trend+ruhig,1h,Muenze 19,100,ruhig,S1,229,0.587,-2711
+Muenze+Trend+ruhig,1h,Muenze 19,100,ruhig,"S1,5",222,0.654,-2846
+Muenze+Trend+ruhig,1h,Muenze 19,100,ruhig,S2,218,0.709,-2635
+Muenze+Trend+ruhig,1h,Muenze 19,100,ruhig,S3,216,0.668,-3566
+Muenze+Trend+ruhig,1h,Muenze 19,100,ruhig,"T1,5",226,0.563,-2221
+Muenze+Trend+ruhig,1h,Muenze 19,100,ruhig,T3,216,0.626,-3269
+A,1h,EMA 10/30,200,ruhig,S1,193,0.981,-89
+A,1h,EMA 10/30,200,ruhig,"S1,5",190,1.1,566
+A,1h,EMA 10/30,200,ruhig,S2,185,1.072,442
+A,1h,EMA 10/30,200,ruhig,S3,179,1.004,30
+A,1h,EMA 10/30,200,ruhig,"T1,5",191,0.873,-528
+A,1h,EMA 10/30,200,ruhig,T3,182,1.027,162
+A,1h,EMA 20/50,200,ruhig,S1,101,1.078,196
+A,1h,EMA 20/50,200,ruhig,"S1,5",99,1.368,1072
+A,1h,EMA 20/50,200,ruhig,S2,99,1.304,988
+A,1h,EMA 20/50,200,ruhig,S3,98,1.239,917
+A,1h,EMA 20/50,200,ruhig,"T1,5",100,0.797,-460
+A,1h,EMA 20/50,200,ruhig,T3,97,1.152,536
+A,1h,EMA 30/90,200,ruhig,S1,83,0.785,-509
+A,1h,EMA 30/90,200,ruhig,"S1,5",83,1.162,431
+A,1h,EMA 30/90,200,ruhig,S2,82,1.136,394
+A,1h,EMA 30/90,200,ruhig,S3,80,1.085,261
+A,1h,EMA 30/90,200,ruhig,"T1,5",83,0.985,-24
+A,1h,EMA 30/90,200,ruhig,T3,79,1.242,605
+A,1h,Bollinger-Ausbruch,200,ruhig,S1,428,0.984,-167
+A,1h,Bollinger-Ausbruch,200,ruhig,"S1,5",397,1.063,783
+A,1h,Bollinger-Ausbruch,200,ruhig,S2,389,0.939,-891
+A,1h,Bollinger-Ausbruch,200,ruhig,S3,379,0.965,-562
+A,1h,Bollinger-Ausbruch,200,ruhig,"T1,5",433,0.933,-592
+A,1h,Bollinger-Ausbruch,200,ruhig,T3,384,1.013,186
+A,1h,MACD,200,ruhig,S1,476,0.912,-1102
+A,1h,MACD,200,ruhig,"S1,5",461,1.0,-2
+A,1h,MACD,200,ruhig,S2,443,1.007,112
+A,1h,MACD,200,ruhig,S3,426,0.967,-608
+A,1h,MACD,200,ruhig,"T1,5",469,0.831,-1719
+A,1h,MACD,200,ruhig,T3,429,1.038,591
+A,1h,EMA 10/30,200,unruhig,S1,192,1.13,620
+A,1h,EMA 10/30,200,unruhig,"S1,5",190,1.152,806
+A,1h,EMA 10/30,200,unruhig,S2,183,1.289,1461
+A,1h,EMA 10/30,200,unruhig,S3,179,1.246,1300
+A,1h,EMA 10/30,200,unruhig,"T1,5",191,0.994,-29
+A,1h,EMA 10/30,200,unruhig,T3,179,1.216,1116
+A,1h,EMA 20/50,200,unruhig,S1,128,1.238,734
+A,1h,EMA 20/50,200,unruhig,"S1,5",128,1.304,1029
+A,1h,EMA 20/50,200,unruhig,S2,128,1.404,1455
+A,1h,EMA 20/50,200,unruhig,S3,124,1.379,1401
+A,1h,EMA 20/50,200,unruhig,"T1,5",128,1.185,537
+A,1h,EMA 20/50,200,unruhig,T3,125,1.318,1163
+A,1h,EMA 30/90,200,unruhig,S1,97,1.694,1593
+A,1h,EMA 30/90,200,unruhig,"S1,5",97,1.487,1361
+A,1h,EMA 30/90,200,unruhig,S2,97,1.443,1323
+A,1h,EMA 30/90,200,unruhig,S3,96,1.512,1523
+A,1h,EMA 30/90,200,unruhig,"T1,5",97,1.675,1449
+A,1h,EMA 30/90,200,unruhig,T3,96,1.604,1766
+A,1h,Bollinger-Ausbruch,200,unruhig,S1,454,1.122,1484
+A,1h,Bollinger-Ausbruch,200,unruhig,"S1,5",431,1.147,1957
+A,1h,Bollinger-Ausbruch,200,unruhig,S2,425,1.093,1331
+A,1h,Bollinger-Ausbruch,200,unruhig,S3,418,1.07,1054
+A,1h,Bollinger-Ausbruch,200,unruhig,"T1,5",459,1.083,905
+A,1h,Bollinger-Ausbruch,200,unruhig,T3,423,1.08,1140
+A,1h,MACD,200,unruhig,S1,374,1.047,470
+A,1h,MACD,200,unruhig,"S1,5",370,0.995,-61
+A,1h,MACD,200,unruhig,S2,360,0.971,-379
+A,1h,MACD,200,unruhig,S3,342,0.98,-265
+A,1h,MACD,200,unruhig,"T1,5",373,0.965,-308
+A,1h,MACD,200,unruhig,T3,349,0.995,-68
+Muenze+Trend+ruhig,1h,Muenze 0,200,ruhig,S1,242,0.961,-259
+Muenze+Trend+ruhig,1h,Muenze 0,200,ruhig,"S1,5",234,0.919,-655
+Muenze+Trend+ruhig,1h,Muenze 0,200,ruhig,S2,230,0.896,-940
+Muenze+Trend+ruhig,1h,Muenze 0,200,ruhig,S3,226,0.887,-1121
+Muenze+Trend+ruhig,1h,Muenze 0,200,ruhig,"T1,5",245,1.115,576
+Muenze+Trend+ruhig,1h,Muenze 0,200,ruhig,T3,228,0.951,-378
+Muenze+Trend+ruhig,1h,Muenze 1,200,ruhig,S1,208,0.644,-2022
+Muenze+Trend+ruhig,1h,Muenze 1,200,ruhig,"S1,5",205,0.743,-1827
+Muenze+Trend+ruhig,1h,Muenze 1,200,ruhig,S2,202,0.73,-2156
+Muenze+Trend+ruhig,1h,Muenze 1,200,ruhig,S3,201,0.817,-1530
+Muenze+Trend+ruhig,1h,Muenze 1,200,ruhig,"T1,5",211,0.727,-1255
+Muenze+Trend+ruhig,1h,Muenze 1,200,ruhig,T3,201,0.928,-498
+Muenze+Trend+ruhig,1h,Muenze 2,200,ruhig,S1,233,0.84,-917
+Muenze+Trend+ruhig,1h,Muenze 2,200,ruhig,"S1,5",229,0.908,-644
+Muenze+Trend+ruhig,1h,Muenze 2,200,ruhig,S2,224,0.821,-1465
+Muenze+Trend+ruhig,1h,Muenze 2,200,ruhig,S3,217,0.896,-912
+Muenze+Trend+ruhig,1h,Muenze 2,200,ruhig,"T1,5",235,0.875,-607
+Muenze+Trend+ruhig,1h,Muenze 2,200,ruhig,T3,218,1.0,1
+Muenze+Trend+ruhig,1h,Muenze 3,200,ruhig,S1,233,0.848,-908
+Muenze+Trend+ruhig,1h,Muenze 3,200,ruhig,"S1,5",226,0.959,-297
+Muenze+Trend+ruhig,1h,Muenze 3,200,ruhig,S2,224,0.946,-451
+Muenze+Trend+ruhig,1h,Muenze 3,200,ruhig,S3,222,0.981,-177
+Muenze+Trend+ruhig,1h,Muenze 3,200,ruhig,"T1,5",240,0.787,-1101
+Muenze+Trend+ruhig,1h,Muenze 3,200,ruhig,T3,222,0.946,-419
+Muenze+Trend+ruhig,1h,Muenze 4,200,ruhig,S1,230,1.078,447
+Muenze+Trend+ruhig,1h,Muenze 4,200,ruhig,"S1,5",221,1.292,1895
+Muenze+Trend+ruhig,1h,Muenze 4,200,ruhig,S2,215,1.316,2231
+Muenze+Trend+ruhig,1h,Muenze 4,200,ruhig,S3,214,1.202,1657
+Muenze+Trend+ruhig,1h,Muenze 4,200,ruhig,"T1,5",232,0.835,-776
+Muenze+Trend+ruhig,1h,Muenze 4,200,ruhig,T3,215,1.43,2835
+Muenze+Trend+ruhig,1h,Muenze 5,200,ruhig,S1,232,0.805,-1176
+Muenze+Trend+ruhig,1h,Muenze 5,200,ruhig,"S1,5",225,0.749,-1941
+Muenze+Trend+ruhig,1h,Muenze 5,200,ruhig,S2,224,0.745,-2309
+Muenze+Trend+ruhig,1h,Muenze 5,200,ruhig,S3,215,0.819,-1677
+Muenze+Trend+ruhig,1h,Muenze 5,200,ruhig,"T1,5",235,0.87,-620
+Muenze+Trend+ruhig,1h,Muenze 5,200,ruhig,T3,217,0.867,-1057
+Muenze+Trend+ruhig,1h,Muenze 6,200,ruhig,S1,245,0.725,-1770
+Muenze+Trend+ruhig,1h,Muenze 6,200,ruhig,"S1,5",237,0.862,-1088
+Muenze+Trend+ruhig,1h,Muenze 6,200,ruhig,S2,233,0.945,-452
+Muenze+Trend+ruhig,1h,Muenze 6,200,ruhig,S3,231,1.03,261
+Muenze+Trend+ruhig,1h,Muenze 6,200,ruhig,"T1,5",250,0.801,-1027
+Muenze+Trend+ruhig,1h,Muenze 6,200,ruhig,T3,234,0.983,-134
+Muenze+Trend+ruhig,1h,Muenze 7,200,ruhig,S1,243,0.814,-1164
+Muenze+Trend+ruhig,1h,Muenze 7,200,ruhig,"S1,5",234,0.915,-649
+Muenze+Trend+ruhig,1h,Muenze 7,200,ruhig,S2,229,0.824,-1561
+Muenze+Trend+ruhig,1h,Muenze 7,200,ruhig,S3,226,0.943,-520
+Muenze+Trend+ruhig,1h,Muenze 7,200,ruhig,"T1,5",245,0.772,-1172
+Muenze+Trend+ruhig,1h,Muenze 7,200,ruhig,T3,228,0.836,-1362
+Muenze+Trend+ruhig,1h,Muenze 8,200,ruhig,S1,235,1.059,337
+Muenze+Trend+ruhig,1h,Muenze 8,200,ruhig,"S1,5",229,1.123,874
+Muenze+Trend+ruhig,1h,Muenze 8,200,ruhig,S2,227,1.121,948
+Muenze+Trend+ruhig,1h,Muenze 8,200,ruhig,S3,223,1.198,1619
+Muenze+Trend+ruhig,1h,Muenze 8,200,ruhig,"T1,5",242,1.167,757
+Muenze+Trend+ruhig,1h,Muenze 8,200,ruhig,T3,223,1.047,325
+Muenze+Trend+ruhig,1h,Muenze 9,200,ruhig,S1,237,1.003,19
+Muenze+Trend+ruhig,1h,Muenze 9,200,ruhig,"S1,5",228,1.093,651
+Muenze+Trend+ruhig,1h,Muenze 9,200,ruhig,S2,223,1.118,905
+Muenze+Trend+ruhig,1h,Muenze 9,200,ruhig,S3,221,1.058,514
+Muenze+Trend+ruhig,1h,Muenze 9,200,ruhig,"T1,5",242,1.052,238
+Muenze+Trend+ruhig,1h,Muenze 9,200,ruhig,T3,222,1.067,480
+Muenze+Trend+ruhig,1h,Muenze 10,200,ruhig,S1,221,0.891,-645
+Muenze+Trend+ruhig,1h,Muenze 10,200,ruhig,"S1,5",214,0.838,-1202
+Muenze+Trend+ruhig,1h,Muenze 10,200,ruhig,S2,207,0.993,-52
+Muenze+Trend+ruhig,1h,Muenze 10,200,ruhig,S3,203,1.082,629
+Muenze+Trend+ruhig,1h,Muenze 10,200,ruhig,"T1,5",222,0.878,-596
+Muenze+Trend+ruhig,1h,Muenze 10,200,ruhig,T3,205,1.01,67
+Muenze+Trend+ruhig,1h,Muenze 11,200,ruhig,S1,247,0.612,-2678
+Muenze+Trend+ruhig,1h,Muenze 11,200,ruhig,"S1,5",245,0.678,-2809
+Muenze+Trend+ruhig,1h,Muenze 11,200,ruhig,S2,238,0.745,-2420
+Muenze+Trend+ruhig,1h,Muenze 11,200,ruhig,S3,234,0.758,-2410
+Muenze+Trend+ruhig,1h,Muenze 11,200,ruhig,"T1,5",252,0.892,-576
+Muenze+Trend+ruhig,1h,Muenze 11,200,ruhig,T3,238,0.876,-990
+Muenze+Trend+ruhig,1h,Muenze 12,200,ruhig,S1,265,1.022,152
+Muenze+Trend+ruhig,1h,Muenze 12,200,ruhig,"S1,5",250,1.116,968
+Muenze+Trend+ruhig,1h,Muenze 12,200,ruhig,S2,246,1.18,1619
+Muenze+Trend+ruhig,1h,Muenze 12,200,ruhig,S3,241,1.234,2228
+Muenze+Trend+ruhig,1h,Muenze 12,200,ruhig,"T1,5",263,0.997,-15
+Muenze+Trend+ruhig,1h,Muenze 12,200,ruhig,T3,244,1.174,1483
+Muenze+Trend+ruhig,1h,Muenze 13,200,ruhig,S1,233,1.085,504
+Muenze+Trend+ruhig,1h,Muenze 13,200,ruhig,"S1,5",229,1.018,140
+Muenze+Trend+ruhig,1h,Muenze 13,200,ruhig,S2,226,0.987,-113
+Muenze+Trend+ruhig,1h,Muenze 13,200,ruhig,S3,221,1.026,250
+Muenze+Trend+ruhig,1h,Muenze 13,200,ruhig,"T1,5",233,1.128,614
+Muenze+Trend+ruhig,1h,Muenze 13,200,ruhig,T3,224,1.084,656
+Muenze+Trend+ruhig,1h,Muenze 14,200,ruhig,S1,244,0.976,-142
+Muenze+Trend+ruhig,1h,Muenze 14,200,ruhig,"S1,5",240,0.999,-8
+Muenze+Trend+ruhig,1h,Muenze 14,200,ruhig,S2,234,0.995,-42
+Muenze+Trend+ruhig,1h,Muenze 14,200,ruhig,S3,229,1.056,494
+Muenze+Trend+ruhig,1h,Muenze 14,200,ruhig,"T1,5",247,1.016,81
+Muenze+Trend+ruhig,1h,Muenze 14,200,ruhig,T3,232,1.11,790
+Muenze+Trend+ruhig,1h,Muenze 15,200,ruhig,S1,261,1.128,789
+Muenze+Trend+ruhig,1h,Muenze 15,200,ruhig,"S1,5",252,1.125,938
+Muenze+Trend+ruhig,1h,Muenze 15,200,ruhig,S2,248,1.16,1284
+Muenze+Trend+ruhig,1h,Muenze 15,200,ruhig,S3,246,1.088,812
+Muenze+Trend+ruhig,1h,Muenze 15,200,ruhig,"T1,5",265,1.029,145
+Muenze+Trend+ruhig,1h,Muenze 15,200,ruhig,T3,247,1.15,1139
+Muenze+Trend+ruhig,1h,Muenze 16,200,ruhig,S1,256,0.766,-1635
+Muenze+Trend+ruhig,1h,Muenze 16,200,ruhig,"S1,5",245,0.89,-885
+Muenze+Trend+ruhig,1h,Muenze 16,200,ruhig,S2,243,0.866,-1224
+Muenze+Trend+ruhig,1h,Muenze 16,200,ruhig,S3,242,0.845,-1577
+Muenze+Trend+ruhig,1h,Muenze 16,200,ruhig,"T1,5",258,1.086,436
+Muenze+Trend+ruhig,1h,Muenze 16,200,ruhig,T3,242,0.842,-1412
+Muenze+Trend+ruhig,1h,Muenze 17,200,ruhig,S1,246,0.994,-37
+Muenze+Trend+ruhig,1h,Muenze 17,200,ruhig,"S1,5",240,1.019,139
+Muenze+Trend+ruhig,1h,Muenze 17,200,ruhig,S2,238,0.98,-171
+Muenze+Trend+ruhig,1h,Muenze 17,200,ruhig,S3,234,0.968,-297
+Muenze+Trend+ruhig,1h,Muenze 17,200,ruhig,"T1,5",249,1.048,228
+Muenze+Trend+ruhig,1h,Muenze 17,200,ruhig,T3,236,0.974,-202
+Muenze+Trend+ruhig,1h,Muenze 18,200,ruhig,S1,228,0.703,-1689
+Muenze+Trend+ruhig,1h,Muenze 18,200,ruhig,"S1,5",219,0.697,-2096
+Muenze+Trend+ruhig,1h,Muenze 18,200,ruhig,S2,218,0.72,-2251
+Muenze+Trend+ruhig,1h,Muenze 18,200,ruhig,S3,213,0.755,-2062
+Muenze+Trend+ruhig,1h,Muenze 18,200,ruhig,"T1,5",231,0.751,-1125
+Muenze+Trend+ruhig,1h,Muenze 18,200,ruhig,T3,217,0.655,-2566
+Muenze+Trend+ruhig,1h,Muenze 19,200,ruhig,S1,230,1.255,1319
+Muenze+Trend+ruhig,1h,Muenze 19,200,ruhig,"S1,5",227,1.261,1670
+Muenze+Trend+ruhig,1h,Muenze 19,200,ruhig,S2,219,1.271,1863
+Muenze+Trend+ruhig,1h,Muenze 19,200,ruhig,S3,215,1.272,1934
+Muenze+Trend+ruhig,1h,Muenze 19,200,ruhig,"T1,5",235,0.966,-157
+Muenze+Trend+ruhig,1h,Muenze 19,200,ruhig,T3,220,1.356,2068
+A,1h,EMA 10/30,400,ruhig,S1,190,0.907,-431
+A,1h,EMA 10/30,400,ruhig,"S1,5",189,0.992,-45
+A,1h,EMA 10/30,400,ruhig,S2,185,0.95,-309
+A,1h,EMA 10/30,400,ruhig,S3,181,0.901,-696
+A,1h,EMA 10/30,400,ruhig,"T1,5",190,0.85,-627
+A,1h,EMA 10/30,400,ruhig,T3,181,0.885,-716
+A,1h,EMA 20/50,400,ruhig,S1,92,1.388,821
+A,1h,EMA 20/50,400,ruhig,"S1,5",90,1.782,1852
+A,1h,EMA 20/50,400,ruhig,S2,90,1.688,1778
+A,1h,EMA 20/50,400,ruhig,S3,90,1.527,1670
+A,1h,EMA 20/50,400,ruhig,"T1,5",92,1.131,257
+A,1h,EMA 20/50,400,ruhig,T3,90,1.409,1233
+A,1h,EMA 30/90,400,ruhig,S1,57,0.909,-138
+A,1h,EMA 30/90,400,ruhig,"S1,5",57,1.511,811
+A,1h,EMA 30/90,400,ruhig,S2,57,1.567,948
+A,1h,EMA 30/90,400,ruhig,S3,55,1.416,758
+A,1h,EMA 30/90,400,ruhig,"T1,5",57,1.155,168
+A,1h,EMA 30/90,400,ruhig,T3,55,1.59,893
+A,1h,Bollinger-Ausbruch,400,ruhig,S1,406,0.933,-675
+A,1h,Bollinger-Ausbruch,400,ruhig,"S1,5",376,1.053,627
+A,1h,Bollinger-Ausbruch,400,ruhig,S2,366,0.955,-599
+A,1h,Bollinger-Ausbruch,400,ruhig,S3,357,0.966,-509
+A,1h,Bollinger-Ausbruch,400,ruhig,"T1,5",410,0.877,-1053
+A,1h,Bollinger-Ausbruch,400,ruhig,T3,360,0.981,-249
+A,1h,MACD,400,ruhig,S1,479,0.864,-1701
+A,1h,MACD,400,ruhig,"S1,5",466,0.952,-742
+A,1h,MACD,400,ruhig,S2,451,0.916,-1455
+A,1h,MACD,400,ruhig,S3,434,0.922,-1467
+A,1h,MACD,400,ruhig,"T1,5",472,0.826,-1768
+A,1h,MACD,400,ruhig,T3,438,0.999,-10
+A,1h,EMA 10/30,400,unruhig,S1,177,1.366,1530
+A,1h,EMA 10/30,400,unruhig,"S1,5",174,1.273,1289
+A,1h,EMA 10/30,400,unruhig,S2,169,1.364,1716
+A,1h,EMA 10/30,400,unruhig,S3,166,1.255,1324
+A,1h,EMA 10/30,400,unruhig,"T1,5",175,1.062,249
+A,1h,EMA 10/30,400,unruhig,T3,166,1.242,1209
+A,1h,EMA 20/50,400,unruhig,S1,111,1.108,290
+A,1h,EMA 20/50,400,unruhig,"S1,5",111,1.176,527
+A,1h,EMA 20/50,400,unruhig,S2,111,1.252,817
+A,1h,EMA 20/50,400,unruhig,S3,107,1.251,824
+A,1h,EMA 20/50,400,unruhig,"T1,5",111,1.157,388
+A,1h,EMA 20/50,400,unruhig,T3,108,1.16,520
+A,1h,EMA 30/90,400,unruhig,S1,74,1.906,1403
+A,1h,EMA 30/90,400,unruhig,"S1,5",74,1.686,1258
+A,1h,EMA 30/90,400,unruhig,S2,74,1.558,1108
+A,1h,EMA 30/90,400,unruhig,S3,73,1.542,1120
+A,1h,EMA 30/90,400,unruhig,"T1,5",74,2.019,1432
+A,1h,EMA 30/90,400,unruhig,T3,73,1.712,1397
+A,1h,Bollinger-Ausbruch,400,unruhig,S1,407,1.096,1049
+A,1h,Bollinger-Ausbruch,400,unruhig,"S1,5",384,1.167,1967
+A,1h,Bollinger-Ausbruch,400,unruhig,S2,379,1.092,1166
+A,1h,Bollinger-Ausbruch,400,unruhig,S3,375,1.02,274
+A,1h,Bollinger-Ausbruch,400,unruhig,"T1,5",409,1.112,1081
+A,1h,Bollinger-Ausbruch,400,unruhig,T3,378,1.077,975
+A,1h,MACD,400,unruhig,S1,377,1.084,821
+A,1h,MACD,400,unruhig,"S1,5",374,1.02,235
+A,1h,MACD,400,unruhig,S2,364,0.952,-630
+A,1h,MACD,400,unruhig,S3,346,0.963,-489
+A,1h,MACD,400,unruhig,"T1,5",375,1.002,19
+A,1h,MACD,400,unruhig,T3,348,0.98,-238
+Muenze+Trend+ruhig,1h,Muenze 0,400,ruhig,S1,237,0.685,-1992
+Muenze+Trend+ruhig,1h,Muenze 0,400,ruhig,"S1,5",225,0.845,-1176
+Muenze+Trend+ruhig,1h,Muenze 0,400,ruhig,S2,223,0.745,-2265
+Muenze+Trend+ruhig,1h,Muenze 0,400,ruhig,S3,222,0.842,-1487
+Muenze+Trend+ruhig,1h,Muenze 0,400,ruhig,"T1,5",235,0.747,-1307
+Muenze+Trend+ruhig,1h,Muenze 0,400,ruhig,T3,224,0.873,-1029
+Muenze+Trend+ruhig,1h,Muenze 1,400,ruhig,S1,222,0.898,-611
+Muenze+Trend+ruhig,1h,Muenze 1,400,ruhig,"S1,5",216,0.99,-70
+Muenze+Trend+ruhig,1h,Muenze 1,400,ruhig,S2,212,0.969,-252
+Muenze+Trend+ruhig,1h,Muenze 1,400,ruhig,S3,208,1.064,517
+Muenze+Trend+ruhig,1h,Muenze 1,400,ruhig,"T1,5",223,0.796,-1093
+Muenze+Trend+ruhig,1h,Muenze 1,400,ruhig,T3,212,1.115,787
+Muenze+Trend+ruhig,1h,Muenze 2,400,ruhig,S1,230,0.771,-1405
+Muenze+Trend+ruhig,1h,Muenze 2,400,ruhig,"S1,5",223,0.779,-1699
+Muenze+Trend+ruhig,1h,Muenze 2,400,ruhig,S2,218,0.783,-1827
+Muenze+Trend+ruhig,1h,Muenze 2,400,ruhig,S3,213,0.787,-1960
+Muenze+Trend+ruhig,1h,Muenze 2,400,ruhig,"T1,5",234,1.017,81
+Muenze+Trend+ruhig,1h,Muenze 2,400,ruhig,T3,216,0.86,-1011
+Muenze+Trend+ruhig,1h,Muenze 3,400,ruhig,S1,205,0.915,-433
+Muenze+Trend+ruhig,1h,Muenze 3,400,ruhig,"S1,5",200,0.942,-357
+Muenze+Trend+ruhig,1h,Muenze 3,400,ruhig,S2,193,1.03,193
+Muenze+Trend+ruhig,1h,Muenze 3,400,ruhig,S3,191,1.056,396
+Muenze+Trend+ruhig,1h,Muenze 3,400,ruhig,"T1,5",206,1.038,159
+Muenze+Trend+ruhig,1h,Muenze 3,400,ruhig,T3,191,0.971,-181
+Muenze+Trend+ruhig,1h,Muenze 4,400,ruhig,S1,224,0.744,-1405
+Muenze+Trend+ruhig,1h,Muenze 4,400,ruhig,"S1,5",221,0.727,-1918
+Muenze+Trend+ruhig,1h,Muenze 4,400,ruhig,S2,217,0.748,-2051
+Muenze+Trend+ruhig,1h,Muenze 4,400,ruhig,S3,213,0.738,-2414
+Muenze+Trend+ruhig,1h,Muenze 4,400,ruhig,"T1,5",229,0.801,-914
+Muenze+Trend+ruhig,1h,Muenze 4,400,ruhig,T3,216,0.808,-1419
+Muenze+Trend+ruhig,1h,Muenze 5,400,ruhig,S1,209,0.615,-2097
+Muenze+Trend+ruhig,1h,Muenze 5,400,ruhig,"S1,5",207,0.619,-2715
+Muenze+Trend+ruhig,1h,Muenze 5,400,ruhig,S2,203,0.676,-2471
+Muenze+Trend+ruhig,1h,Muenze 5,400,ruhig,S3,198,0.745,-2069
+Muenze+Trend+ruhig,1h,Muenze 5,400,ruhig,"T1,5",213,0.752,-1134
+Muenze+Trend+ruhig,1h,Muenze 5,400,ruhig,T3,203,0.817,-1219
+Muenze+Trend+ruhig,1h,Muenze 6,400,ruhig,S1,246,0.78,-1457
+Muenze+Trend+ruhig,1h,Muenze 6,400,ruhig,"S1,5",237,0.959,-336
+Muenze+Trend+ruhig,1h,Muenze 6,400,ruhig,S2,236,1.033,289
+Muenze+Trend+ruhig,1h,Muenze 6,400,ruhig,S3,232,0.958,-410
+Muenze+Trend+ruhig,1h,Muenze 6,400,ruhig,"T1,5",248,1.067,348
+Muenze+Trend+ruhig,1h,Muenze 6,400,ruhig,T3,234,1.028,225
+Muenze+Trend+ruhig,1h,Muenze 7,400,ruhig,S1,237,0.903,-590
+Muenze+Trend+ruhig,1h,Muenze 7,400,ruhig,"S1,5",231,0.95,-368
+Muenze+Trend+ruhig,1h,Muenze 7,400,ruhig,S2,227,1.038,295
+Muenze+Trend+ruhig,1h,Muenze 7,400,ruhig,S3,222,0.868,-1245
+Muenze+Trend+ruhig,1h,Muenze 7,400,ruhig,"T1,5",236,0.989,-51
+Muenze+Trend+ruhig,1h,Muenze 7,400,ruhig,T3,223,0.936,-475
+Muenze+Trend+ruhig,1h,Muenze 8,400,ruhig,S1,204,0.753,-1303
+Muenze+Trend+ruhig,1h,Muenze 8,400,ruhig,"S1,5",203,0.746,-1746
+Muenze+Trend+ruhig,1h,Muenze 8,400,ruhig,S2,203,0.846,-1158
+Muenze+Trend+ruhig,1h,Muenze 8,400,ruhig,S3,200,0.91,-719
+Muenze+Trend+ruhig,1h,Muenze 8,400,ruhig,"T1,5",209,0.932,-279
+Muenze+Trend+ruhig,1h,Muenze 8,400,ruhig,T3,203,0.821,-1262
+Muenze+Trend+ruhig,1h,Muenze 9,400,ruhig,S1,228,0.765,-1367
+Muenze+Trend+ruhig,1h,Muenze 9,400,ruhig,"S1,5",224,0.768,-1688
+Muenze+Trend+ruhig,1h,Muenze 9,400,ruhig,S2,221,0.768,-1936
+Muenze+Trend+ruhig,1h,Muenze 9,400,ruhig,S3,216,0.837,-1446
+Muenze+Trend+ruhig,1h,Muenze 9,400,ruhig,"T1,5",226,0.877,-533
+Muenze+Trend+ruhig,1h,Muenze 9,400,ruhig,T3,216,0.849,-1147
+Muenze+Trend+ruhig,1h,Muenze 10,400,ruhig,S1,224,0.861,-804
+Muenze+Trend+ruhig,1h,Muenze 10,400,ruhig,"S1,5",220,0.803,-1468
+Muenze+Trend+ruhig,1h,Muenze 10,400,ruhig,S2,217,0.841,-1291
+Muenze+Trend+ruhig,1h,Muenze 10,400,ruhig,S3,216,0.893,-905
+Muenze+Trend+ruhig,1h,Muenze 10,400,ruhig,"T1,5",230,0.96,-208
+Muenze+Trend+ruhig,1h,Muenze 10,400,ruhig,T3,217,0.899,-714
+Muenze+Trend+ruhig,1h,Muenze 11,400,ruhig,S1,249,1.038,233
+Muenze+Trend+ruhig,1h,Muenze 11,400,ruhig,"S1,5",241,1.12,878
+Muenze+Trend+ruhig,1h,Muenze 11,400,ruhig,S2,239,1.119,983
+Muenze+Trend+ruhig,1h,Muenze 11,400,ruhig,S3,231,1.112,1016
+Muenze+Trend+ruhig,1h,Muenze 11,400,ruhig,"T1,5",253,1.187,947
+Muenze+Trend+ruhig,1h,Muenze 11,400,ruhig,T3,237,1.006,48
+Muenze+Trend+ruhig,1h,Muenze 12,400,ruhig,S1,238,0.853,-927
+Muenze+Trend+ruhig,1h,Muenze 12,400,ruhig,"S1,5",237,0.894,-874
+Muenze+Trend+ruhig,1h,Muenze 12,400,ruhig,S2,234,0.849,-1418
+Muenze+Trend+ruhig,1h,Muenze 12,400,ruhig,S3,231,0.918,-836
+Muenze+Trend+ruhig,1h,Muenze 12,400,ruhig,"T1,5",239,1.035,182
+Muenze+Trend+ruhig,1h,Muenze 12,400,ruhig,T3,232,0.887,-967
+Muenze+Trend+ruhig,1h,Muenze 13,400,ruhig,S1,220,0.816,-1055
+Muenze+Trend+ruhig,1h,Muenze 13,400,ruhig,"S1,5",217,0.827,-1241
+Muenze+Trend+ruhig,1h,Muenze 13,400,ruhig,S2,213,0.849,-1191
+Muenze+Trend+ruhig,1h,Muenze 13,400,ruhig,S3,211,0.955,-389
+Muenze+Trend+ruhig,1h,Muenze 13,400,ruhig,"T1,5",226,0.717,-1392
+Muenze+Trend+ruhig,1h,Muenze 13,400,ruhig,T3,214,0.947,-382
+Muenze+Trend+ruhig,1h,Muenze 14,400,ruhig,S1,236,0.871,-767
+Muenze+Trend+ruhig,1h,Muenze 14,400,ruhig,"S1,5",231,0.809,-1484
+Muenze+Trend+ruhig,1h,Muenze 14,400,ruhig,S2,229,0.786,-1875
+Muenze+Trend+ruhig,1h,Muenze 14,400,ruhig,S3,226,0.729,-2712
+Muenze+Trend+ruhig,1h,Muenze 14,400,ruhig,"T1,5",239,0.877,-648
+Muenze+Trend+ruhig,1h,Muenze 14,400,ruhig,T3,226,0.799,-1546
+Muenze+Trend+ruhig,1h,Muenze 15,400,ruhig,S1,212,0.919,-439
+Muenze+Trend+ruhig,1h,Muenze 15,400,ruhig,"S1,5",210,0.886,-786
+Muenze+Trend+ruhig,1h,Muenze 15,400,ruhig,S2,207,1.11,824
+Muenze+Trend+ruhig,1h,Muenze 15,400,ruhig,S3,203,1.051,433
+Muenze+Trend+ruhig,1h,Muenze 15,400,ruhig,"T1,5",215,0.82,-834
+Muenze+Trend+ruhig,1h,Muenze 15,400,ruhig,T3,206,1.082,579
+Muenze+Trend+ruhig,1h,Muenze 16,400,ruhig,S1,213,0.967,-184
+Muenze+Trend+ruhig,1h,Muenze 16,400,ruhig,"S1,5",210,0.936,-449
+Muenze+Trend+ruhig,1h,Muenze 16,400,ruhig,S2,208,0.901,-813
+Muenze+Trend+ruhig,1h,Muenze 16,400,ruhig,S3,207,1.019,162
+Muenze+Trend+ruhig,1h,Muenze 16,400,ruhig,"T1,5",215,0.824,-831
+Muenze+Trend+ruhig,1h,Muenze 16,400,ruhig,T3,207,1.041,294
+Muenze+Trend+ruhig,1h,Muenze 17,400,ruhig,S1,237,0.911,-514
+Muenze+Trend+ruhig,1h,Muenze 17,400,ruhig,"S1,5",231,0.904,-697
+Muenze+Trend+ruhig,1h,Muenze 17,400,ruhig,S2,225,0.929,-577
+Muenze+Trend+ruhig,1h,Muenze 17,400,ruhig,S3,222,0.889,-1059
+Muenze+Trend+ruhig,1h,Muenze 17,400,ruhig,"T1,5",239,0.764,-1147
+Muenze+Trend+ruhig,1h,Muenze 17,400,ruhig,T3,224,0.913,-669
+Muenze+Trend+ruhig,1h,Muenze 18,400,ruhig,S1,217,0.694,-1792
+Muenze+Trend+ruhig,1h,Muenze 18,400,ruhig,"S1,5",209,0.808,-1301
+Muenze+Trend+ruhig,1h,Muenze 18,400,ruhig,S2,207,0.871,-962
+Muenze+Trend+ruhig,1h,Muenze 18,400,ruhig,S3,202,0.785,-1844
+Muenze+Trend+ruhig,1h,Muenze 18,400,ruhig,"T1,5",217,0.857,-696
+Muenze+Trend+ruhig,1h,Muenze 18,400,ruhig,T3,202,0.992,-54
+Muenze+Trend+ruhig,1h,Muenze 19,400,ruhig,S1,245,0.865,-863
+Muenze+Trend+ruhig,1h,Muenze 19,400,ruhig,"S1,5",239,0.916,-685
+Muenze+Trend+ruhig,1h,Muenze 19,400,ruhig,S2,237,0.865,-1238
+Muenze+Trend+ruhig,1h,Muenze 19,400,ruhig,S3,229,0.947,-509
+Muenze+Trend+ruhig,1h,Muenze 19,400,ruhig,"T1,5",244,1.095,442
+Muenze+Trend+ruhig,1h,Muenze 19,400,ruhig,T3,230,1.054,409
+A,2h,EMA 10/30,100,ruhig,S1,102,1.356,974
+A,2h,EMA 10/30,100,ruhig,"S1,5",100,1.442,1352
+A,2h,EMA 10/30,100,ruhig,S2,100,1.332,1119
+A,2h,EMA 10/30,100,ruhig,S3,98,1.46,1432
+A,2h,EMA 10/30,100,ruhig,"T1,5",101,1.408,1013
+A,2h,EMA 10/30,100,ruhig,T3,98,1.421,1276
+A,2h,EMA 20/50,100,ruhig,S1,76,0.929,-156
+A,2h,EMA 20/50,100,ruhig,"S1,5",76,0.924,-206
+A,2h,EMA 20/50,100,ruhig,S2,76,0.882,-347
+A,2h,EMA 20/50,100,ruhig,S3,76,0.908,-281
+A,2h,EMA 20/50,100,ruhig,"T1,5",76,0.897,-219
+A,2h,EMA 20/50,100,ruhig,T3,76,0.981,-53
+A,2h,EMA 30/90,100,ruhig,S1,65,1.442,794
+A,2h,EMA 30/90,100,ruhig,"S1,5",64,1.209,447
+A,2h,EMA 30/90,100,ruhig,S2,63,0.988,-28
+A,2h,EMA 30/90,100,ruhig,S3,62,0.881,-314
+A,2h,EMA 30/90,100,ruhig,"T1,5",64,1.337,519
+A,2h,EMA 30/90,100,ruhig,T3,63,0.846,-423
+A,2h,Bollinger-Ausbruch,100,ruhig,S1,234,1.257,1640
+A,2h,Bollinger-Ausbruch,100,ruhig,"S1,5",230,1.164,1225
+A,2h,Bollinger-Ausbruch,100,ruhig,S2,228,1.044,383
+A,2h,Bollinger-Ausbruch,100,ruhig,S3,227,1.039,357
+A,2h,Bollinger-Ausbruch,100,ruhig,"T1,5",238,1.325,1884
+A,2h,Bollinger-Ausbruch,100,ruhig,T3,227,1.083,727
+A,2h,MACD,100,ruhig,S1,219,1.093,562
+A,2h,MACD,100,ruhig,"S1,5",215,1.079,552
+A,2h,MACD,100,ruhig,S2,208,1.078,551
+A,2h,MACD,100,ruhig,S3,207,1.154,1079
+A,2h,MACD,100,ruhig,"T1,5",217,1.261,1336
+A,2h,MACD,100,ruhig,T3,206,1.061,434
+A,2h,EMA 10/30,100,unruhig,S1,131,1.17,669
+A,2h,EMA 10/30,100,unruhig,"S1,5",130,1.328,1388
+A,2h,EMA 10/30,100,unruhig,S2,127,1.304,1318
+A,2h,EMA 10/30,100,unruhig,S3,123,1.203,955
+A,2h,EMA 10/30,100,unruhig,"T1,5",130,1.183,719
+A,2h,EMA 10/30,100,unruhig,T3,123,1.17,818
+A,2h,EMA 20/50,100,unruhig,S1,95,0.997,-10
+A,2h,EMA 20/50,100,unruhig,"S1,5",94,0.878,-436
+A,2h,EMA 20/50,100,unruhig,S2,94,0.9,-351
+A,2h,EMA 20/50,100,unruhig,S3,92,0.921,-266
+A,2h,EMA 20/50,100,unruhig,"T1,5",95,0.901,-273
+A,2h,EMA 20/50,100,unruhig,T3,92,1.002,7
+A,2h,EMA 30/90,100,unruhig,S1,71,1.067,146
+A,2h,EMA 30/90,100,unruhig,"S1,5",71,0.904,-251
+A,2h,EMA 30/90,100,unruhig,S2,70,1.178,397
+A,2h,EMA 30/90,100,unruhig,S3,69,1.074,181
+A,2h,EMA 30/90,100,unruhig,"T1,5",71,1.261,484
+A,2h,EMA 30/90,100,unruhig,T3,69,1.225,488
+A,2h,Bollinger-Ausbruch,100,unruhig,S1,245,1.335,2316
+A,2h,Bollinger-Ausbruch,100,unruhig,"S1,5",242,1.253,2000
+A,2h,Bollinger-Ausbruch,100,unruhig,S2,238,1.233,1968
+A,2h,Bollinger-Ausbruch,100,unruhig,S3,238,1.227,1940
+A,2h,Bollinger-Ausbruch,100,unruhig,"T1,5",247,1.113,853
+A,2h,Bollinger-Ausbruch,100,unruhig,T3,240,1.231,1943
+A,2h,MACD,100,unruhig,S1,191,1.377,1959
+A,2h,MACD,100,unruhig,"S1,5",188,1.44,2417
+A,2h,MACD,100,unruhig,S2,186,1.354,2105
+A,2h,MACD,100,unruhig,S3,181,1.299,1828
+A,2h,MACD,100,unruhig,"T1,5",188,1.44,2005
+A,2h,MACD,100,unruhig,T3,181,1.33,1963
+Muenze+Trend+ruhig,2h,Muenze 0,100,ruhig,S1,136,0.707,-1157
+Muenze+Trend+ruhig,2h,Muenze 0,100,ruhig,"S1,5",133,0.784,-1025
+Muenze+Trend+ruhig,2h,Muenze 0,100,ruhig,S2,130,0.775,-1113
+Muenze+Trend+ruhig,2h,Muenze 0,100,ruhig,S3,130,0.689,-1772
+Muenze+Trend+ruhig,2h,Muenze 0,100,ruhig,"T1,5",135,0.718,-946
+Muenze+Trend+ruhig,2h,Muenze 0,100,ruhig,T3,130,0.767,-1193
+Muenze+Trend+ruhig,2h,Muenze 1,100,ruhig,S1,130,0.592,-1941
+Muenze+Trend+ruhig,2h,Muenze 1,100,ruhig,"S1,5",129,0.713,-1504
+Muenze+Trend+ruhig,2h,Muenze 1,100,ruhig,S2,129,0.655,-2102
+Muenze+Trend+ruhig,2h,Muenze 1,100,ruhig,S3,128,0.668,-2111
+Muenze+Trend+ruhig,2h,Muenze 1,100,ruhig,"T1,5",131,0.734,-984
+Muenze+Trend+ruhig,2h,Muenze 1,100,ruhig,T3,128,0.713,-1657
+Muenze+Trend+ruhig,2h,Muenze 2,100,ruhig,S1,124,0.926,-297
+Muenze+Trend+ruhig,2h,Muenze 2,100,ruhig,"S1,5",122,1.004,19
+Muenze+Trend+ruhig,2h,Muenze 2,100,ruhig,S2,122,1.129,595
+Muenze+Trend+ruhig,2h,Muenze 2,100,ruhig,S3,121,0.994,-34
+Muenze+Trend+ruhig,2h,Muenze 2,100,ruhig,"T1,5",124,0.771,-836
+Muenze+Trend+ruhig,2h,Muenze 2,100,ruhig,T3,121,1.013,65
+Muenze+Trend+ruhig,2h,Muenze 3,100,ruhig,S1,135,0.914,-325
+Muenze+Trend+ruhig,2h,Muenze 3,100,ruhig,"S1,5",134,0.826,-822
+Muenze+Trend+ruhig,2h,Muenze 3,100,ruhig,S2,134,0.863,-680
+Muenze+Trend+ruhig,2h,Muenze 3,100,ruhig,S3,134,0.763,-1331
+Muenze+Trend+ruhig,2h,Muenze 3,100,ruhig,"T1,5",135,0.75,-885
+Muenze+Trend+ruhig,2h,Muenze 3,100,ruhig,T3,134,0.757,-1278
+Muenze+Trend+ruhig,2h,Muenze 4,100,ruhig,S1,124,0.954,-169
+Muenze+Trend+ruhig,2h,Muenze 4,100,ruhig,"S1,5",123,0.746,-1235
+Muenze+Trend+ruhig,2h,Muenze 4,100,ruhig,S2,123,0.663,-1877
+Muenze+Trend+ruhig,2h,Muenze 4,100,ruhig,S3,121,0.699,-1676
+Muenze+Trend+ruhig,2h,Muenze 4,100,ruhig,"T1,5",125,0.895,-357
+Muenze+Trend+ruhig,2h,Muenze 4,100,ruhig,T3,121,0.829,-812
+Muenze+Trend+ruhig,2h,Muenze 5,100,ruhig,S1,126,0.81,-753
+Muenze+Trend+ruhig,2h,Muenze 5,100,ruhig,"S1,5",125,0.765,-1087
+Muenze+Trend+ruhig,2h,Muenze 5,100,ruhig,S2,124,0.711,-1471
+Muenze+Trend+ruhig,2h,Muenze 5,100,ruhig,S3,123,0.695,-1658
+Muenze+Trend+ruhig,2h,Muenze 5,100,ruhig,"T1,5",128,0.808,-701
+Muenze+Trend+ruhig,2h,Muenze 5,100,ruhig,T3,123,0.777,-1088
+Muenze+Trend+ruhig,2h,Muenze 6,100,ruhig,S1,121,0.738,-962
+Muenze+Trend+ruhig,2h,Muenze 6,100,ruhig,"S1,5",121,0.738,-1171
+Muenze+Trend+ruhig,2h,Muenze 6,100,ruhig,S2,120,0.743,-1207
+Muenze+Trend+ruhig,2h,Muenze 6,100,ruhig,S3,120,0.739,-1254
+Muenze+Trend+ruhig,2h,Muenze 6,100,ruhig,"T1,5",123,0.949,-160
+Muenze+Trend+ruhig,2h,Muenze 6,100,ruhig,T3,120,0.779,-1044
+Muenze+Trend+ruhig,2h,Muenze 7,100,ruhig,S1,118,1.107,375
+Muenze+Trend+ruhig,2h,Muenze 7,100,ruhig,"S1,5",117,1.281,1079
+Muenze+Trend+ruhig,2h,Muenze 7,100,ruhig,S2,116,1.154,675
+Muenze+Trend+ruhig,2h,Muenze 7,100,ruhig,S3,116,1.182,873
+Muenze+Trend+ruhig,2h,Muenze 7,100,ruhig,"T1,5",120,0.96,-132
+Muenze+Trend+ruhig,2h,Muenze 7,100,ruhig,T3,116,1.292,1266
+Muenze+Trend+ruhig,2h,Muenze 8,100,ruhig,S1,118,0.847,-572
+Muenze+Trend+ruhig,2h,Muenze 8,100,ruhig,"S1,5",118,0.999,-5
+Muenze+Trend+ruhig,2h,Muenze 8,100,ruhig,S2,117,0.968,-148
+Muenze+Trend+ruhig,2h,Muenze 8,100,ruhig,S3,116,0.944,-293
+Muenze+Trend+ruhig,2h,Muenze 8,100,ruhig,"T1,5",120,1.011,34
+Muenze+Trend+ruhig,2h,Muenze 8,100,ruhig,T3,116,1.053,236
+Muenze+Trend+ruhig,2h,Muenze 9,100,ruhig,S1,145,0.947,-245
+Muenze+Trend+ruhig,2h,Muenze 9,100,ruhig,"S1,5",142,0.839,-903
+Muenze+Trend+ruhig,2h,Muenze 9,100,ruhig,S2,138,0.851,-892
+Muenze+Trend+ruhig,2h,Muenze 9,100,ruhig,S3,137,0.791,-1362
+Muenze+Trend+ruhig,2h,Muenze 9,100,ruhig,"T1,5",145,0.871,-538
+Muenze+Trend+ruhig,2h,Muenze 9,100,ruhig,T3,137,0.791,-1342
+Muenze+Trend+ruhig,2h,Muenze 10,100,ruhig,S1,106,0.87,-465
+Muenze+Trend+ruhig,2h,Muenze 10,100,ruhig,"S1,5",106,0.953,-206
+Muenze+Trend+ruhig,2h,Muenze 10,100,ruhig,S2,106,1.067,311
+Muenze+Trend+ruhig,2h,Muenze 10,100,ruhig,S3,105,0.973,-137
+Muenze+Trend+ruhig,2h,Muenze 10,100,ruhig,"T1,5",108,0.712,-1058
+Muenze+Trend+ruhig,2h,Muenze 10,100,ruhig,T3,105,0.989,-54
+Muenze+Trend+ruhig,2h,Muenze 11,100,ruhig,S1,144,0.926,-338
+Muenze+Trend+ruhig,2h,Muenze 11,100,ruhig,"S1,5",136,1.209,936
+Muenze+Trend+ruhig,2h,Muenze 11,100,ruhig,S2,136,1.222,1019
+Muenze+Trend+ruhig,2h,Muenze 11,100,ruhig,S3,136,1.121,647
+Muenze+Trend+ruhig,2h,Muenze 11,100,ruhig,"T1,5",141,1.306,1017
+Muenze+Trend+ruhig,2h,Muenze 11,100,ruhig,T3,136,1.17,825
+Muenze+Trend+ruhig,2h,Muenze 12,100,ruhig,S1,129,0.648,-1580
+Muenze+Trend+ruhig,2h,Muenze 12,100,ruhig,"S1,5",128,0.745,-1329
+Muenze+Trend+ruhig,2h,Muenze 12,100,ruhig,S2,128,0.763,-1351
+Muenze+Trend+ruhig,2h,Muenze 12,100,ruhig,S3,126,0.75,-1570
+Muenze+Trend+ruhig,2h,Muenze 12,100,ruhig,"T1,5",129,0.662,-1328
+Muenze+Trend+ruhig,2h,Muenze 12,100,ruhig,T3,126,0.822,-991
+Muenze+Trend+ruhig,2h,Muenze 13,100,ruhig,S1,122,1.351,1135
+Muenze+Trend+ruhig,2h,Muenze 13,100,ruhig,"S1,5",121,1.302,1103
+Muenze+Trend+ruhig,2h,Muenze 13,100,ruhig,S2,120,1.24,955
+Muenze+Trend+ruhig,2h,Muenze 13,100,ruhig,S3,120,1.099,450
+Muenze+Trend+ruhig,2h,Muenze 13,100,ruhig,"T1,5",123,1.284,853
+Muenze+Trend+ruhig,2h,Muenze 13,100,ruhig,T3,120,1.055,247
+Muenze+Trend+ruhig,2h,Muenze 14,100,ruhig,S1,114,0.966,-117
+Muenze+Trend+ruhig,2h,Muenze 14,100,ruhig,"S1,5",112,0.976,-100
+Muenze+Trend+ruhig,2h,Muenze 14,100,ruhig,S2,112,1.002,7
+Muenze+Trend+ruhig,2h,Muenze 14,100,ruhig,S3,112,0.95,-240
+Muenze+Trend+ruhig,2h,Muenze 14,100,ruhig,"T1,5",113,0.723,-909
+Muenze+Trend+ruhig,2h,Muenze 14,100,ruhig,T3,112,0.998,-10
+Muenze+Trend+ruhig,2h,Muenze 15,100,ruhig,S1,129,0.58,-1804
+Muenze+Trend+ruhig,2h,Muenze 15,100,ruhig,"S1,5",128,0.53,-2479
+Muenze+Trend+ruhig,2h,Muenze 15,100,ruhig,S2,128,0.523,-2678
+Muenze+Trend+ruhig,2h,Muenze 15,100,ruhig,S3,128,0.61,-2142
+Muenze+Trend+ruhig,2h,Muenze 15,100,ruhig,"T1,5",130,0.649,-1230
+Muenze+Trend+ruhig,2h,Muenze 15,100,ruhig,T3,128,0.625,-1941
+Muenze+Trend+ruhig,2h,Muenze 16,100,ruhig,S1,134,0.775,-990
+Muenze+Trend+ruhig,2h,Muenze 16,100,ruhig,"S1,5",132,0.849,-729
+Muenze+Trend+ruhig,2h,Muenze 16,100,ruhig,S2,131,0.785,-1131
+Muenze+Trend+ruhig,2h,Muenze 16,100,ruhig,S3,130,0.716,-1731
+Muenze+Trend+ruhig,2h,Muenze 16,100,ruhig,"T1,5",132,0.824,-614
+Muenze+Trend+ruhig,2h,Muenze 16,100,ruhig,T3,130,0.81,-1023
+Muenze+Trend+ruhig,2h,Muenze 17,100,ruhig,S1,123,0.843,-620
+Muenze+Trend+ruhig,2h,Muenze 17,100,ruhig,"S1,5",120,1.143,618
+Muenze+Trend+ruhig,2h,Muenze 17,100,ruhig,S2,119,1.135,629
+Muenze+Trend+ruhig,2h,Muenze 17,100,ruhig,S3,117,1.179,828
+Muenze+Trend+ruhig,2h,Muenze 17,100,ruhig,"T1,5",122,1.033,99
+Muenze+Trend+ruhig,2h,Muenze 17,100,ruhig,T3,118,1.313,1301
+Muenze+Trend+ruhig,2h,Muenze 18,100,ruhig,S1,134,0.751,-1137
+Muenze+Trend+ruhig,2h,Muenze 18,100,ruhig,"S1,5",130,0.718,-1508
+Muenze+Trend+ruhig,2h,Muenze 18,100,ruhig,S2,130,0.635,-2311
+Muenze+Trend+ruhig,2h,Muenze 18,100,ruhig,S3,129,0.59,-2940
+Muenze+Trend+ruhig,2h,Muenze 18,100,ruhig,"T1,5",132,0.702,-1176
+Muenze+Trend+ruhig,2h,Muenze 18,100,ruhig,T3,129,0.678,-2015
+Muenze+Trend+ruhig,2h,Muenze 19,100,ruhig,S1,125,1.036,119
+Muenze+Trend+ruhig,2h,Muenze 19,100,ruhig,"S1,5",125,1.015,58
+Muenze+Trend+ruhig,2h,Muenze 19,100,ruhig,S2,124,1.036,150
+Muenze+Trend+ruhig,2h,Muenze 19,100,ruhig,S3,124,1.184,754
+Muenze+Trend+ruhig,2h,Muenze 19,100,ruhig,"T1,5",126,1.062,181
+Muenze+Trend+ruhig,2h,Muenze 19,100,ruhig,T3,124,1.145,575
+A,2h,EMA 10/30,200,ruhig,S1,90,1.511,1135
+A,2h,EMA 10/30,200,ruhig,"S1,5",90,1.434,1141
+A,2h,EMA 10/30,200,ruhig,S2,90,1.309,890
+A,2h,EMA 10/30,200,ruhig,S3,88,1.539,1355
+A,2h,EMA 10/30,200,ruhig,"T1,5",91,1.344,768
+A,2h,EMA 10/30,200,ruhig,T3,90,1.34,969
+A,2h,EMA 20/50,200,ruhig,S1,53,1.236,331
+A,2h,EMA 20/50,200,ruhig,"S1,5",53,1.066,116
+A,2h,EMA 20/50,200,ruhig,S2,53,0.886,-243
+A,2h,EMA 20/50,200,ruhig,S3,53,0.897,-237
+A,2h,EMA 20/50,200,ruhig,"T1,5",53,1.241,295
+A,2h,EMA 20/50,200,ruhig,T3,53,1.035,71
+A,2h,EMA 30/90,200,ruhig,S1,52,0.959,-63
+A,2h,EMA 30/90,200,ruhig,"S1,5",52,0.875,-223
+A,2h,EMA 30/90,200,ruhig,S2,52,0.805,-379
+A,2h,EMA 30/90,200,ruhig,S3,52,0.662,-798
+A,2h,EMA 30/90,200,ruhig,"T1,5",52,1.068,86
+A,2h,EMA 30/90,200,ruhig,T3,52,0.686,-715
+A,2h,Bollinger-Ausbruch,200,ruhig,S1,214,1.245,1426
+A,2h,Bollinger-Ausbruch,200,ruhig,"S1,5",209,1.19,1282
+A,2h,Bollinger-Ausbruch,200,ruhig,S2,207,1.037,294
+A,2h,Bollinger-Ausbruch,200,ruhig,S3,206,1.05,409
+A,2h,Bollinger-Ausbruch,200,ruhig,"T1,5",219,1.261,1413
+A,2h,Bollinger-Ausbruch,200,ruhig,T3,206,1.072,574
+A,2h,MACD,200,ruhig,S1,213,0.937,-386
+A,2h,MACD,200,ruhig,"S1,5",209,0.911,-646
+A,2h,MACD,200,ruhig,S2,203,1.035,243
+A,2h,MACD,200,ruhig,S3,202,1.098,680
+A,2h,MACD,200,ruhig,"T1,5",211,1.107,567
+A,2h,MACD,200,ruhig,T3,202,0.91,-675
+A,2h,EMA 10/30,200,unruhig,S1,111,1.214,709
+A,2h,EMA 10/30,200,unruhig,"S1,5",109,1.276,1038
+A,2h,EMA 10/30,200,unruhig,S2,105,1.24,927
+A,2h,EMA 10/30,200,unruhig,S3,102,1.13,553
+A,2h,EMA 10/30,200,unruhig,"T1,5",110,1.185,606
+A,2h,EMA 10/30,200,unruhig,T3,103,1.191,767
+A,2h,EMA 20/50,200,unruhig,S1,68,1.02,46
+A,2h,EMA 20/50,200,unruhig,"S1,5",68,0.917,-215
+A,2h,EMA 20/50,200,unruhig,S2,68,0.875,-338
+A,2h,EMA 20/50,200,unruhig,S3,67,0.843,-441
+A,2h,EMA 20/50,200,unruhig,"T1,5",68,0.937,-123
+A,2h,EMA 20/50,200,unruhig,T3,67,1.041,96
+A,2h,EMA 30/90,200,unruhig,S1,63,1.08,156
+A,2h,EMA 30/90,200,unruhig,"S1,5",63,0.918,-192
+A,2h,EMA 30/90,200,unruhig,S2,62,1.235,457
+A,2h,EMA 30/90,200,unruhig,S3,61,1.121,260
+A,2h,EMA 30/90,200,unruhig,"T1,5",63,1.283,470
+A,2h,EMA 30/90,200,unruhig,T3,61,1.321,591
+A,2h,Bollinger-Ausbruch,200,unruhig,S1,214,1.306,1920
+A,2h,Bollinger-Ausbruch,200,unruhig,"S1,5",211,1.166,1217
+A,2h,Bollinger-Ausbruch,200,unruhig,S2,208,1.122,970
+A,2h,Bollinger-Ausbruch,200,unruhig,S3,208,1.113,911
+A,2h,Bollinger-Ausbruch,200,unruhig,"T1,5",216,1.021,145
+A,2h,Bollinger-Ausbruch,200,unruhig,T3,210,1.133,1045
+A,2h,MACD,200,unruhig,S1,192,1.223,1243
+A,2h,MACD,200,unruhig,"S1,5",189,1.31,1791
+A,2h,MACD,200,unruhig,S2,186,1.193,1222
+A,2h,MACD,200,unruhig,S3,183,1.178,1150
+A,2h,MACD,200,unruhig,"T1,5",189,1.357,1728
+A,2h,MACD,200,unruhig,T3,183,1.213,1331
+Muenze+Trend+ruhig,2h,Muenze 0,200,ruhig,S1,111,0.832,-588
+Muenze+Trend+ruhig,2h,Muenze 0,200,ruhig,"S1,5",111,0.711,-1277
+Muenze+Trend+ruhig,2h,Muenze 0,200,ruhig,S2,110,0.729,-1255
+Muenze+Trend+ruhig,2h,Muenze 0,200,ruhig,S3,109,0.771,-1066
+Muenze+Trend+ruhig,2h,Muenze 0,200,ruhig,"T1,5",113,0.614,-1350
+Muenze+Trend+ruhig,2h,Muenze 0,200,ruhig,T3,110,0.822,-766
+Muenze+Trend+ruhig,2h,Muenze 1,200,ruhig,S1,122,1.304,974
+Muenze+Trend+ruhig,2h,Muenze 1,200,ruhig,"S1,5",122,1.162,651
+Muenze+Trend+ruhig,2h,Muenze 1,200,ruhig,S2,120,0.994,-28
+Muenze+Trend+ruhig,2h,Muenze 1,200,ruhig,S3,120,0.819,-1033
+Muenze+Trend+ruhig,2h,Muenze 1,200,ruhig,"T1,5",123,1.177,527
+Muenze+Trend+ruhig,2h,Muenze 1,200,ruhig,T3,120,0.811,-1011
+Muenze+Trend+ruhig,2h,Muenze 2,200,ruhig,S1,123,0.539,-1767
+Muenze+Trend+ruhig,2h,Muenze 2,200,ruhig,"S1,5",120,0.474,-2353
+Muenze+Trend+ruhig,2h,Muenze 2,200,ruhig,S2,119,0.454,-2634
+Muenze+Trend+ruhig,2h,Muenze 2,200,ruhig,S3,119,0.417,-3107
+Muenze+Trend+ruhig,2h,Muenze 2,200,ruhig,"T1,5",122,0.685,-1086
+Muenze+Trend+ruhig,2h,Muenze 2,200,ruhig,T3,119,0.474,-2653
+Muenze+Trend+ruhig,2h,Muenze 3,200,ruhig,S1,116,0.809,-699
+Muenze+Trend+ruhig,2h,Muenze 3,200,ruhig,"S1,5",116,0.814,-753
+Muenze+Trend+ruhig,2h,Muenze 3,200,ruhig,S2,116,0.93,-288
+Muenze+Trend+ruhig,2h,Muenze 3,200,ruhig,S3,115,0.917,-365
+Muenze+Trend+ruhig,2h,Muenze 3,200,ruhig,"T1,5",119,0.894,-341
+Muenze+Trend+ruhig,2h,Muenze 3,200,ruhig,T3,116,0.964,-150
+Muenze+Trend+ruhig,2h,Muenze 4,200,ruhig,S1,119,1.095,324
+Muenze+Trend+ruhig,2h,Muenze 4,200,ruhig,"S1,5",117,1.089,331
+Muenze+Trend+ruhig,2h,Muenze 4,200,ruhig,S2,117,1.068,283
+Muenze+Trend+ruhig,2h,Muenze 4,200,ruhig,S3,117,0.96,-185
+Muenze+Trend+ruhig,2h,Muenze 4,200,ruhig,"T1,5",120,1.335,940
+Muenze+Trend+ruhig,2h,Muenze 4,200,ruhig,T3,117,1.152,594
+Muenze+Trend+ruhig,2h,Muenze 5,200,ruhig,S1,124,0.634,-1407
+Muenze+Trend+ruhig,2h,Muenze 5,200,ruhig,"S1,5",124,0.697,-1435
+Muenze+Trend+ruhig,2h,Muenze 5,200,ruhig,S2,124,0.664,-1790
+Muenze+Trend+ruhig,2h,Muenze 5,200,ruhig,S3,124,0.632,-2180
+Muenze+Trend+ruhig,2h,Muenze 5,200,ruhig,"T1,5",124,0.58,-1590
+Muenze+Trend+ruhig,2h,Muenze 5,200,ruhig,T3,124,0.696,-1646
+Muenze+Trend+ruhig,2h,Muenze 6,200,ruhig,S1,121,0.616,-1521
+Muenze+Trend+ruhig,2h,Muenze 6,200,ruhig,"S1,5",118,0.663,-1556
+Muenze+Trend+ruhig,2h,Muenze 6,200,ruhig,S2,117,0.688,-1489
+Muenze+Trend+ruhig,2h,Muenze 6,200,ruhig,S3,116,0.631,-1942
+Muenze+Trend+ruhig,2h,Muenze 6,200,ruhig,"T1,5",122,0.536,-1705
+Muenze+Trend+ruhig,2h,Muenze 6,200,ruhig,T3,116,0.729,-1278
+Muenze+Trend+ruhig,2h,Muenze 7,200,ruhig,S1,128,0.676,-1261
+Muenze+Trend+ruhig,2h,Muenze 7,200,ruhig,"S1,5",128,0.529,-2455
+Muenze+Trend+ruhig,2h,Muenze 7,200,ruhig,S2,126,0.617,-2106
+Muenze+Trend+ruhig,2h,Muenze 7,200,ruhig,S3,126,0.701,-1711
+Muenze+Trend+ruhig,2h,Muenze 7,200,ruhig,"T1,5",128,0.695,-1016
+Muenze+Trend+ruhig,2h,Muenze 7,200,ruhig,T3,126,0.687,-1667
+Muenze+Trend+ruhig,2h,Muenze 8,200,ruhig,S1,120,1.175,645
+Muenze+Trend+ruhig,2h,Muenze 8,200,ruhig,"S1,5",116,0.958,-199
+Muenze+Trend+ruhig,2h,Muenze 8,200,ruhig,S2,115,0.906,-506
+Muenze+Trend+ruhig,2h,Muenze 8,200,ruhig,S3,113,1.029,150
+Muenze+Trend+ruhig,2h,Muenze 8,200,ruhig,"T1,5",119,1.21,667
+Muenze+Trend+ruhig,2h,Muenze 8,200,ruhig,T3,113,1.105,491
+Muenze+Trend+ruhig,2h,Muenze 9,200,ruhig,S1,109,0.707,-1082
+Muenze+Trend+ruhig,2h,Muenze 9,200,ruhig,"S1,5",107,0.762,-1035
+Muenze+Trend+ruhig,2h,Muenze 9,200,ruhig,S2,107,0.717,-1398
+Muenze+Trend+ruhig,2h,Muenze 9,200,ruhig,S3,107,0.746,-1351
+Muenze+Trend+ruhig,2h,Muenze 9,200,ruhig,"T1,5",110,0.659,-1101
+Muenze+Trend+ruhig,2h,Muenze 9,200,ruhig,T3,107,0.737,-1282
+Muenze+Trend+ruhig,2h,Muenze 10,200,ruhig,S1,115,0.638,-1231
+Muenze+Trend+ruhig,2h,Muenze 10,200,ruhig,"S1,5",114,0.733,-1000
+Muenze+Trend+ruhig,2h,Muenze 10,200,ruhig,S2,114,0.687,-1258
+Muenze+Trend+ruhig,2h,Muenze 10,200,ruhig,S3,113,0.656,-1544
+Muenze+Trend+ruhig,2h,Muenze 10,200,ruhig,"T1,5",115,0.713,-742
+Muenze+Trend+ruhig,2h,Muenze 10,200,ruhig,T3,113,0.672,-1320
+Muenze+Trend+ruhig,2h,Muenze 11,200,ruhig,S1,141,0.652,-1659
+Muenze+Trend+ruhig,2h,Muenze 11,200,ruhig,"S1,5",138,0.653,-1887
+Muenze+Trend+ruhig,2h,Muenze 11,200,ruhig,S2,137,0.653,-1967
+Muenze+Trend+ruhig,2h,Muenze 11,200,ruhig,S3,135,0.636,-2121
+Muenze+Trend+ruhig,2h,Muenze 11,200,ruhig,"T1,5",143,0.756,-959
+Muenze+Trend+ruhig,2h,Muenze 11,200,ruhig,T3,136,0.635,-2161
+Muenze+Trend+ruhig,2h,Muenze 12,200,ruhig,S1,138,0.796,-878
+Muenze+Trend+ruhig,2h,Muenze 12,200,ruhig,"S1,5",134,0.73,-1475
+Muenze+Trend+ruhig,2h,Muenze 12,200,ruhig,S2,132,0.802,-1161
+Muenze+Trend+ruhig,2h,Muenze 12,200,ruhig,S3,132,0.894,-671
+Muenze+Trend+ruhig,2h,Muenze 12,200,ruhig,"T1,5",136,0.862,-523
+Muenze+Trend+ruhig,2h,Muenze 12,200,ruhig,T3,132,0.849,-889
+Muenze+Trend+ruhig,2h,Muenze 13,200,ruhig,S1,114,0.561,-1737
+Muenze+Trend+ruhig,2h,Muenze 13,200,ruhig,"S1,5",114,0.675,-1382
+Muenze+Trend+ruhig,2h,Muenze 13,200,ruhig,S2,113,0.787,-847
+Muenze+Trend+ruhig,2h,Muenze 13,200,ruhig,S3,113,0.721,-1248
+Muenze+Trend+ruhig,2h,Muenze 13,200,ruhig,"T1,5",116,0.545,-1645
+Muenze+Trend+ruhig,2h,Muenze 13,200,ruhig,T3,113,0.715,-1225
+Muenze+Trend+ruhig,2h,Muenze 14,200,ruhig,S1,123,0.661,-1452
+Muenze+Trend+ruhig,2h,Muenze 14,200,ruhig,"S1,5",120,0.836,-779
+Muenze+Trend+ruhig,2h,Muenze 14,200,ruhig,S2,119,0.738,-1451
+Muenze+Trend+ruhig,2h,Muenze 14,200,ruhig,S3,117,0.781,-1202
+Muenze+Trend+ruhig,2h,Muenze 14,200,ruhig,"T1,5",123,0.545,-1903
+Muenze+Trend+ruhig,2h,Muenze 14,200,ruhig,T3,118,0.79,-1105
+Muenze+Trend+ruhig,2h,Muenze 15,200,ruhig,S1,116,0.729,-1090
+Muenze+Trend+ruhig,2h,Muenze 15,200,ruhig,"S1,5",115,0.634,-1939
+Muenze+Trend+ruhig,2h,Muenze 15,200,ruhig,S2,115,0.662,-1962
+Muenze+Trend+ruhig,2h,Muenze 15,200,ruhig,S3,111,0.631,-2270
+Muenze+Trend+ruhig,2h,Muenze 15,200,ruhig,"T1,5",116,0.654,-1313
+Muenze+Trend+ruhig,2h,Muenze 15,200,ruhig,T3,111,0.619,-2111
+Muenze+Trend+ruhig,2h,Muenze 16,200,ruhig,S1,124,0.819,-744
+Muenze+Trend+ruhig,2h,Muenze 16,200,ruhig,"S1,5",124,0.769,-1123
+Muenze+Trend+ruhig,2h,Muenze 16,200,ruhig,S2,124,0.761,-1243
+Muenze+Trend+ruhig,2h,Muenze 16,200,ruhig,S3,123,0.692,-1820
+Muenze+Trend+ruhig,2h,Muenze 16,200,ruhig,"T1,5",125,0.866,-484
+Muenze+Trend+ruhig,2h,Muenze 16,200,ruhig,T3,123,0.721,-1607
+Muenze+Trend+ruhig,2h,Muenze 17,200,ruhig,S1,110,1.006,20
+Muenze+Trend+ruhig,2h,Muenze 17,200,ruhig,"S1,5",110,0.911,-370
+Muenze+Trend+ruhig,2h,Muenze 17,200,ruhig,S2,109,0.948,-229
+Muenze+Trend+ruhig,2h,Muenze 17,200,ruhig,S3,107,0.848,-736
+Muenze+Trend+ruhig,2h,Muenze 17,200,ruhig,"T1,5",110,0.853,-449
+Muenze+Trend+ruhig,2h,Muenze 17,200,ruhig,T3,107,0.902,-441
+Muenze+Trend+ruhig,2h,Muenze 18,200,ruhig,S1,120,1.111,395
+Muenze+Trend+ruhig,2h,Muenze 18,200,ruhig,"S1,5",120,1.147,592
+Muenze+Trend+ruhig,2h,Muenze 18,200,ruhig,S2,119,1.214,871
+Muenze+Trend+ruhig,2h,Muenze 18,200,ruhig,S3,118,1.106,472
+Muenze+Trend+ruhig,2h,Muenze 18,200,ruhig,"T1,5",121,1.152,501
+Muenze+Trend+ruhig,2h,Muenze 18,200,ruhig,T3,118,1.104,454
+Muenze+Trend+ruhig,2h,Muenze 19,200,ruhig,S1,125,0.727,-1165
+Muenze+Trend+ruhig,2h,Muenze 19,200,ruhig,"S1,5",123,0.745,-1187
+Muenze+Trend+ruhig,2h,Muenze 19,200,ruhig,S2,121,0.728,-1335
+Muenze+Trend+ruhig,2h,Muenze 19,200,ruhig,S3,119,0.722,-1424
+Muenze+Trend+ruhig,2h,Muenze 19,200,ruhig,"T1,5",126,0.771,-820
+Muenze+Trend+ruhig,2h,Muenze 19,200,ruhig,T3,121,0.704,-1500
+A,2h,EMA 10/30,400,ruhig,S1,97,1.191,531
+A,2h,EMA 10/30,400,ruhig,"S1,5",97,1.139,455
+A,2h,EMA 10/30,400,ruhig,S2,97,1.078,283
+A,2h,EMA 10/30,400,ruhig,S3,94,1.091,327
+A,2h,EMA 10/30,400,ruhig,"T1,5",98,1.171,428
+A,2h,EMA 10/30,400,ruhig,T3,95,0.966,-129
+A,2h,EMA 20/50,400,ruhig,S1,47,1.298,377
+A,2h,EMA 20/50,400,ruhig,"S1,5",47,1.104,169
+A,2h,EMA 20/50,400,ruhig,S2,47,0.89,-222
+A,2h,EMA 20/50,400,ruhig,S3,47,0.913,-187
+A,2h,EMA 20/50,400,ruhig,"T1,5",47,1.095,112
+A,2h,EMA 20/50,400,ruhig,T3,47,1.002,4
+A,2h,EMA 30/90,400,ruhig,S1,37,0.797,-223
+A,2h,EMA 30/90,400,ruhig,"S1,5",37,0.724,-370
+A,2h,EMA 30/90,400,ruhig,S2,37,0.704,-408
+A,2h,EMA 30/90,400,ruhig,S3,37,0.585,-687
+A,2h,EMA 30/90,400,ruhig,"T1,5",37,0.788,-207
+A,2h,EMA 30/90,400,ruhig,T3,37,0.58,-703
+A,2h,Bollinger-Ausbruch,400,ruhig,S1,199,1.108,602
+A,2h,Bollinger-Ausbruch,400,ruhig,"S1,5",195,1.08,514
+A,2h,Bollinger-Ausbruch,400,ruhig,S2,194,0.944,-415
+A,2h,Bollinger-Ausbruch,400,ruhig,S3,194,0.969,-241
+A,2h,Bollinger-Ausbruch,400,ruhig,"T1,5",201,1.174,873
+A,2h,Bollinger-Ausbruch,400,ruhig,T3,194,0.994,-43
+A,2h,MACD,400,ruhig,S1,219,0.948,-332
+A,2h,MACD,400,ruhig,"S1,5",215,0.973,-197
+A,2h,MACD,400,ruhig,S2,210,1.159,1098
+A,2h,MACD,400,ruhig,S3,207,1.175,1250
+A,2h,MACD,400,ruhig,"T1,5",216,1.133,717
+A,2h,MACD,400,ruhig,T3,207,1.07,491
+A,2h,EMA 10/30,400,unruhig,S1,99,1.08,233
+A,2h,EMA 10/30,400,unruhig,"S1,5",98,1.155,526
+A,2h,EMA 10/30,400,unruhig,S2,94,1.111,390
+A,2h,EMA 10/30,400,unruhig,S3,91,0.984,-66
+A,2h,EMA 10/30,400,unruhig,"T1,5",98,1.035,103
+A,2h,EMA 10/30,400,unruhig,T3,92,1.064,237
+A,2h,EMA 20/50,400,unruhig,S1,57,1.252,423
+A,2h,EMA 20/50,400,unruhig,"S1,5",57,1.074,149
+A,2h,EMA 20/50,400,unruhig,S2,57,1.039,81
+A,2h,EMA 20/50,400,unruhig,S3,56,0.976,-53
+A,2h,EMA 20/50,400,unruhig,"T1,5",57,1.102,154
+A,2h,EMA 20/50,400,unruhig,T3,56,1.21,389
+A,2h,EMA 30/90,400,unruhig,S1,46,0.861,-180
+A,2h,EMA 30/90,400,unruhig,"S1,5",46,0.723,-439
+A,2h,EMA 30/90,400,unruhig,S2,45,1.088,111
+A,2h,EMA 30/90,400,unruhig,S3,44,0.926,-109
+A,2h,EMA 30/90,400,unruhig,"T1,5",46,0.955,-58
+A,2h,EMA 30/90,400,unruhig,T3,44,1.12,151
+A,2h,Bollinger-Ausbruch,400,unruhig,S1,196,1.228,1310
+A,2h,Bollinger-Ausbruch,400,unruhig,"S1,5",193,1.096,648
+A,2h,Bollinger-Ausbruch,400,unruhig,S2,191,1.015,113
+A,2h,Bollinger-Ausbruch,400,unruhig,S3,191,1.006,43
+A,2h,Bollinger-Ausbruch,400,unruhig,"T1,5",197,0.965,-225
+A,2h,Bollinger-Ausbruch,400,unruhig,T3,192,1.029,212
+A,2h,MACD,400,unruhig,S1,204,1.038,239
+A,2h,MACD,400,unruhig,"S1,5",201,1.107,702
+A,2h,MACD,400,unruhig,S2,198,0.978,-159
+A,2h,MACD,400,unruhig,S3,194,0.997,-25
+A,2h,MACD,400,unruhig,"T1,5",201,1.11,609
+A,2h,MACD,400,unruhig,T3,195,1.0,1
+Muenze+Trend+ruhig,2h,Muenze 0,400,ruhig,S1,117,1.042,140
+Muenze+Trend+ruhig,2h,Muenze 0,400,ruhig,"S1,5",116,0.936,-257
+Muenze+Trend+ruhig,2h,Muenze 0,400,ruhig,S2,116,0.917,-352
+Muenze+Trend+ruhig,2h,Muenze 0,400,ruhig,S3,116,1.001,5
+Muenze+Trend+ruhig,2h,Muenze 0,400,ruhig,"T1,5",118,0.94,-192
+Muenze+Trend+ruhig,2h,Muenze 0,400,ruhig,T3,116,1.016,68
+Muenze+Trend+ruhig,2h,Muenze 1,400,ruhig,S1,130,0.618,-1794
+Muenze+Trend+ruhig,2h,Muenze 1,400,ruhig,"S1,5",128,0.797,-1047
+Muenze+Trend+ruhig,2h,Muenze 1,400,ruhig,S2,128,0.895,-564
+Muenze+Trend+ruhig,2h,Muenze 1,400,ruhig,S3,128,0.858,-827
+Muenze+Trend+ruhig,2h,Muenze 1,400,ruhig,"T1,5",131,0.779,-902
+Muenze+Trend+ruhig,2h,Muenze 1,400,ruhig,T3,128,0.858,-770
+Muenze+Trend+ruhig,2h,Muenze 2,400,ruhig,S1,126,0.892,-375
+Muenze+Trend+ruhig,2h,Muenze 2,400,ruhig,"S1,5",125,0.835,-679
+Muenze+Trend+ruhig,2h,Muenze 2,400,ruhig,S2,124,0.872,-552
+Muenze+Trend+ruhig,2h,Muenze 2,400,ruhig,S3,123,0.73,-1392
+Muenze+Trend+ruhig,2h,Muenze 2,400,ruhig,"T1,5",128,0.62,-1367
+Muenze+Trend+ruhig,2h,Muenze 2,400,ruhig,T3,123,0.726,-1370
+Muenze+Trend+ruhig,2h,Muenze 3,400,ruhig,S1,117,0.908,-354
+Muenze+Trend+ruhig,2h,Muenze 3,400,ruhig,"S1,5",117,0.775,-1091
+Muenze+Trend+ruhig,2h,Muenze 3,400,ruhig,S2,117,0.739,-1389
+Muenze+Trend+ruhig,2h,Muenze 3,400,ruhig,S3,116,0.676,-1887
+Muenze+Trend+ruhig,2h,Muenze 3,400,ruhig,"T1,5",120,0.883,-402
+Muenze+Trend+ruhig,2h,Muenze 3,400,ruhig,T3,117,0.686,-1734
+Muenze+Trend+ruhig,2h,Muenze 4,400,ruhig,S1,153,0.819,-814
+Muenze+Trend+ruhig,2h,Muenze 4,400,ruhig,"S1,5",151,0.713,-1598
+Muenze+Trend+ruhig,2h,Muenze 4,400,ruhig,S2,149,0.747,-1446
+Muenze+Trend+ruhig,2h,Muenze 4,400,ruhig,S3,149,0.777,-1356
+Muenze+Trend+ruhig,2h,Muenze 4,400,ruhig,"T1,5",153,0.758,-945
+Muenze+Trend+ruhig,2h,Muenze 4,400,ruhig,T3,149,0.665,-1973
+Muenze+Trend+ruhig,2h,Muenze 5,400,ruhig,S1,124,0.822,-692
+Muenze+Trend+ruhig,2h,Muenze 5,400,ruhig,"S1,5",123,0.91,-393
+Muenze+Trend+ruhig,2h,Muenze 5,400,ruhig,S2,121,0.916,-396
+Muenze+Trend+ruhig,2h,Muenze 5,400,ruhig,S3,120,0.844,-806
+Muenze+Trend+ruhig,2h,Muenze 5,400,ruhig,"T1,5",125,0.931,-214
+Muenze+Trend+ruhig,2h,Muenze 5,400,ruhig,T3,122,0.783,-1091
+Muenze+Trend+ruhig,2h,Muenze 6,400,ruhig,S1,114,0.551,-1722
+Muenze+Trend+ruhig,2h,Muenze 6,400,ruhig,"S1,5",114,0.567,-1937
+Muenze+Trend+ruhig,2h,Muenze 6,400,ruhig,S2,112,0.636,-1742
+Muenze+Trend+ruhig,2h,Muenze 6,400,ruhig,S3,112,0.585,-2274
+Muenze+Trend+ruhig,2h,Muenze 6,400,ruhig,"T1,5",114,0.631,-1167
+Muenze+Trend+ruhig,2h,Muenze 6,400,ruhig,T3,113,0.586,-2110
+Muenze+Trend+ruhig,2h,Muenze 7,400,ruhig,S1,99,1.005,14
+Muenze+Trend+ruhig,2h,Muenze 7,400,ruhig,"S1,5",99,0.766,-963
+Muenze+Trend+ruhig,2h,Muenze 7,400,ruhig,S2,97,0.757,-1086
+Muenze+Trend+ruhig,2h,Muenze 7,400,ruhig,S3,97,0.714,-1363
+Muenze+Trend+ruhig,2h,Muenze 7,400,ruhig,"T1,5",99,0.807,-613
+Muenze+Trend+ruhig,2h,Muenze 7,400,ruhig,T3,97,0.698,-1419
+Muenze+Trend+ruhig,2h,Muenze 8,400,ruhig,S1,127,0.789,-865
+Muenze+Trend+ruhig,2h,Muenze 8,400,ruhig,"S1,5",126,0.931,-314
+Muenze+Trend+ruhig,2h,Muenze 8,400,ruhig,S2,126,0.876,-625
+Muenze+Trend+ruhig,2h,Muenze 8,400,ruhig,S3,126,1.097,477
+Muenze+Trend+ruhig,2h,Muenze 8,400,ruhig,"T1,5",128,0.874,-456
+Muenze+Trend+ruhig,2h,Muenze 8,400,ruhig,T3,127,1.051,236
+Muenze+Trend+ruhig,2h,Muenze 9,400,ruhig,S1,120,0.994,-26
+Muenze+Trend+ruhig,2h,Muenze 9,400,ruhig,"S1,5",117,1.037,167
+Muenze+Trend+ruhig,2h,Muenze 9,400,ruhig,S2,116,1.012,57
+Muenze+Trend+ruhig,2h,Muenze 9,400,ruhig,S3,116,1.06,296
+Muenze+Trend+ruhig,2h,Muenze 9,400,ruhig,"T1,5",120,0.659,-1401
+Muenze+Trend+ruhig,2h,Muenze 9,400,ruhig,T3,116,0.889,-580
+Muenze+Trend+ruhig,2h,Muenze 10,400,ruhig,S1,112,0.571,-1536
+Muenze+Trend+ruhig,2h,Muenze 10,400,ruhig,"S1,5",110,0.645,-1423
+Muenze+Trend+ruhig,2h,Muenze 10,400,ruhig,S2,110,0.636,-1590
+Muenze+Trend+ruhig,2h,Muenze 10,400,ruhig,S3,110,0.681,-1541
+Muenze+Trend+ruhig,2h,Muenze 10,400,ruhig,"T1,5",114,0.555,-1491
+Muenze+Trend+ruhig,2h,Muenze 10,400,ruhig,T3,110,0.597,-1952
+Muenze+Trend+ruhig,2h,Muenze 11,400,ruhig,S1,110,0.964,-121
+Muenze+Trend+ruhig,2h,Muenze 11,400,ruhig,"S1,5",109,0.861,-592
+Muenze+Trend+ruhig,2h,Muenze 11,400,ruhig,S2,107,0.762,-1147
+Muenze+Trend+ruhig,2h,Muenze 11,400,ruhig,S3,107,0.679,-1738
+Muenze+Trend+ruhig,2h,Muenze 11,400,ruhig,"T1,5",111,0.695,-1045
+Muenze+Trend+ruhig,2h,Muenze 11,400,ruhig,T3,106,0.765,-1140
+Muenze+Trend+ruhig,2h,Muenze 12,400,ruhig,S1,112,1.138,515
+Muenze+Trend+ruhig,2h,Muenze 12,400,ruhig,"S1,5",110,1.132,569
+Muenze+Trend+ruhig,2h,Muenze 12,400,ruhig,S2,109,1.256,1087
+Muenze+Trend+ruhig,2h,Muenze 12,400,ruhig,S3,109,1.24,1115
+Muenze+Trend+ruhig,2h,Muenze 12,400,ruhig,"T1,5",112,0.958,-143
+Muenze+Trend+ruhig,2h,Muenze 12,400,ruhig,T3,109,1.173,761
+Muenze+Trend+ruhig,2h,Muenze 13,400,ruhig,S1,132,0.568,-2017
+Muenze+Trend+ruhig,2h,Muenze 13,400,ruhig,"S1,5",129,0.533,-2687
+Muenze+Trend+ruhig,2h,Muenze 13,400,ruhig,S2,129,0.684,-1769
+Muenze+Trend+ruhig,2h,Muenze 13,400,ruhig,S3,128,0.656,-2086
+Muenze+Trend+ruhig,2h,Muenze 13,400,ruhig,"T1,5",132,0.402,-2618
+Muenze+Trend+ruhig,2h,Muenze 13,400,ruhig,T3,128,0.674,-1788
+Muenze+Trend+ruhig,2h,Muenze 14,400,ruhig,S1,106,1.013,42
+Muenze+Trend+ruhig,2h,Muenze 14,400,ruhig,"S1,5",106,1.028,108
+Muenze+Trend+ruhig,2h,Muenze 14,400,ruhig,S2,105,1.126,470
+Muenze+Trend+ruhig,2h,Muenze 14,400,ruhig,S3,105,1.161,657
+Muenze+Trend+ruhig,2h,Muenze 14,400,ruhig,"T1,5",106,1.167,484
+Muenze+Trend+ruhig,2h,Muenze 14,400,ruhig,T3,105,1.124,462
+Muenze+Trend+ruhig,2h,Muenze 15,400,ruhig,S1,121,0.848,-589
+Muenze+Trend+ruhig,2h,Muenze 15,400,ruhig,"S1,5",118,0.854,-645
+Muenze+Trend+ruhig,2h,Muenze 15,400,ruhig,S2,115,0.852,-675
+Muenze+Trend+ruhig,2h,Muenze 15,400,ruhig,S3,113,0.798,-995
+Muenze+Trend+ruhig,2h,Muenze 15,400,ruhig,"T1,5",120,0.819,-682
+Muenze+Trend+ruhig,2h,Muenze 15,400,ruhig,T3,113,0.848,-696
+Muenze+Trend+ruhig,2h,Muenze 16,400,ruhig,S1,115,0.779,-723
+Muenze+Trend+ruhig,2h,Muenze 16,400,ruhig,"S1,5",112,0.68,-1296
+Muenze+Trend+ruhig,2h,Muenze 16,400,ruhig,S2,110,0.805,-748
+Muenze+Trend+ruhig,2h,Muenze 16,400,ruhig,S3,110,0.941,-220
+Muenze+Trend+ruhig,2h,Muenze 16,400,ruhig,"T1,5",114,0.534,-1453
+Muenze+Trend+ruhig,2h,Muenze 16,400,ruhig,T3,110,0.875,-461
+Muenze+Trend+ruhig,2h,Muenze 17,400,ruhig,S1,130,1.102,407
+Muenze+Trend+ruhig,2h,Muenze 17,400,ruhig,"S1,5",129,1.168,719
+Muenze+Trend+ruhig,2h,Muenze 17,400,ruhig,S2,129,1.09,425
+Muenze+Trend+ruhig,2h,Muenze 17,400,ruhig,S3,129,1.053,261
+Muenze+Trend+ruhig,2h,Muenze 17,400,ruhig,"T1,5",130,1.02,74
+Muenze+Trend+ruhig,2h,Muenze 17,400,ruhig,T3,129,1.13,562
+Muenze+Trend+ruhig,2h,Muenze 18,400,ruhig,S1,132,1.023,89
+Muenze+Trend+ruhig,2h,Muenze 18,400,ruhig,"S1,5",131,0.994,-29
+Muenze+Trend+ruhig,2h,Muenze 18,400,ruhig,S2,131,1.17,747
+Muenze+Trend+ruhig,2h,Muenze 18,400,ruhig,S3,131,1.022,110
+Muenze+Trend+ruhig,2h,Muenze 18,400,ruhig,"T1,5",133,0.847,-521
+Muenze+Trend+ruhig,2h,Muenze 18,400,ruhig,T3,131,1.145,649
+Muenze+Trend+ruhig,2h,Muenze 19,400,ruhig,S1,138,0.707,-1222
+Muenze+Trend+ruhig,2h,Muenze 19,400,ruhig,"S1,5",136,0.685,-1629
+Muenze+Trend+ruhig,2h,Muenze 19,400,ruhig,S2,136,0.719,-1551
+Muenze+Trend+ruhig,2h,Muenze 19,400,ruhig,S3,133,0.71,-1665
+Muenze+Trend+ruhig,2h,Muenze 19,400,ruhig,"T1,5",138,0.698,-1171
+Muenze+Trend+ruhig,2h,Muenze 19,400,ruhig,T3,135,0.774,-1167
+A,4h,EMA 10/30,100,ruhig,S1,60,0.722,-571
+A,4h,EMA 10/30,100,ruhig,"S1,5",60,0.716,-681
+A,4h,EMA 10/30,100,ruhig,S2,60,0.717,-720
+A,4h,EMA 10/30,100,ruhig,S3,58,0.692,-801
+A,4h,EMA 10/30,100,ruhig,"T1,5",60,0.764,-465
+A,4h,EMA 10/30,100,ruhig,T3,59,0.688,-826
+A,4h,EMA 20/50,100,ruhig,S1,62,0.597,-878
+A,4h,EMA 20/50,100,ruhig,"S1,5",62,0.721,-548
+A,4h,EMA 20/50,100,ruhig,S2,61,0.651,-756
+A,4h,EMA 20/50,100,ruhig,S3,59,0.669,-700
+A,4h,EMA 20/50,100,ruhig,"T1,5",62,0.712,-562
+A,4h,EMA 20/50,100,ruhig,T3,60,0.642,-789
+A,4h,EMA 30/90,100,ruhig,S1,39,1.365,404
+A,4h,EMA 30/90,100,ruhig,"S1,5",39,1.542,573
+A,4h,EMA 30/90,100,ruhig,S2,39,1.892,864
+A,4h,EMA 30/90,100,ruhig,S3,39,1.649,721
+A,4h,EMA 30/90,100,ruhig,"T1,5",39,1.559,540
+A,4h,EMA 30/90,100,ruhig,T3,39,1.642,716
+A,4h,Bollinger-Ausbruch,100,ruhig,S1,159,0.744,-1147
+A,4h,Bollinger-Ausbruch,100,ruhig,"S1,5",158,0.775,-1069
+A,4h,Bollinger-Ausbruch,100,ruhig,S2,158,0.784,-1026
+A,4h,Bollinger-Ausbruch,100,ruhig,S3,158,0.784,-1052
+A,4h,Bollinger-Ausbruch,100,ruhig,"T1,5",158,0.747,-1132
+A,4h,Bollinger-Ausbruch,100,ruhig,T3,158,0.79,-1014
+A,4h,MACD,100,ruhig,S1,127,1.292,1157
+A,4h,MACD,100,ruhig,"S1,5",123,1.27,1168
+A,4h,MACD,100,ruhig,S2,122,1.233,1039
+A,4h,MACD,100,ruhig,S3,119,1.133,639
+A,4h,MACD,100,ruhig,"T1,5",123,1.324,1221
+A,4h,MACD,100,ruhig,T3,118,1.187,858
+A,4h,EMA 10/30,100,unruhig,S1,61,0.823,-412
+A,4h,EMA 10/30,100,unruhig,"S1,5",61,0.798,-538
+A,4h,EMA 10/30,100,unruhig,S2,61,0.777,-611
+A,4h,EMA 10/30,100,unruhig,S3,61,0.831,-434
+A,4h,EMA 10/30,100,unruhig,"T1,5",62,0.947,-117
+A,4h,EMA 10/30,100,unruhig,T3,61,0.726,-803
+A,4h,EMA 20/50,100,unruhig,S1,42,1.203,308
+A,4h,EMA 20/50,100,unruhig,"S1,5",42,1.245,413
+A,4h,EMA 20/50,100,unruhig,S2,41,1.139,255
+A,4h,EMA 20/50,100,unruhig,S3,41,1.13,240
+A,4h,EMA 20/50,100,unruhig,"T1,5",43,1.087,146
+A,4h,EMA 20/50,100,unruhig,T3,41,1.093,174
+A,4h,EMA 30/90,100,unruhig,S1,29,0.386,-685
+A,4h,EMA 30/90,100,unruhig,"S1,5",29,0.39,-690
+A,4h,EMA 30/90,100,unruhig,S2,29,0.368,-755
+A,4h,EMA 30/90,100,unruhig,S3,27,0.425,-595
+A,4h,EMA 30/90,100,unruhig,"T1,5",29,0.347,-695
+A,4h,EMA 30/90,100,unruhig,T3,26,0.372,-566
+A,4h,Bollinger-Ausbruch,100,unruhig,S1,133,1.352,1267
+A,4h,Bollinger-Ausbruch,100,unruhig,"S1,5",131,1.344,1343
+A,4h,Bollinger-Ausbruch,100,unruhig,S2,131,1.199,871
+A,4h,Bollinger-Ausbruch,100,unruhig,S3,131,1.262,1089
+A,4h,Bollinger-Ausbruch,100,unruhig,"T1,5",133,1.35,1205
+A,4h,Bollinger-Ausbruch,100,unruhig,T3,131,1.233,990
+A,4h,MACD,100,unruhig,S1,92,1.268,891
+A,4h,MACD,100,unruhig,"S1,5",92,1.148,598
+A,4h,MACD,100,unruhig,S2,92,1.315,1145
+A,4h,MACD,100,unruhig,S3,91,1.23,893
+A,4h,MACD,100,unruhig,"T1,5",93,1.262,839
+A,4h,MACD,100,unruhig,T3,92,1.155,640
+Muenze+Trend+ruhig,4h,Muenze 0,100,ruhig,S1,73,0.836,-412
+Muenze+Trend+ruhig,4h,Muenze 0,100,ruhig,"S1,5",73,0.939,-166
+Muenze+Trend+ruhig,4h,Muenze 0,100,ruhig,S2,73,0.946,-151
+Muenze+Trend+ruhig,4h,Muenze 0,100,ruhig,S3,73,1.157,412
+Muenze+Trend+ruhig,4h,Muenze 0,100,ruhig,"T1,5",73,0.787,-561
+Muenze+Trend+ruhig,4h,Muenze 0,100,ruhig,T3,73,1.149,395
+Muenze+Trend+ruhig,4h,Muenze 1,100,ruhig,S1,71,0.73,-697
+Muenze+Trend+ruhig,4h,Muenze 1,100,ruhig,"S1,5",71,0.72,-793
+Muenze+Trend+ruhig,4h,Muenze 1,100,ruhig,S2,71,0.747,-737
+Muenze+Trend+ruhig,4h,Muenze 1,100,ruhig,S3,71,0.728,-812
+Muenze+Trend+ruhig,4h,Muenze 1,100,ruhig,"T1,5",71,0.835,-384
+Muenze+Trend+ruhig,4h,Muenze 1,100,ruhig,T3,71,0.683,-1008
+Muenze+Trend+ruhig,4h,Muenze 2,100,ruhig,S1,74,0.947,-141
+Muenze+Trend+ruhig,4h,Muenze 2,100,ruhig,"S1,5",74,0.945,-156
+Muenze+Trend+ruhig,4h,Muenze 2,100,ruhig,S2,73,0.975,-71
+Muenze+Trend+ruhig,4h,Muenze 2,100,ruhig,S3,73,0.881,-370
+Muenze+Trend+ruhig,4h,Muenze 2,100,ruhig,"T1,5",75,1.129,323
+Muenze+Trend+ruhig,4h,Muenze 2,100,ruhig,T3,73,0.911,-270
+Muenze+Trend+ruhig,4h,Muenze 3,100,ruhig,S1,70,0.72,-666
+Muenze+Trend+ruhig,4h,Muenze 3,100,ruhig,"S1,5",70,0.7,-783
+Muenze+Trend+ruhig,4h,Muenze 3,100,ruhig,S2,70,0.701,-789
+Muenze+Trend+ruhig,4h,Muenze 3,100,ruhig,S3,70,0.599,-1235
+Muenze+Trend+ruhig,4h,Muenze 3,100,ruhig,"T1,5",70,0.603,-980
+Muenze+Trend+ruhig,4h,Muenze 3,100,ruhig,T3,70,0.599,-1222
+Muenze+Trend+ruhig,4h,Muenze 4,100,ruhig,S1,65,0.844,-347
+Muenze+Trend+ruhig,4h,Muenze 4,100,ruhig,"S1,5",65,0.735,-711
+Muenze+Trend+ruhig,4h,Muenze 4,100,ruhig,S2,65,0.61,-1258
+Muenze+Trend+ruhig,4h,Muenze 4,100,ruhig,S3,65,0.598,-1359
+Muenze+Trend+ruhig,4h,Muenze 4,100,ruhig,"T1,5",66,0.751,-554
+Muenze+Trend+ruhig,4h,Muenze 4,100,ruhig,T3,65,0.652,-1079
+Muenze+Trend+ruhig,4h,Muenze 5,100,ruhig,S1,66,1.294,714
+Muenze+Trend+ruhig,4h,Muenze 5,100,ruhig,"S1,5",66,1.253,682
+Muenze+Trend+ruhig,4h,Muenze 5,100,ruhig,S2,66,1.253,683
+Muenze+Trend+ruhig,4h,Muenze 5,100,ruhig,S3,66,1.095,292
+Muenze+Trend+ruhig,4h,Muenze 5,100,ruhig,"T1,5",67,1.274,597
+Muenze+Trend+ruhig,4h,Muenze 5,100,ruhig,T3,66,1.16,466
+Muenze+Trend+ruhig,4h,Muenze 6,100,ruhig,S1,76,1.354,800
+Muenze+Trend+ruhig,4h,Muenze 6,100,ruhig,"S1,5",75,1.197,500
+Muenze+Trend+ruhig,4h,Muenze 6,100,ruhig,S2,74,1.148,396
+Muenze+Trend+ruhig,4h,Muenze 6,100,ruhig,S3,74,1.077,219
+Muenze+Trend+ruhig,4h,Muenze 6,100,ruhig,"T1,5",76,1.747,1343
+Muenze+Trend+ruhig,4h,Muenze 6,100,ruhig,T3,74,1.143,391
+Muenze+Trend+ruhig,4h,Muenze 7,100,ruhig,S1,66,0.734,-617
+Muenze+Trend+ruhig,4h,Muenze 7,100,ruhig,"S1,5",65,0.869,-338
+Muenze+Trend+ruhig,4h,Muenze 7,100,ruhig,S2,63,0.966,-84
+Muenze+Trend+ruhig,4h,Muenze 7,100,ruhig,S3,63,0.87,-361
+Muenze+Trend+ruhig,4h,Muenze 7,100,ruhig,"T1,5",65,0.935,-134
+Muenze+Trend+ruhig,4h,Muenze 7,100,ruhig,T3,63,0.931,-179
+Muenze+Trend+ruhig,4h,Muenze 8,100,ruhig,S1,68,1.207,389
+Muenze+Trend+ruhig,4h,Muenze 8,100,ruhig,"S1,5",68,0.922,-192
+Muenze+Trend+ruhig,4h,Muenze 8,100,ruhig,S2,67,0.807,-546
+Muenze+Trend+ruhig,4h,Muenze 8,100,ruhig,S3,67,0.815,-519
+Muenze+Trend+ruhig,4h,Muenze 8,100,ruhig,"T1,5",69,1.088,183
+Muenze+Trend+ruhig,4h,Muenze 8,100,ruhig,T3,67,0.907,-234
+Muenze+Trend+ruhig,4h,Muenze 9,100,ruhig,S1,66,0.815,-416
+Muenze+Trend+ruhig,4h,Muenze 9,100,ruhig,"S1,5",65,0.988,-26
+Muenze+Trend+ruhig,4h,Muenze 9,100,ruhig,S2,65,0.872,-322
+Muenze+Trend+ruhig,4h,Muenze 9,100,ruhig,S3,64,0.967,-74
+Muenze+Trend+ruhig,4h,Muenze 9,100,ruhig,"T1,5",66,0.857,-309
+Muenze+Trend+ruhig,4h,Muenze 9,100,ruhig,T3,64,1.047,97
+Muenze+Trend+ruhig,4h,Muenze 10,100,ruhig,S1,65,0.519,-1189
+Muenze+Trend+ruhig,4h,Muenze 10,100,ruhig,"S1,5",65,0.631,-1030
+Muenze+Trend+ruhig,4h,Muenze 10,100,ruhig,S2,65,0.554,-1431
+Muenze+Trend+ruhig,4h,Muenze 10,100,ruhig,S3,65,0.502,-1764
+Muenze+Trend+ruhig,4h,Muenze 10,100,ruhig,"T1,5",65,0.569,-1166
+Muenze+Trend+ruhig,4h,Muenze 10,100,ruhig,T3,65,0.508,-1717
+Muenze+Trend+ruhig,4h,Muenze 11,100,ruhig,S1,69,0.822,-460
+Muenze+Trend+ruhig,4h,Muenze 11,100,ruhig,"S1,5",69,0.886,-315
+Muenze+Trend+ruhig,4h,Muenze 11,100,ruhig,S2,69,0.864,-387
+Muenze+Trend+ruhig,4h,Muenze 11,100,ruhig,S3,69,0.974,-77
+Muenze+Trend+ruhig,4h,Muenze 11,100,ruhig,"T1,5",69,0.719,-751
+Muenze+Trend+ruhig,4h,Muenze 11,100,ruhig,T3,69,0.944,-170
+Muenze+Trend+ruhig,4h,Muenze 12,100,ruhig,S1,72,0.922,-153
+Muenze+Trend+ruhig,4h,Muenze 12,100,ruhig,"S1,5",71,0.874,-268
+Muenze+Trend+ruhig,4h,Muenze 12,100,ruhig,S2,71,0.972,-55
+Muenze+Trend+ruhig,4h,Muenze 12,100,ruhig,S3,71,0.978,-44
+Muenze+Trend+ruhig,4h,Muenze 12,100,ruhig,"T1,5",72,1.121,185
+Muenze+Trend+ruhig,4h,Muenze 12,100,ruhig,T3,71,0.846,-350
+Muenze+Trend+ruhig,4h,Muenze 13,100,ruhig,S1,74,0.45,-1595
+Muenze+Trend+ruhig,4h,Muenze 13,100,ruhig,"S1,5",73,0.359,-2301
+Muenze+Trend+ruhig,4h,Muenze 13,100,ruhig,S2,73,0.58,-1440
+Muenze+Trend+ruhig,4h,Muenze 13,100,ruhig,S3,73,0.501,-1983
+Muenze+Trend+ruhig,4h,Muenze 13,100,ruhig,"T1,5",74,0.347,-2027
+Muenze+Trend+ruhig,4h,Muenze 13,100,ruhig,T3,73,0.507,-1939
+Muenze+Trend+ruhig,4h,Muenze 14,100,ruhig,S1,61,0.496,-1015
+Muenze+Trend+ruhig,4h,Muenze 14,100,ruhig,"S1,5",61,0.778,-425
+Muenze+Trend+ruhig,4h,Muenze 14,100,ruhig,S2,61,0.87,-233
+Muenze+Trend+ruhig,4h,Muenze 14,100,ruhig,S3,61,0.803,-382
+Muenze+Trend+ruhig,4h,Muenze 14,100,ruhig,"T1,5",61,0.514,-1017
+Muenze+Trend+ruhig,4h,Muenze 14,100,ruhig,T3,61,0.785,-427
+Muenze+Trend+ruhig,4h,Muenze 15,100,ruhig,S1,69,0.671,-901
+Muenze+Trend+ruhig,4h,Muenze 15,100,ruhig,"S1,5",67,0.775,-625
+Muenze+Trend+ruhig,4h,Muenze 15,100,ruhig,S2,67,0.758,-740
+Muenze+Trend+ruhig,4h,Muenze 15,100,ruhig,S3,67,0.735,-836
+Muenze+Trend+ruhig,4h,Muenze 15,100,ruhig,"T1,5",67,0.874,-320
+Muenze+Trend+ruhig,4h,Muenze 15,100,ruhig,T3,67,0.758,-754
+Muenze+Trend+ruhig,4h,Muenze 16,100,ruhig,S1,76,0.578,-1161
+Muenze+Trend+ruhig,4h,Muenze 16,100,ruhig,"S1,5",74,0.726,-797
+Muenze+Trend+ruhig,4h,Muenze 16,100,ruhig,S2,73,0.763,-724
+Muenze+Trend+ruhig,4h,Muenze 16,100,ruhig,S3,73,0.72,-905
+Muenze+Trend+ruhig,4h,Muenze 16,100,ruhig,"T1,5",74,1.024,49
+Muenze+Trend+ruhig,4h,Muenze 16,100,ruhig,T3,73,0.767,-708
+Muenze+Trend+ruhig,4h,Muenze 17,100,ruhig,S1,89,1.159,439
+Muenze+Trend+ruhig,4h,Muenze 17,100,ruhig,"S1,5",88,1.051,165
+Muenze+Trend+ruhig,4h,Muenze 17,100,ruhig,S2,88,1.111,360
+Muenze+Trend+ruhig,4h,Muenze 17,100,ruhig,S3,88,1.138,438
+Muenze+Trend+ruhig,4h,Muenze 17,100,ruhig,"T1,5",89,1.206,580
+Muenze+Trend+ruhig,4h,Muenze 17,100,ruhig,T3,88,1.079,264
+Muenze+Trend+ruhig,4h,Muenze 18,100,ruhig,S1,73,0.682,-749
+Muenze+Trend+ruhig,4h,Muenze 18,100,ruhig,"S1,5",72,0.804,-540
+Muenze+Trend+ruhig,4h,Muenze 18,100,ruhig,S2,72,0.902,-259
+Muenze+Trend+ruhig,4h,Muenze 18,100,ruhig,S3,72,1.177,416
+Muenze+Trend+ruhig,4h,Muenze 18,100,ruhig,"T1,5",73,0.925,-159
+Muenze+Trend+ruhig,4h,Muenze 18,100,ruhig,T3,72,1.19,443
+Muenze+Trend+ruhig,4h,Muenze 19,100,ruhig,S1,80,0.805,-576
+Muenze+Trend+ruhig,4h,Muenze 19,100,ruhig,"S1,5",79,0.684,-1126
+Muenze+Trend+ruhig,4h,Muenze 19,100,ruhig,S2,78,0.692,-1087
+Muenze+Trend+ruhig,4h,Muenze 19,100,ruhig,S3,78,0.635,-1401
+Muenze+Trend+ruhig,4h,Muenze 19,100,ruhig,"T1,5",79,0.858,-383
+Muenze+Trend+ruhig,4h,Muenze 19,100,ruhig,T3,78,0.627,-1451
+A,4h,EMA 10/30,200,ruhig,S1,57,0.867,-253
+A,4h,EMA 10/30,200,ruhig,"S1,5",57,0.846,-347
+A,4h,EMA 10/30,200,ruhig,S2,57,0.849,-356
+A,4h,EMA 10/30,200,ruhig,S3,55,0.818,-442
+A,4h,EMA 10/30,200,ruhig,"T1,5",57,0.936,-115
+A,4h,EMA 10/30,200,ruhig,T3,56,0.802,-496
+A,4h,EMA 20/50,200,ruhig,S1,48,0.528,-789
+A,4h,EMA 20/50,200,ruhig,"S1,5",48,0.592,-620
+A,4h,EMA 20/50,200,ruhig,S2,47,0.516,-843
+A,4h,EMA 20/50,200,ruhig,S3,45,0.518,-839
+A,4h,EMA 20/50,200,ruhig,"T1,5",48,0.646,-547
+A,4h,EMA 20/50,200,ruhig,T3,46,0.495,-920
+A,4h,EMA 30/90,200,ruhig,S1,33,1.515,461
+A,4h,EMA 30/90,200,ruhig,"S1,5",33,1.689,602
+A,4h,EMA 30/90,200,ruhig,S2,33,2.138,893
+A,4h,EMA 30/90,200,ruhig,S3,33,1.808,750
+A,4h,EMA 30/90,200,ruhig,"T1,5",33,1.838,634
+A,4h,EMA 30/90,200,ruhig,T3,33,1.799,745
+A,4h,Bollinger-Ausbruch,200,ruhig,S1,150,0.72,-1212
+A,4h,Bollinger-Ausbruch,200,ruhig,"S1,5",149,0.759,-1103
+A,4h,Bollinger-Ausbruch,200,ruhig,S2,149,0.788,-946
+A,4h,Bollinger-Ausbruch,200,ruhig,S3,149,0.796,-921
+A,4h,Bollinger-Ausbruch,200,ruhig,"T1,5",149,0.721,-1208
+A,4h,Bollinger-Ausbruch,200,ruhig,T3,149,0.801,-891
+A,4h,MACD,200,ruhig,S1,127,1.391,1506
+A,4h,MACD,200,ruhig,"S1,5",125,1.492,1950
+A,4h,MACD,200,ruhig,S2,125,1.484,1944
+A,4h,MACD,200,ruhig,S3,122,1.342,1510
+A,4h,MACD,200,ruhig,"T1,5",125,1.428,1575
+A,4h,MACD,200,ruhig,T3,121,1.4,1692
+A,4h,EMA 10/30,200,unruhig,S1,50,0.945,-103
+A,4h,EMA 10/30,200,unruhig,"S1,5",49,0.788,-459
+A,4h,EMA 10/30,200,unruhig,S2,49,0.777,-490
+A,4h,EMA 10/30,200,unruhig,S3,49,0.799,-428
+A,4h,EMA 10/30,200,unruhig,"T1,5",50,0.83,-322
+A,4h,EMA 10/30,200,unruhig,T3,49,0.668,-850
+A,4h,EMA 20/50,200,unruhig,S1,27,1.692,446
+A,4h,EMA 20/50,200,unruhig,"S1,5",27,1.776,569
+A,4h,EMA 20/50,200,unruhig,S2,26,1.806,574
+A,4h,EMA 20/50,200,unruhig,S3,26,1.806,574
+A,4h,EMA 20/50,200,unruhig,"T1,5",28,1.683,477
+A,4h,EMA 20/50,200,unruhig,T3,26,1.688,508
+A,4h,EMA 30/90,200,unruhig,S1,27,0.386,-608
+A,4h,EMA 30/90,200,unruhig,"S1,5",27,0.408,-571
+A,4h,EMA 30/90,200,unruhig,S2,26,0.403,-582
+A,4h,EMA 30/90,200,unruhig,S3,25,0.438,-504
+A,4h,EMA 30/90,200,unruhig,"T1,5",27,0.355,-585
+A,4h,EMA 30/90,200,unruhig,T3,25,0.322,-605
+A,4h,Bollinger-Ausbruch,200,unruhig,S1,116,1.255,812
+A,4h,Bollinger-Ausbruch,200,unruhig,"S1,5",115,1.138,502
+A,4h,Bollinger-Ausbruch,200,unruhig,S2,115,0.989,-45
+A,4h,Bollinger-Ausbruch,200,unruhig,S3,115,1.02,80
+A,4h,Bollinger-Ausbruch,200,unruhig,"T1,5",117,1.17,561
+A,4h,Bollinger-Ausbruch,200,unruhig,T3,115,0.998,-9
+A,4h,MACD,200,unruhig,S1,93,1.061,209
+A,4h,MACD,200,unruhig,"S1,5",92,0.978,-90
+A,4h,MACD,200,unruhig,S2,92,1.111,421
+A,4h,MACD,200,unruhig,S3,91,1.057,229
+A,4h,MACD,200,unruhig,"T1,5",94,1.06,206
+A,4h,MACD,200,unruhig,T3,91,1.019,77
+Muenze+Trend+ruhig,4h,Muenze 0,200,ruhig,S1,70,0.989,-25
+Muenze+Trend+ruhig,4h,Muenze 0,200,ruhig,"S1,5",70,1.016,38
+Muenze+Trend+ruhig,4h,Muenze 0,200,ruhig,S2,70,1.041,102
+Muenze+Trend+ruhig,4h,Muenze 0,200,ruhig,S3,70,0.981,-51
+Muenze+Trend+ruhig,4h,Muenze 0,200,ruhig,"T1,5",71,1.082,174
+Muenze+Trend+ruhig,4h,Muenze 0,200,ruhig,T3,70,0.988,-31
+Muenze+Trend+ruhig,4h,Muenze 1,200,ruhig,S1,71,1.486,883
+Muenze+Trend+ruhig,4h,Muenze 1,200,ruhig,"S1,5",71,1.26,564
+Muenze+Trend+ruhig,4h,Muenze 1,200,ruhig,S2,71,1.281,615
+Muenze+Trend+ruhig,4h,Muenze 1,200,ruhig,S3,71,1.278,612
+Muenze+Trend+ruhig,4h,Muenze 1,200,ruhig,"T1,5",71,1.481,845
+Muenze+Trend+ruhig,4h,Muenze 1,200,ruhig,T3,71,1.369,758
+Muenze+Trend+ruhig,4h,Muenze 2,200,ruhig,S1,66,1.187,359
+Muenze+Trend+ruhig,4h,Muenze 2,200,ruhig,"S1,5",66,0.965,-82
+Muenze+Trend+ruhig,4h,Muenze 2,200,ruhig,S2,66,0.892,-281
+Muenze+Trend+ruhig,4h,Muenze 2,200,ruhig,S3,66,0.771,-690
+Muenze+Trend+ruhig,4h,Muenze 2,200,ruhig,"T1,5",66,0.996,-9
+Muenze+Trend+ruhig,4h,Muenze 2,200,ruhig,T3,66,0.826,-490
+Muenze+Trend+ruhig,4h,Muenze 3,200,ruhig,S1,60,0.765,-586
+Muenze+Trend+ruhig,4h,Muenze 3,200,ruhig,"S1,5",59,1.069,167
+Muenze+Trend+ruhig,4h,Muenze 3,200,ruhig,S2,59,0.946,-150
+Muenze+Trend+ruhig,4h,Muenze 3,200,ruhig,S3,58,0.994,-16
+Muenze+Trend+ruhig,4h,Muenze 3,200,ruhig,"T1,5",59,1.099,220
+Muenze+Trend+ruhig,4h,Muenze 3,200,ruhig,T3,58,0.895,-308
+Muenze+Trend+ruhig,4h,Muenze 4,200,ruhig,S1,65,0.821,-391
+Muenze+Trend+ruhig,4h,Muenze 4,200,ruhig,"S1,5",64,0.746,-638
+Muenze+Trend+ruhig,4h,Muenze 4,200,ruhig,S2,64,0.738,-695
+Muenze+Trend+ruhig,4h,Muenze 4,200,ruhig,S3,64,0.845,-387
+Muenze+Trend+ruhig,4h,Muenze 4,200,ruhig,"T1,5",64,0.771,-530
+Muenze+Trend+ruhig,4h,Muenze 4,200,ruhig,T3,64,0.907,-213
+Muenze+Trend+ruhig,4h,Muenze 5,200,ruhig,S1,63,0.543,-1007
+Muenze+Trend+ruhig,4h,Muenze 5,200,ruhig,"S1,5",61,0.472,-1354
+Muenze+Trend+ruhig,4h,Muenze 5,200,ruhig,S2,61,0.576,-1039
+Muenze+Trend+ruhig,4h,Muenze 5,200,ruhig,S3,61,0.516,-1320
+Muenze+Trend+ruhig,4h,Muenze 5,200,ruhig,"T1,5",62,0.461,-1181
+Muenze+Trend+ruhig,4h,Muenze 5,200,ruhig,T3,61,0.546,-1171
+Muenze+Trend+ruhig,4h,Muenze 6,200,ruhig,S1,66,0.939,-130
+Muenze+Trend+ruhig,4h,Muenze 6,200,ruhig,"S1,5",65,1.292,588
+Muenze+Trend+ruhig,4h,Muenze 6,200,ruhig,S2,65,1.236,496
+Muenze+Trend+ruhig,4h,Muenze 6,200,ruhig,S3,65,1.074,180
+Muenze+Trend+ruhig,4h,Muenze 6,200,ruhig,"T1,5",65,1.141,274
+Muenze+Trend+ruhig,4h,Muenze 6,200,ruhig,T3,65,1.083,200
+Muenze+Trend+ruhig,4h,Muenze 7,200,ruhig,S1,80,0.708,-927
+Muenze+Trend+ruhig,4h,Muenze 7,200,ruhig,"S1,5",80,0.876,-378
+Muenze+Trend+ruhig,4h,Muenze 7,200,ruhig,S2,79,0.992,-25
+Muenze+Trend+ruhig,4h,Muenze 7,200,ruhig,S3,79,0.883,-398
+Muenze+Trend+ruhig,4h,Muenze 7,200,ruhig,"T1,5",80,0.977,-57
+Muenze+Trend+ruhig,4h,Muenze 7,200,ruhig,T3,79,0.947,-166
+Muenze+Trend+ruhig,4h,Muenze 8,200,ruhig,S1,76,1.01,27
+Muenze+Trend+ruhig,4h,Muenze 8,200,ruhig,"S1,5",76,0.859,-480
+Muenze+Trend+ruhig,4h,Muenze 8,200,ruhig,S2,75,0.903,-348
+Muenze+Trend+ruhig,4h,Muenze 8,200,ruhig,S3,75,0.853,-560
+Muenze+Trend+ruhig,4h,Muenze 8,200,ruhig,"T1,5",76,1.014,39
+Muenze+Trend+ruhig,4h,Muenze 8,200,ruhig,T3,75,0.855,-550
+Muenze+Trend+ruhig,4h,Muenze 9,200,ruhig,S1,76,1.275,621
+Muenze+Trend+ruhig,4h,Muenze 9,200,ruhig,"S1,5",76,1.284,711
+Muenze+Trend+ruhig,4h,Muenze 9,200,ruhig,S2,76,1.516,1134
+Muenze+Trend+ruhig,4h,Muenze 9,200,ruhig,S3,76,1.541,1214
+Muenze+Trend+ruhig,4h,Muenze 9,200,ruhig,"T1,5",77,1.298,644
+Muenze+Trend+ruhig,4h,Muenze 9,200,ruhig,T3,76,1.683,1404
+Muenze+Trend+ruhig,4h,Muenze 10,200,ruhig,S1,64,1.744,1132
+Muenze+Trend+ruhig,4h,Muenze 10,200,ruhig,"S1,5",64,1.864,1301
+Muenze+Trend+ruhig,4h,Muenze 10,200,ruhig,S2,64,2.464,1821
+Muenze+Trend+ruhig,4h,Muenze 10,200,ruhig,S3,64,1.989,1524
+Muenze+Trend+ruhig,4h,Muenze 10,200,ruhig,"T1,5",64,1.94,1342
+Muenze+Trend+ruhig,4h,Muenze 10,200,ruhig,T3,64,2.06,1577
+Muenze+Trend+ruhig,4h,Muenze 11,200,ruhig,S1,78,0.965,-101
+Muenze+Trend+ruhig,4h,Muenze 11,200,ruhig,"S1,5",78,1.026,81
+Muenze+Trend+ruhig,4h,Muenze 11,200,ruhig,S2,78,0.978,-72
+Muenze+Trend+ruhig,4h,Muenze 11,200,ruhig,S3,78,1.031,111
+Muenze+Trend+ruhig,4h,Muenze 11,200,ruhig,"T1,5",78,1.173,476
+Muenze+Trend+ruhig,4h,Muenze 11,200,ruhig,T3,78,1.144,470
+Muenze+Trend+ruhig,4h,Muenze 12,200,ruhig,S1,65,0.862,-259
+Muenze+Trend+ruhig,4h,Muenze 12,200,ruhig,"S1,5",65,0.624,-988
+Muenze+Trend+ruhig,4h,Muenze 12,200,ruhig,S2,65,0.574,-1234
+Muenze+Trend+ruhig,4h,Muenze 12,200,ruhig,S3,65,0.547,-1371
+Muenze+Trend+ruhig,4h,Muenze 12,200,ruhig,"T1,5",66,0.801,-443
+Muenze+Trend+ruhig,4h,Muenze 12,200,ruhig,T3,66,0.545,-1422
+Muenze+Trend+ruhig,4h,Muenze 13,200,ruhig,S1,68,1.978,1744
+Muenze+Trend+ruhig,4h,Muenze 13,200,ruhig,"S1,5",67,1.66,1505
+Muenze+Trend+ruhig,4h,Muenze 13,200,ruhig,S2,67,1.459,1192
+Muenze+Trend+ruhig,4h,Muenze 13,200,ruhig,S3,67,1.293,858
+Muenze+Trend+ruhig,4h,Muenze 13,200,ruhig,"T1,5",67,2.103,1972
+Muenze+Trend+ruhig,4h,Muenze 13,200,ruhig,T3,67,1.337,955
+Muenze+Trend+ruhig,4h,Muenze 14,200,ruhig,S1,59,0.746,-536
+Muenze+Trend+ruhig,4h,Muenze 14,200,ruhig,"S1,5",59,0.859,-321
+Muenze+Trend+ruhig,4h,Muenze 14,200,ruhig,S2,59,0.851,-373
+Muenze+Trend+ruhig,4h,Muenze 14,200,ruhig,S3,59,0.781,-607
+Muenze+Trend+ruhig,4h,Muenze 14,200,ruhig,"T1,5",59,0.951,-97
+Muenze+Trend+ruhig,4h,Muenze 14,200,ruhig,T3,59,0.813,-499
+Muenze+Trend+ruhig,4h,Muenze 15,200,ruhig,S1,67,1.072,154
+Muenze+Trend+ruhig,4h,Muenze 15,200,ruhig,"S1,5",66,1.198,407
+Muenze+Trend+ruhig,4h,Muenze 15,200,ruhig,S2,66,1.371,678
+Muenze+Trend+ruhig,4h,Muenze 15,200,ruhig,S3,66,1.387,699
+Muenze+Trend+ruhig,4h,Muenze 15,200,ruhig,"T1,5",66,1.341,620
+Muenze+Trend+ruhig,4h,Muenze 15,200,ruhig,T3,66,1.363,668
+Muenze+Trend+ruhig,4h,Muenze 16,200,ruhig,S1,54,0.877,-216
+Muenze+Trend+ruhig,4h,Muenze 16,200,ruhig,"S1,5",54,1.087,144
+Muenze+Trend+ruhig,4h,Muenze 16,200,ruhig,S2,54,0.968,-60
+Muenze+Trend+ruhig,4h,Muenze 16,200,ruhig,S3,54,0.942,-116
+Muenze+Trend+ruhig,4h,Muenze 16,200,ruhig,"T1,5",54,1.017,25
+Muenze+Trend+ruhig,4h,Muenze 16,200,ruhig,T3,54,0.942,-112
+Muenze+Trend+ruhig,4h,Muenze 17,200,ruhig,S1,74,0.647,-957
+Muenze+Trend+ruhig,4h,Muenze 17,200,ruhig,"S1,5",73,0.711,-861
+Muenze+Trend+ruhig,4h,Muenze 17,200,ruhig,S2,72,0.689,-1012
+Muenze+Trend+ruhig,4h,Muenze 17,200,ruhig,S3,72,0.646,-1299
+Muenze+Trend+ruhig,4h,Muenze 17,200,ruhig,"T1,5",73,0.741,-619
+Muenze+Trend+ruhig,4h,Muenze 17,200,ruhig,T3,72,0.707,-983
+Muenze+Trend+ruhig,4h,Muenze 18,200,ruhig,S1,70,0.668,-838
+Muenze+Trend+ruhig,4h,Muenze 18,200,ruhig,"S1,5",67,0.742,-702
+Muenze+Trend+ruhig,4h,Muenze 18,200,ruhig,S2,67,0.834,-487
+Muenze+Trend+ruhig,4h,Muenze 18,200,ruhig,S3,67,0.821,-537
+Muenze+Trend+ruhig,4h,Muenze 18,200,ruhig,"T1,5",67,0.634,-899
+Muenze+Trend+ruhig,4h,Muenze 18,200,ruhig,T3,67,0.822,-534
+Muenze+Trend+ruhig,4h,Muenze 19,200,ruhig,S1,59,1.237,545
+Muenze+Trend+ruhig,4h,Muenze 19,200,ruhig,"S1,5",59,1.287,697
+Muenze+Trend+ruhig,4h,Muenze 19,200,ruhig,S2,58,1.34,867
+Muenze+Trend+ruhig,4h,Muenze 19,200,ruhig,S3,58,1.405,985
+Muenze+Trend+ruhig,4h,Muenze 19,200,ruhig,"T1,5",59,1.236,501
+Muenze+Trend+ruhig,4h,Muenze 19,200,ruhig,T3,58,1.409,992
+A,4h,EMA 10/30,400,ruhig,S1,59,0.703,-610
+A,4h,EMA 10/30,400,ruhig,"S1,5",59,0.686,-775
+A,4h,EMA 10/30,400,ruhig,S2,58,0.71,-732
+A,4h,EMA 10/30,400,ruhig,S3,56,0.685,-818
+A,4h,EMA 10/30,400,ruhig,"T1,5",59,0.736,-530
+A,4h,EMA 10/30,400,ruhig,T3,57,0.675,-866
+A,4h,EMA 20/50,400,ruhig,S1,40,0.598,-592
+A,4h,EMA 20/50,400,ruhig,"S1,5",40,0.692,-400
+A,4h,EMA 20/50,400,ruhig,S2,39,0.605,-586
+A,4h,EMA 20/50,400,ruhig,S3,38,0.588,-630
+A,4h,EMA 20/50,400,ruhig,"T1,5",40,0.653,-495
+A,4h,EMA 20/50,400,ruhig,T3,38,0.591,-623
+A,4h,EMA 30/90,400,ruhig,S1,25,1.252,149
+A,4h,EMA 30/90,400,ruhig,"S1,5",25,1.65,338
+A,4h,EMA 30/90,400,ruhig,S2,25,2.704,669
+A,4h,EMA 30/90,400,ruhig,S3,25,2.667,663
+A,4h,EMA 30/90,400,ruhig,"T1,5",25,1.46,243
+A,4h,EMA 30/90,400,ruhig,T3,25,2.441,626
+A,4h,Bollinger-Ausbruch,400,ruhig,S1,141,0.582,-1825
+A,4h,Bollinger-Ausbruch,400,ruhig,"S1,5",140,0.641,-1651
+A,4h,Bollinger-Ausbruch,400,ruhig,S2,140,0.676,-1434
+A,4h,Bollinger-Ausbruch,400,ruhig,S3,140,0.689,-1382
+A,4h,Bollinger-Ausbruch,400,ruhig,"T1,5",140,0.629,-1620
+A,4h,Bollinger-Ausbruch,400,ruhig,T3,140,0.678,-1429
+A,4h,MACD,400,ruhig,S1,129,1.025,102
+A,4h,MACD,400,ruhig,"S1,5",127,1.149,614
+A,4h,MACD,400,ruhig,S2,126,1.126,531
+A,4h,MACD,400,ruhig,S3,123,1.028,131
+A,4h,MACD,400,ruhig,"T1,5",129,1.05,201
+A,4h,MACD,400,ruhig,T3,123,1.062,277
+A,4h,EMA 10/30,400,unruhig,S1,43,0.634,-693
+A,4h,EMA 10/30,400,unruhig,"S1,5",43,0.619,-869
+A,4h,EMA 10/30,400,unruhig,S2,43,0.588,-989
+A,4h,EMA 10/30,400,unruhig,S3,43,0.61,-905
+A,4h,EMA 10/30,400,unruhig,"T1,5",44,0.693,-564
+A,4h,EMA 10/30,400,unruhig,T3,43,0.537,-1216
+A,4h,EMA 20/50,400,unruhig,S1,22,1.659,360
+A,4h,EMA 20/50,400,unruhig,"S1,5",22,1.78,491
+A,4h,EMA 20/50,400,unruhig,S2,22,1.691,458
+A,4h,EMA 20/50,400,unruhig,S3,22,1.78,491
+A,4h,EMA 20/50,400,unruhig,"T1,5",23,1.848,472
+A,4h,EMA 20/50,400,unruhig,T3,22,1.704,446
+A,4h,EMA 30/90,400,unruhig,S1,15,0.366,-323
+A,4h,EMA 30/90,400,unruhig,"S1,5",15,0.336,-370
+A,4h,EMA 30/90,400,unruhig,S2,14,0.363,-327
+A,4h,EMA 30/90,400,unruhig,S3,13,0.42,-259
+A,4h,EMA 30/90,400,unruhig,"T1,5",15,0.305,-369
+A,4h,EMA 30/90,400,unruhig,T3,13,0.186,-360
+A,4h,Bollinger-Ausbruch,400,unruhig,S1,103,1.384,1079
+A,4h,Bollinger-Ausbruch,400,unruhig,"S1,5",102,1.283,888
+A,4h,Bollinger-Ausbruch,400,unruhig,S2,102,1.122,439
+A,4h,Bollinger-Ausbruch,400,unruhig,S3,102,1.174,598
+A,4h,Bollinger-Ausbruch,400,unruhig,"T1,5",104,1.335,944
+A,4h,Bollinger-Ausbruch,400,unruhig,T3,102,1.187,634
+A,4h,MACD,400,unruhig,S1,97,0.985,-53
+A,4h,MACD,400,unruhig,"S1,5",97,0.909,-387
+A,4h,MACD,400,unruhig,S2,96,1.048,182
+A,4h,MACD,400,unruhig,S3,94,0.987,-51
+A,4h,MACD,400,unruhig,"T1,5",98,0.962,-136
+A,4h,MACD,400,unruhig,T3,95,0.964,-148
+Muenze+Trend+ruhig,4h,Muenze 0,400,ruhig,S1,64,0.427,-1496
+Muenze+Trend+ruhig,4h,Muenze 0,400,ruhig,"S1,5",63,0.372,-1961
+Muenze+Trend+ruhig,4h,Muenze 0,400,ruhig,S2,63,0.334,-2351
+Muenze+Trend+ruhig,4h,Muenze 0,400,ruhig,S3,63,0.327,-2538
+Muenze+Trend+ruhig,4h,Muenze 0,400,ruhig,"T1,5",64,0.415,-1601
+Muenze+Trend+ruhig,4h,Muenze 0,400,ruhig,T3,63,0.321,-2606
+Muenze+Trend+ruhig,4h,Muenze 1,400,ruhig,S1,66,0.738,-603
+Muenze+Trend+ruhig,4h,Muenze 1,400,ruhig,"S1,5",66,0.526,-1565
+Muenze+Trend+ruhig,4h,Muenze 1,400,ruhig,S2,64,0.602,-1288
+Muenze+Trend+ruhig,4h,Muenze 1,400,ruhig,S3,64,0.801,-648
+Muenze+Trend+ruhig,4h,Muenze 1,400,ruhig,"T1,5",66,0.695,-759
+Muenze+Trend+ruhig,4h,Muenze 1,400,ruhig,T3,65,0.65,-1220
+Muenze+Trend+ruhig,4h,Muenze 2,400,ruhig,S1,74,0.74,-664
+Muenze+Trend+ruhig,4h,Muenze 2,400,ruhig,"S1,5",74,0.81,-550
+Muenze+Trend+ruhig,4h,Muenze 2,400,ruhig,S2,74,0.866,-389
+Muenze+Trend+ruhig,4h,Muenze 2,400,ruhig,S3,74,0.842,-471
+Muenze+Trend+ruhig,4h,Muenze 2,400,ruhig,"T1,5",74,0.57,-1152
+Muenze+Trend+ruhig,4h,Muenze 2,400,ruhig,T3,74,0.886,-325
+Muenze+Trend+ruhig,4h,Muenze 3,400,ruhig,S1,76,0.789,-554
+Muenze+Trend+ruhig,4h,Muenze 3,400,ruhig,"S1,5",76,0.65,-1119
+Muenze+Trend+ruhig,4h,Muenze 3,400,ruhig,S2,76,0.641,-1182
+Muenze+Trend+ruhig,4h,Muenze 3,400,ruhig,S3,76,0.651,-1132
+Muenze+Trend+ruhig,4h,Muenze 3,400,ruhig,"T1,5",76,0.753,-662
+Muenze+Trend+ruhig,4h,Muenze 3,400,ruhig,T3,76,0.556,-1577
+Muenze+Trend+ruhig,4h,Muenze 4,400,ruhig,S1,59,0.362,-1682
+Muenze+Trend+ruhig,4h,Muenze 4,400,ruhig,"S1,5",59,0.414,-1655
+Muenze+Trend+ruhig,4h,Muenze 4,400,ruhig,S2,59,0.428,-1590
+Muenze+Trend+ruhig,4h,Muenze 4,400,ruhig,S3,59,0.453,-1582
+Muenze+Trend+ruhig,4h,Muenze 4,400,ruhig,"T1,5",60,0.507,-1196
+Muenze+Trend+ruhig,4h,Muenze 4,400,ruhig,T3,59,0.461,-1537
+Muenze+Trend+ruhig,4h,Muenze 5,400,ruhig,S1,74,0.958,-98
+Muenze+Trend+ruhig,4h,Muenze 5,400,ruhig,"S1,5",74,1.192,432
+Muenze+Trend+ruhig,4h,Muenze 5,400,ruhig,S2,74,1.165,381
+Muenze+Trend+ruhig,4h,Muenze 5,400,ruhig,S3,73,1.28,660
+Muenze+Trend+ruhig,4h,Muenze 5,400,ruhig,"T1,5",74,1.321,665
+Muenze+Trend+ruhig,4h,Muenze 5,400,ruhig,T3,74,1.065,165
+Muenze+Trend+ruhig,4h,Muenze 6,400,ruhig,S1,73,0.472,-1468
+Muenze+Trend+ruhig,4h,Muenze 6,400,ruhig,"S1,5",73,0.57,-1289
+Muenze+Trend+ruhig,4h,Muenze 6,400,ruhig,S2,73,0.593,-1177
+Muenze+Trend+ruhig,4h,Muenze 6,400,ruhig,S3,71,0.494,-1652
+Muenze+Trend+ruhig,4h,Muenze 6,400,ruhig,"T1,5",73,0.681,-804
+Muenze+Trend+ruhig,4h,Muenze 6,400,ruhig,T3,71,0.534,-1412
+Muenze+Trend+ruhig,4h,Muenze 7,400,ruhig,S1,75,1.108,237
+Muenze+Trend+ruhig,4h,Muenze 7,400,ruhig,"S1,5",75,1.366,875
+Muenze+Trend+ruhig,4h,Muenze 7,400,ruhig,S2,75,1.31,781
+Muenze+Trend+ruhig,4h,Muenze 7,400,ruhig,S3,75,1.254,693
+Muenze+Trend+ruhig,4h,Muenze 7,400,ruhig,"T1,5",75,1.074,160
+Muenze+Trend+ruhig,4h,Muenze 7,400,ruhig,T3,75,1.312,795
+Muenze+Trend+ruhig,4h,Muenze 8,400,ruhig,S1,85,0.607,-1244
+Muenze+Trend+ruhig,4h,Muenze 8,400,ruhig,"S1,5",83,0.642,-1189
+Muenze+Trend+ruhig,4h,Muenze 8,400,ruhig,S2,83,0.557,-1694
+Muenze+Trend+ruhig,4h,Muenze 8,400,ruhig,S3,83,0.618,-1537
+Muenze+Trend+ruhig,4h,Muenze 8,400,ruhig,"T1,5",83,0.714,-796
+Muenze+Trend+ruhig,4h,Muenze 8,400,ruhig,T3,83,0.658,-1293
+Muenze+Trend+ruhig,4h,Muenze 9,400,ruhig,S1,64,0.883,-263
+Muenze+Trend+ruhig,4h,Muenze 9,400,ruhig,"S1,5",64,0.792,-535
+Muenze+Trend+ruhig,4h,Muenze 9,400,ruhig,S2,64,0.896,-277
+Muenze+Trend+ruhig,4h,Muenze 9,400,ruhig,S3,64,0.78,-669
+Muenze+Trend+ruhig,4h,Muenze 9,400,ruhig,"T1,5",64,0.705,-726
+Muenze+Trend+ruhig,4h,Muenze 9,400,ruhig,T3,64,0.822,-515
+Muenze+Trend+ruhig,4h,Muenze 10,400,ruhig,S1,49,0.992,-13
+Muenze+Trend+ruhig,4h,Muenze 10,400,ruhig,"S1,5",49,1.004,8
+Muenze+Trend+ruhig,4h,Muenze 10,400,ruhig,S2,49,0.948,-108
+Muenze+Trend+ruhig,4h,Muenze 10,400,ruhig,S3,49,0.854,-336
+Muenze+Trend+ruhig,4h,Muenze 10,400,ruhig,"T1,5",49,1.025,43
+Muenze+Trend+ruhig,4h,Muenze 10,400,ruhig,T3,49,0.916,-180
+Muenze+Trend+ruhig,4h,Muenze 11,400,ruhig,S1,80,1.238,530
+Muenze+Trend+ruhig,4h,Muenze 11,400,ruhig,"S1,5",79,1.454,1023
+Muenze+Trend+ruhig,4h,Muenze 11,400,ruhig,S2,79,1.372,947
+Muenze+Trend+ruhig,4h,Muenze 11,400,ruhig,S3,78,1.17,507
+Muenze+Trend+ruhig,4h,Muenze 11,400,ruhig,"T1,5",80,1.172,387
+Muenze+Trend+ruhig,4h,Muenze 11,400,ruhig,T3,78,1.22,620
+Muenze+Trend+ruhig,4h,Muenze 12,400,ruhig,S1,68,0.917,-186
+Muenze+Trend+ruhig,4h,Muenze 12,400,ruhig,"S1,5",68,0.986,-34
+Muenze+Trend+ruhig,4h,Muenze 12,400,ruhig,S2,68,0.902,-264
+Muenze+Trend+ruhig,4h,Muenze 12,400,ruhig,S3,68,0.856,-409
+Muenze+Trend+ruhig,4h,Muenze 12,400,ruhig,"T1,5",70,0.885,-251
+Muenze+Trend+ruhig,4h,Muenze 12,400,ruhig,T3,68,0.844,-450
+Muenze+Trend+ruhig,4h,Muenze 13,400,ruhig,S1,73,1.084,209
+Muenze+Trend+ruhig,4h,Muenze 13,400,ruhig,"S1,5",71,1.176,441
+Muenze+Trend+ruhig,4h,Muenze 13,400,ruhig,S2,71,1.298,706
+Muenze+Trend+ruhig,4h,Muenze 13,400,ruhig,S3,71,1.137,371
+Muenze+Trend+ruhig,4h,Muenze 13,400,ruhig,"T1,5",72,1.341,730
+Muenze+Trend+ruhig,4h,Muenze 13,400,ruhig,T3,71,1.24,596
+Muenze+Trend+ruhig,4h,Muenze 14,400,ruhig,S1,66,1.136,286
+Muenze+Trend+ruhig,4h,Muenze 14,400,ruhig,"S1,5",66,1.098,234
+Muenze+Trend+ruhig,4h,Muenze 14,400,ruhig,S2,66,1.006,15
+Muenze+Trend+ruhig,4h,Muenze 14,400,ruhig,S3,66,0.999,-3
+Muenze+Trend+ruhig,4h,Muenze 14,400,ruhig,"T1,5",66,1.202,397
+Muenze+Trend+ruhig,4h,Muenze 14,400,ruhig,T3,66,0.964,-98
+Muenze+Trend+ruhig,4h,Muenze 15,400,ruhig,S1,70,0.946,-111
+Muenze+Trend+ruhig,4h,Muenze 15,400,ruhig,"S1,5",70,1.21,413
+Muenze+Trend+ruhig,4h,Muenze 15,400,ruhig,S2,70,1.222,453
+Muenze+Trend+ruhig,4h,Muenze 15,400,ruhig,S3,70,1.356,655
+Muenze+Trend+ruhig,4h,Muenze 15,400,ruhig,"T1,5",70,1.061,120
+Muenze+Trend+ruhig,4h,Muenze 15,400,ruhig,T3,70,1.356,670
+Muenze+Trend+ruhig,4h,Muenze 16,400,ruhig,S1,71,0.526,-1326
+Muenze+Trend+ruhig,4h,Muenze 16,400,ruhig,"S1,5",71,0.566,-1287
+Muenze+Trend+ruhig,4h,Muenze 16,400,ruhig,S2,71,0.656,-1002
+Muenze+Trend+ruhig,4h,Muenze 16,400,ruhig,S3,70,0.694,-832
+Muenze+Trend+ruhig,4h,Muenze 16,400,ruhig,"T1,5",71,0.52,-1263
+Muenze+Trend+ruhig,4h,Muenze 16,400,ruhig,T3,71,0.698,-825
+Muenze+Trend+ruhig,4h,Muenze 17,400,ruhig,S1,63,1.312,620
+Muenze+Trend+ruhig,4h,Muenze 17,400,ruhig,"S1,5",62,1.383,833
+Muenze+Trend+ruhig,4h,Muenze 17,400,ruhig,S2,62,1.467,1081
+Muenze+Trend+ruhig,4h,Muenze 17,400,ruhig,S3,62,1.319,821
+Muenze+Trend+ruhig,4h,Muenze 17,400,ruhig,"T1,5",62,1.58,1007
+Muenze+Trend+ruhig,4h,Muenze 17,400,ruhig,T3,62,1.442,1039
+Muenze+Trend+ruhig,4h,Muenze 18,400,ruhig,S1,62,0.704,-688
+Muenze+Trend+ruhig,4h,Muenze 18,400,ruhig,"S1,5",62,0.906,-203
+Muenze+Trend+ruhig,4h,Muenze 18,400,ruhig,S2,62,0.933,-143
+Muenze+Trend+ruhig,4h,Muenze 18,400,ruhig,S3,62,0.878,-276
+Muenze+Trend+ruhig,4h,Muenze 18,400,ruhig,"T1,5",62,0.818,-399
+Muenze+Trend+ruhig,4h,Muenze 18,400,ruhig,T3,62,0.899,-223
+Muenze+Trend+ruhig,4h,Muenze 19,400,ruhig,S1,84,0.551,-1564
+Muenze+Trend+ruhig,4h,Muenze 19,400,ruhig,"S1,5",84,0.628,-1306
+Muenze+Trend+ruhig,4h,Muenze 19,400,ruhig,S2,84,0.716,-1021
+Muenze+Trend+ruhig,4h,Muenze 19,400,ruhig,S3,84,0.693,-1140
+Muenze+Trend+ruhig,4h,Muenze 19,400,ruhig,"T1,5",85,0.632,-1093
+Muenze+Trend+ruhig,4h,Muenze 19,400,ruhig,T3,84,0.6,-1579

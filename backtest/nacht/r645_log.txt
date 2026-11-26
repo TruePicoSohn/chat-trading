@@ -1,0 +1,62 @@
+5-s-Zeilen 11,017,984: 2009-03-15 22:00:10 .. 2012-12-31 21:59:30, Jahre [np.int32(2009), np.int32(2010), np.int32(2011), np.int32(2012)]
+30m fertig
+1h fertig
+2h fertig
+4h fertig
+
+2009-2012: ruhig 360 Varianten: Median-PF 0.981, Anteil PF >= 1,1: 24.2 %
+           unruhig 360: Median-PF 1.020, Anteil 33.1 %
+           Muenze+Trend+ruhig 1440: Median-PF 0.877, Anteil 16.2 %
+
+je TF Median-PF (ruhig / unruhig):
+Vol  ruhig  unruhig
+TF                 
+1h   0.986    1.117
+2h   1.075    1.116
+30m  0.950    0.790
+4h   0.789    1.019
+
+je Signal Median-PF (ruhig / unruhig):
+Vol                 ruhig  unruhig
+Signal                            
+Bollinger-Ausbruch  0.945    1.086
+EMA 10/30           0.980    0.946
+EMA 20/50           0.994    1.080
+EMA 30/90           1.062    0.865
+MACD                0.986    0.998
+
+je Ausstieg Median-PF (ruhig / unruhig):
+Vol       ruhig  unruhig
+Ausstieg                
+S1        0.952    1.062
+S1,5      0.996    1.005
+S2        0.997    1.038
+S3        0.974    0.996
+T1,5      0.875    0.998
+T3        1.017    1.024
+
+URTEIL: VERWORFEN
+
+Die 21 Varianten aus r644 (PF >= 1,1 in 2013-20, 2021-23, 2024-26) auf 2009-2012: PF >= 1,1 bei 11, Median-PF 1.144
+ TF             Signal  Filter   Vol Ausstieg  O_PF  E_PF  T_PF     N    PF
+30m          EMA 20/50     200 ruhig     S1,5 1.105 1.165 1.633 204.0 1.137
+30m          EMA 20/50     200 ruhig       S2 1.164 1.132 1.655 203.0 1.225
+30m          EMA 20/50     200 ruhig       T3 1.151 1.139 1.158 195.0 1.550
+30m          EMA 30/90     200 ruhig       S3 1.141 1.430 1.348 128.0 1.098
+ 1h Bollinger-Ausbruch     100 ruhig       T3 1.177 1.145 1.107 439.0 1.046
+ 1h          EMA 20/50     200 ruhig       S3 1.208 1.434 1.157  98.0 1.239
+ 1h          EMA 20/50     200 ruhig       T3 1.159 1.306 1.113  97.0 1.152
+ 1h Bollinger-Ausbruch     200 ruhig       T3 1.133 1.178 1.105 384.0 1.013
+ 1h          EMA 10/30     400 ruhig       S1 1.146 1.307 1.267 190.0 0.907
+ 1h          EMA 10/30     400 ruhig     S1,5 1.101 1.480 1.353 189.0 0.992
+ 1h          EMA 20/50     400 ruhig       S3 1.155 1.385 1.375  90.0 1.527
+ 1h          EMA 20/50     400 ruhig       T3 1.219 1.379 1.383  90.0 1.409
+ 2h               MACD     400 ruhig       S1 1.112 1.406 1.393 219.0 0.948
+ 2h               MACD     400 ruhig       S2 1.127 1.469 1.551 210.0 1.159
+ 2h               MACD     400 ruhig       S3 1.186 1.509 1.604 207.0 1.175
+ 2h               MACD     400 ruhig       T3 1.166 1.368 1.629 207.0 1.070
+ 4h Bollinger-Ausbruch     100 ruhig     T1,5 1.280 1.185 2.602 158.0 0.747
+ 4h Bollinger-Ausbruch     200  egal     T1,5 1.106 1.170 1.915   NaN   NaN
+ 4h Bollinger-Ausbruch     200 ruhig     T1,5 1.287 1.185 2.980 149.0 0.721
+ 4h               MACD     200 ruhig     S1,5 1.123 1.163 1.199 125.0 1.492
+ 4h               MACD     200 ruhig       T3 1.110 1.368 1.225 121.0 1.400

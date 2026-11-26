@@ -1501,3 +1501,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Nachtraeglich auffaellig: 20 der 21 Varianten, die in ALLEN drei Zeitraeumen PF >= 1,1 haben, handeln nur in RUHIGEN Phasen (ATR14/ATR100 <= 1) - nur mit neuen Daten pruefbar.
   → **Lektion 193: Ohne echten Aussertest haette ich Gold-Trendfolge fuer echt gehalten (Auswahl bestand sogar 2024-26). Erst die nie gesehenen Jahre 2013-2020 zeigen:
   es war die Marktphase. Fuer jede Gold-Idee: mehrere Jahrzehnte-Phasen pruefen (Bullen- UND Baerenjahre).**
+
+## Lektion 194 (26.11.2026) – Gold 2009-2012 (neu geladen): Familie "ruhige Phasen" verworfen, ein enger Trendfolge-Kern haelt aber in allen vier Zeitraeumen (r645)
+- Vorab-JSON: Familie "Trendfolge nur in ruhigen Phasen" auf NIE gesehenen Ticks 2009-03..2012-12: Median-PF ruhig 0,98 vs. unruhig 1,02 -> VERWORFEN.
+- Info-Teil: die 21 Varianten, die 2013-20, 2021-23 und 2024-26 je PF >= 1,1 hatten, auf 2009-12: 11 von 20 PF >= 1,1 (Median 1,14) vs. Grundrate 24 % / Muenze 16 %.
+  Kern mit weitem Stop (2-3 ATR) + Ausstieg bei Gegensignal, EMA-Trendfilter, nur ruhige Phasen - PF in 2009-12 / 2013-20 / 2021-23 / 2024-26:
+  30m EMA 20/50 + EMA200, Stop 2 ATR: 1,23 / 1,16 / 1,13 / 1,66; Stop 3 ATR: 1,55 / 1,08 / 1,47 / 1,38
+  1h EMA 20/50 + EMA400, Stop 3 ATR: 1,53 / 1,16 / 1,39 / 1,38; 2h MACD + EMA400, Stop 3 ATR: 1,18 / 1,19 / 1,51 / 1,60
+  Ertrag je 10 Unzen: ~130-800 $/Jahr (2009-20) bis 1.250-3.800 $/Jahr (2024-26, hoeherer Goldpreis). Enge Stops (1 ATR) und nachgezogener Stop 1,5 ATR scheitern.
+  → **Lektion 194: Breite Familien halten nicht, ein enger Kern (Trendfolge mit langem Trendfilter, ruhige Phase, weiter Stop) besteht 4 Zeitraeume ueber 17,8 Jahre -
+  bester Gold-Kandidat bisher, aber aus vielen Varianten nachtraeglich ausgewaehlt und duenn (PF 1,1-1,6, ~50 Trades/Jahr) -> Papier-Kandidat, kein fertiger Bot.**

@@ -29,7 +29,7 @@ if __name__ == "__main__":
     exec(src[src.index("def ereignisse(sig, mask_l, mask_s, a):"):src.index("def bewerte(rows, pnl):")], ns)
     src3 = open("nacht/r643_gold_landschaft.py").read(); ns2 = {"np": np, "numba": numba}
     exec(src3[src3.index("@numba.njit"):src3.index("def kz(rows, side, pnl):")], ns2); sim4 = ns2["sim4"]
-    exec(src3[src3.index("AUS = ["):src3.index('if __name__ == "__main__":')], ns2); AUS, TFS, FILT = ns2["AUS"], ns2["TFS"], ns2["FILT"]
+    exec(src3[src3.index("AUS = ["):src3.rindex('if __name__ == "__main__":')], ns2); AUS, TFS, FILT = ns2["AUS"], ns2["TFS"], ns2["FILT"]
     ema, atr, kreuz, ereignisse = ns["ema"], ns["atr"], ns["kreuz"], ns["ereignisse"]; OZ = 10.0; EIN = 80700
     def kerzen(m):
         k = t // (m * 60); st = np.r_[0, np.flatnonzero(np.diff(k)) + 1]; en = np.r_[st[1:], len(k)]

@@ -691,3 +691,4 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
 - r638 Malaysian SnR optimiert (Ticks, 30 Varianten): Auswahl Cont/SL-Extrem PF 1,38 -> Test 1,01; Reversal verliert durchgehend, Continuation ~1,0-1,26.
 - r639 F5 Kontogroessen (Ticks, LucidFlex 25-150K): gleiche 3 MNQ -> 50K am besten; mitskaliert -> 150K/7 MNQ am besten (MC-Median 16.830 / 5.297 $).
 - r640/r641 Gold: F5-Logik nicht bestanden; 992 Indikator-Varianten -> voll bestanden 2 = Muenze-Niveau (2,5), Top-10-Paket Test PF 1,07 -> kein Gold-Baustein.
+- r643-r645 Gold: Trendfolge 2021-26 besser als Zufall, im Aussertest 2013-20 nicht; Familie 'ruhig' 2009-12 verworfen; enger Kern (EMA 20/50/MACD + langer Trendfilter, ruhig, Stop 2-3 ATR) PF > 1,1 in allen 4 Zeitraeumen -> Papier-Kandidat.
