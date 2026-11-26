@@ -1563,3 +1563,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Schwaechen: wenige Trades (k 0,5: ~41/Jahr, k 0,75: ~12/Jahr); $ dominiert von 2026 (Goldpreis); alles auf denselben 17,8 Jahren (Klasse vorab, Umfeld danach).
   → **Lektion 198: Bester Gold-Befund aller Runden: vorab festgelegte Klasse, 5/5 Bloecke, breite Flaeche mit Dosis-Wirkung, Placebo und Asymmetrie-Kontrolle
   bestanden. Naechste Schritte: Bot-Regel festschreiben, Prop-Simulation mit risikobasierter MGC-Groesse, Papierhandel.**
+
+## Lektion 199 (26.11.2026) – GNF effizienter: Nachtrichtung filtert den COMEX-Ausbruch stark, aber zu viel Schwankung fuer Prop-Konten (r651-r654)
+- r651 GNF fest (20:00 -> 08:20, k 0,5, Stop 1 ATR, Ausstieg 16:25): 731 Trades (41/J.), PF 1,46, 55 % Treffer, +0,06 R/Trade, +2,5 R/Jahr, Rueckgang 7,9 R
+  -> LucidFlex: viel zu langsam (Eval dauert Jahre).
+- r652 weitere Sitzungsuebergaenge (Asien->London, London->NY ab 02:00, NY-Vormittag->Nachmittag, NY/Tag->Asien): 0/40 robust -> nur die GANZE Nacht -> NY traegt.
+- r653 Vorab: COMEX-Eroeffnungsausbruch NUR in Nachtrichtung: 8/12 Varianten robust, GEGEN die Nachtrichtung 0/12 (PF 0,25-0,90) -> Filter wirkt klar.
+  z. B. 08:20-08:35, k 0,5, Stop Spannenmitte: PF 1,72, 5/5 Bloecke, +0,71 R/Trade. GNF mit Stop 0,5 ATR: PF 1,57, 5/5, +4,8 R/Jahr.
+- r654 GNF-ORB fest (k 0,5, alle 4 Varianten berichtet): +6,9 bis +13,0 R/Jahr (mit 0,20 $/oz Schlupf +4,8 bis +8,1), ABER Treffer 17-34 %, Rueckgang 19-49 R.
+  LucidFlex (R 300 $ bei 50K, MLL ~6,7 R): Monte-Carlo 12 Monate P(>0) nur 0-5 %, Median = verlorene Eval-Gebuehren; chronologisch nur durch fruehe Glueckstraeger positiv.
+  Lucid-Obergrenze laut Drittseiten 50K = 40 Micros (Skalierung im Funded 20/30/40), nicht von Lucid selbst bestaetigt.
+  → **Lektion 199: Echte, gefilterte Kante (Nachtrichtung + Ausbruch) mit gutem R/Jahr - aber Ertrag/Rueckgang ~0,3-0,4 pro Jahr, also rund 10x schlechter als F5.
+  Fuer Prop-Konten mit enger Verlustgrenze ungeeignet; hoechstens kleine Beimischung neben F5 oder eigenes Konto mit grossem Puffer. Papierhandel ab jetzt = einziger echter Aussertest.**
