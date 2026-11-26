@@ -16,8 +16,11 @@
 //|  Ausstieg spaetestens 15:55 NY. Tagessperre: GESCHLOSSENE Verluste |
 //|  des Tages >= 600 -> keine neuen Einstiege (offene laufen weiter). |
 //|                                                                    |
-//|  Der EA rechnet immer auf 1-Minuten-Kerzen (egal welcher Chart-    |
-//|  Zeitrahmen), Stop/Ziel liegen als SL/TP beim Broker.              |
+//|  Signal-Kerzen = Zeitrahmen des Charts (oder fest, z. B. M1) - wie  |
+//|  das Pine-Skript. GETESTET IST NUR M1 (1 Minute); groessere Kerzen  |
+//|  rechnen A bis zum Schluss der Kerze, in der 09:45 liegt (M2: 09:46)|
+//|  und pruefen B groeber. ATR und Vortages-Hoch/-Tief immer aus M1.   |
+//|  Stop/Ziel liegen als SL/TP beim Broker.                            |
 //|  Prop-Konto: "Nur eine Position" = true (empfohlen, r610).         |
 //|  Netting-Konto (z. B. Futures): immer nur eine Position.           |
 //|  MNQ-Future: Lots 3 = 3 Kontrakte (2 $ je Punkt und Kontrakt).     |
@@ -27,7 +30,7 @@
 //|  ERST AUF DEMO laufen lassen und mit TradingView vergleichen.      |
 //+------------------------------------------------------------------+
 #property copyright "chat-trading"
-#property version   "1.00"
+#property version   "1.10"
 #property strict
 
 #include <Trade/Trade.mqh>
@@ -57,6 +60,9 @@ input bool    InpEinePos    = true;    // Nur eine Position gleichzeitig (Prop-K
 input double  InpUSDjePunkt = 0;       // $ je Punkt je Bot (0 = Lots oben; 6 = wie 3 MNQ, fuer CFDs)
 input int     InpExitHHMM   = 1555;    // Zeitausstieg (HHMM NY)
 
+input group "Kerzen"
+input ENUM_TIMEFRAMES InpZeitrahmen = PERIOD_CURRENT; // Signal-Kerzen (Aktueller = Chart-Zeitrahmen; M1 = getestet)
+
 input group "Zeit (Serverzeit -> New York)"
 input int     InpZeitModus  = 1;       // 0 = automatisch (nur live), 1 = Broker GMT+2/+3 mit US-Sommerzeit, 2 = fester Offset
 input int     InpGMTOffset  = 2;       // fester Offset der Serverzeit zu GMT (nur Modus 2)
@@ -79,6 +85,8 @@ bool     beruehrtH = false, beruehrtL = false, gesperrt = false, pruefeSperre = 
 int      nA = 0;
 bool     einePos = true;
 double   tick = 0, tagGeschl = 0;
+ENUM_TIMEFRAMES tf = PERIOD_M1;
+int      tfMin = 1, tfSek = 60;
 
 //+------------------------------------------------------------------+ Zeit (wie MNQ_NY_ORB_Trail_EA)
 datetime NterSonntag(int jahr, int monat, int n)
@@ -278,8 +286,8 @@ void VerarbeiteKerze(const MqlRates &k, bool handeln)
 
    if(m >= 570 && m < 960 && !rODa) { rO = k.open; rODa = true; }                         // heutige RTH-Eroeffnung
 
-   // A: Kerze, in deren Schluss 09:30 + Messfenster liegt (1 Min: die 09:44-Kerze) -> Einstieg zur naechsten Eroeffnung
-   if(InpA_An && werktag && werteOk && rODa && !gesperrt && nA < 1 && m < 570 + InpA_Min && m + 1 >= 570 + InpA_Min)
+   // A: Kerze, in der 09:30 + Messfenster liegt (M1: die 09:44-Kerze, M2: 09:44-09:46) -> Einstieg zur naechsten Eroeffnung
+   if(InpA_An && werktag && werteOk && rODa && !gesperrt && nA < 1 && m < 570 + InpA_Min && m + tfMin >= 570 + InpA_Min)
    {
       double mv = k.close - rO;
       if(MathAbs(mv) > InpA_K * atrD)
@@ -299,7 +307,7 @@ void VerarbeiteKerze(const MqlRates &k, bool handeln)
    // B: Vor-Pruefung 09:29 und Beruehrungen im Fenster (Ausbruch passiert in DERSELBEN Kerze oder gar nicht)
    if(werteOk)
    {
-      if(m < 570 && m + 1 >= 570) { if(k.close >= vH) beruehrtH = true; if(k.close <= vL) beruehrtL = true; }
+      if(m < 570 && m + tfMin >= 570) { if(k.close >= vH) beruehrtH = true; if(k.close <= vL) beruehrtL = true; }
       if(m >= 570 && m < HHMM(InpB_Bis)) { if(k.high >= vH) beruehrtH = true; if(k.low <= vL) beruehrtL = true; }
    }
 }
@@ -332,8 +340,9 @@ void Anzeige()
                                          InpATRTage, atrD, InpA_K * atrD, InpA_Stop * atrD, RB, DoubleToString(vH, _Digits), DoubleToString(vL, _Digits),
                                          beruehrtH ? "erledigt" : "offen", beruehrtL ? "erledigt" : "offen")
                           : "Tageswerte: sammle Daten (mind. " + IntegerToString(InpATRTage) + " RTH-Tage M1-Verlauf noetig)";
-   Comment(StringFormat("Kern-Bot MNQ Fassung 5   NY %s   %s\n%s\nTag geschlossen %.0f | offen %.0f | Sperre %.0f%s\n%s",
-           TimeToString(NY(jetzt), TIME_DATE | TIME_MINUTES), einePos ? "nur eine Position" : "gleiche Richtung erlaubt", werte,
+   Comment(StringFormat("Kern-Bot MNQ Fassung 5   NY %s   %s   Signal-Kerzen %s%s\n%s\nTag geschlossen %.0f | offen %.0f | Sperre %.0f%s\n%s",
+           TimeToString(NY(jetzt), TIME_DATE | TIME_MINUTES), einePos ? "nur eine Position" : "gleiche Richtung erlaubt",
+           StringSubstr(EnumToString(tf), 7), tfMin > 1 ? " (nicht getestet)" : "", werte,
            tagGeschl, Offen(), InpTagLimit, gesperrt ? "  GESPERRT" : "", meldung));
 }
 
@@ -352,14 +361,18 @@ int OnInit()
       Print("Netting-Konto: getrennte Stop/Ziel je Einstieg nicht moeglich -> nur eine Position gleichzeitig.");
    }
    if(InpATRTage < 2 || InpA_Min < 1 || HHMM(InpB_Bis) <= 570) return INIT_PARAMETERS_INCORRECT;
-   // heutigen Zustand aus den schon fertigen M1-Kerzen nachholen (OHNE zu handeln) - z. B. nach Neustart
+   tf = (InpZeitrahmen == PERIOD_CURRENT) ? (ENUM_TIMEFRAMES)_Period : InpZeitrahmen;
+   tfSek = PeriodSeconds(tf); tfMin = MathMax(1, tfSek / 60);
+   if(tfMin > 1) Print("Signal-Kerzen ", EnumToString(tf), ": nicht getestet (getestet ist nur M1). A misst bis zum Schluss der Kerze, in der 09:45 liegt.");
+   if(tfMin > 30) Print("ACHTUNG: Kerzen ueber 30 Minuten passen nicht zu den Regeln (09:30/09:45/12:00) - Ergebnis kaum sinnvoll.");
+   // heutigen Zustand aus den schon fertigen Signal-Kerzen nachholen (OHNE zu handeln) - z. B. nach Neustart
    datetime jetzt = TimeCurrent();
-   aktBar = iTime(_Symbol, PERIOD_M1, 0);
+   aktBar = iTime(_Symbol, tf, 0);
    MqlRates r[];
-   int n = (aktBar > 0) ? CopyRates(_Symbol, PERIOD_M1, TagStartServer(jetzt), aktBar - 1, r) : 0;
+   int n = (aktBar > 0) ? CopyRates(_Symbol, tf, TagStartServer(jetzt) - tfSek, aktBar - 1, r) : 0;
    for(int i = 0; i < n; i++)
       if(r[i].time < aktBar) { VerarbeiteKerze(r[i], false); letzteBar = r[i].time; }
-   if(letzteBar == 0) letzteBar = aktBar - 60;
+   if(letzteBar == 0) letzteBar = aktBar - tfSek;
    pruefeSperre = true;
    return INIT_SUCCEEDED;
 }
@@ -373,19 +386,19 @@ void OnTrade() { pruefeSperre = true; }
 void OnTick()
 {
    datetime jetzt = TimeCurrent();
-   // 1) neue fertige M1-Kerzen auswerten (aeltere Rueckstaende nur fuer den Zustand, nie fuer Einstiege)
-   datetime t0 = iTime(_Symbol, PERIOD_M1, 0);
+   // 1) neue fertige Signal-Kerzen auswerten (aeltere Rueckstaende nur fuer den Zustand, nie fuer Einstiege)
+   datetime t0 = iTime(_Symbol, tf, 0);
    if(t0 > 0 && t0 != aktBar)
    {
       aktBar = t0;
-      datetime start = TagStartServer(jetzt) - 60;                                        // nie weiter zurueck als bis Tagesbeginn (NY)
+      datetime start = TagStartServer(jetzt) - tfSek;                                     // nie weiter zurueck als bis Tagesbeginn (NY)
       if(letzteBar < start) letzteBar = start;
       MqlRates r[];
-      int n = CopyRates(_Symbol, PERIOD_M1, letzteBar + 60, t0 - 1, r);
+      int n = CopyRates(_Symbol, tf, letzteBar + tfSek, t0 - 1, r);
       for(int i = 0; i < n; i++)
       {
          if(r[i].time <= letzteBar || r[i].time >= t0) continue;
-         VerarbeiteKerze(r[i], (t0 - r[i].time) <= 120);
+         VerarbeiteKerze(r[i], (t0 - r[i].time) <= 2 * tfSek);
          letzteBar = r[i].time;
       }
       pruefeSperre = true;
