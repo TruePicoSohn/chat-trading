@@ -1,0 +1,12 @@
+{
+  "runde": "r642 Gold XAUUSD: grosse TA-Lib-Bibliothek aus r302a (~145 Regeln: 14 Oszillatoren x Rueckkehr/Momentum/Mittellinie, 8 Vorzeichen-Indikatoren, 12 Durchschnitte x Kurs/Steigung, SAR, Bollinger, DMI, OBV/AD, HT, 61 Kerzenmuster) zusaetzlich zu r641 (Nutzer 26.11.: 'du hattest ueber 200 Indikatoren und Strategien, lass sie auch mitlaufen'); NUR TICKS",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "regeln": "Signalfunktion regeln() unveraendert aus nacht/r302a.py; Volumen = Anzahl Ticks je Kerze (CFD ohne echtes Volumen); Einstieg wie r302a, sobald das Signal aktiv ist und keine Position offen ist",
+  "zeitebenen": ["5m", "15m", "1h", "4h"],
+  "ausstiege": {"X1": "Stop 1,0 x ATR14, Ziel 2,0 x ATR14", "X2": "Stop 1,5 x ATR14, Ausstieg bei Gegensignal", "X3": "12 Kerzen halten (wie r302a), Notstop 3 x ATR14"},
+  "alle_ausstiege": "intraday: kein Einstieg nach 16:25 NY, flat 16:55; echtes Bid/Ask auf dem 5-s-Raster",
+  "filter": ["keiner", "Trend EMA200", "ADX14 > 25", "Sitzung 03-12 NY"],
+  "kontrolle": "Muenzwurf 25 Saaten je Zeitebene/Ausstieg/Filter",
+  "zeitraeume": {"entwicklung": "2021-2023", "test": "2024-2026"},
+  "auswertung_und_urteil": "wie r641: Anteil bestanden echt vs. Muenze, Top-10-Paket im Test, voll bestanden gegen Muenze-Erwartung; zusaetzlich r641+r642 gemeinsam"
+}
