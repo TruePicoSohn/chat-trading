@@ -664,3 +664,4 @@ EURUSD ~1,2 Pip, XAGUSD ~0,03, BTCUSD ~20-30 $. Auszahlung woechentlich angenomm
   Starts 2024-25 11.130 / 7.885 $ (5 Konten 4.638 / 3.286 $/Monat). Groesse nach Risiko 300/400 $ in 2021-23 schlechter (Median <= 0). -> Ergebnis haengt am Marktumfeld.
 - r612 Pyramiding (Nutzer): 12 Varianten vorab; Entwicklung 2021-23 Kandidat k 1R / Stop unveraendert / +1 MNQ (Sharpe 1,18 vs 1,13); Test 2024-26: Sharpe 2,04 vs 2,14,
   PF 1,415 vs 1,427, $/Monat 2.242 vs 2.039, Rueckgang -9.011 vs -7.660 -> NICHT bestanden (1/3 Jahre). Break-even nach Nachkauf schadet schon in der Entwicklung.
+- MT5-EA Kern-Bot Fassung 5 (Nutzer: "bau mir mal MT5"): mt5/Kern_Bot_MNQ_F5_EA.mq5 - Pine-Logik 1:1 auf M1 (NY-Zeit, A 09:44-Kerze, B erste Beruehrung 1 Tick, Tagessperre geschlossen, 15:55, nur eine Position Standard, Netting -> erzwungen), $ je Punkt fuer CFDs; hier NICHT kompilierbar (kein MetaEditor).
