@@ -20,7 +20,10 @@
 //|  das Pine-Skript. GETESTET IST NUR M1 (1 Minute); groessere Kerzen  |
 //|  rechnen A bis zum Schluss der Kerze, in der 09:45 liegt (M2: 09:46)|
 //|  und pruefen B groeber. ATR und Vortages-Hoch/-Tief immer aus M1.   |
-//|  Stop/Ziel liegen als SL/TP beim Broker.                            |
+//|  'Nur zum Kerzenschluss' (Schalter): B steigt nur ein, wenn eine     |
+//|  Signal-Kerze JENSEITS des Levels schliesst, Zeitausstieg zum        |
+//|  Schluss der Kerze mit 15:55 - nicht getestet. Stop/Ziel liegen     |
+//|  immer als SL/TP beim Broker (greifen sofort).                     |
 //|  Prop-Konto: "Nur eine Position" = true (empfohlen, r610).         |
 //|  Netting-Konto (z. B. Futures): immer nur eine Position.           |
 //|  MNQ-Future: Lots 3 = 3 Kontrakte (2 $ je Punkt und Kontrakt).     |
@@ -30,7 +33,7 @@
 //|  ERST AUF DEMO laufen lassen und mit TradingView vergleichen.      |
 //+------------------------------------------------------------------+
 #property copyright "chat-trading"
-#property version   "1.10"
+#property version   "1.20"
 #property strict
 
 #include <Trade/Trade.mqh>
@@ -62,6 +65,7 @@ input int     InpExitHHMM   = 1555;    // Zeitausstieg (HHMM NY)
 
 input group "Kerzen"
 input ENUM_TIMEFRAMES InpZeitrahmen = PERIOD_CURRENT; // Signal-Kerzen (Aktueller = Chart-Zeitrahmen; M1 = getestet)
+input bool    InpKerzenschluss = false;   // Nur zum Kerzenschluss handeln (B-Einstieg + Zeitausstieg; aus = Stop-Order wie getestet)
 
 input group "Zeit (Serverzeit -> New York)"
 input int     InpZeitModus  = 1;       // 0 = automatisch (nur live), 1 = Broker GMT+2/+3 mit US-Sommerzeit, 2 = fester Offset
@@ -304,11 +308,29 @@ void VerarbeiteKerze(const MqlRates &k, bool handeln)
          }
       }
    }
-   // B: Vor-Pruefung 09:29 und Beruehrungen im Fenster (Ausbruch passiert in DERSELBEN Kerze oder gar nicht)
+   // B: Vor-Pruefung (Kerze vor 09:30) und Beruehrungen im Fenster (Ausbruch passiert in DERSELBEN Kerze oder gar nicht)
    if(werteOk)
    {
       if(m < 570 && m + tfMin >= 570) { if(k.close >= vH) beruehrtH = true; if(k.close <= vL) beruehrtL = true; }
-      if(m >= 570 && m < HHMM(InpB_Bis)) { if(k.high >= vH) beruehrtH = true; if(k.low <= vL) beruehrtL = true; }
+      if(m >= 570 && m < HHMM(InpB_Bis))
+      {
+         if(InpKerzenschluss && InpB_An && werktag && !gesperrt && handeln)                 // Kerzenschluss-Modus: Schluss jenseits des Levels
+         {
+            double RB = MathMin(MathMax(InpB_Stop * atrD, InpRMin), InpRMax);
+            if(!beruehrtH && k.high >= vH && k.close >= vH + tick && Frei(1))
+               Einstieg(1, InpB_Lots, Runde(k.close - RB), Runde(k.close + InpB_Ziel * RB), "Kern B long");
+            else if(!beruehrtL && k.low <= vL && k.close <= vL - tick && Frei(-1))
+               Einstieg(-1, InpB_Lots, Runde(k.close + RB), Runde(k.close - InpB_Ziel * RB), "Kern B short");
+         }
+         if(k.high >= vH) beruehrtH = true;
+         if(k.low <= vL) beruehrtL = true;
+      }
+   }
+   // Kerzenschluss-Modus: Zeitausstieg zum Schluss der Kerze, in der die Ausstiegszeit liegt
+   if(InpKerzenschluss && handeln && m < HHMM(InpExitHHMM) && m + tfMin >= HHMM(InpExitHHMM))
+   {
+      int rr;
+      if(Positionen(rr) > 0) SchliesseAlle("Zeitausstieg (Kerzenschluss)");
    }
 }
 
@@ -342,7 +364,7 @@ void Anzeige()
                           : "Tageswerte: sammle Daten (mind. " + IntegerToString(InpATRTage) + " RTH-Tage M1-Verlauf noetig)";
    Comment(StringFormat("Kern-Bot MNQ Fassung 5   NY %s   %s   Signal-Kerzen %s%s\n%s\nTag geschlossen %.0f | offen %.0f | Sperre %.0f%s\n%s",
            TimeToString(NY(jetzt), TIME_DATE | TIME_MINUTES), einePos ? "nur eine Position" : "gleiche Richtung erlaubt",
-           StringSubstr(EnumToString(tf), 7), tfMin > 1 ? " (nicht getestet)" : "", werte,
+           StringSubstr(EnumToString(tf), 7), (tfMin > 1 || InpKerzenschluss) ? (InpKerzenschluss ? ", nur Kerzenschluss (nicht getestet)" : " (nicht getestet)") : "", werte,
            tagGeschl, Offen(), InpTagLimit, gesperrt ? "  GESPERRT" : "", meldung));
 }
 
@@ -413,10 +435,11 @@ void OnTick()
    if(InpNotAus > 0 && nPos > 0 && tagGeschl + Offen() <= -InpNotAus) { gesperrt = true; SchliesseAlle("Not-Aus"); nPos = 0; }
    // 3) Zeitausstieg 15:55 NY, ausserhalb RTH und vor Ende der Broker-Handelszeit (Halbtage)
    int nyMin = MinTag(NY(jetzt));
-   bool ende = nyMin >= HHMM(InpExitHHMM) || nyMin < 570 || MinutenBisSchluss() <= InpVorSchluss;
-   if(ende && nPos > 0) SchliesseAlle(nyMin >= HHMM(InpExitHHMM) ? "Zeitausstieg" : "ausserhalb RTH / Handelsende");
+   bool zeit = InpKerzenschluss ? nyMin >= 960 : nyMin >= HHMM(InpExitHHMM);                // Kerzenschluss-Modus: Zeitausstieg ueber die Kerze, hier nur Sicherheitsnetz 16:00
+   bool ende = zeit || nyMin < 570 || MinutenBisSchluss() <= InpVorSchluss;
+   if(ende && nPos > 0) SchliesseAlle(zeit ? "Zeitausstieg" : "ausserhalb RTH / Handelsende");
    // 4) B-Ausloeser
-   if(!ende) PruefeB();
+   if(!ende && !InpKerzenschluss) PruefeB();                                              // Stop-Order-Modus (getestet)
    Anzeige();
 }
 //+------------------------------------------------------------------+
