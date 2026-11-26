@@ -1,0 +1,84 @@
+Kern-Bot MNQ Fassung 5 (A + B)  -  ATAS Windows
+================================================
+
+Gleiche Regeln wie das Pine-Skript (pine/kern-bot-mnq-eroeffnung-vortag.pine) und der
+MT5-EA. Zeiten in New York:
+
+  A  Eroeffnungsimpuls: Laeuft der Kurs von der 09:30-Eroeffnung bis zum Schluss der
+     09:44-Kerze mehr als 0,15 x ATR -> um 09:45 Einstieg in diese Richtung (Markt).
+     Stop 0,25 x ATR, Ziel 2R (ab dem Schluss der 09:44-Kerze). Stop > 150 Pkt -> kein Trade.
+  B  Vortages-Ausbruch: ruhende Stop-Order 1 Tick hinter dem Vortageshoch bzw. -tief,
+     09:30-12:00. Stop 0,3 x ATR (max. 150), Ziel 2R. Schon um 09:29 ueberschritten oder
+     beruehrt ohne Ausbruch -> heute keine B-Order auf dieser Seite.
+  ATR = Mittel der RTH-Spannen (09:30-16:00) der letzten 14 Tage.
+  Ausstieg spaetestens 15:55. Tagessperre: geschlossene Verluste des Tages >= 600 $ ->
+  keine neuen Einstiege. "Nur eine Position" ist an (fuer Prop-Konten empfohlen).
+  Nach jedem Einstieg legt der Bot Stop- und Ziel-Order an; fuellt eine, wird die andere
+  gestrichen.
+
+
+1. BAUEN UND INSTALLIEREN
+-------------------------
+Voraussetzung: .NET 10 SDK (ATAS 8 laeuft auf .NET 10).
+
+Windows:   Ordner entpacken, Doppelklick auf  build.bat
+           (holt die 5 ATAS-DLLs aus "C:\Program Files (x86)\ATAS Platform", baut und
+            kopiert KernBotF5.dll nach %APPDATA%\ATAS\Strategies)
+           Anderer ATAS-Ordner:  build.bat "D:\ATAS Platform"
+
+Mac (ATAS in Windows unter Parallels), im Terminal:
+   1. Einmalig .NET SDK:   brew install --cask dotnet-sdk
+   2. Einmalig in Parallels: VM-Konfiguration -> Optionen -> Freigabe ->
+      "Windows freigeben" -> "Auf Windows-Ordner vom Mac aus zugreifen" an.
+   3. ATAS in Windows schliessen, dann:
+        cd ~/Downloads/KernBotF5
+        bash build_mac.sh
+
+Von Hand: lib\ anlegen, dorthin OFT.Attributes.dll, ATAS.Strategies.dll,
+ATAS.Indicators.dll, ATAS.DataFeedsCore.dll, Utils.Common.dll kopieren,
+dann  dotnet build -c Release  ->  bin\Release\net10.0-windows\KernBotF5.dll
+in %APPDATA%\ATAS\Strategies kopieren.
+
+
+2. STARTEN
+----------
+1. Chart MNQ (aktueller Kontrakt), 1 Minute, alle Sitzungen.
+   Im Chart mindestens 25 Tage Verlauf laden (die ATR braucht 14 fertige Handelstage).
+2. Strategien -> "Kern-Bot MNQ Fassung 5 (A + B)" -> SIM-/Demo-Konto waehlen.
+3. Zuerst "Handel aktiv" = AUS lassen: der Bot schreibt nur Signale ins Log
+   ("Neuer Tag ... ATR ...", "A-Signal ...", "B LONG-Stop-Order ...").
+   Pruefen: Uhrzeiten (09:44/09:45 NY = 15:44/15:45 deutsche Zeit, ausser in den
+   Umstellungswochen) und ATR/Vortageshoch/-tief mit TradingView vergleichen.
+   Stimmen die Zeiten nicht: "Kerzenzeit ist UTC" umschalten.
+4. Dann im SIM-Konto "Handel aktiv" einschalten. Echtes Konto erst nach 2-3 Wochen
+   ohne Abweichung.
+
+NICHT gleichzeitig mit dem TradingView-Bot oder dem MT5-EA auf demselben Konto.
+Den Bot vor 09:30 NY starten (spaeter gestartet: A heute ausgelassen).
+
+
+3. EINSTELLUNGEN (Standard = getestet)
+--------------------------------------
+  Kontrakte A / B ............ 3 / 3  (MFFU/Prop: z. B. 2 / 2 und Tagessperre 400)
+  Tagessperre ................ 600 $ geschlossener Tagesverlust
+  Not-Aus .................... 0 = aus (nicht getestet; MFFU 50K z. B. 950)
+  Nur eine Position .......... an
+  Dollar je Punkt ............ 2 (MNQ); NQ = 20
+  Kein Handel an ............. US-Feiertage und Halbtage 2026/27 (vorbelegt). An diesen
+                               Tagen schliesst die Boerse frueh - bitte jedes Jahr ergaenzen.
+
+
+4. GEPRUEFT (Simulation, nicht im echten ATAS)
+----------------------------------------------
+Der Bot wurde gegen ATAS-Platzhalter kompiliert (auch dieses Projekt fuer .NET 10) und in
+einer Simulation ueber alle MNQ-Minuten 02/2021-11/2026 laufen gelassen (test/, r613):
+  - 1.132 Bot-Trades, alle 1.132 am selben Tag, gleicher Bot, gleiche Richtung wie im
+    Python-Backtest; kein zusaetzlicher Trade.
+  - 12 Trades hat nur der Backtest: dort startet ein Trade in DERSELBEN Minute, in der der
+    vorige endet - der Backtest war bei "nur eine Position" zu grosszuegig, der Bot (wie Pine)
+    ist hier richtig.
+  - 99,5 % der Trades weichen um hoechstens 0,25 Punkte ab (Stop/Ziel auf Ticks gerundet,
+    B 1 Tick hinter dem Level). Rest: 5 Feiertage mit Fruehschluss (deshalb die Liste oben)
+    und 1 Fall, in dem der Kurs genau den 1 Tick naeheren Stop erreichte.
+  - Ergebnis 3 MNQ je Bot, Kosten 1,74 Pkt: Bot 1.255 $/Monat, Backtest 1.290 $/Monat.
+Mit den echten ATAS-DLLs konnte ich nicht bauen. Fehlermeldungen bitte schicken.

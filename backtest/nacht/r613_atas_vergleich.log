@@ -1,0 +1,45 @@
+fertig: 2087004 Kerzen, 2276 Fuellungen, 0 Ablehnungen, Position am Ende 0, ruhende Orders 0 
+
+Trades ab 2021-02-01: ATAS-Bot 1132, Python 1144, gleich (Tag+Bot+Richtung) 1132, nur Bot 0, nur Python 12
+  A: 554 gleiche Trades | Pkt-Abweichung: identisch (|d|<0,01) 106, genau -0,25 0, sonst 448 | Summe Abweichung -33.48 Pkt
+  B: 578 gleiche Trades | Pkt-Abweichung: identisch (|d|<0,01) 40, genau -0,25 135, sonst 403 | Summe Abweichung -88.96 Pkt
+
+Groessere Abweichungen (erste 15):
+     datum bot  d        e        x    pkt  pkt_brutto      diff      grund
+2021-02-10   B -1 17285.50 17168.75 116.75  116.785714 -0.035714 KernB Ziel
+2021-02-18   B -1 17183.50 17232.50 -49.00  -49.108929  0.108929 KernB Stop
+2021-02-19   A -1 17310.50 17232.75  77.75   77.848214 -0.098214 KernA Ziel
+2021-02-23   A -1 16468.25 16506.25 -38.00  -37.933036 -0.066964 KernA Stop
+2021-02-24   A -1 16670.00 16713.00 -43.00  -42.977679 -0.022321 KernA Stop
+2021-02-25   A  1 16890.75 16843.50 -47.25  -47.370536  0.120536 KernA Stop
+2021-02-26   A  1 16627.00 16571.75 -55.25  -55.133929 -0.116071 KernA Stop
+2021-02-26   B -1 16404.50 16469.75 -65.25  -65.260714  0.010714 KernB Stop
+2021-03-02   A -1 16868.50 16745.25 123.25  123.232143  0.017857 KernA Ziel
+2021-03-03   A -1 16590.75 16467.75 123.00  123.107143 -0.107143 KernA Ziel
+2021-03-04   A  1 16358.25 16292.25 -66.00  -66.013393  0.013393 KernA Stop
+2021-03-05   A -1 16134.25 15990.25 144.00  143.928571  0.071429 KernA Ziel
+2021-03-08   B  1 16338.75 16242.50 -96.25  -96.348214  0.098214 KernB Stop
+2021-03-10   A -1 16553.75 16380.50 173.25  173.321429 -0.071429 KernA Ziel
+2021-03-19   B -1 16411.75 16502.25 -90.50  -90.525000  0.025000 KernB Stop
+
+Nur im Bot (erste 15):
+Empty DataFrame
+Columns: [datum, bot, d, e, x, pkt, grund]
+Index: []
+
+Nur im Python-Backtest (erste 15):
+     datum bot  d  pkt_brutto
+2021-08-11   B -1  -26.250000
+2021-09-13   B -1   69.471429
+2021-09-17   B -1   37.250000
+2024-02-16   B -1  -57.964286
+2025-02-27   B -1  163.703571
+2025-07-07   B -1  -62.941071
+2025-07-10   B -1  -61.505357
+2026-01-16   B -1  -32.000000
+2026-01-29   A -1  142.625000
+2026-05-13   B  1  204.717857
+2026-05-19   B -1 -114.198214
+2026-09-23   B -1   42.750000
+
+Ergebnis 3 MNQ, Kosten 1,74 Pkt: ATAS-Bot 87,434 $ (1,255 $/Monat) | Python 89,877 $ (1,290 $/Monat)

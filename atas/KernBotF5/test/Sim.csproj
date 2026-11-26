@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Nur Test: Kern-Bot F5 gegen ATAS-Platzhalter (Stubs) und einen deterministischen Broker. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <DefineConstants>$(DefineConstants);STUB_ALL;SIM_SYSTEM_STUBS</DefineConstants>
+    <NoWarn>CS0436;CS8618;CS0067</NoWarn>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../KernBotF5.cs" />
+    <Compile Include="../../MnqRenkoLuxAlgoV2/test/stubs/AtasStubs.cs" />
+  </ItemGroup>
+</Project>
