@@ -1,0 +1,6 @@
+5-s-Zeilen 23,211,120, Handelstage 2140
+5m: 407,212 Kerzen, 31 Signale
+  5m fertig (448 Varianten)
+15m: 135,746 Kerzen, 31 Signale
+  15m fertig (896 Varianten)
+1h: 33,955 Kerzen, 31 Signale
