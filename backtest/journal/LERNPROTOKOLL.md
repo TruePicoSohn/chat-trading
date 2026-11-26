@@ -1584,3 +1584,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Kleine Konten: GNF Stop 1 ATR braucht heute ~91 $ Risiko je 0,01 Lot -> bei 10K ist 0,5 % Risiko nicht darstellbar (Mindestlot erzwingt ~0,9 %).
   → **Lektion 200: Realistisch ~5-10 % Jahresrendite bei 1 % Risiko und ~10-20 % Rueckgang (95 %) - solide Beimischung, keine Goldgrube; Lots fuer 95-%-Rueckgang <= 10 %:
   50K ~0,10 Lot (GNF) bzw. 0,17-0,26 Lot (ORB).**
+
+## Lektion 201 (26.11.2026) – F5 (MNQ) + Gold-Bot zusammen (r656)
+- Gemeinsame 2 Jahre Ticks (11/2024-11/2026): Korrelation Tages-P&L F5 vs. GNF -0,05 (Tage mit beiden Trades -0,14), vs. ORB -0,04 / -0,16 -> leicht gegenlaeufig, gute Beimischung.
+- Normales Konto, 12 Monate (10.000 Pfade): F5 allein (3 MNQ) Median +25.128 $, 5 % +9.599, 95-%-Rueckgang 8.592 $ (Median/Rueckgang 2,92).
+  F5 + GNF 1 MGC: gemeinsamer Bootstrap (Gold 2024-26 stark) +30.262 / +13.691 / 7.073 (4,28); realistischer mit Gold aus 17,7 J. (heute skaliert, unabhaengig) +27.471 / +11.396 / 8.808 (3,12).
+  F5 + ORB 2 MGC unabhaengig: +28.807 / +11.825 / 8.881 (3,24).
+- LucidFlex MC 12 Monate: 50K Trade-Ende F5 allein Median 8.025 $, P(>0) 94 % -> mit GNF 1 MGC 11.272 $, 96 %; voller Stop 2.510/72 % -> 4.834/79 %;
+  100K voller Stop chronologisch 10.589 -> 21.508 $. ABER 50K voller Stop chronologisch schlechter (16.095 -> 9.258 $, mehr geplatzte Evals durch offenes Gold-Risiko).
+  ORB 2 MGC auf Lucid gemischt bis schlechter (50K voller Stop chronologisch -316 $).
+  → **Lektion 201: Beide zusammen lohnt sich leicht: Gold haengt nicht an MNQ, bringt ~+2-5 Tsd. $/Jahr dazu und senkt die Schwankung kaum messbar.
+  Auf Lucid lieber GNF mit 1 MGC (nicht ORB 2 MGC) und eher 100K/150K, weil auf 50K das zusaetzliche offene Risiko die Verlustgrenze oefter reisst.**

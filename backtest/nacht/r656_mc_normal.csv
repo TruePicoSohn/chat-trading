@@ -1,0 +1,10 @@
+Kombination,Bootstrap,Median,P5,P95,P_Gewinn_pct,DD_Median,DD_95,Median_durch_DD95
+F5 allein (3 MNQ),gemeinsam 2 J.,25128,9599,41117,99.6,4886,8592,2.92
+GNF 1 MGC allein,gemeinsam 2 J.,4993,130,12181,95.6,1609,2848,1.75
+F5 + GNF 1 MGC,gemeinsam 2 J.,30262,13691,48819,99.9,4258,7073,4.28
+GNF 1 MGC allein,"Gold 17,7 J. heute-skaliert",2310,-2041,7025,80.2,2001,4059,0.57
+F5 + GNF 1 MGC,"unabhaengig (Gold 17,7 J.)",27471,11396,44119,99.7,4970,8808,3.12
+ORB 2 MGC allein,gemeinsam 2 J.,2181,-3183,8022,74.6,2884,5639,0.39
+F5 + ORB 2 MGC,gemeinsam 2 J.,27299,10898,44929,99.8,4853,8172,3.34
+ORB 2 MGC allein,"Gold 17,7 J. heute-skaliert",3327,-2600,10760,80.8,2296,4679,0.71
+F5 + ORB 2 MGC,"unabhaengig (Gold 17,7 J.)",28807,11825,45991,99.7,5044,8881,3.24

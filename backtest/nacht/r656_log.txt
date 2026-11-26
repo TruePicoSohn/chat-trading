@@ -1,0 +1,41 @@
+F5-Tage 514, davon auch Gold-Handelstag 488
+
+A KORRELATION Tages-P&L (2 gemeinsame Jahre):
+  F5 vs. GNF: alle Tage r = -0.053 | Tage mit beiden Trades (68) r = -0.138 | Gold in diesen 2 Jahren: +11,864 $ (105 Trades); F5: +53,601 $
+  F5 vs. ORB: alle Tage r = -0.043 | Tage mit beiden Trades (61) r = -0.155 | Gold in diesen 2 Jahren: +6,072 $ (96 Trades); F5: +53,601 $
+
+B MONTE-CARLO 12 Monate, $ (normales Konto, kein Prop):
+      Kombination                   Bootstrap  Median    P5   P95  P_Gewinn_pct  DD_Median  DD_95  Median_durch_DD95
+F5 allein (3 MNQ)              gemeinsam 2 J.   25128  9599 41117          99.6       4886   8592               2.92
+ GNF 1 MGC allein              gemeinsam 2 J.    4993   130 12181          95.6       1609   2848               1.75
+   F5 + GNF 1 MGC              gemeinsam 2 J.   30262 13691 48819          99.9       4258   7073               4.28
+ GNF 1 MGC allein Gold 17,7 J. heute-skaliert    2310 -2041  7025          80.2       2001   4059               0.57
+   F5 + GNF 1 MGC  unabhaengig (Gold 17,7 J.)   27471 11396 44119          99.7       4970   8808               3.12
+ ORB 2 MGC allein              gemeinsam 2 J.    2181 -3183  8022          74.6       2884   5639               0.39
+   F5 + ORB 2 MGC              gemeinsam 2 J.   27299 10898 44929          99.8       4853   8172               3.34
+ ORB 2 MGC allein Gold 17,7 J. heute-skaliert    3327 -2600 10760          80.8       2296   4679               0.71
+   F5 + ORB 2 MGC  unabhaengig (Gold 17,7 J.)   28807 11825 45991          99.7       5044   8881               3.24
+C F5 allein fertig
+C F5 + GNF 1 MGC fertig
+C F5 + ORB 2 MGC fertig
+
+C LUCIDFLEX (2 gemeinsame Jahre chronologisch + Monte-Carlo 12 Monate):
+   Kombination Konto    Pruefung  Evals  bestanden  Auszahlungen  Ausz_$  Gebuehren_$  NETTO_2J_$  MC12_Median  MC12_5%  MC12_P>0_%
+     F5 allein   50K  Trade-Ende     13          6            19   30177         2275       27902         8025     -297          94
+     F5 allein   50K voller Stop     20          9            12   19595         3500       16095         2510    -2399          72
+     F5 allein  100K  Trade-Ende      9          4            16   29811         2655       27156         5548     -781          89
+     F5 allein  100K voller Stop     14          6            10   14719         4130       10589         2079    -1770          72
+     F5 allein  150K  Trade-Ende      5          3            14   23070         1725       21345         3771     -690          84
+     F5 allein  150K voller Stop      6          3            11   21003         2070       18933         1439    -1035          75
+F5 + GNF 1 MGC   50K  Trade-Ende     11          6            19   29688         1925       27763        11272      205          96
+F5 + GNF 1 MGC   50K voller Stop     27         12            10   13983         4725        9258         4834    -2062          79
+F5 + GNF 1 MGC  100K  Trade-Ende      6          4            19   33071         1770       31301         8877     -373          93
+F5 + GNF 1 MGC  100K voller Stop     11          5            14   24753         3245       21508         3672    -1475          79
+F5 + GNF 1 MGC  150K  Trade-Ende      3          3            15   29127         1035       28092         6348     -261          91
+F5 + GNF 1 MGC  150K voller Stop      5          4            10   16332         1725       14607         2794     -636          84
+F5 + ORB 2 MGC   50K  Trade-Ende     12          6            18   26156         2100       24056         7978     -650          93
+F5 + ORB 2 MGC   50K voller Stop     30         11             6    4934         5250        -316         2610    -2450          72
+F5 + ORB 2 MGC  100K  Trade-Ende      8          5            15   24796         2360       22436         5844     -796          89
+F5 + ORB 2 MGC  100K voller Stop     15          7             8    9782         4425        5357         2100    -1829          71
+F5 + ORB 2 MGC  150K  Trade-Ende      4          3            13   24528         1380       23148         4243     -568          86
+F5 + ORB 2 MGC  150K voller Stop      6          3            12   23058         2070       20988         1798     -876          78
