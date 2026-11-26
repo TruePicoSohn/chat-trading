@@ -1523,3 +1523,20 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Datenbefund: HistData-Gold beginnt den Handelstag im Sommer ab 2014 erst um 19:00 NY (Feed in fester EST-Zeit) -> erste Asien-Stunde fehlt dann.
   → **Lektion 195: 17 Jahre Gold bestaetigen: intraday gibt es keine Indikator-Kante. Der einzige stabile Befund ist die Asien-Drift (steigt nachts) - zu klein fuer
   CFD-Spreads, mit Future-Kosten knapp positiv und schwankend.**
+
+## Lektion 196 (26.11.2026) – Gold: Einstellungen des Trendfolge-Kerns + Hypothesen aus der Netzrecherche (r647, r647b)
+- Vorab b589cef, Skript 1df11f7 (vor dem Lauf). Ticks 2009-03..2026-11, 5 Bloecke, robust = PF >= 1,1 in >= 4/5 Bloecken, Gesamt-PF >= 1,15, Stress +0,20 $/oz > 1.
+- A Kern-Landschaft (30m/1h x EMA schnell 10-30 x langsam 40-80 x Trend-EMA 150-400 x ruhig ATR14/ATR100 0,8-1,1 x Stop 1,5-3 ATR = 2.560):
+  robust 621 (24,3 %) vs. Muenze in Trend+ruhig 1/640 (0,2 %); Median-PF 1,21 vs. 1,005. Auch bei gleicher Trade-Zahl wie die Muenze ~21 % robust.
+  Flaeche: ruhig 0,9 am besten (48 % robust), EMA schnell 20-30, 30m besser als 1h, Stop 2-3 ATR. -> Vorab-Urteil "echter Kern".
+  ABER: die Familie wurde nachtraeglich auf denselben 17,8 Jahren gefunden (r643-r645) - die Landschaft zeigt Glaette, keinen Aussertest.
+- Kern-Mitte (30m EMA 20/50, EMA200, ruhig <= 0,9, Stop 2,5 ATR) je 1 MGC: 746 Trades (0,8/Woche), Treffer 37 %, +11,7 $/Trade, PF 1,32, +8.752 $ in 17,7 J.,
+  groesster Rueckgang 1.910 $; davon +4.166 $ allein 2026 (Goldpreis), 7 von 18 Jahren negativ; Short PF 1,54 traegt, Long PF 1,11. 1h-Mitte: PF 1,20, 2026 -1.314 $.
+- B London-Fixing (Caminschi/Heaney): Drift vor dem PM-Fix (short 14:30-15:00) in 4/5 Bloecken richtig, aber ~0,07 $/oz je Tag << Kosten 0,22 -> alle 4 Regeln scheitern.
+- C Monatswechsel: TOM-Tage in 4/5 Bloecken staerker, netto MGC nur 3/5 positiv -> nicht bestanden.
+- D FOMC (Richtung der ersten 15 Min, Ausstieg 15:30): mit korrigierter Uhrzeit (bis 1/2013 14:15, PK-Termine 2011/12 12:30, ab 3/2013 14:00; vor dem Lauf korrigiert)
+  PF 1,38, Placebo 0,82 -> formal bestanden; aber ohne die 3 besten Tage PF 1,07, ohne 5 PF 0,93, bis 2023 PF 1,00 - getragen von 2024-26-Ausreissern.
+- E Asien long nur nach fallendem NY-Tag: formal bestanden (MGC 4/5 Bloecke, 2021-23 nur +1 $/oz), mit Datenspread 3/5 negativ.
+  → **Lektion 196: Der Gold-Trendfolge-Kern ist in seiner Nachbarschaft glatt und weit ueber Zufall - die staerkste Gold-Spur bisher. Er bleibt nachtraeglich
+  gefunden und duenn (+12 $/Trade je MGC, 7 Verlustjahre); FOMC/Asien bestehen nur formal und haengen an wenigen Tagen. Naechster ehrlicher Schritt: Aussertest
+  auf einem anderen Markt (z. B. Silber 2021-26, Nutzer-Okay noetig) oder Papierhandel ab jetzt.**
