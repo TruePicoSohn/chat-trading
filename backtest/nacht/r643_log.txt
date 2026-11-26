@@ -1,0 +1,70 @@
+30m fertig (630)
+1h fertig (1260)
+2h fertig (1890)
+4h fertig (2520)
+
+A Landschaft: 1080 Varianten, PF >= 1,1 in BEIDEN Zeitraeumen: 22.4 % | Median-PF Entw./Test 1.05 / 1.19
+B Muenze+Trendfilter: 1440 Laeufe, PF >= 1,1 in beiden: 12.4 % | Median-PF 0.99 / 1.05
+
+je TF (Median-PF; beide% = Anteil PF >= 1,1 in beiden; L_T/S_T = Test-PF nur Long/nur Short):
+     E_PF  T_PF  beide_pct   L_T   S_T
+TF                                    
+1h   1.09  1.13      24.07  1.12  1.18
+2h   1.05  1.37      33.70  1.43  1.31
+30m  0.95  1.09      12.96  1.05  1.12
+4h   1.24  1.35      18.89  1.46  1.38
+
+je Signal (Median-PF; beide% = Anteil PF >= 1,1 in beiden; L_T/S_T = Test-PF nur Long/nur Short):
+                    E_PF  T_PF  beide_pct   L_T   S_T
+Signal                                               
+Bollinger-Ausbruch  0.92  1.26       6.02  1.25  1.20
+EMA 10/30           1.09  1.13      23.15  1.04  1.25
+EMA 20/50           1.13  1.30      28.70  1.23  1.38
+EMA 30/90           1.07  1.08       8.80  1.14  0.97
+MACD                1.10  1.27      45.37  1.17  1.38
+
+je Filter (Median-PF; beide% = Anteil PF >= 1,1 in beiden; L_T/S_T = Test-PF nur Long/nur Short):
+        E_PF  T_PF  beide_pct   L_T   S_T
+Filter                                   
+100     1.01  1.24      20.83  1.16  1.27
+200     1.06  1.20      25.28  1.17  1.22
+400     1.06  1.16      21.11  1.19  1.21
+
+je Vol (Median-PF; beide% = Anteil PF >= 1,1 in beiden; L_T/S_T = Test-PF nur Long/nur Short):
+         E_PF  T_PF  beide_pct   L_T   S_T
+Vol                                       
+egal     1.05  1.20      25.83  1.15  1.23
+ruhig    1.01  1.23      23.33  1.11  1.38
+unruhig  1.11  1.16      18.06  1.24  1.03
+
+je Ausstieg (Median-PF; beide% = Anteil PF >= 1,1 in beiden; L_T/S_T = Test-PF nur Long/nur Short):
+          E_PF  T_PF  beide_pct   L_T   S_T
+Ausstieg                                   
+S1        1.02  1.21      21.67  1.19  1.26
+S1,5      1.06  1.26      27.78  1.18  1.29
+S2        1.05  1.24      21.11  1.20  1.33
+S3        1.08  1.26      27.22  1.24  1.25
+T1,5      0.93  1.02      11.11  1.00  1.03
+T3        1.11  1.18      25.56  1.17  1.28
+
+Muenze+Trend Median-PF je Zeitebene/Ausstieg:
+          E_PF                                T_PF                              
+Ausstieg    S1  S1,5    S2    S3  T1,5    T3    S1  S1,5    S2    S3  T1,5    T3
+TF                                                                              
+1h        0.96  1.00  1.01  1.00  0.86  1.04  1.11  1.10  1.11  1.07  0.99  1.08
+2h        1.01  1.04  1.02  1.03  0.98  1.02  1.06  1.06  1.02  0.99  1.01  1.02
+30m       0.90  0.95  0.98  1.01  0.80  0.94  1.03  1.08  1.09  1.09  0.92  0.99
+4h        1.04  1.07  1.08  1.11  1.05  1.10  1.09  1.09  1.08  1.06  1.06  1.04
+
+Long vs. Short in A (Median-PF): Entwicklung L 1.07 / S 1.05 | Test L 1.17 / S 1.24
+
+Auswahl-Kandidaten (Entw. N >= 100, PF >= 1,1, alle Nachbarn PF >= 1,1): 50
+GEWAEHLT: 30m | EMA 20/50 | EMA200 | Vol ruhig | S1
+  Entwicklung: N 210, PF 1.672 (+2,864 $), Long 1.649 / Short 1.707
+  TEST:        N 232, PF 1.559 (+7,194 $), Long 0.832 / Short 2.375, Jahre plus 5/6
+
+C runde 25-$-Marken (03:00-12:00 NY, Stop 0,5 ATR1h, Ziel 1R):
+  Abpraller  runde Marken      : Entw. N 525 PF 0.776 (-1,428 $) | Test N 955 PF 1.058 (+2,058 $) | Jahre plus 1
+  Abpraller  Kontrolle +12,50 $: Entw. N 580 PF 0.749 (-1,773 $) | Test N 958 PF 1.156 (+5,210 $) | Jahre plus 1
+  Durchbruch runde Marken      : Entw. N 507 PF 0.73 (-1,705 $) | Test N 921 PF 0.696 (-12,534 $) | Jahre plus 1
+  Durchbruch Kontrolle +12,50 $: Entw. N 555 PF 0.656 (-2,456 $) | Test N 935 PF 0.574 (-19,447 $) | Jahre plus 0

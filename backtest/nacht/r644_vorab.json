@@ -1,0 +1,9 @@
+{
+  "runde": "r644 Gold: ECHTER Aussertest 2013-2020 (nie gesehen) fuer die r643-Auswahl und die Trendfolge-Landschaft (Nutzer 26.11.: 'Tickdaten jederzeit holen und testen bei Gold')",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "daten": "HistData XAUUSD Ticks 2013-01..2020-12 (kostenlos), gleiches Packen/5-s-Raster/Ausfuehrung wie r641/r643 (Bid/Ask, intraday, flat 16:55)",
+  "auswahl_unveraendert": "30m | EMA-Kreuz 20/50 | Trendfilter EMA200 | nur ruhige Phasen (ATR14/ATR100 <= 1) | Stop 1 x ATR14 + Ausstieg bei Gegensignal",
+  "urteil_auswahl": "BESTANDEN, wenn 2013-2020 PF >= 1,15 UND >= 5 von 8 Jahren mit Gewinn UND Long und Short je PF > 1",
+  "landschaft": "dieselben 1.080 Varianten + Muenze mit Trendfilter auf 2013-2020: Anteil PF >= 1,1 und Median-PF je Dimension; ECHT, wenn Anteil deutlich ueber Muenze+Trend liegt (wie 2021-26: 22 % vs. 12 %)",
+  "zusatz": "Baerenjahre 2013-2015 getrennt ausweisen"
+}
