@@ -1,0 +1,44 @@
+5m: 407,212 Kerzen, 141 Regeln
+  5m fertig (1884 Varianten)
+15m: 135,746 Kerzen, 141 Regeln
+  15m fertig (3696 Varianten)
+1h: 33,955 Kerzen, 141 Regeln
+  1h fertig (5388 Varianten)
+4h: 9,361 Kerzen, 141 Regeln
+  4h fertig (6996 Varianten)
+
+ECHT: 5796 Varianten | Entwicklung bestanden 32 (0.6 %) | davon Test-PF Median 1.02, Test-PF >= 1,15: 7 | VOLL bestanden: 6 (0.10 %)
+
+MUENZE: 1200 Varianten | Entwicklung bestanden 35 (2.9 %) | davon Test-PF Median 1.12, Test-PF >= 1,15: 16 | VOLL bestanden: 13 (1.08 %)
+
+Entwicklung bestanden je Zeitebene (echt / Muenze %): {'5m': '0.5 / 0.0', '15m': '0.2 / 0.0', '1h': '0.2 / 10.7', '4h': '1.4 / 1.0'}
+Entwicklung bestanden je Ausstieg (echt / Muenze %): {'X1 1/2 ATR': '0.2 / 2.0', 'X2 1,5 ATR + Gegensignal': '0.7 / 3.2', 'X3 12 Kerzen': '0.8 / 3.5'}
+
+Top 10 der Entwicklung (nach PF, N >= 100) - Test nur zur Information:
+ TF                Signal        Filter                 Ausstieg  E_N  E_PF  E_usd  T_N  T_PF  T_usd  Jahre_plus
+ 1h      Kerze HANGINGMAN  Trend EMA200 X2 1,5 ATR + Gegensignal  130 1.602   2658   98 0.455  -5686           2
+ 5m        ROC10 Momentum Sitzung 03-12               X1 1/2 ATR  129 1.469   1198  316 0.867  -4040           5
+ 4h        Kerze HIGHWAVE  Trend EMA200             X3 12 Kerzen  270 1.386   3556  262 1.091   2697           4
+15m  Kerze STALLEDPATTERN        keiner X2 1,5 ATR + Gegensignal  190 1.371   1583  222 0.963   -557           5
+ 5m  Kerze STALLEDPATTERN  Trend EMA200 X2 1,5 ATR + Gegensignal  237 1.340   1122  270 1.067    868           4
+ 5m Kerze IDENTICAL3CROWS        ADX>25 X2 1,5 ATR + Gegensignal  162 1.324    850  145 1.090    551           3
+ 4h          BOP Momentum Sitzung 03-12             X3 12 Kerzen  140 1.309   1866  195 0.935  -1946           3
+ 4h          MFI Momentum        ADX>25             X3 12 Kerzen  112 1.304   1287  115 0.474 -13097           3
+ 4h    Bollinger Ausbruch  Trend EMA200             X3 12 Kerzen  265 1.297   2731  240 1.250   7214           6
+15m    Kerze ADVANCEBLOCK        ADX>25             X3 12 Kerzen  358 1.285   2004  365 0.997    -63           4
+
+TOP-10-PAKET: Entwicklung PF 1.357 (+18,854 $), TEST PF 0.933 (-14,058 $), Jahre plus 4/6
+
+VOLL bestanden (echt): 6
+ TF             Signal        Filter                 Ausstieg  E_N  E_PF  T_N  T_PF  E_usd  T_usd  Jahre_plus
+15m  Kerze MORNINGSTAR        ADX>25 X2 1,5 ATR + Gegensignal  137 1.234  130 1.570    688   4040           4
+ 4h      RSI7 Momentum  Trend EMA200             X3 12 Kerzen  185 1.239  198 1.196   1759   5003           5
+ 4h Bollinger Ausbruch  Trend EMA200 X2 1,5 ATR + Gegensignal  269 1.282  244 1.320   2549   8654           5
+ 4h Bollinger Ausbruch  Trend EMA200             X3 12 Kerzen  265 1.297  240 1.250   2731   7214           6
+ 4h     Kerze BELTHOLD  Trend EMA200               X1 1/2 ATR  299 1.209  356 1.284   2030   9526           5
+ 4h     Kerze BELTHOLD Sitzung 03-12             X3 12 Kerzen  263 1.269  247 1.398   2772   8937           6
+Muenze voll bestanden: 13 von 1200 -> erwartete Zufallstreffer bei 5796 echten Varianten: 62.8
+
+r641 + r642 GEMEINSAM: echt 6788 Varianten, voll bestanden 8 | Muenze 2000, voll 15 -> Erwartung 50.9
+
+URTEIL: kein Gold-Baustein (nicht besser als Zufall)

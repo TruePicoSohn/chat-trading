@@ -1488,3 +1488,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Entwicklung bestanden 0,8 % (Muenze 2,1 %), voll bestanden 2 (Muenze-Erwartung 2,5), Top-10-Paket Test PF 1,07.
   Die zwei "Ueberlebenden" (1h EMA 20/50 + EMA200-Trend, 4h MACD + EMA200-Trend; PF ~1,3 in beiden Haelften) liegen genau auf Zufallsniveau.
   → **Lektion 192: Auf Gold gibt es 2021-26 intraday keinen Baustein, der Fassung 5 aehnelt - die Trefferzahl entspricht dem Muenzwurf. MNQ bleibt der einzige belastbare Markt.**
+- Nachtrag r642 (Nutzer: "die ueber 200 Indikatoren auch mitlaufen lassen"): TA-Lib-Bibliothek aus r302a (141 Regeln inkl. 61 Kerzenmuster) x 4 Zeitebenen x 4 Filter x 3 Ausstiege
+  = 5.796 Varianten auf Gold-Ticks: Entwicklung bestanden 0,6 % (Muenze 2,9 %), voll bestanden 6 (Muenze-Erwartung 62,8), Top-10-Paket Test PF 0,93.
+  r641 + r642 zusammen: 6.788 echte Varianten, 8 voll bestanden vs. ~51 bei Zufall. Auffaellig nur als Familie: Trendfolge auf 1h/4h MIT EMA200-Filter
+  (4h Bollinger-Ausbruch, 4h MACD, 1h EMA 20/50; PF ~1,25-1,32 in beiden Haelften) - moeglicherweise Gold-Aufwaertstrend 2023-26; nur mit anderen Jahren pruefbar.
