@@ -1,0 +1,13 @@
+Konto,MNQ,Kombination,Pruefung,Evals,geplatzt,Auszahlungen,NETTO_2J_$,MC12_Median,MC12_5%,MC12_P>0_%
+50K,3,F5 allein,Trade-Ende,13,12,19,27902,8025,-297,94
+50K,3,F5 allein,voller Stop,20,19,12,16095,2510,-2399,72
+50K,3,F5 + GNF 1 MGC,Trade-Ende,11,10,19,27763,11272,205,96
+50K,3,F5 + GNF 1 MGC,voller Stop,27,26,10,9258,4834,-2062,79
+100K,4,F5 allein,Trade-Ende,11,10,18,33084,9293,-995,90
+100K,4,F5 allein,voller Stop,23,22,2,-3666,1900,-3540,64
+100K,4,F5 + GNF 2 MGC,Trade-Ende,4,3,23,45870,15202,-391,94
+100K,4,F5 + GNF 2 MGC,voller Stop,11,10,12,23251,4521,-3540,71
+150K,7,F5 allein,Trade-Ende,1,0,27,70822,16830,-1440,91
+150K,7,F5 allein,voller Stop,11,10,16,38106,5297,-5175,69
+150K,7,F5 + GNF 2 MGC,Trade-Ende,1,0,28,73505,22920,-313,95
+150K,7,F5 + GNF 2 MGC,voller Stop,11,10,16,38123,10395,-4830,77

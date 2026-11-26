@@ -1595,3 +1595,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   ORB 2 MGC auf Lucid gemischt bis schlechter (50K voller Stop chronologisch -316 $).
   → **Lektion 201: Beide zusammen lohnt sich leicht: Gold haengt nicht an MNQ, bringt ~+2-5 Tsd. $/Jahr dazu und senkt die Schwankung kaum messbar.
   Auf Lucid lieber GNF mit 1 MGC (nicht ORB 2 MGC) und eher 100K/150K, weil auf 50K das zusaetzliche offene Risiko die Verlustgrenze oefter reisst.**
+
+## Lektion 202 (26.11.2026) – Bestes Setup: 150K mit 7 MNQ (F5) + 2 MGC (GNF) (r657)
+- F5 mit Kontrakten nach Verlustgrenze (50K 3 / 100K 4 / 150K 7 MNQ) allein vs. + GNF Stop 0,5 ATR (1 / 2 / 2 MGC), LucidFlex, 2 J. Ticks + MC 12 Monate.
+- 150K: Trade-Ende MC-Median 16.830 -> 22.920 $, 5 % -1.440 -> -313 $, P(>0) 91 -> 95 %, chronologisch 70.822 -> 73.505 $ (1 Eval, 27/28 Auszahlungen);
+  voller Stop MC-Median 5.297 -> 10.395 $, P(>0) 69 -> 77 %, chronologisch gleich (38.106 / 38.123 $).
+- 100K: Trade-Ende 33.084 -> 45.870 $ (Evals 11 -> 4), voller Stop -3.666 -> +23.251 $; 50K: gemischt (voller Stop chronologisch schlechter).
+  → **Lektion 202: Gold verbessert F5 auf jeder Kontogroesse im Monte-Carlo; am besten 150K mit 7 MNQ + 2 MGC GNF, danach 100K mit 4 MNQ + 2 MGC.
+  Vorbehalt: Gold-Anteil in der Lucid-Rechnung aus den fuer Gold guten Jahren 2024-26; F5 nur 2 J. Ticks.**
