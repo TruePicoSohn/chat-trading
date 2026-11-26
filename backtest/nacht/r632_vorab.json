@@ -1,0 +1,24 @@
+{
+  "runde": "r632 ORB verbessern (Nutzer 26.11.: 'vielleicht kannst du es ja besser machen den ORB'); NUR TICKS (Nutzer-Regel)",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "daten": "Databento MNQ-Trades 2024-11-25..2026-11-24, ausgewertet im Sekundenraster aus allen Trades (Eroeffnung = erster Trade der Sekunde)",
+  "entwicklung": "2024-11-25..2025-11-30 (Auswahl NUR hier)",
+  "test": "2025-12-01..2026-11-24 (genau einmal, nur die gewaehlte Variante entscheidet; Top-5 der Entwicklung werden zur Information gezeigt)",
+  "kosten_pkt_je_trade": 1.74,
+  "raster": {
+    "range_ende": ["09:35", "09:45", "10:00"],
+    "einstieg": {
+      "momentaufnahme": "Zeitpunkt T in {Range-Ende + 5 s, 09:59:55 (nur wenn >= Range-Ende), 10:15:00}; Kurs ueber Range -> long, darunter -> short, sonst kein Trade; Fuellung erster Trade ab T",
+      "ausbruch": "Stop-Order Range-Hoch + 1 Tick / Range-Tief - 1 Tick ab Range-Ende bis Schluss C in {11:00, 12:00}; erste Seite"
+    },
+    "ausstieg": ["Preset: Stop 2,2 / Ziel 0,3 x ATR14(1 Min)", "1/1 x ATR14(1 Min)", "1/2 x ATR14(1 Min)", "2/1 x ATR14(1 Min)",
+                 "Stop Gegenseite der Range, Ziel 1R", "Stop Gegenseite der Range, Ziel 2R", "Stop 0,25 x Tages-ATR14 (RTH-Spannen), Ziel 2R (wie Kern-Bot A)",
+                 "Stop 0,5 x Tages-ATR14, Ziel 1R"],
+    "halten": ["8 Min", "30 Min", "60 Min", "bis 15:55"],
+    "filter": ["keiner", "Preset (relVol14 0,5-1,5 UND ATR14/ATR50 1,0-2,5)"]
+  },
+  "ausfuehrung": "Stop: Sekunde mit Tief <= Stop -> Fuellung Stop bzw. Eroeffnung bei Luecke; Ziel streng (1 Tick durch), Fuellung genau Ziel; beides in derselben Sekunde -> Stop (vorsichtig); ATR fuer Ausbruch-Einstieg beim Range-Ende gemessen",
+  "auswahl": "Wert = Mittel des Tages-Sharpe der Variante und ihrer Halte-Nachbarn (eine Stufe kuerzer/laenger, gleiche uebrige Einstellungen); nur Varianten mit >= 80 Trades und PF >= 1,2 in der Entwicklung; hoechster Wert gewinnt",
+  "urteil": "BESSER als Preset, wenn im Testjahr netto $ UND Sharpe hoeher als Preset (Preset Testjahr: PF 0,81, -1.747 $ bei 6 MNQ); BRAUCHBAR, wenn zusaetzlich PF >= 1,2 und Sharpe >= 1,0 im Testjahr",
+  "selbsttest": "Preset im Sekunden-Motor muss r631 (exakter Tick-Motor: 182 Trades, PF 1,15) nahezu treffen"
+}
