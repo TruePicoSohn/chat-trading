@@ -1,7 +1,7 @@
 # Laedt HistData.com TICK-Daten (Bid/Ask je Tick, ms-Zeitstempel, kostenlos, monatsweise) - KEINE Minutenkerzen.
-# Aufruf: python nacht/dl_histdata_ticks.py SYM VON_JJJJMM BIS_JJJJMM   -> daten/histdata_ticks/zip/<sym>_<JJJJ>_<MM>.zip
+# Aufruf: python nacht/dl_histdata_ticks.py SYM VON_JJJJMM BIS_JJJJMM [ZIELORDNER/]   -> daten/histdata_ticks/zip/<sym>_<JJJJ>_<MM>.zip
 import sys, subprocess, re, time, os
-sym, von, bis = sys.argv[1].lower(), sys.argv[2], sys.argv[3]; Z = "daten/histdata_ticks/"; os.makedirs(Z + "zip", exist_ok=True)
+sym, von, bis = sys.argv[1].lower(), sys.argv[2], sys.argv[3]; Z = sys.argv[4] if len(sys.argv) > 4 else "daten/histdata_ticks/"; os.makedirs(Z + "zip", exist_ok=True)
 j, m = int(von[:4]), int(von[4:])
 while j * 100 + m <= int(bis):
     zf = Z + f"zip/{sym}_{j}_{m:02d}.zip"
