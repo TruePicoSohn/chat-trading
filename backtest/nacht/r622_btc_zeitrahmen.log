@@ -1,0 +1,78 @@
+SELBSTTEST MT5-Einstellung (Stop max 150 $): A 25 Trades identisch
+SELBSTTEST kursproportional (Stop max 0,652 %): A 197 Trades identisch
+
+===== MT5-Einstellung (Stop max 150 $) =====
+             Variante Zeitraum  Trades   PF  Sharpe  $/Monat (0,1 BTC)  max. Rueckgang $
+Standard (Stop-Order)  2021-23     234 1.01    0.06                  1              -350
+Standard (Stop-Order)  2024-26     258 1.24    0.98                 17              -259
+Standard (Stop-Order)  2021-26     492 1.13    0.54                  9              -350
+     Kerzenschluss M1  2021-23     126 0.92   -0.26                 -3              -259
+     Kerzenschluss M1  2024-26     149 1.17    0.52                  7              -183
+     Kerzenschluss M1  2021-26     275 1.05    0.17                  2              -259
+     Kerzenschluss M2  2021-23     126 0.83   -0.55                 -6              -327
+     Kerzenschluss M2  2024-26     134 1.13    0.39                  5              -181
+     Kerzenschluss M2  2021-26     260 0.99   -0.04                  0              -327
+     Kerzenschluss M3  2021-23     116 1.09    0.24                  2              -117
+     Kerzenschluss M3  2024-26     141 1.24    0.72                  9              -193
+     Kerzenschluss M3  2021-26     257 1.18    0.50                  6              -193
+     Kerzenschluss M5  2021-23     128 0.94   -0.19                 -2              -255
+     Kerzenschluss M5  2024-26     143 1.25    0.75                 10              -248
+     Kerzenschluss M5  2021-26     271 1.10    0.31                  4              -255
+     Kerzenschluss M6  2021-23     131 0.97   -0.09                 -1              -212
+     Kerzenschluss M6  2024-26     148 0.99   -0.03                  0              -288
+     Kerzenschluss M6  2021-26     279 0.98   -0.05                 -1              -288
+    Kerzenschluss M10  2021-23     131 1.04    0.12                  1              -213
+    Kerzenschluss M10  2024-26     129 1.75    1.73                 22              -104
+    Kerzenschluss M10  2021-26     260 1.38    0.98                 12              -213
+    Kerzenschluss M15  2021-23     116 0.96   -0.11                 -1              -241
+    Kerzenschluss M15  2024-26     125 1.81    1.84                 23               -88
+    Kerzenschluss M15  2021-26     241 1.37    0.94                 11              -241
+    Kerzenschluss M30  2021-23     154 0.93   -0.22                 -3              -232
+    Kerzenschluss M30  2024-26     131 1.06    0.19                  2              -337
+    Kerzenschluss M30  2021-26     285 1.00   -0.01                  0              -337
+  Kerzenschluss M1: schlechter als Standard
+  Kerzenschluss M2: schlechter als Standard
+  Kerzenschluss M3: schlechter als Standard
+  Kerzenschluss M5: schlechter als Standard
+  Kerzenschluss M6: schlechter als Standard
+  Kerzenschluss M10: gleichwertig oder besser
+  Kerzenschluss M15: schlechter als Standard
+  Kerzenschluss M30: schlechter als Standard
+
+===== kursproportional (Stop max 0,652 %) =====
+             Variante Zeitraum  Trades   PF  Sharpe  $/Monat (0,1 BTC)  max. Rueckgang $
+Standard (Stop-Order)  2021-23     238 1.02    0.08                  2              -528
+Standard (Stop-Order)  2024-26     361 1.20    0.88                 55              -995
+Standard (Stop-Order)  2021-26     599 1.15    0.59                 28              -995
+     Kerzenschluss M1  2021-23     139 0.96   -0.12                 -2              -448
+     Kerzenschluss M1  2024-26     275 1.20    0.80                 42              -792
+     Kerzenschluss M1  2021-26     414 1.15    0.50                 19              -792
+     Kerzenschluss M2  2021-23     139 0.87   -0.41                 -7              -349
+     Kerzenschluss M2  2024-26     271 1.20    0.78                 40             -1026
+     Kerzenschluss M2  2021-26     410 1.12    0.42                 16             -1026
+     Kerzenschluss M3  2021-23     128 0.97   -0.09                 -2              -316
+     Kerzenschluss M3  2024-26     274 1.09    0.37                 19              -879
+     Kerzenschluss M3  2021-26     402 1.06    0.22                  8              -879
+     Kerzenschluss M5  2021-23     140 1.05    0.13                  2              -348
+     Kerzenschluss M5  2024-26     270 1.12    0.52                 26              -759
+     Kerzenschluss M5  2021-26     410 1.11    0.37                 14              -759
+     Kerzenschluss M6  2021-23     148 0.96   -0.12                 -2              -378
+     Kerzenschluss M6  2024-26     301 1.26    1.03                 57              -725
+     Kerzenschluss M6  2021-26     449 1.20    0.66                 26              -725
+    Kerzenschluss M10  2021-23     152 1.21    0.56                 10              -228
+    Kerzenschluss M10  2024-26     284 1.27    1.05                 56              -765
+    Kerzenschluss M10  2021-26     436 1.26    0.82                 32              -765
+    Kerzenschluss M15  2021-23     130 1.07    0.20                  4              -491
+    Kerzenschluss M15  2024-26     252 1.23    0.86                 42              -585
+    Kerzenschluss M15  2021-26     382 1.20    0.61                 22              -585
+    Kerzenschluss M30  2021-23     179 0.86   -0.49                 -9              -509
+    Kerzenschluss M30  2024-26     299 1.05    0.20                 11              -773
+    Kerzenschluss M30  2021-26     478 1.00    0.01                  1              -773
+  Kerzenschluss M1: schlechter als Standard
+  Kerzenschluss M2: schlechter als Standard
+  Kerzenschluss M3: schlechter als Standard
+  Kerzenschluss M5: schlechter als Standard
+  Kerzenschluss M6: schlechter als Standard
+  Kerzenschluss M10: gleichwertig oder besser
+  Kerzenschluss M15: schlechter als Standard
+  Kerzenschluss M30: schlechter als Standard
