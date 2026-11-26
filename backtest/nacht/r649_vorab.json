@@ -1,0 +1,28 @@
+{
+  "runde": "r649 Gold: neue Ideen-Klassen (nie auf Gold getestet), Nutzer 26.11. 'hoer nicht auf'; NUR TICKS 2009-03..2026-11, 5 Bloecke; Hauptkosten MGC (Mitte - 0,22 $/oz je Runde), Info Datenspread",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "A_tagestrend_intraday": {
+    "regel": "Richtung fuer Tag i aus Schlusskursen (16:55) bis Tag i-1; Halten innerhalb des Tages, flat 16:55 (Prop-tauglich)",
+    "signale": ["Schluss > SMA N, N = 20, 50, 100, 200", "Zeitreihen-Momentum: Schluss > Schluss vor N Tagen, N = 20, 60, 120, 250"],
+    "fenster": ["18:00-16:55", "18:00-02:00 (Asien)", "02:00-16:55"], "richtung": ["Long+Short", "nur Long (Short-Tage flat)"],
+    "kontrollen": "Immer-Long im selben Fenster; Muenze = zufaelliges Regime, Wechselwahrscheinlichkeit 1/30 je Tag, 50 Saaten je Fenster und Richtung",
+    "robust": "PF >= 1,1 in >= 4/5 Bloecken (N >= 30), Gesamt-PF >= 1,15, Stress +0,20 $/oz > 1",
+    "urteil": "echt, wenn robust UND Gesamt-PF hoeher als Immer-Long im selben Fenster UND Anteil robust deutlich ueber Muenze (>= 3x)"
+  },
+  "B_nacht_ny": {
+    "regel": "Nachtbewegung r = Mitte(08:20) - Eroeffnung 18:00; wenn |r| > k x Tages-ATR20 (Vortag), Handel 08:20 -> 12:00 bzw. 08:20 -> 16:25",
+    "raster": "k = 0,5 / 1,0 / 1,5; Umkehr (gegen r) und Fortsetzung (mit r) -> 12 Varianten",
+    "kontrolle": "Placebo: gleiche Anzahl zufaelliger Tage, zufaellige Richtung, 200 Saaten je Variante",
+    "urteil": "bestanden: PF >= 1,2 (MGC), >= 4/5 Bloecke netto positiv, PF ueber dem 95-%-Quantil des Placebos"
+  },
+  "C_wochenend_luecke": {
+    "regel": "Luecke = Eroeffnung Sonntag 18:00 - Freitag-Schluss; wenn |Luecke| > g x Tages-ATR20, gegen die Luecke ab 2. 5-s-Kerze; Ziel Freitag-Schluss, Stop Luecke nochmals so weit, Ausstieg spaetestens 02:00",
+    "raster": "g = 0,1 / 0,25 / 0,5",
+    "urteil": "bestanden: PF >= 1,2 (MGC) und >= 4/5 Bloecke netto positiv"
+  },
+  "D_crabel_nr_comex": {
+    "regel": "Eroeffnungsspanne 08:20-08:50 (Mitte); erster Ausbruch bis 12:00 (Einstieg am Spannenrand, bei Luecke zur Eroeffnung), Stop Gegenseite, Ausstieg 16:55; ein Trade je Tag",
+    "tage": ["nach NR4-Tag (kleinste Tagesspanne der letzten 4)", "nach NR7-Tag", "alle Tage (Kontrolle)"],
+    "urteil": "bestanden: NR-Variante PF >= 1,2 (MGC), >= 4/5 Bloecke positiv UND PF hoeher als alle Tage"
+  }
+}
