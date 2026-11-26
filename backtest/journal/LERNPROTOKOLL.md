@@ -1387,3 +1387,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Standard 1 Min Stop-Order PF 1,225 / 1,429, Sharpe 1,25 / 2,18. Kerzenschluss M1/M2/M3/M5/M6/M10/M15/M30: PF 2021-23 0,98-1,12, 2024-26 1,12-1,47; KEIN Zeitrahmen
   in beiden Zeitraeumen gleichwertig (M2 2024-26 PF 1,467 aber Sharpe 2,10 und 2021-23 PF 1,00). Je groesser die Kerze, desto schlechter (M10-M30 PF 1,06-1,13 gesamt).
   → **Lektion 181: Beim Ausbruch zaehlt der Moment. Die Stop-Order nimmt ihn sofort; wer auf den Kerzenschluss wartet, steigt spaeter und schlechter ein und verpasst Tage.**
+
+## Lektion 182 (26.11.2026) – Prop-Monte-Carlo nur so gut wie die Jahre, aus denen sie zieht (r620/r620b)
+- LucidFlex 50K (Regeln aus dem Lucid-Hilfezentrum: EOD-MLL 2.000, Lock 52.100->50.100, Eval-Konsistenz 40 %, Auszahlung 5 Tage >= 150 $, 50 % bis 2.000, 90 %, 5 Ausz. -> live),
+  Preis 150 $ (Annahme). MT5-Trades des Nutzers (Kerzenschluss M3, 2024-26, 6.672 Pkt): 3 MNQ Median +3.776 $/Jahr, P(>0) 86 %, 4,1 Auszahlungen, 7 Evals.
+- Gegenprobe mit Backtest-Trades: Kerzenschluss M3 in 2021-23 -> Median -450 $/Jahr (P(>0) 27-37 %); Standard 1 Min Stop-Order 2021-23 -> +244..+1.166 (P(>0) 64-69 %).
+  In 2024-26 sind beide gleich (~4.900 $ bei 3 MNQ).
+  → **Lektion 182: Eine Monte-Carlo aus 3 guten Jahren verspricht zu viel. Immer auch die schwachen Jahre durchrechnen - dort trennt sich robust (Stop-Order) von zerbrechlich (Kerzenschluss).**
