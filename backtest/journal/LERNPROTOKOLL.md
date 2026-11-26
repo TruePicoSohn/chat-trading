@@ -1540,3 +1540,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 196: Der Gold-Trendfolge-Kern ist in seiner Nachbarschaft glatt und weit ueber Zufall - die staerkste Gold-Spur bisher. Er bleibt nachtraeglich
   gefunden und duenn (+12 $/Trade je MGC, 7 Verlustjahre); FOMC/Asien bestehen nur formal und haengen an wenigen Tagen. Naechster ehrlicher Schritt: Aussertest
   auf einem anderen Markt (z. B. Silber 2021-26, Nutzer-Okay noetig) oder Papierhandel ab jetzt.**
+
+## Lektion 197 (26.11.2026) – Gold-Kern uebertraegt sich nicht, Mechanismus nicht allgemein, Intraday-Momentum und Sitzungsfilter scheitern (r648)
+- Vorab 68cffc2. A: identisches Kern-Raster (2.560) auf echten MNQ-Ticks 11/2024-11/2026: robust 9,5 % vs. Muenze in Trend+ruhig 28,3 % (Median-PF 1,02 vs. 1,17)
+  -> uebertraegt sich NICHT; auf MNQ gewinnt schon der Zufallseinstieg in Trendrichtung (Aufwaertsdrift), das EMA-Kreuz ist schlechter als Zufall.
+- B: andere Ausloeser in ruhiger Trendphase auf Gold (Donchian 10/20/40, MACD, RSI 50): 0/60 robust -> die Kante haengt am EMA-Kreuz selbst, kein allgemeiner Mechanismus.
+- C: Intraday-Momentum (Gao u. a.) auf Gold: PF 0,80-0,86 mit MGC-Kosten, durchweg negativ.
+- D: Sitzungsfilter (Long nur Asien, Short nur NY) verschlechtert den Kern: 9,6 % statt 24,3 % robust.
+  → **Lektion 197: Der Gold-Kern ist eine enge, nicht uebertragbare Spur (nur EMA-Kreuz, nur Gold) - typisch fuer ein Suchartefakt trotz glatter Landschaft.
+  Fuer echtes Vertrauen braucht er Daten, die nach seiner Festlegung entstehen (Papierhandel).**
