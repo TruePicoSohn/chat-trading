@@ -1,0 +1,15 @@
+{
+  "runde": "r640 Gold XAUUSD: Fassung-5-Logik uebertragen (Nutzer 26.11.: 'aehnliche Zahlen bei XAUUSD, damit man bei beiden Assets laufen lassen kann'); NUR TICKS",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "daten": "HistData XAUUSD Ticks Bid/Ask 2021-01..2026-11, 5-s-Raster (r633); Zeiten New York",
+  "zeitraeume": {"entwicklung": "2021-2023", "test": "2024-2026"},
+  "regeln_unveraendert_aus_F5": "A: Bewegung Sitzungsbeginn -> +15 Min > 0,15 x ATR -> Einstieg in Bewegungsrichtung zur Eroeffnung der naechsten Zeile, Stop 0,25 x ATR ab Signalkurs, Ziel 2R ab Signalkurs; B: Stop-Order Vortages-Sitzungshoch/-tief +/- 0,01 $ bis Schluss B, Seite ausgelassen wenn Kurs vor Sitzungsbeginn schon jenseits, Stop 0,3 x ATR ab Level, Ziel 2R; Ausstieg zur Sitzungs-Schlusszeit; nur eine Position (B erst nach A-Ausstieg); ATR = Mittel der letzten 14 Sitzungsspannen (Mitte).",
+  "sitzungen": {
+    "G1 New York": "Beginn 09:30, A-Einstieg 09:45, B bis 12:00, Ausstieg 15:55, Sitzung fuer ATR/Level 09:30-16:00",
+    "G2 COMEX": "Beginn 08:20, A-Einstieg 08:35, B bis 11:00, Ausstieg 13:25, Sitzung 08:20-13:30",
+    "G3 London": "Beginn 03:00, A-Einstieg 03:15, B bis 06:00, Ausstieg 11:30, Sitzung 03:00-11:30"
+  },
+  "ausfuehrung": "echtes Bid/Ask (Long kauft Ask, verkauft Bid); Stop-Order-Fuellung am Ausloeser bzw. Eroeffnung bei Luecke; Ausstiege ab der Folgezeile; beides in einer Zeile -> Stop; 10 Unzen (= 1 MGC); Info-Variante MGC-Kosten: Mitte +/- 0,05 $ und 0,12 $/Unze Kommission",
+  "urteil_bestanden": "PF >= 1,15 in 2021-23 UND 2024-26, >= 4 von 6 Jahren mit Gewinn, N >= 100 je Zeitraum, PF > 1 mit +0,20 $/Unze Stress in beiden",
+  "danach": "nur bei Bestehen: Korrelation zu F5-MNQ (Ticks 2024-26) und gemeinsames Prop-Konto"
+}
