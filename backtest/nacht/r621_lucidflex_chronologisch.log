@@ -1,0 +1,95 @@
+
+######## MT5-Trades NAS100ft M3 Kerzenschluss: 2024-01-02 .. 2026-11-23 (36 Monate)
+   2 MNQ, Trade-Ende : Evals  12, geplatzt Eval  5 / Funded  6, bestanden  7, AUSZAHLUNGEN 12 =    9,985 $, Gebuehren  1,800 $, NETTO    +8,185 $ (+228 $/Monat), offenes Guthaben Funded 1,708 $
+   2 MNQ, voller Stop : Evals  16, geplatzt Eval  9 / Funded  6, bestanden  7, AUSZAHLUNGEN 10 =    8,066 $, Gebuehren  2,400 $, NETTO    +5,666 $ (+158 $/Monat), offenes Guthaben Funded 581 $
+   3 MNQ, Trade-Ende : Evals  19, geplatzt Eval 11 / Funded  7, bestanden  8, AUSZAHLUNGEN 17 =   21,737 $, Gebuehren  2,850 $, NETTO   +18,887 $ (+525 $/Monat), offenes Guthaben Funded 2,562 $
+     Auszahlungen je Monat: {'2024-08': 600.0, '2024-09': 607.0, '2024-10': 734.0, '2024-11': 1143.0, '2024-12': 2521.0, '2025-01': 1425.0, '2025-02': 3131.0, '2025-09': 720.0, '2025-11': 1621.0, '2025-12': 1669.0, '2026-01': 1690.0, '2026-02': 1249.0, '2026-03': 1470.0, '2026-05': 1572.0, '2026-08': 1586.0}
+     Datum  Konto                 Ereignis  Betrag  Kontostand
+2024-01-02      1             Eval gekauft  -150.0       50000
+2024-01-25      1          GEPLATZT (eval)     0.0       48906
+2024-01-25      2        neue Eval gekauft  -150.0       50000
+2024-03-25      2          GEPLATZT (eval)     0.0       48293
+2024-03-25      3        neue Eval gekauft  -150.0       50000
+2024-07-11      3 Eval BESTANDEN -> Funded     0.0       53283
+2024-08-05      3        AUSZAHLUNG (90 %)   600.0       50667
+2024-08-06      3        GEPLATZT (funded)     0.0       50045
+2024-08-06      4        neue Eval gekauft  -150.0       50000
+2024-08-14      4          GEPLATZT (eval)     0.0       47355
+2024-08-14      5        neue Eval gekauft  -150.0       50000
+2024-09-06      5 Eval BESTANDEN -> Funded     0.0       53986
+2024-09-27      5        AUSZAHLUNG (90 %)   607.0       50674
+2024-10-25      5        AUSZAHLUNG (90 %)   734.0       50815
+2024-11-07      5        AUSZAHLUNG (90 %)  1143.0       51270
+2024-12-02      5        AUSZAHLUNG (90 %)  1213.0       51348
+2024-12-31      5        AUSZAHLUNG (90 %)  1308.0       51453
+2025-01-22      5        AUSZAHLUNG (90 %)  1425.0       51583
+2025-02-05      5        AUSZAHLUNG (90 %)  1800.0       52160
+2025-02-27      5        AUSZAHLUNG (90 %)  1331.0       51479
+2025-03-11      5        GEPLATZT (funded)     0.0       49701
+2025-03-11      6        neue Eval gekauft  -150.0       50000
+2025-05-23      6 Eval BESTANDEN -> Funded     0.0       54888
+2025-06-11      6        GEPLATZT (funded)     0.0       48978
+2025-06-11      7        neue Eval gekauft  -150.0       50000
+2025-08-08      7 Eval BESTANDEN -> Funded     0.0       53649
+2025-09-02      7        AUSZAHLUNG (90 %)   720.0       50800
+2025-09-08      7        GEPLATZT (funded)     0.0       49956
+2025-09-08      8        neue Eval gekauft  -150.0       50000
+2025-10-16      8          GEPLATZT (eval)     0.0       48706
+2025-10-16      9        neue Eval gekauft  -150.0       50000
+2025-11-07      9 Eval BESTANDEN -> Funded     0.0       53132
+2025-11-24      9        AUSZAHLUNG (90 %)  1621.0       51801
+2025-12-17      9        AUSZAHLUNG (90 %)  1669.0       51854
+2026-01-12      9        AUSZAHLUNG (90 %)  1690.0       51878
+2026-01-22      9        GEPLATZT (funded)     0.0       50038
+2026-01-22     10        neue Eval gekauft  -150.0       50000
+2026-02-04     10 Eval BESTANDEN -> Funded     0.0       53942
+2026-02-23     10        AUSZAHLUNG (90 %)  1249.0       51387
+2026-03-27     10        AUSZAHLUNG (90 %)  1470.0       51633
+2026-05-01     10        AUSZAHLUNG (90 %)  1572.0       51747
+2026-05-14     10        GEPLATZT (funded)     0.0       49880
+2026-05-14     11        neue Eval gekauft  -150.0       50000
+2026-05-20     11          GEPLATZT (eval)     0.0       47660
+2026-05-20     12        neue Eval gekauft  -150.0       50000
+2026-05-28     12          GEPLATZT (eval)     0.0       47478
+2026-05-28     13        neue Eval gekauft  -150.0       50000
+2026-06-10     13          GEPLATZT (eval)     0.0       47920
+2026-06-10     14        neue Eval gekauft  -150.0       50000
+2026-06-29     14          GEPLATZT (eval)     0.0       47316
+2026-06-29     15        neue Eval gekauft  -150.0       50000
+2026-07-09     15          GEPLATZT (eval)     0.0       49626
+2026-07-09     16        neue Eval gekauft  -150.0       50000
+2026-07-20     16          GEPLATZT (eval)     0.0       48460
+2026-07-20     17        neue Eval gekauft  -150.0       50000
+2026-08-03     17 Eval BESTANDEN -> Funded     0.0       54976
+2026-08-13     17        AUSZAHLUNG (90 %)  1586.0       51763
+2026-08-27     17        GEPLATZT (funded)     0.0       49917
+2026-08-27     18        neue Eval gekauft  -150.0       50000
+2026-10-09     18          GEPLATZT (eval)     0.0       49297
+2026-10-09     19        neue Eval gekauft  -150.0       50000
+2026-11-12     19 Eval BESTANDEN -> Funded     0.0       54594
+   3 MNQ, voller Stop : Evals  24, geplatzt Eval 14 / Funded  9, bestanden 10, AUSZAHLUNGEN 13 =   17,108 $, Gebuehren  3,600 $, NETTO   +13,508 $ (+376 $/Monat), offenes Guthaben Funded 872 $
+   4 MNQ, Trade-Ende : Evals  19, geplatzt Eval 12 / Funded  6, bestanden  7, AUSZAHLUNGEN 20 =   31,313 $, Gebuehren  2,850 $, NETTO   +28,463 $ (+792 $/Monat), offenes Guthaben Funded 3,416 $
+   4 MNQ, voller Stop : Evals  39, geplatzt Eval 28 / Funded 10, bestanden 10, AUSZAHLUNGEN 10 =   16,833 $, Gebuehren  5,850 $, NETTO   +10,983 $ (+305 $/Monat), offenes Guthaben Funded 0 $
+  10 MNQ (=1 NQ), Trade-Ende : Evals  14, geplatzt Eval 11 / Funded  2, bestanden  3, AUSZAHLUNGEN 26 =   46,267 $, Gebuehren  2,100 $, NETTO   +44,167 $ (+1,228 $/Monat), offenes Guthaben Funded 74,196 $
+  10 MNQ (=1 NQ), voller Stop : Evals 186, geplatzt Eval 172 / Funded 13, bestanden 13, AUSZAHLUNGEN  0 =        0 $, Gebuehren 27,900 $, NETTO   -27,900 $ (-776 $/Monat), offenes Guthaben Funded 0 $
+
+######## Backtest Standard 1 Min Stop-Order: 2021-01-01 .. 2026-11-23 (73 Monate)
+   2 MNQ, Trade-Ende : Evals  20, geplatzt Eval  9 / Funded 10, bestanden 11, AUSZAHLUNGEN 32 =   30,119 $, Gebuehren  3,000 $, NETTO   +27,119 $ (+371 $/Monat), offenes Guthaben Funded 1,191 $
+   2 MNQ, voller Stop : Evals  32, geplatzt Eval 16 / Funded 15, bestanden 16, AUSZAHLUNGEN 18 =   13,468 $, Gebuehren  4,800 $, NETTO    +8,668 $ (+118 $/Monat), offenes Guthaben Funded 1,191 $
+   3 MNQ, Trade-Ende : Evals  38, geplatzt Eval 18 / Funded 19, bestanden 20, AUSZAHLUNGEN 30 =   38,524 $, Gebuehren  5,700 $, NETTO   +32,824 $ (+448 $/Monat), offenes Guthaben Funded 1,787 $
+   3 MNQ, voller Stop : Evals  52, geplatzt Eval 30 / Funded 21, bestanden 22, AUSZAHLUNGEN 21 =   25,402 $, Gebuehren  7,800 $, NETTO   +17,602 $ (+240 $/Monat), offenes Guthaben Funded 1,787 $
+   4 MNQ, Trade-Ende : Evals  46, geplatzt Eval 21 / Funded 24, bestanden 25, AUSZAHLUNGEN 31 =   43,951 $, Gebuehren  6,900 $, NETTO   +37,051 $ (+506 $/Monat), offenes Guthaben Funded 13,087 $
+   4 MNQ, voller Stop : Evals  87, geplatzt Eval 58 / Funded 28, bestanden 29, AUSZAHLUNGEN 19 =   27,466 $, Gebuehren 13,050 $, NETTO   +14,416 $ (+197 $/Monat), offenes Guthaben Funded 2,382 $
+
+######## Backtest Kerzenschluss M3: 2021-01-01 .. 2026-11-23 (73 Monate)
+   2 MNQ, Trade-Ende : Evals  20, geplatzt Eval 10 / Funded  9, bestanden 10, AUSZAHLUNGEN 20 =   19,832 $, Gebuehren  3,000 $, NETTO   +16,832 $ (+230 $/Monat), offenes Guthaben Funded 1,187 $
+   2 MNQ, voller Stop : Evals  27, geplatzt Eval 15 / Funded 11, bestanden 12, AUSZAHLUNGEN 14 =   13,992 $, Gebuehren  4,050 $, NETTO    +9,942 $ (+136 $/Monat), offenes Guthaben Funded 1,187 $
+   3 MNQ, Trade-Ende : Evals  35, geplatzt Eval 19 / Funded 15, bestanden 16, AUSZAHLUNGEN 23 =   24,300 $, Gebuehren  5,250 $, NETTO   +19,050 $ (+260 $/Monat), offenes Guthaben Funded 1,780 $
+   3 MNQ, voller Stop : Evals  52, geplatzt Eval 33 / Funded 18, bestanden 19, AUSZAHLUNGEN 12 =   13,619 $, Gebuehren  7,800 $, NETTO    +5,819 $ (+80 $/Monat), offenes Guthaben Funded 1,780 $
+   4 MNQ, Trade-Ende : Evals  46, geplatzt Eval 25 / Funded 20, bestanden 21, AUSZAHLUNGEN 23 =   33,066 $, Gebuehren  6,900 $, NETTO   +26,166 $ (+358 $/Monat), offenes Guthaben Funded 2,373 $
+   4 MNQ, voller Stop : Evals  79, geplatzt Eval 57 / Funded 21, bestanden 21, AUSZAHLUNGEN 16 =   23,318 $, Gebuehren 11,850 $, NETTO   +11,468 $ (+157 $/Monat), offenes Guthaben Funded 0 $
+
+######## Monte-Carlo 12 Monate, Funded bleibt Funded (MT5-Trades, Block-Bootstrap 20 Tage, 5.000 Laeufe)
+  2 MNQ: Netto Median 1,938 $ (5 % -750 / 95 % 10,037), P(>0) 81 %, Auszahlungen 3.6 (3,606 $), Evals 4.4, geplatzt 3.4
+  3 MNQ: Netto Median 3,842 $ (5 % -1,050 / 95 % 15,462), P(>0) 85 %, Auszahlungen 4.5 (6,013 $), Evals 6.5, geplatzt 5.5
+  4 MNQ: Netto Median 5,047 $ (5 % -1,350 / 95 % 18,734), P(>0) 85 %, Auszahlungen 4.8 (7,628 $), Evals 8.1, geplatzt 7.1
