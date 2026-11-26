@@ -1,0 +1,30 @@
+SELBSTTEST MNQ: Kandidaten 1411 vs r606 1411, angenommen 1161 vs 1161, Summe 89359 vs 89359 $ -> OK
+BTC-Daten: 3066127 Minuten, 2131 Tage, 2020-12-31 00:00:00 .. 2026-10-31 00:00:00
+                                                                    Variante Zeitraum  Trades   PF  Sharpe  $/Monat (1 BTC)  max. Rueckgang $  Treffer %
+HAUPTTEST Fassung 5 (eine Position, Grenzen kursproportional, Kosten 0,04 %)  2021-23     238 1.01    0.04                9             -5012       34.5
+HAUPTTEST Fassung 5 (eine Position, Grenzen kursproportional, Kosten 0,04 %)  2024-26     360 1.12    0.57              355            -11553       40.0
+HAUPTTEST Fassung 5 (eine Position, Grenzen kursproportional, Kosten 0,04 %)  2021-26     598 1.09    0.38              177            -11553       37.8
+                                                                 Info: nur A  2021-23      46 0.56   -0.93              -71             -2823       26.1
+                                                                 Info: nur A  2024-26     151 1.03    0.09               32             -6776       35.8
+                                                                 Info: nur A  2021-26     197 0.97   -0.08              -21             -6776       33.5
+                                                                 Info: nur B  2021-23     203 1.11    0.38               86             -3465       36.5
+                                                                 Info: nur B  2024-26     250 1.25    0.93              510             -8362       44.0
+                                                                 Info: nur B  2021-26     453 1.21    0.70              292             -8362       40.6
+                                              Info: gleiche Richtung erlaubt  2021-23     243 1.00   -0.02               -4             -4990       34.2
+                                              Info: gleiche Richtung erlaubt  2024-26     388 1.18    0.82              565            -12516       41.2
+                                              Info: gleiche Richtung erlaubt  2021-26     631 1.14    0.53              273            -12516       38.5
+                                                      Info: ohne Stop-Grenze  2021-23     334 0.86   -0.67             -269            -11564       34.1
+                                                      Info: ohne Stop-Grenze  2024-26     445 1.08    0.40              339            -16096       39.6
+                                                      Info: ohne Stop-Grenze  2021-26     779 1.01    0.04               27            -16096       37.2
+                                                         Info: Kosten 0,02 %  2021-23     239 1.06    0.22               52             -4570       34.7
+                                                         Info: Kosten 0,02 %  2024-26     360 1.18    0.83              521            -10414       40.0
+                                                         Info: Kosten 0,02 %  2021-26     599 1.15    0.60              280            -10414       37.9
+                                                         Info: Kosten 0,06 %  2021-23     238 0.96   -0.15              -35             -5466       34.5
+                                                         Info: Kosten 0,06 %  2024-26     360 1.06    0.30              188            -12757       39.7
+                                                         Info: Kosten 0,06 %  2021-26     598 1.04    0.16               74            -12757       37.6
+       Info: wie dein MT5-Test (Stop max. 150 $, min. 4 $, gleiche Richtung)  2021-23     228 0.97   -0.10              -15             -3765       35.5
+       Info: wie dein MT5-Test (Stop max. 150 $, min. 4 $, gleiche Richtung)  2024-26     258 1.03    0.12               20             -4584       41.1
+       Info: wie dein MT5-Test (Stop max. 150 $, min. 4 $, gleiche Richtung)  2021-26     486 1.00    0.01                2             -4584       38.5
+
+HAUPTTEST je Jahr ($ je 1 BTC): {2021: np.float64(-685.0), 2022: np.float64(3087.0), 2023: np.float64(-2065.0), 2024: np.float64(11293.0), 2025: np.float64(4404.0), 2026: np.float64(-3204.0)}
+VORAB-URTEIL: NICHT bestanden

@@ -1373,3 +1373,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   1,427, Rueckgang -9.011 statt -7.660 $, nur 2024 besser -> NICHT bestanden. Mehr $/Monat (+203) nur durch mehr Kontrakte.
   → **Lektion 179: Nachkaufen erhoeht Ertrag UND Risiko etwa im gleichen Mass; dieselbe Wirkung hat schlicht ein Kontrakt mehr. Fuer ein Prop-Konto mit 2.000 $
   Verlustlimit ist das eher schaedlich.**
+
+## Lektion 180 (26.11.2026) – Ein guter BTC-Monat im MT5-Tester sagt nichts; ueber 6 Jahre ist der Kern-Bot auf BTC ~0 (r615)
+- Nutzer testete den MT5-EA auf BTCUSD 11/2026: "+306.564" war in PIPS (Option "Gewinn in Pips"), real ~ +3.066 $ (3 BTC), 8 Trades, nur B (A durch Stop-Grenze 150 blockiert),
+  7/8 Shorts in einem Monat mit BTC -20 %.
+- r615 vorab festgelegt (Fassung 5 1:1 in ATR, Grenzen kursproportional 0,652 %, Kosten 0,04 %, eine Position), Binance BTCUSDT 1-Min 2021-01..2026-10, Selbsttest:
+  derselbe Code trifft r606 auf MNQ exakt (1.411/1.161 Trades, 89.359 $). BTC: PF 1,01 (2021-23) / 1,12 (2024-26), 3/6 Jahre plus -> NICHT bestanden.
+  Die MT5-Einstellung des Nutzers (Stop max. 150 $) ueber 6 Jahre: PF 1,00, +2 $/Monat je BTC. Nur-B 1,11/1,25 ist nachtraeglich gesehen (keine Auswahl).
+  → **Lektion 180: Ein Tester-Monat mit 8 Trades ist Zufall plus Trend. Und die Kante des Kern-Bots ist MNQ-spezifisch (wie Lektion 22): auf BTC nach Kosten ~0.**
