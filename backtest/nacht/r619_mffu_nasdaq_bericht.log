@@ -1,0 +1,37 @@
+168 Trades, 2,995.0 Punkte je Kontrakt, 2026-01-02 .. 2026-11-17 (10.9 Monate)
+
+=== 1 MNQ: ohne Kontoregeln 5,990 $ | Konten 2, geplatzt 1 (Eval 0, Funded 1), Evals bestanden 2 | Auszahlungen 0 = 0 $ | Gebuehren 140 $ | NETTO -140 $
+ Konto      Start       Ende  Phase    Ergebnis  Auszahlungen
+     1 2026-01-02 2026-04-14   eval   bestanden             0
+     1 2026-01-02 2026-07-08 funded    geplatzt             0
+     2 2026-07-09 2026-08-06   eval   bestanden             0
+     2 2026-07-09 2026-11-17 funded laeuft noch             0
+
+=== 2 MNQ: ohne Kontoregeln 11,980 $ | Konten 5, geplatzt 4 (Eval 2, Funded 2), Evals bestanden 3 | Auszahlungen 3 = 2,120 $ | Gebuehren 350 $ | NETTO +1,770 $
+   Auszahlung 2026-04-14: 829 $ (Konto 1)
+   Auszahlung 2026-08-04: 681 $ (Konto 4)
+   Auszahlung 2026-11-17: 610 $ (Konto 5)
+ Konto      Start       Ende  Phase    Ergebnis  Auszahlungen
+     1 2026-01-02 2026-02-24   eval   bestanden             0
+     1 2026-01-02 2026-06-10 funded    geplatzt             1
+     2 2026-06-11 2026-07-08   eval    geplatzt             0
+     3 2026-07-09 2026-07-24   eval    geplatzt             0
+     4 2026-07-25 2026-07-30   eval   bestanden             0
+     4 2026-07-25 2026-09-09 funded    geplatzt             1
+     5 2026-09-10 2026-11-09   eval   bestanden             0
+     5 2026-09-10 2026-11-17 funded laeuft noch             1
+
+=== 3 MNQ: ohne Kontoregeln 17,970 $ | Konten 6, geplatzt 5 (Eval 4, Funded 1), Evals bestanden 2 | Auszahlungen 4 = 5,529 $ | Gebuehren 420 $ | NETTO +5,109 $
+   Auszahlung 2026-02-26: 1,218 $ (Konto 2)
+   Auszahlung 2026-04-14: 1,600 $ (Konto 2)
+   Auszahlung 2026-08-03: 1,111 $ (Konto 6)
+   Auszahlung 2026-11-12: 1,600 $ (Konto 6)
+ Konto      Start       Ende  Phase    Ergebnis  Auszahlungen
+     1 2026-01-02 2026-01-22   eval    geplatzt             0
+     2 2026-01-23 2026-02-20   eval   bestanden             0
+     2 2026-01-23 2026-06-10 funded    geplatzt             2
+     3 2026-06-11 2026-06-29   eval    geplatzt             0
+     4 2026-06-30 2026-07-08   eval    geplatzt             0
+     5 2026-07-09 2026-07-23   eval    geplatzt             0
+     6 2026-07-24 2026-07-28   eval   bestanden             0
+     6 2026-07-24 2026-11-17 funded laeuft noch             2
