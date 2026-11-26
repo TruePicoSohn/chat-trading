@@ -1575,3 +1575,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Lucid-Obergrenze laut Drittseiten 50K = 40 Micros (Skalierung im Funded 20/30/40), nicht von Lucid selbst bestaetigt.
   → **Lektion 199: Echte, gefilterte Kante (Nachtrichtung + Ausbruch) mit gutem R/Jahr - aber Ertrag/Rueckgang ~0,3-0,4 pro Jahr, also rund 10x schlechter als F5.
   Fuer Prop-Konten mit enger Verlustgrenze ungeeignet; hoechstens kleine Beimischung neben F5 oder eigenes Konto mit grossem Puffer. Papierhandel ab jetzt = einziger echter Aussertest.**
+
+## Lektion 200 (26.11.2026) – Monte-Carlo mit Lots fuer GNF / GNF-ORB (r655)
+- Auf heute skaliert (Gold 3.884 $, Tages-ATR20 90,5 $/oz; CFD-Kosten 0,82 $/oz = Median-Spread 2026 0,62 + Schlupf 0,20; MGC 0,42), 10.000 Pfade, Block-Bootstrap 20 Tage.
+- Je 0,1 Lot (= 1 MGC), CFD, 12 Monate: GNF Stop 1 ATR Median +2.224 $, 5 % -2.513 $, P(Gewinn) 77 %, 95-%-Rueckgang 4.716 $ (Risiko je Trade 913 $!);
+  ORB 08:35/Gegenseite +1.510 $, -1.397 $, 78 %, 2.387 $ (Risiko je Trade 118 $). 36 Monate: P(Gewinn) 85-94 %.
+- Risiko 1 %/Trade (100K): Median-Rendite +4,4 % (GNF 0,5 ATR) bis +9,5 % (ORB 08:35/Gegenseite), 95-%-Rueckgang 8,5-23 %; 2 %: +8-17 %, aber P(Rueckgang >= 20 %) bis 71 % (ORB Mitte).
+- Kleine Konten: GNF Stop 1 ATR braucht heute ~91 $ Risiko je 0,01 Lot -> bei 10K ist 0,5 % Risiko nicht darstellbar (Mindestlot erzwingt ~0,9 %).
+  → **Lektion 200: Realistisch ~5-10 % Jahresrendite bei 1 % Risiko und ~10-20 % Rueckgang (95 %) - solide Beimischung, keine Goldgrube; Lots fuer 95-%-Rueckgang <= 10 %:
+  50K ~0,10 Lot (GNF) bzw. 0,17-0,26 Lot (ORB).**

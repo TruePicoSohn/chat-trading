@@ -1,0 +1,115 @@
+Heute: Gold 3,884 $, Tages-ATR20 90.5 $/oz | Kosten je Runde: CFD 0.82 $/oz (Median-Spread 2026 0.62 + Schlupf 0.2), MGC 0.42 $/oz
+GNF Stop 1 ATR fertig
+GNF Stop 0,5 ATR fertig
+ORB 08:35 / Mitte fertig
+ORB 08:35 / Gegenseite fertig
+ORB 08:50 / Mitte fertig
+ORB 08:50 / Gegenseite fertig
+
+1) KENNZAHLEN je Trade, auf heute skaliert ($ je 0,1 Lot = 10 oz = 1 MGC):
+             Strategie Kosten  Trades_Jahr  Treffer_pct   PF  Gewinn_je_Trade_01Lot  Stop_heute_oz  Risiko_je_Trade_01Lot  R_je_Trade  laengste_Verlustserie
+        GNF Stop 1 ATR    CFD           41           55 1.33                   55.5           90.5                  913.0       0.061                      9
+        GNF Stop 1 ATR    MGC           41           56 1.36                   59.5           90.5                  909.0       0.065                      8
+      GNF Stop 0,5 ATR    CFD           41           52 1.34                   54.4           45.3                  461.0       0.118                     10
+      GNF Stop 0,5 ATR    MGC           41           52 1.37                   58.5           45.3                  457.0       0.128                      8
+     ORB 08:35 / Mitte    CFD           35           17 1.48                   28.2            5.5                   63.0       0.394                     24
+     ORB 08:35 / Mitte    MGC           35           17 1.58                   32.2            5.5                   59.0       0.498                     24
+ORB 08:35 / Gegenseite    CFD           35           28 1.52                   46.9           11.0                  118.0       0.339                     18
+ORB 08:35 / Gegenseite    MGC           35           28 1.59                   50.9           11.0                  114.0       0.391                     18
+     ORB 08:50 / Mitte    CFD           33           22 1.49                   36.4            7.7                   85.0       0.333                     23
+     ORB 08:50 / Mitte    MGC           33           22 1.57                   40.4            7.7                   81.0       0.407                     23
+ORB 08:50 / Gegenseite    CFD           33           34 1.41                   44.3           15.3                  161.0       0.226                     17
+ORB 08:50 / Gegenseite    MGC           33           34 1.46                   48.3           15.3                  157.0       0.261                     17
+
+2) FESTE LOTS - Monte-Carlo, $ je 0,1 Lot (fuer 0,01 Lot /10, 0,5 Lot x5, 1,0 Lot x10):
+             Strategie Kosten Horizont  Median    P5   P95  P_Gewinn_pct  DD_Median  DD_95
+        GNF Stop 1 ATR    CFD   12 Mon    2224 -2513  7329            77       2328   4716
+        GNF Stop 1 ATR    CFD   36 Mon    6874 -1493 15685            91       3606   6819
+        GNF Stop 1 ATR    MGC   12 Mon    2390 -2350  7513            79       2289   4604
+        GNF Stop 1 ATR    MGC   36 Mon    7376  -984 16236            93       3512   6595
+      GNF Stop 0,5 ATR    CFD   12 Mon    2108 -2228  7016            78       2047   4171
+      GNF Stop 0,5 ATR    CFD   36 Mon    6573 -1052 14782            92       3252   6201
+      GNF Stop 0,5 ATR    MGC   12 Mon    2277 -2063  7201            80       1992   4064
+      GNF Stop 0,5 ATR    MGC   36 Mon    7079  -551 15301            93       3151   5948
+     ORB 08:35 / Mitte    CFD   12 Mon     815 -1397  3854            70        922   1902
+     ORB 08:35 / Mitte    CFD   36 Mon    2783 -1395  7822            85       1608   3179
+     ORB 08:35 / Mitte    MGC   12 Mon     954 -1256  4012            73        857   1785
+     ORB 08:35 / Mitte    MGC   36 Mon    3214  -970  8275            89       1480   2932
+ORB 08:35 / Gegenseite    CFD   12 Mon    1510 -1397  5199            78       1196   2387
+ORB 08:35 / Gegenseite    CFD   36 Mon    4806  -630 11130            93       1955   3725
+ORB 08:35 / Gegenseite    MGC   12 Mon    1651 -1255  5359            80       1150   2288
+ORB 08:35 / Gegenseite    MGC   36 Mon    5231  -243 11576            94       1857   3519
+     ORB 08:50 / Mitte    CFD   12 Mon     956 -1525  4707            71       1063   2122
+     ORB 08:50 / Mitte    CFD   36 Mon    3330 -1491  9529            86       1814   3555
+     ORB 08:50 / Mitte    MGC   12 Mon    1080 -1398  4833            73       1006   2017
+     ORB 08:50 / Mitte    MGC   36 Mon    3733 -1087  9943            89       1694   3310
+ORB 08:50 / Gegenseite    CFD   12 Mon    1276 -1759  5225            74       1350   2794
+ORB 08:50 / Gegenseite    CFD   36 Mon    4179 -1504 10978            89       2248   4401
+ORB 08:50 / Gegenseite    MGC   12 Mon    1410 -1624  5379            76       1306   2692
+ORB 08:50 / Gegenseite    MGC   36 Mon    4577 -1099 11395            91       2152   4179
+
+3) RISIKO-% vom Konto (CFD, 12 Monate, Zinseszins):
+             Strategie  Konto  Risiko_pct  Rendite_Median_pct  Rendite_P5_pct  Rendite_P95_pct  P_Gewinn_pct  DD_Median_pct  DD_95_pct  P_DD20_pct  P_DD30_pct
+        GNF Stop 1 ATR  10000         0.5                 2.2            -2.5              7.3            77            2.3        4.6           0           0
+        GNF Stop 1 ATR  10000         1.0                 2.2            -2.5              7.3            77            2.3        4.6           0           0
+        GNF Stop 1 ATR  10000         2.0                 4.4            -5.2             14.7            77            4.4        9.1           0           0
+        GNF Stop 1 ATR 100000         0.5                 1.1            -1.3              3.7            77            1.2        2.3           0           0
+        GNF Stop 1 ATR 100000         1.0                 2.2            -2.6              7.9            76            2.4        4.8           0           0
+        GNF Stop 1 ATR 100000         2.0                 4.6            -5.5             16.6            76            4.9        9.7           0           0
+      GNF Stop 0,5 ATR  10000         0.5                 2.1            -2.2              7.0            78            2.0        4.1           0           0
+      GNF Stop 0,5 ATR  10000         1.0                 4.2            -4.5             14.0            78            3.9        8.1           0           0
+      GNF Stop 0,5 ATR  10000         2.0                 8.2            -9.6             30.2            77            7.7       15.2           1           0
+      GNF Stop 0,5 ATR 100000         0.5                 2.0            -2.2              7.5            78            2.1        4.2           0           0
+      GNF Stop 0,5 ATR 100000         1.0                 4.4            -4.8             15.7            77            4.3        8.5           0           0
+      GNF Stop 0,5 ATR 100000         2.0                 8.5            -9.7             33.4            76            8.6       16.7           2           0
+     ORB 08:35 / Mitte  10000         0.5                 4.2            -9.7             30.0            65            6.3       11.7           0           0
+     ORB 08:35 / Mitte  10000         1.0                 8.0           -19.2             65.9            64           12.7       22.7          11           0
+     ORB 08:35 / Mitte  10000         2.0                12.7           -35.8            151.8            61           24.4       41.1          69          28
+     ORB 08:35 / Mitte 100000         0.5                 4.7           -10.3             31.4            66            6.7       12.3           0           0
+     ORB 08:35 / Mitte 100000         1.0                 8.3           -19.7             67.8            64           13.1       23.3          13           0
+     ORB 08:35 / Mitte 100000         2.0                13.1           -36.2            153.8            61           24.6       41.6          71          29
+ORB 08:35 / Gegenseite  10000         0.5                 4.2            -5.7             20.1            72            4.3        8.3           0           0
+ORB 08:35 / Gegenseite  10000         1.0                 8.8           -11.8             45.2            72            8.9       16.9           1           0
+ORB 08:35 / Gegenseite  10000         2.0                16.7           -23.3            105.0            70           17.6       31.9          37           7
+ORB 08:35 / Gegenseite 100000         0.5                 4.9            -6.2             22.2            73            4.7        9.2           0           0
+ORB 08:35 / Gegenseite 100000         1.0                 9.5           -12.3             47.6            72            9.3       17.7           2           0
+ORB 08:35 / Gegenseite 100000         2.0                17.3           -23.9            107.5            70           18.0       32.6          39           8
+     ORB 08:50 / Mitte  10000         0.5                 3.4            -7.8             22.4            66            5.2        9.9           0           0
+     ORB 08:50 / Mitte  10000         1.0                 6.9           -15.5             49.9            65           10.7       19.8           5           0
+     ORB 08:50 / Mitte  10000         2.0                11.7           -29.7            112.9            63           20.8       36.5          53          16
+     ORB 08:50 / Mitte 100000         0.5                 3.9            -8.3             24.3            67            5.6       10.8           0           0
+     ORB 08:50 / Mitte 100000         1.0                 7.3           -16.0             51.8            65           11.0       20.5           6           0
+     ORB 08:50 / Mitte 100000         2.0                12.0           -30.3            115.1            63           21.1       37.1          55          17
+ORB 08:50 / Gegenseite  10000         0.5                 2.5            -4.8             13.5            69            3.4        6.7           0           0
+ORB 08:50 / Gegenseite  10000         1.0                 5.1            -9.9             29.8            69            7.1       14.0           0           0
+ORB 08:50 / Gegenseite  10000         2.0                 9.8           -19.9             67.3            68           14.4       27.1          21           3
+ORB 08:50 / Gegenseite 100000         0.5                 3.0            -5.3             15.2            70            3.9        7.7           0           0
+ORB 08:50 / Gegenseite 100000         1.0                 5.7           -10.6             31.9            69            7.7       15.0           1           0
+ORB 08:50 / Gegenseite 100000         2.0                10.3           -20.6             69.6            68           14.9       28.1          24           3
+
+4) LOT-EMPFEHLUNG (CFD, 12 Monate): groesste Lots, bei denen der 95-%-Rueckgang <= 10 % bzw. 20 % des Kontos bleibt:
+             Strategie  Konto  Lots_DD95_max10pct  Lots_DD95_max20pct
+        GNF Stop 1 ATR  10000                0.02                0.04
+        GNF Stop 1 ATR  25000                0.05                0.10
+        GNF Stop 1 ATR  50000                0.10                0.21
+        GNF Stop 1 ATR 100000                0.21                0.42
+      GNF Stop 0,5 ATR  10000                0.02                0.04
+      GNF Stop 0,5 ATR  25000                0.05                0.11
+      GNF Stop 0,5 ATR  50000                0.11                0.23
+      GNF Stop 0,5 ATR 100000                0.23                0.47
+     ORB 08:35 / Mitte  10000                0.05                0.10
+     ORB 08:35 / Mitte  25000                0.13                0.26
+     ORB 08:35 / Mitte  50000                0.26                0.52
+     ORB 08:35 / Mitte 100000                0.52                1.05
+ORB 08:35 / Gegenseite  10000                0.04                0.08
+ORB 08:35 / Gegenseite  25000                0.10                0.20
+ORB 08:35 / Gegenseite  50000                0.20                0.41
+ORB 08:35 / Gegenseite 100000                0.41                0.83
+     ORB 08:50 / Mitte  10000                0.04                0.09
+     ORB 08:50 / Mitte  25000                0.11                0.23
+     ORB 08:50 / Mitte  50000                0.23                0.47
+     ORB 08:50 / Mitte 100000                0.47                0.94
+ORB 08:50 / Gegenseite  10000                0.03                0.07
+ORB 08:50 / Gegenseite  25000                0.08                0.17
+ORB 08:50 / Gegenseite  50000                0.17                0.35
+ORB 08:50 / Gegenseite 100000                0.35                0.71
