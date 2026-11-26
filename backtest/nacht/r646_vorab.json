@@ -1,0 +1,15 @@
+{
+  "runde": "r646 Gold breite Suche ueber 17,8 Jahre Ticks (Nutzer 26.11.: 'such noch weiter nach besserer Strategie'); NUR TICKS",
+  "festgelegt_vor_jedem_ergebnis": true,
+  "daten": "HistData XAUUSD Ticks 2009-03..2026-11 (Datenrepo), 5-s-Raster Bid/Ask",
+  "bloecke": ["2009-2012", "2013-2016", "2017-2020", "2021-2023", "2024-2026"],
+  "robust": "N >= 30 je Block, PF >= 1,1 in mindestens 4 von 5 Bloecken, Gesamt-PF >= 1,15, Gesamt-PF > 1 mit +0,20 $/Unze Stress",
+  "a_intraday": {"signale": "31 aus r641 + 141 aus r302a/r642 (unveraendert)", "zeitebenen": ["30m", "1h", "4h"], "ausstiege": ["X2 Stop 1,5 ATR + Gegensignal", "X3 12 Kerzen, Notstop 3 ATR"],
+                  "filter": ["keiner", "Trend EMA200", "Sitzung 03-12 NY"], "ausfuehrung": "wie r641/r642 (intraday, flat 16:55)", "kontrolle": "Muenzwurf 25 Saaten je Zeitebene/Ausstieg/Filter"},
+  "b_swing": {"kerzen": "Tageskerzen (Handelstag 18-17 NY) aus der Mitte; Einstieg zur Eroeffnung des Folgetags zum Ask/Bid, Ausstieg bei Gegensignal",
+              "regeln": ["SMA 20/100 Kreuz", "SMA 50/200 Kreuz", "Kurs ueber/unter SMA200", "Donchian 20 Ausbruch/10 Gegenseite", "Donchian 55/20", "Zeitreihen-Momentum 1/3/6/12 Monate (Vorzeichen, monatlich neu)", "RSI2 < 10 kaufen / > 90 verkaufen, Ausstieg ueber/unter SMA5"],
+              "richtungen": ["Long und Short", "nur Long"], "kosten": "echter Spread + Swap-Annahme Long -3 %/Jahr, Short -1 %/Jahr; zusaetzlich ohne Swap",
+              "kontrolle": "Kaufen-und-Halten (gleicher Swap) und Muenze (zufaellige Richtungswechsel gleicher Haeufigkeit, 50 Saaten)"},
+  "c_sitzung": "Rendite je Sitzung (Asien 18-02, London 02-08, NY-Vormittag 08-12, NY-Nachmittag 12-17) je Block; eine Sitzungs-Strategie gilt nur, wenn ihr Vorzeichen in >= 4 von 5 Bloecken gleich und netto (Spread je Tag) positiv ist",
+  "urteil": "a: echt nur, wenn robust-Anzahl deutlich ueber Muenze-Erwartung; b: Regel muss in >= 4/5 Bloecken PF >= 1,1 haben UND Kaufen-und-Halten-bereinigt (nur Long vs. Long+Short) Sinn ergeben; c: wie beschrieben"
+}
