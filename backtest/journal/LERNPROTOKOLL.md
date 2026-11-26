@@ -1432,3 +1432,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Filter schaden: ohne Filter PF 1,33 (246 Trades); die von den Filtern abgelehnten Trades hatten PF 2,44.
   → **Lektion 186: Kleines Ziel + grosser Stop = hohe Trefferquote, aber die Kante liegt im Rauschen; ein einziger Stop frisst ~9 Gewinne. Preset-Filter (vermutlich
   auf NQ-Historie angepasst) helfen auf MNQ-Ticks nicht.**
+
+## Lektion 187 (26.11.2026) – ORB verbessern auf MNQ-Ticks: 896 Varianten, keine traegt im Testjahr (r632)
+- Vorab-JSON 78ec0f0; NUR Ticks (Sekundenraster aus allen Trades; Selbsttest: Preset 180 vs. 182 Trades exakt, Abweichung max. 0,25 Pkt). Entwicklung 12/24-11/25, Test 12/25-11/26.
+- Raster: Range bis 9:35/9:45/10:00 x Einstieg (Momentaufnahme Range-Ende+5 s / 9:59:55 / 10:15; Stop-Order-Ausbruch bis 11/12 Uhr) x 8 Ausstiege x 4 Haltezeiten x Filter ja/nein.
+- Gewaehlt (Nachbar-Sharpe): Preset ohne Zeitlimit (bis 15:55) - Entwicklung PF 4,51, TEST PF 0,87 / -1.151 $ (Preset -1.735 $) -> formal "besser", aber Verlust -> NICHT brauchbar.
+- Nur 17 % aller Varianten im Testjahr PF > 1; Ausbruch per Stop-Order 3 %; Rangkorrelation Entwicklung/Test 0,29. Nur 2 von 896 in beiden Jahren PF >= 1,2 (Zufallsniveau);
+  nachtraeglich auffaellig: Range 9:45, Momentaufnahme 9:59:55, Stop Gegenseite, Ziel 1R, bis 15:55, Preset-Filter (PF 1,76 / 1,28) -> nur mit neuen Daten pruefbar.
+  → **Lektion 187: Das Preset passt auffaellig gut auf 2025 (vermutlich dort eingestellt) und scheitert 2026. Kein ORB-Umbau uebersteht das Testjahr; der Kern-Bot bleibt der Massstab.**

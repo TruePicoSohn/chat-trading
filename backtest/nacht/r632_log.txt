@@ -1,0 +1,29 @@
+Tage 507: 2024-11-25 .. 2026-11-24
+SELBSTTEST Preset Sekunden-Motor: 180 Trades, PF 1.15, 1,536 $ (6 MNQ) | r631 exakt: 182 Trades, PF 1,15, 1.575 $
+  gemeinsame Tage 180, |Abweichung| Median 0.00 Pkt, Max 0.25
+
+Varianten 896, davon in der Entwicklung >= 80 Trades und PF >= 1,2: 106; Entwicklung Sharpe > 1: 132
+
+Top 10 der Entwicklung (nach Nachbar-Wert); Testjahr nur zur Information ausser Platz 1:
+                                                                                         name  E_N  E_PF  E_Sharpe  nachbar    E_usd  T_N  T_PF  T_Sharpe    T_usd     T_dd
+Range bis 9:45:00 | Momentaufnahme 9:59:55 | Preset 2,2/0,3 ATR1m | bis 15:55 | Preset-Filter   83  4.51      3.96     3.96  3733.53   95  0.87     -0.35 -1151.34 -5089.13
+   Range bis 9:45:00 | Momentaufnahme 9:59:55 | Preset 2,2/0,3 ATR1m | 60 Min | Preset-Filter   83  4.51      3.96     3.96  3733.53   95  0.87     -0.35 -1151.34 -5089.13
+   Range bis 9:45:00 | Momentaufnahme 9:59:55 | Preset 2,2/0,3 ATR1m | 30 Min | Preset-Filter   83  4.51      3.96     3.73  3733.53   95  0.87     -0.35 -1151.34 -5089.13
+    Range bis 9:45:00 | Momentaufnahme 9:59:55 | Preset 2,2/0,3 ATR1m | 8 Min | Preset-Filter   83  3.22      3.27     3.61  3230.26   95  0.81     -0.55 -1735.34 -4481.57
+               Range bis 9:45:00 | Momentaufnahme 9:59:55 | 2/1 ATR1m | 8 Min | Preset-Filter   83  2.66      3.65     3.37  9595.61   95  0.91     -0.39 -1884.97 -5651.65
+              Range bis 9:45:00 | Momentaufnahme 9:59:55 | 2/1 ATR1m | 30 Min | Preset-Filter   83  2.18      3.09     3.26  9128.68   95  1.00     -0.01   -57.79 -6605.14
+                 Range bis 9:45:00 | Momentaufnahme 9:59:55 | 2/1 ATR1m | 8 Min | ohne Filter  119  2.05      3.30     3.07 10644.70  119  0.95     -0.23 -1248.97 -5041.56
+              Range bis 9:45:00 | Momentaufnahme 9:59:55 | 2/1 ATR1m | 60 Min | Preset-Filter   83  2.15      3.05     3.06  9073.32   95  1.02      0.07   387.02 -6160.33
+           Range bis 9:45:00 | Momentaufnahme 9:59:55 | 2/1 ATR1m | bis 15:55 | Preset-Filter   83  2.15      3.05     3.05  9073.32   95  1.02      0.07   387.02 -6160.33
+     Range bis 9:45:00 | Momentaufnahme 9:59:55 | Preset 2,2/0,3 ATR1m | 60 Min | ohne Filter  119  2.72      3.04     3.04  4056.24  119  1.13      0.34  1124.10 -4034.60
+
+Preset (gleiche Tage): Entwicklung PF 3.22 Sharpe 3.27 3,230 $ | Test PF 0.81 Sharpe -0.55 -1,735 $ (6 MNQ)
+
+GEWAEHLT: Range bis 9:45:00 | Momentaufnahme 9:59:55 | Preset 2,2/0,3 ATR1m | bis 15:55 | Preset-Filter
+  Entwicklung: 83 Trades, PF 4.51, Sharpe 3.96, 3,734 $ (6 MNQ)
+  TEST:        95 Trades, PF 0.87, Sharpe -0.35, -1,151 $ (6 MNQ), Treffer 91 %, max. Rueckgang -5,089 $
+  URTEIL: BESSER als Preset
+  Test mit 1.2 Pkt Kosten: PF 0.94, Sharpe -0.16, -536 $
+  Test mit 0.5 Pkt Kosten: PF 1.03, Sharpe 0.08, 262 $
+
+Anteil Varianten mit Test-PF > 1: 17 % | Rangkorrelation Entwicklung/Test (Sharpe): 0.29
