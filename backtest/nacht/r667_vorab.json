@@ -1,0 +1,10 @@
+{
+  "lauf": "r667",
+  "datum": "2026-11-27",
+  "anlass": "Nutzer: 'ja mach' (Freigabe Minutendaten fuer diese eine Frage): Ist V2 (A-Stop an der Gegenseite der Vor-Eroeffnungs-Range 09:15-09:29) auch ausserhalb der 2 Tick-Jahre besser als Fassung 5? Bots NICHT anfassen (Nutzer: 'bot noch nicht bauen bis ich ja sage').",
+  "daten": "Minutendaten wie r604c: NQ 1m 2010-06..2018 (Kosten, Stop-Grenze und Ergebnis kursproportional auf 20.000 normiert, f = Jahres-Median / 20.000), MNQ 1m 2019-05..2024-11-24 (ohne Normierung). Die Tick-Zeit ab 2024-11-25 ist ausgeschlossen (dort wurde V2 gefunden).",
+  "regeln": "Fassung 5 wie in den Bots: nur eine Position, B bis 12:00, Tagessperre 600 $, max. 3 Trades, 3 MNQ, Kosten 1,74 Pkt (x f). V2: wie F5, aber A-Stop = Gegenseite der Range 09:15-09:29 (R = Abstand Schluss 09:44 -> Gegenseite, 4 <= R <= 150 x f, sonst kein A), Ziel 2R. Nachbarn: Ziel 1,5R und 2,5R.",
+  "selbsttest": "F5-Nachbau muss r604c 'Fassung 5, nur eine Position' treffen (NQ 2010-18: 1.769 Trades, PF 1,05, Sharpe 0,28; MNQ 2019-22: 728, 1,09, 0,49).",
+  "bloecke": "2010-12, 2013-15, 2016-18 (NQ normiert), 2019-21, 2022-24 (MNQ)",
+  "urteil": "V2 ersetzt F5 als Standard nur, wenn ALLE gelten: (1) Sharpe 2010-2024 hoeher als F5; (2) Sharpe in mindestens 4 von 5 Bloecken hoeher; (3) beide Nachbarn mit Sharpe 2010-2024 >= F5; (4) groesster Rueckgang 2010-2024 hoechstens 25 % groesser als bei F5. Sonst bleibt F5; V2 hoechstens als Papierhandel-Option."
+}
