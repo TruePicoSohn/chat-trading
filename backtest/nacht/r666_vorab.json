@@ -1,0 +1,19 @@
+{
+  "lauf": "r666",
+  "datum": "2026-11-27",
+  "anlass": "Nutzer: 'mit den neuen Erkenntnissen vielleicht kannst du den MNQ-Bot noch besser machen?' Erkenntnisse aus r665 (Vor-Eroeffnungs-Range 09:15-09:30 traegt Richtung, weiter Stop an der Range-Gegenseite besser, spaete Einstiege ab 10:00 schwach, Shorts staerker) und aus dem Gold-Bot GNF (Nachtbewegung in Richtung fortsetzen).",
+  "daten": "NUR TICKS: 1-Min-Kerzen aus MNQ-Ticks (daten/tick_1m_db.parquet, r600-Pine-Nachbau, Kosten 1,24 Pkt + 1 Tick Schlupf), 2024-11-25..2026-11-24. Jahr 1 bis 2025-11-22, Jahr 2 ab 2025-11-23 (wie r602).",
+  "basis": "Fassung 5 wie in den Bots: A Eroeffnungsimpuls (09:30-09:45 > 0,15 ATR14, Stop 0,25 ATR, Ziel 2R), B Vortages-Ausbruch bis 12:00 (Stop 0,3 ATR, Ziel 2R), Ausstieg 15:55, nur eine Position, Tagessperre 600 $ je 3 MNQ, max. 3 Trades, 3 MNQ.",
+  "aenderungen": {
+    "V1": "A nur, wenn der Schluss 09:44 auch ausserhalb der Vor-Eroeffnungs-Range 09:15-09:29 liegt (in A-Richtung). Nachbarn: Range 09:00-09:29, 09:20-09:29",
+    "V2": "A-Stop an der Gegenseite der Vor-Eroeffnungs-Range (R = Abstand Schluss 09:44 -> Gegenseite, 4 <= R <= 150, sonst kein A), Ziel 2R. Nachbarn: Ziel 1,5R / 2,5R",
+    "V3": "A nur in Richtung der Nachtbewegung (Schluss 09:29 minus Eroeffnung 20:00 Vorabend), wie Gold-GNF. Nachbarn: Nachtbeginn 18:00 / 22:00",
+    "V4": "B nicht gegen die Tagesrichtung: Tagesrichtung = erste 15-Min-Kerze (ab 09:30) mit Schluss ausserhalb 09:15-09:29; B in Gegenrichtung gesperrt, sobald diese Kerze vor dem B-Einstieg geschlossen hat. Nachbarn: Range 09:00-09:29, 10-Min-Kerzen",
+    "V5": "Dritter Teil C = Reel-Regel (Range 09:15-09:29, erste 15-Min-Kerze mit Schluss ausserhalb, Einstieg naechste Minute, Stop anderes Kerzenende, Ziel 2R, R <= 150, Ausstieg 15:55) unter denselben Regeln (eine Position, Sperre, max. 3). Nachbarn: Ziel 1,5R / 2,5R",
+    "V5b": "wie V5, aber bester r665-Nachbar (10-Min-Kerzen, Stop Range-Gegenseite, Ziel 3R) - in r665 auf denselben Daten ausgesucht, nur mit Vorbehalt",
+    "V7": "B nur bis 11:00 (r665: Einstiege ab 10:00 schwach). Nachbarn: bis 10:30 / bis 11:30"
+  },
+  "nur_info": "Long/Short-Aufteilung von F5 (keine Asymmetrie-Regel aus 2 Jahren uebernehmen).",
+  "urteil": "Uebernommen nur, wenn ALLE gelten: (1) Sharpe (Tages-$) in Jahr 1 UND Jahr 2 hoeher als Basis; (2) beide Nachbarn mit Sharpe gesamt >= Basis; (3) bei Filtern (V1, V3, V4, V7): Sharpe-Gewinn gesamt ueber dem 95-%-Quantil von 300 Zufallsfiltern, die gleich viele Trades desselben Teils weglassen. Danach Kombination der uebernommenen und LucidFlex 150K (r639-Regeln, voller Stop, Monte-Carlo) gegen F5.",
+  "vorbehalt": "Die r665-Erkenntnisse stammen aus denselben 2 Tick-Jahren -> jede Verbesserung ist in-sample (Lektion 175-177). Bestaetigung waere nur auf laengeren Minutendaten (braucht Nutzer-Okay) oder im Papierhandel moeglich."
+}
