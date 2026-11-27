@@ -1711,3 +1711,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Nebenbefund (neue Hypothese, ungeprueft): eine kursproportionale Stop-Grenze (heute ~250 statt 150) hob F5 2010-24 von 0,36 auf 0,55.
   → **Lektion 211: Feste Punkt-Grenzen machen Langzeittests von der Kurs-Umrechnung abhaengig - immer mehrere Umrechnungen zeigen. Die 2 Tick-Jahre
   (26 Auszahlungen) sind auf Lucid 150K die Ausnahme; ueber 14,5 Jahre ~3 Auszahlungen im Jahr bei ~10 geplatzten Konten im Jahr.**
+
+## Lektion 212 (27.11.2026) – BTC-Zeitstruktur wie Gold-GNF: Familie knapp nicht bestanden, aber klare Haeufung "US-Vormittag setzt sich fort" (r671)
+- Vorab ff51c63. Daten: Binance BTCUSDT 1-Min 2017-11..2026-10; geprueft: 5.760/5.760 Minuten identisch mit Kerzen aus Binance-Ticks.
+  Handelstag 18:00-17:00 NY, Werktags-Sitzungen, Kosten 0,08 % je Trade, 5 Bloecke (2018-19/20-21/22/23-24/25-26).
+- B Fenster->Fenster (1.980): robust 4,7 % vs. Muenze 1,5 % -> Vorab-Kriterium (>= 2x Muenze UND >= 5 %) um 0,3 Punkte verfehlt -> traegt NICHT.
+  Fortsetzung (mit 7,4 %) >> Umkehr (gegen 2,1 %). Haeufung: Signal bis 11:00 NY (09:30-11:00: 33 %, 08:30-11:00: 31 %), Handel 11:00 -> 16:00/17:00 (24-26 %).
+  Beispiel 08:30-11:00 -> 11:00-16:00 mit, k 1,5: 209 Trades (24/Jahr), PF 1,81 (0,04 %: 1,92), 5/5 Bloecke, 9/9 Jahre plus, Long PF 1,61 / Short 2,10, 40 Bp je Trade.
+- W Wochenende (Replik r555): Richtung "mit" positiv (PF 1,3-1,9), "gegen" negativ, aber nur 75 Trades -> nicht robust.
+  → **Lektion 212: Auch BTC zeigt eine Zeitstruktur der Fortsetzung, hier um die US-Aktienzeit (Vormittag -> Nachmittag). Vorab-Kriterium knapp verfehlt
+  -> kein Kandidat; ehrlicher naechster Schritt waere ein fremder Markt (z. B. ETH, Download braucht Nutzer-Okay) mit vorab festgelegter Teilfamilie.**
