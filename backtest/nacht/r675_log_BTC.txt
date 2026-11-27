@@ -1,0 +1,25 @@
+BTC: 4,725,139 Kerzen, 3288 Sitzungen 2017-11-01..2026-11-01
+  W A Stop 0.25 Ziel 2.0: 369 Trades
+  W A Stop 0.25 Ziel 0.0: 369 Trades
+  W A Stop 0.5 Ziel 2.0: 369 Trades
+  W A Stop 0.5 Ziel 0.0: 369 Trades
+  W F Stop 0.25 Ziel 2.0: 230 Trades
+  W F Stop 0.25 Ziel 0.0: 230 Trades
+  W F Stop 0.5 Ziel 2.0: 230 Trades
+  W F Stop 0.5 Ziel 0.0: 230 Trades
+  M A Stop 0.25 Ziel 2.0: 74 Trades
+  M A Stop 0.25 Ziel 0.0: 74 Trades
+  M A Stop 0.5 Ziel 2.0: 74 Trades
+  M A Stop 0.5 Ziel 0.0: 74 Trades
+  M F Stop 0.25 Ziel 2.0: 46 Trades
+  M F Stop 0.25 Ziel 0.0: 46 Trades
+  M F Stop 0.5 Ziel 2.0: 46 Trades
+  M F Stop 0.5 Ziel 0.0: 46 Trades
+  D20 A Stop 0.25 Ziel 2.0: 494 Trades
+  D20 A Stop 0.25 Ziel 0.0: 494 Trades
+  D20 A Stop 0.5 Ziel 2.0: 494 Trades
+  D20 A Stop 0.5 Ziel 0.0: 494 Trades
+  D20 F Stop 0.25 Ziel 2.0: 328 Trades
+  D20 F Stop 0.25 Ziel 0.0: 328 Trades
+  D20 F Stop 0.5 Ziel 2.0: 328 Trades
+  D20 F Stop 0.5 Ziel 0.0: 328 Trades

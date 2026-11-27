@@ -1,0 +1,25 @@
+GOLD: 62,700,641 Kerzen, 4574 Sitzungen 2009-03-15..2026-11-13
+  W A Stop 0.25 Ziel 2.0: 821 Trades
+  W A Stop 0.25 Ziel 0.0: 821 Trades
+  W A Stop 0.5 Ziel 2.0: 821 Trades
+  W A Stop 0.5 Ziel 0.0: 821 Trades
+  W F Stop 0.25 Ziel 2.0: 471 Trades
+  W F Stop 0.25 Ziel 0.0: 471 Trades
+  W F Stop 0.5 Ziel 2.0: 471 Trades
+  W F Stop 0.5 Ziel 0.0: 471 Trades
+  M A Stop 0.25 Ziel 2.0: 177 Trades
+  M A Stop 0.25 Ziel 0.0: 177 Trades
+  M A Stop 0.5 Ziel 2.0: 177 Trades
+  M A Stop 0.5 Ziel 0.0: 177 Trades
+  M F Stop 0.25 Ziel 2.0: 104 Trades
+  M F Stop 0.25 Ziel 0.0: 104 Trades
+  M F Stop 0.5 Ziel 2.0: 104 Trades
+  M F Stop 0.5 Ziel 0.0: 104 Trades
+  D20 A Stop 0.25 Ziel 2.0: 1018 Trades
+  D20 A Stop 0.25 Ziel 0.0: 1018 Trades
+  D20 A Stop 0.5 Ziel 2.0: 1018 Trades
+  D20 A Stop 0.5 Ziel 0.0: 1018 Trades
+  D20 F Stop 0.25 Ziel 2.0: 571 Trades
+  D20 F Stop 0.25 Ziel 0.0: 571 Trades
+  D20 F Stop 0.5 Ziel 2.0: 571 Trades
+  D20 F Stop 0.5 Ziel 0.0: 571 Trades
