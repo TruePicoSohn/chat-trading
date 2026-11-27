@@ -1766,3 +1766,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 216: Erstmals besteht ein vorab festgelegter Mechanismus auf mehreren fremden Maerkten zugleich und weit ueber Zufall: Ausbrueche ueber das Hoch/Tief
   der VORWOCHE setzen sich am selben Tag fort. Noch in-sample; naechste ehrliche Schritte: NQ 2010-2020 als Aussertest (braucht Nutzer-Okay), Korrelation zu F5/GNF,
   dann Papierhandel. Kein Bot ohne Nutzer-Okay.**
+
+## Lektion 217 (27.11.2026) – Vorwochen-Ausbruch faellt im echten Aussertest auf NQ 2010-2020 durch; nur Gold bleibt als Zusatz denkbar (r676)
+- Vorab 2a5ba9e, Nutzer-Okay "ja teste alles". Regel unveraendert aus r675 (W-A, Hauptvariante 0,5 ATR / 2R).
+- Teil 1 NQ-Minuten 2010-06..2020-12 (nie gesehen), Kosten 0,70 Pkt: Hauptvariante PF 1,06, Bloecke 2/4 (2010-12 -292, 2013-15 -58, 2016-18 +423, 2019-20 +364),
+  unter P95 (1,11) -> NICHT BESTANDEN. Alle 4 W-A-Varianten zwar PF > 1 (1,01-1,14), ohne Kosten 1,06-1,21, aber 6/11 Jahre plus. Fehlausbruch wieder klar negativ (PF 0,73-0,80).
+- Teil 2 DAX/Nikkei/FTSE (Tageskerzen 2017-26, ohne Stop bis Schluss, Info): PF 0,97 / 1,05 / 0,93, Short ueberall < 1 -> Mechanismus nicht bestaetigt.
+- Teil 3 Tick-Check MNQ 2025-03..2026-11: Ticks (5 s) und 1-Min finden dieselben 82 Ereignisse, PF/Summe fast gleich (0,5/2R: 1,24 vs. 1,25) -> Minutenmodell ist realistisch.
+- Teil 4: Korrelation W-A MNQ ~ F5 +0,11, W-A Gold ~ GNF +0,05 (kaum Ueberschneidung). LucidFlex Tick-Zeit (2024-11..2026-11, fuer W-A in-sample und
+  Gold-Rally!): 150K V2 7 + GNF 2 = 26 Auszahlungen; + W-A 2 MGC 26-27, Sharpe 3,06 -> 3,22; + W-A 2 MNQ + 2 MGC: Trade-Ende 30, aber voller Stop 7x geplatzt.
+  50K + W-A 1 + 1: voller Stop 24x geplatzt (Basis 11) -> zu viel Risiko fuer die kleine Verlustgrenze.
+  → **Lektion 217: Ein Fund auf mehreren Maerkten ist noch kein Zeit-Aussertest. Der Vorwochen-Ausbruch ist bei Aktienindizes (NQ alt, DAX, FTSE) nach Kosten kaum
+  vorhanden; stark ist er nur in Trendmaerkten der Probe (Gold, Krypto). MNQ-Teil verworfen. Gold-W-A (17 Jahre, 14/18 plus, kaum mit GNF korreliert) bleibt ein
+  Papierhandel-Kandidat als kleiner Zusatz auf 150K - ein echter Gold-Aussertest fehlt noch (Silber, Download nur mit Nutzer-Okay).**
