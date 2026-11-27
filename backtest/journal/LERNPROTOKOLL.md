@@ -1721,3 +1721,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - W Wochenende (Replik r555): Richtung "mit" positiv (PF 1,3-1,9), "gegen" negativ, aber nur 75 Trades -> nicht robust.
   → **Lektion 212: Auch BTC zeigt eine Zeitstruktur der Fortsetzung, hier um die US-Aktienzeit (Vormittag -> Nachmittag). Vorab-Kriterium knapp verfehlt
   -> kein Kandidat; ehrlicher naechster Schritt waere ein fremder Markt (z. B. ETH, Download braucht Nutzer-Okay) mit vorab festgelegter Teilfamilie.**
+
+## Lektion 213 (27.11.2026) – ETH bestaetigt die BTC-Haeufung NICHT (r672)
+- Vorab d696f90, Nutzer-Okay fuer den Download. ETHUSDT 1-Min 2017-11..2026-10 (108 Binance-Zips, Pruefsummen ok, Datenrepo be265e3), gleicher Code wie r671.
+- Teilfamilie "US-Vormittag (08:30/09:30 -> 11:00) -> 11:00-13:30/16:00/17:00 mitgehen" (24 Varianten): nur 2/24 mit PF >= 1,15 und >= 4/5 Bloecken
+  (noetig 16). Hauptvariante 08:30-11:00 -> 11:00-16:00 k 1,5: ETH PF 1,09, Bloecke 2/5 (BTC: 1,81, 5/5). Median-PF "mit" ETH 1,12 / BTC 1,43,
+  Gegenrichtung ETH 0,73 -> Fortsetzung schlaegt Umkehr zwar auch bei ETH, aber nach Kosten zu schwach und fast nur 2025-26.
+  → **Lektion 213: Die BTC-Haeufung war zum grossen Teil Auswahl-Glueck. Ein fremder (sogar stark korrelierter) Markt trennt das sofort.
+  Kein BTC-Zeitstruktur-Bot. Bestehende BTC-Spuren bleiben: langsame Tages-Trendfolge, Kapitulations-Kauf, Wochenend-Mitgehen (wenige Trades).**
