@@ -1,0 +1,17 @@
+{
+  "runde": "r662 Gold mit KORRIGIERTEN Zeiten (Lektion 203): GNF-Uhrzeiten neu vermessen + Eroeffnungsausbruch mit Nachtfilter + Sitzungsdrift; Nutzer 27.11.: 'mach es noch besser mit den neuen Erkenntnissen'; NUR TICKS 2009-03..2026-11, 5 Bloecke",
+  "festgelegt_vor_jedem_ergebnis_dieser_runde": true,
+  "zeitkorrektur": "UTC_neu = UTC_alt - 1 h, wenn (Jahr <= 2018 und US-Sommerzeit) oder (Jahr >= 2019 und EU-Sommerzeit) - in r661 gegen Vantage-Tester bestaetigt (160/160 Trades)",
+  "kosten": "MGC 0,42 $/oz je Runde (Spread 0,10 + Gebuehr 0,12 + Schlupf 0,20)",
+  "A_gnf_raster": {
+    "nachtbeginn": ["18:00", "19:00", "20:00", "22:00", "00:00"],
+    "einstieg_signal": ["07:00", "07:20", "07:40", "08:00", "08:20", "08:40", "09:00", "09:30"],
+    "ausstieg": ["12:00", "14:00", "15:25", "16:25"],
+    "k": [0.25, 0.5, 0.75, 1.0], "stop": ["kein", "0,5 ATR", "1 ATR"],
+    "kontrolle": "je Variante Placebo (gleiche Tage, zufaellige Richtung, 100 Saaten) -> 95-%-Quantil",
+    "robust": "PF >= 1,15, >= 4/5 Bloecke netto positiv, PF > Placebo-95",
+    "urteil": "Flaeche je Dimensionswert; Empfehlung = Mitte einer zusammenhaengenden robusten Flaeche (nicht die beste Zeile); bisherige Bot-Regel (20:00/08:20/16:25/k 0,5/Stop 0,5) wird mit ausgewiesen"
+  },
+  "B_orb_nachtfilter": "wie r653 A (Spanne 08:20-08:35 und 08:20-08:50, k 0/0,25/0,5/0,75, Stop Mitte/Gegenseite, nur mit Nachtrichtung vs. gegen) mit korrigierten Zeiten; robust = PF >= 1,2 und >= 4/5 Bloecke",
+  "C_sitzungsdrift": "Mitte-Summe je Sitzung (Asien 18-02, London 02-08, NY 08-12, NY 12-16:55) je Block, korrigiert vs. alt (beschreibend)"
+}
