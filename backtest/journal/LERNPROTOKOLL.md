@@ -1740,3 +1740,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   k 1,0, Stop 0,5 ATR: BTC 556 Trades (63/Jahr), PF 1,43, 5/5 Bloecke; ETH PF 1,13, 4/5.
   → **Lektion 214: Eine Landschaft kann echte Struktur haben, ohne dass man die richtige Einzelregel sicher benennen kann. Dann nicht die beste,
   sondern eine mittlere, auf dem Nachbarmarkt mindestens positive Regel waehlen - und nur auf Papier pruefen, bis neue Daten entscheiden.**
+
+## Lektion 215 (27.11.2026) – Keine der 10 vorab festgelegten Verbesserungen der BTC-Grundregel besteht auf BTC UND ETH (r674)
+- Vorab 884db58. Grundregel (aus Lektion 214): Signal 09:30-11:00 NY, |Signal| > 1,0 x ATR20 x Wurzel(1,5/23), Einstieg 11:00 mit, Stop 0,5 ATR, Ausstieg 16:00.
+  BTC 556 Trades, PF 1,43, 5/5 Bloecke; ETH 483 Trades, PF 1,13, 4/5 (2020-21 -21 %).
+- Zaehlt nur, wenn auf BTC UND ETH: PF hoeher, nicht weniger positive Bloecke, >= 50 % der Trades. Ergebnis: 0/10.
+  Auf BTC schlaegt KEINE Variante die Grundregel (hoeherer PF nur mit einem verlorenen Block: Nacht gleich 1,51, Schwelle 1,5 1,49, ruhig 1,45).
+  Auf ETH helfen mehrere (Nacht gleich 1,35, Tagestrend 1,29, ruhig 1,32 mit 5/5, Schwelle 1,5 1,33, frueher 10:30 1,16 mit 5/5).
+- Klar schlechter auf beiden: Signal schon 10:00 (PF 0,97/0,94) und Ausstieg 17:00 statt 16:00 (1,30/1,18) -> die vollen 90 Minuten Signal und
+  der Ausstieg vor der letzten Stunde gehoeren zur Regel. Gegenprobe Nacht gegen: ETH 0,94 -> Nachtrichtung zaehlt bei ETH (nachtraegliche Beobachtung).
+  → **Lektion 215: Die mittlere Regel aus Lektion 214 ist auf BTC schon das Beste in ihrer Nachbarschaft; Verbesserungen helfen nur dem schwaecheren
+  Markt (ETH) und waeren dort Nachjustieren. "Nacht in Signalrichtung" ist der einzige Kandidat, der auf beiden den hoechsten PF hat - aber er kostet
+  auf BTC einen Block und ist darum hoechstens ein Papierhandel-Vergleich, keine Regel. Grundregel bleibt unveraendert.**
