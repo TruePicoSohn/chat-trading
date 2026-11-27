@@ -1,0 +1,19 @@
+{
+  "lauf": "r665",
+  "datum": "2026-11-27",
+  "anlass": "Instagram-Reel PropLens 'Strategy Lab Test 28 - Viral 72%' (Nutzer: 'schau mal das an'). Regel nachpruefen, NUR TICKS.",
+  "daten": "MNQ 5-s-Raster aus Databento-Trades (scratchpad/mnq5s.npz, r648a), 2024-11-25 .. 2026-11-24, rueckwaerts verkettet. Jahr 1 = 2024-11-25..2025-11-24, Jahr 2 = 2025-11-25..2026-11-24.",
+  "regel_reel": {
+    "range": "Hoch/Tief der Trades 09:15:00-09:29:59 New York (die 15 Min vor der Kassa-Eroeffnung)",
+    "einstieg": "erste 15-Min-Kerze (ab 09:30 ausgerichtet: 09:30-09:45, 09:45-10:00, ...) mit Schluss ueber dem Range-Hoch -> long, unter dem Range-Tief -> short; 1 Trade je Tag; Einstieg zum ersten Kurs nach Kerzenschluss (Eroeffnung des naechsten 5-s-Balkens)",
+    "stop": "anderes Ende der Ausbruchskerze (long: Kerzentief, short: Kerzenhoch); R = |Einstieg - Stop|; R <= 0 -> kein Trade",
+    "ziel": "0,5 R (Reel) und 2 R (Reel-'Twist')",
+    "annahmen_nicht_im_reel": "letzte Einstiegskerze endet 15:45; Zeitausstieg 16:00 NY zum Schluss des letzten 5-s-Balkens davor (an Halbtagen letzter Balken vor 16:00); Stop und Ziel im selben 5-s-Balken -> Stop zuerst (vorsichtig), Zahl dieser Faelle wird berichtet, dazu die optimistische Lesart",
+    "kosten": "1,74 Pkt je Trade (Hausstandard MNQ inkl. Schlupf), 2 $ je Pkt und MNQ"
+  },
+  "bestehen_hauptregel_2R": "PF nach Kosten >= 1,20 gesamt UND PF > 1,0 in Jahr 1 UND Jahr 2 UND Netto-R ueber dem 95-%-Quantil des Placebos (gleiche Einstiegszeiten und R-Abstaende, Richtung per Zufall, 2.000 Ziehungen)",
+  "zusatz_0_5R": "nur berichten (Reel-Behauptung 72 % / PropLens 67,1 % Treffer, PF 0,98)",
+  "nachbarn": "Ziel {0,5;1;1,5;2;2,5;3} R x Kerze {5;10;15;30} Min x Range {09:15-09:30; 09:00-09:30; 09:30-09:45 (klassische ORB, Kerzen ab 09:45)} x Stop {Kerzenende; Range-Gegenseite} = 144 Varianten; Anteil mit PF >= 1,1 in beiden Jahren, verglichen mit derselben Landschaft bei Zufallsrichtung (Median aus 50 Ziehungen)",
+  "info": "Korrelation der Tagesergebnisse mit Kern-Bot F5 (r639-Motor, 3 MNQ) und Ueberschneidung der Handelstage. Kombinationstest mit F5 nur, wenn die Hauptregel besteht (eigener Lauf r665b).",
+  "vergleich_reel": "Reel 2R je Jahr: 2024 +46,8R, 2025 +33,9R, 2026 -1,9R; 0,5R: 2024 +4,3R, 2025 -1,2R, 2026 +10,6R (5-Min-Daten, 2021-2026, 1.460 Trades)"
+}
