@@ -1630,3 +1630,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Alle 4 Gold-Bots auf 0,75 umgestellt und erneut gegen die Referenz geprueft (ATAS 266/266, MT5-Python 265/266). Datenrepo: histdata_echt_utc().
   → **Lektion 204: Die verbesserte Regel ist auf allen 5 Zeitbloecken positiv und halbiert den Rueckgang - aber die Schwelle wurde auf denselben
   Daten gewaehlt (Umfeld gleichmaessig, Zeiten unveraendert). Trend-Kern und weitere alte Gold-Befunde noch mit korrigierten Zeiten pruefen.**
+
+## Lektion 205 (27.11.2026) – Virale "72 %-Trefferquote"-Regel (PropLens-Reel, 9:15-Range) auf MNQ-Ticks (r665)
+- Reel: Range 09:15-09:30 NY, erste 15-Min-Kerze mit Schluss ausserhalb -> Einstieg, Stop anderes Kerzenende, Ziel 0,5 R (behauptet 72 %, PropLens selbst 67,1 %,
+  PF 0,98, -9,4 R auf NQ-5-Min 2021-26) bzw. 2 R (+135 R, 5/6 Jahre). Vorab 8931c3a, Ticks 2024-11..2026-11 (514 Tage), Kosten 1,74 Pkt.
+- Nachbau trifft die Reel-Zahlen in den gemeinsamen Jahren: 0,5 R 2025 +0,4 R (Reel -1,2), 2026 +15,0 (Reel +10,6); 2 R 2025 +28,3 (Reel +33,9), 2026 -4,8 (Reel -1,9).
+- 0,5 R: 513 Trades, Treffer 69,8 % bei noetigen ~68 % -> PF 1,05, Jahr 1 PF 1,00, +1.605 $ je MNQ in 2 Jahren, Sharpe 0,30. Kein Vorteil.
+- 2 R: Treffer 40,5 %, PF 1,08 (R-gewichtet 1,11), +30,8 R, Jahr 1 PF 1,19 / Jahr 2 1,01, Sharpe 0,51, Rueckgang 5.771 $ je MNQ (Stop Median 88 Pkt).
+  Placebo-Richtung: echt ueber dem 95-%-Quantil (p 0,033), aber PF < 1,2 und Jahr 2 ~0 -> NICHT BESTANDEN. Getragen von Shorts (+31,1 R, PF 1,22), Longs -0,3 R.
+- Nachbarn (144): 12,5 % mit PF >= 1,1 in beiden Jahren vs. Zufallsrichtung 4,2 % (95 %: 6,6 %) -> echter Eroeffnungs-Fortsetzungseffekt, bester Bereich
+  Stop an der Range-Gegenseite, 10-Min-Kerze, Ziel 2,5-3 R (PF ~1,2 in beiden Jahren, aber aus 144 ausgesucht).
+- Gegen Kern-Bot F5 (3 MNQ): Tageskorrelation +0,55, 340 gemeinsame Tage; F5 allein Sharpe 2,58 / Rueckgang 5.743 $, F5 + Regel Sharpe 1,59 / 19.220 $.
+  → **Lektion 205: Die Reel-Botschaft stimmt (Trefferquote ist keine Kante); die 72-%-Fassung ist nach Kosten Null. Die 2-R-Fassung erntet denselben
+  Eroeffnungsimpuls wie F5, nur viel schlechter - neben F5 schadet sie. Virale Regeln immer gegen die noetige Trefferquote und gegen F5 pruefen.**

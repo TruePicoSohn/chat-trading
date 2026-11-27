@@ -1,0 +1,51 @@
+Handelstage mit Daten 09:00-16:00: 514 (2024-11-25 .. 2026-11-24)
+
+=== HAUPTREGEL (Reel) ===
+{'Regel': '0.5 R Stop zuerst', 'Trades': 513, 'Treffer': np.float64(69.8), 'PF_pkt': np.float64(1.05), 'PF_R': np.float64(1.1), 'Netto_R': np.float64(15.5), 'J1_PF': np.float64(1.0), 'J2_PF': np.float64(1.08), 'J1_R': np.float64(-2.1), 'J2_R': np.float64(17.6), 'USD_1MNQ': 1605, 'DD_1MNQ': 1978, 'R_median_pkt': np.float64(87.8), 'mehrdeutig': 0} | noetig ~68.0 % | Ausgang {'Z': 356, 'S': 146, 'T': 11}
+{'Regel': '0.5 R optimistisch', 'Trades': 513, 'Treffer': np.float64(69.8), 'PF_pkt': np.float64(1.05), 'PF_R': np.float64(1.1), 'Netto_R': np.float64(15.5), 'J1_PF': np.float64(1.0), 'J2_PF': np.float64(1.08), 'J1_R': np.float64(-2.1), 'J2_R': np.float64(17.6), 'USD_1MNQ': 1605, 'DD_1MNQ': 1978, 'R_median_pkt': np.float64(87.8), 'mehrdeutig': 0} | noetig ~68.0 % | Ausgang {'Z': 356, 'S': 146, 'T': 11}
+{'Regel': '2.0 R Stop zuerst', 'Trades': 513, 'Treffer': np.float64(40.5), 'PF_pkt': np.float64(1.08), 'PF_R': np.float64(1.11), 'Netto_R': np.float64(30.8), 'J1_PF': np.float64(1.19), 'J2_PF': np.float64(1.01), 'J1_R': np.float64(25.5), 'J2_R': np.float64(5.3), 'USD_1MNQ': 4652, 'DD_1MNQ': 5771, 'R_median_pkt': np.float64(87.8), 'mehrdeutig': 0} | noetig ~34.0 % | Ausgang {'S': 274, 'Z': 133, 'T': 106}
+{'Regel': '2.0 R optimistisch', 'Trades': 513, 'Treffer': np.float64(40.5), 'PF_pkt': np.float64(1.08), 'PF_R': np.float64(1.11), 'Netto_R': np.float64(30.8), 'J1_PF': np.float64(1.19), 'J2_PF': np.float64(1.01), 'J1_R': np.float64(25.5), 'J2_R': np.float64(5.3), 'USD_1MNQ': 4652, 'DD_1MNQ': 5771, 'R_median_pkt': np.float64(87.8), 'mehrdeutig': 0} | noetig ~34.0 % | Ausgang {'S': 274, 'Z': 133, 'T': 106}
+
+Long/Short (2 R): {-1: (251, np.float64(31.1), np.float64(1.22)), 1: (262, np.float64(-0.3), np.float64(0.96))}
+Einstiegszeit (2 R), Stunde: {9: {'count': 402, 'sum': 38.0}, 10: {'count': 108, 'sum': -4.8}, 11: {'count': 3, 'sum': -2.4}}
+Je Kalenderjahr (R netto): {'0.5R': {2024: 0.0, 2025: 0.4, 2026: 15.0}, '2R': {2024: 7.3, 2025: 28.3, 2026: -4.8}}
+Je Monat 2 R (R netto): {Period('2024-11', 'M'): 3.7, Period('2024-12', 'M'): 3.5, Period('2025-01', 'M'): -0.9, Period('2025-02', 'M'): 7.9, Period('2025-03', 'M'): 1.0, Period('2025-04', 'M'): 6.2, Period('2025-05', 'M'): -2.4, Period('2025-06', 'M'): -13.5, Period('2025-07', 'M'): 2.7, Period('2025-08', 'M'): 7.9, Period('2025-09', 'M'): 8.1, Period('2025-10', 'M'): 2.4, Period('2025-11', 'M'): -2.8, Period('2025-12', 'M'): 11.7, Period('2026-01', 'M'): 2.4, Period('2026-02', 'M'): 13.2, Period('2026-03', 'M'): -1.7, Period('2026-04', 'M'): 3.2, Period('2026-05', 'M'): -4.3, Period('2026-06', 'M'): 0.0, Period('2026-07', 'M'): -7.3, Period('2026-08', 'M'): -4.0, Period('2026-09', 'M'): 4.2, Period('2026-10', 'M'): -7.0, Period('2026-11', 'M'): -3.6}
+Brutto ohne Kosten (2 R): Summe R 43.6 | PF brutto 1.12 | Kosten je Trade in R (Median) 0.02
+
+Placebo 2 R (Zufallsrichtung, 2.000x): Median -14.4 R, 95 % +25.7 R; echt +30.8 R; Anteil Placebo >= echt 0.033
+Gegenrichtung komplett (2 R): -61.5 R, PF 0.85
+HAUPTREGEL 2 R: NICHT BESTANDEN
+
+=== NACHBARN (144 Varianten) ===
+Anteil PF >= 1,1 in beiden Jahren: echt 12.5% (18/144) | Zufallsrichtung Median 4.2% (5-95 %: 1.4%-6.6%)
+je Range: {'09:00-09:30': 0.146, '09:15-09:30': 0.167, '09:30-09:45': 0.062} | je Ziel: {0.5: 0.0, 1.0: 0.083, 1.5: 0.083, 2.0: 0.167, 2.5: 0.167, 3.0: 0.25}
+je Kerze: {5: 0.056, 10: 0.222, 15: 0.167, 30: 0.056} | je Stop: {'kerze': 0.069, 'range': 0.181}
+Median-PF je Ziel: {0.5: 1.0150000000000001, 1.0: 1.06, 1.5: 1.09, 2.0: 1.0950000000000002, 2.5: 1.09, 3.0: 1.085}
+
+Beste 12 nach min(J1, J2):
+      range  kerze  stop  ziel   N  treffer   PF   J1   J2  netto_R  usd_1mnq   mn
+09:00-09:30     10 range   2.5 512     40.4 1.22 1.21 1.22     43.1     12221 1.21
+09:15-09:30     10 range   3.0 514     37.4 1.22 1.24 1.20     47.3     11741 1.20
+09:15-09:30     10 range   2.5 514     38.7 1.18 1.19 1.17     37.4      9357 1.17
+09:00-09:30     10 range   3.0 512     39.3 1.22 1.27 1.17     43.7     12365 1.17
+09:15-09:30      5 range   3.0 514     34.8 1.16 1.17 1.16     58.5      8186 1.16
+09:00-09:30     10 range   2.0 512     42.0 1.18 1.21 1.15     39.4      9837 1.15
+09:00-09:30     15 range   1.5 512     46.1 1.16 1.17 1.15     32.6      8388 1.15
+09:30-09:45     15 kerze   1.5 507     45.8 1.15 1.18 1.13     34.4      7173 1.13
+09:15-09:30     15 range   2.0 514     41.6 1.13 1.13 1.13     42.8      6776 1.13
+09:15-09:30     30 range   1.0 514     52.7 1.20 1.31 1.12     24.1      9590 1.12
+09:30-09:45     15 kerze   2.0 507     41.6 1.13 1.17 1.11     28.3      6458 1.11
+09:00-09:30      5 range   3.0 514     35.8 1.18 1.28 1.11     50.3     10299 1.11
+
+Reel-Variante (09:15-09:30, 15 Min, Kerze):
+      range  kerze  stop  ziel   N  treffer   PF   J1   J2  netto_R  usd_1mnq
+09:15-09:30     15 kerze   0.5 513     69.8 1.05 1.00 1.08     15.5      1605
+09:15-09:30     15 kerze   1.0 513     52.8 1.09 1.10 1.09     18.9      4440
+09:15-09:30     15 kerze   1.5 513     45.8 1.11 1.17 1.07     37.5      5892
+09:15-09:30     15 kerze   2.0 513     40.5 1.08 1.19 1.01     30.8      4652
+09:15-09:30     15 kerze   2.5 513     38.0 1.06 1.22 0.96     20.5      3692
+09:15-09:30     15 kerze   3.0 513     37.0 1.06 1.21 0.96     23.1      3589
+
+F5 (3 MNQ) vs. 2-R-Regel (3 MNQ), 514 Tage: Korrelation Tagesergebnis +0.55; Tage beide aktiv 340; F5 Summe +53601 $, Regel Summe +13957 $
+  F5: Summe +53601 $, Sharpe 2.58, Rueckgang 5743 $
+  F5 + Regel: Summe +67558 $, Sharpe 1.59, Rueckgang 19220 $
