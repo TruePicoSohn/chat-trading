@@ -1685,3 +1685,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Nebenbefund Lucid 150K (voller Stop): V2 + GNF 2 echt 69.510 $ (1x geplatzt) vs. F5 + GNF 2 40.700 $ (11x), MC-Median 13.097 vs. 12.010 $, P(>0) beide 81 %.
   → **Lektion 209: Mit echten Zeiten zeigt Gold eine klare Zeitstruktur (Fortsetzung in die NY-Sitzung), aber GNF ist bereits ihr bestes Mitglied.
   Die beste verfuegbare Verbesserung bleibt V2 (Fassung 6) + GNF - neue Bausteine bringen auf dieser Datenlage nichts mehr.**
+
+## Lektion 210 (27.11.2026) – MT5-EA Fassung 6 (V2) + Auszahlungs-Zeitplan auf Lucid (r669)
+- Nutzer: "gib mir den mq5 bot fuer v2 und gnf" -> mt5/Kern_Bot_MNQ_F6_EA.mq5 v1.30 = F5-EA + Schalter "Stop A" (Range 09:15-09:29 Gegenseite = Standard /
+  ATR = Fassung 5), Range aus M1 unabhaengig vom Chart-Zeitrahmen, < 5 Kerzen -> kein A, Magic 20261130. Gold: mt5/Gold_Nacht_GNF_EA.mq5 v1.10 unveraendert.
+  Nicht kompiliert (kein MetaEditor hier) - Logik 1:1 zur Python-Referenz r666 (kandidaten2, a_rangestop=2.0).
+- r669 Lucid-Lauf mit Ereignisprotokoll (Selbsttest = r639 lauf exakt), Tick-Zeit, voller Stop:
+  150K V2 7 MNQ + GNF 2 MGC: 1. Eval platzt 31.12.2024, 2. Eval 02.01.-20.02.2025 (35 Handelstage), 1. Auszahlung 03.03.2025 (7 Handelstage spaeter),
+  danach alle ~14 Handelstage (~20 Kalendertage) 2.700 $ (Hoechstbetrag), 26 Auszahlungen = 70.200 $, netto 69.510 $; Mai-Aug 2025 vier Monate ohne
+  Auszahlung (Konto im Minus seit der letzten, nicht geplatzt); 17/25 Monate mit Auszahlung, ab Sep 2025 jeden Monat 1-2.
+  50K V2 3+1: 21 Auszahlungen, aber 11x geplatzt (12 Evals); 100K V2 4+2: nur 8 Auszahlungen, 15x geplatzt; F5 150K: 17 Auszahlungen, 11x geplatzt.
+  → **Lektion 210: Auf Lucid entscheidet die Kontogroesse mehr als die Strategie-Feinheit: 150K mit 7 MNQ + 2 MGC hat den Puffer, kleinere Konten platzen
+  mit denselben Bots oft. Auch im besten Fall gibt es Durststrecken von Monaten ohne Auszahlung.**

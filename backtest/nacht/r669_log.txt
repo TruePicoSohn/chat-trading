@@ -1,0 +1,66 @@
+
+=== 50K V2 3 MNQ + GNF 1 MGC (voller Stop) ===
+  Netto 2 Jahre +31,936 $ | 21 Auszahlungen, ausgezahlt 34,036 $ | Evals 12 (bestanden 5), geplatzt 11
+  Eval bis bestanden: Median 11 Handelstage; Kalendertage je Eval [71, 11, 8, 20, 14]
+  Vom Bestehen bis zur 1. Auszahlung (Handelstage): [13, 17, 11, 17]
+  Abstand zwischen Auszahlungen: Median 14 Handelstage / 20 Kalendertage
+  Monate mit Auszahlung 15/25; je Monat Anzahl [0, 0, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1, 2, 2, 3, 0, 1, 2, 1, 1, 2, 1, 1, 1]
+  je Monat $ [0, 0, 0, 0, 1626, 470, 0, 0, 0, 467, 0, 0, 1545, 2928, 3600, 5400, 0, 1800, 3600, 1800, 1800, 3600, 1800, 1800, 1800]
+
+=== 50K V2 3 MNQ + GNF 1 MGC (Trade-Ende) ===
+  Netto 2 Jahre +36,008 $ | 24 Auszahlungen, ausgezahlt 36,883 $ | Evals 5 (bestanden 4), geplatzt 4
+  Eval bis bestanden: Median 17 Handelstage; Kalendertage je Eval [71, 20, 21, 23]
+  Vom Bestehen bis zur 1. Auszahlung (Handelstage): [13, 11, 18, 10]
+  Abstand zwischen Auszahlungen: Median 13 Handelstage / 19 Kalendertage
+  Monate mit Auszahlung 17/25; je Monat Anzahl [0, 0, 0, 1, 2, 2, 0, 0, 0, 1, 2, 0, 1, 0, 3, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1]
+  je Monat $ [0, 0, 0, 1021, 3600, 3600, 0, 0, 0, 467, 2011, 0, 1593, 0, 3866, 3600, 1800, 1800, 1800, 1782, 2743, 1800, 1800, 1800, 1800]
+
+=== 100K V2 4 MNQ + GNF 2 MGC (voller Stop) ===
+  Netto 2 Jahre +9,412 $ | 8 Auszahlungen, ausgezahlt 14,132 $ | Evals 16 (bestanden 10), geplatzt 15
+  Eval bis bestanden: Median 17 Handelstage; Kalendertage je Eval [88, 62, 23, 42, 15, 12, 56, 9, 22, 12]
+  Vom Bestehen bis zur 1. Auszahlung (Handelstage): [11, 16, 18, 6, 15]
+  Abstand zwischen Auszahlungen: Median 10 Handelstage / 15 Kalendertage
+  Monate mit Auszahlung 6/25; je Monat Anzahl [0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+  je Monat $ [0, 0, 0, 0, 4457, 4500, 0, 0, 0, 0, 525, 0, 2139, 0, 1571, 0, 0, 0, 0, 940, 0, 0, 0, 0, 0]
+
+=== 100K V2 4 MNQ + GNF 2 MGC (Trade-Ende) ===
+  Netto 2 Jahre +48,405 $ | 24 Auszahlungen, ausgezahlt 49,585 $ | Evals 4 (bestanden 3), geplatzt 3
+  Eval bis bestanden: Median 27 Handelstage; Kalendertage je Eval [88, 36, 16]
+  Vom Bestehen bis zur 1. Auszahlung (Handelstage): [11, 17, 17]
+  Abstand zwischen Auszahlungen: Median 13 Handelstage / 19 Kalendertage
+  Monate mit Auszahlung 17/25; je Monat Anzahl [0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 1, 1, 1, 2, 3, 2, 1, 1, 1, 1, 1, 2, 1, 1, 1]
+  je Monat $ [0, 0, 0, 0, 4457, 4500, 0, 0, 0, 0, 473, 567, 2076, 3762, 6750, 4500, 2250, 2250, 2250, 2250, 2250, 4500, 2250, 2250, 2250]
+
+=== 150K V2 7 MNQ + GNF 2 MGC (voller Stop) ===
+  Netto 2 Jahre +69,510 $ | 26 Auszahlungen, ausgezahlt 70,200 $ | Evals 2 (bestanden 1), geplatzt 1
+  Eval bis bestanden: Median 35 Handelstage; Kalendertage je Eval [49]
+  Vom Bestehen bis zur 1. Auszahlung (Handelstage): [7]
+  Abstand zwischen Auszahlungen: Median 14 Handelstage / 20 Kalendertage
+  Monate mit Auszahlung 17/25; je Monat Anzahl [0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 1, 2, 1, 1, 2, 1, 1, 1]
+  je Monat $ [0, 0, 0, 0, 5400, 5400, 0, 0, 0, 0, 5400, 2700, 5400, 5400, 5400, 5400, 2700, 2700, 5400, 2700, 2700, 5400, 2700, 2700, 2700]
+
+=== 150K V2 7 MNQ + GNF 2 MGC (Trade-Ende) ===
+  Netto 2 Jahre +69,855 $ | 26 Auszahlungen, ausgezahlt 70,200 $ | Evals 1 (bestanden 1), geplatzt 0
+  Eval bis bestanden: Median 61 Handelstage; Kalendertage je Eval [87]
+  Vom Bestehen bis zur 1. Auszahlung (Handelstage): [7]
+  Abstand zwischen Auszahlungen: Median 14 Handelstage / 20 Kalendertage
+  Monate mit Auszahlung 17/25; je Monat Anzahl [0, 0, 0, 0, 2, 2, 0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 1, 2, 1, 1, 2, 1, 1, 1]
+  je Monat $ [0, 0, 0, 0, 5400, 5400, 0, 0, 0, 0, 5400, 2700, 5400, 5400, 5400, 5400, 2700, 2700, 5400, 2700, 2700, 5400, 2700, 2700, 2700]
+
+=== 150K F5 7 MNQ + GNF 2 MGC (voller Stop) ===
+  Netto 2 Jahre +40,700 $ | 17 Auszahlungen, ausgezahlt 44,840 $ | Evals 12 (bestanden 6), geplatzt 11
+  Eval bis bestanden: Median 12 Handelstage; Kalendertage je Eval [27, 14, 16, 15, 22, 14]
+  Vom Bestehen bis zur 1. Auszahlung (Handelstage): [10, 11]
+  Abstand zwischen Auszahlungen: Median 13 Handelstage / 19 Kalendertage
+  Monate mit Auszahlung 12/25; je Monat Anzahl [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 2, 2, 2, 2, 1, 1, 2, 0, 1, 1, 1, 0, 1]
+  je Monat $ [0, 0, 0, 0, 0, 0, 0, 0, 0, 1640, 0, 0, 5400, 5400, 5400, 5400, 2700, 2700, 5400, 0, 2700, 2700, 2700, 0, 2700]
+
+=== 150K F5 7 MNQ + GNF 2 MGC (Trade-Ende) ===
+  Netto 2 Jahre +40,440 $ | 16 Auszahlungen, ausgezahlt 43,200 $ | Evals 8 (bestanden 6), geplatzt 7
+  Eval bis bestanden: Median 12 Handelstage; Kalendertage je Eval [65, 14, 16, 15, 70, 14]
+  Vom Bestehen bis zur 1. Auszahlung (Handelstage): [11]
+  Abstand zwischen Auszahlungen: Median 13 Handelstage / 19 Kalendertage
+  Monate mit Auszahlung 11/25; je Monat Anzahl [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 1, 1, 2, 0, 1, 1, 1, 0, 1]
+  je Monat $ [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5400, 5400, 5400, 5400, 2700, 2700, 5400, 0, 2700, 2700, 2700, 0, 2700]
+
+Monate: ['2024-11', '2024-12', '2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08', '2026-09', '2026-10', '2026-11']
