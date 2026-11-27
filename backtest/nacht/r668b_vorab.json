@@ -1,0 +1,15 @@
+{
+  "lauf": "r668b",
+  "datum": "2026-11-27",
+  "anlass": "Folge von r668 (Vorab c0f49bc): Gold-Familie B traegt (6,0 % robust vs. Muenze 1,5 %), MNQ-Familie nicht -> nur Gold-Kandidaten. Laut r668-Vorab die 3 besten nach kleinstem Block-PF.",
+  "kandidaten": {
+    "G1": "Signal 06:00-09:30 (Schluss vor 09:30 minus Eroeffnung 06:00), |Signal| > 1,5 x ATR20 x Wurzel(3,5/23), Einstieg 09:30 in Signalrichtung, Stop 0,5 ATR20, Ausstieg 16:25",
+    "G2": "wie G1, ohne Stop",
+    "G3": "wie G1, ohne Stop, Ausstieg 13:30"
+  },
+  "pruefung": {
+    "1_gold_lang": "2009-2026 je 1 MGC (Kosten 0,42 $/oz): Tagesreihen GNF-0,75 und Kandidat; Sharpe GNF allein vs. GNF + Kandidat, Korrelation, Bloecke der Summe, Rueckgang.",
+    "2_lucid": "Tick-Zeit 2024-11-25..2026-11-24, LucidFlex 150K (r639-Regeln, chronologisch + Monte-Carlo 3.000 x 12 Monate, 'voller Stop' massgeblich): F5 7 MNQ + GNF 2 MGC (bisher bestes Setup) vs. + Kandidat 1 MGC und 2 MGC; dasselbe mit V2 statt F5 (Info)."
+  },
+  "urteil": "Ein Kandidat wird als neuer Baustein empfohlen, wenn (a) GNF + Kandidat 2009-2026 eine hoehere Sharpe hat als GNF allein UND die Summe in >= 4/5 Bloecken positiv ist UND (b) auf Lucid 150K (voller Stop) Monte-Carlo-Median UND P(>0) mit Kandidat >= ohne. Sonst nicht. Bots werden in keinem Fall ohne Nutzer-Okay gebaut."
+}
