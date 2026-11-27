@@ -1643,3 +1643,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Gegen Kern-Bot F5 (3 MNQ): Tageskorrelation +0,55, 340 gemeinsame Tage; F5 allein Sharpe 2,58 / Rueckgang 5.743 $, F5 + Regel Sharpe 1,59 / 19.220 $.
   → **Lektion 205: Die Reel-Botschaft stimmt (Trefferquote ist keine Kante); die 72-%-Fassung ist nach Kosten Null. Die 2-R-Fassung erntet denselben
   Eroeffnungsimpuls wie F5, nur viel schlechter - neben F5 schadet sie. Virale Regeln immer gegen die noetige Trefferquote und gegen F5 pruefen.**
+
+## Lektion 206 (27.11.2026) – F5 mit den Erkenntnissen aus r665 (Vor-Eroeffnungs-Range) und GNF (Nachtrichtung) verbessern: nichts besteht (r666)
+- Vorab dd13c01, NUR TICKS (1-Min aus Ticks, Pine-Nachbau, 11/2024-11/2026). Basis trifft r639 exakt: Sharpe 2,88 / 2,39 (J1/J2), 2.190 $/Monat (3 MNQ),
+  PF 1,52, Rueckgang 5.743 $. Urteil: beide Jahre besser + Nachbarn >= Basis + (Filter) besser als 300 Zufallsfilter.
+- V1 A nur ausserhalb der Range 09:15-09:29: nur 7 Trades weniger, neutral. V3 A nur in Nachtrichtung (GNF-Idee): Sharpe 2,11 -> schadet, auch Nachbarn.
+- V4 B nicht gegen die Tagesrichtung (erste 15-Min-Kerze ausserhalb der Range): J2 besser, J1 schlechter, nicht besser als Zufall.
+- V5 Reel-Regel als dritter Teil C: Sharpe 1,98, Rueckgang 8.582 $ -> schadet (V5b mit dem r665-Bestnachbarn 1,99).
+- Knapp daneben: V2 A-Stop an der Range-Gegenseite: gesamt Sharpe 2,78 / PF 1,65 / 2.341 $ im Monat, Nachbarn 2,74-2,82 - aber nur Jahr 2 besser
+  (J1 2,42 statt 2,88), Rueckgang 7.545 $. V7 B nur bis 11:00: beide Jahre leicht besser (2,96 / 2,51), aber Nachbar 10:30 2,46 und nicht besser als Zufall.
+- Info: Shorts tragen in beiden Teilen mehr (A short +32 / long +7 Pkt je Trade, B +33 / +20) - zwei Jahre mit scharfen Abverkaeufen, keine Regel daraus.
+  → **Lektion 206: Die neuen Befunde sind in F5 schon enthalten (derselbe Eroeffnungsimpuls). Nachtrichtung hilft Gold, nicht MNQ. Fassung 5 bleibt;
+  V2 und V7 waeren nur mit laengeren Daten (Minuten 2010-2024, Nutzer-Okay noetig) oder im Papierhandel zu klaeren.**
