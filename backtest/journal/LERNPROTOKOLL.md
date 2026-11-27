@@ -1729,3 +1729,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Gegenrichtung ETH 0,73 -> Fortsetzung schlaegt Umkehr zwar auch bei ETH, aber nach Kosten zu schwach und fast nur 2025-26.
   → **Lektion 213: Die BTC-Haeufung war zum grossen Teil Auswahl-Glueck. Ein fremder (sogar stark korrelierter) Markt trennt das sofort.
   Kein BTC-Zeitstruktur-Bot. Bestehende BTC-Spuren bleiben: langsame Tages-Trendfolge, Kapitulations-Kauf, Wochenend-Mitgehen (wenige Trades).**
+
+## Lektion 214 (27.11.2026) – BTC hat echte Zeitstruktur, aber die beste Einzelregel ist nicht besser als Glueck (r673)
+- Nutzer: "vielleicht funktioniert es bei BTC und bei anderen Maerkten nicht?" -> ganze r671-Landschaft 200x mit Zufallsrichtung je Trade.
+- (1) Varianten mit PF >= 1,15 und >= 4/5 Bloecken: echt 109, Zufall Median 45, 95 % 56, Maximum 60 -> p < 0,005: BTC hat klar MEHR Struktur als Zufall.
+- (2) bester kleinster Block-PF: echt 1,28, Zufall Median 1,23, 95 % 1,53 -> p 0,36: die Bestwerte einzelner Regeln sind mit Glueck vereinbar.
+- (3) Teilfamilie US-Vormittag (nachtraeglich gewaehlt): Median-PF echt 1,43, Zufall maximal 0,96. Auf ETH: Signal ab 09:30 (NYSE-Eroeffnung) alle 12
+  Varianten PF 1,09-1,38 (5/12 mit >= 4/5 Bloecken), Signal ab 08:30 PF 0,97-1,27 (0/12) -> die 09:30-Fassung haelt teilweise auch auf ETH.
+- Vorab-Urteil (beide < 5 %) verfehlt -> "mit Auswahl-Glueck vereinbar". Mittlere statt beste Regel waere: 09:30-11:00 -> 11:00-16:00 mit,
+  k 1,0, Stop 0,5 ATR: BTC 556 Trades (63/Jahr), PF 1,43, 5/5 Bloecke; ETH PF 1,13, 4/5.
+  → **Lektion 214: Eine Landschaft kann echte Struktur haben, ohne dass man die richtige Einzelregel sicher benennen kann. Dann nicht die beste,
+  sondern eine mittlere, auf dem Nachbarmarkt mindestens positive Regel waehlen - und nur auf Papier pruefen, bis neue Daten entscheiden.**

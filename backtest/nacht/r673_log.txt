@@ -1,0 +1,10 @@
+Varianten 1980, davon Teilfamilie 24
+ECHT: robust (ohne Placebo-Kriterium) 109, bester kleinster Block-PF 1.279, Teilfamilie Median-PF 1.428
+  50 Zufalls-Landschaften fertig
+  100 Zufalls-Landschaften fertig
+  150 Zufalls-Landschaften fertig
+  200 Zufalls-Landschaften fertig
+(1) Anzahl robuster Varianten: echt 109.000 | Zufall Median 45.000, 95 % 56.000, Maximum 60.000 | Anteil Zufall >= echt 0.000
+(2) bester kleinster Block-PF: echt 1.279 | Zufall Median 1.230, 95 % 1.526, Maximum 1.950 | Anteil Zufall >= echt 0.360
+(3) Teilfamilie Median-PF (nur Info): echt 1.428 | Zufall Median 0.876, 95 % 0.926, Maximum 0.958 | Anteil Zufall >= echt 0.000
+URTEIL: mit Auswahl-Glueck vereinbar
