@@ -1,0 +1,24 @@
+(1) Gepaarter Block-Bootstrap (20-Tage-Bloecke, 5.000x, 3 MNQ):
+  V2 - F5: Sharpe-Unterschied echt +0.21, 90-%-Bereich -0.47 .. +1.01, P(besser) 72% | $/Monat-Unterschied +205, 90 % -448 .. +864
+  V7 - F5: Sharpe-Unterschied echt +0.10, 90-%-Bereich -0.06 .. +0.29, P(besser) 85% | $/Monat-Unterschied +74, 90 % -55 .. +212
+
+(2) Zeitfenster (3 MNQ): Sharpe | $/Monat | groesster Rueckgang
+  erste 12 Monate   F5: 3.03 / +2217 / 3907 | V2: 2.58 / +1913 / 7545 | V7: 3.11 / +2253 / 3473
+  letzte 12 Monate  F5: 2.27 / +2162 / 5743 | V2: 2.98 / +2768 / 2934 | V7: 2.39 / +2270 / 5970
+  letzte 6 Monate   F5: 1.26 / +1296 / 5739 | V2: 2.79 / +2738 / 2934 | V7: 1.36 / +1392 / 5966
+  letzte 3 Monate   F5: 1.17 / +1089 / 4251 | V2: 3.44 / +3138 / 1592 | V7: 1.17 / +1089 / 4251
+  Halbjahre $ (F5 / V2):  {(2024, 2): (1281, 379), (2025, 1): (11044, 11451), (2025, 2): (17012, 15868), (2026, 1): (14091, 13315), (2026, 2): (10173, 16278)}
+
+(3) LucidFlex (r639-Regeln; Monte-Carlo 3.000 x 12 Monate, 20-Tage-Bloecke; 'voller Stop' = vorsichtig):
+  50K 3 MNQ F5 Trade-Ende: 2 J. echt netto +27902 $ (12 geplatzt, 19 Auszahlungen) | MC Median +8025 $, P(>0) 94%, schlechteste 5 % -297 $, Ø geplatzt 5.98
+  50K 3 MNQ F5 voller Stop: 2 J. echt netto +16095 $ (19 geplatzt, 12 Auszahlungen) | MC Median +2510 $, P(>0) 72%, schlechteste 5 % -2399 $, Ø geplatzt 10.99
+  50K 3 MNQ V2 Trade-Ende: 2 J. echt netto +40131 $ (0 geplatzt, 23 Auszahlungen) | MC Median +12317 $, P(>0) 97%, schlechteste 5 % +814 $, Ø geplatzt 3.54
+  50K 3 MNQ V2 voller Stop: 2 J. echt netto +10671 $ (18 geplatzt, 9 Auszahlungen) | MC Median +4211 $, P(>0) 78%, schlechteste 5 % -2226 $, Ø geplatzt 9.16
+  50K 3 MNQ V7 Trade-Ende: 2 J. echt netto +28824 $ (11 geplatzt, 20 Auszahlungen) | MC Median +9153 $, P(>0) 95%, schlechteste 5 % +46 $, Ø geplatzt 5.58
+  50K 3 MNQ V7 voller Stop: 2 J. echt netto +16727 $ (20 geplatzt, 13 Auszahlungen) | MC Median +3013 $, P(>0) 75%, schlechteste 5 % -2188 $, Ø geplatzt 10.46
+  150K 7 MNQ F5 Trade-Ende: 2 J. echt netto +70822 $ (0 geplatzt, 27 Auszahlungen) | MC Median +16830 $, P(>0) 91%, schlechteste 5 % -1440 $, Ø geplatzt 4.91
+  150K 7 MNQ F5 voller Stop: 2 J. echt netto +38106 $ (10 geplatzt, 16 Auszahlungen) | MC Median +5297 $, P(>0) 69%, schlechteste 5 % -5175 $, Ø geplatzt 10.05
+  150K 7 MNQ V2 Trade-Ende: 2 J. echt netto +61755 $ (0 geplatzt, 23 Auszahlungen) | MC Median +23201 $, P(>0) 97%, schlechteste 5 % +1164 $, Ø geplatzt 2.83
+  150K 7 MNQ V2 voller Stop: 2 J. echt netto +61410 $ (1 geplatzt, 23 Auszahlungen) | MC Median +10423 $, P(>0) 77%, schlechteste 5 % -4718 $, Ø geplatzt 7.93
+  150K 7 MNQ V7 Trade-Ende: 2 J. echt netto +70935 $ (0 geplatzt, 27 Auszahlungen) | MC Median +18837 $, P(>0) 93%, schlechteste 5 % -745 $, Ø geplatzt 4.45
+  150K 7 MNQ V7 voller Stop: 2 J. echt netto +37395 $ (8 geplatzt, 15 Auszahlungen) | MC Median +7695 $, P(>0) 74%, schlechteste 5 % -4830 $, Ø geplatzt 9.05

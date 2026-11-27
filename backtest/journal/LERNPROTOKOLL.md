@@ -1655,3 +1655,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Info: Shorts tragen in beiden Teilen mehr (A short +32 / long +7 Pkt je Trade, B +33 / +20) - zwei Jahre mit scharfen Abverkaeufen, keine Regel daraus.
   → **Lektion 206: Die neuen Befunde sind in F5 schon enthalten (derselbe Eroeffnungsimpuls). Nachtrichtung hilft Gold, nicht MNQ. Fassung 5 bleibt;
   V2 und V7 waeren nur mit laengeren Daten (Minuten 2010-2024, Nutzer-Okay noetig) oder im Papierhandel zu klaeren.**
+
+## Lektion 207 (27.11.2026) – "Die letzten 2 Jahre gut = gut fuer den jetzigen Markt?" am Beispiel V2 (r666b, Diagnose)
+- V2 (A-Stop an der Range-Gegenseite) gegen F5, 3 MNQ: erste 12 Monate Sharpe 2,58 vs. 3,03 (Rueckgang 7.545 vs. 3.907 $), letzte 12 Monate 2,98 vs. 2,27,
+  letzte 6 Monate 2,79 vs. 1,26, letzte 3 Monate 3,44 vs. 1,17. Halbjahre: V2 nur 2025-H1 (knapp) und 2026-H2 (+6.100 $) besser; bis Juni 2026 lag V2 2.400 $ hinten.
+- Gepaarter Block-Bootstrap: V2 besser mit 72 % (90 %: -0,47 .. +1,01 Sharpe); V7 85 %, aber nur +0,10.
+- LucidFlex 150K 7 MNQ voller Stop: V2 MC-Median 10.423 $ / P(>0) 77 % vs. F5 5.297 $ / 69 %; 50K 3 MNQ chronologisch V2 schlechter (10.671 vs. 16.095 $).
+  → **Lektion 207: F5 laeuft seit Mitte 2026 schwaecher (Sharpe 1,3 im letzten Halbjahr), V2 haelt besser - aber der ganze Vorsprung stammt aus ~5 Monaten.
+  Ob das ein neuer Markt oder Zufall ist, entscheiden laengere Daten oder Papierhandel, nicht noch ein Blick auf dieselben Monate.**
