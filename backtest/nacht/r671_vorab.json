@@ -1,0 +1,15 @@
+{
+  "lauf": "r671",
+  "datum": "2026-11-27",
+  "anlass": "Nutzer: 'okay dann lass uns sowas fuer BTC suchen' - eine Zeitstruktur-Regel wie der Gold-Bot GNF (Bewegung in Fenster A -> Fortsetzung/Umkehr in Fenster B) fuer Bitcoin. Bots NICHT bauen ohne Nutzer-Okay.",
+  "daten": "Binance BTCUSDT Spot 1-Min-Kerzen 2018-01..2026-10 (Datenrepo). Geprueft: an 4 Tick-Tagen 2026 sind 5.760/5.760 Minuten OHLC identisch mit aus Binance-Ticks gebauten Kerzen -> gleichwertig zu Tick-Minutenkerzen. Handelspreis (kein Bid/Ask).",
+  "kosten": "0,08 % je Trade (Hin+Rueck, vorsichtig: Futures/MBT inkl. Schlupf); Info: 0,04 %",
+  "tag": "Handelstag wie CME-Bitcoin-Futures: 18:00 -> 17:00 New York. ATR20 = Wilder-ATR der Tagesspannen (alle 7 Tage, BTC handelt immer), nur Vortage. Gehandelt nur an Werktags-Sitzungen (Mo-Fr, CME/Prop-tauglich).",
+  "bloecke": "2018-19 / 2020-21 / 2022 / 2023-24 / 2025-26",
+  "B_fenster": "Zeiten NY {18:00, 20:00, 00:00, 03:00, 06:00, 08:30, 09:30, 11:00, 13:30, 16:00, 17:00}; jedes Tripel s0 < s1 < x (165): Signal = Schluss vor s1 minus Eroeffnung s0; |Signal| > k x ATR20 x Wurzel(Fensterlaenge/23 h), k in {0,5; 1,0; 1,5}; Einstieg s1, Ausstieg x, Richtung {mit, gegen}, Stop {kein, 0,5 ATR20} = 1.980 Varianten",
+  "W_wochenende": "Replik (nicht neu, r555 'CME-Wochenend-Mitgehen'): Signal Fr 16:00 -> So 18:00 NY, k in {0,5;1,0;1,5} x ATR20 x Wurzel(50/23), Handel So 18:00 -> Mo 03:00 / 09:30 / 16:00, mit/gegen, Stop kein/0,5 ATR = 36 Varianten",
+  "robust_je_variante": "PF >= 1,15, >= 4/5 Bloecke positiv, PF > 95-%-Quantil von 50 Zufallsrichtungen, N >= 100",
+  "familie_traegt": "Robust-Anteil >= 2 x Muenz-Anteil (gleiche Kriterien auf einer Zufallsrichtung je Variante) UND >= 5 %",
+  "kandidat": "robust UND Familie traegt UND >= 10 Trades/Jahr. Dazu als Info: Long/Short-Aufteilung, Kosten 0,04 %, Jahre im Plus, Nachbarn.",
+  "vorbehalt": "Ein Kandidat waere in-sample gefunden (eine Datenquelle, BTC-Hausse 2018-26). Bot erst nach Nutzer-Okay; Papierhandel zuerst."
+}
