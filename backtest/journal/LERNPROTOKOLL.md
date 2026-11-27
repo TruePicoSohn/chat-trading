@@ -1752,3 +1752,17 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 215: Die mittlere Regel aus Lektion 214 ist auf BTC schon das Beste in ihrer Nachbarschaft; Verbesserungen helfen nur dem schwaecheren
   Markt (ETH) und waeren dort Nachjustieren. "Nacht in Signalrichtung" ist der einzige Kandidat, der auf beiden den hoechsten PF hat - aber er kostet
   auf BTC einen Block und ist darum hoechstens ein Papierhandel-Vergleich, keine Regel. Grundregel bleibt unveraendert.**
+
+## Lektion 216 (27.11.2026) – Erster Fund ueber 4 Maerkte: Ausbruch ueber Vorwochen-Hoch/-Tief traegt, Fehlausbruch verliert ueberall (r675)
+- Nutzer: "such nach was komplett anderes". Vorab 4669aa1: Niveaus der hoeheren Zeitebene (Vorwoche W, Vormonat M, 20 Sitzungen D20), Ausbruch per Stop-Order (A)
+  oder Fehlausbruch zurueck ins Niveau (F), Stop 0,25/0,5 ATR20, Ziel 2R oder Zeit, Einstieg 18:00-14:00, raus 15:55; MNQ 2021-26, Gold 2009-26 (5 s), BTC/ETH 2018-26.
+- Vorab-Urteil KANDIDAT: W-A (Vorwochen-Ausbruch) robust auf Gold, BTC, ETH und PF > 1 auf MNQ in 3 Varianten (0,25/Zeit, 0,5/2R, 0,5/Zeit).
+  Ganze W-A-Familie (4 Varianten) auf allen 4 Maerkten PF > 1: MNQ 1,17-1,31, Gold 1,18-1,34, BTC 1,18-1,35, ETH 1,53-1,90; ~40-46 Trades/Jahr je Markt.
+- Pruefung r675b (nachtraeglich): 200 Zufalls-Landschaften (Muenze je Einstieg) erfuellen das Kriterium NIE (0 %); robuste Markt-Varianten echt 22 vs. Zufall Median 2, Max 9.
+  W-A 0,5/2R: MNQ PF 1,31 (doppelte Kosten 1,28), 4/6 Jahre plus (2023, 2026 minus); Gold 1,34 (1,24), 14/18 Jahre; BTC 1,35 (1,24), 8/9; ETH 1,63 (1,54), 9/9.
+- Schwaechen: MNQ allein nicht robust (P95 nicht geschlagen, nur 6 Jahre); Krypto zuletzt schwaecher (BTC 2025 +1 %, 2026 -9 %); Gold-Summe (in $/oz) von 2025-26 getragen;
+  Long-PF meist > Short-PF (Rueckenwind der Aufwaertsmaerkte), Short aber meist auch > 1. Monats-Ausbruch nur auf Gold stark (MNQ 57 Trades, PF 0,6-0,8).
+- Fehlausbruch ("Sweep" der Vorwoche, ICT-beliebt) verliert auf allen 4 Maerkten (Median-PF 0,49-0,96) - wie bei allen frueheren Umkehr-Familien.
+  → **Lektion 216: Erstmals besteht ein vorab festgelegter Mechanismus auf mehreren fremden Maerkten zugleich und weit ueber Zufall: Ausbrueche ueber das Hoch/Tief
+  der VORWOCHE setzen sich am selben Tag fort. Noch in-sample; naechste ehrliche Schritte: NQ 2010-2020 als Aussertest (braucht Nutzer-Okay), Korrelation zu F5/GNF,
+  dann Papierhandel. Kein Bot ohne Nutzer-Okay.**

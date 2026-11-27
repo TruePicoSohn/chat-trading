@@ -1,0 +1,130 @@
+Markt Niveau Setup  Stop Ziel    N  je_Jahr    PF  Bl_pos   P95  Long_PF  Short_PF  robust
+  MNQ      W     A  0.25   2R  272     46.4 1.172       3 1.185     1.14      1.21   False
+  MNQ      W     A  0.25 Zeit  272     46.4 1.198       3 1.168     1.24      1.16   False
+  MNQ      W     A  0.50   2R  272     46.4 1.311       4 1.385     1.27      1.34   False
+  MNQ      W     A  0.50 Zeit  272     46.4 1.171       3 1.233     1.32      1.04   False
+  MNQ      W     F  0.25   2R  177     30.2 0.946       1 1.215     0.84      1.04   False
+  MNQ      W     F  0.25 Zeit  177     30.2 0.938       2 1.254     0.89      0.98   False
+  MNQ      W     F  0.50   2R  177     30.2 0.868       2 1.322     0.84      0.90   False
+  MNQ      W     F  0.50 Zeit  177     30.2 0.843       2 1.262     0.81      0.88   False
+  MNQ      M     A  0.25   2R   57      9.9 0.843       1 1.683     0.81      0.88   False
+  MNQ      M     A  0.25 Zeit   57      9.9 0.639       1 1.394     0.90      0.36   False
+  MNQ      M     A  0.50   2R   57      9.9 0.668       1 1.650     0.94      0.45   False
+  MNQ      M     A  0.50 Zeit   57      9.9 0.600       1 1.723     0.97      0.31   False
+  MNQ      M     F  0.25   2R   40      7.0 1.509       4 2.000     1.89      1.29   False
+  MNQ      M     F  0.25 Zeit   40      7.0 1.161       2 1.541     1.99      0.74   False
+  MNQ      M     F  0.50   2R   40      7.0 1.143       2 1.418     1.51      0.92   False
+  MNQ      M     F  0.50 Zeit   40      7.0 1.098       2 1.255     1.59      0.79   False
+  MNQ    D20     A  0.25   2R  422     71.8 1.155       3 1.142     1.22      1.06   False
+  MNQ    D20     A  0.25 Zeit  422     71.8 1.063       3 1.085     1.19      0.89   False
+  MNQ    D20     A  0.50   2R  422     71.8 1.037       3 1.096     1.14      0.91   False
+  MNQ    D20     A  0.50 Zeit  422     71.8 1.003       4 1.123     1.17      0.82   False
+  MNQ    D20     F  0.25   2R  273     46.5 0.794       2 1.119     0.59      0.97   False
+  MNQ    D20     F  0.25 Zeit  273     46.5 0.797       1 1.259     0.55      1.02   False
+  MNQ    D20     F  0.50   2R  273     46.5 0.874       2 1.269     0.82      0.92   False
+  MNQ    D20     F  0.50 Zeit  273     46.5 0.876       2 1.359     0.83      0.92   False
+ GOLD      W     A  0.25   2R  821     46.5 1.175       4 1.029     1.22      1.11    True
+ GOLD      W     A  0.25 Zeit  821     46.5 1.252       5 1.107     1.38      1.09    True
+ GOLD      W     A  0.50   2R  821     46.5 1.340       5 1.141     1.41      1.25    True
+ GOLD      W     A  0.50 Zeit  821     46.5 1.312       5 1.141     1.38      1.23    True
+ GOLD      W     F  0.25   2R  471     26.7 0.927       3 1.231     0.84      1.03   False
+ GOLD      W     F  0.25 Zeit  471     26.7 0.858       2 1.143     0.69      1.05   False
+ GOLD      W     F  0.50   2R  471     26.7 0.700       1 1.130     0.54      0.89   False
+ GOLD      W     F  0.50 Zeit  471     26.7 0.660       1 1.042     0.54      0.81   False
+ GOLD      M     A  0.25   2R  177     10.1 1.914       5 1.239     1.68      2.31    True
+ GOLD      M     A  0.25 Zeit  177     10.1 1.593       4 1.154     1.40      1.90    True
+ GOLD      M     A  0.50   2R  177     10.1 1.956       5 1.520     1.57      2.61    True
+ GOLD      M     A  0.50 Zeit  177     10.1 1.429       5 1.211     1.50      1.35    True
+ GOLD      M     F  0.25   2R  104      6.0 0.493       0 1.097     0.42      0.56   False
+ GOLD      M     F  0.25 Zeit  104      6.0 0.463       0 1.009     0.35      0.56   False
+ GOLD      M     F  0.50   2R  104      6.0 0.624       1 1.594     0.62      0.63   False
+ GOLD      M     F  0.50 Zeit  104      6.0 0.554       1 1.087     0.62      0.50   False
+ GOLD    D20     A  0.25   2R 1018     58.1 1.206       4 0.951     1.37      0.97    True
+ GOLD    D20     A  0.25 Zeit 1018     58.1 1.223       4 1.042     1.34      1.04    True
+ GOLD    D20     A  0.50   2R 1018     58.1 1.510       5 1.224     1.73      1.20    True
+ GOLD    D20     A  0.50 Zeit 1018     58.1 1.389       4 1.168     1.49      1.24    True
+ GOLD    D20     F  0.25   2R  571     32.7 0.728       0 1.100     0.75      0.71   False
+ GOLD    D20     F  0.25 Zeit  571     32.7 0.739       0 1.108     0.72      0.76   False
+ GOLD    D20     F  0.50   2R  571     32.7 0.733       2 1.212     0.84      0.66   False
+ GOLD    D20     F  0.50 Zeit  571     32.7 0.703       1 1.182     0.78      0.65   False
+  BTC      W     A  0.25   2R  369     42.0 1.181       3 1.017     1.49      0.92   False
+  BTC      W     A  0.25 Zeit  369     42.0 1.303       4 1.069     1.60      1.04    True
+  BTC      W     A  0.50   2R  369     42.0 1.347       4 1.173     1.53      1.17    True
+  BTC      W     A  0.50 Zeit  369     42.0 1.337       4 1.121     1.54      1.15    True
+  BTC      W     F  0.25   2R  230     26.2 0.755       1 1.296     0.87      0.67   False
+  BTC      W     F  0.25 Zeit  230     26.2 0.557       1 1.284     0.55      0.56   False
+  BTC      W     F  0.50   2R  230     26.2 0.525       0 1.160     0.47      0.57   False
+  BTC      W     F  0.50 Zeit  230     26.2 0.487       0 1.158     0.42      0.55   False
+  BTC      M     A  0.25   2R   74      8.7 1.160       4 1.284     1.51      0.88   False
+  BTC      M     A  0.25 Zeit   74      8.7 1.240       3 1.595     1.38      1.11   False
+  BTC      M     A  0.50   2R   74      8.7 1.043       3 1.418     1.20      0.89   False
+  BTC      M     A  0.50 Zeit   74      8.7 1.067       3 1.510     1.10      1.03   False
+  BTC      M     F  0.25   2R   46      5.5 0.562       2 1.164     0.63      0.49   False
+  BTC      M     F  0.25 Zeit   46      5.5 0.540       1 1.430     0.37      0.75   False
+  BTC      M     F  0.50   2R   46      5.5 0.966       3 1.691     1.22      0.77   False
+  BTC      M     F  0.50 Zeit   46      5.5 1.017       3 1.883     1.39      0.73   False
+  BTC    D20     A  0.25   2R  494     56.2 1.053       3 0.995     1.20      0.90   False
+  BTC    D20     A  0.25 Zeit  494     56.2 1.239       4 1.121     1.68      0.78    True
+  BTC    D20     A  0.50   2R  494     56.2 1.068       4 1.104     1.18      0.94   False
+  BTC    D20     A  0.50 Zeit  494     56.2 1.167       4 1.226     1.36      0.96   False
+  BTC    D20     F  0.25   2R  328     37.5 0.956       2 1.120     1.06      0.88   False
+  BTC    D20     F  0.25 Zeit  328     37.5 0.943       3 1.331     1.18      0.76   False
+  BTC    D20     F  0.50   2R  328     37.5 0.935       2 1.133     0.94      0.93   False
+  BTC    D20     F  0.50 Zeit  328     37.5 0.968       2 1.306     1.03      0.92   False
+  ETH      W     A  0.25   2R  334     38.1 1.847       5 1.246     1.70      2.02    True
+  ETH      W     A  0.25 Zeit  334     38.1 1.901       5 1.289     1.97      1.83    True
+  ETH      W     A  0.50   2R  334     38.1 1.633       5 1.117     1.74      1.53    True
+  ETH      W     A  0.50 Zeit  334     38.1 1.534       4 1.087     1.77      1.31    True
+  ETH      W     F  0.25   2R  199     23.1 0.885       2 1.179     1.04      0.74   False
+  ETH      W     F  0.25 Zeit  199     23.1 0.762       2 1.290     0.92      0.61   False
+  ETH      W     F  0.50   2R  199     23.1 0.672       2 1.161     0.72      0.62   False
+  ETH      W     F  0.50 Zeit  199     23.1 0.652       2 1.172     0.71      0.59   False
+  ETH      M     A  0.25   2R   64      7.3 1.097       3 1.037     1.22      1.01   False
+  ETH      M     A  0.25 Zeit   64      7.3 1.365       2 1.291     1.74      1.10   False
+  ETH      M     A  0.50   2R   64      7.3 1.622       3 1.392     2.34      1.21   False
+  ETH      M     A  0.50 Zeit   64      7.3 1.543       3 1.512     2.75      0.86   False
+  ETH      M     F  0.25   2R   40      4.6 0.664       2 1.176     1.01      0.33   False
+  ETH      M     F  0.25 Zeit   40      4.6 0.456       1 1.306     0.75      0.15   False
+  ETH      M     F  0.50   2R   40      4.6 0.495       1 1.106     0.57      0.40   False
+  ETH      M     F  0.50 Zeit   40      4.6 0.481       1 1.295     0.57      0.37   False
+  ETH    D20     A  0.25   2R  467     52.9 1.243       4 1.066     1.15      1.35    True
+  ETH    D20     A  0.25 Zeit  467     52.9 1.218       3 1.065     1.28      1.14   False
+  ETH    D20     A  0.50   2R  467     52.9 1.236       4 1.137     1.19      1.29    True
+  ETH    D20     A  0.50 Zeit  467     52.9 1.089       3 1.072     1.21      0.96   False
+  ETH    D20     F  0.25   2R  289     33.0 0.924       3 1.055     0.81      1.05   False
+  ETH    D20     F  0.25 Zeit  289     33.0 0.920       3 1.123     0.91      0.93   False
+  ETH    D20     F  0.50   2R  289     33.0 0.999       3 1.200     0.98      1.02   False
+  ETH    D20     F  0.50 Zeit  289     33.0 1.021       3 1.130     1.04      1.00   False
+
+Familie (Info): Median-PF je Setup x Niveau und Markt
+Markt           BTC    ETH   GOLD    MNQ
+Setup Niveau                            
+A     D20     1.118  1.227  1.306  1.050
+      M       1.114  1.454  1.753  0.654
+      W       1.320  1.740  1.282  1.185
+F     D20     0.950  0.962  0.730  0.836
+      M       0.764  0.488  0.524  1.152
+      W       0.541  0.717  0.779  0.903
+
+robuste Varianten je Markt: {'BTC': 4, 'ETH': 6, 'GOLD': 12, 'MNQ': 0}
+
+Varianten robust auf >= 3 Maerkten (Top 10 nach Anzahl):
+Niveau Setup  Stop Ziel  rob  pf1  minPF
+     W     A  0.50   2R    3    4  1.311
+     W     A  0.25 Zeit    3    4  1.198
+     W     A  0.50 Zeit    3    4  1.171
+     W     A  0.25   2R    2    4  1.172
+   D20     A  0.25 Zeit    2    4  1.063
+   D20     A  0.25   2R    2    4  1.053
+   D20     A  0.50   2R    2    4  1.037
+   D20     A  0.50 Zeit    1    4  1.003
+     M     A  0.25   2R    1    3  0.843
+     M     A  0.50   2R    1    3  0.668
+
+URTEIL: KANDIDAT(EN): W A Stop 0.25 Zeit; W A Stop 0.5 2R; W A Stop 0.5 Zeit
+
+Kalender-Frage (Info): Median-PF W/M vs. D20 je Markt
+Markt   BTC    ETH   GOLD    MNQ
+kal                             
+D20    1.01  1.055  0.972  0.940
+W/M    1.03  0.991  1.051  1.022

@@ -1,0 +1,8 @@
+ECHT: Varianten mit Vorab-Kriterium 3, robuste Markt-Varianten gesamt 22
+ZUFALL (200x): Kriterium erfuellt von >= 1 Variante in 0.0 %, >= 3 Varianten in 0.0 %; robuste Markt-Varianten Median 2, 95 % 6, Max 9 (echt 22)
+
+Kandidaten-Familie W-A je Markt und Jahr (Summe netto; MNQ Pkt, Gold $/oz, Krypto %):
+  MNQ W-A 0,5/2R: N 272, PF 1.31, doppelte Kosten PF 1.28, Treffer 51 %, Jahre plus 4/6: 2021:+1131 2022:+595 2023:-436 2024:+1721 2025:+2129 2026:-251
+  GOLD W-A 0,5/2R: N 821, PF 1.34, doppelte Kosten PF 1.24, Treffer 50 %, Jahre plus 14/18: 2009:+16 2010:-11 2011:+193 2012:-1 2013:+43 2014:-19 2015:+87 2016:+28 2017:-73 2018:+32 2019:+44 2020:+57 2021:+93 2022:+96 2023:+20 2024:+74 2025:+459 2026:+236
+  BTC W-A 0,5/2R: N 369, PF 1.35, doppelte Kosten PF 1.24, Treffer 50 %, Jahre plus 8/9: 2018:+29 2019:+14 2020:+10 2021:+8 2022:+30 2023:+12 2024:+9 2025:+1 2026:-9
+  ETH W-A 0,5/2R: N 334, PF 1.63, doppelte Kosten PF 1.54, Treffer 55 %, Jahre plus 9/9: 2018:+69 2019:+26 2020:+27 2021:+21 2022:+34 2023:+9 2024:+27 2025:+7 2026:+1
