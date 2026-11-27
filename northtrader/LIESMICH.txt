@@ -4,7 +4,7 @@ NORTHTRADER-BOTS (NorthScript)   - Stand 27.11.2026
 DATEIEN
   kern-bot-mnq.north ... Kern-Bot MNQ (A Eroeffnungsimpuls + B Vortages-Ausbruch), Fassung 5.
                          Schalter "Stop A": 0,25 x ATR (Fassung 5, Standard) oder Range 09:15-09:29 (V2, nur Papier).
-  gold-nacht-gnf.north . Gold-Nacht-Fortsetzung (GNF) fuer MGC/GC, Schwelle 0,75.
+  gold-nacht-gnf.north . Gold-Nacht-Fortsetzung (GNF) fuer MGC/GC: Bot NEU (0,75) + Bot ALT (0,5, abschaltbar) in einer Position (v1.2).
   Regeln exakt wie in den Pine-, MT5- und ATAS-Fassungen. Zeiten immer New York.
 
 EINRICHTEN

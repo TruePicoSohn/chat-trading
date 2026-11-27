@@ -1,17 +1,18 @@
 // @northscript language 2
 // NorthScript
-// name: Gold-Nacht-Fortsetzung (GNF)
+// name: Gold-Nacht-Fortsetzung (GNF) ALT + NEU
 // category: strategy
-// version: 1.1
-// description: Grosse Gold-Nachtbewegung (20:00 -> 08:19 NY, > 0,75 x ATR20) -> 08:20 Einstieg in diese Richtung, Stop 0,5 ATR20, Ausstieg 16:25. 1-Min-Chart MGC/GC.
+// version: 1.2
+// description: Gold-Nachtbewegung (20:00 -> 08:19 NY) -> 08:20 Einstieg in diese Richtung. Bot NEU (> 0,75 ATR20) + Bot ALT (> 0,5 ATR20, abschaltbar) in einer Position. Stop 0,5 ATR20, Ausstieg 16:25. 1-Min-Chart MGC/GC.
 // ============================================================================
 //  GOLD-NACHT-FORTSETZUNG (GNF) fuer NORTHTRADER (NorthScript, Sprachstufe 2 = Pine-nah)
-//  Gleiche Regeln wie die Pine-/MT5-/ATAS-Fassungen (Schwelle 0,75, korrigierte Zeiten):
+//  v1.2 = ALT + NEU in einem Bot, wie der MT5-EA Gold_Nacht_GNF_AltNeu_EA (korrigierte Zeiten):
 //
 //  Nachtbewegung = Schluss der 08:19-Kerze minus Eroeffnung der 20:00-Kerze (Vorabend).
-//  Ist sie groesser als 0,75 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt).
-//  Stop 0,5 x ATR20 vom Einstiegskurs, KEIN Ziel, Ausstieg spaetestens 16:25.
-//  Hoechstens 1 Trade je Tag (~15 im Jahr). Nie ueber Nacht.
+//  Bot NEU: groesser als 0,75 x ATR20 -> Einstieg. Bot ALT (abschaltbar): groesser als 0,5 x ATR20.
+//  Beide in EINER Position: 0,5-0,75 ATR -> nur ALT (Kontrakte ALT), ueber 0,75 -> ALT + NEU zusammen.
+//  Einstieg 08:20 in Richtung der Nacht (Markt), Stop 0,5 x ATR20 vom Einstiegskurs, KEIN Ziel,
+//  Ausstieg spaetestens 16:25. Hoechstens 1 Einstieg je Tag. Nie ueber Nacht.
 //  ATR20 = Wilder-ATR der Gold-Handelstage bis Vortag. v1.1: aus Tageskerzen (request.security, Boersentag
 //  18:00-17:00; der Backtest nahm 18:00-16:55), Rueckfall auf die Chart-Kerzen, wenn keine Tagesdaten kommen.
 //
@@ -19,9 +20,12 @@
 //  ALGO RUNNER: Zeitrahmen 1 MINUTE (nicht 1t). Spaetestens vor 20:00 New York (02:00 deutsche Zeit) starten
 //  und durchlaufen lassen (Nachtbeginn muss gesehen werden); das Terminal muss offen bleiben.
 //
-//  BACKTEST (Python, Gold-Ticks 03/2009-11/2026, korrigierte Zeiten, je 1 MGC, Kosten 0,42 $/oz):
-//  264 Trades, Trefferquote 55 %, PF 2,07, alle 5 Zeitbloecke positiv (PF 3,43/1,48/1,34/1,27/2,67),
-//  groesster Rueckgang 1.098 $. 2010-2024 auf heutigem Goldpreis: PF 1,79, 11 von 15 Jahren im Plus.
+//  BACKTEST (Python r664, Gold-Ticks 03/2009-11/2026, korrigierte Zeiten, je 1 MGC, Kosten 0,42 $/oz):
+//    NEU allein:          264 Trades (~15/Jahr), PF 2,07, Summe 13.489 $, groesster Rueckgang 1.098 $
+//    ALT + NEU zusammen:  788 Trades (~45/Jahr), PF 1,55, Summe 28.593 $, groesster Rueckgang 3.297 $
+//    NEU mit 2 MGC:       264 Trades,           PF 2,07, Summe 26.977 $, groesster Rueckgang 2.196 $
+//    Die Zusatz-Trades von ALT (0,5-0,75 ATR) allein: PF 1,06 -> nach Kosten knapp Null. Mehr Trades,
+//    aber kaum mehr Gewinn; wer weniger Schwankung will: ALT aus, NEU mit 2 Kontrakten.
 //  Regel wurde auf denselben Jahren gefunden -> erst 4-6 Wochen auf Papier laufen lassen!
 //
 //  NICHT IN NORTHTRADER KOMPILIERT (hier nicht moeglich). Meldet die IDE einen Fehler,
@@ -30,9 +34,15 @@
 strategy("Gold-Nacht-Fortsetzung (GNF)", overlay=true, initial_capital=50000, default_qty_type="fixed", default_qty_value=1, commission_type="per_contract", commission_value=0.62, slippage=2, pyramiding=1, process_orders_on_close=false, timeMode="exchange")
 
 // ============================================================ Einstellungen
-grpR = "Regel (getestet: 0,75 / 0,5 / 20)"
-qty = input.int(1, "Kontrakte (MGC; 150K-Konto mit Kern-Bot: 2)", minval=1, group=grpR)
-schw = input.float(0.75, "Mindest-Nachtbewegung (x ATR20)", step=0.05, group=grpR)
+grpN = "Bot NEU (empfohlen)"
+neuAn = input.bool(true, "NEU aktiv", group=grpN)
+neuSchw = input.float(0.75, "NEU: Mindest-Nachtbewegung (x ATR20)", step=0.05, group=grpN)
+neuQty = input.int(1, "NEU: Kontrakte (MGC)", minval=1, group=grpN)
+grpA = "Bot ALT (abschaltbar)"
+altAn = input.bool(true, "ALT aktiv", group=grpA)
+altSchw = input.float(0.5, "ALT: Mindest-Nachtbewegung (x ATR20)", step=0.05, group=grpA)
+altQty = input.int(1, "ALT: Kontrakte (MGC)", minval=1, group=grpA)
+grpR = "Regel (getestet: Stop 0,5 / ATR 20)"
 stopX = input.float(0.5, "Stop (x ATR20) vom Einstieg", step=0.05, group=grpR)
 atrN = input.int(20, "ATR-Laenge (Handelstage, Wilder)", minval=2, group=grpR)
 minTage = input.int(20, "Mindestens fertige Handelstage vor dem ersten Trade", minval=2, group=grpR)
@@ -103,14 +113,19 @@ if na(nachtO) and ts >= tsVon(nM) and ts < tsVon(nM) + 15
 signalKerze = mi < eM and miEnde >= eM and ts > tsVon(nM)
 sig = signalKerze and not gehandelt and not na(nachtO) and not na(atrNutz)
 r = close - nz(nachtO, close)
-ok = sig and werktag and not feiertag and math.abs(r) > schw * nz(atrNutz) and strategy.position_size == 0
+q = nz(atrNutz) > 0 ? math.abs(r) / atrNutz : 0
+neuJa = neuAn and q > neuSchw
+altJa = altAn and q > altSchw
+menge = (altJa ? altQty : 0) + (neuJa ? neuQty : 0)
+teile = altJa and neuJa ? "ALT+NEU" : (neuJa ? "NEU" : "ALT")
+ok = sig and werktag and not feiertag and menge > 0 and strategy.position_size == 0
 if sig
     gehandelt := true
 if ok
     stopAbst := stopX * atrNutz
     posSess := sessNr
-longEntry(ok and r > 0, orderType="market", qty=qty, id="GNF", comment="GNF long")
-shortEntry(ok and r < 0, orderType="market", qty=qty, id="GNF", comment="GNF short")
+longEntry(ok and r > 0, orderType="market", qty=math.max(1, menge), id="GNF", comment="GNF long " + teile)
+shortEntry(ok and r < 0, orderType="market", qty=math.max(1, menge), id="GNF", comment="GNF short " + teile)
 if not na(stopAbst)
     stopLoss("points", value=stopAbst, fromEntry="GNF", comment="Stop 0,5 ATR")
 
