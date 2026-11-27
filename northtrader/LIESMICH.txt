@@ -12,9 +12,16 @@ EINRICHTEN
   2. Kompilieren. Rote Meldungen (Zeile + Code NSxxxx) bitte an mich schicken - ich konnte hier nicht
      kompilieren (kein NorthTrader-Zugang). Geschrieben nach der offiziellen Doku (Sprachstufe 2, Pine-nah).
   3. Chart: MNQ bzw. MGC, aktueller Kontrakt, 1 MINUTE, ALLE Sitzungen (nicht nur RTH).
-     Verlauf: Kern-Bot mindestens 15 Handelstage, Gold-Bot mindestens 21 - vorher ist die ATR nicht
-     bereit und es gibt keine Trades. Der kostenlose Plan backtestet nur 30 Tage -> fuer laengere
-     Tests Pro (laut NorthTrader bis 01.01.2027 kostenlos).
+     v1.1: ATR und Vortages-Level kommen aus 30-Min- bzw. Tageskerzen (request.security), weil der
+     Algo Runner nur ~530 Minutenkerzen aufwaermt. Der kostenlose Plan backtestet nur 30 Tage -> fuer
+     laengere Tests Pro (laut NorthTrader bis 01.01.2027 kostenlos).
+  3b. ALGO RUNNER (Erfahrungen 27.11.2026):
+     - Zeitrahmen 1 MINUTE einstellen ("1t" = 1 Tick fuehrt zu "Historical availability failed (403)").
+     - Laeuft nur, solange das Terminal offen ist; bei geschlossenem Markt stoppt er mit "veralteter Feed".
+     - Kern-Bot vor 09:15 New York (15:15 deutsche Zeit) starten; Gold-Bot vor 20:00 New York
+       (02:00 deutsche Zeit) starten, er muss den Nachtbeginn sehen. Am einfachsten beide Sonntagabend
+       nach Globex-Start (00:00 deutsche Zeit) starten und durchlaufen lassen.
+     - "Historische Strategiesignale wurden nicht geroutet" beim Start ist normal (Aufwaermen).
   4. Backtest mit dem Backtesting-Widget ansehen und mit TradingView (Pine-Fassung) vergleichen:
      gleiche Tage, gleiche Richtung, aehnliche Stops.
   5. Live: Algo Runner (nur Pro). Broker-Anbindung laut NorthTrader: Rithmic, CQG, dxFeed;

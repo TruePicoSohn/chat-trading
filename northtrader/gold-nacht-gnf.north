@@ -2,7 +2,7 @@
 // NorthScript
 // name: Gold-Nacht-Fortsetzung (GNF)
 // category: strategy
-// version: 1.0
+// version: 1.1
 // description: Grosse Gold-Nachtbewegung (20:00 -> 08:19 NY, > 0,75 x ATR20) -> 08:20 Einstieg in diese Richtung, Stop 0,5 ATR20, Ausstieg 16:25. 1-Min-Chart MGC/GC.
 // ============================================================================
 //  GOLD-NACHT-FORTSETZUNG (GNF) fuer NORTHTRADER (NorthScript, Sprachstufe 2 = Pine-nah)
@@ -12,10 +12,12 @@
 //  Ist sie groesser als 0,75 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt).
 //  Stop 0,5 x ATR20 vom Einstiegskurs, KEIN Ziel, Ausstieg spaetestens 16:25.
 //  Hoechstens 1 Trade je Tag (~15 im Jahr). Nie ueber Nacht.
-//  ATR20 = Wilder-ATR der Gold-Handelstage 18:00-16:55 NY bis Vortag (aus den Chart-Kerzen).
+//  ATR20 = Wilder-ATR der Gold-Handelstage bis Vortag. v1.1: aus Tageskerzen (request.security, Boersentag
+//  18:00-17:00; der Backtest nahm 18:00-16:55), Rueckfall auf die Chart-Kerzen, wenn keine Tagesdaten kommen.
 //
 //  CHART: MGC (oder GC), aktueller Kontrakt, 1 MINUTE, ALLE Sitzungen (Globex).
-//  Verlauf: mindestens 21 Handelstage, sonst ist die ATR noch nicht bereit (keine Trades).
+//  ALGO RUNNER: Zeitrahmen 1 MINUTE (nicht 1t). Spaetestens vor 20:00 New York (02:00 deutsche Zeit) starten
+//  und durchlaufen lassen (Nachtbeginn muss gesehen werden); das Terminal muss offen bleiben.
 //
 //  BACKTEST (Python, Gold-Ticks 03/2009-11/2026, korrigierte Zeiten, je 1 MGC, Kosten 0,42 $/oz):
 //  264 Trades, Trefferquote 55 %, PF 2,07, alle 5 Zeitbloecke positiv (PF 3,43/1,48/1,34/1,27/2,67),
@@ -90,17 +92,22 @@ if ts < tEnde
     tL := na(tL) ? low : math.min(tL, low)
     tC := close
 
+// v1.1: ATR20 aus Tageskerzen (Vortag, keine Zukunftsdaten), sonst aus den Chart-Kerzen
+atrS = request.security("", "D", ta.atr(atrN)[1], lookahead=barmerge.lookahead_on)
+atrNutz = not na(atrS) ? atrS : (nTage >= minTage ? atrD : na)
+
 // ============================================================ Regel
-if na(nachtO) and ts >= tsVon(nM) and ts < tsVon(eM)
+// Nachtbeginn nur, wenn die 20:00-Kerze (oder eine bis 20:15) gesehen wurde - sonst heute kein Trade
+if na(nachtO) and ts >= tsVon(nM) and ts < tsVon(nM) + 15
     nachtO := open
 signalKerze = mi < eM and miEnde >= eM and ts > tsVon(nM)
-sig = signalKerze and not gehandelt and not na(nachtO) and not na(atrD) and nTage >= minTage
+sig = signalKerze and not gehandelt and not na(nachtO) and not na(atrNutz)
 r = close - nz(nachtO, close)
-ok = sig and werktag and not feiertag and math.abs(r) > schw * nz(atrD) and strategy.position_size == 0
+ok = sig and werktag and not feiertag and math.abs(r) > schw * nz(atrNutz) and strategy.position_size == 0
 if sig
     gehandelt := true
 if ok
-    stopAbst := stopX * atrD
+    stopAbst := stopX * atrNutz
     posSess := sessNr
 longEntry(ok and r > 0, orderType="market", qty=qty, id="GNF", comment="GNF long")
 shortEntry(ok and r < 0, orderType="market", qty=qty, id="GNF", comment="GNF short")

@@ -2,7 +2,7 @@
 // NorthScript
 // name: Kern-Bot MNQ (A Eroeffnungsimpuls + B Vortages-Ausbruch)
 // category: strategy
-// version: 1.0
+// version: 1.1
 // description: Kern-Bot Fassung 5 mit Schalter Stop A (ATR = Fassung 5, Standard / Range 09:15-09:29 = V2, nur Papier). 1-Min-Chart MNQ, Zeiten New York.
 // ============================================================================
 //  KERN-BOT MNQ fuer NORTHTRADER (NorthScript, Sprachstufe 2 = Pine-nah)
@@ -18,12 +18,15 @@
 //    und 12:00; geht der Kurs dabei 1 Tick darueber/darunter -> Einstieg (Stop-Order).
 //    Stop 0,3 x ATR (max. 150), Ziel 2R. Schon um 09:29 ueberschritten oder beruehrt ohne
 //    Ausbruch -> heute keine B-Order auf dieser Seite.
-//  ATR = Mittel der RTH-Spannen (09:30-16:00) der letzten 14 Tage (hier aus den Chart-Kerzen).
+//  ATR = Mittel der RTH-Spannen (09:30-16:00) der letzten 14 Tage. v1.1: ATR und Vortages-Hoch/-Tief
+//  kommen aus 30-Min-Daten (request.security) - der Algo Runner waermt nur ~530 Min-Kerzen auf.
+//  Ohne diese Daten: Rueckfall auf die Chart-Kerzen (braucht dann 15 Handelstage Verlauf).
 //  Tagessperre: GESCHLOSSENE Verluste des Tages >= 600 $ -> keine neuen Einstiege.
 //  Nur eine Position gleichzeitig (Standard, so getestet).
 //
 //  CHART: MNQ (aktueller Kontrakt), 1 MINUTE, ALLE Sitzungen (inkl. vor 09:30).
-//  Verlauf: mindestens 15 Handelstage, sonst ist die ATR noch nicht bereit (keine Trades).
+//  ALGO RUNNER: Zeitrahmen 1 MINUTE (nicht 1t). Vor 09:15 New York (15:15 deutsche Zeit) starten und
+//  laufen lassen; das Terminal muss offen bleiben. Bei geschlossenem Markt stoppt der Runner (veralteter Feed).
 //
 //  BACKTEST (Python, 2 Jahre echte MNQ-Ticks 11/2024-11/2026, 3 MNQ, eine Position,
 //  Tagessperre 600, Kosten 1,74 Pkt): 2.190 $ im Monat, PF 1,52, Sharpe 2,57.
@@ -79,9 +82,9 @@ bBis = math.floor(bBisHHMM / 100) * 60 + bBisHHMM % 100
 // ============================================================ Tageswerte (nur abgeschlossene RTH-Tage)
 var float dH = na
 var float dL = na
-var float atrD = na
-var float vH = na
-var float vL = na
+var float atrC = na
+var float vHC = na
+var float vLC = na
 var sp = array.new(0, 0.0)
 var float rO = na
 var float rgH = na
@@ -104,9 +107,9 @@ if rthEnde
         array.push(sp, dH - dL)
         if array.size(sp) > atrTage
             array.shift(sp)
-        vH := dH
-        vL := dL
-        atrD := array.size(sp) == atrTage ? array.avg(sp) : na
+        vHC := dH
+        vLC := dL
+        atrC := array.size(sp) == atrTage ? array.avg(sp) : na
     dH := na
     dL := na
     startNetto := strategy.netprofit
@@ -122,6 +125,35 @@ if istRTH
     dL := na(dL) ? low : math.min(dL, low)
 if rthAnf
     rO := open
+
+// v1.1: Tageswerte aus 30-Min-Kerzen (09:30-16:00 = 13 Kerzen), festgeschrieben zum RTH-Ende, gueltig ab dem Folgetag
+rthWerte(n) =>
+    var float h_ = na
+    var float l_ = na
+    var float vh_ = na
+    var float vl_ = na
+    var float atr_ = na
+    var sp_ = array.new(0, 0.0)
+    m_ = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+    rthN_ = m_ >= 570 and m_ < 960 ? 1 : 0
+    if rthN_ == 0 and nz(rthN_[1]) == 1 and not na(h_)
+        array.push(sp_, h_ - l_)
+        if array.size(sp_) > n
+            array.shift(sp_)
+        vh_ := h_
+        vl_ := l_
+        atr_ := array.size(sp_) == n ? array.avg(sp_) : na
+        h_ := na
+        l_ := na
+    if rthN_ == 1
+        h_ := na(h_) ? high : math.max(h_, high)
+        l_ := na(l_) ? low : math.min(l_, low)
+    [atr_, vh_, vl_]
+[atrS, vHS, vLS] = request.security("", "30", rthWerte(atrTage))
+ausS = not na(atrS)
+atrD = ausS ? atrS : atrC
+vH = ausS ? vHS : vHC
+vL = ausS ? vLS : vLC
 
 // Vor-Eroeffnungs-Range 09:15-09:29 (nur fuer Stop A = Range)
 inRange = mi >= 555 and mi < 570
@@ -183,10 +215,12 @@ if okBL
 if okBS
     bSSL := vL - tick + RB
     bSTP := vL - tick - bZiel * RB
+okBLn = okBL ? 1 : 0
+okBSn = okBS ? 1 : 0
 longEntry(okBL, orderType="stop", price=nz(vH) + tick, qty=bQty, id="BL", comment="Kern B long")
-cancelOrder(not okBL, "BL")
+cancelOrder(not okBL and nz(okBLn[1]) == 1, "BL")
 shortEntry(okBS, orderType="stop", price=nz(vL) - tick, qty=bQty, id="BS", comment="Kern B short")
-cancelOrder(not okBS, "BS")
+cancelOrder(not okBS and nz(okBSn[1]) == 1, "BS")
 if not na(bLSL)
     stopLoss(stop=bLSL, fromEntry="BL", comment="Stop B long")
     takeProfit(limit=bLTP, fromEntry="BL", comment="Ziel B long")
