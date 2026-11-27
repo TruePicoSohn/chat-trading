@@ -1,0 +1,21 @@
+{
+  "lauf": "r674",
+  "datum": "2026-11-27",
+  "anlass": "Nutzer: 'jetzt mit den Erkenntnissen nach noch bessere suchen'. Grundregel aus r673/Lektion 214 gezielt verbessern, mit Erkenntnissen aus Gold-GNF (Nachtrichtung), BTC-Tagestrend (Lektion 42/157) und der NYSE-Eroeffnung als Ausloeser.",
+  "daten": "Binance BTCUSDT und ETHUSDT 1-Min 2018-2026 (= Tick-Minutenkerzen), Aufbereitung wie r671 (Handelstag 18:00-17:00 NY, ATR20 Wilder ueber alle Tage, Werktags-Sitzungen, Kosten 0,08 % je Trade, Bloecke 2018-19/20-21/22/23-24/25-26).",
+  "grundregel": "Signal 09:30-11:00 NY (Schluss vor 11:00 minus Eroeffnung 09:30), |Signal| > 1,0 x ATR20 x Wurzel(1,5/23); Einstieg 11:00 in Signalrichtung, Stop 0,5 x ATR20, Ausstieg 16:00",
+  "verbesserungen": {
+    "V1_tagestrend": "nur in Richtung des Tagestrends: Schluss Vortag (17:00) ueber/unter dem Mittel der letzten 20 Tagesschluesse",
+    "V2_nacht_gleich": "nur wenn die Nacht (18:00 -> 09:30) in dieselbe Richtung lief wie das Signal (GNF-Idee)",
+    "V3_nacht_gegen": "Gegenprobe zu V2: nur wenn die Nacht in die Gegenrichtung lief",
+    "V4_frueher_1030": "Signal 09:30-10:30, Einstieg 10:30 (Schwelle mit Wurzel(1/23)), sonst gleich",
+    "V5_frueher_1000": "Signal 09:30-10:00, Einstieg 10:00 (Wurzel(0,5/23)), sonst gleich",
+    "V6_aus_1700": "Ausstieg 17:00 statt 16:00",
+    "V7_ruhig": "nur wenn ATR20/ATR100 <= 1 (ruhige Phase)",
+    "V8_bewegt": "nur wenn ATR20/ATR100 > 1 (bewegte Phase)",
+    "V9_krypto_einig": "nur wenn der andere Markt (BTC fuer ETH, ETH fuer BTC) 09:30-11:00 in dieselbe Richtung lief",
+    "V10_schwelle_hoch": "Schwelle 1,5 statt 1,0"
+  },
+  "urteil": "Eine Verbesserung zaehlt nur, wenn sie auf BTC UND ETH (a) einen hoeheren PF als die Grundregel hat, (b) nicht weniger positive Bloecke und (c) mindestens 50 % der Trades behaelt. Danach Kombination der zaehlenden Verbesserungen, je Markt und Block gezeigt (in-sample, darum nur Kandidat fuer Papierhandel).",
+  "vorbehalt": "BTC und ETH sind korreliert und dieselben Jahre - 'beide Maerkte' ist strenger als ein Markt, aber kein echter Aussertest. Bots nur nach Nutzer-Okay; Papierhandel zuerst."
+}
