@@ -3,9 +3,9 @@ Gold-Nacht-Fortsetzung (GNF)  -  ATAS Windows  (Micro Gold MGC, auch GC)
 
 REGEL (Zeiten New York)
   Nachtbewegung = Schluss der 08:19-Kerze minus Eroeffnung der 20:00-Kerze (Vorabend).
-  Ist sie groesser als 0,5 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt-Order).
+  Ist sie groesser als 0,75 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt-Order).
   Stop 0,5 x ATR20 vom Einstiegskurs, KEIN Ziel, Ausstieg spaetestens 16:25.
-  Hoechstens 1 Trade je Tag. Tage darunter: kein Trade (ca. 41 Trades im Jahr).
+  Hoechstens 1 Trade je Tag. Tage darunter: kein Trade (ca. 15 Trades im Jahr).
   ATR20 = Wilder-ATR (20) der Gold-Handelstage 18:00-16:55 bis einschliesslich Vortag.
   Sicherheitsnetz: offene Position wird ab 16:25 oder beim Sitzungswechsel (verkuerzte
   Sitzung, Datenluecke) sofort geschlossen - nie ueber Nacht.
@@ -56,7 +56,7 @@ Laeuft neben dem Kern-Bot F5 auf demselben Konto (anderes Instrument, eigener Ch
 3. EINSTELLUNGEN (Standard = getestet)
 --------------------------------------
   Kontrakte .................. 1 MGC  (150K-Konto zusammen mit F5: 2 MGC)
-  Mindest-Nachtbewegung ...... 0,5 x ATR20
+  Mindest-Nachtbewegung ...... 0,75 x ATR20 (bis 27.11.2026: 0,5)
   Stop ....................... 0,5 x ATR20
   ATR-Laenge ................. 20 Handelstage (Wilder)
   Nachtbeginn / Einstieg / Ausstieg ... 20:00 / 08:20 / 16:25 NY
@@ -78,20 +78,27 @@ Kerzen 03/2009-11/2026 (6,19 Mio. Kerzen, aus HistData-Ticks) laufen gelassen (t
   Der 1-Minuten-Bot deckt sich mit dem 5-Sekunden-Backtest (718 gleiche Handelstage,
   PF mit Kosten 1,50 bzw. 1,51).
 
-ERWARTUNG (Backtest 2009-2026, auf heutige Gold-Schwankung skaliert, je 1 MGC):
-  ~41 Trades/Jahr, Trefferquote ~52 %, PF ~1,37, Ertrag Median ~2.300 $ in 12 Monaten,
-  in 5 % der Jahre Verlust > 2.000 $, groesster Rueckgang (95 %) ~4.000 $.
-  2024-2026 war besonders gut (PF 2,16) - nicht als Normalfall einplanen.
+KORREKTUR 27.11.2026 (r661-r663): Die HistData-Zeiten waren im Sommer 1 h verschoben (eigener Fehler,
+  gefunden ueber den Vantage-MT5-Test). Mit echten Zeiten traegt die Schwelle 0,5 nicht mehr sauber
+  (PF 1,38, 2021-23 negativ) - deshalb jetzt 0,75. Abgleich Bot gegen Referenz (korrigiert, 0,75):
+  266 von 266 Trades identisch.
+
+ERWARTUNG (Schwelle 0,75, korrigierte Zeiten 2009-2026, je 1 MGC, Kosten 0,42 $/oz):
+  ~15 Trades/Jahr, Trefferquote 55 %, PF 2,07, alle 5 Zeitbloecke positiv (PF 3,43 / 1,48 / 1,34 /
+  1,27 / 2,67), groesster Rueckgang 1.098 $, 14 von 18 Jahren im Plus (Minusjahre klein).
+  Monte-Carlo auf heutige Schwankung: Median +1.400 $ in 12 Monaten, 5 % schlechteste -1.400 $,
+  77 % im Plus, groesster Rueckgang (95 %) ~2.500 $. 2024-2026 war besonders gut (PF 2,67).
 
 
-5. ZUSAMMEN MIT DEM KERN-BOT F5 (Backtest-Empfehlung r657: Lucid 150K)
+5. ZUSAMMEN MIT DEM KERN-BOT F5 (Backtest-Empfehlung r663, korrigiert: Lucid 150K)
 -----------------------------------------------------------------------
   Kern-Bot F5 (MNQ-Chart):   Kontrakte A / B = 7 / 7, Tagessperre = 1.400 $,
                              "Nur eine Position" = an (wie getestet)
   Gold-Bot GNF (MGC-Chart):  Kontrakte = 2
-  Kennzahlen (2 J. Ticks 11/2024-11/2026, nach Kosten): 488 Trades, Trefferquote 51 %,
-  PF 1,57, Ø 6.079 $/Monat, groesster Rueckgang 11.659 $, 21 von 25 Monaten im Plus.
+  Kennzahlen (2 J. Ticks 11/2024-11/2026, nach Kosten, Schwelle 0,75): 428 Trades, Trefferquote 49,5 %,
+  PF 1,57, Ø 5.763 $/Monat, groesster Rueckgang 12.210 $ (F5 allein 13.401 $), Sharpe 2,85.
   Achtung: Der groesste Rueckgang ist groesser als die 150K-Verlustgrenze (4.500 $) -
   das ging im Backtest nur gut, weil vorher Gewinn als Puffer da war. Schlechter Start
-  = Konto weg. Vorsichtig gerechnet (voller Stop) 77 % Chance auf Plus in 12 Monaten.
+  = Konto weg. Vorsichtig gerechnet (voller Stop): Median 11.343 $ in 12 Monaten, 80 % Chance auf Plus
+  (F5 allein: 5.297 $, 69 %).
   Die beiden Bots wissen nichts voneinander: F5-Tagessperre zaehlt nur F5-Trades.

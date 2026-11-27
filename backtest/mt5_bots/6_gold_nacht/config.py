@@ -1,8 +1,8 @@
 """
 GOLD-NACHT-BOT (GNF) fuer MetaTrader 5 - Konfiguration.
 
-Regel (Backtest r649-r659, Gold-Ticks 2009-2026): Laeuft Gold ueber Nacht (20:00 -> 08:20 New York)
-mehr als 0,5 x ATR20, um 08:20 NY in diese Richtung einsteigen, Stop 0,5 x ATR20, Ausstieg 16:25 NY.
+Regel (Backtest r649-r663, Gold-Ticks 2009-2026, Zeiten korrigiert): Laeuft Gold ueber Nacht (20:00 -> 08:20 New York)
+mehr als 0,75 x ATR20, um 08:20 NY in diese Richtung einsteigen, Stop 0,5 x ATR20, Ausstieg 16:25 NY.
 Alle Werte hier sind die getesteten - nur Symbol, Lots/Risiko und Serverzeit an den Broker anpassen.
 """
 
@@ -35,14 +35,14 @@ LOT_MODUS = "fest"
 LOTS_FEST = 0.10
 RISIKO_PROZENT = 1.0       # nur bei LOT_MODUS = "risiko"
 
-# Empfehlung aus der Monte-Carlo-Rechnung r655 (CFD-Kosten, 12 Monate, 95-%-Rueckgang <= 10 % / 20 % des Kontos):
-#   Konto 10.000: 0,02 / 0,04 Lot   25.000: 0,05 / 0,11   50.000: 0,11 / 0,23   100.000: 0,23 / 0,47
-#   Risiko 1 % je Trade: Median +4,4 %/Jahr, 95-%-Rueckgang ~8,5 %; Risiko 2 %: +8,5 %/Jahr, ~17 %.
+# Empfehlung aus der Monte-Carlo-Rechnung r663 (Schwelle 0,75, CFD-Kosten, 12 Monate, 95-%-Rueckgang <= 10 % / 20 % des Kontos):
+#   Konto 10.000: 0,04 / 0,08 Lot   25.000: 0,10 / 0,20   50.000: 0,20 / 0,40   100.000: 0,40 / 0,80
+#   Risiko 1 % je Trade: Median +2,9 %/Jahr, 95-%-Rueckgang ~5 %; Risiko 2 %: +5,7 %/Jahr, ~10 %.
 
 # ----------------------------------------------------------------------
 # Regel (getestet - nur aendern, wenn du weisst warum)
 # ----------------------------------------------------------------------
-SCHWELLE_ATR = 0.5         # Nachtbewegung muss groesser sein als SCHWELLE_ATR x ATR20
+SCHWELLE_ATR = 0.75        # Nachtbewegung muss groesser sein als SCHWELLE_ATR x ATR20 (27.11.2026: 0,75 statt 0,5, r662/r663)
 STOP_ATR = 0.5             # Stop-Abstand = STOP_ATR x ATR20 vom Einstiegskurs
 ATR_TAGE = 20              # Wilder-ATR ueber die Gold-Handelstage 18:00-16:55 NY
 MIN_TAGE = 20              # so viele fertige Handelstage muss der Bot sehen, bevor er handelt

@@ -5,7 +5,7 @@
 //
 //  Regel (Backtest r649-r657, Gold-Ticks 2009-2026):
 //    Nachtbewegung = Schluss der 08:19-Kerze minus Eroeffnung der 20:00-Kerze (Vorabend).
-//    Ist sie groesser als 0,5 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt).
+//    Ist sie groesser als 0,75 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt).
 //    Stop 0,5 x ATR20 vom Einstieg, kein Ziel, Ausstieg spaetestens 16:25. Hoechstens 1 Trade je Tag.
 //    ATR20 = Wilder-ATR (20) der Gold-Handelstage 18:00-16:55 bis einschliesslich Vortag.
 //
@@ -41,7 +41,7 @@ namespace GoldStrategies
 
         [Display(Name = "Mindest-Nachtbewegung (x ATR20)", GroupName = "1 Regel", Order = 11)]
         [OFT.Attributes.Parameter]
-        public decimal Schwelle { get; set; } = 0.5m;
+        public decimal Schwelle { get; set; } = 0.75m;            // 27.11.2026: 0,75 statt 0,5 (korrigierte Zeiten, r662/r663)
 
         [Display(Name = "Stop (x ATR20)", GroupName = "1 Regel", Order = 12)]
         [OFT.Attributes.Parameter]

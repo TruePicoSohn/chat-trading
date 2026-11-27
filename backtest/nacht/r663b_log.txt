@@ -1,0 +1,60 @@
+50K fertig
+100K fertig
+150K fertig
+
+KENNZAHLEN (2 J. Ticks 11/2024-11/2026, nach Kosten):
+Konto       Kombination  Trades  Treffer   PF  je_Monat  Rueckgang  Sharpe
+  50K         F5 allein     383     48.3 1.52      2190       5743    2.58
+  50K F5 + GNF050 1 MGC     496     51.0 1.58      2687       5907    3.07
+  50K F5 + GNF050 2 MGC     496     51.0 1.62      3185       6070    3.28
+  50K F5 + GNF075 1 MGC     428     49.5 1.58      2517       5148    2.88
+  50K F5 + GNF075 2 MGC     428     49.5 1.63      2843       4552    3.04
+ 100K         F5 allein     383     48.3 1.52      2920       7658    2.58
+ 100K F5 + GNF050 2 MGC     496     51.0 1.60      3915       7985    3.21
+ 100K F5 + GNF050 3 MGC     496     51.0 1.63      4412       8148    3.30
+ 100K F5 + GNF075 2 MGC     428     49.5 1.60      3573       6466    2.98
+ 100K F5 + GNF075 3 MGC     428     49.5 1.64      3900       5888    3.05
+ 150K         F5 allein     383     48.3 1.52      5110      13401    2.58
+ 150K F5 + GNF050 2 MGC     496     51.0 1.57      6105      13728    3.02
+ 150K F5 + GNF050 3 MGC     496     51.0 1.59      6602      13891    3.16
+ 150K F5 + GNF050 4 MGC     496     51.0 1.61      7099      14055    3.25
+ 150K F5 + GNF075 2 MGC     428     49.5 1.57      5763      12210    2.85
+ 150K F5 + GNF075 3 MGC     428     49.5 1.59      6090      11614    2.94
+ 150K F5 + GNF075 4 MGC     428     49.5 1.61      6417      11018    3.01
+
+LUCIDFLEX:
+Konto       Kombination    Pruefung  Evals  Auszahlungen  NETTO_2J  MC12_Median  MC12_5%  MC12_P>0
+  50K         F5 allein  Trade-Ende     13            19     27902         8025     -297        94
+  50K         F5 allein voller Stop     20            12     16095         2510    -2399        72
+  50K F5 + GNF050 1 MGC  Trade-Ende      5            24     38578        11927      476        96
+  50K F5 + GNF050 1 MGC voller Stop     24            10     10464         5064    -1984        80
+  50K F5 + GNF050 2 MGC  Trade-Ende      9            21     31298        14404      843        97
+  50K F5 + GNF050 2 MGC voller Stop     38             4     -2676         2906    -3150        69
+  50K F5 + GNF075 1 MGC  Trade-Ende      8            17     27788        10342       50        95
+  50K F5 + GNF075 1 MGC voller Stop     24            13     16589         4964    -1828        83
+  50K F5 + GNF075 2 MGC  Trade-Ende      9            18     29597        10688     -135        94
+  50K F5 + GNF075 2 MGC voller Stop     31             7      4995         2462    -2670        70
+ 100K         F5 allein  Trade-Ende     11            18     33084         9293     -995        90
+ 100K         F5 allein voller Stop     23             2     -3666         1900    -3540        64
+ 100K F5 + GNF050 2 MGC  Trade-Ende      4            24     46420        15954     -202        94
+ 100K F5 + GNF050 2 MGC voller Stop     16             8     11292         4947    -3540        73
+ 100K F5 + GNF050 3 MGC  Trade-Ende      8            20     36344        17694     -442        94
+ 100K F5 + GNF050 3 MGC voller Stop     12            14     26175         2653    -5015        62
+ 100K F5 + GNF075 2 MGC  Trade-Ende      5            22     44589        13487     -478        94
+ 100K F5 + GNF075 2 MGC voller Stop      9            16     33345         2458    -3835        66
+ 100K F5 + GNF075 3 MGC  Trade-Ende      9            19     38689        12431     -935        92
+ 100K F5 + GNF075 3 MGC voller Stop      9            18     37845         1723    -4425        61
+ 150K         F5 allein  Trade-Ende      1            27     70822        16830    -1440        91
+ 150K         F5 allein voller Stop     11            16     38106         5297    -5175        69
+ 150K F5 + GNF050 2 MGC  Trade-Ende      1            29     76205        23105      -43        95
+ 150K F5 + GNF050 2 MGC voller Stop     21             9     12521         9705    -4830        76
+ 150K F5 + GNF050 3 MGC  Trade-Ende      1            30     78856        24951      -61        95
+ 150K F5 + GNF050 3 MGC voller Stop     31             4     -2458         6315    -5438        70
+ 150K F5 + GNF050 4 MGC  Trade-Ende      1            32     84067        26750      461        96
+ 150K F5 + GNF050 4 MGC voller Stop     31             5       497         7838    -6465        69
+ 150K F5 + GNF075 2 MGC  Trade-Ende      8            16     40440        21351     -595        94
+ 150K F5 + GNF075 2 MGC voller Stop     12            17     40700        11343    -4200        80
+ 150K F5 + GNF075 3 MGC  Trade-Ende      6            17     42785        22229     -623        94
+ 150K F5 + GNF075 3 MGC voller Stop      8            17     42095         7695    -4830        74
+ 150K F5 + GNF075 4 MGC  Trade-Ende     10            17     41209        22421     -722        94
+ 150K F5 + GNF075 4 MGC voller Stop     14            17     40039         6409    -5795        71

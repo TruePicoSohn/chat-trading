@@ -1617,3 +1617,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   -> "5/5 Bloecke positiv" gilt NICHT mehr; der Gewinn kommt fast ganz aus 2024-26 (sehr volatiles Gold).
   → **Lektion 203: Zeitzonen jeder Datenquelle an einem festen Marktereignis pruefen (Sitzungsbeginn), nie der Doku glauben. Ein unabhaengiger
   Broker-Test hat meinen Fehler aufgedeckt. GNF ist mit echten Zeiten ein Gold-2024-26-Effekt, ueber 17,7 J. nur duenn (PF 1,37).**
+
+## Lektion 204 (27.11.2026) – Mit korrigierten Zeiten: Gold-Bot verbessert (Schwelle 0,75), ORB-Filter und Sitzungsbefunde schwaecher (r662, r663)
+- r662 (Vorab 49933de, korrigierter Lader nacht/gold_lader_korr.py): GNF-Raster 1.920 Varianten, 51,9 % robust (PF >= 1,15, >= 4/5 Bloecke, > Placebo).
+  Einstieg 07:20-08:20 gut (08:00 am besten, 74 %), 07:00 schlecht, ab 08:40 schwaecher; Schwelle entscheidet: k 0,25 -> 15 %, 0,5 -> 48 %, 0,75 -> 77 %, 1,0 -> 69 % robust.
+  Im Umfeld Start 19-22 / Einstieg 07:20-08:20 / Ausstieg 15:25-16:25 / Stop 0,5: k 0,75 PF ~1,7-2,3 und meist 5/5 Bloecke, k 0,5 nur PF ~1,3-1,4.
+  ORB mit Nachtfilter: nur noch 2/12 robust (frueher 8/12 - Zeitfehler). Sitzungsdrift: Asien steigt 4/5 (vorher 5/5), NY-Vormittag faellt nur 3/5.
+- r663 GNF-0,75 (Zeiten wie bisher, nur Schwelle): 264 Trades (15/J.), Treffer 55 %, PF 2,07, Bloecke PF 3,43/1,48/1,34/1,27/2,67, groesster Rueckgang
+  1.098 $ je 0,1 Lot (k 0,5: 2.308 $); die Tage 0,5-0,75 ATR bringen nach Kosten ~nichts. Vantage-Fills des Nutzers gefiltert: 60 Trades PF 2,68.
+  Monte-Carlo je 0,1 Lot: Median +1.377 $, 5 % -1.434 $, 95-%-Rueckgang 2.484 $ (k 0,5: +1.658 / -2.949 / 4.577) -> doppelte Lots bei gleichem Risiko.
+  Lucid 150K F5 7 MNQ + GNF-0,75 2 MGC: voller Stop MC-Median 11.343 $, P(>0) 80 % (F5 allein 5.297 $ / 69 %), Rueckgang 12.210 $ (F5 13.401 $).
+- Alle 4 Gold-Bots auf 0,75 umgestellt und erneut gegen die Referenz geprueft (ATAS 266/266, MT5-Python 265/266). Datenrepo: histdata_echt_utc().
+  → **Lektion 204: Die verbesserte Regel ist auf allen 5 Zeitbloecken positiv und halbiert den Rueckgang - aber die Schwelle wurde auf denselben
+  Daten gewaehlt (Umfeld gleichmaessig, Zeiten unveraendert). Trend-Kern und weitere alte Gold-Befunde noch mit korrigierten Zeiten pruefen.**

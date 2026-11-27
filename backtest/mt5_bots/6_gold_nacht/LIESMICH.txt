@@ -2,9 +2,9 @@ GOLD-NACHT-BOT (GNF) fuer MetaTrader 5 - XAUUSD   (Stand 27.11.2026)
 =====================================================================
 
 WAS ER MACHT (Zeiten New York; deutsche Zeit meist +6 h)
-  Laeuft Gold ueber Nacht (20:00 -> 08:20 NY) mehr als 0,5 x ATR20, steigt der Bot um 08:20 NY
+  Laeuft Gold ueber Nacht (20:00 -> 08:20 NY) mehr als 0,75 x ATR20, steigt der Bot um 08:20 NY
   (14:20 deutsche Zeit) in diese Richtung ein. Stop 0,5 x ATR20 vom Einstieg, KEIN Ziel,
-  Ausstieg spaetestens 16:25 NY (22:25 deutsche Zeit). Hoechstens 1 Trade am Tag, ca. 41 im Jahr.
+  Ausstieg spaetestens 16:25 NY (22:25 deutsche Zeit). Hoechstens 1 Trade am Tag, ca. 15 im Jahr.
   ATR20 = Wilder-ATR der Gold-Handelstage 18:00-16:55 NY. Nie ueber Nacht: eine Position vom Vortag
   wird sofort geschlossen (auch nach einem Neustart).
 
@@ -27,12 +27,12 @@ EINSTELLEN (config.py)
   ALLOW_REAL_ACCOUNT  False = startet nur auf Demo. Erst nach 4-6 Wochen Demo auf True setzen.
   MAGIC_NUMBER ...... 100006 (nicht dieselbe Nummer wie ein anderer Bot auf demselben Konto)
 
-WELCHE LOTS? (Monte-Carlo r655, CFD-Kosten 0,82 $/oz inkl. Schlupf, auf heutige Gold-Schwankung skaliert)
-  Je 0,10 Lot in 12 Monaten: Median +2.100 $, schlechteste 5 % -2.200 $, 78 % der Jahre im Plus,
-  groesster Rueckgang (95 %) ~4.200 $. Risiko je Trade heute ~460 $ je 0,10 Lot (Stop ~45 $/oz).
+WELCHE LOTS? (Monte-Carlo r663, Schwelle 0,75, korrigierte Zeiten, CFD-Kosten 0,77 $/oz inkl. Schlupf, heutige Schwankung)
+  Je 0,10 Lot in 12 Monaten: Median +1.400 $, schlechteste 5 % -1.400 $, 77 % der Jahre im Plus,
+  groesster Rueckgang (95 %) ~2.500 $. Risiko je Trade heute ~460 $ je 0,10 Lot (Stop ~45 $/oz).
   Lots, damit der 95-%-Rueckgang hoechstens 10 % (bzw. 20 %) des Kontos ist:
-     10.000 $: 0,02 (0,04)    25.000 $: 0,05 (0,11)    50.000 $: 0,11 (0,23)    100.000 $: 0,23 (0,47)
-  Oder LOT_MODUS = "risiko" mit 1 %: Median ~+4,4 %/Jahr, 95-%-Rueckgang ~8,5 %.
+     10.000 $: 0,04 (0,08)    25.000 $: 0,10 (0,20)    50.000 $: 0,20 (0,40)    100.000 $: 0,40 (0,80)
+  Oder LOT_MODUS = "risiko" mit 1 %: Median ~+2,9 %/Jahr, 95-%-Rueckgang ~5 %; mit 2 %: +5,7 %, ~10 %.
   Kleine Konten: 0,01 Lot riskiert heute schon ~46 $ -> unter ~5.000 $ ist 1 % Risiko nicht moeglich.
 
 WAS DU SIEHST
@@ -48,6 +48,10 @@ GEPRUEFT (test/, r660) - nicht im echten MetaTrader, sondern mit nachgebautem MT
     1,50 mit 0,42 $/oz Kosten.
   - 2 zusaetzliche Bot-Trades + 1 um 0,1 $ anderer Stop: Grenzfaelle (Nacht genau auf der Schwelle,
     0,5000 statt 0,4999 x ATR), weil der Bot die ATR aus ~145 Tagen statt ab 2009 rechnet. Kein Fehler.
+  Nachtrag 27.11.2026 (r661-r663): HistData-Zeiten waren im Sommer 1 h verschoben (gefunden ueber den
+  Vantage-Test des Nutzers). Korrigiert und mit Schwelle 0,75 erneut: 265 von 266 Referenz-Trades identisch
+  (1 Grenzfall), PF 2,10 nach Kosten. Der echte Vantage-MT5-Test (EA 2024-26) traf die korrigierte Referenz
+  160/160 Trades. Mit Schwelle 0,75 waeren es dort 60 Trades, PF 2,68.
   Im echten Terminal ungeprueft: Fuellmodus, Symbolnamen, Serverzeit -> darum zuerst Demo und Log lesen.
 
 EHRLICH

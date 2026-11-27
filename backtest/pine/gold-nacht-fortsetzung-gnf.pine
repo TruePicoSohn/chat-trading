@@ -5,14 +5,14 @@
 //  CHART: 1 Minute, ALLE Sitzungen (Globex / erweiterte Handelszeiten AN). Zeiten in New York.
 //
 //  REGEL: Nachtbewegung = Schluss der 08:19-Kerze minus Eroeffnung der 20:00-Kerze (Vorabend).
-//    Ist sie groesser als 0,5 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt).
+//    Ist sie groesser als 0,75 x ATR20 -> um 08:20 Einstieg in diese Richtung (Markt).
 //    Stop 0,5 x ATR20 vom Einstieg, kein Ziel, Ausstieg spaetestens 16:25. Max. 1 Trade je Tag.
 //    ATR20 = Wilder-ATR(20) der Tageskerzen bis Vortag (hier aus den Boersen-Tageskerzen
 //    18:00-17:00 per request.security -> sofort bereit; der Backtest nahm 18:00-16:55).
 //
-//  BACKTEST (r649-r659, Gold-Ticks 03/2009-11/2026, je 1 MGC, Kosten 0,42 $/oz):
-//    ~41 Trades/Jahr, Trefferquote ~52 %, PF ~1,37 (auf heutige Schwankung skaliert),
-//    alle 5 Zeitbloecke 2009-12 / 13-16 / 17-20 / 21-23 / 24-26 positiv.
+//  BACKTEST (korrigierte Zeiten r661-r663, Gold-Ticks 03/2009-11/2026, je 1 MGC, Kosten 0,42 $/oz):
+//    Schwelle 0,75: ~15 Trades/Jahr, Trefferquote 55 %, PF 2,07, alle 5 Zeitbloecke positiv
+//    (PF 3,43 / 1,48 / 1,34 / 1,27 / 2,67); Vantage-MT5-Test des Nutzers 2024-26: PF 2,68.
 //    Zusammen mit dem Kern-Bot F5 (MNQ): Korrelation der Tagesergebnisse ~ -0,05.
 //  ACHTUNG: Regel wurde rueckblickend auf denselben Jahren gefunden -> erst 4-6 Wochen Papier.
 //  Dieses Pine-Skript ist NICHT in TradingView getestet (geschrieben nach Pine v6); der
@@ -37,7 +37,7 @@ strategy("Gold-Nacht-Fortsetzung (GNF)", shorttitle = "GNF Gold", overlay = true
 // ============================================================ Einstellungen
 grpR  = "Regel"
 qty   = input.int(1,      "Kontrakte (MGC; 150K-Konto mit F5: 2)", minval = 1, group = grpR)
-schw  = input.float(0.5,  "Mindest-Nachtbewegung (x ATR20)", step = 0.05, group = grpR)
+schw  = input.float(0.75, "Mindest-Nachtbewegung (x ATR20)", step = 0.05, group = grpR)
 stopX = input.float(0.5,  "Stop (x ATR20)",                  step = 0.05, group = grpR)
 atrN  = input.int(20,     "ATR-Laenge (Tage, Wilder)",       minval = 2, group = grpR)
 

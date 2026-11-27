@@ -3,7 +3,7 @@
 //|  Regel (Backtest r649-r660, Gold-Ticks 03/2009-11/2026):          |
 //|   - Nachtbewegung = Schluss der M1-Kerze 08:19 NY minus Eroeffnung |
 //|     der ersten M1-Kerze ab 20:00 NY (Vorabend)                    |
-//|   - ist sie groesser als 0,5 x ATR20 -> um 08:20 NY Einstieg in    |
+//|   - ist sie groesser als 0,75 x ATR20 -> um 08:20 NY Einstieg in   |
 //|     diese Richtung (Market), Stop 0,5 x ATR20 vom Einstieg,        |
 //|     KEIN Ziel, Ausstieg spaetestens 16:25 NY, max. 1 Trade je Tag  |
 //|   - ATR20 = Wilder-ATR(20) der Gold-Handelstage 18:00-16:55 NY     |
@@ -12,20 +12,23 @@
 //|  Deutsche Zeit meist: Einstieg 14:20, Ausstieg 22:25.             |
 //|  Chart: XAUUSD, beliebiger Zeitrahmen (der EA liest M1 und M5).    |
 //|  MT5: Extras -> Optionen -> Charts -> Max. Balken >= 100000.       |
-//|  Backtest je 0,10 Lot (CFD-Kosten): ~41 Trades/Jahr, PF ~1,3-1,5, |
-//|  Median ~+2.100 $/Jahr, 95-%-Rueckgang ~4.200 $. Regel wurde        |
+//|  v1.10 (27.11.2026, korrigierte Zeiten r661-r663): Schwelle 0,75.  |
+//|  2009-2026 je 0,10 Lot: ~15 Trades/Jahr, PF 2,07, alle 5 Zeitbloecke|
+//|  positiv, groesster Rueckgang 1.098 $; Vantage-Test 2024-26: PF 2,68.|
+//|  Monte-Carlo 12 Mon. (heute): Median +1.400 $, 95-%-Rueckg. ~2.500 $.|
+//|  Regel wurde                                                       |
 //|  rueckblickend gefunden -> zuerst 4-6 Wochen DEMO.                 |
 //|  Strategietester: "Jeder Tick basierend auf echten Ticks" oder     |
 //|  "1 Minute OHLC"; Testbeginn mind. 8 Monate nach Datenbeginn.     |
 //+------------------------------------------------------------------+
 #property copyright "chat-trading"
-#property version   "1.00"
+#property version   "1.10"
 #property strict
 
 #include <Trade/Trade.mqh>
 
 input group "Regel (getestet)"
-input double  InpSchwelle   = 0.5;     // Mindest-Nachtbewegung (x ATR20)
+input double  InpSchwelle   = 0.75;    // Mindest-Nachtbewegung (x ATR20) - v1.10: 0,75 statt 0,5 (r662/r663)
 input double  InpStopATR    = 0.5;     // Stop (x ATR20) vom Einstieg
 input int     InpATRTage    = 20;      // ATR-Laenge (Handelstage, Wilder)
 input int     InpMinTage    = 20;      // mind. fertige Handelstage vor dem ersten Trade
