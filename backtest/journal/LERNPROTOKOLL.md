@@ -1663,3 +1663,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - LucidFlex 150K 7 MNQ voller Stop: V2 MC-Median 10.423 $ / P(>0) 77 % vs. F5 5.297 $ / 69 %; 50K 3 MNQ chronologisch V2 schlechter (10.671 vs. 16.095 $).
   → **Lektion 207: F5 laeuft seit Mitte 2026 schwaecher (Sharpe 1,3 im letzten Halbjahr), V2 haelt besser - aber der ganze Vorsprung stammt aus ~5 Monaten.
   Ob das ein neuer Markt oder Zufall ist, entscheiden laengere Daten oder Papierhandel, nicht noch ein Blick auf dieselben Monate.**
+
+## Lektion 208 (27.11.2026) – V2 (A-Stop an der Vor-Eroeffnungs-Range) besteht den Aussertest 2010-2024 (r667, Minutendaten mit Nutzer-Freigabe)
+- Vorab f73d2d1. Selbsttest trifft r604c exakt (NQ 2010-18 1.769 Trades PF 1,05 Sharpe 0,28; MNQ 2019-22 728 / 1,09 / 0,49). Tick-Zeit ausgeschlossen.
+- 2010-06..2024-11-24 (3 MNQ, 2010-18 normiert): F5 Sharpe 0,42 / 255 $ im Monat / Rueckgang 22.759 $; V2 0,50 / 330 $ / 21.273 $;
+  Nachbarn Ziel 1,5R 0,46, 2,5R 0,54. Bloecke V2 besser 4/5 (nur 2013-15 schlechter), Jahre 9/15. Alle 4 Kriterien erfuellt -> V2 wird Standard (Fassung 6).
+- Wie sicher: Block-Bootstrap 14 Jahre P(V2 besser) 71 % (90 %: -0,13 .. +0,26 Sharpe), auf den Ticks 72 %; Tageskorrelation F5/V2 0,88.
+- Bots noch NICHT geaendert (Nutzer: "bot noch nicht bauen bis ich ja sage").
+  → **Lektion 208: Erste F5-Aenderung, die einen Test auf Daten besteht, auf denen sie nicht gefunden wurde. Der Vorsprung ist klein (+0,08 Sharpe,
+  ~+65 $ im Monat je 3 MNQ langfristig) und nur zu ~70 % sicher - eine Verbesserung, kein neuer Bot. Das Grundniveau von F5 bleibt langfristig bescheiden.**

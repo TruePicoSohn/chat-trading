@@ -1,0 +1,2 @@
+3629 Handelstage. Sharpe F5 0.42, V2 0.50; Unterschied +0.08, 90 % -0.13 .. +0.26, P(V2 besser) 71%
+$/Monat-Unterschied +65, 90 % -63 .. +192; Korrelation der Tagesergebnisse 0.88
