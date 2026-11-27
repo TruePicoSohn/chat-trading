@@ -1,0 +1,10 @@
+{
+  "lauf": "r672",
+  "datum": "2026-11-27",
+  "anlass": "Nutzer-Okay ('ja bitte') fuer den ETH-Download. Bestaetigungstest der BTC-Haeufung aus r671 ('US-Vormittag setzt sich bis zum Nachmittag fort') auf einem fremden Markt, OHNE Nachjustieren.",
+  "daten": "Binance ETHUSDT Spot 1-Min-Kerzen 2017-11..2026-10 (data.binance.vision, Pruefsummen geprueft, im Datenrepo gesichert). Gleiche Aufbereitung wie r671 (Handelstag 18:00-17:00 NY, ATR20 Wilder ueber alle Tage, Werktags-Sitzungen, Kosten 0,08 % je Trade, Bloecke 2018-19/20-21/22/23-24/25-26).",
+  "teilfamilie": "Signal {08:30-11:00, 09:30-11:00} NY (Schluss vor 11:00 minus Eroeffnung Start), |Signal| > k x ATR20 x Wurzel(Fensterlaenge/23 h), k in {1,0; 1,5}; Einstieg 11:00 in Signalrichtung (mit), Ausstieg {13:30, 16:00, 17:00}, Stop {kein, 0,5 ATR20} = 24 Varianten",
+  "hauptvariante": "08:30-11:00 -> 11:00-16:00, mit, k 1,5, ohne Stop (in r671 auf BTC: PF 1,81, 5/5 Bloecke)",
+  "bestehen": "Bestaetigt, wenn (a) mindestens 16 der 24 Varianten auf ETH PF >= 1,15 UND >= 4/5 Bloecke positiv haben UND (b) die Hauptvariante auf ETH PF >= 1,20 und >= 4/5 Bloecke positiv hat. Kontrolle (Info): dieselben 24 in Gegenrichtung sollten im Median PF < 1 haben.",
+  "vorbehalt": "ETH ist mit BTC stark korreliert -> kein voellig unabhaengiger Markt, aber eigene Preisreihe. Besteht ETH, ist der Effekt wahrscheinlicher echt; ein Bot wird trotzdem erst nach Nutzer-Okay gebaut und zuerst auf Papier gefahren."
+}
