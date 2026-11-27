@@ -1,0 +1,24 @@
+{
+  "lauf": "r676",
+  "datum": "2026-11-27",
+  "anlass": "Nutzer-Okay 'ja teste alles' fuer den Kandidaten aus r675 (Ausbruch ueber Vorwochen-Hoch/-Tief, W-A): Aussertest auf nie gesehenen Daten (aeltere NQ-Minuten freigegeben), weitere fremde Maerkte, Tick-Ausfuehrung, Passung zu F5/GNF und Lucid-Konto.",
+  "regel_unveraendert": "W-A genau wie r675 (Code r675_htf_niveaus.py): Niveau = Hoch/Tief der Vorwoche, erstes Ueberschreiten der laufenden Woche um 1 Tick im Fenster 18:00-14:00 NY, Stop-Order, Stop 0,25/0,5 x ATR20, Ziel 2R oder Zeit, raus 15:55. Hauptvariante 0,5 ATR / 2R.",
+  "teil1_aussertest_NQ": {
+    "daten": "E-mini NQ Minuten (Databento, Hauptkontrakt rueckwaerts angepasst) 2010-06..2020-12 - in r675 nicht benutzt (MNQ erst ab 2021)",
+    "kosten": "Haupt: 0,70 Pkt je Trade (E-mini-Gebuehr ~4 $ + 1 Tick Schlupf je Seite; relativ zum Kurs strenger als heutige MNQ-Kosten). Info: 1,74 Pkt und 0.",
+    "bloecke": "2010-12 / 2013-15 / 2016-18 / 2019-20",
+    "bestehen": "Hauptvariante PF >= 1,10 UND >= 3 von 4 Bloecken positiv UND PF > P95 der Zufallsrichtung (200x) UND mindestens 3 der 4 W-A-Varianten PF > 1. Kontrolle (Info): Fehlausbruch W-F sollte PF < 1 haben."
+  },
+  "teil2_indizes": {
+    "daten": "DAX, Nikkei 225, FTSE 100 (HistData-CFD-Tageskerzen 2017-2026, im Projekt vorhanden)",
+    "regel": "Tageskerzen erlauben keinen Stop: W-A ohne Stop - erster Tag der Woche, an dem das Vorwochen-Hoch (-Tief) um 0,01 % ueberschritten wird, Einstieg am Niveau (bei Luecke zur Eroeffnung), Ausstieg Tagesschluss; Tag mit beiden Seiten ausgelassen; Kosten 0,02 % je Trade",
+    "urteil": "nur Info zum Mechanismus: PF > 1 auf mindestens 2 von 3 Indizes"
+  },
+  "teil3_tickausfuehrung": "MNQ-Ticks (5-s-Raster aus Databento-Trades, 2024-11..2026-11, rueckwaerts verkettet): W-A wie oben, Vergleich mit den 1-Min-Ergebnissen aus r675 auf denselben Daten (ab 2025-03, nach ATR-Anlauf). Info: Abweichung von PF und Summe.",
+  "teil4_portfolio": {
+    "korrelation": "Tagesergebnisse: W-A MNQ vs. F5 und V2 (MNQ-Minuten 2021-26, r667-Motor), W-A Gold vs. GNF 0,75 (2009-26), dazu W-A der 4 Maerkte untereinander",
+    "lucid": "LucidFlex-Regeln exakt wie r639/r669 (Tick-Zeit 2024-11-25..2026-11-24, voller Stop und Trade-Ende): 150K V2 7 MNQ + GNF 2 MGC (Basis) | + W-A 2 MNQ | + W-A 2 MGC | + beide; 50K V2 3 MNQ + GNF 1 MGC (Basis) | + W-A 1 MNQ + 1 MGC. W-A-Trades werden im Tag nach den Basis-Trades eingereiht (Naeherung).",
+    "urteil": "keine Bestehensregel; Bericht von Auszahlungen, geplatzten Konten, Netto"
+  },
+  "vorbehalt": "Ein Bot wird erst nach weiterem Nutzer-Ja gebaut und zuerst auf Papier gefahren."
+}
