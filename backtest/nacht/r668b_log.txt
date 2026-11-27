@@ -1,0 +1,29 @@
+(1) GOLD 2009-2026, je 1 MGC ($):
+  GNF: N 264, PF 2.07, Sharpe 0.83, Summe +13489 $, Rueckgang 1098 $, Bloecke [2741, 1106, 674, 565, 8403]
+  G1: N 292, PF 1.33, Sharpe 0.37, Summe +3989 $, Rueckgang 1891 $, Bloecke [1132, 718, 720, 271, 1148]
+  G2: N 292, PF 1.28, Sharpe 0.31, Summe +3532 $, Rueckgang 1602 $, Bloecke [917, 574, 100, 235, 1707]
+  G3: N 292, PF 1.35, Sharpe 0.39, Summe +3784 $, Rueckgang 1227 $, Bloecke [1021, 1120, 103, 15, 1525]
+  GNF + G1: Sharpe 0.80 (GNF allein 0.83), Korrelation +0.26, Summe +17478 $, Rueckgang 2292 $ (GNF 1098), Bloecke [3873, 1824, 1394, 836, 9551] -> (a) NICHT erfuellt
+     Jahre im Plus: GNF 14/18, GNF+G1 15/18
+  GNF + G2: Sharpe 0.77 (GNF allein 0.83), Korrelation +0.27, Summe +17021 $, Rueckgang 2357 $ (GNF 1098), Bloecke [3658, 1680, 773, 801, 10110] -> (a) NICHT erfuellt
+     Jahre im Plus: GNF 14/18, GNF+G2 13/18
+  GNF + G3: Sharpe 0.82 (GNF allein 0.83), Korrelation +0.27, Summe +17272 $, Rueckgang 2062 $ (GNF 1098), Bloecke [3762, 2225, 777, 581, 9928] -> (a) NICHT erfuellt
+     Jahre im Plus: GNF 14/18, GNF+G3 16/18
+  Tick-Zeit GNF: 45 Trades, PF 2.95, je 1 MGC +7998 $
+  Tick-Zeit G1: 24 Trades, PF 1.45, je 1 MGC +1376 $
+
+(2) LucidFlex 150K, Tick-Zeit (Monte-Carlo 3.000 x 12 Monate, 20-Tage-Bloecke):
+        Kombination  Summe  Sharpe  Rueckgang  echt_TE  geplatzt_TE  MC_Median_TE  P_plus_TE  P5_TE  echt_vS  geplatzt_vS  MC_Median_vS  P_plus_vS  P5_vS
+F5 + GNF 2 (bisher) 141065    2.85      12210    40440            7         21351         94   -595    40700           11         12010         81  -4103
+  F5 + GNF 2 + G1 1 142441    2.86      13323    42770            5         21740         94   -405    41525            8         12405         81  -4109
+  F5 + GNF 2 + G1 2 143817    2.85      14436    44656            4         21742         94   -405    41525            8         12536         81  -4191
+  F5 + GNF 2 + G2 1 142642    2.86      12968    42770            5         21717         94   -405    41525            8         12405         81  -4140
+  F5 + GNF 2 + G3 1 142471    2.86      12818    44640            4         21597         94   -540    41525            8         12243         81  -4140
+         V2 + GNF 2 149673    3.06      18725    69855            0         27421         98   2726    69510            1         13097         81  -4052
+  V2 + GNF 2 + G1 1 151049    3.07      18665    67155            0         27272         98   2658    69510            1         13199         80  -4140
+  V2 + GNF 2 + G1 2 152425    3.08      18605    69855            0         27195         98   2632    69510            1         13095         79  -4175
+
+URTEIL (je Kandidat, gegen 'F5 + GNF 2 (bisher)', voller Stop):
+  G1: (a) False | (b) Median 12405 vs. 12010, P(>0) 81 vs. 81 -> True => nicht empfohlen
+  G2: (a) False | (b) Median 12405 vs. 12010, P(>0) 81 vs. 81 -> True => nicht empfohlen
+  G3: (a) False | (b) Median 12243 vs. 12010, P(>0) 81 vs. 81 -> True => nicht empfohlen

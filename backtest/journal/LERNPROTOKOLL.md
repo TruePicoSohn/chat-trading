@@ -1672,3 +1672,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Bots noch NICHT geaendert (Nutzer: "bot noch nicht bauen bis ich ja sage").
   → **Lektion 208: Erste F5-Aenderung, die einen Test auf Daten besteht, auf denen sie nicht gefunden wurde. Der Vorsprung ist klein (+0,08 Sharpe,
   ~+65 $ im Monat je 3 MNQ langfristig) und nur zu ~70 % sicher - eine Verbesserung, kein neuer Bot. Das Grundniveau von F5 bleibt langfristig bescheiden.**
+
+## Lektion 209 (27.11.2026) – Neue Suche Gold (korrigierte Zeiten) + MNQ: nichts schlaegt das bestehende Setup (r668, r668b)
+- Vorab c0f49bc / 91e2e92. Gold 2009-26 Ticks mit echten Zeiten, MNQ-Ticks 2024-26.
+- Gold A Eroeffnungsimpuls (F5-Mechanismus) 03:00/08:20/09:30: 2,9 % robust, traegt nicht -> F5-Idee gibt es auf Gold auch mit echten Zeiten nicht.
+- Gold B Fenster->Fenster (1.980): TRAEGT (6,0 % vs. Muenze 1,5 %), fast nur Fortsetzung (mit 11,8 %, gegen 0,2 %), Signal bis 09:30 am staerksten
+  (00:00/20:00 -> 09:30: 29 %) = die GNF-Familie. Neuer Ableger G1 "06:00-09:30 -> 09:30-16:25, k 1,5" 5/5 Bloecke, PF 1,33, Korrelation zu GNF 0,26 -
+  aber GNF + G1 Sharpe 0,80 statt 0,83 (G1 allein 0,37), Lucid 150K Median 12.405 statt 12.010 $, P(>0) gleich 81 % -> Urteil (a) verfehlt, nicht empfohlen.
+- Gold C FOMC mit echten Zeiten: PF 1,34, ohne die besten 3 Tage 1,05, ohne 5 0,92 -> wie bisher von Ausreissern getragen.
+- MNQ Fenster->Fenster (1.732): 4,6 % vs. Muenze 4,2 % -> Zufall. Sichtbare Haeufung "Vormittag -> Nachmittag mit" = bekanntes Intraday-Momentum
+  (Lektion 162: ueber viele Jahre netto nur PF ~1,05) - auf 2 Tick-Jahren PF 1,5, die bekannte 2-Jahres-Falle.
+- Nebenbefund Lucid 150K (voller Stop): V2 + GNF 2 echt 69.510 $ (1x geplatzt) vs. F5 + GNF 2 40.700 $ (11x), MC-Median 13.097 vs. 12.010 $, P(>0) beide 81 %.
+  → **Lektion 209: Mit echten Zeiten zeigt Gold eine klare Zeitstruktur (Fortsetzung in die NY-Sitzung), aber GNF ist bereits ihr bestes Mitglied.
+  Die beste verfuegbare Verbesserung bleibt V2 (Fassung 6) + GNF - neue Bausteine bringen auf dieser Datenlage nichts mehr.**
