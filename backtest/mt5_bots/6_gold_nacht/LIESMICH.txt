@@ -1,0 +1,57 @@
+GOLD-NACHT-BOT (GNF) fuer MetaTrader 5 - XAUUSD   (Stand 27.11.2026)
+=====================================================================
+
+WAS ER MACHT (Zeiten New York; deutsche Zeit meist +6 h)
+  Laeuft Gold ueber Nacht (20:00 -> 08:20 NY) mehr als 0,5 x ATR20, steigt der Bot um 08:20 NY
+  (14:20 deutsche Zeit) in diese Richtung ein. Stop 0,5 x ATR20 vom Einstieg, KEIN Ziel,
+  Ausstieg spaetestens 16:25 NY (22:25 deutsche Zeit). Hoechstens 1 Trade am Tag, ca. 41 im Jahr.
+  ATR20 = Wilder-ATR der Gold-Handelstage 18:00-16:55 NY. Nie ueber Nacht: eine Position vom Vortag
+  wird sofort geschlossen (auch nach einem Neustart).
+
+INSTALLIEREN
+  1. Python 3.10+ (python.org, bei der Installation "Add to PATH" anhaken).
+  2. Einmalig in der Eingabeaufforderung:   pip install MetaTrader5 pandas numpy
+  3. MetaTrader 5 starten, einloggen (zuerst DEMO-Konto!), oben "Algo-Handel" gruen schalten.
+  4. MT5: Extras -> Optionen -> Charts -> "Max. Balken im Chart" auf mindestens 50000 (oder Unbegrenzt)
+     - der Bot braucht ~145 Handelstage M5-Kerzen fuer die ATR.
+  5. Den Ordner 6_gold_nacht irgendwohin kopieren, config.py anpassen (siehe unten), dann
+     start_bot.bat doppelklicken. Stoppen mit Strg + C (der Stop bleibt beim Broker liegen).
+
+EINSTELLEN (config.py)
+  SYMBOL ............ "XAUUSD" - bei manchen Brokern "GOLD", "XAUUSD.a", "XAUUSDm" (MT5-Marktuebersicht)
+  SERVER_MINUS_NY_H . 7 bei Brokern mit Serverzeit GMT+2/GMT+3 (Vantage, IC Markets, Pepperstone u. v. a.).
+                      Der Bot prueft das beim Start und schreibt ins Log, wenn es nicht passt.
+  LOT_MODUS ......... "fest" (LOTS_FEST, Standard 0,10 Lot = 10 oz) oder "risiko" (RISIKO_PROZENT vom Konto)
+  MAX_SPREAD ........ 1,50 $ - groesserer Spread um 08:20 -> heute kein Trade
+  FEIERTAGE ......... US-Feiertage/Halbtage 2026/27 vorbelegt - jedes Jahr ergaenzen
+  ALLOW_REAL_ACCOUNT  False = startet nur auf Demo. Erst nach 4-6 Wochen Demo auf True setzen.
+  MAGIC_NUMBER ...... 100006 (nicht dieselbe Nummer wie ein anderer Bot auf demselben Konto)
+
+WELCHE LOTS? (Monte-Carlo r655, CFD-Kosten 0,82 $/oz inkl. Schlupf, auf heutige Gold-Schwankung skaliert)
+  Je 0,10 Lot in 12 Monaten: Median +2.100 $, schlechteste 5 % -2.200 $, 78 % der Jahre im Plus,
+  groesster Rueckgang (95 %) ~4.200 $. Risiko je Trade heute ~460 $ je 0,10 Lot (Stop ~45 $/oz).
+  Lots, damit der 95-%-Rueckgang hoechstens 10 % (bzw. 20 %) des Kontos ist:
+     10.000 $: 0,02 (0,04)    25.000 $: 0,05 (0,11)    50.000 $: 0,11 (0,23)    100.000 $: 0,23 (0,47)
+  Oder LOT_MODUS = "risiko" mit 1 %: Median ~+4,4 %/Jahr, 95-%-Rueckgang ~8,5 %.
+  Kleine Konten: 0,01 Lot riskiert heute schon ~46 $ -> unter ~5.000 $ ist 1 % Risiko nicht moeglich.
+
+WAS DU SIEHST
+  bot.log ........ alles (Signal, "kein Trade - Nacht ... nicht groesser als ...", Einstieg, Schliessen)
+  trades.csv ..... Journal (Einstieg/Schliessen, Preis, Stop, ATR, Nachtbewegung, Gewinn)
+  bot_state.json . merkt sich den Tag (kein doppelter Einstieg nach Neustart)
+  Laeuft der Bot erst nach 08:20, darf er bis 08:25 noch einsteigen, danach erst am naechsten Tag.
+
+GEPRUEFT (test/, r660) - nicht im echten MetaTrader, sondern mit nachgebautem MT5 (test/fake_mt5.py):
+  bot.py unveraendert ueber alle Gold-1-Minuten-Kerzen 03/2009-11/2026 (6,19 Mio., aus HistData-Ticks)
+  laufen lassen, Serverzeit wie bei Vantage (NY + 7 h):
+  - 732 von 732 Trades der Python-Referenz identisch (Tag, Richtung, Einstieg, Ausstieg), PF 1,61 brutto,
+    1,50 mit 0,42 $/oz Kosten.
+  - 2 zusaetzliche Bot-Trades + 1 um 0,1 $ anderer Stop: Grenzfaelle (Nacht genau auf der Schwelle,
+    0,5000 statt 0,4999 x ATR), weil der Bot die ATR aus ~145 Tagen statt ab 2009 rechnet. Kein Fehler.
+  Im echten Terminal ungeprueft: Fuellmodus, Symbolnamen, Serverzeit -> darum zuerst Demo und Log lesen.
+
+EHRLICH
+  Die Regel wurde auf denselben 17,7 Jahren gefunden, auf denen sie getestet wurde (vorab festgelegt,
+  Placebo, 5/5 Zeitbloecke positiv, breite Einstellungs-Flaeche - aber kein Test auf neuen Daten).
+  2024-2026 war besonders gut (PF ~2) - nicht als Normalfall einplanen. Erwartung eher PF ~1,3-1,4.
+  Nicht gleichzeitig mit dem ATAS-Gold-Bot (atas/GoldNachtBot) auf DEMSELBEN Konto laufen lassen.

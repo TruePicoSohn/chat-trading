@@ -1,0 +1,9 @@
+fertig: 6,189,798 Kerzen in 159 s, Fuellungen 1468, offene Positionen am Ende 0
+MT5-Bot: 734 Trades | Referenz: 732 | beide 732 | nur Referenz 0 | nur Bot 2
+  gleiche Richtung 100.0 %, Einstieg gleich 100.0 %, Ausstieg |Diff| <= 0,1: 99.9 %
+  PF brutto Bot 1.61 / Referenz 1.61; mit 0,42 $/oz: Bot 1.50
+  Abweichungen:
+       tag  richtung_ref  ein_ref   stop  aus_ref grund_ref  pnl_ref  richtung_bot  ein_bot  aus_bot              grund_bot  pnl_bot     _merge
+2012-07-27           1.0   1627.3 1615.2   1622.3      Zeit     -5.0             1   1627.3   1615.3                   Stop    -12.0       both
+2012-09-20           NaN      NaN    NaN      NaN       NaN      NaN            -1   1760.7   1767.8 GNF Zeitausstieg 16:25     -7.1 right_only
+2013-12-02           NaN      NaN    NaN      NaN       NaN      NaN            -1   1237.4   1220.0 GNF Zeitausstieg 16:25     17.4 right_only
