@@ -1,19 +1,20 @@
 //+------------------------------------------------------------------+
 //|  Kern_Bot_MNQ_F6_EA.mq5                                           |
-//|  Kern-Bot MNQ Fassung 6 (= Fassung 5 + "V2": Stop A an der        |
-//|  Vor-Eroeffnungs-Range). Zeiten in New York:                      |
+//|  Kern-Bot MNQ = Fassung 5 + Schalter "Stop A" (ATR = F5, Standard |
+//|  / Range = V2, nur Papierhandel). Zeiten in New York:             |
 //|                                                                    |
 //|  A EROEFFNUNGSIMPULS: Laeuft der Kurs von der 09:30-Eroeffnung    |
 //|    bis zum Schluss der 09:44-Kerze mehr als 0,15 x ATR -> um 09:45 |
 //|    Einstieg in diese Richtung (Markt). Ziel 2R ab dem Schluss der  |
 //|    09:44-Kerze. STOP A (Schalter):                                 |
-//|    - Range (Fassung 6, Standard): Gegenseite der Spanne 09:15-09:29|
-//|      (Kauf: Tief, Verkauf: Hoch); R = Schluss 09:44 -> Gegenseite. |
-//|      R < 4 oder > 150 Pkt oder < 5 M1-Kerzen in 09:15-09:29 ->     |
-//|      heute kein A. Geprueft r667: NQ/MNQ-Minuten 2010-2024 Sharpe |
-//|      0,50 statt 0,42 (4 von 5 Zeitbloecken besser), Ticks 2024-26  |
-//|      2,78 statt 2,57. Kleiner Vorteil, ~70 % sicher.              |
-//|    - ATR (Fassung 5): Stop 0,25 x ATR, > 150 Pkt -> kein Trade.    |
+//|    - ATR (Fassung 5, STANDARD): Stop 0,25 x ATR, > 150 Pkt -> kein  |
+//|      Trade.                                                        |
+//|    - Range (V2, nur Papierhandel): Gegenseite der Spanne           |
+//|      09:15-09:29 (Kauf: Tief, Verkauf: Hoch); R = Schluss 09:44 -> |
+//|      Gegenseite; R < 4 oder > 150 Pkt oder < 5 M1-Kerzen -> kein A.|
+//|      Ticks 2024-26 besser (Sharpe 2,78 statt 2,57), aber 2010-2024 |
+//|      auf heutigem Kursniveau NICHT besser (r670b: 0,24 statt 0,36  |
+//|      mit 150-Pkt-Grenze, ohne Grenze gleich) -> kein Standard.     |
 //|  B VORTAGES-AUSBRUCH: erste Beruehrung des Vortages-RTH-Hochs bzw. |
 //|    -Tiefs zwischen 09:30 und 12:00. Geht der Kurs 1 Tick darueber  |
 //|    bzw. darunter -> Einstieg (Stop 0,3 x ATR, max. 150, Ziel 2R).  |
@@ -40,20 +41,20 @@
 //|  ERST AUF DEMO laufen lassen und mit TradingView vergleichen.      |
 //+------------------------------------------------------------------+
 #property copyright "chat-trading"
-#property version   "1.30"
+#property version   "1.31"
 #property strict
 
 #include <Trade/Trade.mqh>
 
 enum ENUM_STOP_A
 {
-   STOP_A_ATR   = 0,   // ATR: 0,25 x ATR (Fassung 5)
-   STOP_A_RANGE = 1    // Range 09:15-09:29 Gegenseite (Fassung 6, empfohlen)
+   STOP_A_ATR   = 0,   // ATR: 0,25 x ATR (Fassung 5, Standard)
+   STOP_A_RANGE = 1    // Range 09:15-09:29 Gegenseite (V2, nur Papierhandel)
 };
 
 input group "A - Eroeffnungsimpuls (getestet: 15 Min, 0,15 ATR, 2R; Stop siehe Schalter)"
 input bool    InpA_An       = true;    // A aktiv
-input ENUM_STOP_A InpA_StopArt = STOP_A_RANGE; // Stop A: Range (Fassung 6) oder ATR (Fassung 5)
+input ENUM_STOP_A InpA_StopArt = STOP_A_ATR;   // Stop A: ATR (Fassung 5, Standard) oder Range (V2)
 input int     InpR_Von      = 915;     // Range-Beginn (HHMM NY, nur Stop Range)
 input int     InpR_Bis      = 930;     // Range-Ende (HHMM NY, ausschliesslich)
 input int     InpA_Min      = 15;      // Messfenster ab 09:30 (Minuten)
@@ -410,7 +411,7 @@ void Anzeige()
                                          beruehrtH ? "erledigt" : "offen", beruehrtL ? "erledigt" : "offen")
                           : "Tageswerte: sammle Daten (mind. " + IntegerToString(InpATRTage) + " RTH-Tage M1-Verlauf noetig)";
    Comment(StringFormat("Kern-Bot MNQ %s   NY %s   %s   Signal-Kerzen %s%s\n%s\nTag geschlossen %.0f | offen %.0f | Sperre %.0f%s\n%s",
-           InpA_StopArt == STOP_A_RANGE ? "Fassung 6 (Stop A Range)" : "Fassung 5 (Stop A ATR)", TimeToString(NY(jetzt), TIME_DATE | TIME_MINUTES), einePos ? "nur eine Position" : "gleiche Richtung erlaubt",
+           InpA_StopArt == STOP_A_RANGE ? "V2 (Stop A Range, Papier)" : "Fassung 5 (Stop A ATR)", TimeToString(NY(jetzt), TIME_DATE | TIME_MINUTES), einePos ? "nur eine Position" : "gleiche Richtung erlaubt",
            StringSubstr(EnumToString(tf), 7), (tfMin > 1 || InpKerzenschluss) ? (InpKerzenschluss ? ", nur Kerzenschluss (nicht getestet)" : " (nicht getestet)") : "", werte,
            tagGeschl, Offen(), InpTagLimit, gesperrt ? "  GESPERRT" : "", meldung));
 }

@@ -1,8 +1,8 @@
 //@version=6
 // ============================================================================
-//  KERN-BOT MNQ FASSUNG 6:  A Eröffnungsimpuls  +  B Vortages-Ausbruch   (+ Webhook)
-//  Fassung 6 = Fassung 5 + "V2": STOP A an der Gegenseite der Vor-Eröffnungs-Range 09:15-09:29
-//  (Schalter "Stop A": Range = Fassung 6, 0,25 x ATR = Fassung 5).
+//  KERN-BOT MNQ:  A Eröffnungsimpuls  +  B Vortages-Ausbruch   (+ Webhook)
+//  = Fassung 5 + Schalter "Stop A": 0,25 x ATR (Fassung 5, STANDARD) oder Gegenseite der
+//  Vor-Eröffnungs-Range 09:15-09:29 ("V2", nur für Papierhandel - siehe unten).
 //
 //  GETESTET AUF 1-MINUTEN-CHART (MNQ1! oder aktueller MNQ-Kontrakt), Zeiten in New York.
 //  2-, 3- oder 5-Min-Chart geht auch (laengerer Backtest in TradingView), dort aber nur ungefaehr:
@@ -15,9 +15,9 @@
 //  A  EROEFFNUNGSIMPULS: Läuft der Kurs von der 09:30-Eröffnung bis 09:45 mehr als
 //     0,15 x ATR, Einstieg in diese Richtung um 09:45 (Markt). Ziel 2R vom Schluss der
 //     09:44-Kerze, sonst raus um 15:55. STOP A:
-//     - Range (Fassung 6, Standard): Kauf -> Tief, Verkauf -> Hoch der Spanne 09:15-09:29;
+//     - 0,25 x ATR (Fassung 5, Standard).
+//     - Range (V2): Kauf -> Tief, Verkauf -> Hoch der Spanne 09:15-09:29;
 //       R = Schluss 09:44 bis dahin. R < 4 oder > 150 Pkt oder < 5 Minuten Daten -> heute kein A.
-//     - 0,25 x ATR (Fassung 5).
 //  B  VORTAGES-AUSBRUCH: Erste Berührung des Vortages-RTH-Hochs bzw. -Tiefs zwischen
 //     09:30 und 12:00 (Fassung 5; spätere Ausbrüche taugten nicht). Geht der Kurs dabei 1 Tick darüber/darunter -> Einstieg in
 //     Ausbruchsrichtung (Stop-Order). Stop 0,3 x ATR, Ziel 2R, sonst raus um 15:55.
@@ -36,12 +36,11 @@
 //     gleiche Richtung darf dazukommen + B nur bis 12:00 + Tagessperre 600 $:
 //     3 MNQ je Bot: Monat Ø 2.711 $ (Fassung 4: 1.931 $), PF 1,54 (1,39), Sharpe 2,61 (2,10),
 //     max. Rückgang -6.543 $ (-7.082 $), alle 4 Halbjahre besser (PF 1,68/1,56/1,61/1,39).
-//  FASSUNG 6 (r666/r667, nur eine Position, Tagessperre 600 $, 3 MNQ):
-//     Ticks 11/2024-11/2026: Sharpe 2,78 statt 2,57, 2.341 statt 2.190 $ im Monat.
-//     Aussertest NQ/MNQ-Minuten 2010-2024 (dort NICHT gefunden): Sharpe 0,50 statt 0,42,
-//     4 von 5 Zeitbloecken besser, groesster Rueckgang 21.273 statt 22.759 $. Kleiner Vorteil, ~70 % sicher.
-//     Lucid 150K (7 MNQ + Gold-Bot GNF 2 MGC, voller Stop): 26 Auszahlungen / 1x geplatzt
-//     (Fassung 5: 17 / 11x) in den 2 Tick-Jahren (r669).
+//  V2 (r666-r670, nur eine Position, Tagessperre 600 $, 3 MNQ):
+//     Ticks 11/2024-11/2026: Sharpe 2,78 statt 2,57; Lucid 150K mit Gold-Bot: 26 Auszahlungen / 1x
+//     geplatzt (Fassung 5: 17 / 11x). ABER NQ/MNQ-Minuten 2010-2024 auf heutigem Kursniveau:
+//     Sharpe 0,24 statt 0,36 (die 150-Pkt-Grenze streicht die weiten V2-Stops), ohne Grenze gleich
+//     (0,47 / 0,48) -> kein verlässlicher Vorteil, darum NICHT Standard.
 //  ACHTUNG: Die 2 Tick-Jahre waren besonders gut; ueber 14 Jahre ist der Kern-Bot deutlich
 //  schwaecher (Sharpe ~0,5). Erst 4-6 Wochen auf Papier laufen lassen!
 //
@@ -61,7 +60,7 @@
 //    Bedingung "Order fills only", Nachricht exakt:  {{strategy.order.alert_message}}
 //    Einstieg schickt Stop und Ziel gleich mit (Bracket beim Broker).
 // ============================================================================
-strategy("Kern-Bot MNQ Fassung 6: Eröffnungsimpuls + Vortages-Ausbruch", shorttitle = "Kern MNQ F6", overlay = true,
+strategy("Kern-Bot MNQ: Eröffnungsimpuls + Vortages-Ausbruch (Stop-A-Schalter)", shorttitle = "Kern MNQ", overlay = true,
      initial_capital = 50000, currency = currency.USD,
      default_qty_type = strategy.fixed, default_qty_value = 1,
      commission_type = strategy.commission.cash_per_contract, commission_value = 0.62,
@@ -72,9 +71,9 @@ strategy("Kern-Bot MNQ Fassung 6: Eröffnungsimpuls + Vortages-Ausbruch", shortt
 // ============================================================ Bot A
 grpA = "A – Eröffnungsimpuls (getestet: 15 Min, 0,15 ATR, 2R; Stop siehe Schalter)"
 aAn   = input.bool(true,   "A aktiv",                           group = grpA)
-aStopArt = input.string("Range 09:15-09:29 (Fassung 6)", "Stop A", options = ["Range 09:15-09:29 (Fassung 6)", "0,25 x ATR (Fassung 5)"], group = grpA,
-     tooltip = "Range: Stop an der Gegenseite der Spanne 09:15-09:29 (Kauf: Tief, Verkauf: Hoch) - Fassung 6, im Aussertest 2010-2024 besser. ATR: Fassung 5.")
-stopRange = aStopArt == "Range 09:15-09:29 (Fassung 6)"
+aStopArt = input.string("0,25 x ATR (Fassung 5)", "Stop A", options = ["0,25 x ATR (Fassung 5)", "Range 09:15-09:29 (V2)"], group = grpA,
+     tooltip = "ATR: Fassung 5 (Standard). Range: Stop an der Gegenseite der Spanne 09:15-09:29 (Kauf: Tief, Verkauf: Hoch) - 2024-26 besser, 2010-2024 auf heutigem Kursniveau nicht -> nur Papierhandel.")
+stopRange = aStopArt == "Range 09:15-09:29 (V2)"
 aMin  = input.int(15,      "Messfenster ab 09:30 (Minuten)",    minval = 1, maxval = 60, group = grpA)
 aK    = input.float(0.15,  "Mindestbewegung (x ATR)",           step = 0.05, group = grpA)
 aStop = input.float(0.25,  "Stop (x ATR) - nur bei Stop A = ATR", step = 0.05, group = grpA)
@@ -303,4 +302,4 @@ if barstate.islast
     string tfTxt = timeframe.period == "1" ? "1 Min (getestet)" : tfMin <= 5 ? str.tostring(tfMin) + " Min (nur ungefaehr)" : "1-5-MIN-CHART NOETIG!"
     table.cell(info, 1, 4, tfTxt, text_color = timeframe.period == "1" ? color.lime : tfMin <= 5 ? color.yellow : color.red)
     table.cell(info, 0, 5, "Fassung", text_color = color.white)
-    table.cell(info, 1, 5, stopRange ? "6 (Stop A Range)" : "5 (Stop A ATR)", text_color = color.white)
+    table.cell(info, 1, 5, stopRange ? "V2 (Stop A Range, Papier)" : "5 (Stop A ATR)", text_color = color.white)

@@ -1,0 +1,5 @@
+(a) wie r667: NQ auf 20.000, MNQ 2019-24 unveraendert: F5 Sharpe 0.42 (+255 $/Monat, A-Kandidaten 1744) | V2 Sharpe 0.50 (+330 $/Monat, A-Kandidaten 1656)
+(b) alles auf Kurs 2026 (r670): F5 Sharpe 0.36 (+331 $/Monat, A-Kandidaten 1569) | V2 Sharpe 0.24 (+224 $/Monat, A-Kandidaten 1237)
+(c) alles auf Kurs 2026, OHNE Stop-Obergrenze: F5 Sharpe 0.48 (+496 $/Monat, A-Kandidaten 1747) | V2 Sharpe 0.47 (+549 $/Monat, A-Kandidaten 1744)
+(d) alles auf 20.000: F5 Sharpe 0.49 (+347 $/Monat, A-Kandidaten 1715) | V2 Sharpe 0.56 (+414 $/Monat, A-Kandidaten 1560)
+(e) alles auf Kurs 2026, Obergrenze 250 Pkt: F5 Sharpe 0.55 (+571 $/Monat, A-Kandidaten 1738) | V2 Sharpe 0.56 (+612 $/Monat, A-Kandidaten 1638)

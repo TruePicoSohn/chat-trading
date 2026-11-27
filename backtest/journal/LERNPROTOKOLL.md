@@ -1697,3 +1697,17 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   50K V2 3+1: 21 Auszahlungen, aber 11x geplatzt (12 Evals); 100K V2 4+2: nur 8 Auszahlungen, 15x geplatzt; F5 150K: 17 Auszahlungen, 11x geplatzt.
   → **Lektion 210: Auf Lucid entscheidet die Kontogroesse mehr als die Strategie-Feinheit: 150K mit 7 MNQ + 2 MGC hat den Puffer, kleinere Konten platzen
   mit denselben Bots oft. Auch im besten Fall gibt es Durststrecken von Monaten ohne Auszahlung.**
+
+## Lektion 211 (27.11.2026) – KORREKTUR zu Lektion 208: der V2-Vorteil 2010-2024 hing an der Kurs-Umrechnung (r670, r670b)
+- Nutzer: "wie waren sie auf aelteren 1-Min-Daten?" -> alles auf heutiges Kursniveau umgerechnet (MNQ 28.828, Gold 4.433 $/oz, Kosten auf heutigem Niveau).
+- r670b (3 MNQ, 2010-06..2024-11): (a) wie r667 (NQ auf 20.000, MNQ 2019-24 roh): F5 0,42 / V2 0,50; (b) alles auf Kurs 2026, Grenze 150: F5 0,36 / V2 0,24;
+  (c) ohne Grenze: 0,48 / 0,47; (d) alles auf 20.000: 0,49 / 0,56; (e) Kurs 2026, Grenze 250: 0,55 / 0,56. -> Die feste 150-Pkt-Grenze streicht bei heutigem
+  Kurs viele A-Trades, die weiten V2-Stops am meisten. Ohne diesen Effekt sind F5 und V2 gleich. Mein r667-"Aussertest bestanden" galt nur in der dortigen Umrechnung.
+- EA (v1.31) und Pine: Standard wieder "Stop A = ATR" (Fassung 5), V2 nur als Schalter fuer Papierhandel, Kopftexte korrigiert.
+- r670 Langzeit (heutiges Niveau, Grenze 150): F5 7 MNQ Sharpe 0,36 / PF 1,06 / Rueckgang 56.453 $; V2 0,24 / 1,04; GNF 2 MGC 0,78 / 1,79 / 4.238 $;
+  F5 + GNF 0,44, 960 $ im Monat, 11/15 Jahre plus (Minusjahre 2015 -30.807, 2017 -12.799, 2020 -19.021, 2022 -18.417 $).
+  Lucid 150K chronologisch 14,5 Jahre: F5 + GNF Trade-Ende +44.897 $ (39 Auszahlungen, 146x geplatzt), voller Stop -31.275 $ (22 / 248x);
+  V2 + GNF Trade-Ende +50.420 $ (41 / 148x), voller Stop -41.724 $. Laengste Pause ohne Auszahlung 28-56 Monate.
+- Nebenbefund (neue Hypothese, ungeprueft): eine kursproportionale Stop-Grenze (heute ~250 statt 150) hob F5 2010-24 von 0,36 auf 0,55.
+  → **Lektion 211: Feste Punkt-Grenzen machen Langzeittests von der Kurs-Umrechnung abhaengig - immer mehrere Umrechnungen zeigen. Die 2 Tick-Jahre
+  (26 Auszahlungen) sind auf Lucid 150K die Ausnahme; ueber 14,5 Jahre ~3 Auszahlungen im Jahr bei ~10 geplatzten Konten im Jahr.**

@@ -1,0 +1,42 @@
+MNQ-Kursniveau 2026 (Median): 28,828
+Handelstage 3629 (2010-06-07 .. 2024-11-22)
+Gold-Kursniveau 2026: 4,433 $/oz
+
+(1) Kennzahlen 06/2010-11/2024, heutiges Kursniveau:
+                 Teil  Trades  Treffer   PF  Sharpe  Summe  je_Monat Monate_plus  schlechtester_Monat  Rueckgang
+    V2 allein (7 MNQ)    2456     39.2 1.04    0.24  90430       520      91/174               -36234      55240
+    F5 allein (7 MNQ)    2679     39.3 1.06    0.36 133421       767      81/174               -27048      56453
+   GNF allein (2 MGC)     200     56.0 1.79    0.78  33556       193      61/174                -1221       4238
+V2 + GNF (150K-Setup)    2656     40.5 1.06    0.33 123985       713      90/174               -35696      51751
+             F5 + GNF    2879     40.4 1.08    0.44 166977       960      82/174               -26510      52907
+    V2 allein (3 MNQ)    2456     39.2 1.04    0.24  38756       223      91/174               -15529      23674
+   GNF allein (1 MGC)     200     56.0 1.79    0.78  16778        96      61/174                 -611       2119
+
+(2) Je Jahr ($, heutiges Kursniveau):
+      V2 allein (7 MNQ)  GNF allein (2 MGC)  V2 + GNF (150K-Setup)  F5 + GNF
+2010            21394.0              3113.0                24507.0   26510.0
+2011             7509.0              9306.0                16815.0   21454.0
+2012            16443.0              2521.0                18964.0   13468.0
+2013             1787.0              5531.0                 7318.0   20045.0
+2014             3406.0              3464.0                 6870.0   16445.0
+2015           -17067.0              1329.0               -15738.0  -30807.0
+2016             8922.0             -1219.0                 7702.0   18084.0
+2017           -11206.0               204.0               -11001.0  -12799.0
+2018            29635.0              -935.0                28699.0   21772.0
+2019            -2685.0              -826.0                -3511.0   14860.0
+2020            -8401.0              5459.0                -2942.0  -19021.0
+2021            25796.0              -358.0                25438.0   36591.0
+2022           -27932.0              2091.0               -25841.0  -18417.0
+2023            37040.0              1445.0                38486.0   35963.0
+2024             5789.0              2429.0                 8218.0   22830.0
+   Jahre im Plus: V2 allein (7 MNQ): 10/15, GNF allein (2 MGC): 11/15, V2 + GNF (150K-Setup): 10/15, F5 + GNF: 11/15
+
+(3) LucidFlex 150K chronologisch 06/2010-11/2024:
+  V2 + GNF (voller Stop): netto -41,724 $ | 18 Auszahlungen (45,216 $) | Evals 252 (bestanden 42), geplatzt 251 | Monate mit Auszahlung 14/174, laengste Pause 56 Monate
+     Auszahlungen je Jahr: {2010: 1, 2011: 0, 2012: 2, 2013: 4, 2014: 5, 2015: 0, 2016: 2, 2017: 0, 2018: 0, 2019: 0, 2020: 0, 2021: 4, 2022: 0, 2023: 0, 2024: 0}
+  V2 + GNF (Trade-Ende): netto +50,420 $ | 41 Auszahlungen (101,825 $) | Evals 149 (bestanden 40), geplatzt 148 | Monate mit Auszahlung 35/174, laengste Pause 28 Monate
+     Auszahlungen je Jahr: {2010: 2, 2011: 4, 2012: 3, 2013: 4, 2014: 5, 2015: 0, 2016: 2, 2017: 1, 2018: 5, 2019: 4, 2020: 1, 2021: 5, 2022: 0, 2023: 4, 2024: 1}
+  F5 + GNF (voller Stop): netto -31,275 $ | 22 Auszahlungen (54,630 $) | Evals 249 (bestanden 47), geplatzt 248 | Monate mit Auszahlung 20/174, laengste Pause 32 Monate
+     Auszahlungen je Jahr: {2010: 1, 2011: 3, 2012: 4, 2013: 1, 2014: 5, 2015: 0, 2016: 2, 2017: 0, 2018: 2, 2019: 0, 2020: 1, 2021: 2, 2022: 0, 2023: 0, 2024: 1}
+  F5 + GNF (Trade-Ende): netto +44,897 $ | 39 Auszahlungen (95,612 $) | Evals 147 (bestanden 43), geplatzt 146 | Monate mit Auszahlung 32/174, laengste Pause 29 Monate
+     Auszahlungen je Jahr: {2010: 5, 2011: 4, 2012: 4, 2013: 5, 2014: 5, 2015: 0, 2016: 1, 2017: 0, 2018: 2, 2019: 0, 2020: 2, 2021: 5, 2022: 0, 2023: 1, 2024: 5}
