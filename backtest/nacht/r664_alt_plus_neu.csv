@@ -1,0 +1,6 @@
+Variante,Trades,PF,PF_Bloecke,Summe_$,Rueckgang_$,Summe/Rueckgang,Minusjahre,MC12_Median,MC12_5%,MC12_P>0_%,MC12_DD95,MC_Median/DD95
+"alt allein (k 0,5, 1x)",788,1.38,"[np.float64(1.12), np.float64(1.13), np.float64(1.18), np.float64(0.99), np.float64(1.9)]",15105,2308,6.5,7,1665,-2817,72,4595,0.36
+"neu allein (k 0,75, 1x)",264,2.07,"[np.float64(3.43), np.float64(1.48), np.float64(1.34), np.float64(1.27), np.float64(2.67)]",13489,1098,12.3,4,1418,-1449,78,2453,0.58
+"neu doppelt (k 0,75, 2x)",264,2.07,"[np.float64(3.43), np.float64(1.48), np.float64(1.34), np.float64(1.27), np.float64(2.67)]",26977,2196,12.3,4,2836,-2899,78,4905,0.58
+"ALT + NEU zusammen (0,5-0,75: 1x, >0,75: 2x)",788,1.55,"[np.float64(1.44), np.float64(1.23), np.float64(1.21), np.float64(1.07), np.float64(2.11)]",28593,3297,8.7,7,3110,-3562,76,6253,0.5
+"nur 0,5-0,75 (was der alte Bot zusaetzlich macht)",524,1.06,"[np.float64(0.67), np.float64(0.92), np.float64(1.11), np.float64(0.84), np.float64(1.45)]",1616,3530,0.5,9,160,-3307,53,4212,0.04
