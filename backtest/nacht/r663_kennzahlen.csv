@@ -1,0 +1,3 @@
+k,Trades,je_Jahr,Treffer_%,PF,PF_Bloecke,$_Bloecke_01Lot,Summe_01Lot,Rueckgang_01Lot,Verlustserie
+0.5,788,44.5,50,1.38,"[np.float64(1.12), np.float64(1.13), np.float64(1.18), np.float64(0.99), np.float64(1.9)]","[809, 807, 1186, -33, 12337]",15105,2308,6
+0.75,264,14.9,55,2.07,"[np.float64(3.43), np.float64(1.48), np.float64(1.34), np.float64(1.27), np.float64(2.67)]","[2741, 1106, 674, 565, 8403]",13489,1098,7
