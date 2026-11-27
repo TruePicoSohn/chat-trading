@@ -1603,3 +1603,17 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - 100K: Trade-Ende 33.084 -> 45.870 $ (Evals 11 -> 4), voller Stop -3.666 -> +23.251 $; 50K: gemischt (voller Stop chronologisch schlechter).
   → **Lektion 202: Gold verbessert F5 auf jeder Kontogroesse im Monte-Carlo; am besten 150K mit 7 MNQ + 2 MGC GNF, danach 100K mit 4 MNQ + 2 MGC.
   Vorbehalt: Gold-Anteil in der Lucid-Rechnung aus den fuer Gold guten Jahren 2024-26; F5 nur 2 J. Ticks.**
+
+## Lektion 203 (27.11.2026) – EIGENER DATENFEHLER: HistData-Gold-Zeiten im Sommer 1 h verschoben; GNF mit echten Zeiten schwaecher (r661)
+- Fund durch den MT5-Strategietester-Bericht des Nutzers (Vantage Live, EA Gold_Nacht_GNF, 01/2024-11/2026, 0,1 Lot: 162 Trades, PF 1,94, +12.936).
+  Vantage-Einstiegspreise passten im US-Winter zu meinem 08:20-Kurs, im Sommer aber zu meinem 09:20-Kurs.
+- Ursache: HistData-XAUUSD-Etiketten sind NICHT festes EST (wie ich angenommen hatte). Sitzungsbeginn-Probe (Globex 18:00 NY):
+  bis 2018 = New-Yorker Ortszeit MIT US-Sommerzeit, ab 2019 = London-Zeit - 5 h (EU-Sommerzeit). Meine Umrechnung "Etikett + 5 h" war in
+  Sommermonaten 1 h zu spaet -> 3,9 von 6,2 Mio. Minuten betroffen. Alle Gold-Zeitfenster-Ergebnisse r633-r660 sind im Sommer um 1 h verschoben
+  (mein "08:20" war dort echt 07:20 NY; Fruehere "Asien-Drift", London-Fix, FOMC, Sitzungs- und Kern-Ergebnisse muessen neu geprueft werden).
+- Nach Korrektur (UTC - 1 h wenn [<=2018 und US-Sommerzeit] oder [>=2019 und EU-Sommerzeit]): Sitzungsbeginn liegt ganzjaehrig auf 18:00 NY;
+  mein Backtest trifft den Vantage-Tester exakt: 160/160 Trades, gleiche Richtung 100 %, Einstieg |Diff| 0,12 $, PF 1,90 vs. 1,90, +12.401 vs. +12.402 $.
+- ABER GNF 2009-2026 mit echten Zeiten: 798 Trades, PF 1,37 (vorher 1,50), Bloecke PF 1,06 / 1,11 / 1,22 / 0,96 / 1,90; je 0,1 Lot +392 / +700 / +1.435 / -272 / +12.401 $.
+  -> "5/5 Bloecke positiv" gilt NICHT mehr; der Gewinn kommt fast ganz aus 2024-26 (sehr volatiles Gold).
+  → **Lektion 203: Zeitzonen jeder Datenquelle an einem festen Marktereignis pruefen (Sitzungsbeginn), nie der Doku glauben. Ein unabhaengiger
+  Broker-Test hat meinen Fehler aufgedeckt. GNF ist mit echten Zeiten ein Gold-2024-26-Effekt, ueber 17,7 J. nur duenn (PF 1,37).**
