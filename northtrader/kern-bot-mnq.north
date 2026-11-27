@@ -1,0 +1,208 @@
+// @northscript language 2
+// NorthScript
+// name: Kern-Bot MNQ (A Eroeffnungsimpuls + B Vortages-Ausbruch)
+// category: strategy
+// version: 1.0
+// description: Kern-Bot Fassung 5 mit Schalter Stop A (ATR = Fassung 5, Standard / Range 09:15-09:29 = V2, nur Papier). 1-Min-Chart MNQ, Zeiten New York.
+// ============================================================================
+//  KERN-BOT MNQ fuer NORTHTRADER (NorthScript, Sprachstufe 2 = Pine-nah)
+//  Gleiche Regeln wie die Pine-/MT5-/ATAS-Fassungen (Fassung 5):
+//
+//  A EROEFFNUNGSIMPULS: Laeuft der Kurs von der 09:30-Eroeffnung bis zum Schluss der
+//    09:44-Kerze mehr als 0,15 x ATR -> um 09:45 Einstieg in diese Richtung (Markt).
+//    Ziel 2R vom Schluss der 09:44-Kerze, sonst raus um 15:55. STOP A (Schalter):
+//    - 0,25 x ATR (Fassung 5, STANDARD); Stop > 150 Pkt -> kein Trade.
+//    - Range (V2): Gegenseite der Spanne 09:15-09:29. Ticks 2024-26 besser, 2010-2024 auf
+//      heutigem Kursniveau NICHT besser (r670b) -> nur fuer Papierhandel.
+//  B VORTAGES-AUSBRUCH: erste Beruehrung des Vortages-RTH-Hochs bzw. -Tiefs zwischen 09:30
+//    und 12:00; geht der Kurs dabei 1 Tick darueber/darunter -> Einstieg (Stop-Order).
+//    Stop 0,3 x ATR (max. 150), Ziel 2R. Schon um 09:29 ueberschritten oder beruehrt ohne
+//    Ausbruch -> heute keine B-Order auf dieser Seite.
+//  ATR = Mittel der RTH-Spannen (09:30-16:00) der letzten 14 Tage (hier aus den Chart-Kerzen).
+//  Tagessperre: GESCHLOSSENE Verluste des Tages >= 600 $ -> keine neuen Einstiege.
+//  Nur eine Position gleichzeitig (Standard, so getestet).
+//
+//  CHART: MNQ (aktueller Kontrakt), 1 MINUTE, ALLE Sitzungen (inkl. vor 09:30).
+//  Verlauf: mindestens 15 Handelstage, sonst ist die ATR noch nicht bereit (keine Trades).
+//
+//  BACKTEST (Python, 2 Jahre echte MNQ-Ticks 11/2024-11/2026, 3 MNQ, eine Position,
+//  Tagessperre 600, Kosten 1,74 Pkt): 2.190 $ im Monat, PF 1,52, Sharpe 2,57.
+//  ABER 06/2010-11/2024 (Minutendaten, heutiges Kursniveau): Sharpe nur 0,36, PF 1,06,
+//  Minusjahre 2015, 2017, 2020, 2022. Erst 4-6 Wochen auf Papier laufen lassen!
+//
+//  NICHT IN NORTHTRADER KOMPILIERT (hier nicht moeglich). Meldet die IDE einen Fehler,
+//  die Meldung (Zeile + Code NSxxxx) schicken.
+// ============================================================================
+strategy("Kern-Bot MNQ", overlay=true, initial_capital=50000, default_qty_type="fixed", default_qty_value=1, commission_type="per_contract", commission_value=0.62, slippage=1, pyramiding=2, close_entries_rule="ANY", process_orders_on_close=false, timeMode="exchange")
+
+// ============================================================ Einstellungen
+grpA = "A - Eroeffnungsimpuls (getestet: 15 Min, 0,15 ATR, 2R)"
+aAn = input.bool(true, "A aktiv", group=grpA)
+aStopArt = input.string("0,25 x ATR (Fassung 5)", "Stop A", options=["0,25 x ATR (Fassung 5)", "Range 09:15-09:29 (V2)"], group=grpA)
+stopRange = aStopArt == "Range 09:15-09:29 (V2)"
+aMin = input.int(15, "Messfenster ab 09:30 (Minuten)", minval=1, maxval=60, group=grpA)
+aK = input.float(0.15, "Mindestbewegung (x ATR)", step=0.05, group=grpA)
+aStop = input.float(0.25, "Stop A (x ATR) - nur bei Stop A = ATR", step=0.05, group=grpA)
+aZiel = input.float(2.0, "Ziel A (x Risiko, 0 = nur 15:55)", minval=0, step=0.5, group=grpA)
+aQty = input.int(3, "Kontrakte A", minval=1, group=grpA)
+
+grpB = "B - Vortages-Ausbruch (getestet: 09:30-12:00, Stop 0,3 ATR, 2R)"
+bAn = input.bool(true, "B aktiv", group=grpB)
+bStop = input.float(0.3, "Stop B (x ATR)", step=0.05, group=grpB)
+bZiel = input.float(2.0, "Ziel B (x Risiko)", minval=0.5, step=0.5, group=grpB)
+bQty = input.int(3, "Kontrakte B", minval=1, group=grpB)
+bBisHHMM = input.int(1200, "B: nur Beruehrungen bis (HHMM New York)", minval=931, maxval=1555, group=grpB)
+
+grpR = "Risiko"
+atrTage = input.int(14, "ATR = Mittel der RTH-Spannen (Tage)", minval=2, group=grpR)
+rMin = input.float(4.0, "Stop mindestens (Punkte)", minval=0, group=grpR)
+rMax = input.float(150.0, "Stop hoechstens (Punkte)", minval=1, group=grpR)
+tagLimit = input.float(600, "Tagessperre: nach geschlossenem Tagesverlust von $ (0 = aus)", minval=0, group=grpR)
+notAus = input.float(0, "Not-Aus: Tagesverlust inkl. offen $ (0 = aus, nicht getestet)", minval=0, group=grpR)
+einePos = input.bool(true, "Nur eine Position gleichzeitig (getestet: an)", group=grpR)
+
+// ============================================================ Zeit (New York)
+tz = "America/New_York"
+tick = nz(syminfo.mintick, 0.25)
+mi = hour(time, tz) * 60 + minute(time, tz)
+rthNum = mi >= 570 and mi < 960 ? 1 : 0
+istRTH = rthNum == 1
+rthAnf = rthNum == 1 and nz(rthNum[1]) == 0
+rthEnde = rthNum == 0 and nz(rthNum[1]) == 1
+tfSek = nz(timeframe.in_seconds(), 60)
+tfMin = math.max(1, math.round(tfSek / 60))
+miEnde = mi + tfMin
+wt = dayofweek(time, tz)
+werktag = wt != dayofweek.saturday and wt != dayofweek.sunday
+bBis = math.floor(bBisHHMM / 100) * 60 + bBisHHMM % 100
+
+// ============================================================ Tageswerte (nur abgeschlossene RTH-Tage)
+var float dH = na
+var float dL = na
+var float atrD = na
+var float vH = na
+var float vL = na
+var sp = array.new(0, 0.0)
+var float rO = na
+var float rgH = na
+var float rgL = na
+var int rgN = 0
+var float startNetto = 0.0
+var bool gesperrt = false
+var bool beruehrtH = false
+var bool beruehrtL = false
+var int nA = 0
+var float aSL = na
+var float aTP = na
+var float bLSL = na
+var float bLTP = na
+var float bSSL = na
+var float bSTP = na
+
+if rthEnde
+    if not na(dH)
+        array.push(sp, dH - dL)
+        if array.size(sp) > atrTage
+            array.shift(sp)
+        vH := dH
+        vL := dL
+        atrD := array.size(sp) == atrTage ? array.avg(sp) : na
+    dH := na
+    dL := na
+    startNetto := strategy.netprofit
+    gesperrt := false
+    beruehrtH := false
+    beruehrtL := false
+    nA := 0
+    rgH := na
+    rgL := na
+    rgN := 0
+if istRTH
+    dH := na(dH) ? high : math.max(dH, high)
+    dL := na(dL) ? low : math.min(dL, low)
+if rthAnf
+    rO := open
+
+// Vor-Eroeffnungs-Range 09:15-09:29 (nur fuer Stop A = Range)
+inRange = mi >= 555 and mi < 570
+if inRange
+    rgH := na(rgH) ? high : math.max(rgH, high)
+    rgL := na(rgL) ? low : math.min(rgL, low)
+    rgN := rgN + tfMin
+
+// ============================================================ Tagessperre / Not-Aus
+tagGeschl = strategy.netprofit - startNetto
+tagPnl = tagGeschl + strategy.openprofit
+if tagLimit > 0 and not gesperrt and tagGeschl <= -tagLimit
+    gesperrt := true
+notAusJetzt = notAus > 0 and tagPnl <= -notAus and strategy.position_size != 0
+if notAusJetzt
+    gesperrt := true
+cancelAllOrders(notAusJetzt)
+flatten(notAusJetzt, comment="Not-Aus")
+
+frei(d) => einePos ? strategy.position_size == 0 : (strategy.position_size == 0 or math.sign(strategy.position_size) == d)
+
+// ============================================================ A Eroeffnungsimpuls
+sigA = aAn and werktag and mi < 570 + aMin and miEnde >= 570 + aMin and not na(atrD) and not na(rO) and not gesperrt and nA < 1
+mv = close - nz(rO, close)
+dA = mv > 0 ? 1 : -1
+float RA = aStop * nz(atrD)
+if stopRange
+    RA := rgN >= 5 ? (dA == 1 ? close - rgL : rgH - close) : na
+okA = sigA and math.abs(mv) > aK * nz(atrD) and not na(RA) and RA >= rMin and RA <= rMax and frei(dA)
+if okA
+    aSL := close - dA * RA
+    aTP := aZiel > 0 ? close + dA * aZiel * RA : na
+    nA := nA + 1
+longEntry(okA and dA == 1, orderType="market", qty=aQty, id="A", comment="Kern A long")
+shortEntry(okA and dA == -1, orderType="market", qty=aQty, id="A", comment="Kern A short")
+if not na(aSL)
+    stopLoss(stop=aSL, fromEntry="A", comment="Stop A")
+if not na(aTP)
+    takeProfit(limit=aTP, fromEntry="A", comment="Ziel A")
+
+// ============================================================ B Vortages-Ausbruch
+fensterB = mi >= 570 and mi < bBis
+if mi < 570 and miEnde >= 570
+    if not na(vH) and close >= vH
+        beruehrtH := true
+    if not na(vL) and close <= vL
+        beruehrtL := true
+if fensterB and not na(vH) and high >= vH
+    beruehrtH := true
+if fensterB and not na(vL) and low <= vL
+    beruehrtL := true
+scharfB = bAn and werktag and miEnde >= 570 and miEnde < bBis and not na(atrD) and not gesperrt
+RB = na(atrD) ? na : math.min(math.max(bStop * atrD, rMin), rMax)
+okBL = scharfB and not beruehrtH and frei(1)
+okBS = scharfB and not beruehrtL and frei(-1)
+if okBL
+    bLSL := vH + tick - RB
+    bLTP := vH + tick + bZiel * RB
+if okBS
+    bSSL := vL - tick + RB
+    bSTP := vL - tick - bZiel * RB
+longEntry(okBL, orderType="stop", price=nz(vH) + tick, qty=bQty, id="BL", comment="Kern B long")
+cancelOrder(not okBL, "BL")
+shortEntry(okBS, orderType="stop", price=nz(vL) - tick, qty=bQty, id="BS", comment="Kern B short")
+cancelOrder(not okBS, "BS")
+if not na(bLSL)
+    stopLoss(stop=bLSL, fromEntry="BL", comment="Stop B long")
+    takeProfit(limit=bLTP, fromEntry="BL", comment="Ziel B long")
+if not na(bSSL)
+    stopLoss(stop=bSSL, fromEntry="BS", comment="Stop B short")
+    takeProfit(limit=bSTP, fromEntry="BS", comment="Ziel B short")
+
+// ============================================================ Zeitausstieg 15:55 + Sicherheitsnetz
+zeitAus = mi < 955 and miEnde >= 955
+cancelAllOrders(zeitAus)
+flatten(zeitAus and strategy.position_size != 0, comment="15:55")
+flatten(not istRTH and strategy.position_size != 0, comment="ausserhalb RTH")
+
+// ============================================================ Anzeige
+plot(istRTH ? vH : na, "Vortageshoch", color=color.red, linewidth=2, style=plot.style_linebr)
+plot(istRTH ? vL : na, "Vortagestief", color=color.green, linewidth=2, style=plot.style_linebr)
+plot(istRTH ? rO : na, "Eroeffnung 09:30", color=color.gray, linewidth=1, style=plot.style_linebr)
+plot(stopRange and rgN >= 5 and (inRange or istRTH) ? rgH : na, "Range 09:15-09:29 Hoch", color=color.orange, linewidth=1, style=plot.style_linebr)
+plot(stopRange and rgN >= 5 and (inRange or istRTH) ? rgL : na, "Range 09:15-09:29 Tief", color=color.orange, linewidth=1, style=plot.style_linebr)

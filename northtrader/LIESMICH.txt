@@ -1,0 +1,45 @@
+NORTHTRADER-BOTS (NorthScript)   - Stand 27.11.2026
+=====================================================
+
+DATEIEN
+  kern-bot-mnq.north ... Kern-Bot MNQ (A Eroeffnungsimpuls + B Vortages-Ausbruch), Fassung 5.
+                         Schalter "Stop A": 0,25 x ATR (Fassung 5, Standard) oder Range 09:15-09:29 (V2, nur Papier).
+  gold-nacht-gnf.north . Gold-Nacht-Fortsetzung (GNF) fuer MGC/GC, Schwelle 0,75.
+  Regeln exakt wie in den Pine-, MT5- und ATAS-Fassungen. Zeiten immer New York.
+
+EINRICHTEN
+  1. NorthTrader -> NorthScript IDE -> neuer Entwurf "Strategy" -> Inhalt der .north-Datei einfuegen.
+  2. Kompilieren. Rote Meldungen (Zeile + Code NSxxxx) bitte an mich schicken - ich konnte hier nicht
+     kompilieren (kein NorthTrader-Zugang). Geschrieben nach der offiziellen Doku (Sprachstufe 2, Pine-nah).
+  3. Chart: MNQ bzw. MGC, aktueller Kontrakt, 1 MINUTE, ALLE Sitzungen (nicht nur RTH).
+     Verlauf: Kern-Bot mindestens 15 Handelstage, Gold-Bot mindestens 21 - vorher ist die ATR nicht
+     bereit und es gibt keine Trades. Der kostenlose Plan backtestet nur 30 Tage -> fuer laengere
+     Tests Pro (laut NorthTrader bis 01.01.2027 kostenlos).
+  4. Backtest mit dem Backtesting-Widget ansehen und mit TradingView (Pine-Fassung) vergleichen:
+     gleiche Tage, gleiche Richtung, aehnliche Stops.
+  5. Live: Algo Runner (nur Pro). Broker-Anbindung laut NorthTrader: Rithmic, CQG, dxFeed;
+     Tradovate war "in Vorbereitung" -> pruefe, ob dein Prop-Konto dort verbunden werden kann.
+     ZUERST 4-6 Wochen Papier/Sim.
+
+EINSTELLUNGEN JE KONTO (Backtest-Empfehlung)
+  Konto   Kern-Bot: Kontrakte A / B, Tagessperre    Gold-Bot: Kontrakte MGC
+  50K     3 / 3, 600 $                              1
+  100K    4 / 4, 800 $                              2
+  150K    7 / 7, 1.400 $                            2
+  "Nur eine Position gleichzeitig" = an lassen (so getestet).
+
+UNTERSCHIEDE ZU PINE (technisch, Regeln gleich)
+  - Stop und Ziel sind NorthScript-Regeln: Kern-Bot setzt sie als festen Preis je Einstieg
+    (stopLoss(stop=...), takeProfit(limit=...) mit fromEntry "A", "BL", "BS"); der Gold-Bot setzt
+    den Stop als Abstand 0,5 x ATR vom echten Einstiegskurs (wie im Backtest).
+  - ATR und Vortages-Hoch/-Tief werden aus den Chart-Kerzen berechnet (darum der Verlauf oben).
+  - Kein Webhook noetig: der Algo Runner handelt direkt auf dem verbundenen Konto.
+  - Optional: NorthTrader hat einen MCP-Anschluss fuer Claude. Wenn du ihn verbindest, kann ich die
+    Skripte direkt mit deinem NorthTrader-Compiler pruefen und in deiner Bibliothek speichern.
+
+EHRLICHE ERWARTUNG
+  Kern-Bot: 2 Tick-Jahre (11/2024-11/2026) sehr gut (Sharpe 2,57, 2.190 $/Monat bei 3 MNQ),
+  aber 06/2010-11/2024 auf heutigem Kursniveau nur Sharpe 0,36, PF 1,06, mit Minusjahren
+  (2015, 2017, 2020, 2022). Gold-Bot: stabiler (PF 1,79-2,07, 11 von 15 Jahren im Plus),
+  aber nur ~15 Trades im Jahr. Lucid 150K mit 7 MNQ + 2 MGC: in 2024-26 26 Auszahlungen,
+  ueber 14,5 Jahre aber nur ~3 Auszahlungen im Jahr bei vielen geplatzten Konten.
