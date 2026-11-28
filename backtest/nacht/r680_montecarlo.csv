@@ -1,0 +1,17 @@
+Basis,Konto,Groesse,Pruefung,Auszahlungen_Median,Auszahlungen_5_95,Evals_Median,Evals_95,Netto_Median,Netto_5,Netto_95,P_mind_1_Auszahlung,P_Verlust
+2026,150K,wie Bericht: NEU 6 + ALT 6 MGC,voller Stop,0,0-0,23,31,-7935,-10695,-4830,2 %,99 %
+2026,150K,wie Bericht: NEU 6 + ALT 6 MGC,Trade-Ende,3,0-6,2,5,7755,-1380,15855,86 %,15 %
+2026,150K,NEU 2 + ALT 2 MGC,voller Stop,1,0-5,2,5,1665,-1380,12681,72 %,32 %
+2026,150K,NEU 2 + ALT 2 MGC,Trade-Ende,3,0-5,1,2,6169,-376,13155,89 %,12 %
+2026,150K,nur NEU 2 MGC,voller Stop,0,0-2,1,2,-345,-345,4759,45 %,56 %
+2026,150K,nur NEU 2 MGC,Trade-Ende,0,0-2,1,1,-345,-345,4850,45 %,55 %
+2026,50K,NEU 1 + ALT 1 MGC,voller Stop,1,0-5,3,6,966,-875,8377,70 %,33 %
+2026,50K,NEU 1 + ALT 1 MGC,Trade-Ende,3,0-5,1,2,4201,-350,8825,90 %,10 %
+2023-26,150K,wie Bericht: NEU 6 + ALT 6 MGC,voller Stop,0,0-1,9,15,-3105,-5175,-298,7 %,95 %
+2023-26,150K,wie Bericht: NEU 6 + ALT 6 MGC,Trade-Ende,0,0-4,2,5,-345,-1725,8433,44 %,57 %
+2023-26,150K,NEU 2 + ALT 2 MGC,voller Stop,0,0-1,2,3,-345,-1035,2355,23 %,79 %
+2023-26,150K,NEU 2 + ALT 2 MGC,Trade-Ende,0,0-2,1,2,-345,-690,4058,27 %,74 %
+2023-26,150K,nur NEU 2 MGC,voller Stop,0,0-0,1,1,-345,-345,-345,1 %,99 %
+2023-26,150K,nur NEU 2 MGC,Trade-Ende,0,0-0,1,1,-345,-345,-345,1 %,99 %
+2023-26,50K,NEU 1 + ALT 1 MGC,voller Stop,0,0-2,2,4,-350,-700,2160,27 %,73 %
+2023-26,50K,NEU 1 + ALT 1 MGC,Trade-Ende,0,0-2,1,2,-175,-350,2797,36 %,64 %

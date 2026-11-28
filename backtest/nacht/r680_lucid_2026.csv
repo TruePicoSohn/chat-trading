@@ -1,0 +1,9 @@
+Konto,Groesse,Pruefung,Evals,bestanden,geplatzt,Eval_bestanden_am,Auszahlungen,Ausgezahlt,Netto,Auszahlungstage
+150K,wie Bericht: NEU 6 + ALT 6 MGC,voller Stop,23,1,22,2026-11-10,0,0,-7935,
+150K,wie Bericht: NEU 6 + ALT 6 MGC,Trade-Ende,5,3,4,"2026-03-03, 2026-09-03, 2026-10-30",1,2700,975,23.11.
+150K,NEU 2 + ALT 2 MGC,voller Stop,2,2,1,"2026-03-03, 2026-10-30",1,2221,1531,23.11.
+150K,NEU 2 + ALT 2 MGC,Trade-Ende,2,2,1,"2026-03-03, 2026-10-30",1,2221,1531,23.11.
+150K,nur NEU 2 MGC,voller Stop,1,1,0,2026-09-01,0,0,-345,
+150K,nur NEU 2 MGC,Trade-Ende,1,1,0,2026-09-01,0,0,-345,
+50K,NEU 1 + ALT 1 MGC,voller Stop,2,2,1,"2026-03-03, 2026-09-03",1,1023,673,10.11.
+50K,NEU 1 + ALT 1 MGC,Trade-Ende,2,2,1,"2026-03-03, 2026-09-03",1,1023,673,10.11.
