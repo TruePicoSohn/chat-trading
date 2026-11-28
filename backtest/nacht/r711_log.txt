@@ -1,0 +1,18 @@
+WTI 2017-01-03..2023-12-01 (1779 Sitzungen), Brent 2017-01-03..2026-11-13 (2545)
+
+=== FAMILIENTEST (Entwicklung WTI 2017-2021): robuste Varianten echt vs. Zufall ===
+  A EIA Mittwoch        : echt   0 von 144 | Zufall Median 0, 95 % 18, Max 38 -> traegt nicht
+  A-Kontrolle Di+Do     : echt   0 von 144 | Zufall Median 0, 95 % 6, Max 18 -> traegt nicht
+  B Intraday-Momentum   : echt   0 von 96 | Zufall Median 0, 95 % 0, Max 2 -> traegt nicht
+  C Nach Settlement     : echt   0 von 48 | Zufall Median 0, 95 % 0, Max 2 -> traegt nicht
+
+=== A EIA Mittwoch: 0 robuste Varianten (Entwicklung) - Top 12 nach PF_R Entwicklung, dazu die Tests ===
+
+=== A-Kontrolle Di+Do: 0 robuste Varianten (Entwicklung) - Top 12 nach PF_R Entwicklung, dazu die Tests ===
+
+=== B Intraday-Momentum: 0 robuste Varianten (Entwicklung) - Top 12 nach PF_R Entwicklung, dazu die Tests ===
+
+=== C Nach Settlement: 0 robuste Varianten (Entwicklung) - Top 12 nach PF_R Entwicklung, dazu die Tests ===
+
+Plausibilitaet Zeitachse: Kerzen 10:30-10:31 mit Bewegung > 0,1 ATR20 in 2017-2021: {'A EIA Mittwoch': 114, 'A-Kontrolle Di+Do': 8} (EIA-Mittwoch vs. Di+Do zusammen)
+Mittel R je Trade ueber alle Varianten: {'A EIA Mittwoch': -0.019, 'A-Kontrolle Di+Do': -0.015, 'B Intraday-Momentum': -0.02, 'C Nach Settlement': -0.022} | Kosten entsprechen ~0,015-0,02 R -> brutto ~0

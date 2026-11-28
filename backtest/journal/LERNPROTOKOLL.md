@@ -2006,3 +2006,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   The5ers/Hola Prime erlauben eigene EAs, Obergrenzen nicht amtlich belegt.
   → **Lektion 237: Fuer Bot-Skalierung zaehlen drei Dinge: feste (statische) Verlustgrenze, ausdrueckliche EA-Erlaubnis und die Obergrenze je Trader/Strategie.
   Mehr Konten vervielfachen Ertrag UND Risiko (alle handeln dieselben Signale); geplant wird mit der Langzeit-Grundlage, nicht mit den zwei sehr guten Jahren.**
+
+## Lektion 238 (28.11.2026) – MCL/Oel: EIA-Bericht, Intraday-Momentum zur Settlement-Zeit und Drift nach dem Settlement tragen NICHT (r711)
+- Vorab (Commit vor dem Lauf). Kostenlose HistData-Minuten: WTI 2017-01..2023-11 (HistData bietet WTI danach nicht mehr an), Brent bis 11/2026.
+  Entwicklung WTI 2017-21, Tests WTI 2022-23 und Brent 2024-26; Ergebnis in R (netto/ATR20), Kosten 0,035 $/bbl je Runde (MCL).
+- 288 Varianten in 3 Familien (A EIA Mittwoch 10:30, Kontrolle Di+Do; B erste halbe Stunde -> letzte halbe Stunde vor Settlement 14:30; C nach dem Settlement):
+  0 robuste Varianten in jeder Familie (Zufall-Maximum 2-38). Mittel R je Trade -0,02 = genau die Kosten -> brutto eine Muenze. Bestes EIA-Ergebnis (Fade 10:35->14:30)
+  PF_R 1,25 in der Entwicklung, Test WTI 2022-23 nur 0,46. Zeitachse geprueft: 1-Min-Bewegungen > 0,1 ATR um 10:30 fast nur am EIA-Mittwoch.
+  → **Lektion 238: Die bekannten Oel-Zeitpunkte (EIA, Settlement) bewegen den Preis stark, aber nicht vorhersagbar in eine Richtung. Zusammen mit r681/r682
+  (uebertragene Regeln und WTI/Brent-Landschaft nur knapp) gibt es fuer MCL intraday keinen Kandidaten. Offene Richtung: langfristige Trendfolge auf Tagesbasis
+  (lange freie Tagesreihen noetig, Download nur mit Nutzer-Okay).**
