@@ -1804,3 +1804,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Lucid: 150K Tick-Zeit P0 26 Auszahlungen / 1 geplatzt, P1 24 / 5, P2 21 / 13; 2021-26 P0 34 Auszahlungen (voller Stop), P1 23, P2 27. Nur 50K 2021-26 P1 etwas besser.
   → **Lektion 219: Unsere Bots verdienen an den vollen Laeufen (Fortsetzung). Teilgewinne und Einstand fuehlen sich sicherer an (mehr Gewinntrades),
   schneiden aber genau die Trades ab, die das Geld bringen. Bots bleiben wie sie sind.**
+
+## Lektion 220 (28.11.2026) – Andere Maerkte (Silber, Euro, Rohoel, BTC): keine uebertragene Regel besteht; Silber, Rohoel und BTC haben aber Zeitstruktur (r681)
+- Vorab 1162e4b. Databento-Schluessel fehlte -> kostenlose HistData-Ticks -> 1-Min (Zeit korrigiert, Pause 17-18 NY in allen Jahren geprueft), Datenrepo 44f70b3.
+  EIGENE FEHLER, vor der Auswertung behoben: (1) Lader zaehlte einen Monat als fertig, wenn ein paar Stunden der Vormonatsdatei hineinreichten (Silber 02/2013,
+  Euro 07/2014 fehlten) -> nur Monate mit > 10.000 Minuten; (2) Tagesende 17:00 aus dem BTC-Code -> bei Maerkten mit 17-18-Uhr-Pause fielen fast alle Tage weg
+  (Silber 580 statt 3.374 Sitzungen) -> Tagesende 16:55 wie bei Gold; erster Lauf als *_FEHLER_tagesende1700.txt behalten.
+- T1 Gold-Nacht-Regel unveraendert: Silber PF 1,35 (17/Jahr, 4/5 Bloecke, aber unter P95 1,57, 7/14 Jahre plus), Rohoel 1,09, Euro 0,91, BTC 0,91.
+  T2 Eroeffnungsimpuls: Rohoel 09:00 PF 1,15 (2/5), sonst < 1. T3 Vorwochen-Ausbruch: Silber 1,23 (2/5), Rohoel 0,25/2R 1,11 (5/5, unter P95), Euro < 1.
+  T4 Zeitstruktur (robuste Varianten echt vs. Zufall-Max): Silber 89 vs. 63, Rohoel 90 vs. 77, BTC 85 vs. 52, Euro 13 vs. 19.
+  → **Lektion 220: Die drei bestaetigten Regeln (GNF, Eroeffnungsimpuls, Vorwochen-Ausbruch) sind marktspezifisch - uebertragen tragen sie nirgends robust.
+  Silber zeigt die Gold-Nacht-Idee nur schwach (PF 1,35, zu wenige Trades), Euro hat gar keine Struktur. Silber, Rohoel und BTC haben Zeitstruktur ueber Zufall,
+  aber wie bei BTC (Lektion 214) ist damit noch keine Einzelregel benannt -> jeder Fund braucht einen zweiten Markt (Silber<->Gold, WTI<->Brent).**

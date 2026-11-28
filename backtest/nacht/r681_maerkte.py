@@ -67,8 +67,10 @@ def bewerte(net, jahr, L, S, bl, rng, mult, jahre):
 
 def lauf_markt(m):
     cfg = MK[m]; D = lade(m); rng = np.random.default_rng(681); MO_, MH_, ML_, MC_ = D["MO"], D["MH"], D["ML"], D["MC"]
-    zeiten = sorted({72000, 30000, 30900, 32400, 33300, 34200, 35100, 59100, 73500 % 86400 if False else 51900} | {s for s in TB if s is not None and s != 61200},
-                    key=lambda s: (s - 64800) % 86400) + [61200]
+    ende = 61200 if m == "BTC" else 60900                     # Fix: CME-/CFD-Maerkte pausieren 17-18 Uhr -> Tagesende 16:55 (wie Gold r668), sonst fielen fast alle Tage weg
+    TBm = [ende if s == 61200 else s for s in TB]
+    zeiten = sorted({72000, 30000, 30900, 32400, 33300, 34200, 35100, 59100, 51900} | {s for s in TBm if s is not None and s != ende},
+                    key=lambda s: (s - 64800) % 86400) + [ende]
     T = tagestabelle(D["ds"], D["de"], D["DAYR"], D["TSR"], MO_, MH_, ML_, MC_, zeiten); T["jahr"] = D["JAHR"][T.d.values]; T["wt"] = D["WT"][T.d.values]
     T = T[(T.wt < 5) & (T.jahr >= cfg["start"])].reset_index(drop=True); a = T.a.values; atrv = T.ATRv.values; jahr = T.jahr.values
     jahre = (T.d.max() - T.d.min()) / 365.25; kc = lambda s: a if s is None else T[f"k{s}"].values; rows = []
@@ -114,8 +116,8 @@ def lauf_markt(m):
             Lx = np.full(len(T), np.nan); Sx = np.full(len(T), np.nan); l_, s_ = zwei(e[i], x[i], np.nan_to_num(atrv[i]) * st); kk = cfg["kost"] * MO_[e[i]]
             Lx[i] = l_ - kk; Sx[i] = s_ - kk; LS[(e_s, x_s, st)] = (Lx, Sx, ok)
         return LS[(e_s, x_s, st)]
-    for i_, j_, l_ in itertools.combinations(range(len(TB)), 3):
-        s0, s1, x = TB[i_], TB[j_], TB[l_]; k0, k1 = kc(s0), kc(s1); lang = ((0 if s1 is None else (s1 - 64800) % 86400) - (0 if s0 is None else (s0 - 64800) % 86400)) / 82800.0
+    for i_, j_, l_ in itertools.combinations(range(len(TBm)), 3):
+        s0, s1, x = TBm[i_], TBm[j_], TBm[l_]; k0, k1 = kc(s0), kc(s1); lang = ((0 if s1 is None else (s1 - 64800) % 86400) - (0 if s0 is None else (s0 - 64800) % 86400)) / 82800.0
         r = np.where((k0 >= a) & (k1 > k0), MC_[np.maximum(k1 - 1, 0)] - MO_[np.maximum(k0, 0)], np.nan)
         for st in (0.0, 0.5):
             Lx, Sx, ok = ls(s1, x, st)

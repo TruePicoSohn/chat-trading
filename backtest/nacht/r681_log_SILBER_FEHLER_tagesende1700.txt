@@ -1,0 +1,14 @@
+  Monate mit Daten 167, duenn (< 10.000 Min): []
+  Zeitkontrolle Monat 1: Minuten 16 Uhr 1237, 17 Uhr 0, 18 Uhr 1281
+  Zeitkontrolle Monat 7: Minuten 16 Uhr 1312, 17 Uhr 0, 18 Uhr 1377
+SILBER: 580 Werktags-Sitzungen 2013-2018
+  T1-T3 fertig
+ Markt                                               Test   N  je_Jahr    PF  Bl_pos   P95  robust             Jahre_plus  usd_Kontrakt_Jahr Treffer
+SILBER            T1 GNF 20:00->08:20, raus 16:25, k 0.75  26      4.4 1.089     1.0 2.132   False                    3/5               41.0    50 %
+SILBER             T1 GNF 20:00->08:20, raus 16:25, k 0.5  66     11.1 0.956     0.0 1.402   False                    3/5              -46.0    50 %
+SILBER                      T2 Eroeffnungsimpuls ab 08:20 101     17.0 0.664     0.0 1.276   False                    1/5             -454.0    37 %
+SILBER                  T3 Vorwochen-Ausbruch Stop 0.5 2R 640    107.7 1.228     2.0 1.202   False                   7/14             3587.0    46 %
+SILBER                T3 Vorwochen-Ausbruch Stop 0.5 Zeit 640    107.7 1.217     2.0 1.173   False                   9/14             3516.0    45 %
+SILBER                 T3 Vorwochen-Ausbruch Stop 0.25 2R 640    107.7 1.081     4.0 0.921   False                   9/14             1007.0    42 %
+SILBER               T3 Vorwochen-Ausbruch Stop 0.25 Zeit 640    107.7 1.075     3.0 0.959   False                   9/14             1011.0    35 %
+SILBER T4 Zeitstruktur (Info): robuste Varianten von 1268   0      NaN   NaN     NaN 0.000   False Zufall Median 0, Max 0                NaN     NaN
