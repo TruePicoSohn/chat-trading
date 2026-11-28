@@ -28,8 +28,16 @@ rem ATAS liest eigene Strategien aus Dokumente\ATAS\Strategies (help.atas.net "C
 set "ZIEL="
 for /f "usebackq delims=" %%d in (`powershell -NoProfile -Command "[Environment]::GetFolderPath('MyDocuments')"`) do set "ZIEL=%%d\ATAS\Strategies"
 if "%ZIEL%"=="" set "ZIEL=%USERPROFILE%\Documents\ATAS\Strategies"
+set "QUELLE=%~dp0bin\Release\net10.0-windows\KernBotF6.dll"
+rem ohne Klammer-Block: Pfade mit ")" (z. B. "Ordner (1)") wuerden ihn zerbrechen
+if exist "%QUELLE%" goto quelleok
+echo DLL nach dem Bauen nicht gefunden: "%QUELLE%"
+goto zielfehler
+:quelleok
 if not exist "%ZIEL%" mkdir "%ZIEL%"
-copy /y "bin\Release\net10.0-windows\KernBotF6.dll" "%ZIEL%\" >nul
+echo Kopiere "%QUELLE%"
+echo      nach "%ZIEL%"
+copy /y "%QUELLE%" "%ZIEL%\"
 if errorlevel 1 goto zielfehler
 echo.
 echo Fertig. DLL liegt in "%ZIEL%"
@@ -48,6 +56,13 @@ pause
 exit /b 1
 
 :zielfehler
-echo DLL konnte nicht nach "%ZIEL%" kopiert werden (ATAS offen?). ATAS schliessen und erneut starten.
+echo.
+echo Kopieren hat nicht geklappt (Windows-Meldung steht oben). Moegliche Gruende:
+echo  - ATAS laeuft noch im Hintergrund: Task-Manager oeffnen, "ATAS" bzw. "OFT.Platform" beenden
+echo  - Windows-Sicherheit "Ueberwachter Ordnerzugriff" sperrt den Ordner Dokumente
+echo  - OneDrive synchronisiert gerade den Ordner Dokumente
+echo Einfach von Hand kopieren:
+echo    "%QUELLE%"
+echo    nach  "%ZIEL%"
 pause
 exit /b 1
