@@ -23,6 +23,7 @@
 //  Big Trades werden nur LIVE erkannt (ab Start der Strategie bzw. im Market Replay) - Signale auf Verlaufskerzen gibt es nicht.
 //
 //  EINRICHTEN: Chart MNQ (oder NQ), 1 Minute (Standard), alle Sitzungen, mind. 2 Tage Verlauf (Vortagsprofil).
+//  v2: Zeitversatz der Cumulative Trades wird automatisch erkannt (ganze Stunden gegen die laufende Kerze); Diagnose im Log (Standard an).
 //  Replay mit nur 1 Tag Verlauf: Feld "Vorgaben" mit POC/VAH/VAL des Vortags fuellen.
 // ============================================================================
 
@@ -122,6 +123,10 @@ namespace MNQStrategies
         [OFT.Attributes.Parameter]
         public string Feiertage { get; set; } = "2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24";
 
+        [Display(Name = "Diagnose ins Log (Big Trades, Value Area, Gruende ohne Signal)", GroupName = "5 Replay / Test", Order = 51)]
+        [OFT.Attributes.Parameter]
+        public bool Diagnose { get; set; } = true;
+
         [Display(Name = "Replay/Test: Vortagsprofil je Tag (JJJJ-MM-TT=POC/VAH/VAL; ...)", GroupName = "5 Replay / Test", Order = 50)]
         [OFT.Attributes.Parameter]
         public string Vorgaben { get; set; } = "";
@@ -154,7 +159,8 @@ namespace MNQStrategies
         private decimal _volHeute;
         private (decimal poc, decimal vah, decimal val)? _vortag;
         private readonly List<(DateTime t, decimal h, decimal l)> _letzte = new();   // Kerzen der letzten ~20 Min (15-min-Extrem)
-        private readonly List<CumulativeTrade> _cts = new();                          // live empfangene aggressive Orders
+        private readonly List<(CumulativeTrade ct, int versatz)> _cts = new();        // live empfangene aggressive Orders + erkannter Zeitversatz (Stunden)
+        private int _versatz, _diagN;
         private decimal _tagRealisiert;
         private bool _gesperrt;
 
@@ -183,19 +189,29 @@ namespace MNQStrategies
             base.OnStopping();
         }
 
+        // Zeit der aggressiven Order kann in einer anderen Zeitzone kommen als die Kerzenzeit -> Versatz in ganzen Stunden gegen die laufende Kerze bestimmen
+        private int Versatz(DateTime t)
+        {
+            if (CurrentBar <= 0) return _versatz;
+            double h = (t - GetCandle(CurrentBar - 1).Time).TotalHours; int r = (int)Math.Round(h);
+            if (Math.Abs(h - r) < 0.1) _versatz = r;
+            return _versatz;
+        }
+
         protected override void OnCumulativeTrade(CumulativeTrade trade)
         {
             lock (_sync)
             {
-                _cts.Add(trade);
+                _cts.Add((trade, Versatz(trade.Time)));
                 if (_cts.Count > 20000) _cts.RemoveRange(0, 10000);
+                _diagN++;
             }
         }
 
         protected override void OnUpdateCumulativeTrade(CumulativeTrade trade)
         {
             lock (_sync)
-                if (!_cts.Contains(trade)) _cts.Add(trade);                         // gleiche Instanz wird von ATAS fortgeschrieben
+                if (!_cts.Any(x => ReferenceEquals(x.ct, trade))) _cts.Add((trade, Versatz(trade.Time)));   // gleiche Instanz wird von ATAS fortgeschrieben
         }
 
         protected override void OnCalculate(int bar, decimal value)
@@ -285,6 +301,14 @@ namespace MNQStrategies
             _letzte.Add((c.Time, c.High, c.Low));
             while (_letzte.Count > 0 && (c.Time - _letzte[0].t).TotalMinutes > 20) _letzte.RemoveAt(0);
 
+            if (Diagnose && live && rth && (m + n) % 30 == 0)
+            {
+                var va = VA(_profilHeute);
+                Log($"Diagnose {ny:HH:mm}: aggressive Orders empfangen seit letzter Meldung {_diagN} (gesamt gespeichert {_cts.Count}), Zeitversatz {_versatz} h | " +
+                    $"Profil heute {_profilHeute.Count} Stufen, VA {(va == null ? "-" : $"{va.Value.val}-{va.Value.vah} POC {va.Value.poc}")} | Vortag {(_vortag == null ? "-" : $"{_vortag.Value.val}-{_vortag.Value.vah}")}");
+                if (_diagN == 0) Log("Diagnose: KEINE aggressiven Orders (Cumulative Trades) empfangen - ohne sie gibt es keine Big Trades und keine Signale.");
+                _diagN = 0;
+            }
             int aus = HHMM(Zwangsausstieg, 958);
             if (live && m < aus && m + n >= aus) AllesSchliessen("Zwangsausstieg");
         }
@@ -301,14 +325,21 @@ namespace MNQStrategies
                 if (!docht) continue;
                 bool anKante = d < 0 ? (c.High >= L.vah - tol && c.Close < L.vah) : (c.Low <= L.val + tol && c.Close > L.val);
                 if (!anKante) continue;
+                string kante = $"{(d < 0 ? "SHORT am VAH" : "LONG am VAL")} {ny:HH:mm} (VA {L.val}-{L.vah}, Kerze H {c.High} L {c.Low} S {c.Close})";
                 if (Nur15MinExtrem)
                 {
                     var w = _letzte.Where(x => x.t >= t0.AddMinutes(-15) && x.t < t0).ToList();
                     bool ext = w.Count > 0 && (d < 0 ? c.High > w.Max(x => x.h) : c.Low < w.Min(x => x.l));
-                    if (!ext) continue;
+                    if (!ext) { Diag($"Kante beruehrt {kante}, aber kein 15-min-Extrem"); continue; }
                 }
                 var q = bts.Where(b => b.Kauf == (d < 0) && b.Volumen >= BigTradeMin && (d < 0 ? b.PMin > ko : b.PMax < ku)).ToList();
-                if (q.Count == 0) continue;
+                if (q.Count == 0)
+                {
+                    var imDocht = bts.Where(b => b.Kauf == (d < 0) && (d < 0 ? b.PMin > ko : b.PMax < ku)).Select(b => b.Volumen).DefaultIfEmpty(0m).Max();
+                    var inKerze = bts.Select(b => b.Volumen).DefaultIfEmpty(0m).Max();
+                    Diag($"Kante beruehrt {kante}, aber kein Big Trade >= {BigTradeMin} im Docht (groesster passender im Docht {imDocht}, groesster in der Kerze {inKerze}, {bts.Count} aggressive Orders in der Kerze)");
+                    continue;
+                }
                 bool pocA = kPoc.HasValue && (d < 0 ? kPoc.Value > ko : kPoc.Value < ku);
                 bool ub = UB(c, d < 0 ? c.High : c.Low);
                 bool ok = Bedingung switch
@@ -317,7 +348,7 @@ namespace MNQStrategies
                     BedingungArt.BigTrade_POC_aussen_und_UB => pocA && ub,
                     _ => true
                 };
-                if (!ok) continue;
+                if (!ok) { Diag($"Kante beruehrt {kante}, Big Trade {q.Max(b => b.Volumen)} ok, aber Bedingung {Bedingung} nicht erfuellt (POC aussen {pocA}, UB {ub})"); continue; }
                 decimal refP = d < 0 ? q.Max(b => b.PMax) : q.Min(b => b.PMin);
                 if (kPoc.HasValue && (d < 0 ? kPoc.Value > refP : kPoc.Value < refP)) refP = kPoc.Value;
                 decimal stop = Runden(refP - d * StopTicks * tick);
@@ -338,13 +369,14 @@ namespace MNQStrategies
         private List<BT> BigTrades(DateTime t0, DateTime t1)
         {
             var r = new List<BT>();
-            foreach (var ct in _cts)
+            foreach (var (ct, vs) in _cts)
             {
-                if (ct.Time < t0 || ct.Time >= t1) continue;
+                var zt = ct.Time.AddHours(-vs);
+                if (zt < t0 || zt >= t1) continue;
                 decimal pmin = Math.Min(ct.FirstPrice, ct.Lastprice), pmax = Math.Max(ct.FirstPrice, ct.Lastprice);
                 if (ct.Ticks != null && ct.Ticks.Count > 0) { pmin = ct.Ticks.Min(x => x.Price); pmax = ct.Ticks.Max(x => x.Price); }
                 if (ct.Direction == ATAS.Indicators.TradeDirection.Between) continue;
-                r.Add(new BT { Zeit = ct.Time, Kauf = ct.Direction == ATAS.Indicators.TradeDirection.Buy, Volumen = ct.Volume, PMin = pmin, PMax = pmax });
+                r.Add(new BT { Zeit = zt, Kauf = ct.Direction == ATAS.Indicators.TradeDirection.Buy, Volumen = ct.Volume, PMin = pmin, PMax = pmax });
             }
             return r;
         }
@@ -543,5 +575,6 @@ namespace MNQStrategies
             catch { return TimeZoneInfo.FindSystemTimeZoneById("Eastern Standard Time"); }
         }
         private void Log(string text) => this.LogInfo("VAAbs " + text);
+        private void Diag(string text) { if (Diagnose) Log("Diagnose: " + text); }
     }
 }

@@ -41,3 +41,14 @@ GEPRUEFT (r710)
   (03/2025 und 02/2026): 11 von 11 Trades identisch mit dem Python-Test (gleiche Sekunde, Richtung und Punkte).
   DLL gegen die echten ATAS-Bibliotheken gebaut (0 Fehler). Im echten ATAS noch nicht gelaufen - Log bitte schicken.
   ATAS fasst Big Trades (Cumulative Trades) evtl. etwas anders zusammen als der Test (gleicher Zeitstempel + Seite).
+
+VERSION 2 (28.11.2026) - "hat im Replay nicht gehandelt"
+  - Die Uhrzeit der aggressiven Orders (Cumulative Trades) kann in ATAS in einer anderen Zeitzone kommen als die Kerzenzeit.
+    v2 erkennt den Versatz automatisch (ganze Stunden gegen die laufende Kerze) - vorher konnten dadurch alle Big Trades "verloren" gehen.
+  - Neu: "Diagnose ins Log" (Standard an). Im Log stehen dann
+      * alle 30 Minuten: wie viele aggressive Orders empfangen wurden, erkannter Zeitversatz, laufende Value Area und Vortags-VA
+      * bei jeder Kantenberuehrung OHNE Signal der Grund (z. B. "kein Big Trade >= 168 im Docht (groesster im Docht 96 ...)")
+    Steht dort "KEINE aggressiven Orders empfangen", liefert ATAS im Replay keine Cumulative Trades an die Strategie.
+  - Replay muss VOR 09:30 New York starten (laufendes Profil ab 09:30), "Handel aktiv" AN, SIM-Konto.
+  - Bitte nach dem Replay die Log-Zeilen mit "VAAbs" schicken (ATAS: Log-Fenster bzw. Dokumente\ATAS\Logs).
+  - Simulation v2 unveraendert: 11 von 11 Trades identisch mit dem Python-Test.
