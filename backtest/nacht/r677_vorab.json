@@ -1,0 +1,21 @@
+{
+  "lauf": "r677",
+  "datum": "2026-11-28",
+  "anlass": "Nutzer 'mach alles' nach Reel chaseftrs ('Momentum Night Hold', Eval-Warteschlange auf LucidFlex 50K: Trade-PF 1,17, 1.096 Evals, 273 Auszahlungen) und Wunsch 'mind. jeder zweite Tag handeln'.",
+  "A_warteschlange": {
+    "signale": "V2 (Kern-Bot F6) 3 MNQ + GNF 0,75 1 MGC - Zeitreihenfolge nach Einstieg; globale Regeln wie bisher (eine Position, Tagessperre 600 $ je 3 MNQ, max. 3 Trades)",
+    "zeitraeume": "Z1 Tick-Zeit 2024-11-25..2026-11-24 (V2 aus MNQ-Ticks wie r669); Z2 2021-01..2026-11 (V2 aus echten MNQ-Minuten, r667-Motor)",
+    "konto": "LucidFlex 50K exakt wie r639 lauf (Ziel 3.000, MLL 2.000 EOD nachlaufend, rastet bei +2.100 auf +100 ein, Konsistenz 40 %, Funded: 5 Tage >= 150 $, Auszahlung min(50 %, 2.000), mind. 500, 90 %, danach MLL fest). Eval-Preis Haupt 130 $ (wie im Reel), Info 175 $.",
+    "warteschlange": "immer 10 laufende Evals (geplatzte oder bestandene sofort nachkaufen), hoechstens 5 Funded; jedes Signal geht an das naechste Eval der Eval-Reihe UND an das naechste Funded-Konto der Funded-Reihe (Rundlauf). Bestandene Evals ueber 5 Funded warten und ruecken nach, wenn ein Funded-Konto platzt.",
+    "vergleich": "ein Konto mit allen Signalen nacheinander (r639 lauf, neue Eval nach Bruch) - beides mit 'voller Stop' (vorsichtig) und 'Trade-Ende'",
+    "kontrolle": "dieselbe Rechnung 50x mit Zufallsrichtung je Signal (Gegenrichtung genaehert als -Ergebnis - 2 x Kosten, gleiches Risiko). Ist die Warteschlange auch mit Zufallsrichtung im Plus, kommt der Gewinn aus der Konto-Mathematik, nicht aus der Strategie.",
+    "berichtet": "Netto, Eval-Kosten, Auszahlungen (Anzahl, Summe), geplatzte Evals/Funded, benoetigtes Startgeld (tiefster Kassenstand), Monate mit Auszahlung"
+  },
+  "B_haeufigkeit": {
+    "ziel": "Regel mit mindestens 125 Trades/Jahr (~ jeder zweite Handelstag), aufgebaut auf den zwei bestaetigten Mechanismen statt neuer Suche",
+    "B1_gold": "GNF (Nacht 20:00 -> 08:19 mitgehen, Einstieg 08:20, Stop 0,5 ATR20, raus 16:25) mit Schwelle k in {0; 0,25; 0,5; 0,75} x ATR20, Gold 2009-03..2026-11, Kosten 0,42 $/oz. Zaehlt, wenn >= 125 Trades/Jahr UND PF >= 1,15 UND >= 4/5 Bloecke positiv UND PF > P95 der Zufallsrichtung.",
+    "B2_krypto": "BTC-Grundregel (Signal 09:30-11:00, Einstieg 11:00, Stop 0,5 ATR, raus 16:00) mit k in {0; 0,25; 0,5; 1,0}; zaehlt nur, wenn auf BTC UND ETH >= 125 Trades/Jahr, PF >= 1,15, >= 4/5 Bloecke.",
+    "B3_info": "Anteil der Handelstage von V2, GNF und V2+GNF (2021-26)"
+  },
+  "vorbehalt": "Kein Bot ohne weiteres Nutzer-Ja. Lucid-Regeln zu Kontozahl und Kopierhandel muessen vor echtem Einsatz geprueft werden."
+}
