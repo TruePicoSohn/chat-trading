@@ -1,0 +1,30 @@
+Rolltage: 472 | C1(t) naeher an C2(t-1) als an C1(t-1): 62 % (Kontrolle uebrige Tage: 36 %)
+
+=== Trend 60 + Carry C1-C2 (1 MCL) ===
+  Entwicklung 1986-2005:     5,988 $ gesamt,     323 $/Jahr, groesster Rueckgang 2,928 $, Jahre plus 12/20, schlechtestes Jahr -2,024 $
+  Test 2006-2024:    18,596 $ gesamt,   1,026 $/Jahr, groesster Rueckgang 9,620 $, Jahre plus 13/19, schlechtestes Jahr -1,338 $
+  Trades 1985-2024: 409 (10.5/Jahr), Treffer 41 %, PF 1.70, Haltedauer Median 4 Tage
+  Test je Jahr ($): {2006: 695, 2007: 2147, 2008: 10160, 2009: -997, 2010: -1338, 2011: 1182, 2012: -462, 2013: 798, 2014: 2969, 2015: 2014, 2016: -318, 2017: 154, 2018: 1684, 2019: -832, 2020: 979, 2021: 290, 2022: -1235, 2023: 58, 2024: 650}
+
+=== Carry C1-C2 long/flat (1 MCL) ===
+  Entwicklung 1986-2005:     6,703 $ gesamt,     361 $/Jahr, groesster Rueckgang 2,223 $, Jahre plus 11/20, schlechtestes Jahr -729 $
+  Test 2006-2024:    10,493 $ gesamt,     579 $/Jahr, groesster Rueckgang 5,439 $, Jahre plus 10/19, schlechtestes Jahr -1,127 $
+  Trades 1985-2024: 183 (4.7/Jahr), Treffer 50 %, PF 2.06, Haltedauer Median 6 Tage
+  Test je Jahr ($): {2006: 0, 2007: 2703, 2008: 3104, 2009: 0, 2010: 0, 2011: 684, 2012: -419, 2013: 844, 2014: -1127, 2015: 0, 2016: 0, 2017: 40, 2018: 298, 2019: 454, 2020: -95, 2021: 2214, 2022: 1119, 2023: -640, 2024: 1313}
+
+=== Trend 60 Tage long/short (1 MCL) ===
+  Entwicklung 1986-2005:     6,630 $ gesamt,     357 $/Jahr, groesster Rueckgang 3,692 $, Jahre plus 15/20, schlechtestes Jahr -2,024 $
+  Test 2006-2024:    13,487 $ gesamt,     744 $/Jahr, groesster Rueckgang 12,918 $, Jahre plus 12/19, schlechtestes Jahr -2,974 $
+  Trades 1985-2024: 460 (11.8/Jahr), Treffer 35 %, PF 1.42, Haltedauer Median 4 Tage
+  Test je Jahr ($): {2006: -16, 2007: 2079, 2008: 9092, 2009: 385, 2010: -2301, 2011: 1083, 2012: -1157, 2013: 192, 2014: 3996, 2015: 1556, 2016: -193, 2017: 465, 2018: 1924, 2019: -1027, 2020: 602, 2021: -1186, 2022: -2974, 2023: 498, 2024: 470}
+
+Korrelation Tagesergebnisse 2021-01..2024-04:
+               Oel T60+Carry  MNQ V2  Gold
+Oel T60+Carry           1.00    0.09  0.04
+MNQ V2                  0.09    1.00  0.03
+Gold                    0.04    0.03  1.00
+Korrelation Monatsergebnisse:
+               Oel T60+Carry  MNQ V2  Gold
+Oel T60+Carry           1.00    0.10 -0.05
+MNQ V2                  0.10    1.00 -0.05
+Gold                   -0.05   -0.05  1.00

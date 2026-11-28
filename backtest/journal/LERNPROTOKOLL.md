@@ -2016,3 +2016,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 238: Die bekannten Oel-Zeitpunkte (EIA, Settlement) bewegen den Preis stark, aber nicht vorhersagbar in eine Richtung. Zusammen mit r681/r682
   (uebertragene Regeln und WTI/Brent-Landschaft nur knapp) gibt es fuer MCL intraday keinen Kandidaten. Offene Richtung: langfristige Trendfolge auf Tagesbasis
   (lange freie Tagesreihen noetig, Download nur mit Nutzer-Okay).**
+
+## Lektion 239 (28.11.2026) – Oel auf Tagesbasis: Trend + Carry (Backwardation) besteht 18 Jahre Aussertest - erster echter MCL-Kandidat, aber bescheiden (r712)
+- Vorab (Commit vor dem Lauf). Kostenlose Daten (Datenrepo BTC: eia/, cftc/): NYMEX-Crude Kontrakt 1-4 taeglich 1985..2024-04 (EIA hat die Reihe 04/2024 eingestellt),
+  WTI-Spot bis 11/2026, CFTC COT 1986-2026. Gerollter Front-Kontrakt (Verfall 3 Handelstage vor dem 25.; Pruefung: Versatz 0 passt klar am besten), Kosten 0,035 $/bbl.
+  Entwicklung 1986-2005, Test 2006-2024 einmal; risikonormiert (Tagesergebnis / 60-Tage-Std.-Abw.).
+- Familien gegen zirkulaer verschobene Signale: Trend 11/12 robust (verschoben 95 % = 6), Carry 4/4 (2), Trend+Carry 4/4 (2) -> tragen; COT traegt nicht.
+  Auswahl vorab: Trend 60 Tage + Carry C1-C2 (nur handeln, wenn beide gleich): Entwicklung Sharpe 0,68 -> Test 0,55, 3/3 Bloecke, 13/19 Jahre -> BESTANDEN.
+  Carry C1-C2 long/flat: 0,63 -> 0,41 (bestanden). Alle 4 Trend+Carry-Varianten im Test 0,40-0,62 mit 3/3 Bloecken. Buy & Hold gerollt im Test -0,11 (Contango kostet).
+- In Dollar (1 MCL fest): Test 18.596 $ in 18 Jahren (~1.000 $/Jahr), davon 10.160 $ allein 2008; groesster Rueckgang 9.620 $; 10,5 Trades/Jahr, PF 1,70, Haltedauer Median 4 Tage.
+  Korrelation zu MNQ V2 / Gold 0,09 / 0,04 (Tage 2021-24). Trend allein auf WTI-Spot 2024-26 schwach (Sharpe -0,40); Trend+Carry dort mangels Kurve nicht pruefbar.
+  → **Lektion 239: Bei Oel steckt die Kante nicht im Tagesverlauf, sondern in der Terminkurve: Backwardation (Kontrakt 1 teurer als 2) + mittelfristiger Trend.
+  Das ist ein echter, langer Aussertest - aber eine bescheidene Kante (Sharpe ~0,5) mit mehrtaegigen Positionen: geeignet als Beimischung auf eigenem Konto oder
+  CFD-Swing-Konto, nicht fuer Futures-Prop-Konten mit Pflicht zum Tagesschluss.**
