@@ -1,0 +1,7 @@
+Richtung,Varianten,robust_A,davon_robust_B,Anteil,Grundanteil_B,p,bestaetigt
+SILBER -> GOLD,1980,89,40,44.9 %,10.7 %,0.0,True
+GOLD -> SILBER,1980,211,40,19.0 %,4.5 %,0.0,True
+ROHOEL -> BRENT,1980,90,23,25.6 %,4.6 %,0.0,True
+BRENT -> ROHOEL,1980,91,23,25.3 %,4.5 %,0.0,True
+BTC -> ETH,1980,85,33,38.8 %,5.0 %,0.0,True
+ETH -> BTC,1980,99,33,33.3 %,4.3 %,0.0,True

@@ -1816,3 +1816,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 220: Die drei bestaetigten Regeln (GNF, Eroeffnungsimpuls, Vorwochen-Ausbruch) sind marktspezifisch - uebertragen tragen sie nirgends robust.
   Silber zeigt die Gold-Nacht-Idee nur schwach (PF 1,35, zu wenige Trades), Euro hat gar keine Struktur. Silber, Rohoel und BTC haben Zeitstruktur ueber Zufall,
   aber wie bei BTC (Lektion 214) ist damit noch keine Einzelregel benannt -> jeder Fund braucht einen zweiten Markt (Silber<->Gold, WTI<->Brent).**
+
+## Lektion 221 (28.11.2026) – Kreuzbestaetigung Schwester-Maerkte: Silber/Gold und BTC/ETH teilen echte Zeitstruktur, WTI/Brent nur knapp (r682, r682b)
+- Vorab be5a194, nur kostenlose Daten (Brent HistData 2017-26 neu). Landschaft 1.980 Varianten je Markt; robust: Silber 89, Gold 211, WTI 90, Brent 91, BTC 85, ETH 99.
+- r682 Vorab-Test (A -> B, Anteil robust auf B gegen Grundanteil): alle 6 Richtungen p < 0,0001 (z. B. Silber -> Gold 44,9 % vs. 10,7 %).
+  ABER Schwester-Maerkte sind korreliert -> nachtraegliche faire Probe r682b: gleiche Zufallsrichtung je Tag fuer beide Maerkte (Korrelation bleibt):
+  robust auf beiden echt vs. Zufall-Max: Silber/Gold 40 vs. 16, BTC/ETH 33 vs. 17, WTI/Brent 23 vs. 20 (knapp).
+- Familien (robust auf beiden, in-sample): Metalle MITGEHEN: Signal 18:00/00:00 -> 11:00, Handel 11:00-13:30, k 1,5 (Gold PF 2,10 / Silber 2,69, ~9-10/Jahr);
+  Signal 03:00 -> 09:30, Handel 09:30-13:30 (Gold 1,83 / Silber 2,53, ~11/Jahr). Krypto GEGEN die Vor-Eroeffnungs-Bewegung: Signal 08:30 -> 09:30, Handel
+  09:30-16:00, k 1,5 (BTC 1,71 / ETH 1,82, ~13/Jahr); Signal 06:00 -> 09:30, Handel 09:30-13:30, k 1,0 (BTC 1,70 / ETH 2,38, ~25/Jahr).
+  → **Lektion 221: Bei korrelierten Maerkten ist "auf beiden robust" nur mit einer gemeinsamen Zufallsprobe aussagekraeftig. Silber/Gold und BTC/ETH bestehen sie
+  deutlich - dort gibt es echte gemeinsame Zeitstruktur. Die Familien sind in-sample; naechster Schritt: dritter Markt (z. B. LTC/XRP/SOL fuer Krypto) und
+  Ueberschneidung der Metall-Familie mit GNF pruefen.**

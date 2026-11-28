@@ -1,0 +1,3 @@
+  Zeitkontrolle Monat 1: Minuten 16 Uhr 1860, 17 Uhr 1860, 18 Uhr 1860
+  Zeitkontrolle Monat 7: Minuten 16 Uhr 1860, 17 Uhr 1860, 18 Uhr 1860
+BTC Varianten-Arrays 990

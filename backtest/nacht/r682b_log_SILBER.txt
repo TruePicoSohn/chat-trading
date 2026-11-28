@@ -1,0 +1,4 @@
+  Monate mit Daten 167, duenn (< 10.000 Min): []
+  Zeitkontrolle Monat 1: Minuten 16 Uhr 1237, 17 Uhr 0, 18 Uhr 1281
+  Zeitkontrolle Monat 7: Minuten 16 Uhr 1312, 17 Uhr 0, 18 Uhr 1377
+SILBER Varianten-Arrays 990
