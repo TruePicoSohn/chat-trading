@@ -1,0 +1,21 @@
+{
+  "runde": "r714",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: 'und jetzt such weiter'. Neue Mechanismen fuer Rohoel (MCL) auf Tagesbasis, gleiche Daten und gleicher Rahmen wie r712 (gerollter Front-Kontrakt, Kosten 0,035 $/bbl, risikonormiert).",
+  "aufteilung": {"Entwicklung": "1986-2005 (4 Bloecke)", "Test": "2006-2024-04 einmal (3 Bloecke)", "Zusatz": "Brent-WTI mit Spotpreisen 2024-04..2026-11"},
+  "familien": {
+    "K Kalender": {
+      "Monatswechsel": "long vom Schluss des vorletzten Handelstags bis Schluss 3. Handelstag des Folgemonats (letzter Tag + 3 Tage), sonst flat",
+      "Vor Feiertag": "long am letzten Handelstag vor einem Feiertag (Luecke > Wochenende), sonst flat",
+      "Verfallswoche": "die 5 Handelstage vor dem Verfall: short bzw. long, sonst flat (2 Varianten)",
+      "Wochentage": "nur an einem Wochentag long (Mo..Fr, 5 Varianten)",
+      "Jahreszeit": "je Kalendermonat long, wenn das Entwicklungs-Mittel dieses Monats > 0, sonst short (1 Variante, Monate nur aus der Entwicklung bestimmt)"
+    },
+    "R Raffineriemarge": "3-2-1-Crack aus Kontrakt 1 (2 Benzin + 1 Heizoel - 3 Rohoel, je Barrel; Benzin NYH bis 2005, RBOB ab 2006); z-Wert ueber L = 60/120 Tage; Marge hoch (z > s) -> long Rohoel, niedrig (z < -s) -> short, Ausstieg bei |z| < 0,5; s = 1,0/1,5; dazu Variante Marge-Trend (Vorzeichen der 20-Tage-Aenderung der Marge) -> 5 Varianten",
+    "B Brent-WTI": "Spread Brent-Spot minus WTI-Spot, z-Wert ueber L = 60/120 Tage; WTI billig (z > s) -> long WTI, teuer (z < -s) -> short, Ausstieg bei |z| < 0,5; s = 1,0/1,5 -> 4 Varianten (Brent-Spot ab 1987)"
+  },
+  "robust": "Entwicklung: Sharpe >= 0,3 und >= 3 von 4 Bloecken positiv",
+  "familientest": "robuste Varianten je Familie gegen 100 zirkulaere Verschiebungen (>= 250 Tage); Familie traegt, wenn echt > 95-%-Quantil",
+  "auswahl": "je tragender Familie die robuste Variante mit dem hoechsten Entwicklungs-Sharpe",
+  "erfolg": "Test 2006-2024: Sharpe >= 0,3 und >= 2 von 3 Bloecken positiv; zusaetzlich Korrelation zu Trend 60 + Carry (r712) ausgeben - neu ist nur, was nicht dieselbe Information ist"
+}
