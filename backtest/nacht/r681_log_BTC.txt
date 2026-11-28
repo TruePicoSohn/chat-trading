@@ -1,0 +1,9 @@
+  Zeitkontrolle Monat 1: Minuten 16 Uhr 1860, 17 Uhr 1860, 18 Uhr 1860
+  Zeitkontrolle Monat 7: Minuten 16 Uhr 1860, 17 Uhr 1860, 18 Uhr 1860
+BTC: 2304 Werktags-Sitzungen 2018-2026
+  T1-T3 fertig
+Markt                                               Test   N  je_Jahr    PF  Bl_pos    P95  robust               Jahre_plus  usd_Kontrakt_Jahr Treffer
+  BTC            T1 GNF 20:00->08:20, raus 16:25, k 0.75 209     23.7 0.913     2.0  1.181   False                      5/9              -76.0    46 %
+  BTC             T1 GNF 20:00->08:20, raus 16:25, k 0.5 485     54.9 0.776     1.0  1.010   False                      5/9             -465.0    44 %
+  BTC                      T2 Eroeffnungsimpuls ab 09:30 324     36.7 1.036     3.0  1.179   False                      5/9               44.0    39 %
+  BTC T4 Zeitstruktur (Info): robuste Varianten von 1980  85      NaN   NaN     NaN 50.050    True Zufall Median 41, Max 52                NaN     NaN

@@ -1,12 +1,14 @@
 # r681a: HistData-Ticks (kostenlos, Bid/Ask) monatsweise laden -> 1-Min-Kerzen (Mitte) mit korrigierter Zeit (lesen.histdata_echt_utc, Lektion 203)
 # -> daten/hd_<sym>_1m.parquet (t = UTC-Sekunde, o h l c, n Ticks, sp Median-Spread). Zip wird nach der Umwandlung geloescht (Speicherplatz).
-# Aufruf: python3 nacht/r681a_histdata_minuten.py SYM VON_JJJJMM BIS_JJJJMM
+# Aufruf: python3 nacht/r681a_histdata_minuten.py SYM VON_JJJJMM BIS_JJJJMM [TEIL]  (TEIL z. B. _b -> eigene Datei, fuer parallele Abschnitte)
 import sys, os, re, time, zipfile, subprocess, io
 import numpy as np, pandas as pd
 sys.path.insert(0, "/home/user/btc"); from lesen import histdata_echt_utc
-sym, von, bis = sys.argv[1].lower(), int(sys.argv[2]), int(sys.argv[3]); Z = f"daten/hd_tmp_{sym}/"; os.makedirs(Z, exist_ok=True)
-ziel = f"daten/hd_{sym}_1m.parquet"; teile = [pd.read_parquet(ziel)] if os.path.exists(ziel) else []
-fertig = set(pd.to_datetime(teile[0].t, unit="s").dt.strftime("%Y%m").astype(int)) if teile else set()
+sym, von, bis = sys.argv[1].lower(), int(sys.argv[2]), int(sys.argv[3]); teil = sys.argv[4] if len(sys.argv) > 4 else ""
+Z = f"daten/hd_tmp_{sym}{teil}/"; os.makedirs(Z, exist_ok=True)
+ziel = f"daten/hd_{sym}{teil}_1m.parquet"; teile = [pd.read_parquet(ziel)] if os.path.exists(ziel) else []
+_mz = pd.to_datetime(teile[0].t, unit="s").dt.strftime("%Y%m").astype(int).value_counts() if teile else pd.Series(dtype=int)
+fertig = set(_mz[_mz > 10000].index)                                  # nur Monate mit genug Minuten (Monatsdateien reichen ein paar Stunden in den Folgemonat)
 
 
 def lade(j, m):
