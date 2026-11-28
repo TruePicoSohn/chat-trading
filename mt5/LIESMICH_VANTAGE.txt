@@ -48,3 +48,10 @@ NEUESTE FASSUNGEN (28.11.2026, abends) - DIESE NEHMEN
      Magic 20261211. Live war die alte Fassung schon geschuetzt (Liste + Schliessen beim Sitzungswechsel); die neue macht
      MT5-Backtests 2021-2026 gleich. Feld "Feiertage" ist jetzt nur fuer ZUSAETZLICHE Tage.
   Beide NICHT hier kompiliert - in MetaEditor kompilieren und Fehlermeldungen schicken.
+  Gold_Nacht_AltNeu_Vantage_Asien_EA.mq5 ..... = Gold-Feiertag-Fassung + LONG UEBER NACHT (r724 G2) - NUR LIVE/MT5, NICHT PROP:
+     Long-Position, die um 16:25 NY noch offen ist, bleibt bis 02:00 NY des naechsten Handelstages (Stop bleibt);
+     nur Mo-Do, nicht vor Feiertagen; Shorts weiter 16:25. Schalter "Long-Positionen ueber Nacht halten".
+     Python 2009-2026 je Einheit: +4.504 statt +2.859 $/oz, PF 1,85 statt 1,55, Rueckgang 272 statt 330;
+     besser in 4 von 5 Bloecken (2009-12, 13-16, 17-20, 24-26), 2021-23 schwaecher (+24 statt +53); Vorteil vor allem 2024-26.
+     Uebernacht-Kosten im Test 0,015 % je Nacht (auch mit 0,03 % besser); echter Swap (Mittwoch dreifach) im MT5-Test pruefen.
+  MNQ/Nasdaq ueber Nacht halten wurde ebenfalls getestet (r724 M1/M2) und war SCHLECHTER -> Nasdaq-EA bleibt intraday.
