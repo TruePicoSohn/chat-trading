@@ -1,0 +1,113 @@
+Grundlage,Bot,Monate,Einsatz,Rechnung,Ist_Netto,Ist_Auszahlungen,Ist_Challenges,MC_je_Monat,MC_je_Monat_5,MC_je_Monat_95,MC_Auszahlungen,MC_Challenges,Konto_geplatzt,Verlust
+letzte 2 Jahre,F5,12,festes Risiko 1.000 $,streng,84166.0,29.0,1.0,2780,688,4981,11,1,3 %,2 %
+letzte 2 Jahre,F5,12,festes Risiko 1.000 $,mild,84166.0,29.0,1.0,2786,725,4981,11,1,2 %,2 %
+letzte 2 Jahre,F5,12,festes Risiko 1.250 $,streng,108231.0,32.0,1.0,3677,1070,6464,13,1,9 %,1 %
+letzte 2 Jahre,F5,12,festes Risiko 1.250 $,mild,108231.0,32.0,1.0,3714,1137,6466,13,1,6 %,1 %
+letzte 2 Jahre,F5,12,festes Risiko 1.500 $,streng,131155.0,32.0,1.0,4596,1398,7927,14,1,16 %,1 %
+letzte 2 Jahre,F5,12,festes Risiko 1.500 $,mild,131155.0,32.0,1.0,4613,1524,7919,14,1,11 %,1 %
+letzte 2 Jahre,F5,12,festes Risiko 2.000 $,streng,87187.0,19.0,9.0,3909,152,8896,9,5,89 %,4 %
+letzte 2 Jahre,F5,12,festes Risiko 2.000 $,mild,181782.0,32.0,1.0,6260,2177,10813,14,1,32 %,0 %
+letzte 2 Jahre,F5,12,festes Risiko 2.500 $,streng,21001.0,9.0,35.0,74,-1218,3891,2,19,99 %,48 %
+letzte 2 Jahre,F5,12,festes Risiko 2.500 $,mild,72443.0,13.0,17.0,2265,-479,7138,5,9,100 %,12 %
+letzte 2 Jahre,F5,12,feste Lots x1.0,streng,118946.0,28.0,1.0,3841,1007,7156,13,1,6 %,1 %
+letzte 2 Jahre,F5,12,feste Lots x1.0,mild,118946.0,28.0,1.0,3849,1150,7156,13,1,4 %,1 %
+letzte 2 Jahre,F5,12,feste Lots x1.25,streng,129875.0,28.0,4.0,4390,759,8889,12,2,43 %,2 %
+letzte 2 Jahre,F5,12,feste Lots x1.25,mild,150945.0,31.0,1.0,5041,1611,9132,14,1,9 %,1 %
+letzte 2 Jahre,F5,24,festes Risiko 1.000 $,streng,,,,3350,1714,4858,29,1,4 %,0 %
+letzte 2 Jahre,F5,24,festes Risiko 1.000 $,mild,,,,3350,1728,4859,29,1,3 %,0 %
+letzte 2 Jahre,F5,24,festes Risiko 1.250 $,streng,,,,4278,2290,6171,30,1,13 %,0 %
+letzte 2 Jahre,F5,24,festes Risiko 1.250 $,mild,,,,4296,2281,6171,30,1,8 %,0 %
+letzte 2 Jahre,F5,24,festes Risiko 1.500 $,streng,,,,5231,2756,7481,31,1,25 %,0 %
+letzte 2 Jahre,F5,24,festes Risiko 1.500 $,mild,,,,5250,2826,7534,31,1,18 %,0 %
+letzte 2 Jahre,F5,24,festes Risiko 2.000 $,streng,,,,4367,1293,8096,20,8,99 %,0 %
+letzte 2 Jahre,F5,24,festes Risiko 2.000 $,mild,,,,7022,3737,10148,31,2,48 %,0 %
+letzte 2 Jahre,F5,24,festes Risiko 2.500 $,streng,,,,373,-983,2986,5,37,100 %,37 %
+letzte 2 Jahre,F5,24,festes Risiko 2.500 $,mild,,,,2659,174,6130,12,17,100 %,3 %
+letzte 2 Jahre,F5,24,feste Lots x1.0,streng,,,,4534,2448,6792,30,1,9 %,0 %
+letzte 2 Jahre,F5,24,feste Lots x1.0,mild,,,,4555,2523,6806,30,1,5 %,0 %
+letzte 2 Jahre,F5,24,feste Lots x1.25,streng,,,,5020,2090,8182,27,3,71 %,0 %
+letzte 2 Jahre,F5,24,feste Lots x1.25,mild,,,,5769,3167,8573,31,1,16 %,0 %
+letzte 2 Jahre,V2,12,festes Risiko 1.000 $,streng,79678.0,33.0,1.0,2631,800,4421,12,1,2 %,1 %
+letzte 2 Jahre,V2,12,festes Risiko 1.000 $,mild,79678.0,33.0,1.0,2631,806,4421,12,1,1 %,1 %
+letzte 2 Jahre,V2,12,festes Risiko 1.250 $,streng,101862.0,34.0,1.0,3525,1303,5780,13,1,6 %,1 %
+letzte 2 Jahre,V2,12,festes Risiko 1.250 $,mild,101862.0,34.0,1.0,3531,1309,5776,13,1,4 %,1 %
+letzte 2 Jahre,V2,12,festes Risiko 1.500 $,streng,118463.0,31.0,2.0,4416,1686,7165,14,1,10 %,1 %
+letzte 2 Jahre,V2,12,festes Risiko 1.500 $,mild,118463.0,31.0,2.0,4433,1743,7167,14,1,7 %,0 %
+letzte 2 Jahre,V2,12,festes Risiko 2.000 $,streng,117162.0,27.0,6.0,4022,528,7970,11,3,81 %,3 %
+letzte 2 Jahre,V2,12,festes Risiko 2.000 $,mild,168043.0,34.0,2.0,6148,2495,9838,16,1,20 %,0 %
+letzte 2 Jahre,V2,12,festes Risiko 2.500 $,streng,44992.0,11.0,24.0,598,-835,4004,3,13,100 %,34 %
+letzte 2 Jahre,V2,12,festes Risiko 2.500 $,mild,132918.0,23.0,12.0,3072,-178,7526,7,7,99 %,7 %
+letzte 2 Jahre,V2,12,feste Lots x1.0,streng,125921.0,30.0,1.0,4327,1563,7100,14,1,7 %,1 %
+letzte 2 Jahre,V2,12,feste Lots x1.0,mild,125921.0,30.0,1.0,4343,1584,7100,14,1,4 %,0 %
+letzte 2 Jahre,V2,12,feste Lots x1.25,streng,153287.0,30.0,2.0,5556,2081,9084,15,1,17 %,0 %
+letzte 2 Jahre,V2,12,feste Lots x1.25,mild,159354.0,33.0,1.0,5624,2149,9135,15,1,10 %,0 %
+letzte 2 Jahre,V2,24,festes Risiko 1.000 $,streng,,,,3276,1948,4503,31,1,3 %,0 %
+letzte 2 Jahre,V2,24,festes Risiko 1.000 $,mild,,,,3277,1952,4503,31,1,2 %,0 %
+letzte 2 Jahre,V2,24,festes Risiko 1.250 $,streng,,,,4198,2521,5742,32,1,8 %,0 %
+letzte 2 Jahre,V2,24,festes Risiko 1.250 $,mild,,,,4209,2550,5759,32,1,6 %,0 %
+letzte 2 Jahre,V2,24,festes Risiko 1.500 $,streng,,,,5122,3091,6959,33,1,18 %,0 %
+letzte 2 Jahre,V2,24,festes Risiko 1.500 $,mild,,,,5151,3155,6962,33,1,12 %,0 %
+letzte 2 Jahre,V2,24,festes Risiko 2.000 $,streng,,,,4533,1786,7473,24,6,96 %,0 %
+letzte 2 Jahre,V2,24,festes Risiko 2.000 $,mild,,,,6963,4218,9424,34,1,33 %,0 %
+letzte 2 Jahre,V2,24,festes Risiko 2.500 $,streng,,,,866,-469,3255,8,24,100 %,19 %
+letzte 2 Jahre,V2,24,festes Risiko 2.500 $,mild,,,,3461,851,6703,16,12,100 %,0 %
+letzte 2 Jahre,V2,24,feste Lots x1.0,streng,,,,4999,2996,6938,33,1,10 %,0 %
+letzte 2 Jahre,V2,24,feste Lots x1.0,mild,,,,5008,3052,6938,33,1,7 %,0 %
+letzte 2 Jahre,V2,24,feste Lots x1.25,streng,,,,6300,3714,8767,34,1,24 %,0 %
+letzte 2 Jahre,V2,24,feste Lots x1.25,mild,,,,6365,3897,8755,34,1,15 %,0 %
+6 Jahre seit 2021,F5,12,festes Risiko 1.000 $,streng,158900.0,74.0,2.0,1231,-98,3243,6,1,11 %,15 %
+6 Jahre seit 2021,F5,12,festes Risiko 1.000 $,mild,158900.0,74.0,2.0,1239,-98,3245,6,1,8 %,14 %
+6 Jahre seit 2021,F5,12,festes Risiko 1.250 $,streng,206194.0,76.0,4.0,1768,-147,4278,8,1,21 %,11 %
+6 Jahre seit 2021,F5,12,festes Risiko 1.250 $,mild,201019.0,74.0,3.0,1804,-98,4288,8,1,16 %,10 %
+6 Jahre seit 2021,F5,12,festes Risiko 1.500 $,streng,251816.0,78.0,5.0,2265,-196,5360,9,2,35 %,10 %
+6 Jahre seit 2021,F5,12,festes Risiko 1.500 $,mild,254078.0,79.0,4.0,2347,-147,5392,9,1,27 %,8 %
+6 Jahre seit 2021,F5,12,festes Risiko 2.000 $,streng,230634.0,63.0,21.0,2513,-344,6742,8,4,76 %,11 %
+6 Jahre seit 2021,F5,12,festes Risiko 2.000 $,mild,337248.0,79.0,7.0,3371,-55,7510,10,2,50 %,6 %
+6 Jahre seit 2021,F5,12,festes Risiko 2.500 $,streng,-4322.0,15.0,123.0,-692,-1327,2060,1,20,97 %,71 %
+6 Jahre seit 2021,F5,12,festes Risiko 2.500 $,mild,95795.0,23.0,62.0,671,-688,4548,3,11,99 %,33 %
+6 Jahre seit 2021,F5,12,feste Lots x1.0,streng,184176.0,76.0,1.0,1285,-98,3832,6,1,12 %,16 %
+6 Jahre seit 2021,F5,12,feste Lots x1.0,mild,184176.0,76.0,1.0,1316,-98,3837,6,1,9 %,14 %
+6 Jahre seit 2021,F5,12,feste Lots x1.25,streng,210557.0,72.0,4.0,1694,-147,4837,7,2,30 %,14 %
+6 Jahre seit 2021,F5,12,feste Lots x1.25,mild,228589.0,75.0,2.0,1870,-98,4935,8,1,17 %,11 %
+6 Jahre seit 2021,F5,24,festes Risiko 1.000 $,streng,,,,1799,397,3268,20,1,16 %,2 %
+6 Jahre seit 2021,F5,24,festes Risiko 1.000 $,mild,,,,1817,473,3264,20,1,13 %,2 %
+6 Jahre seit 2021,F5,24,festes Risiko 1.250 $,streng,,,,2317,613,4214,21,2,33 %,1 %
+6 Jahre seit 2021,F5,24,festes Risiko 1.250 $,mild,,,,2364,695,4214,21,1,26 %,1 %
+6 Jahre seit 2021,F5,24,festes Risiko 1.500 $,streng,,,,2820,752,5147,22,2,53 %,1 %
+6 Jahre seit 2021,F5,24,festes Risiko 1.500 $,mild,,,,2945,891,5223,22,2,42 %,1 %
+6 Jahre seit 2021,F5,24,festes Risiko 2.000 $,streng,,,,2964,503,6050,18,7,94 %,2 %
+6 Jahre seit 2021,F5,24,festes Risiko 2.000 $,mild,,,,3932,1309,6950,23,3,74 %,0 %
+6 Jahre seit 2021,F5,24,festes Risiko 2.500 $,streng,,,,-445,-1155,1417,3,40,100 %,69 %
+6 Jahre seit 2021,F5,24,festes Risiko 2.500 $,mild,,,,1004,-448,3598,7,21,100 %,16 %
+6 Jahre seit 2021,F5,24,feste Lots x1.0,streng,,,,1948,359,3788,19,1,17 %,2 %
+6 Jahre seit 2021,F5,24,feste Lots x1.0,mild,,,,1969,468,3790,20,1,13 %,1 %
+6 Jahre seit 2021,F5,24,feste Lots x1.25,streng,,,,2332,414,4726,19,2,48 %,2 %
+6 Jahre seit 2021,F5,24,feste Lots x1.25,mild,,,,2567,708,4872,21,1,24 %,1 %
+6 Jahre seit 2021,V2,12,festes Risiko 1.000 $,streng,148969.0,75.0,2.0,1163,-98,2884,6,1,9 %,15 %
+6 Jahre seit 2021,V2,12,festes Risiko 1.000 $,mild,148969.0,75.0,2.0,1172,-98,2882,6,1,7 %,15 %
+6 Jahre seit 2021,V2,12,festes Risiko 1.250 $,streng,186037.0,74.0,4.0,1699,-147,3856,8,1,18 %,11 %
+6 Jahre seit 2021,V2,12,festes Risiko 1.250 $,mild,197587.0,77.0,3.0,1728,-98,3841,8,1,14 %,10 %
+6 Jahre seit 2021,V2,12,festes Risiko 1.500 $,streng,225959.0,76.0,5.0,2210,-159,4826,9,2,29 %,9 %
+6 Jahre seit 2021,V2,12,festes Risiko 1.500 $,mild,229580.0,76.0,4.0,2273,-147,4789,9,1,22 %,7 %
+6 Jahre seit 2021,V2,12,festes Risiko 2.000 $,streng,212258.0,60.0,19.0,2367,-344,6011,8,4,71 %,11 %
+6 Jahre seit 2021,V2,12,festes Risiko 2.000 $,mild,279401.0,72.0,13.0,3193,-73,6597,10,2,48 %,6 %
+6 Jahre seit 2021,V2,12,festes Risiko 2.500 $,streng,-5896.0,15.0,94.0,-395,-1130,2296,2,16,99 %,63 %
+6 Jahre seit 2021,V2,12,festes Risiko 2.500 $,mild,142525.0,34.0,50.0,1123,-599,4828,4,9,99 %,24 %
+6 Jahre seit 2021,V2,12,feste Lots x1.0,streng,199751.0,72.0,1.0,1721,-98,3942,7,1,11 %,11 %
+6 Jahre seit 2021,V2,12,feste Lots x1.0,mild,199751.0,72.0,1.0,1722,-98,3964,8,1,8 %,10 %
+6 Jahre seit 2021,V2,12,feste Lots x1.25,streng,229295.0,65.0,4.0,2365,-147,5160,9,1,22 %,8 %
+6 Jahre seit 2021,V2,12,feste Lots x1.25,mild,240233.0,72.0,3.0,2421,-98,5200,9,1,16 %,7 %
+6 Jahre seit 2021,V2,24,festes Risiko 1.000 $,streng,,,,1668,389,2901,19,1,16 %,1 %
+6 Jahre seit 2021,V2,24,festes Risiko 1.000 $,mild,,,,1677,423,2901,19,1,13 %,1 %
+6 Jahre seit 2021,V2,24,festes Risiko 1.250 $,streng,,,,2189,588,3754,21,1,31 %,1 %
+6 Jahre seit 2021,V2,24,festes Risiko 1.250 $,mild,,,,2206,682,3752,22,1,25 %,1 %
+6 Jahre seit 2021,V2,24,festes Risiko 1.500 $,streng,,,,2681,783,4571,22,2,48 %,0 %
+6 Jahre seit 2021,V2,24,festes Risiko 1.500 $,mild,,,,2751,903,4606,23,2,40 %,0 %
+6 Jahre seit 2021,V2,24,festes Risiko 2.000 $,streng,,,,2660,464,5366,18,6,94 %,1 %
+6 Jahre seit 2021,V2,24,festes Risiko 2.000 $,mild,,,,3546,1253,6177,22,3,77 %,0 %
+6 Jahre seit 2021,V2,24,festes Risiko 2.500 $,streng,,,,-221,-934,1518,4,32,100 %,60 %
+6 Jahre seit 2021,V2,24,festes Risiko 2.500 $,mild,,,,1326,-242,3812,9,17,100 %,10 %
+6 Jahre seit 2021,V2,24,feste Lots x1.0,streng,,,,2189,706,3834,21,1,18 %,1 %
+6 Jahre seit 2021,V2,24,feste Lots x1.0,mild,,,,2213,768,3847,22,1,12 %,0 %
+6 Jahre seit 2021,V2,24,feste Lots x1.25,streng,,,,2810,951,4853,23,2,35 %,1 %
+6 Jahre seit 2021,V2,24,feste Lots x1.25,mild,,,,2875,1110,4902,23,1,27 %,0 %

@@ -1,0 +1,15 @@
+V1: 3.300 $ je Trade: 788 Trades, PF 1.19, Summe 179,031 $ (10,115 $/Jahr), groesster Verlust -3,672 $
+V2: 1.650 $ je Teil: 788 Trades, PF 1.30, Summe 180,670 $ (10,207 $/Jahr), groesster Verlust -3,325 $
+            Variante  Zeitraum Rechnung  Ist_Challenges  Ist_Auszahlungen  Ist_je_Monat  MC_Auszahlungen  MC_Challenges  MC_je_Monat  MC_je_Monat_5 MC_Verlust_Jahre
+V1: 3.300 $ je Trade 2009-2026   streng              31                19           345                0              3         -147           -245             73 %
+V1: 3.300 $ je Trade 2009-2026     mild              18                22           387                0              2          -98           -196             64 %
+V1: 3.300 $ je Trade 2013-2026   streng              25                18           442                0              3         -147           -245             68 %
+V1: 3.300 $ je Trade 2013-2026     mild              16                19           445                0              2          -98           -196             65 %
+V1: 3.300 $ je Trade 2021-2026   streng               7                12           876                0              2          -98           -245             56 %
+V1: 3.300 $ je Trade 2021-2026     mild               7                12           876                1              2           -9           -196             50 %
+ V2: 1.650 $ je Teil 2009-2026   streng              10                37           442                0              2          -98           -196             73 %
+ V2: 1.650 $ je Teil 2009-2026     mild               6                46           594                0              1          -49           -147             72 %
+ V2: 1.650 $ je Teil 2013-2026   streng              13                15           271                0              2          -98           -196             73 %
+ V2: 1.650 $ je Teil 2013-2026     mild               7                24           474                0              1          -49           -147             71 %
+ V2: 1.650 $ je Teil 2021-2026   streng               5                12           636                0              2          -49           -147             63 %
+ V2: 1.650 $ je Teil 2021-2026     mild               4                12           645                0              1          -49           -147             59 %

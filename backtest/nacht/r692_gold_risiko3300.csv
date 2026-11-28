@@ -1,0 +1,9 @@
+Variante,Rechnung,Lots_min_max,groesster_Verlust,Ist_Auszahlungen,Ist_Netto,Ist_je_Monat,MC_Auszahlungen,MC_Challenges,MC_je_Monat,MC_je_Monat_5,MC_je_Monat_95,MC_Verlust_Jahre
+V1: 3.300 $ je Trade,streng,0.37-0.86,-3339,2,10511,1361,7,1,1950,139,3848,4 %
+V1: 3.300 $ je Trade,mild,0.37-0.86,-3339,2,10511,1361,7,1,2026,341,3817,3 %
+V2: 1.650 $ je Teil,streng,0.25-0.81,-1985,1,1601,207,5,1,1158,-49,2478,6 %
+V2: 1.650 $ je Teil,mild,0.25-0.81,-1985,1,1601,207,5,1,1164,-49,2438,6 %
+zum Vergleich fest x1,streng,0.20-0.40,-2128,0,-590,-76,1,1,74,-49,862,44 %
+zum Vergleich fest x1,mild,0.20-0.40,-2128,0,-590,-76,1,1,86,-49,878,43 %
+zum Vergleich fest x2,streng,0.40-0.80,-4256,1,6716,869,0,4,-147,-344,1711,59 %
+zum Vergleich fest x2,mild,0.40-0.80,-4256,1,1703,220,4,1,1126,-49,2730,11 %

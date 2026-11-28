@@ -1864,3 +1864,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   V2 x1,25: P 10k +66.842 $ (37 %), P 20k +68.099 $, nie +68.121 $. x1,5: mehr Brueche (77-91 %), streng nicht besser.
   → **Lektion 225: Ein Puffer von ~10.000 $ im Konto holt fast den ganzen Vorteil von "nie auszahlen" (seltenere Brueche an der Gesamtgrenze), sichert aber
   trotzdem ~20 Auszahlungen in 2 Jahren. Gegen die Tagesgrenze hilft kein Puffer - dort hilft nur der Einsatz (x1,25 statt mehr).**
+
+## Lektion 226 (28.11.2026) – Festes Risiko je Trade: so gut wie feste Lots, aber planbarer; Gold in R gerechnet viel schwaecher als in $ (r692, r692b, r693)
+- r692 Gold-Bericht ab 04/2026 mit festem Risiko 3.300 $ je Trade (Lots 0,37-0,86): Monte-Carlo FTMO +1.950 $/Monat, 4 % Verlustjahre - ABER r692b auf 17 Jahren
+  (GNF ALT+NEU 2009-26, Ergebnis in R): PF nur 1,19 (3.300 $ je Trade) bzw. 1,30 (1.650 $ je Teil), ~10.100 $/Jahr; FTMO-Monte-Carlo 12 Monate Median -98 bis -147 $/Monat
+  (Phasen +15.000 $ in 12 Monaten selten geschafft), tatsaechlich 2009-26 +345 bis +442 $/Monat bei 10-31 Challenges. Der PF 2,07 in $/oz kam vor allem von den
+  hohen Goldpreisen 2024-26 (in $ wiegen spaete Jahre viel mehr) - je Risikoeinheit ist die Gold-Kante klein. Gold allein: keine Prop-Firm-Loesung.
+- r693 MNQ + Gold, festes Risiko R je Trade (Gold: ALT+NEU-Tage R, nur ALT R/2), FTMO 100K, 10.000 $ Puffer, Monte-Carlo 24 Monate, Grundlage 2021-26, streng, F5 / V2:
+  R 1.000 $: 1.799 / 1.668 $/Monat (Konto geplatzt 16 %); R 1.250 $: 2.317 / 2.189 $ (31-33 %); R 1.500 $: 2.820 / 2.681 $ (48-53 %); R 2.000 $: 2.964 / 2.660 $
+  (94 %, 6-7 Challenges); R 2.500 $: negativ. Feste Lots x1 / x1,25: 1.948 / 2.332 $ (F5), 2.189 / 2.810 $ (V2).
+  → **Lektion 226: Festes Risiko je Trade bringt dasselbe wie gleich grosse feste Lots, macht aber den groessten Verlust planbar (wichtig fuer die Tagesgrenze).
+  Sinnvoll 1.250-1.500 $ je Trade (1,25-1,5 % von 100K); ab 2.000 $ reisst die 5.000-$-Tagesgrenze zu oft. Kennzahlen immer auch in R pruefen, nicht nur in $.**
