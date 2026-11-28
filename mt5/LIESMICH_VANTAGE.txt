@@ -22,3 +22,16 @@ EHRLICH ZUM KLEINEN KONTO (r718, Trades 2021-2026, 10.000 Pfade a 12 Monate, mit
   EMPFEHLUNG: erst 2-4 Wochen auf Demo mit 200 $ laufen lassen; nur Geld einsetzen, dessen Verlust okay ist.
 
 ZEIT: Vantage-Server GMT+2/+3 mit US-Sommerzeit -> Zeit-Modus 1 (Standard). Beim Start pruefen, dass "NY"-Zeit im Kommentar stimmt.
+
+NACHTRAG 28.11.2026 - MT5-TEST DES NUTZERS 2024-01-01..2026-11-27 (NAS100ft, M1, 100.000 Einlage, 2 %) - r722
+  Abgleich mit Python V2 (Trade fuer Trade): 495 von 509 Trades gleich (Tag + Bot + Richtung), davon 98 % mit gleichem
+  Ausgang (Gewinn/Verlust); Punkte-Summe der gleichen Trades MT5 +10.938 / Python +10.766. Der EA handelt die Regeln richtig.
+  Ergebnis MT5 +511 % (PF 1,54), Python +404 % (PF 1,48). Groesster relativer Rueckgang in BEIDEN 32,5 % (Jan-Apr 2024).
+  -> Mit 2 % Risiko muss man Rueckgaenge von rund einem Drittel aushalten.
+  FEHLER IM EA GEFUNDEN: an US-Feiertagen/Halbtagen (Boerse schliesst ~13:00 NY) kam der 15:55-Ausstieg nie, 4 Trades liefen
+  ueber Nacht (24.12.2025 bis 26.12. = 32 Std.). Behoben in Kern_Bot_NAS100_V2_Vantage_Feiertag_EA.mq5 (Ausstieg 12:55 NY an
+  diesen Tagen, Liste 2024-2027 eingebaut). Diese Datei statt der alten nehmen. Gold- und FTMO-EA haben dieselbe Luecke.
+  ACHTUNG "Gewinn in Pips": Der Bericht zeigt "Waehrung: Gewinn in Pips" - die Geldbetraege sind dann Pips x Lots, nicht $.
+  Die Prozente stimmen, die Lot-Groessen und das Mindest-Lot-Risiko aber nicht. Fuer den 200-$-Test im Tester das Haekchen
+  "Gewinn in Pips fuer schnellere Berechnungen" ausschalten und vorher im Symbol (Rechtsklick > Spezifikation) Kontraktgroesse,
+  minimales Volumen und Volumenschritt pruefen. NAS100ft handelte nur in 0,1-Lot-Schritten.

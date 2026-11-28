@@ -1,0 +1,71 @@
+Python-Daten bis 2026-11-19, MT5 bis 2026-11-19 -> Vergleich bis 2026-11-19
+
+GANZER ZEITRAUM ab 100.000 $
+  MT5    : Trades 509 | Treffer 47.7 % | PF 1.54 | Ende    610938 $ (+510.9 %) | groesster Rueckgang   55065 $ (32.5 %)
+  Python : Trades 512 | Treffer 46.5 % | PF 1.48 | Ende    503965 $ (+404.0 %) | groesster Rueckgang   51693 $ (32.4 %)
+
+JE JAHR (jeweils mit Startsaldo des Jahres)
+  2024 MT5   : Trades 182 | Treffer 40.7 % | PF 1.09 | Ende    112610 $ ( +12.6 %) | groesster Rueckgang   34385 $ (32.5 %)
+  2024 Python: Trades 180 | Treffer 40.6 % | PF 1.05 | Ende    106756 $ (  +6.8 %) | groesster Rueckgang   34232 $ (32.4 %)
+  2025 MT5   : Trades 175 | Treffer 52.6 % | PF 1.72 | Ende    290069 $ (+157.6 %) | groesster Rueckgang   40145 $ (21.2 %)
+  2025 Python: Trades 176 | Treffer 49.4 % | PF 1.61 | Ende    244145 $ (+128.7 %) | groesster Rueckgang   36378 $ (21.8 %)
+  2026 MT5   : Trades 152 | Treffer 50.7 % | PF 1.58 | Ende    610938 $ (+110.6 %) | groesster Rueckgang   55065 $ (10.6 %)
+  2026 Python: Trades 156 | Treffer 50.0 % | PF 1.54 | Ende    503965 $ (+106.4 %) | groesster Rueckgang   51693 $ (11.8 %)
+
+TRADE-ABGLEICH: gleich (Tag+Bot+Richtung) 495 | nur MT5 14 | nur Python 17
+  bei gleichen Trades: Ergebnis gleiche Richtung (Gewinn/Verlust) 98 % | Punkte MT5 Summe +10938 vs Python +10766
+  Punkte je Trade: MT5 +22.1, Python +21.7; Lots gleich 49 %
+  nur MT5:    Summe    +12769 $, Punkte +446 | nach Bot {'A': 10, 'B': 4}
+  nur Python: Summe    -35310 $, Punkte -618 | nach Bot {'B': 13, 'A': 4}
+
+  nur MT5 (erste 25):
+     datum          art  richtung  lots    pkt     usd     grund
+2024-01-16  Kern B long         1   0.3 -51.29 -1538.7        sl
+2024-02-15  Kern B long         1   0.2 -63.46 -1269.2        sl
+2024-04-11       Kern A        -1   0.3 -40.29 -1208.7        sl
+2024-05-29       Kern A         1   0.4  64.59  2583.6        tp
+2024-07-05       Kern A         1   0.2 111.14  2222.8        tp
+2025-01-15       Kern A         1   0.4 103.06  4122.4        tp
+2025-05-23       Kern A         1   0.2  72.40  1448.0 Zeit/Ende
+2025-07-14  Kern B long         1   0.5  12.30   615.0 Zeit/Ende
+2025-08-20       Kern A        -1   0.3 215.00  6450.0        tp
+2025-09-17       Kern A        -1   0.7 113.80  7966.0        tp
+2025-10-16       Kern A         1   0.8 -49.20 -3936.0        sl
+2026-02-04       Kern A        -1   1.1 114.04 12544.4        tp
+2026-04-06       Kern A         1   1.0 -76.82 -7682.0        sl
+2026-09-08 Kern B short        -1   1.2 -79.57 -9548.4        sl
+
+  nur Python (erste 25):
+     datum bot  richtung  lots         pkt          usd
+2024-01-12   A         1   0.2  -70.490000 -1409.800000
+2024-02-15   A        -1   0.3  -55.740000 -1672.200000
+2024-06-20   B         1   0.2  -62.822143 -1256.442857
+2025-06-10   B        -1   0.3  -82.531071 -2475.932143
+2025-07-07   B        -1   0.4  -64.681071 -2587.242857
+2025-08-20   B        -1   0.4  152.877857  6115.114286
+2025-09-17   B        -1   0.5  116.106429  5805.321429
+2025-10-16   B         1   0.3  -96.615000 -2898.450000
+2025-10-24   A         1   0.9  -44.990000 -4049.100000
+2025-12-17   B         1   0.5  -82.027500 -4101.375000
+2026-01-20   A         1   0.4 -134.740000 -5389.600000
+2026-03-13   B        -1   0.4  155.760000  6230.400000
+2026-04-06   B         1   0.5   74.260000  3713.000000
+2026-06-17   B        -1   0.5 -151.740000 -7587.000000
+2026-08-21   B         1   0.7 -110.420357 -7729.425000
+2026-09-08   B         1   1.0  -81.491786 -8149.178571
+2026-09-16   B         1   1.0  -78.684643 -7868.464286
+
+MT5-Trades ueber Nacht gehalten (Boersen-Feiertag/Halbtag):
+                ein                 aus         art  lots    pkt     usd
+2024-05-27 16:45:00 2024-05-28 01:00:00      Kern A   0.4  42.05  1682.0
+2024-09-02 16:40:37 2024-09-03 01:00:00 Kern B long   0.2  14.95   299.0
+2025-06-19 16:45:00 2025-06-20 01:00:00      Kern A   0.5 -27.20 -1360.0
+2025-12-24 16:30:22 2025-12-26 01:00:00 Kern B long   0.6  51.42  3085.2
+  Python an diesen Tagen: [{'datum': Timestamp('2024-05-27 00:00:00'), 'bot': 'A', 'pkt': 43.76, 'usd': 1750.4}, {'datum': Timestamp('2024-09-02 00:00:00'), 'bot': 'B', 'pkt': 12.01, 'usd': 120.10000000000001}, {'datum': Timestamp('2025-06-19 00:00:00'), 'bot': 'A', 'pkt': 16.26, 'usd': 650.4000000000001}, {'datum': Timestamp('2025-12-24 00:00:00'), 'bot': 'B', 'pkt': 39.26, 'usd': 1963.0}]
+
+Groesster Rueckgang MT5: von 520484 (2026-08-13) bis 465420 (2026-09-10)
+Groesster RELATIVER Rueckgang MT5: -32.5 % bis 2024-04-16 (Saldo 71372)
+Tiefster Saldo MT5: 71372 $; Python: 71582 $
+
+MT5 2024 je Monat: {Period('2024-01', 'M'): -12466.0, Period('2024-02', 'M'): -8504.0, Period('2024-03', 'M'): -3704.0, Period('2024-04', 'M'): -1852.0, Period('2024-05', 'M'): 12953.0, Period('2024-06', 'M'): -5332.0, Period('2024-07', 'M'): 14708.0, Period('2024-08', 'M'): -2060.0, Period('2024-09', 'M'): 3177.0, Period('2024-10', 'M'): 3386.0, Period('2024-11', 'M'): 8093.0, Period('2024-12', 'M'): 4210.0}
+Python 2024 je Monat: {Period('2024-01', 'M'): -12410.0, Period('2024-02', 'M'): -10152.0, Period('2024-03', 'M'): -2568.0, Period('2024-04', 'M'): -672.0, Period('2024-05', 'M'): 10267.0, Period('2024-06', 'M'): -6833.0, Period('2024-07', 'M'): 9020.0, Period('2024-08', 'M'): -6450.0, Period('2024-09', 'M'): 2509.0, Period('2024-10', 'M'): 6135.0, Period('2024-11', 'M'): 11452.0, Period('2024-12', 'M'): 6459.0}
