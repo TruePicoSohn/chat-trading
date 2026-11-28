@@ -1923,3 +1923,6 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Vorab-Auswahl: Vortag/BT/2 Min/3R PF 3,72 -> Jahr 2 0,67 (Ueberanpassung). PF > 1,2 & R > 0 in beiden Jahren: 0,4 % (unter Zufallsniveau).
   → **Lektion 230: Value-Area-Rotation bleibt auch mit laufendem Profil, Absorptions-Einstieg und POC-Teilgewinn ohne Kante (bestaetigt Lektion 19).
   Wettbewerbs-Strategien leben von Auswahl und Ermessen, nicht von der mechanischen Regel (wie Lektion 36).**
+- Nachtrag 28.11.2026: Der Nutzer hat die 5 echten ATAS-DLLs geschickt. KernBotF6 und GoldNachtAltNeu bauen dagegen ohne Fehler und ohne Warnung
+  (Signaturen der Platzhalter stimmten). Fertige DLLs geliefert (nicht im Repo, ATAS-Bibliotheken auch nicht). Strategien-Ordner laut ATAS-Hilfe:
+  Dokumente\ATAS\Strategies (meine Batch hatte zuerst %APPDATA% benutzt - korrigiert).
