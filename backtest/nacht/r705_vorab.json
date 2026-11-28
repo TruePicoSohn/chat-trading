@@ -1,0 +1,18 @@
+{
+  "runde": "r705",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: alle Key-Level als Zonen (jedes VWAP, jedes Volumenprofil von Vortag/heute/Vorwoche/diesem Monat/Vormonat, Wochen-, Tages- und 4h-Hoch/Tief) und dort mit dem Absorptions-Muster 1:1 handeln - was kommt raus?",
+  "daten": "Databento MNQ trades 2024-11-24..2026-11-23 (Front-Kontrakt), Sitzung 18:00-17:00 NY; Jahr 1 bis 2025-11-23, Jahr 2 ab 2025-11-24. Beide Jahre sind Auswertung der Nutzer-Regel (keine Auswahl; Jahr 2 wurde in r697-r700 schon angesehen -> Einzelzonen-Ergebnisse sind nur Hinweise).",
+  "zonen": {
+    "VWAP": ["Tages-VWAP (ab 18:00)", "Wochen-VWAP (ab Sonntag 18:00)", "Monats-VWAP (ab erster Sitzung des Monats)"],
+    "Volumenprofil (POC, VAH, VAL; 70 %)": ["Vortag (pd)", "heute laufend (td)", "Vorwoche (pw)", "dieser Monat bis gestern (tm)", "Vormonat (pm)"],
+    "Hoch/Tief": ["Vortag (PDH/PDL)", "Vorwoche (PWH/PWL)", "letzte fertige 4h-Kerze (Bloecke ab 18:00 NY)"],
+    "beruehrt": "Short: Level zwischen Koerper-Oberkante und Hoch + Toleranz, Schluss unter dem Level (Docht hat das Level getestet); Long spiegelbildlich. Toleranz 0 bzw. 4 Ticks."
+  },
+  "setup": "Absorption wie r697: Big Trade >= 168 komplett im Docht + (POC aussen oder UB) [Variante: alle drei], 1-Min-Kerze, Einstieg Markt nach Kerzenschluss (+1 Tick), Stop 3 Ticks hinter Kugel bzw. Kerzen-POC; Ziel 1R (Nutzer), zum Vergleich 2R/3R; eine Position; keine Einstiege 16:45-18:00, Zwangsausstieg 16:58 NY. Varianten: 15-min-Extrem egal / ja.",
+  "kosten": "0,62 Pkt + 1 Tick Schlupf bei Markt-/Stop-Ausfuehrung, Ziel 1 Tick durch",
+  "kontrollen": ["Absorption NICHT an einer Zone", "Zonen-Abpraller OHNE Absorption (Stop 3 Ticks hinter dem Docht)", "Zufallsrichtung (200 Laeufe) fuer die Nutzer-Regel"],
+  "nutzer_regel": "alle Zonen, Toleranz 4 Ticks, Haupt (BT + POC/UB), 15-min egal, 1:1",
+  "erfolg": "Nutzer-Regel PF > 1,2 und R je Trade > 0 in Jahr 1 UND Jahr 2 und ueber dem 95-%-Quantil der Zufallsrichtung; zusaetzlich besser als Absorption ohne Zone.",
+  "zusatz": "Aufschluesselung nach Zonentyp (ein Trade zaehlt bei jedem beruehrten Typ) - nur beschreibend, kein Beweis."
+}
