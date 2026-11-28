@@ -1,0 +1,26 @@
+  letzte 2 Jahre (Ticks) F5 7 MNQ + Gold 0,2+0,2 fertig
+  letzte 2 Jahre (Ticks) V2 7 MNQ + Gold 0,2+0,2 fertig
+  6 Jahre seit 2021 F5 7 MNQ + Gold 0,2+0,2 fertig
+  6 Jahre seit 2021 V2 7 MNQ + Gold 0,2+0,2 fertig
+
+TATSAECHLICHER ABLAUF FTMO 100K 2-Step:
+              Zeitraum                     Bot Rechnung  Challenges  Phase1_bestanden  Phase2_bestanden  geplatzt_P1  geplatzt_P2  geplatzt_FTMO_Konto  Auszahlungen  Ausgezahlt  Netto
+letzte 2 Jahre (Ticks) F5 7 MNQ + Gold 0,2+0,2   streng           2                 2                 2            0            0                    1            29       95964  95964
+letzte 2 Jahre (Ticks) F5 7 MNQ + Gold 0,2+0,2     mild           2                 2                 2            0            0                    1            29       97160  97160
+letzte 2 Jahre (Ticks) V2 7 MNQ + Gold 0,2+0,2   streng           2                 2                 2            0            0                    1            28      121232 121232
+letzte 2 Jahre (Ticks) V2 7 MNQ + Gold 0,2+0,2     mild           2                 2                 2            0            0                    1            28      121232 121232
+     6 Jahre seit 2021 F5 7 MNQ + Gold 0,2+0,2   streng           6                 6                 5            0            1                    4            49      138793 137613
+     6 Jahre seit 2021 F5 7 MNQ + Gold 0,2+0,2     mild           4                 4                 4            0            0                    3            68      156243 156243
+     6 Jahre seit 2021 V2 7 MNQ + Gold 0,2+0,2   streng           4                 4                 4            0            0                    3            70      184977 184977
+     6 Jahre seit 2021 V2 7 MNQ + Gold 0,2+0,2     mild           4                 4                 4            0            0                    3            70      184977 184977
+
+MONTE-CARLO je 12 Monate (3.000 Laeufe, Median):
+              Zeitraum                     Bot Rechnung  Auszahlungen Auszahlungen_5_95  Ausgezahlt  Challenges  Phase1  Phase2  geplatzt_Challenge  geplatzt_FTMO_Konto  Netto  Netto_5  Netto_95 Verlust_Jahre
+letzte 2 Jahre (Ticks) F5 7 MNQ + Gold 0,2+0,2   streng            12              4-19       43845           2       1       1                   0                    0  43585    10855     82444           1 %
+letzte 2 Jahre (Ticks) F5 7 MNQ + Gold 0,2+0,2     mild            13              5-19       45443           1       1       1                   0                    0  45382    12898     83963           1 %
+letzte 2 Jahre (Ticks) V2 7 MNQ + Gold 0,2+0,2   streng            14              6-20       50909           1       1       1                   0                    0  50815    17176     85085           0 %
+letzte 2 Jahre (Ticks) V2 7 MNQ + Gold 0,2+0,2     mild            14              6-19       50834           1       1       1                   0                    0  50792    18664     84197           0 %
+     6 Jahre seit 2021 F5 7 MNQ + Gold 0,2+0,2   streng             7              0-15       16282           2       1       1                   0                    0  16058    -1180     45933          12 %
+     6 Jahre seit 2021 F5 7 MNQ + Gold 0,2+0,2     mild             8              0-15       16525           1       1       1                   0                    0  16410    -1180     46365          11 %
+     6 Jahre seit 2021 V2 7 MNQ + Gold 0,2+0,2   streng             8              0-16       19088           2       1       1                   0                    0  18834    -1180     47367           8 %
+     6 Jahre seit 2021 V2 7 MNQ + Gold 0,2+0,2     mild             9              0-16       20388           1       1       1                   0                    0  20238     -590     47292           7 %
