@@ -1,0 +1,29 @@
+{
+  "runde": "r724",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: 'mit den neuen Erkenntnissen bessere Bots fuer MNQ und Gold finden'. Neue Erkenntnisse heute: (1) Live-Konto Vantage (CFD) darf ueber Nacht halten - fruehere Befunde 'Trendfolge nur mit Uebernacht-Halten' (Lektion 31) und 'Gold steigt nachts in Asien' (Lektion 195) waren fuer Prop-Konten gesperrt; (2) MT5-CFD bildet die Python-Trades fast 1:1 ab (r722); (3) der EA hielt an US-Feiertagen/Halbtagen ungewollt ueber Nacht (r722).",
+  "grundlage": {
+    "mnq": "Kern V2 (r667: F5 + A-Stop an der Range 09:15-09:29, A-Ziel 2R), MNQ-Minuten (daten/mnq_1m_db.parquet), Kosten 1,74 Pkt je Runde, eine Position, Tagessperre = geschlossener Tagesverlust >= 1 Trade-Risiko (wie Vantage-EA). Rechnung in R (Punkte / Stop-Abstand).",
+    "gold": "GNF ALT+NEU wie r719: Nachtbewegung 20:00->08:20 > 0,5 x ATR20 (1 Einheit), > 0,75 (2 Einheiten), Einstieg 08:20 in Richtung der Nacht, Stop 0,5 ATR20, Ausstieg 16:25; Kosten 0,42 $/oz je Runde; HistData XAUUSD mit korrigierten Zeiten (gold_lader_korr.py)."
+  },
+  "zeitraeume": {
+    "mnq": "Entwicklung 2021-01-01..2023-12-31, Test 2024-01-01..Datenende (nur MNQ ab 2021, Regel des Nutzers)",
+    "gold": "5 Bloecke wie r646: 2009-12, 2013-16, 2017-20, 2021-23, 2024-26"
+  },
+  "varianten_mnq": {
+    "M1": "Gewinner ueber Nacht bis 09:25: Trade, der um 15:55 noch offen UND im Gewinn ist, bleibt offen (Mo-Do, nicht ueber Wochenende); Stop auf Einstieg, Ziel bleibt; Ausstieg spaetestens naechster Tag 09:25 NY. Uebernacht-Kosten 0,02 % vom Kurs je Nacht.",
+    "M2": "wie M1, aber bis naechster Tag 15:55; solange offen, keine neuen Einstiege (eine Position).",
+    "M3": "US-Feiertage und Halbtage (Liste unten) auslassen."
+  },
+  "varianten_gold": {
+    "G1": "Long-Gewinner in die Asien-Nacht: Long-Trade, der um 16:25 noch offen UND im Gewinn ist, bleibt bis 02:00 NY des naechsten Handelstages (Mo-Do); Stop ab 16:25 auf Einstieg. Shorts unveraendert. Finanzierung 0,015 % vom Kurs je Nacht.",
+    "G2": "alle Long-Trades, die um 16:25 noch offen sind, bis 02:00 NY (Mo-Do), urspruenglicher Stop bleibt. Finanzierung wie G1.",
+    "C1_kontrolle": "Short-Gewinner ueber Nacht bis 02:00 (Erwartung: schlechter, weil Gold nachts eher steigt)."
+  },
+  "urteil": {
+    "mnq": "Variante BESTEHT nur, wenn die Summe R nach Kosten in Entwicklung UND Test hoeher ist als V2, und der groesste Rueckgang (in R) in keinem der beiden Zeitraeume mehr als 10 % groesser ist.",
+    "gold": "Variante BESTEHT nur, wenn Summe $/oz netto in >= 4 von 5 Bloecken UND gesamt hoeher ist als GNF, und gesamt auch mit doppelten Finanzierungskosten (0,03 %) hoeher bleibt.",
+    "danach": "Nur bestandene Varianten gehen in die Portfolio-Rechnung (Vantage, Stufen-Risiko aus r723, beschreibend)."
+  },
+  "feiertage": "2021: 01-18 02-15 04-02 05-31 07-05 09-06 11-25 11-26 12-24 | 2022: 01-17 02-21 04-15 05-30 06-20 07-04 09-05 11-24 11-25 12-26 | 2023: 01-16 02-20 04-07 05-29 06-19 07-03 07-04 09-04 11-23 11-24 12-25 | 2024-2027: Liste aus Kern_Bot_NAS100_V2_Vantage_Feiertag_EA.mq5"
+}
