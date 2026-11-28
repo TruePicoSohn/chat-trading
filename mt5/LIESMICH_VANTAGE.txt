@@ -35,3 +35,16 @@ NACHTRAG 28.11.2026 - MT5-TEST DES NUTZERS 2024-01-01..2026-11-27 (NAS100ft, M1,
   Die Prozente stimmen, die Lot-Groessen und das Mindest-Lot-Risiko aber nicht. Fuer den 200-$-Test im Tester das Haekchen
   "Gewinn in Pips fuer schnellere Berechnungen" ausschalten und vorher im Symbol (Rechtsklick > Spezifikation) Kontraktgroesse,
   minimales Volumen und Volumenschritt pruefen. NAS100ft handelte nur in 0,1-Lot-Schritten.
+
+NEUESTE FASSUNGEN (28.11.2026, abends) - DIESE NEHMEN
+  Kern_Bot_NAS100_V2_Vantage_Stufen_EA.mq5 ... = Feiertag-Fassung + Risiko-Modus (r723), Magic 20261210:
+     Modus 1 STUFEN (Standard): 1 % am Start, je +25 % Konto ueber Start +0,25 %, hoechstens 2 % (ab doppeltem Start);
+       unter 90 % vom Start 0,75 %, unter 80 % 0,5 %.   Modus 2 BREMSE: 2 %, ab 10 % unter Hoechststand 1 %, ab 20 % 0,5 %.
+     Modus 0 FEST: Feld "Risiko je Trade". Startkapital 0 = Kontostand beim ersten Start (im Terminal gespeichert,
+       ebenso der Hoechststand; im Tester je Lauf neu = Einlage). Tagessperre = 1 Trade-Risiko zum aktuellen %.
+     Python 2024-26 (gleiche Trades): fest 2 % +395 % / Rueckgang 36 %; Stufen +212 % / 18 %; fest 1 % +132 % / 20 %.
+     Beim Start steht im Journal: Risiko-Modus, Startkapital, Hoechststand, Risiko jetzt.
+  Gold_Nacht_AltNeu_Vantage_Feiertag_EA.mq5 .. = Gold-EA mit fest eingebauter Feiertagsliste 2021-2027 (vorher erst ab 26.11.2026),
+     Magic 20261211. Live war die alte Fassung schon geschuetzt (Liste + Schliessen beim Sitzungswechsel); die neue macht
+     MT5-Backtests 2021-2026 gleich. Feld "Feiertage" ist jetzt nur fuer ZUSAETZLICHE Tage.
+  Beide NICHT hier kompiliert - in MetaEditor kompilieren und Fehlermeldungen schicken.
