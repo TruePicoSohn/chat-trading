@@ -1,0 +1,5 @@
+Ausstieg 16:25 (Standard) : Trades 788, PF 1.55, Summe    28593 $ (je 1 MGC-Einheit), Rueckgang   3297 $, ab 2021 PF 1.80
+Ausstieg 16:05            : Trades 788, PF 1.56, Summe    29236 $ (je 1 MGC-Einheit), Rueckgang   3317 $, ab 2021 PF 1.84
+Ausstieg 15:55            : Trades 788, PF 1.56, Summe    29260 $ (je 1 MGC-Einheit), Rueckgang   3264 $, ab 2021 PF 1.84
+Ausstieg 15:00            : Trades 788, PF 1.44, Summe    22335 $ (je 1 MGC-Einheit), Rueckgang   2957 $, ab 2021 PF 1.64
+Ausstieg 13:30            : Trades 788, PF 1.54, Summe    25762 $ (je 1 MGC-Einheit), Rueckgang   2572 $, ab 2021 PF 1.88
