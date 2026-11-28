@@ -1,0 +1,57 @@
+Grundlage,Bot,Art,m,Rechnung,Groesse_min_max,Ist_Challenges,Ist_Auszahlungen,Ist_Netto,MC_Auszahlungen,MC_Challenges,MC_Netto,MC_Netto_5,MC_Netto_95,MC_Verlust_Jahre
+letzte 2 Jahre,F5,Prozent vom Kontostand,1.0,streng,0.91-1.28,2,29,101877,12,1,43969,9752,84957,1 %
+letzte 2 Jahre,F5,Prozent vom Kontostand,1.0,mild,0.91-1.28,2,29,101877,13,1,44843,12226,85900,1 %
+letzte 2 Jahre,F5,Prozent vom Kontostand,1.25,streng,1.13-1.50,5,24,88613,10,3,40604,8238,84997,1 %
+letzte 2 Jahre,F5,Prozent vom Kontostand,1.25,mild,1.13-1.69,3,27,117346,13,2,56892,16203,107987,0 %
+letzte 2 Jahre,F5,Prozent vom Kontostand,1.5,streng,1.36-1.85,11,19,86725,7,6,35734,-670,86490,6 %
+letzte 2 Jahre,F5,Prozent vom Kontostand,1.5,mild,1.36-2.15,3,29,155509,12,2,67192,18128,131275,0 %
+letzte 2 Jahre,F5,Prozent vom Puffer,1.0,streng,0.16-3.17,3,17,44529,5,2,11595,-1180,38787,16 %
+letzte 2 Jahre,F5,Prozent vom Puffer,1.0,mild,0.15-7.79,2,21,48639,7,1,23269,-590,78122,7 %
+letzte 2 Jahre,F5,Prozent vom Puffer,1.5,streng,0.04-4.26,10,3,2015,1,5,-590,-5687,17655,56 %
+letzte 2 Jahre,F5,Prozent vom Puffer,1.5,mild,0.04-25.57,4,6,20624,3,3,7256,-1770,56966,22 %
+letzte 2 Jahre,F5,Prozent vom Puffer,2.0,streng,0.00-4.82,16,0,-9440,0,8,-4130,-10030,2821,92 %
+letzte 2 Jahre,F5,Prozent vom Puffer,2.0,mild,0.00-29.85,9,3,5404,1,4,-590,-4130,25186,57 %
+letzte 2 Jahre,F5,Prozent vom Puffer,2.5,streng,0.00-8.69,32,0,-18880,0,14,-8103,-20060,-590,98 %
+letzte 2 Jahre,F5,Prozent vom Puffer,2.5,mild,0.00-14.90,17,0,-10030,0,7,-2950,-9440,7474,87 %
+letzte 2 Jahre,V2,Prozent vom Kontostand,1.0,streng,0.90-1.21,2,27,117856,14,1,49969,15212,85534,0 %
+letzte 2 Jahre,V2,Prozent vom Kontostand,1.0,mild,0.90-1.21,2,27,121646,14,1,51579,19485,85268,0 %
+letzte 2 Jahre,V2,Prozent vom Kontostand,1.25,streng,1.13-1.51,4,20,109954,11,3,50218,11343,93615,1 %
+letzte 2 Jahre,V2,Prozent vom Kontostand,1.25,mild,1.13-1.59,2,27,154229,14,2,64835,24675,108370,0 %
+letzte 2 Jahre,V2,Prozent vom Kontostand,1.5,streng,1.35-1.88,9,23,134714,9,5,47874,8073,100668,2 %
+letzte 2 Jahre,V2,Prozent vom Kontostand,1.5,mild,1.35-2.00,3,23,154045,14,2,72903,25445,126051,0 %
+letzte 2 Jahre,V2,Prozent vom Puffer,1.0,streng,0.13-2.63,5,16,48444,7,2,18089,-1180,53565,9 %
+letzte 2 Jahre,V2,Prozent vom Puffer,1.0,mild,0.13-4.05,3,12,40718,9,1,31926,2105,79944,3 %
+letzte 2 Jahre,V2,Prozent vom Puffer,1.5,streng,0.05-3.93,11,1,-4185,1,6,-1180,-6490,16882,59 %
+letzte 2 Jahre,V2,Prozent vom Puffer,1.5,mild,0.07-5.88,7,1,-927,3,3,8622,-2360,58861,24 %
+letzte 2 Jahre,V2,Prozent vom Puffer,2.0,streng,0.01-6.85,15,1,-5983,0,11,-5900,-12390,302,95 %
+letzte 2 Jahre,V2,Prozent vom Puffer,2.0,mild,0.04-11.41,9,3,26680,1,6,-961,-5900,39810,58 %
+letzte 2 Jahre,V2,Prozent vom Puffer,2.5,streng,0.01-7.40,27,0,-15930,0,19,-11210,-23010,-1770,100 %
+letzte 2 Jahre,V2,Prozent vom Puffer,2.5,mild,0.01-12.46,17,0,-10030,0,11,-5310,-12980,6832,88 %
+6 Jahre seit 2021,F5,Prozent vom Kontostand,1.0,streng,0.90-1.28,4,67,151730,7,1,15073,-1180,45953,12 %
+6 Jahre seit 2021,F5,Prozent vom Kontostand,1.0,mild,0.90-1.28,4,67,151730,7,1,16660,-1180,46476,12 %
+6 Jahre seit 2021,F5,Prozent vom Kontostand,1.25,streng,1.13-1.48,9,56,148301,7,2,17251,-1770,47715,10 %
+6 Jahre seit 2021,F5,Prozent vom Kontostand,1.25,mild,1.13-1.69,6,62,196381,8,2,21799,-1180,61449,8 %
+6 Jahre seit 2021,F5,Prozent vom Kontostand,1.5,streng,1.35-1.85,19,54,169049,6,4,16144,-2950,51723,14 %
+6 Jahre seit 2021,F5,Prozent vom Kontostand,1.5,mild,1.35-2.15,9,63,227395,8,2,27169,-630,71428,6 %
+6 Jahre seit 2021,F5,Prozent vom Puffer,1.0,streng,0.11-3.17,3,32,68228,3,1,3599,-1180,26557,36 %
+6 Jahre seit 2021,F5,Prozent vom Puffer,1.0,mild,0.11-7.78,2,35,74514,4,1,6593,-590,38746,29 %
+6 Jahre seit 2021,F5,Prozent vom Puffer,1.5,streng,0.01-4.25,8,11,13331,1,2,-590,-2950,20629,55 %
+6 Jahre seit 2021,F5,Prozent vom Puffer,1.5,mild,0.01-25.54,3,14,35377,2,1,1959,-1180,31031,40 %
+6 Jahre seit 2021,F5,Prozent vom Puffer,2.0,streng,0.00-4.65,5,3,8702,0,3,-1180,-4720,9734,79 %
+6 Jahre seit 2021,F5,Prozent vom Puffer,2.0,mild,0.00-8.91,3,3,9882,0,2,-590,-2360,19696,63 %
+6 Jahre seit 2021,F5,Prozent vom Puffer,2.5,streng,0.00-4.58,3,0,-1770,0,4,-2360,-8850,2004,92 %
+6 Jahre seit 2021,F5,Prozent vom Puffer,2.5,mild,0.00-4.58,2,0,-1180,0,3,-1180,-4720,10816,81 %
+6 Jahre seit 2021,V2,Prozent vom Kontostand,1.0,streng,0.90-1.21,6,67,173722,8,2,18730,-1180,46240,8 %
+6 Jahre seit 2021,V2,Prozent vom Kontostand,1.0,mild,0.90-1.21,4,67,184592,9,1,19398,-590,48457,7 %
+6 Jahre seit 2021,V2,Prozent vom Kontostand,1.25,streng,1.13-1.51,11,61,189442,7,2,21176,-1706,55350,8 %
+6 Jahre seit 2021,V2,Prozent vom Kontostand,1.25,mild,1.13-1.59,8,72,236273,9,2,25754,-499,62446,6 %
+6 Jahre seit 2021,V2,Prozent vom Kontostand,1.5,streng,1.35-1.85,18,48,192768,7,4,21969,-2508,61132,9 %
+6 Jahre seit 2021,V2,Prozent vom Kontostand,1.5,mild,1.35-2.00,11,67,246092,9,2,31675,1562,74263,4 %
+6 Jahre seit 2021,V2,Prozent vom Puffer,1.0,streng,0.11-2.63,4,36,97491,4,1,6425,-1180,32413,28 %
+6 Jahre seit 2021,V2,Prozent vom Puffer,1.0,mild,0.11-4.05,3,38,91908,5,1,9487,-590,40493,23 %
+6 Jahre seit 2021,V2,Prozent vom Puffer,1.5,streng,0.02-3.87,10,11,13822,1,2,-555,-2950,20151,52 %
+6 Jahre seit 2021,V2,Prozent vom Puffer,1.5,mild,0.02-5.20,7,10,13285,2,2,2127,-1180,35821,41 %
+6 Jahre seit 2021,V2,Prozent vom Puffer,2.0,streng,0.00-4.47,2,4,5659,0,4,-1714,-5900,7616,84 %
+6 Jahre seit 2021,V2,Prozent vom Puffer,2.0,mild,0.00-4.47,2,4,5659,0,2,-590,-2950,22003,64 %
+6 Jahre seit 2021,V2,Prozent vom Puffer,2.5,streng,0.00-4.52,4,0,-2360,0,5,-2950,-10620,-590,96 %
+6 Jahre seit 2021,V2,Prozent vom Puffer,2.5,mild,0.00-6.68,2,0,-1180,0,3,-1180,-5900,8809,84 %

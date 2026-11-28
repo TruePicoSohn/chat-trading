@@ -1838,3 +1838,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   (aber 4 Challenges/Jahr); x2 +12.533 / +16.401 $ (9 Challenges, 18-23 % Verlustjahre); x2,5 und x3 negativ. Mild liegt das Optimum bei x1,5-2.
   → **Lektion 222: Die Kontoregeln entscheiden so viel wie die Strategie. Ein fester Puffer erlaubt etwas mehr Einsatz, aber die 5-%-Tagesgrenze begrenzt:
   x1,25 ist in beiden Rechnungen besser als x1, ab x2 kippt es. Mehr Einsatz = mehr Challenges, nicht mehr Gewinn.**
+
+## Lektion 223 (28.11.2026) – Prozent-Einsatz auf FTMO: vom Kontostand = wie feste Lots, vom Puffer = deutlich schlechter (r686)
+- (a) Groesse ~ Kontostand: Groesse schwankt nur 0,9-1,9x, weil alle 14 Tage ausgezahlt wird (Konto zurueck auf 100.000). Monte-Carlo 2021-26 streng
+  F5 x1 / x1,25 / x1,5: +15.073 / +17.251 / +16.144 $ (fest r685: +15.450 / +18.549 / +19.115 $) -> kein Vorteil, eher leicht schlechter.
+- (b) Groesse ~ Abstand zur 10-%-Grenze: nach Gewinnen bis 3-8x (reisst die 5-%-Tagesgrenze), nach Verlusten winzig (kommt nicht mehr hoch):
+  m 1: +3.599 $ (36 % Verlustjahre), ab m 1,5 negativ.
+  → **Lektion 223: Mit regelmaessigen Auszahlungen gibt es keinen Zinseszins - fester Einsatz (x1,25) ist so gut wie Prozent vom Konto und einfacher.
+  Groesse nach Puffer (nach Gewinnen mehr) ist bei einer Tagesgrenze gefaehrlich.**
