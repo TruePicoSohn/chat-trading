@@ -7,10 +7,11 @@ DATEIEN
   gold-nacht-gnf.north . Gold-Nacht-Fortsetzung (GNF) fuer MGC/GC: Bot NEU (0,75) + Bot ALT (0,5, abschaltbar) in einer Position (v1.2).
   value-area-absorption.north . Value Area + Absorption (r699) fuer MNQ/NQ, wie der ATAS-Bot VAAbsorption (neu 28.11.2026).
                          ACHTUNG: im Test KEINE Kante (Jahr 2 PF 0,85) - nur Papierhandel / Beobachtung.
-                         v1.1: Big-Trade-Quelle "Automatisch" (Footprint-Ersatz, wenn keine Einzel-Trades da sind).
+                         v1.2: Tageswechsel ueber das Datum (laeuft auch auf "nur RTH"-Charts), ohne Footprint
+                         geschaetztes Profil, Big-Trade-Quelle Automatisch: Einzel-Trades > Footprint > Kerze.
   kontext-level-orderflow.north . Regel aus dem Instagram-Reel (tradingelder, 28.11.2026): Kontext (Value wandert)
                          + Ort (Vortags-VAH/VAL, Naked POC, Vorvortags-VA) + Ausloeser (gefangene Gegenseite + Delta).
-                         UNGETESTET - nur Papierhandel.
+                         UNGETESTET - nur Papierhandel. v1.1: gleiche Reparaturen wie der VA-Bot v1.2.
   Regeln exakt wie in den Pine-, MT5- und ATAS-Fassungen. Zeiten immer New York.
 
 KOMPILIERT (28.11.2026, ueber den NorthTrader-MCP-Connector, Engine fd720610)
@@ -20,10 +21,13 @@ KOMPILIERT (28.11.2026, ueber den NorthTrader-MCP-Connector, Engine fd720610)
   (Kategorie Strategie -> Algo Runner).
 
 WENN DER BACKTEST KEINE TRADES ZEIGT (Value-Area-Bot / Reel-Bot)
+  Ursache bis 28.11. (behoben in VA v1.2 / Reel v1.1): Tageswechsel wurde am Wechsel Nicht-RTH -> RTH erkannt;
+  auf einem Chart nur mit regulaerer Sitzung entstand so nie ein Vortagsprofil. ACHTUNG: Kern-Bot und Gold-Bot
+  erkennen den Tag noch so -> dort den Chart unbedingt auf ALLE Sitzungen stellen.
   Tabelle oben rechts im Chart ansehen:
-  - "ohne Footprint" fast so gross wie "RTH-Kerzen": NorthTrader liefert fuer diesen Zeitraum kein Volumen je Preis
-    -> keine Value Area, keine Signale. Anderen Zeitraum / Datenfeed (Rithmic) probieren.
-  - "ohne Einzel-Trades" gross: keine echten Big Trades -> v1.1 nimmt automatisch den Footprint-Ersatz.
+  - "fertige Tagesprofile" = 0: kein vollstaendiger Tag ab 09:30 im Verlauf -> mehr Verlauf laden.
+  - "mit Footprint" / "mit Einzel-Trades" klein, "nur OHLCV (geschaetzt)" gross: NorthTrader liefert fuer den
+    Zeitraum kein Orderflow -> Profil geschaetzt, Ausloeser = Kerzen-Ersatz (reine Kerzenregel, nicht getestet).
   - "VA-Kante beruehrt" > 0, aber 0 Signale: die Bedingungen greifen nicht -> Log (Diagnose) zeigt den Grund je Kerze.
 
 EINRICHTEN
