@@ -1,0 +1,14 @@
+{
+  "runde": "r703",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: 'mit den neuen Erkenntnissen bessere Strategien fuer Gold und MNQ'. Teil 1 (MNQ): Hypothese aus r670b (Lektion 211, Nebenbefund): eine kursproportionale Stop-Grenze statt fester 150 Punkte verbessert den Kern-Bot. Pruefung auf Daten, auf denen die Hypothese NICHT gefunden wurde.",
+  "daten": "Databento MNQ 1-Minuten-Kerzen 2024-11-24..2026-11-23 (r670b reichte nur bis 2024-11-24). Kosten 1,74 Pkt je Trade wie r606/r613, 3 MNQ, eine Position, Tagessperre 600 $ (= 100 Pkt je Kontrakt).",
+  "varianten": {
+    "F5 heute": "Stop-Grenze 150 Pkt (A und B)",
+    "F5 proportional": "Stop-Grenze 0,87 % vom Kurs (Jahresmedian; = 250 Pkt bei 28.828, wie r670b Fall e)",
+    "F5 ohne Grenze": "keine Obergrenze",
+    "V2 heute / proportional / ohne": "dasselbe mit Stop A an der Range 09:15-09:29"
+  },
+  "erfolg": "F5 proportional besser als F5 heute in Sharpe (Tagesrenditen) UND in $/Monat, groesster Rueckgang hoechstens 25 % hoeher; zusaetzlich in beiden Jahren (11/2024-11/2025 und 11/2025-11/2026) nicht schlechter.",
+  "folge": "Besteht es, genuegt im ATAS-Bot die Einstellung 'Stop hoechstens (Punkte)' auf ~0,87 % des Kurses (heute ~250). Faellt es durch, bleibt 150."
+}
