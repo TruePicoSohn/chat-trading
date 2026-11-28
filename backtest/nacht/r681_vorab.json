@@ -1,0 +1,20 @@
+{
+  "lauf": "r681",
+  "datum": "2026-11-28",
+  "anlass": "Nutzer: 'jetzt such mal fuer BTC, MCL etc, also fuer 3-4 andere Maerkte'. Databento-Schluessel fehlt in dieser Sitzung (und kostet) -> kostenlose HistData-Ticks mit der Zeitkorrektur aus Lektion 203.",
+  "maerkte": {
+    "Silber": "XAGUSD HistData-Ticks -> 1-Min-Mitte, 2013-01..2026-11, Kosten 0,05 % je Trade, Bloecke 2013-15/16-18/19-21/22-23/24-26 (Lucid: SIL 1.000 oz)",
+    "Euro": "EURUSD HistData 2013-01..2026-11, Kosten 0,02 %, Bloecke wie Silber (Lucid: M6E 12.500 EUR)",
+    "Rohoel": "WTIUSD HistData 2017-01..2023-11 (laenger gibt es kostenlos nicht), Kosten 0,04 %, Bloecke 2017-18/2019/2020/2021/2022-23 (Lucid: MCL 100 bbl)",
+    "BTC": "Binance 1-Min 2018-2026 (wie r671), Kosten 0,08 %, Bloecke 2018-19/20-21/22/23-24/25-26 (Lucid: MBT 0,1 BTC)"
+  },
+  "tests_unveraendert_uebertragen": {
+    "T1_GNF": "Nacht 20:00 -> 08:19 NY, |Bewegung| > 0,75 x ATR20 -> Einstieg 08:20 in Richtung, Stop 0,5 x ATR20, Ausstieg 16:25 (genau die Gold-Regel). Info: Schwelle 0,5; Rohoel zusaetzlich 20:00 -> 08:59, Einstieg 09:00 (NYMEX-Eroeffnung), raus 14:25.",
+    "T2_Eroeffnungsimpuls": "wie Kern-Bot A: Bewegung der ersten 15 Min ab Haupteroeffnung > 0,15 x ATR20 -> Einstieg in Richtung, Stop 0,25 ATR20, Ziel 2R, raus 16:25. Haupteroeffnung: Silber 08:20 (COMEX), Euro 08:20 (CME-FX), Rohoel 09:00 (NYMEX), BTC 09:30 (NYSE).",
+    "T3_Vorwochen_Ausbruch": "W-A aus r675 (Stop-Order 1 Tick hinter Vorwochen-Hoch/-Tief, 18:00-14:00, Stop 0,5 ATR, Ziel 2R, raus 15:55) - BTC schon in r675 getestet, hier nur Silber/Euro/Rohoel",
+    "T4_Zeitstruktur_Info": "r671/r673-Landschaft Fenster -> Fenster je Markt mit 100 Zufallsrichtungs-Landschaften: Anzahl robuster Varianten echt vs. Zufall (zaehlt nicht als Fund)"
+  },
+  "robust": "N >= 60 UND PF >= 1,15 UND >= 4/5 Bloecke positiv UND PF > P95 der Zufallsrichtung (gleiche Einstiege, Richtung per Muenze, 200x)",
+  "urteil": "T1-T3 sind unveraendert uebertragene Regeln (echter Aussertest fuer den Mechanismus). Robust auf einem Markt -> Kandidat fuer Papierhandel auf diesem Markt. T4 nur Info.",
+  "vorbehalt": "HistData = Broker-Kurse (CFD), nicht die CME-Kontrakte; WTI nur 7 Jahre. Kein Bot ohne Nutzer-Okay."
+}
