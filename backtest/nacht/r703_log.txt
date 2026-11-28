@@ -1,0 +1,16 @@
+{'Bot': 'F5', 'Grenze': '150', 'Trades': 396, 'A': 206, 'B': 190, 'PF': np.float64(1.51), 'USD_Monat': 2267, 'Sharpe': np.float64(2.56), 'Sharpe_J1': np.float64(3.03), 'Sharpe_J2': np.float64(2.25), 'USD_J1': 27436, 'USD_J2': 26856, 'MaxRueckgang': 6778}
+{'Bot': 'F5', 'Grenze': 'proportional', 'Trades': 404, 'A': 214, 'B': 190, 'PF': np.float64(1.46), 'USD_Monat': 2140, 'Sharpe': np.float64(2.35), 'Sharpe_J1': np.float64(3.05), 'Sharpe_J2': np.float64(1.88), 'USD_J1': 27714, 'USD_J2': 23546, 'MaxRueckgang': 6440}
+{'Bot': 'F5', 'Grenze': 'ohne', 'Trades': 404, 'A': 214, 'B': 190, 'PF': np.float64(1.46), 'USD_Monat': 2133, 'Sharpe': np.float64(2.34), 'Sharpe_J1': np.float64(3.03), 'Sharpe_J2': np.float64(1.88), 'USD_J1': 27543, 'USD_J2': 23546, 'MaxRueckgang': 6440}
+{'Bot': 'V2', 'Grenze': '150', 'Trades': 341, 'A': 152, 'B': 189, 'PF': np.float64(1.63), 'USD_Monat': 2410, 'Sharpe': np.float64(2.75), 'Sharpe_J1': np.float64(2.58), 'Sharpe_J2': np.float64(2.92), 'USD_J1': 23636, 'USD_J2': 34092, 'MaxRueckgang': 7112}
+{'Bot': 'V2', 'Grenze': 'proportional', 'Trades': 379, 'A': 200, 'B': 179, 'PF': np.float64(1.41), 'USD_Monat': 1995, 'Sharpe': np.float64(2.01), 'Sharpe_J1': np.float64(2.22), 'Sharpe_J2': np.float64(1.88), 'USD_J1': 22316, 'USD_J2': 25463, 'MaxRueckgang': 10343}
+{'Bot': 'V2', 'Grenze': 'ohne', 'Trades': 390, 'A': 214, 'B': 176, 'PF': np.float64(1.37), 'USD_Monat': 1956, 'Sharpe': np.float64(1.86), 'Sharpe_J1': np.float64(2.0), 'Sharpe_J2': np.float64(1.78), 'USD_J1': 21471, 'USD_J2': 25364, 'MaxRueckgang': 9906}
+
+Bot       Grenze  Trades   A   B   PF  USD_Monat  Sharpe  Sharpe_J1  Sharpe_J2  USD_J1  USD_J2  MaxRueckgang
+ F5          150     396 206 190 1.51       2267    2.56       3.03       2.25   27436   26856          6778
+ F5 proportional     404 214 190 1.46       2140    2.35       3.05       1.88   27714   23546          6440
+ F5         ohne     404 214 190 1.46       2133    2.34       3.03       1.88   27543   23546          6440
+ V2          150     341 152 189 1.63       2410    2.75       2.58       2.92   23636   34092          7112
+ V2 proportional     379 200 179 1.41       1995    2.01       2.22       1.88   22316   25463         10343
+ V2         ohne     390 214 176 1.37       1956    1.86       2.00       1.78   21471   25364          9906
+
+Erfolg laut Vorab (F5 proportional besser als F5 150): NEIN

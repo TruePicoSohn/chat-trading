@@ -1960,3 +1960,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Vorab-Auswahl (CME-Kosten): BT+UB, 10 BTC, USA-Stunden, 5R: PF 1,79 -> Test 1,05 (R -0,14). PF > 1,2 & R > 0 in beiden: 0 %. USA-Stunden am besten (Median 0,93/0,88).
   → **Lektion 233: Auch auf BTC traegt das Big-Trade-Absorptions-Muster nicht. Der Big Trade verbessert nichts gegenueber der reinen Docht-Rueckkehr; die kleine
   Brutto-Kante am Extrem ist kleiner als jede Gebuehr. Fuer Scalps mit 1-Min-Stops muss die Brutto-Kante > ~0,4 R sein - das liefert kein getestetes Orderflow-Muster.**
+
+## Lektion 234 (28.11.2026) – Kursproportionale Stop-Grenze besteht den Aussertest NICHT; die feste 150-Pkt-Grenze bleibt (r703)
+- Vorab aa0de28. Hypothese aus r670b (Lektion 211): Grenze 0,87 % vom Kurs (~250 Pkt) statt 150. Pruefung auf 11/2024-11/2026 (dort nicht gefunden), 3 MNQ, Kosten 1,74 Pkt.
+- F5: 150 -> Sharpe 2,56, 2.267 $/Monat, PF 1,51 | proportional -> 2,35, 2.140 $, 1,46 | ohne Grenze -> 2,34. Jahr 2 klar schlechter (1,88 statt 2,25).
+- V2: 150 -> Sharpe 2,75, 2.410 $/Monat | proportional -> 2,01, 1.995 $, Rueckgang 10.343 statt 7.112 $.
+- Die zusaetzlichen A-Trades mit sehr weitem Stop (hyper-volatile Tage, z. B. April 2025) verlieren im Schnitt; die feste Grenze filtert sie sinnvoll.
+  → **Lektion 234: Ein Nebenbefund aus dem Langzeittest haelt auf neuen Daten nicht - die heutige Einstellung (Stop hoechstens 150 Pkt) bleibt. Gut, dass vorab getestet wurde.**
+- Nachtrag ATAS (r704): Im 5-Tage-Replay fehlt der Verlauf fuer ATR (14 Tage) bzw. ATR20 (20 Tage) -> kein Signal. Neues Feld "Vorgaben" (ATR/Vortag je Tag);
+  simuliert: 5-Tage-Lauf mit Vorgaben = exakt dieselben Trades wie der volle Lauf (MNQ beide Testwochen, Gold). DLLs neu gegen echte ATAS-Bibliotheken gebaut.
