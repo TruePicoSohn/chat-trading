@@ -1,0 +1,16 @@
+{
+  "runde": "r707",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: 'was ist wenn wir alles zusammen traden, MNQ, Gold, BTC, Oel etc mit V2 und bestem Gold-, BTC- und Oel-Bot - rechne aus, was wir monatlich rausholen, PF etc.'",
+  "art": "Beschreibende Portfolio-Rechnung (kein Hypothesentest). Bausteine und Groessen hier vor der Rechnung festgelegt; keine Auswahl nach dem Ergebnis.",
+  "zeitraum": "gemeinsamer Zeitraum 2021-01-01 bis 2026-10-31 (BTC-Daten enden 10/2026); je Tag Summe aller Bots",
+  "bausteine": {
+    "MNQ Kern-Bot V2 (Fassung 6)": "wie r683 (MNQ-Minuten, r667-Handel, eine Position, Tagessperre 600 $), 3 MNQ; Status: bestaetigt (Ticks + Minuten)",
+    "Gold GNF ALT+NEU": "wie r683 (r677_gnf_alle.parquet, netto), 1 MGC je Teil (ALT 1, NEU 1); Status: bestaetigt, aber allein schwach (PF in R 1,19-1,30)",
+    "BTC US-Vormittag (Grundregel r674)": "Signal 09:30-11:00 NY, |Signal| > 1,0 x ATR20 x Wurzel(1,5/23), Einstieg 11:00 mit, Stop 0,5 ATR20, Ausstieg 16:00; Binance-Minuten, Kosten 0,08 % je Trade; Groesse: MBT (0,1 BTC), Kontrakte = abgerundet 300 $ / Stop-Abstand je MBT, mindestens 1; Status: NUR PAPIER (Lektion 214/215: mit Auswahl-Glueck vereinbar, ETH nur PF 1,13)",
+    "Oel WTI Vorwochen-Ausbruch (r681 T3, Stop 0,25 ATR, Ziel 2R)": "HistData-Minuten WTI, Kosten 0,04 % je Trade; Groesse: MCL (100 bbl), Kontrakte = abgerundet 300 $ / Stop-Abstand je MCL, mindestens 1; Status: NICHT bestaetigt (PF 1,11, unter dem 95-%-Zufallsquantil) - bester vorhandener Oel-Kandidat, kein Bot"
+  },
+  "kennzahlen": "je Baustein und gesamt: Trades, PF ($), Trefferquote, $ je Monat (Mittel/Median), Anteil Plus-Monate, schlechtester Monat, groesster Rueckgang (Tageskurve), Sharpe (Tage), $ je Jahr; Korrelation der Tagesergebnisse",
+  "varianten": ["Kern: MNQ V2 + Gold", "Kern + BTC", "alles (Kern + BTC + Oel)"],
+  "hinweis": "Prop-Regeln (Trailing-Grenze, Tagesgrenze, erlaubte Maerkte, z. B. kein BTC/Oel bei manchen Firmen) werden hier nicht simuliert; nur der Rohertrag."
+}
