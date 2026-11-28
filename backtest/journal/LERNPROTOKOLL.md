@@ -1926,3 +1926,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Nachtrag 28.11.2026: Der Nutzer hat die 5 echten ATAS-DLLs geschickt. KernBotF6 und GoldNachtAltNeu bauen dagegen ohne Fehler und ohne Warnung
   (Signaturen der Platzhalter stimmten). Fertige DLLs geliefert (nicht im Repo, ATAS-Bibliotheken auch nicht). Strategien-Ordner laut ATAS-Hilfe:
   Dokumente\ATAS\Strategies (meine Batch hatte zuerst %APPDATA% benutzt - korrigiert).
+
+## Lektion 231 (28.11.2026) – Absorption an den VWAP-Baendern (1-3 Sigma, RTH- und Tages-VWAP): keine Kante; nur +-3 Sigma auf 5 Min als schwacher Hinweis (r700)
+- Vorab 3a1a7fa. Docht erreicht das aeusserste Band, Schluss zurueck, Big Trade im Docht + POC/UB; Ziele naechstinneres Band / VWAP / Haelfte + Runner / 3R.
+- Nutzer-Variante (RTH-VWAP, jedes Band, Haupt 168, 1 Min, Haelfte Band + Runner VWAP): Jahr 1 317 Trades, PF 0,74, -0,16 R | Jahr 2 300 Trades, PF 0,85, -0,15 R;
+  nicht ueber Zufallsrichtung. Alle Ausstiege 1 Min negativ (0,70-0,87). Band-Abpraller ohne Absorption 0,80-0,96, Absorption nicht am Band 0,73-1,01.
+- Vorab-Auswahl: Tag-VWAP, 3 Sigma, 5 Min, Haelfte + Runner PF 2,05 -> Jahr 2 0,50. PF > 1,2 & R > 0 in beiden Jahren: 0,6 % (8 von 1.292).
+- Diese 8 sind alle "3-Sigma-Band, 5 Min" (z. B. Tag-VWAP, BT 168, Ziel VWAP: Jahr 1 n 79 PF 1,42 +0,18 R | Jahr 2 n 99 PF 1,71 +0,42 R).
+  Logisch (extreme Abweichung -> zurueck zum VWAP), aber unter Zufallsniveau als Anteil und nachtraeglich gefunden -> nur beobachten.
+  → **Lektion 231: VWAP-Baender machen das Absorptions-Muster nicht profitabel, ebenso wenig wie Value Area (r699), Sitzung oder Ausstieg (r698).
+  Einziger Rest: Fade am 3-Sigma-Band zurueck zum VWAP auf 5 Min - als eigene Idee ohne Orderflow vorab neu testen, falls gewuenscht.**
