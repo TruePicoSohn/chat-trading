@@ -1,0 +1,19 @@
+{
+  "runde": "r711",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: 'such was Krasses fuer MCL'. Drei oel-spezifische Familien mit Marktbegruendung, die in r681/r682 (Zeitstruktur-Landschaft) NICHT enthalten waren: EIA-Bericht, Intraday-Momentum zur Settlement-Zeit, Drift nach dem Settlement.",
+  "daten": "Kostenlose HistData-Minuten (Zeiten korrigiert, r681a): WTI 2017-01..2023-11 (danach bietet HistData kein WTI mehr an), Brent 2017-01..2026-11. Sitzung 18:00-17:00 New York, nur Mo-Fr.",
+  "aufteilung": {"Entwicklung": "WTI 2017-2021 (5 Jahresbloecke)", "Test 1 (Zeit)": "WTI 2022-01..2023-11, einmal", "Test 2 (Zeit + Schwestermarkt)": "Brent 2024-01..2026-11, einmal"},
+  "kosten": "0,035 $/Barrel je Runde (MCL: 1 Tick = 0,01 $ = 1 $ je Kontrakt; Gebuehr 1,24 $ + 1 Tick Schlupf hin und zurueck), bei Stop-Ausloesung zusaetzlich nichts (Schlupf ist im Pauschbetrag)",
+  "masse": "Ergebnis je Trade in R = netto / ATR20 (Wilder, Sitzungsspannen bis Vortag) - damit zaehlen ruhige und wilde Jahre gleich (Lektion 226); PF_R = Summe positive R / Summe negative R",
+  "familien": {
+    "A EIA (nur Mittwoch)": "Signal = Bewegung 10:30 -> 10:30+N (N = 1, 5, 15, 30 Min), Richtung mit/gegen, Ausstieg 11:30/12:30/14:30, Stop keiner/0,25/0,5 ATR20, Schwelle |Signal| > 0 bzw. 0,1 ATR20 -> 144 Varianten; Kontrolle: dieselben Varianten an Di+Do",
+    "B Intraday-Momentum": "Signal 18:00->09:30, 09:00->09:30, Vortag 14:30->09:30, 09:00->10:00; Handel 14:00->14:30, 13:30->14:30, Signalende->14:30; mit/gegen; Stop keiner/0,5 ATR20; Schwelle 0 bzw. 0,5 ATR20 x Wurzel(Fensterlaenge/23 h) -> 96 Varianten",
+    "C Nach dem Settlement": "Signal 14:00->14:30 bzw. 13:30->14:30; Handel 14:30->15:30, 14:30->16:55, 14:30->naechster Tag 09:30; mit/gegen; Stop keiner/0,5 ATR20; Schwelle 0 bzw. 0,1 ATR20 -> 48 Varianten"
+  },
+  "robust": "Entwicklung: >= 60 Trades, PF_R >= 1,2, >= 4 von 5 Jahresbloecken positiv",
+  "familientest": "Anzahl robuster Varianten je Familie gegen 100 Zufalls-Landschaften (gleiche Zufallsrichtung je Tag fuer alle Varianten einer Familie); Familie traegt, wenn echt > Zufalls-Maximum",
+  "auswahl": "Je tragender Familie die robuste Variante mit dem hoechsten PF_R in der Entwicklung; dazu Median aller robusten Varianten der Familie auf den Tests",
+  "erfolg": "Ausgewaehlte Variante: PF_R > 1,15 und Summe R > 0 in Test 1 UND Test 2. Erst dann Kandidat fuer einen MCL-Bot (Papierhandel).",
+  "hinweis": "WTI und Brent sind stark korreliert; Test 2 ist vor allem ein ZEIT-Test (2024-26), der Marktwechsel ist nur eine leichte zusaetzliche Huerde."
+}
