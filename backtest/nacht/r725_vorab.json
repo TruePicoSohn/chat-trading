@@ -1,0 +1,33 @@
+{
+  "runde": "r725",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: '1000 neue Sachen probieren', 'kein Uebernacht', 'nur MNQ und Gold'. Neu = Kreuz-Signale zwischen MNQ und Gold (Lead-Lag, Divergenz) und Filter der bestehenden Bots (V2, GNF) durch den jeweils anderen Markt. Nur MNQ- und Gold-Daten, alles intraday (MNQ flat 15:55, Gold flat 16:25).",
+  "daten": "MNQ: daten/mnq_1m_db.parquet (rueckwaerts angepasst). Gold: HistData XAUUSD-Mitte mit korrigierten Zeiten (gold_lader_korr.py). Handelstage 2021-01-04 bis Datenende (gemeinsam). Entwicklung 2021-2023, Test 2024-Ende.",
+  "raster": {
+    "ziel_MNQ_signal_Gold": "Einstieg->Ausstieg {09:30->12:00, 09:30->14:00, 09:30->15:55, 10:00->12:00, 10:00->14:00, 10:00->15:55, 12:00->14:00, 12:00->15:55}",
+    "ziel_Gold_signal_MNQ": "Einstieg->Ausstieg {08:20->12:00, 08:20->14:00, 08:20->16:25, 09:30->12:00, 09:30->14:00, 09:30->16:25, 12:00->14:00, 12:00->16:25}",
+    "fenster": "W1 Nacht 18:00->Einstieg | W2 letzte Stunde vor Einstieg | W3 Vortag 09:30->16:00",
+    "typ": "T1 mit Signalmarkt | T2 gegen Signalmarkt | T3 Aufholen: z = Bewegung_Signal/ATR20_Signal - Bewegung_Ziel/ATR20_Ziel (gleiches Fenster), Richtung sign(z) | T4 gegen Aufholen",
+    "schwelle_q": "|Bewegung|/ATR20 bzw. |z| > 0,25 / 0,5 / 0,75",
+    "stop": "keiner (nur Zeitausstieg) / 0,25 / 0,5 x ATR20 des Zielmarkts (ab Kerze nach Einstieg, Luecke zur Eroeffnung)",
+    "anzahl": "je Ziel 8 x 3 x 4 x 3 x 3 = 864, zusammen 1.728",
+    "kosten": "MNQ 1,74 Pkt je Runde, Gold 0,42 $/oz je Runde"
+  },
+  "filter": {
+    "V2_durch_Gold": "V2-Trades (wie r724) nur, wenn Gold-Bewegung 18:00->09:29 (W1) bzw. 08:30->09:29 (W2) GLEICH bzw. GEGEN die Trade-Richtung ist, |Bewegung|/ATR20 > 0 / 0,25 / 0,5 -> 12",
+    "GNF_durch_MNQ": "GNF-Trades (wie r719) nur, wenn MNQ-Nacht 20:00->08:19 bzw. MNQ-Vortag 09:30->16:00 GLEICH bzw. GEGEN die GNF-Richtung ist, Schwelle 0 / 0,25 / 0,5 -> 12",
+    "anzahl": 24
+  },
+  "kontrollen": {
+    "muenze": "gleiche Tage/Zeiten/Stops, Richtung zufaellig (fester Startwert)",
+    "placebo": "Signal vom VORTAG desselben Fensters (gleiche Verteilung, falsches Timing)",
+    "zufallsfilter": "fuer Filter: 500 zufaellige Teilmengen gleicher Groesse"
+  },
+  "urteil": {
+    "robust": ">= 30 Trades in Entwicklung UND Test, PF >= 1,15 in beiden, netto > 0 in beiden",
+    "familie_besteht": "Anteil robuster Varianten >= 2 x max(Muenze, Placebo) und >= 1,5 % (je Zielmarkt getrennt)",
+    "kandidat": "robuste Variante, deren Nachbarn (q +-1 Stufe, Stop +-1 Stufe, sonst gleich) zu >= 50 % robust sind; Anzeige sortiert nach Entwicklungs-PF. Nur wenn die Familie besteht, gilt ein Kandidat als echt.",
+    "filter_besteht": "Mittel je Trade in Entwicklung UND Test ueber dem 95-%-Wert der Zufallsfilter, und >= 50 % der Trades bleiben",
+    "danach": "Kandidaten: Korrelation zu V2/GNF und Portfolio-Wirkung (beschreibend)"
+  }
+}
