@@ -19,7 +19,7 @@ REGEL (Zeiten New York)
 -------------------------
 Voraussetzung: .NET 10 SDK.
 Windows: Ordner entpacken, Doppelklick auf build.bat (kopiert GoldNachtAltNeu.dll nach
-%APPDATA%\ATAS\Strategies). Mac (Parallels): bash build_mac.sh.
+Dokumente\ATAS\Strategies). Mac (Parallels): bash build_mac.sh.
 Den alten Gold-Bot (GoldNachtBot) NICHT gleichzeitig auf demselben Konto laufen lassen.
 
 

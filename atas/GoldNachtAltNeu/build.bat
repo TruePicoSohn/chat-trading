@@ -24,7 +24,10 @@ if errorlevel 1 goto kopierfehler
 dotnet build GoldNachtAltNeu.csproj -c Release
 if errorlevel 1 goto baufehler
 
-set "ZIEL=%APPDATA%\ATAS\Strategies"
+rem ATAS liest eigene Strategien aus Dokumente\ATAS\Strategies (help.atas.net "Chart strategies"); OneDrive-Dokumente werden beruecksichtigt
+set "ZIEL="
+for /f "usebackq delims=" %%d in (`powershell -NoProfile -Command "[Environment]::GetFolderPath('MyDocuments')"`) do set "ZIEL=%%d\ATAS\Strategies"
+if "%ZIEL%"=="" set "ZIEL=%USERPROFILE%\Documents\ATAS\Strategies"
 if not exist "%ZIEL%" mkdir "%ZIEL%"
 copy /y "bin\Release\net10.0-windows\GoldNachtAltNeu.dll" "%ZIEL%\" >nul
 if errorlevel 1 goto zielfehler

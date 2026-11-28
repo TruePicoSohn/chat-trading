@@ -49,10 +49,10 @@ dotnet build MNQ_Renko_LuxAlgo_CHoCH_BOS_V2.csproj -c Release
 echo
 echo "DLL gebaut: $(pwd)/$OUT"
 
-# 3) in den Windows-Strategien-Ordner kopieren (%APPDATA%\ATAS\Strategies)
+# 3) in den Windows-Strategien-Ordner kopieren (Dokumente\ATAS\Strategies, laut help.atas.net)
 ZIEL=""
 for v in "$VOL"/*; do
-  for a in "$v"/Users/*/AppData/Roaming/ATAS; do
+  for a in "$v"/Users/*/Documents/ATAS "$v"/Users/*/OneDrive/Documents/ATAS "$v"/Users/*/OneDrive/Dokumente/ATAS; do
     if [ -d "$a" ]; then
       ZIEL="$a/Strategies"
       break 2
@@ -71,5 +71,5 @@ if [ -n "$ZIEL" ]; then
   fi
 else
   echo "Windows-Ordner nicht erreichbar. In Windows die DLL von oben nach"
-  echo "%APPDATA%\\ATAS\\Strategies kopieren (Mac-Ordner sind in Windows unter \\\\Mac\\Home)."
+  echo "Dokumente\\ATAS\\Strategies kopieren (Mac-Ordner sind in Windows unter \\\\Mac\\Home)."
 fi

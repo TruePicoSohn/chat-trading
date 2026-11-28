@@ -25,7 +25,7 @@ Voraussetzung: .NET 10 SDK.
 
 Windows:   Ordner entpacken, Doppelklick auf  build.bat
            (holt die 5 ATAS-DLLs aus "C:\Program Files (x86)\ATAS Platform", baut und
-            kopiert KernBotF6.dll nach %APPDATA%\ATAS\Strategies)
+            kopiert KernBotF6.dll nach Dokumente\ATAS\Strategies)
            Anderer ATAS-Ordner:  build.bat "D:\ATAS Platform"
 Mac (ATAS unter Parallels):  bash build_mac.sh   (wie bei Fassung 5)
 

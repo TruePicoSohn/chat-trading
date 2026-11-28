@@ -23,7 +23,7 @@ Voraussetzung: .NET 10 SDK (ATAS 8 laeuft auf .NET 10).
 
 Windows:   Ordner entpacken, Doppelklick auf  build.bat
            (holt die 5 ATAS-DLLs aus "C:\Program Files (x86)\ATAS Platform", baut und
-            kopiert KernBotF5.dll nach %APPDATA%\ATAS\Strategies)
+            kopiert KernBotF5.dll nach Dokumente\ATAS\Strategies)
            Anderer ATAS-Ordner:  build.bat "D:\ATAS Platform"
 
 Mac (ATAS in Windows unter Parallels), im Terminal:
@@ -37,7 +37,7 @@ Mac (ATAS in Windows unter Parallels), im Terminal:
 Von Hand: lib\ anlegen, dorthin OFT.Attributes.dll, ATAS.Strategies.dll,
 ATAS.Indicators.dll, ATAS.DataFeedsCore.dll, Utils.Common.dll kopieren,
 dann  dotnet build -c Release  ->  bin\Release\net10.0-windows\KernBotF5.dll
-in %APPDATA%\ATAS\Strategies kopieren.
+in Dokumente\ATAS\Strategies kopieren.
 
 
 2. STARTEN

@@ -20,7 +20,7 @@ Voraussetzung: .NET 10 SDK (ATAS 8 laeuft auf .NET 10).
 
 Windows:   Ordner entpacken, Doppelklick auf  build.bat
            (holt die 5 ATAS-DLLs aus "C:\Program Files (x86)\ATAS Platform", baut und
-            kopiert GoldNachtBot.dll nach %APPDATA%\ATAS\Strategies)
+            kopiert GoldNachtBot.dll nach Dokumente\ATAS\Strategies)
            Anderer ATAS-Ordner:  build.bat "D:\ATAS Platform"
 
 Mac (ATAS in Windows unter Parallels), im Terminal:

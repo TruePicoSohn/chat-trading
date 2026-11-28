@@ -16,7 +16,7 @@ Voraussetzung: .NET 10 SDK (ATAS 8.0.15 laeuft auf .NET 10).
 
 Einfach:   Ordner entpacken, Doppelklick auf  build.bat
            (holt die 5 ATAS-DLLs aus "C:\Program Files (x86)\ATAS Platform",
-            baut, kopiert die DLL nach %APPDATA%\ATAS\Strategies)
+            baut, kopiert die DLL nach Dokumente\ATAS\Strategies)
            Anderer ATAS-Ordner:  build.bat "D:\ATAS Platform"
 
 Auf dem Mac (ATAS in Windows unter Parallels), im Terminal:
@@ -36,7 +36,7 @@ Von Hand (wie FIX7):
    ATAS.Indicators.dll, ATAS.DataFeedsCore.dll, Utils.Common.dll
    dotnet build -c Release
    DLL: bin\Release\net10.0-windows\MNQ_Renko_LuxAlgo_CHoCH_BOS_V2.dll
-   in denselben Strategien-Ordner wie FIX7 kopieren (meist %APPDATA%\ATAS\Strategies).
+   in denselben Strategien-Ordner wie FIX7 kopieren (laut ATAS-Hilfe Dokumente\ATAS\Strategies).
 
 ATAS neu starten. Strategie heisst:  MNQ Renko | LuxAlgo CHoCH/BOS V2
 FIX7 vorher stoppen und entfernen - nie beide gleichzeitig auf einem Konto.
