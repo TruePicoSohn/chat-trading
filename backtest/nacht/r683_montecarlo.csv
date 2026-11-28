@@ -1,0 +1,21 @@
+Basis,Setup,Pruefung,Auszahlungen_Median,Auszahlungen_5_95,Ausgezahlt_Median,Evals_Median,Evals_95,bestanden_Median,geplatzt_Eval_Median,geplatzt_Funded_Median,Netto_Median,Netto_5,Netto_95,P_Verlust,Monate_mit_Auszahlung_Median
+Tick-Zeit 2024,150K: F5 7 MNQ + Gold NEU 2 + ALT 2 MGC,voller Stop,7,1-17,17076,9,17,4,5,3,13785,-4171,43836,19 %,5/12
+Tick-Zeit 2024,150K: F5 7 MNQ + Gold NEU 2 + ALT 2 MGC,Trade-Ende,10,2-17,27000,4,10,3,1,2,25275,696,45555,4 %,7/12
+Tick-Zeit 2024,150K: V2 7 MNQ + Gold NEU 2 + ALT 2 MGC,voller Stop,8,1-17,20838,8,16,4,4,3,17850,-3340,44319,15 %,6/12
+Tick-Zeit 2024,150K: V2 7 MNQ + Gold NEU 2 + ALT 2 MGC,Trade-Ende,12,3-18,31390,3,9,2,1,1,30231,2984,45943,2 %,8/12
+Tick-Zeit 2024,150K: F5 7 MNQ + Gold NEU 2 MGC,voller Stop,6,1-16,16200,9,17,4,5,3,12783,-3633,42510,16 %,5/12
+Tick-Zeit 2024,150K: F5 7 MNQ + Gold NEU 2 MGC,Trade-Ende,9,2-17,24078,5,11,3,2,2,22174,-91,44375,5 %,6/12
+Tick-Zeit 2024,50K: F5 3 MNQ + Gold NEU 1 + ALT 1 MGC,voller Stop,5,1-16,7648,12,18,5,6,4,5543,-1810,26621,18 %,4/12
+Tick-Zeit 2024,50K: F5 3 MNQ + Gold NEU 1 + ALT 1 MGC,Trade-Ende,9,2-17,13799,6,11,3,2,3,12818,557,28962,3 %,6/12
+Tick-Zeit 2024,50K: V2 3 MNQ + Gold NEU 1 + ALT 1 MGC,voller Stop,6,1-16,8565,11,17,5,5,4,6657,-1665,27833,16 %,5/12
+Tick-Zeit 2024,50K: V2 3 MNQ + Gold NEU 1 + ALT 1 MGC,Trade-Ende,10,3-17,17076,4,10,3,1,2,16324,1485,29574,2 %,7/12
+MNQ-Minuten 20,150K: F5 7 MNQ + Gold NEU 2 + ALT 2 MGC,voller Stop,2,0-11,4662,10,15,3,6,3,1031,-4485,26899,44 %,2/12
+MNQ-Minuten 20,150K: F5 7 MNQ + Gold NEU 2 + ALT 2 MGC,Trade-Ende,4,0-12,8167,6,10,3,3,2,6030,-2415,31710,21 %,3/12
+MNQ-Minuten 20,150K: V2 7 MNQ + Gold NEU 2 + ALT 2 MGC,voller Stop,2,0-11,4630,10,16,3,6,3,693,-4485,28665,46 %,2/12
+MNQ-Minuten 20,150K: V2 7 MNQ + Gold NEU 2 + ALT 2 MGC,Trade-Ende,5,1-13,10191,6,10,3,2,2,7865,-2223,34156,17 %,4/12
+MNQ-Minuten 20,150K: F5 7 MNQ + Gold NEU 2 MGC,voller Stop,2,0-10,4303,10,15,3,6,3,787,-4288,25275,46 %,2/12
+MNQ-Minuten 20,150K: F5 7 MNQ + Gold NEU 2 MGC,Trade-Ende,4,0-12,7802,6,10,3,3,2,5335,-2415,29616,22 %,3/12
+MNQ-Minuten 20,50K: F5 3 MNQ + Gold NEU 1 + ALT 1 MGC,voller Stop,3,0-9,2679,10,15,4,6,4,756,-1943,11546,39 %,2/12
+MNQ-Minuten 20,50K: F5 3 MNQ + Gold NEU 1 + ALT 1 MGC,Trade-Ende,4,1-11,4507,7,11,3,3,3,3172,-1050,16374,17 %,3/12
+MNQ-Minuten 20,50K: V2 3 MNQ + Gold NEU 1 + ALT 1 MGC,voller Stop,2,0-9,2428,11,16,4,6,4,439,-2275,12189,44 %,2/12
+MNQ-Minuten 20,50K: V2 3 MNQ + Gold NEU 1 + ALT 1 MGC,Trade-Ende,5,1-12,5222,7,11,3,2,3,3982,-1044,18461,15 %,4/12

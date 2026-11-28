@@ -1,0 +1,21 @@
+Basis,Setup,Pruefung,Jahre,Auszahlungen,Ausgezahlt,Evals_gekauft,Eval_bestanden,geplatzt_Eval,geplatzt_Funded,Netto
+Tick-Zeit 2024,150K: F5 7 MNQ + Gold NEU 2 + ALT 2 MGC,voller Stop,2.0,9,19804,21,11,10,10,12559
+Tick-Zeit 2024,150K: F5 7 MNQ + Gold NEU 2 + ALT 2 MGC,Trade-Ende,2.0,30,79052,1,1,0,0,78707
+Tick-Zeit 2024,150K: V2 7 MNQ + Gold NEU 2 + ALT 2 MGC,voller Stop,2.0,28,75600,2,1,1,0,74910
+Tick-Zeit 2024,150K: V2 7 MNQ + Gold NEU 2 + ALT 2 MGC,Trade-Ende,2.0,29,77777,1,1,0,0,77432
+Tick-Zeit 2024,150K: F5 7 MNQ + Gold NEU 2 MGC,voller Stop,2.0,17,44840,12,6,6,5,40700
+Tick-Zeit 2024,150K: F5 7 MNQ + Gold NEU 2 MGC,Trade-Ende,2.0,16,43200,8,6,2,5,40440
+Tick-Zeit 2024,50K: F5 3 MNQ + Gold NEU 1 + ALT 1 MGC,voller Stop,2.0,11,15960,24,12,12,11,11760
+Tick-Zeit 2024,50K: F5 3 MNQ + Gold NEU 1 + ALT 1 MGC,Trade-Ende,2.0,24,39006,5,4,1,3,38131
+Tick-Zeit 2024,50K: V2 3 MNQ + Gold NEU 1 + ALT 1 MGC,voller Stop,2.0,7,8369,28,15,13,14,3469
+Tick-Zeit 2024,50K: V2 3 MNQ + Gold NEU 1 + ALT 1 MGC,Trade-Ende,2.0,27,42513,5,4,1,3,41638
+MNQ-Minuten 20,150K: F5 7 MNQ + Gold NEU 2 + ALT 2 MGC,voller Stop,6.0,18,34710,55,23,32,22,15735
+MNQ-Minuten 20,150K: F5 7 MNQ + Gold NEU 2 + ALT 2 MGC,Trade-Ende,6.0,39,96727,23,12,11,11,88792
+MNQ-Minuten 20,150K: V2 7 MNQ + Gold NEU 2 + ALT 2 MGC,voller Stop,6.0,40,99766,39,10,29,9,86311
+MNQ-Minuten 20,150K: V2 7 MNQ + Gold NEU 2 + ALT 2 MGC,Trade-Ende,6.0,45,111912,23,11,12,10,103977
+MNQ-Minuten 20,150K: F5 7 MNQ + Gold NEU 2 MGC,voller Stop,6.0,28,64209,41,17,24,16,50064
+MNQ-Minuten 20,150K: F5 7 MNQ + Gold NEU 2 MGC,Trade-Ende,6.0,37,93950,19,11,8,10,87395
+MNQ-Minuten 20,50K: F5 3 MNQ + Gold NEU 1 + ALT 1 MGC,voller Stop,6.0,19,22868,58,26,32,25,12718
+MNQ-Minuten 20,50K: F5 3 MNQ + Gold NEU 1 + ALT 1 MGC,Trade-Ende,6.0,32,42291,34,19,15,18,36341
+MNQ-Minuten 20,50K: V2 3 MNQ + Gold NEU 1 + ALT 1 MGC,voller Stop,6.0,15,14608,72,28,44,27,2008
+MNQ-Minuten 20,50K: V2 3 MNQ + Gold NEU 1 + ALT 1 MGC,Trade-Ende,6.0,41,57558,34,17,17,16,51608
