@@ -1,0 +1,4 @@
+  File "/home/user/chat-trading/backtest/nacht/r702b_auswertung.py", line 59
+    print(f"\nGewinner: {gw.bed}, {gw.thr} BTC, Zeile {gw.zeile} $, {gw.L} min, {gw.tf} Min, {gw.aus}, {gw["std"]}: Entw PF {gw.PF_Entw} R {gw.R_Entw} -> Test PF {gw.PF_Test} R {gw.R_Test} "
+                                                                                                            ^^^
+SyntaxError: f-string: unmatched '['

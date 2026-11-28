@@ -1950,3 +1950,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Median-PF 0,82 / 0,86 / 0,90. Asien am schlechtesten (0,73/0,69/0,85).
   → **Lektion 232: Die Rueckkehr von VWAP-Baendern zum VWAP ist auf MNQ keine Kante - in keiner Sitzung, keiner Kerzenlaenge, keinem Band, mit keinem Ausstieg.
   Der 3-Sigma-Hinweis aus r700 war Zufall der Auswahl. Damit ist die Familie Absorption / Value Area / VWAP-Baender (r697-r701) abgeschlossen.**
+
+## Lektion 233 (28.11.2026) – Absorptions-Muster auf BTC (unabhaengiger Markt, echter Orderflow): brutto kaum etwas, nach Kosten klar negativ (r702)
+- Vorab 4783e7e. Binance BTCUSDT Spot aggTrades 03-11/2026 (262 Tage), Big Trade >= 10 BTC (Seltenheit wie 168 MNQ), Zeilen 1 $; Entwicklung Maerz-Juni, Test Juli-November.
+- Hauptregel 3R: brutto PF 0,95 / 1,03, R +0,06 / +0,13 (nicht ueber Zufallsrichtung); mit CME-Micro-Bitcoin-Kosten 0,025 %/Runde PF 0,69 / 0,76, R -0,46 / -0,38;
+  Binance-Taker 0,08 % PF 0,37 / 0,42. Stop im Median nur 51 $ (0,07 %) -> Kosten ~0,35 R je Trade fressen alles.
+- Ohne Big Trade (Docht + 15-min-Extrem + POC/UB): brutto PF 1,11 / 1,14, R +0,19 / +0,18 bei ~180 Trades/Tag - eine kleine BRUTTO-Rueckkehr am 1-Min-Extrem,
+  nach Kosten aber -1,3 / -1,8 R (winzige Stops). Nicht handelbar mit Taker-Gebuehren.
+- Vorab-Auswahl (CME-Kosten): BT+UB, 10 BTC, USA-Stunden, 5R: PF 1,79 -> Test 1,05 (R -0,14). PF > 1,2 & R > 0 in beiden: 0 %. USA-Stunden am besten (Median 0,93/0,88).
+  → **Lektion 233: Auch auf BTC traegt das Big-Trade-Absorptions-Muster nicht. Der Big Trade verbessert nichts gegenueber der reinen Docht-Rueckkehr; die kleine
+  Brutto-Kante am Extrem ist kleiner als jede Gebuehr. Fuer Scalps mit 1-Min-Stops muss die Brutto-Kante > ~0,4 R sein - das liefert kein getestetes Orderflow-Muster.**
