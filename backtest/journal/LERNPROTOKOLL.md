@@ -1940,3 +1940,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   jedes Band 1-5 Min PF 0,66-0,92 (beide Jahre negativ); 2-3 Sigma 0,62-0,97; nur 3 Sigma: 1 Min J1 n 27 R -0,35 | J2 n 46 R +0,02; 5 Min J1 n 41 PF 0,94 R -0,20 |
   J2 n 56 PF 1,49 R +0,13; NY-Filter ohne klare Verbesserung. Die POC/UB-Bedingung macht den 3-Sigma-Hinweis schwaecher (mit "nur BT" waren es +0,18/+0,42 R).
   Keine neue Erkenntnis moeglich: Kombination nachtraeglich aus denselben Daten gewaehlt. Echter Test nur fuer den VWAP-Teil auf Minutendaten 2019-2024 (ohne Orderflow).
+
+## Lektion 232 (28.11.2026) – VWAP-Band-Rueckkehr optimiert (2.000 Varianten, MNQ 1 Min 2021-26): nichts haelt, der Fade ist sogar schlechter als die Gegenrichtung (r701)
+- Vorab 9ca97f3. Anker Tag 18:00 / RTH 09:30; Baender 2/2,5/3/3,5 Sigma; Kerzen 1/3/5/15 Min; Einstieg Schluss zurueck oder Limit am Band; Stop hinter Docht oder
+  k+0,5/k+1 Sigma; Ziel VWAP / inneres Band / Haelfte + Runner / 1R / 2R; Sitzung alle/Asien/London/NY. Entwicklung 2021-23, Test 2024, Info 2024-26.
+- Hinweis aus r700 ohne Orderflow (Tag, 3 Sigma, 5 Min, Docht, Ziel VWAP, alle): PF 0,89 / 0,91 / 0,97 - negativ in allen drei Zeitraeumen (~900 Trades/Jahr).
+- Optimierungs-Gewinner (Tag, 3,5 Sigma, 1 Min, Stop k+1 Sigma, 2R, London): Entw PF 1,39 (R -0,03) -> Test 1,10 -> Info 0,92. Durchgefallen.
+- Familie: PF > 1 in Entw UND Test 1,8 % (Gegenrichtung 5,1 %), in allen drei 0,6 % (Gegenrichtung 1,6 %); 0 Varianten mit PF > 1,2 und R > 0 in allen drei.
+  Median-PF 0,82 / 0,86 / 0,90. Asien am schlechtesten (0,73/0,69/0,85).
+  → **Lektion 232: Die Rueckkehr von VWAP-Baendern zum VWAP ist auf MNQ keine Kante - in keiner Sitzung, keiner Kerzenlaenge, keinem Band, mit keinem Ausstieg.
+  Der 3-Sigma-Hinweis aus r700 war Zufall der Auswahl. Damit ist die Familie Absorption / Value Area / VWAP-Baender (r697-r701) abgeschlossen.**
