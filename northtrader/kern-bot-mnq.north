@@ -33,8 +33,7 @@
 //  ABER 06/2010-11/2024 (Minutendaten, heutiges Kursniveau): Sharpe nur 0,36, PF 1,06,
 //  Minusjahre 2015, 2017, 2020, 2022. Erst 4-6 Wochen auf Papier laufen lassen!
 //
-//  NICHT IN NORTHTRADER KOMPILIERT (hier nicht moeglich). Meldet die IDE einen Fehler,
-//  die Meldung (Zeile + Code NSxxxx) schicken.
+//  KOMPILIERT am 28.11.2026 mit dem NorthTrader-Compiler (MCP-Connector, Engine fd720610): 0 Fehler, 0 Warnungen.
 // ============================================================================
 strategy("Kern-Bot MNQ", overlay=true, initial_capital=50000, default_qty_type="fixed", default_qty_value=1, commission_type="per_contract", commission_value=0.62, slippage=1, pyramiding=2, close_entries_rule="ANY", process_orders_on_close=false, timeMode="exchange")
 
