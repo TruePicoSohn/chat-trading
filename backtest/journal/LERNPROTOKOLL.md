@@ -2050,3 +2050,19 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Brent-WTI-Spread: 0/4 (Entwicklung -0,27 bis 0,08); Spot 2024-26 positiv (0,30-0,55), aber nicht vorab tragend.
   → **Lektion 241: Saisonale und kalendarische Oel-Muster sind Zufall der Stichprobe. Die Raffineriemarge ist der einzige neue Hinweis, aber nur nach 2006 -
   dafuer braucht es neue Daten (ab 2024) als echten Test. Fuer MCL bleibt Trend + Carry (r712) die einzige bestaetigte Regel.**
+
+## Lektion 242 (28.11.2026) – Reel-Regel "Kontext + Level + Orderflow" auf echten MNQ-Ticks: keine Kante (r715)
+- Regel aus dem Instagram-Reel (tradingelder): Value wandert (Vortags-POC ueber Vorvortags-VAH bzw. heutiger POC ueber Vortags-VAH),
+  Ruecksetzer an P1/P2-VAH/VAL oder Naked POC, gefangene Gegenseite (Big Trade komplett jenseits des Koerpers) + Delta.
+  Vorab nacht/r715_vorab.json (Commit 96202a9), 2 Jahre MNQ-Ticks, Jahr 1 Entwicklung, Jahr 2 Test, 1008 Varianten.
+- Haupt-Regel (= NorthTrader-Bot Standard, BT168 + Delta >= 1): nur 11 Trades in 2 Jahren (4 / 7) - eine Verkaeufer-Order >= 168
+  unter dem Koerper UND positives Delta in derselben Kerze ist selten. PF 0,80 / 1,01 -> durchgefallen (< 30 Trades).
+- Kontext-Filter: Haupt-Regel vs. Kontext aus R je Trade -0,07 vs. 0,45 (Jahr 1) und 0,09 vs. -0,20 (Jahr 2) -> nicht in beiden besser.
+- Vorab-Auswahl (beste Jahr-1-Variante: Kontext Vortag, alle Level, BT168, ohne Delta, 3R, ohne Einstand): Jahr 1 PF 1,77 (59 Trades)
+  -> Jahr 2 PF 0,96, R -0,02 -> durchgefallen.
+- Kerzen-Ersatz (was der NorthTrader-Backtest ohne Orderflow-Historie handelt): PF 0,66 / 0,85.
+- Familie: 11 % der Varianten PF > 1 in beiden Jahren (r699: 9 %), 2,7 % PF > 1,2 & R > 0. Auffaellig nur BT168 ohne Delta
+  (Median PF 1,19 / 1,25, ~55 Trades je Jahr), aber BT100 (PF 0,95 / 1,00) und BT250 (0,59 / 1,30) tragen nicht -> keine robuste
+  Schwelle, vermutlich Zufall; selbst wenn echt: ~10-30 $ im Monat je MNQ.
+  → **Lektion 242: Ein Kontext-Filter macht aus Absorption an Levels keine Kante. Die Orderflow-Familie (r697-r700, r705, r715) bleibt
+  geschlossen. "Context, location, trigger" klingt nach System, ist auf 2 Jahren echter Ticks aber nicht besser als Zufall.**

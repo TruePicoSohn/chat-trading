@@ -1,1 +1,68 @@
 519 Tage, 1008 Varianten
+
+=== HAUPT-REGEL (= NorthTrader-Bot Standard) ===
+ k             Vortag oder heute
+l                          alle
+a                         BT168
+dl                            1
+z                           2.0
+be                            1
+n1                            4
+PF1                         0.8
+R1                       -0.072
+n2                            7
+PF2                        1.01
+R2                        0.088
+Treffer2                   28.6
+USD_Monat2                  0.0
+  Gegenrichtung Jahr 1: n 4, Summe 11.5 Pkt, R je Trade -0.073 | Regel Summe -8.0 Pkt
+  Gegenrichtung Jahr 2: n 7, Summe -26.3 Pkt, R je Trade -0.344 | Regel Summe 0.4 Pkt
+
+=== KONTEXT AUS (sonst gleich) ===
+ n1        12
+PF1     1.66
+R1     0.445
+n2        15
+PF2      0.7
+R2      -0.2
+
+=== KERZEN-ERSATZ (was NorthTrader ohne Orderflow handelt) ===
+ n1        84
+PF1     0.66
+R1    -0.248
+n2        56
+PF2     0.85
+R2    -0.095
+
+=== BESTE VARIANTEN JAHR 1 (>= 50 Trades, PF > 1) ===
+                 k     l     a  dl   z  be  n1  PF1    R1  n2  PF2     R2  Treffer2  USD_Monat2
+           Vortag  alle BT168   0 3.0   0  59 1.77 0.463  60 0.96 -0.018      26.7        -4.0
+           Vortag  alle BT168   0 3.0   1  59 1.59 0.351  60 1.20  0.114      20.0        11.0
+Vortag oder heute  alle BT168   0 3.0   0  59 1.20 0.249  49 1.07  0.064      28.6         5.0
+Vortag oder heute  alle BT168   0 3.0   1  59 1.26 0.228  49 1.35  0.185      22.4        16.0
+            heute P1-VA BT100   0 3.0   0  77 1.16 0.195  62 0.81 -0.060      25.8       -18.0
+           Vortag  alle BT168   0 2.0   0  59 1.35 0.176  60 1.43  0.220      43.3        30.0
+Vortag oder heute  alle BT168   0 2.0   0  59 1.25 0.166  49 1.15  0.087      38.8        10.0
+           Vortag  alle BT168   0 2.0   1  59 1.26 0.166  60 1.41  0.184      33.3        21.0
+Vortag oder heute  alle BT168   0 2.0   1  59 1.19 0.146  49 1.45  0.208      34.7        20.0
+           Vortag P1-VA Kerze   1 3.0   0  59 1.10 0.133  46 0.77 -0.211      21.7       -18.0
+            heute P1-VA BT100   0 2.0   0  78 1.29 0.129  63 0.82 -0.139      31.7       -16.0
+           Vortag  alle BT168   0 1.5   0  59 1.34 0.128  60 1.19  0.088      46.7        12.0
+           Vortag  alle BT168   0 1.5   1  59 1.36 0.126  60 1.28  0.145      41.7        14.0
+Vortag oder heute P1-VA Kerze   1 3.0   0  60 1.21 0.113  40 0.94  0.020      27.5        -4.0
+              aus P1-VA BT168   0 3.0   0  86 1.03 0.108  94 1.02  0.022      27.7         3.0
+
+VORAB-AUSWAHL: {'k': 'Vortag', 'l': 'alle', 'a': 'BT168', 'dl': np.int64(0), 'z': np.float64(3.0), 'be': np.int64(0)} -> Jahr 2 PF 0.96, R -0.018, n 60
+
+FAMILIE: 336 Varianten mit >= 30 Trades je Jahr, PF > 1 in beiden 11.0 %, PF > 1,2 & R > 0 in beiden 2.7 %, Median PF 0.83 / 0.94
+  BT100 : 60 Var., PF>1 beide 1.7 %, Median PF 0.91 / 0.76
+  BT168 : 42 Var., PF>1 beide 64.3 %, Median PF 1.19 / 1.25
+  BT250 : 12 Var., PF>1 beide 0.0 %, Median PF 0.62 / 1.65
+  FP100 : 96 Var., PF>1 beide 8.3 %, Median PF 0.77 / 1.00
+  FP168 : 30 Var., PF>1 beide 3.3 %, Median PF 0.76 / 0.86
+  FP250 : 0 Var., PF>1 beide nan %, Median PF nan / nan
+  Kerze : 96 Var., PF>1 beide 0.0 %, Median PF 0.81 / 0.88
+  Kontext Vortag oder heute : 84 Var., Median R -0.128 / -0.091, Median PF 0.94 / 0.89
+  Kontext Vortag            : 78 Var., Median R -0.143 / -0.114, Median PF 0.92 / 0.88
+  Kontext heute             : 60 Var., Median R -0.187 / -0.113, Median PF 0.74 / 0.90
+  Kontext aus               : 114 Var., Median R -0.217 / -0.048, Median PF 0.76 / 1.02
