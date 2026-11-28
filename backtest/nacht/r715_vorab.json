@@ -1,0 +1,25 @@
+{
+  "runde": "r715",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: Regel aus dem Instagram-Reel (tradingelder) testen - 'context, location, trigger': Value wandert (Kontext) + Ruecksetzer an Schluessel-Level (Ort) + gefangene Gegenseite mit Delta (Orderflow-Ausloeser). Traegt die Regel auf echten MNQ-Ticks? Bringt der Kontext-Filter etwas gegenueber r699/r705 (VA + Absorption ohne Kontext, keine Kante)?",
+  "daten": "Databento MNQ trades 2024-11-24..2026-11-23, Front-Kontrakt je Tag (meistes Volumen); Vortagsprofile immer vom selben Kontrakt. Jahr 1 = bis 2025-11-23 (Entwicklung), Jahr 2 = ab 2025-11-24 (Test, einmal).",
+  "profile": "RTH 09:30-16:00 NY, Volumen je Preis (0,25), Value Area 70 % wie r699 (vom POC Stufe fuer Stufe zur staerkeren Seite). P1 = letzte fertige Sitzung, P2 = davor. Naked POCs = POCs der letzten 5 Sitzungen, die seitdem in keiner RTH-Kerze beruehrt wurden (heutige Beruehrung zaehlt ab der naechsten Kerze).",
+  "regel_haupt (= NorthTrader-Bot v1.2 Standard)": {
+    "kontext": "Vortag oder heute: bull = (P1.POC > P2.VAH oder ab 10:00 heutiger POC (Profil bis Kerzenbeginn) > P1.VAH) und nicht bear; bear spiegelbildlich (P1.POC < P2.VAL bzw. heutiger POC < P1.VAL)",
+    "ort": "Level = P1.VAH, P1.VAL, P2.VAH, P2.VAL, Naked POCs. Long: Tief <= Level + 2 Ticks und Schluss > Level. Short: Hoch >= Level - 2 Ticks und Schluss < Level.",
+    "ausloeser": "Long: Verkaeufer-Big-Trade (gleicher ns-Zeitstempel + Seite, Summe >= 168) komplett unter dem Kerzenkoerper; Delta der Kerze >= +1. Short spiegelbildlich.",
+    "einstieg": "erster Trade nach Kerzenschluss + 1 Tick Schlupf; Signalkerzen 09:35-15:30 (Kerzenende <= 15:30), 1-Min-Kerzen",
+    "stop": "tiefster passender Big Trade - 2 Ticks (Short: hoechster + 2 Ticks); Risiko 4..80 Ticks, sonst kein Trade",
+    "ausstieg": "Ziel 2R (erst bei 1 Tick durch), Stop auf Einstand ab +1R (Ausfuehrung -1 Tick), Stop mit 1 Tick Schlupf, raus 15:58",
+    "grenzen": "eine Position, hoechstens 3 Trades je Tag",
+    "kosten": "0,62 Punkte je Runde und Kontrakt zusaetzlich zum Schlupf"
+  },
+  "varianten_entwicklung": "Kontext {Vortag oder heute, Vortag, heute, aus} x Level {alle, nur P1-VA, nur Naked POCs} x Ausloeser {BT100, BT168, BT250, Footprint-Ersatz 100/168/250 (Bid- bzw. Ask-Volumen einer Preisstufe im Docht >= Schwelle), Kerzen-Ersatz (Docht >= 50 % der Spanne, Kerze in Trade-Richtung)} x Delta {>= 1, egal} x Ziel {1,5R, 2R, 3R} x Einstand {an, aus} = 1008",
+  "kontrollen": ["Gegenrichtung der Haupt-Regel (gleiche Abstaende gespiegelt)", "Haupt-Regel mit Kontext aus (zeigt, ob der Kontext-Filter etwas bringt)", "Kerzen-Ersatz = was der NorthTrader-Backtest ohne Orderflow-Historie handelt"],
+  "erfolg": {
+    "haupt": "Jahr 2: PF >= 1,2 und R je Trade > 0 bei >= 30 Trades, und Jahr 1 PF > 1",
+    "kontext": "Kontext-Filter hilft nur, wenn Haupt-Regel in BEIDEN Jahren mehr R je Trade hat als dieselbe Regel mit Kontext aus",
+    "beste_variante": "hoechstes R je Trade in Jahr 1 (>= 50 Trades, PF > 1) - einmal auf Jahr 2: PF >= 1,2 und R > 0",
+    "familie": "Anteil der Varianten mit PF > 1 in beiden Jahren (r699-Vergleich: 9 %)"
+  }
+}
