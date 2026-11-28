@@ -1,0 +1,17 @@
+                           Regel      Einsatz Rechnung  Ist_Challenges  Ist_Auszahlungen  Ist_Netto  Ist_je_Monat  MC_Auszahlungen  MC_Challenges  MC_je_Monat  MC_je_Monat_5  MC_je_Monat_95 MC_Verlust_Jahre
+                  nur feste 10 % x1 (0.2+0.2)   streng               1                 0       -590           -76                1              1           89            -49             857             44 %
+                  nur feste 10 % x1 (0.2+0.2)     mild               1                 0       -590           -76                1              1           79            -49             902             44 %
+                  nur feste 10 % x2 (0.4+0.4)   streng               2                 1       7306           946                4              1         1100            -98            2694             13 %
+                  nur feste 10 % x2 (0.4+0.4)     mild               1                 1       1703           220                4              1         1150            -49            2724             11 %
+                  nur feste 10 % x3 (0.6+0.6)   streng               3                 2      10664          1381                6              1         1915           -147            4338             12 %
+                  nur feste 10 % x3 (0.6+0.6)     mild               2                 3      17832          2309                7              1         2104            -49            4401              6 %
+                  nur feste 10 % x4 (0.8+0.8)   streng               5                 0      -2950          -382                6              3         2246           -295            5730             18 %
+                  nur feste 10 % x4 (0.8+0.8)     mild               2                 3      23973          3104                8              1         3074            141            6072              4 %
+feste 10 % + 5.000 $ Tagesgrenze x1 (0.2+0.2)   streng               1                 0       -590           -76                1              1           89            -49             857             44 %
+feste 10 % + 5.000 $ Tagesgrenze x1 (0.2+0.2)     mild               1                 0       -590           -76                1              1           79            -49             902             44 %
+feste 10 % + 5.000 $ Tagesgrenze x2 (0.4+0.4)   streng               3                 1       6716           869                0              4         -147           -344            1746             60 %
+feste 10 % + 5.000 $ Tagesgrenze x2 (0.4+0.4)     mild               1                 1       1703           220                4              1         1150            -49            2724             11 %
+feste 10 % + 5.000 $ Tagesgrenze x3 (0.6+0.6)   streng              10                 0      -5900          -764                0             14         -688           -983            -442            100 %
+feste 10 % + 5.000 $ Tagesgrenze x3 (0.6+0.6)     mild               2                 3      20340          2633                4              2         1154           -196            3953             19 %
+feste 10 % + 5.000 $ Tagesgrenze x4 (0.8+0.8)   streng              13                 0      -7670          -993                0             19         -934          -1278            -639            100 %
+feste 10 % + 5.000 $ Tagesgrenze x4 (0.8+0.8)     mild               2                 3      23973          3104                5              2         2018           -196            5537             11 %
