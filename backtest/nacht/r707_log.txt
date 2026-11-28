@@ -1,0 +1,44 @@
+MNQ fertig 1093
+Gold fertig
+BTC fertig
+  Oel-Kontrolle: 315 Trades ab 2017, PF 1.110 (r681: 315 / 1,110)
+Oel fertig
+
+Zeitraum 2021-01-01 bis 2026-10-31 (1521 Werktage, 70 Monate); Betraege netto nach Kosten, ohne Prop-Regeln
+Baustein             MNQ V2 (3 MNQ)  Gold ALT+NEU (1+1 MGC)  BTC US-Vormittag (MBT, 300 $)  Oel Vorwochen-Ausbruch (MCL, 300 $)  KERN: MNQ V2 + Gold  KERN + BTC  ALLES: MNQ V2 + Gold + BTC + Oel
+Trades                         1086                     262                            445                                  135                 1348        1793                              1928
+je_Monat                       15.5                     3.7                            6.4                                  1.9                 19.3        25.6                              27.5
+PF                             1.35                    1.72                           1.41                                 1.02                 1.39        1.39                              1.36
+Treffer                        45 %                    52 %                           51 %                                 41 %                 47 %        48 %                              47 %
+Risiko_Median                   449                     238                            243                                  269                  417         345                               321
+USD_Monat                      1306                     276                            158                                    6                 1582        1740                              1746
+Median_Monat                   1164                      52                            140                                    0                 1525        1507                              1732
+Plus_Monate                    76 %                    53 %                           60 %                                 21 %                 76 %        77 %                              73 %
+schlechtester_Monat           -4139                   -1489                           -950                                -1250                -3921       -3961                             -3961
+bester_Monat                   5819                    6068                           1540                                 1945                 9351        9340                              9340
+MaxRueckgang                   7559                    3297                           2629                                 4937                 8669        8295                              8295
+Sharpe                         1.75                    1.03                           1.07                                 0.04                 2.01        2.14                              2.11
+J2021                         13810                    -439                           1664                                 2226                13370       15034                             17260
+J2022                         13080                     107                           3198                                  179                13187       16385                             16565
+J2023                          8959                     865                           2772                                -1962                 9824       12596                             10634
+J2024                          5700                    1701                           2905                                    0                 7401       10306                             10306
+J2025                         27020                    4632                          -1118                                    0                31652       30534                             30534
+J2026                         22828                   12475                           1638                                    0                35303       36941                             36941
+
+Korrelation der Tagesergebnisse:
+       MNQ  Gold   BTC   Oel
+MNQ   1.00 -0.02  0.08  0.01
+Gold -0.02  1.00  0.00 -0.01
+BTC   0.08  0.00  1.00  0.05
+Oel   0.01 -0.01  0.05  1.00
+
+Korrelation der Monatsergebnisse:
+       MNQ  Gold   BTC   Oel
+MNQ   1.00  0.16 -0.06  0.16
+Gold  0.16  1.00  0.10 -0.03
+BTC  -0.06  0.10  1.00  0.06
+Oel   0.16 -0.03  0.06  1.00
+
+BTC-Kontrakte je Trade (Median/Max): 2.0 63.0 | Oel MCL je Trade (Median/Max): 6.0 12.0
+Kontrolle MNQ V2 2024-11-24..2026-11-23: 2359 $/Monat (r703 Ticks-Minuten: 2.410)
+Hinweis: kostenlose WTI-Minuten (HistData) liegen nur bis 2023-12-01 vor -> Oel-Baustein nur 2021-2023, 2024-2026 = 0.
