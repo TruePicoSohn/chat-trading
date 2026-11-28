@@ -1,0 +1,5 @@
+Gold-Tage mit Signal: 788; Bloecke ['2009-12', '2013-16', '2017-20', '2021-23', '2024-26']
+GNF : gesamt  +2859.3 $/oz | PF 1.55 | Rueckgang  329.7 | Bloecke  +354.9  +191.3  +186.0   +53.2 +2074.0
+G1  : gesamt  +3992.6 $/oz | PF 1.76 | Rueckgang  323.7 | Bloecke  +440.8  +180.2  +188.1    +1.8 +3181.6 | besser in 3/5 | Stress 0,03 %: +3929.3 -> nicht bestanden
+G2  : gesamt  +4504.4 $/oz | PF 1.85 | Rueckgang  271.8 | Bloecke  +457.0  +238.8  +192.9   +23.9 +3591.8 | besser in 4/5 | Stress 0,03 %: +4417.9 -> BESTANDEN
+C1  : gesamt  +2295.2 $/oz | PF 1.44 | Rueckgang  329.7 | Bloecke  +297.2   +72.9  +179.1   -28.0 +1774.0 | besser in 0/5 | Stress 0,03 %: +2230.7 -> nicht bestanden

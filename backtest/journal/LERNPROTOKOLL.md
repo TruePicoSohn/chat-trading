@@ -2066,3 +2066,18 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Schwelle, vermutlich Zufall; selbst wenn echt: ~10-30 $ im Monat je MNQ.
   → **Lektion 242: Ein Kontext-Filter macht aus Absorption an Levels keine Kante. Die Orderflow-Familie (r697-r700, r705, r715) bleibt
   geschlossen. "Context, location, trigger" klingt nach System, ist auf 2 Jahren echter Ticks aber nicht besser als Zufall.**
+
+## Lektion 243 (28.11.2026) – Live-Konto-Ideen: Gewinner ueber Nacht halten hilft MNQ nicht; Gold-Longs in die Asien-Nacht nur formal - Nutzer will kein Uebernacht (r721-r724)
+- r721/r722: MT5-Test des Nutzers (Vantage-EA V2, Zinseszins 2 %, NAS100ft 2024-01..2026-11) gegen Python: 495/509 Trades gleich, 98 % gleicher Ausgang,
+  Punkte +10.938 vs +10.766; +511 % vs +404 %; groesster relativer Rueckgang in beiden 32,5 % (Jan-Apr 2024). Eigener EA-Fehler: an US-Feiertagen/Halbtagen
+  (Schluss ~13:00 NY) kam der 15:55-Ausstieg nie -> 4 Trades ueber Nacht (bis 32 Std.) -> Kern_Bot_NAS100_V2_Vantage_Feiertag_EA.mq5 (Ausstieg 12:55).
+  Bericht lief mit "Gewinn in Pips": Prozente gueltig, Lots/Dollar nicht.
+- r723: Risiko waechst mit dem Konto (Stufen 1 -> 2 %, unter Start 0,75/0,5 %): liegt zwischen fest 1 % und fest 2 %; 2024-26 +212 % bei 18 % Rueckgang
+  (fest 2 %: +395 % / 36 %); 36-Monats-Bootstrap Median x2,6, Rueckgang > 30 % in 7 % (fest 2 %: 30 %). Kein Trick, nur andere Mischung aus Ertrag und Rueckgang.
+- r724 (Vorab bf97ba8): MNQ V2 M1 Gewinner bis 09:25 / M2 bis 15:55 naechster Tag / M3 Feiertage auslassen -> ALLE nicht bestanden
+  (Entw. +72,9 R -> +57,3 / +61,6 / +72,4 R; Feiertags-Trades waren leicht positiv).
+  Gold GNF: G1 Long-Gewinner bis 02:00 3/5 Bloecke (nicht bestanden); G2 alle offenen Longs bis 02:00 formal BESTANDEN (4/5, +4.504 statt +2.859 $/oz,
+  aber 2021-23 schwaecher und vor allem 2024-26 getragen); Kontrolle C1 Short-Gewinner ueber Nacht 0/5 (passt zur Asien-Drift).
+  Nutzer danach: "kein Uebernacht mehr" -> G2 wird nicht verfolgt.
+  → **Lektion 243: Ueber Nacht halten verbessert den MNQ-Kern nicht; bei Gold traegt nur die bekannte Asien-Drift (Longs), und das ist fuer den Nutzer ausgeschlossen.
+  Intraday bleibt das bestehende Setup (V2 + GNF) unverbessert; der wirksame Hebel ist die Risiko-Steuerung (Stufen), nicht eine neue Regel.**

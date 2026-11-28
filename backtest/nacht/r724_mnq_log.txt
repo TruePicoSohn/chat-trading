@@ -1,0 +1,5 @@
+Daten bis 2026-11-19
+  V2: Entw: Trades 543, Summe  +72.9 R, PF 1.25, Rueckgang 14.9 R, ueber Nacht  0 | Test: Trades 480, Summe  +87.9 R, PF 1.37, Rueckgang 21.7 R, ueber Nacht  0
+  M1: Entw: Trades 544, Summe  +57.3 R, PF 1.19, Rueckgang 15.3 R, ueber Nacht 81 | Test: Trades 480, Summe  +84.9 R, PF 1.35, Rueckgang 22.8 R, ueber Nacht 71  -> nicht bestanden
+  M2: Entw: Trades 535, Summe  +61.6 R, PF 1.21, Rueckgang 15.1 R, ueber Nacht 78 | Test: Trades 473, Summe  +81.4 R, PF 1.34, Rueckgang 22.8 R, ueber Nacht 70  -> nicht bestanden
+  M3: Entw: Trades 539, Summe  +72.4 R, PF 1.25, Rueckgang 16.2 R, ueber Nacht  0 | Test: Trades 473, Summe  +82.7 R, PF 1.35, Rueckgang 21.7 R, ueber Nacht  0  -> nicht bestanden
