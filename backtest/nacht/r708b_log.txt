@@ -1,0 +1,3 @@
+A Lucid halbe Groesse, 24 Monate: Median/Monat 1088 5 % 147 95 % 2977 P(Verlust) 1 % geplatzt Median 5.0
+B Lucid halbe Groesse, 24 Monate: Median/Monat 955 5 % 131 95 % 2936 P(Verlust) 0 % geplatzt Median 6.0
+C Lucid halbe Groesse, 24 Monate: Median/Monat 144 5 % -51 95 % 874 P(Verlust) 17 % geplatzt Median 5.0

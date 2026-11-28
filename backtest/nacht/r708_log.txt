@@ -1,0 +1,52 @@
+MNQ Fassung 6 V2, 0,7 Lot {'Zeitraum': '2025-01 bis 2026-11', 'Trades': 308, 'Netto': 128301, 'PF': np.float64(1.66), 'Treffer': 50, 'Monat': 5636, 'MaxRueckgang': 16964}
+MNQ Fassung 6 (Stop F5), 0,3 Lot {'Zeitraum': '2026-01 bis 2026-11', 'Trades': 168, 'Netto': 17345, 'PF': np.float64(1.31), 'Treffer': 45, 'Monat': 1610, 'MaxRueckgang': 7004}
+Gold ALT+NEU, 0,6+0,6 Lot {'Zeitraum': '2023-01 bis 2026-11', 'Trades': 190, 'Netto': 133760, 'PF': np.float64(2.09), 'Treffer': 57, 'Monat': 2859, 'MaxRueckgang': 19731}
+Gold ALT+NEU 2026, 0,6+0,6 Lot {'Zeitraum': '2026-01 bis 2026-11', 'Trades': 43, 'Netto': 89992, 'PF': np.float64(3.35), 'Treffer': 67, 'Monat': 8352, 'MaxRueckgang': 19731}
+Gold ab April 2026, 0,2+0,2 Lot {'Zeitraum': '2026-04 bis 2026-11', 'Trades': 29, 'Netto': 11928, 'PF': np.float64(2.76), 'Treffer': 69, 'Monat': 1526, 'MaxRueckgang': 1922}
+Grundlage A: 2025-01-01..2026-11-25, 167,894 $, 7,300 $/Monat, Plus-Monate 87 %, Rueckgang 17,521 $
+Grundlage B: 2024-11-25..2026-11-24, 174,018 $, 6,961 $/Monat, Plus-Monate 92 %, Rueckgang 17,944 $
+Grundlage C: 2021-01-04..2026-11-23, 266,647 $, 3,756 $/Monat, Plus-Monate 76 %, Rueckgang 19,858 $
+IST A FTMO 100K 2-Step  eins     : netto    114,179 $, Eigenkapital      590 $, Konten Ende 1, gekauft 1, geplatzt 0, Auszahlungen 29, voll ab Tag None
+IST A FTMO 100K 2-Step  selbst   : netto  2,904,888 $, Eigenkapital    1,278 $, Konten Ende 40, gekauft 54, geplatzt 14, Auszahlungen 743, voll ab Tag 248
+IST A FTMO 100K 2-Step  woertlich: netto  3,333,427 $, Eigenkapital   21,928 $, Konten Ende 40, gekauft 69, geplatzt 29, Auszahlungen 838, voll ab Tag 85
+IST A LucidFlex 150K    eins     : netto     75,255 $, Eigenkapital      345 $, Konten Ende 1, gekauft 1, geplatzt 0, Auszahlungen 28, voll ab Tag None
+IST A LucidFlex 150K    selbst   : netto     58,424 $, Eigenkapital   46,985 $, Konten Ende 40, gekauft 962, geplatzt 922, Auszahlungen 211, voll ab Tag 79
+IST A LucidFlex 150K    woertlich: netto     58,424 $, Eigenkapital   46,985 $, Konten Ende 40, gekauft 962, geplatzt 922, Auszahlungen 211, voll ab Tag 70
+IST B FTMO 100K 2-Step  eins     : netto    117,921 $, Eigenkapital      590 $, Konten Ende 1, gekauft 1, geplatzt 0, Auszahlungen 29, voll ab Tag None
+IST B FTMO 100K 2-Step  selbst   : netto  3,195,365 $, Eigenkapital    3,822 $, Konten Ende 40, gekauft 54, geplatzt 14, Auszahlungen 792, voll ab Tag 244
+IST B FTMO 100K 2-Step  woertlich: netto  3,595,356 $, Eigenkapital   24,472 $, Konten Ende 40, gekauft 69, geplatzt 29, Auszahlungen 901, voll ab Tag 108
+IST B LucidFlex 150K    eins     : netto     74,910 $, Eigenkapital      690 $, Konten Ende 1, gekauft 2, geplatzt 1, Auszahlungen 28, voll ab Tag None
+IST B LucidFlex 150K    selbst   : netto    268,231 $, Eigenkapital   42,446 $, Konten Ende 40, gekauft 982, geplatzt 942, Auszahlungen 274, voll ab Tag 102
+IST B LucidFlex 150K    woertlich: netto    264,781 $, Eigenkapital   45,896 $, Konten Ende 40, gekauft 992, geplatzt 952, Auszahlungen 274, voll ab Tag 94
+IST C FTMO 100K 2-Step  eins     : netto    191,751 $, Eigenkapital      590 $, Konten Ende 1, gekauft 1, geplatzt 0, Auszahlungen 71, voll ab Tag None
+IST C FTMO 100K 2-Step  selbst   : netto  6,322,157 $, Eigenkapital      590 $, Konten Ende 40, gekauft 44, geplatzt 4, Auszahlungen 1948, voll ab Tag 404
+IST C FTMO 100K 2-Step  woertlich: netto  6,998,930 $, Eigenkapital   40,726 $, Konten Ende 40, gekauft 79, geplatzt 39, Auszahlungen 2460, voll ab Tag 223
+IST C LucidFlex 150K    eins     : netto     86,311 $, Eigenkapital    3,616 $, Konten Ende 1, gekauft 39, geplatzt 38, Auszahlungen 40, voll ab Tag None
+IST C LucidFlex 150K    selbst   : netto  1,697,006 $, Eigenkapital   27,455 $, Konten Ende 40, gekauft 755, geplatzt 715, Auszahlungen 768, voll ab Tag 1052
+IST C LucidFlex 150K    woertlich: netto  3,447,326 $, Eigenkapital  149,784 $, Konten Ende 40, gekauft 1034, geplatzt 994, Auszahlungen 1472, voll ab Tag 456
+MC ('A', 'FTMO 100K 2-Step', 'eins', 252): netto Median 43,507 (5 % 9,459 / 95 % 77,056), P(Verlust) 1 %, Eigenkapital Median 590 / 95 % 1,180
+MC ('A', 'FTMO 100K 2-Step', 'eins', 504): netto Median 109,071 (5 % 62,068 / 95 % 159,944), P(Verlust) 0 %, Eigenkapital Median 590 / 95 % 1,180
+MC ('A', 'FTMO 100K 2-Step', 'selbst', 504): netto Median 2,717,840 (5 % 697,757 / 95 % 4,571,713), P(Verlust) 1 %, Eigenkapital Median 590 / 95 % 11,058
+MC ('A', 'FTMO 100K 2-Step', 'woertlich', 504): netto Median 3,140,953 (5 % 1,193,085 / 95 % 4,992,377), P(Verlust) 1 %, Eigenkapital Median 13,313 / 95 % 36,368
+MC ('A', 'LucidFlex 150K', 'eins', 252): netto Median 16,140 (5 % -4,413 / 95 % 42,855), P(Verlust) 18 %, Eigenkapital Median 1,380 / 95 % 4,830
+MC ('A', 'LucidFlex 150K', 'eins', 504): netto Median 55,789 (5 % -610 / 95 % 88,732), P(Verlust) 6 %, Eigenkapital Median 1,603 / 95 % 5,936
+MC ('A', 'LucidFlex 150K', 'selbst', 504): netto Median 645,823 (5 % -43,170 / 95 % 2,395,690), P(Verlust) 16 %, Eigenkapital Median 13,066 / 95 % 102,882
+MC ('A', 'LucidFlex 150K', 'woertlich', 504): netto Median 1,082,958 (5 % -71,019 / 95 % 2,615,741), P(Verlust) 11 %, Eigenkapital Median 23,318 / 95 % 163,702
+MC ('B', 'FTMO 100K 2-Step', 'eins', 252): netto Median 44,085 (5 % 13,317 / 95 % 77,966), P(Verlust) 1 %, Eigenkapital Median 590 / 95 % 1,180
+MC ('B', 'FTMO 100K 2-Step', 'eins', 504): netto Median 110,643 (5 % 61,565 / 95 % 157,751), P(Verlust) 0 %, Eigenkapital Median 590 / 95 % 1,180
+MC ('B', 'FTMO 100K 2-Step', 'selbst', 504): netto Median 2,804,907 (5 % 1,006,418 / 95 % 4,580,018), P(Verlust) 0 %, Eigenkapital Median 590 / 95 % 6,767
+MC ('B', 'FTMO 100K 2-Step', 'woertlich', 504): netto Median 3,172,548 (5 % 1,452,774 / 95 % 4,931,981), P(Verlust) 0 %, Eigenkapital Median 12,202 / 95 % 28,517
+MC ('B', 'LucidFlex 150K', 'eins', 252): netto Median 18,851 (5 % -3,086 / 95 % 42,855), P(Verlust) 13 %, Eigenkapital Median 1,380 / 95 % 4,140
+MC ('B', 'LucidFlex 150K', 'eins', 504): netto Median 58,616 (5 % 4,189 / 95 % 88,755), P(Verlust) 3 %, Eigenkapital Median 1,380 / 95 % 4,591
+MC ('B', 'LucidFlex 150K', 'selbst', 504): netto Median 864,496 (5 % -19,221 / 95 % 2,497,446), P(Verlust) 12 %, Eigenkapital Median 9,843 / 95 % 82,443
+MC ('B', 'LucidFlex 150K', 'woertlich', 504): netto Median 1,212,160 (5 % -14,376 / 95 % 2,762,584), P(Verlust) 7 %, Eigenkapital Median 18,262 / 95 % 120,184
+MC ('C', 'FTMO 100K 2-Step', 'eins', 252): netto Median 12,671 (5 % -1,770 / 95 % 40,361), P(Verlust) 17 %, Eigenkapital Median 590 / 95 % 1,770
+MC ('C', 'FTMO 100K 2-Step', 'eins', 504): netto Median 46,771 (5 % 10,366 / 95 % 88,381), P(Verlust) 2 %, Eigenkapital Median 590 / 95 % 1,770
+MC ('C', 'FTMO 100K 2-Step', 'selbst', 504): netto Median 345,747 (5 % -1,180 / 95 % 1,828,823), P(Verlust) 5 %, Eigenkapital Median 590 / 95 % 11,944
+MC ('C', 'FTMO 100K 2-Step', 'woertlich', 504): netto Median 790,969 (5 % -24,423 / 95 % 2,226,956), P(Verlust) 12 %, Eigenkapital Median 17,389 / 95 % 40,438
+MC ('C', 'LucidFlex 150K', 'eins', 252): netto Median 905 (5 % -4,485 / 95 % 27,635), P(Verlust) 44 %, Eigenkapital Median 1,844 / 95 % 4,830
+MC ('C', 'LucidFlex 150K', 'eins', 504): netto Median 7,832 (5 % -6,266 / 95 % 64,110), P(Verlust) 27 %, Eigenkapital Median 2,289 / 95 % 7,077
+MC ('C', 'LucidFlex 150K', 'selbst', 504): netto Median -2,633 (5 % -75,657 / 95 % 771,577), P(Verlust) 57 %, Eigenkapital Median 10,589 / 95 % 99,564
+MC ('C', 'LucidFlex 150K', 'woertlich', 504): netto Median 23,115 (5 % -116,629 / 95 % 1,158,544), P(Verlust) 45 %, Eigenkapital Median 32,742 / 95 % 135,378
+gespeichert /tmp/claude-0/-home-user-chat-trading/753563d0-4c33-5f8a-8539-feba54a2882c/scratchpad/r708_ergebnis.pkl
+(r708b-Ergebnis siehe nacht/r708b_log.txt)
