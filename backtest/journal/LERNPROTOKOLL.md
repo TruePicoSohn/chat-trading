@@ -1969,3 +1969,28 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 234: Ein Nebenbefund aus dem Langzeittest haelt auf neuen Daten nicht - die heutige Einstellung (Stop hoechstens 150 Pkt) bleibt. Gut, dass vorab getestet wurde.**
 - Nachtrag ATAS (r704): Im 5-Tage-Replay fehlt der Verlauf fuer ATR (14 Tage) bzw. ATR20 (20 Tage) -> kein Signal. Neues Feld "Vorgaben" (ATR/Vortag je Tag);
   simuliert: 5-Tage-Lauf mit Vorgaben = exakt dieselben Trades wie der volle Lauf (MNQ beide Testwochen, Gold). DLLs neu gegen echte ATAS-Bibliotheken gebaut.
+
+## Lektion 235 (28.11.2026) – Alle Key-Level als Zonen + Absorption 1:1 (mit und ohne Volumenfilter): keine Kante, nach Kosten klar negativ (r705, r706)
+- Vorab r705 f3b807c, r706 930d1e8 (Nutzer waehrend des Laufs: "auch einen Volumenfilter mit rein"; r705-Lauf nach 2 Min ohne Ergebnis gestoppt,
+  r706 fuehrt den r705-Code unveraendert aus + Volumen-Merkmale). MNQ-Ticks 11/2024-11/2026, 506 Sitzungen, 24 Zonentypen (VWAP Tag/Woche/Monat; POC/VAH/VAL
+  von Vortag, heute, Vorwoche, Monat, Vormonat; PDH/PDL, PWH/PWL, letzte 4h-Kerze), Big Trade >= 168 im Docht + POC aussen/UB, Stop 3 Ticks hinter Kugel/POC.
+- Nutzer-Regel (Toleranz 4 Ticks, 1:1): Jahr 1 807 Trades, 49,3 % Treffer, PF 0,90, R -0,094 | Jahr 2 1.240 Trades, 48,8 %, PF 0,90, R -0,094 (-8 $/Tag je MNQ).
+  Zufallsrichtung 95 %: -0,054/-0,060 -> nicht besser als Zufall. 2R/3R schlechter (R -0,13 bis -0,28). Absorption ohne Zone R -0,12; Zone ohne Absorption -0,22 bis -0,29.
+- Volumenfilter (Haupttest RVOL >= 2 = Kerzenvolumen >= 2x Mittel der 20 Kerzen davor): Jahr 1 PF 0,87 / R -0,097, Jahr 2 PF 1,02 / R -0,060 -> NEIN.
+  Weitere (Hinweis): RVOL 1,5/3, Docht-Anteil 30/50 %, Big Trade 300/500, RVOL+Docht: in keinem Jahr-Paar beide PF > 1,2; R ueberall <= +0,04.
+- Brutto ist das Muster eine Muenze (Treffer ~49 % bei 1:1); die Kosten (~1,1 Pkt bei Median-Stop 12,5 Pkt = 0,09 R) machen es negativ.
+  Beschreibend: Trades an 4+ Zonen gleichzeitig R +0,07 (41 Trades), td_POC / VWAP_W / pd_VAL leicht positiv, VWAP_M / pm_POC / pw_POC klar negativ - alles nachtraeglich, klein.
+  → **Lektion 235: Mehr Zonen und ein Volumenfilter machen aus dem Absorptions-Muster keine Kante. Die Familie (r697-r706, MNQ und BTC, 1-15 Min, VA, VWAP,
+  Bander, alle Key-Level, Volumen) ist damit abgeschlossen: Orderflow-Absorption mit engem Stop traegt die Kosten nicht.**
+
+## Lektion 236 (28.11.2026) – Alles zusammen (MNQ V2 + Gold + BTC + Oel) 2021-2026: ~1.750 $/Monat, PF 1,36-1,39; BTC und Oel bringen fast nichts (r707)
+- Vorab ee7323f, beschreibend, Groessen vorab: 3 MNQ (Sperre 600 $), Gold ALT+NEU 1+1 MGC, BTC US-Vormittag MBT mit 300 $ Risiko, Oel WTI Vorwochen-Ausbruch
+  (0,25 ATR/2R) MCL mit 300 $ Risiko. 2021-01..2026-10 (70 Monate), netto, ohne Prop-Regeln. Kontrolle MNQ V2 11/2024-11/2026: 2.359 $/Monat (r703: 2.410).
+- MNQ V2: 1.306 $/Monat (Median 1.164), PF 1,35, 76 % Plus-Monate, Rueckgang 7.559 $, Sharpe 1,75; Jahre 13,8k/13,1k/9,0k/5,7k/27,0k/22,8k.
+  Gold: 276 $/Monat (Median 52), PF 1,72, 53 % Plus-Monate, Rueckgang 3.297 $ - fast alles 2025-26 (4,6k/12,5k), 2021-23 ~0.
+  BTC (nur Papier): 158 $/Monat, PF 1,41, Rueckgang 2.629 $, 2025 -1.118 $. Oel (nur 2021-23, kostenlose Daten enden 12/2023): 6 $/Monat, PF 1,02, Rueckgang 4.937 $.
+- Kern MNQ V2 + Gold: 1.582 $/Monat, PF 1,39, 76 % Plus-Monate, schlechtester Monat -3.921 $, Rueckgang 8.669 $, Sharpe 2,01.
+  + BTC: 1.740 $/Monat, PF 1,39, Rueckgang 8.295 $, Sharpe 2,14. + Oel: 1.746 $/Monat, PF 1,36, Sharpe 2,11 (Oel nur Laerm).
+  Tageskorrelationen alle |r| <= 0,08 -> Streuung hilft dem Rueckgang etwas, aber die Ertragsquelle bleibt der MNQ-Bot (~75 %).
+  → **Lektion 236: Mehr Maerkte bringen nur dann mehr, wenn jeder Baustein eine eigene Kante hat. BTC (+158 $/Monat, unbestaetigt) und Oel (0) aendern das Bild
+  kaum. Bei dieser Groesse liegt der groesste Rueckgang bei ~8.300 $ -> fuer 50K-Konten mit 2.000 $ Trailing-Grenze viel zu gross (siehe Lektion 222: FTMO/100K).**
