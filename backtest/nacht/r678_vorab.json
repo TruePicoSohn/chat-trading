@@ -1,0 +1,22 @@
+{
+  "lauf": "r678",
+  "datum": "2026-11-28",
+  "anlass": "Nutzer: 'was wenn du mit Zielen arbeitest, also 3 Lot bei der Haelfte nehmen, dann 4 full TP etc, teste das mal bei allem'",
+  "varianten": {
+    "P0": "wie bisher (alles am vollen Ziel bzw. zur Ausstiegszeit)",
+    "P1": "3/7 der Position am halben Zielweg (TP1), Rest wie bisher; Stop unveraendert",
+    "P2": "wie P1, aber nach TP1 Stop des Rests auf Einstand (Break-even)",
+    "P3": "Haelfte am halben Zielweg, Rest wie bisher, nach TP1 Stop auf Einstand"
+  },
+  "tp1": "halber Weg zum Ziel; Bots ohne Ziel (GNF, BTC-Regel): TP1 = 1R (Stopweite), Rest laeuft bis zur Ausstiegszeit",
+  "bots": {
+    "V2_MNQ": "Kern-Bot F6 (V2), Tick-Zeit 2024-11..2026-11 (r666) und MNQ-Minuten 2021-26 (r667); Ausstieg im Original-Motor (Kerzenpfad), Kommission je Kontrakt unveraendert",
+    "GNF_Gold": "k 0,75, Einstieg 08:20, Stop 0,5 ATR, raus 16:25, Gold 5-s 2009-26",
+    "WA_Gold": "Vorwochen-Ausbruch Gold 0,5 ATR / 2R (r675), 2009-26",
+    "BTC_ETH": "BTC-Grundregel (09:30-11:00 -> 11:00-16:00, k 1,0, Stop 0,5 ATR), 2018-26"
+  },
+  "kennzahlen": "Trades, PF, Summe, Sharpe der Tagesergebnisse, groesster Rueckgang, Trefferquote - je Bot gesamt und je Zeithaelfte",
+  "urteil": "Eine Variante ist fuer einen Bot BESSER, wenn die Sharpe in BEIDEN Zeithaelften hoeher ist als P0 (bei BTC/ETH: auf beiden Maerkten). Gleiche Variante muss nicht fuer alle Bots gelten.",
+  "lucid": "Einzelkonto wie r639: 150K V2 7 MNQ (3 am TP1 / 4 voll) + GNF 2 MGC (1/1); 50K V2 3 MNQ (1 am TP1 / 2 voll) + GNF 1 MGC (unteilbar, unveraendert). Tick-Zeit und 2021-26, voller Stop und Trade-Ende. Nur Bericht.",
+  "vorbehalt": "Kein Bot-Umbau ohne Nutzer-Ja."
+}
