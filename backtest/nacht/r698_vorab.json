@@ -1,0 +1,24 @@
+{
+  "runde": "r698",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: 'spiel mal mit CRV und Einstellungen' fuer das Orderflow-Setup aus r697 (Big Trade im Docht + POC/UB am Extrem). Bringen andere Ausstiege, Stops oder Kerzenlaengen eine Kante?",
+  "daten": "wie r697: Databento MNQ trades 2024-11-24..2026-11-23, Front-Kontrakt; Jahr 1 Entwicklung, Jahr 2 Test (einmal). Kosten 0,62 Pkt + 1 Tick Schlupf bei Markt-/Stop-Ausfuehrung, Ziele/Teilziele erst 1 Tick durch.",
+  "setup": "wie r697 (Big Trade = Order gleicher ns-Zeitstempel+Seite, komplett im Docht; POC aussen / Unfinished Business; Docht = neues Hoch/Tief des Rueckblicks; Einstieg Markt nach Kerzenschluss; eine Position; keine Einstiege 16:45-18:00 NY; Zwangsausstieg 16:58 NY bzw. vor Handelspausen > 30 min).",
+  "raster": {
+    "kerze_min": [1, 2, 3, 5],
+    "bedingung": ["Haupt (BT und (POC oder UB))", "alle drei (BT+POC+UB)", "BT+UB"],
+    "schwelle_bt": [100, 168],
+    "rueckblick_min": [15, 30],
+    "stop": ["3 Ticks hinter Kugel/POC (Nutzer)", "3 Ticks hinter dem Dochtende"],
+    "ausstieg": {
+      "fest": "Ziel 1,5 / 2 / 3 / 4 / 5 R",
+      "einstand": "Ziel 2 / 3 / 4 / 5 R, Stop auf Einstieg sobald +1R erreicht",
+      "teil": "Haelfte bei 1,5R + Rest 3R (Rest-Stop auf Einstieg) | Haelfte bei 2R + Rest 5R (Rest-Stop auf Einstieg)",
+      "nachziehen": "kein Ziel, Stop folgt dem besten Kurs im Abstand 1R bzw. 2R (aktiv ab +1R bzw. +2R)",
+      "zeitstopp": "Ziel 3R; schliesst die naechste Kerze nicht ueber (Long) bzw. unter (Short) dem Einstieg -> raus nach deren Schluss"
+    }
+  },
+  "auswahl": "Beste Variante nach PF Jahr 1 (mindestens 60 Trades in Jahr 1), danach EINMAL Jahr 2. Zusaetzlich: Anteil Varianten mit PF > 1 in beiden Jahren und Wirkung jeder Einstellung (Median-PF je Jahr).",
+  "erfolg": "PF > 1,2 in Jahr 1 UND Jahr 2 und R je Trade > 0 in beiden Jahren.",
+  "frueher": "r697: Hauptregel 1 Min 3R PF 0,85/0,98; nur 'alle drei' Jahr 2 +0,52R (Jahr 1 -0,04R, n 49/87). r348/r678: Teilziele glaetten, machen aber nicht profitabler."
+}
