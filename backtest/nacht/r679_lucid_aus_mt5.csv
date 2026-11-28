@@ -1,0 +1,15 @@
+Konto,Groesse,Pruefung,Evals,bestanden,geplatzt_Eval,geplatzt_Funded,Auszahlungen,Ausgezahlt,Evalkosten,Netto,Netto_Jahr,Monate_mit_Auszahlung
+150K,wie Bericht: NEU 6 + ALT 6 MGC,voller Stop,7,2,5,1,7,16684,2415,14269,3673,7/47
+150K,wie Bericht: NEU 6 + ALT 6 MGC,Trade-Ende,9,6,3,5,2,3184,3105,79,20,2/47
+150K,NEU 2 + ALT 2 MGC,voller Stop,3,3,0,2,2,4777,1035,3742,963,2/47
+150K,NEU 2 + ALT 2 MGC,Trade-Ende,1,1,0,0,6,16056,345,15711,4044,6/47
+150K,nur NEU 2 MGC,voller Stop,1,1,0,0,2,3566,345,3221,829,2/47
+150K,nur NEU 2 MGC,Trade-Ende,1,1,0,0,2,3566,345,3221,829,2/47
+100K,NEU 2 + ALT 1 MGC,voller Stop,4,3,1,2,0,0,1180,-1180,-304,0/47
+100K,NEU 2 + ALT 1 MGC,Trade-Ende,3,3,0,2,1,1118,885,233,60,1/47
+100K,nur NEU 2 MGC,voller Stop,1,1,0,0,2,4500,295,4205,1082,2/47
+100K,nur NEU 2 MGC,Trade-Ende,1,1,0,0,2,4500,295,4205,1082,2/47
+50K,NEU 1 + ALT 1 MGC,voller Stop,3,3,0,2,3,3462,525,2937,756,3/47
+50K,NEU 1 + ALT 1 MGC,Trade-Ende,1,1,0,0,7,11439,175,11264,2899,7/47
+50K,nur NEU 1 MGC,voller Stop,1,1,0,0,2,2928,175,2753,709,2/47
+50K,nur NEU 1 MGC,Trade-Ende,1,1,0,0,2,2928,175,2753,709,2/47
