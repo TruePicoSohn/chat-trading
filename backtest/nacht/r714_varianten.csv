@@ -1,0 +1,20 @@
+Familie,Variante,Zeit_im_Markt,Sharpe_Dev,Bloecke_Dev,Sharpe_Test,Bloecke_Test,Jahre_Test,robust_dev,familie_traegt
+K Kalender,Monatswechsel (letzter Tag + 3),20 %,0.09,2,-0.15,1,9/19,False,False
+K Kalender,vor Feiertag long,7 %,-0.07,2,0.41,3,16/19,False,False
+K Kalender,Verfallswoche short,25 %,-0.4,0,0.03,2,8/19,False,False
+K Kalender,Verfallswoche long,25 %,0.16,3,-0.1,0,9/19,False,False
+K Kalender,nur Mo long,19 %,-0.53,0,-0.62,0,4/19,False,False
+K Kalender,nur Di long,21 %,-0.83,0,-0.25,0,9/19,False,False
+K Kalender,nur Mi long,21 %,-0.29,1,-0.05,1,11/19,False,False
+K Kalender,nur Do long,20 %,-0.06,2,-0.19,1,6/19,False,False
+K Kalender,nur Fr long,20 %,-0.16,1,0.15,2,10/19,False,False
+K Kalender,Jahreszeit (Monate aus Entwicklung),100 %,0.77,4,-0.07,1,9/19,True,False
+R Raffineriemarge,Marge z60 > 1.0 long Rohoel,41 %,0.05,1,0.45,3,11/19,False,False
+R Raffineriemarge,Marge z60 > 1.5 long Rohoel,32 %,0.0,1,0.53,3,12/19,False,False
+R Raffineriemarge,Marge z120 > 1.0 long Rohoel,40 %,0.18,2,0.44,3,12/19,False,False
+R Raffineriemarge,Marge z120 > 1.5 long Rohoel,30 %,0.24,4,0.51,3,11/19,False,False
+R Raffineriemarge,Marge-Trend 20 Tage,73 %,-0.19,1,-0.05,1,6/19,False,False
+B Brent-WTI,Spread z60 > 1.0: WTI billig -> long,51 %,-0.16,1,0.19,2,9/19,False,False
+B Brent-WTI,Spread z60 > 1.5: WTI billig -> long,37 %,-0.27,1,0.14,3,11/19,False,False
+B Brent-WTI,Spread z120 > 1.0: WTI billig -> long,47 %,0.08,2,0.29,3,11/19,False,False
+B Brent-WTI,Spread z120 > 1.5: WTI billig -> long,34 %,0.01,2,0.18,2,8/19,False,False

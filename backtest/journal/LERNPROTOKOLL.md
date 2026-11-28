@@ -2041,3 +2041,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Teil 3 Lagerbestand vs. 5-Jahres-Mittel: Entwicklung Sharpe 0,10, Test 0,00 -> nichts; korreliert 0,27-0,42 mit Carry (gleiche Information, schwaecher).
   → **Lektion 240: Die Oel-Kante (Backwardation + Trend) ist echt, aber eng: sie gilt fuer Rohoel und Heizoel, nicht fuer saisonale Energiemaerkte.
   Bekannte, veroeffentlichte Anomalien (Goldman Roll) sind nach der Veroeffentlichung weg. Datengetriebene Hilfsschritte (Rolltage) immer gegen eine bekannte Regel pruefen.**
+
+## Lektion 241 (28.11.2026) – Rohoel Kalender, Raffineriemarge, Brent-WTI: keine Familie traegt (r714)
+- Vorab (Commit vor dem Lauf), Rahmen wie r712 (gerollter Front-Kontrakt 1986-2024, Entwicklung 1986-2005, Test 2006-2024).
+- Kalender 1/10 robust (verschoben 95 % = 2): Jahreszeit-Regel Entwicklung Sharpe 0,77 -> Test -0,07 (Musterbeispiel Ueberanpassung); Monatswechsel 0,09/-0,15;
+  Wochentage alle negativ; Verfallswoche nichts. Vor Feiertag Entwicklung -0,07, Test 0,41 (nicht vorab gewaehlt, nur Hinweis).
+- Raffineriemarge: 0/5 robust in der Entwicklung (Sharpe 0,00-0,24), im Test aber 0,44-0,53 mit 3/3 Bloecken -> Regime-Wechsel nach 2006 denkbar, nur Hinweis.
+- Brent-WTI-Spread: 0/4 (Entwicklung -0,27 bis 0,08); Spot 2024-26 positiv (0,30-0,55), aber nicht vorab tragend.
+  → **Lektion 241: Saisonale und kalendarische Oel-Muster sind Zufall der Stichprobe. Die Raffineriemarge ist der einzige neue Hinweis, aber nur nach 2006 -
+  dafuer braucht es neue Daten (ab 2024) als echten Test. Fuer MCL bleibt Trend + Carry (r712) die einzige bestaetigte Regel.**
