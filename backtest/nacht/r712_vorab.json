@@ -1,0 +1,25 @@
+{
+  "runde": "r712",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: 'vielleicht findest du bei MCL was Krasses, hol die kostenlosen Daten, ueberrasch mich'. Intraday ist fuer Oel ausgereizt (r681, r682, r711). Neu: Tagesbasis mit 40 Jahren echter NYMEX-Crude-Futures und Positionsdaten.",
+  "daten": {
+    "EIA PET_PRI_FUT_S1_D": "NYMEX Crude (Cushing) Kontrakt 1-4, taegliche Settlements 1983-03..2024-04 (danach von der EIA eingestellt) -> Datenrepo BTC/eia",
+    "EIA PET_PRI_SPT_S1_D": "WTI-Spot Cushing taeglich 1986..2026-11 (Ersatz fuer den Front-Kontrakt ab 04/2024, nur Trend/COT)",
+    "CFTC COT Legacy Futures-only": "NYMEX WTI (Code 067651) woechentlich 1986..2026-11 -> Datenrepo BTC/cftc"
+  },
+  "rollen": "Front-Kontrakt bis zum Verfall (3 Handelstage vor dem 25., bzw. vor dem letzten Handelstag vor dem 25.); am Tag nach dem Verfall wird Kontrakt 2 zu Kontrakt 1 -> Tagesergebnis an Rolltagen = C1(t) - C2(t-1). Pruefung der Rolltage wird ausgegeben.",
+  "handel": "Signal zum Settlement t, Position von t bis t+1 (MCL handelt nach dem Settlement bis 17:00). Position +1/0/-1 Kontrakt, Ergebnis risikonormiert: Tagesergebnis / Std.-Abw. der letzten 60 Tagesergebnisse (in $).",
+  "kosten": "0,035 $/Barrel je Runde: halbe Runde je Positionswechsel, eine Runde je Rollen einer gehaltenen Position",
+  "aufteilung": {"Entwicklung": "1986-01..2005-12 (4 Bloecke a 5 Jahre)", "Test": "2006-01..2024-04 einmal (3 Bloecke 2006-11, 2012-17, 2018-24)", "Zusatz": "2024-04..2026-11 mit WTI-Spot als Ersatz, nur Trend und COT (kein Carry ohne Kurve)"},
+  "familien": {
+    "F1 Trend": "Vorzeichen der Veraenderung des gerollten Preises ueber L = 10/20/60/120/250 Tage, long/short bzw. nur long (10); Donchian-Ausbruch 20 bzw. 55 Tage, Ausstieg am Gegen-Ausbruch der halben Laenge (2)",
+    "F2 Carry": "Backwardation (C1 > C2 bzw. C1 > C4) -> long, Contango -> short bzw. flat (4)",
+    "F3 Trend + Carry": "nur wenn Trend (L = 20/60/120/250) und Carry (C1-C2) gleiche Richtung, sonst flat (4)",
+    "F4 COT": "Netto-Spekulanten (Noncommercial long - short) / Open Interest, z-Wert ueber 156 Wochen; konträr bei |z| > 1,5; konträr Perzentil 90/10; Trend: 4-Wochen-Aenderung folgen; gilt ab dem Montag nach der Veroeffentlichung bis zur naechsten (3)"
+  },
+  "robust": "Entwicklung: Sharpe (risikonormiert, jaehrlich) >= 0,3 und >= 3 von 4 Bloecken positiv",
+  "familientest": "robuste Varianten je Familie gegen 100 zirkulaere Verschiebungen der Signale (>= 250 Tage, gleiche Verschiebung fuer alle Varianten der Familie); Familie traegt, wenn echt > 95-%-Quantil",
+  "auswahl": "je tragender Familie die robuste Variante mit dem hoechsten Entwicklungs-Sharpe; zusaetzlich alle robusten Varianten auf dem Test zeigen",
+  "erfolg": "ausgewaehlte Variante im Test 2006-2024: Sharpe >= 0,3 und >= 2 von 3 Bloecken positiv; Vergleich: nur long halten (Buy & Hold gerollt)",
+  "hinweis": "Mehrtaegige Positionen: auf Futures-Prop-Konten meist nicht erlaubt (flat bis 16:59); moeglich auf eigenem Konto oder CFD-Swing-Konten (Swap-Kosten nicht enthalten)."
+}
