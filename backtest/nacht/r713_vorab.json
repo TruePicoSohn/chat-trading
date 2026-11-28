@@ -1,0 +1,27 @@
+{
+  "runde": "r713",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: 'such weiter, erweitere deinen Horizont'. Drei Teile mit kostenlosen EIA-Daten (Datenrepo BTC/eia).",
+  "teil1_quermaerkte": {
+    "idee": "Die in r712 vorab gewaehlte Oel-Regel UNVERAENDERT auf andere Energie-Futures uebertragen - fuer diese Maerkte ist die ganze Historie Aussertest.",
+    "regeln": ["Trend 60 + Carry C1-C2 (nur wenn gleich, sonst flat)", "Carry C1-C2 long/flat", "Trend 60 long/short (Vergleich)", "Buy & Hold gerollt (Vergleich)"],
+    "maerkte": "Heizoel NYH 1994-2024, Benzin (NYH Regular 1994-2005, danach RBOB 2006-2024), Erdgas Henry Hub 1994-2024, Propan Mont Belvieu 1994-2009; Rohoel als Referenz",
+    "rollen": "datengetrieben: je Kalendermonat der Tag, an dem C1(t)~C2(t-1), C2(t)~C3(t-1), C3(t)~C4(t-1) am besten passt; Pruefung gegen die Rohoel-Regel (Uebereinstimmung wird ausgegeben)",
+    "kosten": "0,05 % vom Preis je Runde (Erdgas 0,1 %), halbe Runde je Wechsel, ganze Runde je Rollen",
+    "erfolg": "Trend 60 + Carry: Sharpe >= 0,3 (risikonormiert) ueber die ganze Historie in mindestens 3 von 4 Maerkten; dazu Energie-Portfolio (gleiches Risiko je Markt) 2006-2024"
+  },
+  "teil2_goldman_roll": {
+    "idee": "Indexfonds (GSCI) rollen am 5.-9. Handelstag vom ersten in den zweiten Kontrakt; Front-Kontrakt wird gedrueckt (Mou 2010). Veroeffentlicht 2010 -> lebt der Effekt danach?",
+    "handel": "Spread long C2 / short C1: Haupt = Einstieg Schluss 4. Handelstag, Ausstieg Schluss 9. Handelstag; Neben = Einstieg Schluss letzter Handelstag Vormonat, Ausstieg Schluss 4. Handelstag",
+    "kosten": "0,04 $/Barrel je Spread-Runde (Rohoel), sonst 0,05 % vom Preis",
+    "maerkte": "Rohoel (Haupt), Heizoel, Benzin, Erdgas (Gegenprobe)",
+    "zeitraeume": ["1990-2004", "2005-2010 (Zeitraum der Studie)", "2011-2024 (nach Veroeffentlichung)"],
+    "erfolg": "Rohoel Haupt 2011-2024: mittlerer Gewinn > 0 nach Kosten mit t >= 2"
+  },
+  "teil3_lager": {
+    "idee": "Lagerbestand und Terminkurve haengen zusammen (Theorie der Lagerhaltung): knapper Lagerbestand -> Preisdruck nach oben.",
+    "signal": "US-Rohoelbestand ohne SPR (woechentlich, Mittwoch 10:30) minus Mittel derselben Kalenderwoche der 5 Vorjahre; Defizit -> long C1, Ueberschuss -> short; Variante nur bei |z| > 1 (z ueber 156 Wochen); Position vom Mittwoch-Settlement bis zum naechsten Mittwoch",
+    "zeitraeume": {"Entwicklung": "1990-2005", "Test": "2006-2024 einmal"},
+    "erfolg": "Hauptvariante (Vorzeichen) Test-Sharpe >= 0,3 und Entwicklungs-Sharpe >= 0,3; zusaetzlich Korrelation zur Carry-Regel ausgeben"
+  }
+}
