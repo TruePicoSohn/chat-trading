@@ -1856,3 +1856,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Ohne Auszahlung platzt das FTMO-Konto seltener (12-20 % statt 75-95 % der 24-Monats-Pfade), weil die Gesamtgrenze fest bei 90.000 bleibt und der Puffer waechst.
   → **Lektion 224: Gewinn stehen lassen hilft nur mit FESTEN Lots. Waechst der Einsatz mit dem Konto, waechst das Tagesrisiko, die Tagesgrenze aber nicht -
   ein schlechter Tag nimmt dann den ganzen angesammelten Gewinn mit.**
+
+## Lektion 225 (28.11.2026) – FTMO mit Puffer beim Auszahlen: 10.000 $ stehen lassen ist der beste Mittelweg (r688)
+- FTMO erlaubt laut FAQ Rollover (Teil des Gewinns im Konto lassen). Alle 14 Tage nur den Teil ueber 100.000 + P auszahlen; Monte-Carlo 24 Monate, 2021-26, streng:
+  F5 x1: P 0 +43.142 $ (Konto in 73 % der Pfade geplatzt), P 5k +45.287 $ (30 %), P 10k +45.896 $ (16 %), nie +45.976 $ (12 %).
+  F5 x1,25: P 0 +49.074 $ (93 %), P 10k +55.022 $ (49 %), nie +50.558 $ (39 %, 11 % Verlustpfade, im Mittel 9.646 $ Gewinn verloren).
+  V2 x1,25: P 10k +66.842 $ (37 %), P 20k +68.099 $, nie +68.121 $. x1,5: mehr Brueche (77-91 %), streng nicht besser.
+  → **Lektion 225: Ein Puffer von ~10.000 $ im Konto holt fast den ganzen Vorteil von "nie auszahlen" (seltenere Brueche an der Gesamtgrenze), sichert aber
+  trotzdem ~20 Auszahlungen in 2 Jahren. Gegen die Tagesgrenze hilft kein Puffer - dort hilft nur der Einsatz (x1,25 statt mehr).**
