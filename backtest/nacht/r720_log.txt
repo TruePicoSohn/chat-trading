@@ -1,0 +1,13 @@
+Kombination                 | Combine bestanden | Tage bis Ziel (Median) | geplatzt | abgelaufen | XFA: +4.000 vor -4.000 (6 Mon.)
+ 3 MNQ + 0 x (ALT+NEU MGC) |  18.8 %           |    48                  |   6.3 %  |  74.9 %    |  83.4 %
+ 3 MNQ + 1 x (ALT+NEU MGC) |  26.3 %           |    45                  |   6.3 %  |  67.4 %    |  85.4 %
+ 3 MNQ + 2 x (ALT+NEU MGC) |  30.9 %           |    42                  |   7.8 %  |  61.2 %    |  84.7 %
+ 5 MNQ + 0 x (ALT+NEU MGC) |  49.1 %           |    36                  |  18.3 %  |  32.6 %    |  80.1 %
+ 5 MNQ + 1 x (ALT+NEU MGC) |  52.9 %           |    34                  |  18.0 %  |  29.1 %    |  81.3 %
+ 5 MNQ + 2 x (ALT+NEU MGC) |  54.3 %           |    33                  |  18.8 %  |  26.8 %    |  80.4 %
+ 7 MNQ + 0 x (ALT+NEU MGC) |  60.0 %           |    26                  |  28.5 %  |  11.4 %    |  73.9 %
+ 7 MNQ + 1 x (ALT+NEU MGC) |  60.5 %           |    25                  |  28.7 %  |  10.7 %    |  72.4 %
+ 7 MNQ + 2 x (ALT+NEU MGC) |  61.1 %           |    25                  |  28.8 %  |  10.1 %    |  75.0 %
+10 MNQ + 0 x (ALT+NEU MGC) |  63.3 %           |    18                  |  34.3 %  |   2.5 %    |  70.1 %
+10 MNQ + 1 x (ALT+NEU MGC) |  62.9 %           |    17                  |  34.9 %  |   2.3 %    |  68.8 %
+10 MNQ + 2 x (ALT+NEU MGC) |  62.5 %           |    17                  |  35.4 %  |   2.1 %    |  69.7 %
