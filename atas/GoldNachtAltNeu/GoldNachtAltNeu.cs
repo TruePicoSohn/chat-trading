@@ -101,6 +101,10 @@ namespace GoldStrategies
         [OFT.Attributes.Parameter]
         public bool KerzenzeitUtc { get; set; } = true;
 
+        [Display(Name = "Replay/Test: Vorgaben je Handelstag (JJJJ-MM-TT=ATR20; ...)", GroupName = "5 Replay / Test", Order = 50)]
+        [OFT.Attributes.Parameter]
+        public string Vorgaben { get; set; } = "";
+
         [Display(Name = "Kein Handel an (JJJJ-MM-TT, Komma)", GroupName = "2 Zeit", Order = 26)]
         [OFT.Attributes.Parameter]
         public string Feiertage { get; set; } = "2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24";
@@ -138,6 +142,7 @@ namespace GoldStrategies
         private bool _vCDa;
         private int _nTage;
         private decimal _atr;
+        private bool _vorgabeHeute, _liveGemeldet;
 
         private Order? _einstieg, _einstiegRef, _stopOrder;
         private int _richtung;
@@ -254,6 +259,7 @@ namespace GoldStrategies
             if (handelstag != _tag)
                 NeuerTag(handelstag);
             bool live = letzte && k >= _ersteLive && CanProcess(CurrentBar - 1);
+            if (live && !_liveGemeldet) { _liveGemeldet = true; Log($"Erste Live-Kerze {ny:yyyy-MM-dd HH:mm} NY - ab jetzt werden Orders gesendet (Handel {(HandelAktiv ? "AKTIV" : "aus")})"); }
             int nacht = HHMM(NachtBeginn, 1200), ein = HHMM(EinstiegZeit, 500), aus = HHMM(Ausstieg, 985), tagEnde = HHMM(TagEnde, 1015);
             int ts = Ts(m), tsEnde = Ts(tagEnde);
 
@@ -281,7 +287,7 @@ namespace GoldStrategies
                 bool werktag = handelstag.DayOfWeek != DayOfWeek.Saturday && handelstag.DayOfWeek != DayOfWeek.Sunday;
                 bool feiertag = !string.IsNullOrWhiteSpace(Feiertage) && Feiertage.Contains(handelstag.ToString("yyyy-MM-dd"));
                 decimal r = c.Close - _nachtO;
-                if (_nTage >= Math.Max(2, MindestTage) && werktag && _atr > 0)
+                if ((_nTage >= Math.Max(2, MindestTage) || _vorgabeHeute) && werktag && _atr > 0)
                 {
                     decimal q = Math.Abs(r) / _atr;
                     bool neu = NeuAktiv && q > NeuSchwelle, alt = AltAktiv && q > AltSchwelle;
@@ -293,6 +299,7 @@ namespace GoldStrategies
                         Log($"SIGNAL {teile} {(d > 0 ? "LONG" : "SHORT")} {handelstag:yyyy-MM-dd}: Nacht {r:F2} = {q:F2} x ATR (ATR {_atr:F2}), {menge} Kontrakte, " +
                             $"Stop {StopAtr * _atr:F2} vom Einstieg" + (feiertag ? " - Feiertag, kein Handel" : ""));
                         if (live && !feiertag && menge > 0) Einstieg(d, menge);
+                        else if (!live) Log("Signal auf einer Verlaufs-Kerze (nicht live) - nicht gehandelt");
                     }
                     else
                         Log($"Kein Signal {handelstag:yyyy-MM-dd}: Nacht {r:F2} = {q:F2} x ATR (NEU ab {NeuSchwelle}{(AltAktiv ? $", ALT ab {AltSchwelle}" : ", ALT aus")})");
@@ -328,8 +335,32 @@ namespace GoldStrategies
             _tag = handelstag;
             _tagDa = _tagKomplett = _nachtDa = _gehandelt = false;
             _tagRealisiert = 0m;
-            if (_nTage >= Math.Max(2, MindestTage))
+            _vorgabeHeute = Vorgabe(handelstag, out decimal vAtr);
+            if (_vorgabeHeute)                                                 // Replay/Test: zu wenig Verlauf -> ATR20 vorgeben
+            {
+                _atr = vAtr;
+                Log($"Vorgabe {handelstag:yyyy-MM-dd} (Replay/Test): ATR20 {_atr:F2}");
+            }
+            if (_nTage >= Math.Max(2, MindestTage) || _vorgabeHeute)
                 Log($"Neuer Handelstag {handelstag:yyyy-MM-dd}: ATR20 {_atr:F2}, NEU ab {NeuSchwelle * _atr:F2}, ALT ab {AltSchwelle * _atr:F2}, Stop {StopAtr * _atr:F2}");
+            else if (handelstag.DayOfWeek != DayOfWeek.Saturday && handelstag.DayOfWeek != DayOfWeek.Sunday)
+                Log($"Neuer Handelstag {handelstag:yyyy-MM-dd}: ATR20 noch nicht bereit ({_nTage} von {Math.Max(2, MindestTage)} Tagen Verlauf) -> heute kein Handel. " +
+                    "Mehr Verlauf laden oder im Replay 'Vorgaben' eintragen.");
+        }
+
+        // Vorgaben-Text: "2026-10-22=79.51; 2026-10-23=..." (Dezimalpunkt oder -komma)
+        private bool Vorgabe(DateTime tag, out decimal atr)
+        {
+            atr = 0m;
+            if (string.IsNullOrWhiteSpace(Vorgaben)) return false;
+            foreach (var teil in Vorgaben.Split(';'))
+            {
+                var kv = teil.Split('=');
+                if (kv.Length != 2 || kv[0].Trim() != tag.ToString("yyyy-MM-dd")) continue;
+                if (decimal.TryParse(kv[1].Trim().Replace(',', '.'), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out atr) && atr > 0) return true;
+                Log($"Vorgabe {kv[0].Trim()} nicht lesbar"); return false;
+            }
+            return false;
         }
 
         // ------------------------------------------------------------ Auftraege

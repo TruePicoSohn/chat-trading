@@ -85,3 +85,14 @@ Platzhalter gebaut koennte sie in ATAS falsch handeln (z. B. Order-Typen vertaus
 ohne dass es auffaellt. Darum: build.bat (ein Doppelklick) - oder die 5 DLLs aus dem
 ATAS-Ordner schicken (OFT.Attributes.dll, ATAS.Strategies.dll, ATAS.Indicators.dll,
 ATAS.DataFeedsCore.dll, Utils.Common.dll), dann baue ich die fertige DLL.
+
+
+6. REPLAY / TEST (neu 28.11.2026)
+---------------------------------
+Der Bot braucht Verlauf fuer seine Werte. Im ATAS-Replay (nur 5 Tage) fehlt er -> kein Signal;
+im Log steht dann "noch nicht bereit (x von N Tagen Verlauf)". Abhilfe: Feld "Replay/Test: Vorgaben"
+mit den Werten je Testtag fuellen:  JJJJ-MM-TT=ATR/VortagHoch/VortagTief; ...  (14 Tage Verlauf noetig)
+Die Werte fuer die Testwochen liefert Claude aus der Simulation (geprueft r704: 5-Tage-Lauf mit Vorgaben
+= dieselben Trades wie der volle Lauf). Im Live-Betrieb das Feld LEER lassen.
+Neu im Log: "Erste Live-Kerze ..." (ab dann werden Orders gesendet) und "Signal auf einer Verlaufs-Kerze -
+nicht gehandelt" (Signal vor dem Start der Strategie).

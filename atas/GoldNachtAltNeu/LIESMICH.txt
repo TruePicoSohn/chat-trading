@@ -66,3 +66,14 @@ Alle Gold-1-Minuten-Kerzen 2009-2026 (6,19 Mio., korrigierte Zeiten):
 ---------------------------
 Siehe Kern-Bot F6 LIESMICH Abschnitt 5: gegen Platzhalter gebaut koennte die DLL in ATAS
 falsch handeln. build.bat benutzen - oder die 5 ATAS-DLLs schicken, dann baue ich sie.
+
+
+6. REPLAY / TEST (neu 28.11.2026)
+---------------------------------
+Der Bot braucht Verlauf fuer seine Werte. Im ATAS-Replay (nur 5 Tage) fehlt er -> kein Signal;
+im Log steht dann "noch nicht bereit (x von N Tagen Verlauf)". Abhilfe: Feld "Replay/Test: Vorgaben"
+mit den Werten je Testtag fuellen:  JJJJ-MM-TT=ATR20; ...  (20 Tage Verlauf noetig)
+Die Werte fuer die Testwochen liefert Claude aus der Simulation (geprueft r704: 5-Tage-Lauf mit Vorgaben
+= dieselben Trades wie der volle Lauf). Im Live-Betrieb das Feld LEER lassen.
+Neu im Log: "Erste Live-Kerze ..." (ab dann werden Orders gesendet) und "Signal auf einer Verlaufs-Kerze -
+nicht gehandelt" (Signal vor dem Start der Strategie).

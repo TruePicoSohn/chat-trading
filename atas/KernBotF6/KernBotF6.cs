@@ -159,6 +159,10 @@ namespace MNQStrategies
         [OFT.Attributes.Parameter]
         public bool KerzenzeitUtc { get; set; } = true;
 
+        [Display(Name = "Replay/Test: Vorgaben je Tag (JJJJ-MM-TT=ATR/VortagHoch/VortagTief; ...)", GroupName = "6 Replay / Test", Order = 60)]
+        [OFT.Attributes.Parameter]
+        public string Vorgaben { get; set; } = "";
+
         [Display(Name = "Kein Handel an (JJJJ-MM-TT, Komma)", GroupName = "4 Zeit", Order = 43)]
         [OFT.Attributes.Parameter]
         public string Feiertage { get; set; } = "2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24";
@@ -192,6 +196,7 @@ namespace MNQStrategies
         private decimal _rgH, _rgL;
         private int _rgN;
         private decimal _tradeMenge;
+        private bool _liveGemeldet;
 
         private readonly Dictionary<Order, Klammer> _einstiege = new();   // Einstieg -> Klammer (Stop/Ziel erst nach Fuellung)
         private readonly Dictionary<Order, Klammer> _ausstiege = new();   // Stop-/Ziel-Order -> Klammer
@@ -304,6 +309,7 @@ namespace MNQStrategies
             if (ny.Date != _tag)
                 NeuerTag(ny.Date);
             bool live = letzte && k >= _ersteLive && CanProcess(CurrentBar - 1);
+            if (live && !_liveGemeldet) { _liveGemeldet = true; Log($"Erste Live-Kerze {ny:yyyy-MM-dd HH:mm} NY - ab jetzt werden Orders gesendet (Handel {(HandelAktiv ? "AKTIV" : "aus")})"); }
             bool werktag = ny.DayOfWeek != DayOfWeek.Saturday && ny.DayOfWeek != DayOfWeek.Sunday;
             bool feiertag = !string.IsNullOrWhiteSpace(Feiertage) && Feiertage.Contains(ny.Date.ToString("yyyy-MM-dd"));
             int bBis = HHMM(BBis, 720), aus = HHMM(Ausstieg, 955);
@@ -345,6 +351,8 @@ namespace MNQStrategies
                         Log($"A-Signal {(d > 0 ? "LONG" : "SHORT")} {ny:yyyy-MM-dd HH:mm} Bewegung {mv} > {ASchwelle * _atr:F1}, Stop {sl} ({Math.Abs(c.Close - sl):F2} Pkt), Ziel {tp}, {menge} Kontrakte");
                         if (live && !feiertag)
                             Einstieg("KernA", d, menge, sl, tp);
+                        else if (!live)
+                            Log("A-Signal auf einer Verlaufs-Kerze (nicht live) - nicht gehandelt");
                     }
                 }
             }
@@ -388,8 +396,35 @@ namespace MNQStrategies
             _nA = 0;
             _rgN = 0;
             _tagRealisiert = _tagPunkte = 0m;
+            if (Vorgabe(datum, out decimal vAtr, out decimal vH, out decimal vL))   // Replay/Test: zu wenig Verlauf -> Werte vorgeben
+            {
+                _atr = vAtr; _vH = vH; _vL = vL; _werteOk = true;
+                Log($"Vorgabe {datum:yyyy-MM-dd} (Replay/Test): ATR {_atr:F1}, Vortag Hoch {_vH} / Tief {_vL}");
+            }
             if (_werteOk)
                 Log($"Neuer Tag {datum:yyyy-MM-dd}: ATR {_atr:F1}, Vortag Hoch {_vH} / Tief {_vL}, A-Schwelle {ASchwelle * _atr:F1}, B-Stop {Math.Min(Math.Max(BStop * _atr, StopMin), StopMax):F1}");
+            else if (datum.DayOfWeek != DayOfWeek.Saturday && datum.DayOfWeek != DayOfWeek.Sunday)
+                Log($"Neuer Tag {datum:yyyy-MM-dd}: ATR noch nicht bereit ({_spannen.Count} von {Math.Max(2, AtrTage)} Tagen Verlauf) -> heute kein Handel. " +
+                    "Mehr Verlauf laden oder im Replay 'Vorgaben' eintragen.");
+        }
+
+        // Vorgaben-Text: "2026-10-19=611.3/29350.25/29010.5; 2026-10-20=..." (Dezimalpunkt oder -komma)
+        private bool Vorgabe(DateTime datum, out decimal atr, out decimal h, out decimal l)
+        {
+            atr = h = l = 0m;
+            if (string.IsNullOrWhiteSpace(Vorgaben)) return false;
+            foreach (var teil in Vorgaben.Split(';'))
+            {
+                var kv = teil.Split('=');
+                if (kv.Length != 2 || kv[0].Trim() != datum.ToString("yyyy-MM-dd")) continue;
+                var w = kv[1].Split('/');
+                if (w.Length != 3) { Log($"Vorgabe {kv[0].Trim()} nicht lesbar (Format ATR/Hoch/Tief)"); return false; }
+                var ci = System.Globalization.CultureInfo.InvariantCulture; var st = System.Globalization.NumberStyles.Float;
+                if (decimal.TryParse(w[0].Trim().Replace(',', '.'), st, ci, out atr) && decimal.TryParse(w[1].Trim().Replace(',', '.'), st, ci, out h)
+                    && decimal.TryParse(w[2].Trim().Replace(',', '.'), st, ci, out l) && atr > 0 && h > l) return true;
+                Log($"Vorgabe {kv[0].Trim()} nicht lesbar (Zahlen pruefen)"); return false;
+            }
+            return false;
         }
 
         private void LiveTick(int bar)
