@@ -1,0 +1,43 @@
+Value Area + Absorption (r699)  -  ATAS Windows  (MNQ / NQ)
+===========================================================
+
+ACHTUNG: Diese Strategie hat im Test KEINE Kante gezeigt. Nur im SIM-Konto / Papierhandel verwenden.
+  r699, 2 Jahre echte MNQ-Ticks (11/2024-11/2026), Kosten 0,62 Pkt + 1 Tick Schlupf:
+  - Standard (Nutzer-Variante, 1 Min, Haelfte am POC + Rest bis Gegenkante): Jahr 1 PF 1,13, Jahr 2 PF 0,85,
+    nicht besser als zufaellige Richtung.
+  - Beste Variante aus Jahr 1 (Nur Vortag, nur Big Trade, 15-min-Extrem, 2 Min, 3R): PF 3,72 -> Jahr 2 PF 0,67.
+
+REGEL (Zeiten New York, nur RTH 09:30-16:00)
+  Profil: 09:30-10:00 Value Area (70 %) des Vortags, ab 10:00 das laufende Tagesprofil (beides RTH).
+  SHORT am VAH: Docht der Signalkerze beruehrt den VAH (Hoch >= VAH - Toleranz), Schluss darunter,
+    ein Kaeufer-Big-Trade (eine aggressive Order >= 168 Kontrakte) liegt komplett im oberen Docht,
+    und Kerzen-POC ueber dem Koerper ODER Unfinished Business am Hoch (Bid und Ask an der Hochstufe).
+  LONG am VAL spiegelbildlich.
+  Einstieg Markt nach Kerzenschluss. Stop 3 Ticks hinter dem Big Trade (bzw. hinter dem Kerzen-POC, wenn weiter aussen).
+  Ziele: Haelfte am POC, Rest mit Stop auf Einstand bis zur Gegenkante. Signale bis 15:30, raus um 15:58.
+
+EINSTELLUNGEN (alle Varianten aus dem Test einstellbar)
+  Handel aktiv ............ AUS = nur Signale im Log (zuerst so beobachten)
+  Kontrakte ............... 2 (Haelfte/Rest braucht mind. 2)
+  Profil .................. Vortag bis 10:00 dann laufend / nur Vortag / nur laufend ab 10:00
+  Bedingung ............... BT + (POC aussen oder UB) / BT + POC aussen + UB / nur BT
+  Big Trade mindestens .... 168
+  Toleranz ................ 0 Ticks
+  15-min-Extrem ........... aus
+  Ausstieg ................ Haelfte POC + Rest Gegenkante / alles POC / alles Gegenkante / festes Vielfaches R
+  Tagesverlust-Sperre ..... 0 = aus
+  Dollar je Punkt ......... MNQ 2, NQ 20
+
+STARTEN
+  1. Dokumente\ATAS\Strategies: VAAbsorption.dll hineinkopieren (oder build.bat ausfuehren), ATAS neu starten.
+  2. Chart MNQ (aktueller Kontrakt), 1 Minute, alle Sitzungen, mind. 2 Tage Verlauf (fuer das Vortagsprofil).
+  3. Strategien -> "Value Area + Absorption (r699, nur Papierhandel)" -> SIM-Konto, "Handel aktiv" zuerst AUS.
+  Im Log: "Neuer Tag ... Vortag POC/VAH/VAL", "SIGNAL SHORT am VAH ..." mit Big Trade, Stop und Zielen.
+  Big Trades kommen aus den ATAS-Cumulative-Trades und werden nur LIVE erkannt (oder im Market Replay),
+  nicht auf alten Kerzen. Replay mit nur 1 Tag Verlauf: Feld "Vorgaben" (JJJJ-MM-TT=POC/VAH/VAL) fuellen.
+
+GEPRUEFT (r710)
+  Tick-Simulation gegen ATAS-Platzhalter mit Footprint und Cumulative Trades auf 20 Handelstagen echter MNQ-Ticks
+  (03/2025 und 02/2026): 11 von 11 Trades identisch mit dem Python-Test (gleiche Sekunde, Richtung und Punkte).
+  DLL gegen die echten ATAS-Bibliotheken gebaut (0 Fehler). Im echten ATAS noch nicht gelaufen - Log bitte schicken.
+  ATAS fasst Big Trades (Cumulative Trades) evtl. etwas anders zusammen als der Test (gleicher Zeitstempel + Seite).

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Nur Test: VAAbsorption gegen ATAS-Platzhalter mit Orderflow (Footprint, CumulativeTrade) und einen Tick-Broker. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <DefineConstants>$(DefineConstants);STUB_ALL;SIM_SYSTEM_STUBS</DefineConstants>
+    <NoWarn>CS0436;CS8618;CS0067</NoWarn>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../VAAbsorption.cs" />
+
+  </ItemGroup>
+</Project>
