@@ -1,0 +1,66 @@
+GNF fertig
+W-A Gold fertig
+V2-Trades: Tick 399 (Teilziel-Treffer 399), Minuten 1346 (Treffer 1346)
+V2 + Lucid fertig
+
+KENNZAHLEN je Bot und Variante:
+                               Bot Var  Trades    PF    Summe Treffer  Sharpe  Sharpe_H1  Sharpe_H2  Rueckgang
+                   GNF Gold ($/oz)  P0     264 2.073  1348.85    55 %    0.83       0.94       0.89    -109.78
+                   GNF Gold ($/oz)  P1     264 1.974  1126.99    57 %    0.84       0.91       0.91     -93.61
+                   GNF Gold ($/oz)  P2     264 1.828   949.24    58 %    0.81       0.85       0.87     -93.61
+                   GNF Gold ($/oz)  P3     264 1.815   934.48    58 %    0.80       0.85       0.87     -93.61
+                   W-A Gold ($/oz)  P0     821 1.340  1374.05    50 %    0.65       0.45       0.81    -402.99
+                   W-A Gold ($/oz)  P1     821 1.295  1121.42    52 %    0.60       0.39       0.76    -401.25
+                   W-A Gold ($/oz)  P2     821 1.290  1090.66    54 %    0.59       0.40       0.73    -401.25
+                   W-A Gold ($/oz)  P3     821 1.280  1052.40    54 %    0.57       0.38       0.72    -400.96
+V2 MNQ Tick 2024-26 (Pkt/Kontrakt)  P0     328 1.651  9548.36    50 %    2.78       2.42       3.09   -1257.49
+V2 MNQ Tick 2024-26 (Pkt/Kontrakt)  P1     328 1.671  8331.67    52 %    2.87       2.45       3.23   -1100.96
+V2 MNQ Tick 2024-26 (Pkt/Kontrakt)  P2     328 1.629  7566.16    60 %    2.72       2.47       2.95    -947.40
+V2 MNQ Tick 2024-26 (Pkt/Kontrakt)  P3     328 1.621  7459.06    60 %    2.73       2.44       2.98    -951.10
+ V2 MNQ Min 2021-26 (Pkt/Kontrakt)  P0    1093 1.366 16007.40    46 %    1.81       1.47       2.12   -1259.83
+ V2 MNQ Min 2021-26 (Pkt/Kontrakt)  P1    1093 1.337 12818.28    48 %    1.71       1.15       2.20   -1106.85
+ V2 MNQ Min 2021-26 (Pkt/Kontrakt)  P2    1093 1.305 11279.51    55 %    1.55       0.86       2.17   -1196.77
+ V2 MNQ Min 2021-26 (Pkt/Kontrakt)  P3    1093 1.296 10940.34    55 %    1.53       0.82       2.17   -1195.49
+                BTC-Regel (Anteil)  P0     556 1.425     1.20    51 %    0.95       1.07       0.81      -0.17
+                BTC-Regel (Anteil)  P1     556 1.402     1.10    52 %    0.98       1.11       0.84      -0.17
+                BTC-Regel (Anteil)  P2     556 1.390     1.07    53 %    0.96       1.10       0.79      -0.17
+                BTC-Regel (Anteil)  P3     556 1.386     1.06    53 %    0.96       1.10       0.80      -0.17
+                ETH-Regel (Anteil)  P0     483 1.131     0.46    49 %    0.31      -0.00       0.67      -0.39
+                ETH-Regel (Anteil)  P1     483 1.158     0.53    51 %    0.39       0.22       0.60      -0.27
+                ETH-Regel (Anteil)  P2     483 1.143     0.48    51 %    0.36       0.20       0.54      -0.30
+                ETH-Regel (Anteil)  P3     483 1.149     0.50    51 %    0.38       0.24       0.53      -0.30
+
+URTEIL je Bot (besser = Sharpe in beiden Haelften hoeher als P0):
+  GNF Gold ($/oz): P1 nein | P2 nein | P3 nein
+  W-A Gold ($/oz): P1 nein | P2 nein | P3 nein
+  V2 MNQ Tick 2024-26 (Pkt/Kontrakt): P1 BESSER | P2 nein | P3 nein
+  V2 MNQ Min 2021-26 (Pkt/Kontrakt): P1 nein | P2 nein | P3 nein
+  BTC-Regel (Anteil): P1 BESSER | P2 nein | P3 nein
+  ETH-Regel (Anteil): P1 nein | P2 nein | P3 nein
+
+LUCIDFLEX Einzelkonto:
+    Zeitraum Konto Var    Pruefung  Netto  Auszahlungen  Ausgezahlt  Evals  geplatzt
+Tick 2024-26  150K  P0 voller Stop  69510            26       70200      2         1
+Tick 2024-26  150K  P0  Trade-Ende  69855            26       70200      1         0
+Tick 2024-26  150K  P1 voller Stop  60655            24       62725      6         5
+Tick 2024-26  150K  P1  Trade-Ende  61423            24       62803      4         3
+Tick 2024-26  150K  P2 voller Stop  48795            21       53625     14        13
+Tick 2024-26  150K  P2  Trade-Ende  52312            23       55072      8         7
+Tick 2024-26   50K  P0 voller Stop  32111            21       34036     11        10
+Tick 2024-26   50K  P0  Trade-Ende  36008            24       36883      5         4
+Tick 2024-26   50K  P1 voller Stop  23366            17       26166     16        15
+Tick 2024-26   50K  P1  Trade-Ende  38187            24       39062      5         4
+Tick 2024-26   50K  P2 voller Stop  11151            10       14476     19        18
+Tick 2024-26   50K  P2  Trade-Ende  27831            19       29056      7         6
+ Min 2021-26  150K  P0 voller Stop  64228            34       79753     45        44
+ Min 2021-26  150K  P0  Trade-Ende  83116            38       91396     24        23
+ Min 2021-26  150K  P1 voller Stop  38644            23       52099     39        38
+ Min 2021-26  150K  P1  Trade-Ende  70563            32       78153     22        21
+ Min 2021-26  150K  P2 voller Stop  44205            27       60420     47        46
+ Min 2021-26  150K  P2  Trade-Ende  51388            29       61738     30        29
+ Min 2021-26   50K  P0 voller Stop  15508            21       26708     64        63
+ Min 2021-26   50K  P0  Trade-Ende  37841            33       43616     33        32
+ Min 2021-26   50K  P1 voller Stop  19650            23       29100     54        53
+ Min 2021-26   50K  P1  Trade-Ende  42993            38       47893     28        27
+ Min 2021-26   50K  P2 voller Stop    851            12       10826     57        56
+ Min 2021-26   50K  P2  Trade-Ende  40920            36       46170     30        29

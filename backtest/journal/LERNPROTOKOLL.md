@@ -1792,3 +1792,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - B3: V2 handelt schon an 66 % der Tage (181 Trades/Jahr, PF 1,37 auf 2021-26), V2+GNF an 69 %.
   → **Lektion 218: Haeufigkeit kauft man mit Kante: die Vorteile stecken in den starken Bewegungen. "Mind. jeder zweite Tag" erfuellt V2 bereits. Die Warteschlange
   verteilt Risiko ueber Konten, erzeugt aber keine Kante; ob sie hilft, haengt vom Zeitraum ab, und optimistische Pruefung laesst auch Zufall gewinnen.**
+
+## Lektion 219 (28.11.2026) – Teilziele ("3 Lot am halben Ziel, 4 voll") machen keinen Bot besser (r678)
+- Vorab 86bef57. P1 = 3/7 am halben Zielweg (ohne Ziel: 1R), Rest wie bisher; P2 = P1 + Einstand nach TP1; P3 = Haelfte + Einstand. V2 im Original-Motor
+  (ausstieg im Speicher umhuellt, 399/399 und 1.346/1.346 Trades zugeordnet), GNF/W-A/BTC/ETH mit eigenem Motor; Selbsttest Lucid P0 = r676b (26 Auszahlungen).
+- Kennzahlen (P0 -> P1 -> P2): GNF PF 2,07 -> 1,97 -> 1,83, Summe -16 %/-30 %, Sharpe 0,83 -> 0,84 -> 0,81; W-A Gold PF 1,34 -> 1,30 -> 1,29;
+  V2 Tick PF 1,65 -> 1,67 -> 1,63, Sharpe 2,78 -> 2,87 -> 2,72 (Summe -13 %/-21 %); V2 2021-26 PF 1,37 -> 1,34 -> 1,31, Sharpe 1,81 -> 1,71 -> 1,55;
+  BTC Sharpe 0,95 -> 0,98 -> 0,96; ETH 0,31 -> 0,39 -> 0,36 (2. Haelfte schlechter).
+  Urteil: nur V2-Tick-P1 und BTC-P1 knapp "besser" (beide Haelften), auf 2021-26 bzw. ETH nicht -> keine Variante traegt. Einstand nach TP1 hebt die
+  Trefferquote (50 -> 60 %), kostet aber Gewinn.
+- Lucid: 150K Tick-Zeit P0 26 Auszahlungen / 1 geplatzt, P1 24 / 5, P2 21 / 13; 2021-26 P0 34 Auszahlungen (voller Stop), P1 23, P2 27. Nur 50K 2021-26 P1 etwas besser.
+  → **Lektion 219: Unsere Bots verdienen an den vollen Laeufen (Fortsetzung). Teilgewinne und Einstand fuehlen sich sicherer an (mehr Gewinntrades),
+  schneiden aber genau die Trades ab, die das Geld bringen. Bots bleiben wie sie sind.**
