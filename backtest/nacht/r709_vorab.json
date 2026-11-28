@@ -1,0 +1,19 @@
+{
+  "runde": "r709",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: Kalkulation fuer Investor neu, nur statische CFD-Konten, keine Futures: Start 1x FTMO 100K, Ausbau bis FTMO-Hoechstgrenze 400K, danach weitere CFD-Anbieter (The5ers, Hola Prime, Alpha Capital genannt), Ziel 2 Mio. $ Funded-Kapital.",
+  "art": "Beschreibende Rechnung (kein Hypothesentest), Regeln und Stufen hier vor der Rechnung festgelegt.",
+  "bots_groesse": "MNQ Kern-Bot V2 7 MNQ (NAS100 0,7 Lot) + Gold ALT+NEU 2+2 MGC (XAUUSD 0,2+0,2 Lot) je 100K-Konto, wie r708",
+  "grundlagen": "A MT5-Berichte 01/2025-11/2026, B eigene Tickdaten 11/2024-11/2026, C Langzeit 01/2021-11/2026 (wie r708)",
+  "anbieter": {
+    "FTMO 2-Step 100K": "Ziel 10 % / 5 %, mind. 4 Tage, Tag 5 %, gesamt 10 % fest, 80 %, alle 14 Tage, Gebuehr 590 $ mit 1. Auszahlung erstattet, max. 4 Konten (400.000 $)",
+    "The5ers High Stakes 100K": "Ziel 8 % / 5 %, mind. 3 Tage, Tag 5 %, gesamt 10 % fest, 80 %, alle 14 Tage, Gebuehr 545 $ (keine Erstattung angenommen), Annahme max. 4 Konten (Obergrenze nicht belegt)",
+    "Hola Prime 2-Step Prime 100K": "Ziel 8 % / 5 %, mind. 3 Tage, Tag 5 %, gesamt 10 % fest, 80 %, alle 14 Tage, Gebuehr 579 $ + EA-Zusatz (Annahme 100 $) = 679 $, keine Erstattung, max. 8 Konten (800.000 $ laut Drittquellen)",
+    "Weiterer Anbieter (offen)": "Alpha Capital verbietet selbststaendig handelnde EAs -> nicht nutzbar; Platzhalter mit FTMO-artigen Regeln ohne Erstattung, Gebuehr 600 $, 4 Konten"
+  },
+  "puffer": "10.000 $ bleiben je Konto stehen (Lektion 225), Rest alle 14 Tage zu 80 % ausgezahlt",
+  "stufen": "1 FTMO -> 4 FTMO (400K) -> +4 The5ers (800K) -> +8 Hola Prime (1,6 Mio.) -> +4 weiterer Anbieter (2,0 Mio.); naechste Stufe nach einem Auszahlungstag",
+  "varianten": {"selbstfinanziert": "naechste Stufe nur, wenn der bisherige Gewinn die neuen Gebuehren deckt", "Investor finanziert": "naechste Stufe sofort nach einem Auszahlungstag, Gebuehren notfalls aus Investorengeld (Bedarf wird ausgewiesen)"},
+  "monte_carlo": "20-Tage-Bloecke echter Handelstage, 36 Monate, 500 Pfade je Grundlage und Variante; Brueche sofort beim selben Anbieter ersetzt",
+  "kennzahlen": "Monat bis 400K / 2 Mio. funded (Median, Anteil Pfade), Kasse nach 12/24/36 Monaten (Median, 5 %, 95 %), Investorengeld (Median, 95 %), Einkommen je Monat im Endausbau, Anteil Verlustpfade"
+}
