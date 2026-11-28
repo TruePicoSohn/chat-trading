@@ -1,0 +1,106 @@
+  letzte 2 Jahre F5 fertig
+  letzte 2 Jahre V2 fertig
+  6 Jahre seit 2021 F5 fertig
+  6 Jahre seit 2021 V2 fertig
+
+(streng)
+        Grundlage Bot  Monate                                Art Einsatz  Netto_Median  Netto_5  Netto_95 Verlust FTMO_Konto_geplatzt  Konto_Ende_Median  verlorener_Gewinn_Mittel
+   letzte 2 Jahre  F5      12       alle 14 Tage auszahlen, fest    x1.0         44619    10121     83413     1 %                42 %                NaN                         0
+   letzte 2 Jahre  F5      12       alle 14 Tage auszahlen, fest   x1.25         50360     8260     99298     2 %                80 %                NaN                         0
+   letzte 2 Jahre  F5      12              ohne Auszahlung, fest    x1.0         46900    11753     84973     2 %                 6 %           159469.0                         0
+   letzte 2 Jahre  F5      12              ohne Auszahlung, fest   x1.25         47566    -2360    104439    17 %                41 %           169377.0                     12936
+   letzte 2 Jahre  F5      12 ohne Auszahlung, Prozent vom Konto    x1.0         11670    -1770     63968    34 %                63 %           130188.0                     38336
+   letzte 2 Jahre  F5      12 ohne Auszahlung, Prozent vom Konto   x1.25          -432    -2950     39567    51 %                93 %           115461.0                     52345
+   letzte 2 Jahre  F5      24       alle 14 Tage auszahlen, fest    x1.0        102097    49440    158870     0 %                76 %                NaN                         0
+   letzte 2 Jahre  F5      24       alle 14 Tage auszahlen, fest   x1.25        112017    49236    185172     0 %                98 %                NaN                         0
+   letzte 2 Jahre  F5      24              ohne Auszahlung, fest    x1.0        110025    58749    164426     0 %                 6 %           237711.0                         0
+   letzte 2 Jahre  F5      24              ohne Auszahlung, fest   x1.25         78357    -2950    191526    17 %                65 %           221049.0                     57810
+   letzte 2 Jahre  F5      24 ohne Auszahlung, Prozent vom Konto    x1.0          8730    -2360     63682    36 %                99 %           125640.0                    117777
+   letzte 2 Jahre  F5      24 ohne Auszahlung, Prozent vom Konto   x1.25         -1466    -4720     39155    54 %               100 %           116007.0                    127096
+   letzte 2 Jahre  V2      12       alle 14 Tage auszahlen, fest    x1.0         49715    16147     81912     0 %                40 %                NaN                         0
+   letzte 2 Jahre  V2      12       alle 14 Tage auszahlen, fest   x1.25         60155    20354    102388     0 %                72 %                NaN                         0
+   letzte 2 Jahre  V2      12              ohne Auszahlung, fest    x1.0         51594    18650     83600     1 %                 5 %           164612.0                         0
+   letzte 2 Jahre  V2      12              ohne Auszahlung, fest   x1.25         66785    25695    106319     1 %                11 %           183847.0                         0
+   letzte 2 Jahre  V2      12 ohne Auszahlung, Prozent vom Konto    x1.0         14238    -1770     69874    32 %                63 %           134231.0                     43678
+   letzte 2 Jahre  V2      12 ohne Auszahlung, Prozent vom Konto   x1.25          3087    -2950     42507    43 %                96 %           116677.0                     61699
+   letzte 2 Jahre  V2      24       alle 14 Tage auszahlen, fest    x1.0        114277    63814    163851     0 %                68 %                NaN                         0
+   letzte 2 Jahre  V2      24       alle 14 Tage auszahlen, fest   x1.25        135026    72620    198072     0 %                94 %                NaN                         0
+   letzte 2 Jahre  V2      24              ohne Auszahlung, fest    x1.0        120628    73300    166849     0 %                 6 %           250855.0                         0
+   letzte 2 Jahre  V2      24              ohne Auszahlung, fest   x1.25        153364    92881    210758     0 %                11 %           292111.0                         0
+   letzte 2 Jahre  V2      24 ohne Auszahlung, Prozent vom Konto    x1.0         14891    -2360     67113    29 %               100 %           129868.0                    132262
+   letzte 2 Jahre  V2      24 ohne Auszahlung, Prozent vom Konto   x1.25          2827    -4130     44414    44 %               100 %           118608.0                    149858
+6 Jahre seit 2021  F5      12       alle 14 Tage auszahlen, fest    x1.0         14917    -1180     45075    12 %                36 %                NaN                         0
+6 Jahre seit 2021  F5      12       alle 14 Tage auszahlen, fest   x1.25         19189    -1770     56454    10 %                65 %                NaN                         0
+6 Jahre seit 2021  F5      12              ohne Auszahlung, fest    x1.0         14992    -1770     45456    18 %                11 %           121977.0                         0
+6 Jahre seit 2021  F5      12              ohne Auszahlung, fest   x1.25         18594    -2360     57348    21 %                28 %           128927.0                      1978
+6 Jahre seit 2021  F5      12 ohne Auszahlung, Prozent vom Konto    x1.0         11371    -1770     47025    26 %                20 %           119633.0                      4820
+6 Jahre seit 2021  F5      12 ohne Auszahlung, Prozent vom Konto   x1.25          5849    -2360     43892    39 %                50 %           118086.0                     13216
+6 Jahre seit 2021  F5      24       alle 14 Tage auszahlen, fest    x1.0         43064     9342     85095     1 %                75 %                NaN                         0
+6 Jahre seit 2021  F5      24       alle 14 Tage auszahlen, fest   x1.25         49745    10826    101618     1 %                94 %                NaN                         0
+6 Jahre seit 2021  F5      24              ohne Auszahlung, fest    x1.0         46669     8740     89734     2 %                12 %           158918.0                         0
+6 Jahre seit 2021  F5      24              ohne Auszahlung, fest   x1.25         51217    -2123    110552    10 %                38 %           169404.0                      9640
+6 Jahre seit 2021  F5      24 ohne Auszahlung, Prozent vom Konto    x1.0         19972    -1770     73300    26 %                56 %           135653.0                     34554
+6 Jahre seit 2021  F5      24 ohne Auszahlung, Prozent vom Konto   x1.25          3657    -3540     49465    43 %                91 %           118641.0                     55537
+6 Jahre seit 2021  V2      12       alle 14 Tage auszahlen, fest    x1.0         19629    -1180     46428     8 %                40 %                NaN                         0
+6 Jahre seit 2021  V2      12       alle 14 Tage auszahlen, fest   x1.25         24550    -1180     57881     7 %                67 %                NaN                         0
+6 Jahre seit 2021  V2      12              ohne Auszahlung, fest    x1.0         19711    -1180     46532    12 %                11 %           126621.0                         0
+6 Jahre seit 2021  V2      12              ohne Auszahlung, fest   x1.25         26597    -1770     60984    10 %                20 %           135795.0                         0
+6 Jahre seit 2021  V2      12 ohne Auszahlung, Prozent vom Konto    x1.0         17752    -1180     51713    17 %                17 %           126168.0                      3476
+6 Jahre seit 2021  V2      12 ohne Auszahlung, Prozent vom Konto   x1.25          9998    -2360     51033    32 %                51 %           123171.0                     15213
+6 Jahre seit 2021  V2      24       alle 14 Tage auszahlen, fest    x1.0         49535    14467     89783     0 %                78 %                NaN                         0
+6 Jahre seit 2021  V2      24       alle 14 Tage auszahlen, fest   x1.25         60050    17043    109263     0 %                95 %                NaN                         0
+6 Jahre seit 2021  V2      24              ohne Auszahlung, fest    x1.0         54422    16057     92957     2 %                12 %           168795.0                         0
+6 Jahre seit 2021  V2      24              ohne Auszahlung, fest   x1.25         70612    19792    118719     1 %                20 %           188718.0                         0
+6 Jahre seit 2021  V2      24 ohne Auszahlung, Prozent vom Konto    x1.0         19544    -1770     80250    28 %                62 %           137828.0                     44939
+6 Jahre seit 2021  V2      24 ohne Auszahlung, Prozent vom Konto   x1.25          7242    -3540     52485    37 %                94 %           120617.0                     65440
+
+(mild)
+        Grundlage Bot  Monate                                Art Einsatz  Netto_Median  Netto_5  Netto_95 Verlust FTMO_Konto_geplatzt  Konto_Ende_Median  verlorener_Gewinn_Mittel
+   letzte 2 Jahre  F5      12       alle 14 Tage auszahlen, fest    x1.0         45911    13411     84570     1 %                26 %                NaN                         0
+   letzte 2 Jahre  F5      12       alle 14 Tage auszahlen, fest   x1.25         58014    16965    106486     1 %                51 %                NaN                         0
+   letzte 2 Jahre  F5      12              ohne Auszahlung, fest    x1.0         47242    12931     84973     1 %                 3 %           159669.0                         0
+   letzte 2 Jahre  F5      12              ohne Auszahlung, fest   x1.25         61850    18127    109869     1 %                 7 %           177661.0                         0
+   letzte 2 Jahre  F5      12 ohne Auszahlung, Prozent vom Konto    x1.0         39467    -1180     99604    19 %                27 %           157773.0                     27573
+   letzte 2 Jahre  F5      12 ohne Auszahlung, Prozent vom Konto   x1.25         10575    -1770     70718    35 %                75 %           127163.0                     64717
+   letzte 2 Jahre  F5      24       alle 14 Tage auszahlen, fest    x1.0        107119    54819    162019     0 %                54 %                NaN                         0
+   letzte 2 Jahre  F5      24       alle 14 Tage auszahlen, fest   x1.25        131801    67906    201829     0 %                84 %                NaN                         0
+   letzte 2 Jahre  F5      24              ohne Auszahlung, fest    x1.0        110412    59253    165221     0 %                 3 %           238104.0                         0
+   letzte 2 Jahre  F5      24              ohne Auszahlung, fest   x1.25        140371    77649    208774     0 %                 7 %           275528.0                         0
+   letzte 2 Jahre  F5      24 ohne Auszahlung, Prozent vom Konto    x1.0         23802    -1770     92143    23 %                94 %           142067.0                    138229
+   letzte 2 Jahre  F5      24 ohne Auszahlung, Prozent vom Konto   x1.25         10923    -2950     66819    33 %               100 %           128726.0                    169446
+   letzte 2 Jahre  V2      12       alle 14 Tage auszahlen, fest    x1.0         50934    18482     82250     0 %                27 %                NaN                         0
+   letzte 2 Jahre  V2      12       alle 14 Tage auszahlen, fest   x1.25         64369    24996    104986     0 %                48 %                NaN                         0
+   letzte 2 Jahre  V2      12              ohne Auszahlung, fest    x1.0         51743    20233     83600     0 %                 3 %           164884.0                         0
+   letzte 2 Jahre  V2      12              ohne Auszahlung, fest   x1.25         67147    27849    106865     0 %                 7 %           184022.0                         0
+   letzte 2 Jahre  V2      12 ohne Auszahlung, Prozent vom Konto    x1.0         37459    -1180     96049    23 %                37 %           159108.0                     35815
+   letzte 2 Jahre  V2      12 ohne Auszahlung, Prozent vom Konto   x1.25         10884    -1770     67723    33 %                84 %           125287.0                     70560
+   letzte 2 Jahre  V2      24       alle 14 Tage auszahlen, fest    x1.0        117965    67361    165589     0 %                49 %                NaN                         0
+   letzte 2 Jahre  V2      24       alle 14 Tage auszahlen, fest   x1.25        146888    86368    207333     0 %                76 %                NaN                         0
+   letzte 2 Jahre  V2      24              ohne Auszahlung, fest    x1.0        120687    73358    167016     0 %                 4 %           250883.0                         0
+   letzte 2 Jahre  V2      24              ohne Auszahlung, fest   x1.25        153642    94235    211984     0 %                 6 %           292118.0                         0
+   letzte 2 Jahre  V2      24 ohne Auszahlung, Prozent vom Konto    x1.0         24848    -1770     91358    21 %                98 %           143574.0                    150150
+   letzte 2 Jahre  V2      24 ohne Auszahlung, Prozent vom Konto   x1.25         11232    -2950     63461    34 %               100 %           127418.0                    183931
+6 Jahre seit 2021  F5      12       alle 14 Tage auszahlen, fest    x1.0         16102    -1180     46047    11 %                26 %                NaN                         0
+6 Jahre seit 2021  F5      12       alle 14 Tage auszahlen, fest   x1.25         21956    -1180     59195     7 %                50 %                NaN                         0
+6 Jahre seit 2021  F5      12              ohne Auszahlung, fest    x1.0         15514    -1180     45496    16 %                 7 %           121767.0                         0
+6 Jahre seit 2021  F5      12              ohne Auszahlung, fest   x1.25         22051    -1770     60106    12 %                14 %           130291.0                         0
+6 Jahre seit 2021  F5      12 ohne Auszahlung, Prozent vom Konto    x1.0         15460    -1180     56811    17 %                 8 %           122552.0                       750
+6 Jahre seit 2021  F5      12 ohne Auszahlung, Prozent vom Konto   x1.25         16491    -1770     62694    22 %                26 %           126801.0                      8830
+6 Jahre seit 2021  F5      24       alle 14 Tage auszahlen, fest    x1.0         45411    11683     87103     0 %                62 %                NaN                         0
+6 Jahre seit 2021  F5      24       alle 14 Tage auszahlen, fest   x1.25         56922    15699    108565     0 %                84 %                NaN                         0
+6 Jahre seit 2021  F5      24              ohne Auszahlung, fest    x1.0         46907     9843     89980     1 %                 9 %           159040.0                         0
+6 Jahre seit 2021  F5      24              ohne Auszahlung, fest   x1.25         61273    14883    115002     1 %                14 %           176913.0                         0
+6 Jahre seit 2021  F5      24 ohne Auszahlung, Prozent vom Konto    x1.0         38556    -1180    101119    16 %                30 %           155569.0                     26756
+6 Jahre seit 2021  F5      24 ohne Auszahlung, Prozent vom Konto   x1.25         13318    -2360     70272    30 %                76 %           130350.0                     62940
+6 Jahre seit 2021  V2      12       alle 14 Tage auszahlen, fest    x1.0         20314     -590     46932     8 %                29 %                NaN                         0
+6 Jahre seit 2021  V2      12       alle 14 Tage auszahlen, fest   x1.25         27150     -422     60691     6 %                52 %                NaN                         0
+6 Jahre seit 2021  V2      12              ohne Auszahlung, fest    x1.0         20023    -1180     46658    11 %                 8 %           126655.0                         0
+6 Jahre seit 2021  V2      12              ohne Auszahlung, fest   x1.25         27639    -1180     61718     8 %                14 %           136585.0                         0
+6 Jahre seit 2021  V2      12 ohne Auszahlung, Prozent vom Konto    x1.0         20764    -1180     58060    12 %                 9 %           128362.0                      1030
+6 Jahre seit 2021  V2      12 ohne Auszahlung, Prozent vom Konto   x1.25         20147    -1770     63544    20 %                30 %           131952.0                     11653
+6 Jahre seit 2021  V2      24       alle 14 Tage auszahlen, fest    x1.0         53010    17563     91318     0 %                63 %                NaN                         0
+6 Jahre seit 2021  V2      24       alle 14 Tage auszahlen, fest   x1.25         66399    22731    114367     0 %                85 %                NaN                         0
+6 Jahre seit 2021  V2      24              ohne Auszahlung, fest    x1.0         54739    17869     92957     1 %                 9 %           168929.0                         0
+6 Jahre seit 2021  V2      24              ohne Auszahlung, fest   x1.25         71135    24205    118837     1 %                14 %           189510.0                         0
+6 Jahre seit 2021  V2      24 ohne Auszahlung, Prozent vom Konto    x1.0         38561    -1770    100892    20 %                40 %           160001.0                     37394
+6 Jahre seit 2021  V2      24 ohne Auszahlung, Prozent vom Konto   x1.25         12407    -2360     70180    32 %                84 %           127635.0                     75025

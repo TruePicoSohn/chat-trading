@@ -1846,3 +1846,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   m 1: +3.599 $ (36 % Verlustjahre), ab m 1,5 negativ.
   → **Lektion 223: Mit regelmaessigen Auszahlungen gibt es keinen Zinseszins - fester Einsatz (x1,25) ist so gut wie Prozent vom Konto und einfacher.
   Groesse nach Puffer (nach Gewinnen mehr) ist bei einer Tagesgrenze gefaehrlich.**
+
+## Lektion 224 (28.11.2026) – FTMO ohne Auszahlung: mit festen Lots gut (Puffer waechst), mit Prozent-Einsatz schlecht (feste 5.000-$-Tagesgrenze) (r687)
+- Monte-Carlo, Grundlage 2021-26, streng, Netto-Median F5 / V2:
+  12 Monate: alle 14 Tage auszahlen x1 +14.917 / +19.629 $; ohne Auszahlung fest x1 +14.992 / +19.711 $, x1,25 +18.594 / +26.597 $;
+  ohne Auszahlung Prozent vom Konto x1 +11.371 / +17.752 $, x1,25 +5.849 / +9.998 $.
+  24 Monate: auszahlen x1 +43.064 / +49.535 $, x1,25 +49.745 / +60.050 $; ohne Auszahlung fest x1 +46.669 / +54.422 $, x1,25 +51.217 / +70.612 $;
+  Prozent vom Konto x1 +19.972 / +19.544 $, x1,25 +3.657 / +7.242 $ (FTMO-Konto in 56-94 % der Pfade geplatzt, im Mittel 35-65 k$ Gewinn verloren).
+- Ohne Auszahlung platzt das FTMO-Konto seltener (12-20 % statt 75-95 % der 24-Monats-Pfade), weil die Gesamtgrenze fest bei 90.000 bleibt und der Puffer waechst.
+  → **Lektion 224: Gewinn stehen lassen hilft nur mit FESTEN Lots. Waechst der Einsatz mit dem Konto, waechst das Tagesrisiko, die Tagesgrenze aber nicht -
+  ein schlechter Tag nimmt dann den ganzen angesammelten Gewinn mit.**
