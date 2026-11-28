@@ -1,0 +1,350 @@
+// @northscript language 2
+// NorthScript
+// name: Kontext + Level + Orderflow (Reel, ungetestet)
+// category: strategy
+// version: 1.0
+// description: 3-Schritte-Regel aus dem Instagram-Reel: Kontext (Value wandert), Ort (Ruecksetzer an Vortags-VAH/VAL, Naked POC, Vorvortags-VA), Ausloeser (gefangene Gegenseite = Big Trade im Docht + Delta). MNQ/NQ/ES, Zeiten New York. UNGETESTET.
+// ============================================================================
+//  KONTEXT + LEVEL + ORDERFLOW (Regel aus dem Reel "context, location, trigger") fuer NORTHTRADER
+//
+//  1 KONTEXT: "Value baut hoeher" -> nur Longs, "Value baut tiefer" -> nur Shorts.
+//    Vortag: POC des Vortags ueber dem VAH des Vorvortags (bzw. unter dem VAL).
+//    Heute (ab 10:00): laufender POC von heute ueber dem Vortags-VAH (bzw. unter dem VAL).
+//  2 ORT: Ruecksetzer an ein Level: Docht beruehrt das Level (Toleranz), Schluss auf der richtigen Seite.
+//    Level: Vortags-VAH/-VAL, VAH/VAL des Vorvortags, Naked POCs (POCs der letzten Tage, seitdem unberuehrt).
+//  3 AUSLOESER (Orderflow): gefangene Gegenseite - Long: eine Verkaeufer-Big-Trade (eine aggressive Order
+//    >= Schwelle) liegt komplett UNTER dem Kerzenkoerper, Kerze schliesst darueber, Delta der Kerze positiv
+//    (>= Mindestdelta). Short spiegelbildlich.
+//  EINSTIEG Markt nach Kerzenschluss. STOP Schwelle-Ticks hinter der gefangenen Order (min/max in Ticks).
+//    ZIEL festes Vielfaches des Risikos (im Video: Optionen-"Call Wall" - gibt es in NorthScript nicht).
+//    Stop auf Einstand ab +1 R. Hoechstens 3 Trades am Tag, eine Position, raus 15:58.
+//
+//  UNGETESTET. Aehnliche Regeln (VA-Kante + Absorption, r697-r700, r705) hatten auf 2 Jahren echter MNQ-Ticks
+//    KEINE Kante. Neu ist hier der Kontext-Filter. Erst Papierhandel / Beobachtung.
+//  DATEN: Footprint (Volumen je Preis) fuer die Profile; Einzel-Trades fuer echte Big Trades - die hat
+//    NorthTrader nur fuer live aufgezeichnete Kerzen (bis 3 Tage) bzw. Sekunden-Charts mit Rithmic.
+//    Big-Trade-Quelle "Automatisch": Einzel-Trades, wo vorhanden, sonst Footprint-Ersatz (Verkaeufe bzw.
+//    Kaeufe an EINER Preisstufe im Docht >= Schwelle - nicht dasselbe wie eine einzelne Order).
+//  SCHWELLEN je Markt anpassen: Big Trade MNQ ~168, NQ ~30, ES ~40, MES ~200 (Startwerte, nicht optimiert).
+//  CHART: 1 Minute, alle Sitzungen, mind. 3 Tage Verlauf (Vorvortags-Profil, Naked POCs).
+//  KOMPILIERT mit dem NorthTrader-Compiler (28.11.2026).
+// ============================================================================
+strategy("Kontext + Level + Orderflow (Reel)", overlay=true, initial_capital=50000, default_qty_type="fixed", default_qty_value=1, commission_type="per_contract", commission_value=0.62, slippage=1, pyramiding=1, process_orders_on_close=false, timeMode="exchange")
+
+// ============================================================ Einstellungen
+grpK = "1 Kontext (Value-Wanderung)"
+kontextArt = input.string("Vortag oder heute", "Kontext", options=["Vortag oder heute", "Vortag ueber Vorvortag", "Heute ueber Vortag", "aus (beide Richtungen)"], group=grpK)
+grpL = "2 Ort (Level)"
+lvVA = input.bool(true, "Vortags-VAH / -VAL", group=grpL)
+lvVA2 = input.bool(true, "VAH / VAL des Vorvortags", group=grpL)
+lvPoc = input.bool(true, "Naked POCs (Vortage, seitdem unberuehrt)", group=grpL)
+nNaked = input.int(5, "Naked POCs: aus wie vielen Vortagen", minval=1, maxval=10, group=grpL)
+vaProz = input.float(70, "Value Area (% des Volumens)", minval=10, maxval=100, step=5, group=grpL)
+tolTicks = input.int(2, "Toleranz am Level (Ticks)", minval=0, group=grpL)
+grpO = "3 Ausloeser (Orderflow)"
+btQuelle = input.string("Automatisch: Einzel-Trades, sonst Footprint-Ersatz", "Big-Trade-Quelle", options=["Einzel-Trades", "Automatisch: Einzel-Trades, sonst Footprint-Ersatz", "Footprint-Ersatz (Stufe im Docht)"], group=grpO)
+btMin = input.float(168, "Gefangene Order: Big Trade mindestens (Kontrakte)", minval=1, group=grpO)
+fpMin = input.float(168, "Footprint-Ersatz: an einer Preisstufe mindestens", minval=1, group=grpO)
+deltaMin = input.float(1, "Delta der Kerze mindestens (Long +, Short -)", minval=0, group=grpO)
+grpX = "4 Risiko / Ausstieg"
+kontr = input.int(1, "Kontrakte", minval=1, group=grpX)
+stopTicks = input.int(2, "Stop hinter der gefangenen Order (Ticks)", minval=0, group=grpX)
+minStopT = input.int(4, "Stop mindestens (Ticks)", minval=1, group=grpX)
+maxStopT = input.int(80, "Stop hoechstens (Ticks, sonst kein Trade)", minval=2, group=grpX)
+zielR = input.float(2.0, "Ziel (x Risiko)", minval=0.5, step=0.5, group=grpX)
+beR = input.float(1.0, "Stop auf Einstand ab (x Risiko im Plus, 0 = aus)", minval=0, step=0.25, group=grpX)
+maxTag = input.int(3, "Hoechstens Trades je Tag", minval=1, group=grpX)
+tagLimit = input.float(0, "Tagessperre: nach geschlossenem Tagesverlust von $ (0 = aus)", minval=0, group=grpX)
+grpZ = "5 Zeit (New York)"
+vonHHMM = input.int(935, "Signale ab (HHMM)", minval=930, maxval=1559, group=grpZ)
+bisHHMM = input.int(1530, "Signale bis (HHMM)", minval=931, maxval=1559, group=grpZ)
+ausHHMM = input.int(1558, "Zwangsausstieg (HHMM)", minval=931, maxval=1559, group=grpZ)
+frei = input.string("2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24", "Kein Handel an (JJJJ-MM-TT, Komma)", group=grpZ)
+diag = input.bool(true, "Diagnose ins Log", group=grpZ)
+
+// ============================================================ Zeit (New York)
+tz = "America/New_York"
+tick = nz(syminfo.mintick, 0.25)
+rund(x) => math.round(x / tick) * tick
+hm(x) => math.floor(x / 100) * 60 + x % 100
+mi = hour(time, tz) * 60 + minute(time, tz)
+tfSek = nz(timeframe.in_seconds(), 60)
+tfMin = math.max(1, math.round(tfSek / 60))
+miEnde = mi + tfMin
+rthNum = mi >= 570 and mi < 960 ? 1 : 0
+istRTH = rthNum == 1
+rthAnf = rthNum == 1 and nz(rthNum[1]) == 0
+rthEnde = rthNum == 0 and nz(rthNum[1]) == 1
+sm = mi - 570
+wt = dayofweek(time, tz)
+werktag = wt != dayofweek.saturday and wt != dayofweek.sunday
+heuteStr = str.format_time(time, "yyyy-MM-dd", tz)
+uhr = str.format_time(time, "HH:mm", tz)
+feiertag = str.contains(frei, heuteStr)
+vonM = hm(vonHHMM)
+bisM = hm(bisHHMM)
+ausM = hm(ausHHMM)
+ko = math.max(open, close)
+ku = math.min(open, close)
+tol = tolTicks * tick
+
+// ============================================================ Tagesprofil (RTH): Volumen je Tick-Stufe
+NBREIT = 1000
+var vol = array.new(2 * 1000 + 1, 0.0)
+var int basisK = 0
+var int loK = -1
+var int hiK = -1
+var int pocK = -1
+var float maxV = 0.0
+var float sumV = 0.0
+var bool heuteVoll = false
+var float vPoc = na
+var float vVah = na
+var float vVal = na
+var float v2Poc = na
+var float v2Vah = na
+var float v2Val = na
+var nakP = array.new(0, 0.0)
+var nakT = array.new(0, 0.0)
+var float startNetto = 0.0
+var bool gesperrt = false
+var int nHeute = 0
+var int nRth = 0
+var int nOhneTr = 0
+var int nSig = 0
+var int nSigFP = 0
+
+vaVoll(anteil) =>
+    lo = pocK
+    hi = pocK
+    acc = array.get(vol, pocK)
+    zielV = anteil * sumV
+    while acc < zielV
+        up = hi + 1 <= hiK ? array.get(vol, hi + 1) : -1.0
+        dn = lo - 1 >= loK ? array.get(vol, lo - 1) : -1.0
+        if up < 0 and dn < 0
+            break
+        if up >= dn
+            hi := hi + 1
+            acc := acc + up
+        else
+            lo := lo - 1
+            acc := acc + dn
+    [lo, hi]
+
+// Sitzung fertig: Vortag -> Vorvortag, neues Vortagsprofil, POC als Naked POC merken
+if rthEnde and heuteVoll and pocK >= 0
+    [vLo, vHi] = vaVoll(vaProz / 100)
+    v2Poc := vPoc
+    v2Vah := vVah
+    v2Val := vVal
+    vPoc := (basisK + pocK) * tick
+    vVah := (basisK + vHi) * tick
+    vVal := (basisK + vLo) * tick
+    array.push(nakP, vPoc)
+    array.push(nakT, 0.0)
+    while array.size(nakP) > nNaked
+        array.shift(nakP)
+        array.shift(nakT)
+
+if rthAnf
+    if loK >= 0
+        for k = loK to hiK
+            array.set(vol, k, 0.0)
+    loK := -1
+    hiK := -1
+    pocK := -1
+    maxV := 0.0
+    sumV := 0.0
+    heuteVoll := sm == 0
+    startNetto := strategy.netprofit
+    gesperrt := false
+    nHeute := 0
+
+// ============================================================ 1 Kontext (vor dieser Kerze)
+float hPoc = pocK >= 0 ? (basisK + pocK) * tick : na
+vBull = not na(vPoc) and not na(v2Vah) and vPoc > v2Vah
+vBear = not na(vPoc) and not na(v2Val) and vPoc < v2Val
+hBull = sm >= 30 and not na(hPoc) and not na(vVah) and hPoc > vVah
+hBear = sm >= 30 and not na(hPoc) and not na(vVal) and hPoc < vVal
+aus = kontextArt == "aus (beide Richtungen)"
+bull0 = aus ? true : (kontextArt == "Vortag ueber Vorvortag" ? vBull : (kontextArt == "Heute ueber Vortag" ? hBull : (vBull or hBull)))
+bear0 = aus ? true : (kontextArt == "Vortag ueber Vorvortag" ? vBear : (kontextArt == "Heute ueber Vortag" ? hBear : (vBear or hBear)))
+bull = aus ? true : (bull0 and not bear0)
+bear = aus ? true : (bear0 and not bull0)
+
+// ============================================================ 2 Ort: Level beruehrt und gehalten
+lev = array.new(0, 0.0)
+if lvVA and not na(vVah)
+    array.push(lev, vVah)
+    array.push(lev, vVal)
+if lvVA2 and not na(v2Vah)
+    array.push(lev, v2Vah)
+    array.push(lev, v2Val)
+if lvPoc and array.size(nakP) > 0
+    for i = 0 to array.size(nakP) - 1
+        if array.get(nakT, i) == 0
+            array.push(lev, array.get(nakP, i))
+float levL = na
+float levS = na
+if istRTH and array.size(lev) > 0
+    for i = 0 to array.size(lev) - 1
+        L = array.get(lev, i)
+        if low <= L + tol and close > L and (na(levL) or L > levL)
+            levL := L
+        if high >= L - tol and close < L and (na(levS) or L < levS)
+            levS := L
+
+// ============================================================ Kerze ins Tagesprofil + Footprint-Ersatz
+float fpKaufHoch = na
+float fpVerkTief = na
+if istRTH
+    nRth := nRth + 1
+    nLv = priceLevelCount()
+    nStufen = nLv > 0 ? nLv - 1 : math.round((high - low) / tick)
+    for i = 0 to nStufen
+        p = nLv > 0 ? priceLevelPriceAt(i) : low + i * tick
+        v = nz(nLv > 0 ? priceLevelVolumeAt(i) : sideVolumeAt(p, tick))
+        if v > 0
+            if p > ko
+                av = nz(nLv > 0 ? priceLevelAskAt(i) : sideVolumeAt(p, tick, "buy"))
+                if av >= fpMin
+                    fpKaufHoch := na(fpKaufHoch) ? p : math.max(fpKaufHoch, p)
+            if p < ku
+                bv = nz(nLv > 0 ? priceLevelBidAt(i) : sideVolumeAt(p, tick, "sell"))
+                if bv >= fpMin
+                    fpVerkTief := na(fpVerkTief) ? p : math.min(fpVerkTief, p)
+            if loK < 0
+                basisK := math.round(p / tick) - NBREIT
+            k = math.round(p / tick) - basisK
+            if k < 0
+                nVor = 200 - k
+                for j = 1 to nVor
+                    array.unshift(vol, 0.0)
+                basisK := basisK - nVor
+                loK := loK >= 0 ? loK + nVor : loK
+                hiK := hiK >= 0 ? hiK + nVor : hiK
+                pocK := pocK >= 0 ? pocK + nVor : pocK
+                k := k + nVor
+            if k >= array.size(vol)
+                nNach = k - array.size(vol) + 200
+                for j = 1 to nNach
+                    array.push(vol, 0.0)
+            w = array.get(vol, k) + v
+            array.set(vol, k, w)
+            sumV := sumV + v
+            loK := loK < 0 ? k : math.min(loK, k)
+            hiK := hiK < 0 ? k : math.max(hiK, k)
+            if w > maxV or (w == maxV and k < pocK)
+                maxV := w
+                pocK := k
+    if not tradesAvailable() and volume > 0
+        nOhneTr := nOhneTr + 1
+    // Naked POCs, die diese Kerze beruehrt, sind ab jetzt nicht mehr naked
+    if array.size(nakP) > 0
+        for i = 0 to array.size(nakP) - 1
+            P = array.get(nakP, i)
+            if low <= P and high >= P
+                array.set(nakT, i, 1.0)
+
+if tagLimit > 0 and not gesperrt and strategy.netprofit - startNetto <= -tagLimit
+    gesperrt := true
+
+// ============================================================ 3 Ausloeser: gefangene Gegenseite + Delta
+trDa = tradesAvailable()
+nimmTr = btQuelle == "Einzel-Trades" or (btQuelle == "Automatisch: Einzel-Trades, sonst Footprint-Ersatz" and trDa)
+nimmFP = btQuelle == "Footprint-Ersatz (Stufe im Docht)" or (btQuelle == "Automatisch: Einzel-Trades, sonst Footprint-Ersatz" and not trDa)
+nBT = bigTradeCount(btMin)
+float trKaufHoch = na
+float trVerkTief = na
+if nBT > 0
+    for r = 0 to math.min(nBT, 64) - 1
+        s = bigTradeSideAt(r)
+        bl = bigTradeLowAt(r)
+        bh = bigTradeHighAt(r)
+        if s == "buy" and bl > ko
+            trKaufHoch := na(trKaufHoch) ? bh : math.max(trKaufHoch, bh)
+        if s == "sell" and bh < ku
+            trVerkTief := na(trVerkTief) ? bl : math.min(trVerkTief, bl)
+float gefKauf = nimmTr ? trKaufHoch : (nimmFP ? fpKaufHoch : na)
+float gefVerk = nimmTr ? trVerkTief : (nimmFP ? fpVerkTief : na)
+dlt = nz(barDelta())
+
+zeitOk = istRTH and werktag and not feiertag and mi >= vonM and miEnde <= bisM
+flach = strategy.position_size == 0
+frei2 = zeitOk and flach and not gesperrt and nHeute < maxTag
+
+stopLv = not na(gefVerk) ? rund(gefVerk - stopTicks * tick) : na
+eL = close + tick
+RLt = not na(stopLv) ? (eL - stopLv) / tick : na
+okL = frei2 and bull and not na(levL) and not na(gefVerk) and dlt >= deltaMin and not na(RLt) and RLt >= minStopT and RLt <= maxStopT
+
+stopSv = not na(gefKauf) ? rund(gefKauf + stopTicks * tick) : na
+eS = close - tick
+RSt = not na(stopSv) ? (stopSv - eS) / tick : na
+okS = frei2 and bear and not na(levS) and not na(gefKauf) and dlt <= -deltaMin and not na(RSt) and RSt >= minStopT and RSt <= maxStopT and not okL
+
+// ============================================================ Auftraege
+var float sStop = na
+var float sZiel = na
+var float rPkt = na
+var int richtung = 0
+var bool beGesetzt = false
+var float posAlt = 0.0
+if strategy.position_size == 0 and posAlt != 0
+    sStop := na
+    sZiel := na
+    richtung := 0
+quelleTxt = nimmTr ? "Big Trade" : "Footprint-Ersatz"
+if okL or okS
+    richtung := okL ? 1 : -1
+    rPkt := okL ? RLt * tick : RSt * tick
+    sStop := okL ? stopLv : stopSv
+    sZiel := rund((okL ? eL : eS) + richtung * zielR * rPkt)
+    beGesetzt := false
+    nHeute := nHeute + 1
+    nSig := nSig + 1
+    if nimmFP
+        nSigFP := nSigFP + 1
+    logInfo("REEL SIGNAL " + (okL ? "LONG" : "SHORT") + " " + heuteStr + " " + uhr + " | Level " + str.tostring(okL ? levL : levS) + " | gefangene " + (okL ? "Verkaeufer " : "Kaeufer ") + quelleTxt + " bei " + str.tostring(okL ? gefVerk : gefKauf) + " | Delta " + str.tostring(dlt) + " | Stop " + str.tostring(sStop) + " | Ziel " + str.tostring(sZiel))
+if diag and zeitOk and flach and ((bull and not na(levL)) or (bear and not na(levS))) and not okL and not okS
+    logInfo("REEL " + heuteStr + " " + uhr + " Level beruehrt (" + (bull and not na(levL) ? "Long " + str.tostring(levL) : "Short " + str.tostring(levS)) + "), kein Ausloeser: " + ((bull and not na(levL) ? na(gefVerk) : na(gefKauf)) ? "keine gefangene Order (" + quelleTxt + ")" : ((bull and not na(levL) ? dlt < deltaMin : dlt > -deltaMin) ? "Delta " + str.tostring(dlt) + " passt nicht" : (gesperrt ? "Tagessperre" : (nHeute >= maxTag ? "Tageslimit Trades" : "Stop zu klein/gross")))))
+
+longEntry(okL, orderType="market", qty=kontr, id="R", comment="Reel long")
+shortEntry(okS, orderType="market", qty=kontr, id="R", comment="Reel short")
+
+// Stop auf Einstand ab +beR x Risiko
+inPos = strategy.position_size != 0
+ep = strategy.position_avg_price
+if beR > 0 and inPos and not beGesetzt and not na(rPkt)
+    if (richtung > 0 and high >= ep + beR * rPkt) or (richtung < 0 and low <= ep - beR * rPkt)
+        sStop := rund(ep)
+        beGesetzt := true
+        logInfo("REEL " + uhr + ": +" + str.tostring(beR) + " R erreicht - Stop auf Einstand " + str.tostring(sStop))
+if not na(sStop)
+    stopLoss(stop=sStop, fromEntry="R", comment="Stop")
+    takeProfit(limit=sZiel, fromEntry="R", comment="Ziel")
+
+zeitAus = mi < ausM and miEnde >= ausM
+cancelAllOrders(zeitAus)
+flatten(zeitAus and inPos, comment="Zwangsausstieg")
+flatten(not istRTH and inPos, comment="ausserhalb RTH")
+posAlt := strategy.position_size
+
+// ============================================================ Anzeige
+plot(istRTH ? vVah : na, "Vortags-VAH", color=color.red, linewidth=2, style=plot.style_linebr)
+plot(istRTH ? vVal : na, "Vortags-VAL", color=color.green, linewidth=2, style=plot.style_linebr)
+plot(istRTH ? vPoc : na, "Vortags-POC", color=color.orange, linewidth=1, style=plot.style_linebr)
+plot(istRTH ? hPoc : na, "POC heute", color=color.yellow, linewidth=1, style=plot.style_linebr)
+bgcolor(istRTH and not aus and bull ? color.new(color.green, 92) : (istRTH and not aus and bear ? color.new(color.red, 92) : na))
+if okL
+    marker(low, "Reel long", shape="triangleup", color="#22C55E")
+if okS
+    marker(high, "Reel short", shape="triangledown", color="#EF4444")
+if isLastBar()
+    stats = map()
+    mapSet(stats, "RTH-Kerzen", nRth)
+    mapSet(stats, "ohne Einzel-Trades", nOhneTr)
+    mapSet(stats, "Signale", nSig)
+    mapSet(stats, "davon Footprint-Ersatz", nSigFP)
+    table(stats, "Kontext + Level + Orderflow", position="top-right")

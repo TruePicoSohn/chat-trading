@@ -7,12 +7,24 @@ DATEIEN
   gold-nacht-gnf.north . Gold-Nacht-Fortsetzung (GNF) fuer MGC/GC: Bot NEU (0,75) + Bot ALT (0,5, abschaltbar) in einer Position (v1.2).
   value-area-absorption.north . Value Area + Absorption (r699) fuer MNQ/NQ, wie der ATAS-Bot VAAbsorption (neu 28.11.2026).
                          ACHTUNG: im Test KEINE Kante (Jahr 2 PF 0,85) - nur Papierhandel / Beobachtung.
+                         v1.1: Big-Trade-Quelle "Automatisch" (Footprint-Ersatz, wenn keine Einzel-Trades da sind).
+  kontext-level-orderflow.north . Regel aus dem Instagram-Reel (tradingelder, 28.11.2026): Kontext (Value wandert)
+                         + Ort (Vortags-VAH/VAL, Naked POC, Vorvortags-VA) + Ausloeser (gefangene Gegenseite + Delta).
+                         UNGETESTET - nur Papierhandel.
   Regeln exakt wie in den Pine-, MT5- und ATAS-Fassungen. Zeiten immer New York.
 
 KOMPILIERT (28.11.2026, ueber den NorthTrader-MCP-Connector, Engine fd720610)
-  Alle drei Skripte kompilieren mit deinem echten NorthTrader-Compiler: 0 Fehler, 0 Warnungen.
+  Alle Skripte kompilieren mit deinem echten NorthTrader-Compiler: 0 Fehler, 0 Warnungen.
   Kern-Bot und Gold-Bot in deiner Bibliothek sind identisch mit diesen Dateien (nur der Kopfkommentar hier ist neuer).
-  Value Area + Absorption ist als neues Skript in deiner Bibliothek gespeichert (Kategorie Strategie -> Algo Runner).
+  Value Area + Absorption und Kontext + Level + Orderflow sind als neue Skripte in deiner Bibliothek gespeichert
+  (Kategorie Strategie -> Algo Runner).
+
+WENN DER BACKTEST KEINE TRADES ZEIGT (Value-Area-Bot / Reel-Bot)
+  Tabelle oben rechts im Chart ansehen:
+  - "ohne Footprint" fast so gross wie "RTH-Kerzen": NorthTrader liefert fuer diesen Zeitraum kein Volumen je Preis
+    -> keine Value Area, keine Signale. Anderen Zeitraum / Datenfeed (Rithmic) probieren.
+  - "ohne Einzel-Trades" gross: keine echten Big Trades -> v1.1 nimmt automatisch den Footprint-Ersatz.
+  - "VA-Kante beruehrt" > 0, aber 0 Signale: die Bedingungen greifen nicht -> Log (Diagnose) zeigt den Grund je Kerze.
 
 EINRICHTEN
   1. NorthTrader -> NorthScript IDE -> neuer Entwurf "Strategy" -> Inhalt der .north-Datei einfuegen.

@@ -2,7 +2,7 @@
 // NorthScript
 // name: Value Area + Absorption (r699, nur Papierhandel)
 // category: strategy
-// version: 1.0
+// version: 1.1
 // description: VA-Kante (Vortag bis 10:00, dann laufendes RTH-Profil) + Absorption (Big Trade im Docht + Kerzen-POC aussen oder Unfinished Business). MNQ/NQ, Zeiten New York. Im Test KEINE Kante - nur Papier.
 // ============================================================================
 //  VALUE AREA + ABSORPTION (r699) fuer NORTHTRADER - gleiche Regeln wie der ATAS-Bot VAAbsorption
@@ -22,13 +22,16 @@
 //    Beste Variante aus Jahr 1 (nur Vortag, nur Big Trade, 15-min-Extrem, 3R): PF 3,72 -> Jahr 2 PF 0,67.
 //    -> NUR Papierhandel / Beobachtung.
 //
-//  DATEN: braucht Orderflow - Volumen je Preis (Footprint) UND Einzel-Trades (fuer Big Trades).
+//  DATEN: braucht Orderflow - Volumen je Preis (Footprint) und fuer echte Big Trades Einzel-Trades.
 //    Einzel-Trades hat NorthTrader nur fuer Kerzen, die der Chart live aufgezeichnet hat (bis 3 Tage nach
-//    Neuladen), oder auf einem SEKUNDEN-Chart mit Rithmic (Tick-Replay). Fuer einen Backtest deshalb
-//    Zeitrahmen 60 SEKUNDEN statt 1 Minute nehmen. Die Tabelle oben rechts zaehlt die RTH-Kerzen ohne
-//    Footprint bzw. ohne Einzel-Trades - dort kann es kein Signal geben.
-//    Big Trades: NorthTrader fasst die Prints einer aggressiven Order zusammen (bigTradeCount "cumulative").
-//  CHART: MNQ (oder NQ), aktueller Kontrakt, 60 Sekunden oder 1 Minute, alle Sitzungen, mind. 2 Tage Verlauf.
+//    Neuladen), oder auf einem SEKUNDEN-Chart mit Rithmic (Tick-Replay) -> im Backtest meist KEINE.
+//  BIG-TRADE-QUELLE (v1.1): "Einzel-Trades" = wie im Test (eine aggressive Order >= Schwelle).
+//    "Footprint-Ersatz" = Kaeufe (am VAH) bzw. Verkaeufe (am VAL) an EINER Preisstufe im Docht >= Schwelle -
+//    fuer Backtests ohne Einzel-Trades. Das ist NICHT die getestete Regel (eine Stufe sammelt viele Orders).
+//    Standard "Automatisch": Einzel-Trades, wo vorhanden, sonst Footprint-Ersatz.
+//    Die Tabelle oben rechts zaehlt RTH-Kerzen ohne Footprint / ohne Einzel-Trades und Signale je Quelle.
+//    Ohne Footprint gibt es keine Value Area und gar keine Signale.
+//  CHART: MNQ (oder NQ), aktueller Kontrakt, 1 Minute (oder 60 Sekunden), alle Sitzungen, mind. 2 Tage Verlauf.
 //  ALGO RUNNER waermt nur ~530 Kerzen auf -> kein Vortagsprofil: vor 10:00 keine Signale, ausser das Feld
 //    "Vortagsprofil von Hand" ist gefuellt (JJJJ-MM-TT=POC/VAH/VAL).
 //  Rechnung: die laufende VA wird je Kerze nur so weit ausgedehnt, wie fuer die Entscheidung noetig
@@ -44,7 +47,9 @@ vaProz = input.float(70, "Value Area (% des Volumens)", minval=10, maxval=100, s
 tolTicks = input.int(0, "Toleranz an der Kante (Ticks)", minval=0, group=grpV)
 grpB = "2 Absorption"
 bedArt = input.string("Big Trade + (POC aussen oder UB)", "Bedingung", options=["Big Trade + (POC aussen oder UB)", "Big Trade + POC aussen + UB", "Nur Big Trade"], group=grpB)
+btQuelle = input.string("Automatisch: Einzel-Trades, sonst Footprint-Ersatz", "Big-Trade-Quelle", options=["Einzel-Trades (wie Test r699)", "Automatisch: Einzel-Trades, sonst Footprint-Ersatz", "Footprint-Ersatz (Stufe im Docht)"], group=grpB)
 btMin = input.float(168, "Big Trade mindestens (Kontrakte, eine aggressive Order)", minval=1, group=grpB)
+fpMin = input.float(168, "Footprint-Ersatz: Kaeufe/Verkaeufe an einer Stufe im Docht mindestens", minval=1, group=grpB)
 nur15 = input.bool(false, "Docht muss neues 15-Minuten-Hoch/-Tief sein", group=grpB)
 grpX = "3 Ausstieg"
 kontr = input.int(2, "Kontrakte (Haelfte/Rest braucht mind. 2)", minval=1, group=grpX)
@@ -84,6 +89,8 @@ ausM = hm(ausHHMM)
 n15 = math.max(1, math.round(15 / tfMin))
 hh15 = ta.highest(high, n15)[1]
 ll15 = ta.lowest(low, n15)[1]
+ko = math.max(open, close)
+ku = math.min(open, close)
 
 // ============================================================ Tagesprofil (RTH): Volumen je Tick-Stufe
 NBREIT = 1000
@@ -106,6 +113,8 @@ var int nRth = 0
 var int nOhneOF = 0
 var int nOhneTr = 0
 var int nSig = 0
+var int nSigFP = 0
+var int nKante = 0
 
 // Value Area wie r699: vom POC aus zur volumenstaerkeren Nachbarstufe (Gleichstand nach oben).
 // Hoert frueh auf, sobald hi > stopOben UND lo < stopUnten (dann kann keine Kante beruehrt sein) -> fertig = false.
@@ -193,10 +202,14 @@ else if laufendJetzt
         dVah := lVah
         dVal := lVal
 
-// ============================================================ Kerze ins Tagesprofil + Kerzen-POC
+// ============================================================ Kerze ins Tagesprofil + Kerzen-POC + Footprint-Ersatz
 float kPoc = na
 kPocV = 0.0
 barV = 0.0
+float fpKaufHoch = na
+float fpVerkTief = na
+fpKaufGr = 0.0
+fpVerkGr = 0.0
 if istRTH
     nRth := nRth + 1
     nLv = priceLevelCount()
@@ -209,6 +222,16 @@ if istRTH
             if v > kPocV or (v == kPocV and p < kPoc)
                 kPocV := v
                 kPoc := p
+            if p > ko
+                av = nz(nLv > 0 ? priceLevelAskAt(i) : sideVolumeAt(p, tick, "buy"))
+                if av >= fpMin
+                    fpKaufHoch := na(fpKaufHoch) ? p : math.max(fpKaufHoch, p)
+                    fpKaufGr := math.max(fpKaufGr, av)
+            if p < ku
+                bv = nz(nLv > 0 ? priceLevelBidAt(i) : sideVolumeAt(p, tick, "sell"))
+                if bv >= fpMin
+                    fpVerkTief := na(fpVerkTief) ? p : math.min(fpVerkTief, p)
+                    fpVerkGr := math.max(fpVerkGr, bv)
             if loK < 0
                 basisK := math.round(p / tick) - NBREIT
             k = math.round(p / tick) - basisK
@@ -240,21 +263,22 @@ if istRTH
     if not tradesAvailable() and volume > 0
         nOhneTr := nOhneTr + 1
         if nOhneTr == 1
-            logWarning("VA " + heuteStr + " " + uhr + ": Kerze OHNE Einzel-Trades - ohne sie keine Big Trades und keine Signale (Backtest: 60-Sekunden-Chart mit Rithmic nehmen)")
+            logWarning("VA " + heuteStr + " " + uhr + ": Kerze OHNE Einzel-Trades - echte Big Trades nicht moeglich (Big-Trade-Quelle Automatisch nimmt dann den Footprint-Ersatz)")
 
 if tagLimit > 0 and not gesperrt and strategy.netprofit - startNetto <= -tagLimit
     gesperrt := true
 
 // ============================================================ Absorption an der Kante
-ko = math.max(open, close)
-ku = math.min(open, close)
 pruefZeit = istRTH and werktag and sm + tfMin <= sigBisM - 570
 
+trDa = tradesAvailable()
+nimmTr = btQuelle == "Einzel-Trades (wie Test r699)" or (btQuelle == "Automatisch: Einzel-Trades, sonst Footprint-Ersatz" and trDa)
+nimmFP = btQuelle == "Footprint-Ersatz (Stufe im Docht)" or (btQuelle == "Automatisch: Einzel-Trades, sonst Footprint-Ersatz" and not trDa)
 nBT = bigTradeCount(btMin)
-float btKaufHoch = na
-float btVerkTief = na
-btKaufGr = 0.0
-btVerkGr = 0.0
+float trKaufHoch = na
+float trVerkTief = na
+trKaufGr = 0.0
+trVerkGr = 0.0
 if nBT > 0
     for r = 0 to math.min(nBT, 64) - 1
         s = bigTradeSideAt(r)
@@ -262,11 +286,15 @@ if nBT > 0
         bh = bigTradeHighAt(r)
         sz = bigTradeSizeAt(r)
         if s == "buy" and bl > ko
-            btKaufHoch := na(btKaufHoch) ? bh : math.max(btKaufHoch, bh)
-            btKaufGr := math.max(btKaufGr, sz)
+            trKaufHoch := na(trKaufHoch) ? bh : math.max(trKaufHoch, bh)
+            trKaufGr := math.max(trKaufGr, sz)
         if s == "sell" and bh < ku
-            btVerkTief := na(btVerkTief) ? bl : math.min(btVerkTief, bl)
-            btVerkGr := math.max(btVerkGr, sz)
+            trVerkTief := na(trVerkTief) ? bl : math.min(trVerkTief, bl)
+            trVerkGr := math.max(trVerkGr, sz)
+float btKaufHoch = nimmTr ? trKaufHoch : (nimmFP ? fpKaufHoch : na)
+float btVerkTief = nimmTr ? trVerkTief : (nimmFP ? fpVerkTief : na)
+btKaufGr = nimmTr ? trKaufGr : fpKaufGr
+btVerkGr = nimmTr ? trVerkGr : fpVerkGr
 ubH = nz(sideVolumeAt(high, tick, "buy")) > 0 and nz(sideVolumeAt(high, tick, "sell")) > 0
 ubL = nz(sideVolumeAt(low, tick, "buy")) > 0 and nz(sideVolumeAt(low, tick, "sell")) > 0
 
@@ -283,6 +311,8 @@ btL = not na(btVerkTief)
 pocAL = not na(kPoc) and nz(kPoc) < ku
 bedL = bedArt == "Nur Big Trade" ? true : (bedArt == "Big Trade + POC aussen + UB" ? (pocAL and ubL) : (pocAL or ubL))
 okL0 = kanteL and ext15L and btL and bedL
+if kanteS or kanteL
+    nKante := nKante + 1
 
 // Ziel-Profil (inkl. Signalkerze) nur bei einem Kandidaten
 float zPoc = na
@@ -336,6 +366,7 @@ haelfte = ausArt == "Haelfte am POC, Rest bis Gegenkante" and kontr >= 2
 q1 = haelfte ? math.floor(kontr / 2) : kontr
 q2 = math.max(1, kontr - q1)
 d = handelL ? 1 : (handelS ? -1 : 0)
+quelleTxt = nimmTr ? "Big Trade" : "Footprint-Ersatz"
 if d != 0
     st = d > 0 ? stopL : stopS
     R = d > 0 ? RL : RS
@@ -347,13 +378,15 @@ if d != 0
     s2Ziel := haelfte ? zg : na
     beGesetzt := false
     nSig := nSig + 1
-    logInfo("VA SIGNAL " + (d > 0 ? "LONG am VAL " : "SHORT am VAH ") + heuteStr + " " + uhr + " | VA " + str.tostring(lVal) + "-" + str.tostring(lVah) + " | Big Trade " + str.tostring(d > 0 ? btVerkGr : btKaufGr) + " | Stop " + str.tostring(st) + " | Ziel POC " + str.tostring(zp) + ", Gegenkante " + str.tostring(zg))
+    if nimmFP
+        nSigFP := nSigFP + 1
+    logInfo("VA SIGNAL " + (d > 0 ? "LONG am VAL " : "SHORT am VAH ") + heuteStr + " " + uhr + " | VA " + str.tostring(lVal) + "-" + str.tostring(lVah) + " | " + quelleTxt + " " + str.tostring(d > 0 ? btVerkGr : btKaufGr) + " | Stop " + str.tostring(st) + " | Ziel POC " + str.tostring(zp) + ", Gegenkante " + str.tostring(zg))
 if (okS or okL) and d == 0
     logInfo("VA Signal " + heuteStr + " " + uhr + " nicht gehandelt: " + (feiertag ? "Feiertag" : (gesperrt ? "Tagessperre" : "schon eine Position")))
 if diag and kanteS and not okS
-    logInfo("VA " + heuteStr + " " + uhr + " VAH " + str.tostring(lVah) + " beruehrt, kein Short: " + (not ext15S ? "kein 15-min-Hoch" : (not btS ? "kein Kaeufer-Big-Trade >= " + str.tostring(btMin) + " im oberen Docht (groesste Order der Kerze " + str.tostring(nz(bigTradeSizeAt(0))) + ")" : (not bedS ? "Kerzen-POC nicht ueber dem Koerper und kein UB" : "Ziel nicht in Trade-Richtung"))))
+    logInfo("VA " + heuteStr + " " + uhr + " VAH " + str.tostring(lVah) + " beruehrt, kein Short: " + (not ext15S ? "kein 15-min-Hoch" : (not btS ? "kein Kaeufer-" + quelleTxt + " im oberen Docht" : (not bedS ? "Kerzen-POC nicht ueber dem Koerper und kein UB" : "Ziel nicht in Trade-Richtung"))))
 if diag and kanteL and not okL
-    logInfo("VA " + heuteStr + " " + uhr + " VAL " + str.tostring(lVal) + " beruehrt, kein Long: " + (not ext15L ? "kein 15-min-Tief" : (not btL ? "kein Verkaeufer-Big-Trade >= " + str.tostring(btMin) + " im unteren Docht (groesste Order der Kerze " + str.tostring(nz(bigTradeSizeAt(0))) + ")" : (not bedL ? "Kerzen-POC nicht unter dem Koerper und kein UB" : "Ziel nicht in Trade-Richtung"))))
+    logInfo("VA " + heuteStr + " " + uhr + " VAL " + str.tostring(lVal) + " beruehrt, kein Long: " + (not ext15L ? "kein 15-min-Tief" : (not btL ? "kein Verkaeufer-" + quelleTxt + " im unteren Docht" : (not bedL ? "Kerzen-POC nicht unter dem Koerper und kein UB" : "Ziel nicht in Trade-Richtung"))))
 
 longEntry(handelL, orderType="market", qty=q1, id="VA1", comment="VA long am VAL")
 longEntry(handelL and haelfte, orderType="market", qty=q2, id="VA2", comment="VA long Rest")
@@ -391,5 +424,7 @@ if isLastBar()
     mapSet(stats, "RTH-Kerzen", nRth)
     mapSet(stats, "ohne Footprint", nOhneOF)
     mapSet(stats, "ohne Einzel-Trades", nOhneTr)
+    mapSet(stats, "VA-Kante beruehrt", nKante)
     mapSet(stats, "Signale gehandelt", nSig)
+    mapSet(stats, "davon Footprint-Ersatz", nSigFP)
     table(stats, "VA + Absorption (r699)", position="top-right")
