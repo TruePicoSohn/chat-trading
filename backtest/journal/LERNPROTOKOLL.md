@@ -1912,3 +1912,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   z. B. alle drei / fest 3R: Jahr 1 n 38 PF 1,67 +0,17 R | Jahr 2 n 55 PF 1,72 +0,51 R. Nur ~0,15-0,2 Trades/Tag -> winzig, Sitzung nachtraeglich gewaehlt.
   → **Lektion 229: An Ausstieg/CRV/Kerzenlaenge liegt es nicht - der Einstieg selbst hat keine Kante. Einziger Rest-Hinweis: Unfinished Business am Extrem
   in NY auf 1 Min (selten). Nur Papierhandel/Beobachtung; Teilziele/Einstand/Nachziehen verbessern nichts (wie r348/r678).**
+
+## Lektion 230 (28.11.2026) – Value-Area-Rotation (Robbins-Cup-Idee) + Absorption: keine Kante, auch nicht mit laufendem Profil und Teilgewinn am POC (r699)
+- Vorab 5df5c85. RTH; Profil Vortag bis 10:00, dann laufendes RTH-Profil (70 %); Docht beruehrt VAH/VAL, Schluss zurueck, Big Trade im Docht + POC/UB;
+  Stop 3 Ticks hinter Kugel/POC; Ausstiege POC / Haelfte POC + Runner (Einstand) bis Gegenkante / Gegenkante / 3R; 1/2/3/5 Min; MNQ-Ticks 11/2024-11/2026.
+- Nutzer-Variante 1 Min, Haelfte POC + Runner: Jahr 1 174 Trades, Treffer 37 %, PF 1,13, -0,01 R | Jahr 2 172 Trades, PF 0,85, -0,05 R; Jahr 2 nicht ueber Zufall.
+  Alles am POC 1,09/0,96; Gegenkante 1,33/0,73; 3R 1,01/0,92. Laengere Kerzen schlechter. Stops ~15 Pkt -> nur ~0,7 Trades/Tag.
+- VA-Abpraller OHNE Absorption: 10 Trades/Tag, PF 0,78-0,93 (wie r250). Absorption an der Kante (Tol 4, 15-min) 1,06/1,05 vs. nicht an der Kante 0,87/1,00:
+  die Kante hilft minimal, macht aber nichts profitabel. Vortags-Profil allein: wenige Trades, meist schlecht; laufendes Profil ~ Nutzer-Variante.
+- Vorab-Auswahl: Vortag/BT/2 Min/3R PF 3,72 -> Jahr 2 0,67 (Ueberanpassung). PF > 1,2 & R > 0 in beiden Jahren: 0,4 % (unter Zufallsniveau).
+  → **Lektion 230: Value-Area-Rotation bleibt auch mit laufendem Profil, Absorptions-Einstieg und POC-Teilgewinn ohne Kante (bestaetigt Lektion 19).
+  Wettbewerbs-Strategien leben von Auswahl und Ermessen, nicht von der mechanischen Regel (wie Lektion 36).**
