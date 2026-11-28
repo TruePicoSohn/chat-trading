@@ -1,0 +1,68 @@
+Gold-Nacht ALT + NEU (GNF)  -  ATAS Windows  (Micro Gold MGC, auch GC)
+=====================================================================
+
+Gleiche Regeln wie der MT5-EA Gold_Nacht_GNF_AltNeu_EA.mq5.
+
+REGEL (Zeiten New York)
+  Nachtbewegung = Schluss der 08:19-Kerze minus Eroeffnung der 20:00-Kerze (Vorabend),
+  q = |Nachtbewegung| / ATR20.
+    NEU:  q > 0,75  -> Teil NEU
+    ALT:  q > 0,5   -> Teil ALT (abschaltbar; schwaecher, PF ca. 1,06 allein)
+  Tage 0,5-0,75 -> nur ALT, Tage > 0,75 -> ALT + NEU als EINE Position.
+  Um 08:20 Einstieg in Richtung der Nacht (Markt). Stop 0,5 x ATR20 vom Einstieg, kein Ziel,
+  Ausstieg spaetestens 16:25. Hoechstens 1 Trade je Tag. Nie ueber Nacht (Sicherheitsnetz).
+  ATR20 = Wilder-ATR (20) der Gold-Handelstage 18:00-16:55 bis einschliesslich Vortag.
+  Deutsche Zeit: 08:20 NY = 14:20, 16:25 NY = 22:25 (ausser in den Umstellungswochen).
+
+
+1. BAUEN UND INSTALLIEREN
+-------------------------
+Voraussetzung: .NET 10 SDK.
+Windows: Ordner entpacken, Doppelklick auf build.bat (kopiert GoldNachtAltNeu.dll nach
+%APPDATA%\ATAS\Strategies). Mac (Parallels): bash build_mac.sh.
+Den alten Gold-Bot (GoldNachtBot) NICHT gleichzeitig auf demselben Konto laufen lassen.
+
+
+2. STARTEN
+----------
+1. Chart MGC (aktueller Kontrakt), 1 Minute, ALLE Sitzungen, mind. 30 Handelstage Verlauf
+   (besser 120+).
+2. Strategien -> "Gold-Nacht ALT + NEU (GNF) MGC" -> SIM-Konto.
+3. Erst "Handel aktiv" = AUS: im Log "Neuer Handelstag ... ATR20", "SIGNAL ALT+NEU LONG ...
+   q x ATR ... n Kontrakte" bzw. "Kein Signal ...". Dann im SIM-Konto einschalten.
+Kontraktwechsel (Feb/Apr/Jun/Aug/Okt/Dez): vor dem ersten Andienungstag neuer Chart, Bot neu.
+
+
+3. EINSTELLUNGEN
+----------------
+  NEU aktiv / Schwelle / Kontrakte ...... an / 0,75 / 1 MGC
+  ALT aktiv / Schwelle / Kontrakte ...... an / 0,5 / 1 MGC
+  Stop .................................. 0,5 x ATR20
+  Groesse aus festem Risiko je Teil ..... AUS = feste Kontrakte
+  Risiko je Teil ($) .................... 250   (ALT+NEU-Tag = 2 Teile, nur-ALT-Tag = 1 Teil)
+  Hoechstens Kontrakte je Trade ......... 10
+  Dollar je 1,00 ........................ 10 (MGC); GC = 100
+  Festes Risiko: Kontrakte = Teile x Risiko / (0,5 x ATR20 x 10 $ + Gebuehren), abgerundet.
+  Beispiel 625 $ je Teil, ATR20 = 50: ALT+NEU-Tag 1.250 / 251,24 = 4 MGC, nur ALT 2 MGC.
+
+EMPFOHLENE WERTE JE KONTO (Backtests r683-r695)
+  FTMO 100K 2-Step:  festes Risiko 625 $ je Teil (zusammen mit Kern-Bot 1.250 $ je Trade)
+  50K mit 2.000 $ Trailing-Grenze:  nur NEU mit 1 MGC (ALT aus) - oder Gold ganz weglassen.
+  Gold allein ist fuer Prop-Konten zu schwach (langfristig PF 1,19-1,30 in R gerechnet).
+
+
+4. GEPRUEFT (Simulation gegen ATAS-Platzhalter, nicht im echten ATAS) - r696
+----------------------------------------------------------------------------
+Alle Gold-1-Minuten-Kerzen 2009-2026 (6,19 Mio., korrigierte Zeiten):
+  - nur NEU: 532 Fuellungen, identisch mit dem alten Gold-Bot bei 0,75 (der 266/266 Trades
+    wie die Python-Referenz hatte, r663).
+  - ALT + NEU: 798 Trades an genau denselben Tagen und Kursen wie ALT allein; 2 Kontrakte an
+    genau den 266 NEU-Tagen, sonst 1.
+  - Festes Risiko 625 $ je Teil: Kontrakte in allen 798 Signalen richtig; an 4 Tagen mit
+    sehr grosser ATR passte nicht mal 1 MGC ins Risiko -> kein Trade.
+
+
+5. WARUM KEINE FERTIGE DLL?
+---------------------------
+Siehe Kern-Bot F6 LIESMICH Abschnitt 5: gegen Platzhalter gebaut koennte die DLL in ATAS
+falsch handeln. build.bat benutzen - oder die 5 ATAS-DLLs schicken, dann baue ich sie.

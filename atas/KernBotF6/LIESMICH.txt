@@ -1,0 +1,87 @@
+Kern-Bot MNQ Fassung 6 (A + B)  -  ATAS Windows
+================================================
+
+Gleiche Handelsregeln wie Fassung 5 (Pine-Skript, MT5-EA Kern_Bot_MNQ_F6_EA.mq5). Neu in Fassung 6:
+  - Schalter "Stop A an der Range-Gegenseite (V2)": Stop A an der Gegenseite der Spanne
+    09:15-09:29 statt 0,25 x ATR (V2 ist nur fuer den Papierhandel freigegeben).
+  - Groesse wahlweise aus FESTEM RISIKO je Trade in $ (statt fester Kontrakte).
+  - Tagessperre jetzt in PUNKTEN je Kontrakt: 100 Punkte = 600 $ bei 3 MNQ = 1.400 $ bei 7 MNQ.
+    So bleibt die getestete Sperre bei jeder Groesse gleich.
+
+REGELN (Zeiten New York)
+  A  Eroeffnungsimpuls: Laeuft der Kurs von der 09:30-Eroeffnung bis zum Schluss der
+     09:44-Kerze mehr als 0,15 x ATR -> um 09:45 Einstieg in diese Richtung (Markt).
+     Stop 0,25 x ATR (oder V2: Range-Gegenseite), Ziel 2R. Stop > 150 Pkt -> kein Trade.
+  B  Vortages-Ausbruch: ruhende Stop-Order 1 Tick hinter dem Vortageshoch bzw. -tief,
+     09:30-12:00. Stop 0,3 x ATR (max. 150), Ziel 2R.
+  ATR = Mittel der RTH-Spannen (09:30-16:00) der letzten 14 Tage.
+  Ausstieg spaetestens 15:55. Tagessperre: geschlossene Verluste des Tages >= 100 Punkte je
+  Kontrakt -> keine neuen Einstiege. "Nur eine Position" ist an.
+
+
+1. BAUEN UND INSTALLIEREN
+-------------------------
+Voraussetzung: .NET 10 SDK.
+
+Windows:   Ordner entpacken, Doppelklick auf  build.bat
+           (holt die 5 ATAS-DLLs aus "C:\Program Files (x86)\ATAS Platform", baut und
+            kopiert KernBotF6.dll nach %APPDATA%\ATAS\Strategies)
+           Anderer ATAS-Ordner:  build.bat "D:\ATAS Platform"
+Mac (ATAS unter Parallels):  bash build_mac.sh   (wie bei Fassung 5)
+
+Die alte KernBotF5.dll darf im Ordner bleiben (anderer Name). Nie beide gleichzeitig
+auf demselben Konto laufen lassen.
+
+
+2. STARTEN
+----------
+1. Chart MNQ (aktueller Kontrakt), 1 Minute, alle Sitzungen, mind. 25 Tage Verlauf.
+2. Strategien -> "Kern-Bot MNQ Fassung 6 (A + B)" -> SIM-Konto.
+3. Erst "Handel aktiv" = AUS: im Log stehen "Neuer Tag ... ATR", "A-Signal ... Stop ...
+   (x Pkt) ... n Kontrakte", "B LONG-Stop-Order ... n Kontrakte". Zeiten pruefen
+   (09:44/09:45 NY = 15:44/15:45 deutsche Zeit, ausser in den Umstellungswochen).
+4. Dann im SIM-Konto "Handel aktiv" einschalten, echtes Konto erst nach 2-3 Wochen.
+
+
+3. EINSTELLUNGEN
+----------------
+  Gruppe 1 A:  Stop A an der Range-Gegenseite (V2) ... AUS (= Fassung 5, empfohlen)
+               Range von / bis ......................... 09:15 / 09:30 (nur V2)
+  Gruppe 3:    Tagessperre (Punkte je Kontrakt) ....... 100  (0 = aus)
+               Not-Aus (Tagesverlust inkl. offen, $) .. 0 = aus
+               Dollar je Punkt ......................... 2 (MNQ); NQ = 20
+  Gruppe 5:    Groesse aus festem Risiko je Trade ...... AUS = feste Kontrakte A / B
+               Risiko je Trade ($) ..................... 500
+               Hoechstens Kontrakte je Trade ........... 20
+  Festes Risiko: Kontrakte = Risiko / (Stopweite in Punkten x 2 $ + Gebuehren), abgerundet.
+  Beispiel 1.250 $ und 60 Punkte Stop: 1.250 / (120 + 1,24) = 10 MNQ. Passt nicht mal
+  1 Kontrakt ins Risiko -> kein Trade (steht im Log).
+
+EMPFOHLENE WERTE JE KONTO (aus den Backtests r683-r695)
+  FTMO 100K 2-Step:  festes Risiko 1.250 $ je Trade, Tagessperre 100 Punkte
+                     (Gold-Bot dazu: festes Risiko 625 $ je Teil)
+  50K mit 2.000 $ Trailing-Grenze (Lucid/Tradeify/Bulenox):  feste Kontrakte A / B = 1 / 1,
+                     Tagessperre 100 Punkte. Mehr als 1 MNQ passt in 2.000 $ nicht sicher
+                     (groesster Rueckgang F5 ca. 1.900 $ je MNQ).
+
+
+4. GEPRUEFT (Simulation gegen ATAS-Platzhalter, nicht im echten ATAS) - r696
+----------------------------------------------------------------------------
+Alle MNQ-Minuten 01/2021-11/2026, deterministischer Platzhalter-Broker:
+  - Standard (ATR-Stop, 3/3, 100 Punkte): 2.276 Fuellungen, Fuellung fuer Fuellung identisch
+    mit dem geprueften Fassung-5-Bot (der wiederum 1.132/1.132 Trades wie Python hatte, r613).
+  - V2 (Range-Stop): 1.057 Bot-Trades, alle 1.057 auch im Python-Backtest (r606 + V2 aus r667);
+    6 nur im Backtest (Einstieg in derselben Minute wie der vorige Ausstieg - der Bot ist dort
+    richtig, wie bei Fassung 5). 3 MNQ nach Kosten: Bot 1.442 $/Monat, Python 1.407 $/Monat.
+  - Festes Risiko 1.250 $: dieselben Trades wie mit festen Kontrakten, Kontrakte in allen
+    3.693 Signalen/Orders richtig berechnet (Median 9 MNQ, 4 bis 20).
+Mit den echten ATAS-DLLs konnte ich nicht bauen (siehe unten). Fehlermeldungen bitte schicken.
+
+
+5. WARUM KEINE FERTIGE DLL?
+---------------------------
+Eine DLL fuer ATAS muss gegen die ATAS-eigenen Bibliotheken gebaut werden. Gegen meine
+Platzhalter gebaut koennte sie in ATAS falsch handeln (z. B. Order-Typen vertauscht),
+ohne dass es auffaellt. Darum: build.bat (ein Doppelklick) - oder die 5 DLLs aus dem
+ATAS-Ordner schicken (OFT.Attributes.dll, ATAS.Strategies.dll, ATAS.Indicators.dll,
+ATAS.DataFeedsCore.dll, Utils.Common.dll), dann baue ich die fertige DLL.

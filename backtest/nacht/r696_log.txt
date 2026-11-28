@@ -1,0 +1,36 @@
+(1) F6 Standard gegen F5-Bot (Fuellung fuer Fuellung)
+  [OK] 2276 Fuellungen F6 == 2276 Fuellungen F5, alle Spalten gleich
+(2) F6 Range-Stop (V2) gegen Python r606 + V2-Patch
+  V2: Bot 1057, Python 1063, gleich 1057, nur Bot 0, nur Python 6
+    A: 489 | identisch 487, -0,25 0, sonst 2 | Summe -33.75 Pkt
+    B: 568 | identisch 40, -0,25 135, sonst 393 | Summe -88.29 Pkt
+    3 MNQ, Kosten 1,74 Pkt: Bot 1,442 $/Monat | Python 1,407 $/Monat
+  [OK] V2: >= 98 % der Trades gleich (Rest wie r613: Feiertage mit Fruehschluss / gleiche Minute)
+    Nur Bot:
+Empty DataFrame
+Columns: [datum, bot, d, e, x, pkt]
+Index: []
+    Nur Python:
+     datum bot  d  pkt_brutto
+2021-08-11   B -1  -26.250000
+2022-10-20   B  1  -89.758929
+2023-06-28   B  1  -63.498214
+2025-07-07   B -1  -62.941071
+2026-02-23   B -1 -131.185714
+2026-07-15   B -1 -147.144643
+  F6 Standard (ATR) zur Kontrolle: Bot 1132, Python 1144, gleich 1132, nur Bot 0, nur Python 12
+    A: 554 | identisch 106, -0,25 0, sonst 448 | Summe -33.48 Pkt
+    B: 578 | identisch 40, -0,25 135, sonst 403 | Summe -88.96 Pkt
+    3 MNQ, Kosten 1,74 Pkt: Bot 1,255 $/Monat | Python 1,290 $/Monat
+(3) F6 festes Risiko 1.250 $
+  [OK] dieselben 1138 Trades (Tag, Bot, Richtung, Ein-/Ausstieg) wie mit festen Kontrakten
+  [OK] Kontrakte in 3693 Signalen/Orders = floor(1250 / (Stop x 2 + 3,48)) (falsch: 0)
+    Kontrakte je Trade: Median 9, min 4, max 20; Risiko-Ergebnis 222,605 $
+(4)-(6) Gold ALT + NEU
+  [OK] NEU allein: 532 Fuellungen == alter Bot bei 0,75 (532), alle Spalten gleich
+  [OK] ALT+NEU: 798 Trades an denselben Tagen wie ALT allein (798), gleiche Richtung und Kurse
+  [OK] 2 Kontrakte genau an den 266 NEU-Tagen, sonst 1 (266 x 2, 532 x 1)
+  [OK] festes Risiko 625 $ je Teil: Kontrakte in 798 Signalen richtig (falsch: 0; ATR im Log auf 2 Stellen gerundet)
+    Gold Risiko-Modus: 794 Trades, Kontrakte Median 6 (min 1, max 10); Trades ohne Kontrakt (Risiko < 1 MGC): 4
+
+GESAMT: alles OK
