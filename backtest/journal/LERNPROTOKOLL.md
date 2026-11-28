@@ -1779,3 +1779,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 217: Ein Fund auf mehreren Maerkten ist noch kein Zeit-Aussertest. Der Vorwochen-Ausbruch ist bei Aktienindizes (NQ alt, DAX, FTSE) nach Kosten kaum
   vorhanden; stark ist er nur in Trendmaerkten der Probe (Gold, Krypto). MNQ-Teil verworfen. Gold-W-A (17 Jahre, 14/18 plus, kaum mit GNF korreliert) bleibt ein
   Papierhandel-Kandidat als kleiner Zusatz auf 150K - ein echter Gold-Aussertest fehlt noch (Silber, Download nur mit Nutzer-Okay).**
+
+## Lektion 218 (28.11.2026) – Eval-Warteschlange aus dem Reel: kein Zaubertrick; weniger Schwelle = weniger Kante (r677)
+- Vorab f79fed7. Reel chaseftrs: "Momentum Night Hold" (Trade-PF 1,17), 10 Evals/5 Funded im Rundlauf, 1.096 Evals -> 273 Auszahlungen (eigener Backtest).
+- A: V2 3 MNQ + GNF 1 MGC, LucidFlex 50K (r639-Regeln, Selbsttest = lauf), Eval 130 $. Netto Einzelkonto vs. Warteschlange:
+  Tick-Zeit 2024-26: 32.606 vs. 24.298 $ (voller Stop), 36.233 vs. 26.324 $ (Trade-Ende) -> Einzelkonto besser.
+  2021-26: 18.388 vs. 35.090 $ (voller Stop), 39.326 vs. 45.191 $ (Trade-Ende) -> Warteschlange besser, aber 80-107 Evals und mehr Startgeld (1.400-2.200 $).
+  Kontrolle Zufallsrichtung: voller Stop Median -2.600 bis -7.100 $ (3-11 von 50 im Plus) -> Gewinn kommt von der Strategie; ABER Trade-Ende 2021-26
+  Median +3.000/+4.100 $ (35-38/50 im Plus): mit optimistischer Pruefung verdient sogar eine Muenze an der Prop-Mathematik -> Reel-Zahlen nicht ohne vollen Stop glauben.
+- B: kleinere Schwellen fuer mehr Trades zerstoeren die Kante: GNF k 0,75 PF 2,07 (15/Jahr, 5/5) -> k 0,5 1,38 -> k 0,25 1,12 (116/Jahr, 2/5) -> k 0 1,02;
+  BTC-Regel k 1,0 PF 1,43 -> k 0,5 1,05 -> k 0 0,93 (ETH aehnlich). Keine Regel mit >= 125 Trades/Jahr besteht.
+- B3: V2 handelt schon an 66 % der Tage (181 Trades/Jahr, PF 1,37 auf 2021-26), V2+GNF an 69 %.
+  → **Lektion 218: Haeufigkeit kauft man mit Kante: die Vorteile stecken in den starken Bewegungen. "Mind. jeder zweite Tag" erfuellt V2 bereits. Die Warteschlange
+  verteilt Risiko ueber Konten, erzeugt aber keine Kante; ob sie hilft, haengt vom Zeitraum ab, und optimistische Pruefung laesst auch Zufall gewinnen.**
