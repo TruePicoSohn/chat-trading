@@ -1,0 +1,25 @@
+IST A selbst  : netto   1,687,470 $, Investorengeld    5,372 $, 400K ab Tag 209, 2 Mio. ab Tag 221, geplatzt 19, Tage 496
+IST A investor: netto   1,699,762 $, Investorengeld    5,372 $, 400K ab Tag 79, 2 Mio. ab Tag 210, geplatzt 19, Tage 496
+IST B selbst  : netto   1,833,531 $, Investorengeld    7,916 $, 400K ab Tag 213, 2 Mio. ab Tag 232, geplatzt 19, Tage 514
+IST B investor: netto   1,834,872 $, Investorengeld    7,916 $, 400K ab Tag 104, 2 Mio. ab Tag 231, geplatzt 19, Tage 514
+IST C selbst  : netto   3,282,159 $, Investorengeld    2,606 $, 400K ab Tag 334, 2 Mio. ab Tag 535, geplatzt 7, Tage 1520
+IST C investor: netto   3,518,293 $, Investorengeld   18,270 $, 400K ab Tag 314, 2 Mio. ab Tag 336, geplatzt 19, Tage 1520
+1 Konto A FTMO              :   4,579 $/Monat (5 % 2,660 / 95 % 6,585), Verlust 0 %
+1 Konto A The5ers           :   4,631 $/Monat (5 % 2,699 / 95 % 6,641), Verlust 0 %
+1 Konto A Hola Prime        :   4,623 $/Monat (5 % 2,687 / 95 % 6,635), Verlust 0 %
+1 Konto A Weiterer Anbieter :   4,547 $/Monat (5 % 2,631 / 95 % 6,560), Verlust 0 %
+1 Konto B FTMO              :   4,656 $/Monat (5 % 2,786 / 95 % 6,599), Verlust 0 %
+1 Konto B The5ers           :   4,712 $/Monat (5 % 2,882 / 95 % 6,605), Verlust 0 %
+1 Konto B Hola Prime        :   4,707 $/Monat (5 % 2,876 / 95 % 6,599), Verlust 0 %
+1 Konto B Weiterer Anbieter :   4,629 $/Monat (5 % 2,761 / 95 % 6,574), Verlust 0 %
+1 Konto C FTMO              :   1,918 $/Monat (5 % 383 / 95 % 3,562), Verlust 2 %
+1 Konto C The5ers           :   1,979 $/Monat (5 % 444 / 95 % 3,604), Verlust 1 %
+1 Konto C Hola Prime        :   1,973 $/Monat (5 % 437 / 95 % 3,598), Verlust 2 %
+1 Konto C Weiterer Anbieter :   1,890 $/Monat (5 % 356 / 95 % 3,537), Verlust 2 %
+MC ('A', 'selbst'): Kasse 12/24/36 M. Median 77,805 / 1,381,777 / 2,833,605 (36 M. 5 % 1,450,271, 95 % 3,930,835), Verlust 0 %, Investor Median 590 / 95 % 4,701, 400K: 100 % Monat 7.2, 2 Mio.: 100 % Monat 10.0
+MC ('A', 'investor'): Kasse 12/24/36 M. Median 161,947 / 1,477,585 / 2,908,509 (36 M. 5 % 1,569,204, 95 % 4,021,365), Verlust 0 %, Investor Median 3,228 / 95 % 11,385, 400K: 100 % Monat 6.4, 2 Mio.: 100 % Monat 8.6
+MC ('B', 'selbst'): Kasse 12/24/36 M. Median 129,754 / 1,424,756 / 2,936,938 (36 M. 5 % 1,700,787, 95 % 4,031,795), Verlust 0 %, Investor Median 590 / 95 % 5,492, 400K: 100 % Monat 6.9, 2 Mio.: 100 % Monat 9.5
+MC ('B', 'investor'): Kasse 12/24/36 M. Median 225,685 / 1,545,368 / 3,027,510 (36 M. 5 % 1,849,590, 95 % 4,087,509), Verlust 0 %, Investor Median 3,265 / 95 % 12,015, 400K: 100 % Monat 6.2, 2 Mio.: 100 % Monat 8.2
+MC ('C', 'selbst'): Kasse 12/24/36 M. Median 1,947 / 220,053 / 967,998 (36 M. 5 % 93,780, 95 % 1,885,352), Verlust 1 %, Investor Median 593 / 95 % 11,083, 400K: 100 % Monat 13.1, 2 Mio.: 98 % Monat 17.2
+MC ('C', 'investor'): Kasse 12/24/36 M. Median -726 / 327,209 / 1,074,491 (36 M. 5 % 249,850, 95 % 2,010,348), Verlust 1 %, Investor Median 6,720 / 95 % 20,063, 400K: 100 % Monat 11.7, 2 Mio.: 99 % Monat 14.6
+gespeichert /tmp/claude-0/-home-user-chat-trading/753563d0-4c33-5f8a-8539-feba54a2882c/scratchpad/r709_ergebnis.pkl

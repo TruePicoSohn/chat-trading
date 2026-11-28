@@ -1994,3 +1994,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Tageskorrelationen alle |r| <= 0,08 -> Streuung hilft dem Rueckgang etwas, aber die Ertragsquelle bleibt der MNQ-Bot (~75 %).
   → **Lektion 236: Mehr Maerkte bringen nur dann mehr, wenn jeder Baustein eine eigene Kante hat. BTC (+158 $/Monat, unbestaetigt) und Oel (0) aendern das Bild
   kaum. Bei dieser Groesse liegt der groesste Rueckgang bei ~8.300 $ -> fuer 50K-Konten mit 2.000 $ Trailing-Grenze viel zu gross (siehe Lektion 222: FTMO/100K).**
+
+## Lektion 237 (28.11.2026) – Investor-Rechnung: nur statische CFD-Konten tragen die Skalierung; Konten mit nachlaufender Grenze und Alpha Capital fallen raus (r708, r709)
+- r708 (1 -> 5 -> 10 -> 20 -> 40 Konten, MNQ V2 7 MNQ + Gold 2+2 MGC je Konto, Grundlagen MT5-Berichte / Tickdaten / Langzeit 2021-26): FTMO 100K je Konto
+  Median 1.949 $/Monat (Langzeit) bzw. 4.610 $ (letzte 2 Jahre); LucidFlex 150K bei dieser Groesse zu eng (2 Verluste = Bruch, Langzeit 326 $/Monat, halbe Groesse 144 $).
+  MT5-Bericht des Nutzers (MNQ V2 0,7 Lot) = 5.636 $/Monat vs. eigene Tickdaten 5.623 $ -> Plattform bestaetigt die Zahlen.
+- r709 (Nutzer: nur FTMO + statische CFD-Anbieter, Ziel 2 Mio.): Stufen 1 FTMO -> 4 FTMO (400K-Grenze) -> +4 The5ers -> +8 Hola Prime -> +4 weiterer Anbieter.
+  Langzeit, selbstfinanziert: 400K nach Median 13 Monaten, 2 Mio. nach 17 (98 % der Pfade), Kasse nach 36 Monaten Median 968k $ (5 %: 94k), Eigeneinsatz Median 593 $;
+  Endausbau ~39k $/Monat (Langzeit) bzw. ~94k $ (letzte 2 Jahre), schwaches Jahr ~8k $. Investorgeld beschleunigt nur wenig (2 Mio. nach 15 statt 17 Monaten, Bedarf ~6.700 $).
+- Anbieter-Pruefung: FTMO max. 400.000 $ je Trader/Strategie; Alpha Capital erlaubt nur Trade-Management-EAs (autonome EAs verboten) -> ungeeignet;
+  The5ers/Hola Prime erlauben eigene EAs, Obergrenzen nicht amtlich belegt.
+  → **Lektion 237: Fuer Bot-Skalierung zaehlen drei Dinge: feste (statische) Verlustgrenze, ausdrueckliche EA-Erlaubnis und die Obergrenze je Trader/Strategie.
+  Mehr Konten vervielfachen Ertrag UND Risiko (alle handeln dieselben Signale); geplant wird mit der Langzeit-Grundlage, nicht mit den zwei sehr guten Jahren.**
