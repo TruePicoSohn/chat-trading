@@ -1,4 +1,90 @@
-  File "/home/user/chat-trading/backtest/nacht/r702b_auswertung.py", line 59
-    print(f"\nGewinner: {gw.bed}, {gw.thr} BTC, Zeile {gw.zeile} $, {gw.L} min, {gw.tf} Min, {gw.aus}, {gw["std"]}: Entw PF {gw.PF_Entw} R {gw.R_Entw} -> Test PF {gw.PF_Test} R {gw.R_Test} "
-                                                                                                            ^^^
-SyntaxError: f-string: unmatched '['
+Tage: Entwicklung 122, Test 140. Ergebnis je 1 BTC; R = Ergebnis / Stopweite.
+
+=== HAUPTREGEL (1 Min, Zeile 1 $, BT >= 10 BTC im Docht + POC/UB, 15-min-Extrem, 3R, alle Stunden) ===
+  brutto   Entw: {'n': 700, 'PF': np.float64(0.95), 'R': np.float64(0.055), 'Treffer': np.float64(27.1), 'USD_Tag': np.float64(-14.0)}
+  brutto   Test: {'n': 558, 'PF': np.float64(1.03), 'R': np.float64(0.133), 'Treffer': np.float64(29.0), 'USD_Tag': np.float64(7.5)}
+  CME_MBT  Entw: {'n': 700, 'PF': np.float64(0.69), 'R': np.float64(-0.46), 'Treffer': np.float64(26.7), 'USD_Tag': np.float64(-115.3)}
+  CME_MBT  Test: {'n': 558, 'PF': np.float64(0.76), 'R': np.float64(-0.383), 'Treffer': np.float64(28.9), 'USD_Tag': np.float64(-65.4)}
+  Binance  Entw: {'n': 700, 'PF': np.float64(0.37), 'R': np.float64(-1.594), 'Treffer': np.float64(22.7), 'USD_Tag': np.float64(-338.2)}
+  Binance  Test: {'n': 558, 'PF': np.float64(0.42), 'R': np.float64(-1.519), 'Treffer': np.float64(23.7), 'USD_Tag': np.float64(-225.8)}
+  Stopweite Median 51.0 $ = 0.071 % vom Preis; Kosten CME-MBT je Runde ~17.8 $
+  Zufallsrichtung Entw brutto: Setup +0.055 R | Gegenrichtung -0.022 | Zufall 95 % +0.101 -> nicht ueber Zufall (n 700)
+  Zufallsrichtung Entw CME_MBT: Setup -0.460 R | Gegenrichtung -0.537 | Zufall 95 % -0.413 -> nicht ueber Zufall (n 700)
+  Zufallsrichtung Test brutto: Setup +0.133 R | Gegenrichtung -0.019 | Zufall 95 % +0.155 -> nicht ueber Zufall (n 558)
+  Zufallsrichtung Test CME_MBT: Setup -0.383 R | Gegenrichtung -0.536 | Zufall 95 % -0.356 -> nicht ueber Zufall (n 558)
+
+Kontrolle OHNE Big Trade (Docht + 15-min-Extrem + POC/UB, 3R):
+  Entw: brutto {'n': 21747, 'PF': np.float64(1.11), 'R': np.float64(0.192), 'Treffer': np.float64(31.2), 'USD_Tag': np.float64(459.7)} | CME {'n': 21747, 'PF': np.float64(0.58), 'R': np.float64(-1.314), 'Treffer': np.float64(24.5), 'USD_Tag': np.float64(-2705.7)}
+  Test: brutto {'n': 24029, 'PF': np.float64(1.14), 'R': np.float64(0.183), 'Treffer': np.float64(31.4), 'USD_Tag': np.float64(475.0)} | CME {'n': 24029, 'PF': np.float64(0.52), 'R': np.float64(-1.765), 'Treffer': np.float64(21.9), 'USD_Tag': np.float64(-2707.1)}
+
+=== Auswahl (vorab, Kosten CME-MBT): Top 15 nach PF Entwicklung (n >= 100) -> Test einmal ===
+      bed  thr  zeile  L  tf    aus std  n_Entw  Treffer_Entw  PF_Entw  R_Entw  n_Test  Treffer_Test  PF_Test  R_Test  USD_Tag_Test
+    BT+UB 10.0    1.0 30   1 fest 5 USA   117.0          28.2     1.79   0.056   130.0          25.4     1.05  -0.142           2.9
+    BT+UB 10.0    1.0 15   1 fest 5 USA   137.0          27.7     1.74   0.007   146.0          24.7     1.01  -0.171           0.6
+alle drei 10.0    1.0 15   1 fest 5 USA   114.0          27.2     1.61   0.031   134.0          26.1     1.10  -0.107           6.4
+    BT+UB 10.0    1.0 15   1 fest 3 USA   137.0          35.8     1.52  -0.181   146.0          30.1     0.97  -0.344          -2.2
+alle drei 10.0    1.0 15   1 fest 3 USA   114.0          36.8     1.48  -0.107   134.0          32.1     1.07  -0.281           3.9
+    BT+UB 10.0    1.0 30   1 fest 3 USA   117.0          35.0     1.48  -0.216   130.0          31.5     1.03  -0.291           1.8
+    Haupt 20.0    5.0 30   5 fest 5 USA   102.0          30.4     1.40   0.266    86.0          23.3     0.93  -0.045          -5.6
+       BT 20.0    5.0 30   5 fest 5 USA   119.0          30.3     1.36   0.285    91.0          23.1     0.84  -0.080         -14.0
+    Haupt 20.0    5.0 15   5 fest 5 USA   119.0          28.6     1.35   0.216    98.0          21.4     0.88  -0.135         -10.4
+    BT+UB 10.0    5.0 30   1 fest 5 USA   144.0          23.6     1.34  -0.002   145.0          22.8     0.94  -0.099          -5.0
+alle drei 10.0    5.0 30   1 fest 5 USA   122.0          23.8     1.30   0.027   130.0          23.8     1.00  -0.040          -0.1
+       BT 20.0    1.0 30   5 fest 5 USA   120.0          28.3     1.29   0.162    92.0          23.9     0.91  -0.123          -6.8
+       BT 20.0    5.0 15   5 fest 5 USA   137.0          27.7     1.28   0.187   103.0          21.4     0.81  -0.161         -18.9
+    BT+UB 10.0    5.0 15   1 fest 5 USA   169.0          21.9     1.27  -0.107   165.0          23.0     0.99  -0.075          -0.8
+alle drei 10.0    5.0 30   1 fest 3 USA   123.0          30.9     1.25  -0.114   131.0          32.1     1.05  -0.065           3.5
+
+Gewinner: BT+UB, 10.0 BTC, Zeile 1.0 $, 30 min, 1 Min, fest 5, USA: Entw PF 1.79 R 0.056 -> Test PF 1.05 R -0.142 -> Erfolg: NEIN
+
+Varianten (>= 50 Trades je Zeitraum, CME-Kosten): 1310; PF > 1 in beiden 1.5 %; PF > 1,2 & R > 0 in beiden 0.0 %; Median PF 0.73 / 0.75
+BRUTTO (ohne Gebuehren): R > 0 in beiden Zeitraeumen 38.8 % der Varianten; Median R +0.014 / +0.010
+
+Median (CME-Kosten) nach bed:
+           PF_Entw  PF_Test  R_Entw  R_Test
+bed                                        
+BT           0.750     0.74  -0.306  -0.365
+BT+UB        0.725     0.73  -0.350  -0.404
+Haupt        0.730     0.76  -0.317  -0.355
+alle drei    0.720     0.75  -0.353  -0.392
+
+Median (CME-Kosten) nach thr:
+      PF_Entw  PF_Test  R_Entw  R_Test
+thr                                   
+5.0      0.73    0.750  -0.369  -0.413
+10.0     0.69    0.725  -0.342  -0.358
+20.0     0.80    0.780  -0.207  -0.338
+
+Median (CME-Kosten) nach zeile:
+       PF_Entw  PF_Test  R_Entw  R_Test
+zeile                                  
+1.0       0.76    0.755  -0.372  -0.423
+5.0       0.70    0.740  -0.306  -0.336
+
+Median (CME-Kosten) nach L:
+    PF_Entw  PF_Test  R_Entw  R_Test
+L                                   
+15     0.73     0.73  -0.336  -0.402
+30     0.73     0.76  -0.321  -0.344
+
+Median (CME-Kosten) nach tf:
+    PF_Entw  PF_Test  R_Entw  R_Test
+tf                                  
+1      0.71     0.73  -0.396  -0.400
+5      0.74     0.76  -0.306  -0.348
+
+Median (CME-Kosten) nach aus:
+               PF_Entw  PF_Test  R_Entw  R_Test
+aus                                            
+fest 2            0.70    0.720  -0.371  -0.393
+fest 3            0.73    0.770  -0.336  -0.358
+fest 5            0.80    0.825  -0.274  -0.316
+teil (1.5, 3)     0.66    0.690  -0.357  -0.404
+
+Median (CME-Kosten) nach std:
+        PF_Entw  PF_Test  R_Entw  R_Test
+std                                     
+Asien      0.64     0.74  -0.348  -0.420
+Europa     0.60     0.57  -0.424  -0.471
+USA        0.93     0.88  -0.236  -0.256
+alle       0.74     0.75  -0.329  -0.356

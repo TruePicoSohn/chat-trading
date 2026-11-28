@@ -56,7 +56,7 @@ if __name__ == "__main__":
     print("\n=== Auswahl (vorab, Kosten CME-MBT): Top 15 nach PF Entwicklung (n >= 100) -> Test einmal ===")
     print(sel.head(15)[sp].to_string(index=False))
     gw = sel.iloc[0]
-    print(f"\nGewinner: {gw.bed}, {gw.thr} BTC, Zeile {gw.zeile} $, {gw.L} min, {gw.tf} Min, {gw.aus}, {gw["std"]}: Entw PF {gw.PF_Entw} R {gw.R_Entw} -> Test PF {gw.PF_Test} R {gw.R_Test} "
+    print(f"\nGewinner: {gw.bed}, {gw.thr} BTC, Zeile {gw.zeile} $, {gw.L} min, {gw.tf} Min, {gw.aus}, {gw['std']}: Entw PF {gw.PF_Entw} R {gw.R_Entw} -> Test PF {gw.PF_Test} R {gw.R_Test} "
           f"-> Erfolg: {'JA' if gw.PF_Entw > 1.2 and gw.PF_Test > 1.2 and gw.R_Entw > 0 and gw.R_Test > 0 else 'NEIN'}")
     v = W[(W.bed != "ohneBT") & (W.n_Entw >= 50) & (W.n_Test >= 50)]
     print(f"\nVarianten (>= 50 Trades je Zeitraum, CME-Kosten): {len(v)}; PF > 1 in beiden {100 * ((v.PF_Entw > 1) & (v.PF_Test > 1)).mean():.1f} %; "
