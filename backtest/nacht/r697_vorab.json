@@ -1,0 +1,31 @@
+{
+  "runde": "r697",
+  "datum": "2026-11-28",
+  "frage": "Nutzer-Orderflow-Setup (ATAS-Screenshots): gefangene Aggressoren im Docht - Big Trade im Docht + POC aussen und/oder Unfinished Business, am 15-Minuten-Extrem, MNQ 1 Minute, Einstieg bei Kerzenschluss, Stop 3 Ticks hinter Big Trade bzw. POC, Ziel 3R. Traegt es auf 2 Jahren echter MNQ-Ticks?",
+  "daten": "Databento MNQ trades (jeder Trade mit Aggressor-Seite), 2024-11-24 bis 2026-11-23, Front-Kontrakt je Tag (groesstes Volumen). Jahr 1 = 2024-11-24..2025-11-23 (Entwicklung), Jahr 2 = 2025-11-24..2026-11-23 (Test).",
+  "definitionen": {
+    "kerze": "1 Minute (UTC-Minute), OHLC aus Trades; Footprint = Volumen je Preis getrennt nach Bid (Verkaeufer aggressiv, side A) und Ask (Kaeufer aggressiv, side B); Delta = Ask - Bid.",
+    "big_trade": "eine aggressive Order = alle Trades mit gleichem Zeitstempel (ns) und gleicher Seite, Summe >= 168 Kontrakte (Nutzerwert ATAS 'automatisch/schwach'). Preis der Kugel = aeusserster Fuellpreis der Order (Kauf: hoechster, Verkauf: tiefster).",
+    "short": "Kerze k hat oberen Docht (Hoch > max(Eroeffnung, Schluss)); Hoch > hoechstes Hoch der 15 Minuten davor; Kaeufer-Big-Trade in k, dessen ALLE Fuellpreise > max(Eroeffnung, Schluss) (im Docht, Koerper nicht beruehrt); dazu POC aussen (POC > max(Eroeffnung, Schluss)) ODER Unfinished Business am Hoch (Bid > 0 und Ask > 0 auf dem Hochpreis).",
+    "long": "spiegelbildlich: unterer Docht, Tief < tiefstes Tief der 15 Minuten davor, Verkaeufer-Big-Trade komplett unter min(Eroeffnung, Schluss), POC < min(Eroeffnung, Schluss) ODER Unfinished Business am Tief.",
+    "einstieg": "Markt: erster Trade nach Kerzenschluss + 1 Tick Schlupf gegen uns.",
+    "stop": "3 Ticks hinter der Kugel (aeusserster qualifizierender Big Trade); liegt der POC weiter draussen, 3 Ticks hinter dem POC. Ausfuehrung bei Beruehrung + 1 Tick Schlupf.",
+    "ziel": "3R ab Einstieg; Fuellung erst, wenn 1 Tick durchgehandelt.",
+    "sonst": "eine Position gleichzeitig (Signale waehrend offener Position verfallen); jede Uhrzeit; keine neuen Einstiege 16:45-18:00 New York; Zwangsausstieg ab 16:58 New York (CME-Pause, Prop-Regel).",
+    "kosten": "Haupt: 1,24 $ Gebuehr je Runde (0,62 Pkt) + Schlupf wie oben. Vorsichtig zusaetzlich: 1,24 Pkt je Runde wie r346."
+  },
+  "hauptregel": "woertlich wie oben (BT und (POC aussen oder UB), 15 min, 3R, Schwelle 168).",
+  "erfolg_hauptregel": "PF nach Hauptkosten > 1,2 in Jahr 1 UND Jahr 2 und Gewinn je Trade (in R) ueber dem 95-%-Quantil von 200 Zufallsrichtungs-Laeufen auf denselben Einstiegen (gleiche Stopweite, gleiches Ziel).",
+  "kontrollen": ["Zufallsrichtung auf denselben Einstiegszeiten", "dasselbe Setup OHNE Big-Trade-Bedingung (nur Docht + 15-min-Extrem + POC/UB)"],
+  "varianten_nur_jahr1": {
+    "bedingung": ["BT+POC", "BT+UB", "BT+POC+UB", "BT allein", "Hauptregel"],
+    "ziel_R": [2, 3, 4, 5],
+    "schwelle_bt": [100, 168, 250, 400],
+    "rueckblick_min": [15, 30, 60, 0],
+    "stop_bezug": ["Kugel aeusserster Preis", "Kugel Durchschnittspreis"],
+    "bestaetigung": ["keine", "naechste Kerze: Delta in Trade-Richtung, Einstieg bei deren Schluss"],
+    "doji_ausnahme": "zusaetzlich: Doji (Koerper <= 20 % der Spanne) mit POC im Docht und irgendeinem Big Trade in der Kerze -> Richtung weg vom POC, Stop 3 Ticks hinter dem POC"
+  },
+  "auswahl": "Beste Variante nach PF Jahr 1 (mindestens 100 Trades in Jahr 1), danach EINMAL Jahr 2. Keine Nachbesserung nach Blick auf Jahr 2.",
+  "frueher": "r346-r359 Absorption: 1-Min PF ~1,05, nur 2-Min NY-Vormittag PF 1,66 (nicht robust). Big Trades im Docht wurden noch nie getestet."
+}
