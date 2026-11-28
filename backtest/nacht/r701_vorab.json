@@ -1,0 +1,20 @@
+{
+  "runde": "r701",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: den Hinweis 'Fade am 3-Sigma-VWAP-Band zurueck zum VWAP' (r700) optimieren, alle Handelszeiten. Traegt eine optimierte VWAP-Band-Rueckkehr ausserhalb der Daten, in denen sie gefunden wurde?",
+  "daten": "Databento MNQ 1-Minuten-Kerzen (rueckgerechnete Preise, Volumen), nur ab 2021 (Projektregel). ENTWICKLUNG 2021-01-01..2023-12-31, TEST 2024-01-01..2024-11-22 (einmal), INFO 2024-11-24..2026-11-23 (Tick-Zeitraum, in dem der Hinweis gefunden wurde - nur zur Ansicht, kein Beweis). Ohne Orderflow (keine Ticks vor 11/2024).",
+  "vwap": "Typischer Preis (H+L+C)/3 x Volumen je Minute; Sigma = volumengewichtete Standardabweichung seit Anker. Anker: Tag 18:00 NY (Signale ab 18:30, Zwangsausstieg 16:58) oder RTH 09:30 (Signale ab 09:45, Zwangsausstieg 15:58). Lage-Band = Stand bei Kerzenbeginn.",
+  "raster": {
+    "anker": ["Tag", "RTH"],
+    "k_sigma": [2.0, 2.5, 3.0, 3.5],
+    "kerze_min": [1, 3, 5, 15],
+    "einstieg_stop": ["E1 Schluss zurueck innerhalb, Markt naechste Minute + Stop 3 Ticks hinter dem Docht", "E1 + Stop beim Band k+0,5 Sigma", "E1 + Stop beim Band k+1 Sigma",
+                      "E2 Limit am Band (Fuellung erst 1 Tick durch) + Stop k+0,5 Sigma", "E2 + Stop k+1 Sigma"],
+    "ziel": ["VWAP", "inneres Band k-1", "Haelfte inneres Band + Rest (Einstand) bis VWAP", "1R", "2R"],
+    "sitzung": ["alle", "Asien 18:00-03:00", "London 03:00-09:30", "NY 09:30-16:00"],
+    "regel": "eine Position gleichzeitig; Stop und Ziel in derselben Minute -> Stop zuerst (vorsichtig); Kosten 0,62 Pkt + 1 Tick Schlupf bei Markt-/Stop-Ausfuehrung; Limit-Ziele erst 1 Tick durch"
+  },
+  "auswahl": "Gewinner = hoechster PF in der ENTWICKLUNG mit mindestens 150 Trades; zusaetzlich die 10 besten zur Ansicht. Danach EINMAL Test 2024 und Info 2024-26. Keine Nachbesserung nach dem Test.",
+  "erfolg": "Gewinner: PF > 1,2 und R je Trade > 0 im TEST 2024 UND im INFO-Zeitraum; Familie: Anteil Varianten mit PF > 1 in Entwicklung UND Test deutlich ueber dem Anteil der Zufallsrichtung (gleiche Einstiege, Richtung per Muenzwurf).",
+  "frueher": "r700: Band+Absorption keine Kante; nur 3 Sigma / 5 Min / Ziel VWAP (nachtraeglich, 79/99 Trades) positiv. r350: VWAP-Abstand als Raster leicht ueber Muenze. r250/r699: Value-Area-Rueckkehr ohne Kante."
+}
