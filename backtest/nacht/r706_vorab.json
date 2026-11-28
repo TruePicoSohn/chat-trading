@@ -1,0 +1,19 @@
+{
+  "runde": "r706",
+  "datum": "2026-11-28",
+  "frage": "Nutzer (waehrend r705 lief): 'nimm bei der Kombination aus allen Zonen zusammen mit Absorption und 1:1 auch einen Volumenfilter mit ein'.",
+  "verhaeltnis_zu_r705": "Der r705-Lauf wurde nach 2 Minuten (vor jedem Ergebnis) gestoppt. r706 fuehrt den r705-Code unveraendert per exec aus (gleiche Daten, Zonen, Setups, Kosten) und haengt nur Volumen-Merkmale und Volumen-Setups an. Die r705-Auswertung (Erfolgskriterien aus r705_vorab.json) kommt aus demselben Lauf.",
+  "daten": "wie r705: Databento MNQ trades 2024-11-24..2026-11-23, Jahr 1 bis 2025-11-23, Jahr 2 ab 2025-11-24.",
+  "volumen_merkmale": {
+    "RVOL": "Volumen der Signal-1-Min-Kerze / Mittel der 20 vorherigen 1-Min-Kerzen der Sitzung (mind. 5 vorherige)",
+    "Docht-Anteil": "Volumen im Docht (Short: Kurse ueber der Koerper-Oberkante; Long: unter der Unterkante) / Kerzenvolumen",
+    "Big-Trade-Groesse": "groesster Big Trade (Summe gleicher Zeitstempel+Seite) der im Docht liegt, Kontrakte"
+  },
+  "varianten_auf_nutzer_regel": {
+    "V-HAUPT": "RVOL >= 2 (vorab als Haupttest festgelegt)",
+    "weitere (nur beschreibend, Mehrfachtest!)": ["RVOL >= 1,5", "RVOL >= 3", "Docht-Anteil >= 30 %", "Docht-Anteil >= 50 %", "Big Trade >= 300", "Big Trade >= 500", "RVOL >= 2 UND Docht-Anteil >= 30 %"]
+  },
+  "kontrollen": ["Absorption NICHT an einer Zone mit RVOL >= 2", "Zufallsrichtung (200 Laeufe) fuer V-HAUPT", "Nutzer-Regel ohne Volumenfilter (r705)"],
+  "erfolg": "V-HAUPT (alle Zonen, Toleranz 4, BT+POC/UB, 1:1, RVOL >= 2): PF > 1,2 und R je Trade > 0 in Jahr 1 UND Jahr 2, ueber dem 95-%-Quantil der Zufallsrichtung, besser (R je Trade) als ohne Volumenfilter und besser als Absorption ohne Zone mit RVOL >= 2. Die weiteren Varianten gelten nur als Hinweis, auch wenn eine davon gut aussieht (8 Varianten -> Zufallstreffer wahrscheinlich).",
+  "ausfuehrung": "1-Min-Kerze, Einstieg Markt nach Kerzenschluss +1 Tick, Stop 3 Ticks hinter Kugel bzw. Kerzen-POC, Ziel 1R (2R/3R zum Vergleich), eine Position, keine Einstiege 16:45-18:00, Zwangsausstieg 16:58; Kosten 0,62 Pkt + 1 Tick Schlupf"
+}
