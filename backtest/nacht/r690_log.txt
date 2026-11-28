@@ -1,0 +1,17 @@
+         Einsatz      Konto Rechnung  Risiko_Trade_max  Ist_Auszahlungen  Ist_Netto  Ist_je_Monat  MC_Auszahlungen_Jahr  MC_Evals_Jahr  MC_Netto_je_Monat  MC_je_Monat_5  MC_je_Monat_95 MC_Verlust_Jahre
+x1 (0.2+0.2 Lot) Lucid 150K   streng              3537                 1       1531           198                     1              2                 62            -86             646             35 %
+x1 (0.2+0.2 Lot)  FTMO 100K   streng              3537                 0       -590           -76                     1              1                 43            -49             859             47 %
+x1 (0.2+0.2 Lot) Lucid 150K     mild              3537                 0       -345           -45                     2              1                232            -57             824             22 %
+x1 (0.2+0.2 Lot)  FTMO 100K     mild              3537                 0       -590           -76                     1              1                 88            -49             879             44 %
+x2 (0.4+0.4 Lot) Lucid 150K   streng              7075                 1        630            82                     1              6                -57           -316            1067             56 %
+x2 (0.4+0.4 Lot)  FTMO 100K   streng              7075                 1       6716           869                     0              4               -147           -344            1730             59 %
+x2 (0.4+0.4 Lot) Lucid 150K     mild              7075                 2       4710           610                     3              1                646            -86            1321             10 %
+x2 (0.4+0.4 Lot)  FTMO 100K     mild              7075                 1       1703           220                     4              1               1134            -49            2708             10 %
+x3 (0.6+0.6 Lot) Lucid 150K   streng             10612                 0      -4140          -536                     0             17               -488           -690            -230             98 %
+x3 (0.6+0.6 Lot)  FTMO 100K   streng             10612                 0      -5900          -764                     0             14               -688           -983            -442            100 %
+x3 (0.6+0.6 Lot) Lucid 150K     mild             10612                 1       1665           216                     3              2                646           -115            1321             11 %
+x3 (0.6+0.6 Lot)  FTMO 100K     mild             10612                 3      20340          2633                     4              2               1198           -196            3973             19 %
+x4 (0.8+0.8 Lot) Lucid 150K   streng             14150                 0      -5865          -759                     0             24               -690           -950            -402             98 %
+x4 (0.8+0.8 Lot)  FTMO 100K   streng             14150                 0      -7670          -993                     0             19               -934          -1278            -639            100 %
+x4 (0.8+0.8 Lot) Lucid 150K     mild             14150                 1       1320           171                     3              2                617           -143            1321             12 %
+x4 (0.8+0.8 Lot)  FTMO 100K     mild             14150                 3      23973          3104                     5              2               2017           -196            5459             11 %
