@@ -1,0 +1,25 @@
+Grundlage,Bot,Einsatz,Rechnung,bestanden,geplatzt_in_Phase1,Tage_bis_Phase1_Median,Kalendertage_gesamt_Median,Kalendertage_25,Kalendertage_75,Handelstage_Median
+letzte 2 Jahre,F5,festes Risiko 1.250 $,streng,81 %,7 %,30,57,39,99,40
+letzte 2 Jahre,F5,festes Risiko 1.250 $,mild,93 %,2 %,34,62,41,114,44
+letzte 2 Jahre,F5,festes Risiko 1.500 $,streng,73 %,10 %,23,43,29,63,30
+letzte 2 Jahre,F5,festes Risiko 1.500 $,mild,84 %,8 %,25,47,31,72,32
+letzte 2 Jahre,F5,feste Lots x1,streng,89 %,7 %,35,59,43,97,41
+letzte 2 Jahre,F5,feste Lots x1,mild,93 %,2 %,37,60,44,97,41
+letzte 2 Jahre,V2,festes Risiko 1.250 $,streng,88 %,9 %,40,63,48,90,44
+letzte 2 Jahre,V2,festes Risiko 1.250 $,mild,90 %,7 %,40,63,48,92,45
+letzte 2 Jahre,V2,festes Risiko 1.500 $,streng,88 %,9 %,32,56,38,79,39
+letzte 2 Jahre,V2,festes Risiko 1.500 $,mild,88 %,9 %,32,56,38,79,39
+letzte 2 Jahre,V2,feste Lots x1,streng,89 %,7 %,36,56,37,80,39
+letzte 2 Jahre,V2,feste Lots x1,mild,90 %,6 %,36,56,38,81,40
+6 Jahre seit 2021,F5,festes Risiko 1.250 $,streng,74 %,14 %,48,79,54,154,56
+6 Jahre seit 2021,F5,festes Risiko 1.250 $,mild,81 %,10 %,50,84,55,161,60
+6 Jahre seit 2021,F5,festes Risiko 1.500 $,streng,63 %,21 %,33,56,39,91,40
+6 Jahre seit 2021,F5,festes Risiko 1.500 $,mild,73 %,15 %,38,63,41,114,44
+6 Jahre seit 2021,F5,feste Lots x1,streng,75 %,16 %,70,120,70,213,86
+6 Jahre seit 2021,F5,feste Lots x1,mild,81 %,12 %,71,123,71,212,88
+6 Jahre seit 2021,V2,festes Risiko 1.250 $,streng,76 %,15 %,51,87,59,125,62
+6 Jahre seit 2021,V2,festes Risiko 1.250 $,mild,81 %,12 %,53,91,61,133,64
+6 Jahre seit 2021,V2,festes Risiko 1.500 $,streng,68 %,20 %,39,68,47,100,48
+6 Jahre seit 2021,V2,festes Risiko 1.500 $,mild,74 %,16 %,40,70,49,106,49
+6 Jahre seit 2021,V2,feste Lots x1,streng,80 %,14 %,57,102,67,159,72
+6 Jahre seit 2021,V2,feste Lots x1,mild,82 %,12 %,58,105,69,164,75
