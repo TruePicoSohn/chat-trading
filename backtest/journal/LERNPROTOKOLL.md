@@ -2029,3 +2029,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 239: Bei Oel steckt die Kante nicht im Tagesverlauf, sondern in der Terminkurve: Backwardation (Kontrakt 1 teurer als 2) + mittelfristiger Trend.
   Das ist ein echter, langer Aussertest - aber eine bescheidene Kante (Sharpe ~0,5) mit mehrtaegigen Positionen: geeignet als Beimischung auf eigenem Konto oder
   CFD-Swing-Konto, nicht fuer Futures-Prop-Konten mit Pflicht zum Tagesschluss.**
+
+## Lektion 240 (28.11.2026) – Horizont erweitert: Trend+Carry traegt bei Heizoel, nicht bei Benzin/Erdgas; Goldman Roll und Lagerbestaende tot (r713, r713b)
+- Vorab (Commit vor dem Lauf), kostenlose EIA-Daten (Erdgas-Futures, US-/Cushing-Bestaende neu im Datenrepo).
+- EIGENER FEHLER: Das vorab geplante datengetriebene Rollen traf an Rohoel nur 19 % der echten Wechseltage (Tagesbewegungen ueberdecken den Spread) ->
+  Teil 1 mit den Verfallsregeln der Boerse neu gerechnet (r713b), jede Regel per Versatz-Pruefung bestaetigt (Versatz 0 am besten in allen Maerkten).
+- Teil 1 (Oel-Regel Trend 60 + Carry unveraendert): Heizoel Sharpe 0,43 (Test 2006-24 0,41, 3/3 Bloecke), Propan 0,81 (nur 1994-2009), Benzin 0,18, Erdgas 0,06
+  -> 2 von 4 -> Vorab-Kriterium NICHT erfuellt. Energie-Portfolio 2006-24 Sharpe 0,46 (Rohoel allein 0,55) - Mischen hilft hier nicht.
+  Carry versagt in den stark saisonalen Maerkten (Erdgas long/flat -0,11, Benzin 0,31/Test 0,06): dort spiegelt die Kurve die Jahreszeit, keine Knappheit (nachtraegliche Deutung).
+- Teil 2 Goldman Roll (Spread Tag 4 -> 9): Rohoel 2005-10 +0,11 $/bbl (t 1,4), nach Veroeffentlichung 2011-24 +0,02 (t 0,8) -> tot; Erdgas 2011-24 sogar negativ (t -2,9).
+- Teil 3 Lagerbestand vs. 5-Jahres-Mittel: Entwicklung Sharpe 0,10, Test 0,00 -> nichts; korreliert 0,27-0,42 mit Carry (gleiche Information, schwaecher).
+  → **Lektion 240: Die Oel-Kante (Backwardation + Trend) ist echt, aber eng: sie gilt fuer Rohoel und Heizoel, nicht fuer saisonale Energiemaerkte.
+  Bekannte, veroeffentlichte Anomalien (Goldman Roll) sind nach der Veroeffentlichung weg. Datengetriebene Hilfsschritte (Rolltage) immer gegen eine bekannte Regel pruefen.**

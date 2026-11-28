@@ -1,0 +1,16 @@
+Markt,Fenster,Zeitraum,n,Mittel,t,Treffer,Einheit
+"Rohoel (Referenz, r712)",Haupt (Schluss Tag 4 -> Tag 9),1990-2004,180,-0.0288,-1.21,38 %,$/bbl
+"Rohoel (Referenz, r712)",Haupt (Schluss Tag 4 -> Tag 9),2005-2010,72,0.1058,1.37,43 %,$/bbl
+"Rohoel (Referenz, r712)",Haupt (Schluss Tag 4 -> Tag 9),2011-2024,159,0.0221,0.78,40 %,$/bbl
+"Rohoel (Referenz, r712)",Neben (Monatsende -> Tag 4),1990-2004,180,-0.0447,-1.85,47 %,$/bbl
+"Rohoel (Referenz, r712)",Neben (Monatsende -> Tag 4),2005-2010,72,0.0183,0.56,51 %,$/bbl
+"Rohoel (Referenz, r712)",Neben (Monatsende -> Tag 4),2011-2024,160,-0.0321,-1.55,40 %,$/bbl
+Heizoel,Haupt (Schluss Tag 4 -> Tag 9),1990-2004,93,-0.0037,-1.39,41 %,Anteil vom Preis
+Heizoel,Haupt (Schluss Tag 4 -> Tag 9),2005-2010,71,-0.0016,-3.31,32 %,Anteil vom Preis
+Heizoel,Haupt (Schluss Tag 4 -> Tag 9),2011-2024,159,-0.0005,-1.07,40 %,Anteil vom Preis
+Erdgas,Haupt (Schluss Tag 4 -> Tag 9),1990-2004,132,0.006,3.03,60 %,Anteil vom Preis
+Erdgas,Haupt (Schluss Tag 4 -> Tag 9),2005-2010,72,-0.0018,-1.0,46 %,Anteil vom Preis
+Erdgas,Haupt (Schluss Tag 4 -> Tag 9),2011-2024,159,-0.0038,-2.87,37 %,Anteil vom Preis
+"Benzin (NYH bis 2005, RBOB ab 2006)",Haupt (Schluss Tag 4 -> Tag 9),1990-2004,128,-0.0025,-1.94,43 %,Anteil vom Preis
+"Benzin (NYH bis 2005, RBOB ab 2006)",Haupt (Schluss Tag 4 -> Tag 9),2005-2010,72,-0.0017,-1.33,46 %,Anteil vom Preis
+"Benzin (NYH bis 2005, RBOB ab 2006)",Haupt (Schluss Tag 4 -> Tag 9),2011-2024,159,0.0006,0.95,52 %,Anteil vom Preis

@@ -1,0 +1,62 @@
+Pruefung datengetriebenes Rollen an Rohoel: 471 Rolltage, gleich wie Regel 19 %, +-1 Tag 28 %
+Rolltage: 472 | C1(t) naeher an C2(t-1) als an C1(t-1): 62 % (Kontrolle uebrige Tage: 36 %)
+
+=== TEIL 1: Oel-Regel unveraendert auf andere Energie-Futures (ganze Historie = Aussertest fuer diese Maerkte) ===
+                              Markt                  Regel  Von  Bis  Sharpe_gesamt Jahre_plus  Sharpe_2006_24  Bloecke_2006_24  MaxRueck_R
+            Rohoel (Referenz, r712) Trend 60 + Carry C1-C2 1985 2024           0.54      22/35            0.55                3        32.8
+            Rohoel (Referenz, r712)  Carry C1-C2 long/flat 1985 2024           0.47      19/35            0.41                2        37.5
+            Rohoel (Referenz, r712)    Trend 60 long/short 1985 2024           0.43      24/35            0.34                3        46.5
+            Rohoel (Referenz, r712)     Buy & Hold gerollt 1985 2024           0.09      21/35           -0.11                1       128.3
+                            Heizoel Trend 60 + Carry C1-C2 1994 2024           0.56      18/31            0.50                3        34.3
+                            Heizoel  Carry C1-C2 long/flat 1994 2024           0.61      20/31            0.49                3        32.0
+                            Heizoel    Trend 60 long/short 1994 2024           0.49      19/31            0.41                3        53.6
+                            Heizoel     Buy & Hold gerollt 1994 2024           0.39      20/31            0.23                2        77.1
+                             Erdgas Trend 60 + Carry C1-C2 1994 2024           0.27      17/31            0.20                2        46.5
+                             Erdgas  Carry C1-C2 long/flat 1994 2024          -0.04      10/31           -0.30                0        57.8
+                             Erdgas    Trend 60 long/short 1994 2024           0.33      20/31            0.16                3        65.9
+                             Erdgas     Buy & Hold gerollt 1994 2024          -0.15      12/31           -0.43                1       171.5
+                             Propan Trend 60 + Carry C1-C2 1994 2009           0.89      11/16            0.74                1        30.7
+                             Propan  Carry C1-C2 long/flat 1994 2009           0.94      10/16            0.03                1        31.8
+                             Propan    Trend 60 long/short 1994 2009           1.14      14/16            1.04                1        27.7
+                             Propan     Buy & Hold gerollt 1994 2009           1.10      11/16            0.33                1        46.7
+Benzin (NYH bis 2005, RBOB ab 2006) Trend 60 + Carry C1-C2 1994 2024           0.28      22/31            0.07                2        31.6
+Benzin (NYH bis 2005, RBOB ab 2006)  Carry C1-C2 long/flat 1994 2024           0.39      23/31            0.08                2        47.2
+Benzin (NYH bis 2005, RBOB ab 2006)    Trend 60 long/short 1994 2024           0.54      23/31            0.44                3        38.3
+Benzin (NYH bis 2005, RBOB ab 2006)     Buy & Hold gerollt 1994 2024           0.73      23/31            0.46                3        53.2
+Erfolg (Sharpe >= 0,3 in >= 3 von 4 anderen Maerkten): 2 von 4 -> NEIN
+  Energie-Portfolio (Trend 60 + Carry C1-C2, Rohoel+Heizoel+Benzin+Erdgas, gleiches Risiko) 1994-2005: Sharpe 0.78, Jahre plus 8/12
+  Energie-Portfolio (Trend 60 + Carry C1-C2, Rohoel+Heizoel+Benzin+Erdgas, gleiches Risiko) 2006-2024: Sharpe 0.56, Jahre plus 14/19
+   Korrelation der Maerkte (Tage, 2006-2024): [0.43, 0.03, 0.25, 0.06, 0.19, -0.01]
+  Energie-Portfolio (Carry C1-C2 long/flat, Rohoel+Heizoel+Benzin+Erdgas, gleiches Risiko) 1994-2005: Sharpe 0.96, Jahre plus 8/12
+  Energie-Portfolio (Carry C1-C2 long/flat, Rohoel+Heizoel+Benzin+Erdgas, gleiches Risiko) 2006-2024: Sharpe 0.29, Jahre plus 12/19
+   Korrelation der Maerkte (Tage, 2006-2024): [0.42, 0.04, 0.43, 0.07, 0.37, 0.03]
+
+=== TEIL 2: Goldman Roll - Spread long C2 / short C1 ===
+                              Markt                        Fenster  Zeitraum   n  Mittel     t Treffer          Einheit
+            Rohoel (Referenz, r712) Haupt (Schluss Tag 4 -> Tag 9) 1990-2004 180 -0.0288 -1.21    38 %            $/bbl
+            Rohoel (Referenz, r712) Haupt (Schluss Tag 4 -> Tag 9) 2005-2010  72  0.1058  1.37    43 %            $/bbl
+            Rohoel (Referenz, r712) Haupt (Schluss Tag 4 -> Tag 9) 2011-2024 159  0.0221  0.78    40 %            $/bbl
+            Rohoel (Referenz, r712)    Neben (Monatsende -> Tag 4) 1990-2004 180 -0.0447 -1.85    47 %            $/bbl
+            Rohoel (Referenz, r712)    Neben (Monatsende -> Tag 4) 2005-2010  72  0.0183  0.56    51 %            $/bbl
+            Rohoel (Referenz, r712)    Neben (Monatsende -> Tag 4) 2011-2024 160 -0.0321 -1.55    40 %            $/bbl
+                            Heizoel Haupt (Schluss Tag 4 -> Tag 9) 1990-2004  93 -0.0037 -1.39    41 % Anteil vom Preis
+                            Heizoel Haupt (Schluss Tag 4 -> Tag 9) 2005-2010  71 -0.0016 -3.31    32 % Anteil vom Preis
+                            Heizoel Haupt (Schluss Tag 4 -> Tag 9) 2011-2024 159 -0.0005 -1.07    40 % Anteil vom Preis
+                             Erdgas Haupt (Schluss Tag 4 -> Tag 9) 1990-2004 132  0.0060  3.03    60 % Anteil vom Preis
+                             Erdgas Haupt (Schluss Tag 4 -> Tag 9) 2005-2010  72 -0.0018 -1.00    46 % Anteil vom Preis
+                             Erdgas Haupt (Schluss Tag 4 -> Tag 9) 2011-2024 159 -0.0038 -2.87    37 % Anteil vom Preis
+Benzin (NYH bis 2005, RBOB ab 2006) Haupt (Schluss Tag 4 -> Tag 9) 1990-2004 128 -0.0025 -1.94    43 % Anteil vom Preis
+Benzin (NYH bis 2005, RBOB ab 2006) Haupt (Schluss Tag 4 -> Tag 9) 2005-2010  72 -0.0017 -1.33    46 % Anteil vom Preis
+Benzin (NYH bis 2005, RBOB ab 2006) Haupt (Schluss Tag 4 -> Tag 9) 2011-2024 159  0.0006  0.95    52 % Anteil vom Preis
+Erfolg (Rohoel Haupt 2011-2024 Mittel > 0 und t >= 2): NEIN
+
+=== TEIL 3: Lagerbestand vs. 5-Jahres-Mittel derselben Woche -> Rohoel C1 eine Woche ===
+                        Variante  Sharpe_Dev  Bloecke_Dev  Sharpe_Test  Bloecke_Test Jahre_plus_Test
+Defizit long / Ueberschuss short         0.1            3         0.00             2           10/19
+                     nur |z| > 1         0.5            3         0.05             2            7/19
+Erfolg (Hauptvariante Dev und Test Sharpe >= 0,3): NEIN
+Korrelation (Tage 1990-2024):
+                 Lager  Carry long/flat  T60+Carry
+Lager             1.00             0.27       0.42
+Carry long/flat   0.27             1.00       0.63
+T60+Carry         0.42             0.63       1.00

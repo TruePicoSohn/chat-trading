@@ -1,0 +1,21 @@
+Markt,Regel,Von,Bis,Sharpe_gesamt,Jahre_plus,Sharpe_2006_24,Bloecke_2006_24,MaxRueck_R
+"Rohoel (Referenz, r712)",Trend 60 + Carry C1-C2,1985,2024,0.54,22/35,0.55,3,32.8
+"Rohoel (Referenz, r712)",Carry C1-C2 long/flat,1985,2024,0.47,19/35,0.41,2,37.5
+"Rohoel (Referenz, r712)",Trend 60 long/short,1985,2024,0.43,24/35,0.34,3,46.5
+"Rohoel (Referenz, r712)",Buy & Hold gerollt,1985,2024,0.09,21/35,-0.11,1,128.3
+Heizoel,Trend 60 + Carry C1-C2,1994,2024,0.56,18/31,0.5,3,34.3
+Heizoel,Carry C1-C2 long/flat,1994,2024,0.61,20/31,0.49,3,32.0
+Heizoel,Trend 60 long/short,1994,2024,0.49,19/31,0.41,3,53.6
+Heizoel,Buy & Hold gerollt,1994,2024,0.39,20/31,0.23,2,77.1
+Erdgas,Trend 60 + Carry C1-C2,1994,2024,0.27,17/31,0.2,2,46.5
+Erdgas,Carry C1-C2 long/flat,1994,2024,-0.04,10/31,-0.3,0,57.8
+Erdgas,Trend 60 long/short,1994,2024,0.33,20/31,0.16,3,65.9
+Erdgas,Buy & Hold gerollt,1994,2024,-0.15,12/31,-0.43,1,171.5
+Propan,Trend 60 + Carry C1-C2,1994,2009,0.89,11/16,0.74,1,30.7
+Propan,Carry C1-C2 long/flat,1994,2009,0.94,10/16,0.03,1,31.8
+Propan,Trend 60 long/short,1994,2009,1.14,14/16,1.04,1,27.7
+Propan,Buy & Hold gerollt,1994,2009,1.1,11/16,0.33,1,46.7
+"Benzin (NYH bis 2005, RBOB ab 2006)",Trend 60 + Carry C1-C2,1994,2024,0.28,22/31,0.07,2,31.6
+"Benzin (NYH bis 2005, RBOB ab 2006)",Carry C1-C2 long/flat,1994,2024,0.39,23/31,0.08,2,47.2
+"Benzin (NYH bis 2005, RBOB ab 2006)",Trend 60 long/short,1994,2024,0.54,23/31,0.44,3,38.3
+"Benzin (NYH bis 2005, RBOB ab 2006)",Buy & Hold gerollt,1994,2024,0.73,23/31,0.46,3,53.2
