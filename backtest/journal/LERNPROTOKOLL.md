@@ -1900,3 +1900,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Nur ~0,2 Trades/Tag, Jahr 1 flach -> beobachten, nicht handeln. Nutzer-Erfahrung "50 % bei 1:3" passt nur zu Jahr 2 dieser Teilmenge.
   → **Lektion 228: Big Trades im Docht machen das Absorptions-Muster nicht profitabel (wie r346-r359). Wenn ueberhaupt, dann nur die seltene Kombination aller drei
   Merkmale - und die muss erst auf weiteren Daten / den echten Nutzer-Trades bestaetigt werden.**
+
+## Lektion 229 (28.11.2026) – CRV, Ausstiege, Stops, Kerzenlaenge, Sitzungen retten das Orderflow-Setup nicht; nur seltene UB-Varianten in NY 1 Min halten in beiden Jahren (r698)
+- Vorab dfb12d1 (+ Nachtrag Sitzungen e9a1ec5 vor der Auswertung). 336 Varianten x 1/2/3/5 Min x 6 Sitzungen, MNQ-Ticks 11/2024-11/2026.
+- Hauptregel: JEDER Ausstieg negativ (fest 1,5-5R, Einstand ab 1R, Haelfte 1,5R/2R + Rest, Nachziehen 1R/2R, Zeitstopp) auf JEDER Kerzenlaenge:
+  PF 0,63-0,99, R/Trade -0,06 bis -0,27. Stop am Dochtende ~ gleich wie hinter der Kugel. Laengere Kerzen schlechter (Median-PF 1 Min 0,87/0,99, 5 Min 0,73/0,92).
+  Sitzungen: NY 0,90/0,90, NY-Vormittag 0,90/0,93, Asien 0,63/1,12 - keine Sitzung macht die Hauptregel positiv.
+- Vorab-Auswahl (bester PF Jahr 1, n >= 60): NY-Nachmittag 2 Min BT+UB Nachziehen 2R: PF 1,93 -> Jahr 2 0,35. Klassische Ueberanpassung.
+  PF > 1,2 und R > 0 in beiden Jahren: 1,5 % der Varianten (~Zufallsniveau).
+- Wiederkehrendes Buendel: 1 Min, Schwelle 168, NY-Sitzung, Unfinished Business dabei (BT+UB oder alle drei), quer ueber Ausstiege/Stops positiv,
+  z. B. alle drei / fest 3R: Jahr 1 n 38 PF 1,67 +0,17 R | Jahr 2 n 55 PF 1,72 +0,51 R. Nur ~0,15-0,2 Trades/Tag -> winzig, Sitzung nachtraeglich gewaehlt.
+  → **Lektion 229: An Ausstieg/CRV/Kerzenlaenge liegt es nicht - der Einstieg selbst hat keine Kante. Einziger Rest-Hinweis: Unfinished Business am Extrem
+  in NY auf 1 Min (selten). Nur Papierhandel/Beobachtung; Teilziele/Einstand/Nachziehen verbessern nichts (wie r348/r678).**
