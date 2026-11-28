@@ -1875,3 +1875,28 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   (94 %, 6-7 Challenges); R 2.500 $: negativ. Feste Lots x1 / x1,25: 1.948 / 2.332 $ (F5), 2.189 / 2.810 $ (V2).
   → **Lektion 226: Festes Risiko je Trade bringt dasselbe wie gleich grosse feste Lots, macht aber den groessten Verlust planbar (wichtig fuer die Tagesgrenze).
   Sinnvoll 1.250-1.500 $ je Trade (1,25-1,5 % von 100K); ab 2.000 $ reisst die 5.000-$-Tagesgrenze zu oft. Kennzahlen immer auch in R pruefen, nicht nur in $.**
+
+## Lektion 227 (28.11.2026) – ATAS-Bots Fassung 6 + Gold ALT+NEU: Simulation alles gleich, aber keine fertige DLL ohne echte ATAS-Bibliotheken (r696)
+- Nutzer: "bau mir die beiden Bots fuer ATAS, direkt DLL rausgeben". Neu: atas/KernBotF6 (Stop A ATR oder Range 09:15-09:29, festes Risiko je Trade,
+  Tagessperre in PUNKTEN je Kontrakt: 100 Pkt = 600 $ bei 3 MNQ = 1.400 $ bei 7 MNQ -> gleiche Sperre bei jeder Groesse) und atas/GoldNachtAltNeu
+  (ALT 0,5 + NEU 0,75 als eine Position, feste Kontrakte oder festes Risiko je Teil).
+- Simulation (Platzhalter-Broker): F6 Standard == F5-Bot, 2.276 Fuellungen identisch; V2 1.057/1.057 Bot-Trades auch im Python-Backtest (6 nur Python:
+  Einstieg in derselben Minute wie der vorige Ausstieg); festes Risiko 1.250 $: gleiche 1.138 Trades, Kontrakte in 3.693 Signalen richtig.
+  Gold: NEU allein == alter Bot (532 Fuellungen), ALT+NEU 798 Trades an denselben Tagen wie ALT, 2 Kontrakte genau an den 266 NEU-Tagen.
+- Eigener Fehler unterwegs: Kontrakte aus der UNGERUNDETEN Stopweite berechnet (23 von 3.693 um 1 daneben) -> jetzt aus der auf Ticks gerundeten Stopweite.
+- Keine fertige DLL: Gegen Platzhalter gebaut koennte sie in ATAS still falsch handeln (Enum-Werte fuer Order-Typ/-Status sind nur geraten).
+  ATAS-Installer ist ein Web-Installer (laedt erst unter Windows nach); Entpacken hier wurde nicht erlaubt. Weg: build.bat oder Nutzer schickt die 5 DLLs.
+  → **Lektion 227: Eine Plattform-DLL nur gegen die echten Plattform-Bibliotheken bauen. Groessen-unabhaengige Sperren (Punkte je Kontrakt) statt $-Sperren,
+  wenn die Groesse vom Risiko abhaengt.**
+
+## Lektion 228 (28.11.2026) – Nutzer-Orderflow "gefangene Aggressoren" (Big Trade im Docht + POC/UB, 15-min-Extrem, 1:3) auf 2 Jahren MNQ-Ticks: woertlich keine Kante (r697)
+- Vorab 92dac96. Big Trade = aggressive Order (gleicher ns-Zeitstempel + Seite) >= 168 Kontrakte, komplett im Docht; POC aussen oder Unfinished Business;
+  Docht = neues 15-min-Hoch/Tief; Markt nach Kerzenschluss, Stop 3 Ticks hinter Kugel bzw. POC; Kosten 0,62 Pkt + 1 Tick Schlupf (Einstieg, Stop).
+- Hauptregel 3R: Jahr 1 1.432 Trades (4,9/Tag), Treffer 24 %, PF 0,85, -0,155 R/Trade | Jahr 2 1.852 Trades, Treffer 26 %, PF 0,98, -0,058 R.
+  Nicht ueber Zufallsrichtung (95 %-Quantil), Gegenrichtung schlechter (-0,24/-0,12 R) -> Richtung hat etwas Information, reicht nach Kosten nicht.
+  Ohne Big Trade (nur Docht + POC/UB): 80 Trades/Tag, PF 0,80/0,87. Ziel 2R-5R, Schwelle 100-400, Rueckblick 15-60 min, Bestaetigungskerze, Doji: nichts traegt;
+  nur 3 % der 648x4 Varianten PF > 1 in beiden Jahren.
+- Einziger Hinweis: ALLE DREI (Big Trade + POC aussen + Unfinished Business), 3R: Jahr 1 n 49, PF 1,25, -0,04 R | Jahr 2 n 87, Treffer 40 %, PF 1,78, +0,52 R.
+  Nur ~0,2 Trades/Tag, Jahr 1 flach -> beobachten, nicht handeln. Nutzer-Erfahrung "50 % bei 1:3" passt nur zu Jahr 2 dieser Teilmenge.
+  → **Lektion 228: Big Trades im Docht machen das Absorptions-Muster nicht profitabel (wie r346-r359). Wenn ueberhaupt, dann nur die seltene Kombination aller drei
+  Merkmale - und die muss erst auf weiteren Daten / den echten Nutzer-Trades bestaetigt werden.**

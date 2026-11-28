@@ -1,0 +1,81 @@
+Tage: Jahr 1 293, Jahr 2 305
+
+=== HAUPTREGEL woertlich (BT >= 168 im Docht + (POC aussen oder UB), 15-min-Extrem, Stop 3 Ticks hinter Kugel/POC) ===
+ rr  jahr    n  je_Tag  Treffer   PF  R_je_Trade  Stop_Pkt_Median  USD_je_Tag_1MNQ  MaxRueckgang_USD
+  2     1 1470    5.02     32.9 0.91      -0.116             8.75             -7.1            3059.0
+  2     2 1907    6.25     34.0 0.95      -0.068            10.75             -5.8            3233.0
+  3     1 1432    4.89     24.1 0.85      -0.155             8.88            -13.6            4133.0
+  3     2 1852    6.07     25.9 0.98      -0.058            10.75             -2.9            3807.0
+  4     1 1402    4.78     18.3 0.78      -0.222             9.00            -21.3            6325.0
+  4     2 1788    5.86     20.8 0.96      -0.070            10.75             -5.0            4437.0
+  5     1 1359    4.64     15.4 0.79      -0.232             9.00            -20.1            6132.0
+  5     2 1733    5.68     17.9 0.97      -0.053            11.00             -3.7            4083.0
+(vorsichtige Kosten 1,24 Pkt):
+ jahr    n  Treffer   PF  R_je_Trade  USD_je_Tag_1MNQ
+    1 1432     24.1 0.79      -0.234            -19.6
+    2 1852     25.9 0.92      -0.127            -10.4
+
+Zufallsrichtung (200 Laeufe, gleiche Einstiege/Stopweite, 3R) - R je Trade nach Kosten:
+  Jahr 1: Setup -0.155 R | Gegenrichtung -0.238 R | Zufall Median -0.190, 95 % -0.128 -> NICHT ueber Zufall
+  Jahr 2: Setup -0.058 R | Gegenrichtung -0.123 R | Zufall Median -0.088, 95 % -0.045 -> NICHT ueber Zufall
+
+Kontrolle/Teil 'ohneBT' (168, 15 min, 3R):
+ jahr     n  je_Tag  Treffer   PF  R_je_Trade  USD_je_Tag_1MNQ
+    1 23643   80.69     23.2 0.80      -0.262           -205.7
+    2 24218   79.40     23.6 0.87      -0.209           -156.4
+
+Kontrolle/Teil 'BT' (168, 15 min, 3R):
+ jahr    n  je_Tag  Treffer   PF  R_je_Trade  USD_je_Tag_1MNQ
+    1 2020    6.89     24.2 0.83      -0.155            -21.6
+    2 2721    8.92     25.0 0.93      -0.102            -13.2
+
+Kontrolle/Teil 'BT+POC' (168, 15 min, 3R):
+ jahr    n  je_Tag  Treffer   PF  R_je_Trade  USD_je_Tag_1MNQ
+    1 1413    4.82     24.1 0.85      -0.156            -13.4
+    2 1824    5.98     26.2 0.99      -0.048             -1.8
+
+Kontrolle/Teil 'BT+UB' (168, 15 min, 3R):
+ jahr   n  je_Tag  Treffer   PF  R_je_Trade  USD_je_Tag_1MNQ
+    1  69    0.24     27.5 1.17      -0.013              0.6
+    2 116    0.38     33.6 1.42       0.241              2.5
+
+Kontrolle/Teil 'BT+POC+UB' (168, 15 min, 3R):
+ jahr  n  je_Tag  Treffer   PF  R_je_Trade  USD_je_Tag_1MNQ
+    1 49    0.17     26.5 1.25      -0.041              0.6
+    2 87    0.29     40.2 1.78       0.517              3.4
+
+Hauptregel 3R nach Sitzung und Richtung (beide Jahre):
+  Asien   Short: n   84, Treffer 15.5 %, R/Trade -0.537, PF 0.38
+  Asien   Long : n   91, Treffer 25.3 %, R/Trade -0.100, PF 1.06
+  London  Short: n  223, Treffer 23.8 %, R/Trade -0.159, PF 0.70
+  London  Long : n  211, Treffer 26.1 %, R/Trade -0.059, PF 0.86
+  NY      Short: n 1292, Treffer 24.2 %, R/Trade -0.149, PF 0.91
+  NY      Long : n 1383, Treffer 26.6 %, R/Trade -0.026, PF 1.00
+
+Top 15 nach PF Jahr 1 (n >= 100) -> Jahr 2:
+      bed  thr  L sref  conf  doji  rr  n_J1  Treffer_J1  PF_J1  R_je_Trade_J1  n_J2  Treffer_J2  PF_J2  R_je_Trade_J2  USD_je_Tag_1MNQ_J2
+    BT+UB  100 60 vwap     0     0   5   175        17.7   1.27         -0.125   202        18.3   1.08         -0.059                 0.9
+    BT+UB  100 60  ext     0     0   5   175        17.1   1.21         -0.137   202        21.8   1.28          0.170                 3.4
+BT+POC+UB  100 60 vwap     0     0   5   129        16.3   1.15         -0.209   143        19.6   1.16          0.026                 1.3
+BT+POC+UB  100 60  ext     0     0   5   129        15.5   1.10         -0.236   143        23.1   1.39          0.250                 3.3
+BT+POC+UB  100  0 vwap     1     0   4   198        20.7   1.10         -0.103   280        24.3   1.04          0.096                 1.1
+    BT+UB  100 60  ext     0     0   4   175        19.4   1.09         -0.188   202        23.3   1.19          0.040                 2.2
+    BT+UB  100 60 vwap     0     0   4   175        19.4   1.06         -0.209   202        19.8   1.03         -0.156                 0.4
+    BT+UB  168  0  ext     0     0   2   104        33.7   1.05         -0.114   199        37.7   1.09          0.024                 0.9
+    BT+UB  100 30 vwap     1     0   4   123        22.8   1.04          0.005   163        25.8   1.34          0.159                 4.8
+    BT+UB  100  0 vwap     1     0   4   277        20.9   1.02         -0.098   405        23.7   1.10          0.060                 3.8
+    BT+UB  100 60  ext     0     0   3   175        23.4   1.01         -0.210   202        27.7   1.38         -0.014                 3.8
+BT+POC+UB  100  0 vwap     0     0   5   343        15.7   1.00         -0.231   512        19.5   0.97          0.008                -0.9
+BT+POC+UB  100  0  ext     1     0   4   197        19.8   1.00         -0.135   279        24.4   0.98          0.107                -0.5
+    BT+UB  100 30 vwap     0     0   5   218        15.6   1.00         -0.252   269        17.5   0.99         -0.109                -0.2
+BT+POC+UB  100 60  ext     0     0   4   129        17.8   1.00         -0.266   143        24.5   1.30          0.108                 2.5
+
+Anteil Varianten mit PF > 1 in Jahr 1: 5.4 %, in Jahr 2: 19.6 %, in beiden: 3.0 %
+Anteil mit PF > 1,2 in beiden Jahren: 1.2 %
+  Median PF nach bed: BT: 0.79/0.89, BT+POC: 0.78/0.89, BT+POC+UB: 0.73/0.98, BT+UB: 0.74/0.95, Haupt: 0.78/0.89
+  Median PF nach thr: 100: 0.85/0.96, 168: 0.81/0.91, 250: 0.70/0.82, 400: 0.62/0.80
+  Median PF nach L: 0: 0.81/0.89, 15: 0.76/0.90, 30: 0.75/0.90, 60: 0.73/0.90
+  Median PF nach sref: ext: 0.77/0.90, vwap: 0.76/0.89
+  Median PF nach conf: 0: 0.78/0.94, 1: 0.75/0.83
+  Median PF nach doji: 0: 0.78/0.89, 1: 0.76/0.90
+  Median PF nach rr: 2: 0.78/0.89, 3: 0.77/0.89, 4: 0.76/0.90, 5: 0.75/0.90
