@@ -2,14 +2,13 @@
 // NorthScript
 // name: Value Area + Absorption (r699, nur Papierhandel)
 // category: strategy
-// version: 1.2
+// version: 1.3
 // description: VA-Kante (Vortag bis 10:00, dann laufendes RTH-Profil) + Absorption (Big Trade im Docht + Kerzen-POC aussen oder Unfinished Business). MNQ/NQ, Zeiten New York. Im Test KEINE Kante - nur Papier.
 // ============================================================================
 //  VALUE AREA + ABSORPTION (r699) fuer NORTHTRADER - gleiche Regeln wie der ATAS-Bot VAAbsorption
 //
 //  PROFIL: 09:30-10:00 Value Area (70 %) des VORTAGS (RTH 09:30-16:00), ab 10:00 das LAUFENDE
-//    Tagesprofil (RTH) bis zum Beginn der Signalkerze. Value Area wie im Test: vom POC aus Stufe fuer
-//    Stufe zur volumenstaerkeren Nachbarstufe (Gleichstand: nach oben), bis 70 % erreicht sind.
+//    Tagesprofil (RTH) bis zum Beginn der Signalkerze.
 //  SHORT am VAH: Docht beruehrt den VAH (Hoch >= VAH - Toleranz), Schluss darunter, ein KAEUFER-Big-Trade
 //    (eine aggressive Order >= 168 Kontrakte) liegt komplett im oberen Docht, und Kerzen-POC ueber dem
 //    Koerper ODER Unfinished Business am Hoch (Bid und Ask an der Hochstufe). LONG am VAL spiegelbildlich.
@@ -21,14 +20,16 @@
 //    Standard: Jahr 1 PF 1,13, Jahr 2 PF 0,85 - nicht besser als zufaellige Richtung.
 //    Ohne Absorption (reines VA-Abprallen): PF 0,79-0,84. -> NUR Papierhandel / Beobachtung.
 //
-//  v1.2 (Backtest hatte 0 Trades):
-//  - Tageswechsel ueber das Datum (vorher Wechsel RTH/Nicht-RTH -> auf Charts nur mit regulaerer Sitzung
-//    entstand nie ein Vortagsprofil). Laeuft jetzt mit "alle Sitzungen" und mit "nur RTH".
-//  - Ohne Footprint wird das Kerzenvolumen gleichmaessig auf die Preisstufen der Kerze verteilt (Schaetzung).
-//  - Big-Trade-Quelle "Automatisch": Einzel-Trades (echt, wie im Test) > Footprint-Ersatz (Kaeufe/Verkaeufe an
+//  v1.2: Tageswechsel ueber das Datum (laeuft mit "alle Sitzungen" und "nur RTH").
+//  v1.3: Profile ueber NorthTraders eingebaute Profilfunktionen (profileAddBar / profilePoc / profileValueHigh /
+//    profileValueLow) statt eigener Schleifen - v1.2 ueberschritt im Backtest das Rechenbudget.
+//    profileAddBar nimmt Footprint, sonst Einzel-Trades, sonst eine Schaetzung aus OHLCV. Die eingebaute
+//    VA-Rechnung kann bei Gleichstand um 1 Tick von der Testrechnung (r699) abweichen.
+//    Die laufende VA wird neu berechnet, wenn die Kerze bis auf 20 Ticks an die zuletzt berechnete Kante
+//    kommt, sonst alle 10 Kerzen. Orderflow (Big Trades, Kerzen-POC, UB) wird nur an der Kante gelesen.
+//  BIG-TRADE-QUELLE "Automatisch": Einzel-Trades (echt, wie im Test) > Footprint-Ersatz (Kaeufe/Verkaeufe an
 //    EINER Stufe im Docht >= Schwelle) > Kerzen-Ersatz (Docht >= 50 % der Kerze; POC/UB entfallen dann).
-//    Footprint- und Kerzen-Ersatz sind NICHT die getestete Regel. Einzel-Trades hat NorthTrader nur fuer live
-//    aufgezeichnete Kerzen (bis 3 Tage) bzw. Sekunden-Charts mit Rithmic.
+//    Footprint- und Kerzen-Ersatz sind NICHT die getestete Regel.
 //    Die Tabelle oben rechts zeigt, welche Daten da waren und wie viele Signale aus welcher Quelle kamen.
 //  CHART: MNQ (oder NQ), aktueller Kontrakt, 1 Minute, mind. 2 Tage Verlauf.
 //  ALGO RUNNER waermt nur ~530 Kerzen auf -> kein Vortagsprofil: vor 10:00 keine Signale, ausser das Feld
@@ -86,24 +87,20 @@ hh15 = ta.highest(high, n15)[1]
 ll15 = ta.lowest(low, n15)[1]
 ko = math.max(open, close)
 ku = math.min(open, close)
+tol = tolTicks * tick
 
-// ============================================================ Tagesprofil (RTH): Volumen je Tick-Stufe
-NBREIT = 1000
-var vol = array.new(2 * 1000 + 1, 0.0)
-var int basisK = 0
-var int loK = -1
-var int hiK = -1
-var int pocK = -1
-var float maxV = 0.0
-var float sumV = 0.0
+// ============================================================ Tagesprofil (RTH) mit eingebauten Profilfunktionen
+var tagProfil = map()
 var bool heuteVoll = false
 var string rthTag = ""
 var bool profilOffen = false
 var float vPoc = na
 var float vVah = na
 var float vVal = na
-var float dVah = na
-var float dVal = na
+var float cPoc = na
+var float cVah = na
+var float cVal = na
+var int cZeit = -100
 var float startNetto = 0.0
 var bool gesperrt = false
 var int nRth = 0
@@ -116,38 +113,13 @@ var int nSig = 0
 var int nSigFP = 0
 var int nSigK = 0
 
-// Value Area wie r699: vom POC aus zur volumenstaerkeren Nachbarstufe (Gleichstand nach oben).
-// Hoert frueh auf, sobald hi > stopOben UND lo < stopUnten (dann kann keine Kante beruehrt sein) -> fertig = false.
-vaLauf(stopOben, stopUnten, anteil) =>
-    lo = pocK
-    hi = pocK
-    acc = array.get(vol, pocK)
-    zielV = anteil * sumV
-    fertig = true
-    while acc < zielV
-        if hi > stopOben and lo < stopUnten
-            fertig := false
-            break
-        up = hi + 1 <= hiK ? array.get(vol, hi + 1) : -1.0
-        dn = lo - 1 >= loK ? array.get(vol, lo - 1) : -1.0
-        if up < 0 and dn < 0
-            break
-        if up >= dn
-            hi := hi + 1
-            acc := acc + up
-        else
-            lo := lo - 1
-            acc := acc + dn
-    [lo, hi, fertig]
-
 // Sitzung vorbei (16:00 erreicht oder neues Datum): Vortagsprofil festschreiben (nur wenn ab 09:30 gesehen)
 sitzungVorbei = profilOffen and (heuteStr != rthTag or (not istRTH and mi >= 960))
 if sitzungVorbei
-    if heuteVoll and pocK >= 0
-        [vLo, vHi, vF] = vaLauf(1e9, -1e9, vaProz / 100)
-        vPoc := (basisK + pocK) * tick
-        vVah := (basisK + vHi) * tick
-        vVal := (basisK + vLo) * tick
+    if heuteVoll and mapSize(tagProfil) > 0
+        vPoc := profilePoc(tagProfil)
+        vVah := profileValueHigh(tagProfil, vaProz)
+        vVal := profileValueLow(tagProfil, vaProz)
         nTage := nTage + 1
     profilOffen := false
 
@@ -169,16 +141,11 @@ if neuerTag
                         vVah := p1
                         vVal := p2
                         logInfo("VA Vorgabe " + heuteStr + ": POC " + str.tostring(p0) + " VAH " + str.tostring(p1) + " VAL " + str.tostring(p2))
-    if loK >= 0
-        for k = loK to hiK
-            array.set(vol, k, 0.0)
-    loK := -1
-    hiK := -1
-    pocK := -1
-    maxV := 0.0
-    sumV := 0.0
-    dVah := na
-    dVal := na
+    mapClear(tagProfil)
+    cPoc := na
+    cVah := na
+    cVal := na
+    cZeit := -100
     rthTag := heuteStr
     profilOffen := true
     heuteVoll := sm == 0
@@ -188,142 +155,112 @@ if neuerTag
         logInfo("VA " + heuteStr + ": kein Vortagsprofil (mehr Verlauf laden oder Vortagsprofil von Hand fuellen) - bis 10:00 kein Signal")
 
 // ============================================================ Lage-Profil (bis zum BEGINN der Kerze)
-tol = tolTicks * tick
 vortagJetzt = profilArt == "Nur Vortag" or (profilArt == "Vortag bis 10:00, dann laufend" and sm < 30)
-laufendJetzt = istRTH and not vortagJetzt and sm >= 30 and pocK >= 0
-anzeige = sm % 5 == 0
-float lPoc = na
-float lVah = na
-float lVal = na
-if vortagJetzt
-    lPoc := vPoc
-    lVah := vVah
-    lVal := vVal
-else if laufendJetzt
-    kH = math.floor((high + tol) / tick) - basisK
-    kL = math.ceil((low - tol) / tick) - basisK
-    [la, lb, lf] = vaLauf(anzeige ? 1e9 : kH, anzeige ? -1e9 : kL, vaProz / 100)
-    lPoc := (basisK + pocK) * tick
-    if lf
-        lVah := (basisK + lb) * tick
-        lVal := (basisK + la) * tick
-        dVah := lVah
-        dVal := lVal
+laufendJetzt = istRTH and not vortagJetzt and sm >= 30 and mapSize(tagProfil) > 0
+marge = 20 * tick + tol
+nahe = na(cVah) or high >= cVah - marge or low <= cVal + marge
+rechnen = laufendJetzt and (nahe or sm - cZeit >= 10)
+if rechnen
+    cPoc := profilePoc(tagProfil)
+    cVah := profileValueHigh(tagProfil, vaProz)
+    cVal := profileValueLow(tagProfil, vaProz)
+    cZeit := sm
+float lPoc = vortagJetzt ? vPoc : (laufendJetzt ? cPoc : na)
+float lVah = vortagJetzt ? vVah : (rechnen ? cVah : na)
+float lVal = vortagJetzt ? vVal : (rechnen ? cVal : na)
 
-// ============================================================ Kerze ins Tagesprofil + Kerzen-POC + Footprint-Ersatz
-// Quelle je Kerze: 1 = Footprint (Volumen je Preis), 2 = Einzel-Trades, 3 = Schaetzung (Volumen gleich verteilt)
-float kPoc = na
-kPocV = 0.0
-float fpKaufHoch = na
-float fpVerkTief = na
-fpKaufGr = 0.0
-fpVerkGr = 0.0
+// ============================================================ Kerze ins Tagesprofil (Footprint, sonst Einzel-Trades, sonst Schaetzung)
 trDa = tradesAvailable()
 nLv = priceLevelCount()
 if istRTH
     nRth := nRth + 1
-    pq = nLv > 0 ? 1 : (trDa ? 2 : 3)
     if trDa
         nTr := nTr + 1
     if nLv > 0
         nFP := nFP + 1
-    if pq == 3
+    if not trDa and nLv == 0
         nSchaetz := nSchaetz + 1
-    nStufen = pq == 1 ? nLv - 1 : math.round((high - low) / tick)
-    vGleich = volume / (nStufen + 1)
-    for i = 0 to nStufen
-        p = pq == 1 ? priceLevelPriceAt(i) : low + i * tick
-        v = pq == 1 ? nz(priceLevelVolumeAt(i)) : (pq == 2 ? nz(sideVolumeAt(p, tick)) : vGleich)
-        if v > 0
-            if pq != 3 and (v > kPocV or (v == kPocV and p < kPoc))
-                kPocV := v
-                kPoc := p
-            if pq != 3 and p > ko
-                av = nz(pq == 1 ? priceLevelAskAt(i) : sideVolumeAt(p, tick, "buy"))
-                if av >= fpMin
-                    fpKaufHoch := na(fpKaufHoch) ? p : math.max(fpKaufHoch, p)
-                    fpKaufGr := math.max(fpKaufGr, av)
-            if pq != 3 and p < ku
-                bv = nz(pq == 1 ? priceLevelBidAt(i) : sideVolumeAt(p, tick, "sell"))
-                if bv >= fpMin
-                    fpVerkTief := na(fpVerkTief) ? p : math.min(fpVerkTief, p)
-                    fpVerkGr := math.max(fpVerkGr, bv)
-            if loK < 0
-                basisK := math.round(p / tick) - NBREIT
-            k = math.round(p / tick) - basisK
-            if k < 0
-                nVor = 200 - k
-                for j = 1 to nVor
-                    array.unshift(vol, 0.0)
-                basisK := basisK - nVor
-                loK := loK >= 0 ? loK + nVor : loK
-                hiK := hiK >= 0 ? hiK + nVor : hiK
-                pocK := pocK >= 0 ? pocK + nVor : pocK
-                k := k + nVor
-            if k >= array.size(vol)
-                nNach = k - array.size(vol) + 200
-                for j = 1 to nNach
-                    array.push(vol, 0.0)
-            w = array.get(vol, k) + v
-            array.set(vol, k, w)
-            sumV := sumV + v
-            loK := loK < 0 ? k : math.min(loK, k)
-            hiK := hiK < 0 ? k : math.max(hiK, k)
-            if w > maxV or (w == maxV and k < pocK)
-                maxV := w
-                pocK := k
+    profileAddBar(tagProfil, tick)
 
 if tagLimit > 0 and not gesperrt and strategy.netprofit - startNetto <= -tagLimit
     gesperrt := true
 
-// ============================================================ Absorption an der Kante
+// ============================================================ Kante beruehrt? (nur dann Orderflow lesen)
 pruefZeit = istRTH and werktag and sm + tfMin <= sigBisM - 570
+kanteS = pruefZeit and not na(lVah) and high > ko and high >= nz(lVah) - tol and close < nz(lVah)
+kanteL = pruefZeit and not na(lVal) and low < ku and low <= nz(lVal) + tol and close > nz(lVal)
+if kanteS or kanteL
+    nKante := nKante + 1
+
 auto = btQuelle == "Automatisch (Einzel-Trades > Footprint > Kerze)"
 qTr = btQuelle == "Einzel-Trades (wie Test r699)" or (auto and trDa)
 qFP = btQuelle == "Footprint-Ersatz (Stufe im Docht)" or (auto and not trDa and nLv > 0)
 qK = btQuelle == "Kerzen-Ersatz (Docht-Ablehnung, ohne Orderflow)" or (auto and not trDa and nLv == 0)
-nBT = bigTradeCount(btMin)
-float trKaufHoch = na
-float trVerkTief = na
-trKaufGr = 0.0
-trVerkGr = 0.0
-if nBT > 0
-    for r = 0 to math.min(nBT, 64) - 1
-        s = bigTradeSideAt(r)
-        bl = bigTradeLowAt(r)
-        bh = bigTradeHighAt(r)
-        sz = bigTradeSizeAt(r)
-        if s == "buy" and bl > ko
-            trKaufHoch := na(trKaufHoch) ? bh : math.max(trKaufHoch, bh)
-            trKaufGr := math.max(trKaufGr, sz)
-        if s == "sell" and bh < ku
-            trVerkTief := na(trVerkTief) ? bl : math.min(trVerkTief, bl)
-            trVerkGr := math.max(trVerkGr, sz)
-spanne = high - low
-kOben = spanne > 0 and high - ko >= kDocht * spanne
-kUnten = spanne > 0 and ku - low >= kDocht * spanne
-float btKaufHoch = qTr ? trKaufHoch : (qFP ? fpKaufHoch : (qK and kOben ? high : na))
-float btVerkTief = qTr ? trVerkTief : (qFP ? fpVerkTief : (qK and kUnten ? low : na))
-btKaufGr = qTr ? trKaufGr : (qFP ? fpKaufGr : 0.0)
-btVerkGr = qTr ? trVerkGr : (qFP ? fpVerkGr : 0.0)
-ubH = nz(sideVolumeAt(high, tick, "buy")) > 0 and nz(sideVolumeAt(high, tick, "sell")) > 0
-ubL = nz(sideVolumeAt(low, tick, "buy")) > 0 and nz(sideVolumeAt(low, tick, "sell")) > 0
+float kPoc = na
+ubH = false
+ubL = false
+float btKaufHoch = na
+float btVerkTief = na
+btKaufGr = 0.0
+btVerkGr = 0.0
+if kanteS or kanteL
+    // Kerzen-POC, Unfinished Business und Footprint-Ersatz aus den Preisstufen der Kerze
+    if nLv > 0
+        bestV = 0.0
+        for i = 0 to nLv - 1
+            p = priceLevelPriceAt(i)
+            v = nz(priceLevelVolumeAt(i))
+            a = nz(priceLevelAskAt(i))
+            b = nz(priceLevelBidAt(i))
+            if v > bestV or (v == bestV and p < nz(kPoc, 1e18))
+                bestV := v
+                kPoc := p
+            if math.abs(p - high) < tick / 2
+                ubH := a > 0 and b > 0
+            if math.abs(p - low) < tick / 2
+                ubL := a > 0 and b > 0
+            if qFP and p > ko and a >= fpMin
+                btKaufHoch := na(btKaufHoch) ? p : math.max(btKaufHoch, p)
+                btKaufGr := math.max(btKaufGr, a)
+            if qFP and p < ku and b >= fpMin
+                btVerkTief := na(btVerkTief) ? p : math.min(btVerkTief, p)
+                btVerkGr := math.max(btVerkGr, b)
+    else if trDa
+        kMap = map()
+        profileAddBar(kMap, tick)
+        kPoc := profilePoc(kMap)
+    if qTr
+        nBT = bigTradeCount(btMin)
+        if nBT > 0
+            for r = 0 to math.min(nBT, 64) - 1
+                s = bigTradeSideAt(r)
+                bl = bigTradeLowAt(r)
+                bh = bigTradeHighAt(r)
+                sz = bigTradeSizeAt(r)
+                if s == "buy" and bl > ko
+                    btKaufHoch := na(btKaufHoch) ? bh : math.max(btKaufHoch, bh)
+                    btKaufGr := math.max(btKaufGr, sz)
+                if s == "sell" and bh < ku
+                    btVerkTief := na(btVerkTief) ? bl : math.min(btVerkTief, bl)
+                    btVerkGr := math.max(btVerkGr, sz)
+    if qK
+        spanne = high - low
+        if spanne > 0 and high - ko >= kDocht * spanne
+            btKaufHoch := high
+        if spanne > 0 and ku - low >= kDocht * spanne
+            btVerkTief := low
 
-kanteS = pruefZeit and not na(lVah) and high > ko and high >= nz(lVah) - tol and close < nz(lVah)
 ext15S = not nur15 or (not na(hh15) and high > hh15)
 btS = not na(btKaufHoch)
 pocAS = not na(kPoc) and nz(kPoc) > ko
 bedS = qK or bedArt == "Nur Big Trade" ? true : (bedArt == "Big Trade + POC aussen + UB" ? (pocAS and ubH) : (pocAS or ubH))
 okS0 = kanteS and ext15S and btS and bedS
 
-kanteL = pruefZeit and not na(lVal) and low < ku and low <= nz(lVal) + tol and close > nz(lVal)
 ext15L = not nur15 or (not na(ll15) and low < ll15)
 btL = not na(btVerkTief)
 pocAL = not na(kPoc) and nz(kPoc) < ku
 bedL = qK or bedArt == "Nur Big Trade" ? true : (bedArt == "Big Trade + POC aussen + UB" ? (pocAL and ubL) : (pocAL or ubL))
 okL0 = kanteL and ext15L and btL and bedL
-if kanteS or kanteL
-    nKante := nKante + 1
 
 // Ziel-Profil (inkl. Signalkerze) nur bei einem Kandidaten
 float zPoc = na
@@ -334,11 +271,10 @@ if okS0 or okL0
         zPoc := vPoc
         zVah := vVah
         zVal := vVal
-    else if pocK >= 0
-        [za, zb, zf] = vaLauf(1e9, -1e9, vaProz / 100)
-        zPoc := (basisK + pocK) * tick
-        zVah := (basisK + zb) * tick
-        zVal := (basisK + za) * tick
+    else
+        zPoc := profilePoc(tagProfil)
+        zVah := profileValueHigh(tagProfil, vaProz)
+        zVal := profileValueLow(tagProfil, vaProz)
 
 refS = btS ? (nz(kPoc, -1e18) > btKaufHoch ? kPoc : btKaufHoch) : na
 stopS = btS ? rund(refS + stopTicks * tick) : na
@@ -425,8 +361,8 @@ flatten(not istRTH and strategy.position_size != 0, comment="ausserhalb RTH")
 posAlt := strategy.position_size
 
 // ============================================================ Anzeige
-plot(istRTH ? (vortagJetzt ? vVah : dVah) : na, "VAH", color=color.red, linewidth=2, style=plot.style_linebr)
-plot(istRTH ? (vortagJetzt ? vVal : dVal) : na, "VAL", color=color.green, linewidth=2, style=plot.style_linebr)
+plot(istRTH ? (vortagJetzt ? vVah : cVah) : na, "VAH", color=color.red, linewidth=2, style=plot.style_linebr)
+plot(istRTH ? (vortagJetzt ? vVal : cVal) : na, "VAL", color=color.green, linewidth=2, style=plot.style_linebr)
 plot(istRTH ? lPoc : na, "POC", color=color.orange, linewidth=1, style=plot.style_linebr)
 if handelS
     marker(high, "VA short", shape="triangledown", color="#EF4444")
