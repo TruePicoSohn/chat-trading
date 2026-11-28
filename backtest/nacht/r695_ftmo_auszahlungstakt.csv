@@ -1,0 +1,25 @@
+Grundlage,Bot,Einsatz,Auszahlung,Tage_bis_1_Auszahlung,Spanne_25_75,Abstand_Median_Tage,Betrag_Median,Auszahlungen_im_Jahr_Median,geplatzt_im_Jahr
+letzte 2 Jahre,F5,festes Risiko 1.250 $,alles auszahlen,14,14-16,14,2728,10,91 %
+letzte 2 Jahre,F5,festes Risiko 1.250 $,10.000 $ Puffer,37,22-55,15,2524,18,5 %
+letzte 2 Jahre,F5,festes Risiko 1.500 $,alles auszahlen,14,14-16,14,3274,10,95 %
+letzte 2 Jahre,F5,festes Risiko 1.500 $,10.000 $ Puffer,30,17-50,15,3029,18,6 %
+letzte 2 Jahre,F5,feste Lots x1,alles auszahlen,14,14-17,14,3151,19,41 %
+letzte 2 Jahre,F5,feste Lots x1,10.000 $ Puffer,39,27-62,15,2862,17,0 %
+letzte 2 Jahre,V2,festes Risiko 1.250 $,alles auszahlen,14,14-15,14,2355,10,53 %
+letzte 2 Jahre,V2,festes Risiko 1.250 $,10.000 $ Puffer,36,25-47,14,2149,18,17 %
+letzte 2 Jahre,V2,festes Risiko 1.500 $,alles auszahlen,14,14-15,14,2826,10,54 %
+letzte 2 Jahre,V2,festes Risiko 1.500 $,10.000 $ Puffer,30,20-40,14,2557,18,39 %
+letzte 2 Jahre,V2,feste Lots x1,alles auszahlen,14,14-16,14,2561,11,53 %
+letzte 2 Jahre,V2,feste Lots x1,10.000 $ Puffer,39,23-57,14,2561,16,14 %
+6 Jahre seit 2021,F5,festes Risiko 1.250 $,alles auszahlen,15,14-18,15,1912,10,78 %
+6 Jahre seit 2021,F5,festes Risiko 1.250 $,10.000 $ Puffer,50,30-98,15,1801,11,27 %
+6 Jahre seit 2021,F5,festes Risiko 1.500 $,alles auszahlen,14,14-17,14,2852,5,95 %
+6 Jahre seit 2021,F5,festes Risiko 1.500 $,10.000 $ Puffer,39,22-65,15,2227,12,33 %
+6 Jahre seit 2021,F5,feste Lots x1,alles auszahlen,15,14-19,15,1341,13,51 %
+6 Jahre seit 2021,F5,feste Lots x1,10.000 $ Puffer,75,43-147,15,1488,11,15 %
+6 Jahre seit 2021,V2,festes Risiko 1.250 $,alles auszahlen,15,14-18,15,1855,9,82 %
+6 Jahre seit 2021,V2,festes Risiko 1.250 $,10.000 $ Puffer,51,34-86,15,1724,11,32 %
+6 Jahre seit 2021,V2,festes Risiko 1.500 $,alles auszahlen,15,14-17,15,2227,6,88 %
+6 Jahre seit 2021,V2,festes Risiko 1.500 $,10.000 $ Puffer,39,25-59,15,2069,11,44 %
+6 Jahre seit 2021,V2,feste Lots x1,alles auszahlen,15,14-19,15,1584,10,68 %
+6 Jahre seit 2021,V2,feste Lots x1,10.000 $ Puffer,66,41-112,15,1491,9,18 %
