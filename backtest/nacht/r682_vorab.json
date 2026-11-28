@@ -1,0 +1,12 @@
+{
+  "lauf": "r682",
+  "datum": "2026-11-28",
+  "anlass": "Nutzer 'ja versuch alles' + 'nur Maerkte, deren Daten man kostenlos bekommt'. Lektion 220: Silber, Rohoel und BTC haben Zeitstruktur ueber Zufall, aber keine benannte Regel -> Kreuzbestaetigung mit einem Schwester-Markt.",
+  "paare": "Silber <-> Gold (HistData XAGUSD 2013-26 / XAUUSD 2009-26), WTI <-> Brent (HistData WTIUSD 2017-23 / BCOUSD 2017-26), BTC <-> ETH (Binance 2018-26) - jeweils beide Richtungen",
+  "landschaft": "wie r681 T4 (r671/r673): Signalfenster s0 -> s1, Handel s1 -> x aus den Ankerzeiten 18:00, 20:00, 00:00, 03:00, 06:00, 08:30, 09:30, 11:00, 13:30, 16:00, Tagesende (16:55 bzw. 17:00 bei Krypto); Schwelle k in {0,5; 1,0; 1,5} x ATR20 x Wurzel(Fensterlaenge/23 h); Stop {kein, 0,5 ATR20}; mit/gegen. Gleiche Varianten-Schluessel in beiden Maerkten eines Paares.",
+  "kosten": "relativ je Trade: Gold 0,02 %, Silber 0,05 %, WTI/Brent 0,04 %, BTC/ETH 0,08 %",
+  "robust_je_markt": "N >= 100 UND PF >= 1,15 UND >= 4/5 Jahresbloecke positiv",
+  "test": "Richtung A -> B: Menge S = robuste Varianten auf A. Anteil von S, der auf B robust ist, gegen den Grundanteil aller Varianten auf B; p = Anteil von 10.000 Zufallsauswahlen gleicher Groesse aus B mit Anteil >= beobachtet.",
+  "bestehen": "Eine Richtung bestaetigt, wenn p < 0,01 UND mindestens 3 Varianten auf beiden Maerkten robust sind. Kandidaten = Varianten robust auf beiden, sortiert nach kleinstem PF der beiden Maerkte.",
+  "vorbehalt": "Kandidaten bleiben in-sample (beide Maerkte dieselben Jahre, Schwester-Maerkte korreliert) -> hoechstens Papierhandel. Kein Bot ohne Nutzer-Okay."
+}
