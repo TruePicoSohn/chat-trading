@@ -1,0 +1,28 @@
+{
+  "runde": "r700",
+  "datum": "2026-11-28",
+  "frage": "Nutzer: Absorptions-Muster (r697: Big Trade im Docht + POC aussen / Unfinished Business) an den VWAP-Abweichungsbaendern 1-3 Sigma, zwischen den Baendern hin und her. Traegt das?",
+  "daten": "Databento MNQ trades 2024-11-24..2026-11-23, Front-Kontrakt; Jahr 1 = bis 2025-11-23 (Entwicklung), Jahr 2 = ab 2025-11-24 (Test, einmal). Kosten 0,62 Pkt + 1 Tick Schlupf bei Markt-/Stop-Ausfuehrung, Ziele erst 1 Tick durch.",
+  "vwap": {
+    "varianten": ["RTH-VWAP ab 09:30 NY (Signale 09:45-15:30, Zwangsausstieg 15:58)", "Tages-VWAP ab 18:00 NY (Globex, Signale ab 18:30 bis 16:45, Zwangsausstieg 16:58)"],
+    "baender": "VWAP +- k x Sigma, Sigma = volumengewichtete Standardabweichung der Preise seit Anker, k = 1, 2, 3",
+    "stand": "Lage: VWAP/Baender bis zum BEGINN der Signalkerze; Ziele: bis zu deren Schluss"
+  },
+  "setup": {
+    "short": "Docht der Signalkerze erreicht ein oberes Band (Hoch >= VWAP + k Sigma) und Schluss wieder darunter; massgeblich ist das aeusserste beruehrte Band; Absorption wie r697: Kaeufer-Big-Trade komplett im oberen Docht + Bedingung",
+    "long": "spiegelbildlich an den unteren Baendern",
+    "band": ["nur 1", "nur 2", "nur 3", "2 oder 3", "jedes"],
+    "bedingung": ["Haupt: BT und (POC aussen oder UB)", "alle drei: BT + POC aussen + UB", "nur BT"],
+    "schwelle_bt": [100, 168],
+    "extrem_15min": ["egal", "Docht = neues 15-min-Hoch/Tief"],
+    "kerze_min": [1, 2, 3, 5],
+    "einstieg": "Markt nach Kerzenschluss (+1 Tick Schlupf); eine Position gleichzeitig",
+    "stop": "3 Ticks hinter der Kugel; liegt der Kerzen-POC weiter draussen, 3 Ticks hinter diesem POC"
+  },
+  "ausstiege": ["naechstinneres Band (von k nach k-1; von 1 zum VWAP)", "VWAP", "Haelfte am naechstinneren Band, Rest Stop auf Einstand bis VWAP (bei k = 1: alles am VWAP)", "fest 3R"],
+  "kontrollen": ["Band-Abpraller OHNE Absorption (Docht beruehrt Band, Schluss zurueck, Stop 3 Ticks hinter dem Docht)", "Absorption (Haupt, 168, 15-min-Extrem) NICHT an einem Band, 3R", "Zufallsrichtung auf denselben Einstiegen (200 Laeufe) fuer die Nutzer-Variante"],
+  "nutzer_variante": "1 Minute, RTH-VWAP, jedes Band, Haupt, 168, 15-min egal, Haelfte am naechstinneren Band + Runner bis VWAP",
+  "auswahl": "Beste Variante nach PF Jahr 1 (mindestens 40 Trades in Jahr 1), danach EINMAL Jahr 2.",
+  "erfolg": "PF > 1,2 und R je Trade > 0 in Jahr 1 UND Jahr 2, Nutzer-Variante ueber 95-%-Quantil der Zufallsrichtung.",
+  "frueher": "r697-r699: Absorption allein und an der Value Area ohne Kante; r350: VWAP-Abstand als Daytrading-Raster leicht ueber Muenze (MNQ); r356: Sitzungs-VWAP als Level PF > 2 bei sehr wenigen Trades."
+}
