@@ -2081,3 +2081,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Nutzer danach: "kein Uebernacht mehr" -> G2 wird nicht verfolgt.
   → **Lektion 243: Ueber Nacht halten verbessert den MNQ-Kern nicht; bei Gold traegt nur die bekannte Asien-Drift (Longs), und das ist fuer den Nutzer ausgeschlossen.
   Intraday bleibt das bestehende Setup (V2 + GNF) unverbessert; der wirksame Hebel ist die Risiko-Steuerung (Stufen), nicht eine neue Regel.**
+
+## Lektion 244 (28.11.2026) – 1.752 neue Varianten nur mit MNQ- und Gold-Daten (Kreuz-Signale, Filter), nur intraday: nichts besteht (r725, r725b)
+- Nutzer: "1000 neue Sachen", "kein Uebernacht", "nur MNQ und Gold". Vorab fa33877. Gemeinsame Tage 2021-01-04..2026-11-13 (Entw. 773 / Test 742).
+- Raster 1.728 (Ziel MNQ <- Signal Gold und Ziel Gold <- Signal MNQ; 8 Einstieg/Ausstieg x 3 Fenster x 4 Typen mit/gegen/Aufholen/gegen-Aufholen x 3 Schwellen x 3 Stops):
+  Ziel MNQ robust 4,3 % vs Muenze 4,9 % / Placebo 2,1 % -> Familie NICHT bestanden; Ziel Gold 1,3 % vs 2,2 % / 3,0 % -> NICHT bestanden.
+  Einzige Haeufung (nur Hinweis): MNQ "gegen Aufholen" im Fenster letzte Stunde (MNQ-Vorboersen-Staerke relativ zu Gold, 09:30/10:00 -> 14:00/15:55) 8,3 % robust,
+  Kandidaten Test-PF 1,16-1,37 - aber die Familie liegt unter der Muenze, also nicht verwertbar.
+- 24 Filter (V2 durch Gold-Bewegung, GNF durch MNQ-Nacht/-Vortag): 0/24 ueber dem 95-%-Wert von 500 Zufallsfiltern in beiden Zeitraeumen.
+  → **Lektion 244: Zwischen MNQ und Gold gibt es intraday keine nutzbare Kreuz-Information; die bestehenden Bots lassen sich durch den anderen Markt nicht filtern.
+  Zusammen mit r724 (MNQ ueber Nacht schlechter) bleibt das Setup V2 + GNF intraday unverbessert. Mehr Varianten auf denselben Daten wuerden nur Zufallstreffer liefern.**

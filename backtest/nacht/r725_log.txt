@@ -1,0 +1,26 @@
+Gemeinsame Handelstage 1515 (2021-01-04 .. 2026-11-13), Entwicklung 773, Test 742
+
+Varianten gesamt 1728
+
+ZIEL MNQ (864 Varianten): robust 37 (4.3 %) | Muenze 42 (4.9 %) | Placebo 18 (2.1 %) -> FAMILIE besteht NICHT
+  nach typ: T1: 2.3 %, T2: 3.2 %, T3: 3.2 %, T4: 8.3 %
+  nach w: W1: 2.4 %, W2: 6.2 %, W3: 4.2 %
+  Kandidaten mit robuster Nachbarschaft: 16
+    0930->1555 W2 T4 q 0.25 Stop 0.25: Entw. 146 Tr. PF 1.96 (+5854) | Test 155 Tr. PF 1.20 (+1922)
+    0930->1555 W2 T4 q 0.25 Stop 0.0: Entw. 146 Tr. PF 1.68 (+5870) | Test 155 Tr. PF 1.37 (+4278)
+    0930->1555 W2 T4 q 0.25 Stop 0.5: Entw. 146 Tr. PF 1.65 (+5282) | Test 155 Tr. PF 1.31 (+3554)
+    1000->1555 W2 T4 q 0.25 Stop 0.25: Entw. 277 Tr. PF 1.44 (+4914) | Test 279 Tr. PF 1.16 (+2217)
+    1000->1400 W2 T4 q 0.25 Stop 0.0: Entw. 277 Tr. PF 1.44 (+4540) | Test 279 Tr. PF 1.22 (+3351)
+    1000->1555 W2 T4 q 0.25 Stop 0.5: Entw. 277 Tr. PF 1.40 (+5139) | Test 279 Tr. PF 1.29 (+4577)
+    1000->1555 W2 T4 q 0.25 Stop 0.0: Entw. 277 Tr. PF 1.39 (+5272) | Test 279 Tr. PF 1.29 (+4795)
+    1000->1400 W2 T4 q 0.25 Stop 0.5: Entw. 277 Tr. PF 1.36 (+3890) | Test 279 Tr. PF 1.26 (+3850)
+    1000->1400 W2 T4 q 0.25 Stop 0.25: Entw. 277 Tr. PF 1.33 (+3321) | Test 279 Tr. PF 1.22 (+2953)
+    0930->1555 W3 T3 q 0.25 Stop 0.25: Entw. 454 Tr. PF 1.33 (+6521) | Test 445 Tr. PF 1.19 (+5135)
+    1200->1400 W3 T1 q 0.75 Stop 0.0: Entw. 54 Tr. PF 1.31 (+446) | Test 54 Tr. PF 1.72 (+1310)
+    1200->1400 W3 T1 q 0.75 Stop 0.25: Entw. 54 Tr. PF 1.25 (+366) | Test 54 Tr. PF 1.72 (+1292)
+
+ZIEL GOLD (864 Varianten): robust 11 (1.3 %) | Muenze 19 (2.2 %) | Placebo 26 (3.0 %) -> FAMILIE besteht NICHT
+  nach typ: T1: 0.9 %, T2: 0.5 %, T3: 0.0 %, T4: 3.7 %
+  nach w: W1: 2.1 %, W2: 1.0 %, W3: 0.7 %
+  Kandidaten mit robuster Nachbarschaft: 1
+    0820->1200 W1 T4 q 0.25 Stop 0.5: Entw. 341 Tr. PF 1.18 (+233) | Test 417 Tr. PF 1.21 (+725)

@@ -1,0 +1,30 @@
+Gemeinsame Handelstage 1515 (2021-01-04 .. 2026-11-13), Entwicklung 773, Test 742
+V2-Trades 1023, GNF-Trades 788 (alle Jahre; Filter-Test ab 2021)
+
+V2 durch Gold:
+  Gold Nacht 18:00-09:29   gleich q>0.00: Entw: 231/494 Tr., je Trade +0.172 (alle +0.149, Zufall-95 +0.254) | Test: 238/478 Tr., je Trade +0.160 (alle +0.182, Zufall-95 +0.278)  -> nein
+  Gold Nacht 18:00-09:29   gleich q>0.25: Entw: 113/494 Tr., je Trade +0.023 (alle +0.149, Zufall-95 +0.331) | Test: 137/478 Tr., je Trade +0.179 (alle +0.182, Zufall-95 +0.338)  -> nein
+  Gold Nacht 18:00-09:29   gleich q>0.50: Entw: 47/494 Tr., je Trade +0.077 (alle +0.149, Zufall-95 +0.437) | Test: 69/478 Tr., je Trade +0.193 (alle +0.182, Zufall-95 +0.411)  -> nein
+  Gold Nacht 18:00-09:29   gegen  q>0.00: Entw: 263/494 Tr., je Trade +0.128 (alle +0.149, Zufall-95 +0.244) | Test: 240/478 Tr., je Trade +0.204 (alle +0.182, Zufall-95 +0.279)  -> nein
+  Gold Nacht 18:00-09:29   gegen  q>0.25: Entw: 144/494 Tr., je Trade +0.241 (alle +0.149, Zufall-95 +0.292) | Test: 134/478 Tr., je Trade +0.196 (alle +0.182, Zufall-95 +0.339)  -> nein
+  Gold Nacht 18:00-09:29   gegen  q>0.50: Entw: 77/494 Tr., je Trade +0.380 (alle +0.149, Zufall-95 +0.382) | Test: 65/478 Tr., je Trade +0.223 (alle +0.182, Zufall-95 +0.460)  -> nein
+  Gold 08:30-09:29         gleich q>0.00: Entw: 233/466 Tr., je Trade +0.083 (alle +0.163, Zufall-95 +0.264) | Test: 223/478 Tr., je Trade +0.248 (alle +0.182, Zufall-95 +0.276)  -> nein
+  Gold 08:30-09:29         gleich q>0.25: Entw: 49/466 Tr., je Trade -0.010 (alle +0.163, Zufall-95 +0.440) | Test: 39/478 Tr., je Trade +0.010 (alle +0.182, Zufall-95 +0.476)  -> nein
+  Gold 08:30-09:29         gleich q>0.50: Entw: 12/466 Tr., je Trade +0.418 (alle +0.163, Zufall-95 +0.769) | Test: 6/478 Tr., je Trade +0.230 (alle +0.182, Zufall-95 +0.986)  -> nein
+  Gold 08:30-09:29         gegen  q>0.00: Entw: 233/466 Tr., je Trade +0.243 (alle +0.163, Zufall-95 +0.274) | Test: 255/478 Tr., je Trade +0.124 (alle +0.182, Zufall-95 +0.284)  -> nein
+  Gold 08:30-09:29         gegen  q>0.25: Entw: 52/466 Tr., je Trade +0.292 (alle +0.163, Zufall-95 +0.458) | Test: 37/478 Tr., je Trade +0.111 (alle +0.182, Zufall-95 +0.531)  -> nein
+  Gold 08:30-09:29         gegen  q>0.50: Entw: 18/466 Tr., je Trade +0.495 (alle +0.163, Zufall-95 +0.674) | Test: 8/478 Tr., je Trade +0.083 (alle +0.182, Zufall-95 +0.896)  -> nein
+
+GNF durch MNQ:
+  MNQ Nacht 20:00-08:19    gleich q>0.00: Entw: 68/107 Tr., je Trade -1.021 (alle +0.497, Zufall-95 +3.030) | Test: 97/158 Tr., je Trade +19.263 (alle +13.126, Zufall-95 +19.163)  -> nein
+  MNQ Nacht 20:00-08:19    gleich q>0.25: Entw: 36/107 Tr., je Trade -0.906 (alle +0.497, Zufall-95 +5.259) | Test: 46/158 Tr., je Trade +15.510 (alle +13.126, Zufall-95 +26.644)  -> nein
+  MNQ Nacht 20:00-08:19    gleich q>0.50: Entw: 14/107 Tr., je Trade +0.673 (alle +0.497, Zufall-95 +9.367) | Test: 22/158 Tr., je Trade +10.871 (alle +13.126, Zufall-95 +34.153)  -> nein
+  MNQ Nacht 20:00-08:19    gegen  q>0.00: Entw: 39/107 Tr., je Trade +3.145 (alle +0.497, Zufall-95 +5.267) | Test: 61/158 Tr., je Trade +3.368 (alle +13.126, Zufall-95 +22.773)  -> nein
+  MNQ Nacht 20:00-08:19    gegen  q>0.25: Entw: 15/107 Tr., je Trade +0.143 (alle +0.497, Zufall-95 +8.791) | Test: 17/158 Tr., je Trade +12.974 (alle +13.126, Zufall-95 +37.089)  -> nein
+  MNQ Nacht 20:00-08:19    gegen  q>0.50: Entw: 4/107 Tr., je Trade -9.872 (alle +0.497, Zufall-95 +18.593) | Test: 6/158 Tr., je Trade +15.844 (alle +13.126, Zufall-95 +57.017)  -> nein
+  MNQ Vortag 09:30-16:00   gleich q>0.00: Entw: 57/103 Tr., je Trade -0.331 (alle +0.712, Zufall-95 +3.715) | Test: 75/152 Tr., je Trade +17.957 (alle +13.272, Zufall-95 +20.805)  -> nein
+  MNQ Vortag 09:30-16:00   gleich q>0.25: Entw: 40/103 Tr., je Trade -0.141 (alle +0.712, Zufall-95 +4.799) | Test: 42/152 Tr., je Trade +22.096 (alle +13.272, Zufall-95 +27.254)  -> nein
+  MNQ Vortag 09:30-16:00   gleich q>0.50: Entw: 24/103 Tr., je Trade -1.931 (alle +0.712, Zufall-95 +7.042) | Test: 25/152 Tr., je Trade +21.613 (alle +13.272, Zufall-95 +33.394)  -> nein
+  MNQ Vortag 09:30-16:00   gegen  q>0.00: Entw: 46/103 Tr., je Trade +2.004 (alle +0.712, Zufall-95 +4.618) | Test: 77/152 Tr., je Trade +8.709 (alle +13.272, Zufall-95 +21.487)  -> nein
+  MNQ Vortag 09:30-16:00   gegen  q>0.25: Entw: 31/103 Tr., je Trade +6.561 (alle +0.712, Zufall-95 +5.921) | Test: 47/152 Tr., je Trade +1.818 (alle +13.272, Zufall-95 +25.478)  -> nein
+  MNQ Vortag 09:30-16:00   gegen  q>0.50: Entw: 18/103 Tr., je Trade +7.505 (alle +0.712, Zufall-95 +8.675) | Test: 28/152 Tr., je Trade -0.437 (alle +13.272, Zufall-95 +32.737)  -> nein
