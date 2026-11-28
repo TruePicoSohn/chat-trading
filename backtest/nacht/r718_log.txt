@@ -1,0 +1,4 @@
+Kern V2 + Gold  : nach 12 Monaten Median     836 $ | 5 %     71 | 95 %    1933 | Konto-Stopp (unter 80 $) 18.3 % | zwischendurch unter 100 $ 22.9 %
+nur Kern V2     : nach 12 Monaten Median     686 $ | 5 %     72 | 95 %    1133 | Konto-Stopp (unter 80 $) 13.6 % | zwischendurch unter 100 $ 17.9 %
+nur Gold        : nach 12 Monaten Median     263 $ | 5 %     72 | 95 %    1000 | Konto-Stopp (unter 80 $) 18.6 % | zwischendurch unter 100 $ 26.6 %
+Historie 2021-2026: Kern-Trades 1093, Gold-Tage 265; je Einheit (0,01 Lot): Kern-Risiko Median 15.0 $, Gold-Risiko Median 17.5 $

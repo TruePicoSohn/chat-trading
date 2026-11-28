@@ -1,0 +1,24 @@
+VANTAGE LIVE-KONTO (200 $ Start, Zinseszins)  -  28.11.2026
+============================================================
+DATEIEN (neu, die FTMO- und alten EAs bleiben unveraendert)
+  Kern_Bot_NAS100_V2_Vantage_EA.mq5 .. Kern-Bot V2 (A Eroeffnungsimpuls mit Range-Stop 09:15-09:29 + B Vortages-Ausbruch)
+                                       auf NAS100, Magic 20261210. Chart NAS100, M1.
+  Gold_Nacht_AltNeu_Vantage_EA.mq5 ... Gold-Nacht ALT + NEU auf XAUUSD, Magic 20261211. Chart XAUUSD, M1.
+  Regeln exakt wie die FTMO-Fassungen. NICHT hier kompiliert - in MetaEditor kompilieren, Fehlermeldungen schicken.
+
+ZINSESZINS: Lots = Konto x Risiko % / Verlust je Lot bis zum Stop -> waechst und schrumpft mit dem Konto.
+  Kern 2 % je Trade, Gold NEU 1 % + ALT 1 % (entspricht den FTMO-Tests x1,25).
+  Mindest-Lot (meist 0,01) wird trotzdem gehandelt, solange sein Risiko hoechstens 25 % ist (Feld "Mindest-Lot bis %").
+  Gold: waeren ALT + NEU zusammen ueber 25 %, nur NEU. Konto-Stopp: unter 40 % vom Start (80 $) keine neuen Trades.
+  Tagessperre Kern: geschlossener Tagesverlust >= 1 Trade-Risiko. Beim Start steht im Journal, wie viel $ je Punkt 0,01 Lot ist.
+
+EHRLICH ZUM KLEINEN KONTO (r718, Trades 2021-2026, 10.000 Pfade a 12 Monate, mit diesen Regeln):
+  Mit 200 $ ist schon das Mindest-Lot viel mehr Risiko als getestet: Kern ~15 $ = 7,5 % je Trade, Gold ~17,5 $ = 8,75 %
+  (getestet: 1-2 %). Ergebnis nach 12 Monaten, beide Bots:  Median 836 $, schlechteste 5 %: 71 $, beste 5 %: 1.933 $;
+  in 18 % der Pfade greift der Konto-Stopp (unter 80 $), in 23 % faellt das Konto zwischendurch unter 100 $.
+  Nur Kern: Median 686 $, Konto-Stopp 14 %. Nur Gold: Median 263 $, Konto-Stopp 19 %.
+  Annahmen: die Kante der letzten Jahre haelt (V2 war 2010-2024 nicht besser als Fassung 5), Kosten wie im Backtest.
+  Ab etwa 1.000-1.500 $ (Kern) bzw. 2.000 $ (Gold) entspricht das Mindest-Lot dem getesteten Risiko.
+  EMPFEHLUNG: erst 2-4 Wochen auf Demo mit 200 $ laufen lassen; nur Geld einsetzen, dessen Verlust okay ist.
+
+ZEIT: Vantage-Server GMT+2/+3 mit US-Sommerzeit -> Zeit-Modus 1 (Standard). Beim Start pruefen, dass "NY"-Zeit im Kommentar stimmt.
