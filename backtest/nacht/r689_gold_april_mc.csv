@@ -1,0 +1,5 @@
+Konto,Rechnung,Auszahlungen_Median,Auszahlungen_5_95,Evals_Challenges_Median,Netto_Median,Netto_5,Netto_95,mind_1_Auszahlung,Verlust
+Lucid 150K,streng,1,0-4,2,812,-1035,9144,74 %,33 %
+FTMO 100K (Puffer 10.000 $),streng,1,0-4,1,1015,-590,11078,56 %,44 %
+Lucid 150K,mild,2,0-4,1,2530,-690,9807,81 %,22 %
+FTMO 100K (Puffer 10.000 $),mild,1,0-3,1,751,-590,10138,55 %,45 %

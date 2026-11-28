@@ -1,0 +1,13 @@
+Bericht: 29 Trades 2026-04-02..2026-11-23, Summe 12,025 $ (netto nach Kommission 11,928 $), PF 2.78, Trade-Tage 17 %, Risiko je Trade Median 1,171 $ / max 3,538 $
+
+TATSAECHLICH 01.04.-25.11.2026:
+Rechnung  Lucid_Auszahlungen  Lucid_Evals  Lucid_bestanden  Lucid_Netto  FTMO_Challenges  FTMO_Auszahlungen  FTMO_Netto
+  streng                   1            2                1         1531                1                  0        -590
+    mild                   0            1                1         -345                1                  0        -590
+
+MONTE-CARLO 12 Monate (3.000 Laeufe):
+                      Konto Rechnung  Auszahlungen_Median Auszahlungen_5_95  Evals_Challenges_Median  Netto_Median  Netto_5  Netto_95 mind_1_Auszahlung Verlust
+                 Lucid 150K   streng                    1               0-4                        2           812    -1035      9144              74 %    33 %
+FTMO 100K (Puffer 10.000 $)   streng                    1               0-4                        1          1015     -590     11078              56 %    44 %
+                 Lucid 150K     mild                    2               0-4                        1          2530     -690      9807              81 %    22 %
+FTMO 100K (Puffer 10.000 $)     mild                    1               0-3                        1           751     -590     10138              55 %    45 %
