@@ -1,0 +1,76 @@
+  letzte 2 Jahre F5 x1.0 fertig
+  letzte 2 Jahre F5 x1.25 fertig
+  letzte 2 Jahre F5 x1.5 fertig
+  letzte 2 Jahre F5 x2.0 fertig
+  letzte 2 Jahre F5 x2.5 fertig
+  letzte 2 Jahre F5 x3.0 fertig
+  letzte 2 Jahre V2 x1.0 fertig
+  letzte 2 Jahre V2 x1.25 fertig
+  letzte 2 Jahre V2 x1.5 fertig
+  letzte 2 Jahre V2 x2.0 fertig
+  letzte 2 Jahre V2 x2.5 fertig
+  letzte 2 Jahre V2 x3.0 fertig
+  6 Jahre seit 2021 F5 x1.0 fertig
+  6 Jahre seit 2021 F5 x1.25 fertig
+  6 Jahre seit 2021 F5 x1.5 fertig
+  6 Jahre seit 2021 F5 x2.0 fertig
+  6 Jahre seit 2021 F5 x2.5 fertig
+  6 Jahre seit 2021 F5 x3.0 fertig
+  6 Jahre seit 2021 V2 x1.0 fertig
+  6 Jahre seit 2021 V2 x1.25 fertig
+  6 Jahre seit 2021 V2 x1.5 fertig
+  6 Jahre seit 2021 V2 x2.0 fertig
+  6 Jahre seit 2021 V2 x2.5 fertig
+  6 Jahre seit 2021 V2 x3.0 fertig
+        Grundlage Bot  Faktor   MNQ  Gold_Lot  Ist_Challenges  Ist_geplatzt_Konto  Ist_Auszahlungen  Ist_Netto  MC_Auszahlungen  MC_Challenges  MC_Challenges_95  MC_geplatzt_Konto  MC_Netto  MC_Netto_5  MC_Netto_95 MC_Verlust_Jahre
+   letzte 2 Jahre  F5    1.00  7.00 0.20+0.20               2                   1                29      95964               12              2                 3                  0     44024       10473        83639              1 %
+   letzte 2 Jahre  F5    1.25  8.75 0.25+0.25               5                   2                25     115377               11              3                 5                  1     49735        9305       100911              1 %
+   letzte 2 Jahre  F5    1.50 10.50 0.30+0.30               9                   5                21     104018                8              6                11                  2     38836        3157        87339              3 %
+   letzte 2 Jahre  F5    2.00 14.00 0.40+0.40              31                   4                 9      56342                3             16                24                  3     16734      -12390        73932             26 %
+   letzte 2 Jahre  F5    2.50 17.50 0.50+0.50              74                   5                 2     -32501                0             38                49                  2    -20650      -28910         8792             90 %
+   letzte 2 Jahre  F5    3.00 21.00 0.60+0.60             126                   1                 1     -60692                0             62                82                  1    -35990      -48380       -18811            100 %
+   letzte 2 Jahre  V2    1.00  7.00 0.20+0.20               2                   1                28     121232               14              1                 3                  0     49657       16812        84340              0 %
+   letzte 2 Jahre  V2    1.25  8.75 0.25+0.25               4                   3                22     134583               13              2                 4                  1     60227       20576       106355              0 %
+   letzte 2 Jahre  V2    1.50 10.50 0.30+0.30               9                   3                23     133594               10              5                10                  2     51070        9208       104008              2 %
+   letzte 2 Jahre  V2    2.00 14.00 0.40+0.40              29                   5                12      76703                4             15                24                  3     21629      -11210        79907             18 %
+   letzte 2 Jahre  V2    2.50 17.50 0.50+0.50              75                   6                 1     -33964                0             37                49                  3    -20650      -28320          699             94 %
+   letzte 2 Jahre  V2    3.00 21.00 0.60+0.60             136                   1                 1     -68014                0             67                86                  1    -39530      -50740       -25960            100 %
+6 Jahre seit 2021  F5    1.00  7.00 0.20+0.20               6                   4                49     137613                7              2                 3                  0     15450       -1180        44487             11 %
+6 Jahre seit 2021  F5    1.25  8.75 0.25+0.25               8                   5                64     194739                7              2                 5                  1     18549       -1770        55920              9 %
+6 Jahre seit 2021  F5    1.50 10.50 0.30+0.30              19                   9                51     188518                6              4                 7                  1     19115       -2360        56101             11 %
+6 Jahre seit 2021  F5    2.00 14.00 0.40+0.40              51                  13                31     133822                4              9                16                  2     12533       -7670        56486             23 %
+6 Jahre seit 2021  F5    2.50 17.50 0.50+0.50             120                  17                15       6814                2             20                32                  3     -2265      -17700        30405             55 %
+6 Jahre seit 2021  F5    3.00 21.00 0.60+0.60             206                  12                13     -46337                1             34                52                  2    -15384      -29500        11669             84 %
+6 Jahre seit 2021  V2    1.00  7.00 0.20+0.20               4                   3                70     184977                8              2                 3                  0     19185       -1180        47433              8 %
+6 Jahre seit 2021  V2    1.25  8.75 0.25+0.25              11                   7                65     218066                8              2                 4                  1     24236       -1175        60082              6 %
+6 Jahre seit 2021  V2    1.50 10.50 0.30+0.30              17                   9                56     208313                7              4                 8                  1     23535       -1770        63045              8 %
+6 Jahre seit 2021  V2    2.00 14.00 0.40+0.40              54                  16                34     140535                4              9                16                  2     16401       -6490        59658             18 %
+6 Jahre seit 2021  V2    2.50 17.50 0.50+0.50             126                  18                18       1834                2             20                32                  3     -2777      -17110        30540             57 %
+6 Jahre seit 2021  V2    3.00 21.00 0.60+0.60             238                  12                 8     -93709                0             40                58                  2    -21830      -33630          588             95 %
+
+(mild):
+        Grundlage Bot  Faktor  Ist_Auszahlungen  Ist_Netto  MC_Auszahlungen  MC_Netto MC_Verlust_Jahre
+   letzte 2 Jahre  F5    1.00                29      97160               13     45539              1 %
+   letzte 2 Jahre  F5    1.25                25     116557               13     57049              0 %
+   letzte 2 Jahre  F5    1.50                31     152365               12     65542              0 %
+   letzte 2 Jahre  F5    2.00                20     146871               10     72721              1 %
+   letzte 2 Jahre  F5    2.50                 7      59319                4     37733             13 %
+   letzte 2 Jahre  F5    3.00                 3      -1279                1      -686             51 %
+   letzte 2 Jahre  V2    1.00                28     121232               14     50269              0 %
+   letzte 2 Jahre  V2    1.25                28     153493               15     65848              0 %
+   letzte 2 Jahre  V2    1.50                32     197854               14     78341              0 %
+   letzte 2 Jahre  V2    2.00                21     180971               10     72574              0 %
+   letzte 2 Jahre  V2    2.50                10      92549                4     33548             12 %
+   letzte 2 Jahre  V2    3.00                 4      -9397                2       714             49 %
+6 Jahre seit 2021  F5    1.00                68     156243                8     17304             11 %
+6 Jahre seit 2021  F5    1.25                69     206024                8     23366              6 %
+6 Jahre seit 2021  F5    1.50                65     240609                8     26920              6 %
+6 Jahre seit 2021  F5    2.00                49     224652                7     32953              5 %
+6 Jahre seit 2021  F5    2.50                22     123059                4     22378             14 %
+6 Jahre seit 2021  F5    3.00                19      46416                2      6549             35 %
+6 Jahre seit 2021  V2    1.00                70     184977                9     20356              6 %
+6 Jahre seit 2021  V2    1.25                74     235890                9     26799              5 %
+6 Jahre seit 2021  V2    1.50                73     285321                9     32475              3 %
+6 Jahre seit 2021  V2    2.00                41     252897                8     37219              4 %
+6 Jahre seit 2021  V2    2.50                31     160839                4     22392             13 %
+6 Jahre seit 2021  V2    3.00                23      58142                3      8997             33 %

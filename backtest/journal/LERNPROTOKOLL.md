@@ -1828,3 +1828,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 221: Bei korrelierten Maerkten ist "auf beiden robust" nur mit einer gemeinsamen Zufallsprobe aussagekraeftig. Silber/Gold und BTC/ETH bestehen sie
   deutlich - dort gibt es echte gemeinsame Zeitstruktur. Die Familien sind in-sample; naechster Schritt: dritter Markt (z. B. LTC/XRP/SOL fuer Krypto) und
   Ueberschneidung der Metall-Familie mit GNF pruefen.**
+
+## Lektion 222 (28.11.2026) – MNQ + Gold: FTMO 100K 2-Step schlaegt Lucid 150K deutlich; Einsatz x1,25 ist der beste Hebel (r683-r685)
+- Gleiche Trades (MNQ F5/V2 7 MNQ + Gold ALT+NEU 0,2+0,2 Lot), Monte-Carlo 12 Monate aus 20-Tage-Bloecken, Grundlage 2021-26 (streng / mild):
+  Lucid 150K F5: Median 2 / 4 Auszahlungen, Netto +1.031 / +6.030 $, Verlustjahre 44 % / 21 % (r683).
+  FTMO 100K F5: Median 7 / 8 Auszahlungen, Netto +15.450 / +17.304 $, Verlustjahre 11 % (r684/r685). Grund: fester 10-%-Puffer (6-7 R bei 1 R ~ 1.500 $)
+  statt 4.500 $ nachlaufend (~3 R, nach Auszahlung noch weniger) und 80 % des ganzen Gewinns alle 14 Tage statt Deckel 3.000 $ + 5 Gewinntage.
+- Einsatz x m auf FTMO (streng, 2021-26, F5 / V2): x1,0 +15.450 / +19.185 $; x1,25 +18.549 / +24.236 $ (Verlustjahre 9 / 6 %); x1,5 +19.115 / +23.535 $
+  (aber 4 Challenges/Jahr); x2 +12.533 / +16.401 $ (9 Challenges, 18-23 % Verlustjahre); x2,5 und x3 negativ. Mild liegt das Optimum bei x1,5-2.
+  → **Lektion 222: Die Kontoregeln entscheiden so viel wie die Strategie. Ein fester Puffer erlaubt etwas mehr Einsatz, aber die 5-%-Tagesgrenze begrenzt:
+  x1,25 ist in beiden Rechnungen besser als x1, ab x2 kippt es. Mehr Einsatz = mehr Challenges, nicht mehr Gewinn.**
