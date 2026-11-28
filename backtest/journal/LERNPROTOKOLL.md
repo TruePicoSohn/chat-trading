@@ -1936,3 +1936,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Logisch (extreme Abweichung -> zurueck zum VWAP), aber unter Zufallsniveau als Anteil und nachtraeglich gefunden -> nur beobachten.
   → **Lektion 231: VWAP-Baender machen das Absorptions-Muster nicht profitabel, ebenso wenig wie Value Area (r699), Sitzung oder Ausstieg (r698).
   Einziger Rest: Fade am 3-Sigma-Band zurueck zum VWAP auf 5 Min - als eigene Idee ohne Orderflow vorab neu testen, falls gewuenscht.**
+- Nachtrag (Nutzerwunsch "kombiniere beides"): Big Trade im Docht + POC oder UB, Tages-VWAP, Schwelle 168, Ziel VWAP - war schon Teil des r700-Rasters:
+  jedes Band 1-5 Min PF 0,66-0,92 (beide Jahre negativ); 2-3 Sigma 0,62-0,97; nur 3 Sigma: 1 Min J1 n 27 R -0,35 | J2 n 46 R +0,02; 5 Min J1 n 41 PF 0,94 R -0,20 |
+  J2 n 56 PF 1,49 R +0,13; NY-Filter ohne klare Verbesserung. Die POC/UB-Bedingung macht den 3-Sigma-Hinweis schwaecher (mit "nur BT" waren es +0,18/+0,42 R).
+  Keine neue Erkenntnis moeglich: Kombination nachtraeglich aus denselben Daten gewaehlt. Echter Test nur fuer den VWAP-Teil auf Minutendaten 2019-2024 (ohne Orderflow).
