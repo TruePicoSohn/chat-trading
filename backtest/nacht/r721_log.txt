@@ -1,0 +1,22 @@
+Daten bis 2026-11-19, Signale (vor Sperre) 185
+Zinseszins 2 % (wie Vantage-EA) : Trades 146 | Gewinner  72 | PF 1.48 | Netto    +91840 $ (+91.8 %) | groesster Rueckgang  20776 $ (12.5 %) | schlechtester Tag   -3968 $ | Summe R +35.1
+Zinseszins 1 %                  : Trades 146 | Gewinner  72 | PF 1.50 | Netto    +40234 $ (+40.2 %) | groesster Rueckgang   8246 $ (6.3 %) | schlechtester Tag   -1436 $ | Summe R +35.1
+Zinseszins 3 %                  : Trades 146 | Gewinner  72 | PF 1.47 | Netto   +156136 $ (+156.1 %) | groesster Rueckgang  38552 $ (18.4 %) | schlechtester Tag   -8031 $ | Summe R +35.1
+fest 17,5 $/Pkt (FTMO-EA)       : Trades 152 | Gewinner  75 | PF 1.59 | Netto    +80137 $ (+80.1 %) | groesster Rueckgang  11589 $ (8.1 %) | schlechtester Tag   -3807 $ | Summe R +38.0
+
+Monate (Zinseszins 2 %, Start 100.000):
+  2026-01:    +8663 $
+  2026-02:   +13713 $
+  2026-03:     -790 $
+  2026-04:    +4431 $
+  2026-05:    +9102 $
+  2026-06:    +2824 $
+  2026-07:   +13158 $
+  2026-08:    -2017 $
+  2026-09:   +22971 $
+  2026-10:    +2481 $
+  2026-11:   +17304 $
+
+R je Trade: Mittel +0.240, Median -0.02, groesster Verlust -1.03 R, groesster Gewinn +2.01 R
+Gleiche Trades mit 200 $ Start (ohne Lot-Rundung): Ende 384 $
+200 $ Start mit Mindest-Lot (2026): Ende 1090 $ | tiefster Stand 184 $ | wegen >25 % Risiko ausgelassen 0 | echtes Risiko je Trade Median 4.2 % (max 10.7 %) | Konto-Stopp nein
