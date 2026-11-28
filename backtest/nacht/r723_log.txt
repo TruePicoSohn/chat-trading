@@ -1,0 +1,33 @@
+Trades 2021-2026-11-19: 1346 Signale, R je Trade Mittel +0.164
+
+2021-2026 echte Reihenfolge:
+  F1 : Konto x  4.58 (   +358 %) | groesster Rueckgang 19.7 %
+  F2 : Konto x 17.68 (  +1668 %) | groesster Rueckgang 35.8 %
+  S  : Konto x 10.74 (   +974 %) | groesster Rueckgang 33.1 %
+  W  : Konto x 11.78 (  +1078 %) | groesster Rueckgang 35.2 %
+  D  : Konto x  7.33 (   +633 %) | groesster Rueckgang 22.9 %
+  SD : Konto x  8.26 (   +726 %) | groesster Rueckgang 23.1 %
+
+2024-2026 echte Reihenfolge:
+  F1 : Konto x  2.32 (   +132 %) | groesster Rueckgang 19.7 %
+  F2 : Konto x  4.95 (   +395 %) | groesster Rueckgang 35.8 %
+  S  : Konto x  3.12 (   +212 %) | groesster Rueckgang 18.3 %
+  W  : Konto x  3.56 (   +256 %) | groesster Rueckgang 18.6 %
+  D  : Konto x  3.44 (   +244 %) | groesster Rueckgang 22.9 %
+  SD : Konto x  2.41 (   +141 %) | groesster Rueckgang 17.2 %
+
+BOOTSTRAP 12 Monate (4000 Pfade, gleiche Pfade fuer alle Varianten):
+  F1 : Median x 1.28 | schlechteste 5 % x 1.00 | beste 5 % x  1.62 | Verlust  5.2 % | Rueckgang Median  9.9 % | Rueckgang >30 %:  0.1 % | Median-Gewinn / Median-Rueckgang   2.8
+  F2 : Median x 1.59 | schlechteste 5 % x 0.97 | beste 5 % x  2.55 | Verlust  6.2 % | Rueckgang Median 19.1 % | Rueckgang >30 %:  8.4 % | Median-Gewinn / Median-Rueckgang   3.1
+  S  : Median x 1.27 | schlechteste 5 % x 0.99 | beste 5 % x  1.73 | Verlust  5.5 % | Rueckgang Median 10.6 % | Rueckgang >30 %:  0.0 % | Median-Gewinn / Median-Rueckgang   2.5
+  W  : Median x 1.30 | schlechteste 5 % x 0.98 | beste 5 % x  1.84 | Verlust  6.2 % | Rueckgang Median 11.5 % | Rueckgang >30 %:  0.1 % | Median-Gewinn / Median-Rueckgang   2.6
+  D  : Median x 1.41 | schlechteste 5 % x 0.92 | beste 5 % x  2.41 | Verlust 11.0 % | Rueckgang Median 16.2 % | Rueckgang >30 %:  0.0 % | Median-Gewinn / Median-Rueckgang   2.6
+  SD : Median x 1.27 | schlechteste 5 % x 0.98 | beste 5 % x  1.73 | Verlust  6.6 % | Rueckgang Median 10.6 % | Rueckgang >30 %:  0.0 % | Median-Gewinn / Median-Rueckgang   2.5
+
+BOOTSTRAP 36 Monate (4000 Pfade, gleiche Pfade fuer alle Varianten):
+  F1 : Median x 2.07 | schlechteste 5 % x 1.36 | beste 5 % x  3.09 | Verlust  0.2 % | Rueckgang Median 13.7 % | Rueckgang >30 %:  0.4 % | Median-Gewinn / Median-Rueckgang   7.8
+  F2 : Median x 3.92 | schlechteste 5 % x 1.69 | beste 5 % x  8.75 | Verlust  0.4 % | Rueckgang Median 26.0 % | Rueckgang >30 %: 30.4 % | Median-Gewinn / Median-Rueckgang  11.2
+  S  : Median x 2.55 | schlechteste 5 % x 1.31 | beste 5 % x  5.73 | Verlust  0.4 % | Rueckgang Median 19.4 % | Rueckgang >30 %:  6.8 % | Median-Gewinn / Median-Rueckgang   8.0
+  W  : Median x 2.76 | schlechteste 5 % x 1.33 | beste 5 % x  6.23 | Verlust  0.4 % | Rueckgang Median 20.8 % | Rueckgang >30 %:  9.5 % | Median-Gewinn / Median-Rueckgang   8.5
+  D  : Median x 2.69 | schlechteste 5 % x 1.23 | beste 5 % x  6.52 | Verlust  1.5 % | Rueckgang Median 19.9 % | Rueckgang >30 %:  0.2 % | Median-Gewinn / Median-Rueckgang   8.5
+  SD : Median x 2.33 | schlechteste 5 % x 1.23 | beste 5 % x  5.37 | Verlust  0.6 % | Rueckgang Median 18.5 % | Rueckgang >30 %:  0.6 % | Median-Gewinn / Median-Rueckgang   7.2
