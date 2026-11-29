@@ -2173,3 +2173,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   100 % gleiche Richtung, PF 2,56 (MT5 2,79). -> Die Kanten haengen nicht an einer Datenquelle.
 - Eigene Fehler im Gegenproben-Skript (ETH-Zeitstempel in ms, Gold-ATR-Ende 1675 statt 1015, Gold-Ausstieg ueber Uhrzeit statt Sitzungsminute) - gefunden, weil das
   Ergebnis unplausibel war (PF 0,42 bei 100 % gleicher Richtung). → **Lektion 253: Unplausible Abweichungen bei gleichen Signalen sind fast immer Rechenfehler im Nachbau.**
+
+## Lektion 254 (29.11.2026, r760) - Neue Strategien mit Massive-Aktiendaten (11 Nasdaq-Schwergewichte als CFDs, News)
+- Vorab 20cc8e4. Lernen 12/2024-11/2025, Pruefen 12/2025-11/2026, Kosten 0,05 % je Runde, je Familie EINE Variante (bester Lern-Schnitt) einmal geprueft.
+- A Eroeffnungsimpuls je Aktie (12 Varianten): gewaehlt k 0,15 / Stop 0,5 ATR / ohne Ziel: Lern-PF 1,00, Pruef-PF 1,01 (1.733 Trades), p 0,057 (streng je Tag 0,21) -> durch.
+  Im Pruefen positiv nur NVDA/MSFT/GOOGL/TSLA - nachtraegliches Auswaehlen waere Datenschnueffeln. Auf dem Index (NQ) traegt die Regel, auf Einzelaktien nicht.
+- B Querschnitt-Momentum (24): gewaehlt 10:00 staerkste Aktie kaufen bis 15:55: Lern-PF 1,06 -> Pruef-PF 0,85, p 0,61. Fast alle 24 Varianten im Pruefen < 1.
+- D News-Schock (4): gewaehlt "gegen die Luecke" (>= 2x Median): Lern-PF 1,15 -> Pruef-PF 0,94, p 0,43. "mit Luecke >= 3x" im Pruefen 1,34, im Lernen 0,96 -> Zufall.
+- E Uebernacht long: Lern-PF 1,15 -> Pruef 1,04 (+0,022 %/Nacht) - der bekannte Uebernacht-Effekt, aber kleiner als der CFD-Swap (~0,02-0,03 %/Nacht).
+- Die naheliegende Alternative "bestehende Regeln auf fremde Maerkte" war schon erledigt: r681 (Lektion 220: GNF auf Silber PF 1,35, Indizes/Oel/Euro nichts),
+  r672-r674 (Lektionen 213-215: BTC-Regel auf ETH PF 1,13). Deshalb keine neuen Downloads.
+  → **Lektion 254: 0 von 4 neuen Familien bestehen. Einzelaktien sind fuer die Intraday-Regeln zu verrauscht, Querschnitt und News tragen nicht. Die drei Bots
+  (Nasdaq, Gold, BTC) bleiben das Beste; weitere Suche auf denselben Daten liefert vor allem Zufallstreffer - besser Papier-/Live-Vorwaertstest der Bots.**

@@ -1,0 +1,144 @@
+r760 - neue Strategien mit Massive-Aktiendaten (Vorab: r760_vorab.json, Commit 20cc8e4)
+Kosten 0,05 % je Runde | Lernen 12/2024-11/2025 | Pruefen 12/2025-11/2026
+
+  NVDA: 500 Handelstage 2024-11-29 - 2026-11-27
+  MSFT: 500 Handelstage 2024-11-29 - 2026-11-27
+  AAPL: 500 Handelstage 2024-11-29 - 2026-11-27
+  AMZN: 500 Handelstage 2024-11-29 - 2026-11-27
+  META: 500 Handelstage 2024-11-29 - 2026-11-27
+  GOOGL: 500 Handelstage 2024-11-29 - 2026-11-27
+  AVGO: 500 Handelstage 2024-11-29 - 2026-11-27
+  TSLA: 500 Handelstage 2024-11-29 - 2026-11-27
+  COST: 500 Handelstage 2024-11-29 - 2026-11-27
+  NFLX: 500 Handelstage 2024-11-29 - 2026-11-27
+  AMD: 500 Handelstage 2024-11-29 - 2026-11-27
+
+=============== A  Eroeffnungsimpuls je Aktie (09:30->09:44 > k ATR14 -> 09:45 in Richtung, raus 15:55)
+
+  Alle Varianten (Lernen | Pruefen nur zur Offenlegung, NICHT zur Auswahl):
+   k0.10 s0.25 Ziel 2R              L: n=1843  Schnitt -0.055 %  PF 0.88  Treffer 35 %  Summe -101.4 %
+                                    P: n=2080  Schnitt -0.046 %  PF 0.90  Treffer 37 %  Summe -95.4 %
+   k0.10 s0.25 Ziel keins           L: n=1843  Schnitt -0.022 %  PF 0.95  Treffer 31 %  Summe -41.2 %
+                                    P: n=2080  Schnitt -0.042 %  PF 0.91  Treffer 34 %  Summe -86.5 %
+   k0.10 s0.5 Ziel 2R               L: n=1843  Schnitt -0.052 %  PF 0.91  Treffer 44 %  Summe -96.7 %
+                                    P: n=2080  Schnitt +0.002 %  PF 1.00  Treffer 47 %  Summe +3.5 %
+   k0.10 s0.5 Ziel keins            L: n=1843  Schnitt -0.023 %  PF 0.96  Treffer 44 %  Summe -42.7 %
+                                    P: n=2080  Schnitt -0.004 %  PF 0.99  Treffer 47 %  Summe -8.1 %
+   k0.15 s0.25 Ziel 2R              L: n=1522  Schnitt -0.047 %  PF 0.90  Treffer 35 %  Summe -72.3 %
+                                    P: n=1733  Schnitt -0.036 %  PF 0.92  Treffer 37 %  Summe -62.0 %
+   k0.15 s0.25 Ziel keins           L: n=1522  Schnitt -0.010 %  PF 0.98  Treffer 31 %  Summe -15.5 %
+                                    P: n=1733  Schnitt -0.039 %  PF 0.92  Treffer 34 %  Summe -67.1 %
+   k0.15 s0.5 Ziel 2R               L: n=1522  Schnitt -0.031 %  PF 0.95  Treffer 45 %  Summe -46.6 %
+                                    P: n=1733  Schnitt +0.017 %  PF 1.03  Treffer 48 %  Summe +28.8 %
+   k0.15 s0.5 Ziel keins            L: n=1522  Schnitt +0.003 %  PF 1.00  Treffer 44 %  Summe +4.3 %
+                                    P: n=1733  Schnitt +0.006 %  PF 1.01  Treffer 48 %  Summe +10.7 %
+   k0.25 s0.25 Ziel 2R              L: n=1022  Schnitt -0.067 %  PF 0.85  Treffer 34 %  Summe -68.3 %
+                                    P: n=1194  Schnitt -0.047 %  PF 0.90  Treffer 36 %  Summe -56.3 %
+   k0.25 s0.25 Ziel keins           L: n=1022  Schnitt -0.052 %  PF 0.89  Treffer 29 %  Summe -53.5 %
+                                    P: n=1194  Schnitt -0.068 %  PF 0.86  Treffer 32 %  Summe -80.9 %
+   k0.25 s0.5 Ziel 2R               L: n=1022  Schnitt -0.049 %  PF 0.92  Treffer 44 %  Summe -50.1 %
+                                    P: n=1194  Schnitt -0.027 %  PF 0.95  Treffer 46 %  Summe -32.6 %
+   k0.25 s0.5 Ziel keins            L: n=1022  Schnitt -0.025 %  PF 0.96  Treffer 44 %  Summe -25.5 %
+                                    P: n=1194  Schnitt -0.042 %  PF 0.93  Treffer 46 %  Summe -49.8 %
+
+  >>> A: gewaehlt 'k0.15 s0.5 Ziel keins' | PRUEFEN: n=1733  Schnitt +0.006 %  PF 1.01  Treffer 48 %  Summe +10.7 % | Zufalls-p = 0.057 (streng je Tag: p = 0.210) -> durchgefallen
+   je Aktie im Pruefen:
+     NVDA  n= 142  Schnitt +0.166 %  PF 1.28  Treffer 52 %  Summe +23.6 %
+     MSFT  n= 172  Schnitt +0.098 %  PF 1.26  Treffer 52 %  Summe +16.9 %
+     AAPL  n= 166  Schnitt -0.053 %  PF 0.88  Treffer 42 %  Summe -8.7 %
+     AMZN  n= 161  Schnitt -0.062 %  PF 0.88  Treffer 46 %  Summe -10.0 %
+     META  n= 159  Schnitt -0.006 %  PF 0.99  Treffer 50 %  Summe -0.9 %
+     GOOGL n= 158  Schnitt +0.080 %  PF 1.17  Treffer 52 %  Summe +12.7 %
+     AVGO  n= 158  Schnitt -0.112 %  PF 0.85  Treffer 45 %  Summe -17.6 %
+     TSLA  n= 151  Schnitt +0.090 %  PF 1.15  Treffer 50 %  Summe +13.6 %
+     COST  n= 148  Schnitt -0.036 %  PF 0.90  Treffer 47 %  Summe -5.3 %
+     NFLX  n= 162  Schnitt -0.084 %  PF 0.86  Treffer 45 %  Summe -13.6 %
+     AMD   n= 156  Schnitt +0.001 %  PF 1.00  Treffer 44 %  Summe +0.2 %
+
+=============== B  Querschnitt-Momentum (um T die N staerksten seit 09:30 kaufen [und schwaechsten verkaufen])
+
+  Alle Varianten (Lernen | Pruefen nur zur Offenlegung, NICHT zur Auswahl):
+   T10:00 N1 raus 12:00 long        L: n= 249  Schnitt +0.028 %  PF 1.06  Treffer 48 %  Summe +7.0 %
+                                    P: n= 250  Schnitt -0.042 %  PF 0.91  Treffer 51 %  Summe -10.4 %
+   T10:00 N1 raus 12:00 long+short  L: n= 249  Schnitt -0.028 %  PF 0.91  Treffer 49 %  Summe -7.0 %
+                                    P: n= 250  Schnitt -0.026 %  PF 0.92  Treffer 48 %  Summe -6.5 %
+   T10:00 N2 raus 12:00 long        L: n= 249  Schnitt -0.038 %  PF 0.90  Treffer 47 %  Summe -9.4 %
+                                    P: n= 250  Schnitt -0.073 %  PF 0.81  Treffer 49 %  Summe -18.3 %
+   T10:00 N2 raus 12:00 long+short  L: n= 249  Schnitt -0.020 %  PF 0.90  Treffer 46 %  Summe -5.0 %
+                                    P: n= 250  Schnitt -0.060 %  PF 0.77  Treffer 46 %  Summe -14.9 %
+   T10:00 N1 raus 15:55 long        L: n= 246  Schnitt +0.038 %  PF 1.06  Treffer 52 %  Summe +9.3 %
+                                    P: n= 249  Schnitt -0.092 %  PF 0.85  Treffer 46 %  Summe -23.0 %
+   T10:00 N1 raus 15:55 long+short  L: n= 246  Schnitt -0.036 %  PF 0.92  Treffer 50 %  Summe -8.8 %
+                                    P: n= 249  Schnitt -0.041 %  PF 0.91  Treffer 47 %  Summe -10.3 %
+   T10:00 N2 raus 15:55 long        L: n= 246  Schnitt +0.025 %  PF 1.05  Treffer 52 %  Summe +6.0 %
+                                    P: n= 249  Schnitt -0.069 %  PF 0.86  Treffer 46 %  Summe -17.1 %
+   T10:00 N2 raus 15:55 long+short  L: n= 246  Schnitt -0.006 %  PF 0.98  Treffer 50 %  Summe -1.5 %
+                                    P: n= 249  Schnitt -0.036 %  PF 0.88  Treffer 47 %  Summe -8.9 %
+   T10:30 N1 raus 12:00 long        L: n= 249  Schnitt -0.048 %  PF 0.88  Treffer 50 %  Summe -12.1 %
+                                    P: n= 250  Schnitt -0.017 %  PF 0.95  Treffer 50 %  Summe -4.2 %
+   T10:30 N1 raus 12:00 long+short  L: n= 249  Schnitt -0.011 %  PF 0.95  Treffer 49 %  Summe -2.8 %
+                                    P: n= 250  Schnitt -0.064 %  PF 0.77  Treffer 43 %  Summe -15.9 %
+   T10:30 N2 raus 12:00 long        L: n= 249  Schnitt -0.084 %  PF 0.74  Treffer 44 %  Summe -21.0 %
+                                    P: n= 250  Schnitt +0.007 %  PF 1.02  Treffer 53 %  Summe +1.7 %
+   T10:30 N2 raus 12:00 long+short  L: n= 249  Schnitt -0.042 %  PF 0.77  Treffer 45 %  Summe -10.3 %
+                                    P: n= 250  Schnitt -0.035 %  PF 0.83  Treffer 47 %  Summe -8.7 %
+   T10:30 N1 raus 15:55 long        L: n= 246  Schnitt -0.026 %  PF 0.96  Treffer 47 %  Summe -6.4 %
+                                    P: n= 249  Schnitt -0.092 %  PF 0.84  Treffer 46 %  Summe -22.8 %
+   T10:30 N1 raus 15:55 long+short  L: n= 246  Schnitt -0.026 %  PF 0.93  Treffer 46 %  Summe -6.3 %
+                                    P: n= 249  Schnitt -0.098 %  PF 0.76  Treffer 44 %  Summe -24.4 %
+   T10:30 N2 raus 15:55 long        L: n= 246  Schnitt -0.007 %  PF 0.99  Treffer 49 %  Summe -1.7 %
+                                    P: n= 249  Schnitt -0.024 %  PF 0.94  Treffer 46 %  Summe -5.9 %
+   T10:30 N2 raus 15:55 long+short  L: n= 246  Schnitt -0.013 %  PF 0.95  Treffer 46 %  Summe -3.2 %
+                                    P: n= 249  Schnitt -0.051 %  PF 0.82  Treffer 44 %  Summe -12.6 %
+   T11:00 N1 raus 12:00 long        L: n= 249  Schnitt -0.001 %  PF 1.00  Treffer 48 %  Summe -0.2 %
+                                    P: n= 250  Schnitt -0.042 %  PF 0.86  Treffer 46 %  Summe -10.4 %
+   T11:00 N1 raus 12:00 long+short  L: n= 249  Schnitt -0.022 %  PF 0.87  Treffer 44 %  Summe -5.5 %
+                                    P: n= 250  Schnitt -0.054 %  PF 0.74  Treffer 46 %  Summe -13.6 %
+   T11:00 N2 raus 12:00 long        L: n= 249  Schnitt -0.041 %  PF 0.83  Treffer 48 %  Summe -10.1 %
+                                    P: n= 250  Schnitt -0.030 %  PF 0.87  Treffer 48 %  Summe -7.6 %
+   T11:00 N2 raus 12:00 long+short  L: n= 249  Schnitt -0.047 %  PF 0.66  Treffer 42 %  Summe -11.7 %
+                                    P: n= 250  Schnitt -0.041 %  PF 0.72  Treffer 44 %  Summe -10.3 %
+   T11:00 N1 raus 15:55 long        L: n= 246  Schnitt -0.027 %  PF 0.95  Treffer 48 %  Summe -6.7 %
+                                    P: n= 249  Schnitt -0.078 %  PF 0.85  Treffer 43 %  Summe -19.5 %
+   T11:00 N1 raus 15:55 long+short  L: n= 246  Schnitt -0.068 %  PF 0.82  Treffer 48 %  Summe -16.7 %
+                                    P: n= 249  Schnitt -0.052 %  PF 0.85  Treffer 44 %  Summe -13.1 %
+   T11:00 N2 raus 15:55 long        L: n= 246  Schnitt +0.028 %  PF 1.07  Treffer 54 %  Summe +6.8 %
+                                    P: n= 249  Schnitt -0.030 %  PF 0.92  Treffer 44 %  Summe -7.5 %
+   T11:00 N2 raus 15:55 long+short  L: n= 246  Schnitt -0.036 %  PF 0.85  Treffer 52 %  Summe -8.8 %
+                                    P: n= 249  Schnitt -0.043 %  PF 0.81  Treffer 46 %  Summe -10.7 %
+
+  >>> B: gewaehlt 'T10:00 N1 raus 15:55 long' | PRUEFEN: n= 249  Schnitt -0.092 %  PF 0.85  Treffer 46 %  Summe -23.0 % | Zufalls-p = 0.611 -> durchgefallen
+
+=============== D  News-Schock (Vorboersen-News >= th x Median 60 Tage -> 09:35 mit/gegen Luecke, raus 15:55)
+  News-Tage gesamt (>= 2x Median): 877, (>= 3x): 360
+
+  Alle Varianten (Lernen | Pruefen nur zur Offenlegung, NICHT zur Auswahl):
+   th2 mit Luecke                   L: n= 458  Schnitt -0.190 %  PF 0.74  Treffer 45 %  Summe -87.2 %
+                                    P: n= 419  Schnitt -0.062 %  PF 0.91  Treffer 50 %  Summe -26.1 %
+   th2 gegen Luecke                 L: n= 458  Schnitt +0.090 %  PF 1.15  Treffer 51 %  Summe +41.4 %
+                                    P: n= 419  Schnitt -0.038 %  PF 0.94  Treffer 46 %  Summe -15.8 %
+   th3 mit Luecke                   L: n= 199  Schnitt -0.027 %  PF 0.96  Treffer 51 %  Summe -5.3 %
+                                    P: n= 161  Schnitt +0.181 %  PF 1.34  Treffer 59 %  Summe +29.2 %
+   th3 gegen Luecke                 L: n= 199  Schnitt -0.073 %  PF 0.90  Treffer 45 %  Summe -14.6 %
+                                    P: n= 161  Schnitt -0.281 %  PF 0.63  Treffer 38 %  Summe -45.3 %
+
+  >>> D: gewaehlt 'th2 gegen Luecke' | PRUEFEN: n= 419  Schnitt -0.038 %  PF 0.94  Treffer 46 %  Summe -15.8 % | Zufalls-p = 0.427 -> durchgefallen
+
+=============== E  Uebernacht vs. Tag (long; beschreibend, keine Zufallskontrolle)
+
+  Alle Varianten (Lernen | Pruefen nur zur Offenlegung, NICHT zur Auswahl):
+   Uebernacht alle Tage             L: n=2706  Schnitt +0.074 %  PF 1.15  Treffer 52 %  Summe +200.2 %
+                                    P: n=2728  Schnitt +0.022 %  PF 1.04  Treffer 49 %  Summe +59.6 %
+   Uebernacht nach Minus-Tag        L: n=1270  Schnitt +0.050 %  PF 1.09  Treffer 51 %  Summe +62.9 %
+                                    P: n=1358  Schnitt -0.016 %  PF 0.97  Treffer 48 %  Summe -22.2 %
+   Tag long 09:35-15:55             L: n=2706  Schnitt -0.001 %  PF 1.00  Treffer 50 %  Summe -2.3 %
+                                    P: n=2739  Schnitt -0.059 %  PF 0.91  Treffer 48 %  Summe -160.3 %
+
+  >>> E: gewaehlt 'Uebernacht alle Tage' | PRUEFEN: n=2728  Schnitt +0.022 %  PF 1.04  Treffer 49 %  Summe +59.6 % | Zufalls-p = - (nur beschreibend) -> durchgefallen
+   Hinweis: CFD-Uebernacht kostet zusaetzlich Swap/Finanzierung (bei FTMO/Vantage ca. 5-8 %/Jahr aufs Volumen, ~0,02-0,03 % je Nacht) - in den Zahlen NICHT enthalten.
+
+=============== ERGEBNIS
+  A: kein Erfolg
+  B: kein Erfolg
+  D: kein Erfolg
+  E: kein Erfolg
