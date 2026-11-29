@@ -2293,3 +2293,6 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   V1 ab 1. Auszahlung (Live ab Monat 5,5): fuer dich 12.300 / 18.900 / 23.700 $/Monat in Jahr 2/3/4, Live-Konto nach 4 J. 356.000 $ (5 %: 94.000), Vermoegen 1,04 Mio.
   V2 erst 100K sammeln (Live ab Monat 18): 6.200 / 17.400 / 23.600 $/Monat, Live-Konto 611.000 $ (5 %: 200.000), Vermoegen 1,22 Mio. -> V2 mehr Vermoegen, V1 frueher Geld.
   Echter Verlauf ab 2021: V1 Live 1,09 Mio. + 1,01 Mio. bar; V2 Live 1,90 Mio. + 0,93 Mio. bar. Live-Rueckgang Median 16-18 %, 95 %: 26-27 % (x0,5: halb).
+- Nachtrag r775 (Live 50/50 zum Leben: FTMO 80 % fuer dich / 20 % ins Live; Live-Gewinn monatlich halb raus, halb drin; Median, x1):
+  V2 (erst 100K): gesamt fuer dich 7.400 / 21.900 / 30.300 $/Monat in Jahr 2/3/4 (Jahr 4: 5 % 7.200, 95 % 67.000; davon FTMO 23.600, Live 7.100),
+  Live-Konto nach 4 J. 345.000 $ (5 %: 151.000). V1: 12.700 / 20.800 / 27.800 $/Monat, Live-Konto 222.000 $. Echter Verlauf ab 2021 (V2): letzte 12 Monate 56.500 $/Monat.

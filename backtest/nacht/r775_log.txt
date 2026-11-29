@@ -1,0 +1,17 @@
+Monte-Carlo 48 Monate (600 Pfade wie r772-r774): FTMO 80 % fuer dich / 20 % ins Live-Konto; Live-Gewinn monatlich 50 % raus / 50 % bleibt
+                        Variante Live_Risiko  gesamt_je_Monat_J2  gesamt_je_Monat_J3  gesamt_je_Monat_J4  gesamt_J4_P5  gesamt_J4_P95  davon_FTMO_J4  davon_Live_J4  Live_Konto_24M  Live_Konto_48M  Live_Konto_48M_P5  entnommen_gesamt_48M
+V2 erst 100K, dann je Auszahlung        x1,0                7438               21898               30339          7198          66950          23638           7055          131001          345092             150841                770088
+V2 erst 100K, dann je Auszahlung        x0,5                6896               19460               26482          5735          57431          23638           3106          126365          293852             148336                680743
+             V1 ab 1. Auszahlung        x1,0               12729               20762               27775          6368          61974          23685           4207           48015          221653              69725                774988
+             V1 ab 1. Auszahlung        x0,5               12500               19863               25215          5184          55250          23685           1886           45697          196199              70176                724510
+
+Echter Verlauf bis 11/2026:
+     Start                         Variante Live_Risiko  gesamt_je_Monat_letzte_12  davon_Live_letzte_12  Live_Konto_Ende  entnommen_gesamt
+ab 01/2021 V2 erst 100K, dann je Auszahlung        x1,0                      56456                 16971           716001           1299679
+ab 01/2021 V2 erst 100K, dann je Auszahlung        x0,5                      45911                  6427           484011           1086692
+ab 01/2021              V1 ab 1. Auszahlung        x1,0                      52973                 13489           443718           1260111
+ab 01/2021              V1 ab 1. Auszahlung        x0,5                      44748                  5263           332596           1116380
+ab 01/2024 V2 erst 100K, dann je Auszahlung        x1,0                      42990                  9998           352443            646194
+ab 01/2024 V2 erst 100K, dann je Auszahlung        x0,5                      37250                  4258           280268            564766
+ab 01/2024              V1 ab 1. Auszahlung        x1,0                      37775                  4783           214185            646948
+ab 01/2024              V1 ab 1. Auszahlung        x0,5                      35075                  2083           175767            609737
