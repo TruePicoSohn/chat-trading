@@ -2234,3 +2234,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Nur Monatsletzter: Kante ebenfalls ab 2.250 $, Gewinn kleiner (4.083 bei 1.500 $).
   → **Lektion 258: Das Maximum, das noch gut ist: USDJPY mit Gotobi-Tagen und 1,5 % Risiko (+300-450 $/Monat, gleiches Platz-Risiko). 2 % ist die
   aeusserste Grenze, 2,25 % kippt. Gold, Nasdaq und BTC bleiben beim Plan - die 5.000-$-Tagesgrenze ist mit allen Bots zusammen fast voll.**
+
+## Lektion 259 (29.11.2026, r766/r766b) - Endgueltiger FTMO-100K-Plan mit allen Bots + Zinseszins (Skalierung, Auszahlungen in weitere Konten)
+- Einstellungen (aus r763/r765b, keine neue Auswahl): Nasdaq 1.250 $ (1,25 %), Gold 625 $ je Teil, BTC 625 $, USDJPY Gotobi 1.500 $ (1,5 %, Not-Stop 0,70 %).
+- Ohne Prop-Regeln 2021-11/2026 (100K, Kosten): 30,6 Trades/Monat, PF 1,37 (Trades) / 1,47 (Tage), Treffer 49 %, Schnitt 4.744 $/Monat (Median 4.347),
+  51/71 Monate im Plus, schlechtester Monat -13.515 $, groesster Rueckgang 26.325 $. Je Bot PF: Nasdaq 1,32, Gold 1,70, BTC 1,36, USDJPY 1,59; Korrelationen ~0.
+- FTMO 1 Konto (streng, 80 %, 10.000 $ Puffer): Start jede Woche -> Phase 1 Median 7 Wochen, funded 13, erste Auszahlung 24 Wochen (Starts 2025: 12),
+  netto Median 4.294 $/Monat (10 % schlechteste <= 3.590, kein Start mit Verlust); Monte-Carlo 24 Monate Median 2.981 $/Monat (schwache Bloecke 2.001, starke 4.253).
+- Zinseszins (bis 4 Konten aus eigenen Auszahlungen + FTMO-Skalierung): ftmo.com sagt "25 % alle 4 Monate", aber nicht ob vom Start- oder aktuellen Saldo
+  -> vorsichtig linear (+25.000 $) gerechnet; geometrisch (r750) kaum anders. Monte-Carlo: Jahr 1 Median 2.192 $/Monat, Jahr 2 16.471 $/Monat (schwach 7.687,
+  stark 25.732), 97 % erreichen 400K funded in 24 Monaten, Verlust nach 24 Monaten 0,3 %. Echter Verlauf ab 2024: 400K funded ab 02/2025, letzte 12 Monate 42.781 $/Monat.
+  → **Lektion 259: Der eigentliche Hebel bei FTMO ist nicht mehr Risiko je Trade, sondern mehr Konten (aus den ersten Auszahlungen) und die Skalierung -
+  das vervielfacht die Auszahlungen bei gleichem Platz-Risiko je Konto. Alle Konten handeln aber dieselben Trades (Korrelation 1): schlechte Phasen treffen alle zugleich.**

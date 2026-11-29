@@ -1,0 +1,61 @@
+r766 - FTMO 100K 2-Step, alle Bots zusammen: Nasdaq 1.250 / Gold 625 je Teil / BTC 625 / USDJPY Gotobi 1.500 $ Risiko je Trade
+Daten 2021-01-04 - 2026-11-23 (1520 Handelstage); FTMO-Regeln: {'start': 100000.0, 'ziel1': 10000.0, 'ziel2': 5000.0, 'tag': 5000.0, 'gesamt': 10000.0, 'min_tage': 4, 'gebuehr': 590.0, 'anteil': 0.8, 'takt': 14}
+
+=== 1) Kennzahlen OHNE Prop-Regeln (100K, feste Einsaetze, Kosten enthalten)
+   Bot  Risiko_je_Trade  Trades  Trades_je_Monat   PF  Trefferquote  Schnitt_je_Trade    Summe  Schnitt_je_Monat  Groesster_Rueckgang  Summe_2021_23  Summe_2024_26
+Nasdaq             1250    1093             15.4 1.32          45.6             206.0 225263.0            3173.0              29558.0       103809.0       121454.0
+  Gold             1250     265              3.7 1.70          54.0             212.0  56289.0             793.0               9970.0         3482.0        52806.0
+   BTC              625     375              5.3 1.36          49.6              85.0  31762.0             447.0               4816.0         8504.0        23258.0
+USDJPY             1500     443              6.2 1.59          55.3              53.0  23531.0             331.0               2681.0         9886.0        13645.0
+GESAMT: Trades 2176 | Trades_je_Monat 30.6 | PF_Trades 1.37 | PF_Tage 1.47 | Trefferquote 49.3 | Schnitt_je_Monat 4744.0 | Median_Monat 4347.0 | Monate_im_Plus 51/71 | bester_Monat 24438.0 | schlechtester_Monat -13515.0 | schlechtester_Tag -3272.0 | groesster_Rueckgang 26325.0 | Summe 336845.0 | Jahre 2021: +38,570 | 2022: +44,105 | 2023: +43,007 | 2024: +32,095 | 2025: +96,013 | 2026: +83,055
+Korrelation der Tagesergebnisse:
+        Nasdaq  Gold   BTC  USDJPY
+Nasdaq    1.00 -0.01  0.04   -0.02
+Gold     -0.01  1.00 -0.02    0.02
+BTC       0.04 -0.02  1.00   -0.02
+USDJPY   -0.02  0.02 -0.02    1.00
+
+=== 2) Echter FTMO-Verlauf ab 01/2021 (streng)
+   Phase 1 bestanden nach 0.6 Wochen, Funded nach 19.6 Wochen, ERSTE AUSZAHLUNG nach 33.6 Wochen (2021-08-27)
+   Auszahlungen 84 = 247,925 $ (inkl. Gebuehr zurueck) | Challenges gekauft 3 x 590 $ | Funded verloren 1x
+   NETTO 246,155 $ in 70.6 Monaten = 3,487 $/Monat | ab erster Auszahlung: 3,943 $/Monat | Auszahlung Median 2,011 $, groesste 12,577 $
+
+=== 2) Echter FTMO-Verlauf ab 01/2024 (streng)
+   Phase 1 bestanden nach 21.3 Wochen, Funded nach 28.4 Wochen, ERSTE AUSZAHLUNG nach 44.3 Wochen (2024-11-07)
+   Auszahlungen 42 = 169,350 $ (inkl. Gebuehr zurueck) | Challenges gekauft 3 x 590 $ | Funded verloren 0x
+   NETTO 167,580 $ in 34.7 Monaten = 4,831 $/Monat | ab erster Auszahlung: 6,910 $/Monat | Auszahlung Median 2,291 $, groesste 12,577 $
+
+=== 3) Start in jeder Woche 2021-2026 (mind. 6 Monate Rest; $/Monat nur Starts mit >= 12 Monaten Rest)
+   Wochen_Phase1            Median   7.0 | 25-75 %: 4.1-12.1 | ohne Ergebnis: 0%
+   Wochen_Funded            Median  13.3 | 25-75 %: 8.1-19.6 | ohne Ergebnis: 0%
+   Wochen_erste_Auszahlung  Median  23.6 | 25-75 %: 16.6-32.6 | ohne Ergebnis: 0%
+   Netto je Monat: Median 4,294 $ | 10 % schlechteste Starts <= 3,590 $ | bester 6,185 $ | Starts mit Verlust 0% | Challenges Median 2
+   Start 2021: erste Auszahlung Median 30.2 Wochen, netto Median 3,590 $/Monat
+   Start 2022: erste Auszahlung Median 24.1 Wochen, netto Median 3,852 $/Monat
+   Start 2023: erste Auszahlung Median 30.6 Wochen, netto Median 4,316 $/Monat
+   Start 2024: erste Auszahlung Median 20.0 Wochen, netto Median 5,572 $/Monat
+   Start 2025: erste Auszahlung Median 12.0 Wochen, netto Median 5,594 $/Monat
+   Start 2026: erste Auszahlung Median 23.8 Wochen, netto Median 2,826 $/Monat
+
+=== 4) Monte-Carlo 24 Monate (2.000 Pfade, streng)
+                       Bloecke                    Plan  Median_Monat  P10_Monat  P90_Monat Verlust_nach_24M Funded_geplatzt  Auszahlungen_24M  Challenges_24M
+             Bloecke 2021-2026        Plan ohne USDJPY          2736       1316       4196            0.4 %            32 %              24.0             1.0
+             Bloecke 2021-2026 ALLE (mit USDJPY 1,5 %)          2981       1560       4482            0.1 %            31 %              26.0             1.0
+Bloecke 2021-2023 (schwaecher)        Plan ohne USDJPY          1767        619       3009            2.5 %            30 %              19.0             2.0
+Bloecke 2021-2023 (schwaecher) ALLE (mit USDJPY 1,5 %)          2001        819       3239            1.5 %            27 %              21.0             1.0
+  Bloecke 2024-2026 (staerker)        Plan ohne USDJPY          3941       2250       5534            0.1 %            32 %              29.0             1.0
+  Bloecke 2024-2026 (staerker) ALLE (mit USDJPY 1,5 %)          4253       2488       5895            0.1 %            32 %              30.0             1.0
+
+=== 5) ZINSESZINS 1 Konto + Skalierung, ab 01/2021: netto 461,537 $ = 6,538 $/Monat | letzte 12 Monate 15,041 $/Monat | Konten am Ende 1, Funded-Groesse am Ende 381,470 $ | verloren 4x | 400K funded ab - | 1 Mio. funded ab -
+
+=== 5) ZINSESZINS 1 Konto + Skalierung, ab 01/2024: netto 241,903 $ = 6,973 $/Monat | letzte 12 Monate 12,373 $/Monat | Konten am Ende 1, Funded-Groesse am Ende 305,176 $ | verloren 2x | 400K funded ab - | 1 Mio. funded ab -
+
+=== 5) ZINSESZINS bis 4 Konten + Skalierung, ab 01/2021: netto 1,404,931 $ = 19,900 $/Monat | letzte 12 Monate 52,159 $/Monat | Konten am Ende 4, Funded-Groesse am Ende 1,296,997 $ | verloren 9x | 400K funded ab 2022-04-26 | 1 Mio. funded ab 2026-07-23
+
+=== 5) ZINSESZINS bis 4 Konten + Skalierung, ab 01/2024: netto 827,152 $ = 23,843 $/Monat | letzte 12 Monate 46,698 $/Monat | Konten am Ende 4, Funded-Groesse am Ende 1,098,633 $ | verloren 2x | 400K funded ab 2025-02-21 | 1 Mio. funded ab 2026-10-19
+
+=== 5b) ZINSESZINS Monte-Carlo 24 Monate (bis 4 Konten + Skalierung, 1.000 Pfade, streng)
+          Bloecke  Median_netto_24M  Median_je_Monat_24M  P10_je_Monat  P90_je_Monat  Median_je_Monat_im_2_Jahr  Median_Funded_am_Ende Anteil_400K_erreicht Verlust_nach_24M
+Bloecke 2021-2026            238947                 9956          2002         19786                      16349                 664062                 97 %            0.6 %
+Bloecke 2021-2023            107282                 4470           505         11000                       7844                 531250                 89 %            2.4 %
+Bloecke 2024-2026            397274                16553          5790         28843                      26783                 750488                100 %            0.1 %
