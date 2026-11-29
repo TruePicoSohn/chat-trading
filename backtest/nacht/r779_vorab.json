@@ -1,0 +1,9 @@
+{
+  "runde": "r779",
+  "datum": "2026-11-29",
+  "idee": "eigene Idee (Nutzer: 'versuch selber Sachen zu erfinden'): Gold und Yen sind sichere Haefen. Laeuft Gold ueber Nacht stark und der Yen gleichzeitig in die Sicherheits-Richtung (Gold hoch & USDJPY runter bzw. Gold runter & USDJPY hoch), ist die Bewegung 'bestaetigt' -> Gold-Nacht-Fortsetzung (GNF) sollte besser laufen",
+  "daten": "GNF-Trades (G2 aus r727: ALT+NEU, Longs bis 02:00, Kosten) 2013-2026; Nachtbewegung 20:00 (Vortag) -> 08:19 NY fuer Gold (5 s, Zeit korrigiert) und USDJPY (1 Min)",
+  "lernen": "2013-2019", "pruefen": "2020-2026",
+  "erfolg": "R je Trade 'bestaetigt' > 'nicht bestaetigt' in Lernen UND Pruefen; Pruefen: Unterschied per Etiketten-Mischung (2.000x) p < 0,05 und PF 'bestaetigt' > 1,5",
+  "anwendung_nur_wenn_bestanden": "Einsatz bestaetigt x1,5 / nicht bestaetigt x0,5 gegen gleichen Einsatz (beschreibend: Summe R, groesster Rueckgang)"
+}
