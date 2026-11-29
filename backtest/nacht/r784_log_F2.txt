@@ -1,0 +1,22 @@
+
+=============== F2 Index-Eroeffnung je Boerse (Nasdaq-Kern A+B, skalenfrei; NSXUSD = Kontrolle)
+  NSXUSD: Daten ab 2013-01-02 | Zeitprobe (groesste Bewegung je Minute um die Eroeffnung): Sommer Spitze bei +0 Min, Winter Spitze bei +0 Min
+  NSXUSD: 175 Trades/Jahr | Lernen n=1281 +0.122 R PF 1.22 | Pruefen n=1169 +0.138 R PF 1.25 | A PF 1.32 B PF 1.13 | Zufallsrichtung p 0.000 -> BESTANDEN
+  SPXUSD: Daten ab 2013-01-02 | Zeitprobe (groesste Bewegung je Minute um die Eroeffnung): Sommer Spitze bei +0 Min, Winter Spitze bei +0 Min
+  SPXUSD: 158 Trades/Jahr | Lernen n=1145 +0.090 R PF 1.15 | Pruefen n=1069 +0.063 R PF 1.11 | A PF 1.26 B PF 0.99 | Zufallsrichtung p 0.028 -> nein
+  GRXEUR: Daten ab 2013-01-02 | Zeitprobe (groesste Bewegung je Minute um die Eroeffnung): Sommer Spitze bei +0 Min, Winter Spitze bei +0 Min
+  GRXEUR: 151 Trades/Jahr | Lernen n=1099 +0.070 R PF 1.12 | Pruefen n=1015 +0.062 R PF 1.10 | A PF 1.15 B PF 1.07 | Zufallsrichtung p 0.042 -> nein
+  FRXEUR: Daten ab 2013-01-02 | Zeitprobe (groesste Bewegung je Minute um die Eroeffnung): Sommer Spitze bei +0 Min, Winter Spitze bei +0 Min
+  FRXEUR: 160 Trades/Jahr | Lernen n=1133 -0.009 R PF 0.99 | Pruefen n=1108 -0.015 R PF 0.98 | A PF 1.01 B PF 0.94 | Zufallsrichtung p 0.046 -> nein
+  ETXEUR: keine Daten
+  UKXGBP: Daten ab 2013-01-02 | Zeitprobe (groesste Bewegung je Minute um die Eroeffnung): Sommer Spitze bei +0 Min, Winter Spitze bei +0 Min
+  UKXGBP: 165 Trades/Jahr | Lernen n=1181 +0.014 R PF 1.02 | Pruefen n=1132 -0.070 R PF 0.89 | A PF 0.99 B PF 0.91 | Zufallsrichtung p 0.583 -> nein
+  JPXJPY: Daten ab 2013-01-02 | Zeitprobe (groesste Bewegung je Minute um die Eroeffnung): Sommer Spitze bei +0 Min, Winter Spitze bei +0 Min
+  JPXJPY: 164 Trades/Jahr | Lernen n=1044 +0.094 R PF 1.16 | Pruefen n=1259 +0.067 R PF 1.11 | A PF 1.16 B PF 1.08 | Zufallsrichtung p 0.000 -> nein
+  AUXAUD: Daten ab 2013-01-01 | Zeitprobe (groesste Bewegung je Minute um die Eroeffnung): Sommer Spitze bei -10 Min, Winter Spitze bei -10 Min
+  AUXAUD: 165 Trades/Jahr | Lernen n=1183 +0.052 R PF 1.08 | Pruefen n=1132 -0.131 R PF 0.81 | A PF 0.96 B PF 0.91 | Zufallsrichtung p 0.065 -> nein
+  HKXHKD: Daten ab 2013-01-02 | Zeitprobe (groesste Bewegung je Minute um die Eroeffnung): Sommer Spitze bei -15 Min, Winter Spitze bei -15 Min
+  HKXHKD: 179 Trades/Jahr | Lernen n=1209 -0.001 R PF 1.00 | Pruefen n=1303 +0.002 R PF 1.00 | A PF 1.11 B PF 0.85 | Zufallsrichtung p 0.028 -> nein
+
+=============== ERGEBNIS r784
+  F2: 1 von 8 bestanden: NSXUSD
