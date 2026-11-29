@@ -1,0 +1,2 @@
+QQQ: 451572 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 10 Abrufe -> /home/user/btc/massive/aktien/QQQ_1m.parquet
+NVDA: 473819 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 10 Abrufe -> /home/user/btc/massive/aktien/NVDA_1m.parquet
