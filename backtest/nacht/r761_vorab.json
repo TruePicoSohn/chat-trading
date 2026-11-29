@@ -1,0 +1,16 @@
+{
+  "runde": "r761",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: such weiter - zwei im Lernprotokoll noch nie getestete Richtungen, nur lokale kostenlose Daten",
+  "daten": "EURUSD 1 Min (HistData, Zeit korrigiert) 2013-01..2026-11; Gold 5 s (HistData-Ticks, Zeit im Speicher mit lesen.histdata_echt_utc korrigiert) und Silber 1 Min 2013..2026-11",
+  "lernen": "2013-2019", "pruefen": "2020-2026 (einmal)",
+  "familien": {
+    "F1 London-Fixing EURUSD (WM/R 16:00 London)": "Literatur (Krohn/Mueller/Whelan, JF 2024): Dollar steigt VOR dem Fixing, faellt DANACH. Richtung fest: vor = EURUSD short [Fix-W, Fix], nach = EURUSD long [Fix, Fix+W]; W {30;60;120} Min; Tage {alle; Monatsende = letzter Handelstag des Monats} = 12",
+    "F2 Tokio-Fixing EURUSD (09:55 JST = 00:55 UTC)": "gleiches Raster wie F1 = 12",
+    "F3 Gold/Silber-Verhaeltnis (Tagesbasis, 16:00 NY)": "z = (ln(XAU/XAG) - Mittel N) / Std N, N {20;60}; Einstieg |z| > e {1,5;2,0} gegen die Abweichung (z>e: Gold short + Silber long, je halbes Volumen), Ausstieg z kreuzt 0 oder nach H {10;20} Tagen = 8"
+  },
+  "kosten": "EURUSD 0,8 Pip je Runde (FTMO: Spread ~0,2 + Kommission ~0,5 Pip); Gold/Silber 0,09 % je Runde aufs Gesamtvolumen (Gold 0,03 %, Silber 0,15 % je Bein) + Swap 0,02 %/Nacht",
+  "auswahl": "je Familie die Variante mit dem besten Lern-Schnitt je Trade (mind. 60 Trades, Lern-PF > 1); diese EINE Variante einmal im Pruefen",
+  "kontrolle": "F1/F2: gleiche Fensterlaenge zu zufaelliger anderer Uhrzeit (mind. 3 h Abstand zum Fixing), gleiche Tage, gleiche Ausrichtung, 1.000x; F3: Signal zirkulaer um zufaellig >= 250 Tage verschoben, 1.000x",
+  "erfolg": "Pruefen: PF > 1,1, Schnitt > 0 nach Kosten und Kontroll-p < 0,05"
+}
