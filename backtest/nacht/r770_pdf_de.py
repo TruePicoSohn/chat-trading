@@ -206,7 +206,7 @@ s += [table([["Regel", "Wert (FTMO 2-Step, 100.000 $)"],
              ["Gewinnanteil", "80 % angesetzt (FTMO nennt bis zu 90 % für 2-Step) – Gebühr mit der ersten Auszahlung zurück"],
              ["Skalierungsplan", "+25 % alle 4 Monate bei mind. 10 % Gewinn und 2 Auszahlungen in 4 Monaten und positivem Saldo; höchstens 2 Mio. $ über alle FTMO-Konten. "
               "Ob vom Start- oder aktuellen Saldo, sagt FTMO nicht – gerechnet vorsichtig mit +25.000 $ je Stufe"],
-             ["Anzahl Konten", "Annahme 4 × 100K (400.000 $) vor der Skalierung – auf der heutigen FTMO-Seite nicht bestätigt, vor Ausbau anfragen"],
+             ["Kapitalgrenze", "400.000 $ je Trader bzw. je Strategie über alle Konten vor der Skalierung (FTMO-FAQ „How many accounts can I have?“), z. B. 4 × 100K; Umgehung über andere Personen oder Registrierungen ist verboten, gleiche Trades auf mehreren Konten führen zur Sperre"],
              ["Kontotyp", "<b>Swing</b>: keine Nachrichten- und Pausenregel (die Systeme haben keinen Nachrichtenfilter)"]],
             [42 * mm, 128 * mm])]
 
@@ -294,7 +294,7 @@ s += [table([["", "A ab Jan. 2021", "A ab Jan. 2024", "B ab Jan. 2021", "B ab Ja
             [50 * mm, 30 * mm, 30 * mm, 30 * mm, 30 * mm])]
 s += [Spacer(1, 4), box(P("<b>Wichtig zur Skalierung:</b> Alle Konten handeln dieselben Signale – ein schwaches Halbjahr trifft alle Konten zugleich. Szenario B setzt rund zehn "
                           "weitere Anbieter voraus, deren Regeln heute noch nicht geprüft sind (Platzhalter mit FTMO-ähnlichen Regeln); manche Anbieter verbieten gleiche Trades bei "
-                          "mehreren Firmen. Szenario A beruht nur auf bestätigten FTMO-Regeln (außer der Kontoanzahl).", st_body), WARNBG, WARN)]
+                          "mehreren Firmen. Szenario A beruht nur auf bestätigten FTMO-Regeln.", st_body), WARNBG, WARN)]
 s += [P("5. Mittelverwendung und Risiken", st_h1)]
 s += bullets([f"Startgeld selbstfinanziert: eine Prüfungsgebühr (590 $); in ungünstigen Verläufen bis {usd(MB_S['inv95'])} (Szenario B).",
               f"Mit Investor (sofortiger Ausbau bei jeder Auszahlung): im Median {usd(MB_I['invm'])}, in ungünstigen Verläufen bis {usd(MB_I['inv95'])} (Szenario B); "
@@ -302,6 +302,7 @@ s += bullets([f"Startgeld selbstfinanziert: eine Prüfungsgebühr (590 $); in un
               "Laufend: Gebühren für neue Prüfungen nach Kontoverlust (aus der Kasse), virtuelle Server für MetaTrader 5 (ca. 10–40 $ je Monat und Server).",
               "<b>Rückrechnung ist keine Garantie</b> – Märkte ändern sich, ein System kann seinen Vorteil verlieren; 2025–2026 lagen weit über dem Durchschnitt.",
               "<b>Anbieterrisiko:</b> Regeln, Preise und Auszahlungen können sich ändern; gehandelt wird auf simulierten Konten, ausgezahlt werden Belohnungen.",
+              "<b>Keine Konten Dritter:</b> Jedes Konto muss vom Inhaber selbst gehandelt werden; die Kapitalgrenze gilt je Trader und je Strategie. Mehr Kapital nur über die FTMO-Skalierung bzw. das Premium-Programm oder andere Anbieter im eigenen Namen.",
               "<b>Technik:</b> Ausfall von Server, Internet oder Plattform kann zu verpassten oder fehlerhaften Trades führen. <b>Kosten</b> bei den Anbietern können abweichen.",
               "Dieses Dokument ist keine Anlageberatung und kein Angebot im rechtlichen Sinn. Beteiligung, Auszahlungsrhythmus, Steuern und rechtliche Gestaltung sind gesondert zu vereinbaren."])
 doc.build(s); print("PDF:", OUT)

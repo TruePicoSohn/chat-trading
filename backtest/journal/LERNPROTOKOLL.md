@@ -2271,3 +2271,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   1 FTMO-Konto Monte-Carlo Median 2.920 $/Monat (schwach 1.888, stark 4.210), geplatzt 31-34 %; erste Auszahlung Median 5,7 Monate.
   Skalierung (linear): A nur FTMO nach 4 Jahren 30.383 $/Monat (Kasse 0,88 Mio.), B maximal 148.944 $/Monat (Kasse 4,5 Mio., 4 Mio. Handelskapital nach 17 Monaten).
   PDF berichte/Investor_FTMO_4_Systeme_Max_DE.pdf (7 Seiten, mit Begriffs-Kasten Handelskapital/Puffer/Kasse), Excel berichte/FTMO_100K_Alle_Bots_Plan_Final.xlsx.
+
+## Lektion 262 (29.11.2026) - Konten auf Namen der Eltern? Nach FTMO-Regeln verboten; 400K-Grenze je Trader UND je Strategie bestaetigt
+- ftmo.com/en/forbidden-trading-practices: "You must not allow any third party to access or otherwise use your FTMO Account" und "You must not access, or
+  perform simulated trades on, any other person's FTMO Account". Folgen: Entfernen von Trades, Ausschluss, "forfeiture of any potential Rewards", Kuendigung aller Vertraege.
+- ftmo.com/en/faq/how-many-accounts-can-i-have: "limited to $400,000 per trader or strategy (prior to any scaling)"; "Circumventing these limits through different
+  registrations is strictly prohibited"; gleiche oder sehr aehnliche Trades auf mehreren Konten -> Sperre. Mehr nur mit Premium-Programm.
+  -> Selbst wenn Eltern selbst handeln wuerden: derselbe EA = dieselbe Strategie = dieselbe 400K-Grenze. Szenario A (4 x 100K + Skalierung) ist genau das Erlaubte.
+  → **Lektion 262: Prop-Grenzen gelten je Strategie, nicht nur je Person. Wachstum nur ueber Skalierung, Premium-Programm, andere Anbieter im eigenen Namen oder eigenes Kapital.**
