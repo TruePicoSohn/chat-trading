@@ -1,0 +1,36 @@
+NAS100_IBS_Rueckkauf_EA.mq5 - Nasdaq-Rueckkauf nach schwachem Tagesschluss (r788/r789)
+==================================================================================
+
+WAS ER MACHT
+- Zwei Regeln auf dem NAS100/US100-CFD, je eine eigene Position (Magic 20261240 = D01, 20261241 = D06):
+  D01: Schluss im unteren Fuenftel der Kassa-Tagesspanne (IBS < 0,2) -> kaufen.
+       Raus, wenn ein spaeterer Schluss im oberen Fuenftel liegt (IBS > 0,8), spaetestens nach 5 Tagen.
+  D06: IBS < 0,25 UND RSI(21) < 45 -> kaufen. Raus beim ersten Schluss ueber dem Vortagesschluss.
+- IBS = (Schluss - Tief) / (Hoch - Tief) der KASSA-Sitzung 09:30-16:00 New York. Der EA rechnet Hoch/Tief selbst aus M1,
+  die Tagesschluesse fuer den RSI aus M5 (letzte Kerze vor 16:00 NY) - die Broker-Tageskerze wird NICHT benutzt.
+- Entscheidung um 15:58 NY (US-Halbtage/Feiertage mit Fruehschluss: 12:58 NY), Ausfuehrung sofort per Markt.
+- Kein Stop, kein Ziel (so getestet). Positionen laufen 1-5 Tage ueber Nacht.
+
+EINSTELLUNGEN (Standard = getestet)
+- InpAnteil = 25      -> je Regel 25 % des Kontos als Positionswert (100K: 25.000 $; bei Nasdaq 25.000 Punkte = 1 $ je Punkt).
+                         Beide Regeln koennen gleichzeitig offen sein -> zusammen bis 50 % Positionswert.
+- InpStartKapital = 0 -> Basis ist der aktuelle Kontostand (waechst mit). Feste Basis: z. B. 100000 eintragen.
+- InpNotStopProzent = 0 -> kein Stop. Wer einen Not-Stop will, z. B. 5 (= 5 % vom Kurs) - das ist NICHT getestet.
+- InpZeitModus = 1    -> FTMO / Vantage (GMT+2/+3 mit US-Sommerzeit). Bei anderem Broker pruefen, ob die NY-Uhrzeit im Kommentar stimmt.
+- InpExtraTage        -> weitere Fruehschluss-Tage eintragen (Liste 2024-2027 ist eingebaut, ab 2028 ergaenzen).
+
+ERWARTUNG (Backtest NQ 2010-2026, FTMO-CFD-Kosten 1,5 Pkt + 0,02 %/Tag)
+- D01: 476 Trades (28/Jahr), PF 1,54 (2010-17 1,37 / 2018-26 1,60), Trefferquote 67 %, Schnitt 2,9 Tage im Markt.
+- D06: 181 Trades (11/Jahr), PF 2,13 (1,92 / 2,18), Trefferquote 72 %, Schnitt 1,8 Tage.
+- Beide klar besser als zufaellige Kauftage mit gleicher Haltedauer (p < 0,05 in beiden Zeitraeumen).
+- Seit 2021 schwaecher: D01 PF 1,34, D06 1,63.
+- Zusammen mit Nasdaq-V2 auf FTMO 100K (2021-26, je 25 %): +233 $/Monat zusaetzlich, Korrelation zu den Bots -0,03,
+  schlechtester gemeinsamer Tag -3.082 $ (keiner unter -5.000 $). Bei 50 % je Regel gab es 2 Tage unter -5.000 $ -> nicht hoeher als 25-35 %.
+- Python-Nachbau der EA-Logik = Backtest (476/181 Trades, gleicher PF).
+
+WICHTIG
+- ERST AUF DEMO laufen lassen. Der EA wurde hier NICHT kompiliert (kein MetaEditor) - beim ersten Kompilieren Fehler melden.
+- Das Terminal muss um 15:58 NY laufen (VPS). Der EA braucht genug M5-Verlauf (mind. 60 Handelstage, besser 220):
+  bei "zu wenig Tageshistorie" einmal den M5-Chart von NAS100 weit zurueckscrollen.
+- Ueber-Nacht-Risiko: ein Absturz ueber Nacht trifft voll (kein Stop). FTMO zaehlt offene Verluste zur 5-%-Tagesgrenze.
+- Laeuft neben dem Nasdaq-V2-EA auf demselben Symbol (andere Magic Numbers) - kein Konflikt.
