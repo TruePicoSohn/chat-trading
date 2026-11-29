@@ -1,0 +1,2 @@
+Langzeit 2021-2026 {'p1': (np.float64(1.7), np.float64(2.8), np.float64(0.0)), 'p3': (np.float64(2.9), np.float64(4.6), np.float64(0.0)), 'a1': (np.float64(5.5), np.float64(8.0), np.float64(0.4))}
+letzte Jahre 2024-2026 {'p1': (np.float64(1.3), np.float64(2.1), np.float64(0.0)), 'p3': (np.float64(2.2), np.float64(3.4), np.float64(0.0)), 'a1': (np.float64(4.1), np.float64(6.0), np.float64(0.0))}

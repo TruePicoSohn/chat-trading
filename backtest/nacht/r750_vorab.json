@@ -1,0 +1,17 @@
+{
+  "runde": "r750",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: Investor-PDF fuer FTMO 100K und weitere CFD-Konten mit den besten Bots, Ziel 4 Mio. $ (neue Rechnung).",
+  "art": "Beschreibende Rechnung wie r728, Annahmen vor dem Lauf festgelegt.",
+  "trades": "r748b Variante B: Index-System (R 1.250 je 100K) + Gold-System + BTC-System (625 $ Risiko je 100K); ETH NICHT (Spread, r747). Groessere Konten proportional.",
+  "anbieter": {
+    "FTMO 2-Step": "offiziell 29.11.2026: 10 %/5 %, mind. 4 Tage, Tag 5 % vom Mitternachtsstand, gesamt 10 % fest, 80 % (90 % mit Skalierung), ab Tag 14, Gebuehr mit 1. Auszahlung zurueck, max. 400.000 $ je Trader/Strategie, Skalierung +25 %/4 Monate bis 2 Mio. $. Gebuehr 590 $ = Annahme.",
+    "The5ers High Stakes": "offiziell: 10 %/5 %, Tag 5 %, gesamt 10 %, 80 %, nur 1 x 100K je Trader, EAs nur mit schriftlicher Erlaubnis, Gebuehr nicht erstattet (545 $ Annahme).",
+    "Blue Guardian 2-Step": "offiziell: 8 %/4 %, 3 Tage, Tag 4 %, gesamt 8 % fest, 85 %, alle 14 Tage, 3 % Auszahlungsgebuehr, 'Guardian Shield' (2 % offener Verlust) -> hier mit HALBEM Risiko gerechnet; 4 Konten und 500 $ = Annahme.",
+    "weitere Anbieter A..": "Platzhalter mit FTMO-artigen Regeln ohne Erstattung, 600 $, je 4 Konten - Regeln (EA erlaubt, feste Grenze) vor Kauf pruefen."
+  },
+  "stufen": "1 FTMO -> 4 FTMO -> +1 The5ers +4 Blue Guardian -> je +4 weitere Anbieter bis Kontogroesse >= 4 Mio. $; naechste Stufe nach einem Auszahlungstag",
+  "puffer": "10 % der Kontogroesse bleiben stehen, Rest alle 14 Tage ausgezahlt",
+  "monte_carlo": "20-Tage-Bloecke aus 2021-2026 und 2024-2026, 48 Monate, 400 Pfade je Variante, streng",
+  "kennzahlen": "Monate bis 400K/1 Mio./2 Mio./4 Mio., Kasse 12/24/36/48 Monate, Startgeld, Ertrag im Endausbau, Kontoverluste"
+}

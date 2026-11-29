@@ -1,0 +1,4 @@
+Trades 1733, Treffer 48 %, PF 1.36, Netto 313,314, DD 26,958, schlechtester Tag -3,272, Monate+ 75 %
+Jahre {2021: 37471.0, 2022: 36096.0, 2023: 42229.0, 2024: 25246.0, 2025: 88573.0, 2026: 83699.0}
+Korrelation {'nas': {'nas': 1.0, 'gold': -0.01, 'btc': 0.04}, 'gold': {'nas': -0.01, 'gold': 1.0, 'btc': -0.01}, 'btc': {'nas': 0.04, 'gold': -0.01, 'btc': 1.0}}
+Verteilung Median 2,772, 5 % 958, 95 % 4,718
