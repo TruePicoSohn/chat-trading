@@ -1,0 +1,46 @@
+
+=== Index (Nasdaq V2): Lernen 2021-01-04..2023-12-29 (536), Pruefen 2024-01-02..2026-11-19 (473)
+Tag | Lernen n / Schnitt / PF | Pruefen n / Schnitt / PF
+ Mo |   96 / -0.014 / 0.98 |   95 / +0.147 / 1.28
+ Di |  106 / +0.180 / 1.38 |  104 / +0.211 / 1.40
+ Mi |  112 / +0.036 / 1.06 |  103 / +0.191 / 1.41
+ Do |  108 / +0.258 / 1.49 |   83 / +0.247 / 1.51
+ Fr |  114 / +0.294 / 1.56 |   88 / +0.239 / 1.49
+ -> Regel (schlechtester Lern-Tag): Mo (Lern-Schnitt -0.014): Pruefen Summe +97.2 -> +83.2, PF 1.41 -> 1.45, Zufalls-p 0.32 => nicht echt
+ -> Mittwoch (Nutzer-Beispiel): Mi (Lern-Schnitt +0.036): Pruefen Summe +97.2 -> +77.5, PF 1.41 -> 1.41, Zufalls-p 0.46 => nicht echt
+ (nur zur Anschauung: schlechtester PRUEF-Tag waere Mo - im Lernen war es Mo)
+
+=== Gold: Lernen 2009-03-19..2020-12-17 (523), Pruefen 2021-01-04..2026-11-12 (265)
+Tag | Lernen n / Schnitt / PF | Pruefen n / Schnitt / PF
+ Mo |   98 / +0.047 / 1.20 |   57 / +0.351 / 2.81
+ Di |  130 / +0.071 / 1.28 |   59 / +0.077 / 1.28
+ Mi |   95 / +0.083 / 1.38 |   47 / +0.151 / 1.59
+ Do |  119 / +0.056 / 1.19 |   51 / +0.079 / 1.33
+ Fr |   81 / +0.106 / 1.42 |   51 / +0.184 / 1.74
+ -> Regel (schlechtester Lern-Tag): Mo (Lern-Schnitt +0.047, >= 0 -> laut Regel NICHT weglassen): Pruefen Summe +45.0 -> +25.0, PF 1.70 -> 1.47, Zufalls-p 0.94 => nicht echt
+ -> Mittwoch (Nutzer-Beispiel): Mi (Lern-Schnitt +0.083): Pruefen Summe +45.0 -> +37.9, PF 1.70 -> 1.73, Zufalls-p 0.46 => nicht echt
+ (nur zur Anschauung: schlechtester PRUEF-Tag waere Di - im Lernen war es Mo)
+
+=== BTC US-Vormittag: Lernen 2018-01-17..2020-12-28 (104), Pruefen 2021-01-04..2026-10-29 (375)
+Tag | Lernen n / Schnitt / PF | Pruefen n / Schnitt / PF
+ Mo |   28 / +0.466 / 3.92 |   80 / +0.164 / 1.41
+ Di |   21 / +0.299 / 1.60 |   62 / +0.210 / 1.60
+ Mi |   24 / +0.852 / 4.29 |   80 / -0.020 / 0.95
+ Do |   18 / +0.063 / 1.20 |   61 / +0.404 / 2.34
+ Fr |   13 / +0.112 / 1.28 |   92 / +0.018 / 1.05
+ -> Regel (schlechtester Lern-Tag): Do (Lern-Schnitt +0.063, >= 0 -> laut Regel NICHT weglassen): Pruefen Summe +50.8 -> +26.2, PF 1.36 -> 1.21, Zufalls-p 0.96 => nicht echt
+ -> Mittwoch (Nutzer-Beispiel): Mi (Lern-Schnitt +0.852): Pruefen Summe +50.8 -> +52.4, PF 1.36 -> 1.49, Zufalls-p 0.11 => nicht echt
+ (nur zur Anschauung: schlechtester PRUEF-Tag waere Mi - im Lernen war es Do)
+
+=== ETH-Kapitulation: Lernen 2017-11-29..2020-12-27 (386), Pruefen 2021-01-02..2026-10-30 (671)
+Tag | Lernen n / Schnitt / PF | Pruefen n / Schnitt / PF
+ Mo |   55 / +0.273 / 1.41 |  123 / +0.472 / 1.88
+ Di |   49 / +0.037 / 1.02 |  107 / -0.009 / 0.99
+ Mi |   72 / +0.054 / 1.06 |  115 / +0.217 / 1.29
+ Do |   82 / +0.223 / 1.25 |  108 / -0.043 / 0.93
+ Fr |   48 / +0.945 / 2.36 |  119 / +0.052 / 1.08
+ Sa |   29 / -0.234 / 0.65 |   42 / +0.218 / 1.45
+ So |   51 / +0.406 / 1.45 |   57 / +0.681 / 2.64
+ -> Regel (schlechtester Lern-Tag): Sa (Lern-Schnitt -0.234): Pruefen Summe +131.6 -> +122.5, PF 1.33 -> 1.32, Zufalls-p 0.52 => nicht echt
+ -> Mittwoch (Nutzer-Beispiel): Mi (Lern-Schnitt +0.054): Pruefen Summe +131.6 -> +106.6, PF 1.33 -> 1.34, Zufalls-p 0.54 => nicht echt
+ (nur zur Anschauung: schlechtester PRUEF-Tag waere Do - im Lernen war es Sa)

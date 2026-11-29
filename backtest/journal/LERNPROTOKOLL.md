@@ -2151,3 +2151,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Lucid 50K Flex: V2 3 MNQ + Gold 1+1 in der Eval, im Funded 2 MNQ + Gold 1 = robusteste Aufstellung (weniger Evals, besseres 5 %-Quantil);
   2021-26 nur ~130-320 $/Monat, letzte 2 Jahre ~500-800 $/Monat. Die Auszahlungsdeckel (2.000 $) und die 2.000-$-Verlustgrenze begrenzen stark.
 - "Trade auslassen, wenn sein Stop die Verlustgrenze reissen koennte" friert das Konto ein (keine Trades mehr, keine Auszahlung) -> nie so bauen.
+
+## Lektion 251 (29.11.2026, r752) - Wochentag weglassen? (alle 4 Bots, Lernen/Pruefen getrennt, vorab festgelegt)
+- Index: Montag war in Lernen (2021-23) UND Pruefen (2024-26) der schwaechste Tag, aber in 2024-26 trotzdem im Plus (+0,15 R je Tag) -> weglassen kostet Gewinn (97 -> 83 R), PF nur 1,41 -> 1,45.
+- Gold: schwaechster Lern-Tag Montag (2009-20) war 2021-26 der BESTE Tag (PF 2,81). BTC: Mittwoch 2021-26 leicht negativ, war 2018-20 aber der beste Tag (PF 4,29), Zufalls-p 0,11.
+  ETH: Samstag im Lernen schlecht, im Pruefen gut; Dienstag/Donnerstag 2021-26 schwach, im Lernen normal.
+- Mittwoch weglassen (Nutzer-Beispiel): bei keinem Bot echt (Gewinn sinkt bei Index/Gold/ETH, BTC +1,6 R bei p 0,11).
+  → **Lektion 251: Der "schlechteste Wochentag" wandert von Zeitraum zu Zeitraum. Wochentag-Filter sind Rauschen - nicht einbauen (wie schon r299/r324/r333).**
