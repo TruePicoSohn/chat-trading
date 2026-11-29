@@ -135,7 +135,7 @@ def zeitprobe(d, tz, oh, om):
         s = pd.Series(ab[mk]).groupby(mi[mk]).mean().reindex(range(o_ - 75, o_ + 76)); out.append(f"{nm} Spitze bei {int(s.idxmax()) - o_:+d} Min")
     return ", ".join(out)
 
-SAMMEL = "backtest/nacht/r784_trades.csv"
+SAMMEL = f"backtest/nacht/r784_trades_{chr(95).join(FAM)}.csv"
 if ("F2" in FAM or "F3" in FAM) and os.path.exists(SAMMEL): os.remove(SAMMEL)
 if "F2" in FAM:
     p("\n=============== F2 Index-Eroeffnung je Boerse (Nasdaq-Kern A+B, skalenfrei; NSXUSD = Kontrolle)")
