@@ -1,0 +1,9 @@
+{
+  "runde": "r782",
+  "datum": "2026-11-29",
+  "anlass": "r781 H2 fiel durch, aber in der GEGENrichtung sehr deutlich: USDJPY laeuft am Monatsletzten 15:30 -> 16:00 London MIT der NQ-Monatsbewegung (PF gedreht ~2,5, beide Haelften). Das ist nachtraeglich gedreht und darf so NICHT gelten. Passende Erklaerung (Melvin/Prins 2015): US-Anleger sichern Auslandsaktien ab; steigen Aktien weltweit, muessen sie zum Monatsende mehr Fremdwaehrung verkaufen -> Dollar steigt in den London-Fix.",
+  "G1_hauptpruefung_unabhaengiger_markt": "EURUSD am Monatsletzten 15:30 -> 16:00 London: NQ-Monat hoch -> EURUSD SHORT, runter -> LONG (Dollar mit dem Aktienmonat). 2013-2026 (EURUSD fuer diese Regel nie angesehen). Kosten 1 Pip. Erfolg: PF > 1,3, PF > 1 in 2013-19 UND 2020-26, Zufallsrichtung (2.000x) p < 0,05.",
+  "G2_placebo": "gleiche Regel (USDJPY und EURUSD, NQ-Bewegung seit Vormonats-Schluss) an den 5 Handelstagen VOR dem Monatsletzten. Erwartung bei echtem Monatsend-Fluss: deutlich schwaecher (PF nahe 1). Nur beschreibend, aber wenn Placebo gleich stark ist, gilt die Idee als 'allgemeine Korrelation, kein Monatsend-Fluss'.",
+  "G3_nachbarn_beschreibend": "USDJPY und EURUSD gleiche Richtung, Fenster 15:00-16:00, 15:45-16:00, 15:30-15:45 und NACH dem Fix 16:00-16:30",
+  "gesamturteil": "Kandidat nur, wenn G1 besteht UND Placebo klar schwaecher ist"
+}
