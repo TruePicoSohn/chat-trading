@@ -1,0 +1,7 @@
+{
+  "runde": "r740", "datum": "2026-11-29",
+  "frage": "Nutzer: 'ich will was, was in den letzten 3-4 Jahren funktioniert'. (a) beschreibend: PF je Jahr 2023/2024/2025/2026 der bestehenden BTC/ETH-Kandidaten; (b) Test der Auswahlregel '4 Jahre in jedem Jahr positiv'.",
+  "a": "Kapitulations-Kauf 60 Min BTC/ETH (8 Bp, ohne und mit 5 % Stop), US-Vormittag BTC/ETH (8 Bp), Mehr-Coin-Kapitulation z <= -5 / 4 Std (10 Bp)",
+  "b_regel": "BTC-Landschaft r671 B (1.980 Varianten, 0,08 %). Alle 6 Monate (01.01./01.07., 2022-01 bis 2026-07): Varianten mit >= 60 Trades in den letzten 48 Monaten, PF > 1 in JEDEM der 4 Jahresabschnitte und PF gesamt >= 1,15; davon die 10 mit hoechstem Gesamt-PF (weniger, wenn nicht genug) gleich gewichtet fuer 6 Monate; Vergleich Zufallsauswahl (200x, gleiche Anzahl)",
+  "urteil": "Regel taugt nur, wenn Folge-PF in >= 70 % der Halbjahre > 1, im Mittel >= 1,10 und in der Mehrheit ueber dem Median der Zufallsauswahl"
+}
