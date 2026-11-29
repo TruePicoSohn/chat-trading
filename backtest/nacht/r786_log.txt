@@ -1,0 +1,40 @@
+r786 - fuenf neue Strategie-Klassen (Vorab fd0afc2)
+
+=============== S1 NFP-Fade (r310b unveraendert), 164 NFP-Tage 2013-2026
+  NSXUSD (HAUPT): 2013-20 n=94 PF 1.41 Schnitt +0.129 % p 0.108 | 2021-26 n=60 PF 2.51 | Jahre plus 12/14
+  SPXUSD (HAUPT): 2013-20 n=93 PF 1.29 Schnitt +0.076 % p 0.168 | 2021-26 n=60 PF 1.86 | Jahre plus 11/14
+  GRXEUR: 2013-20 n=94 PF 1.26 Schnitt +0.056 % p 0.163 | 2021-26 n=61 PF 1.29 | Jahre plus 10/14
+  FRXEUR: 2013-20 n=95 PF 1.56 Schnitt +0.099 % p 0.032 | 2021-26 n=62 PF 1.06 | Jahre plus 9/14
+  UKXGBP: 2013-20 n=94 PF 1.30 Schnitt +0.048 % p 0.114 | 2021-26 n=63 PF 1.13 | Jahre plus 8/14
+  EURUSD: 2013-20 n=96 PF 1.22 Schnitt +0.025 % p 0.154 | 2021-26 n=63 PF 0.81 | Jahre plus 7/14
+  USDJPY: 2013-20 n=96 PF 0.87 Schnitt -0.020 % p 0.576 | 2021-26 n=62 PF 1.15 | Jahre plus 6/14
+  GBPUSD: 2013-20 n=96 PF 0.86 Schnitt -0.019 % p 0.588 | 2021-26 n=62 PF 0.82 | Jahre plus 5/14
+  -> S1 nicht bestanden
+
+=============== S2 Waehrungs-Momentum: long 2 staerkste / short 2 schwaechste Waehrungen, monatlich
+  L= 1 Monate: Sharpe Lernen -1.14 | Pruefen -0.72 | Rendite/Jahr Pruefen -4.8 % (bei Brutto-Hebel 2)
+  L= 3 Monate: Sharpe Lernen -1.07 | Pruefen -0.55 | Rendite/Jahr Pruefen -4.1 % (bei Brutto-Hebel 2)
+  L= 6 Monate: Sharpe Lernen -0.97 | Pruefen -0.71 | Rendite/Jahr Pruefen -4.4 % (bei Brutto-Hebel 2)
+  L=12 Monate: Sharpe Lernen -0.83 | Pruefen -0.44 | Rendite/Jahr Pruefen -2.9 % (bei Brutto-Hebel 2)
+  Mittel Sharpe Lernen -1.00 | Pruefen -0.61 | Zufalls-Rangfolgen p 0.564 -> S2 nicht bestanden
+
+=============== S3 Waehrungsstaerke 00-07 UTC -> staerkste gegen schwaechste 07-12 / 07-15 UTC
+  07->12 UTC mit  : Lernen n=1808 PF 0.76 | Pruefen PF 0.78
+  07->12 UTC gegen: Lernen n=1808 PF 0.87 | Pruefen PF 0.82
+  07->15 UTC mit  : Lernen n=1808 PF 0.87 | Pruefen PF 0.80
+  07->15 UTC gegen: Lernen n=1808 PF 0.85 | Pruefen PF 0.90
+  keine Variante mit Lern-PF > 1 -> S3 nicht bestanden
+
+=============== S4 S&P-Kassasitzung -> naechste Asien-Kassasitzung (Eroeffnung -> Schluss)
+  JPXJPY mit  : Lernen n=1791 PF 0.83 | Pruefen n=1752 PF 0.80 p 0.979 -> nein
+  JPXJPY gegen: Lernen n=1791 PF 0.98 | Pruefen n=1752 PF 1.03 p 0.027 -> nein
+  HKXHKD mit  : Lernen n=1677 PF 0.78 | Pruefen n=1651 PF 0.80 p 0.978 -> nein
+  HKXHKD gegen: Lernen n=1677 PF 0.98 | Pruefen n=1651 PF 1.04 p 0.022 -> nein
+  AUXAUD mit  : Lernen n=1711 PF 0.70 | Pruefen n=1674 PF 0.80 p 0.845 -> nein
+  AUXAUD gegen: Lernen n=1711 PF 1.07 | Pruefen n=1674 PF 0.95 p 0.143 -> nein
+
+=============== S5 Trendkorb (r778-Regel) auf 36 Maerkten
+  Korb-Sharpe Lernen -0.60 | Pruefen -0.15 | Kontrolle p 0.164 -> S5 nicht bestanden
+  je Jahr (Rendite bei 0,5 % Tages-Schwankung je Markt): 2013 +0.4 % | 2014 -1.3 % | 2015 -0.7 % | 2016 -3.0 % | 2017 -0.4 % | 2018 -1.3 % | 2019 -2.9 % | 2020 -0.7 % | 2021 -1.8 % | 2022 +0.5 % | 2023 +7.1 % | 2024 -4.4 % | 2025 -2.2 % | 2026 -2.7 %
+
+=============== ERGEBNIS r786: S1 nein | S2 nein | S3 nein | S4 nein | S5 nein

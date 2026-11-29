@@ -2361,3 +2361,17 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Lauf 3 (Endergebnis): 0 von 36. Pruef-PF der im Lernen besten Variante: Median 0,91, nur 12 von 36 ueber 1 -> die Lernsieger sind Zufall.
   → **Lektion 269: Eine eigene "beste Regel" je Markt aus ~470 Varianten haelt nirgends; der Lernsieger faellt im Mittel unter PF 1.
   Uhrzeit-Funde rund um 22:00 UTC (Rollover) immer mit 5-30 Min spaeterem Einstieg pruefen - HistData-Geldkurse erzeugen dort Schein-Umkehrungen.**
+
+## Lektion 270 (29.11.2026, r786) - Fuenf neue Strategie-Klassen auf den FTMO-Daten: keine besteht; NFP-Fade zeigt in die richtige Richtung
+- Vorab fd0afc2. NFP-Termine 2013-20 nach BLS-Regel (trifft 2021-24 alle Termine), 2021-26 aus kalender.py.
+- S1 NFP-Fade (r310b unveraendert, echter Zeit-Aussertest 2013-2020): NSXUSD PF 1,41 (p 0,11), SPXUSD 1,29 (p 0,17) -> formal NICHT bestanden
+  (Vorab: PF > 1,3 UND p < 0,05 bei beiden). ABER gleiche Richtung auf allen 5 Indizes (GER40 1,26, FRA40 1,56, UK100 1,30), NSX 12/14 Jahre plus,
+  2021-26 auf HistData NSX 2,51 / SPX 1,86. Devisen nicht (EURUSD 1,22, USDJPY 0,87, GBPUSD 0,86). -> bleibt Papier-Beobachtung; ~12 Trades/Jahr
+  reichen fuer einen Nachweis nicht (94 Termine ergeben p 0,1-0,2 trotz PF 1,4).
+- S2 Waehrungs-Momentum (8 Waehrungen, monatlich, L 1/3/6/12): Sharpe Lernen -1,00 / Pruefen -0,61 (alle 4 negativ, auch nach Haltekosten 0,005 %/Tag).
+- S3 Waehrungsstaerke Asien -> London (staerkste gegen schwaechste): alle 4 Varianten PF 0,76-0,90.
+- S4 S&P-Tag -> Asien-Kassasitzung: mitgehen PF 0,70-0,83 (Info steckt schon im Eroeffnungskurs), gegen 0,95-1,07 -> nichts.
+- S5 r778-Trendkorb auf 36 Maerkten: Sharpe Lernen -0,60 / Pruefen -0,15 (nur 2022/2023 plus) - mit Kosten und Haltekosten keine Trendpraemie.
+  → **Lektion 270: Auch klassische Querschnitts- und Zeitzonen-Strategien tragen auf FTMO-Maerkten 2013-2026 nach Kosten nicht. Der NFP-Fade auf
+  Aktienindizes ist der einzige Effekt mit gleicher Richtung ueber 5 Maerkte und zwei Zeitraeume, aber mit 12 Terminen im Jahr statistisch nicht
+  zu sichern -> Papierhandel, kein Geld.**
