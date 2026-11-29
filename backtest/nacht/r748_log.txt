@@ -1,0 +1,14 @@
+                                       Variante Rechnung  Median_Monat  P5_Monat  P95_Monat  Konto_geplatzt  Challenges  Verlust  Ist_Monat  Ist_Challenges
+             A Nasdaq + Gold (R 1.250) = bisher   streng        2359.0     647.0     4114.0            32.0         1.0      1.0     2892.0               4
+             A Nasdaq + Gold (R 1.250) = bisher     mild        2374.0     739.0     4118.0            25.0         1.0      1.0     2949.0               2
+                          B + BTC (R_btc 1.250)   streng        -688.0    -910.0      -42.0            97.0        30.0     95.0     -732.0              91
+                          B + BTC (R_btc 1.250)     mild        3075.0    1147.0     5088.0            29.0         1.0      0.0     3615.0               4
+C + BTC + ETH 50 % (nur bei kleinem ETH-Spread)   streng       -3294.0   -3761.0    -2827.0            22.0       134.0    100.0    -3360.0             402
+C + BTC + ETH 50 % (nur bei kleinem ETH-Spread)     mild        3384.0    1257.0     5761.0            60.0         2.0      0.0     3885.0               4
+  D alles kleiner: R 1.000, BTC 1.000, ETH 40 %   streng       -2508.0   -2925.0    -2139.0            16.0       102.0    100.0    -2574.0             308
+  D alles kleiner: R 1.000, BTC 1.000, ETH 40 %     mild        2730.0    1061.0     4613.0            33.0         1.0      0.0     3352.0               2
+
+A Nasdaq + Gold (R 1.250) = bisher: Monat Schnitt 3,966 $ | Median 4,293 $ | bester 24,105 $ (2026-01) | schlechtester -12,338 $ | groesster Rueckgang 33,079 $ | schlechtester Tag -3,219 $
+B + BTC (R_btc 1.250): Monat Schnitt 4,860 $ | Median 5,051 $ | bester 25,733 $ (2026-01) | schlechtester -13,420 $ | groesster Rueckgang 22,720 $ | schlechtester Tag -4,466 $
+C + BTC + ETH 50 % (nur bei kleinem ETH-Spread): Monat Schnitt 5,777 $ | Median 4,942 $ | bester 28,627 $ (2021-05) | schlechtester -15,539 $ | groesster Rueckgang 22,525 $ | schlechtester Tag -7,753 $
+D alles kleiner: R 1.000, BTC 1.000, ETH 40 %: Monat Schnitt 4,622 $ | Median 3,954 $ | bester 22,901 $ (2021-05) | schlechtester -12,431 $ | groesster Rueckgang 18,020 $ | schlechtester Tag -6,203 $

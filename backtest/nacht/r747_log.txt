@@ -1,0 +1,11 @@
+ETH-Kapitulation: 669 Trades, Schnitt brutto 0.275 % je Trade | BTC Vormittag (Teil 1+2): 542 Trades, Schnitt brutto 0.257 %
+
+Kosten je Runde | ETH PF | ETH Schnitt netto | BTC PF | BTC Schnitt netto
+   0.08 %      |  1.33  |   +0.195 %      |  1.34  |   +0.177 %
+   0.15 %      |  1.20  |   +0.125 %      |  1.19  |   +0.107 %
+   0.20 %      |  1.11  |   +0.075 %      |  1.10  |   +0.057 %
+   0.30 %      |  0.96  |   -0.025 %      |  0.93  |   -0.043 %
+   0.40 %      |  0.83  |   -0.125 %      |  0.79  |   -0.143 %
+   0.50 %      |  0.72  |   -0.225 %      |  0.67  |   -0.243 %
+
+Gewinnschwelle (Schnitt netto = 0): ETH bei 0.27 % Kosten je Runde, BTC bei 0.26 %

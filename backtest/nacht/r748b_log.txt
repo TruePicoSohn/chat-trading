@@ -1,0 +1,18 @@
+schlimmster BTC-Tag = 3.63 x R_btc | schlimmster ETH-Tag = 15.5 % vom Positionswert
+                        Variante Rechnung  Median_Monat  P5_Monat  P95_Monat  Konto_geplatzt  Challenges  Verlust  Ist_Monat  Ist_Challenges
+       A Nasdaq + Gold (R 1.250)   streng        2343.0     533.0     4166.0            31.0         1.0      1.0     2892.0               4
+       A Nasdaq + Gold (R 1.250)     mild        2379.0     644.0     4164.0            24.0         1.0      1.0     2949.0               2
+             B + BTC klein (625)   streng        2714.0     795.0     4566.0            31.0         1.0      1.0     3061.0               6
+             B + BTC klein (625)     mild        2749.0     942.0     4591.0            23.0         1.0      0.0     3182.0               3
+  C + BTC klein (625) + ETH 10 %   streng        2839.0    1014.0     4740.0            30.0         1.0      0.0     3429.0               2
+  C + BTC klein (625) + ETH 10 %     mild        2874.0    1093.0     4739.0            22.0         1.0      0.0     3429.0               2
+                 D + BTC (1.000)   streng         950.0    -188.0     2830.0            99.0         7.0     11.0     1363.0              22
+                 D + BTC (1.000)     mild        2967.0    1137.0     4927.0            25.0         1.0      1.0     3480.0               3
+E R 1.000 + BTC 1.000 + ETH 10 %   streng         872.0    -172.0     2569.0            96.0         6.0     12.0      986.0              17
+E R 1.000 + BTC 1.000 + ETH 10 %     mild        2514.0     970.0     4176.0            13.0         1.0      0.0     3087.0               1
+
+A Nasdaq + Gold (R 1.250): Monat Schnitt 3,966 $ | Median 4,293 $ | bester 24,105 $ | schlechtester -12,338 $ | Rueckgang 33,079 $ | schlechtester Tag -3,219 $
+B + BTC klein (625): Monat Schnitt 4,413 $ | Median 4,434 $ | bester 24,919 $ | schlechtester -12,879 $ | Rueckgang 26,958 $ | schlechtester Tag -3,272 $
+C + BTC klein (625) + ETH 10 %: Monat Schnitt 4,596 $ | Median 4,429 $ | bester 25,119 $ | schlechtester -13,303 $ | Rueckgang 26,146 $ | schlechtester Tag -3,306 $
+D + BTC (1.000): Monat Schnitt 4,681 $ | Median 4,626 $ | bester 25,407 $ | schlechtester -13,204 $ | Rueckgang 24,082 $ | schlechtester Tag -3,832 $
+E R 1.000 + BTC 1.000 + ETH 10 %: Monat Schnitt 4,072 $ | Median 4,142 $ | bester 20,786 $ | schlechtester -11,160 $ | Rueckgang 18,101 $ | schlechtester Tag -3,239 $
