@@ -2164,3 +2164,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - 5 von 48 Bot-Monaten sind in Lernen UND Pruefen negativ (Gold Maer/Mai/Jul, BTC Jan, ETH Aug); Zufall ergibt im Mittel 2,9 (95 %-Grenze 6, p 0,15) -> im Rahmen des Zufalls.
   Beitraege winzig (Gold je Monat -0,6 bis -3,4 R in 12 Jahren). Index-Juni 2024-26 stark negativ, 2021-23 positiv.
   → **Lektion 252: Wie bei Wochentagen gibt es keinen verlaesslich schlechten Kalendermonat. Hoechstens ETH-August beobachten (2017-20 sehr schwach, 2021-26 leicht negativ), nicht einbauen.**
+
+## Lektion 253 (29.11.2026, r755-r758e) - Massive-Daten (2 Jahre Minuten, News ab 2021)
+- Marktbreite (11 Nasdaq-Schwergewichte laufen mit) als Filter fuer den Nasdaq-Bot: im Lernen 2025 kein Gewinn -> kein Filter (Trades mit wenig Zustimmung liefen 2025 sogar am besten).
+- News-Menge vor 09:30 (2021-2026): kein Fuenftel verlaesslich schlecht -> kein Filter. Stimmung (ab 07/2024): Trades GEGEN die Netto-Stimmung liefen 2025 UND 2026
+  besser (+0,56/+0,49 R gegen +0,29/+0,24 R, je ~30 Trades) - nur Beobachtung, kein Filter (Regel waere nur Weglassen bei negativem Lern-Ergebnis).
+- Gegenproben auf fremden Kursen: BTC 93 % gleiche Signaltage, PF 1,44 (Binance 1,43); ETH 91 % gleiche Trades, PF 1,45 (Binance 1,16); Gold Spot 93 % gleiche Tage,
+  100 % gleiche Richtung, PF 2,56 (MT5 2,79). -> Die Kanten haengen nicht an einer Datenquelle.
+- Eigene Fehler im Gegenproben-Skript (ETH-Zeitstempel in ms, Gold-ATR-Ende 1675 statt 1015, Gold-Ausstieg ueber Uhrzeit statt Sitzungsminute) - gefunden, weil das
+  Ergebnis unplausibel war (PF 0,42 bei 100 % gleicher Richtung). → **Lektion 253: Unplausible Abweichungen bei gleichen Signalen sind fast immer Rechenfehler im Nachbau.**

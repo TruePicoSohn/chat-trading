@@ -1,0 +1,9 @@
+News: 95264 verschiedene Artikel (154861 Zeilen) 2020-12-01..2026-11-28; mit Stimmung: 32% (ab 2024-07-02)
+Handelstage mit News-Wert: Lernen 499 (+75.8 R, PF 1.28), Pruefen 473 (+97.2 R, PF 1.41); News je Tag Median 43
+  Lernen je Fuenftel (ruhig -> viel News): +0.117 R (n 100) | +0.385 R (n 100) | +0.147 R (n 99) | +0.016 R (n 100) | +0.096 R (n 100)
+  Pruefen je Fuenftel (ruhig -> viel News): +0.139 R (n 97) | +0.020 R (n 95) | +0.601 R (n 92) | +0.087 R (n 95) | +0.194 R (n 94)
+  Lernen: {'(a) viel-News-Tage weg': np.float64(66.2), '(b) ruhige Tage weg': np.float64(64.1), '(c) nichts': np.float64(75.8)} -> Wahl (c) nichts
+-> KEIN News-Filter
+  Stimmung Lernen 2025: gegen die Stimmung 32 Trades +0.560 R | sonst 141 Trades +0.290 R | ohne die Gegen-Trades +58.8 -> +40.8 R
+  Stimmung Pruefen 2026: gegen die Stimmung 30 Trades +0.485 R | sonst 122 Trades +0.237 R | ohne die Gegen-Trades +43.4 -> +28.9 R
+-> Stimmungs-Filter: Gegen-Trades im Lernen nicht negativ -> kein Filter
