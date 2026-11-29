@@ -1,0 +1,25 @@
+     Basis                       Aufstellung Schutz Rechnung  Median_Monat     P5    P95  Auszahlungen_2J  Evals_2J  erste_Wochen  Trades_ausgelassen
+ C 2021-26   Eval 3+Gold 1+1 | Funded gleich   nein   streng         114.2 -130.4  578.4              6.0      22.0          18.5                 0.0
+ C 2021-26   Eval 3+Gold 1+1 | Funded gleich   nein     mild         388.2   24.5  849.6             10.0      14.0          14.2                 0.0
+ C 2021-26   Eval 3+Gold 1+1 | Funded gleich     ja   streng          -7.3   -7.3   67.7              0.0       1.0           7.0               428.0
+ C 2021-26   Eval 3+Gold 1+1 | Funded gleich     ja     mild          -7.3   -7.3   67.7              0.0       1.0           7.0               428.0
+ C 2021-26 Eval 3+Gold 1+1 | Funded 2+Gold 1   nein   streng         133.8  -76.2  463.5              7.0      18.0          14.6                 0.0
+ C 2021-26 Eval 3+Gold 1+1 | Funded 2+Gold 1   nein     mild         323.7   51.9  667.5             10.0      11.0          13.2                 0.0
+ C 2021-26 Eval 3+Gold 1+1 | Funded 2+Gold 1     ja   streng          -7.3   -7.3   71.9              0.0       1.0           8.0               417.5
+ C 2021-26 Eval 3+Gold 1+1 | Funded 2+Gold 1     ja     mild          -7.3   -7.3   71.9              0.0       1.0           8.0               417.5
+ C 2021-26   Eval 2+Gold 1 | Funded 2+Gold 1   nein   streng         127.0  -34.8  437.6              6.0      10.0          18.8                 0.0
+ C 2021-26   Eval 2+Gold 1 | Funded 2+Gold 1   nein     mild         268.3   35.2  594.5              8.0       8.0          16.4                 0.0
+ C 2021-26   Eval 2+Gold 1 | Funded 2+Gold 1     ja   streng          -7.3   -7.3  142.7              0.0       1.0          11.2               357.0
+ C 2021-26   Eval 2+Gold 1 | Funded 2+Gold 1     ja     mild          -7.3   -7.3  142.7              0.0       1.0          11.2               357.0
+B Ticks 2J   Eval 3+Gold 1+1 | Funded gleich   nein   streng         504.1   -2.3 1062.9             11.0      23.0          12.4                 0.0
+B Ticks 2J   Eval 3+Gold 1+1 | Funded gleich   nein     mild         927.4  407.4 1471.3             16.0      13.0           9.8                 0.0
+B Ticks 2J   Eval 3+Gold 1+1 | Funded gleich     ja   streng          -7.3   -7.3  331.9              0.0       1.0           6.8               420.0
+B Ticks 2J   Eval 3+Gold 1+1 | Funded gleich     ja     mild          -7.3   -7.3  331.9              0.0       1.0           6.8               420.0
+B Ticks 2J Eval 3+Gold 1+1 | Funded 2+Gold 1   nein   streng         503.9  113.5  970.6             13.0      19.0           9.8                 0.0
+B Ticks 2J Eval 3+Gold 1+1 | Funded 2+Gold 1   nein     mild         805.5  406.4 1199.1             17.0      11.0           8.6                 0.0
+B Ticks 2J Eval 3+Gold 1+1 | Funded 2+Gold 1     ja   streng          -7.3   -7.3  276.4              0.0       1.0           6.8               389.0
+B Ticks 2J Eval 3+Gold 1+1 | Funded 2+Gold 1     ja     mild          -7.3   -7.3  276.4              0.0       1.0           6.8               389.0
+B Ticks 2J   Eval 2+Gold 1 | Funded 2+Gold 1   nein   streng         478.1   96.6  908.6             11.0      12.0          11.2                 0.0
+B Ticks 2J   Eval 2+Gold 1 | Funded 2+Gold 1   nein     mild         719.9  327.5 1119.9             16.0       8.0          10.2                 0.0
+B Ticks 2J   Eval 2+Gold 1 | Funded 2+Gold 1     ja   streng          -7.3   -7.3  310.1              0.0       1.0           7.8               345.0
+B Ticks 2J   Eval 2+Gold 1 | Funded 2+Gold 1     ja     mild          -7.3   -7.3  310.1              0.0       1.0           7.8               345.0

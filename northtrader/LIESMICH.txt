@@ -100,3 +100,15 @@ EHRLICHE ERWARTUNG
   (2015, 2017, 2020, 2022). Gold-Bot: stabiler (PF 1,79-2,07, 11 von 15 Jahren im Plus),
   aber nur ~15 Trades im Jahr. Lucid 150K mit 7 MNQ + 2 MGC: in 2024-26 26 Auszahlungen,
   ueber 14,5 Jahre aber nur ~3 Auszahlungen im Jahr bei vielen geplatzten Konten.
+
+LUCID 50K FLEX (neu 29.11.2026)
+  kern-bot-mnq-v2-lucid50k.north ... "Kern-Bot MNQ V2 - Lucid 50K Flex" (MNQ-Chart) - in deiner Bibliothek gespeichert.
+  gold-gnf-lucid50k.north .......... "Gold GNF - Lucid 50K Flex" (MGC-Chart) - in deiner Bibliothek gespeichert.
+  Beide kompiliert mit deinem NorthTrader-Compiler: 0 Fehler, 0 Warnungen. Regeln wie Kern-Bot V2 bzw. GNF; neu ist nur das Feld
+  "Konto-Phase": Eval = 3 MNQ + Gold NEU 1 + ALT 1 | Funded = 2 MNQ + Gold NEU 1 (ALT aus). Tagessperre MNQ 600 $ bei 3 MNQ, 400 $ bei 2 MNQ.
+  BEIDE Bots auf demselben Lucid-Konto laufen lassen und BEIDE auf dieselbe Phase stellen. Nach dem Bestehen der Eval auf "Funded" umstellen.
+  Lucid-Regeln (support.lucidtrading.com, 29.11.2026): Bots erlaubt, Ziel 3.000 $, Verlustgrenze 2.000 $ (Tagesschluss-nachziehend,
+  sperrt bei 50.100 $), Eval-Konsistenz 40 %, flat 16:45 ET (MNQ-Bot flat 15:55, Gold-Bot 16:25), max. 40 Micros (hier hoechstens 5),
+  News erlaubt. Funded: 5 Tage >= 150 $, Auszahlung 50 % vom Gewinn bis 2.000 $, mind. 500 $, 90 %, max. 5 Auszahlungen, dann Live.
+  Rechnung r749 (netto nach Eval-Gebuehren 175 $ angenommen): 2021-2026 Median ~130-320 $/Monat, letzte 2 Jahre ~500-800 $/Monat,
+  erste Auszahlung nach ~9-15 Wochen, ~11-19 Evals in 2 Jahren. r749b: "Trades vor der Verlustgrenze auslassen" schadet -> nicht eingebaut.

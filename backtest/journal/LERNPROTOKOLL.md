@@ -2144,3 +2144,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Allein bringen BTC (0,5 %) und ETH (20 %) je nur ~4 % im Jahr (x1,28 in 5,8 J.). Groesse x2: BTC+ETH 18 %/J., Rueckgang 15 %.
 - Im Paket senkt Krypto x2 den groessten Rueckgang (19,6 -> 16,9 %), weil die Krypto-Bots kaum mit Nasdaq/Gold zusammenhaengen. x3 bringt mehr, aber ein ETH-Trade (-16 %) waere dann ~-10 % vom Konto.
 - Vorsicht: beschreibend auf denselben Jahren, 2025-26 aussergewoehnlich; BTC/ETH schwaecher belegt als Nasdaq/Gold.
+
+## Lektion 250 (29.11.2026, r747-r749b) - Spread, FTMO mit allen Bots, Lucid 50K Flex
+- Krypto-Bots vertragen nur ~0,26-0,27 % Kosten je Runde (ETH PF 1,33 bei 0,08 % -> 0,83 bei 0,40 %). Vantage-Tester zeigt ETH-Spread 0,41 % -> ETH dort nicht handeln.
+- FTMO 100K: Krypto klein halten (ETH 50 % Positionswert kann an einem Tag > 5.000 $ verlieren). Nasdaq+Gold+BTC 625 $ = Median 2.749 $/Monat (statt 2.379).
+- Lucid 50K Flex: V2 3 MNQ + Gold 1+1 in der Eval, im Funded 2 MNQ + Gold 1 = robusteste Aufstellung (weniger Evals, besseres 5 %-Quantil);
+  2021-26 nur ~130-320 $/Monat, letzte 2 Jahre ~500-800 $/Monat. Die Auszahlungsdeckel (2.000 $) und die 2.000-$-Verlustgrenze begrenzen stark.
+- "Trade auslassen, wenn sein Stop die Verlustgrenze reissen koennte" friert das Konto ein (keine Trades mehr, keine Auszahlung) -> nie so bauen.

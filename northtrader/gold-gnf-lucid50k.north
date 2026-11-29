@@ -1,0 +1,147 @@
+// @northscript language 2
+// NorthScript
+// name: Gold GNF - Lucid 50K Flex
+// category: strategy
+// version: 1.2
+// description: LUCID 50K FLEX: Konto-Phase Eval (NEU 1 + ALT 1 MGC) / Funded (NEU 1, ALT aus). Gold-Nachtbewegung (20:00 -> 08:19 NY) -> 08:20 Einstieg in diese Richtung. Bot NEU (> 0,75 ATR20) + Bot ALT (> 0,5 ATR20, abschaltbar) in einer Position. Stop 0,5 ATR20, Ausstieg 16:25. 1-Min-Chart MGC/GC.
+// ============================================================================
+//  LUCID 50K FLEX: Feld "Konto-Phase" auf Eval (NEU 1 + ALT 1 MGC) bzw. Funded (nur NEU 1 MGC) stellen - wie in r749 gerechnet.
+//    Ausstieg 16:25 ET, also vor Lucids Pflicht-Schluss 16:45. Zusammen mit "Kern-Bot MNQ V2 - Lucid 50K Flex".
+// ----------------------------------------------------------------------------
+//  GOLD-NACHT-FORTSETZUNG (GNF) fuer NORTHTRADER (NorthScript, Sprachstufe 2 = Pine-nah)
+//  v1.2 = ALT + NEU in einem Bot, wie der MT5-EA Gold_Nacht_GNF_AltNeu_EA (korrigierte Zeiten):
+//
+//  Nachtbewegung = Schluss der 08:19-Kerze minus Eroeffnung der 20:00-Kerze (Vorabend).
+//  Bot NEU: groesser als 0,75 x ATR20 -> Einstieg. Bot ALT (abschaltbar): groesser als 0,5 x ATR20.
+//  Beide in EINER Position: 0,5-0,75 ATR -> nur ALT (Kontrakte ALT), ueber 0,75 -> ALT + NEU zusammen.
+//  Einstieg 08:20 in Richtung der Nacht (Markt), Stop 0,5 x ATR20 vom Einstiegskurs, KEIN Ziel,
+//  Ausstieg spaetestens 16:25. Hoechstens 1 Einstieg je Tag. Nie ueber Nacht.
+//  ATR20 = Wilder-ATR der Gold-Handelstage bis Vortag. v1.1: aus Tageskerzen (request.security, Boersentag
+//  18:00-17:00; der Backtest nahm 18:00-16:55), Rueckfall auf die Chart-Kerzen, wenn keine Tagesdaten kommen.
+//
+//  CHART: MGC (oder GC), aktueller Kontrakt, 1 MINUTE, ALLE Sitzungen (Globex).
+//  ALGO RUNNER: Zeitrahmen 1 MINUTE (nicht 1t). Spaetestens vor 20:00 New York (02:00 deutsche Zeit) starten
+//  und durchlaufen lassen (Nachtbeginn muss gesehen werden); das Terminal muss offen bleiben.
+//
+//  BACKTEST (Python r664, Gold-Ticks 03/2009-11/2026, korrigierte Zeiten, je 1 MGC, Kosten 0,42 $/oz):
+//    NEU allein:          264 Trades (~15/Jahr), PF 2,07, Summe 13.489 $, groesster Rueckgang 1.098 $
+//    ALT + NEU zusammen:  788 Trades (~45/Jahr), PF 1,55, Summe 28.593 $, groesster Rueckgang 3.297 $
+//    NEU mit 2 MGC:       264 Trades,           PF 2,07, Summe 26.977 $, groesster Rueckgang 2.196 $
+//    Die Zusatz-Trades von ALT (0,5-0,75 ATR) allein: PF 1,06 -> nach Kosten knapp Null. Mehr Trades,
+//    aber kaum mehr Gewinn; wer weniger Schwankung will: ALT aus, NEU mit 2 Kontrakten.
+//  Regel wurde auf denselben Jahren gefunden -> erst 4-6 Wochen auf Papier laufen lassen!
+//
+//  KOMPILIERT am 28.11.2026 mit dem NorthTrader-Compiler (MCP-Connector, Engine fd720610): 0 Fehler, 0 Warnungen.
+// ============================================================================
+strategy("Gold GNF - Lucid 50K Flex", overlay=true, initial_capital=50000, default_qty_type="fixed", default_qty_value=1, commission_type="per_contract", commission_value=0.62, slippage=2, pyramiding=1, process_orders_on_close=false, timeMode="exchange")
+
+// ============================================================ Einstellungen
+grpL = "Lucid 50K Flex"
+phase = input.string("Eval", "Konto-Phase", options=["Eval", "Funded"], group=grpL)
+eNeu = input.int(1, "Eval: NEU Kontrakte (MGC)", minval=0, group=grpL)
+eAlt = input.int(1, "Eval: ALT Kontrakte (MGC, 0 = aus)", minval=0, group=grpL)
+fNeu = input.int(1, "Funded: NEU Kontrakte (MGC)", minval=0, group=grpL)
+fAlt = input.int(0, "Funded: ALT Kontrakte (MGC, 0 = aus)", minval=0, group=grpL)
+grpN = "Bot NEU (empfohlen)"
+neuSchw = input.float(0.75, "NEU: Mindest-Nachtbewegung (x ATR20)", step=0.05, group=grpN)
+neuQty = phase == "Eval" ? eNeu : fNeu
+neuAn = neuQty > 0
+grpA = "Bot ALT (abschaltbar)"
+altSchw = input.float(0.5, "ALT: Mindest-Nachtbewegung (x ATR20)", step=0.05, group=grpA)
+altQty = phase == "Eval" ? eAlt : fAlt
+altAn = altQty > 0
+grpR = "Regel (getestet: Stop 0,5 / ATR 20)"
+stopX = input.float(0.5, "Stop (x ATR20) vom Einstieg", step=0.05, group=grpR)
+atrN = input.int(20, "ATR-Laenge (Handelstage, Wilder)", minval=2, group=grpR)
+minTage = input.int(20, "Mindestens fertige Handelstage vor dem ersten Trade", minval=2, group=grpR)
+
+grpZ = "Zeit (New York, HHMM)"
+nachtHHMM = input.int(2000, "Nachtbeginn (Vorabend)", group=grpZ)
+einHHMM = input.int(820, "Einstieg", group=grpZ)
+ausHHMM = input.int(1625, "Zeitausstieg", group=grpZ)
+endeHHMM = input.int(1655, "Handelstag-Ende fuer die ATR", group=grpZ)
+frei = input.string("2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24", "Kein Handel an (JJJJ-MM-TT, Komma)", group=grpZ)
+
+// ============================================================ Zeit (New York)
+tz = "America/New_York"
+hm(x) => math.floor(x / 100) * 60 + x % 100
+tsVon(m) => ((m - 1080) % 1440 + 1440) % 1440
+mi = hour(time, tz) * 60 + minute(time, tz)
+tfSek = nz(timeframe.in_seconds(), 60)
+tfMin = math.max(1, math.round(tfSek / 60))
+miEnde = mi + tfMin
+ts = tsVon(mi)
+nM = hm(nachtHHMM)
+eM = hm(einHHMM)
+aM = hm(ausHHMM)
+tEnde = tsVon(hm(endeHHMM))
+neuerTag = isNewSession("18:00", tz)
+tTag = time + 6 * 3600 * 1000
+wtTag = dayofweek(tTag, tz)
+werktag = wtTag != dayofweek.saturday and wtTag != dayofweek.sunday
+feiertag = str.contains(frei, str.format_time(tTag, "yyyy-MM-dd", tz))
+
+// ============================================================ ATR20 (Wilder) der Handelstage 18:00-16:55, nur Vortage
+var float tH = na
+var float tL = na
+var float tC = na
+var float prevC = na
+var float atrD = na
+var int nTage = 0
+var int sessNr = 0
+var float nachtO = na
+var bool gehandelt = false
+var float stopAbst = na
+var int posSess = -1
+
+if neuerTag
+    if not na(tH)
+        trv = na(prevC) ? tH - tL : math.max(tH - tL, math.max(math.abs(tH - prevC), math.abs(tL - prevC)))
+        atrD := na(atrD) ? trv : atrD + (trv - atrD) / atrN
+        prevC := tC
+        nTage := nTage + 1
+    tH := na
+    tL := na
+    sessNr := sessNr + 1
+    nachtO := na
+    gehandelt := false
+if ts < tEnde
+    tH := na(tH) ? high : math.max(tH, high)
+    tL := na(tL) ? low : math.min(tL, low)
+    tC := close
+
+// v1.1: ATR20 aus Tageskerzen (Vortag, keine Zukunftsdaten), sonst aus den Chart-Kerzen
+atrS = request.security("", "D", ta.atr(atrN)[1], lookahead=barmerge.lookahead_on)
+atrNutz = not na(atrS) ? atrS : (nTage >= minTage ? atrD : na)
+
+// ============================================================ Regel
+// Nachtbeginn nur, wenn die 20:00-Kerze (oder eine bis 20:15) gesehen wurde - sonst heute kein Trade
+if na(nachtO) and ts >= tsVon(nM) and ts < tsVon(nM) + 15
+    nachtO := open
+signalKerze = mi < eM and miEnde >= eM and ts > tsVon(nM)
+sig = signalKerze and not gehandelt and not na(nachtO) and not na(atrNutz)
+r = close - nz(nachtO, close)
+q = nz(atrNutz) > 0 ? math.abs(r) / atrNutz : 0
+neuJa = neuAn and q > neuSchw
+altJa = altAn and q > altSchw
+menge = (altJa ? altQty : 0) + (neuJa ? neuQty : 0)
+teile = altJa and neuJa ? "ALT+NEU" : (neuJa ? "NEU" : "ALT")
+ok = sig and werktag and not feiertag and menge > 0 and strategy.position_size == 0
+if sig
+    gehandelt := true
+if ok
+    stopAbst := stopX * atrNutz
+    posSess := sessNr
+longEntry(ok and r > 0, orderType="market", qty=math.max(1, menge), id="GNF", comment="GNF long " + teile)
+shortEntry(ok and r < 0, orderType="market", qty=math.max(1, menge), id="GNF", comment="GNF short " + teile)
+if not na(stopAbst)
+    stopLoss("points", value=stopAbst, fromEntry="GNF", comment="Stop 0,5 ATR")
+
+// ============================================================ Ausstieg 16:25 + Sicherheitsnetz (nie ueber Nacht)
+zeitAus = mi < aM and miEnde >= aM
+flatten(zeitAus and strategy.position_size != 0, comment="16:25")
+sicherheit = strategy.position_size != 0 and not zeitAus and (sessNr != posSess or ts >= tsVon(aM))
+flatten(sicherheit, comment="Sicherheit")
+
+// ============================================================ Anzeige
+plot(nachtO, "Nachtbeginn 20:00", color=color.orange, linewidth=1, style=plot.style_linebr)

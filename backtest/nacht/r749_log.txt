@@ -1,0 +1,32 @@
+C 2021-2026 Minuten Eval 3 MNQ + Gold 1+1 | Funded gleich 133 404
+C 2021-2026 Minuten Eval 3 MNQ + Gold 1+1 | Funded 2 MNQ + Gold 1 141 338
+C 2021-2026 Minuten Eval 3 MNQ + Gold 1+1 | Funded 1 MNQ + Gold 1 128 215
+C 2021-2026 Minuten Eval 2 MNQ + Gold 1 | Funded 2 MNQ + Gold 1 135 283
+C 2021-2026 Minuten nur Nasdaq: Eval 3 | Funded 2 110 282
+B 2 Jahre Ticks Eval 3 MNQ + Gold 1+1 | Funded gleich 524 941
+B 2 Jahre Ticks Eval 3 MNQ + Gold 1+1 | Funded 2 MNQ + Gold 1 517 792
+B 2 Jahre Ticks Eval 3 MNQ + Gold 1+1 | Funded 1 MNQ + Gold 1 370 512
+B 2 Jahre Ticks Eval 2 MNQ + Gold 1 | Funded 2 MNQ + Gold 1 482 725
+B 2 Jahre Ticks nur Nasdaq: Eval 3 | Funded 2 399 650
+
+              Basis                                   Aufstellung Rechnung  Median_Monat     P5    P95  Auszahlungen_2J  Evals_2J  erste_Auszahlung_Wochen  ohne_Auszahlung  Verlust  IST_Monat  IST_Auszahlungen  IST_Evals
+C 2021-2026 Minuten         Eval 3 MNQ + Gold 1+1 | Funded gleich   streng         133.3 -131.1  574.8              6.0      22.0                     17.4              1.2     27.7       27.7                15         72
+C 2021-2026 Minuten         Eval 3 MNQ + Gold 1+1 | Funded gleich     mild         404.2   26.7  850.7             10.0      14.0                     14.2              0.1      3.3      344.9                28         46
+C 2021-2026 Minuten Eval 3 MNQ + Gold 1+1 | Funded 2 MNQ + Gold 1   streng         140.9  -73.4  457.9              7.0      18.0                     14.8              0.1     18.9      160.3                25         61
+C 2021-2026 Minuten Eval 3 MNQ + Gold 1+1 | Funded 2 MNQ + Gold 1     mild         338.4   54.1  661.9             11.0      11.0                     13.1              0.0      1.4      340.9                33         34
+C 2021-2026 Minuten Eval 3 MNQ + Gold 1+1 | Funded 1 MNQ + Gold 1   streng         128.4  -30.4  341.3              8.0      13.0                     15.8              0.1     11.0       67.0                22         42
+C 2021-2026 Minuten Eval 3 MNQ + Gold 1+1 | Funded 1 MNQ + Gold 1     mild         215.2   45.0  418.8             10.0       8.0                     15.4              0.0      1.2      234.1                32         27
+C 2021-2026 Minuten   Eval 2 MNQ + Gold 1 | Funded 2 MNQ + Gold 1   streng         134.8  -36.8  428.0              6.0      11.0                     18.8              0.4     13.2      133.8                16         28
+C 2021-2026 Minuten   Eval 2 MNQ + Gold 1 | Funded 2 MNQ + Gold 1     mild         282.8   34.8  592.8              9.0       8.0                     16.6              0.2      2.1      360.9                30         21
+C 2021-2026 Minuten                 nur Nasdaq: Eval 3 | Funded 2   streng         110.1  -79.6  394.3              7.0      18.0                     15.4              0.2     22.2       74.0                17         59
+C 2021-2026 Minuten                 nur Nasdaq: Eval 3 | Funded 2     mild         282.2   33.0  589.3             10.0      11.0                     14.2              0.0      2.4      303.9                32         31
+    B 2 Jahre Ticks         Eval 3 MNQ + Gold 1+1 | Funded gleich   streng         524.1   10.4 1075.6             11.0      23.0                     12.0              0.2      4.6      141.7                 7         28
+    B 2 Jahre Ticks         Eval 3 MNQ + Gold 1+1 | Funded gleich     mild         941.5  420.0 1422.4             16.0      13.0                      9.6              0.0      0.2      964.2                18         13
+    B 2 Jahre Ticks Eval 3 MNQ + Gold 1+1 | Funded 2 MNQ + Gold 1   streng         516.8  114.3  976.8             13.0      18.0                      9.4              0.0      1.2      466.8                13         21
+    B 2 Jahre Ticks Eval 3 MNQ + Gold 1+1 | Funded 2 MNQ + Gold 1     mild         792.5  406.0 1199.0             17.0      11.0                      8.4              0.0      0.0      740.5                18         13
+    B 2 Jahre Ticks Eval 3 MNQ + Gold 1+1 | Funded 1 MNQ + Gold 1   streng         370.1  106.0  666.7             14.0      13.0                      9.8              0.0      0.4      292.2                14         16
+    B 2 Jahre Ticks Eval 3 MNQ + Gold 1+1 | Funded 1 MNQ + Gold 1     mild         511.6  269.3  790.6             16.0       8.0                      9.6              0.0      0.0      524.3                17          9
+    B 2 Jahre Ticks   Eval 2 MNQ + Gold 1 | Funded 2 MNQ + Gold 1   streng         482.0  123.1  910.2             12.0      12.0                     11.4              0.0      0.5      483.4                11         10
+    B 2 Jahre Ticks   Eval 2 MNQ + Gold 1 | Funded 2 MNQ + Gold 1     mild         724.9  352.6 1100.7             16.0       8.0                     10.0              0.0      0.0      661.2                15          7
+    B 2 Jahre Ticks                 nur Nasdaq: Eval 3 | Funded 2   streng         399.0   39.0  811.7             11.0      18.0                     10.8              0.0      3.0      333.7                10         17
+    B 2 Jahre Ticks                 nur Nasdaq: Eval 3 | Funded 2     mild         649.9  297.0 1014.6             15.0      10.0                      9.6              0.0      0.0      697.3                16          8
