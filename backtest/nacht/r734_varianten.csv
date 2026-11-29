@@ -1,0 +1,40 @@
+Familie,Variante,Sharpe_Dev,Sharpe_Test,Bloecke_Test,Jahre_Test,Jahr_R_Test,Zeit_im_Markt,robust
+O1 Extremtage,Umkehr k 2.0 halten 1,-0.5,-0.32,1,6/19,-1.9,7 %,False
+O1 Extremtage,Fortsetzung k 2.0 halten 1,-0.16,0.16,2,12/19,0.9,7 %,False
+O1 Extremtage,Umkehr k 2.0 halten 3,-0.11,-0.33,0,6/19,-2.8,19 %,False
+O1 Extremtage,Fortsetzung k 2.0 halten 3,-0.3,0.22,3,12/19,1.8,19 %,False
+O1 Extremtage,Umkehr k 2.0 halten 5,0.0,-0.38,0,5/19,-3.8,29 %,False
+O1 Extremtage,Fortsetzung k 2.0 halten 5,-0.33,0.29,2,12/19,2.9,29 %,False
+O1 Extremtage,Umkehr k 2.5 halten 1,-0.43,-0.16,1,9/19,-0.7,3 %,False
+O1 Extremtage,Fortsetzung k 2.5 halten 1,0.01,0.08,2,9/19,0.4,3 %,False
+O1 Extremtage,Umkehr k 2.5 halten 3,-0.04,-0.33,0,6/19,-2.0,8 %,False
+O1 Extremtage,Fortsetzung k 2.5 halten 3,-0.25,0.27,2,12/19,1.6,8 %,False
+O1 Extremtage,Umkehr k 2.5 halten 5,0.16,-0.31,1,7/19,-2.2,13 %,False
+O1 Extremtage,Fortsetzung k 2.5 halten 5,-0.4,0.26,2,11/19,1.8,13 %,False
+O1 Extremtage,Umkehr k 3.0 halten 1,-0.53,-0.09,1,7/19,-0.3,1 %,False
+O1 Extremtage,Fortsetzung k 3.0 halten 1,0.27,0.04,2,9/19,0.1,1 %,False
+O1 Extremtage,Umkehr k 3.0 halten 3,-0.34,-0.18,1,6/19,-0.8,4 %,False
+O1 Extremtage,Fortsetzung k 3.0 halten 3,0.15,0.14,2,9/19,0.6,4 %,False
+O1 Extremtage,Umkehr k 3.0 halten 5,-0.16,-0.26,1,5/19,-1.4,7 %,False
+O1 Extremtage,Fortsetzung k 3.0 halten 5,-0.0,0.23,2,10/19,1.2,7 %,False
+O2 Kurvenwechsel,"Aenderung 10 T, alle 5 T",-0.17,0.43,3,12/19,7.6,100 %,False
+O2 Kurvenwechsel,"Aenderung 10 T, alle 20 T",-0.63,0.27,3,12/19,4.7,100 %,False
+O2 Kurvenwechsel,"Aenderung 20 T, alle 5 T",0.1,0.61,3,13/19,10.9,100 %,False
+O2 Kurvenwechsel,"Aenderung 20 T, alle 20 T",0.2,0.26,2,10/19,4.6,100 %,False
+O2 Kurvenwechsel,"Aenderung 40 T, alle 5 T",-0.05,0.23,2,11/19,4.1,100 %,False
+O2 Kurvenwechsel,"Aenderung 40 T, alle 20 T",0.3,0.05,1,8/19,0.8,100 %,False
+O3 Kurvenextrem,mit |z| > 1.5,0.61,0.38,3,12/19,5.1,49 %,True
+O3 Kurvenextrem,gegen |z| > 1.5,-0.74,-0.41,0,7/19,-5.5,49 %,False
+O3 Kurvenextrem,mit |z| > 2.0,0.71,0.16,3,11/19,1.8,34 %,False
+O3 Kurvenextrem,gegen |z| > 2.0,-0.82,-0.18,0,7/19,-2.1,34 %,False
+O4 Vol-gesteuert,"Trend 60 + Carry, Groesse 1/Std(20)",0.65,0.63,3,13/19,9.4,66 %,True
+O5 Wochentag,Mo long,-0.53,-0.62,0,4/19,-5.8,19 %,False
+O5 Wochentag,Mo short,-0.46,0.35,3,12/19,3.3,19 %,False
+O5 Wochentag,Di long,-0.83,-0.25,0,9/19,-1.9,21 %,False
+O5 Wochentag,Di short,-0.4,-0.12,1,10/19,-0.9,21 %,False
+O5 Wochentag,Mi long,-0.29,-0.05,1,11/19,-0.4,21 %,False
+O5 Wochentag,Mi short,-0.99,-0.31,1,6/19,-2.5,21 %,False
+O5 Wochentag,Do long,-0.06,-0.19,1,6/19,-1.4,20 %,False
+O5 Wochentag,Do short,-1.21,-0.19,1,9/19,-1.4,20 %,False
+O5 Wochentag,Fr long,-0.16,0.15,2,10/19,1.0,20 %,False
+O5 Wochentag,Fr short,-1.12,-0.53,0,6/19,-3.8,20 %,False
