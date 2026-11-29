@@ -2103,3 +2103,17 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 245: Die Gold-Erkenntnis "laenger halten" ist marktspezifisch (Asien-Drift bei Gold). Bei BTC traegt nur eine kleine Verlaengerung bis 20:00 bei der
   ohnehin schwachen US-Vormittag-Regel; der Kapitulations-Kauf lebt von der ersten Stunde nach dem Absturz. Bester BTC-Kandidat bleibt der Kapitulations-Kauf
   (60 Min), jetzt auch auf ETH bestaetigt - klein, mit Notfall-Stop, und zuletzt mit weniger Ertrag.**
+
+## Lektion 246 (29.11.2026) – Nacht-Suche BTC/ETH + Oel "komplett anders": Querschnitt, Stimmung, Mehr-Coin-Kapitulation, BTC->Alts, neue Oel-Familien - nichts besteht (r731-r734, r736)
+- r731 Krypto-Querschnitt (Binance 1d, ~40 Coins inkl. delisteter, Top 20 nach Umsatz, woechentlich, 10 Bp/Seite, 200 Zufalls-Rangfolgen): 0/22 robust.
+  Querschnitt-Momentum 14/28 Tage in 2020-22 stark (Sharpe 1,1-1,3), ab 2023 weg (0,2 / -0,3) - typische abgenutzte Anomalie. Zeitreihen-Trend nicht besser als
+  zufaellige Vorzeichen (Krypto-Beta), Niedrig-Volatilitaet nichts.
+- r733 Fear & Greed Index (alternative.me 2018-2026) als Signal: 0/48. "Angst kaufen" nicht besser als Zufallstage; "Gier verkaufen" klar negativ (Trend laeuft weiter).
+  -> Antwort auf "Bot liest Nachrichten": eine verdichtete Stimmungszahl taugt nicht als Signal; echte Schlagzeilen-Historie fehlt kostenlos.
+- r732 (Binance 1h, ~40 Coins): Kapitulations-Kauf ueber alle Coins 1/6 robust (nur z <= -5, 4 Std.: PF 1,85 -> 1,22, mit 20 Bp 1,12) -> Familie nicht bestanden;
+  BTC-Schock -> Alts in BTC-Richtung 0/12, klar negativ (PF 0,6-0,9) - nach BTC-Ausschlaegen laufen Alts eher zurueck, aber nach Kosten auch gegen ~0.
+- r734 Oel taeglich (EIA 1986-2024): Extremtage (Umkehr/Fortsetzung), Kurvenwechsel, Kurvenextrem, Wochentag - keine Familie besteht (Kurvenextrem "mit" = Carry).
+  O4 Vol-gesteuerte Groesse fuer Trend 60 + Carry: Test-Sharpe 0,63 statt 0,55 (bestanden) - r736 Gegenprobe: nur Heizoel ebenfalls besser, Erdgas/Propan/Benzin
+  schlechter (1/4) -> nicht bestaetigt; Energie-Portfolio 0,46 -> 0,52.
+  → **Lektion 246: Auch "komplett andere" Ansaetze (Querschnitt, Stimmung, Lead-Lag ueber 40 Coins) finden bei Krypto nach 2022 keine Kante - Querschnitt-Momentum
+  war echt, ist aber verschwunden. Bei Oel bleibt Trend+Carry der einzige Kandidat; Feinschliff (Vol-Steuerung) haelt auf den Nachbarmaerkten nicht.**
