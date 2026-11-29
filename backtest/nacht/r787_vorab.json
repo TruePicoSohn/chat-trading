@@ -1,0 +1,21 @@
+{
+  "runde": "r787",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: 'ja' zu neuer Datenquelle - CFTC-Positionsdaten (COT, legacy futures-only, woechentlich, kostenlos, im Datenrepo BTC/cftc, Stand 17.11.2026)",
+  "maerkte": {
+    "devisen_lang (2000-2026)": "EURUSD(099741) GBPUSD(096742) AUDUSD(232741) NZDUSD(112741) USDJPY(097741, Vorzeichen gedreht) USDCHF(092741, gedreht) USDCAD(090741, gedreht)",
+    "weitere (2013-2026)": "Gold(088691, Kurs gold5s) Silber(084691) WTI(067651 NYMEX) US100(209742) US500(13874A) JP225(240743) Dollar-Index(098662)"
+  },
+  "kurse": "Tagesschluss 17:00 NY (Indizes: Kassa-Schluss wie r784). Devisen 2000-2012 neu aus HistData M1 -> nur Tagesschluesse gespeichert (backtest/daten/fx_tage_2000_2026.csv), 2013-26 aus ftmo-1",
+  "zeitpunkt": "COT-Stand Dienstag, Veroeffentlichung Freitag -> Einstieg zum Tagesschluss am Montag danach (Stand + 6 Tage, sonst naechster Handelstag), halten bis zum naechsten Einstiegstag. Berichte mit Stand 24.09.-15.10.2013 und 18.12.2018-26.02.2019 (Shutdown, verspaetet veroeffentlicht) -> flat",
+  "familien": {
+    "C1 Spekulanten-Extrem gegen": "z = (Netto-Noncommercial/OI - Mittel 156 Wochen)/Std 156 Wochen; z > 1,5 short, z < -1,5 long, sonst flat",
+    "C2 Spekulanten-Fluss mit": "Vorzeichen der Aenderung Netto-Noncommercial/OI ueber 4 Wochen -> mitgehen",
+    "C3 Commercials-Extrem mit": "z der Netto-Commercial/OI (156 Wochen); z > 1,5 long, z < -1,5 short",
+    "C4 Spekulanten-Richtung mit": "Vorzeichen Netto-Noncommercial -> mitgehen"
+  },
+  "korb": "je Markt Wochenrendite x Position / Schwankung der letzten 52 Wochen (mind. 26) -> gleiches Risiko; Korb = Mittel der verfuegbaren Maerkte",
+  "kosten": "bei jedem Positionswechsel (rein/raus/drehen je Bein) wie r785 (Devisen Pips/Kurs, Gold 0,03 %, Silber 0,10 %, WTI 0,05 %, Indizes wie r784, Dollar-Index 0,03 %); Haltekosten je Kalendertag Devisen/Dollar-Index 0,005 %, sonst 0,02 %",
+  "erfolg_je_familie": "Devisen-Korb Sharpe > 0,4 in 2000-2012 UND Gesamt-Korb Sharpe > 0,4 in 2013-2026 UND Kontrolle (Signale je Markt zirkulaer um 26-260 Wochen verschoben, 500x) p < 0,05/4 = 0,0125 in 2013-2026",
+  "beschreibend": "je Markt Sharpe beider Zeitraeume; Korrelation zu den 4 Bots nur wenn bestanden"
+}
