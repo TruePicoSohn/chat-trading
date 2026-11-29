@@ -1,0 +1,33 @@
+r780 - Kalender: 3590 Tage 2013-01..2026-10, Monatsletzte 166, Gotobi 1060
+
+=== E1 Dollar-Echo: Gold LONG 00:55-02:55 UTC am Monatsletzten (Kosten 0,22 $/oz)
+  2013-26: n=163 Schnitt -0.0149 % PF 0.86 Treffer 45 % | 2013-19 PF 1.42 (n 82) | 2020-26 PF 0.61 (n 81)
+  Kontrolle verschobene Fenster: Median -0.0288 %, 95 % +0.0080 % -> p = 0.261
+  je Jahr PF: 2013 8.82 | 2014 0.17 | 2015 0.38 | 2016 11.97 | 2017 0.46 | 2018 0.53 | 2019 1.26 | 2020 0.77 | 2021 1.71 | 2022 0.69 | 2023 1.81 | 2024 0.82 | 2025 1.69 | 2026 0.14
+  -> nicht bestanden
+
+=== E2 wie E1 an allen Gotobi-Tagen
+  2013-26: n=1040 Schnitt +0.0032 % PF 1.03 Treffer 50 % | 2013-19 PF 1.06 (n 525) | 2020-26 PF 1.01 (n 515)
+  Kontrolle verschobene Fenster: Median -0.0214 %, 95 % -0.0053 % -> p = 0.001
+  je Jahr PF: 2013 1.66 | 2014 0.68 | 2015 0.67 | 2016 1.64 | 2017 0.98 | 2018 0.61 | 2019 1.20 | 2020 1.17 | 2021 1.04 | 2022 0.90 | 2023 1.10 | 2024 1.35 | 2025 1.20 | 2026 0.77
+  -> nicht bestanden
+
+=== E3 Dollar-Echo: EURUSD LONG 00:55-02:55 UTC am Monatsletzten (Kosten 1 Pip)
+  2013-26: n=166 Schnitt -0.0157 % PF 0.65 Treffer 42 % | 2013-19 PF 0.99 (n 84) | 2020-26 PF 0.46 (n 82)
+  Kontrolle verschobene Fenster: Median -0.0077 %, 95 % +0.0264 % -> p = 0.768
+  je Jahr PF: 2013 1.60 | 2014 0.64 | 2015 0.41 | 2016 0.74 | 2017 0.95 | 2018 2.35 | 2019 1.08 | 2020 2.29 | 2021 1.77 | 2022 0.35 | 2023 0.12 | 2024 0.20 | 2025 0.18 | 2026 0.18
+  -> nicht bestanden
+  (Info) brutto ohne Kosten, Monatsletzter: Gold -0.0012 %, EURUSD -0.0070 %, USDJPY short +0.0515 %
+
+=== E4 Pensions-Umschichtung: NQ am letzten Handelstag 15:00-15:59 NY GEGEN die Monatsbewegung (Kosten 0,75 Pkt)
+  Monate ausgelassen (Halbtag/fehlende Kurse): 6
+  Lernen 2010-17: n=88 Schnitt -1.54 Pkt PF 0.68 Treffer 42 %
+  Pruefen 2018-26: n=103 Schnitt -1.99 Pkt PF 0.93 Treffer 45 % | Zufallsrichtung p = 0.585
+  je Jahr Summe Pkt: 2010 +1 | 2011 +28 | 2012 +1 | 2013 +36 | 2014 -59 | 2015 -82 | 2016 -9 | 2017 -52 | 2018 -62 | 2019 -64 | 2020 -50 | 2021 +16 | 2022 +135 | 2023 -180 | 2024 -402 | 2025 +196 | 2026 +204
+  (Info) letzte Stunde am Monatsletzten ohne Richtung (roh): Schnitt +4.59 Pkt; nach Monats-Drittel (klein/mittel/gross |MTD| relativ):
+     |MTD| klein: n=60 Schnitt -3.79 Pkt PF 0.77
+     |MTD| mittel: n=45 Schnitt -1.87 Pkt PF 0.89
+     |MTD| gross: n=80 Schnitt -0.38 Pkt PF 0.98
+  -> nicht bestanden
+
+=============== ERGEBNIS r780: E1 nein | E2 nein | E3 nein | E4 nein
