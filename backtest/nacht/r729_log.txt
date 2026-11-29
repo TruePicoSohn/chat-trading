@@ -1,0 +1,15 @@
+Stufen bis 100 Konten bei 24 Anbietern (davon 21 Platzhalter)
+
+selbst: 4 Mio. in 21 M. (99 %), 6 Mio. in 24 M. (99 %), 8 Mio. in 26 M. (98 %), 10 Mio. in 27 M. (96 %)
+  Monat 12: Konten 16, freigegeben 0.1 Mio. $, Kasse 1,859 $ (5 % -3,473), Ertrag dieser Monat (Mittel der letzten 6) 427 $
+  Monat 24: Konten 100, freigegeben 6.5 Mio. $, Kasse 389,308 $ (5 % -5,501), Ertrag dieser Monat (Mittel der letzten 6) 69,918 $
+  Monat 36: Konten 100, freigegeben 10.4 Mio. $, Kasse 3,481,789 $ (5 % 113,298), Ertrag dieser Monat (Mittel der letzten 6) 248,790 $
+  Monat 48: Konten 100, freigegeben 10.8 Mio. $, Kasse 7,418,109 $ (5 % 1,435,186), Ertrag dieser Monat (Mittel der letzten 6) 294,862 $
+  Kontoverluste 48 M.: Median 58; Startgeld Median 1,180 (95 % 24,796)
+
+investor: 4 Mio. in 19 M. (100 %), 6 Mio. in 22 M. (100 %), 8 Mio. in 24 M. (100 %), 10 Mio. in 26 M. (99 %)
+  Monat 12: Konten 28, freigegeben 0.4 Mio. $, Kasse -1,770 $ (5 % -17,980), Ertrag dieser Monat (Mittel der letzten 6) -98 $
+  Monat 24: Konten 100, freigegeben 8.3 Mio. $, Kasse 592,431 $ (5 % -23,446), Ertrag dieser Monat (Mittel der letzten 6) 89,484 $
+  Monat 36: Konten 100, freigegeben 10.4 Mio. $, Kasse 3,872,166 $ (5 % 189,283), Ertrag dieser Monat (Mittel der letzten 6) 261,426 $
+  Monat 48: Konten 100, freigegeben 10.8 Mio. $, Kasse 7,661,065 $ (5 % 1,898,686), Ertrag dieser Monat (Mittel der letzten 6) 311,906 $
+  Kontoverluste 48 M.: Median 66; Startgeld Median 10,137 (95 % 51,367)
