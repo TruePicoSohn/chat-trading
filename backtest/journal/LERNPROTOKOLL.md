@@ -2138,3 +2138,9 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Vorab-Kriterium (70 %) verfehlt, aber klar besser als "letzte 2 Jahre" (Mittel 0,87).
   → **Lektion 248: Vier Jahre Konstanz sind ein besserer Filter als zwei Jahre, aber keine Garantie. Was ueber 2018-2026 UND in jedem der letzten 4 Jahre traegt
   (ETH-Kapitulation, BTC US-Vormittag ab 08:30), ist der beste verfuegbare Krypto-Kandidat - klein und auf Demo, weil die Auswahl nachtraeglich bleibt.**
+
+## Lektion 249 (29.11.2026, r744) - Zinseszins BTC/ETH
+- Die EAs rechnen die Groesse schon vom aktuellen Konto -> Zinseszins ist live automatisch an; r742 "ohne Zinseszins" war nur die Rechenweise.
+- Allein bringen BTC (0,5 %) und ETH (20 %) je nur ~4 % im Jahr (x1,28 in 5,8 J.). Groesse x2: BTC+ETH 18 %/J., Rueckgang 15 %.
+- Im Paket senkt Krypto x2 den groessten Rueckgang (19,6 -> 16,9 %), weil die Krypto-Bots kaum mit Nasdaq/Gold zusammenhaengen. x3 bringt mehr, aber ein ETH-Trade (-16 %) waere dann ~-10 % vom Konto.
+- Vorsicht: beschreibend auf denselben Jahren, 2025-26 aussergewoehnlich; BTC/ETH schwaecher belegt als Nasdaq/Gold.
