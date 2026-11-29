@@ -1,0 +1,13 @@
+MT5: 159 Trades, Netto +127952, Swap im Bericht 0 (Gewinn in Pips -> kein Swap), ueber Nacht gehalten 54 (alle long: True)
+geschaetzte Swap-Kosten: 2,421 $ (Stress x2: 4,841 $) bei Netto 127,952 $
+
+Python-Tage 2024-2026-11-23: GNF 158, MT5 159; gleiche Tage 156, davon gleiche Richtung 156
+  Ausgang gleich (Gewinn/Verlust): 100 % | ueber Nacht gehalten: MT5 53, Python 53, beide 53
+  MT5 (ueber Nacht)       : Summe  +85.3 R (Einheiten gewichtet), PF 2.32
+  Python G2 (ueber Nacht) : Summe  +82.9 R (Einheiten gewichtet), PF 2.28
+  Python GNF (16:25)      : Summe  +45.8 R (Einheiten gewichtet), PF 1.72
+  nur MT5: 3 Trades (+1.1 R) | nur Python: 2 Tage (+1.6 R)
+  Beitrag des Haltens bis 02:00 (Python G2-GNF an den MT5-Nachttagen, mit MT5-Groesse): +51,718 $
+  MT5 2024: 47 Trades, +7,009 $, davon Nacht-Trades 11
+  MT5 2025: 69 Trades, +33,989 $, davon Nacht-Trades 30
+  MT5 2026: 43 Trades, +86,954 $, davon Nacht-Trades 13
