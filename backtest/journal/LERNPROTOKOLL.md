@@ -2313,3 +2313,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   und die 3 besten Lern-Varianten fallen im Pruefen (PF 0,84 / 0,95 / 1,13) -> nichts.
   → **Lektion 265: Auch die neuen Blickwinkel liefern keine zusaetzlichen Trades mit gutem PF. Mehr Trades gibt es nur mit kleinerem Vorteil - und der ist nach Kosten weg.
   Die vier Bots bleiben das Maximum; Wachstum kommt aus mehr Kapital (Konten, Skalierung, Live), nicht aus mehr Trades.**
+
+## Lektion 266 (29.11.2026, r778) - Mehr-Markt-Trendfolge ueber Tage (CTA-Stil, feste Regel 20/60/120/250): durchgefallen
+- Vorab 691da28. Korb Gold, Silber, EURUSD, USDJPY (2013-), Brent (2017-), BTC (2019-), MNQ (2021-), gleiches Risiko, Swap 0,02 %/Tag, Umschlagkosten je Markt.
+- Sharpe nach Kosten: Lernen 2013-19 -0,53, Pruefen 2020-26 0,06 (Kontrolle 95 % 0,13, p 0,085). Einzelmaerkte nur BTC (0,78) und MNQ (0,28) im Plus; Rueckgang 23 %.
+  Keine einzelne Trendlaenge besser. Korrelation zu den Tages-Bots +0,01 (waere gute Beimischung gewesen - wenn sie verdienen wuerde).
+  → **Lektion 266: Klassische Trendfolge ueber Tage traegt auf diesen CFD-Maerkten 2013-2026 nicht - Swap/Haltekosten fressen den kleinen Trend-Vorteil. Bestaetigt
+  Lektion 193 (Gold-Trend nicht im Aussertest) und 239-241 (nur Oel mit Carry). Tages-Bots bleiben die Basis.**

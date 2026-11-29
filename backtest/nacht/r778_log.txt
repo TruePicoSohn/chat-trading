@@ -1,0 +1,20 @@
+  Gold   : 3467 Tage ab 2013-01-02
+  Silber : 3470 Tage ab 2013-01-02
+  EURUSD : 3591 Tage ab 2013-01-02
+  USDJPY : 3590 Tage ab 2013-01-02
+  Brent  : 2468 Tage ab 2017-01-03
+  BTC    : 2044 Tage ab 2019-01-01
+  MNQ    : 1464 Tage ab 2021-01-04
+
+=== Trend-Mix-Korb (fest): Sharpe nach Kosten Lernen 2013-19 -0.53 | Pruefen 2020-26 0.06
+  je Jahr (Rendite bei 0,5 % Tages-Schwankung je Markt): 2013 +0.9 % | 2014 +5.9 % | 2015 -2.0 % | 2016 -1.1 % | 2017 -4.9 % | 2018 -3.4 % | 2019 -7.7 % | 2020 +2.3 % | 2021 -4.1 % | 2022 +4.5 % | 2023 -3.3 % | 2024 +1.1 % | 2025 +2.0 % | 2026 -0.8 %
+  je Markt Sharpe Lernen / Pruefen: Gold -0.38/0.08 | Silber -0.55/-0.19 | EURUSD -0.47/-0.70 | USDJPY -0.11/-0.32 | Brent -0.96/-0.11 | BTC nan/0.78 | MNQ nan/0.28
+  (Info) nur 20-Tage-Trend: Lernen -0.55 | Pruefen -0.30
+  (Info) nur 60-Tage-Trend: Lernen -0.18 | Pruefen -0.39
+  (Info) nur 120-Tage-Trend: Lernen -0.60 | Pruefen 0.04
+  (Info) nur 250-Tage-Trend: Lernen -1.03 | Pruefen -0.02
+  Kontrolle (verschobene Signale, 200x): Pruefen-Sharpe Median -0.69, 95 % 0.13 -> p = 0.085
+  groesster Rueckgang des Korbs (bei 0,5 % je Markt): 22.9 %
+  Korrelation zu den Tages-Bots (Tagesergebnisse 2021-26, 1514 Tage): +0.01
+
+>>> r778: NICHT bestanden (Vorab: Sharpe > 0,5 in beiden Zeitraeumen und p < 0,05)
