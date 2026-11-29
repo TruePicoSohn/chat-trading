@@ -1,0 +1,27 @@
+{
+  "runde": "r786",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: 'such weiter mit anderen Strategien' - fuenf noch nicht gepruefte Strategie-KLASSEN auf den neuen FTMO-Daten",
+  "S1_nfp_fade_aussertest": {
+    "regel": "unveraendert r310b (MNQ-Kandidat 2021-26, PF 2,80/4,10/2,87): Bewegung 08:30 -> 08:45 NY am NFP-Tag, ab 08:45 Gegenrichtung, Ausstieg 16:00 NY, kein Stop",
+    "neu": "ECHTER ZEIT-AUSSERTEST 2013-2020 (nie angesehen) auf NSXUSD und SPXUSD; 2021-26 nur als Wiederholung. Europa (GER40, FRA40, UK100: Ausstieg zum eigenen Kassa-Schluss) und EURUSD/USDJPY/GBPUSD beschreibend",
+    "nfp_termine": "2021-26 aus nacht/kalender.py; 2013-20 nach BLS-Regel (3. Freitag nach der Woche mit dem 12.; Januar-Termin <= 3. -> +7 Tage; Feiertag -> Vortag; Shutdown 2013: 22.10. und 08.11.) - Regel trifft 2021-24 alle Termine",
+    "erfolg": "NSXUSD UND SPXUSD 2013-2020: PF > 1,3 und Zufallsrichtung (2.000x) p < 0,05"
+  },
+  "S2_waehrungs_momentum_querschnitt": {
+    "regel": "8 Waehrungen (USD EUR JPY GBP CHF AUD CAD NZD, Rendite gegen USD aus den Majors, Schluss 17:00 NY). Monatsende: Rangfolge nach Rendite der letzten L Monate, long die 2 staerksten / short die 2 schwaechsten, 1 Monat halten. L {1,3,6,12}. Kosten 0,02 % je gewechseltem Bein + 0,005 %/Tag Haltekosten",
+    "erfolg": "Mittel der 4 Varianten: Sharpe (jaehrlich) > 0,4 in Lernen 2013-19 UND Pruefen 2020-26, mind. 3 von 4 Varianten in beiden > 0; Kontrolle zufaellige Rangfolgen (1.000x) p < 0,05 im Pruefen"
+  },
+  "S3_waehrungsstaerke_asien_london": {
+    "regel": "Staerke je Waehrung = Rendite gegen USD 00:00 -> 07:00 UTC minus Mittel der 8. Staerkste gegen schwaechste Waehrung (synthetisch) von 07:00 bis 12:00 bzw. 15:00 UTC, mit oder gegen = 4 Varianten. Kosten 0,025 % je Trade",
+    "erfolg": "beste Lern-Variante (2013-19) im Pruefen: PF > 1,2 und Zufallsrichtung p < 0,05"
+  },
+  "S4_us_tag_asien_tag": {
+    "regel": "SPX Kassa-Sitzung (09:30-16:00 NY) Richtung -> naechste Asien-Kassa-Sitzung Eroeffnung -> Schluss (Nikkei 09:00-15:00, HK50 09:30-16:00, AUS200 10:00-16:00 Ortszeit) mit oder gegen = 6 Varianten. Kosten wie r784",
+    "erfolg": "je Variante PF > 1,2 in Lernen UND Pruefen, Zufallsrichtung im Pruefen p < 0,05/6"
+  },
+  "S5_trendkorb_36_maerkte": {
+    "regel": "r778-Regel unveraendert (Trend-Mix 20/60/120/250 Tage, 0,5 % Tages-Schwankung je Markt, Einstieg Folgetag) auf allen 36 Maerkten aus r785. Kosten je Markt (Devisen Pips/Kurs, Indizes %), Haltekosten Indizes/Rohstoffe 0,02 %/Tag, Devisen 0,005 %/Tag",
+    "erfolg": "Korb-Sharpe > 0,5 in Lernen UND Pruefen, Kontrolle verschobene Signale (200x) p < 0,05"
+  }
+}
