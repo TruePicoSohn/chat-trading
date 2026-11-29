@@ -1,0 +1,25 @@
+USDJPY in den FTMO-Tagen 2021-01-04-2026-11-23: Monatsletzte 69, Gotobi 443; Summe in R: ME +6.1, Gotobi +15.7
+
+FTMO 100K streng, Median netto $/Monat aus 24-Monats-Pfaden (Bloecke aus 2021-23 bzw. 2024-26), Anteil Pfade mit geplatztem Funded-Konto in %:
+  USDJPY_Tage  Gold_R  USDJPY_R  Med_2021_23  geplatzt_2021_23  Med_2024_26  P5_2024_26  geplatzt_2024_26  echt_ab_2024
+            -    1250         0         1767              29.6         3941        1731              31.8          4383
+Monatsletzter    1250      1000         1813              29.4         4032        1821              31.6          4471
+Monatsletzter    1250      2000         1863              28.9         4131        1883              32.0          4337
+Monatsletzter    1250      3000         1189              84.9         3626        1321              75.1          4247
+            -    1875         0         1773              32.6         3790        1536              66.1          4375
+Monatsletzter    1875      1000         1810              33.1         3882        1663              66.2          4464
+Monatsletzter    1875      2000         1615              57.8         3979        1687              66.4          3895
+Monatsletzter    1875      3000         1185              85.2         3022         823              94.0          3059
+            -    2500         0         1746              38.0         4159        1630              69.6          4502
+Monatsletzter    2500      1000         1788              38.0         4248        1799              69.0          4914
+Monatsletzter    2500      2000         1619              61.1         4333        1811              69.6          4850
+Monatsletzter    2500      3000         1199              85.8         3758        1253              89.4          4142
+       Gotobi    1250      1000         1912              27.6         4147        1950              31.5          4730
+       Gotobi    1250      2000         2061              28.4         4351        2069              33.0          4996
+       Gotobi    1250      3000          255              99.0         2176         279              99.1          2834
+       Gotobi    1875      1000         1894              31.0         3985        1659              66.2          4406
+       Gotobi    1875      2000         1537              76.0         4212        1789              67.1          4686
+       Gotobi    1875      3000           70              98.9         1510         -15              99.9          1286
+       Gotobi    2500      1000         1897              37.0         4374        1853              69.0          5028
+       Gotobi    2500      2000         1525              77.7         4138        1555              83.8          4609
+       Gotobi    2500      3000           -1              99.0         1937         157              99.9          1000

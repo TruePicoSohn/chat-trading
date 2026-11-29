@@ -2224,3 +2224,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Nachtrag r762 (EIGENER FEHLER, beim Bau des MT5-EA gefunden): Der Backtest zaehlte den 12.11.2026 als "Monatsletzten", weil die Daten am 13.11. enden
   (letzter Werktag MIT Daten statt Kalender). Ohne diesen falschen Trade (-0,15 %): Pruefen 2020-10/2026 82 Trades, PF 3,03, +0,060 % je Trade (statt 2,86).
   EA-Kalender (letzter Werktag des Monats, Gotobi mit Freitag davor) trifft sonst genau dieselben Tage wie der Backtest (166/166, Gotobi 1.062/1.062).
+
+## Lektion 258 (29.11.2026, r765/r765b) - "Mehr Lots, weil der PF hoch ist?" - Gold nein, USDJPY bis 1,5-2 %
+- Was-waere-wenn auf FTMO 100K streng (wie r763): Nasdaq 1.250 / BTC 625 fest, Gold und USDJPY (Not-Stop 0,70 %, 1 Pip) variiert.
+- Gold 1.875 / 2.500 statt 1.250: Median 2024-26 3.790 / 4.159 statt 3.941 $/Monat, aber geplatzte Funded-Konten 66-70 % statt 32 % -> lohnt nicht.
+  (Hoher PF heisst nicht mehr Einsatz: der PF bleibt bei mehr Lots gleich, nur die Schwankung gegen die feste 5.000-$-Tagesgrenze waechst.)
+- USDJPY Gotobi + Gold 1.250: 1.000 / 1.500 / 2.000 $ -> Median 2024-26 4.147 / 4.253 / 4.351 $/Monat (Plan 3.945), echter Verlauf ab 2024 4.730 / 4.831 / 4.996
+  (Plan 4.383), geplatzt 31-33 % wie der Plan. KANTE: 2.250 $ -> 66-88 % geplatzt, 2.500 $ -> 97-99 % (offenes Risiko aller Bots am selben Tag > 5.000 $).
+  Nur Monatsletzter: Kante ebenfalls ab 2.250 $, Gewinn kleiner (4.083 bei 1.500 $).
+  → **Lektion 258: Das Maximum, das noch gut ist: USDJPY mit Gotobi-Tagen und 1,5 % Risiko (+300-450 $/Monat, gleiches Platz-Risiko). 2 % ist die
+  aeusserste Grenze, 2,25 % kippt. Gold, Nasdaq und BTC bleiben beim Plan - die 5.000-$-Tagesgrenze ist mit allen Bots zusammen fast voll.**

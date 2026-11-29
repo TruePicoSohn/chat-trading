@@ -38,3 +38,10 @@ FTMO-HINWEISE
 TESTEN IM MT5-TESTER
 - Modus "Jeder Tick" oder "1 Minute OHLC", Zeitraum mehrere Jahre, Symbol USDJPY, InpZeitModus = 1.
 - Im Journal steht bei jedem Trade eine Zeile "USDJPY-Fix: ..." und "USDJPY-Fix Lots: ...".
+
+EMPFEHLUNG FTMO-PLAN (r765/r765b, zusammen mit Nasdaq 1,25 % / Gold 0,625 % je Teil / BTC 0,625 %)
+- InpTage = 1 (Gotobi + Monatsletzter) und InpRisikoProzent = 1.5  -> im Schnitt +300 bis +450 $/Monat zum Plan,
+  geplatzte Funded-Konten in der Simulation gleich wie ohne USDJPY (~32 %).
+- 2,0 % ist die aeusserste Grenze. Ab 2,25 % reicht die 5.000-$-Tagesgrenze an Tagen, an denen alle Bots handeln, nicht mehr
+  (Simulation: 66-99 % geplatzte Konten). Wer Gold, Nasdaq oder BTC hoeher stellt, muss USDJPY entsprechend kleiner machen.
+- Zuerst 2-3 Monate auf Demo (nur eine Datenquelle getestet).
