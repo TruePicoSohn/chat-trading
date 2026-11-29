@@ -1,0 +1,27 @@
+=== alle 4, Krypto x2 (aktuelle Dateien) | Regel A (alles ueber Startkapital auszahlen), je 10.000 $ Startkapital ===
+Schnitt je Monat 493 $ | Median 187 $ | Monate mit Auszahlung 60 % | laengste Pause ohne Auszahlung 6 Monate | schwaechstes Jahr Summe 1,662 $
+Schnitt je Monat nach Jahr: 2021: 510 $ | 2022: 139 $ | 2023: 355 $ | 2024: 407 $ | 2025: 708 $ | 2026: 908 $
+nur 2023-2026: Schnitt je Monat 581 $ | ohne 2025-26: 353 $
+Monatsauszahlung Verteilung (10/25/50/75/90 %): 0 / 0 / 187 / 791 / 1,261 $
+
+=== alle 4, Krypto x1 | Regel A (alles ueber Startkapital auszahlen), je 10.000 $ Startkapital ===
+Schnitt je Monat 416 $ | Median 155 $ | Monate mit Auszahlung 57 % | laengste Pause ohne Auszahlung 6 Monate | schwaechstes Jahr Summe 1,783 $
+Schnitt je Monat nach Jahr: 2021: 355 $ | 2022: 149 $ | 2023: 309 $ | 2024: 270 $ | 2025: 658 $ | 2026: 825 $
+nur 2023-2026: Schnitt je Monat 502 $ | ohne 2025-26: 271 $
+Monatsauszahlung Verteilung (10/25/50/75/90 %): 0 / 0 / 155 / 615 / 1,085 $
+
+Startkapital -> Schnitt je Monat (Regel A, Krypto x2; ab ~5.000 $, darunter Mindest-Lots zu grob):
+    5,000 $ ->     246 $ je Monat (Median 94 $, ohne 2025-26: 176 $)
+   10,000 $ ->     493 $ je Monat (Median 187 $, ohne 2025-26: 353 $)
+   25,000 $ ->   1,232 $ je Monat (Median 469 $, ohne 2025-26: 882 $)
+   50,000 $ ->   2,464 $ je Monat (Median 937 $, ohne 2025-26: 1,763 $)
+  100,000 $ ->   4,928 $ je Monat (Median 1,875 $, ohne 2025-26: 3,527 $)
+
+Regel B (Haelfte vom neuen Gewinn auszahlen, Rest bleibt drin), Start 10.000 $, Krypto x2:
+  2021: Schnitt je Monat      288 $ | Konto Jahresende     12,088 $
+  2022: Schnitt je Monat       96 $ | Konto Jahresende     14,615 $
+  2023: Schnitt je Monat      281 $ | Konto Jahresende     17,981 $
+  2024: Schnitt je Monat      395 $ | Konto Jahresende     22,721 $
+  2025: Schnitt je Monat      969 $ | Konto Jahresende     34,345 $
+  2026: Schnitt je Monat    1,862 $ | Konto Jahresende     52,970 $
+  gesamt ausgezahlt 42,970 $, Konto am Ende 52,970 $
