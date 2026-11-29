@@ -2375,3 +2375,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 270: Auch klassische Querschnitts- und Zeitzonen-Strategien tragen auf FTMO-Maerkten 2013-2026 nach Kosten nicht. Der NFP-Fade auf
   Aktienindizes ist der einzige Effekt mit gleicher Richtung ueber 5 Maerkte und zwei Zeitraeume, aber mit 12 Terminen im Jahr statistisch nicht
   zu sichern -> Papierhandel, kein Geld.**
+
+## Lektion 271 (29.11.2026, r787) - CFTC-Positionsdaten (COT) auf 14 FTMO-Maerkten: keine der 4 Familien traegt
+- Vorab 22e23b8. COT legacy 1986-2026 (Stand 17.11.2026), Devisen-Tagesschluesse 2000-2026 neu (HistData M1 2000-12 nur als Tagesschluss gespeichert,
+  NZDUSD erst ab 2005), weitere 7 Maerkte 2013-2026. Einstieg Montag nach Veroeffentlichung, Wochenhaltung, gleiches Risiko je Markt, Kosten + Haltekosten,
+  Shutdown-Berichte 2013/2018-19 flat.
+- C1 Spekulanten-Extrem GEGEN: Devisen 2000-12 Sharpe -0,51, alle 2013-26 -0,16 (Kontrolle Median -0,46, p 0,11) - besser als Zufall, aber nach Kosten negativ.
+- C2 Spekulanten-Fluss MIT: -0,11 / -1,42 (unter der Kontrolle, haeufige Wechsel kosten). C3 Commercials-Extrem MIT: -0,47 / -0,46.
+  C4 Spekulanten-Richtung MIT: +0,14 / -0,42 (EURUSD/AUDUSD 2000-12 positiv, danach nicht mehr).
+- Kontroll-Mediane -0,44 bis -0,96: Wochenhandel mit Haltekosten (Devisen ~1,8 %/Jahr, Indizes ~7 %/Jahr) frisst jede schwache Kante.
+  → **Lektion 271: Die Positionierung der grossen Spekulanten/Hedger (COT) gibt auf Devisen, Metallen, Oel und Indizes nach Kosten keinen Vorteil -
+  weder konträr noch mitlaufend (bestaetigt r712 fuer Oel). Neue kostenlose Datenquellen ohne Kursbezug sind damit ebenfalls ausgeschoepft.**
