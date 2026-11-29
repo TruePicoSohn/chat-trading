@@ -1,0 +1,24 @@
+Stunden 68,664 (2019-01-01 00:00:00 .. 2026-10-31 23:00:00), Coins 40
+A) Kapitulations-Kauf ueber das Universum (10 Bp):
+  z <= -3.0, halten 1 Std            Entw: N 4307, PF 1.06, je Trade +6.2 Bp (Kontrolle 95 % -5.8), Stress 20 Bp PF 0.96 | Test: N 5470, PF 0.95, je Trade -3.1 Bp (Kontrolle 95 % -7.8), Stress 20 Bp PF 0.81  -> nein
+  z <= -3.0, halten 4 Std            Entw: N 3828, PF 1.15, je Trade +22.5 Bp (Kontrolle 95 % +0.1), Stress 20 Bp PF 1.08 | Test: N 5074, PF 1.02, je Trade +1.9 Bp (Kontrolle 95 % -4.0), Stress 20 Bp PF 0.92  -> nein
+  z <= -4.0, halten 1 Std            Entw: N 1858, PF 1.13, je Trade +16.4 Bp (Kontrolle 95 % -4.5), Stress 20 Bp PF 1.05 | Test: N 2272, PF 0.82, je Trade -13.6 Bp (Kontrolle 95 % -6.2), Stress 20 Bp PF 0.71  -> nein
+  z <= -4.0, halten 4 Std            Entw: N 1717, PF 1.47, je Trade +71.9 Bp (Kontrolle 95 % +4.3), Stress 20 Bp PF 1.40 | Test: N 2180, PF 1.08, je Trade +7.7 Bp (Kontrolle 95 % -2.0), Stress 20 Bp PF 0.98  -> nein
+  z <= -5.0, halten 1 Std            Entw: N 998, PF 1.47, je Trade +65.1 Bp (Kontrolle 95 % -1.9), Stress 20 Bp PF 1.39 | Test: N 1152, PF 0.72, je Trade -25.7 Bp (Kontrolle 95 % -5.9), Stress 20 Bp PF 0.63  -> nein
+  z <= -5.0, halten 4 Std            Entw: N 939, PF 1.85, je Trade +130.4 Bp (Kontrolle 95 % +8.9), Stress 20 Bp PF 1.77 | Test: N 1129, PF 1.22, je Trade +23.5 Bp (Kontrolle 95 % +0.7), Stress 20 Bp PF 1.12  -> ROBUST
+  Familie A: robust 1/6 -> besteht NICHT
+
+B) BTC-Schock -> Altcoins naechste Stunde(n) (10 Bp):
+  |z BTC| >= 2.0, alle, halten 1 Std Entw: N 1221, PF 0.64, je Trade -24.4 Bp (Kontrolle 95 % -5.3), Stress 20 Bp PF 0.54 | Test: N 1533, PF 0.78, je Trade -10.1 Bp (Kontrolle 95 % -6.8), Stress 20 Bp PF 0.61  -> nein
+  |z BTC| >= 2.0, Nachzuegler, halten 1 Std Entw: N 1211, PF 0.69, je Trade -20.2 Bp (Kontrolle 95 % -4.9), Stress 20 Bp PF 0.57 | Test: N 1510, PF 0.73, je Trade -11.9 Bp (Kontrolle 95 % -7.0), Stress 20 Bp PF 0.57  -> nein
+  |z BTC| >= 3.0, alle, halten 1 Std Entw: N 474, PF 0.67, je Trade -27.8 Bp (Kontrolle 95 % -2.0), Stress 20 Bp PF 0.58 | Test: N 590, PF 0.85, je Trade -7.5 Bp (Kontrolle 95 % -5.6), Stress 20 Bp PF 0.70  -> nein
+  |z BTC| >= 3.0, Nachzuegler, halten 1 Std Entw: N 474, PF 0.75, je Trade -19.2 Bp (Kontrolle 95 % -1.5), Stress 20 Bp PF 0.64 | Test: N 581, PF 0.79, je Trade -10.8 Bp (Kontrolle 95 % -5.7), Stress 20 Bp PF 0.64  -> nein
+  |z BTC| >= 4.0, alle, halten 1 Std Entw: N 199, PF 0.58, je Trade -49.8 Bp (Kontrolle 95 % +3.6), Stress 20 Bp PF 0.52 | Test: N 265, PF 0.84, je Trade -9.3 Bp (Kontrolle 95 % -3.3), Stress 20 Bp PF 0.70  -> nein
+  |z BTC| >= 4.0, Nachzuegler, halten 1 Std Entw: N 199, PF 0.68, je Trade -33.1 Bp (Kontrolle 95 % +4.7), Stress 20 Bp PF 0.60 | Test: N 260, PF 0.72, je Trade -17.3 Bp (Kontrolle 95 % -2.8), Stress 20 Bp PF 0.60  -> nein
+  |z BTC| >= 2.0, alle, halten 4 Std Entw: N 958, PF 0.67, je Trade -39.0 Bp (Kontrolle 95 % +0.9), Stress 20 Bp PF 0.60 | Test: N 1211, PF 0.93, je Trade -4.4 Bp (Kontrolle 95 % -3.8), Stress 20 Bp PF 0.80  -> nein
+  |z BTC| >= 2.0, Nachzuegler, halten 4 Std Entw: N 951, PF 0.70, je Trade -34.0 Bp (Kontrolle 95 % -0.3), Stress 20 Bp PF 0.63 | Test: N 1200, PF 0.90, je Trade -6.4 Bp (Kontrolle 95 % -3.0), Stress 20 Bp PF 0.77  -> nein
+  |z BTC| >= 3.0, alle, halten 4 Std Entw: N 398, PF 0.68, je Trade -43.4 Bp (Kontrolle 95 % +6.0), Stress 20 Bp PF 0.62 | Test: N 523, PF 1.08, je Trade +5.7 Bp (Kontrolle 95 % -1.2), Stress 20 Bp PF 0.94  -> nein
+  |z BTC| >= 3.0, Nachzuegler, halten 4 Std Entw: N 398, PF 0.71, je Trade -37.8 Bp (Kontrolle 95 % +5.8), Stress 20 Bp PF 0.65 | Test: N 516, PF 1.07, je Trade +4.6 Bp (Kontrolle 95 % +1.3), Stress 20 Bp PF 0.93  -> nein
+  |z BTC| >= 4.0, alle, halten 4 Std Entw: N 180, PF 0.57, je Trade -74.8 Bp (Kontrolle 95 % +18.8), Stress 20 Bp PF 0.53 | Test: N 239, PF 0.96, je Trade -3.3 Bp (Kontrolle 95 % +3.8), Stress 20 Bp PF 0.85  -> nein
+  |z BTC| >= 4.0, Nachzuegler, halten 4 Std Entw: N 180, PF 0.62, je Trade -60.8 Bp (Kontrolle 95 % +16.6), Stress 20 Bp PF 0.57 | Test: N 235, PF 0.92, je Trade -6.5 Bp (Kontrolle 95 % +4.2), Stress 20 Bp PF 0.82  -> nein
+  Familie B: robust 0/12 -> besteht NICHT
