@@ -1,0 +1,12 @@
+Bericht: 112 Trades 2025-01-07..2026-11-24, Summe 111,573 $ (Zinseszins 1 %+1 %), PF 3.09, Treffer 60 %, Schnitt 0.42 R, Teile: {'ALT': 66, 'ALT+NEU': 46}
+Risiko-Kontrolle: Risiko je Teil im Bericht im Mittel 1.14 % vom Start (soll ~1 %)
+
+FTMO 100K NUR mit dem Gold-Bot (Monate ab Start; Median ueber Starts jede Woche 01/2025-05/2026, in Klammern: Start 1.1.2025)
+  FTMO-Plan: 0,625 % je Teil (zusammen 1,25 %)   mit 10.000 $ Puffer : Phase 1 4.5 | freigegeben 6.5 | 1. Auszahlung 11.9 Mon. (nicht erreicht in 20 % der Starts), 1. Auszahlung ~238 $ | Brueche je Start 0.00 | ab 1.1.2025: P1 9.5, frei 9.7, Ausz. 12.9
+  FTMO-Plan: 0,625 % je Teil (zusammen 1,25 %)   ohne Puffer         : Phase 1 4.5 | freigegeben 6.5 | 1. Auszahlung 7.3 Mon. (nicht erreicht in 19 % der Starts), 1. Auszahlung ~1,763 $ | Brueche je Start 0.00 | ab 1.1.2025: P1 9.5, frei 9.7, Ausz. 11.9
+  wie im Bericht: 1 % je Teil (zusammen 2 %)     mit 10.000 $ Puffer : Phase 1 2.7 | freigegeben 6.4 | 1. Auszahlung 9.2 Mon. (nicht erreicht in 19 % der Starts), 1. Auszahlung ~2,162 $ | Brueche je Start 0.00 | ab 1.1.2025: P1 3.6, frei 9.5, Ausz. 12.6
+  wie im Bericht: 1 % je Teil (zusammen 2 %)     ohne Puffer         : Phase 1 2.7 | freigegeben 6.4 | 1. Auszahlung 5.7 Mon. (nicht erreicht in 19 % der Starts), 1. Auszahlung ~2,820 $ | Brueche je Start 0.00 | ab 1.1.2025: P1 3.6, frei 9.5, Ausz. 10.3
+  1,25 % je Teil (zusammen 2,5 %)                mit 10.000 $ Puffer : Phase 1 2.6 | freigegeben 4.3 | 1. Auszahlung 8.1 Mon. (nicht erreicht in 17 % der Starts), 1. Auszahlung ~1,219 $ | Brueche je Start 0.01 | ab 1.1.2025: P1 3.6, frei 9.5, Ausz. 10.3
+  1,25 % je Teil (zusammen 2,5 %)                ohne Puffer         : Phase 1 2.6 | freigegeben 4.3 | 1. Auszahlung 5.4 Mon. (nicht erreicht in 17 % der Starts), 1. Auszahlung ~2,652 $ | Brueche je Start 0.01 | ab 1.1.2025: P1 3.6, frei 9.5, Ausz. 10.3
+Fest 625 $ je Teil: 49,478 $ in 23 Monaten = 2,199 $/Monat, schlechtester Trade -1,287 $
+Fest 1000 $ je Teil: 79,165 $ in 23 Monaten = 3,518 $/Monat, schlechtester Trade -2,060 $

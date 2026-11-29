@@ -1,0 +1,7 @@
+nur Gold (MT5-Bericht), 0,625 % je Teil    mit 10.000 $ Puffer : Phase 1 4.1 (75 %: 7.0) | frei 7.1 (8.6) | 1. Auszahlung 12.1 (13.2) Mon., nicht erreicht 0 % | Betrag ~151 $ | Brueche 0.00 | Start 1.1.2025: 9.4 / 9.6 / 12.8
+nur Gold (MT5-Bericht), 0,625 % je Teil    ohne Puffer         : Phase 1 4.1 (75 %: 7.0) | frei 7.1 (8.6) | 1. Auszahlung 8.4 (9.9) Mon., nicht erreicht 0 % | Betrag ~6,587 $ | Brueche 0.00 | Start 1.1.2025: 9.4 / 9.6 / 11.9
+Plan: Index + Gold (MT5) + BTC             mit 10.000 $ Puffer : Phase 1 1.4 (75 %: 2.8) | frei 1.9 (3.4) | 1. Auszahlung 3.2 (5.0) Mon., nicht erreicht 0 % | Betrag ~1,026 $ | Brueche 0.30 | Start 1.1.2025: 1.6 / 1.8 / 2.5
+Plan: Index + Gold (MT5) + BTC             ohne Puffer         : Phase 1 1.3 (75 %: 1.8) | frei 1.8 (2.5) | 1. Auszahlung 2.3 (3.1) Mon., nicht erreicht 0 % | Betrag ~1,167 $ | Brueche 0.24 | Start 1.1.2025: 1.6 / 1.8 / 2.3
+nur Gold (MT5-Bericht), 1 % je Teil        mit 10.000 $ Puffer : Phase 1 2.7 (75 %: 3.7) | frei 6.0 (7.4) | 1. Auszahlung 8.5 (10.9) Mon., nicht erreicht 0 % | Betrag ~5,615 $ | Brueche 0.02 | Start 1.1.2025: 3.6 / 9.5 / 12.6
+nur Gold (MT5-Bericht), 1 % je Teil        ohne Puffer         : Phase 1 2.7 (75 %: 3.7) | frei 6.0 (7.4) | 1. Auszahlung 7.0 (8.2) Mon., nicht erreicht 0 % | Betrag ~2,820 $ | Brueche 0.02 | Start 1.1.2025: 3.6 / 9.5 / 10.2
+Starts: 46 (jede Woche 2025-01-02..2025-11-24), Daten bis 2026-11-23
