@@ -2208,3 +2208,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Klippe: Nasdaq 1.500 -> 87 % geplatzt, BTC 1.000 -> 99 % geplatzt (Teil 2 ohne Stop: offenes Risiko gegen die 5.000-$-Tagesgrenze). Der Plan liegt knapp darunter.
   → **Lektion 256: Die Einsatzhoehen des FTMO-Plans sind schon das robuste Optimum. Mehr Einsatz bringt im Median kaum mehr, laesst Konten aber sprunghaft
   platzen. Nur auf die guten Lernjahre zu optimieren haette die zwei Bots abgewaehlt, die 2024-26 die Haelfte des Gewinns brachten.**
+
+## Lektion 257 (29.11.2026, r762) - Gotobi/Tokio-Fixing auf USDJPY: NACH dem Fixing faellt USDJPY am Monatsletzten - erster echter Devisen-Kandidat
+- Vorab ed21939, USDJPY HistData-Ticks 2013-01..2026-11 neu (Nutzer: "such weiter" auf die Download-Frage; Datenrepo e0b0f23), Kosten 1,0 Pip je Runde.
+- H1 (r761-Regel unveraendert: long 60 Min VOR dem Fix am Monatsletzten): PF 0,98, p 0,20 -> NICHT bestanden (Lernen 0,69, Pruefen 1,28).
+- H2 (18 Varianten, Auswahl im Lernen 2013-19): "short 2 h NACH dem Fix (00:55-02:55 UTC) am Monatsletzten" Lern-PF 1,87 -> Pruefen 2020-26 PF 2,86,
+  +0,058 %/Trade (~8 Pip netto, ~57 $ je Standard-Lot), 83 Trades, p 0,001, 7/7 Jahre > 1 -> BESTANDEN.
+- Robust: alle 6 "nach"-Varianten an Gotobi-Tagen/Monatsletzten in BEIDEN Zeitraeumen > 1 (Lernen 1,05-2,06, Pruefen 1,68-3,26); ohne die 3 besten Trades
+  Schnitt +0,044 %; Median positiv. Gotobi W120 (alle 5./10./.../Monatsletzter, ~76/Jahr) Lernen 1,61 / Pruefen 1,68 - mehr Trades, nicht vorab gewaehlt.
+- Risiko: schlimmster Trade -0,55 % (31.07.2023), groesste Gegenbewegung im Fenster 0,66 % - Monatsletzte fallen oft mit BoJ-Sitzungen zusammen -> Not-Stop noetig.
+- Gegen r761: EURUSD zeigt das "nach"-Muster NICHT (Pruefen 0,49) -> der Effekt ist Yen-spezifisch (japanische Firmen am Fixing), kein allgemeiner Dollar-Effekt.
+  → **Lektion 257: Erster Devisen-Kandidat mit echtem Aussertest und glatter Nachbarschaft: USDJPY nach dem Tokio-Fixing am Monatsletzten verkaufen.
+  Klein (12 Trades/Jahr, ~200-300 $/Monat bei 5 Lots auf 100K), aber unabhaengig von Nasdaq/Gold/BTC -> Papierhandel / kleine Beimischung. Weil die Literatur
+  (Gotobi) die Richtung vorgab und die Nachbarn tragen, ist Auswahl-Glueck unwahrscheinlich - trotzdem nur eine Datenquelle (HistData).**

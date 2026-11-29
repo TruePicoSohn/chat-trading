@@ -1,0 +1,56 @@
+r762 - Gotobi / Tokio-Fixing auf USDJPY (Vorab r762_vorab.json, Commit ed21939), Kosten 1,0 Pip je Runde
+USDJPY: 5,101,918 Minuten 2013-01-01 22:00:00 - 2026-11-13 21:59:00
+Handelstage 3599, Gotobi-Tage 1063, Monatsletzte 167
+
+=============== H1  r761-Regel unveraendert: USDJPY long 23:55 -> 00:55 UTC am Monatsletzten (2013-2026)
+   n= 162  Schnitt -0.0009 %  PF 0.98  Treffer 45 %  Summe -0.14 % | Kontroll-p 0.204 (Zufalls-Uhrzeiten Schnitt -0.0089 %, 95 % +0.0122 %)
+   je Jahr PF: 2013 0.83 | 2014 0.87 | 2015 0.14 | 2016 0.81 | 2017 0.92 | 2018 0.58 | 2019 0.69 | 2020 1.34 | 2021 1.34 | 2022 2.07 | 2023 1.65 | 2024 0.55 | 2025 2.02 | 2026 1.42
+   brutto (ohne Kosten): Schnitt +0.0063 %  | in $ je Standard-Lot (100.000 $): -0.9 $ je Trade netto
+   Lernen 2013-19: n=  84  Schnitt -0.0166 %  PF 0.69  Treffer 38 %  Summe -1.39 %
+   Pruefen 2020-26: n=  78  Schnitt +0.0161 %  PF 1.28  Treffer 53 %  Summe +1.26 %
+  >>> H1: NICHT bestanden
+
+=============== H2  Gotobi-Raster (vor: long bis zum Fix, nach: short ab dem Fix)
+  Alle Varianten (Lernen | Pruefen nur zur Offenlegung, NICHT zur Auswahl):
+   vor W30 Gotobi             L: n= 535  Schnitt +0.0078 %  PF 1.29  Treffer 56 %  Summe +4.15 %
+                              P: n= 528  Schnitt +0.0011 %  PF 1.03  Treffer 50 %  Summe +0.57 %
+   vor W30 Monatsletzter      L: n=  84  Schnitt -0.0085 %  PF 0.81  Treffer 51 %  Summe -0.71 %
+                              P: n=  83  Schnitt +0.0249 %  PF 1.74  Treffer 51 %  Summe +2.06 %
+   vor W30 alle               L: n=1813  Schnitt -0.0002 %  PF 0.99  Treffer 51 %  Summe -0.39 %
+                              P: n=1786  Schnitt +0.0043 %  PF 1.14  Treffer 52 %  Summe +7.70 %
+   vor W60 Gotobi             L: n= 535  Schnitt +0.0097 %  PF 1.22  Treffer 53 %  Summe +5.20 %
+                              P: n= 505  Schnitt +0.0003 %  PF 1.01  Treffer 51 %  Summe +0.15 %
+   vor W60 Monatsletzter      L: n=  84  Schnitt -0.0166 %  PF 0.69  Treffer 38 %  Summe -1.39 %
+                              P: n=  78  Schnitt +0.0161 %  PF 1.28  Treffer 53 %  Summe +1.26 %
+   vor W60 alle               L: n=1812  Schnitt -0.0019 %  PF 0.96  Treffer 50 %  Summe -3.49 %
+                              P: n=1709  Schnitt +0.0031 %  PF 1.07  Treffer 52 %  Summe +5.29 %
+   vor W120 Gotobi            L: n= 534  Schnitt +0.0112 %  PF 1.23  Treffer 53 %  Summe +6.00 %
+                              P: n= 510  Schnitt +0.0042 %  PF 1.07  Treffer 52 %  Summe +2.12 %
+   vor W120 Monatsletzter     L: n=  84  Schnitt -0.0397 %  PF 0.44  Treffer 38 %  Summe -3.33 %
+                              P: n=  81  Schnitt +0.0252 %  PF 1.42  Treffer 51 %  Summe +2.04 %
+   vor W120 alle              L: n=1809  Schnitt -0.0049 %  PF 0.91  Treffer 49 %  Summe -8.94 %
+                              P: n=1729  Schnitt -0.0011 %  PF 0.98  Treffer 51 %  Summe -1.98 %
+   nach W30 Gotobi            L: n= 535  Schnitt +0.0086 %  PF 1.31  Treffer 53 %  Summe +4.62 %
+                              P: n= 528  Schnitt +0.0246 %  PF 2.04  Treffer 62 %  Summe +12.99 %
+   nach W30 Monatsletzter     L: n=  84  Schnitt +0.0014 %  PF 1.05  Treffer 48 %  Summe +0.12 %
+                              P: n=  83  Schnitt +0.0400 %  PF 3.26  Treffer 64 %  Summe +3.32 %
+   nach W30 alle              L: n=1813  Schnitt -0.0009 %  PF 0.97  Treffer 48 %  Summe -1.63 %
+                              P: n=1786  Schnitt +0.0066 %  PF 1.22  Treffer 52 %  Summe +11.85 %
+   nach W60 Gotobi            L: n= 535  Schnitt +0.0085 %  PF 1.22  Treffer 56 %  Summe +4.57 %
+                              P: n= 528  Schnitt +0.0222 %  PF 1.69  Treffer 55 %  Summe +11.75 %
+   nach W60 Monatsletzter     L: n=  84  Schnitt +0.0252 %  PF 2.06  Treffer 62 %  Summe +2.12 %
+                              P: n=  83  Schnitt +0.0385 %  PF 2.47  Treffer 60 %  Summe +3.20 %
+   nach W60 alle              L: n=1813  Schnitt +0.0034 %  PF 1.08  Treffer 51 %  Summe +6.08 %
+                              P: n=1786  Schnitt +0.0076 %  PF 1.19  Treffer 52 %  Summe +13.56 %
+   nach W120 Gotobi           L: n= 535  Schnitt +0.0255 %  PF 1.61  Treffer 58 %  Summe +13.64 %
+                              P: n= 528  Schnitt +0.0264 %  PF 1.68  Treffer 55 %  Summe +13.96 %
+   nach W120 Monatsletzter    L: n=  84  Schnitt +0.0266 %  PF 1.87  Treffer 58 %  Summe +2.24 %
+                              P: n=  83  Schnitt +0.0575 %  PF 2.86  Treffer 65 %  Summe +4.77 %
+   nach W120 alle             L: n=1813  Schnitt +0.0127 %  PF 1.26  Treffer 52 %  Summe +23.01 %
+                              P: n=1786  Schnitt +0.0045 %  PF 1.09  Treffer 51 %  Summe +8.03 %
+
+  >>> H2: gewaehlt 'nach W120 Monatsletzter' | PRUEFEN: n=  83  Schnitt +0.0575 %  PF 2.86  Treffer 65 %  Summe +4.77 % | Kontroll-p 0.001 -> BESTANDEN
+   je Jahr PF: 2020 3.30 | 2021 6.09 | 2022 3.26 | 2023 1.36 | 2024 2.48 | 2025 8.94 | 2026 1.76
+   brutto (ohne Kosten): Schnitt +0.0646 %  | in $ je Standard-Lot (100.000 $): +57.5 $ je Trade netto
+
+=============== ERGEBNIS: H1 nicht bestanden | H2 BESTANDEN
