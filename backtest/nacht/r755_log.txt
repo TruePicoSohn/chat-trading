@@ -15,3 +15,8 @@ X:ETHUSD: 1051170 Minuten (2024-11-29 00:00:00+00:00 .. 2026-11-28 23:59:00+00:0
 C:XAUUSD: 700116 Minuten (2024-11-29 00:00:00+00:00 .. 2026-11-27 19:45:00+00:00), 14 Abrufe -> /home/user/btc/massive/gold/C_XAUUSD_1m.parquet
 News NVDA: 26313 Artikel (2020-12-18 14:15:00+00:00 .. 2026-11-28 23:47:02+00:00), mit Stimmung 45%, 27 Abrufe
 News MSFT: 20795 Artikel (2021-01-23 14:15:00+00:00 .. 2026-11-28 20:40:02+00:00), mit Stimmung 32%, 21 Abrufe
+News AAPL: 23070 Artikel (2020-12-10 14:15:00+00:00 .. 2026-11-28 20:19:02+00:00), mit Stimmung 22%, 24 Abrufe
+News AMZN: 26287 Artikel (2020-12-10 14:15:00+00:00 .. 2026-11-28 20:40:02+00:00), mit Stimmung 27%, 27 Abrufe
+News META: 11217 Artikel (2021-07-04 11:39:07+00:00 .. 2026-11-28 20:40:02+00:00), mit Stimmung 37%, 12 Abrufe
+News GOOGL: 19661 Artikel (2020-12-24 14:15:00+00:00 .. 2026-11-28 20:26:22+00:00), mit Stimmung 37%, 20 Abrufe
+News AVGO: 4763 Artikel (2021-04-22 17:38:38+00:00 .. 2026-11-28 17:12:02+00:00), mit Stimmung 49%, 5 Abrufe
