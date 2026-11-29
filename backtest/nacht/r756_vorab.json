@@ -1,0 +1,24 @@
+{
+  "runde": "r756-r758 (Massive-Daten)",
+  "datum": "2026-11-29",
+  "r756_marktbreite": {
+    "trades": "Nasdaq-Bot aus dem MT5-Bericht des Nutzers (Vantage, 01/2025-11/2026), R aus Preisen (r753); Einstieg Serverzeit - 7 h = New York",
+    "merkmal": "Zustimmung = Anteil der 11 Schwergewichte (NVDA MSFT AAPL AMZN META GOOGL AVGO TSLA COST NFLX AMD), deren Kurs von der 09:30-Eroeffnung bis zur letzten fertigen Minute vor dem Einstieg in Trade-Richtung lief",
+    "regel": "Trades mit Zustimmung < S auslassen; S aus {0,4; 0,5; 0,6} im LERNEN (2025) waehlen = groesster Gewinnzuwachs, mind. 70 % der Trades bleiben; sonst kein Filter",
+    "pruefen": "2026-01..2026-11",
+    "erfolg": "Pruefen: Gesamt-R UND Gewinnfaktor hoeher, Zufalls-p < 0,05 (Zustimmung der Pruef-Trades 2.000-mal gemischt)"
+  },
+  "r757_news": {
+    "tage": "Index-System Tagesergebnisse (r748b, R 1.250), Lernen 2021-2023, Pruefen 2024-11/2026",
+    "merkmal": "Zahl verschiedener Artikel zu NVDA MSFT AAPL AMZN META GOOGL AVGO TSLA von 16:00 NY Vortag bis 09:30 NY, geteilt durch den Median der 60 Handelstage davor",
+    "regel": "im Lernen waehlen: (a) die 20 % Tage mit den meisten News auslassen, (b) die 20 % ruhigsten auslassen, (c) nichts - je nachdem, was im Lernen mehr Gewinn bringt (Schwellen aus dem Lernen fest)",
+    "stimmung": "nur wenn Stimmungswerte vorhanden: Netto-Stimmung (positiv - negativ) vor 09:30; Trades des MT5-Berichts gegen die Netto-Stimmung (|netto| >= 2) auslassen; Lernen 2025, Pruefen 2026",
+    "erfolg": "wie r756"
+  },
+  "r758_gegenprobe": {
+    "btc": "BTC US-Vormittag (beide Teile, 8 Bp) auf Massive X:BTCUSD vs. Binance-Rechnung, gleiche Tage 2025-01..2026-10: Uebereinstimmung der Signaltage/Richtung, PF beider",
+    "eth": "ETH-Kapitulation (z <= -4, 60 Min) auf Massive X:ETHUSD vs. Binance, 2025-01..2026-10",
+    "gold": "Gold ALT+NEU mit Longs bis 02:00 auf Massive C:XAUUSD vs. MT5-Bericht des Nutzers, 2025-01..2026-11: gleiche Tage/Richtung, Korrelation der R",
+    "erfolg": "Kante gilt als robust, wenn PF auf Massive > 1 und Signaltage >= 80 % gleich"
+  }
+}
