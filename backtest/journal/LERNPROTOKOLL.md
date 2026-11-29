@@ -2185,3 +2185,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   r672-r674 (Lektionen 213-215: BTC-Regel auf ETH PF 1,13). Deshalb keine neuen Downloads.
   → **Lektion 254: 0 von 4 neuen Familien bestehen. Einzelaktien sind fuer die Intraday-Regeln zu verrauscht, Querschnitt und News tragen nicht. Die drei Bots
   (Nasdaq, Gold, BTC) bleiben das Beste; weitere Suche auf denselben Daten liefert vor allem Zufallstreffer - besser Papier-/Live-Vorwaertstest der Bots.**
+
+## Lektion 255 (29.11.2026, r761/r761b) - Devisen-Fixing (London/Tokio) und Gold/Silber-Verhaeltnis
+- Vorab 3ab1f25 / r761b nach dem Lauf vor der Gegenprobe. Lokale Daten: EURUSD 1 Min 2013-26, Gold 5 s (Zeit im Speicher korrigiert), Silber 1 Min. Lernen 2013-19, Pruefen 2020-26.
+- EIGENE FEHLER im 1. Lauf: Zeitstempel in Mikrosekunden statt Nanosekunden (asi8 // 1e9 -> 0 Trades) und Jahresmaske mit Tagen ohne Kurs - behoben, kein Einfluss auf die Auswahl.
+- F1 London-Fixing 16:00 (12 Varianten, Richtung aus der Literatur fest): gewaehlt "vor 30 Min, Monatsende" Lern-PF 1,08 -> Pruef-PF 0,62 -> durch. Fast alle Varianten < 1.
+- F2 Tokio-Fixing 09:55 JST: gewaehlt "EURUSD short 60 Min vor dem Fix am Monatsletzten": Lern-PF 1,25 -> Pruefen 1,41 (79 Trades, +1 Pip netto je Trade),
+  p 0,015 gegen zufaellige Uhrzeiten -> formal BESTANDEN (Literatur: Gotobi/Monatsletzter, Importeure kaufen Dollar zum Fixing).
+- r761b Gegenprobe (unveraendert auf Gold/Silber 2013-26): brutto zeigen alle drei Maerkte die Dollar-Staerke (EURUSD +0,014 %, Gold +0,020 %, Silber +0,056 %),
+  aber Gold nach Kosten 0,00 % (PF 0,99, p 0,30 - im Rahmen der Uhrzeit-Streuung), Silber nach Kosten klar negativ -> NICHT bestanden. Korrelation Monate EUR/Gold +0,24.
+- F3 Gold/Silber-Verhaeltnis gegen die Abweichung (8 Varianten): alle stark negativ (Lern-PF 0,37-0,70, Pruefen 0,34-0,79) - das Verhaeltnis laeuft im Trend
+  (53 -> 79), Rueckkehr-Wetten verlieren plus Kosten/Swap. (Gegenrichtung = Verhaeltnis-Trend nicht vorab -> nur Hinweis.)
+  → **Lektion 255: Der Tokio-Monatsletzte ist ein echter, aber winziger Dollar-Effekt (~1 Pip netto, 12x im Jahr = bei 10 Lots ~100 $/Monat) - fuer einen Bot zu klein,
+  und die Gegenprobe auf Gold traegt nach Kosten nicht. Bester Pruefmarkt waere USDJPY (Gotobi-Effekt), dafuer fehlen lokale Daten (Download nur mit Nutzer-Okay).**

@@ -1,0 +1,23 @@
+r761b - Gegenprobe Tokio-Fixing am Monatsletzten (Dollar long 23:55 -> 00:55 UTC), Vorab r761b_vorab.json
+
+EURUSD (Referenz r761, 0,8 Pip): n= 163  Schnitt +0.0075 %  PF 1.33  Treffer 53 %  Summe +1.22 % | Kontroll-p 0.012 (Zufalls-Uhrzeiten Schnitt -0.0098 %, 95 % +0.0010 %)
+   brutto (ohne Kosten): Schnitt +0.0144 %, PF 1.74
+   je Jahr PF: 2013 0.22 | 2014 1.78 | 2015 1.19 | 2016 6.92 | 2017 1.34 | 2018 0.57 | 2019 0.90 | 2020 5.08 | 2021 3.41 | 2022 0.52 | 2023 0.11 | 2024 2.00 | 2025 4.77 | 2026 1.39
+   Lernen 2013-19: n=  84  Schnitt +0.0052 %  PF 1.24  Treffer 52 %  Summe +0.44 %
+   Pruefen 2020-26: n=  79  Schnitt +0.0098 %  PF 1.42  Treffer 53 %  Summe +0.78 %
+
+GOLD XAUUSD (0,02 %): n= 164  Schnitt -0.0005 %  PF 0.99  Treffer 46 %  Summe -0.07 % | Kontroll-p 0.302 (Zufalls-Uhrzeiten Schnitt -0.0104 %, 95 % +0.0202 %)
+   brutto (ohne Kosten): Schnitt +0.0195 %, PF 1.45
+   je Jahr PF: 2013 3.71 | 2014 0.46 | 2015 0.72 | 2016 0.51 | 2017 1.01 | 2018 0.93 | 2019 0.47 | 2020 3.28 | 2021 1.88 | 2022 0.51 | 2023 0.43 | 2024 1.38 | 2025 0.57 | 2026 0.93
+   Lernen 2013-19: n=  84  Schnitt +0.0007 %  PF 1.02  Treffer 42 %  Summe +0.06 %
+   Pruefen 2020-26: n=  80  Schnitt -0.0017 %  PF 0.97  Treffer 51 %  Summe -0.13 %
+
+SILBER XAGUSD (0,10 %, nur beschreibend): n= 162  Schnitt -0.0438 %  PF 0.64  Treffer 34 %  Summe -7.09 % | Kontroll-p 0.095 (Zufalls-Uhrzeiten Schnitt -0.0885 %, 95 % -0.0308 %)
+   brutto (ohne Kosten): Schnitt +0.0562 %, PF 1.87
+   je Jahr PF: 2013 0.88 | 2014 0.25 | 2015 0.87 | 2016 0.21 | 2017 0.08 | 2018 0.10 | 2019 0.50 | 2020 5.08 | 2021 1.14 | 2022 0.35 | 2023 0.21 | 2024 0.42 | 2025 1.26 | 2026 0.57
+   Lernen 2013-19: n=  84  Schnitt -0.0599 %  PF 0.44  Treffer 26 %  Summe -5.03 %
+   Pruefen 2020-26: n=  78  Schnitt -0.0264 %  PF 0.81  Treffer 42 %  Summe -2.06 %
+
+Korrelation der Monats-Ergebnisse EURUSD/Gold: +0.24 (163 gemeinsame Monate); beide im Plus: 30%
+
+>>> r761b Gegenprobe Gold: NICHT bestanden (Gold Schnitt -0.0005 %, PF 0.99, p 0.302, Korrelation +0.24)
