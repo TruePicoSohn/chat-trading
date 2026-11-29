@@ -1,0 +1,20 @@
+{
+  "runde": "r731",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: 'dann such nach was komplett anderes' (BTC). Bisher nur Einzelmarkt-Regeln auf BTC/ETH. NEU: Querschnitt ueber viele Coins (woechentlich sortieren), Literatur: Krypto-Momentum (Liu/Tsyvinski 2021), Niedrig-Volatilitaet, Zeitreihen-Trend diversifiziert.",
+  "daten": "Binance Spot Tageskerzen (data.binance.vision, kostenlos) 2019-01..2026-11 fuer ~35 grosse Coins inkl. spaeter delisteter (gegen Survivorship); Universum je Woche: Coins mit >= 60 Tagen Verlauf, die 20 mit dem hoechsten 30-Tage-Umsatz (USDT).",
+  "zeitraeume": "Entwicklung 2020-01-06..2022-12-31, Test 2023-01-01..Datenende",
+  "familien": {
+    "F1_querschnitt_momentum": "Rang nach Rendite der letzten L Tage (L 7/14/28/56); Long oberes Fuenftel / Short unteres Fuenftel (LS) bzw. nur Long oberes Fuenftel minus gleichgewichtetes Universum (LO); woechentlich (Montag 00:00 UTC), gleich gewichtet",
+    "F2_zeitreihen_trend": "je Coin long, wenn Rendite L Tage > 0 (LO: sonst flach; LS: sonst short), Gewicht ~ 1/Volatilitaet(28 T), Summe Gewichte = 1",
+    "F3_niedrig_volatilitaet": "Rang nach Volatilitaet der letzten V Tage (V 14/28/56); LS: Long ruhigstes Fuenftel / Short wildestes; LO: ruhigstes Fuenftel minus Universum",
+    "anzahl": "F1 8, F2 8, F3 6 = 22 Varianten"
+  },
+  "kosten": "10 Bp je Seite auf den Umschlag (Spot-Taker); CFD-Stress zusaetzlich 0,05 %/Tag Finanzierung auf das Brutto-Engagement",
+  "kontrolle": "200 Zufalls-Rangfolgen je Struktur (gleiche Anzahl Long/Short, gleiche Termine) -> 95-%-Wert der Sharpe je Zeitraum",
+  "urteil": {
+    "robust": "Sharpe (Woche, annualisiert, netto 10 Bp) >= 0,5 in Entwicklung UND Test UND ueber dem 95-%-Wert der Zufalls-Rangfolgen in beiden Zeitraeumen",
+    "familie_besteht": ">= Haelfte ihrer Varianten robust",
+    "kandidat": "nur aus bestandenen Familien; zusaetzlich mit CFD-Stress positiv"
+  }
+}
