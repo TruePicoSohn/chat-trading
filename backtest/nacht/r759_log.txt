@@ -1,0 +1,17 @@
+Index: 322 Positionen 2025-01-02..2026-11-19, Schnitt +0.317 R, Treffer 52 %, PF (R) 1.72, ohne R: 0
+Gold: 112 Positionen 2025-01-07..2026-11-24, Schnitt +0.421 R, Treffer 60 %, PF (R) 2.50, ohne R: 0
+BTC: 216 Positionen 2025-01-06..2026-11-23, Schnitt +0.113 R, Treffer 54 %, PF (R) 1.52, ohne R: 0
+
+Ohne Prop-Regeln (100K, Plan-Groessen): 192,155 $ in 23 Monaten = 8,355 $/Monat (Median 7,700), Monate im Plus 87 %, schlechtester Monat -9,591 $, schlechtester Tag -3,174 $, groesster Rueckgang 15,384 $
+
+FTMO 100K, Start 2.1.2025 (wirklicher Ablauf):
+  mit 10.000 $ Puffer (Plan): Phase 1 nach 1.1 Mon., freigegeben nach 1.6 Mon., 1. Auszahlung nach 2.2 Mon. (2025-03-10: 961 $) | 37 Auszahlungen, zusammen 134,882 $, Gebuehren 590 $, Brueche 0 | netto 5,890 $/Monat ueber 23 Mon., 6,375 $/Monat ab Freigabe
+    je Monat: 25-03: 7,967 | 25-04: 12,286 | 25-05: 962 | 25-07: 293 | 25-08: 6,601 | 25-09: 936 | 25-10: 11,596 | 25-11: 9,957 | 25-12: 10,920 | 26-01: 16,988 | 26-02: 16,195 | 26-03: 4,113 | 26-04: 1,399 | 26-05: 1,991 | 26-06: 5,628 | 26-07: 4,870 | 26-08: 4,438 | 26-09: 2,709 | 26-10: 3,720 | 26-11: 11,312
+  ohne Puffer: Phase 1 nach 1.1 Mon., freigegeben nach 1.6 Mon., 1. Auszahlung nach 2.2 Mon. (2025-03-10: 8,961 $) | 34 Auszahlungen, zusammen 137,521 $, Gebuehren 1,180 $, Brueche 1 | netto 5,980 $/Monat ueber 23 Mon., 6,500 $/Monat ab Freigabe
+    je Monat: 25-03: 15,967 | 25-04: 12,286 | 25-05: 962 | 25-09: 2,469 | 25-10: 11,596 | 25-11: 9,957 | 25-12: 10,920 | 26-01: 16,988 | 26-02: 16,195 | 26-03: 4,113 | 26-04: 1,399 | 26-05: 1,991 | 26-06: 5,628 | 26-07: 4,870 | 26-08: 4,438 | 26-09: 2,709 | 26-10: 3,720 | 26-11: 11,312
+
+Starts jede Woche 01/2025-11/2025 (48), je 12 Monate Laufzeit:
+  mit 10.000 $ Puffer: Phase 1 1.1 (75 %: 1.5) | frei 1.6 (2.1) | 1. Auszahlung 2.7 (4.1) Mon. | netto im 1. Jahr Median 5,490 $/Monat (schlechteste 10 % 5,044, beste 10 % 6,174) | Brueche Mittel 0.23
+  ohne Puffer: Phase 1 1.1 (75 %: 1.5) | frei 1.6 (2.1) | 1. Auszahlung 2.3 (3.0) Mon. | netto im 1. Jahr Median 6,106 $/Monat (schlechteste 10 % 5,394, beste 10 % 6,738) | Brueche Mittel 0.46
+
+Monte-Carlo 24 Monate (aus diesen Berichten, Puffer 10.000 $): Median 7,245 $/Monat, 5 % 4,833, 95 % 9,526; 1. Auszahlung Median 2.6 Mon. (75 %: 3.5)

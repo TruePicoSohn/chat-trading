@@ -1,0 +1,5 @@
+BTC: Massive 192 Teil-Trades (PF 1.44, Summe +18.0 R) | Binance 204 (PF 1.43, Summe +19.9 R)
+     gleiche Signal-Tage 191 von 205 (93%), davon gleiche Richtung 100%; nur Massive 1, nur Binance 13
+ETH: Massive 154 Trades (PF 1.45, Summe +33.3 %) | Binance 208 (PF 1.16, Summe +17.3 %) | Massive-Trades mit Binance-Trade +-10 Min: 91%
+Gold: Massive 161 Trades (PF 0.42, Summe -146.5 Teil-R) | MT5-Bericht 112 (PF 2.79, Summe +79.2)
+      gleiche Tage 111 von 162 (69%), gleiche Richtung 100%, gleiche Teile 70%, Korrelation der R 0.41

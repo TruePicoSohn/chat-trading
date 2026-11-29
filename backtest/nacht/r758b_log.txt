@@ -1,0 +1,8 @@
+BTC: Massive 192 Teil-Trades (PF 1.44, Summe +18.0 R) | Binance 204 (PF 1.43, Summe +19.9 R)
+     gleiche Signal-Tage 191 von 205 (93%), davon gleiche Richtung 100%; nur Massive 1, nur Binance 13
+Traceback (most recent call last):
+  File "/home/user/chat-trading/backtest/nacht/r758b_gegenprobe_fix.py", line 5, in <module>
+    exec(compile(s.replace(alt, 'exec(s[:s.index("BOTS = ")], g)'), "r758b", "exec"))
+  File "r758b", line 64, in <module>
+  File "r758b", line 5, in pf
+ZeroDivisionError: division by zero

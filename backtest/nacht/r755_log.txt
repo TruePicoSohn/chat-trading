@@ -10,3 +10,7 @@ TSLA: 466929 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 1
 COST: 211282 Minuten (2024-11-29 13:00:00+00:00 .. 2026-11-27 21:50:00+00:00), 5 Abrufe -> /home/user/btc/massive/aktien/COST_1m.parquet
 NFLX: 327335 Minuten (2024-11-29 09:03:00+00:00 .. 2026-11-27 21:58:00+00:00), 7 Abrufe -> /home/user/btc/massive/aktien/NFLX_1m.parquet
 AMD: 409616 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 9 Abrufe -> /home/user/btc/massive/aktien/AMD_1m.parquet
+X:BTCUSD: 1051200 Minuten (2024-11-29 00:00:00+00:00 .. 2026-11-28 23:59:00+00:00), 21 Abrufe -> /home/user/btc/massive/krypto/X_BTCUSD_1m.parquet
+X:ETHUSD: 1051170 Minuten (2024-11-29 00:00:00+00:00 .. 2026-11-28 23:59:00+00:00), 21 Abrufe -> /home/user/btc/massive/krypto/X_ETHUSD_1m.parquet
+C:XAUUSD: 700116 Minuten (2024-11-29 00:00:00+00:00 .. 2026-11-27 19:45:00+00:00), 14 Abrufe -> /home/user/btc/massive/gold/C_XAUUSD_1m.parquet
+News NVDA: 26313 Artikel (2020-12-18 14:15:00+00:00 .. 2026-11-28 23:47:02+00:00), mit Stimmung 45%, 27 Abrufe

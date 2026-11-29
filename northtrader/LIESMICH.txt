@@ -112,3 +112,11 @@ LUCID 50K FLEX (neu 29.11.2026)
   News erlaubt. Funded: 5 Tage >= 150 $, Auszahlung 50 % vom Gewinn bis 2.000 $, mind. 500 $, 90 %, max. 5 Auszahlungen, dann Live.
   Rechnung r749 (netto nach Eval-Gebuehren 175 $ angenommen): 2021-2026 Median ~130-320 $/Monat, letzte 2 Jahre ~500-800 $/Monat,
   erste Auszahlung nach ~9-15 Wochen, ~11-19 Evals in 2 Jahren. r749b: "Trades vor der Verlustgrenze auslassen" schadet -> nicht eingebaut.
+
+ALGO RUNNER - WICHTIG (29.11.2026)
+  Laut NorthTrader-Doku holt der Algo Runner request.security nur im Zeitrahmen der Strategie (keine 30-Min-/Tageskerzen) und waermt nur ~530 Kerzen auf.
+  -> Kern-Bot (alle Fassungen): Feld "ATR von Hand" fuellen (Tages-Log eines Chart-Backtests, woechentlich erneuern); Runner nach 16:00 NY starten.
+  -> Gold-Bot: bis v1.2 KEIN Handfeld -> im Runner erst nach 20 Tagen ununterbrochener Laufzeit eine ATR. NEU v1.3 (neue Dateien, alte bleiben):
+     gold-gnf-lucid50k-v13.north (in deiner Bibliothek als "Gold GNF - Lucid 50K Flex v1.3") und gold-nacht-gnf-v13.north (nur Datei):
+     Feld "ATR20 von Hand" (Wert = ATR(20) vom MGC-Tageschart) + Log um 08:19 (ATR-Quelle, Nachtbeginn, Nachtbewegung).
+  -> Bei jedem Neustart (Runner stoppt bei geschlossenem Markt mit "veralteter Feed") ist der Vorlauf weg - die Handfelder ueberbruecken das.
