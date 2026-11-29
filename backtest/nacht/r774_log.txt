@@ -1,0 +1,17 @@
+Monte-Carlo 48 Monate (600 Pfade wie r772/r773): 20 % jeder FTMO-Auszahlung ins Live-Konto, 80 % fuer dich, Live-Gewinne bleiben drin
+                        Variante Live_Risiko  Live_Start_Monat  fuer_dich_je_Monat_Jahr2  fuer_dich_je_Monat_Jahr3  fuer_dich_je_Monat_Jahr4  Live_Konto_24M  Live_Konto_36M  Live_Konto_48M  Live_Konto_48M_P5  Live_Konto_48M_P95  bar_behalten_48M  Vermoegen_48M Live_Rueckgang_Median Live_Rueckgang_P95
+             V1 ab 1. Auszahlung        x1,0               5.5                     12278                     18921                     23685           55030          165170          355756              93961              942727            686524        1040748                  18 %               27 %
+             V1 ab 1. Auszahlung        x0,5               5.5                     12278                     18921                     23685           49087          129896          244342              80328              527561            686524         934121                   9 %               15 %
+V2 erst 100K, dann je Auszahlung        x1,0              17.9                      6192                     17428                     23638          147541          312598          611475             199933             1464560            608378        1222748                  16 %               26 %
+V2 erst 100K, dann je Auszahlung        x0,5              17.9                      6192                     17428                     23638          133975          238863          387621             171976              733173            608378        1000337                   8 %               14 %
+
+Echter Verlauf bis 11/2026:
+     Start                         Variante Live_Risiko    Live_ab  Live_Konto_Ende  bar_behalten  fuer_dich_je_Monat_letzte_12  Vermoegen Live_Rueckgang
+ab 01/2021              V1 ab 1. Auszahlung        x1,0 2021-10-01          1094054       1013733                         39484    2107786           23 %
+ab 01/2021              V1 ab 1. Auszahlung        x0,5 2021-10-01           496349       1013733                         39484    1510082           12 %
+ab 01/2021 V2 erst 100K, dann je Auszahlung        x1,0 2023-02-03          1895736        934652                         39484    2830388           23 %
+ab 01/2021 V2 erst 100K, dann je Auszahlung        x0,5 2023-02-03           755801        934652                         39484    1690453           12 %
+ab 01/2024              V1 ab 1. Auszahlung        x1,0 2024-11-27           326894        580263                         32992     907157           16 %
+ab 01/2024              V1 ab 1. Auszahlung        x0,5 2024-11-27           213874        580263                         32992     794137            8 %
+ab 01/2024 V2 erst 100K, dann je Auszahlung        x1,0 2025-04-30           605766        501201                         32992    1106967           16 %
+ab 01/2024 V2 erst 100K, dann je Auszahlung        x0,5 2025-04-30           364307        501201                         32992     865507            8 %

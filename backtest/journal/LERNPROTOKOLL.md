@@ -2289,3 +2289,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Echter Verlauf ab 2021 (20 %-Regel x1): 1,38 Mio. entnommen, letzte 12 Monate 60.900 $/Monat.
   → **Lektion 263: Die 20-%-Regel macht aus dem Plan vor allem Einkommen - der groesste Teil kommt weiter von FTMO, das Live-Konto waechst langsam. Neue Live-Konten
   oder hoehere Lots sind bei %-Risiko dasselbe; mehrere Konten/Broker erst bei grossen Summen (Lot-Grenzen, Schlupf). Live ist echtes Geld: Rueckgang bis ~23 % (x1).**
+- Nachtrag r774 ("je Auszahlung 20 % ins Live-Konto", Live-Gewinne bleiben drin, 80 % fuer den Nutzer; Median 48 Monate, x1):
+  V1 ab 1. Auszahlung (Live ab Monat 5,5): fuer dich 12.300 / 18.900 / 23.700 $/Monat in Jahr 2/3/4, Live-Konto nach 4 J. 356.000 $ (5 %: 94.000), Vermoegen 1,04 Mio.
+  V2 erst 100K sammeln (Live ab Monat 18): 6.200 / 17.400 / 23.600 $/Monat, Live-Konto 611.000 $ (5 %: 200.000), Vermoegen 1,22 Mio. -> V2 mehr Vermoegen, V1 frueher Geld.
+  Echter Verlauf ab 2021: V1 Live 1,09 Mio. + 1,01 Mio. bar; V2 Live 1,90 Mio. + 0,93 Mio. bar. Live-Rueckgang Median 16-18 %, 95 %: 26-27 % (x0,5: halb).
