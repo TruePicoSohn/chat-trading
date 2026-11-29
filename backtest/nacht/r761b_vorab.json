@@ -1,0 +1,11 @@
+{
+  "runde": "r761b",
+  "datum": "2026-11-29",
+  "anlass": "r761 F2 bestanden: EURUSD short 23:55->00:55 UTC (60 Min vor dem Tokio-Fixing 09:55 JST) am letzten Handelstag des Monats; Pruefen 2020-26 PF 1,41, p 0,015 (79 Trades)",
+  "hypothese": "Dollar steigt vor dem Tokio-Fixing am Monatsletzten -> in anderen Dollar-Kursen muss dasselbe Fenster dieselbe Richtung zeigen",
+  "gegenprobe": "Regel UNVERAENDERT (Fenster, Tage) auf XAUUSD (Gold short = Dollar long) 2013-01..2026-11, alle Jahre; XAGUSD nur beschreibend (Kosten zu hoch)",
+  "kosten": "Gold 0,02 % je Runde (FTMO nachts ~0,4 $/oz), Silber 0,10 %",
+  "kontrolle": "wie r761: gleiche Fensterlaenge zu zufaelliger anderer Uhrzeit (>= 3 h + 60 Min Abstand), gleiche Tage, gleiche Ausrichtung, 1.000x",
+  "erfolg": "Gold: Schnitt > 0 nach Kosten, PF > 1,1, Kontroll-p < 0,05; zusaetzlich EURUSD+Gold gemeinsam: Korrelation der Monats-Ergebnisse > 0",
+  "hinweis": "Bester Markt fuer den Effekt waere USDJPY (Gotobi) - nicht lokal vorhanden, Download nur mit Nutzer-Okay."
+}

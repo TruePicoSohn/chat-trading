@@ -1,0 +1,95 @@
+r761 - Devisen-Fixing (EURUSD) und Gold/Silber-Verhaeltnis (Vorab: r761_vorab.json, Commit 3ab1f25)
+Lernen 2013-2019 | Pruefen 2020-2026
+
+EURUSD: 5,103,705 Minuten 2013-01-01 - 2026-11-13
+
+=============== F1  London-Fixing EURUSD (vor: short bis zum Fix, nach: long ab dem Fix)
+  Alle Varianten (Lernen | Pruefen nur zur Offenlegung, NICHT zur Auswahl):
+   vor W30 alle                       L: n=1812  Schnitt -0.0026 %  PF 0.94  Treffer 47 %  Summe -4.7 %
+                                      P: n=1671  Schnitt -0.0045 %  PF 0.89  Treffer 46 %  Summe -7.5 %
+   vor W30 Monatsende                 L: n=  84  Schnitt +0.0044 %  PF 1.08  Treffer 48 %  Summe +0.4 %
+                                      P: n=  78  Schnitt -0.0340 %  PF 0.62  Treffer 29 %  Summe -2.6 %
+   vor W60 alle                       L: n=1812  Schnitt -0.0054 %  PF 0.91  Treffer 48 %  Summe -9.7 %
+                                      P: n=1671  Schnitt -0.0032 %  PF 0.95  Treffer 49 %  Summe -5.4 %
+   vor W60 Monatsende                 L: n=  84  Schnitt -0.0152 %  PF 0.82  Treffer 48 %  Summe -1.3 %
+                                      P: n=  78  Schnitt -0.0377 %  PF 0.68  Treffer 38 %  Summe -2.9 %
+   vor W120 alle                      L: n=1811  Schnitt -0.0043 %  PF 0.95  Treffer 49 %  Summe -7.7 %
+                                      P: n=1713  Schnitt -0.0051 %  PF 0.94  Treffer 50 %  Summe -8.8 %
+   vor W120 Monatsende                L: n=  84  Schnitt -0.0065 %  PF 0.93  Treffer 55 %  Summe -0.5 %
+                                      P: n=  83  Schnitt -0.0276 %  PF 0.75  Treffer 46 %  Summe -2.3 %
+   nach W30 alle                      L: n=1812  Schnitt +0.0002 %  PF 1.01  Treffer 48 %  Summe +0.4 %
+                                      P: n=1727  Schnitt -0.0047 %  PF 0.86  Treffer 49 %  Summe -8.2 %
+   nach W30 Monatsende                L: n=  84  Schnitt -0.0406 %  PF 0.26  Treffer 30 %  Summe -3.4 %
+                                      P: n=  83  Schnitt -0.0195 %  PF 0.60  Treffer 41 %  Summe -1.6 %
+   nach W60 alle                      L: n=1812  Schnitt -0.0026 %  PF 0.94  Treffer 47 %  Summe -4.7 %
+                                      P: n=1680  Schnitt -0.0082 %  PF 0.82  Treffer 45 %  Summe -13.8 %
+   nach W60 Monatsende                L: n=  84  Schnitt -0.0392 %  PF 0.44  Treffer 39 %  Summe -3.3 %
+                                      P: n=  79  Schnitt -0.0281 %  PF 0.56  Treffer 37 %  Summe -2.2 %
+   nach W120 alle                     L: n=1812  Schnitt +0.0018 %  PF 1.03  Treffer 49 %  Summe +3.2 %
+                                      P: n=1710  Schnitt -0.0113 %  PF 0.81  Treffer 45 %  Summe -19.3 %
+   nach W120 Monatsende               L: n=  84  Schnitt -0.0420 %  PF 0.46  Treffer 43 %  Summe -3.5 %
+                                      P: n=  82  Schnitt -0.0372 %  PF 0.53  Treffer 37 %  Summe -3.1 %
+   Kontrolle: Zufalls-Uhrzeiten Schnitt -0.0065 % (95 %-Grenze +0.0031 %)
+   Kosten 0.0 Pip statt 0,8: Schnitt -0.0267 %, PF 0.68
+   Kosten 1.5 Pip statt 0,8: Schnitt -0.0403 %, PF 0.57
+   je Jahr (Pruefen): 2020: 0.39 | 2021: 3.56 | 2022: 0.21 | 2023: 1.14 | 2024: 1.90 | 2025: 0.11 | 2026: 0.18
+
+  >>> F1 London-Fixing: gewaehlt 'vor W30 Monatsende' | PRUEFEN: n=  78  Schnitt -0.0340 %  PF 0.62  Treffer 29 %  Summe -2.6 % | Kontroll-p = 1.000 -> durchgefallen
+
+=============== F2  Tokio-Fixing EURUSD (vor: short bis zum Fix, nach: long ab dem Fix)
+  Alle Varianten (Lernen | Pruefen nur zur Offenlegung, NICHT zur Auswahl):
+   vor W30 alle                       L: n=1812  Schnitt -0.0039 %  PF 0.80  Treffer 46 %  Summe -7.0 %
+                                      P: n=1786  Schnitt -0.0046 %  PF 0.77  Treffer 44 %  Summe -8.3 %
+   vor W30 Monatsende                 L: n=  84  Schnitt +0.0006 %  PF 1.04  Treffer 57 %  Summe +0.0 %
+                                      P: n=  83  Schnitt +0.0051 %  PF 1.25  Treffer 45 %  Summe +0.4 %
+   vor W60 alle                       L: n=1811  Schnitt -0.0054 %  PF 0.81  Treffer 48 %  Summe -9.8 %
+                                      P: n=1718  Schnitt -0.0015 %  PF 0.95  Treffer 48 %  Summe -2.6 %
+   vor W60 Monatsende                 L: n=  84  Schnitt +0.0054 %  PF 1.25  Treffer 54 %  Summe +0.5 %
+                                      P: n=  79  Schnitt +0.0096 %  PF 1.41  Treffer 53 %  Summe +0.8 %
+   vor W120 alle                      L: n=1810  Schnitt -0.0049 %  PF 0.85  Treffer 47 %  Summe -8.9 %
+                                      P: n=1729  Schnitt -0.0049 %  PF 0.86  Treffer 47 %  Summe -8.4 %
+   vor W120 Monatsende                L: n=  84  Schnitt -0.0148 %  PF 0.60  Treffer 48 %  Summe -1.2 %
+                                      P: n=  81  Schnitt -0.0020 %  PF 0.94  Treffer 48 %  Summe -0.2 %
+   nach W30 alle                      L: n=1812  Schnitt -0.0056 %  PF 0.74  Treffer 45 %  Summe -10.2 %
+                                      P: n=1787  Schnitt -0.0047 %  PF 0.78  Treffer 44 %  Summe -8.4 %
+   nach W30 Monatsende                L: n=  84  Schnitt -0.0075 %  PF 0.69  Treffer 45 %  Summe -0.6 %
+                                      P: n=  83  Schnitt +0.0040 %  PF 1.22  Treffer 46 %  Summe +0.3 %
+   nach W60 alle                      L: n=1812  Schnitt -0.0020 %  PF 0.92  Treffer 49 %  Summe -3.6 %
+                                      P: n=1786  Schnitt -0.0038 %  PF 0.86  Treffer 47 %  Summe -6.8 %
+   nach W60 Monatsende                L: n=  84  Schnitt -0.0002 %  PF 0.99  Treffer 55 %  Summe -0.0 %
+                                      P: n=  83  Schnitt -0.0209 %  PF 0.52  Treffer 37 %  Summe -1.7 %
+   nach W120 alle                     L: n=1812  Schnitt +0.0033 %  PF 1.11  Treffer 51 %  Summe +6.0 %
+                                      P: n=1787  Schnitt -0.0021 %  PF 0.94  Treffer 48 %  Summe -3.8 %
+   nach W120 Monatsende               L: n=  84  Schnitt +0.0014 %  PF 1.05  Treffer 50 %  Summe +0.1 %
+                                      P: n=  83  Schnitt -0.0286 %  PF 0.49  Treffer 36 %  Summe -2.4 %
+   Kontrolle: Zufalls-Uhrzeiten Schnitt -0.0087 % (95 %-Grenze +0.0077 %)
+   Kosten 0.0 Pip statt 0,8: Schnitt +0.0169 %, PF 1.84
+   Kosten 1.5 Pip statt 0,8: Schnitt +0.0033 %, PF 1.12
+   je Jahr (Pruefen): 2020: 5.09 | 2021: 3.44 | 2022: 0.51 | 2023: 0.10 | 2024: 1.92 | 2025: 4.74 | 2026: 1.39
+
+  >>> F2 Tokio-Fixing: gewaehlt 'vor W60 Monatsende' | PRUEFEN: n=  79  Schnitt +0.0096 %  PF 1.41  Treffer 53 %  Summe +0.8 % | Kontroll-p = 0.015 -> ERFOLG
+
+=============== F3  Gold/Silber-Verhaeltnis (Tagesbasis 16:00 NY, gegen die Abweichung)
+Gold 5 s: 51,682,657 | Silber 1 Min: 4,726,555
+Tage mit beiden Kursen: 3399 (2013-01-15 - 2026-11-13), Verhaeltnis 53.5 -> 79.3
+  Alle Varianten (Lernen | Pruefen nur zur Offenlegung, NICHT zur Auswahl):
+   N20 e1.5 H10                       L: n= 107  Schnitt -0.4875 %  PF 0.37  Treffer 40 %  Summe -52.2 %
+                                      P: n= 110  Schnitt -0.4276 %  PF 0.61  Treffer 53 %  Summe -47.0 %
+   N20 e1.5 H20                       L: n=  96  Schnitt -0.3682 %  PF 0.49  Treffer 49 %  Summe -35.3 %
+                                      P: n=  89  Schnitt -0.7531 %  PF 0.49  Treffer 57 %  Summe -67.0 %
+   N20 e2.0 H10                       L: n=  70  Schnitt -0.4290 %  PF 0.43  Treffer 47 %  Summe -30.0 %
+                                      P: n=  63  Schnitt -0.8715 %  PF 0.38  Treffer 41 %  Summe -54.9 %
+   N20 e2.0 H20                       L: n=  63  Schnitt -0.4002 %  PF 0.45  Treffer 51 %  Summe -25.2 %
+                                      P: n=  55  Schnitt -1.2491 %  PF 0.34  Treffer 53 %  Summe -68.7 %
+   N60 e1.5 H10                       L: n=  83  Schnitt -0.1759 %  PF 0.70  Treffer 46 %  Summe -14.6 %
+                                      P: n=  76  Schnitt -0.5344 %  PF 0.56  Treffer 43 %  Summe -40.6 %
+   N60 e1.5 H20                       L: n=  58  Schnitt -0.2928 %  PF 0.65  Treffer 47 %  Summe -17.0 %
+                                      P: n=  51  Schnitt -1.1715 %  PF 0.43  Treffer 39 %  Summe -59.7 %
+   N60 e2.0 H10                       L: n=  45  Schnitt -0.3291 %  PF 0.53  Treffer 40 %  Summe -14.8 %
+                                      P: n=  49  Schnitt -0.2523 %  PF 0.79  Treffer 51 %  Summe -12.4 %
+   N60 e2.0 H20                       L: n=  35  Schnitt -0.3497 %  PF 0.58  Treffer 40 %  Summe -12.2 %
+                                      P: n=  34  Schnitt -0.9603 %  PF 0.48  Treffer 41 %  Summe -32.6 %
+
+=============== ERGEBNIS
+  London: kein Erfolg
+  Tokio: ERFOLG
