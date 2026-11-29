@@ -1,0 +1,11 @@
+{
+  "runde": "r763",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: 'ich will eher nasdaq, xauusd und btc optimiert'. Regel-Optimierungen sind laut Lernprotokoll ausgeschoepft (r602, r606, r662, r666, r674, r703, r724, r725, r730, r752, r754, r756/757) -> Optimierung auf Konto-Ebene: Risiko je Bot auf FTMO 100K 2-Step",
+  "daten": "Tagesreihen wie r727/r748b: Nasdaq V2 (MNQ 2021-2026), Gold ALT+NEU mit Longs bis 02:00 (G2), BTC US-Vormittag (r742_tage); FTMO-Regeln ftmo_p (r688): 5.000 Tag, 10.000 gesamt, Ziel 10/5 %, 80 % alle 14 Tage, Puffer 10.000; streng = offenes Risiko zaehlt gegen die Grenzen",
+  "raster": "Risiko Nasdaq R_I {750;1000;1250;1500;1750;2000} $ je Trade x Gold R_G {0;625;1250;1875;2500} (ALT+NEU-Tag R_G, nur ALT R_G/2) x BTC R_B {0;312;625;1000} = 120; heutiger Plan = 1250 / 1250 / 625",
+  "lernen": "Monte-Carlo 24 Monate aus 20-Tage-Bloecken NUR aus Tagen 2021-2023 (2.000 Pfade, streng)",
+  "auswahl": "hoechster Median netto $/Monat mit P(Verlust nach 24 Monaten) <= 10 %",
+  "pruefen": "gewaehlte Kombination und heutiger Plan einmal auf Bloecken NUR aus 2024-2026 (2.000 Pfade, streng) + echter Verlauf ab 01/2024",
+  "wechsel_nur_wenn": "im Pruefen: Median $/Monat hoeher als heutiger Plan UND P(Verlust) <= 10 % UND Anteil geplatzter Funded-Konten hoechstens 5 Prozentpunkte hoeher; sonst bleibt der Plan"
+}
