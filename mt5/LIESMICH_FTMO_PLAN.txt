@@ -1,0 +1,26 @@
+FTMO 100K - PLAN-PAKET (wie im Investor-PDF r750)   Stand 29.11.2026
+=====================================================================
+DATEI                    CHART (FTMO-Symbol)   MAGIC      EINSTELLUNG (schon fest eingetragen)
+FTMO_Index_Plan_EA       US100.cash            20261230   festes Risiko 1,25 % je Trade, Tagessperre 1 Trade-Risiko, Feiertags-Fruehschluss
+FTMO_Gold_Plan_EA        XAUUSD                20261231   NEU 0,625 % + ALT 0,625 % (zusammen 1,25 %), Longs bis 02:00 NY (Mo-Do)
+FTMO_BTC_Plan_EA         BTCUSD                20261232   Teil 1 0,625 % bis Stop, Teil 2 gleiche Lots, raus am selben Tag
+ETH: NICHT im Plan (Spread zu hoch, r747).
+
+GLEICHE BOTS WIE AUF VANTAGE? Ja - gleiche Regeln, nur andere Groessen:
+  Vantage (eigenes Konto): Index Stufen 1-2 %, Gold 1 %+1 %, BTC 0,5 % (x2: 1 %), Zinseszins.
+  FTMO (fremdes Kapital, Tagesgrenze 5 %, Gesamtgrenze 10 %): kleiner und fest - so wurde gerechnet (r748b).
+  Die alten FTMO-EAs (Kern_Bot_MNQ_V2_FTMO_EA, Gold_Nacht_AltNeu_FTMO_EA) sind eine aeltere Rechnung (feste Lots, Gold nur tagsueber).
+  Nicht gleichzeitig mit diesem Paket auf demselben Konto laufen lassen.
+
+EINRICHTEN
+  1. Konto: FTMO 2-Step 100K, Kontotyp SWING empfohlen. Grund: Im Standard-Konto (ausgezahlte Phase) darf 2 Min vor/nach wichtigen
+     Wirtschaftsdaten keine Order ausgefuehrt werden (auch kein Stop/Ziel) - die Bots haben keinen News-Filter. Swing: Hebel 1:30.
+     -> Im FTMO-Testkonto (Swing) pruefen, ob die Margin fuer alle drei reicht (v. a. BTC). Reicht sie nicht: BTC-Risiko senken.
+  2. Alle drei .mq5 in MetaEditor kompilieren (F7). Hier NICHT kompiliert - Fehlermeldungen schicken.
+  3. "Max. Balken im Chart" >= 100000. Je EA ein Chart, Algo Trading an. Zeitmodus 1 (FTMO = GMT+2/+3), im Chart-Kommentar NY-Zeit pruefen.
+  4. Erst 1-2 Wochen Free Trial / Demo, Trades mit dem Strategietester vergleichen ("Gewinn in Pips" AUS!).
+  5. Auszahlung: ab Tag 14 nach dem ersten Trade; nur den Betrag ueber 110.000 $ auszahlen (10.000 $ Puffer, so gerechnet).
+  6. Derselbe EA darf auf mehreren FTMO-Konten laufen, zusammen hoechstens 400.000 $ (FTMO-Regel), danach Skalierungsplan.
+
+ERWARTUNG (r748b/r750, FTMO-Regeln, 24 Monate, je 100K): Median ~2.750 $/Monat netto, 5 % schlechteste ~950 $, 95 % ~4.700 $;
+  erste Auszahlung im Median nach ~5,5 Monaten; in ~1/3 der Verlaeufe geht mindestens ein Konto verloren (neue Pruefung).
