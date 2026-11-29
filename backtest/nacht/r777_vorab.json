@@ -1,0 +1,21 @@
+{
+  "runde": "r777",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: neue Strategien/Ansichten, mehr Trades mit gutem PF",
+  "F1_momentum_schub_mnq": {
+    "daten": "MNQ 1 Min 2021-2026 (Databento, rueckwaerts angepasst), nur 10:00-15:59 NY (Eroeffnung gehoert zum Kern-Bot)",
+    "regel": "Bewegung der letzten N Min > k x ATR(1 Min, 30, nur Vorminuten) x Wurzel(N) -> Einstieg naechste Minute in Richtung, Ausstieg nach h Min, danach sofort neu pruefen",
+    "raster": "N {3;5;10} x k {2,0;2,5;3,0} x h {5;15;30} = 27",
+    "kosten": "0,75 Pkt je Runde (Info: 1,5 Pkt fuer US100-CFD)",
+    "auswahl": "bester Lern-Schnitt je Trade 2021-2023 (mind. 100 Trades, PF > 1)",
+    "erfolg": "Pruefen 2024-2026: PF > 1,15, Schnitt > 0, Zufallsrichtung (gleiche Trades, 1.000x) p < 0,05; Gegenprobe QQQ 1 Min (Massive 11/2024-11/2026, Kosten 0,02 %): PF > 1"
+  },
+  "F2_usdjpy_zeitstruktur": {
+    "daten": "USDJPY 1 Min 2013-2026 (HistData-Ticks, Zeit korrigiert), Werktage",
+    "regel": "Signal = Bewegung im Fenster [S, S+L) UTC -> Handel im Folgefenster [S+L, S+L+H) mit bzw. gegen das Signal",
+    "raster": "S {0..23 h} x L {1;2;4 h} x H {1;2;4 h} x {mit;gegen} = 432",
+    "kosten": "1,0 Pip je Runde",
+    "familie": "robust = PF > 1,1 in Lernen 2013-2019 UND Pruefen 2020-2026; Kontrolle: Signalrichtung zirkulaer um zufaellige 50-500 Tage verschoben (200x) -> p = Anteil Kontrollen mit mind. so vielen robusten Varianten",
+    "erfolg": "Familie p < 0,05; dann die 3 besten Lern-Varianten einzeln im Pruefen (PF > 1,15, Zufallsrichtung p < 0,05) als Kandidaten; sonst nichts"
+  }
+}
