@@ -2198,3 +2198,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   (53 -> 79), Rueckkehr-Wetten verlieren plus Kosten/Swap. (Gegenrichtung = Verhaeltnis-Trend nicht vorab -> nur Hinweis.)
   → **Lektion 255: Der Tokio-Monatsletzte ist ein echter, aber winziger Dollar-Effekt (~1 Pip netto, 12x im Jahr = bei 10 Lots ~100 $/Monat) - fuer einen Bot zu klein,
   und die Gegenprobe auf Gold traegt nach Kosten nicht. Bester Pruefmarkt waere USDJPY (Gotobi-Effekt), dafuer fehlen lokale Daten (Download nur mit Nutzer-Okay).**
+
+## Lektion 256 (29.11.2026, r763) - Risiko je Bot auf FTMO 100K optimiert: der heutige Plan bleibt
+- Nutzer will Nasdaq/Gold/BTC optimiert statt neuer Strategien. Regel-Optimierungen sind ausgeschoepft (r602, r606, r662, r666, r674, r703, r724, r725, r730,
+  r752, r754, r756/757) -> Konto-Ebene: 120 Kombinationen Risiko Nasdaq x Gold x BTC, FTMO-Regeln streng (offenes Risiko zaehlt), Vorab db49493.
+- Lernen (Pfade aus 2021-23): gewaehlt Nasdaq 2.000 / Gold 0 / BTC 0 (Median 2.539 $/Monat vs. Plan 1.767), aber 72 % der Pfade mit geplatztem Funded-Konto.
+- Pruefen (Pfade aus 2024-26): Plan 1.250/1.250/625 Median 3.941 $/Monat (geplatzt 32 %, echter Verlauf ab 01/2024 4.383 $/Monat) vs. Auswahl 3.729 (geplatzt 79 %)
+  -> KEIN Wechsel. Gold und BTC trugen 2021-23 kaum (Summe +2,8 / +13,6 R), 2024-26 stark (+42 / +37 R) - darum waehlte das Lernen sie ab; Streuung ueber Bots hilft.
+- Klippe: Nasdaq 1.500 -> 87 % geplatzt, BTC 1.000 -> 99 % geplatzt (Teil 2 ohne Stop: offenes Risiko gegen die 5.000-$-Tagesgrenze). Der Plan liegt knapp darunter.
+  → **Lektion 256: Die Einsatzhoehen des FTMO-Plans sind schon das robuste Optimum. Mehr Einsatz bringt im Median kaum mehr, laesst Konten aber sprunghaft
+  platzen. Nur auf die guten Lernjahre zu optimieren haette die zwei Bots abgewaehlt, die 2024-26 die Haelfte des Gewinns brachten.**

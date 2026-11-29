@@ -1,0 +1,41 @@
+r763 - Risiko je Bot auf FTMO 100K (Vorab r763_vorab.json, Commit db49493)
+Tage 1520 (2021-01-04 - 2026-11-23); Trades: Nasdaq 1093, Gold 265, BTC 375
+   Nasdaq: Summe R 2021-23 +83.0 | 2024-26 +97.2
+   Gold: Summe R 2021-23 +2.8 | 2024-26 +42.2
+   BTC: Summe R 2021-23 +13.6 | 2024-26 +37.2
+
+LERNEN (Pfade aus 2021-2023, streng) - beste 12 nach Median mit Verlust <= 10 %:
+  RI   RG  RB  median    p5  verlust  geplatzt  challenges
+2000    0   0  2538.5 315.1      2.4      71.8         4.0
+2000  625   0  2531.4 341.5      2.1      71.4         4.0
+2000 1250   0  2528.0 324.1      2.3      73.8         4.0
+1750  625 312  2394.3 491.7      1.4      56.6         3.0
+1750 1250 312  2385.3 397.4      2.0      58.2         3.0
+1750    0 312  2384.9 450.7      1.4      55.0         2.0
+1750 1875 312  2359.3 340.9      2.1      60.8         3.0
+1750 1250   0  2276.5 308.8      2.1      58.0         3.0
+1750 2500 312  2271.5 269.5      2.6      64.8         3.0
+1750 1875   0  2271.3 287.0      2.2      60.6         3.0
+1750    0   0  2266.3 386.2      1.9      54.7         3.0
+1750  625   0  2264.5 361.4      2.1      56.8         3.0
+
+Heutiger Plan 1250/1250/625 im Lernen: Median 1,767 $/Monat, Verlust 2.5 %, geplatzt 29.5 %
+GEWAEHLT (Lernen): Nasdaq 2000 / Gold 0 / BTC 0 -> Median 2,539 $/Monat, Verlust 2.5 %, geplatzt 71.8 %
+
+Zusatz (nur Info): Lernen je Bot allein beim Plan-Einsatz:
+   nur Nasdaq 1250: Median 1,571 $/Monat
+
+PRUEFEN (Pfade NUR aus 2024-2026, streng):
+   heutiger Plan 1250/1250/625    Median   3,941 $/Monat | P5   1,725 | Verlust  0.1 % | geplatzt 31.9 % | Challenges 1 | echter Verlauf ab 01/2024: 4,383 $/Monat (43 Auszahlungen, 4 Challenges)
+   gewaehlt 2000/0/0              Median   3,729 $/Monat | P5   1,223 | Verlust  0.5 % | geplatzt 79.1 % | Challenges 4 | echter Verlauf ab 01/2024: 4,580 $/Monat (40 Auszahlungen, 7 Challenges)
+
+>>> KEIN Wechsel - heutiger Plan bleibt (Vorab-Regel)
+
+Info (nicht zur Auswahl): Pruefen fuer einige Nachbarn
+   1000/1250/625: Median   3,390 | Verlust  0.1 % | geplatzt 17.3 %
+   1500/1250/625: Median   3,395 | Verlust  0.1 % | geplatzt 86.5 %
+   1250/625/625: Median   3,398 | Verlust  0.1 % | geplatzt 30.8 %
+   1250/1875/625: Median   3,792 | Verlust  0.1 % | geplatzt 66.0 %
+   1250/1250/0: Median   3,423 | Verlust  0.1 % | geplatzt 31.6 %
+   1250/1250/1000: Median   1,974 | Verlust  2.2 % | geplatzt 98.7 %
+   1500/1875/312: Median   4,683 | Verlust  0.1 % | geplatzt 49.9 %
