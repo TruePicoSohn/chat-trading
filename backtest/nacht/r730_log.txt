@@ -1,0 +1,18 @@
+FAMILIE A (US-Vormittag), Kosten 0,08 %:
+  Grundregel BTC: N 556, PF 1.42, Summe  +119.9 %, Bloecke  +36.8   +8.7  +34.3  +33.8   +6.4 (besser 0/5) | ETH: PF 1.13, Summe   +45.9 % | BTC Stress  +119.9 %
+  A1         BTC: N 556, PF 1.44, Summe  +133.5 %, Bloecke  +41.3  +12.7  +37.9  +39.8   +1.8 (besser 4/5) | ETH: PF 1.15, Summe   +59.7 % | BTC Stress  +131.3 %  -> BESTANDEN
+  A2         BTC: N 556, PF 1.38, Summe  +126.7 %, Bloecke  +32.6  +21.1  +39.9  +35.2   -2.0 (besser 3/5) | ETH: PF 1.16, Summe   +63.8 % | BTC Stress  +122.3 %  -> nicht bestanden
+  A3         BTC: N 556, PF 1.33, Summe  +115.4 %, Bloecke  +44.3  +15.5  +35.0  +38.1  -17.5 (besser 4/5) | ETH: PF 1.16, Summe   +68.5 % | BTC Stress  +108.8 %  -> nicht bestanden
+  A4         BTC: N 556, PF 1.31, Summe  +120.9 %, Bloecke  +42.5  +21.4  +38.5  +18.0   +0.5 (besser 3/5) | ETH: PF 1.12, Summe   +55.1 % | BTC Stress  +111.6 %  -> nicht bestanden
+
+FAMILIE B (Kapitulations-Kauf), Kosten 4 Bp (in Klammern 8 Bp):
+ Kosten 4 Bp:
+  Grundregel BTC: N 1012, PF 1.37, Summe  +203.1 %, Bloecke  +69.5  +37.8  +64.7  +15.8  +15.3 (besser 0/5) | ETH: PF 1.37, Summe  +272.2 % | BTC Stress  +203.1 %
+  B1 4 Std   BTC: N 826, PF 1.31, Summe  +200.8 %, Bloecke  +94.5  +46.6  +26.0  +42.0   -8.3 (besser 3/5) | ETH: PF 1.30, Summe  +252.1 % | BTC Stress  +195.6 %  -> nicht bestanden
+  B2 12 Std  BTC: N 682, PF 1.15, Summe  +115.6 %, Bloecke  +23.3  +29.6   +7.2  +60.8   -5.1 (besser 1/5) | ETH: PF 1.17, Summe  +173.0 % | BTC Stress  +100.0 %  -> nicht bestanden
+  B3 24 Std  BTC: N 573, PF 1.14, Summe  +111.9 %, Bloecke   -2.2  +15.5  +18.4  +82.9   -2.6 (besser 1/5) | ETH: PF 1.15, Summe  +156.0 % | BTC Stress   +84.5 %  -> nicht bestanden
+ Kosten 8 Bp:
+  Grundregel BTC: N 1012, PF 1.29, Summe  +162.6 %, Bloecke  +64.2  +29.0  +56.4   +6.2   +6.8 (besser 0/5) | ETH: PF 1.31, Summe  +229.9 % | BTC Stress  +162.6 %
+  B1 4 Std   BTC: N 826, PF 1.26, Summe  +167.7 %, Bloecke  +90.4  +39.0  +19.5  +34.0  -15.2 (besser 3/5) | ETH: PF 1.25, Summe  +218.2 % | BTC Stress  +162.6 %  -> nicht bestanden
+  B2 12 Std  BTC: N 682, PF 1.11, Summe   +88.4 %, Bloecke  +20.0  +23.2   +2.1  +53.9  -10.9 (besser 1/5) | ETH: PF 1.15, Summe  +146.2 % | BTC Stress   +72.7 %  -> nicht bestanden
+  B3 24 Std  BTC: N 573, PF 1.11, Summe   +89.0 %, Bloecke   -4.9  +10.1  +14.1  +77.3   -7.6 (besser 1/5) | ETH: PF 1.12, Summe  +133.4 % | BTC Stress   +61.5 %  -> nicht bestanden

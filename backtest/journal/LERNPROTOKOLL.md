@@ -2091,3 +2091,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - 24 Filter (V2 durch Gold-Bewegung, GNF durch MNQ-Nacht/-Vortag): 0/24 ueber dem 95-%-Wert von 500 Zufallsfiltern in beiden Zeitraeumen.
   → **Lektion 244: Zwischen MNQ und Gold gibt es intraday keine nutzbare Kreuz-Information; die bestehenden Bots lassen sich durch den anderen Markt nicht filtern.
   Zusammen mit r724 (MNQ ueber Nacht schlechter) bleibt das Setup V2 + GNF intraday unverbessert. Mehr Varianten auf denselben Daten wuerden nur Zufallstreffer liefern.**
+
+## Lektion 245 (29.11.2026) – BTC: laenger halten hilft nur der US-Vormittag-Regel ein wenig; Kapitulations-Kauf haelt auf ETH, aber nicht laenger halten (r730)
+- Vorab deff4bd. Uebertragung der Gold-Erkenntnis (Longs laenger halten) auf die zwei BTC-Spuren, Haltekosten 0,05 %/Tag (Stress 0,10 %), Gegenprobe ETH.
+- Familie A (US-Vormittag 09:30-11:00 -> 11:00-16:00, 0,08 %): A1 Longs bis 20:00 formal BESTANDEN: BTC PF 1,42 -> 1,44, Summe +119,9 -> +133,5 %, 4/5 Bloecke
+  (2025-26 schlechter: +6,4 -> +1,8 %), ETH +45,9 -> +59,7 %. A2 00:00 / A3 04:00 / A4 alle bis 00:00 nicht bestanden (PF sinkt, 2025-26 negativ).
+  Die Grundregel selbst bleibt schwach und nur Papier (ETH PF 1,13; 2025-26 fast null).
+- Familie B (Kapitulations-Kauf z <= -4, 60 Min): 4/12/24 Std. halten alle schlechter (PF 1,37 -> 1,31 / 1,15 / 1,14). NEU als Nebenbefund: dieselbe Regel auf ETH
+  2017-2026 PF 1,37 (+272 % Summe, 4 Bp) bzw. 1,31 (8 Bp) - der Kapitulations-Kauf haelt auf dem Nachbarmarkt (Abstuerze fallen aber oft zusammen).
+  BTC zuletzt schwaecher: 2023-24 / 2025-26 je ~+15 % (4 Bp), ~+6 % (8 Bp).
+  → **Lektion 245: Die Gold-Erkenntnis "laenger halten" ist marktspezifisch (Asien-Drift bei Gold). Bei BTC traegt nur eine kleine Verlaengerung bis 20:00 bei der
+  ohnehin schwachen US-Vormittag-Regel; der Kapitulations-Kauf lebt von der ersten Stunde nach dem Absturz. Bester BTC-Kandidat bleibt der Kapitulations-Kauf
+  (60 Min), jetzt auch auf ETH bestaetigt - klein, mit Notfall-Stop, und zuletzt mit weniger Ertrag.**
