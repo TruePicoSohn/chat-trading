@@ -1,0 +1,62 @@
+r788 - 200 Strategien aus dem Internet x 3 Maerkte (MNQ = NQ-Minuten 2010-26, Gold 2013-26, BTC 2017-26). Gueltige Tests (>= 30 Trades je Zeitraum): 492 von 600
+Strategie-Namen mit Treffer im Lernprotokoll (Indikator schon einmal erwaehnt): 110 von 200 - der Rest ist dem Namen nach neu
+Benjamini-Hochberg-Grenze (q 0,10): p <= 0.00350
+
+=== MNQ: gueltig 172 | robust (PF > 1,1 Lernen UND Pruefen) 27 | bei Zufallsrichtung erwartet 3.0 | BESTANDEN 9
+    D   : gueltig  90 | Pruef-PF Median 0.99 | PF > 1 im Pruefen 42 | robust 26 (Zufall 2.9)
+    T   : gueltig  12 | Pruef-PF Median 1.16 | PF > 1 im Pruefen 9 | robust 1 (Zufall 0.2)
+    Z   : gueltig   4 | Pruef-PF Median 0.91 | PF > 1 im Pruefen 1 | robust 0 (Zufall 0.0)
+    I5  : gueltig  22 | Pruef-PF Median 0.91 | PF > 1 im Pruefen 4 | robust 0 (Zufall 0.0)
+    I15 : gueltig  22 | Pruef-PF Median 1.03 | PF > 1 im Pruefen 15 | robust 0 (Zufall 0.0)
+    I60 : gueltig  22 | Pruef-PF Median 1.04 | PF > 1 im Pruefen 14 | robust 0 (Zufall 0.0)
+    D35   unteres Bollinger & RSI2 < 10 long, raus RSI2 > 50         L n=   37 PF 1.90 | P n=   45 PF 8.26 p 0.0005  <- BESTANDEN
+    D118  > SMA200 & RSI2 < 5 long, raus > SMA5                      L n=   31 PF 1.71 | P n=   46 PF 2.96 p 0.0020  <- BESTANDEN
+    D28   Z-Wert(20) < -2 long, raus > 0                             L n=   39 PF 3.94 | P n=   37 PF 2.75 p 0.0030  <- BESTANDEN
+    D15   Bollinger(20,2) unten long, raus > SMA20                   L n=   39 PF 3.94 | P n=   37 PF 2.75 p 0.0040
+    D18   Williams %R(2) < -90 long, raus > -30                      L n=  110 PF 1.26 | P n=  153 PF 2.53 p 0.0005  <- BESTANDEN
+    D31   3 Minus-Schluesse long, raus Schluss > Vortag              L n=   94 PF 1.17 | P n=  112 PF 2.41 p 0.0005
+    D06   IBS < 0,25 & RSI21 < 45, raus Schluss > Vortag             L n=   67 PF 2.26 | P n=  114 PF 2.28 p 0.0005  <- BESTANDEN
+    D12   TPS-light: RSI2 < 25 zwei Tage, > SMA200                   L n=   68 PF 2.33 | P n=   78 PF 2.03 p 0.0015  <- BESTANDEN
+
+=== GOLD: gueltig 162 | robust (PF > 1,1 Lernen UND Pruefen) 10 | bei Zufallsrichtung erwartet 5.2 | BESTANDEN 0
+    D   : gueltig  80 | Pruef-PF Median 1.02 | PF > 1 im Pruefen 40 | robust 7 (Zufall 4.6)
+    T   : gueltig  12 | Pruef-PF Median 1.04 | PF > 1 im Pruefen 7 | robust 2 (Zufall 0.6)
+    Z   : gueltig   4 | Pruef-PF Median 0.92 | PF > 1 im Pruefen 1 | robust 0 (Zufall 0.0)
+    I5  : gueltig  22 | Pruef-PF Median 0.87 | PF > 1 im Pruefen 0 | robust 0 (Zufall 0.0)
+    I15 : gueltig  22 | Pruef-PF Median 0.95 | PF > 1 im Pruefen 5 | robust 0 (Zufall 0.0)
+    I60 : gueltig  22 | Pruef-PF Median 0.95 | PF > 1 im Pruefen 6 | robust 1 (Zufall 0.1)
+    D116  EMA-Band 8/13/21/34/55 ausgerichtet                        L n=   62 PF 1.11 | P n=   53 PF 2.12 p 0.0245
+    D07   Double 7s long (7-Tage-Tief, > SMA200)                     L n=   42 PF 0.69 | P n=   66 PF 1.88 p 0.0125
+    D86   Weiter-Spanne-Tag (> 2 ATR) mitgehen 1 Tag                 L n=   54 PF 1.05 | P n=   60 PF 1.82 p 0.0535
+    D53   MACD-Nulllinie                                             L n=   64 PF 0.79 | P n=   52 PF 1.69 p 0.0975
+    D31   3 Minus-Schluesse long, raus Schluss > Vortag              L n=   99 PF 0.83 | P n=   87 PF 1.64 p 0.0340
+    T05   R-Breaker Ausbruch                                         L n=  286 PF 1.12 | P n=  240 PF 1.59 p 0.0035
+    D45   Dynamic Breakout II (adaptive Laenge 20-60)                L n=   45 PF 0.85 | P n=   41 PF 1.56 p 0.0900
+    D09   Cumulative RSI(2) 2 Tage < 35, > SMA200                    L n=   35 PF 1.31 | P n=   46 PF 1.56 p 0.1084
+
+=== BTC: gueltig 158 | robust (PF > 1,1 Lernen UND Pruefen) 17 | bei Zufallsrichtung erwartet 4.6 | BESTANDEN 0
+    D   : gueltig  77 | Pruef-PF Median 0.96 | PF > 1 im Pruefen 31 | robust 14 (Zufall 4.3)
+    T   : gueltig  11 | Pruef-PF Median 1.05 | PF > 1 im Pruefen 6 | robust 3 (Zufall 0.2)
+    Z   : gueltig   4 | Pruef-PF Median 0.75 | PF > 1 im Pruefen 0 | robust 0 (Zufall 0.0)
+    I5  : gueltig  22 | Pruef-PF Median 0.61 | PF > 1 im Pruefen 0 | robust 0 (Zufall 0.0)
+    I15 : gueltig  22 | Pruef-PF Median 0.78 | PF > 1 im Pruefen 0 | robust 0 (Zufall 0.0)
+    I60 : gueltig  22 | Pruef-PF Median 0.82 | PF > 1 im Pruefen 0 | robust 0 (Zufall 0.1)
+    D07   Double 7s long (7-Tage-Tief, > SMA200)                     L n=   32 PF 1.02 | P n=   50 PF 2.37 p 0.0005
+    D117  Volatilitaets-Kontraktion (HV10/HV100 < 0,5) + 3-Tage-Ausb L n=   36 PF 1.45 | P n=   36 PF 2.00 p 0.0500
+    D12   TPS-light: RSI2 < 25 zwei Tage, > SMA200                   L n=   31 PF 1.57 | P n=   43 PF 1.54 p 0.0440
+    D95   Morning Star long 3 Tage                                   L n=   90 PF 1.29 | P n=   96 PF 1.45 p 0.0245
+    D97   Three White Soldiers long 5 Tage                           L n=   51 PF 2.13 | P n=   40 PF 1.44 p 0.1329
+    D39   Fisher(10) dreht unter -1,5 hoch, raus Dreh runter         L n=   56 PF 1.33 | P n=   74 PF 1.39 p 0.0990
+    D38   Laguerre-RSI kreuzt 0,2 hoch, raus > 0,8                   L n=   48 PF 1.46 | P n=   50 PF 1.37 p 0.0815
+    D04   Turnaround Tuesday + IBS < 0,2 + Montag rot                L n=   35 PF 0.46 | P n=   32 PF 1.37 p 0.1679
+
+=============== ERGEBNIS r788: 9 von 492 Tests bestanden:
+  MNQ D01 IBS < 0,2 long, raus IBS > 0,8 / 5 Tage | Lernen PF 1.63 (n 201) | Pruefen PF 1.71 (n 275) p 0.0005 | 28 Trades/Jahr
+  MNQ D06 IBS < 0,25 & RSI21 < 45, raus Schluss > Vortag | Lernen PF 2.26 (n 67) | Pruefen PF 2.28 (n 114) p 0.0005 | 11 Trades/Jahr
+  MNQ D12 TPS-light: RSI2 < 25 zwei Tage, > SMA200 | Lernen PF 2.33 (n 68) | Pruefen PF 2.03 (n 78) p 0.0015 | 9 Trades/Jahr
+  MNQ D14 5-Tage-Tief-Schluss long, raus > Vortageshoch | Lernen PF 1.73 (n 171) | Pruefen PF 1.67 (n 209) p 0.0005 | 22 Trades/Jahr
+  MNQ D18 Williams %R(2) < -90 long, raus > -30 | Lernen PF 1.26 (n 110) | Pruefen PF 2.53 (n 153) p 0.0005 | 15 Trades/Jahr
+  MNQ D28 Z-Wert(20) < -2 long, raus > 0 | Lernen PF 3.94 (n 39) | Pruefen PF 2.75 (n 37) p 0.0030 | 4 Trades/Jahr
+  MNQ D32 Schluss < Vortagestief & IBS < 0,3 long | Lernen PF 1.66 (n 152) | Pruefen PF 2.00 (n 202) p 0.0005 | 21 Trades/Jahr
+  MNQ D35 unteres Bollinger & RSI2 < 10 long, raus RSI2 > 50 | Lernen PF 1.90 (n 37) | Pruefen PF 8.26 (n 45) p 0.0005 | 5 Trades/Jahr
+  MNQ D118 > SMA200 & RSI2 < 5 long, raus > SMA5 | Lernen PF 1.71 (n 31) | Pruefen PF 2.96 (n 46) p 0.0020 | 5 Trades/Jahr

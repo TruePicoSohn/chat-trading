@@ -2386,3 +2386,20 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Kontroll-Mediane -0,44 bis -0,96: Wochenhandel mit Haltekosten (Devisen ~1,8 %/Jahr, Indizes ~7 %/Jahr) frisst jede schwache Kante.
   → **Lektion 271: Die Positionierung der grossen Spekulanten/Hedger (COT) gibt auf Devisen, Metallen, Oel und Indizes nach Kosten keinen Vorteil -
   weder konträr noch mitlaufend (bestaetigt r712 fuer Oel). Neue kostenlose Datenquellen ohne Kursbezug sind damit ebenfalls ausgeschoepft.**
+
+## Lektion 272 (29.11.2026, r788/r788b) - 200 Internet-Strategien auf MNQ, Gold, BTC: 9 bestehen (alle Nasdaq-Rueckkauf auf Tagesbasis), 2 davon auch streng
+- Vorab 172549b. Katalog r788_katalog.py: 118 Tagesregeln (Connors, Quantified Strategies, Pruitt, Turtle, 40 Indikatoren, 16 Kerzenmuster, Kalender),
+  12 Tages-Stop-Einstiege (Williams Oops/VB/Smash, Dual Thrust, R-Breaker, Raschke 80-20, Turtle Soup, Inside Day, Camarilla), 4 Uhrzeit-Regeln (Gold-Hut-Form,
+  Gold 10/14 Uhr, BTC-Wochenende), 66 Intraday-Indikatoren (5/15/60 Min). 110 der 200 Namen kamen im Protokoll schon einmal vor. 492 gueltige Tests.
+- EIGENE FEHLER im Schnelltest (vor dem Lauf behoben): 15/60-Min-Kerzen kollabierten (pandas-Mikrosekunden statt Nanosekunden), Tages-Stop-Motor ohne
+  Datumsindex (0 Trades), fehlender Import. 
+- Ergebnis: Gold 0, BTC 0 bestanden (robust 10 bzw. 17 bei Zufall 5,2 bzw. 4,6 erwartet; Intraday auf BTC Pruef-PF Median 0,61-0,82 = Kosten).
+  MNQ 9 bestanden, alle "nach Ruecksetzer kaufen, 1-5 Tage halten": D01 IBS<0,2, D06 IBS<0,25+RSI21<45, D12 RSI2 zwei Tage<25, D14 5-Tage-Tief, D18 %R(2),
+  D28 Z<-2, D32 Schluss<Vortagestief+IBS<0,3, D35 BB+RSI2, D118 RSI2<5. Robust MNQ-Tagesregeln 26 bei Zufall 2,9.
+- r788b STRENGER (der Zufallsrichtungs-Test bevorzugt Long-Regeln im steigenden Nasdaq): gegen ZUFALLS-KAUFTAGE mit gleicher Haltedauer und mit
+  FTMO-CFD-Kosten (1,5 Pkt + 0,02 %/Tag) bestehen in BEIDEN Zeitraeumen nur
+  D01 IBS < 0,2 (raus IBS > 0,8 / 5 Tage): CFD PF 1,37 / 1,60, p 0,031 / 0,011, 28 Trades/Jahr, 15/17 Jahre plus, 32 % der Tage im Markt;
+  D06 IBS < 0,25 & RSI21 < 45 (raus Schluss > Vortag): CFD PF 1,92 / 2,18, p 0,006 / 0,000, 11 Trades/Jahr.
+  Die anderen 7 nur in einem Zeitraum (z. B. D18 nur 2018-26). Korrelation der Tages-PnL zu den 4 Bots 2021-26: 0,00 (haelt ueber Nacht, die Bots nicht).
+  → **Lektion 272: Aus 200 Internet-Strategien bleibt genau EINE Familie: Nasdaq-Rueckkauf nach schwachem Tagesschluss (IBS, Quantified Strategies).
+  Echt gegen Zufallskauftage, unkorreliert zu den Bots, aber ueber Nacht und ohne Stop - Kandidat fuer FTMO Swing, erst Papier/Demo.**
