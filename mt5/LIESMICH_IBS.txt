@@ -34,3 +34,14 @@ WICHTIG
   bei "zu wenig Tageshistorie" einmal den M5-Chart von NAS100 weit zurueckscrollen.
 - Ueber-Nacht-Risiko: ein Absturz ueber Nacht trifft voll (kein Stop). FTMO zaehlt offene Verluste zur 5-%-Tagesgrenze.
 - Laeuft neben dem Nasdaq-V2-EA auf demselben Symbol (andere Magic Numbers) - kein Konflikt.
+
+ZUSAMMENGEFUEHRT: FTMO_Index_Plan_IBS_EA.mq5 (Nasdaq-V2 + IBS in EINER Datei)
+- = FTMO_Index_Plan_EA.mq5 (Nasdaq-V2, Regeln und Standardwerte unveraendert: 1,25 % Risiko je Trade) + der IBS-Teil von oben.
+- Nur EINEN EA auf den NAS100/US100-Chart ziehen (nicht zusaetzlich NAS100_IBS_Rueckkauf_EA!).
+- Magic Numbers: V2 20261230, IBS D01 20261240, D06 20261241. Der V2-Teil schliesst um 15:55 bzw. ausserhalb der Kassa-Zeit nur
+  SEINE Positionen - die IBS-Positionen bleiben ueber Nacht liegen.
+- Schalter "InpIBS_An" = false -> exakt der alte Nasdaq-Bot. Alle IBS-Felder beginnen mit "InpIBS_".
+- Anzeige: unterste Zeile im Chart-Kommentar zeigt den IBS-Stand (offene D01/D06-Positionen, letzte Entscheidung).
+- Erwartung FTMO 100K 2021-26 (r789): V2 allein +3.173 $/Monat -> V2 + IBS je 25 % +3.406 $/Monat, 76 % Monate plus,
+  schlechtester gemeinsamer Tag -3.082 $ (Gold/BTC/USDJPY nicht eingerechnet).
+- NICHT hier kompiliert - beim ersten Kompilieren in MetaEditor eventuelle Fehlermeldungen schicken.
