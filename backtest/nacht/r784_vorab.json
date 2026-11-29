@@ -1,0 +1,29 @@
+{
+  "runde": "r784",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: 'jetzt such fuer andere Maerkte, die man mit FTMO handeln kann'",
+  "daten": "HistData 1-Min-Kerzen (Bid, kostenlos) 2013-2026-10, Zeit wie Ticks korrigiert (lesen.histdata_echt_utc; gegen Tick-Minuten USDJPY 2026 geprueft: Versatz 0, Korrelation 0,98, Sommer = Winter). Ordner /home/user/btc/histdata_m1/. Indizes beginnen ggf. spaeter (dann ab Datenbeginn).",
+  "zeitraeume": "Lernen 2013-2019, Pruefen 2020-2026 (Regeln stehen fest, keine Auswahl; beide Zeitraeume werden gleich bewertet)",
+  "F1_yen_kreuze_monatsletzter": {
+    "regel": "unveraendert vom USDJPY-Bot: SHORT 00:55 -> 02:55 UTC am Monatsletzten (Kalender wie r762: letzter Werktag mit Kurs). Maerkte EURJPY GBPJPY AUDJPY CADJPY CHFJPY NZDJPY.",
+    "kosten_pips_je_runde": {"EURJPY": 1.8, "GBPJPY": 2.8, "AUDJPY": 1.8, "CADJPY": 2.3, "CHFJPY": 2.8, "NZDJPY": 2.8},
+    "erfolg_je_markt": "PF > 1,3 gesamt, PF > 1 in Lernen UND Pruefen, Kontrolle (Fenster 3-12 h verschoben, 1.000x) p < 0,05",
+    "zusatz": "Yen-Korb (Mittel der 6) und Korrelation zu USDJPY; Gotobi-Tage nur beschreibend"
+  },
+  "F2_index_eroeffnung": {
+    "regel": "Nasdaq-Kern unveraendert, aber zur eigenen Kassa-Eroeffnung und skalenfrei (ohne 150-Pkt-Grenze): A = Bewegung Eroeffnung -> Schluss der 15. Minute > 0,15 x ATR -> Einstieg in diese Richtung, Stop 0,25 x ATR, Ziel 2R; B = erste Beruehrung Vortages-Hoch/-Tief in den ersten 150 Min, Durchbruch -> Einstieg, Stop 0,3 x ATR, Ziel 2R (schon vor Eroeffnung jenseits -> diese Seite heute nicht). ATR = Mittel der Sitzungsspannen der letzten 14 Tage. Ausstieg 5 Min vor Sitzungsende. Nur eine Position zur Zeit.",
+    "maerkte_sitzung_ortszeit": {"GRXEUR(GER40)": "09:00-17:30 Europe/Berlin", "FRXEUR(FRA40)": "09:00-17:30 Europe/Paris", "ETXEUR(EU50)": "09:00-17:30 Europe/Berlin",
+      "UKXGBP(UK100)": "08:00-16:30 Europe/London", "JPXJPY(JP225)": "09:00-15:00 Asia/Tokyo", "AUXAUD(AUS200)": "10:00-16:00 Australia/Sydney",
+      "HKXHKD(HK50)": "09:30-16:00 Asia/Hong_Kong", "SPXUSD(US500)": "09:30-16:00 America/New_York", "NSXUSD(US100)": "09:30-16:00 America/New_York = KONTROLLE (muss den bekannten Nasdaq-Vorteil zeigen, sonst ist die Umsetzung falsch)"},
+    "kosten_prozent_je_runde": {"GRXEUR": 0.008, "FRXEUR": 0.015, "ETXEUR": 0.03, "UKXGBP": 0.015, "JPXJPY": 0.03, "AUXAUD": 0.03, "HKXHKD": 0.04, "SPXUSD": 0.01, "NSXUSD": 0.01},
+    "erfolg_je_markt": "PF (in R) > 1,2 in Lernen UND Pruefen, Zufallsrichtung im Pruefen (2.000x) p < 0,05"
+  },
+  "F3_fx_london_eroeffnung": {
+    "regel": "A-Regel zur London-Eroeffnung 08:00 Europe/London (Bewegung 08:00 -> 08:15 > 0,15 x ATR der Spannen 08:00-17:00, Stop 0,25 ATR, Ziel 2R, Ausstieg 16:55 London)",
+    "maerkte": "GBPUSD AUDUSD USDCAD USDCHF NZDUSD EURGBP EURCHF EURAUD EURCAD GBPAUD GBPCAD GBPCHF AUDCAD AUDNZD AUDCHF NZDCAD + die 6 Yen-Kreuze",
+    "kosten_pips_je_runde": "GBPUSD 1,3 / AUDUSD 1,2 / USDCAD 1,5 / USDCHF 1,5 / NZDUSD 1,6 / EURGBP 1,5 / EURCHF 1,8 / EURAUD 2,3 / EURCAD 2,3 / GBPAUD 2,8 / GBPCAD 2,8 / GBPCHF 2,8 / AUDCAD 2,1 / AUDNZD 2,3 / AUDCHF 2,3 / NZDCAD 2,8 / Yen-Kreuze wie F1",
+    "erfolg_je_markt": "wie F2"
+  },
+  "gesamt": "Zahl der bestandenen Maerkte je Familie wird gegen die Erwartung bei Zufall (5 %) gestellt; ein einzelner Treffer in einer Familie ohne zweiten aehnlichen Markt gilt nur als Hinweis",
+  "danach_nur_wenn_bestanden": "Korrelation zu den 4 Bots und FTMO-Einbau erst nach Rueckfrage"
+}
