@@ -55,3 +55,15 @@ NEUESTE FASSUNGEN (28.11.2026, abends) - DIESE NEHMEN
      besser in 4 von 5 Bloecken (2009-12, 13-16, 17-20, 24-26), 2021-23 schwaecher (+24 statt +53); Vorteil vor allem 2024-26.
      Uebernacht-Kosten im Test 0,015 % je Nacht (auch mit 0,03 % besser); echter Swap (Mittwoch dreifach) im MT5-Test pruefen.
   MNQ/Nasdaq ueber Nacht halten wurde ebenfalls getestet (r724 M1/M2) und war SCHLECHTER -> Nasdaq-EA bleibt intraday.
+
+ZUSATZ-BOTS (29.11.2026) - KLEIN UND ERST AUF DEMO
+  Krypto_Kapitulation_EA.mq5 .. Kapitulations-Kauf (60-Min-Absturz z <= -4 -> kaufen, 60 Min halten), Magic 20261290. Chart ETHUSD (empfohlen) oder BTCUSD.
+     Python-Nachbau der EA-Logik trifft den Test Trade fuer Trade (1.011/1.012, r739). Test 2017-2026, Kosten 8 Bp:
+     ETH ohne Stop PF 1,31 (2023-26: 1,29), mit 5 % Notfall-Stop PF 1,15 (2023-26: 1,26)  -> ETH ist der eigentliche Kandidat.
+     BTC ohne Stop PF 1,29 (2023-26: 1,07), mit 5 % Stop PF 1,06 (2023-26: 0,97)          -> BTC zuletzt zu schwach, hoechstens beobachten.
+     Standard: Notfall-Stop 5 %, Risiko 0,5 % vom Konto bis zum Stop. "Max. Balken im Chart" >= 100000 (braucht 30 Tage M1-Verlauf).
+  Oel_Trend_Carry_EA.mq5 ...... Rohoel Trend 60 Tage + Terminkurve (Kontrakt 1 > Kontrakt 2), taeglich, haelt ueber Nacht, Magic 20261291.
+     Test NYMEX 1986-2024 (r712/r737): 1986-2005 PF 1,56, 2006-2024 PF 1,81, 2018-24 PF 1,13; ~10 Trades/Jahr, Median 4 Tage.
+     Braucht fuer die Terminkurve die Symbole von Kontrakt 1 und 2 (Oel-Futures-CFDs des Brokers, monatlich anpassen). Ohne Kontrakt 2:
+     Carry-Modus 0 = nur Trend (schwaecher, WTI-Spot 2024-26 Sharpe -0,40) oder Carry von Hand. NICHT auf Broker-Daten getestet.
+  Beide NICHT kompiliert - in MetaEditor kompilieren und Fehler schicken.

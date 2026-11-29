@@ -1,0 +1,9 @@
+Referenz (r730): 1012 Trades, PF 1.29 | EA-Logik: 1012 Trades, PF 1.29 | gemeinsame Einstiege 1011 (100 % der Referenz)
+BTC Notfall-Stop keiner: PF 1.29 gesamt | 2023-26 1.07 | schlechtester Trade -16.4 % | Stopps 0
+BTC Notfall-Stop     3: PF 1.07 gesamt | 2023-26 0.95 | schlechtester Trade -3.1 % | Stopps 129
+BTC Notfall-Stop     5: PF 1.06 gesamt | 2023-26 0.97 | schlechtester Trade -5.1 % | Stopps 60
+BTC Notfall-Stop     8: PF 1.20 gesamt | 2023-26 0.99 | schlechtester Trade -8.1 % | Stopps 18
+ETH Notfall-Stop keiner: PF 1.31 gesamt | 2023-26 1.29 | schlechtester Trade -15.8 % | Stopps 0
+ETH Notfall-Stop     3: PF 1.03 gesamt | 2023-26 1.10 | schlechtester Trade -3.1 % | Stopps 218
+ETH Notfall-Stop     5: PF 1.15 gesamt | 2023-26 1.26 | schlechtester Trade -5.2 % | Stopps 85
+ETH Notfall-Stop     8: PF 1.10 gesamt | 2023-26 1.19 | schlechtester Trade -8.1 % | Stopps 41
