@@ -1,0 +1,21 @@
+r782 - London-Fix-Absicherungsfluss (Vorab 6a1e04e). Regel: Dollar MIT dem NQ-Monat, 15:30 -> 16:00 London, Monatsletzter
+
+=== G1 HAUPTPRUEFUNG EURUSD: n=155 Schnitt -0.0199 % PF 0.74 Treffer 42 % | 2013-19 PF 0.52 | 2020-26 PF 1.00 | Zufallsrichtung p = 0.7856
+    je Jahr PF: 2013 0.41 | 2014 0.30 | 2015 0.80 | 2016 1.48 | 2017 0.23 | 2018 0.68 | 2019 0.19 | 2020 0.22 | 2021 10.47 | 2022 2.39 | 2023 1.13 | 2024 0.59 | 2025 0.21 | 2026 0.69
+    -> nicht bestanden
+
+  (zum Vergleich, nachtraeglich gedreht) USDJPY: n=153 PF 1.93 | 2013-19 2.35 | 2020-26 1.64
+    je Jahr PF: 2013 3.12 | 2014 0.88 | 2015 4.88 | 2016 2.71 | 2017 0.98 | 2018 64.82 | 2019 0.93 | 2020 5.04 | 2021 8.32 | 2022 0.95 | 2023 0.45 | 2024 1.84 | 2025 2.77 | 2026 0.18
+    Korrelation EURUSD/USDJPY-Ergebnis je Monat: +0.27
+
+=== G2 PLACEBO: 5 Handelstage VOR dem Monatsletzten (gleiche Regel)
+  USDJPY: n=787 Schnitt -0.0089 % PF 0.79 (brutto -0.0005 %)
+  EURUSD: n=784 Schnitt -0.0113 % PF 0.75 (brutto -0.0026 %)
+
+=== G3 NACHBARN (Monatsletzter, beschreibend)
+  15:00-16:00: USDJPY PF 1.62 (brutto +0.0434 %) | EURUSD PF 0.69 (brutto -0.0241 %)
+  15:45-16:00: USDJPY PF 1.98 (brutto +0.0439 %) | EURUSD PF 0.76 (brutto -0.0054 %)
+  15:30-15:45: USDJPY PF 0.87 (brutto +0.0043 %) | EURUSD PF 0.64 (brutto -0.0058 %)
+  16:00-16:30: USDJPY PF 1.14 (brutto +0.0129 %) | EURUSD PF 1.68 (brutto +0.0265 %)
+
+>>> r782: G1 nicht bestanden | Placebo klar schwaecher: NEIN -> kein Kandidat
