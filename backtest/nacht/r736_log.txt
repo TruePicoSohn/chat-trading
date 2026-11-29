@@ -1,0 +1,7 @@
+Rohoel  : Sharpe 2006-2024 ohne 0.55 / mit Vol-Steuerung 0.63 | Bloecke 3 / 3
+Heizoel : Sharpe 2006-2024 ohne 0.41 / mit Vol-Steuerung 0.48 | Bloecke 3 / 3
+Erdgas  : Sharpe 2006-2024 ohne 0.12 / mit Vol-Steuerung 0.10 | Bloecke 2 / 2
+Propan  : Sharpe 2006-2024 ohne 0.55 / mit Vol-Steuerung 0.46 | Bloecke 1 / 1
+Benzin  : Sharpe 2006-2024 ohne 0.03 / mit Vol-Steuerung 0.01 | Bloecke 2 / 2
+Energie-Portfolio 2006-2024: ohne 0.46 / mit 0.52
+URTEIL: besser in 1/4 anderen Maerkten, Portfolio besser -> nicht bestanden
