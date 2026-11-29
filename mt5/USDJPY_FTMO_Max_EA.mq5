@@ -19,7 +19,7 @@
 //+------------------------------------------------------------------+
 #property copyright "chat-trading"
 #property version   "1.00"
-#property description "USDJPY FTMO-Max-Plan (r768): nur Monatsletzter (1 Trade im Monat, hoechster PF), Risiko 1,5 % bis Not-Stop 0,70 %. Laeuft zusammen mit Index 1,25 % / Gold 0,625 % je Teil / BTC 0,625 %."
+#property description "USDJPY FTMO-Max-Plan (r768): nur Monatsletzter (1 Trade im Monat, hoechster PF), Risiko 3 % (r769) bis Not-Stop 0,70 %. Laeuft zusammen mit Index 1,25 % / Gold 0,625 % je Teil / BTC 0,625 %."
 
 #include <Trade/Trade.mqh>
 
@@ -31,7 +31,7 @@ input int    InpTage          = 0;        // 0 = nur Monatsletzter (getestet, vo
 input string InpOhne          = "";       // keine Trades an diesen Tagen (JJJJ.MM.TT, Komma), z. B. BoJ-Termine
 
 input group "Risiko"
-input double InpRisikoProzent = 1.5;      // Risiko in % vom Konto bis zum Not-Stop
+input double InpRisikoProzent = 3.0;      // Risiko in % vom Konto bis zum Not-Stop
 input double InpStopProzent   = 0.70;     // Not-Stop in % vom Kurs (groesste Gegenbewegung 2013-2026: 0,66 %)
 input double InpFesteLots     = 0.0;      // > 0: feste Lots statt Risiko-%
 input double InpMaxSpreadPips = 3.0;      // kein Einstieg, wenn der Spread groesser ist (Pips)

@@ -2257,3 +2257,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   4 Mio. Handelskapital nach 18 Monaten (99 %). Ohne Deckel begrenzt nur die Zahl der Anbieter; 10 Mio. nicht erreichbar.
   → **Lektion 260: Eine Regel ist erst dann belastbar, wenn eine zweite Datenquelle (hier der Broker-Tester) dieselben Trades liefert - fuer USDJPY ist das jetzt erfuellt.
   "Max Win" bei Prop-Firmen kommt aus der Kontozahl, nicht aus den Lots; Szenario B haengt an Anbietern, deren Regeln noch niemand geprueft hat.**
+
+## Lektion 261 (29.11.2026, r769) - EIGENER FEHLER in r765/r765b: USDJPY stand im Tag zuletzt, laeuft aber zuerst -> Kante bei ~5 % statt 2,25 %
+- r765 haengte den USDJPY-Trade (00:55-02:55 UTC) an das Ende der Tagesliste; die strenge Rechnung pruefte sein volles Risiko daher gegen eine Tagesgrenze, die
+  Gold/Nasdaq/BTC schon belastet hatten. Chronologisch richtig ist er der erste Trade des FTMO-Tages. Kontrolle: "hinten" reproduziert r765b exakt.
+- Richtige Reihenfolge, nur Monatsletzter: 1,5 % -> 4.082 $/Monat (2024-26), geplatzt 29/32 %; 3 % -> 4.210, 31/34 %; 4 % -> 4.283, 33/37 %; 5 % -> 64 % geplatzt (2021-23).
+  "hinten" bei 2,5 / 3 %: 85 % geplatzt - der Unterschied ist allein die Reihenfolge.
+- Lektion 258 ("2,25 % kippt") ist damit fuer USDJPY ueberholt; neue Empfehlung 3 % (EA-Voreinstellung). Investor-PDF/Plan r768 rechnen noch mit 1,5 % und USDJPY hinten
+  -> dort vorsichtiger als noetig (Unterschied ~+130 $/Monat je Konto).
+  → **Lektion 261: In Tages-Simulationen mit Grenzen zaehlt die Reihenfolge der Trades innerhalb des Tages. Immer chronologisch einreihen (Nacht vor Tag),
+  sonst werden Grenzbrueche erfunden oder uebersehen.**

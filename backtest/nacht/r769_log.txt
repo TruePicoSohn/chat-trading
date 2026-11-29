@@ -1,0 +1,12 @@
+USDJPY nur Monatsletzter, Reihenfolge im Tag: zuerst (richtig) vs. hinten (r765b). FTMO 100K streng, 2.000 Pfade je Block.
+Risiko  Reihenf.  Med_2021_23 geplatzt  Med_2024_26  P5_24_26 geplatzt  echt_ab_2024
+     0  zuerst        1767     29.5        3941     1731     31.8        4383
+  1500  zuerst        1833     29.1        4082     1863     31.9        4516
+  2000  zuerst        1855     29.0        4125     1896     32.1        4337
+  2500  zuerst        1875     30.2        4178     1945     32.6        4378
+  2500  hinten        1166     85.0        3981     1630     54.5        4361
+  3000  zuerst        1888     30.8        4210     1979     34.2        4612
+  3000  hinten        1189     84.9        3626     1321     75.1        4247
+  3500  zuerst        1906     32.0        4243     1949     35.5        4655
+  4000  zuerst        1920     33.2        4283     1964     37.0        4697
+  5000  zuerst        1628     63.7        4343     1979     40.6        4521

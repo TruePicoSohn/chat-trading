@@ -50,3 +50,7 @@ NACHTRAG (r768): Im FTMO-Max-Paket laeuft USDJPY auf Wunsch NUR am Monatsletzten
 hoechster PF (Lernen 1,87 / Pruefen 3,03), ein Trade im Monat. Datei: USDJPY_FTMO_Max_EA.mq5 (so voreingestellt).
 MT5-Test des Nutzers 2025-2026 (MetaQuotes-Ticks): 20 von 21 Trades gleiche Richtung wie der Backtest, Korrelation 0,94, PF 3,70 ohne Kosten.
 Im Tester Einzahlung in USD waehlen, nicht "Gewinn in Pips" (sonst falsche Lots/Betraege).
+
+KORREKTUR (r769): In r765b stand USDJPY in der Simulation zuletzt im Tag - er laeuft aber nachts ZUERST (vor Gold/Nasdaq/BTC).
+Mit richtiger Reihenfolge liegt die Kante erst bei ~5 % (nicht 2,25 %). Empfehlung jetzt: 3 % (geplatzte Funded-Konten nur +1-2 Punkte,
++~130 $/Monat je Konto gegenueber 1,5 %). 2,5 % ist die etwas sicherere Wahl, 4 % die aeusserste Grenze. USDJPY_FTMO_Max_EA.mq5 steht auf 3 %.
