@@ -60,7 +60,7 @@ def wochen(sym, fam, shift=0):
         p0, p1 = kurs.values[a], kurs.values[b]; d_ = pos[k]
         kost = (PIP[sym] * (0.01 if sym.endswith("JPY") else 0.0001) / p0) if sym in FXL else KOSTP[sym]
         tage = (kurs.index[b] - kurs.index[a]).days
-        r = d_ * (p1 / p0 - 1) - abs(d_ - alt) * kost / 2 * 2 * 0.5 - abs(d_) * HALT[sym] * tage
+        r = d_ * (p1 / p0 - 1) - abs(d_ - alt) * kost / 2 - abs(d_) * HALT[sym] * tage      # je Einheit Wechsel eine halbe Runde
         rows.append((kurs.index[a], r, p1 / p0 - 1)); alt = d_
     W = pd.DataFrame(rows, columns=["d", "r", "roh"]).set_index("d")
     vol = W.roh.rolling(52, min_periods=26).std().shift(1)
