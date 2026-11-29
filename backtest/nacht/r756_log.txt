@@ -1,0 +1,14 @@
+325 Trades, Zustimmung vorhanden bei 287; Mittel 0.67; QQQ in Trade-Richtung 87%
+Lernen 2025: 158 Trades, +54.4 R, PF 1.79 | Pruefen 2026: 129 Trades, +40.7 R, PF 1.73
+  Lernen 2025 Zustimmung 0.0-0.3:   0 Trades, Schnitt +nan R, PF nan
+  Lernen 2025 Zustimmung 0.3-0.5:  16 Trades, Schnitt +0.700 R, PF 3.21
+  Lernen 2025 Zustimmung 0.5-0.7:  56 Trades, Schnitt +0.238 R, PF 1.46
+  Lernen 2025 Zustimmung 0.7-1.0:  86 Trades, Schnitt +0.348 R, PF 1.86
+  Pruefen 2026 Zustimmung 0.0-0.3:   4 Trades, Schnitt -0.263 R, PF 0.65
+  Pruefen 2026 Zustimmung 0.3-0.5:  19 Trades, Schnitt +0.160 R, PF 1.36
+  Pruefen 2026 Zustimmung 0.5-0.7:  57 Trades, Schnitt +0.446 R, PF 2.12
+  Pruefen 2026 Zustimmung 0.7-1.0:  49 Trades, Schnitt +0.270 R, PF 1.60
+  Lernen S=0.4: behalten 98%, R +54.4 -> +51.6 (PF 1.79 -> 1.75)
+  Lernen S=0.5: behalten 90%, R +54.4 -> +43.2 (PF 1.79 -> 1.68)
+  Lernen S=0.6: behalten 78%, R +54.4 -> +48.7 (PF 1.79 -> 1.97)
+-> Regel: im Lernen bringt kein S mehr Gewinn -> KEIN Filter

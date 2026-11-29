@@ -1,2 +1,12 @@
 QQQ: 451572 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 10 Abrufe -> /home/user/btc/massive/aktien/QQQ_1m.parquet
 NVDA: 473819 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 10 Abrufe -> /home/user/btc/massive/aktien/NVDA_1m.parquet
+MSFT: 362438 Minuten (2024-11-29 09:05:00+00:00 .. 2026-11-27 21:59:00+00:00), 8 Abrufe -> /home/user/btc/massive/aktien/MSFT_1m.parquet
+AAPL: 386856 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 8 Abrufe -> /home/user/btc/massive/aktien/AAPL_1m.parquet
+AMZN: 389246 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 8 Abrufe -> /home/user/btc/massive/aktien/AMZN_1m.parquet
+META: 352827 Minuten (2024-11-29 09:03:00+00:00 .. 2026-11-27 21:59:00+00:00), 8 Abrufe -> /home/user/btc/massive/aktien/META_1m.parquet
+GOOGL: 383919 Minuten (2024-11-29 09:03:00+00:00 .. 2026-11-27 21:59:00+00:00), 8 Abrufe -> /home/user/btc/massive/aktien/GOOGL_1m.parquet
+AVGO: 376082 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 8 Abrufe -> /home/user/btc/massive/aktien/AVGO_1m.parquet
+TSLA: 466929 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 10 Abrufe -> /home/user/btc/massive/aktien/TSLA_1m.parquet
+COST: 211282 Minuten (2024-11-29 13:00:00+00:00 .. 2026-11-27 21:50:00+00:00), 5 Abrufe -> /home/user/btc/massive/aktien/COST_1m.parquet
+NFLX: 327335 Minuten (2024-11-29 09:03:00+00:00 .. 2026-11-27 21:58:00+00:00), 7 Abrufe -> /home/user/btc/massive/aktien/NFLX_1m.parquet
+AMD: 409616 Minuten (2024-11-29 09:00:00+00:00 .. 2026-11-27 21:59:00+00:00), 9 Abrufe -> /home/user/btc/massive/aktien/AMD_1m.parquet
