@@ -1,0 +1,105 @@
+ABLAUF:
+  2025-02-04: Phase 1 bestanden (Kontostand 110,323 $, 22 Handelstage)
+  2025-02-21: Phase 2 bestanden (Kontostand 105,619 $, 9 Handelstage) -> FTMO-Konto
+  2025-02-24: erster Trade im FTMO-Konto -> Auszahlung ab 2025-03-10 moeglich
+
+AUSZAHLUNGEN (37):
+     datum  kontostand_vorher  ueber_110k  dein_anteil_80  gebuehr_zurueck  ausgezahlt
+2025-03-10             110464         464             371            590.0         961
+2025-03-25             118758        8758            7006              0.0        7006
+2025-04-09             112549        2549            2039              0.0        2039
+2025-04-24             122808       12808           10246              0.0       10246
+2025-05-12             111202        1202             962              0.0         962
+2025-07-22             110366         366             293              0.0         293
+2025-08-08             110934         934             747              0.0         747
+2025-08-22             117318        7318            5854              0.0        5854
+2025-09-05             110320         320             256              0.0         256
+2025-09-22             110850         850             680              0.0         680
+2025-10-06             111944        1944            1555              0.0        1555
+2025-10-20             122552       12552           10041              0.0       10041
+2025-11-03             117950        7950            6360              0.0        6360
+2025-11-18             114496        4496            3596              0.0        3596
+2025-12-02             111627        1627            1302              0.0        1302
+2025-12-17             114612        4612            3690              0.0        3690
+2025-12-31             117410        7410            5928              0.0        5928
+2026-01-14             121623       11623            9299              0.0        9299
+2026-01-28             119612        9612            7690              0.0        7690
+2026-02-11             123924       13924           11139              0.0       11139
+2026-02-25             116320        6320            5056              0.0        5056
+2026-03-11             111096        1096             877              0.0         877
+2026-03-27             114046        4046            3237              0.0        3237
+2026-04-13             111748        1748            1399              0.0        1399
+2026-05-08             111343        1343            1074              0.0        1074
+2026-05-22             111146        1146             917              0.0         917
+2026-06-05             115408        5408            4326              0.0        4326
+2026-06-22             111628        1628            1302              0.0        1302
+2026-07-16             112022        2022            1617              0.0        1617
+2026-07-30             114066        4066            3253              0.0        3253
+2026-08-13             115548        5548            4438              0.0        4438
+2026-09-03             111408        1408            1126              0.0        1126
+2026-09-23             111978        1978            1583              0.0        1583
+2026-10-07             113936        3936            3149              0.0        3149
+2026-10-21             110714         714             571              0.0         571
+2026-11-04             115185        5185            4148              0.0        4148
+2026-11-18             118955        8955            7164              0.0        7164
+
+JE MONAT:
+         Auszahlungen  Betrag
+2025-03             2    7967
+2025-04             2   12285
+2025-05             1     962
+2025-06             0       0
+2025-07             1     293
+2025-08             2    6601
+2025-09             2     936
+2025-10             2   11596
+2025-11             2    9956
+2025-12             3   10920
+2026-01             2   16989
+2026-02             2   16195
+2026-03             2    4114
+2026-04             1    1399
+2026-05             2    1991
+2026-06             2    5628
+2026-07             2    4870
+2026-08             1    4438
+2026-09             2    2709
+2026-10             2    3720
+2026-11             2   11312
+
+SUMME: 134,881 $ ausgezahlt (davon 590 $ Gebuehr zurueck), Gebuehr bezahlt 590 $ -> netto 134,291 $
+Schnitt: 5,890 $/Monat ueber 22.8 Monate ab Start; 6,423 $/Monat ab der ersten Auszahlung (Maerz 2025)
+Monate ohne Auszahlung: 1 von 21; Median-Monat 4,870 $; im FTMO-Konto stehen am Ende 108,348 $ (nicht ausgezahlter Puffer)
+Traceback (most recent call last):
+  File "/home/user/chat-trading/backtest/nacht/r759b_auszahlungen_detail.py", line 34, in <module>
+    pd.DataFrame([(t.date(), txt) for t, txt in log], columns=["Datum", "Ereignis"]).to_excel(w, "Ablauf", index=False)
+TypeError: NDFrame.to_excel() takes 2 positional arguments but 3 positional arguments (and 1 keyword-only argument) were given
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/user/chat-trading/backtest/nacht/r759b_auszahlungen_detail.py", line 33, in <module>
+    with pd.ExcelWriter("berichte/FTMO_100K_Auszahlungen_3Bots_2025_2026.xlsx") as w:
+  File "/usr/local/lib/python3.11/dist-packages/pandas/io/excel/_base.py", line 1458, in __exit__
+    self.close()
+  File "/usr/local/lib/python3.11/dist-packages/pandas/io/excel/_base.py", line 1462, in close
+    self._save()
+  File "/usr/local/lib/python3.11/dist-packages/pandas/io/excel/_openpyxl.py", line 109, in _save
+    self.book.save(self._handles.handle)
+  File "/usr/local/lib/python3.11/dist-packages/openpyxl/workbook/workbook.py", line 386, in save
+    save_workbook(self, filename)
+  File "/usr/local/lib/python3.11/dist-packages/openpyxl/writer/excel.py", line 294, in save_workbook
+    writer.save()
+  File "/usr/local/lib/python3.11/dist-packages/openpyxl/writer/excel.py", line 275, in save
+    self.write_data()
+  File "/usr/local/lib/python3.11/dist-packages/openpyxl/writer/excel.py", line 89, in write_data
+    archive.writestr(ARC_WORKBOOK, writer.write())
+                                   ^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/openpyxl/workbook/_writer.py", line 150, in write
+    self.write_views()
+  File "/usr/local/lib/python3.11/dist-packages/openpyxl/workbook/_writer.py", line 137, in write_views
+    active = get_active_sheet(self.wb)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/openpyxl/workbook/_writer.py", line 35, in get_active_sheet
+    raise IndexError("At least one sheet must be visible")
+IndexError: At least one sheet must be visible
