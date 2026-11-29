@@ -10,7 +10,7 @@ def pf(x):
     x = np.asarray(x, float); x = x[np.isfinite(x)]; v = -x[x < 0].sum(); return x[x > 0].sum() / v if v > 0 else np.inf
 def sek(ix): return ((ix - pd.Timestamp("1970-01-01", tz="UTC")) // pd.Timedelta(seconds=1)).values.astype(np.int64)
 def lade(sym):
-    fs = sorted(glob.glob(f"/home/user/btc/histdata_m1/{sym.upper()}_1m/*.parquet"))
+    fs = sorted(glob.glob(f"/home/user/ftmo-1/histdata_m1/{sym.upper()}_1m/*.parquet"))
     if len(fs) < 10: return None
     return pd.concat([pd.read_parquet(f) for f in fs]).drop_duplicates("t").sort_values("t").reset_index(drop=True)
 def oeffnung(d):

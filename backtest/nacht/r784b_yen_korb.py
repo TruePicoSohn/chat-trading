@@ -14,7 +14,7 @@ me = pd.Series(tage).groupby([tage.year, tage.month]).transform("max").values ==
 KO = {"USDJPY": 1.0, "EURJPY": 1.8, "GBPJPY": 2.8, "CADJPY": 2.3, "CHFJPY": 2.8}
 R = {}
 for s, kp in KO.items():
-    f = pU if s == "USDJPY" else oeff(pd.concat([pd.read_parquet(x) for x in sorted(glob.glob(f"/home/user/btc/histdata_m1/{s}_1m/*.parquet"))]).drop_duplicates("t").sort_values("t"))
+    f = pU if s == "USDJPY" else oeff(pd.concat([pd.read_parquet(x) for x in sorted(glob.glob(f"/home/user/ftmo-1/histdata_m1/{s}_1m/*.parquet"))]).drop_duplicates("t").sort_values("t"))
     R[s] = pd.Series((f(FZ) - f(FZ + 7200) - kp * 0.01) / f(FZ), index=ME)
 R = pd.DataFrame(R)
 sd = R[R.index.year <= 2019].std(); W = (1 / sd) / (1 / sd).sum()

@@ -2332,3 +2332,19 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - r782 Gegenprobe der gedrehten Richtung am unabhaengigen Markt EURUSD (NQ-Monat): PF 0,74; r783 mit DAX-Monat: PF 0,71 -> Absicherungs-Idee nicht uebertragbar.
   → **Lektion 267: Selbst erfundene Fluss-Ideen scheitern wie die Literatur-Ideen. Der Monatsletzten-Trade bleibt ein Yen-Einzelfall. Das gedrehte
   USDJPY-London-Fix-Signal ist nachtraeglich gefunden und am Euro nicht bestaetigt -> nur Papier-Beobachtung, kein Bot, kein Geld.**
+
+## Lektion 268 (29.11.2026, r784) - Weitere FTMO-Maerkte: Yen-Effekt bestaetigt, sonst nichts Neues
+- Vorab 1d8d6f5. Daten: HistData 1-Min (kostenlos) fuer 32 FTMO-Maerkte 2013-2026, Zeit wie Ticks korrigiert (gegen Tick-Minuten USDJPY Versatz 0;
+  Indizes: groesste Bewegung genau zur Eroeffnungsminute). Gesichert im neuen Repo TruePicoSohn/ftmo-1 (Liste + SHA-256: nacht/r784_daten_liste.csv).
+  EIGENER FEHLER: erster Lader-Test schrieb in histdata/USDJPY_1m/ des Datenrepos BTC und ueberschrieb USDJPY_1m_2026.parquet -> per git
+  wiederhergestellt, neue Daten nur noch in eigenem Ordner. Speicher lief einmal voll (alte Zwischendateien geloescht, GBPCHF 2026 nachgeladen).
+- F1 USDJPY-Monatsletzter-Regel unveraendert auf Yen-Kreuzen: EURJPY PF 2,24, CHFJPY 2,25, GBPJPY 1,66, CADJPY 1,40 (je beide Zeitraeume > 1, p 0,001)
+  BESTANDEN; AUDJPY 0,95 und NZDJPY 1,00 nicht (Rohstoff-Waehrungen). Korrelation zum USDJPY-Trade 0,74-0,82.
+  r784b: Korb (gleiches Risiko) nicht besser als USDJPY allein (Gewinn/Schwankung je Trade 0,256 vs. 0,316) -> USDJPY-Bot bleibt allein.
+- F2 Nasdaq-Kern (A+B, skalenfrei) zur eigenen Boersen-Eroeffnung: Kontrolle NSXUSD besteht (1,22/1,25, p 0,000 - Umsetzung stimmt).
+  S&P 1,15/1,11, DAX 1,12/1,10, Nikkei 1,16/1,11 schwach positiv, aber unter der Schwelle 1,2; FTSE, CAC, AUS200, HK50 nichts (auch nachtraeglich
+  mit Futures-Eroeffnung AUS200 09:50 / HK50 09:15 nicht). EU50 bei HistData nur bis 2019.
+- F3 Eroeffnungsimpuls zur London-Eroeffnung auf 22 Devisenpaaren: 0 von 22 (beste CADJPY 1,08/1,15, AUDJPY 1,08/1,09).
+  → **Lektion 268: Der Yen-Fluss am Monatsletzten ist echt (4 weitere Paare zeigen ihn unabhaengig), aber er ist EIN Effekt - mehr Paare bringen
+  kein zusaetzliches Geld. Der Eroeffnungsimpuls ist im Kern ein Nasdaq-Effekt (bei S&P/DAX/Nikkei nur halb so stark, bei Devisen gar nicht).
+  Neue FTMO-Maerkte liefern keinen weiteren Bot.**

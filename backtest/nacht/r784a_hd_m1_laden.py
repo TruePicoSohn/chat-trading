@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # r784a: HistData 1-Minuten-Kerzen (ASCII M1, kostenlos) fuer weitere FTMO-Maerkte laden, Zeit wie bei den Ticks korrigiert
-# (Etikett + 5 h -> lesen.histdata_echt_utc, Lektion 203). Ziel: /home/user/btc/histdata_m1/<SYM>_1m (eigener Ordner, nie die Tick-Minuten in histdata/ ueberschreiben)/<SYM>_1m_<Jahr>.parquet (Datenrepo, nicht chat-trading).
+# (Etikett + 5 h -> lesen.histdata_echt_utc, Lektion 203). Ziel: /home/user/ftmo-1/histdata_m1/<SYM>_1m (eigener Ordner, nie die Tick-Minuten in histdata/ ueberschreiben)/<SYM>_1m_<Jahr>.parquet (Datenrepo, nicht chat-trading).
 # Aufruf: python3 nacht/r784a_hd_m1_laden.py SYM [SYM ...]
 import sys, os, re, time, zipfile, subprocess
 import numpy as np, pandas as pd
@@ -30,7 +30,7 @@ def holen(s, y, mo=None):
     time.sleep(2)
     return pd.DataFrame({"t": t.astype(np.int64), "o": x.o.values, "h": x.h.values, "l": x.l.values, "c": x.c.values})
 for s in [a.lower() for a in sys.argv[1:]]:
-    ziel = f"/home/user/btc/histdata_m1/{s.upper()}_1m/"; os.makedirs(ziel, exist_ok=True); n = 0
+    ziel = f"/home/user/ftmo-1/histdata_m1/{s.upper()}_1m/"; os.makedirs(ziel, exist_ok=True); n = 0
     for y in range(2013, 2027):
         if os.path.exists(ziel + f"{s.upper()}_1m_{y}.parquet") and y < 2026: continue
         teile = [holen(s, y)] if y < 2026 else [holen(s, 2026, m) for m in range(1, 12)]
