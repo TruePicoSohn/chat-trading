@@ -1,0 +1,11 @@
+{
+  "runde": "r778",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: 'vielleicht findest du was noch krasseres' - neuer Blickwinkel: Mehr-Markt-Trendfolge ueber Tage (CTA-Stil), fuer FTMO-Swing (Halten ueber Nacht erlaubt)",
+  "maerkte": "Gold, Silber, EURUSD, USDJPY (2013-2026), Brent (2017-), BTC (Binance-Tageskerzen), MNQ (nur 2021-, nur Pruefen). Tagesschluss 16:55 NY (BTC 00:00 UTC, MNQ 15:59 NY)",
+  "regel_fest": "Trend-Mix = Mittel der Vorzeichen der 20/60/120/250-Tage-Rendite (Position -1..+1), Groesse = Ziel-Schwankung / 60-Tage-Schwankung je Markt, gleiches Risiko je Markt, taeglich zum Schluss angepasst, Einstieg am Folgetag",
+  "kosten": "Umschlag: Gold 0,02 %, Silber 0,10 %, EUR/JPY 0,01 %, Brent 0,05 %, BTC 0,10 %, MNQ 0,01 %; Haltekosten (Swap) 0,02 % je Tag auf den Positionswert",
+  "lernen": "2013-2019", "pruefen": "2020-2026",
+  "erfolg": "Korb (Trend-Mix) Sharpe nach Kosten > 0,5 in Lernen UND Pruefen; Kontrolle: Signale zirkulaer um zufaellige 60-500 Tage verschoben (200x), p (Pruefen-Sharpe) < 0,05",
+  "info": "einzelne Laengen 20/60/120/250 und Einzelmaerkte nur zur Offenlegung (keine Auswahl); Korrelation zu den Tages-Bots (2021-2026)"
+}
