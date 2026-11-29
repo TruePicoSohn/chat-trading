@@ -2403,3 +2403,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Die anderen 7 nur in einem Zeitraum (z. B. D18 nur 2018-26). Korrelation der Tages-PnL zu den 4 Bots 2021-26: 0,00 (haelt ueber Nacht, die Bots nicht).
   → **Lektion 272: Aus 200 Internet-Strategien bleibt genau EINE Familie: Nasdaq-Rueckkauf nach schwachem Tagesschluss (IBS, Quantified Strategies).
   Echt gegen Zufallskauftage, unkorreliert zu den Bots, aber ueber Nacht und ohne Stop - Kandidat fuer FTMO Swing, erst Papier/Demo.**
+- Nachtrag r789 (Nutzerfrage, beschreibend): Nasdaq-V2 (FTMO-Plan 1,25 %) + D01 + D06 (NAS100-CFD, 1,5 Pkt + 0,02 %/Tag) 2021-01..2026-11 auf 100K:
+  V2 allein +3.173 $/Monat, 72 % Monate plus, Rueckgang 29.558 $. Dazu je 25 % Nennwert: +3.406 $/Monat, 76 %, Rueckgang 30.192 $, schlechtester Tag -3.082 $;
+  je 50 %: +3.639 $/Monat, 75 %, schlechtester Tag -5.703 $ (2 Tage unter -5.000 $ = FTMO-Tagesgrenze); je 100 %: +4.106 $, 8 Tage unter -5.000 $.
+  Korrelation V2 <-> IBS -0,03. IBS 2021-26 schwaecher als 2010-20 (D01 PF 1,34, D06 1,63 mit CFD-Kosten). Empfehlung: hoechstens je 25-35 % Nennwert.
