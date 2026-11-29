@@ -36,3 +36,10 @@ NACHTRAG 29.11.2026 - BTC V2
     ~100x zu hoch ist (typisch: Haken "Gewinn in Pips" im Tester an). Neu wie bei Nasdaq/Gold: InpMaxRisikoMinLot.
   - Startkapital: Der BTC- und der ETH-Bot haben KEIN Startkapital-Feld - sie rechnen immer vom aktuellen Konto.
     Im Tester zaehlt die Einzahlung (z. B. 100.000).
+
+NACHTRAG 29.11.2026 - KRYPTO x2 (r744)
+  - BTC_US_Vormittag_V2_x2_EA: Risiko Teil 1 = 1,0 % (statt 0,5 %). ETH_Kapitulation_x2_EA: Positionswert 40 % (statt 20 %).
+  - Gleiche Magic wie die x1-Fassungen -> je Symbol NUR EINE Fassung laufen lassen.
+  - Rechnung 2021-10/2026 mit Zinseszins: alle 4 mit Krypto x2 -> Konto x25, +74 %/Jahr, groesster Rueckgang 16,9 %
+    (mit Krypto x1: x15,7, +60 %/Jahr, 19,6 %). Gleiche Jahre wie die Auswahl, 2025-26 aussergewoehnlich -> real deutlich weniger erwarten.
+  - Paket-ZIP mit x2: MT5_4_Bots_Paket_x2.zip
