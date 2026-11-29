@@ -1,0 +1,10 @@
+{
+  "runde": "r762",
+  "datum": "2026-11-29",
+  "anlass": "r761 F2 (Dollar steigt 60 Min vor dem Tokio-Fixing am Monatsletzten) auf EURUSD bestanden, Gegenprobe Gold nach Kosten nicht. Nutzer-Okay ('such weiter' auf die Frage) fuer USDJPY-Download.",
+  "daten": "USDJPY HistData-Ticks 2013-01..2026-11 (kostenlos) -> 1-Min-Kerzen mit nacht/r681a_histdata_minuten.py (unveraendert, Zeit korrigiert)",
+  "kosten": "1,0 Pip (0,010 JPY) je Runde (FTMO: Spread ~0,3 + Kommission ~0,7 Pip)",
+  "H1_bestaetigung": "r761-Regel UNVERAENDERT: USDJPY long 23:55 -> 00:55 UTC am letzten Handelstag des Monats, alle Jahre 2013-2026. Erfolg: Schnitt > 0 nach Kosten, PF > 1,1, Kontroll-p < 0,05 (zufaellige Uhrzeit, >= 3 h + W Abstand, gleiche Tage, 1.000x)",
+  "H2_gotobi_familie": "Raster {vor: long [Fix-W, Fix]; nach: short [Fix, Fix+W]} x W {30;60;120} x Tage {Gotobi = 5./10./15./20./25./30. und Monatsletzter, faellt er aufs Wochenende -> Freitag davor; nur Monatsletzter; alle Tage} = 18; Lernen 2013-19, beste Lern-Variante (mind. 60 Trades, PF > 1) einmal Pruefen 2020-26; Erfolg wie H1",
+  "hinweis": "Ein Treffer waere klein (wenige Pips je Trade) - Bewertung auch in $/Monat bei FTMO-tauglicher Groesse."
+}
