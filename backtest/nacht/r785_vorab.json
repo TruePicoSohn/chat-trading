@@ -1,0 +1,20 @@
+{
+  "runde": "r785",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: 'such weiter nach besserer Strategie zu jeweiligem Asset' - je Markt eine eigene beste Regel suchen",
+  "maerkte": "35: 6 Yen-Kreuze, USDJPY, EURUSD, 5 Majors, 11 Crosses, 9 Indizes (NSX SPX GRX FRX UKX JPX AUX HKX + UDX Dollar-Index), Silber, WTI, Brent. Gold und BTC nicht (schon sehr oft durchsucht).",
+  "daten": "HistData 1 Min (ftmo-1/histdata_m1 bzw. btc/histdata fuer EURUSD/XAG/WTI/BCO), Zeit korrigiert. Lernen 2013-2019, Pruefen 2020-2026.",
+  "familien_je_markt": {
+    "A_zeitfenster": "Bewegung im Fenster [S, S+L) Std. UTC -> Handel [S+L, S+L+H) mit oder gegen; S 0-23, L {1,2,4}, H {1,2,4} = 432 Varianten",
+    "B_nacht_tag": "nur Indizes: long/short Kassa-Schluss -> naechste Eroeffnung, long/short Eroeffnung -> Schluss = 4",
+    "C_monatswechsel": "Einstieg Schluss Tag T-k (k 1-3 vor Monatsletztem), Ausstieg Schluss Tag +m im neuen Monat (m 1-3), long/short = 18",
+    "D_rsi2": "Tages-RSI(2) < lo long / > hi short, Ausstieg RSI kreuzt 50 oder 5 Tage; (lo,hi) {(5,95),(10,90),(15,85)} x Trendfilter SMA200 ja/nein = 6",
+    "E_donchian": "Tages-Ausbruch N {20,55,100}, Ausstieg am N/2-Gegenkanal, immer long/short/flat = 3"
+  },
+  "tagesschluss": "Devisen/Rohstoffe/Dollar-Index 17:00 NY; Indizes Kassa-Schluss (Sitzungen wie r784 F2)",
+  "kosten": "je Runde wie r784 (Devisen Pips, Indizes %); EURUSD 1,1 Pip, USDJPY 1,3 Pip, Silber 0,10 %, WTI/Brent 0,05 %, Dollar-Index 0,03 %; Haltekosten je Nacht: Indizes/Rohstoffe 0,02 %, Devisen 0,005 % (Wochenende x3)",
+  "auswahl": "je Markt EINE Variante: hoechster t-Wert (Schnitt/Std*Wurzel n) im Lernzeitraum unter allen Familien; Mindest-Trades im Lernen A/B 200, C/D 40, E 20; Lern-PF > 1",
+  "erfolg": "Pruefen 2020-26 der gewaehlten Variante: PF > 1,2, Schnitt > 0, mind. 30 Trades, Zufallsrichtung (2.000x) p < 0,05/35 = 0,0014",
+  "ausgabe": "beste Variante je Familie und Markt als CSV (Transparenz)",
+  "danach_nur_wenn_bestanden": "Nachbar-Varianten, Jahre, Korrelation zu den 4 Bots; Einbau erst nach Rueckfrage"
+}
