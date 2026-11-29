@@ -2407,3 +2407,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   V2 allein +3.173 $/Monat, 72 % Monate plus, Rueckgang 29.558 $. Dazu je 25 % Nennwert: +3.406 $/Monat, 76 %, Rueckgang 30.192 $, schlechtester Tag -3.082 $;
   je 50 %: +3.639 $/Monat, 75 %, schlechtester Tag -5.703 $ (2 Tage unter -5.000 $ = FTMO-Tagesgrenze); je 100 %: +4.106 $, 8 Tage unter -5.000 $.
   Korrelation V2 <-> IBS -0,03. IBS 2021-26 schwaecher als 2010-20 (D01 PF 1,34, D06 1,63 mit CFD-Kosten). Empfehlung: hoechstens je 25-35 % Nennwert.
+- Nachtrag (Lucid + Zusammenfuehrung): Lucid verbietet Halten ueber Nacht -> Tagesvariante "D06-Signal, naechster Tag 09:30-16:00 long"
+  einmal geprueft: PF 1,37 / 1,75 (p 0,03 / 0,000 gegen Zufallstage; alle Tage 1,00 / 1,03); D01-Signal nur 1,08 / 1,26. Ohne Stop schlechtester Tag
+  -2.259 $/MNQ (> Lucid-Grenze 2.000) -> Not-Stop 1,5 %: PF 1,35 / 1,46, ~+1.900 $/Jahr je MNQ. NorthScript "MNQ IBS-Folgetag - Lucid 50K Flex"
+  (northtrader/mnq-ibs-folgetag-lucid50k.north). Netting: nicht mit V2 auf demselben Konto.
+  NorthTrader-Test des Nutzers 22.09.-27.11.2026: 8 Trades, PF ~0,76, ca. -320 Pkt; 7 von 7 gemeinsamen Trades = Python (Kurse +-10 Pkt);
+  19./20.10. fehlen wegen RSI21-Vorlauf (Test startete erst 22.09.). 3 Stops in Folge (17./20./23.11., Abverkauf) - 4x seit 2010;
+  22 % aller 8-Trade-Fenster seit 2010 so schlecht. Der Stop ersparte am 20.11. -1.188 Pkt.
+  MT5: FTMO_Index_Plan_IBS_EA.mq5 = Nasdaq-V2 + IBS D01/D06 in einer Datei (eigene Magic Numbers).

@@ -1,0 +1,139 @@
+// @northscript language 2
+// NorthScript
+// name: MNQ IBS-Folgetag - Lucid 50K Flex
+// category: strategy
+// version: 1.0
+// description: LUCID 50K FLEX (kein Halten ueber Nacht): Nasdaq-Rueckkauf als Tagesvariante. Schluss im unteren Viertel der Kassa-Spanne (IBS < 0,25) UND RSI(21) der Kassa-Schluesse < 45 -> am naechsten Handelstag 09:30 long, Not-Stop 1,5 %, raus 15:55. 1-Min-Chart MNQ, alle Sitzungen, Zeiten New York.
+// ============================================================================
+//  HERKUNFT: r788 (200 Internet-Strategien, Quantified Strategies) Regel D06 hielt ueber Nacht; Lucid verbietet das
+//    (flat bis 16:45 ET). Diese Tagesvariante wurde danach EINMAL geprueft (NQ 2010-2026, Kosten 0,75 Pkt je Runde):
+//    ohne Stop: 2010-17 PF 1,37 (p 0,03 gegen Zufallstage) / 2018-26 PF 1,75 (p 0,000); alle Tage long 09:30-16:00: PF 1,00 / 1,03.
+//    mit Not-Stop 1,5 %: PF 1,35 / 1,46 (2021-26 1,41), ~16-21 Trades/Jahr, schlechtester Tag -381 Pkt (-762 $ je MNQ),
+//    1 MNQ ~ +1.900 $/Jahr (2021-26). Stop auf Tageskerzen geprueft (Tief <= Stop -> ausgestoppt) = eher vorsichtig.
+//  LUCID: Verlustgrenze 2.000 $ (Tagesschluss-nachziehend). Ohne Stop war der schlechteste Tag -2.259 $ je MNQ -> Not-Stop Pflicht.
+//    Empfohlen 1 MNQ (Eval und Funded), 2 MNQ nur mit Polster.
+//  ACHTUNG FUTURES-KONTO = NETTING: Laeuft auf demselben Konto und Kontrakt ein anderer Bot (z. B. Kern-Bot MNQ V2), werden
+//    die Positionen verrechnet (V2 short + IBS long = flach). Deshalb auf einem EIGENEN Konto laufen lassen oder V2 dort aus.
+//  RSI(21): aus 30-Min-Daten (request.security) bzw. Chart-Kerzen; der Algo Runner waermt nur ~530 Kerzen auf ->
+//    Feld "RSI21 von Hand" mit dem RSI(21) der Kassa-Tagesschluesse (z. B. TradingView NQ1!, Tageschart nur Kassa-Sitzung) fuellen.
+//    IBS braucht die letzte Kassa-Sitzung: Runner nach 16:00 New York starten (dann liegt sie im Vorlauf).
+//  CHART-BACKTEST: mind. 2 Monate VOR dem gewuenschten Zeitraum starten (RSI21 braucht 23 Kassa-Tage Vorlauf).
+//  Abgleich NorthTrader-Test des Nutzers 22.09.-27.11.2026: 7 von 7 gemeinsamen Trades = Python (gleiche Tage, Kurse +-10 Pkt).
+// ============================================================================
+strategy("MNQ IBS-Folgetag - Lucid 50K Flex", overlay=true, initial_capital=50000, default_qty_type="fixed", default_qty_value=1, commission_type="per_contract", commission_value=0.62, slippage=1, pyramiding=1, process_orders_on_close=false, timeMode="exchange")
+
+grpL = "Lucid 50K Flex"
+phase = input.string("Eval", "Konto-Phase", options=["Eval", "Funded"], group=grpL)
+qEval = input.int(1, "MNQ in der Eval (empfohlen 1)", minval=1, group=grpL)
+qFunded = input.int(1, "MNQ im Funded-Konto (empfohlen 1, mit Polster 2)", minval=1, group=grpL)
+qty = math.min(phase == "Eval" ? qEval : qFunded, 40)
+grpR = "Regel (D06 als Folgetag-Variante)"
+ibsGrenze = input.float(0.25, "IBS-Grenze (Schluss im unteren Teil der Kassa-Spanne)", step=0.05, group=grpR)
+rsiLen = input.int(21, "RSI-Laenge (Tage, Kassa-Schluesse)", minval=2, group=grpR)
+rsiGrenze = input.float(45, "RSI-Grenze", group=grpR)
+rsiHand = input.float(0, "RSI21 von Hand (letzter Kassaschluss, 0 = aus) - nur Algo Runner ohne Tagesverlauf", minval=0, maxval=100, group=grpR)
+stopPct = input.float(1.5, "Not-Stop in % vom Einstieg (getestet 1,5; 0 = aus)", minval=0, step=0.1, group=grpR)
+ausHHMM = input.int(1555, "Zeitausstieg (HHMM New York, Lucid: flat bis 16:45)", minval=1000, maxval=1640, group=grpR)
+
+// ============================================================ Zeit (New York)
+tz = "America/New_York"
+mi = hour(time, tz) * 60 + minute(time, tz)
+rthNum = mi >= 570 and mi < 960 ? 1 : 0
+istRTH = rthNum == 1
+rthEnde = rthNum == 0 and nz(rthNum[1]) == 1
+tfSek = nz(timeframe.in_seconds(), 60)
+tfMin = math.max(1, math.round(tfSek / 60))
+miEnde = mi + tfMin
+wt = dayofweek(time, tz)
+werktag = wt != dayofweek.saturday and wt != dayofweek.sunday
+ausMin = math.floor(ausHHMM / 100) * 60 + ausHHMM % 100
+
+wilderRsi(a, n) =>
+    float r = na
+    sz = array.size(a)
+    if sz > n + 1
+        float g = 0.0
+        float v = 0.0
+        for i = 1 to sz - 1
+            d = array.get(a, i) - array.get(a, i - 1)
+            up = d > 0 ? d : 0.0
+            dn = d < 0 ? -d : 0.0
+            if i == 1
+                g := up
+                v := dn
+            else
+                g := g + (up - g) / n
+                v := v + (dn - v) / n
+        r := v == 0 ? 100.0 : 100.0 - 100.0 / (1.0 + g / v)
+    r
+
+// RSI der Kassa-Schluesse aus 30-Min-Kerzen (laengerer Verlauf als der 1-Min-Chart)
+rsiTag(n) =>
+    var c_ = array.new(0, 0.0)
+    var float letzt_ = na
+    var float rsi_ = na
+    m_ = hour(time, "America/New_York") * 60 + minute(time, "America/New_York")
+    rthN_ = m_ >= 570 and m_ < 960 ? 1 : 0
+    if rthN_ == 0 and nz(rthN_[1]) == 1 and not na(letzt_)
+        array.push(c_, letzt_)
+        if array.size(c_) > 300
+            array.shift(c_)
+        rsi_ := wilderRsi(c_, n)
+        letzt_ := na
+    if rthN_ == 1
+        letzt_ := close
+    rsi_
+rsiS = request.security("", "30", rsiTag(rsiLen))
+
+// ============================================================ Kassa-Tag (eigene Kerzen)
+var float dH = na
+var float dL = na
+var float dC = na
+var schluesse = array.new(0, 0.0)
+var float ibsV = na
+var float rsiC = na
+var bool imTrade = false
+if istRTH
+    dH := na(dH) ? high : math.max(dH, high)
+    dL := na(dL) ? low : math.min(dL, low)
+    dC := close
+if rthEnde
+    if not na(dH) and dH > dL
+        array.push(schluesse, dC)
+        if array.size(schluesse) > 300
+            array.shift(schluesse)
+        ibsV := (dC - dL) / (dH - dL)
+        rsiC := wilderRsi(schluesse, rsiLen)
+    dH := na
+    dL := na
+
+// ============================================================ Einstieg 09:30 am Folgetag
+vorOeffnung = mi < 570 and miEnde >= 570
+float rsiNutz = not na(rsiS) ? rsiS : (not na(rsiC) ? rsiC : (rsiHand > 0 ? rsiHand : na))
+rsiQuelle = not na(rsiS) ? "30-Min-Daten" : (not na(rsiC) ? "Chart-Kerzen" : (rsiHand > 0 ? "von Hand" : "keine"))
+okC = vorOeffnung and werktag and not na(ibsV) and ibsV < ibsGrenze and not na(rsiNutz) and rsiNutz < rsiGrenze and strategy.position_size == 0
+if vorOeffnung and werktag
+    logInfo("IBS-Folgetag Lucid " + phase + " " + str.tostring(qty) + " MNQ | " + str.format_time(time, "yyyy-MM-dd", tz) + ": IBS Vortag " + (na(ibsV) ? "FEHLT (Runner nach 16:00 NY starten)" : str.tostring(math.round(ibsV * 100) / 100)) + " | RSI21 " + (na(rsiNutz) ? "FEHLT (RSI21 von Hand fuellen)" : str.tostring(math.round(rsiNutz * 10) / 10) + " (" + rsiQuelle + ")") + " -> " + (okC ? "KAUF 09:30" : "kein Trade"))
+float stopKurs = na
+if okC and stopPct > 0
+    stopKurs := close * (1 - stopPct / 100)
+longEntry(okC, orderType="market", qty=qty, id="C", comment="IBS-Folgetag long")
+if okC
+    imTrade := true
+var float slMerk = na
+if okC
+    slMerk := stopKurs
+if imTrade and not na(slMerk)
+    stopLoss(stop=slMerk, fromEntry="C", comment="Not-Stop 1,5 %")
+if vorOeffnung
+    ibsV := na
+
+// ============================================================ Zeitausstieg + Sicherheitsnetz
+zeitAus = mi < ausMin and miEnde >= ausMin
+flatten(zeitAus and strategy.position_size != 0, comment="Zeitausstieg")
+flatten(not istRTH and not vorOeffnung and strategy.position_size != 0, comment="ausserhalb RTH")
+if strategy.position_size == 0 and not okC
+    imTrade := false
+    slMerk := na
+
+plot(not na(slMerk) and istRTH ? slMerk : na, "Not-Stop", color=color.red, linewidth=1, style=plot.style_linebr)
