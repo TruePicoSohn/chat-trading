@@ -1,0 +1,14 @@
+IST A selbst   ab 01/2021: Kasse     1,250,100 $ | letzte 12 M     48,545 $/Monat | Funded Ende      900,000 | Konten 4 | Startgeld 1,180
+IST A selbst   ab 01/2024: Kasse       715,068 $ | letzte 12 M     40,617 $/Monat | Funded Ende      800,000 | Konten 4 | Startgeld 2,360
+MC  A selbst  : Kasse 24M      200,178 | 48M       854,652 (5 %: 316,043) | letzte 6 M     29,723 $/Monat | Funded 48M      950,000 | Startgeld 590 (95 %: 2,360) | Meilensteine Monate 400k:10(100%) 1000k:41(48%) 2000k:nan(0%) 4000k:nan(0%) 10000k:nan(0%)
+IST A investor ab 01/2021: Kasse     1,237,356 $ | letzte 12 M     47,859 $/Monat | Funded Ende      825,000 | Konten 4 | Startgeld 2,259
+IST A investor ab 01/2024: Kasse       865,051 $ | letzte 12 M     49,757 $/Monat | Funded Ende      800,000 | Konten 4 | Startgeld 2,764
+MC  A investor: Kasse 24M      235,652 | 48M       893,739 (5 %: 316,287) | letzte 6 M     27,969 $/Monat | Funded 48M      950,000 | Startgeld 1,395 (95 %: 3,855) | Meilensteine Monate 400k:9(100%) 1000k:40(50%) 2000k:nan(0%) 4000k:nan(0%) 10000k:nan(0%)
+IST B selbst   ab 01/2021: Kasse     7,714,012 $ | letzte 12 M    278,522 $/Monat | Funded Ende    4,600,000 | Konten 41 | Startgeld 3,418
+IST B selbst   ab 01/2024: Kasse     4,265,924 $ | letzte 12 M    270,793 $/Monat | Funded Ende    4,500,000 | Konten 41 | Startgeld 2,360
+MC  B selbst  : Kasse 24M      796,222 | 48M     4,344,398 (5 %: 1,774,588) | letzte 6 M    147,164 $/Monat | Funded 48M    4,650,000 | Startgeld 1,180 (95 %: 15,011) | Meilensteine Monate 400k:10(100%) 1000k:13(100%) 2000k:14(100%) 4000k:18(99%) 10000k:nan(0%)
+IST B investor ab 01/2021: Kasse     7,932,755 $ | letzte 12 M    277,836 $/Monat | Funded Ende    4,525,000 | Konten 41 | Startgeld 14,258
+IST B investor ab 01/2024: Kasse     4,716,351 $ | letzte 12 M    279,598 $/Monat | Funded Ende    4,500,000 | Konten 41 | Startgeld 2,764
+MC  B investor: Kasse 24M    1,036,199 | 48M     4,727,600 (5 %: 2,164,642) | letzte 6 M    154,270 $/Monat | Funded 48M    4,675,000 | Startgeld 5,387 (95 %: 31,033) | Meilensteine Monate 400k:9(100%) 1000k:11(100%) 2000k:12(100%) 4000k:16(100%) 10000k:nan(0%)
+gespeichert /tmp/claude-0/-home-user-chat-trading/753563d0-4c33-5f8a-8539-feba54a2882c/scratchpad/r768.pkl
+FERTIG

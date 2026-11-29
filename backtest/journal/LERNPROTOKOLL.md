@@ -2246,3 +2246,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   stark 25.732), 97 % erreichen 400K funded in 24 Monaten, Verlust nach 24 Monaten 0,3 %. Echter Verlauf ab 2024: 400K funded ab 02/2025, letzte 12 Monate 42.781 $/Monat.
   → **Lektion 259: Der eigentliche Hebel bei FTMO ist nicht mehr Risiko je Trade, sondern mehr Konten (aus den ersten Auszahlungen) und die Skalierung -
   das vervielfacht die Auszahlungen bei gleichem Platz-Risiko je Konto. Alle Konten handeln aber dieselben Trades (Korrelation 1): schlechte Phasen treffen alle zugleich.**
+
+## Lektion 260 (29.11.2026, r767/r768) - USDJPY im MT5 bestaetigt, Plan "nur Monatsletzter", Investor-PDF ohne Zieldeckel
+- MT5-Test des Nutzers (MetaQuotes-Ticks, 2025-01..2026-10, Monatsletzter): 21 Trades, 20 mit gleicher Richtung wie der HistData-Backtest, Korrelation 0,94,
+  PF 3,70 ohne Kosten -> zweite, unabhaengige Datenquelle bestaetigt die Regel. Bericht stand auf "Gewinn in Pips" (Lots/Betraege falsch); 2026-02-27 fehlt (Journal pruefen).
+- Nutzerwunsch: USDJPY nur Monatsletzter (hoher PF, 1 Trade/Monat) statt Gotobi. Plan r768 (Index 1,25 % / Gold 0,625 % je Teil / BTC 0,625 % / USDJPY 1,5 %):
+  PF 1,37, Schnitt 4.541 $/Monat, 53/71 Monate im Plus; USDJPY allein PF 3,07, 68 % Treffer. 1 FTMO-Konto Monte-Carlo Median 2.833 $/Monat (schwach 1.837, stark 4.083).
+- Investor-PDF (r767_pdf_de, ohne Zieldeckel, Skalierung linear +25.000 $): A nur FTMO (bis 4 Konten + Skalierung, Hoechstgrenze 2 Mio.) nach 4 Jahren Median
+  29.723 $/Monat, Kasse 0,85 Mio.; B maximal (+The5ers, Blue Guardian halbes Risiko, 8 Platzhalter-Anbieter, bis 41 Konten) 147.164 $/Monat, Kasse 4,3 Mio.,
+  4 Mio. Handelskapital nach 18 Monaten (99 %). Ohne Deckel begrenzt nur die Zahl der Anbieter; 10 Mio. nicht erreichbar.
+  → **Lektion 260: Eine Regel ist erst dann belastbar, wenn eine zweite Datenquelle (hier der Broker-Tester) dieselben Trades liefert - fuer USDJPY ist das jetzt erfuellt.
+  "Max Win" bei Prop-Firmen kommt aus der Kontozahl, nicht aus den Lots; Szenario B haengt an Anbietern, deren Regeln noch niemand geprueft hat.**

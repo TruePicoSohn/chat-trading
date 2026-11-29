@@ -1,0 +1,19 @@
+Echter Verlauf (streng, alle Bots, Auszahlungen in weitere Konten bis 4, FTMO-Skalierung):
+       Skalierung       Konten      Start   Netto  Netto_je_Monat  letzte_12_Monate_je_Monat  Funded_am_Ende  Konten_am_Ende  verloren ab_400K_funded
+   linear +25.000      1 Konto ab 01/2021  362412            5133                      12136          225000               1         2              -
+   linear +25.000      1 Konto ab 01/2024  225565            6502                      11908          200000               1         3              -
+   linear +25.000 bis 4 Konten ab 01/2021 1252792           17745                      48088          850000               4        10     2022-05-25
+   linear +25.000 bis 4 Konten ab 01/2024  706956           20379                      40834          800000               4         3     2025-02-21
+geometrisch +25 %      1 Konto ab 01/2021  377197            5343                      13058          244141               1         4              -
+geometrisch +25 %      1 Konto ab 01/2024  239375            6900                      13058          244141               1         3              -
+geometrisch +25 % bis 4 Konten ab 01/2021 1310955           18569                      52467         1037598               4        12     2022-05-25
+geometrisch +25 % bis 4 Konten ab 01/2024  757126           21825                      45015          976562               4         3     2025-02-21
+
+Monte-Carlo 24 Monate (1.000 Pfade, streng, bis 4 Konten + Skalierung):
+       Skalierung   Bloecke  Median_je_Monat_Jahr1  Median_je_Monat_Jahr2  Median_je_Monat_24M  P10_je_Monat_24M  P90_je_Monat_24M  Median_Funded_nach_24M Anteil_400K_funded Verlust_nach_24M
+   linear +25.000 2021-2026                   1840                  14908                 8688              1655             18606                  600000               96 %            0.7 %
+   linear +25.000 2021-2023                    625                   6323                 3613               423             10119                  525000               85 %            4.5 %
+   linear +25.000 2024-2026                   4978                  24455                14952              5084             27101                  675000               99 %            0.3 %
+geometrisch +25 % 2021-2026                   1840                  15103                 8753              1631             19329                  625000               96 %            0.7 %
+geometrisch +25 % 2021-2023                    625                   6347                 3636               421             10290                  531250               85 %            4.5 %
+geometrisch +25 % 2024-2026                   4978                  25201                15343              5086             28734                  742188               99 %            0.3 %

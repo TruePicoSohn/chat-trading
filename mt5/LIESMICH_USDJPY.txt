@@ -45,3 +45,8 @@ EMPFEHLUNG FTMO-PLAN (r765/r765b, zusammen mit Nasdaq 1,25 % / Gold 0,625 % je T
 - 2,0 % ist die aeusserste Grenze. Ab 2,25 % reicht die 5.000-$-Tagesgrenze an Tagen, an denen alle Bots handeln, nicht mehr
   (Simulation: 66-99 % geplatzte Konten). Wer Gold, Nasdaq oder BTC hoeher stellt, muss USDJPY entsprechend kleiner machen.
 - Zuerst 2-3 Monate auf Demo (nur eine Datenquelle getestet).
+
+NACHTRAG (r768): Im FTMO-Max-Paket laeuft USDJPY auf Wunsch NUR am Monatsletzten (InpTage = 0) mit 1,5 % Risiko -
+hoechster PF (Lernen 1,87 / Pruefen 3,03), ein Trade im Monat. Datei: USDJPY_FTMO_Max_EA.mq5 (so voreingestellt).
+MT5-Test des Nutzers 2025-2026 (MetaQuotes-Ticks): 20 von 21 Trades gleiche Richtung wie der Backtest, Korrelation 0,94, PF 3,70 ohne Kosten.
+Im Tester Einzahlung in USD waehlen, nicht "Gewinn in Pips" (sonst falsche Lots/Betraege).

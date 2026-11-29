@@ -1,0 +1,13 @@
+IST A selbst   ab 01/2021: Kasse     1,266,189 $ | letzte 12 M     45,309 $/Monat | Funded Ende      900,000 | Konten 4 | Startgeld 1,180
+IST A selbst   ab 01/2024: Kasse       806,453 $ | letzte 12 M     42,307 $/Monat | Funded Ende      825,000 | Konten 4 | Startgeld 1,770
+MC  A selbst  : Kasse 24M      221,601 | 48M       892,818 (5 %: 352,560) | letzte 6 M     32,295 $/Monat | Funded 48M      975,000 | Startgeld 590 (95 %: 1,770) | Meilensteine Monate 400k:10(100%) 1000k:41(52%) 2000k:nan(0%) 4000k:nan(0%) 10000k:nan(0%)
+IST A investor ab 01/2021: Kasse     1,309,071 $ | letzte 12 M     45,309 $/Monat | Funded Ende      900,000 | Konten 4 | Startgeld 1,695
+IST A investor ab 01/2024: Kasse       919,304 $ | letzte 12 M     49,025 $/Monat | Funded Ende      900,000 | Konten 4 | Startgeld 2,708
+MC  A investor: Kasse 24M      263,230 | 48M       959,904 (5 %: 364,862) | letzte 6 M     31,238 $/Monat | Funded 48M      975,000 | Startgeld 1,319 (95 %: 3,610) | Meilensteine Monate 400k:9(100%) 1000k:39(53%) 2000k:nan(0%) 4000k:nan(0%) 10000k:nan(0%)
+IST B selbst   ab 01/2021: Kasse     8,088,831 $ | letzte 12 M    262,433 $/Monat | Funded Ende    4,600,000 | Konten 41 | Startgeld 3,279
+IST B selbst   ab 01/2024: Kasse     4,628,480 $ | letzte 12 M    257,183 $/Monat | Funded Ende    4,525,000 | Konten 41 | Startgeld 1,770
+MC  B selbst  : Kasse 24M      988,327 | 48M     4,719,307 (5 %: 1,855,023) | letzte 6 M    155,098 $/Monat | Funded 48M    4,675,000 | Startgeld 1,180 (95 %: 13,916) | Meilensteine Monate 400k:10(100%) 1000k:12(100%) 2000k:14(100%) 4000k:17(100%) 10000k:nan(0%)
+IST B investor ab 01/2021: Kasse     8,409,313 $ | letzte 12 M    262,433 $/Monat | Funded Ende    4,600,000 | Konten 41 | Startgeld 14,649
+IST B investor ab 01/2024: Kasse     4,883,341 $ | letzte 12 M    263,305 $/Monat | Funded Ende    4,600,000 | Konten 41 | Startgeld 2,708
+MC  B investor: Kasse 24M    1,189,105 | 48M     5,073,933 (5 %: 2,449,703) | letzte 6 M    160,870 $/Monat | Funded 48M    4,700,000 | Startgeld 5,133 (95 %: 33,187) | Meilensteine Monate 400k:8(100%) 1000k:10(100%) 2000k:12(100%) 4000k:15(100%) 10000k:nan(0%)
+gespeichert /tmp/claude-0/-home-user-chat-trading/753563d0-4c33-5f8a-8539-feba54a2882c/scratchpad/r767.pkl

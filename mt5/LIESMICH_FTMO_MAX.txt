@@ -1,0 +1,30 @@
+FTMO 100K MAX-PAKET - alle 4 Bots zusammen (r766/r768, Stand 29.11.2026)
+=================================================================
+
+KONTO: FTMO 2-Step Challenge, 100.000 USD, Kontotyp SWING, MetaTrader 5, Kontowaehrung USD.
+
+EAs (je auf eigenen Chart ziehen, Algo-Trading an, alle mit InpZeitModus = 1):
+  1. FTMO_Index_Plan_EA.mq5   -> Chart US100.cash (Nasdaq), M1   | InpRisikoModus 0, InpRisikoProzent 1.25  (= 1.250 $ je Trade)
+  2. FTMO_Gold_Plan_EA.mq5    -> Chart XAUUSD, M1                | InpLotModus 1, InpNeuRisiko 0.625, InpAltRisiko 0.625 (= 625 $ je Teil)
+  3. FTMO_BTC_Plan_EA.mq5     -> Chart BTCUSD, M1                | InpRisikoProzent 0.625 (= 625 $ bis zum Stop; braucht Hedging-Konto)
+  4. USDJPY_FTMO_Max_EA.mq5   -> Chart USDJPY, beliebig          | InpTage 0 (nur Monatsletzter, 1 Trade/Monat, PF 1,9-3,0), InpRisikoProzent 1.5, InpStopProzent 0.70
+  Diese Werte sind schon voreingestellt - nichts aendern.
+
+LOTS: Die EAs rechnen die Lots selbst aus Risiko und Stop-Abstand (Risiko in % vom AKTUELLEN Kontostand).
+  Beispiele auf 100.000 $: Gold ~0,12 Lot je Teil (Stop ~50 $/oz), USDJPY ~2,1 Lots, Index je nach Stop (1.250 $ / Stop-Punkte).
+  Bei FTMO-Skalierung (groesseres Konto) wachsen die Lots automatisch mit - keine Einstellung noetig.
+
+WARUM GENAU DIESE WERTE (r763, r765b): mehr Risiko bringt kaum mehr, laesst Konten aber platzen.
+  Nasdaq 1,5 % statt 1,25 %: 87 % geplatzte Funded-Konten statt 32 %. BTC 1,0 %: 99 %. Gold hoeher: 66-70 %. USDJPY ueber 2 %: kippt.
+  USDJPY bewusst nur am Monatsletzten (Nutzerwunsch): hoechster PF, ein Trade im Monat, der einfach mitlaeuft. Gotobi (InpTage 1) haette mehr Trades, aber kleineren PF.
+  An Tagen, an denen alle Bots handeln, ist die FTMO-Tagesgrenze (5.000 $) damit fast voll -> NICHTS hoeher stellen.
+
+ERWARTUNG (Simulation, FTMO-Regeln streng, Kosten enthalten; genaue Zahlen: berichte/FTMO_100K_Alle_Bots_Plan_Monatsletzter.xlsx):
+  1 Konto:  Median ~3.000 $/Monat (schwache Jahre ~2.000, starke ~4.250); erste Auszahlung im Median nach ~5-6 Monaten (Starts 2025: ~3 Monate).
+  Mit Auszahlungen in bis zu 4 FTMO-Konten + Skalierung: Jahr 2 im Median ~16.500 $/Monat, nach 4 Jahren ~32.000 $/Monat.
+  Max-Win heisst NICHT mehr Lots, sondern MEHR KONTEN: nach der ersten Auszahlung weitere 100K-Challenges kaufen (FTMO bis 2 Mio. ueber alle Konten).
+
+VOR DEM START:
+  - Alles zuerst 1-2 Wochen im kostenlosen FTMO-Demokonto (Swing, MT5) laufen lassen und das Journal pruefen (Uhrzeit, Lots-Zeilen, Hedging).
+  - Im MT5-Strategietester unter "Einstellungen" Einzahlung in USD waehlen, NICHT "Gewinn in Pips" - sonst sind Lots und Betraege falsch.
+  - Rund um die Uhr laufen lassen: MetaQuotes-VPS (im Navigator Rechtsklick auf das Konto -> Virtuellen Server registrieren), danach lokal Algo-Trading aus.
