@@ -2279,3 +2279,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   registrations is strictly prohibited"; gleiche oder sehr aehnliche Trades auf mehreren Konten -> Sperre. Mehr nur mit Premium-Programm.
   -> Selbst wenn Eltern selbst handeln wuerden: derselbe EA = dieselbe Strategie = dieselbe 400K-Grenze. Szenario A (4 x 100K + Skalierung) ist genau das Erlaubte.
   → **Lektion 262: Prop-Grenzen gelten je Strategie, nicht nur je Person. Wachstum nur ueber Skalierung, Premium-Programm, andere Anbieter im eigenen Namen oder eigenes Kapital.**
+
+## Lektion 263 (29.11.2026, r772/r773) - Erst FTMO bis 100.000 $ netto, dann Live-Konto mit denselben Bots (FTMO laeuft weiter), Reinvestitions-Regeln
+- Live-Konto allein (Zinseszins, Risiko wie FTMO-Plan x1): 2021 +46 %, 2022 +42 %, 2023 +49 %, 2024 +30 %, 2025 +150 %, 2026 +129 %; gesamt x23, groesster Rueckgang 23 %
+  (x0,5: x5, Rueckgang 12 %). Gleiche Signale wie die FTMO-Konten -> in der Simulation an denselben Tagen gezogen.
+- 100.000 $ netto von FTMO im Median nach 17,9 Monaten (25-75 %: 14-22,5). Nach 48 Monaten (Median, x1): 100K einmal + FTMO behalten 1,10 Mio.; alles reinvestieren 1,68 Mio.
+- Nutzer-Regel "je 100K Gewinn 20K in die Bots, Rest raus" (monatlich: 80 % der Live-Gewinne und der FTMO-Auszahlungen entnommen): Entnahme Jahr 3 Median 23.100 $/Monat,
+  Jahr 4 33.400 $/Monat (5 %: 8.800), Live-Konto nach 48 M 245.000 $, Vermoegen 1,07 Mio. 50/50-Regel: Jahr 4 28.200 $/Monat, Live 607.000 $, Vermoegen 1,24 Mio.
+  Echter Verlauf ab 2021 (20 %-Regel x1): 1,38 Mio. entnommen, letzte 12 Monate 60.900 $/Monat.
+  → **Lektion 263: Die 20-%-Regel macht aus dem Plan vor allem Einkommen - der groesste Teil kommt weiter von FTMO, das Live-Konto waechst langsam. Neue Live-Konten
+  oder hoehere Lots sind bei %-Risiko dasselbe; mehrere Konten/Broker erst bei grossen Summen (Lot-Grenzen, Schlupf). Live ist echtes Geld: Rueckgang bis ~23 % (x1).**

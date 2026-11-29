@@ -1,0 +1,23 @@
+Monte-Carlo 48 Monate (600 Pfade wie r772): FTMO bis 100K netto, dann Live; 'entnommen' = alles, was du rausnimmst (FTMO + Live)
+                Regel Live_Risiko  Entnahme_je_Monat_Jahr3  Entnahme_je_Monat_Jahr4  Entnahme_je_Monat_Jahr4_P5  entnommen_bis_48M  Live_Konto_48M  Vermoegen_48M  Vermoegen_48M_P5
+20 % rein / 80 % raus        x1,0                    23101                    33430                        8814             817715          245147        1065143            369806
+20 % rein / 80 % raus        x0,5                    20100                    28731                        6627             714744          247859         964558            354133
+50 % rein / 50 % raus        x1,0                    16691                    28213                        6822             629399          607227        1241890            385698
+50 % rein / 50 % raus        x0,5                    13351                    20977                        4905             497109          537802        1037242            356153
+100 % rein / 0 % raus        x1,0                        0                        0                           0               7501         1648674        1656978            416453
+100 % rein / 0 % raus        x0,5                        0                        0                           0               7501         1167631        1178703            368067
+
+Echter Verlauf bis 11/2026:
+     Start      Regel Live_Risiko  Live_Konto_Ende  entnommen  Entnahme_je_Monat_letzte_12
+ab 01/2021  20 % rein        x1,0           386559    1378287                        60896
+ab 01/2021  20 % rein        x0,5           359163    1155075                        50337
+ab 01/2021  50 % rein        x1,0          1255165    1256286                        61660
+ab 01/2021  50 % rein        x0,5           914605     861909                        39390
+ab 01/2021 100 % rein        x1,0          5142389        978                            0
+ab 01/2021 100 % rein        x0,5          2400981        978                            0
+ab 01/2024  20 % rein        x1,0           254011     693470                        45909
+ab 01/2024  20 % rein        x0,5           238814     593920                        39129
+ab 01/2024  50 % rein        x1,0           596627     527398                        36159
+ab 01/2024  50 % rein        x0,5           493373     408425                        27366
+ab 01/2024 100 % rein        x1,0          1520659       2328                            0
+ab 01/2024 100 % rein        x0,5          1032806       2328                            0

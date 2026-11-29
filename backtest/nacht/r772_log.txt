@@ -1,0 +1,20 @@
+Live-Konto allein (Zinseszins, 2021-01..2026-11): x1 Rendite je Jahr 2021 +46 % | 2022 +42 % | 2023 +49 % | 2024 +30 % | 2025 +150 % | 2026 +129 % | gesamt x23.0, groesster Rueckgang 23 % | x0,5: gesamt x5.0, Rueckgang 12 %
+
+Monte-Carlo 48 Monate, 600 Pfade: 100.000 $ netto von FTMO erreicht nach Median 17.9 Monaten (25-75 %: 14.1-22.5), in 48 Monaten erreicht: 100 %
+(nur FTMO ohne Live: Kasse 48M Median 858,892 $, FTMO-Ertrag letzte 6 Monate 30,367 $/Monat)
+                          Variante Live_Risiko  Vermoegen_24M  Vermoegen_36M  Vermoegen_48M  Vermoegen_48M_P5  Vermoegen_48M_P95  Live_Konto_48M  davon_bar_48M Live_Rueckgang_Median Live_Rueckgang_P95
+100K einmal, Auszahlungen behalten        x1,0         239606         613547        1102535            373167            2179553          338970         758892                  16 %               26 %
+100K einmal, Auszahlungen behalten        x0,5         226002         556387         950948            354353            1776594          187614         758892                   8 %               14 %
+               alles reinvestieren        x1,0         248350         766986        1677925            413430            4519165         1672289           7501                  16 %               26 %
+               alles reinvestieren        x0,5         231242         625150        1188413            366815            2607771         1173020           7501                   8 %               14 %
+
+Echter Verlauf bis 11/2026:
+     Start                           Variante Live_Risiko FTMO_100K_netto_am  Live_Konto_Ende  bar_Ende  Vermoegen_Ende Live_Rueckgang
+ab 01/2021 100K einmal, Auszahlungen behalten        x1,0         2023-02-03          1055806   1168660         2224466           23 %
+ab 01/2021 100K einmal, Auszahlungen behalten        x0,5         2023-02-03           334600   1168660         1503260           12 %
+ab 01/2021                alles reinvestieren        x1,0         2023-02-03          5234150       978         5235129           23 %
+ab 01/2021                alles reinvestieren        x0,5         2023-02-03          2433361       978         2434340           12 %
+ab 01/2024 100K einmal, Auszahlungen behalten        x1,0         2025-04-30           368906    625919          994825           16 %
+ab 01/2024 100K einmal, Auszahlungen behalten        x0,5         2025-04-30           194269    625919          820188            8 %
+ab 01/2024                alles reinvestieren        x1,0         2025-04-30          1553206      2328         1555534           16 %
+ab 01/2024                alles reinvestieren        x0,5         2025-04-30          1044457      2328         1046785            8 %
