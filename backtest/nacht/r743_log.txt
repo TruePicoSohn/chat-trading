@@ -1,0 +1,10 @@
+                                    PF je_Jahr Rueckgang schlechtester_Tag Monate_plus Sharpe                                                                          Jahre
+BTC Vormittag                     1.36     4.2       3.9              -1.8          54   0.84    2021: -2.6 | 2022: +5.7 | 2023: +3.7 | 2024: +8.7 | 2025: +5.2 | 2026: +4.7
+ETH Kapitulation                  1.54     4.3       6.7              -3.1          57   1.17   2021: +16.1 | 2022: -2.3 | 2023: +1.7 | 2024: +7.1 | 2025: +0.6 | 2026: +2.9
+BTC Kapitulation                  1.32     2.4       7.7              -2.5          54   0.75   2021: +13.2 | 2022: -1.7 | 2023: -0.3 | 2024: +1.6 | 2025: +1.7 | 2026: -0.3
+BTC Vormittag + ETH Kapitulation  1.52     8.6       7.6              -3.1          67   1.44  2021: +13.5 | 2022: +3.4 | 2023: +5.4 | 2024: +15.7 | 2025: +5.8 | 2026: +7.6
+Kapitulation BTC + ETH            1.48     6.7      12.9              -5.6          63    1.1   2021: +29.3 | 2022: -4.0 | 2023: +1.4 | 2024: +8.6 | 2025: +2.2 | 2026: +2.6
+alle drei Krypto                  1.52    10.9      11.8              -5.6          63   1.44  2021: +26.7 | 2022: +1.8 | 2023: +5.1 | 2024: +17.3 | 2025: +7.4 | 2026: +7.4
+
+Korrelation BTC Vormittag / ETH Kapitulation -0.10; BTC Kapitulation / ETH Kapitulation +0.57
+Tage, an denen beide Kapitulations-Kaeufe handeln: 325 von 424 ETH-Tagen
