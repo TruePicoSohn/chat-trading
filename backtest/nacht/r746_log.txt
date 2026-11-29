@@ -1,0 +1,14 @@
+Beste Monate (je 10.000 $, Groesse wie in den Dateien):
+  2026-01: 3,143 $
+  2026-02: 2,335 $
+  2024-11: 2,262 $
+  2021-05: 2,133 $
+  2025-04: 1,840 $
+  bester Monat ohne 2025-26: 2,262 $ (2024-11)
+
+Alles groesser handeln (je 10.000 $):
+ Faktor | Nasdaq/Gold-Risiko | Schnitt/Monat | bester Monat | Konto am tiefsten | schlechtester Monat
+  x1.0  | 1.0 % / 1.0+1.0 %     |       493 $  |     3,143 $  |     8,399 $ (-16 %) | -11 %
+  x1.5  | 1.5 % / 1.5+1.5 %     |       743 $  |     4,925 $  |     7,682 $ (-23 %) | -17 %
+  x2.0  | 2.0 % / 2.0+2.0 %     |       994 $  |     6,851 $  |     7,017 $ (-30 %) | -22 %
+  x3.0  | 3.0 % / 3.0+3.0 %     |     1,498 $  |    11,137 $  |     5,831 $ (-42 %) | -31 %
