@@ -1,0 +1,9 @@
+{
+  "runde": "r754",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: gibt es je Markt/Bot immer einen schlechten Kalendermonat, den man weglassen sollte?",
+  "daten": "wie r752: Index 2021-2023 Lernen / 2024-11/2026 Pruefen (MNQ nur ab 2021); Gold 2009-2020 / 2021-2026; BTC 2018-2020 / 2021-2026; ETH 2017-2020 / 2021-2026",
+  "regel_vorab": "Je Bot den Kalendermonat mit dem schlechtesten Durchschnitt je Trade im LERN-Zeitraum bestimmen; nur wenn dieser < 0 ist, im PRUEF-Zeitraum weglassen.",
+  "erfolg": "echt nur, wenn Weglassen im Pruefen Gesamtgewinn UND Gewinnfaktor erhoeht und der Monat im Pruefen schlechter ist als in 95 % der Zufalls-Zuordnungen (Monate der Pruef-Trades 2.000-mal gemischt). Zusaetzlich Tabelle: jeden Monat einzeln weglassen in Lernen und Pruefen; Kandidat nur, wenn in BEIDEN besser.",
+  "warnung": "Lernen beim Index nur 3 Jahre (je Monat 3 Werte) - sehr duenn."
+}

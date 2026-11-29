@@ -2158,3 +2158,9 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   ETH: Samstag im Lernen schlecht, im Pruefen gut; Dienstag/Donnerstag 2021-26 schwach, im Lernen normal.
 - Mittwoch weglassen (Nutzer-Beispiel): bei keinem Bot echt (Gewinn sinkt bei Index/Gold/ETH, BTC +1,6 R bei p 0,11).
   → **Lektion 251: Der "schlechteste Wochentag" wandert von Zeitraum zu Zeitraum. Wochentag-Filter sind Rauschen - nicht einbauen (wie schon r299/r324/r333).**
+
+## Lektion 252 (29.11.2026, r754/r754b) - Kalendermonat weglassen?
+- Vorab-Regel (schlechtester Lern-Monat, wenn negativ): Index Apr, Gold Jun, BTC Maer -> im Pruefen jeweils weniger Gewinn; ETH Aug -> Pruefen +2,1 R (131,6 -> 133,7), PF 1,33 -> 1,37, Zufalls-p 0,20 -> nicht belegt.
+- 5 von 48 Bot-Monaten sind in Lernen UND Pruefen negativ (Gold Maer/Mai/Jul, BTC Jan, ETH Aug); Zufall ergibt im Mittel 2,9 (95 %-Grenze 6, p 0,15) -> im Rahmen des Zufalls.
+  Beitraege winzig (Gold je Monat -0,6 bis -3,4 R in 12 Jahren). Index-Juni 2024-26 stark negativ, 2021-23 positiv.
+  → **Lektion 252: Wie bei Wochentagen gibt es keinen verlaesslich schlechten Kalendermonat. Hoechstens ETH-August beobachten (2017-20 sehr schwach, 2021-26 leicht negativ), nicht einbauen.**

@@ -1,0 +1,74 @@
+
+=== Index (Nasdaq V2): Lernen 2021-2023 (536 Trades/Tage), Pruefen 2024-2026 (473)
+Monat | Lernen Schnitt / Summe | Pruefen Schnitt / Summe | Jahre im Minus (alle) | weglassen -> Lernen / Pruefen | Urteil
+ Jan  | -0.007 /   -0.3     | +0.092 /   +3.8      | 2 von 6              |  +83.4 /  +93.4 | nur Lernen besser
+ Feb  | +0.072 /   +2.4     | +0.269 /  +11.3      | 2 von 6              |  +80.7 /  +85.8 | schlechter
+ Mär  | +0.239 /  +11.5     | +0.136 /   +5.2      | 2 von 6              |  +71.6 /  +92.0 | schlechter
+ Apr  | -0.078 /   -3.5     | +0.193 /   +6.2      | 2 von 6              |  +86.5 /  +91.0 | nur Lernen besser
+ Mai  | +0.345 /  +13.8     | +0.223 /   +8.9      | 2 von 6              |  +69.3 /  +88.2 | schlechter
+ Jun  | +0.095 /   +4.7     | -0.377 /  -13.2      | 4 von 6              |  +78.3 / +110.4 | nur Pruefen besser
+ Jul  | +0.073 /   +3.5     | +0.464 /  +21.4      | 1 von 6              |  +79.5 /  +75.8 | schlechter
+ Aug  | +0.452 /  +24.0     | +0.079 /   +3.7      | 2 von 6              |  +59.1 /  +93.4 | schlechter
+ Sep  | +0.211 /   +8.4     | +0.283 /  +13.3      | 0 von 6              |  +74.6 /  +83.8 | schlechter
+ Okt  | +0.251 /  +10.8     | +0.198 /   +8.1      | 0 von 6              |  +72.2 /  +89.0 | schlechter
+ Nov  | -0.010 /   -0.5     | +0.527 /  +17.4      | 2 von 6              |  +83.5 /  +79.8 | nur Lernen besser
+ Dez  | +0.168 /   +8.2     | +0.356 /  +11.0      | 1 von 5              |  +74.8 /  +86.1 | schlechter
+ alle  | Lernen +83.0 (PF 1.29) | Pruefen +97.2 (PF 1.41)
+ -> Regel: schlechtester Lern-Monat Apr (Schnitt -0.078): Pruefen +97.2 -> +91.0, PF 1.41 -> 1.42, Zufalls-p 0.51 => nicht echt
+    (zur Anschauung: schlechtester Pruef-Monat waere Jun)
+
+=== Gold: Lernen 2009-2020 (523 Trades/Tage), Pruefen 2021-2026 (265)
+Monat | Lernen Schnitt / Summe | Pruefen Schnitt / Summe | Jahre im Minus (alle) | weglassen -> Lernen / Pruefen | Urteil
+ Jan  | +0.099 /   +5.1     | +0.508 /  +13.2      | 5 von 17              |  +31.8 /  +31.8 | schlechter
+ Feb  | +0.290 /   +9.9     | +0.018 /   +0.3      | 9 von 17              |  +27.0 /  +44.7 | schlechter
+ Mär  | -0.011 /   -0.6     | -0.079 /   -2.3      | 9 von 17              |  +37.5 /  +47.3 | in BEIDEN besser -> Kandidat
+ Apr  | -0.038 /   -1.4     | +0.089 /   +2.4      | 11 von 18              |  +38.3 /  +42.6 | nur Lernen besser
+ Mai  | -0.023 /   -1.0     | -0.030 /   -0.7      | 10 von 17              |  +37.9 /  +45.8 | in BEIDEN besser -> Kandidat
+ Jun  | -0.100 /   -5.0     | +0.268 /   +4.3      | 8 von 17              |  +41.9 /  +40.7 | nur Lernen besser
+ Jul  | -0.074 /   -3.4     | -0.043 /   -0.8      | 8 von 16              |  +40.3 /  +45.8 | in BEIDEN besser -> Kandidat
+ Aug  | +0.250 /  +12.5     | -0.155 /   -2.5      | 8 von 15              |  +24.4 /  +47.5 | nur Pruefen besser
+ Sep  | +0.076 /   +3.1     | +0.194 /   +5.2      | 5 von 18              |  +33.8 /  +39.8 | schlechter
+ Okt  | +0.038 /   +1.7     | +0.307 /  +10.1      | 8 von 18              |  +35.2 /  +34.9 | schlechter
+ Nov  | +0.143 /   +4.4     | +0.551 /   +9.9      | 7 von 18              |  +32.4 /  +35.1 | schlechter
+ Dez  | +0.327 /  +11.8     | +0.446 /   +5.8      | 4 von 17              |  +25.1 /  +39.2 | schlechter
+ alle  | Lernen +36.9 (PF 1.28) | Pruefen +45.0 (PF 1.70)
+ -> Regel: schlechtester Lern-Monat Jun (Schnitt -0.100): Pruefen +45.0 -> +40.7, PF 1.70 -> 1.67, Zufalls-p 0.69 => nicht echt
+    (zur Anschauung: schlechtester Pruef-Monat waere Aug)
+
+=== BTC US-Vormittag: Lernen 2018-2020 (104 Trades/Tage), Pruefen 2021-2026 (375)
+Monat | Lernen Schnitt / Summe | Pruefen Schnitt / Summe | Jahre im Minus (alle) | weglassen -> Lernen / Pruefen | Urteil
+ Jan  | -0.151 /   -0.9     | -0.119 /   -3.8      | 6 von 9              |  +43.3 /  +54.6 | in BEIDEN besser -> Kandidat
+ Feb  | +2.196 /  +11.0     | +0.468 /  +14.0      | 1 von 8              |  +31.4 /  +36.8 | schlechter
+ Mär  | -0.238 /   -1.2     | +0.329 /   +9.5      | 4 von 9              |  +43.5 /  +41.3 | nur Lernen besser
+ Apr  | +0.519 /   +2.6     | +0.348 /  +10.1      | 4 von 9              |  +39.8 /  +40.7 | schlechter
+ Mai  | +0.829 /  +10.8     | +0.319 /  +10.8      | 1 von 9              |  +31.6 /  +40.0 | schlechter
+ Jun  | -0.043 /   -0.3     | +0.071 /   +1.8      | 6 von 9              |  +42.7 /  +49.1 | nur Lernen besser
+ Jul  | +0.403 /   +5.2     | -0.026 /   -0.6      | 5 von 9              |  +37.1 /  +51.5 | nur Pruefen besser
+ Aug  | -0.026 /   -0.2     | +0.297 /  +11.6      | 3 von 9              |  +42.5 /  +39.2 | nur Lernen besser
+ Sep  | +0.850 /   +6.0     | -0.138 /   -5.0      | 5 von 9              |  +36.4 /  +55.8 | nur Pruefen besser
+ Okt  | +0.199 /   +2.0     | +0.048 /   +1.6      | 4 von 9              |  +40.4 /  +49.3 | schlechter
+ Nov  | +0.191 /   +2.7     | -0.059 /   -1.9      | 5 von 8              |  +39.7 /  +52.7 | nur Pruefen besser
+ Dez  | +0.394 /   +4.7     | +0.088 /   +2.7      | 3 von 7              |  +37.6 /  +48.1 | schlechter
+ alle  | Lernen +42.4 (PF 2.33) | Pruefen +50.8 (PF 1.36)
+ -> Regel: schlechtester Lern-Monat Mär (Schnitt -0.238): Pruefen +50.8 -> +41.3, PF 1.36 -> 1.31, Zufalls-p 0.83 => nicht echt
+    (zur Anschauung: schlechtester Pruef-Monat waere Sep)
+
+=== ETH-Kapitulation: Lernen 2017-2020 (386 Trades/Tage), Pruefen 2021-2026 (671)
+Monat | Lernen Schnitt / Summe | Pruefen Schnitt / Summe | Jahre im Minus (alle) | weglassen -> Lernen / Pruefen | Urteil
+ Jan  | +1.348 /  +25.6     | +0.409 /  +37.6      | 4 von 9              |  +72.6 /  +94.1 | schlechter
+ Feb  | +0.008 /   +0.2     | +0.320 /  +17.0      | 3 von 8              |  +98.1 / +114.7 | schlechter
+ Mär  | +0.335 /  +12.7     | +0.194 /   +8.3      | 2 von 9              |  +85.5 / +123.3 | schlechter
+ Apr  | -0.085 /   -2.0     | +0.098 /   +6.0      | 4 von 9              | +100.3 / +125.7 | nur Lernen besser
+ Mai  | +0.144 /   +5.3     | +0.418 /  +30.1      | 3 von 9              |  +92.9 / +101.5 | schlechter
+ Jun  | +0.656 /  +19.0     | +0.117 /   +8.3      | 4 von 9              |  +79.2 / +123.4 | schlechter
+ Jul  | -0.302 /   -7.0     | +0.325 /  +10.4      | 4 von 9              | +105.2 / +121.2 | nur Lernen besser
+ Aug  | -0.905 /  -28.9     | -0.040 /   -2.0      | 5 von 9              | +127.2 / +133.7 | in BEIDEN besser -> Kandidat
+ Sep  | -0.123 /   -4.9     | +0.000 /   +0.0      | 4 von 9              | +103.2 / +131.6 | nur Lernen besser
+ Okt  | -0.270 /   -4.9     | +0.016 /   +0.8      | 5 von 9              | +103.1 / +130.8 | nur Lernen besser
+ Nov  | +0.382 /  +23.7     | +0.152 /  +10.1      | 2 von 9              |  +74.6 / +121.6 | schlechter
+ Dez  | +1.382 /  +59.4     | +0.130 /   +5.1      | 3 von 9              |  +38.8 / +126.6 | schlechter
+ alle  | Lernen +98.3 (PF 1.28) | Pruefen +131.6 (PF 1.33)
+ -> Regel: schlechtester Lern-Monat Aug (Schnitt -0.905): Pruefen +131.6 -> +133.7, PF 1.33 -> 1.37, Zufalls-p 0.20 => nicht echt
+    (zur Anschauung: schlechtester Pruef-Monat waere Aug)
+
+Kandidaten (Weglassen in Lernen UND Pruefen besser): [['Gold', 'Mär'], ['Gold', 'Mai'], ['Gold', 'Jul'], ['BTC US-Vormittag', 'Jan'], ['ETH-Kapitulation', 'Aug']]

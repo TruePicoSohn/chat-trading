@@ -1,0 +1,1 @@
+Monate, die in Lernen UND Pruefen negativ sind: echt 5; Zufall Mittel 2.9, 95 %-Grenze 6; Anteil Zufall >= echt: 0.15
