@@ -1,0 +1,5 @@
+r783 - London-Fix mit eigenem Aktienindex (Vorab r783_vorab.json)
+=== K1 EURUSD mit DAX-Monat: n=110 Schnitt -0.0225 % PF 0.71 | 2017-21 PF 0.50 | 2022-26 PF 1.01 | Zufallsrichtung p = 0.784 -> nicht bestanden
+  K2 (beschreibend) USDJPY mit Nikkei-Monat: n=108 PF 1.14 | 2017-21 1.92 | 2022-26 0.73
+
+>>> r783: nicht bestanden -> London-Fix-Absicherungs-Idee beendet, USDJPY-Signal nur Beobachtung

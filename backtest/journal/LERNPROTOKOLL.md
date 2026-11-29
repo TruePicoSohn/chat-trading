@@ -2320,3 +2320,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Keine einzelne Trendlaenge besser. Korrelation zu den Tages-Bots +0,01 (waere gute Beimischung gewesen - wenn sie verdienen wuerde).
   → **Lektion 266: Klassische Trendfolge ueber Tage traegt auf diesen CFD-Maerkten 2013-2026 nicht - Swap/Haltekosten fressen den kleinen Trend-Vorteil. Bestaetigt
   Lektion 193 (Gold-Trend nicht im Aussertest) und 239-241 (nur Oel mit Carry). Tages-Bots bleiben die Basis.**
+
+## Lektion 267 (29.11.2026, r779-r783) - Eigene Erfindungen (Nutzer: "versuch selber Sachen zu erfinden"): 0 von 9 bestehen
+- Jede Idee vorab festgelegt und committet (r779 5a5b1fd, r780 b5fa9a5, r781 5ab3172, r782 6a1e04e, r783 527e8f4), je Idee EINE Regel ohne Parameterwahl.
+- r779 Gold-Nacht + Yen als Sicherer-Hafen-Bestaetigung: Pruefen bestaetigt R +0,189 vs. nicht bestaetigt +0,194, p 0,50 -> nichts.
+- r780 Dollar-Echo nach dem Tokio-Fix: Gold Monatsletzter PF 0,86, Gold Gotobi PF 1,03, EURUSD PF 0,65; Pensions-Umschichtung NQ (letzte Stunde am Monatsletzten
+  gegen den Monat) Lernen 0,68 / Pruefen 0,93. ERKENNTNIS: Gold und EURUSD bewegen sich im Fenster 00:55-02:55 UTC am Monatsletzten brutto gar nicht ->
+  der USDJPY-Effekt ist reine YEN-Staerke (japanische Firmen), kein Dollar-Verkauf. Ein zweiter Markt fuer denselben Fluss existiert in unseren Daten nicht.
+- r781 H1 US-Aktienmonat als Filter fuer den USDJPY-Monatsletzten: kein Unterschied (p 0,83) -> festes Risiko 3 % bleibt.
+  H2 London-Fix (15:30-16:00 London, Monatsletzter) USDJPY GEGEN den NQ-Monat: PF 0,40 = gedreht PF 1,93 (2013-19 2,35 / 2020-26 1,64), Placebo-Tage brutto 0.
+- r782 Gegenprobe der gedrehten Richtung am unabhaengigen Markt EURUSD (NQ-Monat): PF 0,74; r783 mit DAX-Monat: PF 0,71 -> Absicherungs-Idee nicht uebertragbar.
+  → **Lektion 267: Selbst erfundene Fluss-Ideen scheitern wie die Literatur-Ideen. Der Monatsletzten-Trade bleibt ein Yen-Einzelfall. Das gedrehte
+  USDJPY-London-Fix-Signal ist nachtraeglich gefunden und am Euro nicht bestaetigt -> nur Papier-Beobachtung, kein Bot, kein Geld.**
