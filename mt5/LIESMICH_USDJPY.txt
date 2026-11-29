@@ -1,0 +1,40 @@
+USDJPY TOKIO-FIXING EA  (USDJPY_Tokio_Fixing_EA.mq5)
+====================================================
+
+WAS ER MACHT
+- Am letzten Handelstag jedes Monats verkauft er USDJPY zum Tokio-Fixing:
+  09:55 Tokio = 00:55 UTC = 01:55 deutsche Winterzeit / 02:55 Sommerzeit.
+- Haelt 2 Stunden, Ausstieg 02:55 UTC (03:55 Winter / 04:55 Sommer deutsche Zeit).
+- Not-Stop 0,70 % ueber dem Einstieg (wurde 2013-2026 nie erreicht; groesste Gegenbewegung 0,66 %).
+- Kein Ziel, hoechstens 1 Trade am Tag, nie ueber Nacht. Etwa 12 Trades im Jahr.
+
+WARUM (Gotobi-Effekt)
+- Japanische Firmen kaufen zum Fixing Dollar, besonders am Monatsletzten. Danach faellt USDJPY im Schnitt wieder.
+- Getestet in r762 (HistData-Ticks 2013-2026, 1,0 Pip Kosten je Runde):
+    Lernen  2013-2019:     84 Trades, PF 1,87, +0,027 % je Trade
+    Pruefen 2020-10/2026:  82 Trades, PF 3,03, +0,060 % je Trade, 7 von 7 Jahren im Plus
+  Alle Nachbar-Varianten (30/60/120 Min, Gotobi-Tage) in beiden Zeitraeumen im Plus.
+- Schwaechen: nur eine Datenquelle, klein, und Monatsletzte fallen manchmal mit Sitzungen der japanischen Notenbank zusammen
+  (schlimmster Trade -0,55 % am 31.07.2023).
+
+EINSTELLUNGEN
+- Chart: USDJPY, beliebiger Zeitrahmen (der EA arbeitet mit Ticks + 20-Sekunden-Timer). Algo-Trading an.
+- InpZeitModus = 1 fuer FTMO und Vantage (Server GMT+2 / GMT+3 mit US-Sommerzeit). 0 = automatisch (nur live, nicht im Tester).
+- InpRisikoProzent = 1,0  -> Risiko bis zum Not-Stop. Auf 100.000 $ sind das ca. 1,4 Lots.
+    Erwartung (Schnitt 2013-2026 bzw. 2020-2026): ca. 60-85 $ je Trade = 700-1.000 $ im Jahr.
+    2,5 % -> ca. 3,6 Lots, 1.800-2.600 $ im Jahr, schlimmster echter Trade waere ca. -2.000 $ (-2 %).
+- InpTage = 0 (nur Monatsletzter) = die vorab gewaehlte, gepruefte Regel.
+  InpTage = 1 = Gotobi-Tage (5./10./15./20./25./30., Wochenende -> Freitag davor) + Monatsletzter: ~76 Trades/Jahr,
+  im Test Lernen PF 1,61 / Pruefen 1,68 mit +0,026 % je Trade (mehr Trades, kleinerer Vorteil, NICHT vorab gewaehlt).
+- InpOhne: Tage ohne Handel, z. B. "2027.01.29,2027.04.30" (Termine der japanischen Notenbank, falls sie auf den Monatsletzten fallen).
+- InpMaxSpreadPips = 3: bei breiterem Spread kein Trade.
+
+FTMO-HINWEISE
+- Zeitfenster 00:55-02:55 UTC liegt nach Mitternacht CE(S)T -> zaehlt zum neuen FTMO-Tag.
+- Standard-Konto: News-Regel (2 Min um wichtige Termine). Japanische Daten kommen meist 23:30/23:50 UTC (vor dem Einstieg),
+  BoJ-Entscheidungen meist ab ca. 03:00 UTC (nach dem Ausstieg) - im Zweifel den Tag in InpOhne eintragen oder Swing-Konto.
+- Magic 20261233 (andere EAs: 20261230-20261232) -> laeuft parallel zu Nasdaq/Gold/BTC auf demselben Konto.
+
+TESTEN IM MT5-TESTER
+- Modus "Jeder Tick" oder "1 Minute OHLC", Zeitraum mehrere Jahre, Symbol USDJPY, InpZeitModus = 1.
+- Im Journal steht bei jedem Trade eine Zeile "USDJPY-Fix: ..." und "USDJPY-Fix Lots: ...".

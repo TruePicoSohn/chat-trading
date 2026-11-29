@@ -2221,3 +2221,6 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 257: Erster Devisen-Kandidat mit echtem Aussertest und glatter Nachbarschaft: USDJPY nach dem Tokio-Fixing am Monatsletzten verkaufen.
   Klein (12 Trades/Jahr, ~200-300 $/Monat bei 5 Lots auf 100K), aber unabhaengig von Nasdaq/Gold/BTC -> Papierhandel / kleine Beimischung. Weil die Literatur
   (Gotobi) die Richtung vorgab und die Nachbarn tragen, ist Auswahl-Glueck unwahrscheinlich - trotzdem nur eine Datenquelle (HistData).**
+- Nachtrag r762 (EIGENER FEHLER, beim Bau des MT5-EA gefunden): Der Backtest zaehlte den 12.11.2026 als "Monatsletzten", weil die Daten am 13.11. enden
+  (letzter Werktag MIT Daten statt Kalender). Ohne diesen falschen Trade (-0,15 %): Pruefen 2020-10/2026 82 Trades, PF 3,03, +0,060 % je Trade (statt 2,86).
+  EA-Kalender (letzter Werktag des Monats, Gotobi mit Freitag davor) trifft sonst genau dieselben Tage wie der Backtest (166/166, Gotobi 1.062/1.062).
