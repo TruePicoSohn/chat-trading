@@ -1,0 +1,31 @@
+4-BOT-PAKET FUER DAS MT5-LIVE-KONTO (Vantage)  -  Stand 29.11.2026
+=====================================================================
+Rechnung r742/r743 (2021-01..2026-10, % vom Konto ohne Zinseszins, Einstellungen wie unten):
+  alle 4 zusammen: +48 % je Jahr, groesster Rueckgang 21 %, schlechtester Monat -10,7 %, 69 % der Monate im Plus,
+  jedes Jahr positiv (2021 +36 | 2022 +27 | 2023 +38 | 2024 +33 | 2025 +78 | 2026 +79 %). 2025-26 waren aussergewoehnlich gut.
+  Die 4 Bots haengen kaum zusammen (Korrelation -0,10 bis +0,08).
+
+DATEI                                     CHART    KONTO     MAGIC      WICHTIGSTE EINSTELLUNG
+1 Kern_Bot_NAS100_V2_Vantage_Stufen_EA    NAS100   beliebig  20261210   Risiko-Modus 1 (Stufen: 1 % am Start, bis 2 %), Startkapital 0 = Kontostand beim Start
+2 Gold_Nacht_AltNeu_Vantage_Asien_EA      XAUUSD   beliebig  20261211   NEU 1 % + ALT 1 %, Longs bis 02:00 NY; InpStartKapital = echtes Startkapital
+3 BTC_US_Vormittag_EA                     BTCUSD   HEDGING   20261292   Teil 1 0,5 % bis Stop, Teil 2 gleiche Lots, Ausstieg 16:00 NY
+4 ETH_Kapitulation_EA                     ETHUSD   beliebig  20261293   ohne Stop, 20 % Positionswert je Trade, 60 Min halten
+
+EINRICHTEN
+  - Alle 4 .mq5 in MetaEditor oeffnen und kompilieren (F7). Hier NICHT kompiliert - Fehlermeldungen schicken.
+  - Extras > Optionen > Charts: "Max. Balken im Chart" auf 100000 (BTC/ETH brauchen 30 Tage 1-Minuten-Verlauf, Nasdaq/Gold ATR-Verlauf).
+  - Je EA einen eigenen Chart oeffnen, EA draufziehen, "Algo Trading" erlauben. Zeitrahmen egal (M1 empfohlen).
+  - Zeit-Modus 1 (Vantage GMT+2/+3 mit US-Sommerzeit) ist Standard bei Nasdaq, Gold und BTC; im Kommentar oben links die NY-Zeit pruefen.
+  - BTC-EA braucht ein HEDGING-Konto (zwei Positionen gleichzeitig). Auf Netting handelt er nur Teil 2.
+  - Rechner/VPS muss durchgehend laufen (Krypto auch am Wochenende; Gold haelt Longs bis 02:00 NY).
+
+VOR DEM ECHTGELD
+  1. Jeden EA im Strategietester: Modell "Jeder Tick basierend auf echten Ticks", Haekchen "Gewinn in Pips" AUS, Zeitraum 2023-2026.
+     Berichte schicken -> Abgleich Trade fuer Trade mit Python (wie bei Nasdaq 495/509 und Gold 156/156).
+  2. 2-4 Wochen Demo, dann klein live.
+  3. Kleines Konto: unter ~1.000-2.000 $ erzwingen die Mindest-Lots viel mehr Risiko als geplant (siehe LIESMICH_VANTAGE.txt).
+
+EHRLICH
+  - Nasdaq und Gold sind im MT5-Test bestaetigt; BTC und ETH sind nachtraeglich ausgewaehlt und schwaecher belegt (BTC-Regel haelt auf ETH nicht).
+  - ETH ohne Stop: einzelne Trades bis ~ -16 % (bei 20 % Positionswert ~ -3 % vom Konto).
+  - Gold-Uebernacht-Vorteil kommt vor allem aus 2024-26; Swap (Mittwoch dreifach) im Tester pruefen.
