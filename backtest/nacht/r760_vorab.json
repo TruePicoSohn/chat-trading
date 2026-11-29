@@ -1,0 +1,16 @@
+{
+  "runde": "r760",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: such nach was anderem - neue Strategien mit den Massive-Daten (Minutenkerzen 11 Nasdaq-Schwergewichte + QQQ, 11/2024-11/2026; News 2021-2026)",
+  "markt": "Aktien-CFDs (FTMO/Vantage): NVDA MSFT AAPL AMZN META GOOGL AVGO TSLA COST NFLX AMD; Kosten 0,05 % je Runde (Spread/Gebuehr, vorsichtig)",
+  "lernen": "12/2024 - 11/2025", "pruefen": "12/2025 - 11/2026",
+  "familien": {
+    "A Eroeffnungsimpuls je Aktie": "Bewegung 09:30->09:44 > k x ATR14 (RTH-Spanne) -> 09:45 in Richtung, Stop s x ATR, Ziel 2R oder keins, raus 15:55; k {0,10;0,15;0,25} x s {0,25;0,5} x Ziel {2R; keins} = 12",
+    "B Querschnitt-Momentum": "um T {10:00;10:30;11:00} die N {1;2} staerksten (seit 09:30) kaufen (und schwaechsten verkaufen), raus H {12:00;15:55}; long bzw. long+short = 24",
+    "D News-Schock": "Vorboersen-News der Aktie >= th {2;3} x Median 60 Tage -> 09:35 mit bzw. gegen die Eroeffnungsluecke, raus 15:55 = 4 (8 Aktien mit News)",
+    "E Uebernacht vs. Tag": "Uebernacht long (15:59 -> 09:30 Folgetag) alle Tage / nur nach Minus-Tag; Tag long 09:35->15:55 = 3"
+  },
+  "auswahl": "je Familie die Variante mit dem besten Lern-Schnitt je Trade (mind. 60 Trades, Lern-PF > 1); diese EINE Variante einmal im Pruefen",
+  "erfolg": "Pruefen: PF > 1,1, Schnitt > 0 und Zufalls-p < 0,05 (A/D: Zufallsrichtung, B: zufaellige Aktienauswahl, je 1.000x; E: keine Kontrolle, nur beschreibend)",
+  "hinweis": "Nur 2 Jahre Daten - auch ein Treffer waere nur ein Kandidat fuer Papierhandel."
+}
