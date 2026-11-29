@@ -1,0 +1,4 @@
+Phase 1 bestanden: Median 56 Kalendertage (1.8 Monate), 75 % nach 96 Tagen, 90 % nach 153 Tagen, erreicht in 24 M.: 100 %
+freigegeben (Phase 2 bestanden): Median 104 Kalendertage (3.4 Monate), 75 % nach 165 Tagen, 90 % nach 237 Tagen, erreicht in 24 M.: 100 %
+erste Auszahlung: Median 188 Kalendertage (6.2 Monate), 75 % nach 279 Tagen, 90 % nach 388 Tagen, erreicht in 24 M.: 99 %
+Pruefungen bis zur ersten Auszahlung: Median 1, 90 % 3

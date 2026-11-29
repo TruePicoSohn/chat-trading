@@ -1,0 +1,18 @@
+{
+  "runde": "r728",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: Skalierung fuers Investor-PDF wieder rein, Ziel 4 Mio. $ funded statt 2 Mio., mit Zeitbedarf, mit der NEUEN Rechnung (NAS100-Bot + Gold-Bot mit Longs ueber Nacht, 1,25 % Risiko je Trade, r727).",
+  "art": "Beschreibende Rechnung, Annahmen vor dem Lauf festgelegt.",
+  "trades": "r727: Tageslisten 2021-2026 (NAS100 V2 + Gold G2), R = 1.250 $ je 100K; groessere Konten proportional.",
+  "anbieter": {
+    "FTMO 2-Step": "Ziel 10 % / 5 %, mind. 4 Tage, Tag 5 %, gesamt 10 % fest, 80 % (90 % nach erster Skalierung), alle 14 Tage, Gebuehr 590 $ mit 1. Auszahlung erstattet, max. 4 Konten zu Beginn (400.000 $, Annahme aus frueherer Pruefung). Skalierungsplan (ftmo.com 29.11.2026): +25 % alle 4 Monate, wenn in den 4 Monaten >= 10 % Gewinn und >= 2 Auszahlungen und Konto im Plus; FTMO gesamt hoechstens 2 Mio. $.",
+    "The5ers High Stakes": "Ziel 8 % / 5 %, mind. 3 Tage, Tag 5 %, gesamt 10 % fest, 80 %, alle 14 Tage, 545 $ ohne Erstattung, 4 Konten (Annahme)",
+    "Hola Prime 2-Step Prime": "Ziel 8 % / 5 %, mind. 3 Tage, Tag 5 %, gesamt 10 % fest, 80 %, alle 14 Tage, 679 $ ohne Erstattung, 8 Konten (Drittquellen)",
+    "weitere Anbieter": "Platzhalter mit FTMO-artigen Regeln ohne Erstattung, 600 $, je 4 Konten; so viele, bis 4 Mio. $ Kontogroesse erreicht sind"
+  },
+  "puffer": "10 % der Kontogroesse bleiben stehen, Rest alle 14 Tage ausgezahlt",
+  "stufen": "1 FTMO -> 4 FTMO -> +4 The5ers -> +8 Hola Prime -> je +4 weitere Anbieter, bis Summe der Kontogroessen >= 4 Mio. $; naechste Stufe nach einem Auszahlungstag",
+  "varianten": {"selbstfinanziert": "naechste Stufe nur, wenn die Kasse die neuen Gebuehren deckt", "Investor finanziert": "naechste Stufe sofort, Gebuehren notfalls aus Investorengeld"},
+  "monte_carlo": "20-Tage-Bloecke aus 2021-2026 (Langzeit) und zum Vergleich aus 2024-2026, 48 Monate, 400 Pfade je Variante, streng (voller Stop darf keine Grenze reissen)",
+  "kennzahlen": "Monat bis 400K / 1 Mio. / 2 Mio. / 4 Mio. funded, Kasse nach 12/24/36/48 Monaten, Investorengeld, Einkommen je Monat im Endausbau, Kontoverluste"
+}
