@@ -67,3 +67,7 @@ ZUSATZ-BOTS (29.11.2026) - KLEIN UND ERST AUF DEMO
      Braucht fuer die Terminkurve die Symbole von Kontrakt 1 und 2 (Oel-Futures-CFDs des Brokers, monatlich anpassen). Ohne Kontrakt 2:
      Carry-Modus 0 = nur Trend (schwaecher, WTI-Spot 2024-26 Sharpe -0,40) oder Carry von Hand. NICHT auf Broker-Daten getestet.
   Beide NICHT kompiliert - in MetaEditor kompilieren und Fehler schicken.
+  BTC_US_Vormittag_EA.mq5 ..... BTC Fortsetzung US-Vormittag mit BEIDEN Schwellen, Magic 20261292. Chart BTCUSD, Hedging-Konto.
+     Bewegung 08:30 -> 11:00 NY; Teil 1 ab 1,0 x Schwelle mit Stop 0,5 ATR, Teil 2 ab 1,5 x Schwelle ohne Stop (gleiche Lots); Ausstieg 16:00 NY, nur Mo-Fr.
+     Test BTC 2018-2026 (8 Bp): zusammen PF 1,50, 2023 1,31 | 2024 1,51 | 2025 1,46 | 2026 1,55, groesster Rueckgang 31 % (ohne Hebel, je Teil 1x Positionswert).
+     Auf ETH nicht bestaetigt (PF 1,11) -> nur BTC. Risiko: Teil 1 0,5 % vom Konto bis zum Stop, Teil 2 gleiche Lots. NICHT kompiliert, ERST DEMO.
