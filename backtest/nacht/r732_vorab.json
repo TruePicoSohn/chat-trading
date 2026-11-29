@@ -1,0 +1,11 @@
+{
+  "runde": "r732", "datum": "2026-11-29",
+  "frage": "Nacht-Suche BTC/ETH 'komplett anders': (A) Kapitulations-Kauf ueber ~40 Coins statt nur BTC (r730: haelt auf ETH), (B) BTC-Schock -> Altcoins folgen in der naechsten Stunde (Lead-Lag BTC->Alts, bisher nur ETH->BTC getestet).",
+  "daten": "Binance Spot 1h 2019-2026, ~40 Coins inkl. delisteter; Universum taeglich: >= 60 Tage Verlauf, Top 20 nach 30-Tage-Umsatz. Luecken > 3 Std. = keine Rendite.",
+  "zeitraeume": "Entwicklung 2020-01-01..2022-12-31, Test 2023-01-01..2026-10-31",
+  "A": "z = 1h-Log-Rendite / Std.-Abw. der 1h-Renditen der letzten 30 Tage (bis Vorstunde); z <= -3/-4/-5 -> Kauf zur naechsten Stunde, halten 1 oder 4 Std.; eine Position je Coin; 6 Varianten",
+  "B": "BTC |z| >= 2/3/4 in Stunde h -> in Stunde h+1 alle Alts des Universums in BTC-Richtung (gleich gewichtet), halten 1 oder 4 Std.; Korb 'alle' oder nur 'Nachzuegler' (Alt bewegte sich in h weniger als BTC in z-Einheiten); 12 Varianten",
+  "kosten": "10 Bp je Runde (Perp-Taker); Stress 20 Bp (Spot)",
+  "kontrolle": "A: gleiche Anzahl Kaeufe je Coin zu zufaelligen Stunden (200x, gleiche Haltedauer); B: gleiche Anzahl zufaelliger Stunden mit zufaelliger Richtung (200x)",
+  "urteil": "robust: >= 100 Trades je Zeitraum, PF >= 1,15 in Entwicklung UND Test, mittlere Rendite je Trade ueber dem 95-%-Wert der Kontrolle in beiden; Familie besteht bei >= Haelfte robust; Kandidat zusaetzlich mit 20 Bp PF > 1"
+}

@@ -1,0 +1,11 @@
+{
+  "runde": "r733", "datum": "2026-11-29",
+  "frage": "Nutzer fragt nach einem Bot, der Nachrichten liest. Kostenlos testbar ueber viele Jahre: Krypto 'Fear & Greed Index' (alternative.me, taeglich seit 02/2018; aus Volatilitaet, Umsatz, Social Media, Umfragen, Dominanz, Suchtrends). Traegt Stimmung als Signal fuer BTC/ETH?",
+  "daten": "Index taeglich 2018-02..2026-11, BTC/ETH Tagesschluss Binance (00:00 UTC); Einstieg am Schluss des Tages, an dem der Index veroeffentlicht wurde (kein Blick voraus).",
+  "zeitraeume": "Entwicklung 2018-02-01..2022-12-31, Test 2023-01-01..Datenende",
+  "S1_angst_kaufen": "Index <= X (10/15/20/25) -> long, halten N Tage (7/14/30), keine Ueberlappung; 12 Varianten je Coin",
+  "S2_gier_verkaufen": "Index >= Y (75/80/85/90) -> short, halten N Tage (7/14/30); 12 Varianten je Coin",
+  "kosten": "10 Bp je Runde + Finanzierung 0,03 %/Tag (Perp/CFD)",
+  "kontrolle": "1.000x gleiche Anzahl Einstiege an zufaelligen Tagen desselben Zeitraums, gleiche Richtung und Haltedauer",
+  "urteil": "robust: >= 10 Trades je Zeitraum, mittlere Rendite je Trade > 0 und ueber dem 95-%-Wert der Kontrolle in Entwicklung UND Test; Familie besteht, wenn >= Haelfte ihrer Varianten auf BTC UND auf ETH robust"
+}

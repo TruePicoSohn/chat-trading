@@ -1,0 +1,12 @@
+{
+  "runde": "r734", "datum": "2026-11-29",
+  "frage": "Nacht-Suche Oel 'was Krasses': neue Tagesfamilien neben Trend+Carry (r712). Daten wie r712: NYMEX-Crude Kontrakt 1-4 taeglich (EIA) 1986-2024, gerollter Front-Kontrakt, Kosten 0,035 $/bbl, risikonormiert (Ergebnis / 60-Tage-Std.-Abw.).",
+  "zeitraeume": "Entwicklung 1986-2005, Test 2006-2024-04 (einmal)",
+  "O1_extremtage": "Tagesrendite |r| > k x Std.-Abw.(20) mit k 2/2,5/3 -> naechster Tag gegen (Umkehr) bzw. mit (Fortsetzung), halten 1/3/5 Tage -> 18",
+  "O2_kurvenwechsel": "Vorzeichen der Aenderung des Carry (C1-C2)/C1 ueber W Tage (10/20/40) -> Position, halten bis naechste Entscheidung alle H Tage (5/20) -> 6",
+  "O3_kurvenextrem": "z-Score des Carry ueber 250 Tage; |z| > 1,5/2 -> Richtung des Carry (mit) bzw. Rueckkehr (gegen), halten 20 Tage -> 4",
+  "O4_vol_gesteuert": "Trend 60 + Carry (r712-Auswahl) mit Groesse ~ 1/Std.-Abw.(20) statt 1/Std.-Abw.(60), begrenzt 0,5-2x -> 1",
+  "O5_wochentag": "je Wochentag long bzw. short (10) - Kontrolle fuer Kalender-Glueck",
+  "kontrolle": "zirkulaer verschobene Signale (wie r712), 95-%-Wert je Familie",
+  "urteil": "robust: Sharpe >= 0,3 in Entwicklung UND Test und >= 2 von 3 Test-Bloecken positiv; Familie besteht, wenn Anteil robuster Varianten >= 2x Kontrolle und >= 1/3; O4 besteht nur, wenn Test-Sharpe hoeher als r712-Auswahl (0,55)"
+}
