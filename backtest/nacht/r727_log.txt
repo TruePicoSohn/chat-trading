@@ -1,0 +1,16 @@
+Kontrolle Gold intraday gegen r677: 788 gemeinsame Tage, R-Summe neu 55.5 / alt 54.3
+                           Variante Rechnung  Median_Monat  P5_Monat  P95_Monat  Auszahlungen  Challenges  Konto_geplatzt  Verlust  Ist_Monat  Ist_Challenges  Ist_Auszahlungen
+            NAS100 allein (R 1.250)   streng        1791.0     286.9     3320.9          19.0         1.0            30.5      2.2     2282.1               4                69
+            NAS100 allein (R 1.250)     mild        1821.0     375.7     3315.0          19.0         1.0            24.6      1.6     2313.9               2                68
+   NAS100 + Gold intraday (R 1.250)   streng        2126.8     463.8     3848.0          21.0         2.0            32.0      1.2     2642.6               4                74
+   NAS100 + Gold intraday (R 1.250)     mild        2158.3     558.1     3848.0          21.0         1.0            26.3      1.0     2794.8               3                78
+NAS100 + Gold ueber Nacht (R 1.000)   streng        1788.8     394.4     3277.8          20.0         1.0            16.2      1.2     2301.1               2                75
+NAS100 + Gold ueber Nacht (R 1.000)     mild        1805.3     400.4     3280.7          20.0         1.0            13.2      1.0     2301.1               2                75
+NAS100 + Gold ueber Nacht (R 1.250)   streng        2338.3     566.6     4202.7          22.0         1.0            32.0      1.0     2892.5               4                75
+NAS100 + Gold ueber Nacht (R 1.250)     mild        2369.6     632.0     4232.7          22.0         1.0            25.5      0.8     2948.9               2                77
+NAS100 + Gold ueber Nacht (R 1.500)   streng        2864.0     745.6     5096.8          22.0         2.0            50.2      1.0     3462.1               7                76
+NAS100 + Gold ueber Nacht (R 1.500)     mild        2914.0     867.2     5120.3          23.0         2.0            41.0      0.4     3560.1               4                77
+NAS100 + Gold intraday (R 1.250): Trades 1358, Treffer 47 %, PF 1.33, Netto 259,870 $, Rueckgang 33,359 $, schlechtester Tag -3,219 $, Monate im Plus 75 %, Jahre {2021: 40520.0, 2022: 30362.0, 2023: 37924.0, 2024: 13905.0, 2025: 72636.0, 2026: 64523.0}
+NAS100 + Gold ueber Nacht (R 1.250): Trades 1358, Treffer 47 %, PF 1.36, Netto 281,552 $, Rueckgang 33,079 $, schlechtester Tag -3,219 $, Monate im Plus 73 %, Jahre {2021: 40689.0, 2022: 28960.0, 2023: 37642.0, 2024: 14428.0, 2025: 82055.0, 2026: 77778.0}
+NAS100 allein (R 1.250): Trades 1093, Treffer 46 %, PF 1.32, Netto 225,263 $, Rueckgang 29,558 $, schlechtester Tag -2,638 $, Monate im Plus 72 %, Jahre {2021: 42640.0, 2022: 29510.0, 2023: 31659.0, 2024: 8983.0, 2025: 65026.0, 2026: 47445.0}
+Korrelation Tages-Ergebnis NAS100 / Gold: -0.01
