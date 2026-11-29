@@ -2129,3 +2129,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   0,39-0,64 (schlechter als Zufallsauswahl). Rueckblick-PF der Sieger 2,5-13,7.
   → **Lektion 247: Die Sieger der letzten zwei Jahre sind bei BTC fast immer Glueck (wenige Trades, viele Varianten). Wer sie nachkauft, verliert im naechsten
   Halbjahr eher - zuletzt besonders deutlich. Nur Regeln, die vorher UND nachher halten (und auf einem Nachbarmarkt), kommen in Frage.**
+
+## Lektion 248 (29.11.2026) – "Was lief die letzten 4 Jahre in JEDEM Jahr?" (r740)
+- Vorab 6a0f689. Kandidaten je Jahr 2023/24/25/26 (8 Bp): ETH Kapitulations-Kauf ohne Stop 1,21/1,52/1,04/1,38 (gesamt 2017-26 1,31) - jedes Jahr > 1;
+  BTC Kapitulation nicht (0,97/1,13/1,19/0,95). BTC US-Vormittag: Signal 08:30-11:00 k1,0 Stop 0,5: 1,23/1,57/1,14/1,28 (gesamt 1,36, 479 Tr.);
+  08:30 k1,5 ohne Stop 1,51/1,41/2,66/2,28 (gesamt 1,81, nur 209 Tr.); 09:30 k1,5: 2,12/1,59/1,28/1,83 (1,49). ETH US-Vormittag 09:30 k1,0: 1,06/1,09/1,70/1,61 (gesamt nur 1,13).
+- Walk-forward "4 Jahre jedes Jahr positiv" auf der BTC-Landschaft (2022-2026): Folge-PF > 1 in 60 % der Halbjahre, Mittel 1,10, in 80 % ueber Zufall ->
+  Vorab-Kriterium (70 %) verfehlt, aber klar besser als "letzte 2 Jahre" (Mittel 0,87).
+  → **Lektion 248: Vier Jahre Konstanz sind ein besserer Filter als zwei Jahre, aber keine Garantie. Was ueber 2018-2026 UND in jedem der letzten 4 Jahre traegt
+  (ETH-Kapitulation, BTC US-Vormittag ab 08:30), ist der beste verfuegbare Krypto-Kandidat - klein und auf Demo, weil die Auswahl nachtraeglich bleibt.**

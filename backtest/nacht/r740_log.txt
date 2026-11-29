@@ -1,0 +1,45 @@
+(a) Gewinnfaktor je Jahr (Kosten wie angegeben):
+  BTC Kapitulation 60 Min, Stop keiner     2023: 0.97 (112) | 2024: 1.13 (126) | 2025: 1.19 (117) | 2026: 0.95 (94)  -> nicht jedes Jahr
+  BTC Kapitulation 60 Min, Stop 5          2023: 0.92 (112) | 2024: 0.93 (126) | 2025: 1.11 (117) | 2026: 0.95 (94)  -> nicht jedes Jahr
+  ETH Kapitulation 60 Min, Stop keiner     2023: 1.21 (107) | 2024: 1.52 (121) | 2025: 1.04 (107) | 2026: 1.38 (101)  -> JEDES Jahr > 1
+  ETH Kapitulation 60 Min, Stop 5          2023: 1.25 (107) | 2024: 1.57 (121) | 2025: 0.98 (107) | 2026: 1.25 (101)  -> nicht jedes Jahr
+  BTC US-Vormittag 11-16 Uhr               2023: 1.59 (64) | 2024: 1.35 (109) | 2025: 0.87 (102) | 2026: 1.64 (68)  -> nicht jedes Jahr
+  BTC US-Vormittag, Longs bis 20 Uhr       2023: 1.47 (64) | 2024: 1.51 (109) | 2025: 0.85 (102) | 2026: 1.43 (68)  -> nicht jedes Jahr
+  ETH US-Vormittag 11-16 Uhr               2023: 1.06 (64) | 2024: 1.09 (81) | 2025: 1.70 (76) | 2026: 1.61 (55)  -> JEDES Jahr > 1
+  ETH US-Vormittag, Longs bis 20 Uhr       2023: 1.33 (64) | 2024: 1.14 (81) | 2025: 1.66 (76) | 2026: 1.83 (55)  -> JEDES Jahr > 1
+
+(b) Walk-forward '4 Jahre jedes Jahr positiv' (BTC-Landschaft):
+Halbjahr  qualifiziert  gewaehlt  PF_Folge  Trades_Folge  PF_Zufall_Median  ueber_Zufall
+ 2022-01            58        10      0.79           136              0.92         False
+ 2022-07            50        10      1.12           116              0.92          True
+ 2023-01            28        10      1.14           120              0.93          True
+ 2023-07            67        10      2.10           144              0.80          True
+ 2024-01            57        10      0.92           162              0.82          True
+ 2024-07            82        10      1.18            87              0.86          True
+ 2025-01           101        10      1.15            68              0.85          True
+ 2025-07            67        10      0.85            80              0.82          True
+ 2026-01            71        10      0.68           115              0.85         False
+ 2026-07            40        10      1.02           174              0.86          True
+Folge-PF > 1 in 60 % der Halbjahre, Mittel 1.10, ueber Zufall 80 % -> Regel taugt NICHT
+
+Heute (11/2022-10/2026) erfuellen 47 BTC-Varianten die Regel; Top 10:
+  03:00-11:00 -> 11:00-17:00 mit k1.5 st0.5      PF 4 J. 2.24 (61 Tr.), je Jahr [np.float64(2.37), np.float64(1.12), np.float64(1.73), np.float64(4.99)], davor (2018-22) 0.95
+  00:00-13:30 -> 13:30-16:00 mit k1.5 st0.5      PF 4 J. 2.15 (63 Tr.), je Jahr [np.float64(4.23), np.float64(2.48), np.float64(1.58), np.float64(1.04)], davor (2018-22) 1.02
+  00:00-13:30 -> 13:30-17:00 mit k1.5 st0.5      PF 4 J. 2.05 (63 Tr.), je Jahr [np.float64(3.78), np.float64(1.78), np.float64(2.3), np.float64(1.08)], davor (2018-22) 1.22
+  03:00-11:00 -> 11:00-17:00 mit k1.5 st0.0      PF 4 J. 2.04 (61 Tr.), je Jahr [np.float64(1.81), np.float64(1.66), np.float64(1.23), np.float64(5.77)], davor (2018-22) 0.98
+  08:30-11:00 -> 11:00-16:00 mit k1.5 st0.0      PF 4 J. 1.88 (133 Tr.), je Jahr [np.float64(2.42), np.float64(1.64), np.float64(1.5), np.float64(2.43)], davor (2018-22) 1.74
+  03:00-11:00 -> 11:00-17:00 mit k1.0 st0.0      PF 4 J. 1.86 (170 Tr.), je Jahr [np.float64(1.51), np.float64(3.07), np.float64(1.05), np.float64(1.95)], davor (2018-22) 0.99
+  03:00-11:00 -> 11:00-16:00 mit k1.5 st0.5      PF 4 J. 1.85 (61 Tr.), je Jahr [np.float64(2.38), np.float64(1.13), np.float64(1.08), np.float64(3.34)], davor (2018-22) 0.79
+  00:00-11:00 -> 11:00-16:00 mit k1.0 st0.0      PF 4 J. 1.83 (137 Tr.), je Jahr [np.float64(2.08), np.float64(2.03), np.float64(1.03), np.float64(2.44)], davor (2018-22) 1.26
+  18:00-13:30 -> 13:30-16:00 mit k1.5 st0.5      PF 4 J. 1.74 (62 Tr.), je Jahr [np.float64(2.81), np.float64(1.73), np.float64(1.09), np.float64(1.18)], davor (2018-22) 1.18
+  20:00-13:30 -> 13:30-16:00 mit k1.5 st0.5      PF 4 J. 1.72 (65 Tr.), je Jahr [np.float64(2.68), np.float64(1.79), np.float64(1.68), np.float64(1.08)], davor (2018-22) 1.06
+
+(a2) US-Vormittag-Fassungen je Jahr (8 Bp):
+  BTC Signal 08:30-11:00 k1.5 Stop 0.0     2023: 1.51 (18) | 2024: 1.41 (45) | 2025: 2.66 (34) | 2026: 2.28 (32)  -> JEDES Jahr > 1 | gesamt 2018-2026 PF 1.81 (209)
+  BTC Signal 08:30-11:00 k1.0 Stop 0.5     2023: 1.23 (54) | 2024: 1.57 (90) | 2025: 1.14 (71) | 2026: 1.28 (67)  -> JEDES Jahr > 1 | gesamt PF 1.36 (479)
+  BTC Signal 09:30-11:00 k1.0 Stop 0.5     2023: 1.59 (64) | 2024: 1.35 (109) | 2025: 0.87 (102) | 2026: 1.64 (68) -> nicht jedes Jahr | gesamt PF 1.42 (556)
+  BTC Signal 09:30-11:00 k1.5 Stop 0.0     2023: 2.12 (33) | 2024: 1.59 (57) | 2025: 1.28 (47) | 2026: 1.83 (41)  -> JEDES Jahr > 1 | gesamt PF 1.49 (287)
+  ETH Signal 08:30-11:00 k1.5 Stop 0.0     2023: 0.90 (26) | 2024: 1.18 (26) | 2025: 5.65 (26) | 2026: 2.11 (28)  -> nicht jedes Jahr | gesamt PF 1.09 (184)
+  ETH Signal 08:30-11:00 k1.0 Stop 0.5     2023: 0.92 (53) | 2024: 1.25 (67) | 2025: 2.63 (58) | 2026: 1.51 (53)  -> nicht jedes Jahr | gesamt PF 1.12 (418)
+  ETH Signal 09:30-11:00 k1.0 Stop 0.5     2023: 1.06 (64) | 2024: 1.09 (81) | 2025: 1.70 (76) | 2026: 1.61 (55)  -> JEDES Jahr > 1 | gesamt PF 1.13 (483)
+  ETH Signal 09:30-11:00 k1.5 Stop 0.0     2023: 0.86 (34) | 2024: 2.01 (40) | 2025: 2.26 (38) | 2026: 2.01 (27)  -> nicht jedes Jahr | gesamt PF 1.31 (240)
