@@ -1,0 +1,41 @@
+r785 - beste Regel je Markt (Vorab 6cb5d43). Lernen 2013-19 Auswahl, Pruefen 2020-26 einmal; Bonferroni 0,05/35
+  EURJPY : gewaehlt [A S20 L2 H4 gegen] Lernen n=1436 PF 1.23 t 2.6 | PRUEFEN n=1335 PF 1.05 Schnitt +0.0029 % p 0.0010 -> nein
+  GBPJPY : gewaehlt [A S22 L2 H2 gegen] Lernen n=1436 PF 1.05 t 0.6 | PRUEFEN n=1348 PF 0.83 Schnitt -0.0104 % p 0.1084 -> nein
+  AUDJPY : gewaehlt [A S19 L4 H4 gegen] Lernen n=1435 PF 1.04 t 0.5 | PRUEFEN n=1351 PF 0.93 Schnitt -0.0084 % p 0.0875 -> nein
+  CADJPY : gewaehlt [C ab T-3 bis +1 long] Lernen n=84 PF 1.35 t 1.1 | PRUEFEN n=81 PF 0.67 Schnitt -0.2029 % p 0.8761 -> nein
+  CHFJPY : gewaehlt [D RSI2 5/95] Lernen n=120 PF 1.42 t 0.8 | PRUEFEN n=108 PF 0.78 Schnitt -0.0892 % p 0.7546 -> nein
+  NZDJPY : gewaehlt [D RSI2 10/90 SMA200] Lernen n=82 PF 1.27 t 0.7 | PRUEFEN n=86 PF 1.11 Schnitt +0.0465 % p 0.2859 -> nein
+  USDJPY : gewaehlt [A S18 L1 H4 gegen] Lernen n=1432 PF 1.11 t 1.2 | PRUEFEN n=1315 PF 1.02 Schnitt +0.0009 % p 0.0015 -> nein
+  EURUSD : gewaehlt [D RSI2 15/85 SMA200] Lernen n=113 PF 1.58 t 1.7 | PRUEFEN n=110 PF 0.74 Schnitt -0.0789 % p 0.8416 -> nein
+  GBPUSD : gewaehlt [A S17 L2 H4 gegen] Lernen n=1438 PF 1.19 t 1.6 | PRUEFEN n=1346 PF 0.86 Schnitt -0.0059 % p 0.1139 -> nein
+  AUDUSD : gewaehlt [C ab T-3 bis +1 short] Lernen n=84 PF 1.62 t 1.6 | PRUEFEN n=81 PF 0.93 Schnitt -0.0294 % p 0.5457 -> nein
+  USDCAD : gewaehlt [D RSI2 15/85] Lernen n=264 PF 1.10 t 0.6 | PRUEFEN n=268 PF 1.00 Schnitt +0.0001 % p 0.3813 -> nein
+  USDCHF : gewaehlt [C ab T-1 bis +2 long] Lernen n=84 PF 1.11 t 0.4 | PRUEFEN n=81 PF 1.03 Schnitt +0.0086 % p 0.3838 -> nein
+  NZDUSD : gewaehlt [C ab T-3 bis +1 short] Lernen n=84 PF 1.23 t 0.8 | PRUEFEN n=81 PF 0.87 Schnitt -0.0651 % p 0.6177 -> nein
+  EURGBP : gewaehlt [D RSI2 5/95] Lernen n=109 PF 1.44 t 1.3 | PRUEFEN n=113 PF 0.95 Schnitt -0.0106 % p 0.4683 -> nein
+  EURCHF : gewaehlt [D RSI2 15/85] Lernen n=246 PF 1.16 t 0.7 | PRUEFEN n=255 PF 0.75 Schnitt -0.0554 % p 0.8706 -> nein
+  EURAUD : gewaehlt [C ab T-2 bis +1 long] Lernen n=84 PF 1.49 t 1.3 | PRUEFEN n=81 PF 1.03 Schnitt +0.0094 % p 0.4118 -> nein
+  EURCAD : gewaehlt [A S11 L1 H4 gegen] Lernen n=1805 PF 1.15 t 2.1 | PRUEFEN n=1650 PF 1.00 Schnitt -0.0004 % p 0.0125 -> nein
+  GBPAUD : gewaehlt [A S20 L1 H2 gegen] Lernen n=1431 PF 1.14 t 1.5 | PRUEFEN n=1321 PF 1.17 Schnitt +0.0041 % p 0.0005 -> nein
+  GBPCAD : gewaehlt [D RSI2 5/95 SMA200] Lernen n=43 PF 3.54 t 2.4 | PRUEFEN n=39 PF 1.16 Schnitt +0.0409 % p 0.3098 -> nein
+  GBPCHF : gewaehlt [D RSI2 5/95] Lernen n=117 PF 1.48 t 1.0 | PRUEFEN n=104 PF 0.72 Schnitt -0.1035 % p 0.7766 -> nein
+  AUDCAD : gewaehlt [C ab T-3 bis +1 short] Lernen n=84 PF 1.73 t 2.0 | PRUEFEN n=81 PF 0.79 Schnitt -0.0635 % p 0.7066 -> nein
+  AUDNZD : gewaehlt [A S19 L2 H4 gegen] Lernen n=1435 PF 1.07 t 0.9 | PRUEFEN n=1345 PF 0.86 Schnitt -0.0064 % p 0.0005 -> nein
+  AUDCHF : gewaehlt [C ab T-2 bis +1 short] Lernen n=84 PF 1.34 t 1.0 | PRUEFEN n=81 PF 0.92 Schnitt -0.0269 % p 0.4503 -> nein
+  NZDCAD : gewaehlt [D RSI2 10/90] Lernen n=200 PF 1.31 t 1.5 | PRUEFEN n=202 PF 1.16 Schnitt +0.0371 % p 0.0635 -> nein
+  NSXUSD : gewaehlt [A S16 L1 H4 mit] Lernen n=1561 PF 1.17 t 2.0 | PRUEFEN n=535 PF 1.11 Schnitt +0.0284 % p 0.1459 -> nein
+  SPXUSD : gewaehlt [A S16 L1 H4 mit] Lernen n=1507 PF 1.12 t 1.4 | PRUEFEN n=534 PF 1.07 Schnitt +0.0150 % p 0.1829 -> nein
+  GRXEUR : gewaehlt [A S13 L4 H4 mit] Lernen n=722 PF 1.26 t 2.0 | PRUEFEN n=674 PF 1.05 Schnitt +0.0072 % p 0.1864 -> nein
+  FRXEUR : gewaehlt [A S13 L1 H4 gegen] Lernen n=1735 PF 1.07 t 1.0 | PRUEFEN n=1630 PF 0.89 Schnitt -0.0215 % p 0.6667 -> nein
+  UKXGBP : gewaehlt [A S03 L4 H2 mit] Lernen n=265 PF 1.46 t 2.4 | PRUEFEN n=1748 PF 0.88 Schnitt -0.0196 % p 0.6612 -> nein
+  JPXJPY : gewaehlt [A S16 L4 H4 gegen] Lernen n=1316 PF 1.17 t 2.0 | PRUEFEN n=1281 PF 0.90 Schnitt -0.0162 % p 0.1649 -> nein
+  AUXAUD : gewaehlt [A S19 L4 H1 gegen] Lernen n=645 PF 1.29 t 2.4 | PRUEFEN n=625 PF 0.81 Schnitt -0.0240 % p 0.3343 -> nein
+  HKXHKD : gewaehlt [C ab T-1 bis +3 short] Lernen n=84 PF 1.27 t 0.9 | PRUEFEN n=81 PF 0.48 Schnitt -0.8738 % p 0.9910 -> nein
+  UDXUSD : gewaehlt [D RSI2 10/90 SMA200] Lernen n=54 PF 1.46 t 1.0 | PRUEFEN n=70 PF 0.98 Schnitt -0.0060 % p 0.4153 -> nein
+  XAGUSD : gewaehlt [C ab T-2 bis +1 short] Lernen n=84 PF 1.35 t 1.0 | PRUEFEN n=81 PF 0.70 Schnitt -0.6208 % p 0.7836 -> nein
+  WTIUSD : gewaehlt [A S13 L1 H2 mit] Lernen n=754 PF 1.09 t 0.9 | PRUEFEN n=892 PF 0.84 Schnitt -0.0810 % p 0.7246 -> nein
+  BCOUSD : gewaehlt [D RSI2 15/85 SMA200] Lernen n=43 PF 2.04 t 1.8 | PRUEFEN n=97 PF 0.79 Schnitt -0.3524 % p 0.7566 -> nein
+
+=============== ERGEBNIS r785: 0 von 36 Maerkten bestanden
+  gewaehlte Familien: {'A': 16, 'D': 11, 'C': 9}
+  Pruef-PF der gewaehlten Varianten: Median 0.91, > 1 bei 12 von 36

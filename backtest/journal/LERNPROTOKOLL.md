@@ -2348,3 +2348,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 268: Der Yen-Fluss am Monatsletzten ist echt (4 weitere Paare zeigen ihn unabhaengig), aber er ist EIN Effekt - mehr Paare bringen
   kein zusaetzliches Geld. Der Eroeffnungsimpuls ist im Kern ein Nasdaq-Effekt (bei S&P/DAX/Nikkei nur halb so stark, bei Devisen gar nicht).
   Neue FTMO-Maerkte liefern keinen weiteren Bot.**
+
+## Lektion 269 (29.11.2026, r785/r785b) - "Beste Regel je Markt" (36 FTMO-Maerkte, je ~470 Varianten): 0 von 36
+- Vorab 6cb5d43. Je Markt 5 Familien (Zeitfenster 432, Nacht/Tag 4 nur Indizes, Monatswechsel 18, RSI2 6, Donchian 3), Auswahl hoechster t-Wert
+  im Lernen 2013-19, Pruefen 2020-26 einmal, Bonferroni (0,05/35; tatsaechlich 36 Maerkte).
+- EIGENE FEHLER (vor dem Endurteil behoben, alle Laeufe aufbewahrt): Lauf 1 waehlte bei S&P/Nikkei/Dollar-Index Uhrzeiten ohne Kurse im Pruefzeitraum
+  (HistData-Luecken) -> nur noch Varianten mit >= 30 Pruef-Trades waehlbar. Lauf 2 rechnete Devisen-Kosten mit dem HEUTIGEN Kurs in % um ->
+  Yen-Kreuze in fruehen Jahren zu billig -> Lauf 3 mit Kurs zum Einstieg.
+- Lauf 2 hatte einen Treffer: CHFJPY "Bewegung 20-22 UTC, dann 22:00-02:00 dagegen" (Pruefen PF 1,41, p 0,0005). r785b: 5 Min spaeter
+  einsteigen -> PF 0,84 (Sommer UND Winter), feste NY-Zeiten 1,02; der ganze Vorteil liegt in den 5 Minuten nach 22:00 UTC, wo die Spreads
+  3-7x breiter sind (USDJPY 17:00 NY 3,6 statt 0,5 Pips) und HistData nur Geldkurse hat -> Rollover-/Datenartefakt, nicht handelbar.
+- Lauf 3 (Endergebnis): 0 von 36. Pruef-PF der im Lernen besten Variante: Median 0,91, nur 12 von 36 ueber 1 -> die Lernsieger sind Zufall.
+  → **Lektion 269: Eine eigene "beste Regel" je Markt aus ~470 Varianten haelt nirgends; der Lernsieger faellt im Mittel unter PF 1.
+  Uhrzeit-Funde rund um 22:00 UTC (Rollover) immer mit 5-30 Min spaeterem Einstieg pruefen - HistData-Geldkurse erzeugen dort Schein-Umkehrungen.**

@@ -1,0 +1,19 @@
+=== CHFJPY (HistData M1 = Geldkurs), Kosten 2,8 Pip
+  Original: Signal 20-22 UTC, Handel 22:00-02:00       n=2774 PF 1.10 | Lernen 1.02 Pruefen 1.20 | Winter 1.06 Sommer 1.12
+  Einstieg 5 Min spaeter (22:05' -> 02:00)             n=2774 PF 0.84 | Lernen 0.87 Pruefen 0.80 | Winter 0.98 Sommer 0.76
+  Einstieg 15 Min spaeter (22:15' -> 02:00)            n=2734 PF 0.81 | Lernen 0.83 Pruefen 0.78 | Winter 0.93 Sommer 0.74
+  Einstieg 30 Min spaeter (22:30' -> 02:00)            n=2749 PF 0.79 | Lernen 0.81 Pruefen 0.76 | Winter 0.91 Sommer 0.72
+  Einstieg 60 Min spaeter -> 02:00                     n=2751 PF 0.77 | Lernen 0.80 Pruefen 0.74 | Winter 0.92 Sommer 0.69
+  Einstieg 90 Min spaeter -> 02:00                     n=2763 PF 0.71 | Lernen 0.74 Pruefen 0.67 | Winter 0.85 Sommer 0.64
+  Signal 20-21:55, Einstieg 21:55 (vor jedem Rollover) n=2772 PF 1.06 | Lernen 0.98 Pruefen 1.16 | Winter 0.97 Sommer 1.10
+  -> Rollover in New-Yorker Zeit fest: Signal 15-17 NY, Einstieg 17:00 NY / 18:00 NY
+  NY: Signal 15-17, Einstieg 17:00 NY, 4 Std.          n=2785 PF 1.02 | Lernen 1.09 Pruefen 0.94 | Winter 1.06 Sommer 1.00
+  NY: Signal 15-17, Einstieg 17:30 NY, bis 21:00 NY    n=2728 PF 0.89 | Lernen 0.89 Pruefen 0.90 | Winter 0.91 Sommer 0.89
+  NY: Signal 15-17, Einstieg 18:00 NY, bis 21:00 NY    n=2746 PF 0.87 | Lernen 0.88 Pruefen 0.86 | Winter 0.92 Sommer 0.84
+  NY: Signal 15-16:55, Einstieg 16:55 NY, bis 21:00 NY n=2786 PF 0.85 | Lernen 0.90 Pruefen 0.81 | Winter 0.97 Sommer 0.79
+
+=== Gegenprobe Mechanismus USDJPY: Mittelkurs (aus Ticks) vs. Geldkurs (M1), gleiche Regel, Kosten 1,3 Pip
+  USDJPY Geldkurs (M1) 20-22 / 22-02                   n=2774 PF 1.04 | Lernen 1.03 Pruefen 1.05 | Winter 1.08 Sommer 1.02
+  USDJPY Mittelkurs (Ticks) 20-22 / 22-02              n=2777 PF 1.02 | Lernen 1.00 Pruefen 1.04 | Winter 1.05 Sommer 1.01
+  USDJPY Mittelkurs, Einstieg 22:30                    n=2747 PF 0.99 | Lernen 0.96 Pruefen 1.03 | Winter 1.01 Sommer 0.98
+  USDJPY Median-Spread (Pips) je NY-Minute: 16:00 0.5 | 16:55 0.9 | 17:00 3.6 | 17:05 2.8 | 17:15 2.2 | 17:30 2.0 | 18:00 1.7 | 19:00 0.7
