@@ -2296,3 +2296,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Nachtrag r775 (Live 50/50 zum Leben: FTMO 80 % fuer dich / 20 % ins Live; Live-Gewinn monatlich halb raus, halb drin; Median, x1):
   V2 (erst 100K): gesamt fuer dich 7.400 / 21.900 / 30.300 $/Monat in Jahr 2/3/4 (Jahr 4: 5 % 7.200, 95 % 67.000; davon FTMO 23.600, Live 7.100),
   Live-Konto nach 4 J. 345.000 $ (5 %: 151.000). V1: 12.700 / 20.800 / 27.800 $/Monat, Live-Konto 222.000 $. Echter Verlauf ab 2021 (V2): letzte 12 Monate 56.500 $/Monat.
+
+## Lektion 264 (29.11.2026, r776) - "Schnell rein, wenn es laut ATR laeuft, bis 30 Min halten, direkt wieder rein" (Nutzerfrage, beschreibend)
+- Signal: Bewegung der letzten N Min > k x ATR(1 Min, 30) x Wurzel(N), Einstieg naechste Minute, Ausstieg nach h Min, sofort neu pruefen. MNQ RTH 2021-26 (0,75 Pkt), Gold 2021-26 (0,30 $).
+- GOLD: brutto ~0 in allen 12 Varianten, netto klar negativ (PF 0,48-0,88) -> kein Kurzfrist-Momentum ueber den Kosten (wie Lektion 155/188).
+- MNQ: kleine Bewegungen (k 1,5) ~0; grosse (k 2,5) laufen weiter: ganzer Tag z. B. N5 k2,5 h5 PF 1,27/1,33 - aber der staerkste Teil ist die ERSTE HALBE STUNDE
+  (09:30-10:00 = Eroeffnungsimpuls des Kern-Bots, 607 Trades +2.120 Pkt). Ab 10:00: N5 k2,5 h5 366 Trades (60/Jahr) +3,9 Pkt, PF 1,24/1,36; h15 1,09/1,13; h30 1,22/1,14;
+  N15-Varianten nur 4-78 Trades bzw. 2024-26 < 1 -> nicht robust. Gegenrichtung ueberall negativ (Momentum, keine Umkehr).
+  → **Lektion 264: Nach sehr starken Minuten-Bewegungen laeuft MNQ leicht weiter, vor allem zur Eroeffnung (schon im Kern-Bot). Ausserhalb der Eroeffnung ist der Effekt
+  klein (~1 Trade/Woche, ~+4 Pkt) und nicht vorab geprueft; Gold hat ihn nicht. Mehr Lots aendern den PF nicht, nur die Schwankung gegen die Tagesgrenze.**
