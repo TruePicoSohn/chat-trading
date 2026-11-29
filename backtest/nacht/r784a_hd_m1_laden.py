@@ -5,7 +5,7 @@
 import sys, os, re, time, zipfile, subprocess
 import numpy as np, pandas as pd
 sys.path.insert(0, "/home/user/btc"); from lesen import histdata_echt_utc
-Z = "/tmp/claude-0/-home-user-chat-trading/753563d0-4c33-5f8a-8539-feba54a2882c/scratchpad/hdm1/"
+Z = os.environ.get("HDM1_TMP", "/tmp/claude-0/-home-user-chat-trading/753563d0-4c33-5f8a-8539-feba54a2882c/scratchpad/hdm1/"); os.makedirs(Z, exist_ok=True)
 def holen(s, y, mo=None):
     zf = Z + f"{s}_{y}{'' if mo is None else f'_{mo:02d}'}.zip"
     if not (os.path.exists(zf) and os.path.getsize(zf) > 20000):
