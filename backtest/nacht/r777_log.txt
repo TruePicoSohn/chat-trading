@@ -1,0 +1,47 @@
+r777 - neue Ansichten (Vorab r777_vorab.json, Commit 5455fa9)
+
+=============== F1 MNQ-Momentum-Schub ab 10:00 (Kosten 0,75 Pkt)
+  Alle Varianten (Lernen 2021-23 | Pruefen 2024-26 nur zur Offenlegung):
+   N 3 k2.0 h 5: Lernen n= 898  -1.01 Pkt PF 0.88 | Pruefen n= 868  +0.32 Pkt PF 1.03
+   N 3 k2.0 h15: Lernen n= 796  -0.63 Pkt PF 0.94 | Pruefen n= 740  +0.86 Pkt PF 1.05
+   N 3 k2.0 h30: Lernen n= 733  +0.66 Pkt PF 1.04 | Pruefen n= 680  +0.72 Pkt PF 1.03
+   N 3 k2.5 h 5: Lernen n= 287  -0.94 Pkt PF 0.91 | Pruefen n= 275  +2.61 Pkt PF 1.19
+   N 3 k2.5 h15: Lernen n= 259  +0.54 Pkt PF 1.04 | Pruefen n= 244  +5.34 Pkt PF 1.28
+   N 3 k2.5 h30: Lernen n= 254  +3.67 Pkt PF 1.24 | Pruefen n= 229  +4.14 Pkt PF 1.16
+   N 3 k3.0 h 5: Lernen n= 113  +0.80 Pkt PF 1.08 | Pruefen n= 134  +6.99 Pkt PF 1.44
+   N 3 k3.0 h15: Lernen n= 104  -3.05 Pkt PF 0.81 | Pruefen n= 121  +7.00 Pkt PF 1.28
+   N 3 k3.0 h30: Lernen n= 101  +0.20 Pkt PF 1.01 | Pruefen n= 115  +6.03 Pkt PF 1.19
+   N 5 k2.0 h 5: Lernen n= 623  -0.95 Pkt PF 0.89 | Pruefen n= 609  -0.13 Pkt PF 0.99
+   N 5 k2.0 h15: Lernen n= 551  -0.31 Pkt PF 0.97 | Pruefen n= 511  +1.81 Pkt PF 1.10
+   N 5 k2.0 h30: Lernen n= 517  +1.67 Pkt PF 1.11 | Pruefen n= 478  -0.12 Pkt PF 0.99
+   N 5 k2.5 h 5: Lernen n= 180  +2.06 Pkt PF 1.24 | Pruefen n= 186  +5.59 Pkt PF 1.36
+   N 5 k2.5 h15: Lernen n= 163  +1.24 Pkt PF 1.09 | Pruefen n= 166  +3.02 Pkt PF 1.13
+   N 5 k2.5 h30: Lernen n= 157  +3.75 Pkt PF 1.22 | Pruefen n= 155  +3.90 Pkt PF 1.14
+   N 5 k3.0 h 5: Lernen n=  75  +3.36 Pkt PF 1.38 | Pruefen n=  84  +9.93 Pkt PF 1.52
+   N 5 k3.0 h15: Lernen n=  70  -3.07 Pkt PF 0.82 | Pruefen n=  77  +2.23 Pkt PF 1.07
+   N 5 k3.0 h30: Lernen n=  69  -2.63 Pkt PF 0.87 | Pruefen n=  71  +8.01 Pkt PF 1.23
+   N10 k2.0 h 5: Lernen n= 361  +1.69 Pkt PF 1.24 | Pruefen n= 374  -0.75 Pkt PF 0.95
+   N10 k2.0 h15: Lernen n= 278  +1.67 Pkt PF 1.15 | Pruefen n= 291  -1.46 Pkt PF 0.94
+   N10 k2.0 h30: Lernen n= 264  +3.64 Pkt PF 1.25 | Pruefen n= 270  -0.25 Pkt PF 0.99
+   N10 k2.5 h 5: Lernen n= 101  +2.45 Pkt PF 1.26 | Pruefen n= 102  +6.44 Pkt PF 1.42
+   N10 k2.5 h15: Lernen n=  77  +5.97 Pkt PF 1.44 | Pruefen n=  82  -3.45 Pkt PF 0.90
+   N10 k2.5 h30: Lernen n=  77 +13.13 Pkt PF 2.05 | Pruefen n=  77  +3.07 Pkt PF 1.09
+   N10 k3.0 h 5: Lernen n=  29  +7.62 Pkt PF 2.32 | Pruefen n=  28  +7.96 Pkt PF 1.41
+   N10 k3.0 h15: Lernen n=  26  +3.80 Pkt PF 1.26 | Pruefen n=  26  +4.14 Pkt PF 1.13
+   N10 k3.0 h30: Lernen n=  26  +6.05 Pkt PF 1.33 | Pruefen n=  24 +20.64 Pkt PF 1.70
+
+  >>> F1 gewaehlt N5 k2.5 h30 | PRUEFEN n=155 +3.90 Pkt PF 1.14 | Zufallsrichtung p 0.299 | mit CFD-Kosten 1,5 Pkt: PF 1.11 -> nicht bestanden
+  QQQ-Gegenprobe (Massive 2024-11-29 - 2026-11-27): n=153 Schnitt -0.023 % PF 0.85 -> NICHT ok
+  Gewaehlte Variante je Jahr (PF): 2021 1.65 (56) | 2022 1.55 (43) | 2023 0.77 (58) | 2024 1.24 (57) | 2025 1.02 (49) | 2026 1.22 (49)
+
+=============== F2 USDJPY-Zeitstruktur (Fenster -> Folgefenster, 432 Varianten, Kosten 1 Pip)
+  robuste Varianten (PF > 1,1 in 2013-19 UND 2020-26): echt 2 von 432 | Kontrolle (verschobene Signale, 200x): Median 0, 95 % 1 | Familie p = 0.010
+  robuste Varianten (Start UTC, Signal-Std., Halte-Std., Modus, PF Lernen/Pruefen):
+     S 16:00 L4 H2 gegen  PF 1.25 / 1.14  (n 1437/1349, +0.7 / +0.3 Bp)
+     S 18:00 L1 H4 gegen  PF 1.21 / 1.13  (n 1438/1324, +1.0 / +0.5 Bp)
+  Familie traegt -> die 3 besten Lern-Varianten einzeln im Pruefen:
+     S 19:00 L4 H4 gegen: Pruefen n=1347 -0.4 Bp PF 0.95 p 0.330 -> nein
+     S 18:00 L4 H4 gegen: Pruefen n=1354 -1.3 Bp PF 0.84 p 0.834 -> nein
+     S 18:00 L1 H4 gegen: Pruefen n=1324 +0.5 Bp PF 1.13 p 0.002 -> nein
+
+=============== ERGEBNIS: F1 nicht bestanden | F2 nichts

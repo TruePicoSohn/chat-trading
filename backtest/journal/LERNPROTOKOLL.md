@@ -2305,3 +2305,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   N15-Varianten nur 4-78 Trades bzw. 2024-26 < 1 -> nicht robust. Gegenrichtung ueberall negativ (Momentum, keine Umkehr).
   → **Lektion 264: Nach sehr starken Minuten-Bewegungen laeuft MNQ leicht weiter, vor allem zur Eroeffnung (schon im Kern-Bot). Ausserhalb der Eroeffnung ist der Effekt
   klein (~1 Trade/Woche, ~+4 Pkt) und nicht vorab geprueft; Gold hat ihn nicht. Mehr Lots aendern den PF nicht, nur die Schwankung gegen die Tagesgrenze.**
+
+## Lektion 265 (29.11.2026, r777) - Neue Ansichten fuer mehr Trades: MNQ-Momentum-Schub ab 10:00 und USDJPY-Zeitstruktur bestehen nicht
+- Vorab 5455fa9. F1 (27 Varianten, Lernen 2021-23): gewaehlt N5 k2,5 h30 (Lernen +3,75 Pkt PF 1,22) -> Pruefen 2024-26 PF 1,14, Zufallsrichtung p 0,30,
+  QQQ-Gegenprobe (Massive) PF 0,85 -> NICHT bestanden. Einzelne Nachbarn sehen im Pruefen gut aus (N5 k2,5 h5 1,36), aber Auswahl und Zweitquelle tragen nicht.
+- F2 USDJPY Fenster -> Folgefenster (432 Varianten, 2013-19 / 2020-26): 2 robuste vs. Kontrolle 95 % = 1 (Familie p 0,01), aber winzig (+0,3 bis +1,0 Bp je Trade)
+  und die 3 besten Lern-Varianten fallen im Pruefen (PF 0,84 / 0,95 / 1,13) -> nichts.
+  → **Lektion 265: Auch die neuen Blickwinkel liefern keine zusaetzlichen Trades mit gutem PF. Mehr Trades gibt es nur mit kleinerem Vorteil - und der ist nach Kosten weg.
+  Die vier Bots bleiben das Maximum; Wachstum kommt aus mehr Kapital (Konten, Skalierung, Live), nicht aus mehr Trades.**
