@@ -1,0 +1,9 @@
+r781 - Monatsletzte mit USDJPY- und NQ-Kurs: 166 (NQ-Monat hoch: 108)
+  H1 2013-19: NQ hoch n=57 Schnitt +0.0112 % PF 1.33 | NQ runter n=27 Schnitt +0.0591 % PF 3.53
+  H1 2020-26: NQ hoch n=51 Schnitt +0.0632 % PF 2.77 | NQ runter n=31 Schnitt +0.0547 % PF 3.84
+  H1 2013-26: Unterschied -0.0209 %, Etiketten-Mischung p = 0.825 -> nicht bestanden
+
+  H2 London-Fix USDJPY gegen NQ-Monat: 2013-26 n=153 Schnitt -0.0573 % PF 0.40 | 2013-19 PF 0.30 | 2020-26 PF 0.49 | Zufallsrichtung p = 1.000
+     (Info) ohne Richtung: USDJPY 15:30-16:00 London am Monatsletzten brutto -0.0026 % | -> nicht bestanden
+
+>>> r781: H1 nein | H2 nein
