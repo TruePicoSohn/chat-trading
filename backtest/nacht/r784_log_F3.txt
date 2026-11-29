@@ -1,0 +1,27 @@
+
+=============== F3 Devisen: Eroeffnungsimpuls zur London-Eroeffnung 08:00 (nur A)
+  GBPUSD: 49 Trades/Jahr | Lernen n=317 +0.124 R PF 1.20 | Pruefen n=367 +0.013 R PF 1.02 | A PF 1.10 B PF inf | Zufallsrichtung p 0.266 -> nein
+  AUDUSD: 52 Trades/Jahr | Lernen n=376 -0.015 R PF 0.98 | Pruefen n=345 -0.114 R PF 0.84 | A PF 0.91 B PF inf | Zufallsrichtung p 0.472 -> nein
+  USDCAD: 35 Trades/Jahr | Lernen n=190 +0.033 R PF 1.05 | Pruefen n=300 -0.053 R PF 0.92 | A PF 0.97 B PF inf | Zufallsrichtung p 0.123 -> nein
+  USDCHF: 48 Trades/Jahr | Lernen n=357 -0.015 R PF 0.98 | Pruefen n=321 +0.109 R PF 1.17 | A PF 1.07 B PF inf | Zufallsrichtung p 0.004 -> nein
+  NZDUSD: 52 Trades/Jahr | Lernen n=366 -0.091 R PF 0.87 | Pruefen n=368 -0.089 R PF 0.88 | A PF 0.87 B PF inf | Zufallsrichtung p 0.040 -> nein
+  EURGBP: 52 Trades/Jahr | Lernen n=338 +0.017 R PF 1.03 | Pruefen n=388 -0.008 R PF 0.99 | A PF 1.00 B PF inf | Zufallsrichtung p 0.001 -> nein
+  EURCHF: 58 Trades/Jahr | Lernen n=394 -0.082 R PF 0.89 | Pruefen n=417 -0.049 R PF 0.93 | A PF 0.91 B PF inf | Zufallsrichtung p 0.006 -> nein
+  EURAUD: 54 Trades/Jahr | Lernen n=376 +0.068 R PF 1.11 | Pruefen n=373 +0.037 R PF 1.06 | A PF 1.08 B PF inf | Zufallsrichtung p 0.005 -> nein
+  EURCAD: 40 Trades/Jahr | Lernen n=271 -0.109 R PF 0.85 | Pruefen n=290 +0.087 R PF 1.13 | A PF 0.99 B PF inf | Zufallsrichtung p 0.003 -> nein
+  GBPAUD: 50 Trades/Jahr | Lernen n=318 +0.017 R PF 1.03 | Pruefen n=380 -0.030 R PF 0.96 | A PF 0.99 B PF inf | Zufallsrichtung p 0.045 -> nein
+  GBPCAD: 39 Trades/Jahr | Lernen n=228 +0.003 R PF 1.00 | Pruefen n=320 -0.114 R PF 0.84 | A PF 0.91 B PF inf | Zufallsrichtung p 0.295 -> nein
+  GBPCHF: 54 Trades/Jahr | Lernen n=336 +0.058 R PF 1.09 | Pruefen n=415 -0.105 R PF 0.86 | A PF 0.95 B PF inf | Zufallsrichtung p 0.026 -> nein
+  AUDCAD: 39 Trades/Jahr | Lernen n=257 -0.089 R PF 0.88 | Pruefen n=292 -0.109 R PF 0.85 | A PF 0.86 B PF inf | Zufallsrichtung p 0.171 -> nein
+  AUDNZD: 61 Trades/Jahr | Lernen n=385 -0.114 R PF 0.85 | Pruefen n=472 -0.343 R PF 0.60 | A PF 0.71 B PF inf | Zufallsrichtung p 0.600 -> nein
+  AUDCHF: 55 Trades/Jahr | Lernen n=370 +0.025 R PF 1.04 | Pruefen n=402 -0.211 R PF 0.73 | A PF 0.87 B PF inf | Zufallsrichtung p 0.030 -> nein
+  NZDCAD: 41 Trades/Jahr | Lernen n=240 -0.075 R PF 0.90 | Pruefen n=339 -0.358 R PF 0.58 | A PF 0.70 B PF inf | Zufallsrichtung p 0.533 -> nein
+  EURJPY: 62 Trades/Jahr | Lernen n=433 -0.019 R PF 0.97 | Pruefen n=436 +0.083 R PF 1.13 | A PF 1.05 B PF inf | Zufallsrichtung p 0.001 -> nein
+  GBPJPY: 59 Trades/Jahr | Lernen n=390 -0.017 R PF 0.97 | Pruefen n=430 +0.062 R PF 1.10 | A PF 1.04 B PF inf | Zufallsrichtung p 0.002 -> nein
+  AUDJPY: 59 Trades/Jahr | Lernen n=401 +0.050 R PF 1.08 | Pruefen n=429 +0.059 R PF 1.09 | A PF 1.08 B PF inf | Zufallsrichtung p 0.002 -> nein
+  CADJPY: 41 Trades/Jahr | Lernen n=245 +0.053 R PF 1.08 | Pruefen n=335 +0.099 R PF 1.15 | A PF 1.12 B PF inf | Zufallsrichtung p 0.004 -> nein
+  CHFJPY: 59 Trades/Jahr | Lernen n=420 -0.097 R PF 0.87 | Pruefen n=407 +0.032 R PF 1.05 | A PF 0.95 B PF inf | Zufallsrichtung p 0.009 -> nein
+  NZDJPY: 58 Trades/Jahr | Lernen n=392 -0.172 R PF 0.78 | Pruefen n=420 -0.143 R PF 0.81 | A PF 0.79 B PF inf | Zufallsrichtung p 0.182 -> nein
+
+=============== ERGEBNIS r784
+  F3: 0 von 22 bestanden
