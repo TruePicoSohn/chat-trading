@@ -1,0 +1,14 @@
+{
+  "runde": "r735", "datum": "2026-11-29",
+  "frage": "Nacht-Suche BTC/ETH: Funding-Querschnitt (Perps). Bisher nur Funding von BTC allein (r299/r320: traegt nicht; Funding-Carry in flachen Phasen negativ). NEU: ueber ~40 Coins woechentlich die mit dem hoechsten Funding short, die mit dem niedrigsten long (Carry + Gegenposition zur Uebertreibung).",
+  "daten": "Binance USDT-M Funding-Raten (data.binance.vision, 8-stuendlich) und Spot-Tageskurse (r731) 2020-01..2026-10; Universum wie r731 (Top 20 nach Spot-Umsatz, >= 60 Tage), nur Coins mit Funding-Daten.",
+  "zeitraeume": "Entwicklung 2020-01-06..2022-12-31, Test 2023-01-01..Datenende",
+  "varianten": {
+    "FC1": "Rang nach mittlerem Funding der letzten L Tage (L 1/7/30); LS: Long unterstes Fuenftel / Short oberstes Fuenftel; Ertrag = Kursrendite + erhaltenes/bezahltes Funding der Haltewoche",
+    "FC2": "nur Short oberstes Fuenftel gegen gleichgewichtetes Universum (L 1/7/30)",
+    "FC3": "Rang nach Aenderung des Fundings (7 Tage gegen 30 Tage), LS und Short-Seite -> 2"
+  },
+  "kosten": "10 Bp je Seite auf den Umschlag",
+  "kontrolle": "200 Zufalls-Rangfolgen je Struktur (Funding-Ertrag der Zufallspositionen eingerechnet)",
+  "urteil": "robust: Sharpe >= 0,5 in Entwicklung UND Test UND ueber dem 95-%-Wert der Zufalls-Rangfolgen in beiden; Familie (alle 8) besteht bei >= Haelfte robust"
+}
