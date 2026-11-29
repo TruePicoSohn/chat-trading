@@ -2267,3 +2267,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   -> dort vorsichtiger als noetig (Unterschied ~+130 $/Monat je Konto).
   → **Lektion 261: In Tages-Simulationen mit Grenzen zaehlt die Reihenfolge der Trades innerhalb des Tages. Immer chronologisch einreihen (Nacht vor Tag),
   sonst werden Grenzbrueche erfunden oder uebersehen.**
+- Nachtrag r770 (endgueltiger Plan + Investor-PDF): USDJPY nur Monatsletzter, 3 %, im Tag zuerst. 100K ohne Prop-Regeln PF 1,37 / Tage 1,46, Schnitt 4.669 $/Monat;
+  1 FTMO-Konto Monte-Carlo Median 2.920 $/Monat (schwach 1.888, stark 4.210), geplatzt 31-34 %; erste Auszahlung Median 5,7 Monate.
+  Skalierung (linear): A nur FTMO nach 4 Jahren 30.383 $/Monat (Kasse 0,88 Mio.), B maximal 148.944 $/Monat (Kasse 4,5 Mio., 4 Mio. Handelskapital nach 17 Monaten).
+  PDF berichte/Investor_FTMO_4_Systeme_Max_DE.pdf (7 Seiten, mit Begriffs-Kasten Handelskapital/Puffer/Kasse), Excel berichte/FTMO_100K_Alle_Bots_Plan_Final.xlsx.
