@@ -1,0 +1,8 @@
+{
+  "runde": "r738", "datum": "2026-11-29",
+  "frage": "Nutzer: 'gibt es nicht etwas, das bei BTC die letzten zwei Jahre krass abgegangen ist, auch wenn es davor nicht gut war?' (a) beschreibend: beste Varianten 11/2024-10/2026; (b) Test, ob 'die Sieger der letzten 2 Jahre nehmen' funktioniert.",
+  "varianten": "BTC-Zeitstruktur-Landschaft r671 Familie B (1.980 Varianten: Signalfenster -> Handelsfenster, mit/gegen, Schwelle 0,5/1,0/1,5, Stop 0/0,5 ATR, Kosten 0,08 %), BTC 1-Min 2018-2026",
+  "a": "Top 15 nach PF im Zeitraum 2024-11-01..2026-10-31 (>= 30 Trades), dazu PF 2018-01..2024-10",
+  "b_regel": "alle 6 Monate (Stichtage 01.01./01.07., erster 2020-01-01, letzter 2026-07-01): die 10 Varianten mit hoechstem PF der letzten 24 Monate (>= 30 Trades) gleich gewichtet fuer die naechsten 6 Monate handeln; Vergleich: Durchschnitt aller Varianten und 10 Zufallsvarianten (200x) im selben Halbjahr",
+  "urteil": "'Sieger nehmen' taugt nur, wenn der Folge-PF der Top 10 in >= 70 % der Halbjahre > 1 ist, im Mittel >= 1,15 und in der Mehrheit der Halbjahre ueber dem Median der Zufallsauswahl liegt"
+}
