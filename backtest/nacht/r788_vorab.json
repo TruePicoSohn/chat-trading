@@ -1,0 +1,15 @@
+{
+  "runde": "r788",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: 'such mal nach 200 komplett neue Strategien im Internet und teste sie auf MNQ, Gold und BTC'",
+  "katalog": "r788_katalog.py (200 Regeln, feste Parameter wie veroeffentlicht, keine Optimierung): 118 Tageskerzen (Mean Reversion Connors/Quantified Strategies, Pruitt-Klassiker Aberration/King Keltner/Bollinger Bandit/Thermostat/Dynamic Breakout II, Turtle 1/2, 40 Indikator-Regeln, 16 Kerzenmuster, 7 Kalender), 12 Tages-Stop-Einstiege (Williams Oops/Volatility Breakout/Smash Day, Dual Thrust, R-Breaker, Raschke 80-20, Turtle Soup, Inside Day, Camarilla), 4 Uhrzeit-Regeln (Gold-Hut-Form, Gold 10/14 Uhr, BTC-Wochenende), 66 Intraday-Indikator-Regeln (22 je 5/15/60 Min, flat zum Sitzungsende)",
+  "quellen": "Quantified Strategies, Quantpedia (Baur 2019, Padysak/Vojtko, Wochenende), CBS-Thesis Gold, Benzinga Gold, Larry Williams, Linda Raschke, Larry Connors, George Pruitt, Turtle-Regeln, Indikator-Erfinder, TradingView-Standardstrategien, chinesische CTA-Klassiker",
+  "daten": "5-Min-Kerzen: MNQ = NQ-Hauptkontrakt rueckwaerts angepasst 2010-06..2026-11 (Tageskerze = 09:30-16:00 NY), Gold = HistData-Ticks Mitte, Zeit korrigiert 2013..2026-11 (Tageskerze 18:00-17:00 NY, Intraday 08:20-17:00 NY), BTC = Binance 2017-08..2026-10 (UTC-Tag)",
+  "ausfuehrung": "Signal und Ausfuehrung zum Schluss der Kerze (wie TradingView 'process_orders_on_close'); Stop-Einstiege zum Stop-Kurs bzw. Eroeffnung bei Luecke; beide Seiten in derselben 5-Min-Kerze -> naeher an der Eroeffnung zuerst",
+  "kosten": "je Runde MNQ 0,75 Pkt, Gold 0,25 $, BTC 0,08 %; Haltekosten je Kalendertag MNQ/Gold 0,01 %, BTC 0,05 %",
+  "zeitraeume": "MNQ Lernen 2010-2017 / Pruefen 2018-2026; Gold 2013-2019 / 2020-2026; BTC 2017-2021 / 2022-2026",
+  "bestanden": "je Strategie x Markt: >= 30 Trades in beiden Zeitraeumen, PF > 1,2 in Lernen UND Pruefen, Zufallsrichtung im Pruefen (2.000x) mit Benjamini-Hochberg q = 0,10 ueber alle gueltigen Tests",
+  "familie": "Zahl 'robust' (PF > 1,1 beide Zeitraeume) gegen Erwartung bei Zufallsrichtung (je Test 20 Zufallsziehungen) je Markt und Art",
+  "neuheit": "automatischer Abgleich der Namen mit dem Lernprotokoll wird ausgewiesen",
+  "danach_nur_wenn_bestanden": "Nachbar-Parameter, Jahre, Korrelation zu den 4 Bots; Einbau erst nach Rueckfrage"
+}
