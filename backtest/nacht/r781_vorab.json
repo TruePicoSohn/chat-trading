@@ -1,0 +1,8 @@
+{
+  "runde": "r781",
+  "datum": "2026-11-29",
+  "idee": "eigene Ableitung aus r780 (USDJPY-Monatsletzter ist ein reiner YEN-Effekt): Japanische Anleger halten US-Aktien mit Wechselkurs-Absicherung. Steigen US-Aktien im Monat, muessen sie zum Monatsende mehr Dollar verkaufen -> Yen-Staerke groesser.",
+  "H1_tokio_mit_aktienmonat": "Bestehender Trade (USDJPY short 00:55-02:55 UTC am Monatsletzten, 1 Pip Kosten). Aufteilung nach NQ-Monatsbewegung bis zum letzten US-Schluss davor (Vormonats-Schluss 15:59 NY -> letzter Schluss 15:59 NY vor dem Fix). Erfolg: Schnitt 'NQ hoch' > 'NQ runter' in 2013-19 UND 2020-26, Etiketten-Mischung (2.000x) ueber 2013-26 p < 0,025.",
+  "H2_london_fix_aktienmonat": "Neuer Trade: USDJPY am Monatsletzten 15:30 -> 16:00 London GEGEN das Vorzeichen der NQ-Monatsbewegung bis 15:30 London (Aktien hoch -> Dollar wird verkauft -> USDJPY short). 1 Pip Kosten. Erfolg: PF > 1,3, PF > 1 in 2013-19 UND 2020-26, Zufallsrichtung (2.000x) p < 0,025.",
+  "anwendung_nur_wenn_H1_bestanden": "Risiko-Staffel beschreibend (z. B. 4 % bei NQ hoch / 2 % bei NQ runter) gegen 3 % fest"
+}
