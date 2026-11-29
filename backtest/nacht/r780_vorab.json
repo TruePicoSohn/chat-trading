@@ -1,0 +1,13 @@
+{
+  "runde": "r780",
+  "datum": "2026-11-29",
+  "idee": "eigene Erfindungen ueber Geldfluesse (Nutzer: 'versuch selber Sachen zu erfinden'). Je Idee genau EINE Regel, keine Parameterwahl.",
+  "E1_dollar_echo_gold": "Wenn USDJPY nach dem Tokio-Fix am Monatsletzten faellt, weil Dollar verkauft wird, muss in Dollar gerechnetes Gold steigen: Gold LONG 00:55 -> 02:55 UTC am Monatsletzten (Kalender wie r762, ohne angebrochenen Monat 2026-11). Kosten 0,22 $/oz je Runde.",
+  "E2_dollar_echo_gold_gotobi": "wie E1, aber an allen Gotobi-Tagen (5./10./15./20./25./30., Wochenende -> Freitag davor, + Monatsletzter) - fuer mehr Trades",
+  "E3_dollar_echo_eurusd": "wie E1 mit EURUSD LONG, Kosten 1 Pip je Runde",
+  "E4_pensions_umschichtung_nq": "Pensionsfonds schichten am Monatsende gegen die Monatsbewegung um (Aktien gestiegen -> verkaufen). NQ am letzten Handelstag des Monats 15:00 -> 15:59 NY GEGEN das Vorzeichen der Monatsbewegung (Vormonats-Schluss 15:59 -> heute 15:00). Kosten 0,75 Pkt je Runde. Tage ohne Kurs um 15:00/15:59 (Halbtage) entfallen.",
+  "zeitraeume": "E1-E3: 2013-2026 ganz (Regel unveraendert von USDJPY uebernommen, auf diesen Maerkten nie angesehen), zusaetzlich Haelften 2013-19 / 2020-26 ausgewiesen. E4: Lernen 2010-07..2017 / Pruefen 2018-2026.",
+  "kontrollen": "E1-E3: dieselben Fenster um 3-12 h verschoben (1.000x, wie r762) -> p. E4: Zufallsrichtung (2.000x) im Pruefzeitraum -> p.",
+  "erfolg": "je Idee: Schnitt nach Kosten > 0, PF > 1,3, PF > 1 in BEIDEN Haelften bzw. Lernen und Pruefen, p < 0,0125 (Bonferroni 0,05/4)",
+  "danach_nur_wenn_bestanden": "Korrelation der Monatsergebnisse zu USDJPY-Monatsletzter; Einbau in FTMO-Plan erst nach Rueckfrage"
+}
