@@ -1,0 +1,11 @@
+Zufall 95 %: LS Entw 0.67 / Test 0.38 | Short-Seite Entw 0.94 / Test 0.57
+          Variante         Art  Sharpe_Entw  Sharpe_Test  Rendite_Jahr_Entw  Rendite_Jahr_Test  robust
+           FC1 L 1          LS         0.51        -0.57               0.50              -0.33   False
+           FC1 L 1 Short-Seite         0.19        -0.57               0.11              -0.21   False
+           FC1 L 7          LS         0.22         0.12               0.18               0.06   False
+           FC1 L 7 Short-Seite         0.36        -0.10               0.18              -0.04   False
+          FC1 L 30          LS         0.21         0.13               0.21               0.06   False
+          FC1 L 30 Short-Seite         0.67         0.10               0.34               0.03   False
+FC3 Aenderung 7/30          LS         0.46         0.36               0.32               0.19   False
+FC3 Aenderung 7/30 Short-Seite         0.66         0.43               0.31               0.14   False
+Familie: robust 0/8 -> besteht NICHT

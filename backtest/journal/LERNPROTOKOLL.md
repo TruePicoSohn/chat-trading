@@ -2117,3 +2117,6 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   schlechter (1/4) -> nicht bestaetigt; Energie-Portfolio 0,46 -> 0,52.
   → **Lektion 246: Auch "komplett andere" Ansaetze (Querschnitt, Stimmung, Lead-Lag ueber 40 Coins) finden bei Krypto nach 2022 keine Kante - Querschnitt-Momentum
   war echt, ist aber verschwunden. Bei Oel bleibt Trend+Carry der einzige Kandidat; Feinschliff (Vol-Steuerung) haelt auf den Nachbarmaerkten nicht.**
+- Nachtrag r735 Funding-Querschnitt (Binance USDT-M Funding 2020-2026, ~40 Perps, woechentlich, Kurs + Funding, 200 Zufalls-Rangfolgen): 0/8 robust.
+  Niedriges Funding long / hohes short traegt nicht (Test -0,6 bis +0,1); einzig "Aenderung des Fundings 7 gegen 30 Tage" in beiden Zeitraeumen leicht positiv
+  (Sharpe 0,46/0,36 bzw. 0,66/0,43), aber unter dem 95-%-Wert der Zufalls-Rangfolgen -> nicht verwertbar.
