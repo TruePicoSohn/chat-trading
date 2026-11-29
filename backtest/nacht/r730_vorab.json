@@ -1,0 +1,20 @@
+{
+  "runde": "r730",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: 'kannst du mit neuen Erkenntnissen auch was fuer BTC finden?' Neue Erkenntnis r724/r726: bei Gold bringt laengeres Halten der Long-Positionen (in die Nacht) klar mehr; Live-/MT5-Konto darf ueber Nacht halten. Uebertragung auf die zwei bestehenden BTC-Spuren.",
+  "familie_A": {
+    "grundregel": "r674: Signal 09:30-11:00 NY, |Signal| > 1,0 x ATR20 x Wurzel(1,5/23), Einstieg 11:00 mit, Stop 0,5 ATR, Ausstieg 16:00, Kosten 0,08 %",
+    "A1": "Longs bis 20:00 NY halten (Shorts 16:00), Stop bleibt",
+    "A2": "Longs bis 00:00 NY", "A3": "Longs bis 04:00 NY", "A4": "alle Trades bis 00:00 NY",
+    "bloecke": "2018-19, 2020-21, 2022, 2023-24, 2025-26"
+  },
+  "familie_B": {
+    "grundregel": "r629: Kapitulations-Kauf: 60-Min-Rendite z <= -4 (Sigma aus 30 Tagen), Einstieg naechste Minute long, 60 Min halten, kein Stop",
+    "B1": "4 Stunden halten", "B2": "12 Stunden halten", "B3": "24 Stunden halten",
+    "kosten": "4 Bp je Runde (Boerse/Perp); zusaetzlich 8 Bp gezeigt (CFD)",
+    "bloecke": "2017-18, 2019-20, 2021-22, 2023-24, 2025-26"
+  },
+  "halte_kosten": "0,05 % je 24 Std. anteilig fuer die Zeit ueber den Grund-Ausstieg hinaus (Finanzierung/Swap); Stress 0,10 %",
+  "urteil": "Variante BESTEHT nur, wenn auf BTC: Summe netto hoeher, >= 4 von 5 Bloecken besser, PF nicht niedriger; UND auf ETH (gleiche Regel): Summe netto hoeher; UND auf BTC mit Stress-Haltekosten Summe noch hoeher.",
+  "danach": "Nur bestandene Varianten als MT5-Kandidat (BTCUSD-CFD Live-Konto) vorschlagen."
+}
