@@ -2120,3 +2120,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Nachtrag r735 Funding-Querschnitt (Binance USDT-M Funding 2020-2026, ~40 Perps, woechentlich, Kurs + Funding, 200 Zufalls-Rangfolgen): 0/8 robust.
   Niedriges Funding long / hohes short traegt nicht (Test -0,6 bis +0,1); einzig "Aenderung des Fundings 7 gegen 30 Tage" in beiden Zeitraeumen leicht positiv
   (Sharpe 0,46/0,36 bzw. 0,66/0,43), aber unter dem 95-%-Wert der Zufalls-Rangfolgen -> nicht verwertbar.
+
+## Lektion 247 (29.11.2026) – "Was bei BTC die letzten 2 Jahre krass lief" nachkaufen funktioniert nicht (r738)
+- Vorab a664689. BTC-Landschaft r671 B (1.980 Varianten, 0,08 %). (a) Top der letzten 2 Jahre (11/2024-10/2026): PF 1,9-2,9, aber nur 32-60 Trades;
+  50 Varianten mit PF >= 1,5, davon 26 vorher PF < 1. Einzige Ausnahme mit gleichbleibender Staerke: 08:30-11:00 -> 11:00-16:00 mit, k 1,5 (PF 1,87 / davor 1,79,
+  81 Trades) - die schon in r671 gefundene Variante, die auf ETH nicht bestaetigt wurde (Lektion 213).
+- (b) Walk-forward (alle 6 Monate die Top 10 der letzten 24 Monate handeln, 2020-2026): Folge-PF > 1 nur in 43 % der Halbjahre, Mittel 0,87; 2025-2026 durchweg
+  0,39-0,64 (schlechter als Zufallsauswahl). Rueckblick-PF der Sieger 2,5-13,7.
+  → **Lektion 247: Die Sieger der letzten zwei Jahre sind bei BTC fast immer Glueck (wenige Trades, viele Varianten). Wer sie nachkauft, verliert im naechsten
+  Halbjahr eher - zuletzt besonders deutlich. Nur Regeln, die vorher UND nachher halten (und auf einem Nachbarmarkt), kommen in Frage.**
