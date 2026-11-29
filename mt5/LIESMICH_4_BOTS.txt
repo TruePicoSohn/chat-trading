@@ -8,7 +8,7 @@ Rechnung r742/r743 (2021-01..2026-10, % vom Konto ohne Zinseszins, Einstellungen
 DATEI                                     CHART    KONTO     MAGIC      WICHTIGSTE EINSTELLUNG
 1 Kern_Bot_NAS100_V2_Vantage_Stufen_EA    NAS100   beliebig  20261210   Risiko-Modus 1 (Stufen: 1 % am Start, bis 2 %), Startkapital 0 = Kontostand beim Start
 2 Gold_Nacht_AltNeu_Vantage_Asien_EA      XAUUSD   beliebig  20261211   NEU 1 % + ALT 1 %, Longs bis 02:00 NY; InpStartKapital = echtes Startkapital
-3 BTC_US_Vormittag_EA                     BTCUSD   HEDGING   20261292   Teil 1 0,5 % bis Stop, Teil 2 gleiche Lots, Ausstieg 16:00 NY
+3 BTC_US_Vormittag_V2_EA                  BTCUSD   HEDGING   20261292   Teil 1 0,5 % bis Stop, Teil 2 gleiche Lots, Ausstieg 16:00 NY (V2 ersetzt V1)
 4 ETH_Kapitulation_EA                     ETHUSD   beliebig  20261293   ohne Stop, 20 % Positionswert je Trade, 60 Min halten
 
 EINRICHTEN
@@ -29,3 +29,10 @@ EHRLICH
   - Nasdaq und Gold sind im MT5-Test bestaetigt; BTC und ETH sind nachtraeglich ausgewaehlt und schwaecher belegt (BTC-Regel haelt auf ETH nicht).
   - ETH ohne Stop: einzelne Trades bis ~ -16 % (bei 20 % Positionswert ~ -3 % vom Konto).
   - Gold-Uebernacht-Vorteil kommt vor allem aus 2024-26; Swap (Mittwoch dreifach) im Tester pruefen.
+
+NACHTRAG 29.11.2026 - BTC V2
+  - Im MT5-Test meldete V1 "Konto zu klein" trotz 100.000 Einzahlung (0 Lots). V2 schreibt bei jedem Trade eine Zeile
+    "BTC-VM Lots: Konto ... | Verlust je 1 Lot bis Stop ... | Mindest-Lot ..." ins Journal und warnt, wenn der Verlust je Lot
+    ~100x zu hoch ist (typisch: Haken "Gewinn in Pips" im Tester an). Neu wie bei Nasdaq/Gold: InpMaxRisikoMinLot.
+  - Startkapital: Der BTC- und der ETH-Bot haben KEIN Startkapital-Feld - sie rechnen immer vom aktuellen Konto.
+    Im Tester zaehlt die Einzahlung (z. B. 100.000).
