@@ -1,0 +1,14 @@
+{
+  "runde": "r752",
+  "datum": "2026-11-29",
+  "frage": "Nutzer: gibt es einen Wochentag (z. B. Mittwoch), den man bei den Bots weglassen sollte, um mehr Gewinn zu haben?",
+  "bots": {
+    "Index (Nasdaq V2)": "Tagesergebnisse wie im FTMO-Plan (r748b, R 1.250, Tagessperre); MNQ nur ab 2021 (Nutzerregel): Lernen 2021-2023, Pruefen 2024-11/2026",
+    "Gold (ALT+NEU, Longs bis 02:00)": "Trades r727 G2 in Plan-Einheiten (ALT+NEU 1 R, nur ALT 0,5 R): Lernen 2009-2020, Pruefen 2021-11/2026",
+    "BTC US-Vormittag (beide Teile)": "Trades als Vielfache des Teil-1-Risikos, 8 Bp Kosten: Lernen 2018-2020, Pruefen 2021-11/2026",
+    "ETH-Kapitulation": "Trades (% vom Positionswert, 8 Bp): Lernen 2017-2020, Pruefen 2021-11/2026 (alle 7 Wochentage)"
+  },
+  "regel_vorab": "Je Bot den Wochentag mit dem schlechtesten Durchschnitt im LERN-Zeitraum bestimmen; nur wenn sein Lern-Durchschnitt < 0 ist, wird er im PRUEF-Zeitraum weggelassen. Zusaetzlich (Nutzer-Beispiel) immer: Mittwoch weglassen.",
+  "erfolg": "Weglassen gilt nur als echt, wenn es im Pruef-Zeitraum den Gesamtgewinn UND den Gewinnfaktor erhoeht und der weggelassene Tag im Pruef-Zeitraum schlechter ist als in 95 % der Zufalls-Zuordnungen (Wochentage der Pruef-Trades 2.000-mal gemischt).",
+  "warnung": "Den schlechtesten Tag im Pruef-Zeitraum selbst wegzulassen verbessert immer - das ist keine Kante (nur zur Anschauung gezeigt)."
+}
