@@ -1,0 +1,37 @@
+Zufall LS: 95 % Sharpe Entw. 0.71 / Test 0.49 (Median -0.12 / -0.41)
+Zufall LO: 95 % Sharpe Entw. 0.68 / Test 0.55 (Median -0.14 / -0.25)
+Zufall TS_LO: 95 % Sharpe Entw. 1.10 / Test 0.89 (Median 0.84 / 0.62)
+Zufall TS_LS: 95 % Sharpe Entw. 1.40 / Test 0.64 (Median 1.19 / 0.48)
+Familie  Param Art  Sharpe_Entw  Sharpe_Test  Zufall95_Entw  Zufall95_Test  Rendite_Jahr_Entw  Rendite_Jahr_Test  Stress_Test  robust
+     F1      7  LS         0.66         0.52           0.71           0.49               0.56               0.30        -0.06   False
+     F1      7  LO         0.15         0.26           0.68           0.55               0.08               0.11        -0.07   False
+     F1     14  LS         1.34         0.23           0.71           0.49               1.11               0.14        -0.23   False
+     F1     14  LO         0.67         0.10           0.68           0.55               0.40               0.04        -0.14   False
+     F1     28  LS         1.09        -0.27           0.71           0.49               1.00              -0.18        -0.54   False
+     F1     28  LO         0.83        -0.29           0.68           0.55               0.53              -0.13        -0.31   False
+     F1     56  LS         0.66         0.24           0.71           0.49               0.61               0.17        -0.19   False
+     F1     56  LO         0.02         0.67           0.68           0.55               0.01               0.31         0.13   False
+     F2      7  LS         1.22        -0.33           1.40           0.64               0.82              -0.14        -0.32   False
+     F2      7  LO         0.98         0.30           1.10           0.89               0.95               0.18         0.00   False
+     F2     14  LS         1.29         0.01           1.40           0.64               0.85               0.00        -0.18   False
+     F2     14  LO         1.56         0.23           1.10           0.89               1.57               0.13        -0.05   False
+     F2     28  LS         1.58         0.63           1.40           0.64               1.00               0.28         0.10   False
+     F2     28  LO         1.25         0.32           1.10           0.89               1.25               0.19         0.01   False
+     F2     56  LS         0.81         0.36           1.40           0.64               0.59               0.15        -0.03   False
+     F2     56  LO         0.99         0.37           1.10           0.89               0.96               0.22         0.04   False
+     F3     14  LS         0.40         0.15           0.71           0.49               0.32               0.10        -0.26   False
+     F3     14  LO         0.01         0.27           0.68           0.55               0.01               0.10        -0.08   False
+     F3     28  LS        -0.12         0.24           0.71           0.49              -0.11               0.17        -0.19   False
+     F3     28  LO        -0.62         0.28           0.68           0.55              -0.23               0.10        -0.08   False
+     F3     56  LS        -0.12         0.08           0.71           0.49              -0.12               0.05        -0.31   False
+     F3     56  LO         0.23         0.53           0.68           0.55               0.10               0.18         0.00   False
+F1: robust 0/8 -> besteht NICHT
+F2: robust 0/8 -> besteht NICHT
+F3: robust 0/6 -> besteht NICHT
+Info Markt (gleichgewichtet, Top 20): Sharpe Entw 0.97 / Test 0.60, Rendite/Jahr 90% / 40%
+
+real	12m29.843s
+user	12m29.010s
+sys	0m0.308s
+
+[exited with code 0]

@@ -1,0 +1,52 @@
+Index 2018-02-01..2026-11-29 (3220 Tage), Preise bis 2026-10-31
+Coin           Familie  Schwelle  Tage  N_E  Mittel_E  K95_E  N_T  Mittel_T  K95_T  robust
+ BTC   S1 Angst kaufen        10     7   14       3.7    5.0    9      -1.2    4.6   False
+ BTC   S1 Angst kaufen        10    14   11      -0.7    9.6    7      -1.2    7.6   False
+ BTC   S1 Angst kaufen        10    30    7       7.3   19.4    5      -4.2   13.8   False
+ BTC   S1 Angst kaufen        15     7   26       2.4    4.0   17      -1.0    3.2   False
+ BTC   S1 Angst kaufen        15    14   18       5.0    7.7   10      -1.4    6.7   False
+ BTC   S1 Angst kaufen        15    30   12       6.3   16.7    7      -1.8   12.0   False
+ BTC   S1 Angst kaufen        20     7   49       0.9    3.3   26      -0.5    2.7   False
+ BTC   S1 Angst kaufen        20    14   33      -0.6    6.3   16      -1.8    5.6   False
+ BTC   S1 Angst kaufen        20    30   20      -0.0   13.1   10       0.4   10.5   False
+ BTC   S1 Angst kaufen        25     7   70      -0.2    3.0   40       0.9    2.3   False
+ BTC   S1 Angst kaufen        25    14   43       0.2    5.6   23      -0.1    4.9   False
+ BTC   S1 Angst kaufen        25    30   26       2.5   12.8   13      -2.8   10.0   False
+ BTC S2 Gier verkaufen        75     7   36      -4.2    1.2   28      -1.1    0.7   False
+ BTC S2 Gier verkaufen        75    14   22      -9.0    1.7   19      -1.5    1.0   False
+ BTC S2 Gier verkaufen        75    30   13     -15.6    2.6   12      -4.5    1.1   False
+ BTC S2 Gier verkaufen        80     7   23      -4.3    1.7   10      -0.1    2.1   False
+ BTC S2 Gier verkaufen        80    14   15      -7.2    2.6    7      -1.2    3.2   False
+ BTC S2 Gier verkaufen        80    30    8     -19.9    6.4    5      -1.6    4.8   False
+ BTC S2 Gier verkaufen        85     7   13      -8.9    3.1    5      -1.9    3.2   False
+ BTC S2 Gier verkaufen        85    14    8     -18.1    5.2    3       1.2    5.9   False
+ BTC S2 Gier verkaufen        85    30    5     -29.1    9.5    3      -6.9    7.5   False
+ BTC S2 Gier verkaufen        90     7   12      -7.2    3.3    2     -10.8    5.5   False
+ BTC S2 Gier verkaufen        90    14    7     -13.0    6.0    2      -3.2    8.1   False
+ BTC S2 Gier verkaufen        90    30    5     -24.0    8.7    2     -13.8   10.3   False
+ ETH   S1 Angst kaufen        10     7   14       3.1    7.4    9      -2.4    5.9   False
+ ETH   S1 Angst kaufen        10    14   11       0.4   13.7    7      -2.4    8.5   False
+ ETH   S1 Angst kaufen        10    30    7       5.7   27.6    5      -5.1   16.0   False
+ ETH   S1 Angst kaufen        15     7   26       3.3    5.4   17      -1.4    4.3   False
+ ETH   S1 Angst kaufen        15    14   18       8.0   11.2   10      -2.0    7.7   False
+ ETH   S1 Angst kaufen        15    30   12       9.3   22.6    7      -3.6   14.9   False
+ ETH   S1 Angst kaufen        20     7   49       0.1    4.6   26      -0.9    3.1   False
+ ETH   S1 Angst kaufen        20    14   33      -1.0    9.0   16      -3.2    6.0   False
+ ETH   S1 Angst kaufen        20    30   20      -1.5   19.5   10       0.1   12.4   False
+ ETH   S1 Angst kaufen        25     7   70      -0.9    4.1   40       0.4    2.8   False
+ ETH   S1 Angst kaufen        25    14   43      -1.3    8.4   23      -2.0    5.0   False
+ ETH   S1 Angst kaufen        25    30   26       1.5   18.3   13      -7.5   11.1   False
+ ETH S2 Gier verkaufen        75     7   36      -5.8    1.4   28      -2.2    1.4   False
+ ETH S2 Gier verkaufen        75    14   22     -11.4    2.1   19      -3.0    2.7   False
+ ETH S2 Gier verkaufen        75    30   13     -25.9    3.1   12      -5.1    4.9   False
+ ETH S2 Gier verkaufen        80     7   23      -3.2    2.3   10       0.8    3.3   False
+ ETH S2 Gier verkaufen        80    14   15      -6.8    3.9    7       2.4    5.2   False
+ ETH S2 Gier verkaufen        80    30    8     -22.6    6.5    5       4.4    8.6   False
+ ETH S2 Gier verkaufen        85     7   13      -8.2    4.0    5      -2.2    5.3   False
+ ETH S2 Gier verkaufen        85    14    8     -18.2    6.3    3       2.3    9.3   False
+ ETH S2 Gier verkaufen        85    30    5     -32.6   10.8    3      -2.7   12.8   False
+ ETH S2 Gier verkaufen        90     7   12      -6.6    4.3    2     -10.9    8.4   False
+ ETH S2 Gier verkaufen        90    14    7     -14.2    6.8    2      -5.2   12.0   False
+ ETH S2 Gier verkaufen        90    30    5     -29.2   11.1    2     -11.1   16.9   False
+S1 Angst kaufen: robust BTC 0 %, ETH 0 % -> besteht NICHT
+S2 Gier verkaufen: robust BTC 0 %, ETH 0 % -> besteht NICHT
