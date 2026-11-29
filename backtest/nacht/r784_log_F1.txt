@@ -1,0 +1,12 @@
+=============== F1 Yen-Kreuze: SHORT 00:55 -> 02:55 UTC am Monatsletzten (Regel des USDJPY-Bots, unveraendert)
+  EURJPY: n=166 Schnitt +0.0446 % PF 2.24 | 2013-19 1.30 | 2020-26 3.85 | Kontrolle p 0.001 | (Gotobi: n=1060 PF 1.36) -> BESTANDEN
+  GBPJPY: n=166 Schnitt +0.0287 % PF 1.66 | 2013-19 1.09 | 2020-26 2.58 | Kontrolle p 0.001 | (Gotobi: n=1060 PF 1.29) -> BESTANDEN
+  AUDJPY: n=166 Schnitt -0.0045 % PF 0.95 | 2013-19 0.94 | 2020-26 0.96 | Kontrolle p 0.325 | (Gotobi: n=1059 PF 0.96) -> nein
+  CADJPY: n=166 Schnitt +0.0180 % PF 1.40 | 2013-19 1.25 | 2020-26 1.55 | Kontrolle p 0.001 | (Gotobi: n=1060 PF 1.06) -> BESTANDEN
+  CHFJPY: n=166 Schnitt +0.0385 % PF 2.25 | 2013-19 1.42 | 2020-26 3.87 | Kontrolle p 0.001 | (Gotobi: n=1059 PF 1.26) -> BESTANDEN
+  NZDJPY: n=166 Schnitt +0.0002 % PF 1.00 | 2013-19 1.27 | 2020-26 0.78 | Kontrolle p 0.066 | (Gotobi: n=1058 PF 0.88) -> nein
+  Yen-Korb (Mittel): PF 1.46 | 2013-19 1.22 | 2020-26 1.73
+  Korrelation Korb <-> USDJPY-Trade: +0.73; Korrelationen einzeln: EURJPY +0.77 | GBPJPY +0.74 | AUDJPY +0.45 | CADJPY +0.82 | CHFJPY +0.82 | NZDJPY +0.47
+
+=============== ERGEBNIS r784
+  F1: 4 von 6 bestanden: EURJPY, GBPJPY, CADJPY, CHFJPY

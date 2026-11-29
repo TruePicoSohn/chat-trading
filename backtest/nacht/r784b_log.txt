@@ -1,0 +1,18 @@
+Schwankung je Paar im Fenster (2013-19, %): {'USDJPY': 0.114, 'EURJPY': 0.149, 'GBPJPY': 0.157, 'CADJPY': 0.137, 'CHFJPY': 0.134}
+Gewichte gleiches Risiko: {'USDJPY': 0.24, 'EURJPY': 0.18, 'GBPJPY': 0.17, 'CADJPY': 0.2, 'CHFJPY': 0.2}
+  USDJPY allein                2013-19: Schnitt/Schwankung (Sharpe je Trade) +0.234 | PF 1.87 | schlechtester Monat -1.98 Schwankungen
+  USDJPY allein                2020-26: Schnitt/Schwankung (Sharpe je Trade) +0.388 | PF 3.03 | schlechtester Monat -4.06 Schwankungen
+  USDJPY allein                gesamt: Schnitt/Schwankung (Sharpe je Trade) +0.316 | PF 2.43 | schlechtester Monat -4.06 Schwankungen
+  Korb 5 Paare gleiches Risiko 2013-19: Schnitt/Schwankung (Sharpe je Trade) +0.121 | PF 1.40 | schlechtester Monat -3.09 Schwankungen
+  Korb 5 Paare gleiches Risiko 2020-26: Schnitt/Schwankung (Sharpe je Trade) +0.383 | PF 3.14 | schlechtester Monat -3.99 Schwankungen
+  Korb 5 Paare gleiches Risiko gesamt: Schnitt/Schwankung (Sharpe je Trade) +0.256 | PF 2.09 | schlechtester Monat -3.99 Schwankungen
+  Korb USDJPY+EURJPY+CHFJPY    2013-19: Schnitt/Schwankung (Sharpe je Trade) +0.160 | PF 1.55 | schlechtester Monat -3.10 Schwankungen
+  Korb USDJPY+EURJPY+CHFJPY    2020-26: Schnitt/Schwankung (Sharpe je Trade) +0.465 | PF 4.14 | schlechtester Monat -3.74 Schwankungen
+  Korb USDJPY+EURJPY+CHFJPY    gesamt: Schnitt/Schwankung (Sharpe je Trade) +0.316 | PF 2.48 | schlechtester Monat -3.74 Schwankungen
+Korrelationen der Paare (Monatsletzte):
+        USDJPY  EURJPY  GBPJPY  CADJPY  CHFJPY
+USDJPY    1.00    0.77    0.74    0.82    0.82
+EURJPY    0.77    1.00    0.89    0.85    0.92
+GBPJPY    0.74    0.89    1.00    0.84    0.85
+CADJPY    0.82    0.85    0.84    1.00    0.84
+CHFJPY    0.82    0.92    0.85    0.84    1.00
