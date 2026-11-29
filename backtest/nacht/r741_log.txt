@@ -1,0 +1,10 @@
+BTC:
+  nur k1,0 + Stop 0,5              PF 1.36, Summe +92 %, groesster Rueckgang 25 %, 479 Handelstage | 2023: 1.23 | 2024: 1.57 | 2025: 1.14 | 2026: 1.28
+  nur k1,5 ohne Stop               PF 1.81, Summe +84 %, groesster Rueckgang 11 %, 209 Handelstage | 2023: 1.51 | 2024: 1.41 | 2025: 2.66 | 2026: 2.28
+  BEIDE (starke Tage 2 Einheiten)  PF 1.50, Summe +176 %, groesster Rueckgang 31 %, 479 Handelstage | 2023: 1.31 | 2024: 1.51 | 2025: 1.46 | 2026: 1.55
+  Tage mit beiden Teilen: 209 von 479
+ETH:
+  nur k1,0 + Stop 0,5              PF 1.12, Summe +38 %, groesster Rueckgang 60 %, 418 Handelstage | 2023: 0.92 | 2024: 1.25 | 2025: 2.63 | 2026: 1.51
+  nur k1,5 ohne Stop               PF 1.09, Summe +14 %, groesster Rueckgang 39 %, 184 Handelstage | 2023: 0.90 | 2024: 1.18 | 2025: 5.65 | 2026: 2.11
+  BEIDE (starke Tage 2 Einheiten)  PF 1.11, Summe +52 %, groesster Rueckgang 93 %, 418 Handelstage | 2023: 0.91 | 2024: 1.23 | 2025: 3.13 | 2026: 1.71
+  Tage mit beiden Teilen: 184 von 418
