@@ -1,0 +1,6 @@
+{
+  "runde": "r736", "datum": "2026-11-29",
+  "frage": "Gegenprobe zu r734 O4 (Trend 60 + Carry mit Groesse ~ 1/Std(20), begrenzt 0,5-2x, Test-Sharpe 0,63 statt 0,55 bei Rohoel): gilt die Vol-Steuerung auch auf den anderen Energie-Maerkten?",
+  "daten": "wie r713b: Heizoel, Benzin (NYH bis 2005 / RBOB ab 2006), Erdgas, Propan; Verfallsregeln r713b; Kosten wie r713b",
+  "urteil": "besteht, wenn Sharpe 2006-2024 mit Vol-Steuerung hoeher als ohne in >= 3 von 4 Maerkten UND im gleichgewichteten Energie-Portfolio (Rohoel, Heizoel, Benzin, Erdgas)"
+}
