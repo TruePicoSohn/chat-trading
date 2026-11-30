@@ -1,0 +1,20 @@
+
+== r794-Reihe 2021-2026: 12 Monate ab 59 Starttagen (jeweils Monatsanfang)
+   Plan                                                    | netto Median (schlechtester/bester) | eigenes Geld max | Konten verloren | funded Konten max gleichz. | nicht ausgezahlt Median
+   A  1 Konto, Auszahlung erst ab 10.000                   |   +17,551 (  -1,620 /  +43,907) |   1,620 | 0.5 (max 2) | 1 |  1,723
+   B  1 Konto, Auszahlung ab 2.000                         |   +19,982 (  -1,620 /  +48,665) |   1,620 | 0.8 (max 2) | 1 |      0
+   C  ab 2.000 auszahlen + bis 3 weitere Konten (max. 4)   |   +34,957 (  -1,620 / +153,433) |   1,620 | 2.1 (max 8) | 4 |      0
+   D  ab 10.000 auszahlen + bis 3 weitere Konten (max. 4)  |   +15,931 (  -1,620 / +120,118) |   1,620 | 1.2 (max 8) | 1 |  2,889
+
+== r794-Reihe 2021-2026: 24 Monate ab 47 Starttagen (jeweils Monatsanfang)
+   Plan                                                    | netto Median (schlechtester/bester) | eigenes Geld max | Konten verloren | funded Konten max gleichz. | nicht ausgezahlt Median
+   A  1 Konto, Auszahlung erst ab 10.000                   |   +43,517 ( +24,406 /  +90,008) |   1,620 | 1.1 (max 2) | 1 |    876
+   B  1 Konto, Auszahlung ab 2.000                         |   +46,356 ( +25,492 /  +88,597) |   1,620 | 1.6 (max 3) | 1 |      0
+   C  ab 2.000 auszahlen + bis 3 weitere Konten (max. 4)   |  +145,676 ( +49,500 / +308,583) |   1,620 | 5.5 (max 12) | 4 |      0
+   D  ab 10.000 auszahlen + bis 3 weitere Konten (max. 4)  |  +121,438 ( +21,166 / +306,510) |   1,620 | 3.2 (max 8) | 4 |  3,462
+
+== MT5-Tester 2026, ein Lauf 02.01.-27.11.2026 (Tester ohne Swap/Kommission)
+   A  1 Konto, Auszahlung erst ab 10.000                   | netto   +28,133 | ausgezahlt   28,673 | Gebuehren    540 | Konten gekauft 1 | verloren 0 | funded max 1 | noch nicht ausgezahlt    479
+   B  1 Konto, Auszahlung ab 2.000                         | netto   +29,307 | ausgezahlt   29,847 | Gebuehren    540 | Konten gekauft 1 | verloren 0 | funded max 1 | noch nicht ausgezahlt      0
+   C  ab 2.000 auszahlen + bis 3 weitere Konten (max. 4)   | netto   +71,133 | ausgezahlt   73,293 | Gebuehren  2,160 | Konten gekauft 4 | verloren 0 | funded max 4 | noch nicht ausgezahlt      0
+   D  ab 10.000 auszahlen + bis 3 weitere Konten (max. 4)  | netto   +26,513 | ausgezahlt   28,673 | Gebuehren  2,160 | Konten gekauft 4 | verloren 0 | funded max 4 | noch nicht ausgezahlt  7,917

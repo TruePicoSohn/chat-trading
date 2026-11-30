@@ -2458,3 +2458,10 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   die Challenge (-10.000); mit Neustart Median 120 Tage, 78 % innerhalb 6, 100 % innerhalb 12 Monaten, im Mittel 1,25 Challenges.
   V2 allein: 77 % / Median 139 Tage / 1,35 Challenges. 9 Regeln allein: Median ~1.040 Tage (~3 Jahre).
 - 2026 war fuer den Kern-Bot ueberdurchschnittlich (4.136 statt 3.173 $/Monat) -> realistisch eher 4 als 3,5 Monate rechnen.
+- Nachtrag r797 (Nutzerfrage "bei 2.000 auszahlen und 3 weitere Konten kaufen"): Flotte bis 4 Konten, alle derselbe Bot (volle
+  Korrelation), Gebuehr 540 (Erstattung mit 1. Auszahlung), 80 %, Auszahlung fruehestens alle 14 Tage. r794-Reihe 2021-26:
+  24 Monate netto Median A (1 Konto, ab 10.000) +43.500 | B (1 Konto, ab 2.000) +46.400 | C (ab 2.000 + 3 Konten nachkaufen) +145.700
+  (schlechtester Start +49.500, aber im Mittel 5,5 verlorene Konten, max. 12) | D (ab 10.000 + nachkaufen) +121.400.
+  12 Monate: C +35.000 vs. A +17.600; schlechtester Start bei allen -1.620 (3 Challenges aus eigener Tasche).
+  Tester 2026: C +71.100 vs. A +28.100. Frueh auszahlen kostet etwas Puffer (mehr verlorene Konten), bringt aber mehr, weil
+  ausgezahltes Geld sicher ist und die neuen Konten frueher starten. Eigenes Geld nie mehr als 3 Gebuehren.
