@@ -1,0 +1,101 @@
+//@version=6
+// ============================================================================
+//  NASDAQ RUECKKAUF - 9 REGELN (r788)  =  Regeln von NAS100_Rueckkauf_9_EA.mq5 / R9-Block im FTMO_Index_Plan_R9_EA
+//
+//  CHART: NASDAQ:NDX (Nasdaq-100-Index), TAGESCHART (1D). Die Index-Tageskerze ist genau die Kassa-Sitzung
+//    09:30-16:00 New York - so wurde getestet. Ausfuehrung zum Tagesschluss (process_orders_on_close),
+//    der MT5-Bot entscheidet um 15:58. Nur LONG, KEIN Stop (so getestet). Haelt ueber Nacht (FTMO Swing / Live, NICHT Lucid).
+//    (Auf US100/NAS100-CFD-Tageskerzen geht es auch, die laufen aber 23 Std. -> Werte weichen ab.)
+//
+//  JEDE REGEL = EIGENE POSITION (bis 9 gleichzeitig):
+//    D01 IBS < 0,2                              -> raus IBS > 0,8 oder nach 5 Tagen
+//    D06 IBS < 0,25 und RSI21 < 45              -> raus Schluss > Vortagesschluss
+//    D12 RSI2 < 25 zwei Tage und > SMA200       -> raus RSI2 > 70
+//    D14 Schluss = 5-Tage-Tief (Schluesse)      -> raus Schluss > Vortageshoch
+//    D18 Williams %R(2) < -90                   -> raus %R > -30
+//    D28 Z-Wert(20) < -2                        -> raus Z > 0
+//    D32 Schluss < Vortagestief und IBS < 0,3   -> raus Schluss > Vortageshoch
+//    D35 Schluss < unteres Bollinger(20,2) und RSI2 < 10 -> raus RSI2 > 50
+//    D118 > SMA200 und RSI2 < 5                 -> raus Schluss > SMA5
+//    IBS = (Schluss - Tief) / (Hoch - Tief) des Tages. Raus und rein am selben Tag -> Position bleibt.
+//
+//  GROESSE: Nennwert JE REGEL in % des Kapitals (Standard 10 % = 10.000 $ bei 100K; 9 Regeln = bis 90 %).
+//
+//  BACKTEST (r788, NQ, CFD-Kosten, FTMO 100K, je 10 %): 2010-26 +325 $/Monat, 2021-26 +478 $/Monat, 74 % Monate plus,
+//    groesster Rueckgang 9.813 $, schlechtester Tag -3.992 $. Streng gegen Zufallskauftage bestanden nur D01 und D06.
+//  MT5-Test des Nutzers 2026 (Vantage NAS100ft): +8.007 $, PF 2,78, 130 Trades. NICHT in TradingView getestet.
+// ============================================================================
+strategy("Nasdaq Rueckkauf 9 Regeln (r788)", shorttitle = "Rueckkauf 9", overlay = true,
+     initial_capital = 100000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.percent, commission_value = 0.005,
+     slippage = 0, pyramiding = 9, close_entries_rule = "ANY",
+     margin_long = 5, margin_short = 5,
+     process_orders_on_close = true, max_labels_count = 500)
+
+grpR = "Regeln an/aus"
+r01  = input.bool(true, "D01 IBS < 0,2 (streng bestanden)",   group = grpR)
+r06  = input.bool(true, "D06 IBS < 0,25 & RSI21 < 45 (streng bestanden)", group = grpR)
+r12  = input.bool(true, "D12 RSI2 < 25 zwei Tage, > SMA200",  group = grpR)
+r14  = input.bool(true, "D14 5-Tage-Tief-Schluss",            group = grpR)
+r18  = input.bool(true, "D18 Williams %R(2) < -90",           group = grpR)
+r28  = input.bool(true, "D28 Z-Wert(20) < -2",                group = grpR)
+r32  = input.bool(true, "D32 Schluss < Vortagestief & IBS < 0,3", group = grpR)
+r35  = input.bool(true, "D35 unteres Bollinger & RSI2 < 10",  group = grpR)
+r118 = input.bool(true, "D118 > SMA200 & RSI2 < 5",           group = grpR)
+
+grpG    = "Groesse"
+anteil  = input.float(10.0, "Nennwert JE REGEL in % des Kapitals", step = 1, group = grpG)
+basisFest = input.float(100000, "feste Basis (0 = aktuelles Kapital)", group = grpG)
+schritt = input.float(0.01, "Mengen-Schritt (Index-Einheiten; 1 = 1 $/Pkt)", minval = 0.0001, group = grpG)
+
+// ------------------------------------------------------------ Indikatoren (wie pandas im Backtest)
+ibs    = high > low ? (close - low) / (high - low) : 0.5
+rsi2   = ta.rsi(close, 2)
+rsi21  = ta.rsi(close, 21)
+sma200 = ta.sma(close, 200)
+sma5   = ta.sma(close, 5)
+sma20  = ta.sma(close, 20)
+sd20   = ta.stdev(close, 20, false)                            // Stichproben-Std (ddof 1)
+zz     = sd20 > 0 ? (close - sma20) / sd20 : 0.0
+bbU    = sma20 - 2 * sd20
+hh2    = math.max(high, high[1])
+ll2    = math.min(low, low[1])
+wr     = hh2 > ll2 ? -100.0 * (hh2 - close) / (hh2 - ll2) : -50.0
+lo5    = ta.lowest(close, 5)
+
+NAMEN = array.from("D01", "D06", "D12", "D14", "D18", "D28", "D32", "D35", "D118")
+AN    = array.from(r01, r06, r12, r14, r18, r28, r32, r35, r118)
+rein  = array.from(ibs < 0.2, ibs < 0.25 and rsi21 < 45, rsi2 < 25 and rsi2[1] < 25 and close > sma200, close <= lo5, wr < -90,
+                   zz < -2, close < low[1] and ibs < 0.3, close < bbU and rsi2 < 10, close > sma200 and rsi2 < 5)
+raus  = array.from(ibs > 0.8, close > close[1], rsi2 > 70, close > high[1], wr > -30, zz > 0, close > high[1], rsi2 > 50, close > sma5)
+
+var array<bool> offen  = array.new<bool>(9, false)
+var array<int>  einBar = array.new<int>(9, 0)
+
+basis = basisFest > 0 ? basisFest : strategy.equity
+qty   = math.floor(anteil / 100.0 * basis / (close * syminfo.pointvalue * request.currency_rate(syminfo.currency, strategy.account_currency)) / schritt + 1e-9) * schritt
+bereit = not na(sma200) and not na(rsi21) and not na(sd20)
+
+if bereit and barstate.isconfirmed
+    for k = 0 to 8
+        nm = array.get(NAMEN, k)
+        if array.get(offen, k)
+            zeit = k == 0 and bar_index - array.get(einBar, k) >= 5
+            if array.get(raus, k) or zeit
+                if array.get(rein, k) and array.get(AN, k)
+                    array.set(einBar, k, bar_index)                // raus und rein zugleich -> Position bleibt (wie Backtest)
+                else
+                    strategy.close(nm, comment = nm + " raus")
+                    array.set(offen, k, false)
+        else if array.get(AN, k) and array.get(rein, k) and qty > 0
+            strategy.entry(nm, strategy.long, qty, comment = nm)
+            array.set(offen, k, true)
+            array.set(einBar, k, bar_index)
+
+// Anzeige: wie viele Regeln gerade long sind
+n = 0
+for k = 0 to 8
+    n += array.get(offen, k) ? 1 : 0
+plot(n, "offene Regeln", color.green, display = display.data_window)
+bgcolor(n > 0 ? color.new(color.green, 92 - math.min(n, 9) * 4) : na, title = "Regeln offen")

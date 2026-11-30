@@ -1,0 +1,161 @@
+//@version=6
+// ============================================================================
+//  GOLD-NACHT ALT + NEU  (FTMO-Plan)  =  Regeln von FTMO_Gold_Plan_EA.mq5
+//
+//  CHART: XAUUSD (z. B. OANDA:XAUUSD), MGC1! oder GC1!, 1 oder 5 Minuten, Zeiten New York.
+//
+//  REGEL:
+//    Nachtbewegung = Schluss der Kerze, die um 08:20 endet, minus Eroeffnung der ersten Kerze ab 20:00 (Vorabend).
+//    ALT: |Nachtbewegung| > 0,50 x ATR20 ; NEU: |Nachtbewegung| > 0,75 x ATR20.
+//    Um 08:20 Einstieg in Richtung der Nachtbewegung (Markt). Tage 0,50-0,75: nur ALT-Menge,
+//    Tage > 0,75: ALT- + NEU-Menge als EINE Position. Stop 0,5 x ATR20 vom Einstieg, kein Ziel.
+//    Ausstieg 16:25. LONGS (Schalter, Standard an): bleiben bis 02:00 des naechsten Handelstages offen
+//    (nur Mo-Do, nicht vor Feiertagen). Shorts immer um 16:25 raus. Max. 1 Einstieg je Tag.
+//    ATR20 = Wilder-ATR(20) der Gold-Handelstage 18:00-16:55 New York (im Skript selbst gerechnet).
+//    Kein Handel an US-Feiertagen/Halbtagen (Liste unten).
+//
+//  GROESSE: Risiko in % vom Kapital JE TEIL bis zum Stop (FTMO-Plan: 0,625 % + 0,625 %).
+//    "Mengen-Schritt": XAUUSD-CFD in TradingView = Unzen (Schritt 1), MGC/GC = ganze Kontrakte (Schritt 1).
+//
+//  BACKTEST (Python, korrigierte Zeiten, Gold-Ticks 2009-2026): NEU PF 2,07; ALT+NEU PF 1,55;
+//    mit Longs bis 02:00 PF 1,85. MT5-Test des Nutzers (Vantage) bestaetigt die Trades (156/156).
+//  Dieses Pine-Skript ist NICHT in TradingView getestet (Pine v6 nach den MT5-Regeln geschrieben).
+//  Kosten: Standard 0,21 $ je Einheit und Seite (= 0,42 $/oz je Runde fuer XAUUSD-CFD);
+//    fuer MGC in den Eigenschaften auf 2,10 $ je Kontrakt und Seite stellen.
+// ============================================================================
+strategy("Gold-Nacht ALT+NEU (FTMO-Plan)", shorttitle = "Gold ALT+NEU", overlay = true,
+     initial_capital = 100000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.cash_per_contract, commission_value = 0.21,
+     slippage = 0, pyramiding = 1, margin_long = 5, margin_short = 5,
+     process_orders_on_close = false, max_labels_count = 500)
+
+TZ = "America/New_York"
+
+grpR    = "Regel (getestet)"
+neuAn   = input.bool(true,  "NEU aktiv",                         group = grpR)
+neuSchw = input.float(0.75, "NEU: Mindest-Nachtbewegung (x ATR20)", step = 0.05, group = grpR)
+altAn   = input.bool(true,  "ALT aktiv",                         group = grpR)
+altSchw = input.float(0.50, "ALT: Mindest-Nachtbewegung (x ATR20)", step = 0.05, group = grpR)
+stopAtr = input.float(0.5,  "Stop (x ATR20) vom Einstieg",        step = 0.05, group = grpR)
+atrLen  = input.int(20,     "ATR-Laenge (Handelstage, Wilder)",  minval = 2, group = grpR)
+minTage = input.int(20,     "mind. fertige Handelstage vor dem 1. Trade", minval = 1, group = grpR)
+
+grpZ      = "Zeiten (New York, HHMM)"
+nachtHHMM = input.int(2000, "Nachtbeginn (Vorabend)",            group = grpZ)
+einHHMM   = input.int(820,  "Einstieg",                          group = grpZ)
+ausHHMM   = input.int(1625, "Zeitausstieg",                      group = grpZ)
+endeHHMM  = input.int(1655, "Handelstag-Ende fuer die ATR",      group = grpZ)
+fenster   = input.int(5,    "Minuten nach 08:20, in denen noch eingestiegen werden darf", minval = 1, group = grpZ)
+longNacht = input.bool(true, "Longs bis 02:00 des naechsten Tages halten (Mo-Do, nicht vor Feiertagen)", group = grpZ)
+nachtAus  = input.int(200,  "Ausstieg gehaltener Longs (HHMM)",  group = grpZ)
+
+grpG      = "Groesse"
+gArt      = input.string("Risiko % je Teil", "Groesse", options = ["Risiko % je Teil", "feste Menge je Teil"], group = grpG)
+risNeu    = input.float(0.625, "NEU: Risiko in % vom Kapital",   step = 0.125, group = grpG)
+risAlt    = input.float(0.625, "ALT: Risiko in % vom Kapital",   step = 0.125, group = grpG)
+mengeFest = input.float(10.0,  "feste Menge je Teil (Einheiten/Kontrakte)", group = grpG)
+schritt   = input.float(1.0,   "Mengen-Schritt",                 minval = 0.0001, group = grpG)
+
+feiertage = input.string("2024-01-01,2024-01-15,2024-02-19,2024-03-29,2024-05-27,2024-06-19,2024-07-03,2024-07-04,2024-09-02,2024-11-28,2024-11-29,2024-12-24,2024-12-25,2025-01-01,2025-01-09,2025-01-20,2025-02-17,2025-04-18,2025-05-26,2025-06-19,2025-07-03,2025-07-04,2025-09-01,2025-11-27,2025-11-28,2025-12-24,2025-12-25,2026-01-01,2026-01-19,2026-02-16,2026-04-03,2026-05-25,2026-06-19,2026-07-03,2026-09-07,2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24",
+     "Feiertage/Halbtage (JJJJ-MM-TT, Komma)", group = "Kalender")
+
+// ------------------------------------------------------------ Zeit-Hilfen
+hhmm(int x) => int(math.floor(x / 100)) * 60 + x % 100
+nyMin(int t) => hour(t, TZ) * 60 + minute(t, TZ)
+tsMin(int m) => (m - 1080 + 1440) % 1440                      // Minuten seit 18:00 NY (Handelstag-Beginn)
+tagId(int t) =>                                                // Handelstag = Datum von (Zeit + 6 Std.) in New York
+    t6 = t + 21600000
+    year(t6, TZ) * 10000 + month(t6, TZ) * 100 + dayofmonth(t6, TZ)
+tagText(int t) => str.format_time(t + 21600000, "yyyy-MM-dd", TZ)
+nachtErlaubt(int t) =>                                         // Long ueber Nacht nur Mo-Do und wenn der naechste Tag kein Feiertag ist
+    t6 = t + 21600000
+    wd = dayofweek(t6, TZ)
+    wd >= dayofweek.monday and wd <= dayofweek.thursday and not str.contains(feiertage, str.format_time(t6 + 86400000, "yyyy-MM-dd", TZ))
+
+fx = request.currency_rate(syminfo.currency, strategy.account_currency)
+menge(float risPct, float sAbst) =>
+    float q = gArt == "feste Menge je Teil" ? mengeFest : strategy.equity * risPct / 100.0 / (sAbst * syminfo.pointvalue * fx)
+    math.floor(q / schritt + 1e-9) * schritt
+
+tid = tagId(time)
+ts  = tsMin(nyMin(time))
+tsC = tsMin(nyMin(time_close))
+
+// ------------------------------------------------------------ ATR20 der Handelstage 18:00-16:55 (Wilder)
+var float atr   = na
+var int   nTage = 0
+var float vC    = na
+var float dH    = na
+var float dL    = na
+var float dC    = na
+var bool  dKomplett = false
+var int   aktTag = na
+var float nachtO = na
+var int   entschieden = na
+var int   posTag = na
+var float stopAbst = na
+var bool  gehalten = false
+
+if na(aktTag) or tid != aktTag
+    if not na(dH) and dKomplett
+        tr = na(vC) ? dH - dL : math.max(dH - dL, math.abs(dH - vC), math.abs(dL - vC))
+        atr := nTage == 0 ? tr : atr + (tr - atr) / atrLen
+        nTage += 1
+        vC := dC
+    aktTag := tid
+    dH := na
+    dL := na
+    dC := na
+    dKomplett := false
+    nachtO := na
+if ts < tsMin(hhmm(endeHHMM))
+    dH := na(dH) ? high : math.max(dH, high)
+    dL := na(dL) ? low : math.min(dL, low)
+    dC := close
+else if not na(dH)
+    dKomplett := true
+if na(nachtO) and ts >= tsMin(hhmm(nachtHHMM)) and ts < tsMin(hhmm(einHHMM))
+    nachtO := open
+
+// ------------------------------------------------------------ Ausstiege
+tsA = tsMin(hhmm(ausHHMM))
+tsN = tsMin(hhmm(nachtAus))
+if strategy.position_size != 0 and not na(posTag)
+    if tid == posTag and ts < tsA and tsC >= tsA
+        gehalten := longNacht and strategy.position_size > 0 and nachtErlaubt(time)
+        if not gehalten
+            strategy.close("Gold", comment = "16:25")
+    else if tid != posTag and (not gehalten or tsC >= tsN)
+        strategy.close("Gold", comment = gehalten ? "02:00 Asien-Nacht" : "Tageswechsel")
+
+// ------------------------------------------------------------ Einstieg um 08:20
+tsE = tsMin(hhmm(einHHMM))
+signalBar = ts < tsE + fenster and tsC >= tsE
+if signalBar and (na(entschieden) or entschieden != tid)
+    entschieden := tid
+    wd = dayofweek(time + 21600000, TZ)
+    frei = wd >= dayofweek.monday and wd <= dayofweek.friday and not str.contains(feiertage, tagText(time))
+    if frei and nTage >= minTage and atr > 0 and not na(nachtO) and strategy.position_size == 0
+        bew = close - nachtO
+        a = altAn and math.abs(bew) > altSchw * atr
+        n = neuAn and math.abs(bew) > neuSchw * atr
+        if a or n
+            sAbst = stopAtr * atr
+            qty = (a ? menge(risAlt, sAbst) : 0.0) + (n ? menge(risNeu, sAbst) : 0.0)
+            if qty > 0
+                d = bew > 0 ? 1 : -1
+                stopAbst := sAbst
+                posTag := tid
+                gehalten := false
+                strategy.entry("Gold", d > 0 ? strategy.long : strategy.short, qty,
+                     comment = (n ? "ALT+NEU " : "ALT ") + (d > 0 ? "long" : "short"))
+                strategy.exit("GoldStop", "Gold", stop = close - d * sAbst)
+
+// Stop nach der Fuellung vom echten Einstieg aus (wie im Test)
+if strategy.position_size != 0 and not na(stopAbst)
+    d = strategy.position_size > 0 ? 1 : -1
+    strategy.exit("GoldStop", "Gold", stop = strategy.position_avg_price - d * stopAbst)
+
+plot(strategy.position_size != 0 and not na(stopAbst) ? strategy.position_avg_price - math.sign(strategy.position_size) * stopAbst : na,
+     "Stop", color.red, 1, plot.style_linebr)

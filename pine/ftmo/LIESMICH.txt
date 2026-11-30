@@ -1,0 +1,25 @@
+TRADINGVIEW PINE - ALLE BOTS DES FTMO-PLANS (Stand 30.11.2026)
+==============================================================
+Gleiche Regeln wie die MT5-Bots (mt5/FTMO_*_Plan_EA.mq5, USDJPY_FTMO_Max_EA.mq5, NAS100_Rueckkauf_9_EA.mq5).
+Pine v6, NICHT in TradingView getestet (hier gibt es kein TradingView). Fehlermeldung beim Speichern -> Text schicken.
+
+DATEI                                CHART (Zeitrahmen)                      GROESSE (Standard = FTMO-Plan 100K)
+1-kern-bot-nasdaq-v2.pine            MNQ1! oder NQ1!, 1 Minute               Kontrakte A/B (MNQ-Stueck), Stop A = Range V2
+2-gold-nacht-alt-neu.pine            XAUUSD / MGC1! / GC1!, 1 oder 5 Min.    0,625 % + 0,625 % Risiko je Teil, Longs bis 02:00
+3-btc-us-vormittag.pine              BTCUSD, 1 oder 5 Minuten                0,625 % Risiko Teil 1, Teil 2 gleiche Menge
+4-usdjpy-monatsletzter.pine          USDJPY, 1 oder 5 Minuten                3 % Risiko bis Not-Stop 0,70 %
+5-nasdaq-rueckkauf-9-regeln.pine     NASDAQ:NDX, TAGESCHART                  10 % Nennwert je Regel (feste Basis 100.000)
+
+SO BENUTZEN
+  1. TradingView -> Pine-Editor -> Neu -> Inhalt der Datei einfuegen -> Speichern -> "Zum Chart hinzufuegen".
+  2. Richtiges Symbol und Zeitrahmen (Tabelle). Gold/BTC/USDJPY rechnen die ATR selbst aus den Kerzen:
+     mind. 25 Handelstage Verlauf noetig (5-Min-Chart reicht meist; 1-Min nur mit genug Balken / Deep Backtesting).
+  3. Strategietester unten: Ergebnisse, Liste der Trades. Kapital steht auf 100.000 $.
+  4. Kern-Bot: MNQ1! mit "Daten bei Kontraktwechsel anpassen" (siehe Kopf der Datei).
+
+ABWEICHUNGEN ZU MT5
+  - TradingView rechnet auf fertigen Kerzen: Einstieg zur Eroeffnung der naechsten Kerze (wie der MT5-Bot zur vollen Minute).
+  - Stops werden nach der Fuellung vom echten Einstieg gesetzt (wie im MT5-Bot).
+  - 9 Regeln auf dem Index-Tageschart: Ausfuehrung zum Schlusskurs 16:00 (MT5: 15:58 auf dem CFD).
+  - Feiertage: Gold hat eine Liste 2024-2027 (Feld "Feiertage"); BTC/USDJPY wie die MT5-Bots ohne Feiertagsliste.
+  - Live handeln weiter mit den MT5-Bots (FTMO) - diese Skripte sind zum Ansehen und Nachpruefen der Trades.

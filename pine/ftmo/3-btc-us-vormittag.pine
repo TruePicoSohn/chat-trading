@@ -1,0 +1,140 @@
+//@version=6
+// ============================================================================
+//  BTC US-VORMITTAG (FTMO-Plan)  =  Regeln von FTMO_BTC_Plan_EA.mq5 / BTC_US_Vormittag_V2_EA.mq5
+//
+//  CHART: BTCUSD (z. B. COINBASE:BTCUSD oder der CFD deines Brokers), 1 oder 5 Minuten, Zeiten New York.
+//
+//  REGEL (nur Mo-Fr):
+//    Bewegung = Schluss der letzten Kerze vor 11:00 minus Eroeffnung der ersten Kerze ab 08:30 (gleicher Tag).
+//    Schwelle = ATR20 x Wurzel(150 / 1380)  (Anteil des 2,5-Std.-Fensters am 23-Std.-Handelstag).
+//    ATR20 = Wilder-ATR(20) der BTC-Handelstage 18:00-17:00 New York, ALLE Tage (im Skript gerechnet).
+//    Um 11:00 Einstieg in Richtung der Bewegung, Ausstieg 16:00.
+//      Teil 1: |Bewegung| > 1,0 x Schwelle, Stop 0,5 x ATR20 vom Einstieg
+//      Teil 2: |Bewegung| > 1,5 x Schwelle, KEIN Stop, gleiche Menge wie Teil 1
+//    -> starke Tage 2 Positionen, mittlere Tage 1 Position.
+//
+//  GROESSE: Teil 1 = Risiko in % vom Kapital bis zum Stop (FTMO-Plan 0,625 %), Teil 2 gleiche Menge.
+//
+//  BACKTEST (Python, BTC 2018-2026, Kosten 8 Bp): beide Teile PF 1,50 (2023 1,31 | 2024 1,51 | 2025 1,46 | 2026 1,55);
+//    Teil 1 allein 1,36, Teil 2 allein 1,81. Auf ETH NICHT bestaetigt -> nur BTC.
+//  Nachtraeglich ausgewaehlt und schwaecher belegt als Nasdaq/Gold. NICHT in TradingView getestet.
+// ============================================================================
+strategy("BTC US-Vormittag (FTMO-Plan)", shorttitle = "BTC VM", overlay = true,
+     initial_capital = 100000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.percent, commission_value = 0.04,
+     slippage = 0, pyramiding = 2, close_entries_rule = "ANY",
+     margin_long = 50, margin_short = 50,
+     process_orders_on_close = false, max_labels_count = 500)
+
+TZ = "America/New_York"
+
+grpR    = "Regel (getestet)"
+vonHHMM = input.int(830,  "Signal ab (HHMM)",                   group = grpR)
+einHHMM = input.int(1100, "Einstieg / Signal-Ende (HHMM)",      group = grpR)
+ausHHMM = input.int(1600, "Ausstieg (HHMM)",                    group = grpR)
+k1      = input.float(1.0, "Teil 1: Schwelle (x ATR x Wurzel(Fensteranteil))", step = 0.1, group = grpR)
+stop1   = input.float(0.5, "Teil 1: Stop (x ATR20)",            step = 0.05, group = grpR)
+k2      = input.float(1.5, "Teil 2: Schwelle",                  step = 0.1, group = grpR)
+t1An    = input.bool(true, "Teil 1 handeln",                    group = grpR)
+t2An    = input.bool(true, "Teil 2 handeln",                    group = grpR)
+atrLen  = input.int(20,   "ATR-Laenge (Handelstage, Wilder)",   minval = 2, group = grpR)
+endeHHMM = input.int(1700, "Handelstag-Ende fuer die ATR (HHMM)", group = grpR)
+fenster = input.int(5,    "Minuten nach 11:00, in denen noch eingestiegen werden darf", minval = 1, group = grpR)
+
+grpG    = "Groesse"
+gArt    = input.string("Risiko % (Teil 1 bis Stop)", "Groesse", options = ["Risiko % (Teil 1 bis Stop)", "feste Menge je Teil"], group = grpG)
+risiko  = input.float(0.625, "Teil 1: Risiko in % vom Kapital", step = 0.125, group = grpG)
+t2Fakt  = input.float(1.0,   "Teil 2: Menge = Faktor x Teil 1", step = 0.25, group = grpG)
+mengeFest = input.float(1.0, "feste Menge je Teil (BTC)",       group = grpG)
+schritt = input.float(0.001, "Mengen-Schritt",                  minval = 0.000001, group = grpG)
+
+hhmm(int x) => int(math.floor(x / 100)) * 60 + x % 100
+nyMin(int t) => hour(t, TZ) * 60 + minute(t, TZ)
+tsMin(int m) => (m - 1080 + 1440) % 1440
+tagId(int t) =>
+    t6 = t + 21600000
+    year(t6, TZ) * 10000 + month(t6, TZ) * 100 + dayofmonth(t6, TZ)
+
+fx = request.currency_rate(syminfo.currency, strategy.account_currency)
+runde(float q) => math.floor(q / schritt + 1e-9) * schritt
+
+tid = tagId(time)
+ts  = tsMin(nyMin(time))
+tsC = tsMin(nyMin(time_close))
+
+// ------------------------------------------------------------ ATR20 (Handelstage 18:00-17:00, alle Tage)
+var float atr   = na
+var int   nTage = 0
+var float vC    = na
+var float dH    = na
+var float dL    = na
+var float dC    = na
+var bool  dKomplett = false
+var int   aktTag = na
+var float o830 = na
+var float cVor11 = na
+var int   entschieden = na
+var int   posTag = na
+var float stopAbst = na
+
+if na(aktTag) or tid != aktTag
+    if not na(dH) and dKomplett
+        tr = na(vC) ? dH - dL : math.max(dH - dL, math.abs(dH - vC), math.abs(dL - vC))
+        atr := nTage == 0 ? tr : atr + (tr - atr) / atrLen
+        nTage += 1
+        vC := dC
+    aktTag := tid
+    dH := na
+    dL := na
+    dC := na
+    dKomplett := false
+    o830 := na
+    cVor11 := na
+if ts < tsMin(hhmm(endeHHMM))
+    dH := na(dH) ? high : math.max(dH, high)
+    dL := na(dL) ? low : math.min(dL, low)
+    dC := close
+else if not na(dH)
+    dKomplett := true
+
+tsV = tsMin(hhmm(vonHHMM))
+tsE = tsMin(hhmm(einHHMM))
+if ts >= tsV and ts < tsE
+    if na(o830)
+        o830 := open
+    cVor11 := close                                            // letzte Kerze vor 11:00 gewinnt
+
+// ------------------------------------------------------------ Ausstieg 16:00
+tsA = tsMin(hhmm(ausHHMM))
+if strategy.position_size != 0 and not na(posTag) and ((tid == posTag and ts < tsA and tsC >= tsA) or tid != posTag)
+    strategy.close_all(comment = "16:00")
+
+// ------------------------------------------------------------ Einstieg 11:00 (am Schluss der letzten Kerze vor 11:00)
+signalBar = ts < tsE + fenster and tsC >= tsE
+if signalBar and (na(entschieden) or entschieden != tid)
+    entschieden := tid
+    wd = dayofweek(time, TZ)
+    if wd >= dayofweek.monday and wd <= dayofweek.friday and nTage >= atrLen and atr > 0 and not na(o830) and not na(cVor11) and strategy.position_size == 0
+        bew  = cVor11 - o830
+        schw = atr * math.sqrt((tsE - tsV) / 1380.0)
+        g1 = t1An and math.abs(bew) > k1 * schw
+        g2 = t2An and math.abs(bew) > k2 * schw
+        if g1 or g2
+            d = bew > 0 ? 1 : -1
+            sAbst = stop1 * atr
+            q1 = gArt == "feste Menge je Teil" ? mengeFest : strategy.equity * risiko / 100.0 / (sAbst * syminfo.pointvalue * fx)
+            stopAbst := sAbst
+            posTag := tid
+            if g1 and runde(q1) > 0
+                strategy.entry("T1", d > 0 ? strategy.long : strategy.short, runde(q1), comment = "Teil 1 " + (d > 0 ? "long" : "short"))
+                strategy.exit("T1Stop", "T1", stop = close - d * sAbst)
+            if g2 and runde(q1 * t2Fakt) > 0
+                strategy.entry("T2", d > 0 ? strategy.long : strategy.short, runde(q1 * t2Fakt), comment = "Teil 2 ohne Stop")
+
+// Stop von Teil 1 nach der Fuellung vom echten Einstieg aus
+if strategy.opentrades > 0 and not na(stopAbst)
+    for i = 0 to strategy.opentrades - 1
+        if strategy.opentrades.entry_id(i) == "T1"
+            d = strategy.opentrades.size(i) > 0 ? 1 : -1
+            strategy.exit("T1Stop", "T1", stop = strategy.opentrades.entry_price(i) - d * stopAbst)

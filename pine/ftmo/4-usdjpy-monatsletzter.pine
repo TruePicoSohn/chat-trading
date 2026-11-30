@@ -1,0 +1,84 @@
+//@version=6
+// ============================================================================
+//  USDJPY MONATSLETZTER / TOKIO-FIXING (FTMO-Plan)  =  Regeln von USDJPY_FTMO_Max_EA.mq5
+//
+//  CHART: USDJPY (z. B. OANDA:USDJPY oder FX:USDJPY), 1 oder 5 Minuten. Zeiten in UTC.
+//
+//  REGEL:
+//    Am letzten Handelstag des Monats (Werktag, dessen naechster Werktag im neuen Monat liegt)
+//    zum Tokio-Fixing (09:55 Tokio = 00:55 UTC) USDJPY VERKAUFEN, 120 Minuten halten (raus 02:55 UTC).
+//    Not-Stop 0,70 % ueber dem Einstieg (groesste Gegenbewegung 2013-2026: 0,66 %).
+//    Schalter "Gotobi": zusaetzlich am 5./10./15./20./25./30. (Wochenende -> Freitag davor), kleinerer PF.
+//
+//  GROESSE: Risiko in % vom Kapital bis zum Not-Stop (FTMO-Plan: 3 %; Stop wurde 2013-2026 nie erreicht).
+//
+//  BACKTEST (HistData-Ticks, 1,0 Pip Kosten): Lernen 2013-19 PF 1,87, Pruefen 2020-26 PF 3,03,
+//    p 0,001 gegen Zufallszeiten, 7 von 7 Jahren > 1. MT5-Test des Nutzers 2025-26: 20 von 21 Trades gleich.
+//  NICHT in TradingView getestet. Nur 12 Trades im Jahr.
+// ============================================================================
+strategy("USDJPY Monatsletzter Tokio-Fixing (FTMO-Plan)", shorttitle = "USDJPY Fix", overlay = true,
+     initial_capital = 100000, currency = currency.USD,
+     default_qty_type = strategy.fixed, default_qty_value = 1,
+     commission_type = strategy.commission.percent, commission_value = 0.0,
+     slippage = 5, pyramiding = 1, margin_long = 3.33, margin_short = 3.33,
+     process_orders_on_close = false, max_labels_count = 500)
+
+grpR    = "Regel (getestet)"
+fixMin  = input.int(55,   "Fixing: Minuten nach 00:00 UTC (00:55 = 09:55 Tokio)", group = grpR)
+haltMin = input.int(120,  "Haltedauer (Minuten)",               group = grpR)
+fenster = input.int(10,   "so viele Minuten nach dem Fixing darf noch eingestiegen werden", minval = 1, group = grpR)
+gotobi  = input.bool(false, "zusaetzlich Gotobi-Tage (nicht im Plan)", group = grpR)
+ohne    = input.string("", "keine Trades an (JJJJ-MM-TT, Komma), z. B. BoJ-Termine", group = grpR)
+
+grpG    = "Groesse"
+gArt    = input.string("Risiko % bis Not-Stop", "Groesse", options = ["Risiko % bis Not-Stop", "feste Menge"], group = grpG)
+risiko  = input.float(3.0,  "Risiko in % vom Kapital",          step = 0.25, group = grpG)
+stopPct = input.float(0.70, "Not-Stop in % vom Kurs",           step = 0.05, group = grpG)
+mengeFest = input.float(100000, "feste Menge (Einheiten; 100.000 = 1 Lot)", group = grpG)
+schritt = input.float(1000, "Mengen-Schritt (Einheiten)",       minval = 1, group = grpG)
+
+utcMin(int t) => hour(t, "UTC") * 60 + minute(t, "UTC")
+werktag(int t) =>
+    wd = dayofweek(t, "UTC")
+    wd >= dayofweek.monday and wd <= dayofweek.friday
+monatsletzter(int t) =>                                        // naechster Werktag liegt im neuen Monat
+    k = dayofweek(t, "UTC") == dayofweek.friday ? 3 : 1
+    werktag(t) and month(t + k * 86400000, "UTC") != month(t, "UTC")
+gotobiZahl(int d) => d == 5 or d == 10 or d == 15 or d == 20 or d == 25 or d == 30
+gotobiTag(int t) =>
+    istG = gotobiZahl(dayofmonth(t, "UTC"))
+    if dayofweek(t, "UTC") == dayofweek.friday
+        istG := istG or gotobiZahl(dayofmonth(t + 86400000, "UTC")) or gotobiZahl(dayofmonth(t + 2 * 86400000, "UTC"))
+    werktag(t) and istG
+
+fx = request.currency_rate(syminfo.currency, strategy.account_currency)
+
+m  = utcMin(time)
+mC = utcMin(time_close)
+datum = str.format_time(time, "yyyy-MM-dd", "UTC")
+var string entschieden = ""
+var int    einZeit = na
+
+// Ausstieg: Fixing + Haltedauer (02:55 UTC), Sicherheitsnetz fuer aeltere Positionen
+ausMin = fixMin + haltMin
+if strategy.position_size != 0 and not na(einZeit) and ((m < ausMin and mC >= ausMin) or time - einZeit >= (haltMin + 60) * 60000)
+    strategy.close("Fix", comment = "02:55 UTC")
+
+// Einstieg am Schluss der Kerze, die um 00:55 UTC endet (Fuellung zur Eroeffnung 00:55)
+signalBar = m < fixMin + fenster and mC >= fixMin and mC < fixMin + fenster
+if signalBar and entschieden != datum
+    entschieden := datum
+    handelstag = gotobi ? (gotobiTag(time) or monatsletzter(time)) : monatsletzter(time)
+    if handelstag and not str.contains(ohne, datum) and strategy.position_size == 0
+        verlustJe = close * stopPct / 100.0 * syminfo.pointvalue * fx      // Verlust je Einheit bis zum Not-Stop (Kontowaehrung)
+        float q = gArt == "feste Menge" ? mengeFest : strategy.equity * risiko / 100.0 / verlustJe
+        q := math.floor(q / schritt + 1e-9) * schritt
+        if q > 0
+            einZeit := time_close
+            strategy.entry("Fix", strategy.short, q, comment = "Tokio-Fixing short")
+            strategy.exit("FixStop", "Fix", stop = close * (1 + stopPct / 100.0))
+
+if strategy.position_size < 0
+    strategy.exit("FixStop", "Fix", stop = strategy.position_avg_price * (1 + stopPct / 100.0))
+
+bgcolor(monatsletzter(time) and m >= fixMin and m < ausMin ? color.new(color.orange, 85) : na, title = "Fenster Monatsletzter")
