@@ -2416,7 +2416,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   22 % aller 8-Trade-Fenster seit 2010 so schlecht. Der Stop ersparte am 20.11. -1.188 Pkt.
   MT5: FTMO_Index_Plan_IBS_EA.mq5 = Nasdaq-V2 + IBS D01/D06 in einer Datei (eigene Magic Numbers).
 
-### Lektion 273 (30.11.2026): Runner-Meldung "veralteter Feed" liegt nicht am Skript; IBS + Kern-Bot in einem Skript nur mit IBS-Vorrang
+## Lektion 273 (30.11.2026, r792) - Runner-Meldung "veralteter Feed" liegt nicht am Skript; IBS + Kern-Bot in einem Skript nur mit IBS-Vorrang
 - NorthTrader Algo Runner meldete fuer MNQ- und Gold-Bot "veralteter Feed" (Montag 03:10 NY, Markt offen, Konto verbunden,
   Chart-Handel geht). Test: Fassungen OHNE request.security (1TF) -> gleiche Meldung. Also nicht der Code, sondern
   Konto-/Datenanbindung (Sonntag kam schon die Sperre "keine aktuellen Kontodaten von Rithmic"). Naechster Schritt beim
