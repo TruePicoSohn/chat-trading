@@ -1,0 +1,20 @@
+{
+  "runde": "r795",
+  "datum": "2026-11-30",
+  "anlass": "Nutzer: 'such mit neue 200 strategien nach nicht uebernacht haltung fuer future' (Lucid/Prop-tauglich, flat vor 16:45 ET)",
+  "maerkte": {
+    "MNQ": {"daten": "NQ-Minuten (Databento, bereinigt) als 5-Min-Kerzen r788_NQ_5m", "sitzung_ny": "09:30-16:00", "kosten_je_runde_pkt": 1.0, "lernen": "2010-2017", "pruefen": "2018-2026"},
+    "GOLD": {"daten": "Gold 5-s -> 5-Min (korrigierte Zeiten) r788_GOLD_5m", "sitzung_ny": "08:20-16:30", "kosten_je_runde_usd_oz": 0.25, "lernen": "2013-2019", "pruefen": "2020-2026"}
+  },
+  "regeln": [
+    "Jede Strategie handelt NUR innerhalb der Sitzung; spaetestens mit der letzten Sitzungskerze flat (Schluss). Keine Haltekosten.",
+    "Ausfuehrung: Markt-Einstieg zum Schluss der Signalkerze; Stop-/Limit-Einstiege am Level (bei Luecke zur Eroeffnung der Kerze); Stops/Ziele ab der Folgekerze auf Hoch/Tief, Luecke zum Eroeffnungskurs.",
+    "Ein-/Ausstiegsregeln, Parameter und Zeiten stehen im Katalog r795_katalog.py (vor dem Lauf committet) und werden NICHT nachtraeglich geaendert.",
+    "Gueltig: mindestens 30 Trades im Lern- UND im Pruefzeitraum.",
+    "p-Wert im Pruefzeitraum = Maximum aus (a) Vorzeichen-Zufall (2.000 Laeufe, Trades mit zufaelliger Richtung) und (b) Zufallszeit (1.000 Laeufe: gleiche Richtung und Haltedauer, zufaellige Einstiegskerze im Pruefzeitraum, Ausstieg am selben Tag). (b) schuetzt vor reinem Long-Drift (Lehre r788b).",
+    "Benjamini-Hochberg q = 0,10 ueber alle gueltigen Tests (200 Strategien x 2 Maerkte).",
+    "BESTANDEN: Profitfaktor nach Kosten > 1,2 im Lern- UND Pruefzeitraum UND p <= BH-Grenze.",
+    "Familien, die in frueheren Runden schon vorkamen (ORB, Luecken, VWAP, Intraday-Momentum, Sitzungen), werden im Bericht markiert; ein Bestehen hier ist dann keine neue Entdeckung, sondern eine Wiederholung."
+  ],
+  "danach": "Bestandene Strategien: Lucid-50K-Rechnung und Korrelation zum Kern-Bot erst in einer eigenen, neu vorab festgelegten Runde."
+}
