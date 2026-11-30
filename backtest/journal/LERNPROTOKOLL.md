@@ -2415,3 +2415,17 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   19./20.10. fehlen wegen RSI21-Vorlauf (Test startete erst 22.09.). 3 Stops in Folge (17./20./23.11., Abverkauf) - 4x seit 2010;
   22 % aller 8-Trade-Fenster seit 2010 so schlecht. Der Stop ersparte am 20.11. -1.188 Pkt.
   MT5: FTMO_Index_Plan_IBS_EA.mq5 = Nasdaq-V2 + IBS D01/D06 in einer Datei (eigene Magic Numbers).
+
+### Lektion 273 (30.11.2026): Runner-Meldung "veralteter Feed" liegt nicht am Skript; IBS + Kern-Bot in einem Skript nur mit IBS-Vorrang
+- NorthTrader Algo Runner meldete fuer MNQ- und Gold-Bot "veralteter Feed" (Montag 03:10 NY, Markt offen, Konto verbunden,
+  Chart-Handel geht). Test: Fassungen OHNE request.security (1TF) -> gleiche Meldung. Also nicht der Code, sondern
+  Konto-/Datenanbindung (Sonntag kam schon die Sperre "keine aktuellen Kontodaten von Rithmic"). Naechster Schritt beim
+  Nutzer: Runner im Simulations-Modus, Kontostand/GuV im Konto-Bereich pruefen, Rithmic mit Handels-Login neu verbinden,
+  sonst NorthTrader-Support.
+- r792: IBS-Folgetag (D06 Tagesvariante) vs. Kern-Bot (F5-Simulation, 3 MNQ) 01/2021-11/2026: an 51 von 122 IBS-Tagen will der
+  Kern-Bot short, waehrend IBS long ist. Diese Kern-Shorts: zusammen -2.725 $. Kern-Vorrang (IBS schliessen) kostet IBS
+  3.535 $; IBS-Vorrang (keine Kern-Shorts, solange IBS offen) bringt Kern +1.545 statt +1.349 $/Monat, Rueckgang 6.808 statt
+  7.086 $, schlechtester Tag -1.282 statt -1.144 $. Im Nachhinein gemessen (51 Tage) - Richtung plausibel (ueberverkaufte
+  Tage drehen eher hoch), Hoehe unsicher. Umgesetzt als "Kern-Bot MNQ V2 + IBS - Lucid 50K Runner" (NorthTrader, neu),
+  inkl. Tagessperre nur aus Kern-Trades und "kein Handel" an US-Feiertagen/Halbtagen (vorher fehlte das im NT-Kern-Bot:
+  CME-Fruehschluss 13:00/13:15 haette eine Position bis 18:00 liegen lassen).

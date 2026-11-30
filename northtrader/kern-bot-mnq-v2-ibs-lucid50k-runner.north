@@ -1,0 +1,337 @@
+// @northscript language 2
+// NorthScript
+// name: Kern-Bot MNQ V2 + IBS - Lucid 50K Runner
+// category: strategy
+// version: 1.0
+// description: LUCID 50K FLEX: Kern-Bot V2 (Eval 3 MNQ / Funded 2) + IBS-Folgetag (1 MNQ) in EINEM Skript, IBS hat Vorrang (kein Kern-Short, solange IBS long ist). Tagessperre 600 $ x MNQ/3 nur aus Kern-Trades, max. 40 Micros. Kern-Bot mit V2 als Standard (Stop A an der Gegenseite der Spanne 09:15-09:29). Regeln sonst wie Fassung 5. ATR von Hand als Ersatz (Algo Runner), Tages-Log. 1-Min-Chart MNQ, alle Sitzungen, Zeiten New York.
+// ============================================================================
+//  LUCID 50K FLEX (Regeln support.lucidtrading.com, gelesen 29.11.2026): Bots erlaubt, Ziel 3.000 $, Verlustgrenze 2.000 $
+//    (Tagesschluss-nachziehend, sperrt bei 50.100 $), Eval-Konsistenz 40 %, flat bis 16:45 ET, max. 4 Minis / 40 Micros.
+//    Funded: 5 Tage mit >= 150 $ Gewinn, Auszahlung 50 % vom Gewinn bis 2.000 $, 90 %, max. 5 Auszahlungen je Konto.
+//  EINSTELLUNG: Feld "Konto-Phase" auf Eval (3 MNQ) bzw. nach dem Bestehen auf Funded (2 MNQ) stellen.
+//    Tagessperre waechst mit den Kontrakten (600 $ bei 3 MNQ, 400 $ bei 2 MNQ) - so getestet (r749).
+//    Zusammen mit dem Gold-Bot "Gold GNF - Lucid 50K Flex" (MGC) auf demselben Konto laufen lassen.
+//  RECHNUNG r749 (Eval 3 MNQ + Gold 1+1, Funded 2 MNQ + Gold 1, netto nach Eval-Gebuehren, je Kontoplatz):
+//    2021-2026: Median ~130-320 $/Monat; letzte 2 Jahre (Ticks): ~500-800 $/Monat; erste Auszahlung nach ~9-15 Wochen.
+//    Getestet und VERWORFEN (r749b): Trades vor der Verlustgrenze auslassen -> Konto bleibt stehen.
+// ----------------------------------------------------------------------------
+//  KERN + IBS (30.11.2026, neue Datei, Nutzerwunsch "IBS einbauen, wenn es die Trades erlaubt"):
+//    IBS-FOLGETAG (r788 D06 als Tagesvariante): Kassa-Schluss im unteren Viertel der Spanne 09:30-16:00 (IBS < 0,25)
+//    UND RSI(21) der Kassa-Schluesse < 45 -> naechster Handelstag 09:30 long (id "I"), Not-Stop 1,5 %, raus 15:55.
+//    VORRANG (r792, MNQ 01/2021-11/2026, Kern = ATAS-Simulation Fassung 5, 3 MNQ): an 51 von 122 IBS-Tagen wollte der
+//    Kern-Bot short, waehrend IBS long war. Diese Kern-Shorts brachten zusammen -2.725 $ -> IBS hat Vorrang: solange
+//    IBS offen ist, keine Kern-Shorts (auch keine B-Short-Order); Kern-Longs duerfen dazu (dann bis 4 MNQ).
+//    Ergebnis: Kern allein +1.349 $/Monat, Rueckgang 7.086 $, schlechtester Tag -1.144 $
+//              Kern + IBS +1.545 $/Monat, Rueckgang 6.808 $, schlechtester Tag -1.282 $ (6 statt 4 Tage unter -1.000 $).
+//    Gegenprobe Kern-Vorrang (IBS wird beim Kern-Short geschlossen): nur +1.276 $/Jahr statt +2.355 $/Jahr.
+//    Vorsicht: der Vorrang-Vorteil ist im Nachhinein gemessen (51 Tage) - die Richtung passt zur IBS-Idee (ueberverkaufte
+//    Tage drehen eher nach oben), die Hoehe ist unsicher.
+//    TAGESSPERRE zaehlt nur Kern-Trades (wie getestet); IBS-Verluste sperren den Kern-Bot nicht.
+//    KEIN HANDEL an US-Feiertagen/Halbtagen (Liste) - neu auch fuer den Kern-Bot: CME schliesst dort um 13:00/13:15,
+//    eine offene Position haette sonst bis 18:00 (ueber Lucids 16:45) gelegen.
+//    RSI21: aus den Kassa-Schluessen der Chart-Kerzen (Chart-Backtest: mind. 2 Monate Vorlauf). Im Algo Runner (~530 Kerzen)
+//    gibt es ihn erst nach 21 Kassatagen Laufzeit -> bis dahin Feld "RSI21 von Hand" (0 = IBS handelt dann nicht).
+// ----------------------------------------------------------------------------
+//  OHNE request.security (wie die 1TF-Fassung): ATR aus den Chart-Kerzen (nach 14 RTH-Tagen Laufzeit), bis dahin
+//    "ATR von Hand"; Vortageshoch/-tief aus den Chart-Kerzen -> Runner nach 16:00 NY (22:00 deutsch) starten,
+//    sonst handelt B erst ab dem naechsten Tag. (Die Runner-Meldung "veralteter Feed" kam auch ohne
+//    request.security - sie liegt nicht am Skript.)
+// ----------------------------------------------------------------------------
+//  RUNNER-FASSUNG (29.11.2026, neue Datei): voreingestellt Konto-Phase Eval, 3 MNQ (Funded 2), ATR von Hand 766 Pkt
+//    (Schaetzung 29.11.2026 aus MNQ/QQQ: Mittel der RTH-Spannen 14 Tage) - jeden Sonntag erneuern. Chart MNQ 1 Min, alle Sitzungen.
+// ----------------------------------------------------------------------------
+//  KERN-BOT MNQ V2 fuer NORTHTRADER (NorthScript, Sprachstufe 2) - gleiche Regeln wie der MT5-EA Kern_Bot_MNQ_V2
+//
+//  A EROEFFNUNGSIMPULS: Laeuft der Kurs von der 09:30-Eroeffnung bis zum Schluss der 09:44-Kerze mehr als
+//    0,15 x ATR -> um 09:45 Einstieg in diese Richtung (Markt).
+//    STOP A (V2, Standard): Gegenseite der Spanne 09:15-09:29 (Long: Tief, Short: Hoch), gemessen vom Schluss
+//    der 09:44-Kerze; mindestens 4, hoechstens 150 Punkte, sonst kein Trade. Fehlen Kerzen 09:15-09:29
+//    (weniger als 5 Minuten), heute kein A. Ziel 2R vom Schluss der 09:44-Kerze, sonst raus um 15:55.
+//    Schalter "Stop A" auf "0,25 x ATR" = Fassung 5.
+//  B VORTAGES-AUSBRUCH: erste Beruehrung des Vortages-RTH-Hochs bzw. -Tiefs zwischen 09:30 und 12:00; geht der
+//    Kurs dabei 1 Tick darueber/darunter -> Einstieg (Stop-Order). Stop 0,3 x ATR (4-150), Ziel 2R.
+//    Schon um 09:29 ueberschritten oder beruehrt ohne Ausbruch -> heute keine B-Order auf dieser Seite.
+//  ATR = Mittel der RTH-Spannen (09:30-16:00) der letzten 14 Tage. Tagessperre: geschlossene Verluste des Tages
+//    >= 600 $ -> keine neuen Einstiege. Nur eine Position gleichzeitig.
+//
+//  ZAHLEN (Python, 3 MNQ, Tagessperre 600, Kosten 1,74 Pkt):
+//    2 Jahre echte MNQ-Ticks 11/2024-11/2026: V2 Sharpe 2,78 / PF 1,65 / 2.341 $ im Monat; Fassung 5 Sharpe 2,57.
+//      Der Vorsprung von V2 stammt aus den letzten ~5 Monaten (r666b, Lektion 207).
+//    21.09.-23.11.2026 (r717): V2 23 Trades, PF 2,82, +10.794 $; Fassung 5 33 Trades, PF 1,61, +6.464 $.
+//    2010-2024 auf heutigem Kursniveau (r670b): V2 Sharpe 0,24, Fassung 5 0,36 - langfristig nicht besser.
+//
+//  VORLAUF: ATR braucht 14 fertige RTH-Tage, das Vortageslevel den letzten RTH-Tag - aus 30-Min-Daten
+//    (request.security), sonst aus den Chart-Kerzen. request.security reicht nur so weit zurueck wie der Chart.
+//    Backtest: etwa einen Monat VOR dem gewuenschten Zeitraum starten.
+//    ALGO RUNNER (waermt nur ~530 Kerzen auf): Feld "ATR von Hand" fuellen (Wert z. B. aus dem Tages-Log eines
+//    Chart-Backtests, etwa woechentlich erneuern); Runner nach 16:00 New York (22:00 deutsche Zeit) starten, dann liegt
+//    die letzte RTH-Sitzung im Vorlauf (Vortageslevel fuer B). Jeden Morgen um 09:30 steht im Log, mit welcher ATR,
+//    welchem Vortageslevel und welcher Range 09:15-09:29 der Bot rechnet.
+//  CHART: MNQ (aktueller Kontrakt), 1 MINUTE, ALLE Sitzungen (V2 braucht 09:15-09:29).
+//  KOMPILIERT mit dem NorthTrader-Compiler (28.11.2026).
+// ============================================================================
+strategy("Kern-Bot MNQ V2 + IBS - Lucid 50K Runner", overlay=true, initial_capital=50000, default_qty_type="fixed", default_qty_value=1, commission_type="per_contract", commission_value=0.62, slippage=1, pyramiding=3, close_entries_rule="ANY", process_orders_on_close=false, timeMode="exchange")
+
+// ============================================================ Einstellungen
+grpL = "Lucid 50K Flex"
+phase = input.string("Eval", "Konto-Phase", options=["Eval", "Funded"], group=grpL)
+qEval = input.int(3, "MNQ in der Eval (getestet: 3)", minval=1, group=grpL)
+qFunded = input.int(2, "MNQ im Funded-Konto (getestet: 2)", minval=1, group=grpL)
+qty = math.min(phase == "Eval" ? qEval : qFunded, 40)
+grpA = "A - Eroeffnungsimpuls (V2: Stop an der Range 09:15-09:29, 2R)"
+aAn = input.bool(true, "A aktiv", group=grpA)
+aStopArt = input.string("Range 09:15-09:29 (V2)", "Stop A", options=["Range 09:15-09:29 (V2)", "0,25 x ATR (Fassung 5)"], group=grpA)
+stopRange = aStopArt == "Range 09:15-09:29 (V2)"
+aMin = input.int(15, "Messfenster ab 09:30 (Minuten)", minval=1, maxval=60, group=grpA)
+aK = input.float(0.15, "Mindestbewegung (x ATR)", step=0.05, group=grpA)
+aStop = input.float(0.25, "Stop A (x ATR) - nur bei Stop A = ATR", step=0.05, group=grpA)
+aZiel = input.float(2.0, "Ziel A (x Risiko, 0 = nur 15:55)", minval=0, step=0.5, group=grpA)
+aQty = qty
+
+grpB = "B - Vortages-Ausbruch (getestet: 09:30-12:00, Stop 0,3 ATR, 2R)"
+bAn = input.bool(true, "B aktiv", group=grpB)
+bStop = input.float(0.3, "Stop B (x ATR)", step=0.05, group=grpB)
+bZiel = input.float(2.0, "Ziel B (x Risiko)", minval=0.5, step=0.5, group=grpB)
+bQty = qty
+bBisHHMM = input.int(1200, "B: nur Beruehrungen bis (HHMM New York)", minval=931, maxval=1555, group=grpB)
+
+grpR = "Risiko"
+atrTage = input.int(14, "ATR = Mittel der RTH-Spannen (Tage)", minval=2, group=grpR)
+atrHand = input.float(766, "ATR von Hand (Punkte, 0 = aus) - nur wenn keine eigene ATR da ist (Algo Runner)", minval=0, group=grpR)
+rMin = input.float(4.0, "Stop mindestens (Punkte)", minval=0, group=grpR)
+rMax = input.float(150.0, "Stop hoechstens (Punkte)", minval=1, group=grpR)
+tagLimit3 = input.float(600, "Tagessperre bei 3 MNQ: nach geschlossenem Tagesverlust von $ (waechst mit den MNQ, 0 = aus)", minval=0, group=grpR)
+tagLimit = tagLimit3 * qty / 3
+notAus = input.float(0, "Not-Aus: Tagesverlust inkl. offen $ (0 = aus, nicht getestet)", minval=0, group=grpR)
+einePos = input.bool(true, "Nur eine Position gleichzeitig (getestet: an)", group=grpR)
+frei_ = input.string("2026-11-26,2026-11-27,2026-12-24,2026-12-25,2027-01-01,2027-01-18,2027-02-15,2027-03-26,2027-05-31,2027-06-18,2027-07-05,2027-09-06,2027-11-25,2027-11-26,2027-12-24", "Kein Handel an (JJJJ-MM-TT, Komma; US-Feiertage und Halbtage)", group=grpR)
+
+grpI = "IBS-Folgetag (r788 D06, Tagesvariante; hat Vorrang vor Kern-Shorts)"
+ibsAn = input.bool(true, "IBS aktiv", group=grpI)
+qIbs = input.int(1, "IBS: MNQ (empfohlen 1)", minval=1, group=grpI)
+ibsGrenze = input.float(0.25, "IBS-Grenze (Schluss im unteren Teil der Kassa-Spanne)", step=0.05, group=grpI)
+rsiLen = input.int(21, "RSI-Laenge (Kassa-Schluesse)", minval=2, group=grpI)
+rsiGrenze = input.float(45, "RSI-Grenze", group=grpI)
+rsiHand = input.float(0, "RSI21 von Hand (letzter Kassaschluss, 0 = aus) - nur bis der Bot 21 eigene Kassatage hat (Algo Runner)", minval=0, maxval=100, group=grpI)
+stopPct = input.float(1.5, "IBS Not-Stop in % vom Einstieg (getestet 1,5)", minval=0.1, step=0.1, group=grpI)
+
+// ============================================================ Zeit (New York)
+tz = "America/New_York"
+tick = nz(syminfo.mintick, 0.25)
+mi = hour(time, tz) * 60 + minute(time, tz)
+rthNum = mi >= 570 and mi < 960 ? 1 : 0
+istRTH = rthNum == 1
+rthAnf = rthNum == 1 and nz(rthNum[1]) == 0
+rthEnde = rthNum == 0 and nz(rthNum[1]) == 1
+tfSek = nz(timeframe.in_seconds(), 60)
+tfMin = math.max(1, math.round(tfSek / 60))
+miEnde = mi + tfMin
+wt = dayofweek(time, tz)
+werktag = wt != dayofweek.saturday and wt != dayofweek.sunday
+bBis = math.floor(bBisHHMM / 100) * 60 + bBisHHMM % 100
+kH = str.contains(frei_, str.format_time(time, "yyyy-MM-dd", tz))
+vorOeffnung = mi < 570 and miEnde >= 570
+
+// ============================================================ Tageswerte (nur abgeschlossene RTH-Tage)
+var float dH = na
+var float dL = na
+var float atrC = na
+var float vHC = na
+var float vLC = na
+var sp = array.new(0, 0.0)
+var float rO = na
+var float rgH = na
+var float rgL = na
+var int rgN = 0
+var float startNetto = 0.0
+var bool gesperrt = false
+var bool beruehrtH = false
+var bool beruehrtL = false
+var int nA = 0
+var float aSL = na
+var float aTP = na
+var float bLSL = na
+var float bLTP = na
+var float bSSL = na
+var float bSTP = na
+var float dC = na
+var float ibsV = na
+var float rsG = na
+var float rsV = na
+var float rsLetzt = na
+var int rsN = 0
+var int ctStart = 0
+var float slI = na
+
+if rthEnde
+    if not na(dH)
+        array.push(sp, dH - dL)
+        if array.size(sp) > atrTage
+            array.shift(sp)
+        vHC := dH
+        vLC := dL
+        atrC := array.size(sp) == atrTage ? array.avg(sp) : na
+        ibsV := dH > dL ? (dC - dL) / (dH - dL) : na
+        if not na(rsLetzt)
+            dd = dC - rsLetzt
+            up = dd > 0 ? dd : 0.0
+            dn = dd < 0 ? -dd : 0.0
+            if rsN == 0
+                rsG := up
+                rsV := dn
+            else
+                rsG := rsG + (up - rsG) / rsiLen
+                rsV := rsV + (dn - rsV) / rsiLen
+            rsN := rsN + 1
+        rsLetzt := dC
+    dH := na
+    dL := na
+    startNetto := strategy.netprofit
+    ctStart := int(strategy.closedtrades)
+    gesperrt := false
+    beruehrtH := false
+    beruehrtL := false
+    nA := 0
+    rgH := na
+    rgL := na
+    rgN := 0
+if istRTH
+    dH := na(dH) ? high : math.max(dH, high)
+    dL := na(dL) ? low : math.min(dL, low)
+    dC := close
+if rthAnf
+    rO := open
+
+// 1TF (30.11.2026): keine 30-Min-Abfrage mehr (request.security) - nur der Chart-Zeitrahmen.
+float atrS = na
+float vHS = na
+float vLS = na
+ausS = not na(atrS)
+float atrD = ausS ? atrS : (not na(atrC) ? atrC : (atrHand > 0 ? atrHand : na))
+atrQuelle = ausS ? "30-Min-Daten" : (not na(atrC) ? "Chart-Kerzen" : (atrHand > 0 ? "von Hand" : "keine"))
+vH = ausS ? vHS : vHC
+vL = ausS ? vLS : vLC
+
+// IBS-Folgetag: Lage am Morgen (eigene Position je Einstieg aus den offenen Trades)
+float ibsPos = 0.0
+if strategy.opentrades > 0
+    for i = 0 to int(strategy.opentrades) - 1
+        if strategy.opentrades.entry_id(i) == "I"
+            ibsPos := ibsPos + strategy.opentrades.size(i)
+kernPos = strategy.position_size - ibsPos
+float rsiC = rsN >= rsiLen ? (rsV == 0 ? 100.0 : 100.0 - 100.0 / (1.0 + rsG / rsV)) : na
+float rsiNutz = not na(rsiC) ? rsiC : (rsiHand > 0 ? rsiHand : na)
+rsiQuelle = not na(rsiC) ? "Chart-Kerzen" : (rsiHand > 0 ? "von Hand" : "keine")
+okI = ibsAn and vorOeffnung and werktag and not kH and not na(ibsV) and ibsV < ibsGrenze and not na(rsiNutz) and rsiNutz < rsiGrenze and ibsPos == 0 and kernPos == 0
+ibsBlock = ibsPos > 0 or okI
+if okI
+    slI := math.round(close * (1 - stopPct / 100) / tick) * tick
+if vorOeffnung and werktag and ibsAn
+    logInfo("IBS-Folgetag " + str.format_time(time, "yyyy-MM-dd", tz) + ": IBS Vortag " + (na(ibsV) ? "fehlt (Runner nach 16:00 NY starten)" : str.tostring(math.round(ibsV * 100) / 100)) + " | RSI21 " + (na(rsiNutz) ? "FEHLT (RSI21 von Hand fuellen)" : str.tostring(math.round(rsiNutz * 10) / 10) + " (" + rsiQuelle + ")") + (kH ? " | heute kein Handel (Feiertag/Halbtag)" : "") + " -> " + (okI ? "KAUF 09:30, " + str.tostring(qIbs) + " MNQ, Stop " + str.tostring(slI) + " - heute keine Kern-Shorts, solange IBS offen" : "kein IBS-Trade"))
+
+// Vor-Eroeffnungs-Range 09:15-09:29 (Stop A = Range)
+inRange = mi >= 555 and mi < 570
+if inRange
+    rgH := na(rgH) ? high : math.max(rgH, high)
+    rgL := na(rgL) ? low : math.min(rgL, low)
+    rgN := rgN + tfMin
+
+// Tages-Log um 09:30: womit rechnet der Bot heute?
+if rthAnf and werktag
+    logInfo("Kern V2 Lucid " + phase + " " + str.tostring(qty) + " MNQ, Tagessperre " + str.tostring(math.round(tagLimit)) + " $ | " + str.format_time(time, "yyyy-MM-dd", tz) + ": ATR " + (na(atrD) ? "FEHLT -> heute kein Trade (ATR von Hand fuellen)" : str.tostring(math.round(atrD * 100) / 100) + " (" + atrQuelle + ")") + " | Vortag H " + (na(vH) ? "-" : str.tostring(vH)) + " L " + (na(vL) ? "-" : str.tostring(vL)) + " | Range 09:15-09:29 " + (rgN >= 5 ? str.tostring(rgL) + "-" + str.tostring(rgH) : "unvollstaendig (" + str.tostring(rgN) + " Min) -> heute kein A mit Range-Stop"))
+
+// ============================================================ Tagessperre / Not-Aus
+// Tagessperre nur aus Kern-Trades (IBS-Trades zaehlen nicht mit - so getestet)
+float tagGeschl = 0.0
+if strategy.closedtrades > ctStart
+    for i = ctStart to int(strategy.closedtrades) - 1
+        if not (strategy.closedtrades.entry_id(i) == "I")
+            tagGeschl := tagGeschl + strategy.closedtrades.profit(i)
+tagPnl = tagGeschl + strategy.openprofit
+if tagLimit > 0 and not gesperrt and tagGeschl <= -tagLimit
+    gesperrt := true
+notAusJetzt = notAus > 0 and tagPnl <= -notAus and strategy.position_size != 0
+if notAusJetzt
+    gesperrt := true
+cancelAllOrders(notAusJetzt)
+flatten(notAusJetzt, comment="Not-Aus")
+
+// Kern-Bot: nur seine eigene Position zaehlt; solange IBS long ist (oder heute 09:30 kauft), keine Kern-Shorts
+frei(d) => (d == -1 and ibsBlock) ? false : (einePos ? kernPos == 0 : (kernPos == 0 or math.sign(kernPos) == d))
+
+// ============================================================ A Eroeffnungsimpuls
+sigA = aAn and werktag and not kH and mi < 570 + aMin and miEnde >= 570 + aMin and not na(atrD) and not na(rO) and not gesperrt and nA < 1
+mv = close - nz(rO, close)
+dA = mv > 0 ? 1 : -1
+float RA = aStop * nz(atrD)
+if stopRange
+    RA := rgN >= 5 ? (dA == 1 ? close - rgL : rgH - close) : na
+okA = sigA and math.abs(mv) > aK * nz(atrD) and not na(RA) and RA >= rMin and RA <= rMax and frei(dA)
+if okA
+    aSL := close - dA * RA
+    aTP := aZiel > 0 ? close + dA * aZiel * RA : na
+    nA := nA + 1
+    logInfo("Kern V2 A " + (dA == 1 ? "LONG" : "SHORT") + " | Bewegung " + str.tostring(mv) + " | Stop " + str.tostring(aSL) + " (" + str.tostring(RA) + " Pkt) | Ziel " + str.tostring(aTP))
+longEntry(okA and dA == 1, orderType="market", qty=aQty, id="A", comment="Kern V2 A long")
+shortEntry(okA and dA == -1, orderType="market", qty=aQty, id="A", comment="Kern V2 A short")
+if not na(aSL)
+    stopLoss(stop=aSL, fromEntry="A", comment="Stop A")
+if not na(aTP)
+    takeProfit(limit=aTP, fromEntry="A", comment="Ziel A")
+
+// ============================================================ B Vortages-Ausbruch
+fensterB = mi >= 570 and mi < bBis
+if mi < 570 and miEnde >= 570
+    if not na(vH) and close >= vH
+        beruehrtH := true
+    if not na(vL) and close <= vL
+        beruehrtL := true
+if fensterB and not na(vH) and high >= vH
+    beruehrtH := true
+if fensterB and not na(vL) and low <= vL
+    beruehrtL := true
+scharfB = bAn and werktag and not kH and miEnde >= 570 and miEnde < bBis and not na(atrD) and not gesperrt
+RB = na(atrD) ? na : math.min(math.max(bStop * atrD, rMin), rMax)
+okBL = scharfB and not beruehrtH and frei(1)
+okBS = scharfB and not beruehrtL and frei(-1)
+if okBL
+    bLSL := vH + tick - RB
+    bLTP := vH + tick + bZiel * RB
+if okBS
+    bSSL := vL - tick + RB
+    bSTP := vL - tick - bZiel * RB
+okBLn = okBL ? 1 : 0
+okBSn = okBS ? 1 : 0
+longEntry(okBL, orderType="stop", price=nz(vH) + tick, qty=bQty, id="BL", comment="Kern V2 B long")
+cancelOrder(not okBL and nz(okBLn[1]) == 1, "BL")
+shortEntry(okBS, orderType="stop", price=nz(vL) - tick, qty=bQty, id="BS", comment="Kern V2 B short")
+cancelOrder(not okBS and nz(okBSn[1]) == 1, "BS")
+if not na(bLSL)
+    stopLoss(stop=bLSL, fromEntry="BL", comment="Stop B long")
+    takeProfit(limit=bLTP, fromEntry="BL", comment="Ziel B long")
+if not na(bSSL)
+    stopLoss(stop=bSSL, fromEntry="BS", comment="Stop B short")
+    takeProfit(limit=bSTP, fromEntry="BS", comment="Ziel B short")
+
+// ============================================================ IBS-Einstieg 09:30 (Markt) + Not-Stop
+longEntry(okI, orderType="market", qty=qIbs, id="I", comment="IBS-Folgetag long")
+if not na(slI)
+    stopLoss(stop=slI, fromEntry="I", comment="IBS Not-Stop")
+if vorOeffnung
+    ibsV := na
+if ibsPos == 0 and not okI and not vorOeffnung
+    slI := na
+
+// ============================================================ Zeitausstieg 15:55 + Sicherheitsnetz
+zeitAus = mi < 955 and miEnde >= 955
+cancelAllOrders(zeitAus)
+flatten(zeitAus and strategy.position_size != 0, comment="15:55")
+flatten(not istRTH and strategy.position_size != 0, comment="ausserhalb RTH")
+
+// ============================================================ Anzeige
+plot(istRTH ? vH : na, "Vortageshoch", color=color.red, linewidth=2, style=plot.style_linebr)
+plot(istRTH ? vL : na, "Vortagestief", color=color.green, linewidth=2, style=plot.style_linebr)
+plot(istRTH and ibsPos > 0 ? slI : na, "IBS Not-Stop", color=color.purple, linewidth=1, style=plot.style_linebr)
+plot(istRTH ? rO : na, "Eroeffnung 09:30", color=color.gray, linewidth=1, style=plot.style_linebr)
+plot(stopRange and rgN >= 5 and (inRange or istRTH) ? rgH : na, "Range 09:15-09:29 Hoch", color=color.orange, linewidth=1, style=plot.style_linebr)
+plot(stopRange and rgN >= 5 and (inRange or istRTH) ? rgL : na, "Range 09:15-09:29 Tief", color=color.orange, linewidth=1, style=plot.style_linebr)
