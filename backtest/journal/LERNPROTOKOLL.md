@@ -2469,3 +2469,6 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   am 15.04. gekauft, funded 19.08., ab Oktober ~+19.000-27.000/Monat. r794 2021-26 (47 Starts): 1. Konto funded Median 123 Tage
   (44-280), 1. Auszahlung Median 161 Tage (67-377), 4 Konten gleichzeitig funded Median 319 Tage; Summe nach 12 Monaten Median
   +16.600 (25-75 %: +9.600..+47.500), nach 24 Monaten +145.700; Monate 7-24 im Mittel +8.000/Monat, aber 37 % der Monate ohne Auszahlung.
+- Nachtrag r799 (Auszahlungs-Schwelle, Plan C): Schwelle 1 / 500 / 1.000 / 2.000 / 3.000 / 5.000 / 10.000 -> 1. Auszahlung Median
+  147 / 147 / 152 / 161 / 161 / 171 / 223 Tage; 24 Monate netto +141k / +141k / +141k / +146k / +148k / +131k / +121k.
+  Unter 2.000 bringt nichts mehr: der Engpass ist die Challenge (+10.000 / +5.000, ~4 Monate) plus 14 Tage, nicht die Schwelle.

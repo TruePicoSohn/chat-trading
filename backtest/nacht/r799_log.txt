@@ -1,0 +1,9 @@
+r799 - Plan C (max. 4 Konten) mit verschiedenen Auszahlungs-Schwellen, r794-Reihe 2021-26, 47 Starts je 24 Monate
+    Schwelle | 1. Auszahlung Median | 12 Monate netto Median | 24 Monate netto Median (schlechtester) | Konten verloren
+           1 |   147 Tage            |    +16,491             |   +141,045 (  +59,393)            | 5.5
+         500 |   147 Tage            |    +16,491             |   +141,181 (  +56,834)            | 5.4
+       1,000 |   152 Tage            |    +19,838             |   +140,555 (  +60,986)            | 5.4
+       2,000 |   161 Tage            |    +16,635             |   +145,676 (  +49,500)            | 5.5
+       3,000 |   161 Tage            |    +14,656             |   +147,875 (  +51,222)            | 5.5
+       5,000 |   171 Tage            |    +14,071             |   +131,091 (  +53,117)            | 5.3
+      10,000 |   223 Tage            |    +14,874             |   +121,438 (  +21,166)            | 3.2
