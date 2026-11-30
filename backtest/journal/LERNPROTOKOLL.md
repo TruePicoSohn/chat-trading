@@ -2433,3 +2433,18 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   IBS-Vorrang). Simulation nur 2 Jahre (Credits): IBS 35/35 = Python, Kern 369/379 = F6 V2 (die 10 fehlenden = blockierte
   Kern-Shorts). ACHTUNG: in diesen 2 Jahren haetten die blockierten Shorts +1.719 $ gebracht (2021-26 dagegen -2.725 $) ->
   der Vorrang ist kein sicherer Vorteil; IBS selbst +315 $/Monat (PF 2,09). Gesamt +2.728 statt +2.485 $/Monat.
+
+## Lektion 274 (30.11.2026, r795) - 200 neue Intraday-Strategien (flat zum Sitzungsende) auf MNQ und Gold: 0 von 397 bestehen
+- Vorab festgelegt (r795_vorab.json, Katalog + Motor committet vor dem Lauf 1fb4a22): 11 Familien (Eroeffnung, Extreme, Luecken,
+  VWAP, Kalender, Vortag, Umkehr, Zeitfenster, Volumen/Kerzen, Momentum, Struktur), MNQ 09:30-16:00 (1 Pkt Kosten, Lernen 2010-17,
+  Pruefen 2018-26), Gold 08:20-16:30 (0,25 $/oz, 2013-19 / 2020-26). p = max(Vorzeichen-Zufall 2.000, Zufallszeit 1.000), BH q 0,10.
+- Ergebnis: 397 gueltig, BESTANDEN 0. Kein p kommt unter die BH-Grenze (Rang 1 braucht 0,00025; kleinstes p 0,001 = Aufloesungsgrenze).
+  Etwas mehr kleine p als reiner Zufall (p<=0,01: 23 statt ~4; p<=0,05: 62 statt ~20) -> schwache Spuren, aber nichts Belastbares.
+- PF > 1,2 in beiden Zeitraeumen (ohne Signifikanz): MNQ S07 "Vortag breite Spanne -> gegen Vortagesrichtung" 1,39/1,62 (p 0,006),
+  P10 "Eroeffnung ausserhalb Overnight-Spanne -> folgen" 1,27/1,46 (p 0,008), Z01 "1. Kerze Koerper > 0,15 ATR -> folgen"
+  1,21/1,32 (p 0,015); Gold C10 "Volumenspitze ausserhalb Eroeffnungsstunde -> folgen" 1,71/1,47 (p 0,037, n 88/122),
+  K23 erste 2 Monatstage long 1,29/1,24 (p 0,17), S27 1,67/1,40 (n 57/72, p 0,12).
+- Viele "nur im Pruefzeitraum gut" (K17 Montag, O17-O19, M12, Z15: Lernen PF < 1) = typisches Zeitraum-Rauschen, nicht verwenden.
+- Lehre: Wie r788 - intraday auf Indexfutures/Gold ist mit einfachen Regeln kaum noch etwas Neues zu holen; P10/Z01 sind Verwandte
+  des Eroeffnungsimpulses, den der Kern-Bot schon handelt (Wiederholung, keine Entdeckung). Kern-Bot V2 bleibt die Intraday-Kante.
+  Kandidaten S07/P10/Z01/C10 nur in einer NEUEN, vorab festgelegten Runde (z. B. andere Maerkte ES/RTY als Bestaetigung) weiter.

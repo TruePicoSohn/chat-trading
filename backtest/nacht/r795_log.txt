@@ -1,0 +1,32 @@
+r795 - 200 neue Intraday-Strategien (flat zum Sitzungsende) x 2 Maerkte. MNQ 09:30-16:00 NY (Kosten 1,0 Pkt), Gold 08:20-16:30 NY (0,25 $/oz).
+Gueltige Tests (>= 30 Trades je Zeitraum): 397 von 400 | Benjamini-Hochberg-Grenze (q 0,10): p <= 0.00000
+
+=== MNQ: gueltig 200 | PF > 1 im Pruefen 95 | robust (PF > 1,1 beide) 4 | BESTANDEN 0
+    S07  Vortag breite Spanne (> 1,5 ATR) -> Sitzung gegen Vortagesrichtung L n=  257 PF 1.39 | P n=  342 PF 1.62 p_vz 0.0035 p_zeit 0.0060
+    Z02  Eroeffnungsschwung: 1. Kerze Koerper > 0.3 ATR -> folgen bis Schlu L n=   61 PF 0.76 | P n=  112 PF 1.47 p_vz 0.0650 p_zeit 0.0450
+    P10  Eroeffnung ausserhalb der Overnight-Spanne -> folgen               L n=  302 PF 1.27 | P n=  423 PF 1.46 p_vz 0.0020 p_zeit 0.0080
+    S06  Vortag schwacher Schluss (IBS < 0,2) -> long erst nach 30 Min, wen L n=  147 PF 0.99 | P n=  216 PF 1.41 p_vz 0.0570 p_zeit 0.0240
+    K17  Montag: long von der 1. Kerze bis Schluss                          L n=  383 PF 0.99 | P n=  460 PF 1.37 p_vz 0.0045 p_zeit 0.0380
+    Z01  Eroeffnungsschwung: 1. Kerze Koerper > 0.15 ATR -> folgen bis Schl L n=  459 PF 1.21 | P n=  699 PF 1.32 p_vz 0.0020 p_zeit 0.0150
+    O17  ORB 30 Min nach NR4-Vortag                                         L n=  521 PF 0.86 | P n=  591 PF 1.30 p_vz 0.0075 p_zeit 0.0180  [frueher: ORB (r537/r668)]
+    O19  ORB 30 Min nach Vortag schmal (< 0,7 ATR)                          L n=  499 PF 0.69 | P n=  587 PF 1.28 p_vz 0.0080 p_zeit 0.0310  [frueher: ORB (r537/r668)]
+    O18  ORB 30 Min nach NR7-Vortag                                         L n=  307 PF 0.65 | P n=  357 PF 1.27 p_vz 0.0430 p_zeit 0.0470  [frueher: ORB (r537/r668)]
+    M12  MACD-Nulllinienkreuz (15 Min) erst nach 60 Min Sitzung             L n= 1042 PF 0.78 | P n= 1130 PF 1.27 p_vz 0.0020 p_zeit 0.0010
+    S05  Vortag schwacher Schluss (IBS < 0,2) -> long Sitzung (Intraday-IBS L n=  306 PF 1.03 | P n=  419 PF 1.26 p_vz 0.0420 p_zeit 0.0320
+    Z15  Bewegung seit Eroeffnung > 0.5 ATR (Vormittag) -> folgen bis Schlu L n= 1016 PF 0.94 | P n= 1255 PF 1.26 p_vz 0.0010 p_zeit 0.0020
+
+=== GOLD: gueltig 197 | PF > 1 im Pruefen 60 | robust (PF > 1,1 beide) 4 | BESTANDEN 0
+    G09  Luecke > 1.0 ATR folgen (Gap and Go), raus Sitzungsende            L n=  148 PF 0.93 | P n=  177 PF 1.67 p_vz 0.0075 p_zeit 0.0060  [frueher: Luecken (r538)]
+    C10  Volumenspitze ausserhalb der Eroeffnungsstunde -> folgen bis Schlu L n=   88 PF 1.71 | P n=  122 PF 1.47 p_vz 0.0370 p_zeit 0.0230
+    S27  Effizienz der 1. Stunde > 0,6 (gerichtet) -> folgen bis Schluss    L n=   57 PF 1.67 | P n=   72 PF 1.40 p_vz 0.0905 p_zeit 0.1199
+    S13  Unruhige Phase (ATR5/ATR20 > 1,2) -> ORB-30-Fehlausbruch handeln   L n=  220 PF 0.98 | P n=  224 PF 1.35 p_vz 0.0440 p_zeit 0.0160
+    P10  Eroeffnung ausserhalb der Overnight-Spanne -> folgen               L n=  173 PF 1.04 | P n=  143 PF 1.35 p_vz 0.0615 p_zeit 0.1289
+    S01  Eroeffnung ueber Vortageshoch -> long bis Schluss (Spiegel)        L n=  758 PF 0.93 | P n=  770 PF 1.32 p_vz 0.0010 p_zeit 0.0180
+    S48  Eroeffnung > 0,5 ATR ueber/unter Vortagesschluss UND ausserhalb Vo L n=  480 PF 0.98 | P n=  488 PF 1.30 p_vz 0.0075 p_zeit 0.0150
+    G10  Luecke + 1. Kerze in Lueckenrichtung -> folgen                     L n=  907 PF 0.97 | P n=  870 PF 1.29 p_vz 0.0005 p_zeit 0.0300  [frueher: Luecken (r538)]
+    S41  Auf-/Ab-Volumen der 1. Stunde (Vorzeichen x Volumen) > +-30 % -> f L n=  553 PF 0.84 | P n=  556 PF 1.28 p_vz 0.0045 p_zeit 0.0130
+    S30  Erste Kerze mit hohem Volumen (> 1,5x Schnitt der Erstkerzen) -> R L n=  129 PF 0.82 | P n=  153 PF 1.25 p_vz 0.1209 p_zeit 0.0819
+    K23  Erste 2 Handelstage des Monats: long Sitzung                       L n=  168 PF 1.29 | P n=  166 PF 1.24 p_vz 0.1029 p_zeit 0.1698
+    S49  Eroeffnung > 0,5 ATR Luecke, aber innerhalb Vortagesspanne -> schl L n=  108 PF 0.80 | P n=  128 PF 1.20 p_vz 0.1774 p_zeit 0.2138
+
+=============== ERGEBNIS r795: 0 von 397 Tests bestanden
