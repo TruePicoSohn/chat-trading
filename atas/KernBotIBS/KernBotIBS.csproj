@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- ATAS Windows. Die 5 DLLs aus dem ATAS-Programmordner nach lib\ kopieren
+       (wie beim FIX7-Build): OFT.Attributes, ATAS.Strategies, ATAS.Indicators,
+       ATAS.DataFeedsCore, Utils.Common. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <OutputType>Library</OutputType>
+    <AssemblyName>KernBotIBS</AssemblyName>
+    <RootNamespace>MNQStrategies</RootNamespace>
+    <AtasLib Condition="'$(AtasLib)' == ''">lib</AtasLib>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Testprojekte nicht mitbauen -->
+    <Compile Remove="test/**" />
+    <None Remove="test/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="OFT.Attributes">
+      <HintPath>$(AtasLib)/OFT.Attributes.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ATAS.Strategies">
+      <HintPath>$(AtasLib)/ATAS.Strategies.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ATAS.Indicators">
+      <HintPath>$(AtasLib)/ATAS.Indicators.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ATAS.DataFeedsCore">
+      <HintPath>$(AtasLib)/ATAS.DataFeedsCore.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Utils.Common">
+      <HintPath>$(AtasLib)/Utils.Common.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

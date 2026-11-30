@@ -1,0 +1,14 @@
+IBS: Python 35 Trades, Bot 35 Trades
+  [OK] gleiche IBS-Tage
+  [OK] gleiche Einstiegskurse
+  [OK] gleiche Ausstiegskurse
+Kern: F6-V2 379 Trades, Bot 369 | nur F6: 10 (davon Kern-Shorts waehrend IBS offen: 10) | nur Bot: 0
+  [OK] jeder fehlende Kern-Trade ist ein Kern-Short waehrend IBS (oder Folge der Tagessperre am selben Tag)
+
+Kennzahlen 23.11.2024-23.11.2026 (Kern 3 MNQ, IBS 1 MNQ, Kosten 1,74 $ je Kontrakt und Seite):
+Kern-Bot F6 V2 allein   : 338 Trades, PF 1.67, +59,591 $ = +2,485 $/Monat | schlechtester Tag -1,305 $ | groesster Rueckgang 6,990 $
+Bot: Kern-Teil          : 328 Trades, PF 1.68, +57,872 $ = +2,413 $/Monat | schlechtester Tag -1,305 $ | groesster Rueckgang 6,990 $
+Bot: IBS-Teil           : 35 Trades, PF 2.09, +7,560 $ = +315 $/Monat | schlechtester Tag -872 $ | groesster Rueckgang 2,423 $
+Bot gesamt (Kern + IBS) : 363 Trades, PF 1.71, +65,432 $ = +2,728 $/Monat | schlechtester Tag -1,330 $ | groesster Rueckgang 6,990 $
+
+ERGEBNIS: alle Pruefungen OK

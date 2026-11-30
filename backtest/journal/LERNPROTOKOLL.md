@@ -2429,3 +2429,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Tage drehen eher hoch), Hoehe unsicher. Umgesetzt als "Kern-Bot MNQ V2 + IBS - Lucid 50K Runner" (NorthTrader, neu),
   inkl. Tagessperre nur aus Kern-Trades und "kein Handel" an US-Feiertagen/Halbtagen (vorher fehlte das im NT-Kern-Bot:
   CME-Fruehschluss 13:00/13:15 haette eine Position bis 18:00 liegen lassen).
+- Nachtrag r793 (ATAS, Nutzerwunsch): "Kern-Bot MNQ V2 + IBS (Lucid 50K)" = KernBotF6 + IBS-Modul (eigene Buchfuehrung,
+  IBS-Vorrang). Simulation nur 2 Jahre (Credits): IBS 35/35 = Python, Kern 369/379 = F6 V2 (die 10 fehlenden = blockierte
+  Kern-Shorts). ACHTUNG: in diesen 2 Jahren haetten die blockierten Shorts +1.719 $ gebracht (2021-26 dagegen -2.725 $) ->
+  der Vorrang ist kein sicherer Vorteil; IBS selbst +315 $/Monat (PF 2,09). Gesamt +2.728 statt +2.485 $/Monat.

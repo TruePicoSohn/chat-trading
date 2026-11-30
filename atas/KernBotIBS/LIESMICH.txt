@@ -1,0 +1,42 @@
+Kern-Bot MNQ V2 + IBS (Lucid 50K)  -  ATAS Windows
+==================================================
+
+= Kern-Bot Fassung 6 (siehe atas/KernBotF6/LIESMICH.txt, hier mit Stop A = Range 09:15-09:29 (V2) als Standard)
+  PLUS IBS-Folgetag in EINER Strategie (30.11.2026).
+
+IBS-FOLGETAG (r788 Regel D06 als Tagesvariante, Zeiten New York)
+  Kassa-Schluss im unteren Viertel der Spanne 09:30-16:00 (IBS < 0,25) UND RSI(21) der Kassa-Schluesse < 45
+  -> naechster Handelstag 09:30 long (Markt), Not-Stop 1,5 % vom Schluss der 09:29-Kerze, raus 15:55.
+  Eigene Buchfuehrung (Orders "IBS ..."), zaehlt NICHT zur Tagessperre des Kern-Bots.
+VORRANG: solange IBS long ist, macht der Kern-Bot keine Shorts (auch keine B-Short-Order).
+  Kern-Longs duerfen dazu (dann bis 4 MNQ: 3 Kern + 1 IBS).
+  Grund (r792, 2021-2026): an 51 von 122 IBS-Tagen wollte der Kern-Bot short; diese Shorts brachten zusammen -2.725 $.
+  In den letzten 2 Jahren (r793) war es umgekehrt: die 10 blockierten Shorts haetten +1.719 $ gebracht.
+  Der Vorrang ist also kein sicherer Vorteil; IBS selbst traegt aber in beiden Zeitraeumen.
+
+GEPRUEFT (r793, Simulation gegen ATAS-Platzhalter, MNQ-Minuten 08/2024-11/2026, 3 MNQ Kern + 1 MNQ IBS, Kosten 1,74 $/Seite)
+  - IBS: 35 von 35 Trades = unabhaengige Python-Rechnung (Tag, Einstieg, Ausstieg).
+  - Kern: 369 von 379 Trades = Kern-Bot F6 (V2) Fuellung fuer Fuellung; die 10 fehlenden sind genau die
+    Kern-Shorts, die an IBS-Tagen eingestiegen waeren, solange IBS offen war. Kein zusaetzlicher Trade.
+  - 23.11.2024-23.11.2026: Kern F6 V2 allein +2.485 $/Monat (PF 1,67) | Bot gesamt +2.728 $/Monat (PF 1,71),
+    schlechtester Tag -1.330 $ (allein -1.305 $), groesster Rueckgang 6.990 $ (gleich).
+  - Gebaut gegen die echten ATAS-Bibliotheken (vom Nutzer am 28.11.2026): ohne Fehler.
+
+STARTEN
+  1. Chart MNQ (aktueller Kontrakt, Dez 2026 = MNQZ26; um den 10.12. auf Maerz 2027 wechseln), 1 Minute, alle Sitzungen.
+  2. Verlauf: in den Chart-Einstellungen die Zahl der geladenen Tage auf 120 stellen (ATR braucht 14 Kassatage,
+     RSI21 mind. 22 - mit 120 Tagen stimmt der RSI mit dem Backtest ueberein).
+  3. Strategien -> "Kern-Bot MNQ V2 + IBS (Lucid 50K)" -> Konto waehlen, erst "Handel aktiv" = AUS.
+     Im Log: "Neuer Tag ... ATR ..." und um 09:29 NY (15:29 deutsch) "IBS ...: IBS Vortag x | RSI21 y (Chart) -> ...".
+     Steht dort "RSI21 fehlt" -> mehr Tage laden oder Feld "RSI von Hand" fuellen.
+  4. Dann "Handel aktiv" einschalten.
+
+EINSTELLUNGEN LUCID 50K FLEX
+  Kontrakte A / B ............ Eval 3 / 3, Funded 2 / 2  (wie r749)
+  Tagessperre ................ 100 Punkte je Kontrakt (= 600 $ bei 3 MNQ)
+  Stop A an der Range (V2) ... an
+  IBS-Folgetag aktiv ......... an, 1 Kontrakt, Grenze 0,25, RSI 21 < 45, Not-Stop 1,5 %
+  Kein Handel an ............. Liste der US-Feiertage/Halbtage (bis Ende 2027 eingetragen)
+
+BAUEN (nur noetig, wenn ATAS ein Update bekommt): build.bat (Windows) bzw. bash build_mac.sh (Mac/Parallels),
+wie beim Kern-Bot F6. Nie gleichzeitig mit KernBotF6 oder einem NorthTrader-MNQ-Bot auf demselben Konto.
