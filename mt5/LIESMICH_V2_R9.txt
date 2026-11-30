@@ -1,0 +1,30 @@
+FTMO_Index_Plan_R9_EA.mq5 - Nasdaq-Kern-Bot V2 + 9 Rueckkauf-Regeln in EINER Datei (30.11.2026)
+=================================================================================================
+
+WAS ER MACHT
+- Teil 1 = FTMO_Index_Plan_EA (Nasdaq-V2, unveraendert): A Eroeffnungsimpuls + B Vortages-Ausbruch, 1,25 % Risiko je Trade,
+  raus spaetestens 15:55 NY. Magic 20261230.
+- Teil 2 = NAS100_Rueckkauf_9_EA 1.10: D01, D06, D12, D14, D18, D28, D32, D35, D118 (nur long, Tagesbasis Kassa 09:30-16:00 NY),
+  Entscheidung 15:58 NY, Positionen bleiben ueber Nacht (1-5 Tage). Je Regel eigene Magic 20261250 ... 20261258.
+- Der V2-Teil schliesst nur seine eigenen Positionen. Schalter "Rueckkauf-Teil aktiv" = false -> exakt der alte Nasdaq-Bot.
+
+EINSTELLUNGEN (Standard)
+- Nennwert je Regel 10 % von FESTER Basis 100.000 (= 10.000 $ je Regel, waechst nicht mit dem Konto).
+- Hoechstens 0,6 Lots je Regel (US100/NAS100 mit 1 $ je Punkt: 10.000 $ bei Kurs ~24.000 = ~0,4 Lots).
+  Hat dein Symbol eine andere Kontraktgroesse, steht die richtige Lotzahl im Journal (Zeile "Rueckkauf 9: Konto ...") -
+  dann die Obergrenze auf ca. das 1,5-Fache davon setzen.
+- Kein Not-Stop (so getestet).
+
+WICHTIG
+- HEDGING-KONTO noetig (FTMO ist Hedging). Auf einem Netting-Konto verrechnen sich V2-Shorts und Rueckkauf-Longs; der EA
+  schreibt das beim Start ins Journal. Im Strategietester ebenfalls ein Hedging-Konto benutzen.
+- Das Terminal muss um 15:58 NY laufen (VPS). M30-Verlauf von mind. 205 Kassatagen noetig (Chart weit zurueckscrollen).
+- Ueber-Nacht-Risiko: bis zu 9 Positionen gleichzeitig (90 % Nennwert). FTMO zaehlt offene Verluste zur 5.000-$-Tagesgrenze.
+
+ERWARTUNG (r794, FTMO 100K, 2021-01 bis 2026-11, Tagesbewertung 16:00 NY, CFD-Kosten)
+- V2 allein:           +3.173 $/Monat, groesster Rueckgang 29.558 $, schlechtester Tag -2.638 $
+- V2 + 9 Regeln 10 %:  +3.641 $/Monat, groesster Rueckgang 28.135 $, schlechtester Tag -3.992 $ (04.04.2025)
+- V2 + 9 Regeln 5 %:   +3.407 $/Monat, groesster Rueckgang 28.846 $, schlechtester Tag -2.769 $
+- Streng gegen Zufallskauftage bestanden nur D01 und D06 (r788b); die anderen 7 nur in einem der beiden Zeitraeume.
+
+ERST AUF DEMO. Hier NICHT kompiliert (kein MetaEditor) - beim ersten Kompilieren Fehler bitte schicken.

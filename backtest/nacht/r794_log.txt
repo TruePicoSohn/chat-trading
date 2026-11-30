@@ -1,0 +1,8 @@
+r794 - Nasdaq-V2 + 9 Rueckkauf-Regeln auf FTMO 100K, 2021-01 bis 2026-11, ohne Zinseszins
+  Nasdaq-V2 allein (1,25 % je Trade)           |   +3,173 $/Monat | Monate plus  72 % | PF Tage 1.34 | max. Rueckgang  29,558 $ | schlechtester Tag  -2,638 $ | Tage < -5.000 $: 0
+  9 Regeln je 10 % allein                      |     +468 $/Monat | Monate plus  75 % | PF Tage 1.25 | max. Rueckgang   9,723 $ | schlechtester Tag  -3,992 $ | Tage < -5.000 $: 0
+  V2 + 9 Regeln je 10 %                        |   +3,641 $/Monat | Monate plus  75 % | PF Tage 1.38 | max. Rueckgang  28,135 $ | schlechtester Tag  -3,992 $ | Tage < -5.000 $: 0
+     schlechteste 3 Tage: 2025-04-04 -3,992 $, 2022-06-13 -2,980 $, 2022-12-28 -2,975 $
+  9 Regeln je 5 % allein                       |     +234 $/Monat | Monate plus  75 % | PF Tage 1.25 | max. Rueckgang   4,862 $ | schlechtester Tag  -1,996 $ | Tage < -5.000 $: 0
+  V2 + 9 Regeln je 5 %                         |   +3,407 $/Monat | Monate plus  75 % | PF Tage 1.36 | max. Rueckgang  28,846 $ | schlechtester Tag  -2,769 $ | Tage < -5.000 $: 0
+     schlechteste 3 Tage: 2022-12-28 -2,769 $, 2021-09-10 -2,732 $, 2023-10-19 -2,677 $
