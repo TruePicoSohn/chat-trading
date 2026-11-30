@@ -22,9 +22,15 @@
 //|  Streng gegen Zufallskauftage bestanden nur D01 und D06 (r788b) -   |
 //|  die anderen 7 nur in einem der beiden Zeitraeume. ERST AUF DEMO.   |
 //|  NICHT hier kompiliert.                                             |
+//|  1.10 (30.11.2026): Nutzer-Test zeigte viel zu grosse Positionen.  |
+//|   - NETTING-Konto (z. B. im Tester): dort gibt es nur EINE Position |
+//|     je Symbol, die anderen Regeln sahen "keine Position" und kauften|
+//|     jeden Tag nach. Jetzt Buchfuehrung je Regel (GlobalVariables). |
+//|   - Lots: Gegenprobe mit der Kontraktgroesse (kleinere Lotzahl     |
+//|     gewinnt) + Obergrenze InpMaxLots; Rechnung steht im Journal.   |
 //+------------------------------------------------------------------+
 #property copyright "chat-trading r788/r788b"
-#property version   "1.00"
+#property version   "1.10"
 #include <Trade/Trade.mqh>
 
 input group "Regeln an/aus"
@@ -43,6 +49,7 @@ input double InpAnteil        = 10.0;    // Nennwert JE REGEL in % des Kontos (e
 input double InpMaxGesamt     = 0.0;     // 0 = aus; sonst hoechstens so viel % Gesamt-Nennwert ueber alle Regeln (neue Einstiege werden ausgelassen)
 input double InpStartKapital  = 0.0;     // 0 = aktueller Kontostand, sonst feste Basis
 input double InpFesteLots     = 0.0;     // > 0: feste Lots je Regel statt Anteil
+input double InpMaxLots       = 0.0;     // > 0: hoechstens so viele Lots je Regel (Sicherheitsgrenze)
 input double InpNotStopProzent= 0.0;     // 0 = kein Stop (getestet); > 0 = Not-Stop in % vom Kurs (NICHT getestet)
 input double InpMaxSpread     = 5.0;     // kein Einstieg bei groesserem Spread (Indexpunkte)
 
@@ -60,6 +67,7 @@ input int    InpSlippage = 50;
 CTrade trade;
 int    entschiedenTag = -1;
 string meldung = "gestartet", werteTxt = "";
+bool   NETTING = false;                  // Netting-Konto: nur eine Position je Symbol -> Buchfuehrung je Regel ueber GlobalVariables
 string NAMEN[9] = {"D01", "D06", "D12", "D14", "D18", "D28", "D32", "D35", "D118"};
 string FRUEH = "2024.01.15,2024.02.19,2024.03.29,2024.05.27,2024.06.19,2024.07.03,2024.07.04,2024.09.02,2024.11.28,2024.11.29,2024.12.24,2025.01.20,2025.02.17,2025.04.18,2025.05.26,2025.06.19,2025.07.03,2025.07.04,2025.09.01,2025.11.27,2025.11.28,2025.12.24,2026.01.19,2026.02.16,2026.04.03,2026.05.25,2026.06.19,2026.07.03,2026.09.07,2026.11.26,2026.11.27,2026.12.24,2027.01.18,2027.02.15,2027.03.26,2027.05.31,2027.06.18,2027.07.05,2027.09.06,2027.11.25,2027.11.26,2027.12.24";
 
@@ -162,8 +170,11 @@ double STD(const double &x[], int n, int per)                       // Stichprob
    return MathSqrt(s / (per - 1));
 }
 //+------------------------------------------------------------------+ Positionen / Groesse
+string GVV(int k) { return "R9_" + _Symbol + "_" + (string)(InpMagic + k) + "_vol"; }
+double VolGV(int k) { return GlobalVariableCheck(GVV(k)) ? GlobalVariableGet(GVV(k)) : 0.0; }
 ulong Pos(int k)
 {
+   if(NETTING) return VolGV(k) > 0 ? 1 : 0;
    for(int i = PositionsTotal() - 1; i >= 0; i--)
    {
       ulong t = PositionGetTicket(i);
@@ -179,6 +190,16 @@ int EinTag(int k, ulong t)
    if(PositionSelectByTicket(t)) return TagNr(NY((datetime)PositionGetInteger(POSITION_TIME)));
    return TagNr(NY(TimeCurrent()));
 }
+// Nennwert von 1 Lot in Kontowaehrung: aus Tick-Wert/Tick-Groesse; Gegenprobe mit der Kontraktgroesse, wenn das Symbol in
+// Kontowaehrung abrechnet - der GROESSERE Nennwert gewinnt (= weniger Lots, sicherer).
+double NennwertJeLot(double preis)
+{
+   double tv = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_VALUE), ts = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_SIZE);
+   double cs = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_CONTRACT_SIZE);
+   double n1 = (tv > 0 && ts > 0) ? preis * tv / ts : 0;
+   double n2 = (cs > 0 && SymbolInfoString(_Symbol, SYMBOL_CURRENCY_PROFIT) == AccountInfoString(ACCOUNT_CURRENCY)) ? preis * cs : 0;
+   return MathMax(n1, n2);
+}
 double Lots(double preis)
 {
    double step = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP), mn = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MIN), mx = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MAX);
@@ -186,7 +207,10 @@ double Lots(double preis)
    double tv = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_VALUE), ts = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_SIZE);
    if(tv <= 0 || ts <= 0 || preis <= 0) return 0;
    double basis = InpStartKapital > 0 ? InpStartKapital : AccountInfoDouble(ACCOUNT_BALANCE);
-   double lots = MathFloor((InpAnteil / 100.0 * basis / (preis * tv / ts)) / step) * step;
+   double nennLot = NennwertJeLot(preis);
+   if(nennLot <= 0) return 0;
+   double lots = MathFloor((InpAnteil / 100.0 * basis / nennLot) / step) * step;
+   if(InpMaxLots > 0) lots = MathMin(lots, MathFloor(InpMaxLots / step) * step);
    return lots < mn ? 0 : MathMin(lots, mx);
 }
 bool Kaufen(int k, string info, int heute)
@@ -196,21 +220,43 @@ bool Kaufen(int k, string info, int heute)
    if(InpMaxGesamt > 0 && (Offene() + 1) * InpAnteil > InpMaxGesamt + 1e-9) { meldung = NAMEN[k] + ": Gesamtgrenze erreicht - ausgelassen"; Print(meldung); return true; }
    double lots = Lots(ask);
    if(lots <= 0) { meldung = NAMEN[k] + ": Lots unter Mindestgroesse"; return true; }
-   double sl = InpNotStopProzent > 0 ? NormalizeDouble(ask * (1 - InpNotStopProzent / 100.0), _Digits) : 0;
+   double sl = (!NETTING && InpNotStopProzent > 0) ? NormalizeDouble(ask * (1 - InpNotStopProzent / 100.0), _Digits) : 0;   // Netting: Stop wuerde die ganze Position treffen -> aus
    trade.SetExpertMagicNumber(InpMagic + k);
    if(trade.Buy(lots, _Symbol, 0, sl, 0, NAMEN[k] + " " + info))
-   { GlobalVariableSet(GV(k), heute); meldung = NAMEN[k] + " gekauft " + DoubleToString(lots, 2); Print(meldung, " | ", info); return true; }
+   {
+      GlobalVariableSet(GV(k), heute);
+      if(NETTING) GlobalVariableSet(GVV(k), lots);
+      meldung = NAMEN[k] + " gekauft " + DoubleToString(lots, 2); Print(meldung, " | ", info); return true;
+   }
    meldung = NAMEN[k] + ": Kauf fehlgeschlagen " + (string)trade.ResultRetcode(); Print(meldung); return false;
 }
 void Schliessen(int k, ulong t, string grund)
 {
    trade.SetExpertMagicNumber(InpMagic + k);
+   if(NETTING)
+   {
+      double v = VolGV(k), offen = 0;
+      if(PositionSelect(_Symbol) && PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY) offen = PositionGetDouble(POSITION_VOLUME);
+      v = MathMin(v, offen);                                            // nie mehr verkaufen als long offen ist (kein Umdrehen auf short)
+      if(v <= 0) { GlobalVariableDel(GVV(k)); GlobalVariableDel(GV(k)); meldung = NAMEN[k] + ": nichts mehr offen -> als flach gebucht"; Print(meldung); return; }
+      if(trade.Sell(v, _Symbol, 0, 0, 0, NAMEN[k] + " raus"))
+      { GlobalVariableDel(GVV(k)); GlobalVariableDel(GV(k)); meldung = NAMEN[k] + " raus: " + grund + " (" + DoubleToString(v, 2) + " Lots)"; Print(meldung); }
+      else { meldung = NAMEN[k] + ": Schliessen fehlgeschlagen " + (string)trade.ResultRetcode(); Print(meldung); }
+      return;
+   }
    if(trade.PositionClose(t, InpSlippage)) { GlobalVariableDel(GV(k)); meldung = NAMEN[k] + " raus: " + grund; Print(meldung); }
    else { meldung = NAMEN[k] + ": Schliessen fehlgeschlagen " + (string)trade.ResultRetcode(); Print(meldung); }
+}
+// Netting: ist das Symbol flach (Hand-Schliessung, Stop-out), gelten alle Regeln als flach
+void SyncNetting()
+{
+   if(!NETTING || PositionSelect(_Symbol)) return;
+   for(int k = 0; k < 9; k++) if(VolGV(k) > 0) { GlobalVariableDel(GVV(k)); GlobalVariableDel(GV(k)); Print(NAMEN[k], ": Symbol flach -> Regel als flach gebucht"); }
 }
 //+------------------------------------------------------------------+ Entscheidung
 void Entscheiden()
 {
+   SyncNetting();
    datetime nyJ = NY(TimeCurrent()); int heute = TagNr(nyJ);
    double h0, l0, c0; int anz;
    if(!HeuteKassa(h0, l0, c0, anz)) { meldung = "keine Kassa-Daten heute"; entschiedenTag = heute; return; }
@@ -262,6 +308,15 @@ void Entscheiden()
 int OnInit()
 {
    trade.SetDeviationInPoints(InpSlippage); trade.SetTypeFillingBySymbol(_Symbol); EventSetTimer(10);
+   NETTING = (ENUM_ACCOUNT_MARGIN_MODE)AccountInfoInteger(ACCOUNT_MARGIN_MODE) != ACCOUNT_MARGIN_MODE_RETAIL_HEDGING;
+   {
+      double px = SymbolInfoDouble(_Symbol, SYMBOL_BID), basis = InpStartKapital > 0 ? InpStartKapital : AccountInfoDouble(ACCOUNT_BALANCE);
+      double tv = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_VALUE), ts = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_SIZE), cs = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_CONTRACT_SIZE);
+      PrintFormat("Konto %s | %s | Kurs %.2f, Kontraktgroesse %.4f, Tick %.5f = %.5f %s | 1 Lot = %.0f %s Nennwert (Tick-Rechnung %.0f, Kontrakt %.0f) | %.0f %% von %.0f -> %.2f Lots je Regel",
+                  NETTING ? "NETTING (nur 1 Position je Symbol - Buchfuehrung je Regel ueber GlobalVariables)" : "Hedging",
+                  _Symbol, px, cs, ts, tv, AccountInfoString(ACCOUNT_CURRENCY), NennwertJeLot(px), AccountInfoString(ACCOUNT_CURRENCY),
+                  (tv > 0 && ts > 0) ? px * tv / ts : 0, px * cs, InpAnteil, basis, px > 0 ? Lots(px) : 0);
+   }
    PrintFormat("NAS100_Rueckkauf_9_EA: %s | je Regel %.0f %% Nennwert | Gesamtgrenze %s | Entscheidung %04d NY | Serveroffset %d",
                _Symbol, InpAnteil, InpMaxGesamt > 0 ? DoubleToString(InpMaxGesamt, 0) + " %" : "aus", InpEntscheid, ServerOffset(TimeCurrent()));
    return INIT_SUCCEEDED;
@@ -269,6 +324,7 @@ int OnInit()
 void OnDeinit(const int reason) { EventKillTimer(); Comment(""); }
 void OnTimer()
 {
+   SyncNetting();
    datetime nyJ = NY(TimeCurrent()); int heute = TagNr(nyJ), mi = MinTag(nyJ);
    if(Werktag(nyJ) && entschiedenTag != heute)
    {

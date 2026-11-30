@@ -31,3 +31,16 @@ TECHNIK
   Braucht M30-Verlauf von mind. 205 Kassa-Tagen (SMA200) -> M30-Chart von NAS100 einmal weit zurueckscrollen.
   Terminal muss um 15:58 NY laufen (VPS). Zeitmodus 1 = FTMO/Vantage. NICHT hier kompiliert - Fehlermeldungen beim ersten Kompilieren schicken.
   Laeuft neben FTMO_Index_Plan_IBS_EA? Dann dort InpIBS_An = false setzen (D01/D06 sonst doppelt).
+
+NEU IN 1.10 (30.11.2026) - zu grosse Positionen im Tester
+- Ursache sehr wahrscheinlich ein NETTING-Konto im Strategietester: dort gibt es nur EINE Position je Symbol. Die anderen
+  Regeln sahen "keine eigene Position" und kauften jeden Tag nach -> die Position wuchs immer weiter (Nasdaq fiel im Test
+  nur 7 %, das Konto aber auf null = etwa 30-40-fache Groesse).
+- Jetzt: auf Netting-Konten fuehrt der EA je Regel Buch (GlobalVariables), verkauft beim Ausstieg nur die Lots dieser Regel
+  und nie mehr als long offen ist. Not-Stop ist auf Netting aus (er wuerde die ganze Position treffen).
+- Lots: Nennwert je Lot aus Tick-Wert UND Kontraktgroesse, der groessere zaehlt (= weniger Lots). Neues Feld InpMaxLots
+  (> 0 = hoechstens so viele Lots je Regel).
+- Im Journal steht beim Start: "Konto Hedging/NETTING | Symbol | Kurs, Kontraktgroesse, Tick ... | 1 Lot = ... Nennwert |
+  10 % von 100000 -> x,xx Lots je Regel". Bei NAS100 um 24.000 und 100.000 Konto sollten es etwa 0,4 Lots je Regel sein.
+- Am besten im Tester ein HEDGING-Konto benutzen (wie das FTMO-Konto). Auch NAS100_IBS_Rueckkauf_EA und
+  FTMO_Index_Plan_IBS_EA brauchen Hedging (mehrere Positionen auf demselben Symbol).
