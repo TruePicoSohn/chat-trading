@@ -1,0 +1,33 @@
+NAS100_Rueckkauf_9_EA.mq5 - alle 9 in r788 bestandenen Nasdaq-Rueckkauf-Regeln in EINEM EA
+=========================================================================================
+
+REGELN (alle nur long, Entscheidung 15:58 New York zum Kassa-Schluss, Kassa = 09:30-16:00 NY)
+  D01  IBS < 0,2                              -> raus IBS > 0,8 oder nach 5 Tagen        (streng bestanden)
+  D06  IBS < 0,25 & RSI21 < 45                -> raus Schluss > Vortagesschluss          (streng bestanden)
+  D12  RSI2 < 25 an zwei Tagen & ueber SMA200 -> raus RSI2 > 70
+  D14  Schluss = tiefster Schluss von 5 Tagen -> raus Schluss > Vortageshoch
+  D18  Williams %R(2) < -90                   -> raus %R > -30
+  D28  Z-Wert(20) < -2                        -> raus Z > 0
+  D32  Schluss < Vortagestief & IBS < 0,3     -> raus Schluss > Vortageshoch
+  D35  Schluss < unteres Bollinger(20,2) & RSI2 < 10 -> raus RSI2 > 50
+  D118 ueber SMA200 & RSI2 < 5                -> raus Schluss > SMA5
+  IBS = (Schluss - Tief) / (Hoch - Tief) der Kassa-Sitzung. Jede Regel hat ihre eigene Position (Magic 20261250 + 0..8).
+  Kein Stop (so getestet). Positionen laufen ueber Nacht (meist 2-4 Tage, D28 bis ~10).
+
+GROESSE - WICHTIG
+  Standard 10 % des Kontos als Nennwert JE REGEL. Es koennen bis zu 9 Regeln gleichzeitig offen sein (= 90 % Nennwert).
+  Backtest NQ 2010-2026, FTMO-CFD-Kosten (1,5 Pkt + 0,02 %/Tag), FTMO 100K, nur dieser EA:
+    je 10 %: 2010-26 +325 $/Monat, 2021-26 +478 $/Monat, 74 % Monate plus, Rueckgang 9.813 $, schlechtester Tag -3.992 $, kein Tag unter -5.000 $
+    je 25 %: +812 / +1.194 $/Monat, aber schlechtester Tag -9.980 $ und 6 Tage unter -5.000 $ (FTMO-Tagesgrenze!) -> NICHT verwenden
+  "InpMaxGesamt" (Gesamtgrenze) ist eingebaut, verschlechtert im Test aber das Ergebnis (blockiert die spaeteren Regeln) -> Standard aus.
+  Zusammen mit dem Nasdaq-V2-Bot und den anderen FTMO-Bots: Tagesverluste addieren sich -> eher 5-10 % je Regel.
+
+EHRLICH
+  Nur D01 und D06 waren in BEIDEN Zeitraeumen klar besser als zufaellige Kauftage (r788b). D12, D14, D18, D28, D32, D35, D118
+  nur in einem Zeitraum - die 9 ueberschneiden sich stark (alle kaufen nach schwachen Tagen), mehr Regeln = vor allem mehr Groesse.
+  Python-Nachbau der EA-Logik = Backtest (alle 9 Positionsreihen identisch).
+
+TECHNIK
+  Braucht M30-Verlauf von mind. 205 Kassa-Tagen (SMA200) -> M30-Chart von NAS100 einmal weit zurueckscrollen.
+  Terminal muss um 15:58 NY laufen (VPS). Zeitmodus 1 = FTMO/Vantage. NICHT hier kompiliert - Fehlermeldungen beim ersten Kompilieren schicken.
+  Laeuft neben FTMO_Index_Plan_IBS_EA? Dann dort InpIBS_An = false setzen (D01/D06 sonst doppelt).
