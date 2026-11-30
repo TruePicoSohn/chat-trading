@@ -18,9 +18,10 @@ def q(*a):
 
 GEB, SPLIT = 540.0, 0.80
 
-def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand=14):
+def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand=14, log=None):
+    L = (lambda *e: log.append(e)) if log is not None else (lambda *e: None)
     n = len(x)
-    K = [dict(ph=1, cum=0.0, ht=0, ab=i0, letzte=None, erste=False, tot=False)]
+    K = [dict(ph=1, cum=0.0, ht=0, ab=i0, letzte=None, erste=False, tot=False, nr=1)]; L(dt[i0], 1, "gekauft", -GEB)
     geb = GEB; aus = 0.0; topf = 0.0; eigen = GEB; verl = 0; funded = 0; defizit = GEB; max_f = 0
     for j in range(i0, i_end):
         v = x[j]
@@ -29,20 +30,23 @@ def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand
                 continue
             k["cum"] += v; k["ht"] += v != 0
             if v <= -5000 or k["cum"] <= -10000:
-                k["tot"] = True; verl += 1; continue
+                k["tot"] = True; verl += 1; L(dt[j], k["nr"], "verloren", 0.0); continue
             if k["ph"] == 1 and k["cum"] >= 10000 and k["ht"] >= 4:
-                k.update(ph=2, cum=0.0, ht=0, ab=j + 1 + pause)
+                k.update(ph=2, cum=0.0, ht=0, ab=j + 1 + pause); L(dt[j], k["nr"], "Phase 1 bestanden", 0.0)
             elif k["ph"] == 2 and k["cum"] >= 5000 and k["ht"] >= 4:
                 s = min(j + 1 + frei, n - 1); k.update(ph=3, cum=0.0, ht=0, ab=s, letzte=dt[s]); funded += 1
+                L(dt[j], k["nr"], "Phase 2 bestanden", 0.0); L(dt[s], k["nr"], "funded (erster Handelstag)", 0.0)
             elif k["ph"] == 3 and k["cum"] >= ab_auszahlung and (dt[j] - k["letzte"]).days >= abstand:
                 b = SPLIT * k["cum"] + (0.0 if k["erste"] else GEB)
+                L(dt[j], k["nr"], "Auszahlung" + ("" if k["erste"] else " (inkl. Gebuehr zurueck)"), b)
                 aus += b; topf += b; k.update(cum=0.0, letzte=dt[j], erste=True)
         aktiv = [k for k in K if not k["tot"]]
         max_f = max(max_f, sum(k["ph"] == 3 for k in aktiv))
         while len(aktiv) < max_konten and (topf >= GEB or not aktiv):
             if topf >= GEB: topf -= GEB
             else: eigen += GEB
-            geb += GEB; k = dict(ph=1, cum=0.0, ht=0, ab=j + 1, letzte=None, erste=False, tot=False); K.append(k); aktiv.append(k)
+            geb += GEB; k = dict(ph=1, cum=0.0, ht=0, ab=j + 1, letzte=None, erste=False, tot=False, nr=len(K) + 1); K.append(k); aktiv.append(k)
+            L(dt[min(j + 1, n - 1)], k["nr"], "gekauft", -GEB)
         defizit = max(defizit, geb - aus)
     offen = sum(SPLIT * max(k["cum"], 0) for k in K if not k["tot"] and k["ph"] == 3)
     return dict(netto=aus - geb, aus=aus, geb=geb, eigen=defizit, verl=verl, funded=funded, max_f=max_f,
@@ -69,7 +73,7 @@ def vergleich(tag, starts, monate, titel):
 
 if __name__ == "__main__":
     q("r797 - FTMO-Konten-Flotte: frueh auszahlen und Konten nachkaufen? (Kern-Bot V2 + 9 Regeln je 10 %, Gebuehr 540, 80 %)")
-    exec(open("r789_nasdaq_kombi.py").read().split('p("r789 -')[0])
+    _LOG = LOG; exec(open("r789_nasdaq_kombi.py").read().split('p("r789 -')[0]); LOG = _LOG
     REG = ["D01", "D06", "D12", "D14", "D18", "D28", "D32", "D35", "D118"]
     idx = pd.DatetimeIndex(sorted(set(V2.index) | set(dat[dat >= "2021-01-04"])))
     v2 = V2.reindex(idx).fillna(0); v2 = v2[(v2.index >= "2021-01-04") & (v2.index <= "2026-11-23")]

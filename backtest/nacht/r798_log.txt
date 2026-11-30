@@ -1,0 +1,67 @@
+r798 - Zeitplan Plan C (ab 2.000 auszahlen + bis 3 weitere Konten, max. 4), Kern-Bot V2 + 9 Regeln je 10 %, Gebuehr 540, 80 %
+
+== Ablauf mit dem MT5-Tester 2026 (Start 02.01.2026)
+   2026-01-02  Konto 1: gekauft                              -540  | Stand netto      -540
+   2026-02-04  Konto 1: Phase 1 bestanden               
+   2026-02-26  Konto 1: Phase 2 bestanden               
+   2026-03-04  Konto 1: funded (erster Handelstag)      
+   2026-04-14  Konto 1: Auszahlung (inkl. Gebuehr zurueck)   +4,009  | Stand netto    +3,469
+   2026-04-15  Konto 2: gekauft                              -540  | Stand netto    +2,929
+   2026-04-15  Konto 3: gekauft                              -540  | Stand netto    +2,389
+   2026-04-15  Konto 4: gekauft                              -540  | Stand netto    +1,849
+   2026-05-18  Konto 1: Auszahlung                         +1,730  | Stand netto    +3,579
+   2026-06-05  Konto 1: Auszahlung                         +1,677  | Stand netto    +5,256
+   2026-07-16  Konto 1: Auszahlung                         +2,847  | Stand netto    +8,103
+   2026-07-30  Konto 1: Auszahlung                         +2,386  | Stand netto   +10,489
+   2026-07-30  Konto 2: Phase 1 bestanden               
+   2026-07-30  Konto 3: Phase 1 bestanden               
+   2026-07-30  Konto 4: Phase 1 bestanden               
+   2026-08-13  Konto 1: Auszahlung                         +5,259  | Stand netto   +15,747
+   2026-08-13  Konto 2: Phase 2 bestanden               
+   2026-08-19  Konto 2: funded (erster Handelstag)      
+   2026-08-13  Konto 3: Phase 2 bestanden               
+   2026-08-19  Konto 3: funded (erster Handelstag)      
+   2026-08-13  Konto 4: Phase 2 bestanden               
+   2026-08-19  Konto 4: funded (erster Handelstag)      
+   2026-09-22  Konto 2: Auszahlung (inkl. Gebuehr zurueck)   +2,288  | Stand netto   +18,035
+   2026-09-22  Konto 3: Auszahlung (inkl. Gebuehr zurueck)   +2,288  | Stand netto   +20,323
+   2026-09-22  Konto 4: Auszahlung (inkl. Gebuehr zurueck)   +2,288  | Stand netto   +22,611
+   2026-09-23  Konto 1: Auszahlung                         +1,707  | Stand netto   +24,318
+   2026-10-06  Konto 2: Auszahlung                         +3,479  | Stand netto   +27,798
+   2026-10-06  Konto 3: Auszahlung                         +3,479  | Stand netto   +31,277
+   2026-10-06  Konto 4: Auszahlung                         +3,479  | Stand netto   +34,757
+   2026-10-12  Konto 1: Auszahlung                         +2,599  | Stand netto   +37,356
+   2026-10-20  Konto 2: Auszahlung                         +2,152  | Stand netto   +39,508
+   2026-10-20  Konto 3: Auszahlung                         +2,152  | Stand netto   +41,660
+   2026-10-20  Konto 4: Auszahlung                         +2,152  | Stand netto   +43,813
+   2026-11-09  Konto 1: Auszahlung                         +4,459  | Stand netto   +48,272
+   2026-11-09  Konto 2: Auszahlung                         +3,388  | Stand netto   +51,660
+   2026-11-09  Konto 3: Auszahlung                         +3,388  | Stand netto   +55,047
+   2026-11-09  Konto 4: Auszahlung                         +3,388  | Stand netto   +58,435
+   2026-11-23  Konto 1: Auszahlung                         +3,175  | Stand netto   +61,610
+   2026-11-23  Konto 2: Auszahlung                         +3,175  | Stand netto   +64,784
+   2026-11-23  Konto 3: Auszahlung                         +3,175  | Stand netto   +67,959
+   2026-11-23  Konto 4: Auszahlung                         +3,175  | Stand netto   +71,133
+   je Monat (Auszahlungen minus Gebuehren): 01/26 -540 | 02/26 +0 | 03/26 +0 | 04/26 +2,389 | 05/26 +1,730 | 06/26 +1,677 | 07/26 +5,233 | 08/26 +5,259 | 09/26 +8,571 | 10/26 +19,494 | 11/26 +27,320
+
+== r794-Reihe 2021-26, 47 Starts (Monatsanfang 2021-01 bis 2024-11), je 24 Monate
+   erstes Konto funded:      Median 123 Tage (schnellster 44, langsamster 280)
+   erste Auszahlung:         Median 161 Tage (schnellster 67, langsamster 377) | Betrag Median 3,310 (inkl. 540 Gebuehr zurueck)
+   4 Konten gleichzeitig funded: Median 319 Tage (schnellster 126, langsamster 528)
+   Monat | Auszahlung minus Gebuehren in diesem Monat: Median (25-75 %) | Summe seit Start: Median (25-75 %)
+       1 |      -540 (    -540 ..     -540) |      -540 (    -540 ..     -540)
+       2 |        +0 (      +0 ..       +0) |      -540 (    -540 ..     -540)
+       3 |        +0 (      +0 ..       +0) |      -540 (    -540 ..     -540)
+       4 |        +0 (      +0 ..       +0) |      -540 (    -540 ..     -540)
+       5 |        +0 (      +0 ..   +1,942) |      -540 (    -540 ..   +2,351)
+       6 |    +1,132 (      +0 ..   +2,717) |    +2,190 (    -540 ..   +6,194)
+       7 |    +1,724 (      +0 ..   +4,150) |    +3,856 (    -540 ..   +9,699)
+       8 |    +2,235 (      +0 ..   +4,150) |    +7,787 (    +754 ..  +11,728)
+       9 |    +1,796 (      +0 ..   +4,150) |    +8,984 (  +3,023 ..  +14,805)
+      10 |    +2,285 (      +0 ..   +9,490) |   +11,145 (  +6,408 ..  +32,564)
+      12 |    +3,558 (      +0 ..   +9,014) |   +16,635 (  +9,583 ..  +47,465)
+      15 |    +7,870 (      +0 ..  +15,961) |   +55,453 ( +23,411 ..  +72,207)
+      18 |   +11,142 (      +0 ..  +20,542) |   +85,748 ( +65,502 .. +120,111)
+      21 |   +10,911 (      +0 ..  +20,542) |  +123,374 ( +89,729 .. +145,614)
+      24 |    +9,935 (      +0 ..  +19,016) |  +145,676 (+120,430 .. +190,856)
+   Monate 7-24 im Schnitt je Monat: Median +8,014 | Monate ohne Auszahlung (7-24): 37 %

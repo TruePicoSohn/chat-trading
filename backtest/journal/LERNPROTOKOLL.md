@@ -2465,3 +2465,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   12 Monate: C +35.000 vs. A +17.600; schlechtester Start bei allen -1.620 (3 Challenges aus eigener Tasche).
   Tester 2026: C +71.100 vs. A +28.100. Frueh auszahlen kostet etwas Puffer (mehr verlorene Konten), bringt aber mehr, weil
   ausgezahltes Geld sicher ist und die neuen Konten frueher starten. Eigenes Geld nie mehr als 3 Gebuehren.
+- Nachtrag r798 (Zeitplan Plan C): Tester 2026 ab 02.01.: funded 04.03., 1. Auszahlung 14.04. (+4.009 inkl. Gebuehr), Konten 2-4
+  am 15.04. gekauft, funded 19.08., ab Oktober ~+19.000-27.000/Monat. r794 2021-26 (47 Starts): 1. Konto funded Median 123 Tage
+  (44-280), 1. Auszahlung Median 161 Tage (67-377), 4 Konten gleichzeitig funded Median 319 Tage; Summe nach 12 Monaten Median
+  +16.600 (25-75 %: +9.600..+47.500), nach 24 Monaten +145.700; Monate 7-24 im Mittel +8.000/Monat, aber 37 % der Monate ohne Auszahlung.

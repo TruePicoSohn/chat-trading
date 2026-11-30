@@ -1,3 +1,4 @@
+r797 - FTMO-Konten-Flotte: frueh auszahlen und Konten nachkaufen? (Kern-Bot V2 + 9 Regeln je 10 %, Gebuehr 540, 80 %)
 
 == r794-Reihe 2021-2026: 12 Monate ab 59 Starttagen (jeweils Monatsanfang)
    Plan                                                    | netto Median (schlechtester/bester) | eigenes Geld max | Konten verloren | funded Konten max gleichz. | nicht ausgezahlt Median
