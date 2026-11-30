@@ -2448,3 +2448,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Lehre: Wie r788 - intraday auf Indexfutures/Gold ist mit einfachen Regeln kaum noch etwas Neues zu holen; P10/Z01 sind Verwandte
   des Eroeffnungsimpulses, den der Kern-Bot schon handelt (Wiederholung, keine Entdeckung). Kern-Bot V2 bleibt die Intraday-Kante.
   Kandidaten S07/P10/Z01/C10 nur in einer NEUEN, vorab festgelegten Runde (z. B. andere Maerkte ES/RTY als Bestaetigung) weiter.
+
+## Lektion 275 (30.11.2026, r796) - Dauer bis FTMO-funded (100K 2-Step): Kern-Bot traegt, 9 Regeln allein viel zu langsam
+- Gleitender Start an jedem Handelstag, Phase 1 +10.000 / Phase 2 +5.000, Tag -5.000, gesamt -10.000, mind. 4 Tage, Phase 2 einen Tag spaeter.
+- MT5-Tester des Nutzers 2026 (Starts bis 29.05.): nur 9 Regeln je 10 % (+728/Monat) -> in 11 Monaten nicht einmal Phase 1.
+  Kern-Bot V2 + 9 Regeln (ohne Zinseszins +4.861/Monat): 100 % funded, Median 115 Tage (Phase 1 ~70), schnellster ~55 Tage;
+  Kern allein Median 127 Tage. Start Maerz 2026 = 154 Tage (Phase 1 haengt Maerz-Juli).
+- Laengere Rechnung r794 2021-26 (inkl. offener Positionen und Haltekosten): V2 + 9 Regeln 82 % im ersten Versuch, 18 % verlieren
+  die Challenge (-10.000); mit Neustart Median 120 Tage, 78 % innerhalb 6, 100 % innerhalb 12 Monaten, im Mittel 1,25 Challenges.
+  V2 allein: 77 % / Median 139 Tage / 1,35 Challenges. 9 Regeln allein: Median ~1.040 Tage (~3 Jahre).
+- 2026 war fuer den Kern-Bot ueberdurchschnittlich (4.136 statt 3.173 $/Monat) -> realistisch eher 4 als 3,5 Monate rechnen.

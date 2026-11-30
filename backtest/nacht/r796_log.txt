@@ -1,0 +1,82 @@
+r796 - Wie lange bis FTMO 100K funded? (Phase 1 +10.000, Phase 2 +5.000, Tag -5.000, gesamt -10.000, mind. 4 Tage, Start an jedem Handelstag)
+
+== (a) MT5-Tester 2026 (bis 27.11.) | nur 9 Regeln: 130 Trades, +8,007 (Lots [np.float64(0.3), np.float64(0.4)]) | Kern+9: 275 Trades, wie getestet +64,810 EUR, ohne Zinseszins +53,473 EUR (Kern +45,494, 9 Regeln +7,980) | Swap/Kommission im Tester: 0
+   (Starttage nur bis 29.05.2026, damit jeder Start mind. 6 Monate Daten hat)
+
+  nur 9 Regeln je 10 % (Tester 2026)  (+728 je Monat, schlechtester Tag -952, Starttage 106)
+    ein Versuch: funded 0 % | verloren 0 % | bis Datenende offen 100 %
+      funded innerhalb  1 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb  2 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb  3 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb  6 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb 12 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb 24 Monate (mit Neustart nach Fehlversuch):   0 %
+
+  Kern-Bot V2 + 9 Regeln (Tester 2026)  (+4,861 je Monat, schlechtester Tag -2,517, Starttage 106)
+    ein Versuch: funded 100 % | verloren 0 % | bis Datenende offen 0 %
+    Dauer bis funded (nur geschaffte): Median 115 Tage, Mittel 111 Tage | Phase 1 Median 70 Tage
+      funded innerhalb  1 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb  2 Monate (mit Neustart nach Fehlversuch):   4 %
+      funded innerhalb  3 Monate (mit Neustart nach Fehlversuch):  20 %
+      funded innerhalb  6 Monate (mit Neustart nach Fehlversuch): 100 %
+      funded innerhalb 12 Monate (mit Neustart nach Fehlversuch): 100 %
+      funded innerhalb 24 Monate (mit Neustart nach Fehlversuch): 100 %
+    mit Neustart: Median 115 Tage | Challenges im Mittel 1.00 (max 1)
+
+  Kern-Bot V2 allein (aus derselben Datei)  (+4,136 je Monat, schlechtester Tag -2,517, Starttage 106)
+    ein Versuch: funded 100 % | verloren 0 % | bis Datenende offen 0 %
+    Dauer bis funded (nur geschaffte): Median 127 Tage, Mittel 128 Tage | Phase 1 Median 76 Tage
+      funded innerhalb  1 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb  2 Monate (mit Neustart nach Fehlversuch):   3 %
+      funded innerhalb  3 Monate (mit Neustart nach Fehlversuch):   5 %
+      funded innerhalb  6 Monate (mit Neustart nach Fehlversuch): 100 %
+      funded innerhalb 12 Monate (mit Neustart nach Fehlversuch): 100 %
+      funded innerhalb 24 Monate (mit Neustart nach Fehlversuch): 100 %
+    mit Neustart: Median 127 Tage | Challenges im Mittel 1.00 (max 1)
+
+    Kern+9, Start am ersten Handelstag des Monats (ein Versuch):
+      Start 2026-01-02: Phase 1 nach 33 Tagen, funded nach 55 Tagen (2026-02-26)
+      Start 2026-02-02: Phase 1 nach 24 Tagen, funded nach 98 Tagen (2026-05-11)
+      Start 2026-03-02: Phase 1 nach 136 Tagen, funded nach 154 Tagen (2026-08-03)
+      Start 2026-04-01: Phase 1 nach 106 Tagen, funded nach 124 Tagen (2026-08-03)
+      Start 2026-05-01: Phase 1 nach 76 Tagen, funded nach 94 Tagen (2026-08-03)
+      Start 2026-06-01: Phase 1 nach 57 Tagen, funded nach 64 Tagen (2026-08-04)
+      Start 2026-07-01: Phase 1 nach 33 Tagen, funded nach 85 Tagen (2026-09-24)
+      Start 2026-08-03: Phase 1 nach 52 Tagen, funded nach 98 Tagen (2026-11-09)
+      Start 2026-09-01: Phase 1 nach 23 Tagen, funded nach 69 Tagen (2026-11-09)
+      Start 2026-10-01: Phase 1 nach 47 Tagen, Phase 2 bis 27.11. offen
+
+== (b) Rechnung r794 (2021-01 bis 2026-11, Tagesbewertung inkl. offener Positionen, CFD-Kosten); Starttage bis 2024-11-22 (mind. 2 Jahre Vorlauf)
+
+  nur 9 Regeln je 10 % (2021-26)  (+468 je Monat, schlechtester Tag -3,992, Starttage 1006)
+    ein Versuch: funded 88 % | verloren 0 % | bis Datenende offen 12 %
+    Dauer bis funded (nur geschaffte): Median 1042 Tage, Mittel 1018 Tage | Phase 1 Median 650 Tage
+      funded innerhalb  1 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb  2 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb  3 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb  6 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb 12 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb 24 Monate (mit Neustart nach Fehlversuch):   1 %
+    mit Neustart: Median 1068 Tage | Challenges im Mittel 1.00 (max 1)
+
+  Kern-Bot V2 allein (FTMO-Plan 1,25 %, 2021-26)  (+3,173 je Monat, schlechtester Tag -2,638, Starttage 1006)
+    ein Versuch: funded 77 % | verloren 23 % | bis Datenende offen 0 %
+    Dauer bis funded (nur geschaffte): Median 115 Tage, Mittel 138 Tage | Phase 1 Median 66 Tage
+      funded innerhalb  1 Monate (mit Neustart nach Fehlversuch):   0 %
+      funded innerhalb  2 Monate (mit Neustart nach Fehlversuch):   6 %
+      funded innerhalb  3 Monate (mit Neustart nach Fehlversuch):  25 %
+      funded innerhalb  6 Monate (mit Neustart nach Fehlversuch):  66 %
+      funded innerhalb 12 Monate (mit Neustart nach Fehlversuch):  99 %
+      funded innerhalb 24 Monate (mit Neustart nach Fehlversuch): 100 %
+    mit Neustart: Median 139 Tage | Challenges im Mittel 1.35 (max 4)
+
+  Kern-Bot V2 + 9 Regeln je 10 % (2021-26)  (+3,641 je Monat, schlechtester Tag -3,992, Starttage 1006)
+    ein Versuch: funded 82 % | verloren 18 % | bis Datenende offen 0 %
+    Dauer bis funded (nur geschaffte): Median 111 Tage, Mittel 120 Tage | Phase 1 Median 59 Tage
+      funded innerhalb  1 Monate (mit Neustart nach Fehlversuch):   1 %
+      funded innerhalb  2 Monate (mit Neustart nach Fehlversuch):   7 %
+      funded innerhalb  3 Monate (mit Neustart nach Fehlversuch):  30 %
+      funded innerhalb  6 Monate (mit Neustart nach Fehlversuch):  78 %
+      funded innerhalb 12 Monate (mit Neustart nach Fehlversuch): 100 %
+      funded innerhalb 24 Monate (mit Neustart nach Fehlversuch): 100 %
+    mit Neustart: Median 120 Tage | Challenges im Mittel 1.25 (max 3)
