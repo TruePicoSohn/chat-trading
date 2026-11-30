@@ -2472,3 +2472,7 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Nachtrag r799 (Auszahlungs-Schwelle, Plan C): Schwelle 1 / 500 / 1.000 / 2.000 / 3.000 / 5.000 / 10.000 -> 1. Auszahlung Median
   147 / 147 / 152 / 161 / 161 / 171 / 223 Tage; 24 Monate netto +141k / +141k / +141k / +146k / +148k / +131k / +121k.
   Unter 2.000 bringt nichts mehr: der Engpass ist die Challenge (+10.000 / +5.000, ~4 Monate) plus 14 Tage, nicht die Schwelle.
+- Nachtrag r800 (Nutzer: "mit allen Bots, BTC, USDJPY, Gold"): Plan C, 47 Starts je 24 Monate, Tagessummen.
+  V2+9: 1. Auszahlung 5,3 Mon., 12 M +16.600, 24 M +145.700 | alle Bots (r770): 4,5 Mon., 12 M +24.900, 24 M +168.400 (schlechtester +75.900)
+  | alle Bots + 9 Regeln: 4,6 Mon., 4 Konten funded 8,9 Mon., 12 M +44.200, 24 M +211.200 (schlechtester +98.800), Monate 13-24 ~+12.900/Monat.
+  Strenge r770-Rechnung (Reihenfolge im Tag, 1 Konto) hatte 1. Auszahlung 5,7 Mon. -> realistisch 4,5-5,5 Monate.

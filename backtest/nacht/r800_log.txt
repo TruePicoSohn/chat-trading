@@ -1,0 +1,17 @@
+r800 - Zeitplan erste Auszahlung + Plan C (ab 2.000 auszahlen, bis 4 Konten) | 47 Starts (Monatsanfang 2021-01..2024-11), je 24 Monate
+   Kontrolle Nasdaq-Teil r770 vs. V2 r789: Summe 225,263 vs. 225,263
+
+  (1) Nasdaq-V2 + 9 Regeln: +3,641 $/Monat ohne Prop-Regeln, schlechtester Tag -3,992
+    1. Konto funded  4.0 Mon. (1.4-9.2) | 1. Auszahlung  5.3 Mon. (2.2-12.4), Betrag Median 3,310 | 4 Konten funded 10.5 Mon. (4.1-17.3)
+    Summe netto nach Monat:  3: -540 | 4: -540 | 5: -540 | 6: +2,190 | 9: +8,984 | 12: +16,635 | 18: +85,748 | 24: +145,676
+    12 Monate netto Median +16,635 (schlechtester -1,620) | 24 Monate +145,676 (schlechtester +49,500) | Konten verloren in 24 M 5.5 | Monate 13-24 je Monat Median +9,895
+
+  (2) Alle Bots (Nasdaq-V2 + Gold + BTC + USDJPY, FTMO-Plan r770): +4,669 $/Monat ohne Prop-Regeln, schlechtester Tag -3,659
+    1. Konto funded  3.7 Mon. (1.1-10.7) | 1. Auszahlung  4.5 Mon. (1.6-11.4), Betrag Median 2,908 | 4 Konten funded 10.6 Mon. (4.1-15.4)
+    Summe netto nach Monat:  3: -540 | 4: -540 | 5: +185 | 6: +3,299 | 9: +10,259 | 12: +24,879 | 18: +88,670 | 24: +168,411
+    12 Monate netto Median +24,879 (schlechtester +2,946) | 24 Monate +168,411 (schlechtester +75,872) | Konten verloren in 24 M 6.7 | Monate 13-24 je Monat Median +10,665
+
+  (3) Alle Bots + 9 Regeln: +5,137 $/Monat ohne Prop-Regeln, schlechtester Tag -3,992
+    1. Konto funded  3.5 Mon. (1.1-7.8) | 1. Auszahlung  4.6 Mon. (1.6-10.5), Betrag Median 2,987 | 4 Konten funded  8.9 Mon. (3.9-14.5)
+    Summe netto nach Monat:  3: -540 | 4: -540 | 5: +1,295 | 6: +4,726 | 9: +9,933 | 12: +44,244 | 18: +126,697 | 24: +211,208
+    12 Monate netto Median +44,244 (schlechtester +1,812) | 24 Monate +211,208 (schlechtester +98,760) | Konten verloren in 24 M 6.2 | Monate 13-24 je Monat Median +12,854
