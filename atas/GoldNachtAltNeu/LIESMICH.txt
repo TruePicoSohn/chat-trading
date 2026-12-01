@@ -77,3 +77,18 @@ Die Werte fuer die Testwochen liefert Claude aus der Simulation (geprueft r704: 
 = dieselben Trades wie der volle Lauf). Im Live-Betrieb das Feld LEER lassen.
 Neu im Log: "Erste Live-Kerze ..." (ab dann werden Orders gesendet) und "Signal auf einer Verlaufs-Kerze -
 nicht gehandelt" (Signal vor dem Start der Strategie).
+
+LUCID-EVAL: KONSISTENZ-DECKEL (ab 01.12.2026, MNQ- und Gold-Bot gemeinsam)
+  Lucid 50K Eval: kein einzelner Tag darf mehr als 40 % des Gewinns ausmachen (Ziel 3.000 $ -> hoechstens 1.200 $ je Tag).
+  Feld "Tagesgewinn-Deckel" (Standard 1.150 $): erreicht der Tagesgewinn (geschlossen + offen) des Kontos diesen Betrag,
+  schliessen BEIDE Bots alles und handeln an diesem Tag nicht mehr. MNQ- und Gold-Bot zaehlen zusammen
+  (Datei Dokumente\ATAS\Tagesgewinn_<Bot>_<Konto>.txt; beide Bots muessen dasselbe Konto gewaehlt haben,
+  Haken "Deckel zusammen mit ..." an). FUNDED-Konto: Deckel auf 0 stellen (aus).
+  Simulation 11/2024-11/2026 (MNQ 3 Kontrakte + IBS): ohne Deckel +2.709 $/Monat, mit Deckel +2.503 $/Monat;
+  Eval bestanden (Ziel 3.000 $, bester Tag <= 40 %) im Median nach 12 statt 15 Handelstagen.
+SICHERUNGEN (ab 01.12.2026)
+  - Schliesst etwas ANDERES die Position (Hand, ATAS-Stop/Ziel-Vorlage), streicht der Bot seine eigenen Stop/Ziel-Orders
+    und sendet beim Zeitausstieg nichts mehr (Log "ACHTUNG: Konto ist flat ..."). Er eroeffnet nie eine Gegenposition.
+  - Gold: Schliessen nur noch einmal (vorher konnte ab 16:25 je Tick eine weitere Schliess-Order rausgehen).
+  - WICHTIG: In ATAS die Stop/Ziel-VORLAGE im Chart Trader / Smart DOM fuer MNQ und MGC auf "None" stellen
+    (Log zeigte "ApplyDefaultTemplate SL=True 10T TP=True 10T") - sonst setzt ATAS zusaetzlich eigene 10-Tick-Orders.

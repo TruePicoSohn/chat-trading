@@ -2490,3 +2490,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   -> T05 nur 4 Lern-Trades (ungueltig), N12 nur 46. Kuenftig Prozent-Regeln mit echten Kursen (nq_1m_db o/h/l/c) oder ATR-Schwellen.
 - Lehre: Nach ~800 getesteten MNQ-Intraday-Regeln (r788, r795, r801) ist klar: neue einfache Intraday-Regeln bringen auf MNQ nichts Belastbares mehr.
   Die vorhandenen Kanten (Kern-Bot V2 Eroeffnungsimpuls/Vortages-Ausbruch, IBS/Rueckkauf) bleiben die Basis.
+
+## Lektion 277 (01.12.2026, r802) - ATAS live: Bot ging B-Long; ATAS-Stop/Ziel-Vorlage und doppelte Schliess-Orders als Risiko; Lucid-Konsistenz-Deckel
+- Erster Live-Tag KernBotIBS (Lucid 50K Eval): B-Long 3 MNQ ueber Vortageshoch 27.238 (Stop 150 Pkt = Obergrenze, Ziel 2R). Im ATAS-Log
+  "ApplyDefaultTemplate SL=True 10T TP=True 10T" (ATAS-Chart-Trader-Vorlage) + Rithmic "Cancellation rejected - order complete".
+  Risiko: schliesst etwas ausserhalb des Bots die Position, bleiben Bot-Stop/Ziel liegen und der Zeitausstieg haette eine GEGENposition eroeffnet.
+  -> Abgleich mit CurrentPosition (2 Kerzen flat -> eigene Orders streichen), Schliessen nie mehr als im Konto liegt, nie Gegenposition.
+- Gold-Bot: ab 16:25 rief LiveTick bei jedem Tick Schliessen() -> live (asynchrone Fuellung) mehrere Schliess-Orders moeglich; in der
+  Simulation unsichtbar, weil dort Markt-Orders sofort gefuellt werden. -> laufende Schliess-Order wird abgewartet.
+  LEHRE: Simulationen mit Sofort-Fuellung finden keine Doppel-Order-Fehler - jede Schliess-Logik pro Tick braucht eine "laeuft schon"-Sperre.
+- Lucid-Eval-Konsistenz 40 % (Nutzer): gemeinsamer Tagesgewinn-Deckel 1.150 $ fuer MNQ- und Gold-Bot (Datei je Bot/Konto in Dokumente\ATAS).
+  Regression: Deckel aus -> MNQ 808/808 Fuellungen identisch (11/2024-11/2026), Gold identisch 2009-2026. Deckel an (MNQ-Sim):
+  +2.503 statt +2.709 $/Monat, Eval (3.000 $, bester Tag <= 40 %, vereinfacht -2.000 statisch) bestanden 86 vs 87 %, Median 12 statt 15 Handelstage.

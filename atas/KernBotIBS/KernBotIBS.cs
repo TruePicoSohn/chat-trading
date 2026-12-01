@@ -41,6 +41,8 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.ComponentModel.DataAnnotations;
+using System.Globalization;
+using System.IO;
 using ATAS.DataFeedsCore;
 using ATAS.Indicators;
 using ATAS.Strategies.Chart;
@@ -131,6 +133,14 @@ namespace MNQStrategies
         [Display(Name = "Not-Aus: Tagesverlust inkl. offen ($, 0 = aus)", GroupName = "3 Risiko", Order = 34)]
         [OFT.Attributes.Parameter]
         public decimal NotAus { get; set; } = 0m;
+
+        [Display(Name = "Tagesgewinn-Deckel ($, Lucid-Eval-Konsistenz 40 % von 3.000 $; Funded: 0 = aus)", GroupName = "3 Risiko", Order = 38)]
+        [OFT.Attributes.Parameter]
+        public decimal TagesDeckel { get; set; } = 1150m;
+
+        [Display(Name = "Deckel zusammen mit dem Gold-Bot auf demselben Konto", GroupName = "3 Risiko", Order = 39)]
+        [OFT.Attributes.Parameter]
+        public bool DeckelGemeinsam { get; set; } = true;
 
         [Display(Name = "Nur eine Position gleichzeitig", GroupName = "3 Risiko", Order = 35)]
         [OFT.Attributes.Parameter]
@@ -234,6 +244,11 @@ namespace MNQStrategies
         private bool _rODa, _beruehrtH, _beruehrtL, _gesperrt;
         private int _nA;
         private decimal _tagRealisiert, _tagPunkte;
+        private decimal _tagIbsRealisiert;                                      // fuer den Konsistenz-Deckel (IBS zaehlt mit)
+        private bool _deckelErreicht;
+        private int _flatZaehler;
+        private DateTime _dateiZeit = DateTime.MinValue, _fremdZeit = DateTime.MinValue;
+        private decimal _dateiWert = decimal.MinValue, _fremdWert;
         private decimal _rgH, _rgL;
         private int _rgN;
         private decimal _tradeMenge;
@@ -362,6 +377,7 @@ namespace MNQStrategies
                 NeuerTag(ny.Date);
             bool live = letzte && k >= _ersteLive && CanProcess(CurrentBar - 1);
             if (live && !_liveGemeldet) { _liveGemeldet = true; Log($"Erste Live-Kerze {ny:yyyy-MM-dd HH:mm} NY - ab jetzt werden Orders gesendet (Handel {(HandelAktiv ? "AKTIV" : "aus")})"); }
+            if (live) Abgleich();
             bool werktag = ny.DayOfWeek != DayOfWeek.Saturday && ny.DayOfWeek != DayOfWeek.Sunday;
             bool feiertag = !string.IsNullOrWhiteSpace(Feiertage) && Feiertage.Contains(ny.Date.ToString("yyyy-MM-dd"));
             int bBis = HHMM(BBis, 720), aus = HHMM(Ausstieg, 955);
@@ -426,7 +442,7 @@ namespace MNQStrategies
             {
                 decimal? rsi = RsiJetzt(out string quelle);
                 bool ok = !feiertag && _ibsV.HasValue && _ibsV.Value < IbsGrenze && rsi.HasValue && rsi.Value < RsiGrenze
-                          && _ibsPos == 0 && !IbsWartet() && _buchPos == 0;
+                          && _ibsPos == 0 && !IbsWartet() && _buchPos == 0 && !_deckelErreicht;
                 decimal slI = Runden(c.Close * (1m - IbsStopProzent / 100m));
                 Log($"IBS {ny:yyyy-MM-dd}: IBS Vortag {(_ibsV.HasValue ? _ibsV.Value.ToString("F2") : "fehlt")} | RSI{RsiLaenge} " +
                     $"{(rsi.HasValue ? rsi.Value.ToString("F1") + " (" + quelle + ")" : "fehlt (mehr Verlauf laden oder 'RSI von Hand')")}" +
@@ -495,6 +511,8 @@ namespace MNQStrategies
             _nA = 0;
             _rgN = 0;
             _tagRealisiert = _tagPunkte = 0m;
+            _tagIbsRealisiert = 0m;
+            _deckelErreicht = false;
             if (Vorgabe(datum, out decimal vAtr, out decimal vH, out decimal vL))   // Replay/Test: zu wenig Verlauf -> Werte vorgeben
             {
                 _atr = vAtr; _vH = vH; _vL = vL; _werteOk = true;
@@ -531,6 +549,7 @@ namespace MNQStrategies
             var c = GetCandle(bar);
             DateTime ny = NachNY(c.Time);
             int m = ny.Hour * 60 + ny.Minute;
+            DeckelPruefen(c.Close, ny);
             if ((m >= 960 || m < 570) && bar != _ausRthBar && (_buchPos != 0 || _ibsPos != 0 || _ausstiege.Count > 0 || BAktivOrder()))
             {
                 _ausRthBar = bar;                                              // z. B. verkuerzter Handelstag: nie ueber Nacht halten
@@ -720,16 +739,99 @@ namespace MNQStrategies
                 if (Aktiv(o)) CancelOrder(o);
             _ausstiege.Clear();
             StreicheB(0);
+            decimal soll = _buchPos + _ibsPos, ist = CurrentPosition;
+            if (soll != 0 && (ist == 0 || Math.Sign(ist) != Math.Sign(soll)))    // Konto passt nicht zur eigenen Buchfuehrung
+            {
+                Log($"{grund}: Konto zeigt Position {ist}, Bot rechnete mit {soll} -> NICHTS gesendet (sonst entstuende eine neue Gegenposition)");
+                return;
+            }
+            decimal rest = Math.Abs(ist);                                      // nie mehr schliessen, als im Konto liegt
             if (_buchPos != 0)
             {
-                Log($"{grund}: schliesse {_buchPos}");
-                Markt(-Math.Sign(_buchPos), Math.Abs(_buchPos), grund);
+                decimal q = Math.Min(Math.Abs(_buchPos), rest); rest -= q;
+                Log($"{grund}: schliesse {Math.Sign(_buchPos) * q}" + (q < Math.Abs(_buchPos) ? $" (Bot rechnete mit {_buchPos})" : ""));
+                Markt(-Math.Sign(_buchPos), q, grund);
             }
             if (_ibsPos != 0)
             {
-                Log($"{grund}: schliesse IBS {_ibsPos}");
-                Markt(-Math.Sign(_ibsPos), Math.Abs(_ibsPos), grund + " (IBS)", true);
+                decimal q = Math.Min(Math.Abs(_ibsPos), rest);
+                Log($"{grund}: schliesse IBS {Math.Sign(_ibsPos) * q}" + (q < Math.Abs(_ibsPos) ? $" (Bot rechnete mit {_ibsPos})" : ""));
+                Markt(-Math.Sign(_ibsPos), q, grund + " (IBS)", true);
             }
+        }
+
+        // Position ausserhalb des Bots geschlossen (z. B. ATAS-SL/TP-Vorlage, Hand)? -> eigene Stop/Ziel-Orders streichen
+        private void Abgleich()
+        {
+            decimal soll = _buchPos + _ibsPos;
+            bool marktOffen = false;
+            foreach (var o in _meine)
+                if (o.Type == OrderTypes.Market && Aktiv(o)) { marktOffen = true; break; }
+            _flatZaehler = soll != 0 && CurrentPosition == 0 && !marktOffen ? _flatZaehler + 1 : 0;
+            if (_flatZaehler < 2) return;                                      // 2 fertige Kerzen in Folge flat -> keine Verzoegerung
+            Log($"ACHTUNG: Konto ist flat, der Bot rechnete mit {soll} -> Position wurde ausserhalb des Bots geschlossen " +
+                "(ATAS-SL/TP-Vorlage im Chart Trader/DOM ausschalten!). Eigene Stop/Ziel-Orders werden gestrichen.");
+            foreach (var o in new List<Order>(_ausstiege.Keys))
+                if (Aktiv(o)) CancelOrder(o);
+            _ausstiege.Clear();
+            _buchPos = 0m; _buchAvg = 0m; _tradeMenge = 0m; _ibsPos = 0m; _ibsAvg = 0m;
+            _flatZaehler = 0;
+        }
+
+        // ------------------------------------------------------------ Lucid-Eval: Konsistenz-Deckel (gemeinsam mit dem Gold-Bot)
+        private void DeckelPruefen(decimal kurs, DateTime ny)
+        {
+            if (TagesDeckel <= 0) return;
+            decimal offen = (_buchPos != 0 ? (kurs - _buchAvg) * _buchPos * DollarJePunkt : 0m) + (_ibsPos != 0 ? (kurs - _ibsAvg) * _ibsPos * DollarJePunkt : 0m);
+            decimal eigen = _tagRealisiert + _tagIbsRealisiert + offen;
+            string tag = ny.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+            TagDateiSchreiben(tag, eigen);
+            decimal fremd = DeckelGemeinsam ? TagDateiLesen("GNF", tag) : 0m;
+            if (_deckelErreicht || eigen + fremd < TagesDeckel) return;
+            _deckelErreicht = true;
+            _gesperrt = true;
+            Log($"Konsistenz-Deckel: Tagesgewinn {eigen + fremd:F0} $ (MNQ {eigen:F0} + Gold {fremd:F0}) >= {TagesDeckel:F0} $ -> alles schliessen, heute keine neuen Trades");
+            AllesSchliessen("Konsistenz-Deckel");
+        }
+
+        private string TagDatei(string bot)
+        {
+            string konto = Portfolio?.AccountID ?? "ohne";
+            var sb = new System.Text.StringBuilder();
+            foreach (char ch in konto) sb.Append(char.IsLetterOrDigit(ch) || ch == '-' ? ch : '_');
+            string docs = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
+            if (string.IsNullOrEmpty(docs)) docs = Path.GetTempPath();
+            return Path.Combine(docs, "ATAS", $"Tagesgewinn_{bot}_{sb}.txt");
+        }
+
+        private void TagDateiSchreiben(string tag, decimal wert)
+        {
+            if (Math.Abs(wert - _dateiWert) < 5m && (DateTime.UtcNow - _dateiZeit).TotalSeconds < 5) return;
+            try
+            {
+                string p = TagDatei("KernIBS");
+                Directory.CreateDirectory(Path.GetDirectoryName(p)!);
+                File.WriteAllText(p, tag + ";" + wert.ToString(CultureInfo.InvariantCulture));
+                _dateiWert = wert; _dateiZeit = DateTime.UtcNow;
+            }
+            catch { }
+        }
+
+        private decimal TagDateiLesen(string bot, string tag)
+        {
+            if ((DateTime.UtcNow - _fremdZeit).TotalSeconds < 2) return _fremdWert;
+            _fremdZeit = DateTime.UtcNow; _fremdWert = 0m;
+            try
+            {
+                string p = TagDatei(bot);
+                if (File.Exists(p))
+                {
+                    var t = File.ReadAllText(p).Split(';');
+                    if (t.Length == 2 && t[0] == tag) _fremdWert = decimal.Parse(t[1], CultureInfo.InvariantCulture);
+                }
+            }
+            catch { }
+            return _fremdWert;
         }
 
         // ------------------------------------------------------------ IBS-Folgetag
@@ -799,6 +901,7 @@ namespace MNQStrategies
             decimal pnl = ((px - _ibsAvg) * Math.Sign(_ibsPos) * DollarJePunkt - 2m * GebuehrJeSeite) * zu;
             _ibsPos += q;
             if (_ibsPos == 0) _ibsAvg = 0m;
+            _tagIbsRealisiert += pnl;
             Log($"IBS geschlossen {zu} @ {px}: {pnl:F0} $ (zaehlt nicht zur Kern-Tagessperre)");
         }
 
