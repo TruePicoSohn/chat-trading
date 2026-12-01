@@ -2476,3 +2476,17 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   V2+9: 1. Auszahlung 5,3 Mon., 12 M +16.600, 24 M +145.700 | alle Bots (r770): 4,5 Mon., 12 M +24.900, 24 M +168.400 (schlechtester +75.900)
   | alle Bots + 9 Regeln: 4,6 Mon., 4 Konten funded 8,9 Mon., 12 M +44.200, 24 M +211.200 (schlechtester +98.800), Monate 13-24 ~+12.900/Monat.
   Strenge r770-Rechnung (Reihenfolge im Tag, 1 Konto) hatte 1. Auszahlung 5,7 Mon. -> realistisch 4,5-5,5 Monate.
+
+## Lektion 276 (01.12.2026, r801) - 200 weitere neue MNQ-Strategien (Globex-Nacht, Termin-Tage, Wochenlevel, Volumenprofil, runde Marken, MTF): 0 von 193 bestehen
+- Vorab 9097e64 (Katalog, Motor, Regeln vor dem Lauf). Lernen 2010-17 / Pruefen 2018-26, Kosten RTH 1,0 / Globex 1,5 Pkt, p = max(Vorzeichen 2.000, Zufallszeit 1.000), BH q 0,10.
+- 193 gueltig, BESTANDEN 0; p <= 0,01: 7 (Zufall ~2), p <= 0,05: 22 (~10) -> wieder nur schwache Spuren.
+- Kleinste p (0,003-0,004) haben Trendfolger, die im Lernzeitraum VERLIEREN und erst 2018-26 gewinnen: O02 Open Drive (PF 0,93 / 1,50), O01 Eroeffnung
+  am Extrem der ersten 30 Min (1,06 / 1,55), W07 Montags-Spanne-Ausbruch (0,88 / 1,32), R02 100er-Durchbruch, Ichimoku 15 Min -> Regimewechsel
+  (Intraday-Trend seit 2018 staerker), keine stabile Kante. Gleiches Muster wie r795 (P10/Z01) und der Kern-Bot-Eroeffnungsimpuls selbst.
+- Robust (PF > 1,1 beide, nicht signifikant): alles Kaufen nach Schwaeche - T17 5-Tage-Rendite < -2 Sigma long (1,19 / 1,49), T16 Vortag IBS < 0,1
+  + Luecke ab -> erste Stunde long (1,25 / 1,24), T30 Dienstag nach rotem Montag (1,11 / 1,25), E18 Montag nach Verfall long (2,02 / 1,47),
+  N12 Nacht-Drift nach Minustag (1,10 / 1,36) - Verwandte der 9 Rueckkauf-Regeln (r788), die schon laufen. E04 FOMC 14:00-Kerze dagegen 1,14 / 1,38 (n 58/70).
+- EIGENE SCHWAECHE im Katalog: Prozent-Schwellen (T05 -1,5 %, N12 -1 %) auf RUECKGERECHNETEN Kursen sind 2010-17 ~3x strenger (Kurs ~5.700 statt ~1.800)
+  -> T05 nur 4 Lern-Trades (ungueltig), N12 nur 46. Kuenftig Prozent-Regeln mit echten Kursen (nq_1m_db o/h/l/c) oder ATR-Schwellen.
+- Lehre: Nach ~800 getesteten MNQ-Intraday-Regeln (r788, r795, r801) ist klar: neue einfache Intraday-Regeln bringen auf MNQ nichts Belastbares mehr.
+  Die vorhandenen Kanten (Kern-Bot V2 Eroeffnungsimpuls/Vortages-Ausbruch, IBS/Rueckkauf) bleiben die Basis.

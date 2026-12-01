@@ -1,3 +1,26 @@
 Katalog: 200 Strategien
 Teil 0: Kontext fertig (325255 Kerzen RTH 5 Min, 1137830 Globex, 4231 Tage) in 3 s
 Teil 1: Kontext fertig (325255 Kerzen RTH 5 Min, 1137830 Globex, 4231 Tage) in 3 s
+Teil 0 fertig in 38 s
+Teil 1 fertig in 43 s
+r801 - 200 NEUE MNQ-Strategien (nicht in r788/r795), flat zum Sitzungsende. Lernen 2010-2017, Pruefen 2018-2026, Kosten RTH 1,0 / Globex 1,5 Pkt.
+Gueltige Tests (>= 30 Trades je Zeitraum): 193 von 200 | Benjamini-Hochberg-Grenze (q 0,10): p <= 0.00000
+
+=== MNQ: gueltig 193 | PF > 1 im Pruefen 84 | robust (PF > 1,1 beide) 7 | BESTANDEN 0
+    E29  Quartalsende: long Sitzung                                         L n=   31 PF 0.89 | P n=   35 PF 1.58 p_vz 0.1569 p_zeit 0.1978
+    O01  Eroeffnung am Extrem der ersten 30 Min (+ Schluss obere Haelfte) - L n=  437 PF 1.06 | P n=  497 PF 1.55 p_vz 0.0005 p_zeit 0.0030
+    O02  Open Drive: erste 30 Min nie zurueck zur Eroeffnung und > 0,3 ATR  L n=  351 PF 0.93 | P n=  448 PF 1.50 p_vz 0.0020 p_zeit 0.0030
+    T17  5-Tage-Rendite < -2 Sigma (60 Tage) -> long Sitzung                L n=   80 PF 1.19 | P n=  102 PF 1.49 p_vz 0.0905 p_zeit 0.0120  [frueher: r788 D40]
+    T13  ID/NR7 (Vortag Innentag und NR7) -> ORB 15 folgen bis Schluss      L n=   78 PF 0.78 | P n=   81 PF 1.48 p_vz 0.1189 p_zeit 0.1089  [frueher: NR7 (r795 O18)]
+    E18  Montag nach Optionsverfall: long Sitzung                           L n=   90 PF 2.02 | P n=  104 PF 1.47 p_vz 0.0580 p_zeit 0.1129
+    W11  Innenwoche (Vorwoche innerhalb Vor-Vorwoche) -> Ausbruch Vorwochen L n=   38 PF 1.28 | P n=   38 PF 1.45 p_vz 0.2069 p_zeit 0.0939
+    V09  11:00 ueber entwickeltem POC und POC steigend (10:30 -> 11:00) ->  L n=  236 PF 0.65 | P n=  298 PF 1.42 p_vz 0.0145 p_zeit 0.0270
+    E04  FOMC: 14:00-Kerze dagegen bis Schluss                              L n=   58 PF 1.14 | P n=   70 PF 1.38 p_vz 0.1599 p_zeit 0.0220  [frueher: FOMC (r668)]
+    N12  Nacht-Drift nach RTH-Tag < -1 %: long 18:00 -> 09:30               L n=   46 PF 1.10 | P n=  329 PF 1.36 p_vz 0.0225 p_zeit 0.0370
+    E26  Monatsletzter: letzte Stunde Tagesrichtung folgen                  L n=   89 PF 0.59 | P n=  102 PF 1.34 p_vz 0.1069 p_zeit 0.0669
+    W07  Montags-Spanne Ausbruch (Di-Fr) folgen, Stop Mitte                 L n=  549 PF 0.88 | P n=  621 PF 1.32 p_vz 0.0030 p_zeit 0.0040
+    E12  1. Freitag (Arbeitsmarktbericht-Ersatz): ORB 30 folgen, Stop Gegen L n=   87 PF 1.02 | P n=  103 PF 1.30 p_vz 0.1359 p_zeit 0.1099  [frueher: NFP (r1/r201)]
+    E06  FOMC: 14:00-14:30 dagegen bis Schluss                              L n=   60 PF 0.76 | P n=   70 PF 1.29 p_vz 0.2124 p_zeit 0.0250  [frueher: FOMC (r668)]
+    N13  Wochenend-Nacht: Sonntag 18:00 -> Montag 09:30 long                L n=  384 PF 0.95 | P n=  460 PF 1.28 p_vz 0.0350 p_zeit 0.1938
+
+=============== ERGEBNIS r801: 0 von 193 Tests bestanden
