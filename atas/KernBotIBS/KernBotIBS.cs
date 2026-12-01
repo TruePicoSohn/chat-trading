@@ -406,9 +406,19 @@ namespace MNQStrategies
                             Einstieg("KernA", d, menge, sl, tp);
                         else if (!live)
                             Log("A-Signal auf einer Verlaufs-Kerze (nicht live) - nicht gehandelt");
+                        else
+                            Log("A-Signal an einem Feiertag/Halbtag - nicht gehandelt");
                     }
+                    else if (rOk)
+                        Log($"A {ny:yyyy-MM-dd}: Bewegung {mv} > Schwelle {ASchwelle * _atr:F1}, aber " +
+                            (R < StopMin || R > StopMax ? $"Stop {R:F1} Pkt ausserhalb {StopMin}-{StopMax} -> heute kein A"
+                                                        : "eigene Position/Order offen (oder IBS long bei Short) -> kein A"));
                 }
+                else
+                    Log($"A {ny:yyyy-MM-dd}: Bewegung 09:30-09:{30 + AMinuten:00} = {mv} Pkt, Schwelle {ASchwelle * _atr:F1} -> heute kein A");
             }
+            else if (AAktiv && werktag && !_werteOk && m < 570 + AMinuten && ende >= 570 + AMinuten)
+                Log($"A {ny:yyyy-MM-dd}: ATR/Vortag fehlen (zu wenig Verlauf) -> kein A");
 
             // IBS-Folgetag: Kerze, in deren Schluss 09:30 liegt (09:29) -> Kauf zur 09:30-Eroeffnung (vor den B-Orders, damit
             // an einem IBS-Tag keine B-Short-Order entsteht)
@@ -435,6 +445,13 @@ namespace MNQStrategies
                 if (m < 570 && ende >= 570) { if (c.Close >= _vH) _beruehrtH = true; if (c.Close <= _vL) _beruehrtL = true; }
                 if (m >= 570 && m < bBis) { if (c.High >= _vH) _beruehrtH = true; if (c.Low <= _vL) _beruehrtL = true; }
             }
+            if (BAktiv && werktag && m < 570 && ende >= 570)                    // Tagesstatus B (warum Orders liegen oder nicht)
+                Log($"B {ny:yyyy-MM-dd}: " + (!_werteOk ? "ATR/Vortag fehlen (zu wenig Verlauf) -> kein B" : feiertag ? "Feiertag/Halbtag -> kein B" : _gesperrt ? "Tagessperre -> kein B" :
+                    $"Vortageshoch {_vH}" + (_beruehrtH ? " schon vor 09:30 erreicht -> heute kein B long" : $" -> Kauf-Stop {_vH + Tick()} bis {BBis}") +
+                    $" | Vortagestief {_vL}" + (_beruehrtL ? " schon vor 09:30 erreicht -> heute kein B short" : $" -> Verkaufs-Stop {_vL - Tick()} bis {BBis}") +
+                    (HandelAktiv ? "" : " | Handel AUS -> keine Orders")));
+            if (BAktiv && werktag && _werteOk && !feiertag && m < bBis && ende >= bBis)
+                Log($"B {ny:yyyy-MM-dd}: Fenster zu ({BBis}) - Vortageshoch {(_beruehrtH ? "erreicht" : "nicht erreicht")}, Vortagestief {(_beruehrtL ? "erreicht" : "nicht erreicht")}");
             bool scharf = BAktiv && werktag && !feiertag && _werteOk && !_gesperrt && ende >= 570 && ende < bBis;
             if (live)
             {

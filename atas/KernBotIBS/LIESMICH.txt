@@ -31,6 +31,18 @@ STARTEN
      Steht dort "RSI21 fehlt" -> mehr Tage laden oder Feld "RSI von Hand" fuellen.
   4. Dann "Handel aktiv" einschalten.
 
+KEIN TRADE? SO FINDEST DU DEN GRUND (ab 02.12.2026: der Bot schreibt jetzt jeden Tag, WARUM er handelt oder nicht)
+  ATAS oben "Logs" -> Strategien/Alle, nach "KernIBS" suchen. Pro Handelstag stehen dort:
+    Neuer Tag ...: ATR ..., Vortag Hoch/Tief ...           -> fehlt / "ATR noch nicht bereit": zu wenig Verlauf geladen
+    Erste Live-Kerze ... NY - ab jetzt werden Orders ...    -> fehlt: Strategie laeuft nicht live (im Tab "Trading strategies" starten)
+    B ...: Vortageshoch ... -> Kauf-Stop ... | Vortagestief ... -> Verkaufs-Stop ...   (09:29 NY = 15:29 deutsch)
+       "schon vor 09:30 erreicht -> heute kein B ..."       -> normal, Regel
+       "Handel AUS -> keine Orders"                         -> Einstellung "Handel aktiv" einschalten
+    A ...: Bewegung 09:30-09:45 = x Pkt, Schwelle y -> heute kein A       -> normal, Regel
+    A ...: ... Stop z Pkt ausserhalb 4-150 -> heute kein A                -> normal (V2-Stop zu weit; bei NQ ~27.000 oft)
+    ...: abgelehnt (...)                                     -> Broker/Konto lehnt ab (Kontostatus, Kaufkraft, Lucid-Sperre pruefen)
+  Im Schnitt macht der Bot ~0,75 Kern-Trades je Tag; zwei Tage ohne Trade kommen regelmaessig vor.
+
 EINSTELLUNGEN LUCID 50K FLEX
   Kontrakte A / B ............ Eval 3 / 3, Funded 2 / 2  (wie r749)
   Tagessperre ................ 100 Punkte je Kontrakt (= 600 $ bei 3 MNQ)
