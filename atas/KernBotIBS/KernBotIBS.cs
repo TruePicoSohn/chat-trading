@@ -246,6 +246,8 @@ namespace MNQStrategies
         private decimal _tagRealisiert, _tagPunkte;
         private decimal _tagIbsRealisiert;                                      // fuer den Konsistenz-Deckel (IBS zaehlt mit)
         private bool _deckelErreicht;
+        private readonly HashSet<Order> _selbstGestrichen = new();             // vom Bot selbst gestrichene Orders
+        private bool _bLongHand, _bShortHand;                                  // B-Order von Hand geloescht -> heute nicht neu setzen
         private int _flatZaehler;
         private DateTime _dateiZeit = DateTime.MinValue, _fremdZeit = DateTime.MinValue;
         private decimal _dateiWert = decimal.MinValue, _fremdWert;
@@ -513,6 +515,7 @@ namespace MNQStrategies
             _tagRealisiert = _tagPunkte = 0m;
             _tagIbsRealisiert = 0m;
             _deckelErreicht = false;
+            _bLongHand = _bShortHand = false;
             if (Vorgabe(datum, out decimal vAtr, out decimal vH, out decimal vL))   // Replay/Test: zu wenig Verlauf -> Werte vorgeben
             {
                 _atr = vAtr; _vH = vH; _vL = vL; _werteOk = true;
@@ -583,8 +586,14 @@ namespace MNQStrategies
 
         private void StreicheB(int richtungNeu)                                // 0 = beide; sonst: eine Position -> beide, sonst Gegenrichtung
         {
-            if (Aktiv(_bLong) && (richtungNeu == 0 || EinePosition || richtungNeu < 0)) CancelOrder(_bLong!);
-            if (Aktiv(_bShort) && (richtungNeu == 0 || EinePosition || richtungNeu > 0)) CancelOrder(_bShort!);
+            if (Aktiv(_bLong) && (richtungNeu == 0 || EinePosition || richtungNeu < 0)) Streiche(_bLong!);
+            if (Aktiv(_bShort) && (richtungNeu == 0 || EinePosition || richtungNeu > 0)) Streiche(_bShort!);
+        }
+
+        private void Streiche(Order o)
+        {
+            _selbstGestrichen.Add(o);
+            CancelOrder(o);
         }
 
         private void BOrder(int d, bool soll)
@@ -592,10 +601,10 @@ namespace MNQStrategies
             var akt = d > 0 ? _bLong : _bShort;
             if (!soll)
             {
-                if (Aktiv(akt)) CancelOrder(akt!);
+                if (Aktiv(akt)) Streiche(akt!);
                 return;
             }
-            if (Aktiv(akt) || !HandelAktiv)
+            if (Aktiv(akt) || !HandelAktiv || (d > 0 ? _bLongHand : _bShortHand))
                 return;
             decimal tick = Tick();
             decimal trig = d > 0 ? _vH + tick : _vL - tick;
@@ -652,7 +661,15 @@ namespace MNQStrategies
             if (_einstiege.TryGetValue(order, out var kl))
             {
                 if (order.State == OrderStates.Done && !order.Canceled) { _einstiege.Remove(order); NachEinstieg(kl, order); }
-                else if (order.State == OrderStates.Done || order.State == OrderStates.Failed) _einstiege.Remove(order);
+                else if (order.State == OrderStates.Done || order.State == OrderStates.Failed)
+                {
+                    _einstiege.Remove(order);
+                    if (order.Canceled && !_selbstGestrichen.Contains(order) && kl.Name == "KernB")
+                    {
+                        if (kl.Richtung > 0) _bLongHand = true; else _bShortHand = true;
+                        Log($"B-{(kl.Richtung > 0 ? "Long" : "Short")}-Order von Hand geloescht -> heute auf dieser Seite keine neue B-Order");
+                    }
+                }
                 return;
             }
             if (_ausstiege.TryGetValue(order, out var k2))
@@ -661,10 +678,15 @@ namespace MNQStrategies
                 {
                     _ausstiege.Remove(order);
                     var partner = order == k2.StopOrder ? k2.ZielOrder : k2.StopOrder;
-                    if (partner != null && _ausstiege.Remove(partner) && Aktiv(partner)) CancelOrder(partner);
+                    if (partner != null && _ausstiege.Remove(partner) && Aktiv(partner)) Streiche(partner);
                     Log($"{order.Comment} gefuellt");
                 }
-                else if (order.State == OrderStates.Done || order.State == OrderStates.Failed) _ausstiege.Remove(order);
+                else if (order.State == OrderStates.Done || order.State == OrderStates.Failed)
+                {
+                    _ausstiege.Remove(order);
+                    if (order.Canceled && !_selbstGestrichen.Contains(order))
+                        Log($"ACHTUNG: {order.Comment} von Hand geloescht - die Position hat jetzt keinen Schutz durch den Bot (Zeitausstieg 15:55 bleibt)");
+                }
             }
         }
 
@@ -736,7 +758,7 @@ namespace MNQStrategies
         private void AllesSchliessen(string grund)
         {
             foreach (var o in new List<Order>(_ausstiege.Keys))
-                if (Aktiv(o)) CancelOrder(o);
+                if (Aktiv(o)) Streiche(o);
             _ausstiege.Clear();
             StreicheB(0);
             decimal soll = _buchPos + _ibsPos, ist = CurrentPosition;
@@ -772,7 +794,7 @@ namespace MNQStrategies
             Log($"ACHTUNG: Konto ist flat, der Bot rechnete mit {soll} -> Position wurde ausserhalb des Bots geschlossen " +
                 "(ATAS-SL/TP-Vorlage im Chart Trader/DOM ausschalten!). Eigene Stop/Ziel-Orders werden gestrichen.");
             foreach (var o in new List<Order>(_ausstiege.Keys))
-                if (Aktiv(o)) CancelOrder(o);
+                if (Aktiv(o)) Streiche(o);
             _ausstiege.Clear();
             _buchPos = 0m; _buchAvg = 0m; _tradeMenge = 0m; _ibsPos = 0m; _ibsAvg = 0m;
             _flatZaehler = 0;
@@ -871,7 +893,7 @@ namespace MNQStrategies
         {
             if (!HandelAktiv) { Log("IBS: Handel aus - nur Signal."); return; }
             if (menge <= 0) return;
-            if (Aktiv(_bShort)) CancelOrder(_bShort!);                         // Vorrang: keine Kern-Short-Order neben IBS
+            if (Aktiv(_bShort)) Streiche(_bShort!);                         // Vorrang: keine Kern-Short-Order neben IBS
             var o = new Order
             {
                 Portfolio = Portfolio,

@@ -67,3 +67,6 @@ SICHERUNGEN (ab 01.12.2026)
   - Gold: Schliessen nur noch einmal (vorher konnte ab 16:25 je Tick eine weitere Schliess-Order rausgehen).
   - WICHTIG: In ATAS die Stop/Ziel-VORLAGE im Chart Trader / Smart DOM fuer MNQ und MGC auf "None" stellen
     (Log zeigte "ApplyDefaultTemplate SL=True 10T TP=True 10T") - sonst setzt ATAS zusaetzlich eigene 10-Tick-Orders.
+  - B-Orders (Kauf-Stop ueber Vortageshoch / Verkaufs-Stop unter Vortagestief) liegen von 09:30 bis 12:00 NY (15:30-18:00 deutsch).
+    Loeschst du eine davon VON HAND, setzt der Bot sie an diesem Tag nicht mehr neu (Log "B-Short-Order von Hand geloescht ...").
+    Vorher legte er sie jede Minute wieder hin.
