@@ -1,0 +1,29 @@
+{
+  "runde": "r801",
+  "datum": "2026-12-01",
+  "anlass": "Nutzer: 'such nach neue 200 strategien und teste die auf mnq'",
+  "markt": {
+    "MNQ": {
+      "daten": "NQ-Minuten (Databento, rueckgerechnet) als 5-Min-Kerzen r788_NQ_5m; runde Marken mit echtem Kurs (Rueckrechnungs-Abstand je Kerze aus nq_1m_db)",
+      "sitzungen": "RTH 09:30-16:00 NY (5/15/30/60 Min) und Globex-Handelstag 18:00-16:45 NY (5 Min, Lucid-tauglich: flat vor 16:45)",
+      "kosten_je_runde_pkt": {
+        "RTH": 1.0,
+        "Globex": 1.5
+      },
+      "lernen": "2010-2017",
+      "pruefen": "2018-2026"
+    }
+  },
+  "katalog": "r801_katalog.py (200 Strategien, Familien N Globex-Nacht 37, E Termin-Tage 29, W Wochen-/Monatslevel 20, V Volumenprofil 12, R runde Marken 7, M Mikrostruktur 10, O Eroeffnungs-Typen 18, F Fibonacci/Swing 6, T Tageskontext 43, I Mehrfach-Zeitrahmen/Divergenz/Ichimoku/AVWAP/CPR 18). Keine Wiederholung der Kataloge r788 und r795; verwandte Familien frueherer Runden sind im Katalog markiert (Spalte frueher).",
+  "regeln": [
+    "Jede Strategie spaetestens zum Sitzungsende flat (RTH 16:00, Globex 16:45). Keine Haltekosten.",
+    "Ausfuehrung wie r795: Markt-Einstieg zum Schluss der Signalkerze, 'zur Eroeffnung' = Eroeffnungskurs der ersten Kerze, Stop-/Limit-Einstiege am Level (bei Luecke zur Eroeffnung der Kerze), Stops/Ziele ab der Folgekerze.",
+    "Regeln, Parameter und Zeiten stehen im Katalog (vor dem Lauf committet) und werden NICHT nachtraeglich geaendert. Im Programmtest (nur Trade-Anzahlen ab 2023, keine Ergebnisse angesehen) wurde nur M01/M02 angepasst: Absorptionskerze Vol > 1,5x und Spanne < 0,8x statt 2x/0,5x, weil die strengere Definition 0 Kerzen ergab.",
+    "Gueltig: mindestens 30 Trades im Lern- UND im Pruefzeitraum.",
+    "p-Wert im Pruefzeitraum = Maximum aus Vorzeichen-Zufall (2.000 Laeufe) und Zufallszeit (1.000 Laeufe, gleiche Richtung und Haltedauer, zufaellige Einstiegskerze im selben Kontext, Ausstieg am selben Tag).",
+    "Benjamini-Hochberg q = 0,10 ueber alle gueltigen Tests.",
+    "BESTANDEN: Profitfaktor nach Kosten > 1,2 im Lern- UND Pruefzeitraum UND p <= BH-Grenze.",
+    "Hinweis Aufloesung: mit 2.000/1.000 Laeufen ist das kleinste moegliche p ~0,001; bei ~190 gueltigen Tests braucht Rang 1 p <= ~0,0005 - bestehen kann also nur, was gegen BEIDE Kontrollen ganz oben liegt (wie r795)."
+  ],
+  "danach": "Bestandene Strategien: Lucid-50K-Rechnung, Korrelation zum Kern-Bot und Gegenprobe (ES/anderer Zeitraum) erst in einer eigenen, neu vorab festgelegten Runde."
+}
