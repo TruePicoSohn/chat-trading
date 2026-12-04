@@ -1,0 +1,21 @@
+{
+  "runde": "r804",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'noch mal analysieren und noch bessere MNQ-Strategie finden'. Ansatz: Kontext aus dem einzigen robusten Tageseffekt (Rueckkauf/IBS, r788) und Eroeffnungslogik mit dem Kern-Bot V2 verbinden.",
+  "herkunft": "Hypothesen aus der Erkundung r804a/r804a2 NUR auf NQ 2010-2018 (normiert). Pruefzeitraum MNQ 2019-05..2026-11 wird hier einmal getestet.",
+  "bekanntes_vorwissen_pruefzeitraum": "Ehrlich offengelegt: aus r803 ist bekannt, dass im Pruefzeitraum (a) F07 (Level nachts beruehrt -> B weg) leicht half, (b) F10 und F11 (A bei grosser Luecke nur eine Richtung) beide schadeten - grosse-Luecke-A-Trades sind dort also in beiden Richtungen gut, (c) F04 (Vortageskerze als Momentum-Bias) schadete. Aus r792 (2021-26): Kern-Shorts an D06-Tagen verloren. H1/H2/H4 sind dadurch teilweise vorbelastet.",
+  "basis": "Kern-Bot V2 wie r803 (Selbsttest 1.715/1.715 = r667), 3 MNQ, Tagessperre 600 $, max. 3 Trades, Kosten 1,74 Pkt.",
+  "hypothesen": {
+    "H1": "B nur, wenn das Level mindestens 0,25 ATR14 vom Vortagesschluss (letzte RTH-Minute 15:59) entfernt ist, in Trade-Richtung gemessen (Lernen: < 0,25 ATR PF 0,81, n 471)",
+    "H2": "A nur, wenn |Luecke| = |09:30-Eroeffnung - Vortagesschluss| >= 0,1 ATR14 (Lernen: kleiner PF 0,72, n 189)",
+    "H3": "Kein Kern-Trade (A und B), wenn ATR14/Kurs am Vortag im unteren Drittel der letzten 250 Tage liegt (Perzentil-Rang < 1/3)",
+    "H4": "Keine Kern-Shorts (A und B), wenn am Vortagesschluss mindestens 4 der 9 Rueckkauf-Regeln aus r788 aktiv sind (Lernen: A-Short PF 0,63, B-Short PF 0,75)",
+    "H5": "Neuer Baustein 'Tages-Long nach Tiefschlag': mindestens 4 der 9 Rueckkauf-Regeln am Vortagesschluss -> 3 MNQ long zur 09:30-Eroeffnung, Not-Stop 1,5 % unter Einstieg, Ausstieg 15:55 (wie das IBS-Modul). Kombination mit dem Kern-Bot: an diesen Tagen keine Kern-Shorts (= H4)."
+  },
+  "regeln_9": "D01 IBS<0,2 | D06 IBS<0,25 & RSI21<45 | D12 RSI2<25 zwei Tage & >SMA200 | D14 Schluss = 5-Tage-Tief | D18 %R(2)<-90 | D28 Z20<-2 | D32 Schluss<Vortagestief & IBS<0,3 | D35 Schluss<BB20-2 & RSI2<10 | D118 >SMA200 & RSI2<5 (RTH-Tageskerzen aus den Minuten)",
+  "urteil": {
+    "filter_H1_H4": "bestanden, wenn Sharpe (Tages-$) Lernen > Basis UND Pruefen > Basis UND $/Monat Pruefen >= 75 % der Basis UND BH-FDR (q 0,10, alle 5 Hypothesen) auf p <= 0,10; p = max(Block-Bootstrap der Sharpe-Differenz 10 Tage 2.000x, Zufallsfilter: gleich viele Kandidaten derselben Teilmenge zufaellig streichen 500x)",
+    "baustein_H5": "bestanden, wenn im Pruefen der Schnitt je Trade > 0 UND p (gleich viele ZUFALLS-Tage mit demselben Tages-Long, 2.000x) nach BH <= 0,10 UND Sharpe 'Kern mit H4 + H5' > Basis in Lernen und Pruefen",
+    "danach": "Kombination aller bestandenen Hypothesen nur beschreibend; Lucid-Kennzahlen (schlechtester Tag, Rueckgang) dazu."
+  }
+}

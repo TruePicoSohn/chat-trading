@@ -1,0 +1,101 @@
+
+--- B: Level minus Vortagesschluss (ATR, in Trade-Richtung)
+    -99..0     | long - | short - | beide -
+      0..0.25  | long  -65.4 PF 0.73 n  287 | short  -27.7 PF 0.91 n  184 | beide  -50.7 PF 0.81 n  471
+   0.25..0.5   | long  +54.9 PF 1.29 n  159 | short  +31.1 PF 1.13 n  157 | beide  +43.1 PF 1.20 n  316
+    0.5..0.75  | long  +53.2 PF 1.25 n   70 | short  +84.4 PF 1.39 n   94 | beide  +71.1 PF 1.33 n  164
+   0.75..1     | long  +43.3 PF 1.20 n   34 | short   -1.5 PF 0.99 n   37 | beide  +20.0 PF 1.09 n   71
+      1..99    | long +405.1 PF 4.60 n   13 | short +253.2 PF 2.43 n   20 | beide +313.0 PF 3.06 n   33
+
+--- B: Level minus 09:30-Eroeffnung (ATR)
+    -99..0.1   | long  +12.8 PF 1.06 n  163 | short  -74.1 PF 0.78 n   89 | beide  -17.9 PF 0.93 n  252
+    0.1..0.25  | long  -65.2 PF 0.74 n  189 | short   -7.6 PF 0.97 n  116 | beide  -43.3 PF 0.83 n  305
+   0.25..0.5   | long  +80.8 PF 1.42 n  145 | short  +30.2 PF 1.13 n  152 | beide  +54.9 PF 1.25 n  297
+    0.5..0.75  | long  -93.4 PF 0.63 n   44 | short +169.3 PF 1.83 n   88 | beide  +81.8 PF 1.37 n  132
+   0.75..99    | long +139.8 PF 1.94 n   22 | short  +15.1 PF 1.06 n   47 | beide  +54.8 PF 1.27 n   69
+
+--- B: Abstand zum Vortagesschluss, Level nachts SCHON beruehrt
+    -99..0.25  | long  -65.4 PF 0.75 n  205 | short  -73.9 PF 0.78 n  128 | beide  -68.7 PF 0.76 n  333
+   0.25..0.5   | long  +48.6 PF 1.24 n   80 | short  +51.9 PF 1.21 n   66 | beide  +50.0 PF 1.22 n  146
+    0.5..99    | long  -19.5 PF 0.93 n   25 | short  +75.2 PF 1.36 n   38 | beide  +37.7 PF 1.16 n   63
+
+--- B: Abstand zum Vortagesschluss, Level nachts NICHT beruehrt
+    -99..0.25  | long  -65.4 PF 0.69 n   82 | short  +78.0 PF 1.34 n   56 | beide   -7.2 PF 0.97 n  138
+   0.25..0.5   | long  +61.4 PF 1.35 n   79 | short  +16.0 PF 1.07 n   91 | beide  +37.1 PF 1.18 n  170
+    0.5..99    | long +119.1 PF 1.65 n   92 | short  +89.3 PF 1.40 n  113 | beide +102.6 PF 1.50 n  205
+
+--- B: Vortages-IBS in Trade-Richtung (long: IBS, short: 1-IBS)
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/dist-packages/pandas/core/indexes/base.py", line 3816, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 201, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7726, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7734, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: 'ibs_dir'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/user/chat-trading/backtest/nacht/r804a2_vertiefung.py", line 26, in <module>
+    tab(B, "ibs_dir", [0, .25, .5, .75, 1.01], "B: Vortages-IBS in Trade-Richtung (long: IBS, short: 1-IBS)")
+  File "/home/user/chat-trading/backtest/nacht/r804a2_vertiefung.py", line 17, in tab
+    v = X.usd3[msk & (X[col] >= lo) & (X[col] < hi)].to_numpy()
+                      ~^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/pandas/core/frame.py", line 4330, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/pandas/core/indexes/base.py", line 3823, in get_loc
+    raise KeyError(key) from err
+KeyError: 'ibs_dir'
+
+--- B: Vortages-IBS in Trade-Richtung (long: IBS, short: 1-IBS)
+      0..0.25  | long +154.8 PF 1.83 n   67 | short  +29.5 PF 1.13 n   97 | beide  +80.7 PF 1.38 n  164
+   0.25..0.5   | long  +25.1 PF 1.11 n   99 | short  +73.7 PF 1.34 n  109 | beide  +50.5 PF 1.23 n  208
+    0.5..0.75  | long   -5.6 PF 0.97 n  154 | short  +28.4 PF 1.12 n  137 | beide  +10.4 PF 1.05 n  291
+   0.75..1.01  | long  -47.6 PF 0.80 n  243 | short  -13.7 PF 0.96 n  149 | beide  -34.7 PF 0.87 n  392
+
+--- A: |Luecke| (ATR)
+      0..0.05  | long  -26.6 PF 0.89 n   52 | short   -0.9 PF 1.00 n   48 | beide  -14.3 PF 0.94 n  100
+   0.05..0.1   | long -113.7 PF 0.55 n   56 | short -174.8 PF 0.45 n   33 | beide -136.4 PF 0.51 n   89
+    0.1..0.2   | long  +71.7 PF 1.33 n   77 | short +117.7 PF 1.57 n   80 | beide  +95.1 PF 1.45 n  157
+    0.2..0.3   | long  -46.7 PF 0.82 n   78 | short  +46.2 PF 1.19 n   89 | beide   +2.8 PF 1.01 n  167
+    0.3..0.5   | long  -38.8 PF 0.85 n  110 | short  +93.0 PF 1.41 n   97 | beide  +23.0 PF 1.09 n  207
+    0.5..99    | long  +81.5 PF 1.37 n  163 | short   +4.7 PF 1.02 n  128 | beide  +47.7 PF 1.20 n  291
+
+--- A: Luecke in Trade-Richtung (ATR; + = Impuls in Lueckenrichtung)
+    -99..-0.3  | long  -38.6 PF 0.87 n  141 | short  +94.1 PF 1.44 n  129 | beide  +24.8 PF 1.10 n  270
+   -0.3..-0.1  | long  +29.9 PF 1.12 n   77 | short  +33.8 PF 1.15 n  108 | beide  +32.2 PF 1.14 n  185
+   -0.1..0.1   | long  -71.8 PF 0.71 n  108 | short  -71.7 PF 0.73 n   81 | beide  -71.8 PF 0.72 n  189
+    0.1..0.3   | long   -5.4 PF 0.98 n   78 | short +162.0 PF 1.74 n   61 | beide  +68.1 PF 1.31 n  139
+    0.3..99    | long +109.6 PF 1.59 n  132 | short  -26.2 PF 0.91 n   96 | beide  +52.4 PF 1.22 n  228
+
+--- A: Vortages-IBS in Trade-Richtung
+      0..0.25  | long  +14.3 PF 1.05 n  114 | short  +46.1 PF 1.22 n  168 | beide  +33.3 PF 1.15 n  282
+   0.25..0.5   | long  +34.4 PF 1.14 n  132 | short  +56.4 PF 1.25 n   97 | beide  +43.8 PF 1.19 n  229
+    0.5..0.75  | long   -9.1 PF 0.96 n  122 | short  +48.0 PF 1.19 n   98 | beide  +16.3 PF 1.07 n  220
+   0.75..1.01  | long  -11.4 PF 0.95 n  168 | short   -5.3 PF 0.98 n  112 | beide   -9.0 PF 0.96 n  280
+
+--- A: Vol-Rang (ATR/Kurs, 250 Tage)
+      0..0.2   | long  -83.6 PF 0.58 n   98 | short  -52.0 PF 0.76 n   93 | beide  -68.2 PF 0.67 n  191
+    0.2..0.4   | long  -44.7 PF 0.80 n   94 | short  +53.2 PF 1.25 n   87 | beide   +2.3 PF 1.01 n  181
+    0.4..0.6   | long  +55.9 PF 1.26 n  120 | short +179.3 PF 1.95 n  100 | beide +112.0 PF 1.55 n  220
+    0.6..0.8   | long  +44.3 PF 1.20 n   88 | short  +56.1 PF 1.22 n   84 | beide  +50.1 PF 1.21 n  172
+    0.8..1.01  | long  +75.8 PF 1.26 n  100 | short  -44.9 PF 0.87 n   85 | beide  +20.4 PF 1.06 n  185
+
+--- B: Vol-Rang (ATR/Kurs, 250 Tage)
+      0..0.2   | long  -51.6 PF 0.71 n   99 | short  -39.9 PF 0.79 n   89 | beide  -46.1 PF 0.75 n  188
+    0.2..0.4   | long  +11.0 PF 1.06 n  103 | short  -19.9 PF 0.91 n   84 | beide   -2.9 PF 0.99 n  187
+    0.4..0.6   | long  +21.0 PF 1.10 n  117 | short  +87.4 PF 1.41 n  106 | beide  +52.6 PF 1.25 n  223
+    0.6..0.8   | long  -20.6 PF 0.91 n   97 | short  +33.2 PF 1.12 n   81 | beide   +3.9 PF 1.02 n  178
+    0.8..1.01  | long  +17.2 PF 1.06 n  123 | short  +29.2 PF 1.08 n  105 | beide  +22.7 PF 1.07 n  228
+  2010: tiefe Vol     -677 $ (n  12) sonst     +850 | B gegen Vortag   +1,415 (n  17), B mit   +3,149
+  2011: tiefe Vol   -3,791 $ (n  45) sonst  +10,213 | B gegen Vortag   +5,591 (n  30), B mit     -934
+  2012: tiefe Vol   -7,423 $ (n 101) sonst  +10,060 | B gegen Vortag   +2,133 (n  49), B mit   -9,047
+  2013: tiefe Vol   -8,298 $ (n 114) sonst   +8,062 | B gegen Vortag     +909 (n  46), B mit   +3,748
+  2014: tiefe Vol   +3,551 $ (n  86) sonst   +3,424 | B gegen Vortag   +2,903 (n  37), B mit      +19
+  2015: tiefe Vol     -334 $ (n  16) sonst  -14,913 | B gegen Vortag   +2,393 (n  43), B mit  -11,865
+  2016: tiefe Vol     +562 $ (n 116) sonst   +6,023 | B gegen Vortag   +4,664 (n  60), B mit     +144
+  2017: tiefe Vol   -4,128 $ (n 106) sonst   +1,305 | B gegen Vortag     +220 (n  53), B mit   -3,838
+  2018: tiefe Vol   +1,755 $ (n   9) sonst  +27,407 | B gegen Vortag   +3,515 (n  37), B mit   +8,045
