@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–283) und in den Skripten `backtest/nacht/r79x–r811`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–287) und in den Skripten `backtest/nacht/r79x–r815`.
 
 ---
 
@@ -104,6 +104,9 @@ Hinweise:
 | r809 | 118 Tagesregeln auf 31 FTMO-CFD-Märkten | 0 von 2.507 streng; Rückkauf-Familie wirkt aber auf S&P/Nikkei/ASX (S&P meist gleiche Tage wie Nasdaq) |
 | r810 | 4.224 Intraday-Varianten auf 8 CFD-Märkten, ≥ 2 Trades/Tag | 0 mit PF ≥ 1,2 in beiden Zeiträumen |
 | r811 | ICT optimiert (2.112 Varianten je Markt, Walk-Forward), MNQ + US100-CFD | nicht bestanden: MNQ PF 1,02 (p 0,36), US100 PF 0,96 |
+| r812 | Kern-Bot + Gold-Bot an NFP-Tagen ausschalten? | nein – Vorzeichen dreht zwischen den Zeiträumen |
+| r813/r814 | „jeden Tag ein Trade“ CFD: Rotation, Paare, Devisen-Umkehr mit Tranchen (frische Daten 2003-12) | 0 von 76 – Vorteil < Kosten |
+| r815 | Reel QuantORB: ORB + Momentum-Filter (Rauschband, Trend, Lücke, Volumen…) | Filter wirken (signifikant), aber ORB+Filter nur PF ~1,0/1,2 → 0 bestanden; Kern-Bot besser |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

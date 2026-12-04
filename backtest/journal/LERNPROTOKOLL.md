@@ -2601,3 +2601,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   mit (Umkehr wirkt nur ~1 Tag). RSI2|H10 schlaegt Zufall (p 0,0007), bleibt aber bei -0,15 Bp/Tag.
   → **Lektion 286: Die Devisen-Querschnitts-Umkehr ist echt, aber zu klein fuer Handel nach Kosten - auf 24 Jahren, auch mit Tranchen. Und: alte
   HistData-Jahre (vor 2008) IMMER mit Fehldruck-Filter laden, sonst entstehen Fantasie-PF.**
+
+## Lektion 287 (04.12.2026, r815) - Reel "ORB + Momentum-Filter" nachgebaut: die Filter wirken wirklich, aber ORB bleibt zu schwach (0 von 48 bestanden)
+- Vorab 69093db. ORB 15/30 Min (Stop Gegenseite, raus 16:00 oder 2R), erster Ausbruch der den Filter besteht. Filter aus Papers: F1 Rauschband
+  (Zarattini/Aziz/Barbon), F2 relatives Volumen (Zarattini/Aziz "in play"), F3 starke Kerze, F6 enge Spanne (Crabel), F7 Trend SMA20, F8 Lueckenrichtung.
+- Basis-ORB schwach: MNQ PF Lernen 0,87-0,90 / Pruefen 1,05-1,10; US100 0,91-0,95 / 1,03-1,08.
+- F1, F7, F8 verbessern den ORB in ALLEN 12 Kombinationen auf BEIDEN Maerkten in BEIDEN Zeitraeumen (Sharpe hoeher), im Pruefen gegen Zufallsfilter gleicher
+  Strenge signifikant (p 0,0003-0,03, BH). Beste: MNQ ORB15|2R|F8 Luecke PF 1,02 / 1,24, Sharpe 0,09 / 1,09; US100 ORB15|2R|F1 PF 1,03 / 1,20.
+  Aber PF >= 1,2 in BEIDEN Zeitraeumen schafft keine -> NICHT bestanden. F2 (Volumen), F3 (Kerze), F6 (enge Spanne) helfen nicht.
+- Vergleich: Kern-Bot V2 (Eroeffnungsimpuls + Vortages-Ausbruch) Pruefen PF 1,28 / Sharpe 1,39 - schon besser als jeder gefilterte ORB. Der Kern-Bot IST
+  ein ORB mit Momentum-Filter (Impuls > 0,15 ATR). Lueckenrichtung auf Kern-Bot A war in r803 (F11) schaedlich -> nicht uebertragbar.
+  → **Lektion 287: Die Reel-Aussage stimmt im Kern: Momentum-Filter (Rauschband, Trend, Lueckenrichtung) trennen schwache von starken Ausbruechen, robust
+  auf MNQ und US100. Aus einem schwachen Basis-ORB wird damit aber nur ein mittelmaessiger (PF ~1,0 / 1,2) - kein Ersatz fuer den Kern-Bot.**
