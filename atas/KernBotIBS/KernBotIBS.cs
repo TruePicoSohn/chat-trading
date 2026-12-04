@@ -147,6 +147,11 @@ namespace MNQStrategies
         [OFT.Attributes.Parameter]
         public bool DeckelGemeinsam { get; set; } = true;
 
+        // Lucid: Verlustgrenze 2.000 $ (Tagesschluss). Kern + IBS + Gold koennen am selben Tag zusammen ~3.000 $ verlieren -> gemeinsamer Not-Aus.
+        [Display(Name = "Not-Aus gemeinsam ($, MNQ + Gold inkl. offen, Lucid-Grenze 2.000; 0 = aus)", GroupName = "3 Risiko", Order = 40)]
+        [OFT.Attributes.Parameter]
+        public decimal NotAusGemeinsam { get; set; } = 1500m;
+
         [Display(Name = "Nur eine Position gleichzeitig", GroupName = "3 Risiko", Order = 35)]
         [OFT.Attributes.Parameter]
         public bool EinePosition { get; set; } = true;
@@ -251,7 +256,7 @@ namespace MNQStrategies
         private int _nA;
         private decimal _tagRealisiert, _tagPunkte;
         private decimal _tagIbsRealisiert;                                      // fuer den Konsistenz-Deckel (IBS zaehlt mit)
-        private bool _deckelErreicht;
+        private bool _deckelErreicht, _notAusGem;
         private readonly HashSet<Order> _selbstGestrichen = new();             // vom Bot selbst gestrichene Orders
         private bool _bLongHand, _bShortHand;                                  // B-Order von Hand geloescht -> heute nicht neu setzen
         private int _flatZaehler;
@@ -522,7 +527,7 @@ namespace MNQStrategies
             _rgN = 0;
             _tagRealisiert = _tagPunkte = 0m;
             _tagIbsRealisiert = 0m;
-            _deckelErreicht = false;
+            _deckelErreicht = _notAusGem = false;
             _bLongHand = _bShortHand = false;
             if (Vorgabe(datum, out decimal vAtr, out decimal vH, out decimal vL))   // Replay/Test: zu wenig Verlauf -> Werte vorgeben
             {
@@ -811,13 +816,20 @@ namespace MNQStrategies
         // ------------------------------------------------------------ Lucid-Eval: Konsistenz-Deckel (gemeinsam mit dem Gold-Bot)
         private void DeckelPruefen(decimal kurs, DateTime ny)
         {
-            if (TagesDeckel <= 0) return;
             decimal offen = (_buchPos != 0 ? (kurs - _buchAvg) * _buchPos * DollarJePunkt : 0m) + (_ibsPos != 0 ? (kurs - _ibsAvg) * _ibsPos * DollarJePunkt : 0m);
             decimal eigen = _tagRealisiert + _tagIbsRealisiert + offen;
             string tag = ny.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
-            TagDateiSchreiben(tag, eigen);
-            decimal fremd = DeckelGemeinsam ? TagDateiLesen("GNF", tag) : 0m;
-            if (_deckelErreicht || eigen + fremd < TagesDeckel) return;
+            TagDateiSchreiben(tag, eigen);                                     // immer schreiben: der Gold-Bot braucht den Wert auch bei Deckel 0 (Not-Aus)
+            decimal fremd = (DeckelGemeinsam || NotAusGemeinsam > 0) ? TagDateiLesen("GNF", tag) : 0m;
+            if (NotAusGemeinsam > 0 && !_notAusGem && eigen + fremd <= -NotAusGemeinsam)
+            {
+                _notAusGem = _gesperrt = _deckelErreicht = true;               // _deckelErreicht sperrt auch das IBS-Modul
+                Log($"Not-Aus gemeinsam: Tagesergebnis {eigen + fremd:F0} $ (MNQ {eigen:F0} + Gold {fremd:F0}) <= -{NotAusGemeinsam:F0} $ -> alles schliessen, heute keine neuen Trades");
+                AllesSchliessen("Not-Aus gemeinsam");
+                return;
+            }
+            if (!DeckelGemeinsam) fremd = 0m;
+            if (TagesDeckel <= 0 || _deckelErreicht || eigen + fremd < TagesDeckel) return;
             _deckelErreicht = true;
             _gesperrt = true;
             Log($"Konsistenz-Deckel: Tagesgewinn {eigen + fremd:F0} $ (MNQ {eigen:F0} + Gold {fremd:F0}) >= {TagesDeckel:F0} $ -> alles schliessen, heute keine neuen Trades");

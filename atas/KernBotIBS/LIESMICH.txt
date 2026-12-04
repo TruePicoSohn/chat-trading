@@ -79,3 +79,13 @@ NEU (04.12.2026, r804-r806): B-ABSTAND-FILTER (Schalter, Standard AUS)
   ABER: strenge Pruefung knapp verfehlt und auf fremden Indizes nicht bestaetigt -> erst auf DEMO testen.
   Im Log steht morgens z. B. "B 2026-12-07: Abstand-Filter (...) -> heute kein B long".
   Bei Replay-Vorgaben (ohne Vortagesschluss) ist der Filter automatisch aus.
+
+NEU (04.12.2026): NOT-AUS GEMEINSAM (Standard 1.500 $, beide Bots)
+  Lucid-Verlustgrenze 2.000 $. Kern + IBS + Gold koennen am selben Tag zusammen bis ~3.000 $ verlieren.
+  Neu: erreicht das Tagesergebnis von MNQ-Bot + Gold-Bot ZUSAMMEN (inkl. offener Positionen) -1.500 $,
+  schliessen beide Bots alles und handeln an diesem Tag nicht mehr. Einstellung "Not-Aus gemeinsam" (0 = aus).
+  Beide Bots muessen auf DEMSELBEN Konto laufen (gemeinsame Datei Documents\ATAS\Tagesgewinn_<Bot>_<Konto>.txt).
+  Simulation: MNQ 2 Jahre unveraendert (806 Fuellungen gleich); Gold 2009-2026 einmal ausgeloest (02.04.2026, Gold allein -1.512 $).
+  Die Tagesdatei wird jetzt auch geschrieben, wenn der Tagesgewinn-Deckel auf 0 steht (Funded).
+  HINWEIS Gold: bei ~4.600 $/oz ist 0,5 x ATR20 oft 75-90 $ -> 2 MGC ohne festes Risiko = bis ~1.800 $ Risiko an einem Tag.
+  Fuer Lucid empfohlen: "Groesse aus festem Risiko je Teil" = an, Risiko je Teil 250 $.

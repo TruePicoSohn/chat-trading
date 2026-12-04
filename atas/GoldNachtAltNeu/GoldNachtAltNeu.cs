@@ -127,6 +127,11 @@ namespace GoldStrategies
         [OFT.Attributes.Parameter]
         public bool DeckelGemeinsam { get; set; } = true;
 
+        // Lucid: Verlustgrenze 2.000 $ (Tagesschluss). Gold + Kern + IBS koennen am selben Tag zusammen ~3.000 $ verlieren -> gemeinsamer Not-Aus.
+        [Display(Name = "Not-Aus gemeinsam ($, Gold + MNQ inkl. offen, Lucid-Grenze 2.000; 0 = aus)", GroupName = "3 Konto", Order = 39)]
+        [OFT.Attributes.Parameter]
+        public decimal NotAusGemeinsam { get; set; } = 1500m;
+
         [Display(Name = "Groesse aus festem Risiko je Teil (sonst feste Kontrakte)", GroupName = "4 Groesse", Order = 40)]
         [OFT.Attributes.Parameter]
         public bool FestesRisiko { get; set; } = false;
@@ -159,7 +164,7 @@ namespace GoldStrategies
         private decimal _einstiegKurs;
         private DateTime _posTag;
         private decimal _buchPos, _buchAvg, _tagRealisiert;
-        private bool _deckelErreicht;
+        private bool _deckelErreicht, _notAusGem;
         private int _flatZaehler;
         private Order? _schliessOrder;                                          // laufende Schliess-Order (nie doppelt schliessen)
         private DateTime _dateiZeit = DateTime.MinValue, _fremdZeit = DateTime.MinValue;
@@ -314,7 +319,7 @@ namespace GoldStrategies
                         string teile = neu && alt ? "ALT+NEU" : neu ? "NEU" : "ALT";
                         Log($"SIGNAL {teile} {(d > 0 ? "LONG" : "SHORT")} {handelstag:yyyy-MM-dd}: Nacht {r:F2} = {q:F2} x ATR (ATR {_atr:F2}), {menge} Kontrakte, " +
                             $"Stop {StopAtr * _atr:F2} vom Einstieg" + (feiertag ? " - Feiertag, kein Handel" : ""));
-                        if (live && _deckelErreicht) Log("Konsistenz-Deckel heute schon erreicht - kein Einstieg");
+                        if (live && _deckelErreicht) Log("Konsistenz-Deckel oder Not-Aus heute schon erreicht - kein Einstieg");
                         else if (live && !feiertag && menge > 0) Einstieg(d, menge);
                         else if (!live) Log("Signal auf einer Verlaufs-Kerze (nicht live) - nicht gehandelt");
                     }
@@ -353,7 +358,7 @@ namespace GoldStrategies
             _tag = handelstag;
             _tagDa = _tagKomplett = _nachtDa = _gehandelt = false;
             _tagRealisiert = 0m;
-            _deckelErreicht = false;
+            _deckelErreicht = _notAusGem = false;
             _vorgabeHeute = Vorgabe(handelstag, out decimal vAtr);
             if (_vorgabeHeute)                                                 // Replay/Test: zu wenig Verlauf -> ATR20 vorgeben
             {
@@ -502,8 +507,7 @@ namespace GoldStrategies
         // ------------------------------------------------------------ Lucid-Eval: Konsistenz-Deckel (gemeinsam mit dem MNQ-Bot)
         private void DeckelPruefen(decimal kurs, DateTime handelstag)
         {
-            if (TagesDeckel <= 0) return;
-            decimal eigen = _tagRealisiert + (_buchPos != 0 ? (kurs - _buchAvg) * _buchPos * DollarJePunkt : 0m);
+            decimal eigen = _tagRealisiert + (_buchPos != 0 ? (kurs - _buchAvg) * _buchPos * DollarJePunkt : 0m);   // Datei immer schreiben (MNQ-Bot braucht sie auch bei Deckel 0)
             string tag = handelstag.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
             if (Math.Abs(eigen - _dateiWert) >= 5m || (DateTime.UtcNow - _dateiZeit).TotalSeconds >= 5)
             {
@@ -517,7 +521,7 @@ namespace GoldStrategies
                 catch { }
             }
             decimal fremd = 0m;
-            if (DeckelGemeinsam)
+            if (DeckelGemeinsam || NotAusGemeinsam > 0)
             {
                 if ((DateTime.UtcNow - _fremdZeit).TotalSeconds >= 2)
                 {
@@ -535,7 +539,15 @@ namespace GoldStrategies
                 }
                 fremd = _fremdWert;
             }
-            if (_deckelErreicht || eigen + fremd < TagesDeckel) return;
+            if (NotAusGemeinsam > 0 && !_notAusGem && eigen + fremd <= -NotAusGemeinsam)
+            {
+                _notAusGem = _deckelErreicht = true;
+                Log($"Not-Aus gemeinsam: Tagesergebnis {eigen + fremd:F0} $ (Gold {eigen:F0} + MNQ {fremd:F0}) <= -{NotAusGemeinsam:F0} $ -> Gold schliessen, heute kein Gold-Trade mehr");
+                Schliessen("Not-Aus gemeinsam");
+                return;
+            }
+            if (!DeckelGemeinsam) fremd = 0m;
+            if (TagesDeckel <= 0 || _deckelErreicht || eigen + fremd < TagesDeckel) return;
             _deckelErreicht = true;
             Log($"Konsistenz-Deckel: Tagesgewinn {eigen + fremd:F0} $ (Gold {eigen:F0} + MNQ {fremd:F0}) >= {TagesDeckel:F0} $ -> Gold schliessen, heute kein Gold-Trade mehr");
             Schliessen("Konsistenz-Deckel");
