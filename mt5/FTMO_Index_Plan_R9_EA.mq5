@@ -204,9 +204,9 @@ input bool    InpR9_D35       = true;      // D35 unteres Bollinger & RSI2 < 10
 input bool    InpR9_D118      = true;      // D118 > SMA200 & RSI2 < 5
 input double  InpR9_Anteil    = 10.0;      // Nennwert JE REGEL in % (empfohlen 10)
 input double  InpR9_MaxGesamt = 0.0;       // 0 = aus; sonst hoechstens so viel % Gesamt-Nennwert ueber alle Regeln
-input double  InpR9_Basis     = 100000;    // feste Basis fuer den Nennwert (0 = aktueller Kontostand)
+input double  InpR9_Basis     = 0;         // feste Basis fuer den Nennwert (0 = aktueller Kontostand)
 input double  InpR9_FesteLots = 0.0;       // > 0: feste Lots je Regel statt Anteil
-input double  InpR9_MaxLots   = 0.6;       // hoechstens so viele Lots je Regel (US100/NAS100 mit 1 $ je Punkt: 10 % von 100K ~ 0,4); 0 = aus
+input double  InpR9_MaxLots   = 1.2;       // hoechstens so viele Lots je Regel (US100/NAS100 mit 1 $ je Punkt: 10 % von 100K ~ 0,4); 0 = aus
 input double  InpR9_NotStop   = 0.0;       // 0 = kein Stop (getestet); > 0 = Not-Stop in % vom Kurs (NICHT getestet)
 input double  InpR9_MaxSpread = 5.0;       // kein Einstieg bei groesserem Spread (Indexpunkte)
 input int     InpR9_Entscheid = 1558;      // Entscheidung (HHMM NY), Kassaschluss 16:00

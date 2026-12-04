@@ -469,16 +469,14 @@ namespace MNQStrategies
                 if (m < 570 && ende >= 570) { if (c.Close >= _vH) _beruehrtH = true; if (c.Close <= _vL) _beruehrtL = true; }
                 if (m >= 570 && m < bBis) { if (c.High >= _vH) _beruehrtH = true; if (c.Low <= _vL) _beruehrtL = true; }
             }
+            bool fernH = BAbstand <= 0 || !_vCOk || _vH - _vC >= BAbstand * _atr, fernL = BAbstand <= 0 || !_vCOk || _vC - _vL >= BAbstand * _atr;   // r804 H1
             if (BAktiv && werktag && m < 570 && ende >= 570)                    // Tagesstatus B (warum Orders liegen oder nicht)
                 Log($"B {ny:yyyy-MM-dd}: " + (!_werteOk ? "ATR/Vortag fehlen (zu wenig Verlauf) -> kein B" : feiertag ? "Feiertag/Halbtag -> kein B" : _gesperrt ? "Tagessperre -> kein B" :
-                    $"Vortageshoch {_vH}" + (_beruehrtH ? " schon vor 09:30 erreicht -> heute kein B long" : $" -> Kauf-Stop {_vH + Tick()} bis {BBis}") +
-                    $" | Vortagestief {_vL}" + (_beruehrtL ? " schon vor 09:30 erreicht -> heute kein B short" : $" -> Verkaufs-Stop {_vL - Tick()} bis {BBis}") +
+                    $"Vortageshoch {_vH}" + (_beruehrtH ? " schon vor 09:30 erreicht -> heute kein B long" : !fernH ? $" nur {_vH - _vC:F1} ueber Vortagesschluss (< {BAbstand * _atr:F1}, Abstand-Filter) -> heute kein B long" : $" -> Kauf-Stop {_vH + Tick()} bis {BBis}") +
+                    $" | Vortagestief {_vL}" + (_beruehrtL ? " schon vor 09:30 erreicht -> heute kein B short" : !fernL ? $" nur {_vC - _vL:F1} unter Vortagesschluss (< {BAbstand * _atr:F1}, Abstand-Filter) -> heute kein B short" : $" -> Verkaufs-Stop {_vL - Tick()} bis {BBis}") +
                     (HandelAktiv ? "" : " | Handel AUS -> keine Orders")));
             if (BAktiv && werktag && _werteOk && !feiertag && m < bBis && ende >= bBis)
                 Log($"B {ny:yyyy-MM-dd}: Fenster zu ({BBis}) - Vortageshoch {(_beruehrtH ? "erreicht" : "nicht erreicht")}, Vortagestief {(_beruehrtL ? "erreicht" : "nicht erreicht")}");
-            bool fernH = BAbstand <= 0 || !_vCOk || _vH - _vC >= BAbstand * _atr, fernL = BAbstand <= 0 || !_vCOk || _vC - _vL >= BAbstand * _atr;
-            if (BAktiv && BAbstand > 0 && werktag && _werteOk && m < 570 && ende >= 570 && (!fernH || !fernL))
-                Log($"B {ny:yyyy-MM-dd}: Abstand-Filter (Vortagesschluss {_vC}, Mindestabstand {BAbstand * _atr:F1}) -> heute kein B" + (!fernH ? " long" : "") + (!fernL ? " short" : ""));
             bool scharf = BAktiv && werktag && !feiertag && _werteOk && !_gesperrt && ende >= 570 && ende < bBis;
             if (live)
             {

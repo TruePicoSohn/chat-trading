@@ -18,6 +18,7 @@ def q(*a):
 
 GEB, SPLIT = 540.0, 0.80
 
+# ACHTUNG: Grenzen fest fuer FTMO 100K (x = Tages-$ eines 100K-Kontos). 200K = 100K-Reihe rechnen und Ergebnis x 2.
 def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand=14, log=None, puffer=0.0):   # puffer: bleibt nach Auszahlung stehen
     L = (lambda *e: log.append(e)) if log is not None else (lambda *e: None)
     n = len(x)
@@ -51,6 +52,16 @@ def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand
     offen = sum(SPLIT * max(k["cum"], 0) for k in K if not k["tot"] and k["ph"] == 3)
     return dict(netto=aus - geb, aus=aus, geb=geb, eigen=defizit, verl=verl, funded=funded, max_f=max_f,
                 konten=len(K), offen=offen)
+
+def _selbsttest():                                                         # kleine erfundene Reihe: Phase 1/2, Auszahlung mit Puffer, Verlust
+    dt = pd.bdate_range("2024-01-01", periods=60); x = np.zeros(60)
+    x[0:4] = 2500; x[6:10] = 1250; x[30] = 9000; x[50] = -4999; x[51] = -4999; x[52] = -4999; x[53] = -10
+    ev = []; r = flotte(x, dt, 0, 60, 2000, 1, log=ev, puffer=5000)
+    was = [w for _, _, w, _ in ev]
+    assert "Phase 1 bestanden" in was and "Phase 2 bestanden" in was and any(w.startswith("Auszahlung") for w in was), was
+    b = [v for _, _, w, v in ev if w.startswith("Auszahlung")][0]; assert abs(b - (SPLIT * (9000 - 5000) + GEB)) < 1e-6, b   # Puffer bleibt stehen
+    assert r["verl"] == 1, r                                                 # 5.000 Puffer - 3 x 4.999 - 10 = -10.007 -> verloren
+_selbsttest()
 
 PLAENE = [("A  1 Konto, Auszahlung erst ab 10.000", 10000, 1),
           ("B  1 Konto, Auszahlung ab 2.000", 2000, 1),
