@@ -1,0 +1,46 @@
+r816b - MNQ Hochfrequenz, Ausstiege auf 5-s-Kerzen | 3600 Varianten | Kosten 1.0 Pkt | BH-Grenze p <= 0.000000
+Vorab nacht/r816_vorab.json (Commit faffd00 + Nachtrag 50fdf1f). Entwicklung bis 2025-11-24, Test ab 2025-11-25. Mehrdeutige 5-s-Kerzen (Stop+Ziel): Median 8.5%
+>= 10 Trades/Tag im Test: 2548 | davon PF >= 1,10 beide: 0 | BH: 0
+
+Grenzkurve Test: Trades/Tag -> n | bester PF netto | Median netto | Median BRUTTO | Median bei 0,5 Pkt | nach Entwicklung gewaehlt -> Test
+    0-2   : n  104 | bester 0.97 | Median 0.53 | brutto 1.003 | 0,5 Pkt 0.70 | 30s|OR60-Ausbruch|GEGEN|AUF90|S4Z8 0.96 -> 0.87
+    2-5   : n  404 | bester 0.83 | Median 0.55 | brutto 0.993 | 0,5 Pkt 0.73 | 60s|F-Delta-z60>3|MIT|AUF90|S4Z8 0.89 -> 0.69
+    5-10  : n  512 | bester 0.77 | Median 0.55 | brutto 0.993 | 0,5 Pkt 0.73 | 10s|Tageshoch/-tief|GEGEN|AUF90|S4Z8 0.83 -> 0.74
+   10-20  : n  674 | bester 0.76 | Median 0.55 | brutto 0.992 | 0,5 Pkt 0.73 | 10s|Tageshoch/-tief|GEGEN|RTH|S4Z8 0.81 -> 0.72
+   20-50  : n  849 | bester 0.77 | Median 0.55 | brutto 0.994 | 0,5 Pkt 0.74 | 10s|Donchian40|GEGEN|AUF90|S4Z8 0.79 -> 0.72
+   50-mehr: n 1025 | bester 0.74 | Median 0.54 | brutto 0.995 | 0,5 Pkt 0.74 | 10s|ADX25+KursxEMA20|GEGEN|RTH|S4Z8 0.78 -> 0.74
+
+je Zeitrahmen (>= 10/Tag): Median PF brutto / netto / bester netto / bester brutto
+  10s: n 1085 | brutto 0.994 | netto 0.550 | bester netto 0.76 | bester brutto 1.20
+  30s: n 855 | brutto 0.995 | netto 0.543 | bester netto 0.77 | bester brutto 1.18
+  60s: n 608 | brutto 0.992 | netto 0.542 | bester netto 0.75 | bester brutto 1.15
+
+Auftragsfluss-Signale (>= 10/Tag, Test): bester PF netto / brutto-Median
+  F-Ausbruch+Delta     bester 0.77 | brutto-Median 1.002
+  F-CVD-Div            bester 0.74 | brutto-Median 0.986
+  F-CVDxEMA20          bester 0.74 | brutto-Median 0.983
+  F-Delta-z20>2        bester 0.72 | brutto-Median 0.996
+  F-Delta-z60>3        bester 0.72 | brutto-Median 0.995
+  F-Deltawechsel6      bester 0.73 | brutto-Median 0.994
+  F-Ungleich6          bester 0.73 | brutto-Median 1.008
+  F-VWAPx+Delta        bester 0.71 | brutto-Median 1.005
+  F-Volspitze          bester 0.71 | brutto-Median 0.984
+
+Top 15 nach PF Test (>= 10/Tag):
+  30s|F-Ausbruch+Delta|GEGEN|AUF90|S4Z8          21.9/Tag | PF Entw. 0.75 Test 0.77 (brutto 1.10, 0,5 Pkt 0.92) | -0.75 Pkt/Trade | p 1.00000
+  30s|BB2.0-Ausbruch|GEGEN|AUF90|S4Z8            14.4/Tag | PF Entw. 0.72 Test 0.76 (brutto 1.09, 0,5 Pkt 0.91) | -0.77 Pkt/Trade | p 1.00000
+  10s|GrosseKerze|GEGEN|RTH|S4Z8                 43.7/Tag | PF Entw. 0.71 Test 0.76 (brutto 1.09, 0,5 Pkt 0.90) | -0.78 Pkt/Trade | p 1.00000
+  10s|EMA50x200|GEGEN|RTH|S4Z8                   13.7/Tag | PF Entw. 0.75 Test 0.75 (brutto 1.07, 0,5 Pkt 0.89) | -0.81 Pkt/Trade | p 1.00000
+  30s|EMA20x50|GEGEN|RTH|S4Z8                    14.6/Tag | PF Entw. 0.68 Test 0.75 (brutto 1.07, 0,5 Pkt 0.89) | -0.82 Pkt/Trade | p 1.00000
+  30s|Donchian20|GEGEN|AUF90|S4Z8                15.3/Tag | PF Entw. 0.77 Test 0.75 (brutto 1.07, 0,5 Pkt 0.89) | -0.82 Pkt/Trade | p 1.00000
+  60s|Z20-Umkehr2|MIT|RTH|S4Z8                   20.3/Tag | PF Entw. 0.65 Test 0.75 (brutto 1.07, 0,5 Pkt 0.89) | -0.81 Pkt/Trade | p 1.00000
+  10s|BB2.5-Ausbruch|GEGEN|AUF90|S4Z8            13.0/Tag | PF Entw. 0.73 Test 0.75 (brutto 1.07, 0,5 Pkt 0.89) | -0.82 Pkt/Trade | p 1.00000
+  60s|EMA9x21|GEGEN|RTH|S4Z8                     17.0/Tag | PF Entw. 0.67 Test 0.75 (brutto 1.06, 0,5 Pkt 0.89) | -0.83 Pkt/Trade | p 1.00000
+  30s|KursxEMA50|GEGEN|AUF90|S4Z8                13.1/Tag | PF Entw. 0.73 Test 0.74 (brutto 1.06, 0,5 Pkt 0.88) | -0.84 Pkt/Trade | p 1.00000
+  30s|Keltner-Ausbruch|GEGEN|AUF90|S4Z8          16.9/Tag | PF Entw. 0.73 Test 0.74 (brutto 1.06, 0,5 Pkt 0.88) | -0.85 Pkt/Trade | p 1.00000
+  10s|MFI20/80|GEGEN|AUF90|S4Z8                  13.4/Tag | PF Entw. 0.73 Test 0.74 (brutto 1.06, 0,5 Pkt 0.88) | -0.85 Pkt/Trade | p 1.00000
+  30s|MACD5/35/5xSig|GEGEN|AUF90|S4Z8            23.7/Tag | PF Entw. 0.72 Test 0.74 (brutto 1.06, 0,5 Pkt 0.88) | -0.85 Pkt/Trade | p 1.00000
+  60s|StochKxD-Extrem|MIT|RTH|S4Z8               27.6/Tag | PF Entw. 0.63 Test 0.74 (brutto 1.06, 0,5 Pkt 0.88) | -0.85 Pkt/Trade | p 1.00000
+  10s|F-CVD-Div|MIT|RTH|S4Z8                     38.1/Tag | PF Entw. 0.75 Test 0.74 (brutto 1.06, 0,5 Pkt 0.88) | -0.85 Pkt/Trade | p 1.00000
+
+=============== ERGEBNIS r816b: 0 von 3600 bestanden

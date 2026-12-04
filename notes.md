@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–287) und in den Skripten `backtest/nacht/r79x–r815`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–288) und in den Skripten `backtest/nacht/r79x–r816`.
 
 ---
 
@@ -107,6 +107,7 @@ Hinweise:
 | r812 | Kern-Bot + Gold-Bot an NFP-Tagen ausschalten? | nein – Vorzeichen dreht zwischen den Zeiträumen |
 | r813/r814 | „jeden Tag ein Trade“ CFD: Rotation, Paare, Devisen-Umkehr mit Tranchen (frische Daten 2003-12) | 0 von 76 – Vorteil < Kosten |
 | r815 | Reel QuantORB: ORB + Momentum-Filter (Rauschband, Trend, Lücke, Volumen…) | Filter wirken (signifikant), aber ORB+Filter nur PF ~1,0/1,2 → 0 bestanden; Kern-Bot besser |
+| r816 | MNQ Hochfrequenz: 3.600 Varianten auf 10/30/60 s (Indikatoren + Auftragsfluss), Ausstiege auf 5-s-Kerzen | brutto PF ≈ 1,00, netto bester 0,77 → 0 bestanden |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

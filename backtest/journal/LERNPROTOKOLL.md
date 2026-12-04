@@ -2613,3 +2613,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   ein ORB mit Momentum-Filter (Impuls > 0,15 ATR). Lueckenrichtung auf Kern-Bot A war in r803 (F11) schaedlich -> nicht uebertragbar.
   → **Lektion 287: Die Reel-Aussage stimmt im Kern: Momentum-Filter (Rauschband, Trend, Lueckenrichtung) trennen schwache von starken Ausbruechen, robust
   auf MNQ und US100. Aus einem schwachen Basis-ORB wird damit aber nur ein mittelmaessiger (PF ~1,0 / 1,2) - kein Ersatz fuer den Kern-Bot.**
+
+## Lektion 288 (04.12.2026, r816/r816b) - MNQ Hochfrequenz, 3.600 Varianten auf 10/30/60 s: vor Kosten genau PF 1,0, nach Kosten keine einzige ueber 0,77
+- Vorab faffd00 (+ Nachtrag 50fdf1f). 75 Signale (66 Indikatoren/Muster aus r807 + 10 neue Auftragsfluss-Signale aus Kaeufer-/Verkaeufer-Volumen) x 10/30/60 s
+  x MIT/GEGEN x 4 Mini-Ausstiege (Stop/Ziel 2/2 bis 4/8 Pkt) x 2 Fenster. Tick-Jahr 1 Entwicklung / Jahr 2 Test, Kosten 1,0 Pkt je Runde.
+- EIGENER FEHLER (r816 Erstlauf, als _roh gesichert): Ausstiege auf den Signalkerzen mit "Stop zuerst" -> bei 2-Pkt-Stops in 60-s-Kerzen fast immer Verlust,
+  Brutto-Median PF 0,39-0,69 = Mess-Artefakt. Korrektur r816b: Ausstiege auf 5-s-Kerzen, Gleichstand nach Naehe zur Eroeffnung; Eichung mit Zufallseinstiegen
+  brutto PF 1,03 / 0,99 (vorher ~0,4). Merke: Mini-Stops NIE auf groben Kerzen pruefen, IMMER zuerst mit Zufallseinstiegen eichen (soll brutto ~1,0 geben).
+- Ergebnis r816b: Brutto-Median PF 0,99-1,00 in JEDER Haeufigkeitsklasse und jedem Zeitrahmen (= kein Vorsprung), bester brutto 1,10-1,20 (Auswahl aus 3.600).
+  Netto (1 Pkt): Median 0,54-0,55, bester 0,77; selbst bei 0,5 Pkt bester 0,92. Auftragsfluss-Signale wie Indikatoren: brutto ~1,0. 0 von 3.600 bestanden.
+  → **Lektion 288: Auf Sekunden-Ebene ist MNQ fuer Kerzen-/Fluss-Signale ein Muenzwurf - und jeder Trade kostet 1 Pkt bei 2-4 Pkt Risiko. Hochfrequenz lohnt
+  nur mit echtem Vorsprung im Orderbuch/in der Latenz (Market Making, Co-Location), nicht mit Indikatoren. Bestaetigt Lektion 161/280/288-Kurve: je haeufiger,
+  desto sicherer PF < 1.**
