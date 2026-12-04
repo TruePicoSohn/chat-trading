@@ -1,0 +1,8 @@
+
+V2 (live): Jahresgewinn Median +11,127 $ | 5 % schlecht -1,573 | 95 % gut +24,535 | Verlustjahr 8%
+   max. Rueckgang im Jahr: Median 5,057 $ | 95 % 9,773 $ | Rueckgang > 5.000 $: 51%
+   Lucid 50K Eval (3 MNQ): bestanden 48% | Konto weg 52% | Tage bis bestanden Median 23
+
+V2 + H1: Jahresgewinn Median +12,772 $ | 5 % schlecht +1,265 | 95 % gut +24,555 | Verlustjahr 3%
+   max. Rueckgang im Jahr: Median 4,111 $ | 95 % 7,868 $ | Rueckgang > 5.000 $: 31%
+   Lucid 50K Eval (3 MNQ): bestanden 58% | Konto weg 42% | Tage bis bestanden Median 27
