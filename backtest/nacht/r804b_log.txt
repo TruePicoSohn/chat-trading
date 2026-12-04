@@ -1,0 +1,26 @@
+r804b - Kontext-Hypothesen fuer den Kern-Bot V2 | Vorab nacht/r804_vorab.json (Commit 0f686ed)
+
+=== PRUEFEN 2019-2026: 1950 Tage | Kandidaten 1715 | BASIS Sharpe 1.39 | +944 $/M | PF 1.28 | Trades 1403 | DD 12,369 | schlechtester Tag -1,305
+H1 Sharpe  1.71 (+0.32) | +1,066 $/M | PF 1.40 | Trades  1147 | DD  9,117 | Tag -1,305 | gestrichen 398 | p_boot 0.021 p_zufall 0.006
+H2 Sharpe  1.38 (-0.01) |   +915 $/M | PF 1.28 | Trades  1353 | DD 12,293 | Tag -1,305 | gestrichen 141 | p_boot 0.549 p_zufall 0.236
+H3 Sharpe  1.04 (-0.35) |   +622 $/M | PF 1.26 | Trades   880 | DD 12,369 | Tag -1,305 | gestrichen 647 | p_boot 0.985 p_zufall 0.649
+H4 Sharpe  1.46 (+0.07) |   +953 $/M | PF 1.30 | Trades  1333 | DD 10,325 | Tag -1,305 | gestrichen 95 | p_boot 0.168 p_zufall 0.084
+H5 Tages-Long nach Tiefschlag: 189 Trades (24.4/Jahr), Schnitt +56.3 $ (3 MNQ), PF 1.11, Treffer 52%, schlechtester -2,612 $ | alle Tage PF 1.01 | p Zufallstage 0.238
+   Kern mit H4 + H5: Sharpe 1.15 (-0.24) | +1,068 $/M | DD 14,001 | schlechtester Tag -2,877
+
+=== LERNEN 2010-2018: 2193 Tage | Kandidaten 2066 | BASIS Sharpe 0.36 | +248 $/M | PF 1.06 | Trades 1720 | DD 21,273 | schlechtester Tag -5,932
+H1 Sharpe  0.73 (+0.37) |   +447 $/M | PF 1.14 | Trades  1392 | DD 10,522 | Tag -1,273 | gestrichen 471 | p_boot 0.030
+H2 Sharpe  0.40 (+0.04) |   +269 $/M | PF 1.07 | Trades  1625 | DD 19,955 | Tag -5,932 | gestrichen 189 | p_boot 0.251
+H3 Sharpe  0.59 (+0.23) |   +379 $/M | PF 1.13 | Trades  1219 | DD 22,042 | Tag -5,932 | gestrichen 605 | p_boot 0.054
+H4 Sharpe  0.52 (+0.17) |   +341 $/M | PF 1.09 | Trades  1630 | DD 14,798 | Tag -1,273 | gestrichen 108 | p_boot 0.074
+H5 Tages-Long nach Tiefschlag: 177 Trades (20.3/Jahr), Schnitt +141.5 $ (3 MNQ), PF 1.31, Treffer 53%, schlechtester -4,803 $ | alle Tage PF 1.02 | p Zufallstage 0.028
+   Kern mit H4 + H5: Sharpe 0.68 (+0.32) | +581 $/M | DD 15,189 | schlechtester Tag -4,803
+
+=== URTEIL (Basis Sharpe Lernen 0.36 | Pruefen 1.39, +944 $/M, DD 12,369)
+id  sh_L  sh_P  mon_P  pf_P  dd_P  tag_P     p  besser_L  besser_P  geld_ok  p_bh  bestanden
+H1 0.726 1.712   1066  1.40  9117  -1305 0.021      True      True     True 0.105      False
+H2 0.395 1.380    915  1.28 12293  -1305 0.550      True     False     True 0.687      False
+H3 0.589 1.036    622  1.26 12369  -1305 0.985      True     False    False 0.985      False
+H4 0.523 1.463    953  1.30 10325  -1305 0.168      True      True     True 0.396      False
+H5 0.677 1.152   1068  1.11 14001  -2877 0.238      True     False     True 0.396      False
+BESTANDEN: keine

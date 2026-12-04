@@ -1,0 +1,22 @@
+{
+  "runde": "r805",
+  "datum": "2026-12-04",
+  "frage": "Gegenprobe zu r804 H1 auf fremden Maerkten: Scheitern Vortages-Ausbrueche (Kern-Bot-Teil B), wenn das Level nahe am Vortagesschluss liegt?",
+  "ausgangslage": "r804b: H1 (B nur bei Level >= 0,25 ATR vom Vortagesschluss) auf MNQ 2019-26 Sharpe 1,39 -> 1,71, NQ 2010-18 0,36 -> 0,73, p 0,021/0,006, BH 0,105 (knapp ueber 0,10). r804c: Plateau 0,10-0,60 ATR in beiden Zeitraeumen besser.",
+  "daten": "HistData-M1 (Bid) aus Repo ftmo-1, Spalte t = echte UTC-Sekunde, 2013-2026. NSXUSD (Nasdaq-CFD) NICHT gezaehlt (gleicher Markt wie NQ).",
+  "maerkte_und_sitzungen": {
+    "SPXUSD": "America/New_York 09:30-16:00",
+    "GRXEUR": "Europe/Berlin 09:00-17:30",
+    "FRXEUR": "Europe/Paris 09:00-17:30",
+    "UKXGBP": "Europe/London 08:00-16:30",
+    "ETXEUR": "Europe/Berlin 09:00-17:30 (nur 2013-2019)",
+    "JPXJPY": "Asia/Tokyo 09:00-15:00",
+    "HKXHKD": "Asia/Hong_Kong 09:30-16:00",
+    "AUXAUD": "Australia/Sydney 10:00-16:00"
+  },
+  "regel_B": "wie Kern-Bot B, auf die Sitzung uebertragen: Level = Hoch/Tief der Vortagessitzung; entfaellt, wenn der Schluss der letzten Minute vor Sitzungsbeginn schon jenseits liegt; Stop-Einstieg am Level in den ersten 150 Minuten der Sitzung (erste Beruehrung); Stop 0,3 x ATR14 (Mittel der Sitzungsspannen, 14 Tage), Ziel 2R, Ausstieg 5 Min vor Sitzungsende. Kosten 0,02 % des Kurses je Runde. Ergebnis je Trade in R.",
+  "hypothese": "B 'fern' (Level - Vortagesschluss in Trade-Richtung >= 0,25 ATR14) hat einen hoeheren Schnitt in R als B 'nah' (< 0,25 ATR14).",
+  "test": "Differenz Schnitt-R fern minus nah; Permutation der Etiketten nah/fern innerhalb jedes Marktes (10.000x), einseitig. Gesamt = alle Trades der 8 Maerkte (Etiketten nur innerhalb des Marktes getauscht).",
+  "bestanden_wenn": "Gesamt-p < 0,05 UND Differenz > 0 in mindestens 5 der 8 Maerkte.",
+  "folge": "Bestanden -> H1 gilt als bestaetigt und wird fuer den Kern-Bot empfohlen (Code-Aenderung erst nach Nutzer-OK). Nicht bestanden -> H1 bleibt Beobachtung."
+}

@@ -1,0 +1,26 @@
+
+pruefen: Basis Sharpe 1.39, +944 $/M
+  Schwelle 0.10: Sharpe 1.52 | +989 $/M | PF 1.32 | DD 10,377 | B gestrichen 172
+  Schwelle 0.15: Sharpe 1.56 | +997 $/M | PF 1.34 | DD 10,972 | B gestrichen 252
+  Schwelle 0.20: Sharpe 1.69 | +1,062 $/M | PF 1.38 | DD 9,707 | B gestrichen 334
+  Schwelle 0.25: Sharpe 1.71 | +1,066 $/M | PF 1.4 | DD 9,117 | B gestrichen 398
+  Schwelle 0.30: Sharpe 1.74 | +1,070 $/M | PF 1.42 | DD 9,196 | B gestrichen 465
+  Schwelle 0.35: Sharpe 1.69 | +1,021 $/M | PF 1.41 | DD 8,024 | B gestrichen 513
+  Schwelle 0.40: Sharpe 1.71 | +1,020 $/M | PF 1.42 | DD 8,209 | B gestrichen 570
+  Schwelle 0.50: Sharpe 1.52 | +887 $/M | PF 1.38 | DD 9,551 | B gestrichen 647
+  Schwelle 0.60: Sharpe 1.39 | +787 $/M | PF 1.35 | DD 9,559 | B gestrichen 712
+  je Jahr Basis -> H1: 2019: +521 -> +1,320 | 2020: -8,932 -> -3,802 | 2021: +13,810 -> +15,285 | 2022: +13,080 -> +17,136 | 2023: +8,959 -> +9,616 | 2024: +5,700 -> +6,386 | 2025: +27,020 -> +24,476 | 2026: +27,476 -> +28,524
+  B-Kandidaten nah (<0,25): n 398, Schnitt -28.3 $, PF 0.89 | fern: n 482, Schnitt +108.7 $, PF 1.50
+
+lernen: Basis Sharpe 0.36, +248 $/M
+  Schwelle 0.10: Sharpe 0.49 | +319 $/M | PF 1.09 | DD 15,808 | B gestrichen 202
+  Schwelle 0.15: Sharpe 0.51 | +326 $/M | PF 1.1 | DD 15,710 | B gestrichen 289
+  Schwelle 0.20: Sharpe 0.56 | +352 $/M | PF 1.11 | DD 12,734 | B gestrichen 377
+  Schwelle 0.25: Sharpe 0.73 | +447 $/M | PF 1.14 | DD 10,522 | B gestrichen 471
+  Schwelle 0.30: Sharpe 0.72 | +440 $/M | PF 1.15 | DD 9,692 | B gestrichen 544
+  Schwelle 0.35: Sharpe 0.62 | +371 $/M | PF 1.13 | DD 10,377 | B gestrichen 612
+  Schwelle 0.40: Sharpe 0.66 | +386 $/M | PF 1.14 | DD 12,626 | B gestrichen 672
+  Schwelle 0.50: Sharpe 0.64 | +367 $/M | PF 1.14 | DD 13,053 | B gestrichen 787
+  Schwelle 0.60: Sharpe 0.64 | +357 $/M | PF 1.14 | DD 11,796 | B gestrichen 873
+  je Jahr Basis -> H1: 2010: +2,436 -> -1,928 | 2011: +10,061 -> +7,769 | 2012: +4,612 -> +13,028 | 2013: -1,119 -> -459 | 2014: +2,631 -> +3,001 | 2015: -10,272 -> -2,641 | 2016: +3,993 -> +3,271 | 2017: -3,575 -> +407 | 2018: +17,090 -> +24,259
+  B-Kandidaten nah (<0,25): n 471, Schnitt -50.7 $, PF 0.81 | fern: n 584, Schnitt +63.4 $, PF 1.30
