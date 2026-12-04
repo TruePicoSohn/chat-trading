@@ -1,0 +1,24 @@
+               Bot  Handelstage  je Jahr  PF (Tage) Treffer  Ø Gewinntag  Ø Verlusttag  $/Monat  $/Jahr Monate plus  max. Rueckgang  schlechtester Tag  bester Tag
+            Nasdaq         1009      171       1.34     48%         3620         -2502     6381   76573         72%           59116              -5276        9672
+              Gold          265       45       1.70     54%         1910         -1316     1594   19134         55%           19941              -2603       14449
+               BTC          375       64       1.36     50%         1300          -943      900   10797         54%            9632              -4544        9128
+            USDJPY           69       12       3.07     68%         1145          -797      514    6170         66%            5486              -4748        4136
+9 Rueckkauf-Regeln         1023      174       1.25     46%          697          -475      941   11298         75%           19447              -7984       14154
+            GESAMT         1407      239       1.50     52%         3004         -2169    10331  123971         79%           47949              -7984       20397
+
+Jahr fuer Jahr ($):
+      Nasdaq   Gold    BTC  USDJPY  9 Rueckkauf-Regeln  GESAMT
+2021   85280  -3902  -6436    6015               14505   95463
+2022   59021  -1100  14271    4380                3487   80058
+2023   63318  11966   9174    2077               14668  101203
+2024   17966  10890  21635    7232               12268   69992
+2025  130052  34057  13037   12103                5043  194293
+2026   94890  60666  11843    4496               16500  188394
+
+Korrelation der Tagesergebnisse:
+                    Nasdaq  Gold   BTC  USDJPY  9 Rueckkauf-Regeln
+Nasdaq                1.00 -0.01  0.04    0.02               -0.04
+Gold                 -0.01  1.00 -0.01   -0.05                0.05
+BTC                   0.04 -0.01  1.00   -0.02               -0.04
+USDJPY                0.02 -0.05 -0.02    1.00                0.00
+9 Rueckkauf-Regeln   -0.04  0.05 -0.04    0.00                1.00
