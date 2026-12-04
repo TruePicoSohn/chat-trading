@@ -1,0 +1,41 @@
+{
+  "runde": "r811",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'versuch mal ict zu optimieren'. Bisher (r308, r563, r803) wurden ICT-Setups nur mit Standardwerten getestet. Hier: echte Parameter-Optimierung, aber ehrlich als Walk-Forward (jedes Jahr nur mit den 4 Vorjahren gewaehlt, im Folgejahr gehandelt). Zwei Tests wie vom Nutzer verlangt: MNQ (Lucid 50K Flex) und US100-CFD NSXUSD (FTMO 200K Swing).",
+  "maerkte": {
+    "MNQ": "NQ/MNQ 1-Min 2010-2026 (L8.lade, rueckwaerts angepasst), RTH 09:30-16:00 NY, Kosten 0,01 % je Runde (= 2 Pkt bei 20.000, auf heutiges Niveau bezogen)",
+    "NSXUSD": "HistData-M1 US100-CFD, gleiche Sitzung, Kosten 0,012 % je Runde"
+  },
+  "setups": {
+    "F1a/F1b": "Sweep + MSS (ICT-2022-Modell): Tagestief unterschreitet Vortages-Tief (a) bzw. Globex-Tief (b), danach binnen 12 Kerzen Schluss ueber dem letzten bestaetigten Swing-Hoch (Pivot 2) -> long; Stop Tagestief. Short gespiegelt.",
+    "F2a/F2b": "IFVG: Schluss durch die juengste Gegen-FVG (hoechstens 24 Kerzen alt; Mindestgroesse 0 bzw. 0,1 Kerzen-ATR) -> in Bruchrichtung; Stop tiefstes Tief der letzten 3 Kerzen.",
+    "F3a/F3b": "Turtle Soup: erste Beruehrung von Vortages-Hoch/-Tief (a) bzw. Globex-Hoch/-Tief (b) mit Schluss zurueck in der Spanne -> Umkehr; Stop Kerzenextrem.",
+    "F4a/F4b": "Silver-Bullet-Art: erste FVG im Zeitfenster -> Limit an FVG-Kante (a) bzw. Mitte/CE (b), gueltig bis Fensterende; Stop jenseits Kerze 1.",
+    "F5a/F5b": "Displacement-FVG: Mittelkerze >= 1,0 (a) bzw. 1,5 (b) Kerzen-ATR, Koerper >= 60 % -> Limit an CE, 6 Kerzen gueltig; Stop jenseits Kerze 1.",
+    "F8": "Judas Swing: Richtung 09:30-10:00, danach Kreuzung der Tageseroeffnung in Gegenrichtung -> Einstieg; Stop Tagesextrem.",
+    "alle": "Strukturstop mindestens 0,5 Kerzen-ATR; Markt-Setups je Tag und Richtung nur das erste Signal im Fenster; immer flat 16:00."
+  },
+  "parameter": {
+    "zeitrahmen": ["5", "15"],
+    "fenster": {"AM": "09:30-11:00", "SB": "10:00-11:00", "PM": "13:30-15:00", "TAG": "09:30-16:00"},
+    "modus": {"MIT": "wie ICT lehrt", "GEGEN": "Gegenrichtung, Stop gleich weit gespiegelt (Limit -> Stop-Order am selben Kurs)"},
+    "ausstieg": {"X1": "Strukturstop, Ziel 2R", "X2": "Strukturstop, Ziel 3R", "X3": "Stop 1 / Ziel 2 Kerzen-ATR", "X4": "Strukturstop, kein Ziel, raus 16:00"},
+    "bias": {"OHNE": "-", "TREND": "nur in Richtung Vortagesschluss vs. SMA20 der Tagesschluesse", "GEGENTREND": "nur dagegen"},
+    "anzahl": "11 Setups x 2 x 4 x 2 x 4 x 3 = 2.112 Varianten je Markt"
+  },
+  "walk_forward": {
+    "auswahl": "je Testjahr Y: t-Wert (Mittel/SD*sqrt(n)) der Netto-R je Trade in Y-4..Y-1, nur Varianten mit >= 40 Trades darin; die besten 5 handeln Y mit je 1/5 R",
+    "test_jahre": "MNQ 2014-2026, NSXUSD ab 4 Jahre nach Datenbeginn bis 2026",
+    "nebenbei_beschreibend": "Top-1-Walk-Forward; klassisch Lernen 2010-17 (NSX: erste Haelfte) -> Pruefen Rest; In-Sample-Bester ueber alles (zeigt den Optimierungs-Selbstbetrug); Haeufigkeit der gewaehlten Setups"
+  },
+  "urteil": {
+    "je_markt_bestanden_wenn": [
+      "Block-Bootstrap (10 Tage, 20.000x) der Tages-R im Walk-Forward-Testzeitraum: p <= 0,025 (Bonferroni fuer 2 Maerkte)",
+      "PF der Trades >= 1,10",
+      ">= 60 % der Testjahre positiv",
+      "Summe 2023-2026 positiv"
+    ],
+    "danach": "Nur fuer bestandene Maerkte: Konto-Test (MNQ: Lucid 50K Flex Monte Carlo wie r806 inkl. Korrelation zum Kern-Bot; NSXUSD: FTMO 200K Swing mit flotte wie r808). Nicht bestanden -> kein Konto-Test, keine Umsetzung."
+  },
+  "nicht_wiederholt": "Bias-Filter/OTE/FVG-Einstieg auf dem Kern-Bot (r803, alle schlechter); SMT (r308/309, keine ES-Minuten); Order-Block-Zonen (r231/r267, tot); Breaker (r269/r563, Aussertest 2010-18 PF 1,04-1,07)."
+}
