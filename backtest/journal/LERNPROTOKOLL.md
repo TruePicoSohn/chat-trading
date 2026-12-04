@@ -2516,3 +2516,18 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Status: BEOBACHTEN (nicht live), Richtung entgegen ICT-Lehre (die sagt: geholte Liquiditaet = Umkehr; hier: Ausbruch hat einfach weniger Schub).
   → **Lektion 278: ICT als Zusatz zum Kern-Bot bringt nichts Belastbares - Bias-Regeln und Rueckkauf-Einstiege schaden einem Momentum-System systematisch.
   Einziger Hinweis: Ein Vortages-Level, das die Nacht schon beruehrt hat, taugt als Ausbruchs-Level kaum noch.**
+
+## Lektion 279 (04.12.2026, r804-r805) - Kontext-Analyse Kern-Bot: "B nur bei Level fern vom Vortagesschluss" ist der staerkste Nasdaq-Befund seit langem, aber nicht allgemein
+- r804a/a2 Erkundung NUR NQ 2010-18: B-Ausbrueche an Levels < 0,25 ATR vom Vortagesschluss PF 0,81 (n 471), weiter weg 1,20-3,06; A ohne Eroeffnungsluecke
+  (< 0,1 ATR) PF 0,72; tiefes Vol-Drittel schwach; Tages-Long nach >= 4 Rueckkauf-Signalen +203 $/Tag (aber nicht monoton).
+- r804 Vorab 0f686ed, einmal geprueft auf MNQ 2019-26 (Basis Sharpe 1,39, +944 $/M, DD 12.369 $):
+  H1 B nur bei Level >= 0,25 ATR vom Vortagesschluss: 1,71 | +1.066 $/M | DD 9.117 $ (Lernen 0,36 -> 0,73), p 0,021 / Zufall 0,006, BH 0,105 -> knapp NICHT bestanden.
+  H2 A nur bei Luecke >= 0,1 ATR: 1,38 (nichts). H3 kein Handel im ruhigen Vol-Drittel: 1,04 (schadet, obwohl Lernen +0,23 -> Regime-Effekt 2010-18).
+  H4 keine Shorts nach >= 4 Rueckkauf-Signalen: 1,46 (p 0,17). H5 Tages-Long nach Tiefschlag: Pruefen PF 1,11, p 0,24 (Lernen 1,31) -> nichts.
+- r804c Plateau H1: jede Schwelle 0,10-0,60 ATR besser in BEIDEN Zeitraeumen (Pruefen 1,52-1,74), Pruefen 7/8 Jahre besser; B nah PF 0,89 vs. fern 1,50.
+- r805 Gegenprobe (Vorab 4fd01ba) auf 8 fremden Indizes (HistData-M1 2013-26): Gesamt fern -0,050 R vs. nah -0,058 R, p 0,38, nur 3/8 Maerkte positiv
+  (SPX +0,09 p 0,09, EU50, HSI) -> NICHT BESTANDEN. Der Nasdaq-CFD (nicht gezaehlt) zeigt den Effekt stark (+0,20 R, p 0,002) = kein Datenfehler.
+  Auffaellig: B selbst hat auf ALLEN fremden Indizes PF < 1 (0,84-0,99) - der Vortages-Ausbruch ist eine Nasdaq-Eigenheit, also auch seine Verfeinerung.
+  → **Lektion 279: Ein Befund, der auf 2 Nasdaq-Zeitraeumen, im Plateau und in 7/8 Jahren haelt, aber auf fremden Maerkten nicht, ist eine Nasdaq-Eigenheit -
+  plausibel (nahe Levels = leichte Fehlausbrueche), aber ohne allgemeinen Mechanismus. Status H1: BEOBACHTEN; als Schalter (Standard aus) denkbar.
+  Volatilitaets-Filter aus 2010-18 schaden 2019-26 (Regime-Wechsel) - nie aus nur einem Jahrzehnt ableiten.**

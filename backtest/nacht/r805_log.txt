@@ -1,0 +1,18 @@
+r805 - H1-Gegenprobe: B-Ausbruch 'fern' vs. 'nah' (0,25 ATR vom Vortagesschluss) auf fremden Indizes | Vorab nacht/r805_vorab.json
+ markt  zaehlt     jahre  n_nah  n_fern  R_nah  R_fern   diff      p  PF_alle  PF_fern  PF_nah
+SPXUSD    True 2013-2026    629     789 -0.089   0.005  0.094 0.0934     0.94     1.01    0.85
+GRXEUR    True 2013-2026    565     726 -0.004  -0.005 -0.001 0.5076     0.99     0.99    0.99
+FRXEUR    True 2013-2026    605     792 -0.020  -0.105 -0.085 0.8889     0.89     0.84    0.97
+UKXGBP    True 2013-2026    689     933 -0.069  -0.130 -0.061 0.8262     0.84     0.80    0.89
+ETXEUR    True 2013-2019    267     325 -0.176  -0.034  0.143 0.0977     0.85     0.95    0.75
+JPXJPY    True 2013-2026    414     748 -0.005  -0.022 -0.017 0.5713     0.97     0.96    0.99
+HKXHKD    True 2013-2026    548     891 -0.081   0.010  0.091 0.0968     0.96     1.02    0.87
+AUXAUD    True 2013-2026    435     881 -0.064  -0.092 -0.028 0.6337     0.87     0.86    0.90
+NSXUSD   False 2013-2026    665     891 -0.061   0.135  0.196 0.0020     1.09     1.25    0.90
+
+GESAMT 8 Maerkte: n 10237 (fern 6085) | Schnitt-R fern -0.050 vs. nah -0.058 | Differenz +0.008 | p 0.3844 | Differenz > 0 in 3/8 Maerkten
+NICHT BESTANDEN
+  (beschreibend) Schwelle 0.10: Schnitt-R fern -0.050 (n 8617) vs. nah -0.070 (n 1620)
+  (beschreibend) Schwelle 0.25: Schnitt-R fern -0.050 (n 6085) vs. nah -0.058 (n 4152)
+  (beschreibend) Schwelle 0.40: Schnitt-R fern -0.044 (n 3946) vs. nah -0.059 (n 6291)
+  (beschreibend) Schwelle 0.60: Schnitt-R fern +0.005 (n 1990) vs. nah -0.067 (n 8247)
