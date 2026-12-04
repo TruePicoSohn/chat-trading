@@ -115,7 +115,7 @@ def teil(nr):
 
 if __name__ == "__main__":
     with Pool(2) as P: RES = P.map(teil, [0, 1])
-    E = pd.DataFrame([r for rr, _ in RES for r in rr]); TRS = pd.concat([t for _, t in RES if len(t)])
+    E = pd.DataFrame([r for rr, _ in RES for r in rr]); TRS = pd.concat([t for _, t in RES if len(t)]) if any(len(t) for _, t in RES) else pd.DataFrame(columns=["id", "datum", "netto", "pin"])
     LOG = []
     def p(*a):
         s = " ".join(str(x) for x in a); print(s, flush=True); LOG.append(s)

@@ -1,5 +1,37 @@
 Katalog: 200 Strategien
-Teil 1: tf 5 66 Signale fertig in 8 s
 Teil 0: tf 5 66 Signale fertig in 8 s
-Teil 1: tf 15 66 Signale fertig in 28 s
-Teil 0: tf 15 66 Signale fertig in 29 s
+Teil 1: tf 5 66 Signale fertig in 9 s
+Teil 0: tf 15 66 Signale fertig in 23 s
+Teil 1: tf 15 66 Signale fertig in 26 s
+Teil 0 fertig in 27 s
+Teil 1 fertig in 30 s
+r807 - 2112 Varianten (66 Grundsignale) MNQ, Lernen 2010-17 / Pruefen 2018-26, Kosten 1,74 Pkt. BH-Grenze p <= 0.00000
+PF > 1 im Pruefen: 286 | PF >= 1,2 beide: 0 | BH bestanden: 0
+
+Grenzkurve (Pruefen): Haeufigkeit -> Anzahl Varianten, bester Pruef-PF, Median-PF, Auswahl nach LERN-PF -> deren Pruef-PF
+    0-0.5 Trades/Tag: n   94 | bester PF_P 1.35 | Median 0.97 | nach Lernen gewaehlt: EMA50x200|MIT|15|E3|W1 PF_L 1.08 -> PF_P 1.24
+  0.5-1   Trades/Tag: n  325 | bester PF_P 1.27 | Median 0.93 | nach Lernen gewaehlt: Ultimate30/70|GEGEN|5|E3|W2 PF_L 0.92 -> PF_P 1.10
+    1-2   Trades/Tag: n  681 | bester PF_P 1.17 | Median 0.92 | nach Lernen gewaehlt: Keltner-Ausbruch|MIT|15|E3|W1 PF_L 0.84 -> PF_P 1.08
+    2-3   Trades/Tag: n  370 | bester PF_P 1.16 | Median 0.89 | nach Lernen gewaehlt: StochKxD-Extrem|GEGEN|5|E3|W2 PF_L 0.82 -> PF_P 1.02
+    3-99  Trades/Tag: n  642 | bester PF_P 1.05 | Median 0.87 | nach Lernen gewaehlt: VWAP1SD-Ausbruch|MIT|5|E3|W1 PF_L 0.75 -> PF_P 1.05
+
+Top 15 nach Pruef-PF mit >= 3 Trades/Tag:
+  VWAP1SD-Ausbruch|MIT|5|E3|W1                             3.2/Tag | PF_L 0.75 PF_P 1.05 | +1.46 Pkt/Trade | p 1.0000
+  KursxVWAP|MIT|15|E3|W1                                   3.8/Tag | PF_L 0.71 PF_P 1.02 | +0.19 Pkt/Trade | p 1.0000
+  KursxVWAP|MIT|15|E3|W2                                   3.2/Tag | PF_L 0.70 PF_P 1.01 | -0.01 Pkt/Trade | p 1.0000
+  RSI2-Umkehr10/90|GEGEN|5|E3|W2                           4.5/Tag | PF_L 0.69 PF_P 1.00 | -0.24 Pkt/Trade | p 1.0000
+  VWAP1SD-Ausbruch|MIT|15|E1|W2                            3.3/Tag | PF_L 0.71 PF_P 1.00 | -0.31 Pkt/Trade | p 1.0000
+  Aroon|MIT|5|E3|W1                                        3.2/Tag | PF_L 0.69 PF_P 0.99 | -0.21 Pkt/Trade | p 1.0000
+  Supertrend10/2|MIT|5|E3|W1                               3.4/Tag | PF_L 0.71 PF_P 0.99 | -0.18 Pkt/Trade | p 1.0000
+  StochKxD|GEGEN|15|E4|W1                                  3.2/Tag | PF_L 0.64 PF_P 0.99 | +0.14 Pkt/Trade | p 1.0000
+  Ichimoku-TK|MIT|5|E3|W2                                  3.0/Tag | PF_L 0.69 PF_P 0.99 | -0.24 Pkt/Trade | p 1.0000
+  WR-80/-20|GEGEN|5|E3|W1                                  4.4/Tag | PF_L 0.69 PF_P 0.99 | -0.48 Pkt/Trade | p 1.0000
+  WR-80/-20|GEGEN|5|E3|W2                                  3.7/Tag | PF_L 0.69 PF_P 0.98 | -0.42 Pkt/Trade | p 1.0000
+  AOx0|MIT|5|E3|W1                                         3.2/Tag | PF_L 0.73 PF_P 0.98 | -0.44 Pkt/Trade | p 1.0000
+  RSI2-Umkehr10/90|GEGEN|5|E3|W1                           5.3/Tag | PF_L 0.69 PF_P 0.98 | -0.47 Pkt/Trade | p 1.0000
+  Ichimoku-TK|MIT|5|E3|W1                                  3.5/Tag | PF_L 0.68 PF_P 0.97 | -0.49 Pkt/Trade | p 1.0000
+  VWAP1SD-Ausbruch|MIT|15|E1|W1                            3.8/Tag | PF_L 0.70 PF_P 0.97 | -0.64 Pkt/Trade | p 1.0000
+
+BH bestanden (alle Haeufigkeiten):
+
+=============== ERGEBNIS r807: 0 Varianten erfuellen das Ziel (>= 3 Trades/Tag, PF >= 1,3 beide, BH)

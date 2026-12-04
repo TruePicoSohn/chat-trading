@@ -2531,3 +2531,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 279: Ein Befund, der auf 2 Nasdaq-Zeitraeumen, im Plateau und in 7/8 Jahren haelt, aber auf fremden Maerkten nicht, ist eine Nasdaq-Eigenheit -
   plausibel (nahe Levels = leichte Fehlausbrueche), aber ohne allgemeinen Mechanismus. Status H1: BEOBACHTEN; als Schalter (Standard aus) denkbar.
   Volatilitaets-Filter aus 2010-18 schaden 2019-26 (Regime-Wechsel) - nie aus nur einem Jahrzehnt ableiten.**
+
+## Lektion 280 (04.12.2026, r807) - 2.112 Indikator-/Strategie-Varianten fuer ">= 3 Trades/Tag mit super PF": 0 bestehen, die Grenzkurve ist eindeutig
+- Vorab ed6dff1. 66 Grundsignale (45 Familien) x MIT/GEGEN x 5/15 Min x 4 Ausstiege x 2 Fenster, Lernen 2010-17 / Pruefen 2018-26, Kosten 1,74 Pkt, flat 16:00.
+- PF >= 1,2 in beiden Zeitraeumen: 0 von 2.112 (!). PF > 1 im Pruefen: 286. BH: 0.
+- Grenzkurve Pruefen (bester / Median-PF): < 0,5 Trades/Tag 1,35 / 0,97 | 0,5-1: 1,27 / 0,93 | 1-2: 1,17 / 0,92 | 2-3: 1,16 / 0,89 | >= 3: 1,05 / 0,87.
+  Nach LERN-PF ausgewaehlt (ehrlich): >= 3/Tag -> Pruef-PF 1,05 (VWAP-1SD-Ausbruch, Lernen 0,75).
+  → **Lektion 280: Bestaetigt Lektion 161/265 mit 2.112 neuen Varianten: Je haeufiger, desto naeher an PF 1 minus Kosten. Bei >= 3 Trades/Tag gibt es auf MNQ
+  keinen PF ueber ~1,05 - weder mit Indikatoren noch mit Mustern. Mehr Ertrag nur ueber mehr Kapital/Konten auf den seltenen guten Trades (Kern-Bot).**
