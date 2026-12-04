@@ -1,0 +1,14 @@
+{
+  "runde": "r814",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'such weiter' (FTMO 200K Swing, jeden Tag ein Trade). Aus r813: Devisen-Querschnitts-Umkehr schlaegt Zufallsauswahl (p 0,0005), Brutto ~1,5 Bp/Tag < Kosten 2,5 Bp/Tag. Idee: Kosten je Tag senken durch Tages-Tranchen (jeden Tag ein NEUER Korb = jeden Tag ein Trade, jeder Korb wird H Tage gehalten). Pruefung auf FRISCHEN Daten.",
+  "daten": "HistData-M1 der 23 Devisenpaare aus r813, NEU geladen fuer 2003-2012 (eigener Ordner histdata_m1_alt, nie zuvor angesehen). Tag = 17:00 NY wie r809.",
+  "regel": "Jeden Tag 17:00 NY: Paare nach Signal ordnen (mindestens 10 handelbare Paare), neuer Korb long die 3 schwaechsten / short die 3 staerksten, Korb H Tage halten. Portfolio = Mittel der H offenen Koerbe.",
+  "varianten": {"signal": ["IBS", "ret1 (Vol-normiert)", "RSI2", "KOMBI = Mittel der Raenge der drei"], "H": [1, 3, 5, 10]},
+  "anzahl": 16,
+  "kosten": "je Korb volle Runde 0,02 % (also 0,02 %/H je Tag) + Swap 0,005 % je Tag gehalten - wie r813.",
+  "pruefen": "FRISCH 2003-2012 (Tage mit >= 10 Paaren). Bekannt 2013-2026 nur als Nebenbedingung.",
+  "p": "frischer Zeitraum, 20.000 Laeufe gegen zufaellige Koerbe gleicher Struktur (gleiche H, gleiche Kosten). BH q 0,10 ueber 16.",
+  "bestanden_wenn": "PF Tagesergebnisse FRISCH >= 1,10 UND BH UND PF 2013-2026 >= 1,05.",
+  "danach": "Nur fuer bestandene: Korrelation zum 200K-Plan, FTMO-Ablauf mit flotte (Plan + Baustein vs. Plan), Einsatzvorschlag. Lucid nicht anwendbar."
+}
