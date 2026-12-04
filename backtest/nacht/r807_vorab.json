@@ -1,0 +1,11 @@
+{
+  "runde": "r807",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'bei MNQ jeden Tag mind. 3 Trades mit super PF, sagen wir 2000 Indikatoren und Strategien'. Feste Obergrenze: dieser eine Lauf, dann Schluss.",
+  "daten": "MNQ/NQ RTH-Kerzen 5 und 15 Min (Kontext wie r801), Lernen 2010-2017, Pruefen 2018-2026. Kosten 1,74 Pkt je Runde. Alles flat zum Sitzungsende 16:00.",
+  "katalog": "66 Grundsignale (Ereignisse zum Kerzenschluss) aus 45 Indikator-/Musterfamilien: EMA-Kreuze, Kurs x EMA/SMA200/KAMA, MACD, RSI 2/7/14, Stochastik, CCI, %R, Bollinger 1,5/2/2,5, Keltner, Donchian 10/20/40, VWAP und VWAP-Baender, Supertrend, PSAR, DMI, ADX, Aroon, Heikin-Ashi, Z-Wert, ROC, TRIX, Hull, Vortex, AO, Fisher, Laguerre, MFI, Ultimate, CMF, OBV, Ichimoku, Eroeffnungsrange 30/60, Tageshoch/-tief, Inside Bar, 3 Kerzen, grosse Kerze, Engulfing, Regressionssteigung, Vortageshoch/-tief, Globex-Hoch/-tief, Pivot. Je Signal: MIT und GEGEN (gespiegelt) x Zeitrahmen 5/15 x 4 Ausstiege (E1 Stop 1 ATR/Ziel 1 ATR, E2 Stop 1/Ziel 2 ATR, E3 Gegensignal + Stop 2 ATR, E4 6 Kerzen halten + Stop 2 ATR; ATR = ATR14 der Kerzen) x 2 Fenster (W1 ganze Sitzung, W2 Einstiege 10:00-15:30). Kein Tageslimit fuer die Zahl der Trades.",
+  "p_wert": "wie r801: max(Vorzeichen-Zufall 2.000x, Zufalls-Einstiegszeiten 1.000x) im Pruefen; nur fuer Varianten mit PF Lernen >= 1,2 UND PF Pruefen >= 1,2 gerechnet, alle anderen p = 1 (koennen ohnehin nicht bestehen). BH-FDR q = 0,10 ueber ALLE Varianten.",
+  "ziel_bestanden": "Trades je Handelstag im Pruefen >= 3,0 UND PF Lernen >= 1,3 UND PF Pruefen >= 1,3 UND BH bestanden.",
+  "buendel": "Zusaetzlich: alle BH-bestandenen Varianten mit PF >= 1,2 in beiden Zeitraeumen (egal wie oft) zusammen je 1 MNQ -> Trades/Tag und PF im Pruefen. Ziel erreicht, wenn das Buendel >= 3 Trades/Tag bei PF >= 1,3 hat.",
+  "beschreibend": "Grenzkurve: bester Pruef-PF je Haeufigkeitsklasse (<0,5 / 0,5-1 / 1-2 / 2-3 / >=3 Trades/Tag), dazu die nach LERN-PF ausgewaehlte beste >=3/Tag-Variante mit ihrem Pruef-PF (ehrliche Auswahl)."
+}
