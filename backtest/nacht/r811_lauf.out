@@ -1,0 +1,19 @@
+Katalog: 200 Strategien
+[NSXUSD] tf 5: 1056 Varianten fertig (30 s)
+[NSXUSD] tf 15: 2112 Varianten fertig (35 s)
+[NSXUSD] 
+NSXUSD: 2112 Varianten, Tage 2013-01-02..2026-11-13, Walk-Forward-Testjahre 2017-2026
+[NSXUSD] HAUPT  Top-5 Walk-Forward (4 Jahre): 3639 Trades | PF 0.96 | Schnitt -0.004 R | Sharpe -0.18 | Summe -15.2 R | Jahre positiv 3/10
+[NSXUSD]    je Jahr R: 2017:+6.1 2018:-2.5 2019:+1.1 2020:-2.8 2021:-9.1 2022:-0.3 2023:-3.8 2024:+11.7 2025:-3.4 2026:-12.1
+[NSXUSD]    Block-Bootstrap p = 0.7174 | Summe 2023-26 -7.6 R
+[NSXUSD] neben  Top-1 Walk-Forward: 610 Trades | PF 1.02 | Schnitt +0.013 R | Sharpe 0.07 | Summe +8.0 R | Jahre positiv 7/10
+[NSXUSD]    je Jahr R: 2017:+3.6 2018:+7.7 2019:+2.6 2020:-0.4 2021:+1.2 2022:-8.3 2023:+1.8 2024:+16.1 2025:+6.9 2026:-23.2
+[NSXUSD] neben  Top-5 mit wachsendem Fenster: 1657 Trades | PF 1.06 | Schnitt +0.007 R | Sharpe 0.24 | Summe +11.4 R | Jahre positiv 9/10
+[NSXUSD]    je Jahr R: 2017:+6.1 2018:+5.0 2019:+3.1 2020:-12.2 2021:+2.1 2022:+3.1 2023:+2.1 2024:+0.0 2025:+0.2 2026:+1.9
+[NSXUSD] klassisch Lernen bis 2019 -> Pruefen ab 2020: bester F5b|15|PM|GEGEN|X1|TREND t_L 2.64 -> Pruefen n 93, Schnitt +0.074 R, t 0.63
+[NSXUSD] In-Sample-Bester ueber alles (Selbstbetrug-Messlatte): F1b|15|PM|GEGEN|X1|OHNE n 128 PF 2.02 Schnitt +0.165 R t 2.87
+[NSXUSD] Varianten mit t > 3 ueber alles: 0 von 2112 (unter Zufall erwartet ~2.9)
+[NSXUSD] gewaehlte Setups (Top-5, alle Jahre): F4a 13, F4b 9, F8 7, F5b 6, F2b 6, F2a 4, F5a 3, F3a 1, F1b 1
+[NSXUSD] Modus der Wahl: MIT 28, GEGEN 22
+[NSXUSD] === NSXUSD: NICHT BESTANDEN
+[MNQ] tf 5: 1056 Varianten fertig (38 s)
