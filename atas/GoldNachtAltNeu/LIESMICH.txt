@@ -102,3 +102,9 @@ NEU (04.12.2026): NOT-AUS GEMEINSAM (Standard 1.500 $, beide Bots)
   Die Tagesdatei wird jetzt auch geschrieben, wenn der Tagesgewinn-Deckel auf 0 steht (Funded).
   HINWEIS Gold: bei ~4.600 $/oz ist 0,5 x ATR20 oft 75-90 $ -> 2 MGC ohne festes Risiko = bis ~1.800 $ Risiko an einem Tag.
   Fuer Lucid empfohlen: "Groesse aus festem Risiko je Teil" = an, Risiko je Teil 250 $.
+
+NEU (04.12.2026): TRADES IM CHART (Einstellung "Trades im Chart einzeichnen", Standard an)
+  Jeder Trade wird eingezeichnet: Einstieg = graue gestrichelte Linie, Stop = rot, Ziel = gruen (Gold hat kein Ziel),
+  Text mit Richtung, Menge, Einstieg, SL, TP. Die Linien laufen mit, solange der Trade offen ist; beim Ausstieg steht
+  das Ergebnis in $ daneben (gruen/rot). Hoechstens ~80 Trades bleiben sichtbar. Nur Anzeige - Fehler beim Zeichnen
+  werden ignoriert und aendern nie den Handel (Simulation: alle Fuellungen gleich).

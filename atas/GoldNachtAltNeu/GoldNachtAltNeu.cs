@@ -30,6 +30,7 @@ using System.Globalization;
 using System.IO;
 using ATAS.DataFeedsCore;
 using ATAS.Indicators;
+using ATAS.Indicators.Drawing;
 using ATAS.Strategies.Chart;
 using Utils.Common.Logging;
 
@@ -131,6 +132,10 @@ namespace GoldStrategies
         [Display(Name = "Not-Aus gemeinsam ($, Gold + MNQ inkl. offen, Lucid-Grenze 2.000; 0 = aus)", GroupName = "3 Konto", Order = 39)]
         [OFT.Attributes.Parameter]
         public decimal NotAusGemeinsam { get; set; } = 1500m;
+
+        [Display(Name = "Trades im Chart einzeichnen (Einstieg, Stop, Ziel, Ergebnis)", GroupName = "3 Konto", Order = 90)]
+        [OFT.Attributes.Parameter]
+        public bool Zeichnen { get; set; } = true;
 
         [Display(Name = "Groesse aus festem Risiko je Teil (sonst feste Kontrakte)", GroupName = "4 Groesse", Order = 40)]
         [OFT.Attributes.Parameter]
@@ -339,6 +344,7 @@ namespace GoldStrategies
             var c = GetCandle(bar);
             DateTime ny = NachNY(c.Time);
             DeckelPruefen(c.Close, ny.AddHours(6).Date);
+            BildMit();
             if (_buchPos == 0 && _einstieg == null) return;
             int ts = Ts(ny.Hour * 60 + ny.Minute);
             if (ny.AddHours(6).Date != _posTag) Schliessen("Sitzungswechsel");
@@ -450,6 +456,7 @@ namespace GoldStrategies
             _stopOrder = stop;
             _meine.Add(stop);
             Log($"Einstieg {(_richtung > 0 ? "LONG" : "SHORT")} {menge} @ {_einstiegKurs}, Stop {sl}");
+            if (_bilder.Count == 0) BildNeu("Gold", _richtung, menge, _einstiegKurs, sl, 0m, false);   // Teilfuellung: nicht doppelt zeichnen
             OpenOrder(stop);
         }
 
@@ -578,7 +585,81 @@ namespace GoldStrategies
             _buchPos += q;
             if (Math.Abs(q) > zu) _buchAvg = px;
             else if (_buchPos == 0) _buchAvg = 0m;
+            _bildPnl += pnl;
+            if (_buchPos == 0 || Math.Abs(q) > zu) { BildEnde(false, _bildPnl, px); _bildPnl = 0m; }
             Log($"Geschlossen {zu} @ {px}: {pnl:F0} $ | Tag {_tagRealisiert:F0} $");
+        }
+
+
+        // ------------------------------------------------------------ Chart: Trade mit Einstieg (grau), Stop (rot), Ziel (gruen) und Ergebnis einzeichnen
+        // Nur Anzeige: jeder Fehler beim Zeichnen wird geschluckt und darf den Handel nie stoeren.
+        private sealed class Bild { public TrendLine? E, S, Z; public bool Ibs; }
+        private readonly List<Bild> _bilder = new();
+        private readonly Queue<(TrendLine? L, string? T)> _gezeichnet = new();
+        private decimal _bildPnl, _bildPnlIbs;
+
+        private void BildNeu(string name, int d, decimal menge, decimal ein, decimal sl, decimal tp, bool ibs)
+        {
+            if (!Zeichnen) return;
+            try
+            {
+                int b = CurrentBar - 1;
+                var x = new Bild { Ibs = ibs };
+                x.E = Linie(b, ein, System.Drawing.Color.Silver, System.Drawing.Drawing2D.DashStyle.Dash);
+                if (sl > 0) x.S = Linie(b, sl, System.Drawing.Color.Red, System.Drawing.Drawing2D.DashStyle.Solid);
+                if (tp > 0) x.Z = Linie(b, tp, System.Drawing.Color.LimeGreen, System.Drawing.Drawing2D.DashStyle.Solid);
+                Schrift($"{name}_{b}", $"{name} {(d > 0 ? "LONG" : "SHORT")} {menge} @ {ein}" + (sl > 0 ? $" | SL {sl}" : "") + (tp > 0 ? $" | TP {tp}" : ""),
+                        d < 0, b, ein, System.Drawing.Color.White);
+                _bilder.Add(x);
+            }
+            catch { }
+        }
+
+        private void BildMit()                                                // offene Trades: Linien bis zur aktuellen Kerze verlaengern
+        {
+            if (_bilder.Count == 0) return;
+            try { foreach (var x in _bilder) foreach (var l in new[] { x.E, x.S, x.Z }) if (l != null) l.SecondBar = CurrentBar - 1; }
+            catch { }
+        }
+
+        private void BildEnde(bool ibs, decimal pnl, decimal px)
+        {
+            try
+            {
+                BildMit();
+                bool offen = false;
+                foreach (var x in _bilder) if (x.Ibs == ibs) offen = true;
+                if (!offen) return;
+                _bilder.RemoveAll(x => x.Ibs == ibs);
+                Schrift($"Erg_{CurrentBar}_{(ibs ? "I" : "K")}", $"{(pnl >= 0 ? "+" : "")}{pnl:F0} $", pnl < 0, CurrentBar - 1, px,
+                        pnl >= 0 ? System.Drawing.Color.LimeGreen : System.Drawing.Color.Red);
+            }
+            catch { }
+        }
+
+        private TrendLine Linie(int bar, decimal preis, System.Drawing.Color farbe, System.Drawing.Drawing2D.DashStyle stil)
+        {
+            var l = new TrendLine(bar, preis, bar + 1, preis, new System.Drawing.Pen(farbe, 2f) { DashStyle = stil });
+            TrendLines.Add(l);
+            Merken(l, null);
+            return l;
+        }
+
+        private void Schrift(string tag, string text, bool oben, int bar, decimal preis, System.Drawing.Color farbe)
+        {
+            AddText(tag, text, oben, bar, preis, farbe, System.Drawing.Color.Transparent, System.Drawing.Color.Transparent, 9f, DrawingText.TextAlign.Left, false);
+            Merken(null, tag);
+        }
+
+        private void Merken(TrendLine? l, string? t)                         // hoechstens ~80 Trades im Chart, aelteste zuerst weg
+        {
+            _gezeichnet.Enqueue((l, t));
+            while (_gezeichnet.Count > 400)
+            {
+                var (al, at) = _gezeichnet.Dequeue();
+                if (al != null) TrendLines.Remove(al);
+                if (at != null) Labels.Remove(at);
+            }
         }
 
         // ------------------------------------------------------------ Hilfen
