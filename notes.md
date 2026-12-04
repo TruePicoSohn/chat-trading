@@ -1,0 +1,140 @@
+# Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
+
+Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–282) und in den Skripten `backtest/nacht/r79x–r810`.
+
+---
+
+## 1. Konten und Ziele
+
+| Konto | Plattform | Bots | Regeln |
+|---|---|---|---|
+| **Lucid 50K Flex** | ATAS (Rithmic), NorthTrader | Kern-Bot MNQ (KernBotIBS) + Gold-Bot MGC (GoldNachtAltNeu) | Verlustgrenze 2.000 $ unter höchstem Tagesschluss, Eval-Ziel 3.000 $, Eval-Konsistenz 40 %, **nichts über Nacht** |
+| **FTMO 200K Swing** (neu, Investor) | MT5 | Nasdaq V2, Gold ALT+NEU, BTC US-Vormittag, USDJPY Monatsletzter, 9 Nasdaq-Rückkauf-Regeln | P1 +10 %, P2 +5 %, Tagesverlust 5 %, Gesamtverlust 10 % (statisch), Halten über Nacht/Wochenende erlaubt |
+| FTMO 100K (alter Plan) | MT5 | wie oben ohne Swing-Teil | wie oben |
+| Vantage | MT5 | Live-Fassungen | – |
+
+**Ab jetzt immer zwei Tests:** einmal mit den Regeln von FTMO 200K Swing, einmal mit den Regeln von Lucid 50K Flex.
+
+---
+
+## 2. FTMO 200K Swing – Plan für den Investor
+
+**Einsatz je Trade (200K = 100K-Plan × 2):**
+
+| Bot | Einsatz | % |
+|---|---|---|
+| Nasdaq V2 (US100) | 2.500 $ bis Stop | 1,25 % |
+| Gold ALT + NEU (XAUUSD) | je Teil 1.250 $ (beide = 2.500 $) | 0,625 % je Teil |
+| BTC US-Vormittag | 1.250 $ bis Stop Teil 1, Teil 2 gleiche Lots ohne Stop | 0,625 % |
+| USDJPY Monatsletzter | 6.000 $ bis Not-Stop 0,70 % | 3 % |
+| 9 Rückkauf-Regeln (nur Swing, über Nacht) | 20.000 $ Nennwert je Regel (max. 180.000 $) | 10 % je Regel |
+
+**Kennzahlen 2021-01 bis 2026-11 (Tagesbasis, r808c):**
+
+| Bot | Handelstage/Jahr | PF | Treffer | $/Monat | max. Rückgang | schlechtester Tag |
+|---|---|---|---|---|---|---|
+| Nasdaq V2 | 171 | 1,34 | 48 % | +6.381 | 59.116 | −5.276 |
+| Gold | 45 | 1,70 | 54 % | +1.594 | 19.941 | −2.603 |
+| BTC | 64 | 1,36 | 50 % | +900 | 9.632 | −4.544 |
+| USDJPY | 12 | 3,07 | 68 % | +514 | 5.486 | −4.748 |
+| 9 Rückkauf-Regeln | 174 | 1,25 | 46 % | +941 | 19.447 | −7.984 |
+| **Gesamt** | **239** | **1,50** | **52 %** | **+10.331** | **47.949** | **−7.984** |
+
+- Jahre gesamt: 2021 +95k, 2022 +80k, 2023 +101k, 2024 +70k, 2025 +194k, 2026 (bis Nov.) +188k.
+- Korrelation zwischen den Bots ≈ 0 → 79 % Monate im Plus.
+- Achtung: größter Rückgang ohne Prop-Regeln (48k) > FTMO-Verlustgrenze (20k) → Konto geht zwischendurch verloren.
+
+**FTMO-Ablauf (r808/r808b, 47 Starts, je 24 Monate):**
+
+| | ohne Puffer | **10.000 $ Puffer stehen lassen (empfohlen)** |
+|---|---|---|
+| Phase 1 / Phase 2 / funded (Median) | 1,4 / 3,4 / 3,5 Mon. | gleich |
+| 1. Auszahlung | 4,6 Mon. (~6.000 $) | 5,4 Mon. (~5.500 $) |
+| netto 12 Monate (Median / schlechtester) | +47.800 / +10.100 $ | +41.600 / +1.900 $ |
+| netto 24 Monate (Median / schlechtester) | +129.300 / +73.900 $ | +125.400 / +68.700 $ |
+| Konto verloren in 24 Monaten | 1,8 × | **0,7 ×** |
+
+Netto = nach Gebühren und 80 % Anteil, vor Aufteilung mit dem Investor.
+
+**EA-Einstellungen für 200K (wichtig!):**
+- `FTMO_Index_Plan_R9_EA`: `InpStartKapital = 200000`, `InpR9_Basis = 0` (= Kontostand) oder 200000, `InpR9_MaxLots = 1.2`. EA neu auf den Chart ziehen (MT5 behält alte Werte).
+- `FTMO_Gold_Plan_EA`: `InpStartKapital = 200000`.
+- Danach im Strategietester prüfen: Lot-Zeile im Journal ≈ 0,8–0,95 Lots US100 je Rückkauf-Regel.
+- Offen bei FTMO zu klären: Swing-Hebel (Rückkauf braucht bis 90 % Nennwert), Teilauszahlung mit Rest im Konto.
+
+---
+
+## 3. Lucid 50K Flex – ATAS-Bots (Paket v5)
+
+Datei: `ATAS_Lucid50K_Paket_v5.zip` (KernBotIBS + GoldNachtAltNeu, DLL + Quellcode + LIESMICH). Quellcode in `atas/`.
+
+**KernBotIBS (MNQ):** Kern-Bot V2 (A Eröffnungsimpuls, B Vortages-Ausbruch, 3 MNQ, Ausstieg 15:55) + IBS-Folgetag (1 MNQ, Not-Stop 1,5 %).
+**GoldNachtAltNeu (MGC):** Gold-Nacht ALT+NEU, Ausstieg 16:25, kein Halten über Nacht.
+
+Eingebaute Schutzfunktionen:
+- Tagessperre Kern (100 Pkt je Kontrakt = 600 $ bei 3 MNQ).
+- Konsistenz-Deckel 1.150 $ (MNQ + Gold zusammen, Lucid-Eval 40 % von 3.000 $; funded 0 = aus).
+- **Neu: Not-Aus gemeinsam −1.500 $** (MNQ + Gold zusammen inkl. offen) → beide schließen, Tag gesperrt.
+- Tagesdatei wird auch bei Deckel 0 geschrieben.
+- Abgleich Konto/Position, Schutz gegen Doppel-Schließen, kein Neu-Scharfmachen nach Hand-Löschung, Feiertage bis Ende 2027.
+- **Neu: Trades im Chart** (Einstieg grau gestrichelt, SL rot, TP grün, Ergebnis in $).
+- **Neu: Schalter H1 „B-Abstand“** (Standard aus, Test: 0,25) – B nur, wenn das Vortages-Level ≥ 0,25 ATR vom Vortagesschluss entfernt ist.
+
+Hinweise:
+- Beide Bots auf **demselben Konto** laufen lassen (gemeinsame Datei `Documents\ATAS\Tagesgewinn_<Bot>_<Konto>.txt`).
+- ATAS-Standard-SL/TP-Vorlage auf „None“ stellen.
+- Gold bei ~4.600 $/oz: 2 MGC ohne festes Risiko = bis ~1.800 $ Tagesrisiko → für Lucid „Größe aus festem Risiko je Teil“ = an, 250 $ je Teil.
+- Feiertagsliste endet 2027 → rechtzeitig verlängern.
+
+**Lucid-Eval Monte Carlo (r806, 3 MNQ, mit Tagesdeckel):** V2 live bestanden 45 % (Median 24 Tage), V2 + H1 55 % (30 Tage). Mit 3 MNQ ist die 2.000-$-Grenze eng.
+
+---
+
+## 4. Forschung dieser Sitzung (alles vorab festgelegt, Lernen/Prüfen getrennt, Zufallskontrollen, BH-Korrektur)
+
+| Runde | Was | Ergebnis |
+|---|---|---|
+| r803 | 27 ICT-Bausteine auf Kern-Bot V2 | 0 bestanden; nur F07 (Level nachts schon berührt → B weg) leicht besser, nicht signifikant |
+| r804 | Kontext-Analyse: 5 Hypothesen | **H1** (B nur bei Level ≥ 0,25 ATR vom Vortagesschluss): Sharpe 1,39 → 1,71, +944 → +1.066 $/M, Rückgang 12,4k → 9,1k; p 0,021, BH 0,105 (knapp nicht bestanden); Plateau 0,10–0,60 in beiden Zeiträumen besser |
+| r805 | H1 auf 8 fremden Indizes | nicht bestätigt (Nasdaq-Eigenheit) → H1 = Beobachten, Demo-Test |
+| r806 | Monte Carlo V2 vs. V2+H1 | H1: Jahresgewinn +12,8k statt +11,1k, Verlustjahr 3 % statt 8 % |
+| r807 | 2.112 Intraday-Varianten MNQ, Ziel ≥ 3 Trades/Tag | 0 bestanden; ≥ 3/Tag bester PF 1,05 |
+| r808 | FTMO 200K Swing Plan + Puffer-Regel + alle Zahlen | siehe Abschnitt 2 |
+| r809 | 118 Tagesregeln auf 31 FTMO-CFD-Märkten | 0 von 2.507 streng; Rückkauf-Familie wirkt aber auf S&P/Nikkei/ASX (S&P meist gleiche Tage wie Nasdaq) |
+| r810 | 4.224 Intraday-Varianten auf 8 CFD-Märkten, ≥ 2 Trades/Tag | 0 mit PF ≥ 1,2 in beiden Zeiträumen |
+
+**Kernaussagen:**
+- Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
+- Mehr Trades nur als Summe mehrerer seltener Bots (200K-Plan: ~2 aktive Bots je Handelstag).
+- Wachstum kommt aus mehr Kapital/Konten, nicht aus mehr Trades.
+- Eigene Fehler gefunden und behoben: p-Untergrenze bei zu wenigen Zufallsläufen (r809), kaputte Zeile in r806, R9-EA-Basis für 200K.
+
+---
+
+## 5. Frühere Punkte dieser Sitzung (vor der Kürzung)
+
+- r796–r800: FTMO-Dauer bis funded, Flotte bis 4 Konten, Auszahlung ab 2.000 $, Zeitplan erste Auszahlung mit allen Bots.
+- TradingView-Pine für alle FTMO-Bots: `pine/ftmo/` (Nasdaq V2, Gold ALT+NEU, BTC, USDJPY, Rückkauf 9 Regeln).
+- r801: 200 neue MNQ-Strategien → 0 bestanden.
+- ATAS live: erster B-Long; Risiken behoben (ATAS-SL/TP-Vorlage, verwaiste Exits, Doppel-Schließen Gold, B-Short nach Hand-Löschung); Lucid-Konsistenz-Deckel eingebaut.
+- Werkzeuge für spätere Sitzungen installiert: rtk (Token sparen bei git/grep), graphify (Code-Graph), ponytail (kurze Antworten) – in `.claude/`.
+
+---
+
+## 6. Offene Punkte / Nächste Schritte
+
+1. **FTMO 200K:** EAs mit den neuen Einstellungen auf den Chart, im Tester Lots prüfen, Swing-Hebel und Teilauszahlung bei FTMO klären, Puffer-Regel 10.000 $ anwenden.
+2. **Lucid:** Paket v5 installieren (beide Bots, gleiches Konto), Gold auf festes Risiko 250 $ je Teil stellen.
+3. **Demo/Vorwärtstest:** H1 (B-Abstand 0,25) und ggf. Nikkei-Rückkauf mitlaufen lassen.
+4. Feiertagsliste der ATAS-Bots vor Ende 2027 verlängern.
+5. Weitere Forschung nur mit neuen Daten (VIX-Laufzeitstruktur, Quartalszahlen-Termine, FRED-Makro) oder eigener konkreter Idee – weitere Kataloge auf denselben Daten bringen nach ~30.000 Varianten nichts mehr.
+
+## 7. Feste Regeln (vom Nutzer)
+
+- Immer auf Deutsch antworten, Credits sparen.
+- Nichts im Repo löschen; bei Platzmangel neues Repo anlegen.
+- API-Schlüssel nie speichern, nur über Umgebungsvariablen (DBK, MASSIVE_KEY); keine Databento-Abfrage nach Schlüssel.
+- Investor-Material darf die Handelslogik nicht verraten.
+- ATAS-DLLs nicht ins Repo committen.
+- NorthTrader-Skripte nur nach Rückfrage überschreiben.
