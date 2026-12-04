@@ -2560,3 +2560,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Je Markt bei >= 2/Tag bester Pruef-PF: S&P 1,07, Nikkei 1,02, FTSE 0,97, DAX 0,95, Devisen 0,88-0,96 (Median 0,64-0,79).
   → **Lektion 282: Wie Lektion 161/280 auf MNQ - auf CFDs noch deutlicher (hoehere relative Kosten): Haeufig handeln = PF unter 1. Mehrere Trades am Tag
   gibt es nur als Summe mehrerer seltener Bots (heute schon ~2 je Handelstag im 200K-Plan).**
+
+## Lektion 283 (04.12.2026, r811) - ICT echt optimiert (Walk-Forward, 2.112 Varianten je Markt): optimiertes ICT verdient auf MNQ und US100-CFD nichts
+- Vorab 132c5c1. 11 ICT-Setups (Sweep+MSS, IFVG, Turtle Soup, Silver-Bullet-FVG, Displacement-FVG, Judas) x 5/15 Min x 4 Fenster x MIT/GEGEN
+  x 4 Ausstiege x 3 Bias = 2.112 Varianten. Jedes Jahr die besten 5 nur aus den 4 Vorjahren gewaehlt, im Folgejahr gehandelt (je 1/5 R).
+- MNQ (Lucid) 2014-26: PF 1,02, +0,002 R/Trade, Sharpe 0,09, 6/13 Jahre positiv, p 0,36 -> NICHT bestanden. 2026 -14,7 R.
+  US100-CFD (FTMO) 2017-26: PF 0,96, Sharpe -0,18, 3/10 Jahre, p 0,72 -> NICHT bestanden. Top-1 und wachsendes Fenster ebenfalls ~PF 1.
+- Varianten mit t > 3 ueber den GANZEN Zeitraum (also voll eingepasst): 0 von 2.112 auf beiden Maerkten - nicht einmal In-Sample gibt es eine starke ICT-Variante.
+- Einziger Hinweis: In-Sample-Bester auf BEIDEN Maerkten derselbe - F1b|15 Min|13:30-15:00|GEGEN (Globex-Tief geholt, Erholung bricht Struktur ->
+  SHORT statt long, Stop Tagesextrem, 2R): MNQ t 2,54 (n 153, PF 1,76), US100 t 2,87; klassisch Lernen 2010-17 gewaehlt -> Pruefen 2018-26 t 1,83 (n 71).
+  Gleicher Basiswert (Nasdaq), also keine unabhaengige Bestaetigung; aus 2.112 gewaehlt -> nur BEOBACHTEN. Richtung wie Lektion 49/278: auf Nasdaq laeuft
+  die Bewegung nach dem Liquiditaets-Griff eher weiter, die ICT-Umkehr ist falsch herum.
+  → **Lektion 283: ICT wird durch Optimieren nicht profitabel - die Auswahl aus der Vergangenheit sagt das naechste Jahr nicht vorher (Walk-Forward ~PF 1).
+  Damit ist ICT auf Nasdaq als eigene Strategie und als Filter (r803) erschoepft. Weitere ICT-Laeufe nur mit neuer Datenart, nicht mit neuen Parametern.**

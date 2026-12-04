@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–282) und in den Skripten `backtest/nacht/r79x–r810`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–283) und in den Skripten `backtest/nacht/r79x–r811`.
 
 ---
 
@@ -103,6 +103,7 @@ Hinweise:
 | r808 | FTMO 200K Swing Plan + Puffer-Regel + alle Zahlen | siehe Abschnitt 2 |
 | r809 | 118 Tagesregeln auf 31 FTMO-CFD-Märkten | 0 von 2.507 streng; Rückkauf-Familie wirkt aber auf S&P/Nikkei/ASX (S&P meist gleiche Tage wie Nasdaq) |
 | r810 | 4.224 Intraday-Varianten auf 8 CFD-Märkten, ≥ 2 Trades/Tag | 0 mit PF ≥ 1,2 in beiden Zeiträumen |
+| r811 | ICT optimiert (2.112 Varianten je Markt, Walk-Forward), MNQ + US100-CFD | nicht bestanden: MNQ PF 1,02 (p 0,36), US100 PF 0,96 |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
