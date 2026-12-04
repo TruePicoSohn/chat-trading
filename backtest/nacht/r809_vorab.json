@@ -1,0 +1,13 @@
+{
+  "runde": "r809",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: neue Strategien und Indikatoren auf den CFD-Maerkten fuer FTMO 200K Swing testen.",
+  "neu_weil": "Die 118 Tagesregeln aus r788_katalog (Connors, Quantified Strategies, Pruitt, Turtle, 40 Indikatoren, 16 Kerzenmuster, Kalender, inkl. Rueckkauf-Familie D01-D118) liefen bisher NUR auf MNQ, Gold, BTC. r785 hatte je Markt nur Zeitfenster/Nacht-Tag/Monatswechsel/RSI2(6)/Donchian(3).",
+  "maerkte": "HistData-M1 (Repo ftmo-1, Spalte t = UTC): Indizes SPXUSD GRXEUR FRXEUR UKXGBP JPXJPY HKXHKD AUXAUD (Tageskerze = Kassasitzung wie r805, Tage mit >= 60 % der Minuten); Devisen AUDCAD AUDCHF AUDJPY AUDNZD AUDUSD CADJPY CHFJPY EURAUD EURCAD EURCHF EURGBP EURJPY GBPAUD GBPCAD GBPCHF GBPJPY GBPUSD NZDCAD NZDJPY NZDUSD USDCAD USDCHF USDJPY und UDXUSD (Tageskerze 17:00-17:00 New York, Tage mit >= 50 % des Median-Minutenzahl). NSXUSD nur als Kontrolle (gleicher Markt wie NQ, nicht gezaehlt). ETXEUR entfaellt (keine Daten ab 2020).",
+  "zeitraeume": "Lernen 2013-2019, Pruefen 2020-2026.",
+  "kosten": "Indizes und Dollar-Index 0,03 % je Runde + 0,02 % je Kalendertag gehalten; Devisen 0,02 % je Runde + 0,005 % je Kalendertag (Swap, beide Richtungen als Kosten). Ein- und Ausstieg zum Tagesschluss wie r788.",
+  "volumen": "HistData hat kein Volumen -> v = 1 (Volumen-Regeln werden zu reinen Kursregeln).",
+  "p_wert": "max(Vorzeichen-Zufall 2.000x, Zufalls-Einstiegstage mit gleicher Richtung und Haltedauer 1.000x) im Pruefen (strenge Probe wie r788b).",
+  "bestanden": "gueltig (>= 30 Trades je Zeitraum) UND PF Lernen > 1,2 UND PF Pruefen > 1,2 UND BH-FDR q 0,10 ueber alle gueltigen Tests (ohne Kontrolle NSXUSD).",
+  "danach": "Bestandene: Korrelation zum FTMO-200K-Plan (Tagesergebnisse) und Wirkung als Zusatz (beschreibend)."
+}
