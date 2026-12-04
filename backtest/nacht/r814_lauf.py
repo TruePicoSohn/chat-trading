@@ -11,11 +11,15 @@ HS = (1, 3, 5, 10); FRISCH = pd.Timestamp("2013-01-01")
 
 def tage(sym):                                                                  # wie r809 (Devisen): Tag ab 17:00 NY
     fs = sorted(glob.glob(f"/home/user/ftmo-1/histdata_m1_alt/{sym}_1m/*.parquet")) + sorted(glob.glob(f"/home/user/ftmo-1/histdata_m1/{sym}_1m/*.parquet"))
-    X = pd.concat([pd.read_parquet(f) for f in fs]).drop_duplicates("t").sort_values("t")
+    X = pd.concat([pd.read_parquet(f) for f in fs]).drop_duplicates("t").sort_values("t").reset_index(drop=True)
+    med = X.c.rolling(61, center=True, min_periods=11).median()                 # Datenfehler (Nachtrag Vorab): Fehldrucke > 3 % vom 61-Min-Median weg
+    X = X[(X[["o", "h", "l", "c"]].sub(med, axis=0).abs().div(med, axis=0) <= 0.03).all(axis=1)]
     lt = pd.to_datetime(X.t.values, unit="s", utc=True).tz_convert("America/New_York") + pd.Timedelta(hours=7)
     G = X.assign(d=lt.tz_localize(None).normalize()).groupby("d")
     D = pd.DataFrame({"o": G.o.first(), "h": G.h.max(), "l": G.l.min(), "c": G.c.last(), "n": G.o.size()})
-    return sym, D[(D.n >= 0.5 * D.n.median()) & (D.index.weekday < 5)].drop(columns="n")
+    D = D[(D.n >= 0.5 * D.n.median()) & (D.index.weekday < 5)].drop(columns="n")
+    m11 = D.c.rolling(11, center=True, min_periods=5).median()
+    return sym, D[((D.c / m11 - 1).abs() <= 0.10) & ((D.h - D.l) / D.c <= 0.30)]
 
 def signale(D):
     c = D.c; r = c.pct_change(); d = c.diff()
@@ -56,13 +60,12 @@ if __name__ == "__main__":
     okb = (~np.isnan(S["IBS"].values)).sum(1) >= MINP; p(f"frischer Zeitraum: {int((okb & fr).sum())} Tage mit >= {MINP} Paaren (ab {dat[okb][0]:%Y-%m-%d})")
     rng = np.random.default_rng(814); NUL = {}
     mask_valid = ~np.isnan(S["IBS"].values)
-    for H in HS:                                                                 # Zufallskoerbe gleicher Struktur
-        out = []
-        for _ in range(NSIM // 200):
-            u = rng.random((200,) + mask_valid.shape); u[:, ~mask_valid] = np.nan
-            W, ok = koerbe(u); x, live = tranchen(W, ok, Rv, H); m_ = fr & (live[0] > 0)
-            out.append(x[:, m_].mean(1))
-        NUL[H] = np.concatenate(out); p(f"Zufallskoerbe H={H}: Schnitt frisch {1e4 * NUL[H].mean():+.2f} Bp/Tag")
+    out = {H: [] for H in HS}
+    for _ in range(NSIM // 200):                                                 # Zufallskoerbe gleicher Struktur (einmal je Stapel, fuer alle H)
+        u = rng.random((200,) + mask_valid.shape); u[:, ~mask_valid] = np.nan; W, ok = koerbe(u)
+        for H in HS:
+            x, live = tranchen(W, ok, Rv, H); out[H].append(x[:, fr & (live[0] > 0)].mean(1))
+    for H in HS: NUL[H] = np.concatenate(out[H]); p(f"Zufallskoerbe H={H}: Schnitt frisch {1e4 * NUL[H].mean():+.2f} Bp/Tag")
     rows = []
     for s, Sd in S.items():
         W, ok = koerbe(Sd.values)
