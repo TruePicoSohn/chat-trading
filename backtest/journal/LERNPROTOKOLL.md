@@ -2581,3 +2581,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Gold-Bot GNF (Einstieg 08:20, 10 Min vor NFP): handelt nur an ~10 % der NFP-Tage (19 Trades in 17 Jahren). 2009-17 -59 $/Tag, 2018-26 +266 $/Tag, p 0,79.
 - Beide Bots: NICHT ausschalten. Unterschied zur alten Lektion 13 (ORB an News-Tagen aus): der Kern-Bot ist ein anderes System, NFP schadet ihm nicht beständig.
   → **Lektion 284: An NFP-Tagen normal weiter handeln. Ein Termin-Filter braucht dieselbe Richtung in beiden Zeitraeumen - hier dreht das Vorzeichen.**
+
+## Lektion 285 (04.12.2026, r813) - "Jeden Tag ein Trade" auf FTMO-CFDs: taegliche Rotation und Paar-Trades - 0 von 60 bestehen
+- Vorab 5c3ba9c. A Devisen-Rotation (23 Paare, long schwaechste/short staerkste k=1/3), B Index-Rotation (9 Indizes, Eroeffnung -> Eroeffnung,
+  kein Vorgriff), C 5 Paar-Trades; Signale ret1/5/20 (Vol-normiert), IBS, RSI2; je REV/MOM. Jeden Tag volle Runde + Swap. Lernen 2013-19 / Pruefen 2020-26.
+- PF >= 1,1 in beiden Zeitraeumen: 0. Abdeckung 89-99 % der Wochentage (Ziel erreicht), aber Geld verdient keine Variante.
+- Lehrreich: Devisen-Querschnitts-Umkehr (IBS) schlaegt die Zufallsauswahl deutlich (p 0,0005, BH), BRUTTO ~+1,5 Bp/Tag - die Kosten (2,5 Bp/Tag)
+  fressen es komplett (PF 0,92-1,00). Index-Momentum L1 ret5 Pruefen PF 1,40, aber Lernen 0,95 -> Regime 2020-26. Paar-Trades: Lernen PF 0,5-0,8.
+  → **Lektion 285: Wer jeden Tag handelt, zahlt jeden Tag Kosten - auch mit 30 Maerkten und Querschnitts-Auswahl bleibt der Brutto-Vorteil (1-2 Bp)
+  unter den Kosten. Taegliche Aktivitaet kommt im 200K-Plan schon aus der Summe der seltenen Bots (93 % der Wochentage).**
