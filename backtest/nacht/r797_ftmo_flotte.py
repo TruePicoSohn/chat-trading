@@ -18,7 +18,7 @@ def q(*a):
 
 GEB, SPLIT = 540.0, 0.80
 
-def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand=14, log=None):
+def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand=14, log=None, puffer=0.0):   # puffer: bleibt nach Auszahlung stehen
     L = (lambda *e: log.append(e)) if log is not None else (lambda *e: None)
     n = len(x)
     K = [dict(ph=1, cum=0.0, ht=0, ab=i0, letzte=None, erste=False, tot=False, nr=1)]; L(dt[i0], 1, "gekauft", -GEB)
@@ -36,10 +36,10 @@ def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand
             elif k["ph"] == 2 and k["cum"] >= 5000 and k["ht"] >= 4:
                 s = min(j + 1 + frei, n - 1); k.update(ph=3, cum=0.0, ht=0, ab=s, letzte=dt[s]); funded += 1
                 L(dt[j], k["nr"], "Phase 2 bestanden", 0.0); L(dt[s], k["nr"], "funded (erster Handelstag)", 0.0)
-            elif k["ph"] == 3 and k["cum"] >= ab_auszahlung and (dt[j] - k["letzte"]).days >= abstand:
-                b = SPLIT * k["cum"] + (0.0 if k["erste"] else GEB)
+            elif k["ph"] == 3 and k["cum"] >= ab_auszahlung + puffer and (dt[j] - k["letzte"]).days >= abstand:
+                b = SPLIT * (k["cum"] - puffer) + (0.0 if k["erste"] else GEB)
                 L(dt[j], k["nr"], "Auszahlung" + ("" if k["erste"] else " (inkl. Gebuehr zurueck)"), b)
-                aus += b; topf += b; k.update(cum=0.0, letzte=dt[j], erste=True)
+                aus += b; topf += b; k.update(cum=puffer, letzte=dt[j], erste=True)
         aktiv = [k for k in K if not k["tot"]]
         max_f = max(max_f, sum(k["ph"] == 3 for k in aktiv))
         while len(aktiv) < max_konten and (topf >= GEB or not aktiv):

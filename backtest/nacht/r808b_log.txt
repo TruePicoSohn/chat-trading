@@ -1,0 +1,4 @@
+Puffer      0 $: 12 M netto Median +47,843 (schlechtester +10,104) | 24 M +129,315 (schlechtester +73,865) | Konto verloren in 24 M 1.79x | Starts ohne Verlust 2% | 1. Auszahlung 4.6 Mon.
+Puffer  5,000 $: 12 M netto Median +42,499 (schlechtester +8,025) | 24 M +129,387 (schlechtester +73,777) | Konto verloren in 24 M 1.32x | Starts ohne Verlust 2% | 1. Auszahlung 4.9 Mon.
+Puffer 10,000 $: 12 M netto Median +41,608 (schlechtester +1,888) | 24 M +125,387 (schlechtester +68,697) | Konto verloren in 24 M 0.72x | Starts ohne Verlust 43% | 1. Auszahlung 5.4 Mon.
+Puffer 20,000 $: 12 M netto Median +40,834 (schlechtester -2,160) | 24 M +121,858 (schlechtester +67,546) | Konto verloren in 24 M 0.68x | Starts ohne Verlust 47% | 1. Auszahlung 6.4 Mon.
