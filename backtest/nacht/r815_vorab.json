@@ -1,0 +1,20 @@
+{
+  "runde": "r815",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'such nach was der so ist' (Reel bennnytrades/TradeX QuantORB: ORB + Momentum-Filter aus Intraday-Momentum-Papers, schwache Ausbrueche raus, starke bleiben). Welche oeffentlich beschriebenen Momentum-Filter machen einen ORB besser? Zwei Tests: MNQ (Lucid 50K Flex) und US100-CFD NSXUSD (FTMO 200K Swing).",
+  "basis_orb": "Eroeffnungsspanne der ersten N Min ab 09:30 NY (N = 15 oder 30), 5-Min-Kerzen. Einstieg: erster 5-Min-Schluss jenseits der Spanne (nur der erste Ausbruch des Tages, bis 14:30). Stop: Gegenseite der Spanne. Ausstieg: Tagesende 16:00 (EOD, wie Zarattini/Aziz-ORB) oder Ziel 2R. Ein Trade je Tag.",
+  "filter": {
+    "F1 Rauschband (Zarattini/Aziz/Barbon 2024)": "Ausbruchskurs muss weiter von der Tageseroeffnung weg sein als die mittlere absolute Bewegung zur selben Uhrzeit der letzten 14 Tage",
+    "F2a/F2b relatives Volumen ('in play', Zarattini/Aziz 2023)": "Volumen der Eroeffnungsspanne >= 1,0 bzw. 1,5 x Mittel der letzten 14 Tage (nur MNQ, CFD hat kein Volumen)",
+    "F3 starke Ausbruchskerze": "Kerzenspanne >= 1 Kerzen-ATR und Schluss im aeusseren Viertel der Kerze",
+    "F6 enge Spanne (Crabel)": "Spannenbreite <= 0,25 x Tages-ATR14",
+    "F7 Trend": "nur in Richtung Vortagesschluss vs. SMA20 der Tagesschluesse",
+    "F8 Luecken-Richtung": "nur in Richtung der Eroeffnungsluecke (Eroeffnung vs. Vortagesschluss), Luecke >= 0,1 Tages-ATR"
+  },
+  "anzahl": "MNQ 2 N x 2 Ausstiege x 7 Filter = 28, NSX 2 x 2 x 5 = 20 -> 48 Filter-Varianten (+ 8 Basis-Laeufe)",
+  "zeitraeume": "MNQ (NQ/MNQ 5 Min 2010-2026): Lernen 2010-2017 / Pruefen 2018-2026. NSXUSD: Lernen 2013-2019 / Pruefen 2020-2026.",
+  "kosten": "MNQ 0,01 %, NSX 0,012 % je Runde (wie r811). Ergebnis in R (1R = Abstand Einstieg-Stop).",
+  "p": "Pruefzeitraum: Zufalls-Streichung - gleich viele Basis-Trades (gleiche N/Ausstieg) zufaellig behalten, 20.000x; p = Anteil mit Sharpe >= gefiltertem Sharpe. BH q 0,10 ueber alle 48.",
+  "bestanden_wenn": "Sharpe gefiltert > Sharpe Basis in BEIDEN Zeitraeumen UND PF gefiltert >= 1,20 in BEIDEN UND BH.",
+  "danach": "Nur fuer bestandene: Korrelation zum Kern-Bot V2 (MNQ 2019-26) bzw. zum Nasdaq-Baustein des 200K-Plans; Lucid-Eval Monte Carlo (wie r806) und FTMO-Ablauf (flotte) als Zusatz zum bestehenden Plan."
+}
