@@ -1,0 +1,13 @@
+{
+  "runde": "r812",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'bei kernbot und gold bot sollte man an nfp tagen ausmachen?'",
+  "bots": {
+    "Kern-Bot V2": "wie live (r803 BASIS: A + B, 3 MNQ, Sperre 600 $, max. 3 Trades). Zeitraum 1: NQ 2010-18 (normiert), Zeitraum 2: MNQ 2019-26.",
+    "Gold-Bot GNF": "ALT (q > 0,5) + NEU (q > 0,75) je 1 MGC aus nacht/r677_gnf_alle.parquet (Einstieg 08:20 NY, also 10 Min vor NFP). Zeitraum 1: 2009-17, Zeitraum 2: 2018-26."
+  },
+  "nfp_tage": "2010-2020 (und Jan 2021) nach BLS-Regel wie r786 (inkl. Shutdown 2013), ab Feb 2021 aus kalender.py.",
+  "kennzahlen": "je Bot und Zeitraum: NFP-Tage vs. andere Tage ($/Tag, PF, Trefferquote, schlechtester Tag); Sharpe und $/Monat mit vs. ohne NFP-Tage.",
+  "p": "Zufalls-Freitage: gleich viele zufaellige Nicht-NFP-Freitage mit Handel (20.000x), p = Anteil mit Schnitt <= NFP-Schnitt (einseitig 'NFP schlechter'), ueber beide Zeitraeume zusammen.",
+  "urteil": "An NFP-Tagen ausschalten NUR wenn: NFP-Schnitt < 0 in BEIDEN Zeitraeumen UND p <= 0,05 UND Sharpe ohne NFP in beiden Zeitraeumen hoeher. Sonst weiter handeln. Je Bot getrennt."
+}
