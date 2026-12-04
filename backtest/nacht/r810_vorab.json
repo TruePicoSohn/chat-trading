@@ -1,0 +1,12 @@
+{
+  "runde": "r810",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'such nach was mehrere Trades am Tag hat - versuch doch' (CFD, FTMO 200K Swing). Ein Lauf, dann Schluss.",
+  "maerkte": "Indizes SPXUSD (NY 09:30-16:00), GRXEUR (Berlin 09:00-17:30), JPXJPY (Tokio 09:00-15:00), UKXGBP (London 08:00-16:30); Devisen GBPUSD, USDJPY, AUDUSD, EURJPY (London 08:00-17:00). HistData-M1 -> 5-Min-Kerzen, flat zum Sitzungsende.",
+  "katalog": "die 66 Grundsignale aus r807 (Funktion signale) x MIT/GEGEN x 4 Ausstiege (E1 Stop 1/Ziel 1 ATR, E2 Stop 1/Ziel 2 ATR, E3 Gegensignal + Stop 2 ATR, E4 6 Kerzen + Stop 2 ATR), 5 Min, ganze Sitzung = 528 Varianten je Markt, 4.224 gesamt.",
+  "kosten": "Indizes 0,02 % je Runde, Devisen 0,015 % je Runde (kein Swap, intraday).",
+  "zeitraeume": "Lernen 2013-2019, Pruefen 2020-2026.",
+  "p_wert": "nur fuer Varianten mit >= 30 Trades je Zeitraum UND PF Lernen >= 1,2 UND PF Pruefen >= 1,2: max(Vorzeichen-Zufall 100.000x, Zufalls-Einstiegszeiten 50.000x); alle anderen p = 1. BH q 0,10 ueber alle 4.224.",
+  "ziel_bestanden": ">= 2 Trades je Handelstag im Pruefen UND PF Lernen >= 1,2 UND PF Pruefen >= 1,2 UND BH.",
+  "beschreibend": "Grenzkurve je Haeufigkeitsklasse wie r807, je Markt."
+}
