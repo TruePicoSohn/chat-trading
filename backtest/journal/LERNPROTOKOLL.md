@@ -2552,3 +2552,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 281: Die Nasdaq-Rueckkauf-Familie ist kein Nasdaq-Zufall - sie zeigt sich auf S&P, Nikkei, ASX in derselben Richtung. Ein neuer Bot ist
   das nicht: S&P-Rueckkauf faellt auf dieselben US-Schwaechetage wie der Nasdaq-Rueckkauf (mehr vom Gleichen). Nur Nikkei waere echte Streuung -
   Kandidat fuer Papier-Vorwaertstest, nicht fuer das Investor-Konto.**
+
+## Lektion 282 (04.12.2026, r810) - 4.224 Intraday-Varianten auf 8 CFD-Maerkten fuer "mehrere Trades am Tag": keine einzige mit PF >= 1,2 in beiden Zeitraeumen
+- Vorab (Commit nach a821f73, r810_vorab.json). 66 Signale (r807) x MIT/GEGEN x 4 Ausstiege, 5 Min, S&P/DAX/Nikkei/FTSE + GBPUSD/USDJPY/AUDUSD/EURJPY,
+  Lernen 2013-19 / Pruefen 2020-26, Kosten 0,02 % (Indizes) / 0,015 % (Devisen), flat zum Sitzungsende.
+- PF >= 1,2 beide: 0 von 4.224. Grenzkurve Pruefen (bester / Median): < 0,5/Tag 1,21 / 0,81 | 1-2: 1,09 / 0,80 | 2-3: 1,07 / 0,76 | >= 3: 1,01 / 0,71.
+  Je Markt bei >= 2/Tag bester Pruef-PF: S&P 1,07, Nikkei 1,02, FTSE 0,97, DAX 0,95, Devisen 0,88-0,96 (Median 0,64-0,79).
+  → **Lektion 282: Wie Lektion 161/280 auf MNQ - auf CFDs noch deutlicher (hoehere relative Kosten): Haeufig handeln = PF unter 1. Mehrere Trades am Tag
+  gibt es nur als Summe mehrerer seltener Bots (heute schon ~2 je Handelstag im 200K-Plan).**

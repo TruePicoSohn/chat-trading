@@ -1,1 +1,32 @@
 Katalog: 200 Strategien
+SPXUSD: 269401 Kerzen, 1770 Pruef-Tage, fertig in 14 s
+GRXEUR: 356693 Kerzen, 1772 Pruef-Tage, fertig in 16 s
+JPXJPY: 254469 Kerzen, 1773 Pruef-Tage, fertig in 13 s
+UKXGBP: 355140 Kerzen, 1764 Pruef-Tage, fertig in 16 s
+GBPUSD: 383632 Kerzen, 1781 Pruef-Tage, fertig in 21 s
+USDJPY: 383716 Kerzen, 1781 Pruef-Tage, fertig in 19 s
+AUDUSD: 383602 Kerzen, 1781 Pruef-Tage, fertig in 19 s
+EURJPY: 383545 Kerzen, 1780 Pruef-Tage, fertig in 19 s
+r810 - 4224 Varianten (66 Signale x 2 x 4 x 8 Maerkte), 5 Min, Lernen 2013-19 / Pruefen 2020-26 | BH-Grenze p <= 0.000000
+PF >= 1,2 in beiden Zeitraeumen: 0 | BH bestanden: 0
+
+Grenzkurve Pruefen (alle Maerkte): Haeufigkeit -> n, bester PF_P, Median, nach LERN-PF gewaehlt -> PF_P
+    0-0.5/Tag: n   16 | bester 1.21 | Median 0.81 | gewaehlt JPXJPY|EMA50x200|MIT|E3 1.08 -> 1.00
+  0.5-1  /Tag: n  116 | bester 1.10 | Median 0.73 | gewaehlt JPXJPY|MFI20/80|GEGEN|E3 1.14 -> 0.99
+    1-2  /Tag: n  395 | bester 1.09 | Median 0.80 | gewaehlt JPXJPY|GrosseKerze|MIT|E3 1.15 -> 0.98
+    2-3  /Tag: n  579 | bester 1.07 | Median 0.76 | gewaehlt JPXJPY|Keltner-Ausbruch|MIT|E3 1.01 -> 1.01
+    3-99 /Tag: n 3118 | bester 1.01 | Median 0.71 | gewaehlt JPXJPY|VWAP1SD-Ausbruch|MIT|E3 1.02 -> 1.01
+
+Je Markt (Varianten mit >= 2 Trades/Tag): bester PF_P / Median
+  SPXUSD: n 424 | bester 1.07 (SPXUSD|KursxSMA200|MIT|E3, PF_L 0.83) | Median 0.79
+  GRXEUR: n 474 | bester 0.95 (GRXEUR|RSI7-Umkehr25/75|GEGEN|E3, PF_L 0.92) | Median 0.77
+  JPXJPY: n 411 | bester 1.02 (JPXJPY|StochKxD-Extrem|GEGEN|E3, PF_L 1.00) | Median 0.79
+  UKXGBP: n 478 | bester 0.97 (UKXGBP|RSI14-Schub70/30|GEGEN|E3, PF_L 0.86) | Median 0.73
+  GBPUSD: n 483 | bester 0.88 (GBPUSD|Tageshoch/-tief|GEGEN|E3, PF_L 0.82) | Median 0.66
+  USDJPY: n 475 | bester 0.96 (USDJPY|OR30-Ausbruch|MIT|E3, PF_L 0.87) | Median 0.64
+  AUDUSD: n 481 | bester 0.89 (AUDUSD|OR30-Ausbruch|GEGEN|E3, PF_L 0.78) | Median 0.68
+  EURJPY: n 471 | bester 0.88 (EURJPY|VWAP2SD-Ausbruch|MIT|E3, PF_L 0.92) | Median 0.64
+
+Kandidaten mit p (PF >= 1,2 beide):
+
+=============== ERGEBNIS r810: 0 Varianten mit >= 2 Trades/Tag, PF >= 1,2 beide und BH
