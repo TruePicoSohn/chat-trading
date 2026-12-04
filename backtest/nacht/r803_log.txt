@@ -1,0 +1,96 @@
+r803 - ICT-Bausteine auf den Kern-Bot V2 | Vorab nacht/r803_vorab.json (Commit f8daef5)
+Selbsttest pruefen: r667 1715 Kandidaten / Summe 20,301.1 Pkt | r803 1715 / 20,301.1 Pkt
+
+=== PRUEFEN 2019-2026: 1950 Handelstage | Kandidaten 1715 (A 835, B 880)
+BASIS V2: Sharpe 1.39 | +944 $/Monat | PF 1.28 | Trades 1403 | max. Rueckgang 12,369 $ | schlechtester Tag -1,305 $
+F01 Sharpe  1.14 (-0.25) |   +695 $/M | PF 1.25 | Trades  1138 | DD  6,894 | Tag -1,298 | p_boot 0.925 p_zufall 0.800
+F02 Sharpe  1.39 (-0.00) |   +895 $/M | PF 1.29 | Trades  1278 | DD  8,080 | Tag -1,305 | p_boot 0.506 p_zufall 0.297
+F03 Sharpe  1.11 (-0.28) |   +625 $/M | PF 1.26 | Trades   978 | DD  7,814 | Tag -1,030 | p_boot 0.926 p_zufall 0.665
+F04 Sharpe  0.81 (-0.58) |   +459 $/M | PF 1.19 | Trades   976 | DD  7,604 | Tag -1,030 | p_boot 0.999 p_zufall 0.980
+F05 Sharpe  1.21 (-0.18) |   +736 $/M | PF 1.26 | Trades  1150 | DD 12,067 | Tag -1,305 | p_boot 0.905 p_zufall 0.248
+F06 Sharpe  1.03 (-0.36) |   +630 $/M | PF 1.23 | Trades  1128 | DD  9,404 | Tag -1,140 | p_boot 0.971 p_zufall 0.750
+F07 Sharpe  1.54 (+0.15) |   +925 $/M | PF 1.36 | Trades  1102 | DD  6,548 | Tag -1,298 | p_boot 0.240 p_zufall 0.058
+F08 Sharpe  0.90 (-0.49) |   +464 $/M | PF 1.23 | Trades   831 | DD  8,487 | Tag -1,298 | p_boot 0.976 p_zufall 0.808
+F09 Sharpe  1.03 (-0.36) |   +636 $/M | PF 1.22 | Trades  1186 | DD 12,805 | Tag -1,298 | p_boot 0.990 p_zufall 0.665
+F10 Sharpe  1.20 (-0.19) |   +741 $/M | PF 1.26 | Trades  1176 | DD 10,661 | Tag -1,305 | p_boot 0.916 p_zufall 0.451
+F11 Sharpe  1.06 (-0.33) |   +655 $/M | PF 1.23 | Trades  1152 | DD 11,218 | Tag -1,298 | p_boot 0.975 p_zufall 0.792
+F12 Sharpe  1.39 (-0.01) |   +923 $/M | PF 1.29 | Trades  1305 | DD 11,778 | Tag -1,305 | p_boot 0.525 p_zufall 0.451
+F13 Sharpe  1.09 (-0.30) |   +569 $/M | PF 1.28 | Trades   842 | DD  9,609 | Tag -1,305 | p_boot 0.916 p_zufall 0.531
+F14 Sharpe  1.36 (-0.03) |   +901 $/M | PF 1.28 | Trades  1315 | DD 12,521 | Tag -1,298 | p_boot 0.633 p_zufall 0.301
+F15 Sharpe  1.28 (-0.11) |   +786 $/M | PF 1.29 | Trades  1134 | DD  8,834 | Tag -1,305 | p_boot 0.755 p_zufall 0.417
+F16 Sharpe  0.82 (-0.58) |   +400 $/M | PF 1.22 | Trades   721 | DD 10,204 | Tag -1,030 | p_boot 0.995 p_zufall 0.798
+F17 Sharpe  1.29 (-0.10) |   +803 $/M | PF 1.28 | Trades  1181 | DD 12,619 | Tag -1,298 | p_boot 0.768 p_zufall 0.148
+E01 Sharpe  0.93 (-0.46) |   +568 $/M | PF 1.19 | Trades  1299 | DD 13,578 | Tag -1,313 | p_boot 1.000
+E02 Sharpe  0.89 (-0.50) |   +508 $/M | PF 1.18 | Trades  1240 | DD 10,510 | Tag -1,189 | p_boot 0.995
+E03 Sharpe  0.97 (-0.43) |   +578 $/M | PF 1.19 | Trades  1284 | DD 12,356 | Tag -1,362 | p_boot 0.993
+E04 Sharpe  1.39 (-0.00) |   +927 $/M | PF 1.28 | Trades  1381 | DD  9,042 | Tag -1,298 | p_boot 0.506
+X01 Sharpe  1.33 (-0.06) |   +901 $/M | PF 1.26 | Trades  1433 | DD 12,709 | Tag -1,305 | p_boot 0.781
+X02 Sharpe  1.39 (+0.00) |   +937 $/M | PF 1.28 | Trades  1406 | DD 11,800 | Tag -1,305 | p_boot 0.432
+X03 Sharpe  1.19 (-0.21) |   +698 $/M | PF 1.24 | Trades  1403 | DD 10,050 | Tag -1,161 | p_boot 0.873
+X04 Sharpe  1.08 (-0.31) |   +665 $/M | PF 1.21 | Trades  1417 | DD 11,286 | Tag -1,298 | p_boot 0.980
+S01 Sharpe  1.24 (-0.16) |   +928 $/M | PF 1.25 | Trades  1404 | DD 12,012 | Tag -1,715 | p_boot 0.992
+S02 Sharpe  1.20 (-0.19) |   +771 $/M | PF 1.25 | Trades  1262 | DD  8,470 | Tag -1,305 | p_boot 0.943 p_zufall 0.866
+[29 s]
+
+=== LERNEN 2010-2018: 2193 Handelstage | Kandidaten 2066 (A 1011, B 1055)
+BASIS V2: Sharpe 0.36 | +248 $/Monat | PF 1.06 | Trades 1720 | max. Rueckgang 21,273 $ | schlechtester Tag -5,932 $
+F01 Sharpe  0.30 (-0.05) |   +183 $/M | PF 1.06 | Trades  1394 | DD 13,334 | Tag -1,214
+F02 Sharpe  0.49 (+0.14) |   +317 $/M | PF 1.09 | Trades  1550 | DD 16,546 | Tag -1,273
+F03 Sharpe  0.14 (-0.22) |    +75 $/M | PF 1.03 | Trades  1174 | DD 13,758 | Tag -1,273
+F04 Sharpe  0.17 (-0.19) |    +98 $/M | PF 1.03 | Trades  1224 | DD 23,622 | Tag -5,932
+F05 Sharpe  0.28 (-0.08) |   +175 $/M | PF 1.05 | Trades  1402 | DD 24,056 | Tag -5,932
+F06 Sharpe  0.35 (-0.01) |   +216 $/M | PF 1.07 | Trades  1368 | DD 15,673 | Tag -5,932
+F07 Sharpe  0.61 (+0.26) |   +367 $/M | PF 1.12 | Trades  1334 | DD 13,207 | Tag -1,273
+F08 Sharpe  0.19 (-0.16) |    +99 $/M | PF 1.04 | Trades  1039 | DD 14,603 | Tag -1,139
+F09 Sharpe  0.31 (-0.04) |   +198 $/M | PF 1.06 | Trades  1452 | DD 20,809 | Tag -5,932
+F10 Sharpe  0.32 (-0.04) |   +205 $/M | PF 1.06 | Trades  1482 | DD 25,565 | Tag -5,932
+F11 Sharpe  0.27 (-0.09) |   +164 $/M | PF 1.05 | Trades  1383 | DD 15,438 | Tag -5,932
+F12 Sharpe  0.20 (-0.16) |   +134 $/M | PF 1.04 | Trades  1592 | DD 21,418 | Tag -5,932
+F13 Sharpe  0.27 (-0.09) |   +143 $/M | PF 1.06 | Trades  1048 | DD 17,492 | Tag -1,273
+F14 Sharpe  0.41 (+0.05) |   +279 $/M | PF 1.07 | Trades  1631 | DD 21,366 | Tag -5,932
+F15 Sharpe  0.43 (+0.08) |   +271 $/M | PF 1.09 | Trades  1342 | DD 20,994 | Tag -5,932
+F16 Sharpe  0.09 (-0.27) |    +42 $/M | PF 1.02 | Trades   837 | DD 19,936 | Tag -5,932
+F17 Sharpe  0.25 (-0.10) |   +161 $/M | PF 1.05 | Trades  1445 | DD 30,687 | Tag -5,932
+E01 Sharpe  0.06 (-0.30) |    +37 $/M | PF 1.01 | Trades  1574 | DD 24,535 | Tag -5,932
+E02 Sharpe  0.05 (-0.31) |    +29 $/M | PF 1.01 | Trades  1497 | DD 22,613 | Tag -5,932
+E03 Sharpe  0.01 (-0.35) |     +6 $/M | PF 1.00 | Trades  1557 | DD 22,803 | Tag -5,932
+E04 Sharpe  0.33 (-0.02) |   +220 $/M | PF 1.06 | Trades  1692 | DD 13,786 | Tag -1,214
+X01 Sharpe  0.38 (+0.02) |   +260 $/M | PF 1.07 | Trades  1755 | DD 19,781 | Tag -5,932
+X02 Sharpe  0.32 (-0.03) |   +223 $/M | PF 1.06 | Trades  1719 | DD 23,068 | Tag -5,932
+X03 Sharpe  0.18 (-0.17) |   +108 $/M | PF 1.03 | Trades  1720 | DD 21,574 | Tag -5,932
+X04 Sharpe  0.34 (-0.02) |   +211 $/M | PF 1.06 | Trades  1737 | DD 18,761 | Tag -5,932
+S01 Sharpe  0.29 (-0.06) |   +222 $/M | PF 1.05 | Trades  1708 | DD 26,124 | Tag -5,932
+S02 Sharpe  0.32 (-0.04) |   +210 $/M | PF 1.06 | Trades  1541 | DD 20,818 | Tag -5,932
+[44 s]
+
+=== URTEIL (Basis: Lernen Sharpe 0.36 | Pruefen Sharpe 1.39, +944 $/Monat)
+ id  sh_L  sh_P  mon_P  pf_P  n_P  dd_P  tag_P     p  p_bh  besser_L  besser_P  geld_ok  bestanden
+F01 0.304 1.139    695  1.25 1138  6894  -1298 0.926   1.0     False     False    False      False
+F02 0.492 1.387    895  1.29 1278  8080  -1305 0.506   1.0      True     False     True      False
+F03 0.137 1.110    625  1.26  978  7814  -1030 0.926   1.0     False     False    False      False
+F04 0.166 0.814    459  1.19  976  7604  -1030 0.999   1.0     False     False    False      False
+F05 0.279 1.210    736  1.26 1150 12067  -1305 0.906   1.0     False     False     True      False
+F06 0.348 1.035    630  1.23 1128  9404  -1140 0.970   1.0     False     False    False      False
+F07 0.615 1.538    925  1.36 1102  6548  -1298 0.240   1.0      True      True     True      False
+F08 0.191 0.899    464  1.23  831  8487  -1298 0.976   1.0     False     False    False      False
+F09 0.314 1.029    636  1.22 1186 12805  -1298 0.990   1.0     False     False    False      False
+F10 0.318 1.202    741  1.26 1176 10661  -1305 0.916   1.0     False     False     True      False
+F11 0.266 1.059    655  1.23 1152 11218  -1298 0.974   1.0     False     False    False      False
+F12 0.200 1.386    923  1.29 1305 11778  -1305 0.525   1.0     False     False     True      False
+F13 0.269 1.090    569  1.28  842  9609  -1305 0.916   1.0     False     False    False      False
+F14 0.410 1.363    901  1.28 1315 12521  -1298 0.633   1.0      True     False     True      False
+F15 0.433 1.279    786  1.29 1134  8834  -1305 0.756   1.0      True     False     True      False
+F16 0.086 0.816    400  1.22  721 10204  -1030 0.994   1.0     False     False    False      False
+F17 0.252 1.291    803  1.28 1181 12619  -1298 0.768   1.0     False     False     True      False
+E01 0.059 0.926    568  1.19 1299 13578  -1313 1.000   1.0     False     False    False      False
+E02 0.050 0.887    508  1.18 1240 10510  -1189 0.995   1.0     False     False    False      False
+E03 0.010 0.966    578  1.19 1284 12356  -1362 0.992   1.0     False     False    False      False
+E04 0.333 1.388    927  1.28 1381  9042  -1298 0.506   1.0     False     False     True      False
+X01 0.375 1.335    901  1.26 1433 12709  -1305 0.781   1.0      True     False     True      False
+X02 0.321 1.392    937  1.28 1406 11800  -1305 0.432   1.0     False      True     True      False
+X03 0.184 1.185    698  1.24 1403 10050  -1161 0.872   1.0     False     False    False      False
+X04 0.338 1.084    665  1.21 1417 11286  -1298 0.980   1.0     False     False    False      False
+S01 0.295 1.236    928  1.25 1404 12012  -1715 0.992   1.0     False     False     True      False
+S02 0.317 1.199    771  1.25 1262  8470  -1305 0.942   1.0     False     False     True      False
+
+BESTANDEN: keine

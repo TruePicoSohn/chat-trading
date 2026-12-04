@@ -1,0 +1,25 @@
+
+pruefen: schlechtester Basistag 2026-01-20 -1,305 $ | ohne ihn: Basis Sharpe 1.41, F07 1.55
+  2019: Basis    +521 $ (Sh  0.25) | F07  +1,799 $ (Sh  0.94)
+  2020: Basis  -8,932 $ (Sh -1.40) | F07  -1,527 $ (Sh -0.28)
+  2021: Basis +13,810 $ (Sh  1.98) | F07 +16,337 $ (Sh  2.53)
+  2022: Basis +13,080 $ (Sh  1.30) | F07 +11,307 $ (Sh  1.26)
+  2023: Basis  +8,959 $ (Sh  1.28) | F07  +9,813 $ (Sh  1.51)
+  2024: Basis  +5,700 $ (Sh  0.71) | F07  +4,970 $ (Sh  0.66)
+  2025: Basis +27,020 $ (Sh  2.85) | F07 +25,587 $ (Sh  2.94)
+  2026: Basis +27,476 $ (Sh  2.63) | F07 +17,566 $ (Sh  2.09)
+  B, Level nachts schon geholt (F07 streicht): 460 Kandidaten, Schnitt +7.1 $, PF 1.03, Treffer 39%
+  B, Level nachts nicht geholt: 420 Kandidaten, Schnitt +90.1 $, PF 1.43, Treffer 48%
+
+lernen: schlechtester Basistag 2015-08-24 -5,932 $ | ohne ihn: Basis Sharpe 0.45, F07 0.61
+  2010: Basis  +2,436 $ (Sh  0.46) | F07    +258 $ (Sh  0.06)
+  2011: Basis +10,061 $ (Sh  0.98) | F07  +6,365 $ (Sh  0.74)
+  2012: Basis  +4,612 $ (Sh  0.53) | F07 +11,225 $ (Sh  1.43)
+  2013: Basis  -1,119 $ (Sh -0.16) | F07    -693 $ (Sh -0.11)
+  2014: Basis  +2,631 $ (Sh  0.39) | F07  +5,812 $ (Sh  0.90)
+  2015: Basis -10,272 $ (Sh -1.01) | F07  -5,216 $ (Sh -0.72)
+  2016: Basis  +3,993 $ (Sh  0.50) | F07  +3,722 $ (Sh  0.53)
+  2017: Basis  -3,575 $ (Sh -0.62) | F07  -1,869 $ (Sh -0.36)
+  2018: Basis +17,090 $ (Sh  1.76) | F07 +18,758 $ (Sh  2.17)
+  B, Level nachts schon geholt (F07 streicht): 542 Kandidaten, Schnitt -24.3 $, PF 0.91, Treffer 37%
+  B, Level nachts nicht geholt: 513 Kandidaten, Schnitt +51.4 $, PF 1.25, Treffer 43%

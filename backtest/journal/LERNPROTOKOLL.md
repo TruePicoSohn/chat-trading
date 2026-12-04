@@ -2502,3 +2502,17 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Lucid-Eval-Konsistenz 40 % (Nutzer): gemeinsamer Tagesgewinn-Deckel 1.150 $ fuer MNQ- und Gold-Bot (Datei je Bot/Konto in Dokumente\ATAS).
   Regression: Deckel aus -> MNQ 808/808 Fuellungen identisch (11/2024-11/2026), Gold identisch 2009-2026. Deckel an (MNQ-Sim):
   +2.503 statt +2.709 $/Monat, Eval (3.000 $, bester Tag <= 40 %, vereinfacht -2.000 statisch) bestanden 86 vs 87 %, Median 12 statt 15 Handelstage.
+
+## Lektion 278 (04.12.2026, r803/r803b) - 27 ICT-Bausteine auf dem Kern-Bot V2: keiner besteht; nur "Level nachts schon geholt -> B weglassen" zeigt in beide Richtungen nach oben
+- Vorab nacht/r803_vorab.json (Commit f8daef5). Basis V2 (A + B, 3 MNQ, Sperre 600 $), Selbsttest 1.715/1.715 Kandidaten gleich r667.
+  Lernen NQ 2010-18 (normiert) Sharpe 0,36 | Pruefen MNQ 2019-26 Sharpe 1,39, +944 $/Monat, Rueckgang 12.369 $.
+- Bias-Filter (Midnight-Open, 08:30-Open, Wochen-Open, Vortageskerze, PO3, Tagesstruktur, Premium/Discount, ORG, Judas/London-Sweep, ICT-Score):
+  fast alle SCHLECHTER in beiden Zeitraeumen (Pruefen -0,1 bis -0,6 Sharpe). Die starken Eroeffnungsimpulse laufen oft GEGEN den "ICT-Bias".
+- ICT-Einstieg an FVG-Mitte / OTE 62 % / 50 % statt Markt: deutlich schlechter (Pruefen 0,89-0,97, Lernen ~0) - die verpassten Trades sind die besten (Negativauswahl).
+- Ziel an Liquiditaet, Ausstieg 11:00/12:00, B-Retest-Einstieg: gleich oder schlechter.
+- F07 (B entfaellt, wenn die Globex-Nacht das Vortages-Hoch/-Tief schon erreicht hat): Lernen 0,36 -> 0,61, Pruefen 1,39 -> 1,54, Rueckgang 12,4k -> 6,5k $,
+  $/Monat 944 -> 925; aber p_boot 0,24 (Zufallsfilter 0,058) -> nach BH nicht signifikant. r803b: B-Trades mit nachts schon geholtem Level PF 0,91 / 1,03
+  (Lernen/Pruefen), ohne PF 1,25 / 1,43; besser in 11 von 17 Jahren, 2026 aber -10k $ gegenueber Basis. Ausreisser 2015-08-24 erklaert es nicht (ohne ihn 0,45 -> 0,61).
+  Status: BEOBACHTEN (nicht live), Richtung entgegen ICT-Lehre (die sagt: geholte Liquiditaet = Umkehr; hier: Ausbruch hat einfach weniger Schub).
+  → **Lektion 278: ICT als Zusatz zum Kern-Bot bringt nichts Belastbares - Bias-Regeln und Rueckkauf-Einstiege schaden einem Momentum-System systematisch.
+  Einziger Hinweis: Ein Vortages-Level, das die Nacht schon beruehrt hat, taugt als Ausbruchs-Level kaum noch.**
