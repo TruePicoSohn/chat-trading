@@ -1,0 +1,48 @@
+{
+  "runde": "r803",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'ICT auf den Kern-Bot zusammen testen und kreativ werden'. Machen ICT-Bausteine (Bias, Liquiditaet, Struktur, Einstieg an FVG/OTE, Ziel an Liquiditaet, Sitzungszeiten) den Kern-Bot V2 besser?",
+  "basis": "Kern-Bot V2 wie r667: A Eroeffnungsimpuls (09:30-09:44 > 0,15 ATR14, Einstieg 09:45, Stop Gegenseite Range 09:15-09:29, Ziel 2R) + B Vortages-Ausbruch (bis 12:00, Stop 0,3 ATR, Ziel 2R), Ausstieg 15:55, 1 Position, Tagessperre 600 $, max. 3 Trades, 3 MNQ, Kosten 1,74 Pkt je Runde. NQ 2010-18 je Jahr auf Kurs 20.000 normiert (wie r604c/r667).",
+  "zeitraeume": {"lernen": "NQ 2010-06 bis 2018-12 (normiert)", "pruefen": "MNQ 2019-05 bis 2026-11-23 (echte Minutenkurse, rueckwaerts angepasst)"},
+  "varianten": {
+    "F01": "Filter A+B: Midnight-Open-Bias - long nur ueber, short nur unter der 00:00-NY-Eroeffnung (Kurs beim Signal: A = Schluss 09:44, B = Level)",
+    "F02": "Filter A+B: 08:30-Open-Bias",
+    "F03": "Filter A+B: Wochen-Eroeffnung (So 18:00) als Bias (NWOG)",
+    "F04": "Filter A+B: Tagesbias aus Vortageskerze - Schluss im oberen Drittel der Vortagesspanne (RTH) -> nur long, unteres Drittel -> nur short, Mitte -> beide",
+    "F05": "Filter A: Premium/Discount (ICT) - A long nur, wenn 09:30-Eroeffnung unter der Mitte der Globex-Nacht (18:00-09:29) liegt, short nur darueber",
+    "F06": "Filter A: Gegenstueck zu F05 (long nur aus Premium, short nur aus Discount)",
+    "F07": "Filter B: Liquiditaet schon genommen - B entfaellt, wenn die Globex-Nacht das Vortages-Hoch (long) bzw. -Tief (short) schon erreicht hat",
+    "F08": "Filter A+B: Power of Three - long nur, wenn seit 00:00 bis vor dem Einstieg ein Tief < Midnight-Open - 0,1 ATR lag UND der Kurs beim Signal ueber Midnight-Open ist (short gespiegelt)",
+    "F09": "Filter A: Draw on Liquidity - A long nur, wenn Vortages-Hoch mindestens 1R ueber dem Signalkurs liegt (short: Vortages-Tief 1R darunter)",
+    "F10": "Filter A: Opening Range Gap (09:30 vs. Vortagesschluss 15:59) >= 0,1 ATR -> A nur in Richtung Lueckenschluss; kleine Luecke -> alle",
+    "F11": "Filter A: Gegenstueck zu F10 (bei grosser Luecke nur weg vom Lueckenschluss)",
+    "F12": "Filter B: nur Einstiege vor 11:00 (NY-AM-Kill-Zone)",
+    "F13": "Filter A+B: Wochenprofil - nur Di, Mi, Do",
+    "F14": "Filter A: Displacement - im Impuls 09:30-09:44 liegt eine noch offene 1-Min-FVG in Signalrichtung",
+    "F15": "Filter A+B: 5-Min-Marktstruktur (LuxAlgo-Zickzack, Pivots 5, letzter MSS) in Trade-Richtung, nur abgeschlossene 5-Min-Kerzen",
+    "F16": "Filter A+B: Tages-Marktstruktur (Zickzack auf RTH-Tageskerzen, Pivots 2, Stand Vortag) in Trade-Richtung",
+    "F17": "Filter A: Judas/London-Sweep - A long nur, wenn zwischen 05:00 und 09:44 das London-Tief (02:00-05:00) unterschritten wurde (short gespiegelt)",
+    "E01": "Einstieg A: Limit an der Mitte (CE) der juengsten offenen 1-Min-FVG des Impulses, gueltig bis 10:30; ohne FVG -> Markt wie Basis; nicht gefuellt -> kein Trade; Ziel 2R ab Einstieg",
+    "E02": "Einstieg A: Limit am OTE 62 % Ruecklauf des Impulses (09:30-Eroeffnung bis Impuls-Extrem), gueltig bis 10:30; Limit jenseits des Stops -> kein Trade; Ziel 2R ab Einstieg",
+    "E03": "Einstieg A: wie E02 mit 50 % (Equilibrium)",
+    "E04": "Einstieg B: nach dem Ausbruch Limit am Level (Retest), gueltig 60 Min und vor 12:00; Stop/Ziel wie Basis ab Level",
+    "X01": "Ziel A: naechste Liquiditaet (Vortages-Hoch/-Tief, Globex-Hoch/-Tief) in Trade-Richtung, wenn 1R bis 4R entfernt; sonst 2R",
+    "X02": "Ziel B: naechste Liquiditaet (Globex-Extrem, Vorwochen-Hoch/-Tief) 1R bis 4R entfernt; sonst 2R",
+    "X03": "Zeitausstieg A und B um 12:00 (Ende NY-AM) statt 15:55",
+    "X04": "Zeitausstieg nur A um 11:00 (Ende Silver Bullet)",
+    "S01": "Groesse nach ICT-Score (6 Bedingungen: F01, F02, F03, Tagesbias = Richtung, F15, F16): Score >= 5 -> 4 MNQ, <= 2 -> 2 MNQ, sonst 3",
+    "S02": "Filter A+B: ICT-Score >= 3"
+  },
+  "urteil": {
+    "kennzahl": "Sharpe der Tages-$ (Kalender = alle Tage mit 10:00-Kerze)",
+    "bestanden_wenn": [
+      "Sharpe Lernen > Basis Lernen",
+      "Sharpe Pruefen > Basis Pruefen",
+      "$/Monat Pruefen >= 75 % der Basis",
+      "BH-FDR (q = 0,10, alle 27 Varianten) auf p im Pruefzeitraum <= 0,10"
+    ],
+    "p": "Filter: max(Block-Bootstrap (10 Tage, 2.000x) der Sharpe-Differenz, Zufallsfilter: gleich viele Kandidaten derselben Teilmenge zufaellig streichen, 500x). Einstieg/Ziel/Groesse: Block-Bootstrap.",
+    "danach": "Wenn >= 2 bestehen: Kombination nur beschreibend (in-sample)."
+  },
+  "nicht_wiederholt": "ICT-SMT/Fuehrung NQ vs. ES (r308/r309, Lektion 49/50) - keine ES-Minuten im Repo; LuxAlgo-Einzelsetups (r563/r564, Lektion 158)."
+}
