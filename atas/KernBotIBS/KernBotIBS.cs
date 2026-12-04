@@ -114,6 +114,11 @@ namespace MNQStrategies
         [OFT.Attributes.Parameter]
         public string BBis { get; set; } = "12:00";
 
+        // r804 H1: Levels nahe am Vortagesschluss brechen oft falsch (MNQ 2019-26 PF 0,89 nah vs. 1,50 fern). Nur Beobachtungs-Kandidat -> Standard aus.
+        [Display(Name = "B: Mindestabstand Level zum Vortagesschluss (x ATR, 0 = aus, Test: 0,25)", GroupName = "2 B - Vortages-Ausbruch", Order = 25)]
+        [OFT.Attributes.Parameter]
+        public decimal BAbstand { get; set; } = 0m;
+
         [Display(Name = "ATR = Mittel der RTH-Spannen (Tage)", GroupName = "3 Risiko", Order = 30)]
         [OFT.Attributes.Parameter]
         public int AtrTage { get; set; } = 14;
@@ -238,7 +243,8 @@ namespace MNQStrategies
         private decimal _hHeute, _lHeute;
         private readonly Queue<decimal> _spannen = new();
         private bool _werteOk;
-        private decimal _atr, _vH, _vL;
+        private decimal _atr, _vH, _vL, _vC;
+        private bool _vCOk;
 
         private decimal _rO;
         private bool _rODa, _beruehrtH, _beruehrtL, _gesperrt;
@@ -470,11 +476,14 @@ namespace MNQStrategies
                     (HandelAktiv ? "" : " | Handel AUS -> keine Orders")));
             if (BAktiv && werktag && _werteOk && !feiertag && m < bBis && ende >= bBis)
                 Log($"B {ny:yyyy-MM-dd}: Fenster zu ({BBis}) - Vortageshoch {(_beruehrtH ? "erreicht" : "nicht erreicht")}, Vortagestief {(_beruehrtL ? "erreicht" : "nicht erreicht")}");
+            bool fernH = BAbstand <= 0 || !_vCOk || _vH - _vC >= BAbstand * _atr, fernL = BAbstand <= 0 || !_vCOk || _vC - _vL >= BAbstand * _atr;
+            if (BAktiv && BAbstand > 0 && werktag && _werteOk && m < 570 && ende >= 570 && (!fernH || !fernL))
+                Log($"B {ny:yyyy-MM-dd}: Abstand-Filter (Vortagesschluss {_vC}, Mindestabstand {BAbstand * _atr:F1}) -> heute kein B" + (!fernH ? " long" : "") + (!fernL ? " short" : ""));
             bool scharf = BAktiv && werktag && !feiertag && _werteOk && !_gesperrt && ende >= 570 && ende < bBis;
             if (live)
             {
-                BOrder(1, scharf && !_beruehrtH && Frei(1));
-                BOrder(-1, scharf && !_beruehrtL && Frei(-1));
+                BOrder(1, scharf && fernH && !_beruehrtH && Frei(1));
+                BOrder(-1, scharf && fernL && !_beruehrtL && Frei(-1));
             }
 
             // Zeitausstieg: Kerze, in der 15:55 liegt -> raus zur naechsten Eroeffnung
@@ -490,6 +499,7 @@ namespace MNQStrategies
                 while (_spannen.Count > Math.Max(2, AtrTage)) _spannen.Dequeue();
                 _vH = _hHeute;
                 _vL = _lHeute;
+                _vC = _cHeute; _vCOk = true;
                 _ibsV = _hHeute > _lHeute ? (_cHeute - _lHeute) / (_hHeute - _lHeute) : (decimal?)null;   // IBS des Kassa-Tages
                 if (_rsLetzt.HasValue)                                         // RSI (Wilder) der Kassa-Schluesse, fortlaufend
                 {
@@ -518,7 +528,7 @@ namespace MNQStrategies
             _bLongHand = _bShortHand = false;
             if (Vorgabe(datum, out decimal vAtr, out decimal vH, out decimal vL))   // Replay/Test: zu wenig Verlauf -> Werte vorgeben
             {
-                _atr = vAtr; _vH = vH; _vL = vL; _werteOk = true;
+                _atr = vAtr; _vH = vH; _vL = vL; _werteOk = true; _vCOk = false;   // Vorgabe ohne Schlusskurs -> Abstand-Filter aus
                 Log($"Vorgabe {datum:yyyy-MM-dd} (Replay/Test): ATR {_atr:F1}, Vortag Hoch {_vH} / Tief {_vL}");
             }
             if (_werteOk)

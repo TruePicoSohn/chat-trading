@@ -70,3 +70,12 @@ SICHERUNGEN (ab 01.12.2026)
   - B-Orders (Kauf-Stop ueber Vortageshoch / Verkaufs-Stop unter Vortagestief) liegen von 09:30 bis 12:00 NY (15:30-18:00 deutsch).
     Loeschst du eine davon VON HAND, setzt der Bot sie an diesem Tag nicht mehr neu (Log "B-Short-Order von Hand geloescht ...").
     Vorher legte er sie jede Minute wieder hin.
+
+NEU (04.12.2026, r804-r806): B-ABSTAND-FILTER (Schalter, Standard AUS)
+  Einstellung "B: Mindestabstand Level zum Vortagesschluss (x ATR, 0 = aus, Test: 0,25)" in Gruppe "2 B - Vortages-Ausbruch".
+  Auf 0,25 gestellt: kein B long, wenn das Vortageshoch weniger als 0,25 x ATR ueber dem Vortagesschluss liegt
+  (short gespiegelt). Grund: solche Levels werden leicht beruehrt und brechen oft falsch.
+  Backtest MNQ 2019-26: Sharpe 1,39 -> 1,71, +944 -> +1.066 $/Monat (3 MNQ), groesster Rueckgang 12.369 -> 9.117 $.
+  ABER: strenge Pruefung knapp verfehlt und auf fremden Indizes nicht bestaetigt -> erst auf DEMO testen.
+  Im Log steht morgens z. B. "B 2026-12-07: Abstand-Filter (...) -> heute kein B long".
+  Bei Replay-Vorgaben (ohne Vortagesschluss) ist der Filter automatisch aus.
