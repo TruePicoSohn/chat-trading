@@ -1,0 +1,18 @@
+{
+  "runde": "r813",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'such fuer den CFD-Swing-Account (FTMO 200K) etwas, das jeden Tag mindestens einen Trade macht'. Neuer Ansatz (bisher nicht getestet): taegliche Rotation ueber viele Maerkte und Paar-Trades - dadurch per Bauart JEDEN Handelstag ein neuer Trade (Einstieg, Ausstieg am naechsten Tag).",
+  "maerkte": "HistData-M1 -> Tageskerzen wie r809. Indizes (9): SPX, NSX, GRX, FRX, UKX, ETX, JPX, HKX, AUX (Kassasitzung je Markt). Devisen (23): alle Paare aus r809 ohne Dollar-Index (Tag = 17:00 NY).",
+  "familien": {
+    "A Devisen-Rotation": "jeden Tag um 17:00 NY alle 23 Paare nach Signal ordnen; long die niedrigsten k, short die hoechsten k (REV) bzw. umgekehrt (MOM); k = 1 oder 3; Schluss -> Schluss naechster Tag.",
+    "B Index-Rotation": "Entscheidung 16:00 NY mit den Tagesschluessen aller 9 Indizes (alle schon geschlossen); Einstieg naechste Eroeffnung je Markt, Ausstieg uebernaechste Eroeffnung (kein Vorgriff). L1 = nur long den besten Kandidaten, LS1 = long 1 + short 1.",
+    "C Paar-Trades": "SPX/NSX, GRX/FRX, UKX/GRX, AUDUSD/NZDUSD, AUDJPY/NZDJPY: Rendite-Differenz der letzten 1 bzw. 5 Tage (in Vol-Einheiten); REV = Nachzuegler long / Fuehrer short, MOM umgekehrt; Schluss -> Schluss naechster Tag.",
+    "signale_A_B": "ret1, ret5, ret20 (je durch 20-Tage-SD geteilt), IBS, RSI2"
+  },
+  "anzahl": "A 5 x 2 x 2 = 20, B 5 x 2 x 2 = 20, C 5 x 2 x 2 = 20 -> 60 Varianten",
+  "kosten": "jeden Tag volle Runde je Position (kein Durchhalten angerechnet): Devisen 0,02 % + 0,005 % Swap, Indizes 0,03 % + 0,02 % Swap (wie r809).",
+  "zeitraeume": "Lernen 2013-2019, Pruefen 2020-2026",
+  "p": "Pruefzeitraum, 20.000 Laeufe (>> 60/0,10): A/B gegen zufaellige Auswahl gleich vieler Maerkte je Tag (gleiche Long/Short-Struktur, gleiche Kosten; bei L1 also gegen 'zufaelligen Index long' = Long-Drift); C gegen zufaellige Richtung je Tag. BH q 0,10 ueber alle 60.",
+  "bestanden_wenn": "PF der Tagesergebnisse Lernen >= 1,10 UND Pruefen >= 1,10 UND BH. Trade an jedem Handelstag ist per Bauart erfuellt (Anteil wird ausgewiesen).",
+  "danach": "Nur fuer bestandene: beschreibend Korrelation zum 200K-Plan (r808) und FTMO-Ablauf mit flotte (Plan + neuer Baustein vs. Plan). Lucid 50K Flex: nicht anwendbar (kein Halten ueber Nacht, keine CFDs)."
+}
