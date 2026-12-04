@@ -13,7 +13,7 @@ def pfade(y, n):
     st = rng.integers(0, len(y) - BLK, size=(N, n // BLK + 1)); return y[(st[:, :, None] + np.arange(BLK)).reshape(N, -1)[:, :n]]
 for nm, y in R.items():
     P = pfade(y, 252); eq = P.cumsum(1); dd = (np.maximum.accumulate(eq, 1) - eq).max(1); j = eq[:, -1]
-    E = np.minimum(pfade(y, 120), 1150).cumsum(1);   # Lucid-Eval: Live-Bot kappt Gewinntage bei 1.150 $ (TagesDeckel) peak = np.maximum.accumulate(np.maximum(E, 0), 1); grenze = np.minimum(peak, 2000) - 2000  # Lucid: Grenze steigt bis Startkapital
+    E = np.minimum(pfade(y, 120), 1150).cumsum(1); peak = np.maximum.accumulate(np.maximum(E, 0), 1); grenze = np.minimum(peak, 2000) - 2000  # Lucid: Grenze steigt bis Startkapital   # Eval: Live-Bot kappt Gewinntage bei 1.150 $ (TagesDeckel)
     ok = E >= 3000; tot = E <= grenze
     t_ok = np.where(ok.any(1), ok.argmax(1), 999); t_tot = np.where(tot.any(1), tot.argmax(1), 999)
     bestanden = (t_ok < t_tot) & (t_ok < 999)
