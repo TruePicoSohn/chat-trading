@@ -53,3 +53,4 @@ backtest/daten/nq_1m_db.parquet
 backtest/daten/btc_1s_ticks_2026.parquet
 backtest/daten/hd_tmp_*/
 backtest/daten/hd_*_1m.parquet
+graphify-out/
