@@ -1,0 +1,14 @@
+{
+  "runde": "r816",
+  "datum": "2026-12-04",
+  "frage": "Nutzer: 'ich will auf MNQ Hochfrequenz-Trading anschauen, teste 3000 neue Strategien und Indikatoren'. Gibt es auf Sekunden-Ebene (10 s / 30 s / 60 s) eine Strategie mit >= 10 Trades je Tag, die nach Kosten traegt?",
+  "daten": "MNQ 10-Sekunden-Kerzen aus Databento-Ticks mit Kaeufer-/Verkaeufer-Volumen (tick_10s.parquet, 2024-11-25 bis 2026-11), RTH 09:30-16:00 NY, flat zum Sitzungsende. 30 s / 60 s daraus gebildet. ACHTUNG: dieses Tick-Jahr 2 wurde schon in r593-r598 fuer andere Hypothesen benutzt (Lektion 172) - fuer diese neuen Signale aber unbenutzt.",
+  "signale": "66 Indikator-/Muster-Signale aus r807 (signale(), Globex-Signal faellt mangels Feld weg) + 10 neue Auftragsfluss-Signale aus Kaeufer-/Verkaeufer-Volumen: CVD x EMA20, Delta-z(20) > 2, Delta-z(60) > 3, Ungleichgewicht 6 Kerzen > 65 %, Volumenspitze 3x mit Kerzenrichtung, Absorption (grosses Delta, kleine Kerze -> gegen Delta), CVD-Divergenz an 20-Kerzen-Hoch/-Tief, Delta-Vorzeichenwechsel (6 Kerzen), Ausbruch 20-Kerzen-Hoch mit Delta-Bestaetigung, VWAP-Kreuz mit Delta-Bestaetigung.",
+  "raster": "3 Zeitrahmen x ~75 Signale x MIT/GEGEN x 4 Ausstiege (Stop/Ziel in Punkten 2/2, 2/4, 4/4, 4/8) x 2 Fenster (ganze RTH, nur 09:30-11:00) = ~3.600 Varianten. Einstieg zum Kerzenschluss, eine Position, beliebig viele Trades je Tag, Stop zuerst wenn Stop und Ziel in derselben Kerze.",
+  "kosten": "1,0 Pkt je Runde (Spread + Gebuehren + Schlupf bei Markt-/Stop-Auftraegen). Nebenbei beschreibend 0,5 Pkt (optimistisch, Limit-Ausstiege).",
+  "zeitraeume": "Entwicklung 2024-11-25 bis 2025-11-24, Test 2025-11-25 bis Ende.",
+  "p": "nur fuer Varianten mit >= 10 Trades/Tag im Test UND PF Entwicklung >= 1,10 UND PF Test >= 1,10 (netto 1,0 Pkt): max(Vorzeichen-Zufall 100.000x, Zufalls-Einstiegszeiten 50.000x); alle anderen p = 1. BH q 0,10 ueber alle Varianten (Laeufe >> 3.600/0,1).",
+  "bestanden_wenn": ">= 10 Trades/Tag im Test UND PF Entwicklung >= 1,10 UND PF Test >= 1,10 UND BH.",
+  "beschreibend": "Haeufigkeits-Grenzkurve (bester/Median-PF je Trades/Tag-Klasse), Brutto- vs. Netto-PF (wie viel fressen die Kosten), nach Entwicklung gewaehlter Bester -> Test.",
+  "konten": "Lucid 50K Flex (MNQ): nur fuer bestandene Varianten Monte Carlo wie r806. FTMO 200K Swing: Hochfrequenz auf CFDs NICHT pruefbar (nur Minutendaten HistData) - wird im Ergebnis so vermerkt."
+}
