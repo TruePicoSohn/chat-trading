@@ -1,0 +1,224 @@
+audcad 2012 371696
+audcad 2011 365244
+audcad 2010 365068
+audcad 2009 360512
+audcad 2008 350768
+audcad 2007 65749
+audcad 2006 None FEHLT FileNotFoundError
+FERTIG audcad
+audchf 2012 371577
+audchf 2011 367538
+audchf 2010 367883
+audchf 2009 366649
+audchf 2008 268509
+audchf 2007 None FEHLT FileNotFoundError
+FERTIG audchf
+audjpy 2012 33047
+audjpy 2011 363560
+audjpy 2010 363476
+audjpy 2009 362832
+audjpy 2008 363991
+audjpy 2007 347677
+audjpy 2006 338506
+audjpy 2005 339113
+audjpy 2004 344238
+audjpy 2003 313937
+FERTIG audjpy
+audnzd 2012 372107
+audnzd 2011 367492
+audnzd 2010 365548
+audnzd 2009 365105
+audnzd 2008 354281
+audnzd 2007 66883
+audnzd 2006 None FEHLT FileNotFoundError
+FERTIG audnzd
+audusd 2012 370878
+audusd 2011 355475
+audusd 2010 351500
+audusd 2009 351071
+audusd 2008 330754
+audusd 2007 280411
+audusd 2006 264136
+audusd 2005 279026
+audusd 2004 285701
+audusd 2003 254957
+FERTIG audusd
+cadjpy 2012 371933
+cadjpy 2011 361153
+cadjpy 2010 361556
+cadjpy 2009 362200
+cadjpy 2008 359796
+cadjpy 2007 274347
+cadjpy 2006 None FEHLT FileNotFoundError
+FERTIG cadjpy
+chfjpy 2012 372109
+chfjpy 2011 364035
+chfjpy 2010 365182
+chfjpy 2009 365486
+chfjpy 2008 361048
+chfjpy 2007 337478
+chfjpy 2006 342202
+chfjpy 2005 340135
+chfjpy 2004 338007
+chfjpy 2003 335150
+FERTIG chfjpy
+euraud 2012 372653
+euraud 2011 369509
+euraud 2010 370081
+euraud 2009 368910
+euraud 2008 358579
+euraud 2007 353009
+euraud 2006 349342
+euraud 2005 347486
+euraud 2004 348878
+euraud 2003 332087
+FERTIG euraud
+eurcad 2012 372437
+eurcad 2011 366753
+eurcad 2010 367558
+eurcad 2009 366926
+eurcad 2008 359950
+eurcad 2007 268036
+eurcad 2006 None FEHLT FileNotFoundError
+FERTIG eurcad
+eurchf 2012 342685
+eurchf 2011 347442
+eurchf 2010 342927
+eurchf 2009 340715
+eurchf 2008 335306
+eurchf 2007 282055
+eurchf 2006 257037
+eurchf 2005 248383
+eurchf 2004 273445
+eurchf 2003 256891
+FERTIG eurchf
+eurgbp 2012 368653
+eurgbp 2011 337159
+eurgbp 2010 344193
+eurgbp 2009 351436
+eurgbp 2008 312677
+eurgbp 2007 218345
+eurgbp 2006 245433
+eurgbp 2005 266943
+eurgbp 2004 310644
+eurgbp 2003 303845
+FERTIG eurgbp
+eurjpy 2012 372617
+eurjpy 2011 364154
+eurjpy 2010 365107
+eurjpy 2009 368284
+eurjpy 2008 364702
+eurjpy 2007 345179
+eurjpy 2006 341389
+eurjpy 2005 338261
+eurjpy 2004 352228
+eurjpy 2003 341757
+FERTIG eurjpy
+gbpaud 2012 372308
+gbpaud 2011 369060
+gbpaud 2010 370249
+gbpaud 2009 368572
+gbpaud 2008 363552
+gbpaud 2007 68842
+gbpaud 2006 None FEHLT FileNotFoundError
+FERTIG gbpaud
+gbpcad 2012 371679
+gbpcad 2011 363463
+gbpcad 2010 365818
+gbpcad 2009 363576
+gbpcad 2008 350979
+gbpcad 2007 66046
+gbpcad 2006 None FEHLT FileNotFoundError
+FERTIG gbpcad
+gbpchf 2012 371188
+gbpchf 2011 365353
+gbpchf 2010 366957
+gbpchf 2009 367583
+gbpchf 2008 354632
+gbpchf 2007 356130
+gbpchf 2006 355001
+gbpchf 2005 350400
+gbpchf 2004 349263
+gbpchf 2003 325049
+FERTIG gbpchf
+gbpjpy 2012 371768
+gbpjpy 2011 364069
+gbpjpy 2010 367108
+gbpjpy 2009 365749
+gbpjpy 2008 367170
+gbpjpy 2007 361038
+gbpjpy 2006 357368
+gbpjpy 2005 351750
+gbpjpy 2004 353950
+gbpjpy 2003 328001
+FERTIG gbpjpy
+gbpusd 2012 371796
+gbpusd 2011 349323
+gbpusd 2010 348663
+gbpusd 2009 354178
+gbpusd 2008 332167
+gbpusd 2007 306750
+gbpusd 2006 308909
+gbpusd 2005 311286
+gbpusd 2004 314580
+gbpusd 2003 296418
+FERTIG gbpusd
+nzdcad 2012 367862
+nzdcad 2011 357048
+nzdcad 2010 353154
+nzdcad 2009 353372
+nzdcad 2008 251739
+nzdcad 2007 None FEHLT FileNotFoundError
+FERTIG nzdcad
+nzdjpy 2012 371643
+nzdjpy 2011 350125
+nzdjpy 2010 355909
+nzdjpy 2009 359091
+nzdjpy 2008 357494
+nzdjpy 2007 342340
+nzdjpy 2006 101669
+nzdjpy 2005 None FEHLT FileNotFoundError
+FERTIG nzdjpy
+nzdusd 2012 370928
+nzdusd 2011 325762
+nzdusd 2010 314942
+nzdusd 2009 314089
+nzdusd 2008 293747
+nzdusd 2007 265516
+nzdusd 2006 243843
+nzdusd 2005 89140
+nzdusd 2004 None FEHLT FileNotFoundError
+FERTIG nzdusd
+usdcad 2012 367869
+usdcad 2011 321834
+usdcad 2010 325765
+usdcad 2009 313683
+usdcad 2008 276953
+usdcad 2007 246689
+usdcad 2006 235208
+usdcad 2005 240039
+usdcad 2004 244743
+usdcad 2003 248005
+FERTIG usdcad
+usdchf 2012 371726
+usdchf 2011 333896
+usdchf 2010 345932
+usdchf 2009 350852
+usdchf 2008 330894
+usdchf 2007 296611
+usdchf 2006 308133
+usdchf 2005 315026
+usdchf 2004 317510
+usdchf 2003 330304
+FERTIG usdchf
+usdjpy 2012 365686
+usdjpy 2011 300286
+usdjpy 2010 328836
+usdjpy 2009 343456
+usdjpy 2008 348226
+usdjpy 2007 322788
+usdjpy 2006 315950
+usdjpy 2005 312962
+usdjpy 2004 321941
+usdjpy 2003 330526
+FERTIG usdjpy

@@ -2590,3 +2590,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   fressen es komplett (PF 0,92-1,00). Index-Momentum L1 ret5 Pruefen PF 1,40, aber Lernen 0,95 -> Regime 2020-26. Paar-Trades: Lernen PF 0,5-0,8.
   → **Lektion 285: Wer jeden Tag handelt, zahlt jeden Tag Kosten - auch mit 30 Maerkten und Querschnitts-Auswahl bleibt der Brutto-Vorteil (1-2 Bp)
   unter den Kosten. Taegliche Aktivitaet kommt im 200K-Plan schon aus der Summe der seltenen Bots (93 % der Wochentage).**
+
+## Lektion 286 (04.12.2026, r814) - Devisen-Umkehr mit Tages-Tranchen auf FRISCHEN Daten 2003-2012: 0 von 16; alte HistData braucht Fehldruck-Filter
+- Vorab 0829c8f (+ Nachtrag Datenfehler aeaf88e). Jeden Tag neuer Korb (long 3 schwaechste / short 3 staerkste von bis zu 23 Paaren), H = 1/3/5/10 Tage
+  gehalten -> Kosten je Tag 0,02 %/H + Swap. Frische Daten: HistData-M1 2003-2012 neu geladen (13 Paare ab 2003, 23 ab 2008), gesichert im Repo ftmo-1.
+- DATENFEHLER: Erstlauf frisch PF 7-15 bei Sharpe 0,42 = kaputte Kurse (AUDJPY Mai 2005 Faktor 100, EURCHF/EURGBP/GBPCHF 26./29.03.2004 -36/+56 %,
+  Minutenspannen bis 50-fach). Filter: Minutenkerzen > 3 % vom 61-Min-Median, Tage > 10 % vom 11-Tage-Median oder Spanne > 30 % verworfen.
+  Danach bleiben nur echte Ereignisse (2008, SNB 2011/2015, Brexit). Erstlauf als r814_log_roh.txt behalten.
+- Bereinigt: ALLE 16 Varianten PF < 1 frisch (0,86-0,98) UND 2013-26 (0,88-0,99). Laengeres Halten senkt die Kosten, aber der Vorteil verschwindet
+  mit (Umkehr wirkt nur ~1 Tag). RSI2|H10 schlaegt Zufall (p 0,0007), bleibt aber bei -0,15 Bp/Tag.
+  → **Lektion 286: Die Devisen-Querschnitts-Umkehr ist echt, aber zu klein fuer Handel nach Kosten - auf 24 Jahren, auch mit Tranchen. Und: alte
+  HistData-Jahre (vor 2008) IMMER mit Fehldruck-Filter laden, sonst entstehen Fantasie-PF.**
