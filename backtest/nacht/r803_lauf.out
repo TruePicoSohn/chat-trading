@@ -1,8 +1,27 @@
-Traceback (most recent call last):
-  File "/home/user/chat-trading/backtest/nacht/r803_ict_kern.py", line 7, in <module>
-    G = {"__name__": "modul"}; exec(open("nacht/r667_v2_minuten_2010_2024.py").read().split('if __name__ == "__main__":')[0], G)
-                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "<string>", line 5
-    src = open("nacht/r602_verbessern.py").read().rsplit('
-                                                         ^
-SyntaxError: unterminated string literal (detected at line 5)
+r803 - ICT-Bausteine auf den Kern-Bot V2 | Vorab nacht/r803_vorab.json (Commit f8daef5)
+Selbsttest pruefen: r667 1715 Kandidaten / Summe 20,301.1 Pkt | r803 1715 / 20,301.1 Pkt
+
+=== PRUEFEN 2019-2026: 1950 Handelstage | Kandidaten 1715 (A 835, B 880)
+BASIS V2: Sharpe 1.39 | +944 $/Monat | PF 1.28 | Trades 1403 | max. Rueckgang 12,369 $ | schlechtester Tag -1,305 $
+F01 Sharpe  1.14 (-0.25) |   +695 $/M | PF 1.25 | Trades  1138 | DD  6,894 | Tag -1,298 | p_boot 0.925 p_zufall 0.800
+F02 Sharpe  1.39 (-0.00) |   +895 $/M | PF 1.29 | Trades  1278 | DD  8,080 | Tag -1,305 | p_boot 0.506 p_zufall 0.297
+F03 Sharpe  1.11 (-0.28) |   +625 $/M | PF 1.26 | Trades   978 | DD  7,814 | Tag -1,030 | p_boot 0.926 p_zufall 0.665
+F04 Sharpe  0.81 (-0.58) |   +459 $/M | PF 1.19 | Trades   976 | DD  7,604 | Tag -1,030 | p_boot 0.999 p_zufall 0.980
+F05 Sharpe  1.21 (-0.18) |   +736 $/M | PF 1.26 | Trades  1150 | DD 12,067 | Tag -1,305 | p_boot 0.905 p_zufall 0.248
+F06 Sharpe  1.03 (-0.36) |   +630 $/M | PF 1.23 | Trades  1128 | DD  9,404 | Tag -1,140 | p_boot 0.971 p_zufall 0.750
+F07 Sharpe  1.54 (+0.15) |   +925 $/M | PF 1.36 | Trades  1102 | DD  6,548 | Tag -1,298 | p_boot 0.240 p_zufall 0.058
+F08 Sharpe  0.90 (-0.49) |   +464 $/M | PF 1.23 | Trades   831 | DD  8,487 | Tag -1,298 | p_boot 0.976 p_zufall 0.808
+F09 Sharpe  1.03 (-0.36) |   +636 $/M | PF 1.22 | Trades  1186 | DD 12,805 | Tag -1,298 | p_boot 0.990 p_zufall 0.665
+F10 Sharpe  1.20 (-0.19) |   +741 $/M | PF 1.26 | Trades  1176 | DD 10,661 | Tag -1,305 | p_boot 0.916 p_zufall 0.451
+F11 Sharpe  1.06 (-0.33) |   +655 $/M | PF 1.23 | Trades  1152 | DD 11,218 | Tag -1,298 | p_boot 0.975 p_zufall 0.792
+F12 Sharpe  1.39 (-0.01) |   +923 $/M | PF 1.29 | Trades  1305 | DD 11,778 | Tag -1,305 | p_boot 0.525 p_zufall 0.451
+F13 Sharpe  1.09 (-0.30) |   +569 $/M | PF 1.28 | Trades   842 | DD  9,609 | Tag -1,305 | p_boot 0.916 p_zufall 0.531
+F14 Sharpe  1.36 (-0.03) |   +901 $/M | PF 1.28 | Trades  1315 | DD 12,521 | Tag -1,298 | p_boot 0.633 p_zufall 0.301
+F15 Sharpe  1.28 (-0.11) |   +786 $/M | PF 1.29 | Trades  1134 | DD  8,834 | Tag -1,305 | p_boot 0.755 p_zufall 0.417
+F16 Sharpe  0.82 (-0.58) |   +400 $/M | PF 1.22 | Trades   721 | DD 10,204 | Tag -1,030 | p_boot 0.995 p_zufall 0.798
+F17 Sharpe  1.29 (-0.10) |   +803 $/M | PF 1.28 | Trades  1181 | DD 12,619 | Tag -1,298 | p_boot 0.768 p_zufall 0.148
+E01 Sharpe  0.93 (-0.46) |   +568 $/M | PF 1.19 | Trades  1299 | DD 13,578 | Tag -1,313 | p_boot 1.000
+E02 Sharpe  0.89 (-0.50) |   +508 $/M | PF 1.18 | Trades  1240 | DD 10,510 | Tag -1,189 | p_boot 0.995
+E03 Sharpe  0.97 (-0.43) |   +578 $/M | PF 1.19 | Trades  1284 | DD 12,356 | Tag -1,362 | p_boot 0.993
+E04 Sharpe  1.39 (-0.00) |   +927 $/M | PF 1.28 | Trades  1381 | DD  9,042 | Tag -1,298 | p_boot 0.506
+X01 Sharpe  1.33 (-0.06) |   +901 $/M | PF 1.26 | Trades  1433 | DD 12,709 | Tag -1,305 | p_boot 0.781

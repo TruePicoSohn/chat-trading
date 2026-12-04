@@ -4,7 +4,7 @@
 import sys, json, time, warnings; sys.path.insert(0, "nacht"); warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd, numba
 from ict_bausteine import zickzack_mss
-G = {"__name__": "modul"}; exec(open("nacht/r667_v2_minuten_2010_2024.py").read().split('if __name__ == "__main__":')[0], G)
+G = {"__name__": "modul"}; exec(open("nacht/r667_v2_minuten_2010_2024.py").read().rsplit('if __name__ == "__main__":', 1)[0], G)
 g = G["g"]; pfad = g["pfad"]; ausstieg = g["ausstieg"]; lade = G["lade"]
 LOG = []
 def p(*a):
