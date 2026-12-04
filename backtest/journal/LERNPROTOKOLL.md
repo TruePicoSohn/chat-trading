@@ -2539,3 +2539,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Nach LERN-PF ausgewaehlt (ehrlich): >= 3/Tag -> Pruef-PF 1,05 (VWAP-1SD-Ausbruch, Lernen 0,75).
   → **Lektion 280: Bestaetigt Lektion 161/265 mit 2.112 neuen Varianten: Je haeufiger, desto naeher an PF 1 minus Kosten. Bei >= 3 Trades/Tag gibt es auf MNQ
   keinen PF ueber ~1,05 - weder mit Indikatoren noch mit Mustern. Mehr Ertrag nur ueber mehr Kapital/Konten auf den seltenen guten Trades (Kern-Bot).**
+
+## Lektion 281 (04.12.2026, r809/r809b) - 118 Tagesregeln auf 31 FTMO-CFD-Maerkten: 0 von 2.507 bestehen streng; Rueckkauf-Familie wirkt aber auf vielen Indizes
+- Vorab a821f73. r788-Tageskatalog (118 Regeln) auf 7 Indizes + 24 Devisen/Dollar-Index (HistData-M1, Tageskerze = Kassasitzung bzw. 17:00 NY),
+  Lernen 2013-19 / Pruefen 2020-26, CFD-Kosten + Swap. Pruef-PF Median: Indizes 0,83, Devisen 0,81 (Kontrolle Nasdaq-CFD 1,02).
+- EIGENER FEHLER: p aus 1.000/2.000 Zufallslaeufen hat Untergrenze 0,001, BH verlangte bei 2.507 Tests fuer Rang 1 p <= 0,00004 -> nichts haette
+  bestehen koennen. r809b: 18 Kandidaten mit 200.000 Laeufen neu, Kriterien unveraendert -> bester p 0,00012 (SPX D18) -> weiter 0 bestanden.
+  → Merke: Zahl der Zufallslaeufe muss zur Zahl der Tests passen (Laeufe >> Tests / q).
+- Familien-Befund: Rueckkauf nach Schwaeche traegt auf vielen Aktienindizes: S&P D35 PF 2,71/7,44, D31 1,56/3,70, D18 1,21/2,98, D06 1,88/2,77,
+  D01 1,14/1,87 (p 0,0001-0,006); Nikkei D31 1,16/2,74; D06 und D35 auf 11 Maerkten robust (PF > 1,1 beide). Bindend war meist die Zufallstage-Probe
+  (Long-Regeln reiten den Aufwaertstrend), wie in r788b. Devisen: Einzeltreffer mit Lern-PF < 1 = Zufall.
+  → **Lektion 281: Die Nasdaq-Rueckkauf-Familie ist kein Nasdaq-Zufall - sie zeigt sich auf S&P, Nikkei, ASX in derselben Richtung. Ein neuer Bot ist
+  das nicht: S&P-Rueckkauf faellt auf dieselben US-Schwaechetage wie der Nasdaq-Rueckkauf (mehr vom Gleichen). Nur Nikkei waere echte Streuung -
+  Kandidat fuer Papier-Vorwaertstest, nicht fuer das Investor-Konto.**

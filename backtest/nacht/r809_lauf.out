@@ -1,0 +1,83 @@
+JPXJPY: 3425 Tage 2013-01-04..2026-11-13 in 2 s
+SPXUSD: 3347 Tage 2013-01-02..2026-11-13 in 3 s
+HKXHKD: 3357 Tage 2013-01-02..2026-11-13 in 8 s
+GRXEUR: 3454 Tage 2013-01-02..2026-11-13 in 9 s
+AUXAUD: 3488 Tage 2013-01-02..2026-11-13 in 8 s
+FRXEUR: 3511 Tage 2013-01-02..2026-11-13 in 8 s
+NSXUSD: 3353 Tage 2013-01-02..2026-11-13 in 11 s
+UKXGBP: 3494 Tage 2013-01-02..2026-11-13 in 11 s
+AUDCAD: 3591 Tage 2013-01-02..2026-11-13 in 3 s
+AUDUSD: 3591 Tage 2013-01-02..2026-11-13 in 3 s
+AUDCHF: 3591 Tage 2013-01-02..2026-11-13 in 7 s
+CADJPY: 3592 Tage 2013-01-02..2026-11-13 in 7 s
+AUDJPY: 3592 Tage 2013-01-02..2026-11-13 in 7 s
+CHFJPY: 3591 Tage 2013-01-02..2026-11-13 in 7 s
+AUDNZD: 3592 Tage 2013-01-02..2026-11-13 in 8 s
+EURAUD: 3592 Tage 2013-01-02..2026-11-13 in 8 s
+EURCAD: 3591 Tage 2013-01-02..2026-11-13 in 2 s
+GBPAUD: 3591 Tage 2013-01-02..2026-11-13 in 3 s
+EURCHF: 3592 Tage 2013-01-02..2026-11-13 in 6 s
+GBPCAD: 3588 Tage 2013-01-02..2026-11-13 in 5 s
+GBPCHF: 3591 Tage 2013-01-02..2026-11-13 in 8 s
+EURGBP: 3591 Tage 2013-01-02..2026-11-13 in 8 s
+GBPJPY: 3592 Tage 2013-01-02..2026-11-13 in 8 s
+EURJPY: 3591 Tage 2013-01-02..2026-11-13 in 7 s
+GBPUSD: 3592 Tage 2013-01-02..2026-11-13 in 3 s
+USDCAD: 3591 Tage 2013-01-02..2026-11-13 in 3 s
+USDCHF: 3591 Tage 2013-01-02..2026-11-13 in 6 s
+NZDCAD: 3591 Tage 2013-01-02..2026-11-13 in 6 s
+USDJPY: 3592 Tage 2013-01-02..2026-11-13 in 7 s
+NZDJPY: 3591 Tage 2013-01-02..2026-11-13 in 8 s
+UDXUSD: 3570 Tage 2013-01-02..2026-11-13 in 6 s
+NZDUSD: 3591 Tage 2013-01-02..2026-11-13 in 6 s
+r809 - 118 Tagesregeln x 32 Maerkte | gueltig (ohne NSX-Kontrolle) 2507 | Fehler 0 | BH-Grenze p <= 0.00000
+
+=== Indizes: gueltig 571 | PF > 1 im Pruefen 195 | robust (PF > 1,1 beide) 68 | Pruef-PF Median 0.83 | BESTANDEN 0
+    SPXUSD  D18   Williams %R(2) < -90 long, raus > -30                   L n= 106 PF 1.21 | P n= 122 PF 2.98 | p 0.0010
+    SPXUSD  D31   3 Minus-Schluesse long, raus Schluss > Vortag           L n=  74 PF 1.56 | P n=  89 PF 3.70 | p 0.0010
+    SPXUSD  D35   unteres Bollinger & RSI2 < 10 long, raus RSI2 > 50      L n=  31 PF 2.71 | P n=  35 PF 7.44 | p 0.0010
+    JPXJPY  D31   3 Minus-Schluesse long, raus Schluss > Vortag           L n=  86 PF 1.16 | P n=  97 PF 2.74 | p 0.0020
+    SPXUSD  D06   IBS < 0,25 & RSI21 < 45, raus Schluss > Vortag          L n=  64 PF 1.88 | P n=  61 PF 2.77 | p 0.0025
+    JPXJPY  D03   Turnaround Tuesday (Montag <= -1 %)                     L n=  57 PF 1.11 | P n=  69 PF 2.53 | p 0.0070
+    JPXJPY  D04   Turnaround Tuesday + IBS < 0,2 + Montag rot             L n=  49 PF 1.05 | P n=  67 PF 2.69 | p 0.0075
+    SPXUSD  D01   IBS < 0,2 long, raus IBS > 0,8 / 5 Tage                 L n= 175 PF 1.14 | P n= 197 PF 1.87 | p 0.0080
+    AUXAUD  D05   Montag/Dienstag IBS <= 0,15 long 1 Tag                  L n= 109 PF 0.76 | P n=  93 PF 1.89 | p 0.0090
+    AUXAUD  D31   3 Minus-Schluesse long, raus Schluss > Vortag           L n=  88 PF 1.17 | P n=  88 PF 2.08 | p 0.0120
+
+=== Devisen: gueltig 1936 | PF > 1 im Pruefen 539 | robust (PF > 1,1 beide) 127 | Pruef-PF Median 0.81 | BESTANDEN 0
+    EURCAD  D02   IBS < 0,1 long / > 0,9 short, 1 Tag                     L n= 350 PF 1.06 | P n= 353 PF 1.37 | p 0.0010
+    GBPCAD  D22   CCI(20) kreuzt -100 hoch, raus CCI > 100 / < 0          L n=  40 PF 0.51 | P n=  49 PF 3.34 | p 0.0020
+    NZDCAD  D06   IBS < 0,25 & RSI21 < 45, raus Schluss > Vortag          L n= 153 PF 1.48 | P n= 154 PF 1.56 | p 0.0040
+    GBPCAD  D16   Bollinger(20,2) oben short, raus < SMA20                L n=  37 PF 0.72 | P n=  33 PF 3.24 | p 0.0050
+    GBPCAD  D29   Z-Wert(20) > 2 short, raus < 0                          L n=  37 PF 0.72 | P n=  33 PF 3.24 | p 0.0050
+    UDXUSD  D10   R3: RSI2 faellt 3 Tage, < 10, > SMA200                  L n=  38 PF 2.25 | P n=  31 PF 3.85 | p 0.0060
+    AUDCAD  D19   Williams %R(2) > -10 short, raus < -70                  L n=  77 PF 1.16 | P n=  89 PF 1.72 | p 0.0060
+    GBPCAD  D111  nach grossem Minus-Tag (< -2 Sigma) long 1 Tag          L n=  57 PF 0.52 | P n=  56 PF 2.18 | p 0.0070
+    AUDUSD  D95   Morning Star long 3 Tage                                L n=  91 PF 0.55 | P n=  76 PF 1.99 | p 0.0090
+    GBPCHF  D22   CCI(20) kreuzt -100 hoch, raus CCI > 100 / < 0          L n=  48 PF 0.84 | P n=  44 PF 2.26 | p 0.0105
+
+=== Kontrolle NSXUSD: gueltig 81 | PF > 1 im Pruefen 42 | robust (PF > 1,1 beide) 22 | Pruef-PF Median 1.02 | BESTANDEN 0
+    NSXUSD  D18   Williams %R(2) < -90 long, raus > -30                   L n= 103 PF 1.88 | P n= 113 PF 2.57 | p 0.0020
+    NSXUSD  D35   unteres Bollinger & RSI2 < 10 long, raus RSI2 > 50      L n=  30 PF 2.11 | P n=  35 PF 8.22 | p 0.0020
+    NSXUSD  D01   IBS < 0,2 long, raus IBS > 0,8 / 5 Tage                 L n= 174 PF 1.30 | P n= 204 PF 2.04 | p 0.0040
+    NSXUSD  D31   3 Minus-Schluesse long, raus Schluss > Vortag           L n=  70 PF 1.24 | P n=  80 PF 2.71 | p 0.0060
+    NSXUSD  D06   IBS < 0,25 & RSI21 < 45, raus Schluss > Vortag          L n=  56 PF 2.79 | P n=  80 PF 2.10 | p 0.0075
+    NSXUSD  D32   Schluss < Vortagestief & IBS < 0,3 long                 L n= 137 PF 1.43 | P n= 151 PF 2.04 | p 0.0120
+    NSXUSD  D02   IBS < 0,1 long / > 0,9 short, 1 Tag                     L n= 379 PF 0.87 | P n= 388 PF 1.21 | p 0.0255
+    NSXUSD  D14   5-Tage-Tief-Schluss long, raus > Vortageshoch           L n= 152 PF 1.58 | P n= 152 PF 1.81 | p 0.0390
+    NSXUSD  D111  nach grossem Minus-Tag (< -2 Sigma) long 1 Tag          L n=  71 PF 1.25 | P n=  60 PF 1.91 | p 0.0405
+    NSXUSD  D03   Turnaround Tuesday (Montag <= -1 %)                     L n=  40 PF 2.30 | P n=  48 PF 2.00 | p 0.0450
+
+Regeln, die auf vielen Maerkten robust sind (Anzahl Maerkte mit PF > 1,1 in beiden Zeitraeumen, ohne NSX):
+    D06   IBS < 0,25 & RSI21 < 45, raus Schluss > Vortag               11 Maerkte
+    D35   unteres Bollinger & RSI2 < 10 long, raus RSI2 > 50           11 Maerkte
+    D13   3 tiefere Hochs+Tiefs long, raus > Vortageshoch              9 Maerkte
+    D22   CCI(20) kreuzt -100 hoch, raus CCI > 100 / < 0               9 Maerkte
+    D31   3 Minus-Schluesse long, raus Schluss > Vortag                9 Maerkte
+    D38   Laguerre-RSI kreuzt 0,2 hoch, raus > 0,8                     8 Maerkte
+    D113  Close-Location-Value 3-Tage-Mittel < -0,5 long               7 Maerkte
+    D29   Z-Wert(20) > 2 short, raus < 0                               6 Maerkte
+    D28   Z-Wert(20) < -2 long, raus > 0                               6 Maerkte
+    D15   Bollinger(20,2) unten long, raus > SMA20                     6 Maerkte
+
+=============== ERGEBNIS r809: 0 von 2507 Tests bestanden
