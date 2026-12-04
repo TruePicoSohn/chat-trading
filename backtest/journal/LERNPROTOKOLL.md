@@ -2573,3 +2573,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   die Bewegung nach dem Liquiditaets-Griff eher weiter, die ICT-Umkehr ist falsch herum.
   → **Lektion 283: ICT wird durch Optimieren nicht profitabel - die Auswahl aus der Vergangenheit sagt das naechste Jahr nicht vorher (Walk-Forward ~PF 1).
   Damit ist ICT auf Nasdaq als eigene Strategie und als Filter (r803) erschoepft. Weitere ICT-Laeufe nur mit neuer Datenart, nicht mit neuen Parametern.**
+
+## Lektion 284 (04.12.2026, r812) - Kern-Bot und Gold-Bot an NFP-Tagen ausschalten? Nein
+- Vorab b44588d. Kern-Bot V2 (3 MNQ, Sperre 600 $): NFP-Tage 2010-18 -44 $/Tag (PF 0,85, n 79) vs. sonst +20 $; 2019-26 aber +114 $/Tag (PF 1,47, n 58)
+  vs. sonst +66 $. Gegen Zufalls-Freitage p 0,33. Ohne NFP: Sharpe 0,36 -> 0,41 (2010-18), aber 1,39 -> 1,32 (2019-26). Schlechtester NFP-Tag 2019-26 -925 $
+  (schlechtester Tag sonst -1.305 $) -> fuer die Lucid-Grenze nicht gefaehrlicher.
+- Gold-Bot GNF (Einstieg 08:20, 10 Min vor NFP): handelt nur an ~10 % der NFP-Tage (19 Trades in 17 Jahren). 2009-17 -59 $/Tag, 2018-26 +266 $/Tag, p 0,79.
+- Beide Bots: NICHT ausschalten. Unterschied zur alten Lektion 13 (ORB an News-Tagen aus): der Kern-Bot ist ein anderes System, NFP schadet ihm nicht beständig.
+  → **Lektion 284: An NFP-Tagen normal weiter handeln. Ein Termin-Filter braucht dieselbe Richtung in beiden Zeitraeumen - hier dreht das Vorzeichen.**

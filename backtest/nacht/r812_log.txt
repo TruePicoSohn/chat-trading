@@ -1,0 +1,31 @@
+r812 - an NFP-Tagen ausschalten? | Vorab nacht/r812_vorab.json (Commit b44588d)
+
+Kern 2010-18 (NQ): 2193 Tage, NFP-Tage im Kalender 100, davon mit Handel 79
+  NFP-Tage:    Schnitt   -44.0 $ | PF 0.85 | Treffer 37% | schlechtester -1,108 $ | Summe -3,477 $
+  andere Tage: Schnitt   +19.7 $ | PF 1.08 | Treffer 42% | schlechtester -5,932 $
+  Nicht-NFP-Freitage: Schnitt   +13.7 $ (n 228)
+  Sharpe mit NFP 0.36 -> ohne 0.41 | $/Monat +248 -> +281
+
+Kern 2019-26 (MNQ): 1950 Tage, NFP-Tage im Kalender 86, davon mit Handel 58
+  NFP-Tage:    Schnitt  +114.4 $ | PF 1.47 | Treffer 55% | schlechtester -925 $ | Summe +6,635 $
+  andere Tage: Schnitt   +65.6 $ | PF 1.29 | Treffer 46% | schlechtester -1,305 $
+  Nicht-NFP-Freitage: Schnitt   +83.7 $ (n 207)
+  Sharpe mit NFP 1.39 -> ohne 1.32 | $/Monat +944 -> +872
+
+Gold 2009-17: 2191 Tage, NFP-Tage im Kalender 101, davon mit Handel 9
+  NFP-Tage:    Schnitt   -58.8 $ | PF 0.46 | Treffer 11% | schlechtester -227 $ | Summe -529 $
+  andere Tage: Schnitt   +16.0 $ | PF 1.35 | Treffer 49% | schlechtester -355 $
+  Nicht-NFP-Freitage: Schnitt   +29.5 $ (n 46)
+  Sharpe mit NFP 0.57 -> ohne 0.64 | $/Monat +51 -> +56
+
+Gold 2018-26: 2164 Tage, NFP-Tage im Kalender 100, davon mit Handel 10
+  NFP-Tage:    Schnitt  +265.8 $ | PF 11.20 | Treffer 80% | schlechtester -137 $ | Summe +2,658 $
+  andere Tage: Schnitt   +51.0 $ | PF 1.60 | Treffer 51% | schlechtester -1,064 $
+  Nicht-NFP-Freitage: Schnitt   +63.9 $ (n 69)
+  Sharpe mit NFP 0.98 -> ohne 0.88 | $/Monat +226 -> +200
+
+=== Kern: NFP-Schnitt +23.0 $ vs. Zufalls-Freitage +47.0 $ | p (NFP schlechter) 0.331 | NFP negativ in beiden False | Sharpe ohne besser in beiden False
+    URTEIL Kern: NICHT ausschalten, normal weiter handeln
+
+=== Gold: NFP-Schnitt +112.0 $ vs. Zufalls-Freitage +50.2 $ | p (NFP schlechter) 0.787 | NFP negativ in beiden False | Sharpe ohne besser in beiden False
+    URTEIL Gold: NICHT ausschalten, normal weiter handeln
