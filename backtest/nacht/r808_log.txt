@@ -1,0 +1,12 @@
+r808 - EIN FTMO 200K Swing-Konto (Gebuehr 1.080, 80 % Anteil, Auszahlung ab 4.000 alle 14 Tage, nach Verlust neu kaufen) | 47 Starts 2021-01..2024-11, je 24 Monate
+   Kontrolle Nasdaq-Teil r770 vs. V2 r789: Summe 225,263 vs. 225,263
+
+  (2) Alle Bots (Nasdaq-V2 + Gold + BTC + USDJPY, FTMO-Plan r770): +9,337 $/Monat ohne Prop-Regeln (200K), schlechtester Tag -7,318, Monate plus 75%
+    1. Konto funded  3.7 Mon. (1.1-10.7) | 1. Auszahlung  4.5 Mon. (1.6-11.4), Betrag Median 5,816 
+    Summe netto nach Monat:  3: -1,080 | 4: -1,080 | 5: +3,656 | 6: +9,837 | 9: +23,759 | 12: +37,798 | 18: +66,497 | 24: +106,367
+    12 Monate netto Median +37,798 (schlechtester +12,372) | 24 Monate +106,367 (schlechtester +59,502) | Konto in 24 M verloren (neu gekauft) 1.91x | Monate 13-24 je Monat Median +5,333
+
+  (3) Alle Bots + 9 Regeln: +10,273 $/Monat ohne Prop-Regeln (200K), schlechtester Tag -7,984, Monate plus 79%
+    1. Konto funded  3.5 Mon. (1.1-7.8) | 1. Auszahlung  4.6 Mon. (1.6-10.5), Betrag Median 5,973 
+    Summe netto nach Monat:  3: -1,080 | 4: -1,080 | 5: +5,830 | 6: +12,810 | 9: +26,346 | 12: +45,844 | 18: +83,410 | 24: +129,315
+    12 Monate netto Median +45,844 (schlechtester +10,104) | 24 Monate +129,315 (schlechtester +73,865) | Konto in 24 M verloren (neu gekauft) 1.79x | Monate 13-24 je Monat Median +6,411
