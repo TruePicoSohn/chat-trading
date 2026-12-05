@@ -1,0 +1,26 @@
+daten/nq_1m_db.parquet: 464 Setup-Namen, davon Kandidaten 289
+daten/mnq_1m_db.parquet: 464 Setup-Namen, davon Kandidaten 289
+
+Kandidaten gesamt 291 | zulaessig (Lernen: >= 100 Trades, PF Tage >= 1,05, Sharpe >= 0,3): 38
+  Aufnahme 1: A1 FVG 15m Kante Ziel VP-Monat                          Lern-Sharpe 0.93 -> 1.22 | Lernen PF 1.31, Pruefen PF 1.12
+  Aufnahme 2: A1 FVG 30m Kante Ziel VP-Monat                          Lern-Sharpe 1.22 -> 1.37 | Lernen PF 1.35, Pruefen PF 1.22
+  Aufnahme 3: C Durchbruch MSNR-4h + FVG 60m Kante Ziel 2R            Lern-Sharpe 1.37 -> 1.41 | Lernen PF 1.23, Pruefen PF 1.08
+  Aufnahme 4: A1 FVG 15m Kante Ziel VP-Tag                            Lern-Sharpe 1.41 -> 1.45 | Lernen PF 1.17, Pruefen PF 0.97
+Aufgenommen: 4
+  Lernen 2010-18   Verbund r819       Sharpe 0.93 | PF (Tage) 1.19 |   +378 $/Monat | Rueckgang   5,621 $ | 3.40 Trades/Tag
+  Lernen 2010-18   Verbund erweitert  Sharpe 1.45 | PF (Tage) 1.31 |   +900 $/Monat | Rueckgang   6,071 $ | 6.65 Trades/Tag
+  Pruefen 2019-26  Verbund r819       Sharpe 1.81 | PF (Tage) 1.43 |   +871 $/Monat | Rueckgang   5,142 $ | 3.65 Trades/Tag
+  Pruefen 2019-26  Verbund erweitert  Sharpe 1.63 | PF (Tage) 1.36 | +1,060 $/Monat | Rueckgang   7,235 $ | 6.76 Trades/Tag
+
+Einzeln im Pruefzeitraum (je 1 MNQ):
+  A1 FVG 15m Kante Ziel VP-Monat                          Sharpe  0.58 | PF 1.12 |   +92 $/Monat | 1.21 Trades/Tag
+  A1 FVG 30m Kante Ziel VP-Monat                          Sharpe  0.77 | PF 1.22 |   +96 $/Monat | 0.64 Trades/Tag
+  C Durchbruch MSNR-4h + FVG 60m Kante Ziel 2R            Sharpe  0.22 | PF 1.08 |   +16 $/Monat | 0.27 Trades/Tag
+  A1 FVG 15m Kante Ziel VP-Tag                            Sharpe -0.12 | PF 0.97 |   -15 $/Monat | 1.00 Trades/Tag
+
+Lucid 50K Eval 2019-26:
+  r819, 1 MNQ je Baustein                       bestanden 62% | Konto weg 32% | Tage 49 | Sharpe 1.81
+  erweitert, 1 MNQ je Baustein                  bestanden 49% | Konto weg 51% | Tage 31 | Sharpe 1.63
+  erweitert, gleiche Schwankung wie r819 (x0.74) bestanden 57% | Konto weg 39% | Tage 46 | Sharpe 1.63
+
+=============== ERGEBNIS r821a: 4 Bausteine aufgenommen | Pruef-Sharpe 1.81 -> 1.63 -> NICHT BESSER
