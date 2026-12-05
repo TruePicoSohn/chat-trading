@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–294) und in den Skripten `backtest/nacht/r79x–r823`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–295) und in den Skripten `backtest/nacht/r79x–r824`.
 
 ---
 
@@ -56,6 +56,8 @@ Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 2
 | Konto verloren in 24 Monaten | 1,8 × | **0,7 ×** |
 
 Netto = nach Gebühren und 80 % Anteil, vor Aufteilung mit dem Investor.
+
+**STAND 05.12.2026 abends (r824): FVG ist ein Rechenfehler → AUS.** Zu benutzen: `mt5/FTMO_Nasdaq_Alles_EA.mq5` = Kern 0,56 % + V3 7,9 $/Pkt je 100K + Rückkauf 15 %. MT5-Test Vantage 2026 bestätigt Kern/V3/Rückkauf (Korr. 0,91–0,96); FVG −25.800 EUR. Neue Erwartung je 100K/24 M: nur Nasdaq-EA +41.200 $ (verloren 0,09×), mit Gold/BTC/USDJPY (Rückkauf 10 %) +53.700 $ (0,06×). Tabellen unten mit FVG sind überholt. R823-EA veraltet.
 
 **ACHTUNG (05.12.2026): FTMO Swing gibt es nur bis 100K.** Beide Nasdaq-EAs stehen jetzt auf `InpStartKapital = 100000`
 (alle Größen in % → Ergebnisse unten genau halbieren, Verlustquote gleich). Gold-/BTC-/USDJPY-EAs ebenfalls auf 100000 stellen.
@@ -128,6 +130,7 @@ Hinweise:
 | r821 | Verbund erweitern (291 Kandidaten) + Tick-Bestätigung | Erweiterung schlechter (1,81→1,63); Ticks bestätigen Kern, V3, FVG (Minute = Tick), MSNR verliert 2025-26 → weglassen |
 | r822 | Verbund (V3+FVG) + 9 Rückkauf-Regeln im FTMO 200K Swing | volle Größe: Konto 8× verloren; Nasdaq-Teil ×0,45: verloren 0,72× → 0,06×, Median 24 M +131.900 $ → **ein EA `FTMO_Nasdaq_Alles_EA`** |
 | r823 | Lot-Gitter 624 Kombinationen (Kern/V3/FVG/Rückkauf) | aktuell Median +131.800 / verloren 0,06×; Regel-Wahl Kern 0,5 V3 1,5 FVG 1 R9 1,5: +144.100 / 0,02×, aber 6 statt 1 Tage < −8.000 $ → nicht eindeutig besser; MT5-Test 200K→16K = Netting-Fehler (Python +7.461 $) → EA verweigert Netting, Gesamt-Schutz −9 % |
+| r824 | MT5-Test Vantage 2026 je Teil gegen Python | Kern/V3/Rückkauf stimmen (0,91–0,96); FVG −25.800: ict_lib.sim nahm bei überlappenden Limit-Aufträgen den älteren (Zukunftsblick) – kausal PF 0,92 → **FVG raus**; EA-Fehler (Kerze beim 1. Tick) behoben |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

@@ -1,0 +1,55 @@
+Trades 1109, nicht zugeordnet 0, offen am Ende 0, Swap gesamt 0
+      count       sum  treffer    PF
+teil                                
+FVG     623 -25796.29     0.20  0.89
+Kern    146  47793.72     0.50  1.55
+R9      134  26257.47     0.69  2.82
+V3      206  40965.57     0.39  1.30
+2026-01-01..11-23, 200K:   Python $ (r819/r770)   |   MT5 EUR (Vantage NAS100ft)   | Korrelation Tage
+  Kern     +42,700  (142 Tage)   |    +47,794  (139 Tage) | 0.96
+  V3       +43,757  (132 Tage)   |    +41,544  (134 Tage) | 0.95
+  FVG      +25,595  (223 Tage)   |    -30,511  (229 Tage) | 0.29
+  R9       +16,500  (160 Tage)   |    +24,014  ( 59 Tage) | 0.43
+  Summe   +128,552                |    +82,841
+FVG Trades: Python 491 (2.13/Tag) | MT5 618 (2.68/Tag), Tage mit >3 in MT5: 0
+FVG MT5: Stop 80%, Ziel 15%, Zeit 5% | Dauer Median 6 Min, Stop in <= 2 Min: 29%
+          Py_FVG  MT5_FVG  Py_alle  MT5_alle
+2026-01   6358.0  -1239.0   3336.0   -4183.0
+2026-02  -6661.0   8121.0   5431.0   25602.0
+2026-03  -1702.0  -5261.0  10651.0    -738.0
+2026-04   1624.0   -815.0   2766.0   -2131.0
+2026-05   -328.0  -2714.0   5348.0   -2085.0
+2026-06  13404.0   9427.0  29663.0   31263.0
+2026-07  12573.0 -12844.0  12190.0  -11455.0
+2026-08  -8010.0  -3811.0   -115.0    4468.0
+2026-09  -4274.0  -9123.0   8045.0   11242.0
+2026-10    618.0  -1084.0  13333.0    7107.0
+2026-11  11992.0 -11167.0  37905.0   23750.0
+         Python_R9   MT5_R9  Python_Kern  MT5_Kern  Python_V3   MT5_V3
+2026-01     3563.0   3624.0       8264.0    6941.0   -14849.0 -13508.0
+2026-02     1934.0   1962.0       8107.0    9159.0     2051.0   6361.0
+2026-03    -1113.0  -2719.0       -164.0     -86.0    13630.0   7328.0
+2026-04      336.0    359.0       2209.0     104.0    -1403.0  -1778.0
+2026-05      505.0    556.0       4250.0    2813.0      921.0  -2741.0
+2026-06     3384.0   5222.0       1386.0    2448.0    11489.0  14167.0
+2026-07     1789.0   1901.0       5448.0    6203.0    -7620.0  -6714.0
+2026-08      343.0    -45.0       -521.0     271.0     8073.0   8054.0
+2026-09     1427.0   2515.0       7247.0   11624.0     3645.0   6226.0
+2026-10      147.0     10.0        950.0    1382.0    11618.0   6799.0
+2026-11     4184.0  10631.0       5526.0    6936.0    16202.0  17351.0
+Monats-Korrelation R9 0.91 | Kern 0.91 | V3 0.94
+MT5 Rueckkauf je Regel: {'D01': {'n': 22, 'summe': 3063.8, 'haltetage': 3.0}, 'D06': {'n': 14, 'summe': 799.6, 'haltetage': 4.0}, 'D118': {'n': 8, 'summe': 1940.3, 'haltetage': 7.0}, 'D12': {'n': 13, 'summe': 2282.0, 'haltetage': 4.0}, 'D14': {'n': 25, 'summe': 5698.5, 'haltetage': 4.0}, 'D18': {'n': 12, 'summe': 436.5, 'haltetage': 6.0}, 'D28': {'n': 7, 'summe': 3266.6, 'haltetage': 4.0}, 'D32': {'n': 19, 'summe': 4907.4, 'haltetage': 5.0}, 'D35': {'n': 10, 'summe': 1619.8, 'haltetage': 7.0}}
+
+r824_fvg_erster_tick.py (FVG-Signale aus Kerzen mit H=L=C=Eroeffnung, wie der MT5-Fehler; Ausfuehrung echt), MNQ 2026:
+echt (wie Python)                  2026:  491 Trades (1.75/Tag) | PF 1.15 | Treffer 23% |   +1,625 Pkt
+nur Eroeffnungskurs (MT5-Fehler)   2026:  591 Trades (2.11/Tag) | PF 1.19 | Treffer 27% |   +2,431 Pkt
+-> erklaert die zu vielen Trades, nicht den Verlust.
+
+r824_fvg_kausal.py (ict_lib.sim: aelterer Auftrag hat Vorrang = Zukunftsblick | kausal: erste Fuellung gewinnt, wie live/MT5), Kosten 1,74 Pkt unskaliert:
+  nq_ 2010-2018 ict_lib.sim (bisher)     Trades  1869 | PF 0.84 | Treffer 31% | Summe   -1,780 Pkt   (Kosten hier nicht kursskaliert)
+  nq_ 2010-2018 kausal, erste Fuellung   Trades  1904 | PF 0.70 | Treffer 28% | Summe   -3,704 Pkt
+  mnq 2019-2025 ict_lib.sim (bisher)     Trades  3513 | PF 1.18 | Treffer 25% | Summe   +8,659 Pkt
+  mnq 2019-2025 kausal, erste Fuellung   Trades  3634 | PF 0.92 | Treffer 21% | Summe   -4,273 Pkt
+  mnq 2026-2026 ict_lib.sim (bisher)     Trades   491 | PF 1.15 | Treffer 23% | Summe   +1,625 Pkt
+  mnq 2026-2026 kausal, erste Fuellung   Trades   510 | PF 0.76 | Treffer 17% | Summe   -3,014 Pkt
+=> FVG-10m-MSNR-4h ist live-gerecht KEINE Strategie. Ergebnis r824: FVG raus; Kern/V3/Rueckkauf in MT5 bestaetigt.

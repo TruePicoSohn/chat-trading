@@ -2693,3 +2693,18 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   mehrere Teile mit eigener Magic auf EINEM Symbol finden ihre Position nicht mehr und handeln nach. EA startet jetzt nicht mehr auf Netting, Gesamt-Schutz -9 %.
   → **Lektion 294: Ein Mehr-Teile-EA muss Netting verweigern und eine harte Gesamtbremse haben; und bei festen Tagesgrenzen zaehlen Tage nahe an der Grenze
   mehr als ein paar Prozent Median.**
+
+## Lektion 295 (05.12.2026, r824) - MT5-Test entlarvt FVG: ict_lib.sim hatte einen Zukunftsblick bei mehreren wartenden Limit-Auftraegen
+- MT5-Test des Nutzers (Vantage NAS100ft, 2026-01..11, 200K EUR, alle Teile): +89.220 EUR, PF 1,19. Je Teil gegen Python (r808/r819):
+  Kern +47.800 vs +42.700 (Tage-Korr. 0,96), V3 +41.500 vs +43.800 (0,95), Rueckkauf +24.000 vs +16.500 (Monate 0,91, Swap im Tester 0),
+  FVG -30.500 vs +25.600 (Korr. 0,29, 618 statt 491 Trades). -> Kern/V3/Rueckkauf richtig zusammengebaut, FVG nicht reproduzierbar.
+- Zwei Ursachen: (1) EA-Fehler: V3/FVG werteten jede M1-Kerze beim ersten Tick aus (CopyRates lieferte die laufende Kerze mit; der Kern-Teil
+  filterte r.time < t0, die neuen Teile nicht) -> V3 1 Min. zu frueh, FVG mehr Signale. In Python nachgestellt: erklaert die Trade-Zahl, nicht den Verlust.
+  (2) Python-Fehler: ict_lib.sim nimmt bei ueberlappenden Setups den AELTEREN und den neueren nur, wenn der aeltere bis zum Ablauf nie gefuellt wird.
+  Das ist ein Zukunftsblick: gerade die Trades, durch die der Kurs danach durchlaeuft, werden uebersprungen. Kausal (erste Fuellung gewinnt):
+  MNQ 2019-25 PF 1,18 -> 0,92, 2026 1,15 -> 0,76. Die Tick-Bestaetigung r821b hat das NICHT gefunden (gleiche Trade-Auswahl auf Ticks nachgespielt).
+- Folgen: FVG aus dem EA (Schalter aus). r819-r823 mit FVG sind ueberholt; ohne FVG (r823-Gitter, FVG 0): nur Bot Median +41.200 $/100K/24 M (verloren 0,09x),
+  mit Gold/BTC/USDJPY +53.700 $ (0,06x). VERDAECHTIG und neu zu pruefen: alles mit ict_lib.sim und mehreren gleichzeitigen Limit-Setups
+  (r563 ICT, r575 MSNR-Durchbruch, r578-r581 FVG-Familie, r589, r811). Eigene Engines (Kern r803, V3 g5, Rueckkauf, Gold/BTC/USDJPY r770) nicht betroffen.
+  → **Lektion 295: Eine Tick-Bestaetigung prueft nur die Ausfuehrung, nicht die Trade-AUSWAHL. Jede Simulation mit mehreren wartenden Auftraegen muss
+  streng zeitlich laufen (wer zuerst gefuellt wird, gewinnt). Der echte Plattform-Test (MT5) ist Pflicht, bevor ein Baustein als bestaetigt gilt.**

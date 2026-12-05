@@ -1,4 +1,9 @@
 //+------------------------------------------------------------------+
+//|  VERALTET (05.12.2026) - NICHT BENUTZEN. Groessen waren mit dem    |
+//|  FVG-Teil gewaehlt, der sich als Rechenfehler herausstellte.       |
+//|  Stattdessen FTMO_Nasdaq_Alles_EA.mq5 (FVG aus, Rueckkauf 15 %).   |
+//+------------------------------------------------------------------+
+//+------------------------------------------------------------------+
 //|  FTMO_Nasdaq_Alles_R823_EA.mq5 (05.12.2026) = FTMO_Nasdaq_Alles_EA |
 //|  mit den Groessen der r823-Regel-Wahl (Kern 0,5 / V3 1,5 / FVG 1 / |
 //|  Rueckkauf 1,5 x der Standard-Fassung):                           |
@@ -259,7 +264,7 @@ input bool    InpV3_Feiertage = true;      // Feiertage aus dem 3in1-Skript ausl
 input double  InpV3_NotStop   = 0.0;       // Not-Stop in % vom Einstieg (0 = aus, wie getestet)
 input ulong   InpV3_Magic     = 20261260;  // Magic V3
 input group "FVG 10 Min, Ziel MSNR-4h (Verbund: Puffer 0,1 ATR, 12 Kerzen gueltig, Ziel >= 1R, max. 3/Tag)"
-input bool    InpFV_An        = true;      // FVG aktiv
+input bool    InpFV_An        = false;     // FVG AUS (Rechenfehler, siehe FTMO_Nasdaq_Alles_EA)
 input double  InpFV_USD100K   = 7.9;       // $ je Punkt je 100.000 Startkapital (r822)
 input int     InpFV_TF        = 10;        // FVG-Zeitrahmen (Minuten, an der Uhr)
 input double  InpFV_Puffer    = 0.1;       // Stop-Puffer (x ATR der 10-Min-Kerzen)
@@ -990,7 +995,7 @@ double   V3_heute[V3_NK]; bool V3_heuteOk[V3_NK];
 int      V3_tag = -1; bool V3_gueltig = false, V3_rth = false;
 double   V3_open = 0, V3_vc = 0, V3_letzter = 0, V3_schluss = 0; bool V3_vcOk = false, V3_letzterOk = false;
 double   V3_cpv = 0, V3_cv = 0;
-datetime V3_letzteBar = 0;
+datetime V3_letzteBar = 0, V3_akt = 0;
 string   V3_meldung = "V3: wartet auf 10:00 NY";
 
 bool V3_Feiertag(datetime ny)                          // wie skipHol im 3in1-Skript (r585 feiertag)
@@ -1096,19 +1101,21 @@ void V3_Init()
    if(!InpV3_An) return;
    MqlRates r[]; ArraySetAsSeries(r, false);
    datetime bis = iTime(_Symbol, PERIOD_M1, 1); int n = CopyRates(_Symbol, PERIOD_M1, bis - InpHistTage * 86400, bis, r);
-   for(int i = 0; i < n; i++) V3_Kerze(r[i], false);
-   V3_letzteBar = n > 0 ? r[n - 1].time : bis;
+   datetime jetzt0 = iTime(_Symbol, PERIOD_M1, 0); V3_letzteBar = bis;
+   for(int i = 0; i < n; i++) if(r[i].time < jetzt0) { V3_Kerze(r[i], false); V3_letzteBar = r[i].time; }   // nur fertige Kerzen
    PrintFormat("V3: Historie %d M1-Kerzen, %d Tage im Rauschband-Speicher | %.2f Lots (%.1f $/Pkt)", n, V3_nHist, LotsJe100K(InpV3_USD100K), InpV3_USD100K * StartKap() / 100000.0);
 }
 void V3_Tick()
 {
    if(!InpV3_An) return;
    datetime t0 = iTime(_Symbol, PERIOD_M1, 0);
-   if(t0 != 0 && t0 != V3_letzteBar)
+   if(t0 != 0 && t0 != V3_akt)
    {
+      V3_akt = t0;
       MqlRates r[]; ArraySetAsSeries(r, false);
+      // nur FERTIGE Kerzen (r.time < t0): CopyRates lieferte im MT5-Test die laufende Kerze mit -> jede Kerze wurde beim 1. Tick ausgewertet
       int n = CopyRates(_Symbol, PERIOD_M1, V3_letzteBar + 60, t0 - 60, r);        // alle abgeschlossenen Kerzen seit der letzten
-      for(int i = 0; i < n; i++) if(r[i].time > V3_letzteBar) { V3_Kerze(r[i], (t0 - r[i].time) <= 120); V3_letzteBar = r[i].time; }   // alte Rueckstaende nie handeln
+      for(int i = 0; i < n; i++) if(r[i].time > V3_letzteBar && r[i].time < t0) { V3_Kerze(r[i], (t0 - r[i].time) <= 120); V3_letzteBar = r[i].time; }   // alte Rueckstaende nie handeln
       if(n <= 0) V3_letzteBar = t0 - 60;
    }
    datetime ny = NY(TimeCurrent()); int mi = MinTag(ny);
@@ -1127,7 +1134,7 @@ double FV_sup = EMPTY_VALUE, FV_res = EMPTY_VALUE;                 // MSNR an de
 struct FV_Setup { ulong ticket; int rest; };
 FV_Setup FV_offen[];
 int    FV_tag = -1, FV_nTag = 0, FV_ex = 955; bool FV_posVorher = false;
-datetime FV_letzteBar = 0; string FV_meldung = "FVG: wartet";
+datetime FV_letzteBar = 0, FV_akt = 0; string FV_meldung = "FVG: wartet";
 
 long FloorDiv(long a, long b) { long q = a / b; if((a % b != 0) && ((a < 0) != (b < 0))) q--; return q; }
 void FV_Vier()                                                     // 4h-Kerze fertig: erst Flips mit ihrem Schluss, dann neues Level aus (vorige, diese)
@@ -1261,19 +1268,21 @@ void FV_Init()
    if(!InpFV_An) return;
    MqlRates r[]; ArraySetAsSeries(r, false);
    datetime bis = iTime(_Symbol, PERIOD_M1, 1); int n = CopyRates(_Symbol, PERIOD_M1, bis - InpHistTage * 86400, bis, r);
-   for(int i = 0; i < n; i++) FV_Kerze(r[i], false);
-   FV_letzteBar = n > 0 ? r[n - 1].time : bis;
+   datetime jetzt0 = iTime(_Symbol, PERIOD_M1, 0); FV_letzteBar = bis;
+   for(int i = 0; i < n; i++) if(r[i].time < jetzt0) { FV_Kerze(r[i], false); FV_letzteBar = r[i].time; }   // nur fertige Kerzen
    PrintFormat("FVG: Historie %d M1-Kerzen, %d MSNR-4h-Level aktiv, ATR10 %.2f | %.2f Lots (%.1f $/Pkt)", n, FV_nl, FV_atr, LotsJe100K(InpFV_USD100K), InpFV_USD100K * StartKap() / 100000.0);
 }
 void FV_Tick()
 {
    if(!InpFV_An) return;
    datetime t0 = iTime(_Symbol, PERIOD_M1, 0);
-   if(t0 != 0 && t0 != FV_letzteBar)
+   if(t0 != 0 && t0 != FV_akt)
    {
+      FV_akt = t0;
       MqlRates r[]; ArraySetAsSeries(r, false);
+      // nur FERTIGE Kerzen (r.time < t0): CopyRates lieferte im MT5-Test die laufende Kerze mit -> jede Kerze wurde beim 1. Tick ausgewertet
       int n = CopyRates(_Symbol, PERIOD_M1, FV_letzteBar + 60, t0 - 60, r);
-      for(int i = 0; i < n; i++) if(r[i].time > FV_letzteBar) { FV_Kerze(r[i], (t0 - r[i].time) <= 120); FV_letzteBar = r[i].time; }   // alte Rueckstaende nie handeln
+      for(int i = 0; i < n; i++) if(r[i].time > FV_letzteBar && r[i].time < t0) { FV_Kerze(r[i], (t0 - r[i].time) <= 120); FV_letzteBar = r[i].time; }   // alte Rueckstaende nie handeln
       if(n <= 0) FV_letzteBar = t0 - 60;
    }
    bool pos = FV_HatPosition();

@@ -1,3 +1,13 @@
+STAND 05.12.2026 ABENDS - DIESEN EA BENUTZEN: FTMO_Nasdaq_Alles_EA.mq5 (FTMO Swing 100K, US100.cash, M1, Hedging)
+  Teile: Kern-Bot V2 (0,56 % je Trade) + V3 Rauschband (7,9 $/Pkt je 100K) + 9 Rueckkauf-Regeln (15 % je Regel, max. 0,9 Lot).
+  FVG ist AUS: Dein MT5-Test (Vantage NAS100ft 2026, +89.220 EUR gesamt) zeigte Kern +47.800 / V3 +41.000 / Rueckkauf +26.300
+  = wie Python (Korrelation 0,91-0,96), aber FVG -25.800 (PF 0,89). Ursache: meine Python-Sim (ict_lib.sim) nahm bei mehreren
+  wartenden Auftraegen den aelteren - live nicht moeglich. Live-gerecht gerechnet verliert FVG auch in Python (PF 0,92 / 2026: 0,76).
+  Behoben: V3 wertete jede 1-Min-Kerze schon beim ersten Tick aus (stieg 1 Min. zu frueh ein) - jetzt nur fertige Kerzen.
+  Erwartung neu (r823 ohne FVG, je 100K, 24 Monate): nur dieser EA Median +41.200 $, Konto verloren 0,09x;
+  mit Gold/BTC/USDJPY-EAs (dann InpR9_Anteil = 10) +53.700 $, 0,06x.
+  FTMO_Nasdaq_Alles_R823_EA.mq5 ist VERALTET (Groessen mit FVG gewaehlt) - nicht benutzen. Alle Zahlen unten mit FVG sind ueberholt.
+
 FTMO_Nasdaq_Alles_EA.mq5 - ALLES IN EINEM BOT fuer FTMO 200K Swing (05.12.2026)
 ==============================================================================
 

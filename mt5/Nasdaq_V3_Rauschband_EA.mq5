@@ -62,7 +62,7 @@ double   heute[NK]; bool heuteOk[NK];
 int      tagNY = -1; bool tagGueltig = false, tagRTH = false;
 double   dOpen = 0, vc = 0, letzterRTH = 0, schlussHeute = 0; bool vcOk = false, letzterOk = false;
 double   cpv = 0, cv = 0;
-datetime letzteBar = 0;
+datetime letzteBar = 0, akt = 0;
 string   meldung = "gestartet";
 
 //+------------------------------------------------------------------+ Zeit
@@ -202,19 +202,21 @@ int OnInit()
    trade.SetExpertMagicNumber(InpMagic); trade.SetDeviationInPoints(InpSlippage);
    MqlRates r[]; ArraySetAsSeries(r, false);
    datetime bis = iTime(_Symbol, PERIOD_M1, 1); int n = CopyRates(_Symbol, PERIOD_M1, bis - InpHistTage * 86400, bis, r);
-   for(int i = 0; i < n; i++) Kerze(r[i], false);
-   letzteBar = n > 0 ? r[n - 1].time : 0;
+   datetime jetzt0 = iTime(_Symbol, PERIOD_M1, 0); letzteBar = 0;
+   for(int i = 0; i < n; i++) if(r[i].time < jetzt0) { Kerze(r[i], false); letzteBar = r[i].time; }   // nur fertige Kerzen
    PrintFormat("V3: Historie %d M1-Kerzen, %d Tage im Rauschband-Speicher", n, nHist);
    return INIT_SUCCEEDED;
 }
 void OnTick()
 {
    datetime t0 = iTime(_Symbol, PERIOD_M1, 0);
-   if(t0 != 0 && t0 != letzteBar)
+   if(t0 != 0 && t0 != akt)
    {
+      akt = t0;
       MqlRates r[]; ArraySetAsSeries(r, false);
+      // nur FERTIGE Kerzen (r.time < t0): CopyRates lieferte im MT5-Test die laufende Kerze mit -> jede Kerze wurde beim 1. Tick ausgewertet
       int n = CopyRates(_Symbol, PERIOD_M1, letzteBar + 60, t0 - 60, r);        // alle abgeschlossenen Kerzen seit der letzten
-      for(int i = 0; i < n; i++) if(r[i].time > letzteBar) { Kerze(r[i], true); letzteBar = r[i].time; }
+      for(int i = 0; i < n; i++) if(r[i].time > letzteBar && r[i].time < t0) { Kerze(r[i], true); letzteBar = r[i].time; }
       if(n <= 0) letzteBar = t0 - 60;
    }
    int mi = MinTag(NY(TimeCurrent()));
