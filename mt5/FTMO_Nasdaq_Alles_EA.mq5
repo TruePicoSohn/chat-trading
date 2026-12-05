@@ -6,6 +6,9 @@
 //|    PF 0,92 -> FVG ist KEINE Strategie. Code bleibt, Schalter aus.   |
 //|  - V3/FVG werteten jede M1-Kerze beim 1. Tick aus -> behoben.      |
 //|  - Rueckkauf 15 % je Regel (r823 ohne FVG, nur Nasdaq).            |
+//|  - NEU Teil 5 Vor-FOMC (r825, Magic 20261262): Kauf 15:58 NY am    |
+//|    Tag vor der Fed-Erklaerung, Verkauf 13:55, 30 % Nennwert.       |
+//|    r825 je 100K/24 M: Median +42.200 $ (ohne: +41.200), 0,09x.     |
 //|  r823 ohne FVG je 100K, 24 M: Median +41.200 $, verloren 0,09x;    |
 //|  mit Gold/BTC/USDJPY-EAs (Rueckkauf 10 %): +53.700 $, 0,06x.       |
 //+------------------------------------------------------------------+
@@ -271,6 +274,13 @@ input int     InpFV_Exit      = 955;       // Ausstieg / letzte Fuellung (Minute
 input int     InpFV_MaxTag    = 3;         // max. Trades je Tag (Risiko 4-150 Pkt wie Kern: InpRMin/InpRMax)
 input int     InpFV_MSNRAlter = 120;       // MSNR-Level hoechstens so viele 4h-Kerzen alt
 input ulong   InpFV_Magic     = 20261261;  // Magic FVG
+input group "Vor-FOMC (r825: Kauf 15:58 NY am Tag vor der Fed-Erklaerung, Verkauf 13:55 am FOMC-Tag, nur long)"
+input bool    InpFO_An        = true;      // Vor-FOMC aktiv (2010-18 kein Effekt, 2019-26 +0,24 % je Trade; FTMO 100K +1.100 $ Median)
+input double  InpFO_Anteil    = 30.0;      // Nennwert in % vom Kontostand (r825: 30)
+input double  InpFO_MaxLots   = 1.8;       // hoechstens so viele Lots (30 % von 100K bei Kurs 25.000 = 1,2 Lot)
+input int     InpFO_Verkauf   = 1355;      // Verkauf am FOMC-Tag (HHMM NY, Erklaerung 14:00)
+input string  InpFO_Termine   = "2020.01.29,2020.04.29,2020.06.10,2020.07.29,2020.09.16,2020.11.05,2020.12.16,2021.01.27,2021.03.17,2021.04.28,2021.06.16,2021.07.28,2021.09.22,2021.11.03,2021.12.15,2022.01.26,2022.03.16,2022.05.04,2022.06.15,2022.07.27,2022.09.21,2022.11.02,2022.12.14,2023.02.01,2023.03.22,2023.05.03,2023.06.14,2023.07.26,2023.09.20,2023.11.01,2023.12.13,2024.01.31,2024.03.20,2024.05.01,2024.06.12,2024.07.31,2024.09.18,2024.11.07,2024.12.18,2025.01.29,2025.03.19,2025.05.07,2025.06.18,2025.07.30,2025.09.17,2025.10.29,2025.12.10,2026.01.28,2026.03.18,2026.04.29,2026.06.17,2026.07.29,2026.09.16,2026.10.28,2026.12.09,2027.01.27,2027.03.17,2027.04.28,2027.06.09,2027.07.28,2027.09.15,2027.10.27,2027.11.17,2028.01.26"; // FOMC-Erklaerungstage (JJJJ.MM.TT); 2027 vorlaeufig - jaehrlich ergaenzen (federalreserve.gov)
+input ulong   InpFO_Magic     = 20261262;  // Magic Vor-FOMC
 input int     InpHistTage     = 45;        // Kalendertage M1-Historie beim Start (V3-Band, MSNR-Level, ATR)
 input group "Konto-Schutz (ALLE Teile zusammen, nicht getestet)"
 input double  InpTagesStopp   = 4.5;       // Tagesverlust inkl. offen >= x % vom Startkapital -> alles schliessen, Tag Pause (0 = aus; FTMO-Grenze 5 %)
@@ -1292,12 +1302,64 @@ string FV_Status()
                        FV_sup == EMPTY_VALUE ? "-" : DoubleToString(FV_sup, _Digits), FV_res == EMPTY_VALUE ? "-" : DoubleToString(FV_res, _Digits), FV_nl, FV_nTag, ArraySize(FV_offen));
 }
 
+//+------------------------------------------------------------------+ Teil 5: Vor-FOMC (r825)
+CTrade tradeFO;
+string FO_meldung = "Vor-FOMC: wartet";
+bool   FO_Termin(datetime ny) { return StringFind(InpFO_Termine, TimeToString(ny, TIME_DATE)) >= 0; }
+datetime FO_NaechsterWerktag(datetime ny)
+{
+   datetime d = (datetime)(((long)ny / 86400 + 1) * 86400);
+   while(!Werktag(d)) d += 86400;
+   return d;
+}
+ulong FO_Pos()
+{
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+   { ulong t = PositionGetTicket(i); if(t != 0 && PositionGetString(POSITION_SYMBOL) == _Symbol && (ulong)PositionGetInteger(POSITION_MAGIC) == InpFO_Magic) return t; }
+   return 0;
+}
+void FO_Schliessen(string grund)
+{
+   ulong t = FO_Pos(); if(t == 0) return;
+   if(tradeFO.PositionClose(t, InpSlippage)) { FO_meldung = "Vor-FOMC raus: " + grund; Print(FO_meldung); }
+   else { FO_meldung = "Vor-FOMC: Schliessen fehlgeschlagen " + (string)tradeFO.ResultRetcode(); Print(FO_meldung); }
+}
+void FO_Tick()
+{
+   if(!InpFO_An) return;
+   datetime nyJ = NY(TimeCurrent()); int mi = MinTag(nyJ), heute = R9_TagNr(nyJ);
+   ulong t = FO_Pos();
+   if(t != 0)
+   {
+      int ein = PositionSelectByTicket(t) ? R9_TagNr(NY((datetime)PositionGetInteger(POSITION_TIME))) : heute;
+      if(FO_Termin(nyJ) && mi >= HHMM(InpFO_Verkauf)) FO_Schliessen("13:55 NY am FOMC-Tag");
+      else if(heute > ein && !FO_Termin(nyJ)) FO_Schliessen("kein FOMC-Tag (Sicherheit)");
+      return;
+   }
+   int kauf = FruehSchlussTag(nyJ) ? HHMM(InpR9_EntscheidFr) : HHMM(InpR9_Entscheid);
+   if(!Werktag(nyJ) || mi < kauf || mi > kauf + 1 || !FO_Termin(FO_NaechsterWerktag(nyJ))) return;
+   if(GlobalVariableCheck("FO_" + _Symbol + "_tag") && (int)GlobalVariableGet("FO_" + _Symbol + "_tag") == heute) return;   // heute schon gekauft
+   if(SchutzAktiv()) { FO_meldung = "Vor-FOMC: Konto-Schutz aktiv - kein Kauf"; return; }
+   double ask = SymbolInfoDouble(_Symbol, SYMBOL_ASK), bid = SymbolInfoDouble(_Symbol, SYMBOL_BID);
+   if(ask - bid > InpR9_MaxSpread) { FO_meldung = "Vor-FOMC: Spread zu gross, warte"; return; }
+   double step = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP), mn = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MIN), mx = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MAX);
+   if(step <= 0) step = 0.01;
+   double basis = InpR9_Basis > 0 ? InpR9_Basis : AccountInfoDouble(ACCOUNT_BALANCE), nenn = R9_NennwertJeLot(ask);
+   double v = nenn > 0 ? MathFloor(InpFO_Anteil / 100.0 * basis / nenn / step) * step : 0;
+   if(InpFO_MaxLots > 0) v = MathMin(v, MathFloor(InpFO_MaxLots / step) * step);
+   if(v < mn) { FO_meldung = "Vor-FOMC: Lots unter Mindestgroesse"; Print(FO_meldung); GlobalVariableSet("FO_" + _Symbol + "_tag", heute); return; }
+   if(tradeFO.Buy(MathMin(v, mx), _Symbol, 0, 0, 0, "FOMC vorher"))
+   { GlobalVariableSet("FO_" + _Symbol + "_tag", heute); FO_meldung = StringFormat("Vor-FOMC gekauft %.2f Lot (FOMC %s)", v, TimeToString(FO_NaechsterWerktag(nyJ), TIME_DATE)); Print(FO_meldung); }
+   else { FO_meldung = "Vor-FOMC: Kauf fehlgeschlagen " + (string)tradeFO.ResultRetcode(); Print(FO_meldung); }
+}
+string FO_Status() { return InpFO_An ? FO_meldung + (FO_Pos() != 0 ? " | OFFEN" : "") : "Vor-FOMC aus"; }
+
 //+------------------------------------------------------------------+ Konto-Schutz: Tagesverlust inkl. offen ueber ALLE Teile (FTMO zaehlt das ganze Konto)
 datetime schutzVersuch = 0;
-int EigenePositionen() { int rr; return Positionen(rr) + (V3_Position() != 0 ? 1 : 0) + (FV_HatPosition() ? 1 : 0) + R9_Offene(); }
+int EigenePositionen() { int rr; return Positionen(rr) + (V3_Position() != 0 ? 1 : 0) + (FV_HatPosition() ? 1 : 0) + R9_Offene() + (FO_Pos() != 0 ? 1 : 0); }
 void AllesSchliessen(string grund)
 {
-   SchliesseAlle(grund); V3_Schliessen(grund); FV_AuftraegeLoeschen(); FV_Schliessen(grund);
+   SchliesseAlle(grund); V3_Schliessen(grund); FV_AuftraegeLoeschen(); FV_Schliessen(grund); FO_Schliessen(grund);
    for(int k = 0; k < 9; k++) { ulong t = R9_Pos(k); if(t != 0) R9_Schliessen(k, t, grund); }
 }
 void KontoSchutz()
@@ -1347,7 +1409,7 @@ void Anzeige()
            InpA_StopArt == STOP_A_RANGE ? "V2 FTMO (Stop A Range)" : "Fassung 5 (Stop A ATR)", TimeToString(NY(jetzt), TIME_DATE | TIME_MINUTES), einePos ? "nur eine Position" : "gleiche Richtung erlaubt",
            StringSubstr(EnumToString(tf), 7), (tfMin > 1 || InpKerzenschluss) ? (InpKerzenschluss ? ", nur Kerzenschluss (nicht getestet)" : " (nicht getestet)") : "", werte,
            tagGeschl, Offen(), SperreUSD(), gesperrt ? "  GESPERRT" : "", meldung) + "\n" + AuszahlungsText() + "\n" + R9_Status()
-           + "\n" + V3_Status() + "\n" + FV_Status()
+           + "\n" + V3_Status() + "\n" + FV_Status() + "\n" + FO_Status()
            + (InpTagesStopp > 0 ? StringFormat("\nKonto-Schutz: Tagesbeginn %.0f | jetzt %.0f | Grenze %.0f%s", saldo0, AccountInfoDouble(ACCOUNT_EQUITY), saldo0 - InpTagesStopp / 100.0 * StartKap(), SchutzAktiv() ? "  AUSGELOEST - Pause" : "") : "\nKonto-Schutz aus")
            + (gesamtAus ? "\nGESAMT-SCHUTZ AUSGELOEST - EA handelt nicht mehr" : ""));
 }
@@ -1398,6 +1460,7 @@ int OnInit()
    R9_Init();
    V3_Init();
    FV_Init();
+   tradeFO.SetExpertMagicNumber(InpFO_Magic); tradeFO.SetDeviationInPoints(InpSlippage); tradeFO.SetTypeFillingBySymbol(_Symbol);
    EventSetTimer(10);
    return INIT_SUCCEEDED;
 }
@@ -1408,7 +1471,7 @@ void OnDeinit(const int reason)
    ObjectDelete(0, "Kern_Vortageshoch"); ObjectDelete(0, "Kern_Vortagestief"); ObjectDelete(0, "Kern_RangeHoch"); ObjectDelete(0, "Kern_RangeTief");
 }
 void OnTrade() { pruefeSperre = true; KontoHoch(); }
-void OnTimer() { R9_Timer(); }
+void OnTimer() { R9_Timer(); FO_Tick(); }
 
 void OnTick()
 {
@@ -1451,6 +1514,7 @@ void OnTick()
    R9_Timer();                                                                            // Rueckkauf-Teil (eigene Magic Numbers, laeuft ueber Nacht)
    V3_Tick();                                                                             // V3 Rauschband (eigene Magic)
    FV_Tick();                                                                             // FVG 10 Min / MSNR-4h (eigene Magic)
+   FO_Tick();                                                                             // Vor-FOMC (eigene Magic)
    Anzeige();
 }
 //+------------------------------------------------------------------+

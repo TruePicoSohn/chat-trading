@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–295) und in den Skripten `backtest/nacht/r79x–r824`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–296) und in den Skripten `backtest/nacht/r79x–r825`.
 
 ---
 
@@ -131,6 +131,7 @@ Hinweise:
 | r822 | Verbund (V3+FVG) + 9 Rückkauf-Regeln im FTMO 200K Swing | volle Größe: Konto 8× verloren; Nasdaq-Teil ×0,45: verloren 0,72× → 0,06×, Median 24 M +131.900 $ → **ein EA `FTMO_Nasdaq_Alles_EA`** |
 | r823 | Lot-Gitter 624 Kombinationen (Kern/V3/FVG/Rückkauf) | aktuell Median +131.800 / verloren 0,06×; Regel-Wahl Kern 0,5 V3 1,5 FVG 1 R9 1,5: +144.100 / 0,02×, aber 6 statt 1 Tage < −8.000 $ → nicht eindeutig besser; MT5-Test 200K→16K = Netting-Fehler (Python +7.461 $) → EA verweigert Netting, Gesamt-Schutz −9 % |
 | r824 | MT5-Test Vantage 2026 je Teil gegen Python | Kern/V3/Rückkauf stimmen (0,91–0,96); FVG −25.800: ict_lib.sim nahm bei überlappenden Limit-Aufträgen den älteren (Zukunftsblick) – kausal PF 0,92 → **FVG raus**; EA-Fehler (Kerze beim 1. Tick) behoben |
+| r825 | Swing-Bausteine (Monatswechsel, Vor-Feiertag, Vor-FOMC, Über-Nacht) + V3-Vol-Steuerung, dann FTMO-100K-Gitter | nur Vor-FOMC besteht (2010-18 aber ohne Effekt); als Teil 5 in den EA (30 %): Median +41.200 → +42.200 $/100K; Rest nicht bestanden |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

@@ -2708,3 +2708,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   (r563 ICT, r575 MSNR-Durchbruch, r578-r581 FVG-Familie, r589, r811). Eigene Engines (Kern r803, V3 g5, Rueckkauf, Gold/BTC/USDJPY r770) nicht betroffen.
   → **Lektion 295: Eine Tick-Bestaetigung prueft nur die Ausfuehrung, nicht die Trade-AUSWAHL. Jede Simulation mit mehreren wartenden Auftraegen muss
   streng zeitlich laufen (wer zuerst gefuellt wird, gewinnt). Der echte Plattform-Test (MT5) ist Pflicht, bevor ein Baustein als bestaetigt gilt.**
+
+## Lektion 296 (05.12.2026, r825) - Nach Fehlerbereinigung bleibt wenig Luft: Kalender-Effekte meist weg nach CFD-Kosten
+- Vorab 6a1c7b4. NQ 2010-06..2026-11, Kosten 1,5 Pkt + 0,02 %/Tag, Netto je Trade: Monatswechsel 2010-18 -0,01 % / 2019-26 +0,15 % (t 0,5),
+  Vor-Feiertag -0,10 / +0,02 % (t -0,9), Ueber-Nacht -0,025 / -0,002 % (t -1,6) -> durchgefallen. Vor-FOMC +0,001 / +0,237 % (t 2,23, FDR ok) -> formal bestanden,
+  aber der Effekt fehlt 2010-18 komplett (Lucca/Moench-Drift war nach Veroeffentlichung erst weg, kam 2019-26 wieder).
+- V3 mit Vol-Steuerung (Paper): Sharpe 0,80 -> 0,82 (Lernen), 0,94 -> 0,82 (Pruefen) -> nein (wie Lektion 173).
+- FTMO 100K Gitter (108 Kombinationen, nur Nasdaq): Kern 1 / V3 1 / Rueckkauf 15 % / Vor-FOMC 30 %: Median 24 M +42.200 statt +41.200 $, Rueckgang 12.400 statt 13.000,
+  verloren 0,09x unveraendert. Mit Gold/BTC/USDJPY +58.000 $ (0,11x).
+  → **Lektion 296: Mit sauberer Rechnung ist der Nasdaq-Teil weitgehend ausgereizt (Kern, V3, Rueckkauf, etwas Vor-FOMC). Groessere Spruenge kommen nur noch
+  von anderen Maerkten (Gold/BTC/USDJPY, Rueckkauf auf anderen Indizes) oder mehr Konten - nicht von weiteren Nasdaq-Varianten.**

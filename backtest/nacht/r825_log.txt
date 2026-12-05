@@ -1,0 +1,25 @@
+r825 - Daten 2010-06-07..2026-11-23 (4217 Tage) | Trades: K1_Monatswechsel 197, K2_Vor_Feiertag 72, K3_Vor_FOMC 131, K4_Ueber_Nacht 4214 | Vor-Feiertag je Jahr ~4.4
+
+1) Swing-Bausteine (Netto je Trade in % vom Nennwert, Kosten 1,5 Pkt + 0,02 %/Tag):
+  K1_Monatswechsel   n   197 | Lernen 2010-18 -0.014 % (n 103) | Pruefen 2019-26 +0.145 % (n 94) | Treffer 52% | t +0.53 p 0.2992
+  K2_Vor_Feiertag    n    72 | Lernen 2010-18 -0.098 % (n 50) | Pruefen 2019-26 +0.019 % (n 22) | Treffer 50% | t -0.89 p 0.8123
+  K3_Vor_FOMC        n   131 | Lernen 2010-18 +0.001 % (n 69) | Pruefen 2019-26 +0.237 % (n 62) | Treffer 55% | t +2.23 p 0.0128
+  K4_Ueber_Nacht     n  4214 | Lernen 2010-18 -0.025 % (n 2178) | Pruefen 2019-26 -0.002 % (n 2036) | Treffer 49% | t -1.61 p 0.9460
+  BH-FDR (q 0,10) bestanden: ['K3_Vor_FOMC'] | BESTANDEN (beide Zeitraeume > 0, t >= 2, BH): ['K3_Vor_FOMC']
+
+  K5 V3 Vol-Steuerung: Sharpe Lernen 0.80 -> 0.82 | Pruefen 0.94 -> 0.82 | Faktor Mittel Pruefen 0.43 -> nicht bestanden
+
+2) FTMO 100K Swing, nur Nasdaq-EA (47 Starts je 24 M, Puffer 5.000). V3 ohne Vol-Steuerung. Neue Bausteine: ['K3_Vor_FOMC']
+  r823-Basis Kern 1 V3 1 R9 1,5 (V3 alt)        +3,247 $/Mon | Rueckg. 12,971 | schl. Tag -3,439 | Sharpe 1.89 || 24 M Median +41,157 | schl. Start +22,802 | verloren 0.09x | Haelften +39,129 / +48,007
+  108 Kombinationen, zulaessig 29. Beste Mediane:
+  Kern 1 V3 1 R9 1.5 K3_Vor 3                   +3,282 $/Mon | Rueckg. 12,389 | schl. Tag -3,439 | Sharpe 1.91 || 24 M Median +42,239 | schl. Start +23,362 | verloren 0.09x | Haelften +41,015 / +48,566
+  Kern 1 V3 1 R9 1.5 K3_Vor 2                   +3,270 $/Mon | Rueckg. 12,583 | schl. Tag -3,439 | Sharpe 1.90 || 24 M Median +41,754 | schl. Start +23,175 | verloren 0.09x | Haelften +40,347 / +48,272
+  Kern 1 V3 1 R9 1.5 K3_Vor 1                   +3,259 $/Mon | Rueckg. 12,777 | schl. Tag -3,439 | Sharpe 1.89 || 24 M Median +41,455 | schl. Start +22,989 | verloren 0.09x | Haelften +39,860 / +48,139
+  Kern 1 V3 1 R9 1.5 K3_Vor 0                   +3,247 $/Mon | Rueckg. 12,971 | schl. Tag -3,439 | Sharpe 1.89 || 24 M Median +41,157 | schl. Start +22,802 | verloren 0.09x | Haelften +39,129 / +48,007
+  Kern 1 V3 1 R9 1 K3_Vor 3                     +3,048 $/Mon | Rueckg. 12,189 | schl. Tag -3,589 | Sharpe 1.93 || 24 M Median +39,349 | schl. Start +18,771 | verloren 0.09x | Haelften +36,181 / +43,790
+  Kern 1 V3 0.5 R9 1.5 K3_Vor 3                 +2,724 $/Mon | Rueckg. 11,684 | schl. Tag -4,501 | Sharpe 1.96 || 24 M Median +32,038 | schl. Start +19,650 | verloren 0.02x | Haelften +31,044 / +36,558
+  EMPFEHLUNG (Median >= 95 % des Besten, kleinster Rueckgang):
+  Kern 1 V3 1 R9 1.5 K3_Vor 3                   +3,282 $/Mon | Rueckg. 12,389 | schl. Tag -3,439 | Sharpe 1.91 || 24 M Median +42,239 | schl. Start +23,362 | verloren 0.09x | Haelften +41,015 / +48,566
+  Empfehlung + Gold/BTC/USDJPY                  +4,778 $/Mon | Rueckg. 13,095 | schl. Tag -4,171 | Sharpe 2.41 || 24 M Median +57,990 | schl. Start +39,113 | verloren 0.11x | Haelften +49,246 / +85,626
+
+=============== ERGEBNIS r825: Bausteine bestanden ['K3_Vor_FOMC'] | V3-Vol nein | Empfehlung Kern 1 V3 1 R9 1.5 K3_Vor 3 Median +42,239 vs Basis +41,157 -> BESSER

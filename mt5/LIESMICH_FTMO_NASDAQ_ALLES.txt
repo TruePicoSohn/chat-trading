@@ -1,3 +1,11 @@
+OPTIMIERUNG r825 (05.12.2026, nach der FVG-Fehlersuche): NEU Teil 5 "Vor-FOMC" (Magic 20261262)
+  Kauf 15:58 NY am Handelstag vor der Fed-Erklaerung, Verkauf 13:55 NY am FOMC-Tag (vor 14:00), 30 % Nennwert, max. 1,8 Lot.
+  Termine bis 26.01.2028 eingebaut (2027 laut Fed vorlaeufig) - Feld InpFO_Termine jaehrlich ergaenzen.
+  Getestet (vorab festgelegt, CFD-Kosten): Monatswechsel, Vor-Feiertag, Ueber-Nacht und V3 mit Vol-Steuerung = NICHT bestanden.
+  Vor-FOMC bestanden (t 2,23), aber 2010-18 ohne Effekt (+0,00 %), 2019-26 +0,24 % je Trade -> schwacher Beleg, kleiner Einsatz.
+  FTMO 100K, 24 Monate, nur dieser EA: Median +42.200 $ (vorher +41.200), Rueckgang 12.400 (12.970), Konto verloren 0,09x.
+  Mit Gold/BTC/USDJPY-EAs (Rueckkauf dann 10 %): +58.000 $.
+
 STAND 05.12.2026 ABENDS - DIESEN EA BENUTZEN: FTMO_Nasdaq_Alles_EA.mq5 (FTMO Swing 100K, US100.cash, M1, Hedging)
   Teile: Kern-Bot V2 (0,56 % je Trade) + V3 Rauschband (7,9 $/Pkt je 100K) + 9 Rueckkauf-Regeln (15 % je Regel, max. 0,9 Lot).
   FVG ist AUS: Dein MT5-Test (Vantage NAS100ft 2026, +89.220 EUR gesamt) zeigte Kern +47.800 / V3 +41.000 / Rueckkauf +26.300
