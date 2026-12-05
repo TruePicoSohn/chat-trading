@@ -2649,3 +2649,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Gegenpositionen (Simulation rechnet getrennt); V3/MSNR/FVG gibt es noch nicht als ATAS-Bot.
   → **Lektion 290: Viele Trades mit Vorsprung entstehen nicht aus EINER schnellen Strategie (Lektion 288), sondern aus mehreren seltenen, schwach korrelierten
   Bausteinen zu verschiedenen Tageszeiten. Der Verbund erfuellt ">= 3 Trades/Tag" im Schnitt UND verbessert Sharpe in beiden Zeitraeumen.**
+
+## Lektion 291 (05.12.2026, r820) - Breakeven hilft dem Kern-Bot nicht; fuer Lucid sind WENIGER Lots besser (2 statt 3 MNQ), Verbund mit 1 MNQ je Baustein am besten
+- Vorab c0bf2a0. Teil 1 Breakeven (Kern-Bot V2, gleicher Minutenpfad): ab +0,5R/+1R/+1,5R auf Einstieg bzw. +0,1R/+0,5R.
+  Keine Variante in BEIDEN Zeitraeumen besser. BE10 (ab +1R auf Einstieg): Lernen 0,36 -> 0,53, aber Pruefen 1,39 -> 1,32, $/Monat 944 -> 842, Rueckgang 12,4k -> 8,1k.
+  BE05 klar schlechter (Treffer 44 % -> 24 %). Bestaetigt Lektion 104/fruehere: Stop nicht nachziehen - die 2R-Gewinner laufen oft erst nach einem Ruecksetzer.
+- Teil 2 Lots, Lucid 50K Eval (2019-26, 10.000 Pfade): Kern-Bot 1/2/3/4/6 MNQ -> bestanden 32/55/46/38/26 %, Konto weg 12/41/54/62/74 %;
+  mittlerer Rueckgang im Pfad schon bei 2 MNQ 1.650 $ (Grenze 2.000 $) -> mehr Lots erhoehen nur das Sprengrisiko. Dynamisch (mehr Lots bei Gewinn/Puffer) 43-47 %, nicht besser.
+  Verbund r819: 1 MNQ je Baustein 62 % bestanden / 32 % weg (Median 49 Tage), 2 je Baustein nur 41 %.
+  → **Lektion 291: Fuer die 2.000-$-Grenze ist die Groesse der wichtigste Hebel - und zwar nach UNTEN: Kern-Bot mit 2 statt 3 MNQ besteht oefter (55 vs. 46 %).
+  Breakeven-Stops schneiden die spaeten 2R-Laeufe ab. Mehr Lots lohnen erst mit mehr Puffer (funded, groesseres Konto).**
