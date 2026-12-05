@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–290) und in den Skripten `backtest/nacht/r79x–r819`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–292) und in den Skripten `backtest/nacht/r79x–r821`.
 
 ---
 
@@ -110,6 +110,8 @@ Hinweise:
 | r816 | MNQ Hochfrequenz: 3.600 Varianten auf 10/30/60 s (Indikatoren + Auftragsfluss), Ausstiege auf 5-s-Kerzen | brutto PF ≈ 1,00, netto bester 0,77 → 0 bestanden |
 | r818 | Kern-Bot + Stärke-Bestätigungen (H1, F07, Rauschband, Lücke, Trend) | B mit H1+F07: Sharpe 1,39→1,64, Rückgang halbiert, Lucid 46→55 %; nicht streng bestanden → Vorwärtstest als Schalter |
 | r819 | Nasdaq-Verbund Kern-Bot + V3 Rauschband + MSNR + FVG-10m (je 1 MNQ) | **3,5 Trades/Tag** (77 % der Tage ≥ 3), Sharpe 0,93/1,81 statt 0,36/1,39, Lucid 47→55 % – Ziel erreicht; ATAS-Bots für V3/MSNR/FVG fehlen noch |
+| r820 | Breakeven-Stop + Lot-Größen (Lucid) | Breakeven hilft nicht; Kern-Bot besser mit 2 statt 3 MNQ (55 vs. 46 % bestanden); Verbund 1 MNQ je Baustein (62 %) |
+| r821 | Verbund erweitern (291 Kandidaten) + Tick-Bestätigung | Erweiterung schlechter (1,81→1,63); Ticks bestätigen Kern, V3, FVG (Minute = Tick), MSNR verliert 2025-26 → weglassen |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

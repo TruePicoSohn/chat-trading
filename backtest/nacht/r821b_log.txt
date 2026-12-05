@@ -1,0 +1,9 @@
+r821b - Tick-Bestaetigung | Bausteine: Kern, V3, MSNR, FVG-10m-MSNR-4h + []
+  A1 FVG 10m Kante Ziel MSNR-4h                      n 1034 | Minute: PF 1.26 Summe   +5,285 Pkt | Tick: PF 1.25 Summe   +5,163 Pkt | Korr 1.00 | BESTAETIGT
+  MSNR-Durchbruch                                    n   78 | Minute: PF 0.86 Summe     -660 Pkt | Tick: PF 0.86 Summe     -665 Pkt | Korr 1.00 | nicht bestaetigt
+  Kern-Bot V2 (A+B, Einzeltrades)                    n  405 | Minute: PF 1.58 Summe  +10,593 Pkt | Tick: PF 1.57 Summe  +10,514 Pkt | Korr 1.00 | BESTAETIGT
+  V3 (Tagessummen)                                   n  266 | Minute: PF 1.30 Summe   +4,019 Pkt | Tick: PF 1.30 Summe   +4,020 Pkt | Korr 1.00 | BESTAETIGT
+
+Verbund auf Ticks (je 1 MNQ, Einzeltrades, ohne Tagesregeln des Kern-Bots): 491 Tage | PF (Tage) 1.63 | +1,628 $/Monat | Sharpe 2.50
+
+=============== ERGEBNIS r821b: 3 von 4 Bausteinen auf Ticks bestaetigt | Verbund PF 1.63 -> NICHT VOLL BESTAETIGT

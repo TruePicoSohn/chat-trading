@@ -2659,3 +2659,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Verbund r819: 1 MNQ je Baustein 62 % bestanden / 32 % weg (Median 49 Tage), 2 je Baustein nur 41 %.
   → **Lektion 291: Fuer die 2.000-$-Grenze ist die Groesse der wichtigste Hebel - und zwar nach UNTEN: Kern-Bot mit 2 statt 3 MNQ besteht oefter (55 vs. 46 %).
   Breakeven-Stops schneiden die spaeten 2R-Laeufe ab. Mehr Lots lohnen erst mit mehr Puffer (funded, groesseres Konto).**
+
+## Lektion 292 (05.12.2026, r821) - Mehr Bausteine machen den Verbund schlechter (Auswahl-Ueberanpassung); Tick-Bestaetigung: Kern, V3, FVG halten, MSNR verliert 2025-26
+- Vorab 269b0ad. r821a: 291 Kandidaten aus der r578-Bibliothek + VB85/V1-ORB, Auswahl NUR auf 2010-18 (38 zulaessig, 4 aufgenommen: FVG 15m/30m Ziel VP-Monat,
+  C MSNR-4h-Durchbruch + FVG 60m, FVG 15m Ziel VP-Tag). Lernen Sharpe 0,93 -> 1,45, Pruefen 2019-26 aber 1,81 -> 1,63 (Lucid 62 -> 57 % bei gleicher Schwankung)
+  -> NICHT besser. Der vierte Zusatz war im Pruefen sogar negativ (PF 0,97). Wer aus 291 waehlt, passt sich dem Lernzeitraum an.
+- r821b Tick-Bestaetigung (625 echte MNQ-Tick-Tage, Fuellung/Stop/Ziel Tick fuer Tick, gleiche Signale): Minute und Tick praktisch identisch (Korrelation 1,00):
+  FVG-10m-MSNR-4h PF 1,26 -> 1,25 (1.034 Trades), Kern-Bot V2 1,58 -> 1,57 (405), V3 1,30 -> 1,30 (266 Tage) = BESTAETIGT.
+  MSNR-Durchbruch 0,86 -> 0,86 (78 Trades, -660 Pkt): Modell stimmt, aber der Baustein verliert in diesen 2 Jahren -> nach Vorab-Regel nicht bestaetigt.
+  Verbund auf Ticks (4 Bausteine, je 1 MNQ): PF (Tage) 1,63, Sharpe 2,50, +1.628 $/Monat.
+  → **Lektion 292: Der Verbund-Effekt kommt von WENIGEN, gut begruendeten, schwach korrelierten Bausteinen - nicht davon, moeglichst viele Varianten zu stapeln.
+  Fuer die MT5-Umsetzung: Kern-Bot + V3 + FVG-10m-MSNR-4h (alle tick-bestaetigt, zusammen ~3,5 Trades/Tag); MSNR-Durchbruch vorerst weglassen.**
