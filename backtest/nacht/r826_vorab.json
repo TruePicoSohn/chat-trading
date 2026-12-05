@@ -1,0 +1,12 @@
+{
+  "runde": "r826",
+  "datum": "2026-12-05",
+  "frage": "Nutzer: 'Rueckkauf-Regeln auf anderen Indizes (Nikkei, ASX) - dann versuch das'. FTMO Swing 100K.",
+  "hypothese": "Der Rueckkauf-Korb des Bots (genau D01, D06, D12, D14, D18, D28, D32, D35, D118 - auf NQ in r788 gewaehlt, hier KEINE Neuauswahl) wirkt auch auf anderen Index-CFDs, die anders laufen als der Nasdaq.",
+  "maerkte": "JPXJPY (Nikkei/JP225), AUXAUD (ASX/AUS200), GRXEUR (DAX/GER40), FRXEUR (CAC/FRA40), UKXGBP (FTSE/UK100), HKXHKD (HSI/HK50), SPXUSD (S&P/US500, US-korreliert); NSXUSD nur Kontrolle der Rechnung. HistData M1 2013-2026, Tageskerze = Kassasitzung wie r809.",
+  "hinweis_vorwissen": "r809 hatte auf JPX/AUX einzelne andere Regeln (D31, D03-D05) gut gesehen - der hier getestete 9er-Korb wurde dort nicht als Korb bewertet.",
+  "rechnung": "je Regel eigene Position, 10 % Nennwert von 100K, Ein-/Ausstieg zum Kassaschluss; Kosten wie r809: 0,03 % je Runde + 0,02 % Nennwert je Kalendertag. Tagesbewertung zum Schluss.",
+  "bestehen": "je Markt (Korb): Sharpe der Tagesreihe >= 0,3 UND PF der Tage >= 1,1 in Lernen 2013-19 UND Pruefen 2020-26, UND einseitiger t-Test der Monatsergebnisse im Pruefen mit BH-FDR q 0,10 ueber die 7 Maerkte (ohne Kontrolle).",
+  "danach": "FTMO 100K Swing (flotte r797, 47 Starts 2021-01..2024-11, je 24 M, Puffer 5.000): Nasdaq-EA (Kern 1, V3 1, Rueckkauf NQ 15 %, Vor-FOMC 30 %) + alle bestandenen Maerkte mit gemeinsamem Faktor 0/0,5/1/1,5/2 (x 10 % je Regel) und Rueckkauf-NQ x1/x1,5; Wahlregel wie r823. Nur wenn besser als die Basis (Median +42.200 $) -> Umsetzung im EA (mehrere Symbole in EINEM EA).",
+  "art": "Markt-Pruefung vorab festgelegt; Portfolio-Teil beschreibend."
+}
