@@ -1,0 +1,18 @@
+{
+  "runde": "r822",
+  "datum": "2026-12-05",
+  "frage": "Nutzer: 'und wenn man die (Nasdaq-Verbund) mit den R9 noch verbindet? also Uebernachthaltung? wir suchen jetzt nur noch fuer Swing 200K FTMO' + 'alles soll in einem Bot sein'.",
+  "art": "beschreibend (2021-26 liegt im Pruefzeitraum von r819; Bausteine vorher festgelegt, hier nichts ausgewaehlt oder optimiert)",
+  "daten": "Tagesreihen 100K-Einheiten: r808 (tag_bot r770: Nasdaq V2 17,5 $/Pkt, Gold, BTC, USDJPY; r9a = 9 Rueckkauf-Regeln je 10 %); r819_tage.parquet (V3, FVG je 1 MNQ = 2 $/Pkt, MNQ-Kosten 1,74 Pkt). MSNR-Durchbruch NICHT dabei (Nutzer + r821b).",
+  "varianten": {
+    "P0": "jetziger Plan: alle Bots + 9 Regeln",
+    "PA": "P0 + V3 + FVG mit gleichen $/Pkt wie der Kern-Bot (x 8,75 von 1 MNQ)",
+    "PB": "wie PA, Nasdaq-Teil (V2+V3+FVG) skaliert auf die Tages-Schwankung von V2 allein",
+    "N0": "nur Nasdaq: V2 + 9 Regeln",
+    "NA": "nur Nasdaq: V2 + V3 + FVG (x 8,75) + 9 Regeln",
+    "NB": "wie NA, Nasdaq-Intraday-Teil auf Schwankung von V2 skaliert"
+  },
+  "pruefung": "flotte (r797): 1 Konto, Gebuehr, 80 %, Auszahlung ab 2.000 alle 14 Tage, nach Verlust neu kaufen; 47 Starts 2021-01..2024-11, je 12/24 Monate; Puffer 0 und 10.000 (200K); Ausgabe x 2. Dazu ohne Prop-Regeln: $/Monat, Sharpe, PF (Tage), groesster Rueckgang, schlechtester Tag, Tage < -5 % (200K: -10.000), Korrelation Verbund-Teil zu R9.",
+  "entscheidung": "Verbund aufnehmen, wenn PA oder PB (bzw. NA/NB) bei Puffer 10.000 hoeheren Median netto 24 M hat UND 'Konto verloren in 24 M' nicht hoeher ist als P0 (bzw. N0). Sonst bleibt der Plan.",
+  "danach": "EIN MT5-EA fuer den Nasdaq-Teil (Kern V2 + gewaehlte Verbund-Bausteine + 9 Rueckkauf-Regeln), je Baustein Schalter und eigene Magic."
+}
