@@ -1,0 +1,46 @@
+NASDAQ-VERBUND fuer MT5 (05.12.2026) - 3 Bausteine, zusammen ~3,5 Trades je Tag
+=============================================================================
+
+Was im Test herauskam (Python, 16 Jahre NQ/MNQ + 625 echte Tick-Tage 2024-26):
+  Baustein                              Trades/Tag   Sharpe 2010-18 / 2019-26   Tick-Bestaetigung (Minute -> Tick)
+  1 Kern-Bot V2 (Eroeffnung + Vortag)       0,7         0,36 / 1,39              PF 1,58 -> 1,57
+  2 V3 Rauschband (Zarattini-Paper)         0,3-0,7     0,80 / 0,94              PF 1,30 -> 1,30
+  3 FVG 10 Min, Ziel MSNR-4h                2,1         0,79 / 1,15              PF 1,26 -> 1,25
+  Verbund (je 1 MNQ)                        ~3,5        Sharpe 2019-26 ~1,8, auf Ticks 2024-26 PF (Tage) 1,63
+  Der MSNR-Durchbruch ist NICHT dabei (verlor 2025-26).
+
+DATEIEN
+  Kern_Bot_MNQ_V2_FTMO_EA.mq5      Baustein 1 (gibt es schon, Magic 20261201)
+  Nasdaq_V3_Rauschband_EA.mq5      Baustein 2 (neu, Magic 20261211)
+  Nasdaq_FVG10_MSNR4h_EA.mq5       Baustein 3 (neu, Magic 20261212)
+
+EINRICHTEN (alle drei auf DASSELBE Symbol, je ein eigener M1-Chart)
+  - Symbol: US100 / NAS100 (CFD) oder NQ/MNQ-Future. Hedging-Konto noetig (FTMO MT5 ist Hedging).
+    Auf einem Netting-Konto (viele Futures-Broker) wuerden sich die drei Positionen gegenseitig aufheben!
+  - Groesse: "$ je Punkt" = 2 bedeutet "wie 1 MNQ" (getestet je Baustein 1 MNQ).
+    Beim Kern-Bot: InpUSDjePunkt = 2 und InpEinsatz = 1.0 setzen (Standard dort ist 14 x 1,25 fuer FTMO 100K).
+  - Zeit: InpZeitModus = 1 (Broker GMT+2/+3 mit US-Sommerzeit, z. B. FTMO). Anderer Broker: Modus 2 + Offset.
+  - Strategietester: Modell "Jeder Tick basierend auf echten Ticks", Chart/Zeitrahmen M1,
+    Startdatum mind. 45 Tage nach Beginn der M1-Historie (die EAs lesen beim Start 40-45 Tage zurueck).
+  - Jeden EA einzeln testen, dann alle drei gemeinsam (Tester: drei Laeufe, Ergebnisse addieren).
+
+WAS DIE EAs TUN (Zeiten New York)
+  V3 Rauschband: alle 30 Min (10:00 ... 15:30) Schluss gegen ein Band aus Eroeffnung/Vortagesschluss
+    +/- mittlere Tagesbewegung zur selben Uhrzeit (14 Tage). Ueber Band = long, unter = short,
+    raus wenn der Kurs unter max(Band, VWAP) faellt (short gespiegelt). Flat 16:00.
+    Im Test OHNE festen Stop. Fuer Prop-Konten Not-Stop setzen (InpNotStopPro z. B. 1.5 = 1,5 %),
+    das trifft fast nie, aendert die Ergebnisse kaum.
+  FVG 10 Min: Luecke zwischen 10-Min-Kerzen (Tief(k) > Hoch(k-2) bzw. gespiegelt), Limit an der
+    Kante, Stop 0,1 ATR hinter der Luecke, Ziel = naechstes frisches MSNR-4h-Level (mind. 1R).
+    Auftrag 120 Min gueltig, Fuellung bis 15:55, max. 3 Trades/Tag, raus spaetestens 15:55.
+
+ABWEICHUNGEN ZUM PYTHON-TEST (bewusst klein gehalten)
+  - CFD: Kurse/Volumen des Brokers statt CME (VWAP aus Tick-Volumen).
+  - FVG-Limit: MT5 fuellt bei Beruehrung (Python: erst 1 Tick durch) - eher etwas mehr Fuellungen.
+  - Liegen zwei FVG-Auftraege gleichzeitig, gewinnt in MT5 der zuerst gefuellte (live-richtig).
+  - Ich konnte die EAs hier NICHT kompilieren (kein MetaEditor in dieser Umgebung).
+    Bitte in MetaEditor kompilieren; Fehlermeldungen einfach schicken, ich behebe sie.
+
+LUCID 50K FLEX (Monte Carlo r820): Verbund mit 1 MNQ je Baustein ~62 % bestanden, 2 je Baustein nur 41 %.
+FTMO: Groesse ueber "$ je Punkt" hochsetzen (z. B. 100K: Kern 14 x 1,25 wie bisher; V3/FVG gleiches Risiko).
+Erst auf DEMO laufen lassen.

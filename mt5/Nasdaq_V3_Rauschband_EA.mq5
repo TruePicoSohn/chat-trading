@@ -174,7 +174,7 @@ void Kerze(const MqlRates &r, bool live)
    }
    if(!tagGueltig) return;
    schlussHeute = r.close;
-   double hlc3 = (r.high + r.low + r.close) / 3.0, v = (double)MathMax(r.tick_volume, 1);
+   double hlc3 = (r.high + r.low + r.close) / 3.0, v = r.tick_volume > 0 ? (double)r.tick_volume : 1.0;
    cpv += hlc3 * v; cv += v;
    int me = mi + 1;                                             // Kerzenende
    if(me < 570 + InpTakt || me >= 960 || (me - 570) % InpTakt != 0) return;
