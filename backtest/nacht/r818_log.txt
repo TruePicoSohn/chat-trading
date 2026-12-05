@@ -1,0 +1,40 @@
+r818 - Kern-Bot V2 + Staerke-Bestaetigungen | Vorab nacht/r818_vorab.json (Commit 17ad6f1)
+
+=== LERNEN 2010-2018: 2193 Tage | Kandidaten 2066 (Rauschband vorhanden 100%) | BASIS Sharpe 0.36 | +248 $/M | PF 1.06 | Trades 1720 | DD 21,273 | Tag -5,932
+V1 Sharpe  0.58 (+0.23) |   +342 $/M | PF 1.12 | Trades  1243 | DD 10,659 | Tag -1,273 | gestrichen 680 | p_boot 0.149
+V2 Sharpe  0.37 (+0.01) |   +227 $/M | PF 1.07 | Trades  1383 | DD 13,421 | Tag -1,273 | gestrichen 406 | p_boot 0.474
+V3 Sharpe  0.37 (+0.01) |   +230 $/M | PF 1.08 | Trades  1299 | DD 18,094 | Tag -5,932 | gestrichen 632 | p_boot 0.450
+V4 Sharpe  0.29 (-0.07) |   +182 $/M | PF 1.06 | Trades  1413 | DD 16,164 | Tag -5,932 | gestrichen 485 | p_boot 0.683
+V5 Sharpe  0.45 (+0.09) |   +307 $/M | PF 1.08 | Trades  1590 | DD 24,347 | Tag -5,932 | gestrichen 183 | p_boot 0.086
+V6 Sharpe  0.09 (-0.27) |    +54 $/M | PF 1.02 | Trades  1350 | DD 27,991 | Tag -5,932 | gestrichen 539 | p_boot 0.950
+V7 Sharpe  0.68 (+0.33) |   +375 $/M | PF 1.16 | Trades  1018 | DD 14,563 | Tag -1,273 | gestrichen 926 | p_boot 0.099
+
+=== PRUEFEN 2019-2026: 1950 Tage | Kandidaten 1715 (Rauschband vorhanden 100%) | BASIS Sharpe 1.39 | +944 $/M | PF 1.28 | Trades 1403 | DD 12,369 | Tag -1,305
+V1 Sharpe  1.64 (+0.25) |   +957 $/M | PF 1.41 | Trades  1025 | DD  6,505 | Tag   -925 | gestrichen 578 | p_boot 0.135 p_zufall 0.0080
+V2 Sharpe  1.59 (+0.20) |   +987 $/M | PF 1.37 | Trades  1140 | DD  6,632 | Tag -1,004 | gestrichen 331 | p_boot 0.101 p_zufall 0.0335
+V3 Sharpe  1.38 (-0.01) |   +836 $/M | PF 1.32 | Trades  1075 | DD 11,938 | Tag -1,305 | gestrichen 520 | p_boot 0.488 p_zufall 0.3198
+V4 Sharpe  1.24 (-0.15) |   +765 $/M | PF 1.27 | Trades  1139 | DD 10,770 | Tag -1,305 | gestrichen 406 | p_boot 0.828 p_zufall 0.7541
+V5 Sharpe  1.34 (-0.05) |   +882 $/M | PF 1.27 | Trades  1298 | DD 11,595 | Tag -1,305 | gestrichen 149 | p_boot 0.843 p_zufall 0.3188
+V6 Sharpe  1.31 (-0.08) |   +806 $/M | PF 1.29 | Trades  1142 | DD 11,932 | Tag -1,298 | gestrichen 399 | p_boot 0.734 p_zufall 0.1024
+V7 Sharpe  1.53 (+0.14) |   +843 $/M | PF 1.41 | Trades   843 | DD  6,515 | Tag   -915 | gestrichen 776 | p_boot 0.290 p_zufall 0.0190
+
+=== URTEIL (Basis Sharpe Lernen 0.36 | Pruefen 1.39, +944 $/M, DD 12,369)
+id  sh_L  sh_P  mon_P  pf_P  dd_P  tag_P     p  besser_L  besser_P  geld_ok  p_bh  bestanden
+V1 0.585 1.640    957  1.41  6505   -925 0.135      True      True     True 0.473      False
+V2 0.369 1.592    987  1.37  6632  -1004 0.100      True      True     True 0.473      False
+V3 0.370 1.382    836  1.32 11938  -1305 0.488      True     False     True 0.843      False
+V4 0.287 1.238    765  1.27 10770  -1305 0.828     False     False     True 0.843      False
+V5 0.450 1.336    882  1.27 11595  -1305 0.843      True     False     True 0.843      False
+V6 0.088 1.307    806  1.29 11932  -1298 0.734     False     False     True 0.843      False
+V7 0.681 1.534    843  1.41  6515   -915 0.290      True      True     True 0.677      False
+BESTANDEN: keine
+
+Lucid 50K Flex Eval (3 MNQ, Pruefzeitraum 2019-26, Block-Bootstrap 10.000x):
+  BASIS  bestanden 46% | Tage bis bestanden Median 24
+  V1     bestanden 55% | Tage bis bestanden Median 33
+  V2     bestanden 54% | Tage bis bestanden Median 30
+  V3     bestanden 50% | Tage bis bestanden Median 31
+  V4     bestanden 46% | Tage bis bestanden Median 30
+  V5     bestanden 45% | Tage bis bestanden Median 26
+  V6     bestanden 46% | Tage bis bestanden Median 28
+  V7     bestanden 54% | Tage bis bestanden Median 36

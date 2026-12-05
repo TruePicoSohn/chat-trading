@@ -1,0 +1,8 @@
+id,sh_L,sh_P,mon_P,pf_P,dd_P,tag_P,p,besser_L,besser_P,geld_ok,p_bh,bestanden
+V1,0.585,1.64,957,1.41,6505,-925,0.135,True,True,True,0.47250000000000003,False
+V2,0.369,1.592,987,1.37,6632,-1004,0.1005,True,True,True,0.47250000000000003,False
+V3,0.37,1.382,836,1.32,11938,-1305,0.488,True,False,True,0.843,False
+V4,0.287,1.238,765,1.27,10770,-1305,0.828,False,False,True,0.843,False
+V5,0.45,1.336,882,1.27,11595,-1305,0.843,True,False,True,0.843,False
+V6,0.088,1.307,806,1.29,11932,-1298,0.734,False,False,True,0.843,False
+V7,0.681,1.534,843,1.41,6515,-915,0.29,True,True,True,0.6766666666666666,False

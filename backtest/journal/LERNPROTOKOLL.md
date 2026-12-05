@@ -2625,3 +2625,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   → **Lektion 288: Auf Sekunden-Ebene ist MNQ fuer Kerzen-/Fluss-Signale ein Muenzwurf - und jeder Trade kostet 1 Pkt bei 2-4 Pkt Risiko. Hochfrequenz lohnt
   nur mit echtem Vorsprung im Orderbuch/in der Latenz (Market Making, Co-Location), nicht mit Indikatoren. Bestaetigt Lektion 161/280/288-Kurve: je haeufiger,
   desto sicherer PF < 1.**
+
+## Lektion 289 (05.12.2026, r818) - Kern-Bot + Staerke-Bestaetigungen: B-Qualitaet ist der rote Faden, statistisch aber (noch) nicht streng gesichert
+- Vorab 17ad6f1 (r817 auf fremden Indizes vom Nutzer abgebrochen, nicht gelaufen: "nur Nasdaq"). 7 Verbindungen auf Kern-Bot V2, Lernen NQ 2010-18 / Pruefen MNQ 2019-26.
+- B-Filter, die STAERKE/ABSTAND messen, verbessern B in BEIDEN Zeitraeumen:
+  V1 B mit H1 + F07 (Level weit vom Vortagesschluss UND nachts unberuehrt): Sharpe 0,36 -> 0,58 / 1,39 -> 1,64, Rueckgang 12,4k -> 6,5k $, schlechtester Tag -1.305 -> -925 $,
+     $/Monat gleich (957), p Zufalls-Streichung 0,008, Block-Bootstrap 0,135 -> BH 0,47 -> NICHT bestanden.
+  V2 B mit Rauschband: 0,37 / 1,59, Rueckgang 6,6k, p 0,034 / 0,10. V7 Konfluenz (A Rauschband + B H1+F07+Rauschband): 0,68 / 1,53, PF 1,41, aber weniger $/Monat.
+- Was NICHT hilft: Lueckenrichtung fuer B (V3), Trend SMA20 fuer A oder B (V4/V6, schadet), Rauschband fuer A (V5, A misst Staerke schon selbst).
+- Lucid 50K Eval (3 MNQ): Basis 46 % (24 Tage) -> V1 55 % (33), V2 54 % (30), V7 54 % (36) - weniger Kontosprengungen, dafuer langsamer.
+  → **Lektion 289: Das grosse Bild auf Nasdaq: A (Eroeffnungsimpuls) ist schon ein Staerke-Filter; B (Vortages-Ausbruch) braucht einen. Drei unabhaengige
+  B-Staerkemasse (H1 r804, F07 r803, Rauschband r818) verbessern jeweils beide Zeitraeume und halbieren den Rueckgang - die Richtung ist konsistent, aber kein
+  einzelner Test schafft die strenge Huerde (Block-Bootstrap der Sharpe-Differenz hat wenig Trennschaerfe). Status: BEOBACHTEN / Vorwaertstest als Schalter
+  (H1 ist im ATAS-Bot schon als Schalter "BAbstand" vorhanden), nicht stillschweigend live. Trendfilter bleiben fuer den Kern-Bot schaedlich.**
