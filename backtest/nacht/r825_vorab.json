@@ -1,0 +1,19 @@
+{
+  "runde": "r825",
+  "datum": "2026-12-05",
+  "frage": "Nutzer: 'mit den neuen Erkenntnissen und Fehlerbehebungen neue bessere Sachen machen, optimieren' - FTMO Swing 100K, nur Nasdaq.",
+  "lehre_r824": "keine ict_lib.sim / keine ueberlappenden Limit-Auftraege; nur Bausteine mit eigener, streng zeitlicher Rechnung (eine Position je Baustein, Ein-/Ausstieg zu festen Zeiten).",
+  "basis": "Kern V2 (r770, 0,56 %) + V3 (r819, 7,9 $/Pkt je 100K) + 9 Rueckkauf-Regeln (r789, 15 %) - alle in MT5 2026 bestaetigt (r824).",
+  "daten": "NQ RTH-Tageskerzen 2010-06..2026-11 (r788_NQ_5m), 5-Min fuer 13:55-Kurse; FOMC-Termine nacht/fomc_termine.txt. Kosten wie Rueckkauf: 1,5 Pkt je Runde + 0,02 % Nennwert je Kalendertag.",
+  "kandidaten_nur_long_swing": {
+    "K1_Monatswechsel": "Kauf Schluss vorletzter Handelstag des Monats, Verkauf Schluss 3. Handelstag des neuen Monats (Lakonishok/Smidt, McConnell/Xu)",
+    "K2_Vor_Feiertag": "Kauf Schluss des Vortags, Verkauf Schluss des letzten Handelstags vor einem Wochentags-Feiertag (Ariel)",
+    "K3_Vor_FOMC": "Kauf Schluss Vortag, Verkauf 13:55 NY am FOMC-Tag vor der Erklaerung (Lucca/Moench)",
+    "K4_Ueber_Nacht": "jeden Tag Kauf 16:00-Schluss, Verkauf naechste 09:30-Eroeffnung (Overnight-Drift)",
+    "K5_V3_Vol_Steuerung": "V3-Tagesergebnis x clip(sigma_ziel / sigma_14 der NQ-Tagesrenditen bis Vortag, 0, 4); sigma_ziel so, dass der mittlere Faktor im Lernzeitraum 1 ist (Zarattini/Aziz/Barbon)"
+  },
+  "bestehen_K1_K4": "Netto-Mittel je Trade > 0 in Lernen 2010-18 UND Pruefen 2019-26, t-Wert ueber 2010-26 >= 2, und BH-FDR q = 0,10 ueber K1-K4 (einseitige p-Werte).",
+  "bestehen_K5": "Sharpe der V3-Tagesreihe mit Vol-Steuerung hoeher als ohne in BEIDEN Zeitraeumen.",
+  "danach": "Bestandene Bausteine zum Nasdaq-EA: FTMO 100K Swing (flotte r797, 47 Starts 2021-01..2024-11, je 24 M, Puffer 5.000), Gitter Kern/V3 je x0,5/1/1,5, Rueckkauf x1/1,5/2 (von 10 %), neue Bausteine je 0/10/20/30 % Nennwert; Wahlregel wie r823 (verloren <= 0,10x, schlechtester Start > 0, Median >= 95 % des Besten, kleinster Rueckgang), Vergleich mit r823 ohne FVG (Kern 1 V3 1 R9 1,5: +41.200 $). Danach EA-Umsetzung.",
+  "art": "K1-K5 Pruefung vorab festgelegt; Portfolio-Teil beschreibend (2021-26)."
+}
