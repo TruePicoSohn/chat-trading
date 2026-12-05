@@ -1,0 +1,13 @@
+{
+  "runde": "r829",
+  "datum": "2026-12-05",
+  "frage": "Nutzer: 'jetzt mit neuen Erkenntnissen optimieren/verbessern'.",
+  "erkenntnis": "FTMO-Tagesgrenze = Kontostand 00:00 CE(S)T - 5 %, Equity inkl. offener Positionen (r828). Server GMT+2+DST -> FTMO-Tag beginnt 01:00 Serverzeit. Offene Rueckkauf-Verluste aus Vortagen fressen die Tagesgrenze.",
+  "idee_mitternachts_neustart": "Rueckkauf-Positionen, die zum Tagesende im Minus liegen, kurz VOR dem FTMO-Tageswechsel schliessen und kurz DANACH gleich gross neu eroeffnen (Regel, Einstiegstag und Ausstieg unveraendert). Der Verlust ist dann im Kontostand -> neuer Tag mit voller Grenze. Positionen im Plus bleiben (Puffer). Ueber Wochenenden/Feiertage KEIN Neustart (Strategie bleibt wie getestet) -> dort zaehlt der Offenbetrag voll.",
+  "rechnung": "carry_eff = Offenbetrag je Position: >= 0 voll, < 0 nur nach Wochenende/Feiertag; Kosten je Neustart 1,5 Pkt x Stueck (Spread), als Tagesergebnis gebucht.",
+  "gitter": "Kern x0,5/1/1,5, V3 x0,5/1/1,5, Rueckkauf 5/10/15/20 % je Regel, Vor-FOMC 0/30 %. FTMO 100K, 47 Starts 2021-01..2024-11, je 24 M, Puffer 5.000, flotte(carry=carry_eff).",
+  "wahlregel": "wie r828: verloren <= 0,10x, schlechtester Start > 0, Schutz-Tage (Tag + Offen <= -4.500) <= 1 je Jahr; Median >= 95 % des Besten, kleinster Rueckgang. Besser als r828 (Median +33.100 $, 0x)?",
+  "stress": "Empfehlung zusaetzlich mit V3 x0,65 (MT5 NAS100-Cash-Test lieferte 64 % der Rechnung): muss weiterhin verloren <= 0,10x und Median > r828-Empfehlung mit V3 x0,65 haben.",
+  "danach": "EA: Neustart-Funktion fuer Rueckkauf (Zeiten in Serverzeit einstellbar, Standard Schliessen 23:50, Oeffnen 01:05), Konto-Schutz-Tag auf FTMO-Tag (01:00 Server) ausrichten.",
+  "art": "beschreibend (2021-26), Groessen per Gitter; Regeln der Teile unveraendert."
+}
