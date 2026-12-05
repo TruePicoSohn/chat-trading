@@ -1,0 +1,38 @@
+FTMO SWING 100K - ALLE PROFITABLEN BOTS (Stand 05.12.2026, nach r824-r830)
+=========================================================================
+
+4 EAs, je ein eigener Chart, alle auf DEMSELBEN FTMO-Konto (Hedging, FTMO MT5 ist Hedging):
+
+DATEI                         CHART          MAGIC                EINSTELLUNG (schon voreingestellt fuer 100K)
+FTMO_Nasdaq_Alles_EA          US100.cash M1  20261230, 50-58, 60  Kern-Bot V2 0,56 % je Trade + V3 Rauschband 7,9 $/Pkt + 9 Rueckkauf-Regeln 5 % je Regel
+                                                                  (FVG aus, Vor-FOMC aus), Konto-Schutz 4,5 %/Tag, Gesamt-Schutz -9 %, Netting-Sperre
+FTMO_Gold_Plan_EA             XAUUSD         20261231             Gold-Nacht NEU 0,625 % + ALT 0,625 % je Trade, Longs bis 02:00 NY (Mo-Do)
+FTMO_BTC_Plan_EA              BTCUSD         20261232             BTC US-Vormittag, Teil 1 0,625 % bis Stop, Teil 2 gleiche Lots, raus am selben Tag
+USDJPY_FTMO_Max_EA            USDJPY         20261233             Monatsletzter zum Tokio-Fixing short, 2 Std., 3 % bis Not-Stop 0,70 %
+
+NICHT zusaetzlich laufen lassen: FTMO_Index_Plan_EA / _IBS_EA / _R9_EA, Kern_Bot_..., Nasdaq_V3_..., Nasdaq_FVG10_..., FTMO_Nasdaq_Alles_R823_EA
+(alle im Nasdaq-EA enthalten oder veraltet) - sonst wird doppelt gehandelt.
+
+WARUM DIESE 4 (alle mit sauberer Rechnung und der echten FTMO-Regel geprueft)
+  - Nasdaq: Kern und V3 im MT5-Test des Nutzers bestaetigt (Korrelation 0,92-0,96 zur Rechnung), Rueckkauf mit 5 % passend zur FTMO-Tagesgrenze
+    (offene Verluste aus Vortagen zaehlen; mit 15 % schloss der Konto-Schutz 73 Positionen, r827/r828).
+  - Gold, BTC, USDJPY: eigene Rechnung r770; MT5-Tests des Nutzers (Vantage-Fassungen, gleiche Regeln, 2025-26):
+    Gold ALT+NEU Asien PF 3,09 | BTC US-Vormittag PF 1,55 | USDJPY Monatsletzter PF 3,68.
+  - Verworfen: FVG (Rechenfehler, r824), Vor-FOMC (bringt mit echter Regel kaum etwas, r828), Rueckkauf auf anderen Indizes (r826),
+    Kalender-Effekte (r825), Mitternachts-Neustart (r829).
+
+ERWARTUNG (Python 2021-01 bis 2026-11, FTMO 100K Swing, 47 Starts je 24 Monate, 5.000 $ Puffer, Tagesgrenze inkl. offener Positionen, r830)
+                                              $/Monat ohne Prop-Regeln   Median netto 24 M   schlechtester Start   Konto verloren
+  nur Nasdaq-EA                                       +2.780                 +33.100 $            +13.300 $               0x
+  alle 4 EAs                                          +4.270                 +45.900 $            +34.600 $               0x
+  alle 4, V3 mit den CFD-Kosten aus dem MT5-Test      +3.880                 +42.000 $            +29.000 $               0x
+  Netto = nach FTMO-Gebuehr und 80 % Gewinnanteil. Realistisch je 100K-Konto in 2 Jahren etwa +42.000 bis +46.000 $.
+  Schlimmster Tag inkl. offener Positionen ~ -4.500 bis -5.000 $ (FTMO-Grenze 5.000 $) -> knapp, aber in der Rechnung nie gerissen.
+
+WICHTIG
+  - Der Konto-Schutz im Nasdaq-EA misst das GANZE Konto (auch Gold/BTC/USDJPY), schliesst aber nur die eigenen Nasdaq-Positionen.
+  - Strategietester: mit einem Hedging-Konto eingeloggt (FTMO-Demo/Free Trial), "Jeder Tick basierend auf echten Ticks", Waehrung = Kontowaehrung
+    (NICHT "Gewinn in Pips"). Jeden EA einzeln testen; Ergebnisse addieren.
+  - Margin (Swing 1:30): im unguenstigsten Fall Nasdaq ~20 Lot US100 + Gold + BTC gleichzeitig - im Demo-Konto pruefen.
+  - FTMO-Tag beginnt 00:00 MEZ = 01:00 Serverzeit (Server GMT+2 + Sommerzeit). Zeitmodus 1 in allen EAs.
+  - Erst Demo, dann echt. Hier NICHT kompiliert - Fehlermeldungen schicken.

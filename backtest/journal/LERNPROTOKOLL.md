@@ -2750,3 +2750,11 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Cash-CFD), dazu fehlende Trend-Tage (04.04.2025 Python +378, MT5 kein Trade - Konto-Schutz hatte nach den grossen Rueckkauf-Verlusten gesperrt).
   → **Lektion 299: Auf CFDs rechne fuer V3 mit ~3,5-4 Pkt Kosten je Trade statt 1,74. Und ein Teil, der den Konto-Schutz ausloest, kostet auch die anderen Teile -
   Groesse jedes Teils muss zur gemeinsamen Tagesgrenze passen.**
+
+## Lektion 300 (05.12.2026, r830) - Gesamtplan FTMO 100K mit echter Tagesgrenze: alle 4 Bots, ~+42-46k $ je Konto in 24 Monaten
+- Pruefung (keine Auswahl): Nasdaq-EA (Kern 1, V3 1, Rueckkauf 5 %) + Gold 0,625+0,625 % + BTC 0,625 % + USDJPY 3 % (r770). BTC und USDJPY halten nicht ueber
+  den FTMO-Tageswechsel; Gold haelt Longs bis 02:00 NY, Verlust durch Stop <= 1,25 %.
+- Median 24 M +45.900 $, 0x verloren; mit V3 x0,65 (CFD-Kosten) +42.000 $, 0x. Ganz vorsichtig (Gold-Vortagesverlust zaehlt nochmals) 0,51x - einziger Tag
+  06.08.2024 (Nasdaq -2.662, offener Rueckkauf -1.134, Gold -1.278); der Gold-Verlust war ein voller Stop am 05.08. (verbucht) -> Doppelzaehlung, real kein Riss.
+  USDJPY 2 statt 3 % aendert daran nichts -> bleibt 3 %.
+  → **Lektion 300: Erst wissen, welcher Teil wann ueber den Tageswechsel haelt, dann den knappsten Tag zerlegen - nicht pauschal Groessen kuerzen.**

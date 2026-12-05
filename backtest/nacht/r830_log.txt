@@ -1,0 +1,14 @@
+r830 - Spalten tag_bot: ['Nasdaq', 'Gold', 'BTC', 'USDJPY']
+  Gold-Tagesergebnis schlimmster -1,302 $ | vorsichtiger Gold-Offenbetrag schlimmster -1,302 $
+  nur Nasdaq-EA                            +2,778 $/Mon | Rueckg. 12,584 | Sharpe 1.87 | schlimmster Tag inkl. offen -4,096 | Schutz-Tage/J 0.0 || 24 M Median +33,139 | schl. Start +13,348 | verloren 0.00x
+  Nasdaq-EA + Gold/BTC/USDJPY (Gold ohne Offenbetrag) +4,274 $/Mon | Rueckg. 11,252 | Sharpe 2.40 | schlimmster Tag inkl. offen -4,958 | Schutz-Tage/J 0.3 || 24 M Median +45,900 | schl. Start +34,565 | verloren 0.00x
+  Nasdaq-EA + Gold/BTC/USDJPY (Gold-Offenbetrag vorsichtig) +4,274 $/Mon | Rueckg. 11,252 | Sharpe 2.40 | schlimmster Tag inkl. offen -5,075 | Schutz-Tage/J 0.5 || 24 M Median +44,964 | schl. Start +23,632 | verloren 0.51x
+  dito, V3 x0,65 (Cash-CFD-Kosten)         +3,883 $/Mon | Rueckg. 10,223 | Sharpe 2.53 | schlimmster Tag inkl. offen -4,456 | Schutz-Tage/J 0.0 || 24 M Median +41,989 | schl. Start +29,031 | verloren 0.00x
+  Gold     allein:   +793 $/Monat | PF Tage 1.70 | schlimmster Tag -1,302
+  BTC      allein:   +447 $/Monat | PF Tage 1.36 | schlimmster Tag -2,272
+  USDJPY   allein:   +256 $/Monat | PF Tage 3.07 | schlimmster Tag -2,374
+
+  USDJPY mit 2 % statt 3 % Risiko (Gold-Offenbetrag vorsichtig):
+  Nasdaq-EA + Gold/BTC + USDJPY 2 %        +4,189 $/Mon | Rueckg. 11,600 | Sharpe 2.36 | schlimmster Tag inkl. offen -5,075 | Schutz-Tage/J 0.5 || 24 M Median +43,794 | schl. Start +26,150 | verloren 0.51x
+  dito, V3 x0,65                           +3,798 $/Mon | Rueckg. 10,054 | Sharpe 2.49 | schlimmster Tag inkl. offen -4,456 | Schutz-Tage/J 0.0 || 24 M Median +41,174 | schl. Start +27,902 | verloren 0.00x
+  schlimmster Tag (USDJPY 3 %): 2024-08-06 | Nasdaq -2,662 Offen-R9 -1,134 Gold +0 Gold-Offen -1,278 BTC +0 USDJPY +0
