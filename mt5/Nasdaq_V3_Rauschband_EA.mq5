@@ -197,6 +197,8 @@ void Kerze(const MqlRates &r, bool live)
 //+------------------------------------------------------------------+
 int OnInit()
 {
+   if((ENUM_ACCOUNT_MARGIN_MODE)AccountInfoInteger(ACCOUNT_MARGIN_MODE) != ACCOUNT_MARGIN_MODE_RETAIL_HEDGING)
+   { string m = "EA STARTET NICHT: NETTING-Konto - Hedging-Konto noetig (laeuft neben anderen Nasdaq-EAs, sonst verrechnen sich die Positionen)."; Print(m); Alert(m); return INIT_FAILED; }
    trade.SetExpertMagicNumber(InpMagic); trade.SetDeviationInPoints(InpSlippage);
    MqlRates r[]; ArraySetAsSeries(r, false);
    datetime bis = iTime(_Symbol, PERIOD_M1, 1); int n = CopyRates(_Symbol, PERIOD_M1, bis - InpHistTage * 86400, bis, r);

@@ -24,6 +24,14 @@ KONTO-SCHUTZ (neu, fuer alle 4 Teile zusammen)
   unter den Stand von Mitternacht Serverzeit, schliesst der EA ALLES und macht bis Mitternacht Pause.
   FTMO-Grenze ist 5 %. Nicht getestet - im Test war der schlechteste Tag -4,1 % (Tagesschluss).
 
+SCHUTZ 2 (neu 05.12. abends): GESAMT-SCHUTZ und NETTING-SPERRE
+  - Faellt das Konto inkl. offener Positionen unter Startkapital - 9 % (200K: 182.000 $), schliesst der EA ALLES und
+    handelt nicht mehr, bis er neu gestartet wird (FTMO-Grenze 10 %).
+  - Auf einem NETTING-Konto startet der EA gar nicht mehr (Meldung im Journal). Grund: Test des Nutzers 01.-20.01.2026
+    200.000 -> 16.000 $, Python im selben Zeitraum +7.461 $. Auf Netting finden V3/FVG/Kern ihre Position nicht
+    (nur EINE Sammelposition je Symbol), kaufen/verkaufen alle 30 Min nach, und der Schutz kann sie nicht schliessen.
+    -> Im Strategietester mit einem HEDGING-Konto eingeloggt sein (FTMO-Demo / Free Trial).
+
 ERGEBNIS r822 (Python, 2021-01 bis 2026-11, Tagesbasis, FTMO 200K Swing, 47 Starts je 24 Monate, 10.000 $ Puffer)
                                          Median netto 24 M   schlechtester   Konto verloren   ohne Verlust
   alt: Nasdaq V2 + 9 Regeln                    +89.341 $        +30.872 $         1,15x           17 %

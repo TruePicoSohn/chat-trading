@@ -1,0 +1,77 @@
+r823 - Lot-Gitter FTMO 200K Swing (Puffer 10.000, 47 Starts je 24 M). Faktor 1 = aktuelle EA-Einstellung (Kern 0,56 %, V3/FVG 7,9 $/Pkt je 100K, Rueckkauf 10 %)
+
+1) Jeder Baustein ALLEIN (ohne andere Bots):
+  Kern x0.5                            +1,428 $/Mon | Rueckg.  13,301 | schl. Tag  -1,187 | Sharpe 1.72 || FTMO 24 M Median   -1,080 | schl. Start   -1,080 | verloren 0.00x | ohne Verlust 100% | Haelften -1,080 / +158
+  Kern x1                              +2,855 $/Mon | Rueckg.  26,602 | schl. Tag  -2,374 | Sharpe 1.72 || FTMO 24 M Median  +18,522 | schl. Start   -2,160 | verloren 0.26x | ohne Verlust 74% | Haelften +15,739 / +25,033
+  Kern x1.5                            +4,283 $/Mon | Rueckg.  39,903 | schl. Tag  -3,561 | Sharpe 1.72 || FTMO 24 M Median  +41,727 | schl. Start   -2,160 | verloren 0.45x | ohne Verlust 55% | Haelften +34,787 / +65,781
+  Kern x2                              +5,711 $/Mon | Rueckg.  53,204 | schl. Tag  -4,748 | Sharpe 1.72 || FTMO 24 M Median  +64,937 | schl. Start   +2,766 | verloren 1.15x | ohne Verlust 26% | Haelften +55,471 / +81,761
+  Kern x3                              +8,566 $/Mon | Rueckg.  79,806 | schl. Tag  -7,122 | Sharpe 1.72 || FTMO 24 M Median +107,078 | schl. Start  +31,754 | verloren 2.40x | ohne Verlust 0% | Haelften +89,243 / +149,015
+  V3 x0.5                              +1,117 $/Mon | Rueckg.  16,645 | schl. Tag  -2,786 | Sharpe 1.08 || FTMO 24 M Median   -1,080 | schl. Start   -1,080 | verloren 0.00x | ohne Verlust 100% | Haelften -1,080 / -1,080
+  V3 x1                                +2,233 $/Mon | Rueckg.  33,290 | schl. Tag  -5,571 | Sharpe 1.08 || FTMO 24 M Median  +10,235 | schl. Start   -2,160 | verloren 0.21x | ohne Verlust 79% | Haelften +10,165 / +12,956
+  V3 x1.5                              +3,350 $/Mon | Rueckg.  49,934 | schl. Tag  -8,357 | Sharpe 1.08 || FTMO 24 M Median  +28,251 | schl. Start   -3,240 | verloren 0.38x | ohne Verlust 70% | Haelften +24,746 / +31,650
+  V3 x2                                +4,467 $/Mon | Rueckg.  66,579 | schl. Tag -11,142 | Sharpe 1.08 || FTMO 24 M Median  +48,425 | schl. Start     -607 | verloren 0.85x | ohne Verlust 53% | Haelften +45,440 / +67,668
+  V3 x3                                +6,700 $/Mon | Rueckg.  99,869 | schl. Tag -16,713 | Sharpe 1.08 || FTMO 24 M Median  +50,210 | schl. Start  +27,676 | verloren 4.53x | ohne Verlust 0% | Haelften +45,471 / +75,794
+  FVG x0.5                               +938 $/Mon | Rueckg.  10,827 | schl. Tag  -1,800 | Sharpe 1.12 || FTMO 24 M Median   -1,080 | schl. Start   -1,080 | verloren 0.00x | ohne Verlust 100% | Haelften -1,080 / -534
+  FVG x1                               +1,876 $/Mon | Rueckg.  21,653 | schl. Tag  -3,600 | Sharpe 1.12 || FTMO 24 M Median   +3,393 | schl. Start   -1,080 | verloren 0.00x | ohne Verlust 100% | Haelften -1,080 / +22,266
+  FVG x1.5                             +2,815 $/Mon | Rueckg.  32,480 | schl. Tag  -5,400 | Sharpe 1.12 || FTMO 24 M Median  +22,038 | schl. Start   -1,080 | verloren 0.00x | ohne Verlust 100% | Haelften +9,630 / +50,331
+  FVG x2                               +3,753 $/Mon | Rueckg.  43,307 | schl. Tag  -7,200 | Sharpe 1.12 || FTMO 24 M Median  +36,548 | schl. Start     +558 | verloren 0.21x | ohne Verlust 79% | Haelften +21,420 / +74,439
+  FVG x3                               +5,629 $/Mon | Rueckg.  64,960 | schl. Tag -10,800 | Sharpe 1.12 || FTMO 24 M Median  +63,980 | schl. Start   -4,320 | verloren 1.94x | ohne Verlust 28% | Haelften +36,586 / +102,959
+  R9 x0.5                                +468 $/Mon | Rueckg.   9,723 | schl. Tag  -3,992 | Sharpe 0.78 || FTMO 24 M Median   -1,080 | schl. Start   -1,080 | verloren 0.00x | ohne Verlust 100% | Haelften -1,080 / -1,080
+  R9 x1                                  +936 $/Mon | Rueckg.  19,447 | schl. Tag  -7,984 | Sharpe 0.78 || FTMO 24 M Median   -1,080 | schl. Start   -1,080 | verloren 0.00x | ohne Verlust 100% | Haelften -1,080 / -1,080
+  R9 x1.5                              +1,404 $/Mon | Rueckg.  29,170 | schl. Tag -11,976 | Sharpe 0.78 || FTMO 24 M Median     +537 | schl. Start   -2,160 | verloren 0.40x | ohne Verlust 60% | Haelften +42 / +767
+  R9 x2                                +1,872 $/Mon | Rueckg.  38,894 | schl. Tag -15,968 | Sharpe 0.78 || FTMO 24 M Median   +9,139 | schl. Start   -3,240 | verloren 0.47x | ohne Verlust 60% | Haelften +8,939 / +9,302
+  R9 x3                                +2,809 $/Mon | Rueckg.  58,340 | schl. Tag -23,952 | Sharpe 0.78 || FTMO 24 M Median  +24,213 | schl. Start   -3,240 | verloren 1.70x | ohne Verlust 17% | Haelften +25,960 / +13,947
+
+2) Bot + Gold/BTC/USDJPY - 624 Kombinationen, zulaessig (verloren <= 0,10x, schlechtester Start > 0): 128
+   aktuell:
+  Kern 1.0 V3 1.0 FVG 1.0 R9 1.0      +10,893 $/Mon | Rueckg.  29,111 | schl. Tag  -8,133 | Sharpe 2.51 || FTMO 24 M Median +131,831 | schl. Start  +98,069 | verloren 0.06x | ohne Verlust 94% | Haelften +113,813 / +213,719
+   beste Mediane (zulaessig):
+  Kern 0.5 V3 1.5 FVG 1.0 R9 2.0      +11,518 $/Mon | Rueckg.  29,795 | schl. Tag  -9,887 | Sharpe 2.20 || FTMO 24 M Median +151,267 | schl. Start +102,718 | verloren 0.06x | ohne Verlust 94% | Haelften +129,423 / +228,756
+  Kern 1.0 V3 1.0 FVG 1.0 R9 1.5      +11,361 $/Mon | Rueckg.  28,162 | schl. Tag  -8,594 | Sharpe 2.49 || FTMO 24 M Median +145,264 | schl. Start +104,667 | verloren 0.04x | ohne Verlust 96% | Haelften +123,398 / +218,108
+  Kern 0.5 V3 1.5 FVG 1.0 R9 1.5      +11,050 $/Mon | Rueckg.  25,419 | schl. Tag  -9,299 | Sharpe 2.22 || FTMO 24 M Median +144,091 | schl. Start  +98,340 | verloren 0.02x | ohne Verlust 98% | Haelften +121,267 / +223,726
+  Kern 0.5 V3 1.0 FVG 1.5 R9 1.5      +10,872 $/Mon | Rueckg.  29,214 | schl. Tag  -9,354 | Sharpe 2.31 || FTMO 24 M Median +139,120 | schl. Start  +88,756 | verloren 0.04x | ohne Verlust 96% | Haelften +117,097 / +220,405
+  Kern 0.5 V3 1.5 FVG 1.0 R9 1.0      +10,582 $/Mon | Rueckg.  26,481 | schl. Tag  -9,262 | Sharpe 2.22 || FTMO 24 M Median +133,160 | schl. Start  +91,037 | verloren 0.02x | ohne Verlust 98% | Haelften +110,924 / +213,121
+  Kern 1.0 V3 1.0 FVG 1.0 R9 1.0      +10,893 $/Mon | Rueckg.  29,111 | schl. Tag  -8,133 | Sharpe 2.51 || FTMO 24 M Median +131,831 | schl. Start  +98,069 | verloren 0.06x | ohne Verlust 94% | Haelften +113,813 / +213,719
+  Kern 1.0 V3 0.5 FVG 1.5 R9 1.0      +10,715 $/Mon | Rueckg.  31,301 | schl. Tag  -8,188 | Sharpe 2.53 || FTMO 24 M Median +131,330 | schl. Start  +81,042 | verloren 0.04x | ohne Verlust 96% | Haelften +109,575 / +222,369
+  Kern 0.5 V3 1.0 FVG 1.5 R9 1.0      +10,404 $/Mon | Rueckg.  29,328 | schl. Tag  -9,317 | Sharpe 2.32 || FTMO 24 M Median +130,865 | schl. Start  +79,154 | verloren 0.00x | ohne Verlust 100% | Haelften +107,428 / +213,099
+   kleinster Rueckgang bei verloren <= 0,10x:
+  Kern 0.0 V3 0.5 FVG 0.0 R9 0.0       +4,108 $/Mon | Rueckg.  10,831 | schl. Tag  -4,748 | Sharpe 1.95 || FTMO 24 M Median  +35,076 | schl. Start     +870 | verloren 0.00x | ohne Verlust 100% | Haelften +21,062 / +75,388
+  Kern 0.0 V3 0.5 FVG 0.0 R9 0.5       +4,576 $/Mon | Rueckg.  12,286 | schl. Tag  -5,758 | Sharpe 2.07 || FTMO 24 M Median  +42,363 | schl. Start   +7,214 | verloren 0.00x | ohne Verlust 100% | Haelften +28,944 / +78,666
+  Kern 0.5 V3 0.5 FVG 0.0 R9 0.5       +6,004 $/Mon | Rueckg.  13,013 | schl. Tag  -5,758 | Sharpe 2.46 || FTMO 24 M Median  +59,055 | schl. Start  +28,138 | verloren 0.00x | ohne Verlust 100% | Haelften +44,662 / +110,382
+  Kern 0.5 V3 0.5 FVG 0.0 R9 0.0       +5,536 $/Mon | Rueckg.  13,042 | schl. Tag  -5,326 | Sharpe 2.36 || FTMO 24 M Median  +49,983 | schl. Start  +21,287 | verloren 0.00x | ohne Verlust 100% | Haelften +37,996 / +100,415
+   hoechster Median ohne Rueckgang-Grenze (auch mit Kontoverlusten):
+  Kern 2.0 V3 1.5 FVG 1.5 R9 1.5      +16,272 $/Mon | Rueckg.  51,654 | schl. Tag -12,771 | Sharpe 2.44 || FTMO 24 M Median +191,704 | schl. Start +111,988 | verloren 2.43x | ohne Verlust 0% | Haelften +165,556 / +320,820
+  Kern 2.0 V3 1.0 FVG 2.0 R9 1.5      +16,093 $/Mon | Rueckg.  51,241 | schl. Tag -12,827 | Sharpe 2.46 || FTMO 24 M Median +190,976 | schl. Start +116,063 | verloren 1.60x | ohne Verlust 0% | Haelften +159,824 / +313,413
+  Kern 1.5 V3 1.5 FVG 2.0 R9 1.5      +15,782 $/Mon | Rueckg.  49,164 | schl. Tag -13,955 | Sharpe 2.36 || FTMO 24 M Median +189,140 | schl. Start +110,042 | verloren 2.02x | ohne Verlust 2% | Haelften +159,259 / +276,159
+  Kern 2.0 V3 1.5 FVG 0.5 R9 1.5      +14,395 $/Mon | Rueckg.  44,100 | schl. Tag  -9,891 | Sharpe 2.43 || FTMO 24 M Median +187,821 | schl. Start +115,797 | verloren 1.60x | ohne Verlust 4% | Haelften +154,682 / +266,440
+   EMPFEHLUNG (Median >= 95 % des Besten, kleinster Rueckgang):
+  Kern 0.5 V3 1.5 FVG 1.0 R9 1.5      +11,050 $/Mon | Rueckg.  25,419 | schl. Tag  -9,299 | Sharpe 2.22 || FTMO 24 M Median +144,091 | schl. Start  +98,340 | verloren 0.02x | ohne Verlust 98% | Haelften +121,267 / +223,726
+   Haelften (Starts 2021-22 / 2023-24): aktuell Median +113,813 / +213,719, verloren 0.00 / 0.13 | Empfehlung +121,267 / +223,726, verloren 0.00 / 0.04 -> STABIL
+
+2) NUR Bot - 624 Kombinationen, zulaessig (verloren <= 0,10x, schlechtester Start > 0): 87
+   aktuell:
+  Kern 1.0 V3 1.0 FVG 1.0 R9 1.0       +7,902 $/Mon | Rueckg.  31,747 | schl. Tag  -8,133 | Sharpe 2.03 || FTMO 24 M Median +103,202 | schl. Start  +62,813 | verloren 0.09x | ohne Verlust 91% | Haelften +90,144 / +139,624
+   beste Mediane (zulaessig):
+  Kern 1.0 V3 1.5 FVG 1.0 R9 2.0       +9,954 $/Mon | Rueckg.  34,686 | schl. Tag  -9,908 | Sharpe 1.93 || FTMO 24 M Median +140,077 | schl. Start  +96,751 | verloren 0.09x | ohne Verlust 91% | Haelften +121,745 / +172,689
+  Kern 0.5 V3 1.5 FVG 1.0 R9 2.0       +8,527 $/Mon | Rueckg.  30,067 | schl. Tag  -9,336 | Sharpe 1.77 || FTMO 24 M Median +117,593 | schl. Start  +78,471 | verloren 0.04x | ohne Verlust 96% | Haelften +102,794 / +140,096
+  Kern 1.0 V3 1.0 FVG 1.0 R9 1.5       +8,370 $/Mon | Rueckg.  30,685 | schl. Tag  -8,170 | Sharpe 2.03 || FTMO 24 M Median +110,556 | schl. Start  +77,688 | verloren 0.04x | ohne Verlust 96% | Haelften +97,688 / +145,808
+  Kern 0.5 V3 1.5 FVG 1.0 R9 1.5       +8,059 $/Mon | Rueckg.  31,510 | schl. Tag  -9,299 | Sharpe 1.77 || FTMO 24 M Median +108,980 | schl. Start  +75,061 | verloren 0.00x | ohne Verlust 100% | Haelften +90,410 / +135,707
+  Kern 0.5 V3 1.0 FVG 1.5 R9 1.5       +7,880 $/Mon | Rueckg.  30,220 | schl. Tag  -9,354 | Sharpe 1.84 || FTMO 24 M Median +105,466 | schl. Start  +70,739 | verloren 0.04x | ohne Verlust 96% | Haelften +86,657 / +143,929
+  Kern 1.0 V3 1.0 FVG 1.0 R9 1.0       +7,902 $/Mon | Rueckg.  31,747 | schl. Tag  -8,133 | Sharpe 2.03 || FTMO 24 M Median +103,202 | schl. Start  +62,813 | verloren 0.09x | ohne Verlust 91% | Haelften +90,144 / +139,624
+  Kern 0.5 V3 1.5 FVG 1.0 R9 1.0       +7,590 $/Mon | Rueckg.  32,953 | schl. Tag  -9,262 | Sharpe 1.76 || FTMO 24 M Median +102,375 | schl. Start  +59,168 | verloren 0.00x | ohne Verlust 100% | Haelften +85,342 / +126,732
+  Kern 0.5 V3 1.0 FVG 1.5 R9 1.0       +7,412 $/Mon | Rueckg.  30,531 | schl. Tag  -9,317 | Sharpe 1.82 || FTMO 24 M Median +100,006 | schl. Start  +65,246 | verloren 0.00x | ohne Verlust 100% | Haelften +77,565 / +131,934
+   kleinster Rueckgang bei verloren <= 0,10x:
+  Kern 0.0 V3 0.5 FVG 0.5 R9 0.5       +2,523 $/Mon | Rueckg.  11,689 | schl. Tag  -3,810 | Sharpe 1.57 || FTMO 24 M Median  +17,200 | schl. Start   +5,261 | verloren 0.00x | ohne Verlust 100% | Haelften +13,401 / +21,879
+  Kern 0.5 V3 0.5 FVG 0.0 R9 0.5       +3,013 $/Mon | Rueckg.  11,873 | schl. Tag  -3,589 | Sharpe 1.91 || FTMO 24 M Median  +25,304 | schl. Start   +4,873 | verloren 0.00x | ohne Verlust 100% | Haelften +23,736 / +32,833
+  Kern 0.5 V3 0.0 FVG 0.0 R9 1.0       +2,364 $/Mon | Rueckg.  13,848 | schl. Tag  -7,984 | Sharpe 1.65 || FTMO 24 M Median  +12,938 | schl. Start   +1,293 | verloren 0.00x | ohne Verlust 100% | Haelften +11,546 / +15,944
+  Kern 0.5 V3 0.0 FVG 0.5 R9 0.5       +2,834 $/Mon | Rueckg.  14,607 | schl. Tag  -4,772 | Sharpe 2.05 || FTMO 24 M Median  +19,031 | schl. Start   +6,337 | verloren 0.00x | ohne Verlust 100% | Haelften +14,245 / +33,931
+   hoechster Median ohne Rueckgang-Grenze (auch mit Kontoverlusten):
+  Kern 2.0 V3 1.5 FVG 1.5 R9 2.0      +13,748 $/Mon | Rueckg.  55,474 | schl. Tag -12,808 | Sharpe 2.10 || FTMO 24 M Median +179,560 | schl. Start +111,880 | verloren 2.04x | ohne Verlust 0% | Haelften +150,716 / +255,510
+  Kern 2.0 V3 1.5 FVG 2.0 R9 1.5      +14,218 $/Mon | Rueckg.  59,556 | schl. Tag -14,527 | Sharpe 2.07 || FTMO 24 M Median +174,918 | schl. Start +124,463 | verloren 2.66x | ohne Verlust 0% | Haelften +153,092 / +243,223
+  Kern 2.0 V3 2.0 FVG 2.0 R9 1.0      +14,867 $/Mon | Rueckg.  65,618 | schl. Tag -16,191 | Sharpe 1.99 || FTMO 24 M Median +165,083 | schl. Start  +81,166 | verloren 4.81x | ohne Verlust 0% | Haelften +126,862 / +213,223
+  Kern 2.0 V3 1.5 FVG 0.5 R9 2.0      +11,872 $/Mon | Rueckg.  50,156 | schl. Tag -11,147 | Sharpe 2.05 || FTMO 24 M Median +164,583 | schl. Start +100,660 | verloren 1.94x | ohne Verlust 4% | Haelften +149,595 / +192,481
+   EMPFEHLUNG (Median >= 95 % des Besten, kleinster Rueckgang):
+  Kern 1.0 V3 1.5 FVG 1.0 R9 2.0       +9,954 $/Mon | Rueckg.  34,686 | schl. Tag  -9,908 | Sharpe 1.93 || FTMO 24 M Median +140,077 | schl. Start  +96,751 | verloren 0.09x | ohne Verlust 91% | Haelften +121,745 / +172,689
+   Haelften (Starts 2021-22 / 2023-24): aktuell Median +90,144 / +139,624, verloren 0.00 / 0.17 | Empfehlung +121,745 / +172,689, verloren 0.12 / 0.04 -> NICHT stabil
+
+=============== ERGEBNIS r823: Empfehlung Bot+Rest Kern 0.5 V3 1.5 FVG 1.0 R9 1.5 (stabil) | nur Bot Kern 1.0 V3 1.5 FVG 1.0 R9 2.0 (nicht stabil)

@@ -260,6 +260,7 @@ input ulong   InpFV_Magic     = 20261261;  // Magic FVG
 input int     InpHistTage     = 45;        // Kalendertage M1-Historie beim Start (V3-Band, MSNR-Level, ATR)
 input group "Konto-Schutz (ALLE Teile zusammen, nicht getestet)"
 input double  InpTagesStopp   = 4.5;       // Tagesverlust inkl. offen >= x % vom Startkapital -> alles schliessen, Tag Pause (0 = aus; FTMO-Grenze 5 %)
+input double  InpGesamtStopp  = 9.0;       // Konto inkl. offen unter Startkapital - x % -> alles schliessen, EA handelt NICHT mehr (FTMO-Grenze 10 %; 0 = aus)
 const double  InpEinsatz      = 1.0;        // (FTMO-Felder fest aus)
 const bool    InpZinseszins   = false;
 const double  InpZinsMin      = 1.0;
@@ -288,8 +289,9 @@ int      tfMin = 1, tfSek = 60;
 // Konto-Schutz (alle Teile)
 int    schutzTag = -1, saldoTag = -1;
 double saldo0 = 0;
+bool   gesamtAus = false;                                                         // Gesamt-Schutz ausgeloest -> keine Einstiege mehr bis Neustart
 int    ServerTag() { return (int)((long)TimeCurrent() / 86400); }                 // FTMO-Tag = Mitternacht Serverzeit
-bool   SchutzAktiv() { return InpTagesStopp > 0 && schutzTag == ServerTag(); }
+bool   SchutzAktiv() { return gesamtAus || (InpTagesStopp > 0 && schutzTag == ServerTag()); }
 
 //+------------------------------------------------------------------+ Zeit (wie MNQ_NY_ORB_Trail_EA)
 datetime NterSonntag(int jahr, int monat, int n)
@@ -1282,6 +1284,20 @@ void AllesSchliessen(string grund)
 }
 void KontoSchutz()
 {
+   double eq = AccountInfoDouble(ACCOUNT_EQUITY), boden = StartKap() * (1.0 - InpGesamtStopp / 100.0);
+   if(InpGesamtStopp > 0 && !gesamtAus && eq <= boden)
+   {
+      gesamtAus = true; gesperrt = true; schutzVersuch = TimeCurrent();
+      meldung = StringFormat("GESAMT-SCHUTZ: Konto %.0f unter %.0f (Start - %.1f %%) -> alles geschlossen, EA handelt nicht mehr (zum Fortsetzen neu starten)", eq, boden, InpGesamtStopp);
+      Print(meldung); Alert(meldung);
+      AllesSchliessen("Gesamt-Schutz");
+      return;
+   }
+   if(gesamtAus)
+   {
+      if(TimeCurrent() - schutzVersuch >= 60 && EigenePositionen() > 0) { schutzVersuch = TimeCurrent(); AllesSchliessen("Gesamt-Schutz (erneut)"); }
+      return;
+   }
    if(InpTagesStopp <= 0) return;
    int st = ServerTag();
    if(st != saldoTag) { saldo0 = TagStartSaldo(); saldoTag = st; }                    // Kontostand zu Tagesbeginn (Serverzeit, ohne Ein-/Auszahlungen)
@@ -1314,12 +1330,21 @@ void Anzeige()
            StringSubstr(EnumToString(tf), 7), (tfMin > 1 || InpKerzenschluss) ? (InpKerzenschluss ? ", nur Kerzenschluss (nicht getestet)" : " (nicht getestet)") : "", werte,
            tagGeschl, Offen(), SperreUSD(), gesperrt ? "  GESPERRT" : "", meldung) + "\n" + AuszahlungsText() + "\n" + R9_Status()
            + "\n" + V3_Status() + "\n" + FV_Status()
-           + (InpTagesStopp > 0 ? StringFormat("\nKonto-Schutz: Tagesbeginn %.0f | jetzt %.0f | Grenze %.0f%s", saldo0, AccountInfoDouble(ACCOUNT_EQUITY), saldo0 - InpTagesStopp / 100.0 * StartKap(), SchutzAktiv() ? "  AUSGELOEST - Pause" : "") : "\nKonto-Schutz aus"));
+           + (InpTagesStopp > 0 ? StringFormat("\nKonto-Schutz: Tagesbeginn %.0f | jetzt %.0f | Grenze %.0f%s", saldo0, AccountInfoDouble(ACCOUNT_EQUITY), saldo0 - InpTagesStopp / 100.0 * StartKap(), SchutzAktiv() ? "  AUSGELOEST - Pause" : "") : "\nKonto-Schutz aus")
+           + (gesamtAus ? "\nGESAMT-SCHUTZ AUSGELOEST - EA handelt nicht mehr" : ""));
 }
 
 //+------------------------------------------------------------------+
 int OnInit()
 {
+   if((ENUM_ACCOUNT_MARGIN_MODE)AccountInfoInteger(ACCOUNT_MARGIN_MODE) != ACCOUNT_MARGIN_MODE_RETAIL_HEDGING)
+   {
+      string m = "FTMO_Nasdaq_Alles_EA STARTET NICHT: NETTING-Konto. Der EA braucht ein HEDGING-Konto (FTMO ist Hedging) - auf Netting "
+                 "verrechnen sich die 4 Teile, finden ihre Positionen nicht mehr und kaufen/verkaufen immer weiter nach. "
+                 "Strategietester: mit einem Hedging-Konto (z. B. FTMO-Demo/Free Trial) eingeloggt testen.";
+      Print(m); Alert(m);
+      return INIT_FAILED;
+   }
    {
       double tv0 = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_VALUE), ts0 = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_SIZE), mn0 = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MIN);
       if(ts0 > 0) Print(StringFormat("Kern V2 Vantage: Mindest-Lot %.2f = %.2f $ je Punkt (bei 110 Pkt Stop %.2f $) | Konto %.2f | Risiko %.1f %% je Trade, Mindest-Lot erlaubt bis %.0f %%",

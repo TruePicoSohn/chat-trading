@@ -2681,3 +2681,15 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
 - Korrelation V3+FVG zu V2 0,23, zu den 9 Rueckkauf-Regeln 0,04, zu Gold/BTC/USDJPY 0,05.
   → **Lektion 293: Bei festen Verlustgrenzen bringt ein neuer, schwach korrelierter Baustein nur dann etwas, wenn die Gesamtgroesse gleich bleibt
   (Risiko verteilen statt aufstocken). Dann sinkt die Ruin-Rate stark, der Ertrag bleibt etwa gleich oder steigt leicht.**
+
+## Lektion 294 (05.12.2026, r823 + MT5-Test des Nutzers) - Lot-Gitter: aktuelle Groessen nahe am guten Bereich; Netting zerstoert Mehr-Teile-EAs
+- Vorab 07045e3. 624 Kombinationen (Kern/V3/FVG/Rueckkauf je x0/0,5/1/1,5/2 der EA-Einstellung), FTMO 200K, Puffer 10.000, 47 Starts.
+- Allein besteht kaum ein Baustein FTMO sinnvoll (Kern x1: Median +18.500, verloren 0,26x; Rueckkauf x1: besteht nie). Nur der Verbund traegt.
+- Mit Gold/BTC/USDJPY: aktuell Median +131.800, verloren 0,06x, Rueckgang 29.100, Sharpe 2,51. Regel-Wahl Kern 0,5 / V3 1,5 / FVG 1 / Rueckkauf 1,5:
+  Median +144.100, verloren 0,02x, Rueckgang 25.400, in beiden Start-Haelften besser (stabil) - ABER 6 statt 1 Tage < -8.000 $ (Tagesschluss),
+  2 Tage < -9.000 (V3 x1,5: 20.02.2026 V3 allein -7.471) -> naeher an der 10.000-$-Tagesgrenze; intraday nicht gerechnet. Nur Bot: Regel-Wahl NICHT stabil.
+  Hoechster Median (Kern 2 / V3 1,5 / FVG 1,5 / Rueckkauf 1,5): +191.700, aber Konto 2,4x verloren.
+- MT5-Test des Nutzers 01.-20.01.2026: 200.000 -> 16.000 $, Python gleicher Zeitraum +7.461 $ (schlechtester Tag -2.365). Sehr wahrscheinlich Netting-Konto:
+  mehrere Teile mit eigener Magic auf EINEM Symbol finden ihre Position nicht mehr und handeln nach. EA startet jetzt nicht mehr auf Netting, Gesamt-Schutz -9 %.
+  → **Lektion 294: Ein Mehr-Teile-EA muss Netting verweigern und eine harte Gesamtbremse haben; und bei festen Tagesgrenzen zaehlen Tage nahe an der Grenze
+  mehr als ein paar Prozent Median.**
