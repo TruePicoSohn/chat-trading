@@ -1,0 +1,27 @@
+r822 - Kontrolle: Tage 1520, V3+FVG an Plan-Tagen 1474 | Korr. V2(r770) zu Kern(r819) 0.94 | Korr. V3+FVG zu V2 0.23, zu R9 0.04, zu Rest 0.05
+
+Ohne Prop-Regeln, 200K, 2021-01..2026-11:
+  P0 jetziger Plan (alle Bots + 9 Regeln)               +10,273 $/Monat | Sharpe 2.42 | PF 1.50 | Rueckgang  47,949 | schlechtester Tag  -7,984 | Tage < -10.000: 0 | Monate plus 79%
+  PA + V3 + FVG gleiche $/Pkt                           +19,406 $/Monat | Sharpe 2.27 | PF 1.54 | Rueckgang  69,360 | schlechtester Tag -17,982 | Tage < -10.000: 23 | Monate plus 76%
+  PB + V3 + FVG, Nasdaq-Teil x0.45 (Schwankung wie V2)  +10,895 $/Monat | Sharpe 2.51 | PF 1.62 | Rueckgang  29,118 | schlechtester Tag  -8,135 | Tage < -10.000: 0 | Monate plus 75%
+  N0 nur Nasdaq: V2 + 9 Regeln                           +7,282 $/Monat | Sharpe 1.90 | PF 1.38 | Rueckgang  56,270 | schlechtester Tag  -7,984 | Tage < -10.000: 0 | Monate plus 75%
+  NA nur Nasdaq: V2 + V3 + FVG + 9 Regeln               +16,415 $/Monat | Sharpe 1.98 | PF 1.45 | Rueckgang  73,144 | schlechtester Tag -17,982 | Tage < -10.000: 24 | Monate plus 75%
+  NB nur Nasdaq: (V2+V3+FVG) x0.45 + 9 Regeln            +7,903 $/Monat | Sharpe 2.03 | PF 1.47 | Rueckgang  31,755 | schlechtester Tag  -8,135 | Tage < -10.000: 0 | Monate plus 77%
+
+FTMO 200K Swing, 47 Starts je 24 Monate, Puffer 0 $:
+  P0 jetziger Plan (alle Bots + 9 Regeln)              12 M  +47,843 (schlechtester  +10,104) | 24 M +129,315 (schlechtester  +73,865) | verloren 1.79x | ohne Verlust 2% | 1. Auszahlung 4.6 Mon.
+  PA + V3 + FVG gleiche $/Pkt                          12 M  +71,287 (schlechtester  +29,002) | 24 M +159,768 (schlechtester +108,651) | verloren 8.79x | ohne Verlust 0% | 1. Auszahlung 3.0 Mon.
+  PB + V3 + FVG, Nasdaq-Teil x0.45 (Schwankung wie V2) 12 M  +49,335 (schlechtester  +23,576) | 24 M +136,335 (schlechtester +101,503) | verloren 0.55x | ohne Verlust 55% | 1. Auszahlung 4.8 Mon.
+  N0 nur Nasdaq: V2 + 9 Regeln                         12 M  +34,993 (schlechtester   -3,240) | 24 M  +95,311 (schlechtester  +50,984) | verloren 1.64x | ohne Verlust 0% | 1. Auszahlung 5.3 Mon.
+  NA nur Nasdaq: V2 + V3 + FVG + 9 Regeln              12 M  +71,026 (schlechtester  +28,529) | 24 M +167,466 (schlechtester +105,475) | verloren 9.02x | ohne Verlust 0% | 1. Auszahlung 3.0 Mon.
+  NB nur Nasdaq: (V2+V3+FVG) x0.45 + 9 Regeln          12 M  +38,224 (schlechtester   -2,160) | 24 M +102,508 (schlechtester  +54,681) | verloren 0.83x | ohne Verlust 32% | 1. Auszahlung 5.6 Mon.
+
+FTMO 200K Swing, 47 Starts je 24 Monate, Puffer 10,000 $:
+  P0 jetziger Plan (alle Bots + 9 Regeln)              12 M  +41,608 (schlechtester   +1,888) | 24 M +125,387 (schlechtester  +68,697) | verloren 0.72x | ohne Verlust 43% | 1. Auszahlung 5.4 Mon.
+  PA + V3 + FVG gleiche $/Pkt                          12 M  +48,258 (schlechtester  +15,789) | 24 M +132,554 (schlechtester  +53,254) | verloren 8.17x | ohne Verlust 0% | 1. Auszahlung 3.7 Mon.
+  PB + V3 + FVG, Nasdaq-Teil x0.45 (Schwankung wie V2) 12 M  +49,335 (schlechtester  +12,686) | 24 M +131,853 (schlechtester  +98,085) | verloren 0.06x | ohne Verlust 94% | 1. Auszahlung 5.9 Mon.
+  N0 nur Nasdaq: V2 + 9 Regeln                         12 M  +33,397 (schlechtester   -3,240) | 24 M  +89,341 (schlechtester  +30,872) | verloren 1.15x | ohne Verlust 17% | 1. Auszahlung 6.1 Mon.
+  NA nur Nasdaq: V2 + V3 + FVG + 9 Regeln              12 M  +55,087 (schlechtester  +21,674) | 24 M +137,269 (schlechtester  +56,733) | verloren 7.79x | ohne Verlust 0% | 1. Auszahlung 3.4 Mon.
+  NB nur Nasdaq: (V2+V3+FVG) x0.45 + 9 Regeln          12 M  +36,101 (schlechtester   -2,160) | 24 M +103,223 (schlechtester  +62,825) | verloren 0.09x | ohne Verlust 91% | 1. Auszahlung 6.6 Mon.
+
+=============== ERGEBNIS r822 (Puffer 10.000): mit allen Bots besser: ['PB'] | nur Nasdaq besser: ['NB'] -> VERBUND AUFNEHMEN
