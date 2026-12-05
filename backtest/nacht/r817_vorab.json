@@ -4,11 +4,17 @@
   "frage": "Nutzer: 'versuch jetzt mit den neuen Erkenntnissen was zu finden'. Neue Erkenntnis r815: Momentum-Filter (Rauschband F1, Lueckenrichtung F8) verbessern einen ORB robust auf MNQ UND US100 in beiden Zeitraeumen. Ist das ein allgemeiner Effekt? Pruefung auf 8 Indizes, die fuer diese Hypothese UNBERUEHRT sind -> moegliche neue, unkorrelierte FTMO-Bausteine (S&P zugleich Stellvertreter fuer MES/Lucid).",
   "maerkte": "HistData-M1 -> 5 Min, je Kassasitzung (Zeiten wie r809/r810): SPXUSD (NY 09:30-16:00), GRXEUR (Berlin 09:00-17:30), FRXEUR (Paris 09:00-17:30), ETXEUR (Berlin 09:00-17:30), UKXGBP (London 08:00-16:30), JPXJPY (Tokio 09:00-15:00), HKXHKD (Hongkong 09:30-16:00), AUXAUD (Sydney 10:00-16:00).",
   "regel": "wie r815: ORB 15 Min ab Sitzungsbeginn, erster 5-Min-Schluss jenseits der Spanne der den Filter besteht (Einstiege bis 90 Min vor Sitzungsende), Stop Gegenseite, Ausstieg Sitzungsende (EOD) oder Ziel 2R; Risiko mind. 0,25 Kerzen-ATR. Nichts an Parametern veraendert.",
-  "filter": {"F0": "ohne (Basis)", "F1": "Rauschband (Bewegung seit Eroeffnung > mittlere |Bewegung| zur selben Uhrzeit, 14 Tage)", "F8": "Lueckenrichtung (Luecke >= 0,1 Tages-ATR in Trade-Richtung)", "F1+F8": "beide"},
+  "filter": {
+    "F0": "ohne (Basis)",
+    "F1": "Rauschband (Bewegung seit Eroeffnung > mittlere |Bewegung| zur selben Uhrzeit, 14 Tage)",
+    "F8": "Lueckenrichtung (Luecke >= 0,1 Tages-ATR in Trade-Richtung)",
+    "F1+F8": "beide"
+  },
   "anzahl": "8 Maerkte x 3 Filter x 2 Ausstiege = 48 Filter-Tests (+ 16 Basis-Laeufe)",
   "kosten": "0,012 % je Runde fuer alle Indizes (wie NSX in r811/r815)",
   "zeitraeume": "2013-2019 / 2020-2026",
   "test_1_allgemein": "Effekt verallgemeinert sich, wenn fuer F1+F8 (beide Ausstiege): Sharpe gefiltert > Basis in >= 6 von 8 Maerkten im Zeitraum 2020-26 UND gepoolt ueber alle 8 Maerkte (Tages-R summiert) p <= 0,05 gegen Zufallsfilter gleicher Strenge.",
   "test_2_handelbar": "Je Markt/Filter/Ausstieg bestanden, wenn PF >= 1,20 in BEIDEN Zeitraeumen UND Sharpe gefiltert > Basis in beiden UND p (Zufallsfilter, 2020-26, 20.000x) BH q 0,10 ueber 48.",
-  "danach": "Nur fuer bestandene: Korrelation zum 200K-Plan (r808) und FTMO-Ablauf mit flotte; bei SPX zusaetzlich Hinweis auf MES fuer Lucid (eigener Test mit Futures-Daten noetig)."
+  "danach": "Nur fuer bestandene: Korrelation zum 200K-Plan (r808) und FTMO-Ablauf mit flotte; bei SPX zusaetzlich Hinweis auf MES fuer Lucid (eigener Test mit Futures-Daten noetig).",
+  "status": "ABGEBROCHEN vom Nutzer vor dem Lauf ('ich will nur auf Nasdaq suchen') - nicht ausgefuehrt."
 }

@@ -1,0 +1,20 @@
+{
+  "runde": "r818",
+  "datum": "2026-12-05",
+  "frage": "Nutzer: 'nur auf Nasdaq suchen, Strategien verbinden um neue zu entwickeln, das grosse Ganze und kleine wichtige Sachen sehen'. (r817 auf anderen Indizes vom Nutzer abgebrochen, nicht gelaufen.)",
+  "grosses_ganzes": "Auf Nasdaq traegt nur Momentum an festen Zeitpunkten: Eroeffnungsimpuls (A) und Vortages-Ausbruch (B) = Kern-Bot V2. Was zusaetzlich half, sind Bestaetigungen der STAERKE: H1 (Level >= 0,25 ATR vom Vortagesschluss, r804), F07 (Level nachts nicht beruehrt, r803), und aus r815 auf ORB: Rauschband (F1), Lueckenrichtung (F8), Trend SMA20 (F7). Hier werden diese Bausteine mit dem Kern-Bot verbunden.",
+  "basis": "Kern-Bot V2 wie live (r803 BASIS, 3 MNQ, Sperre 600 $, max. 3 Trades, Kosten 1,74 Pkt). Lernen NQ 2010-18 (normiert), Pruefen MNQ 2019-26.",
+  "varianten": {
+    "V1": "B nur mit H1 UND F07 (zwei bekannte B-Verbesserungen zusammen)",
+    "V2": "B nur mit Rauschband: d*(Level/Eroeffnung-1) > mittlere |Bewegung seit 09:30| zur selben Minute der letzten 14 Tage",
+    "V3": "B nur in Lueckenrichtung (|Luecke| >= 0,1 ATR und Vorzeichen = Trade-Richtung)",
+    "V4": "B nur in Trendrichtung (Vortagesschluss vs. SMA20 der Tagesschluesse)",
+    "V5": "A nur mit Rauschband (Schluss 09:44 jenseits des Bands zur Minute 09:44)",
+    "V6": "A nur in Trendrichtung (SMA20)",
+    "V7": "Konfluenz: A mit Rauschband, B mit H1 + F07 + Rauschband"
+  },
+  "urteil": {
+    "bestanden_wenn": ["Sharpe Lernen > Basis", "Sharpe Pruefen > Basis", "$/Monat Pruefen >= 75 % Basis", "BH q 0,10 ueber 7 auf p = max(Block-Bootstrap 2.000x, Zufalls-Streichung gleich vieler Kandidaten derselben Teilmenge 2.000x)"],
+    "danach": "Fuer bestandene: Lucid 50K Flex Eval Monte Carlo (wie r806) gegen V2 live und V2+H1; FTMO 200K: Nasdaq-Baustein des Plans entsprechend (beschreibend)."
+  }
+}
