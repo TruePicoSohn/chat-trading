@@ -1,0 +1,11 @@
+{
+  "runde": "r821",
+  "datum": "2026-12-05",
+  "frage": "Nutzer: 'was frueher nicht funktioniert hat (FVG) laeuft jetzt im Verbund - versuch das mit vielen weiteren, binden/zusammenfuehren' + 'es soll in Tickdaten bestaetigen, ich backteste danach in MT5'.",
+  "basis": "Verbund r819 (Kern-Bot V2 + V3 + MSNR + FVG-10m-MSNR-4h, je 1 MNQ), Tagesreihen 2010-2026, Kosten 1,74 Pkt.",
+  "kandidaten": "alle Setups aus der r578-Bibliothek (setups_alle, Puffer 0,1, gueltig 12) mit Zeitrahmen >= 5 Min: Familien A0 (FVG Ziel 2R), A1 (FVG Ziel naechstes Level), B (FVG an Level), C (Level-Durchbruch + FVG) x Kante/CE x Level-Saetze (MSNR-Tag/-4h, VP-Tag/-Woche/-Monat); dazu VB 85 und V1 ORB (r589). Der schon enthaltene FVG-Baustein wird nicht doppelt genommen.",
+  "auswahl_NUR_LERNEN_2010_18": "zulaessig: >= 100 Trades, PF der Tagesergebnisse >= 1,05, Sharpe >= 0,3 (je 1 MNQ). Vorwaerts-Auswahl: es wird jeweils der Kandidat aufgenommen, der den Lern-Sharpe des Verbunds am staerksten erhoeht, nur wenn Zuwachs >= 0,02 und Korrelation zum bisherigen Verbund <= 0,5; hoechstens 8 Aufnahmen.",
+  "pruefung_2019_26": "erweiterter Verbund vs. Verbund r819: Sharpe, PF, $/Monat, Rueckgang, Trades/Tag; Lucid 50K Eval (1 MNQ je Baustein und bei gleicher Tages-Schwankung wie r819). Besser, wenn Sharpe 2019-26 hoeher bei gleicher Schwankung.",
+  "tick_bestaetigung": "Alle Bausteine des Endverbunds auf den 625 echten MNQ-Tick-Tagen (2024-11-25..2026-11-24): gleiche Signale aus Minutenkerzen, Fuellung und Ausstieg Tick fuer Tick (Limit erst 1 Tick durch, Stop zum ersten Trade auf/hinter dem Stop, Ziel als Limit, Zeitausstieg 15:55). Bestaetigt, wenn je Baustein PF (Tick) >= 1,0 und Summe (Tick) >= 70 % der Minuten-Summe auf denselben Tagen; Verbund (Tick) PF >= 1,1.",
+  "danach": "MT5-EA(s) fuer den bestaetigten Verbund (Nutzer backtestet selbst in MT5)."
+}
