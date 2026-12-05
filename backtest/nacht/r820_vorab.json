@@ -1,0 +1,18 @@
+{
+  "runde": "r820",
+  "datum": "2026-12-05",
+  "frage": "Nutzer: (1) 'wird es besser, wenn man irgendwann SL auf Breakeven zieht? teste paar Varianten' (2) 'wenn Rueckgang im Schnitt nicht viel ist, mit mehr Lots spielen'.",
+  "teil1_breakeven": {
+    "basis": "Kern-Bot V2 wie live (r803 BASIS, Ziel 2R, raus 15:55, 3 MNQ, Sperre 600 $, Kosten 1,74 Pkt), Lernen NQ 2010-18 / Pruefen MNQ 2019-26, gleicher Minuten-Pfad (Eroeffnung -> naeheres Extrem zuerst).",
+    "varianten": {"BE05": "ab +0,5R Stop auf Einstieg", "BE10": "ab +1R Stop auf Einstieg", "BE10p": "ab +1R Stop auf Einstieg + 0,1R (deckt Kosten)", "BE15": "ab +1,5R Stop auf Einstieg",
+                  "BE15p": "ab +1,5R Stop auf +0,5R", "BE10h": "ab +1R Stop auf +0,5R"},
+    "urteil": "besser, wenn Sharpe in BEIDEN Zeitraeumen hoeher UND p (Block-Bootstrap 2.000x, Pruefen) BH q 0,10 ueber 6. Lucid-Eval beschreibend."
+  },
+  "teil2_lots": {
+    "reihen": "Tagesergebnisse 2019-26: Kern-Bot (je 1 MNQ, aus 3-MNQ-Reihe / 3) und Nasdaq-Verbund r819 (je Baustein 1 MNQ). Ergebnis waechst linear mit Lots (Tagessperre mitskaliert, Naeherung).",
+    "feste_lots": "1, 2, 3, 4, 5, 6 MNQ (Verbund: je Baustein)",
+    "dynamisch": {"D1": "Lots = 1 + je 1.000 $ Gewinn ein Lot mehr (max. 6)", "D2": "Lots = Puffer bis zur Verlustgrenze / 650 $ (min. 1, max. 6)"},
+    "konto": "Lucid 50K Flex Eval wie r806: Ziel +3.000 $, Grenze 2.000 $ nachlaufend (Tagesschluss, bis Startkapital), Tagesgewinn gedeckelt 1.150 $, max. 120 Tage, Block-Bootstrap 10 Tage, 10.000 Pfade.",
+    "kennzahlen": "bestanden %, Konto weg %, Tage bis bestanden (Median), mittlerer und 95%-Rueckgang im Pfad. Beschreibend, Empfehlung = hoechste Bestehensquote bei Konto-weg <= 30 %."
+  }
+}
