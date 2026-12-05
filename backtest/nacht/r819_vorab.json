@@ -1,0 +1,15 @@
+{
+  "runde": "r819",
+  "datum": "2026-12-05",
+  "frage": "Nutzer: 'ich will mind. 3 Trades am Tag' (nur Nasdaq). Keine Einzelstrategie schafft das mit Gewinn (r807/r816). Verbindung der schon auf 16 Jahren geprueften Nasdaq-Bausteine, die zu verschiedenen Zeiten handeln.",
+  "bausteine": {
+    "K": "Kern-Bot V2 (r803 BASIS, wie live; ~0,7 Trades/Tag)",
+    "V3": "Rauschband Zarattini/Aziz/Barbon (r587 robust, ~0,5/Tag)",
+    "MSNR": "MSNR-Tagesdurchbruch 0,3 ATR 2R (r575/r589, ~0,2/Tag)",
+    "FVG": "FVG-Kante 10 Min, Ziel MSNR-4h (r578b/r589, knapp nicht robust, ~2/Tag)"
+  },
+  "gewichte": "fest, NICHT optimiert: je Baustein 1 MNQ (Kern-Bot mit seiner Sperre 600 $ auf 3 MNQ-Basis, hier auf 1 MNQ umgerechnet = /3). Kosten streng 1,74 Pkt. Zeitraeume: NQ 2010-18 (normiert) / MNQ 2019-26.",
+  "kennzahlen": "Trades je Tag (Schnitt, Anteil Tage mit >= 3 Trades), Sharpe/PF/Rueckgang je Zeitraum, Korrelationen, Lucid-50K-Eval-Monte-Carlo bei gleicher Tages-Schwankung wie Kern-Bot mit 3 MNQ.",
+  "urteil": "Ziel erreicht, wenn Schnitt >= 3 Trades/Tag UND Verbund in BEIDEN Zeitraeumen Sharpe > 0 und PF > 1,1 UND Sharpe des Verbunds >= Kern-Bot allein im Pruefzeitraum 2019-26 (bei gleicher Schwankung). Lucid-Eval wird nur beschrieben.",
+  "hinweis": "Alle Bausteine laufen auf MNQ: auf EINEM Konto netten sich gleichzeitige Gegenpositionen - Simulation zaehlt sie getrennt (entspricht getrennten Konten/Strategien)."
+}
