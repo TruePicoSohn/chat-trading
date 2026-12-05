@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–296) und in den Skripten `backtest/nacht/r79x–r825`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–297) und in den Skripten `backtest/nacht/r79x–r826`.
 
 ---
 
@@ -132,6 +132,7 @@ Hinweise:
 | r823 | Lot-Gitter 624 Kombinationen (Kern/V3/FVG/Rückkauf) | aktuell Median +131.800 / verloren 0,06×; Regel-Wahl Kern 0,5 V3 1,5 FVG 1 R9 1,5: +144.100 / 0,02×, aber 6 statt 1 Tage < −8.000 $ → nicht eindeutig besser; MT5-Test 200K→16K = Netting-Fehler (Python +7.461 $) → EA verweigert Netting, Gesamt-Schutz −9 % |
 | r824 | MT5-Test Vantage 2026 je Teil gegen Python | Kern/V3/Rückkauf stimmen (0,91–0,96); FVG −25.800: ict_lib.sim nahm bei überlappenden Limit-Aufträgen den älteren (Zukunftsblick) – kausal PF 0,92 → **FVG raus**; EA-Fehler (Kerze beim 1. Tick) behoben |
 | r825 | Swing-Bausteine (Monatswechsel, Vor-Feiertag, Vor-FOMC, Über-Nacht) + V3-Vol-Steuerung, dann FTMO-100K-Gitter | nur Vor-FOMC besteht (2010-18 aber ohne Effekt); als Teil 5 in den EA (30 %): Median +41.200 → +42.200 $/100K; Rest nicht bestanden |
+| r826 | Rückkauf-9er-Korb auf Nikkei, ASX, DAX, CAC, FTSE, HSI, S&P | nur S&P besteht (Korr. 0,81 zum Nasdaq-Korb); andere im Prüfen 2020-26 weg (Nikkei Sharpe 0,85→0,23); FTMO +1.000 $ = Rauschen → nicht umgesetzt |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

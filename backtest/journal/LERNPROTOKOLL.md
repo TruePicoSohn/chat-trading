@@ -2718,3 +2718,12 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   verloren 0,09x unveraendert. Mit Gold/BTC/USDJPY +58.000 $ (0,11x).
   → **Lektion 296: Mit sauberer Rechnung ist der Nasdaq-Teil weitgehend ausgereizt (Kern, V3, Rueckkauf, etwas Vor-FOMC). Groessere Spruenge kommen nur noch
   von anderen Maerkten (Gold/BTC/USDJPY, Rueckkauf auf anderen Indizes) oder mehr Konten - nicht von weiteren Nasdaq-Varianten.**
+
+## Lektion 297 (05.12.2026, r826) - Der Rueckkauf-Korb ist ein US-Effekt: auf Nikkei, ASX, DAX, CAC, FTSE, HSI im Pruefen weg
+- Vorab dcd4f17. Genau die 9 Bot-Regeln je Index (keine Neuauswahl), 10 % Nennwert je Regel, Kosten 0,03 %/Runde + 0,02 %/Tag, Lernen 2013-19 / Pruefen 2020-26.
+  Sharpe Lernen -> Pruefen: Nikkei 0,85 -> 0,23 (PF 1,07), ASX 0,30 -> -0,10, DAX 0,10 -> -0,23, CAC 0,33 -> -0,07, FTSE -0,04 -> 0,03, HSI -0,27 -> -0,01,
+  S&P 0,45 -> 0,92 (p 0,006, einziger bestandener), Kontrolle NSXUSD 0,65 -> 1,03 (Korr. 0,92 zum r789-Korb = Rechnung stimmt).
+- S&P-Korb laeuft zu 0,81-0,87 mit dem Nasdaq-Korb -> keine echte Streuung. FTMO 100K: Rueckkauf-NQ 10 % + S&P 5 % = Median +43.300 statt +42.200 $ (gleiche
+  Verlustquote, erste Start-Haelfte schlechter) - im Rauschen; mehr S&P-Gewicht erhoeht die Kontoverluste (0,5-1,8x).
+  → **Lektion 297: Mean-Reversion nach schwachen Tagen ist (2020-26) vor allem ein US-Index-Effekt. Andere Indizes bringen nach CFD-Kosten nichts.
+  Formal "besser" (+1.000 $) lohnt den Mehr-Symbol-Umbau nicht - neue Fehlerquelle ohne echten Streueffekt.**

@@ -1,0 +1,29 @@
+r826 - Rueckkauf-Korb (9 Regeln je 10 % Nennwert von 100K, Kosten 0,03 %/Runde + 0,02 %/Tag), Lernen 2013-19 / Pruefen 2020-26
+  JPXJPY  Trades 1755 | Lernen Sharpe  0.85 PF 1.28  +5,759 $/J | Pruefen Sharpe  0.23 PF 1.07  +1,929 $/J | Monats-t +0.81 p 0.2096 | Korr. zum NQ-Korb 2021-26 +0.10
+  AUXAUD  Trades 1845 | Lernen Sharpe  0.30 PF 1.08  +1,167 $/J | Pruefen Sharpe -0.10 PF 0.97    -586 $/J | Monats-t -0.21 p 0.5824 | Korr. zum NQ-Korb 2021-26 +0.05
+  GRXEUR  Trades 1671 | Lernen Sharpe  0.10 PF 1.03    +615 $/J | Pruefen Sharpe -0.23 PF 0.89  -3,043 $/J | Monats-t -0.63 p 0.7352 | Korr. zum NQ-Korb 2021-26 +0.18
+  FRXEUR  Trades 1769 | Lernen Sharpe  0.33 PF 1.09  +1,979 $/J | Pruefen Sharpe -0.07 PF 0.98    -525 $/J | Monats-t -0.20 p 0.5780 | Korr. zum NQ-Korb 2021-26 +0.12
+  UKXGBP  Trades 1732 | Lernen Sharpe -0.04 PF 0.99    -187 $/J | Pruefen Sharpe  0.03 PF 1.01    +204 $/J | Monats-t +0.11 p 0.4569 | Korr. zum NQ-Korb 2021-26 +0.11
+  HKXHKD  Trades 1734 | Lernen Sharpe -0.27 PF 0.93  -1,587 $/J | Pruefen Sharpe -0.01 PF 1.00    -116 $/J | Monats-t -0.05 p 0.5181 | Korr. zum NQ-Korb 2021-26 +0.04
+  SPXUSD  Trades 1637 | Lernen Sharpe  0.45 PF 1.15  +2,203 $/J | Pruefen Sharpe  0.92 PF 1.35  +6,525 $/J | Monats-t +2.50 p 0.0062 | Korr. zum NQ-Korb 2021-26 +0.81
+  NSXUSD  Trades 1617 | Lernen Sharpe  0.65 PF 1.23  +3,982 $/J | Pruefen Sharpe  1.03 PF 1.35  +8,454 $/J | Monats-t +3.05 p 0.0011 | Korr. zum NQ-Korb 2021-26 +0.92   (KONTROLLE)
+  BH-FDR q 0,10: ['SPXUSD'] | BESTANDEN: ['SPXUSD']
+  Korrelation der bestandenen Koerbe untereinander (Tage 2020-26):
+          SPXUSD  NSXUSD
+  SPXUSD    1.00    0.87
+  NSXUSD    0.87    1.00
+
+FTMO 100K Swing (47 Starts je 24 M, Puffer 5.000), Nasdaq-EA + bestandene Maerkte ['SPXUSD']:
+  Basis: Kern 1 V3 1 R9-NQ 1,5 FOMC 3       +3,282 $/Mon | Rueckg. 12,389 | schl. Tag -3,439 | Sharpe 1.91 || 24 M Median +42,239 | schl. Start +23,362 | verloren 0.09x | Haelften +41,015 / +48,566
+  R9-NQ 1 + Indizes x0.5                    +3,266 $/Mon | Rueckg. 12,962 | schl. Tag -3,662 | Sharpe 1.94 || 24 M Median +43,282 | schl. Start +25,546 | verloren 0.09x | Haelften +39,746 / +50,391
+  R9-NQ 1 + Indizes x1                      +3,483 $/Mon | Rueckg. 15,324 | schl. Tag -5,224 | Sharpe 1.91 || 24 M Median +38,428 | schl. Start +21,903 | verloren 0.57x | Haelften +42,182 / +37,092
+  R9-NQ 1 + Indizes x1.5                    +3,701 $/Mon | Rueckg. 17,686 | schl. Tag -7,327 | Sharpe 1.87 || 24 M Median +39,833 | schl. Start +21,464 | verloren 1.06x | Haelften +40,150 / +38,695
+  R9-NQ 1 + Indizes x2                      +3,918 $/Mon | Rueckg. 20,048 | schl. Tag -9,430 | Sharpe 1.81 || 24 M Median +43,463 | schl. Start +25,967 | verloren 1.06x | Haelften +44,535 / +43,146
+  R9-NQ 1.5 + Indizes x0.5                  +3,500 $/Mon | Rueckg. 14,751 | schl. Tag -5,117 | Sharpe 1.89 || 24 M Median +39,373 | schl. Start +19,022 | verloren 0.53x | Haelften +43,661 / +37,046
+  R9-NQ 1.5 + Indizes x1                    +3,717 $/Mon | Rueckg. 17,112 | schl. Tag -7,220 | Sharpe 1.85 || 24 M Median +42,809 | schl. Start +20,806 | verloren 0.72x | Haelften +44,702 / +41,093
+  R9-NQ 1.5 + Indizes x1.5                  +3,935 $/Mon | Rueckg. 19,474 | schl. Tag -9,323 | Sharpe 1.80 || 24 M Median +43,628 | schl. Start +26,200 | verloren 1.06x | Haelften +44,131 / +42,783
+  R9-NQ 1.5 + Indizes x2                    +4,152 $/Mon | Rueckg. 21,836 | schl. Tag -11,426 | Sharpe 1.75 || 24 M Median +45,529 | schl. Start +29,856 | verloren 1.81x | Haelften +44,590 / +46,994
+  EMPFEHLUNG:
+  R9-NQ 1 + Indizes x0.5                    +3,266 $/Mon | Rueckg. 12,962 | schl. Tag -3,662 | Sharpe 1.94 || 24 M Median +43,282 | schl. Start +25,546 | verloren 0.09x | Haelften +39,746 / +50,391
+
+=============== ERGEBNIS r826: bestanden ['SPXUSD'] | Empfehlung R9-NQ 1 + Indizes x0.5: Median +43,282 vs Basis +42,239 -> BESSER
