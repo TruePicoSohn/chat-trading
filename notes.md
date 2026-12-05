@@ -57,6 +57,10 @@ Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 2
 
 Netto = nach Gebühren und 80 % Anteil, vor Aufteilung mit dem Investor.
 
+**ACHTUNG (05.12.2026): FTMO Swing gibt es nur bis 100K.** Beide Nasdaq-EAs stehen jetzt auf `InpStartKapital = 100000`
+(alle Größen in % → Ergebnisse unten genau halbieren, Verlustquote gleich). Gold-/BTC-/USDJPY-EAs ebenfalls auf 100000 stellen.
+Zwei 100K-Swing-Konten mit denselben EAs = die 200K-Zahlen (laufen aber gleich, gewinnen/verlieren zusammen).
+
 **NEU r822 – Nasdaq alles in EINEM EA (`mt5/FTMO_Nasdaq_Alles_EA.mq5`, Paket `MT5_FTMO_Nasdaq_Alles.zip`):**
 Kern V2 0,56 % je Trade + V3 Rauschband + FVG-10m-Ziel-MSNR-4h (je 7,9 $/Pkt je 100K) + 9 Rückkauf-Regeln (10 %) + Konto-Schutz 4,5 %/Tag.
 Ersetzt `FTMO_Index_Plan_R9_EA`. Nasdaq-Intraday-Teil ×0,45 = gleiche Schwankung wie V2 allein.

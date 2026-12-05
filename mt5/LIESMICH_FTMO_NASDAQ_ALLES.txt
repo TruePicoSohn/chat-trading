@@ -1,6 +1,18 @@
 FTMO_Nasdaq_Alles_EA.mq5 - ALLES IN EINEM BOT fuer FTMO 200K Swing (05.12.2026)
 ==============================================================================
 
+WICHTIG (05.12.2026): FTMO Swing gibt es nur bis 100K -> beide EAs stehen jetzt auf InpStartKapital = 100000.
+  Alle Groessen haengen am Startkapital (Kern %, V3/FVG je 100K, Rueckkauf % vom Konto, Schutz %), FTMO-Regeln sind %:
+  -> 100K-Ergebnis = genau die Haelfte der 200K-Zahlen unten, Verlustquote gleich.
+                                    Median netto 24 M (100K)   schlechtester Start   Konto verloren
+  Standard (mit Gold/BTC/USDJPY)          ~+65.900 $              ~+49.000 $            0,06x
+  R823-Wahl (mit Gold/BTC/USDJPY)         ~+72.000 $              ~+49.200 $            0,02x
+  Standard nur dieser EA                  ~+51.600 $              ~+31.400 $            0,09x
+  R823-Wahl nur dieser EA                 ~+54.500 $              ~+37.500 $            0,00x
+  Bei 100K: Tagesgrenze 5.000 $, Konto-Schutz greift bei 4.500 $, Gesamt-Schutz bei 91.000 $.
+  Rueckkauf-Obergrenze: Standard 0,6 Lot, R823 0,9 Lot je Regel. V3/FVG: 7,9 Lot (R823: V3 11,8 Lot).
+  Zwei 100K-Swing-Konten mit demselben EA = die 200K-Zahlen (aber beide gewinnen/verlieren gleichzeitig).
+
 EIN EA, EIN Chart (US100/NAS100, M1). Er ersetzt FTMO_Index_Plan_R9_EA und die drei
 Verbund-EAs (Kern / V3 / FVG). NICHT zusaetzlich zu diesen laufen lassen (sonst doppelt).
 

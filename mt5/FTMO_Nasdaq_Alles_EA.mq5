@@ -1,6 +1,9 @@
 //+------------------------------------------------------------------+
 //|  FTMO_Nasdaq_Alles_EA.mq5 (05.12.2026) - ALLES IN EINEM BOT fuer   |
-//|  FTMO 200K Swing (US100/NAS100, M1-Chart, HEDGING-Konto):           |
+//|  FTMO Swing 100K (US100/NAS100, M1-Chart, HEDGING-Konto):           |
+//|  STANDARD JETZT 100K (Swing gibt es bei FTMO nur bis 100K). Alle   |
+//|  Groessen sind % / je 100K -> Ergebnis = Haelfte der 200K-Zahlen:   |
+//|  Median 24 M ~+65.900 $, verloren 0,06x (mit Gold/BTC/USDJPY)      |
 //|   1 Kern-Bot V2 (A Eroeffnungsimpuls + B Vortages-Ausbruch)         |
 //|     Magic 20261230, Risiko 0,56 % je Trade                          |
 //|   2 V3 Rauschband (alle 30 Min, VWAP-Trail, flat 16:00) 20261260    |
@@ -201,7 +204,7 @@ input bool    InpZeichnen   = true;     // Vortages-Hoch/-Tief einzeichnen
 input group "Live-Konto Vantage (Zinseszins: Groesse = Risiko in % vom aktuellen Konto)"
 input double  InpRisikoProzent   = 0.56;     // Risiko je Trade in % (r822: 0,45 x 1,25 %) - gilt nur im Risiko-Modus 0 (fest); 0 = feste Lots oben
 input double  InpMaxRisikoMinLot = 25.0;    // Mindest-Lot trotzdem handeln, wenn sein Risiko hoechstens x % ist (0 = nie)
-input double  InpStartKapital    = 200000;     // Startkapital (FTMO 200K; auch Groesse V3/FVG und Konto-Schutz; 0 = Kontostand beim ersten Start)
+input double  InpStartKapital    = 100000;     // Startkapital (FTMO Swing 100K; auch Groesse V3/FVG und Konto-Schutz; 0 = Kontostand beim ersten Start)
 input double  InpKontoStopp      = 0;       // keine neuen Trades unter x % vom Startkapital (0 = aus)
 input double  InpSperreR         = 1.0;     // Tagessperre: geschlossener Tagesverlust >= x Trade-Risiken (getestet: ~1)
 input group "Risiko-Modus (r723)"
@@ -227,7 +230,7 @@ input double  InpR9_Anteil    = 10.0;      // Nennwert JE REGEL in % (empfohlen 
 input double  InpR9_MaxGesamt = 0.0;       // 0 = aus; sonst hoechstens so viel % Gesamt-Nennwert ueber alle Regeln
 input double  InpR9_Basis     = 0;         // feste Basis fuer den Nennwert (0 = aktueller Kontostand)
 input double  InpR9_FesteLots = 0.0;       // > 0: feste Lots je Regel statt Anteil
-input double  InpR9_MaxLots   = 1.2;       // hoechstens so viele Lots je Regel (US100/NAS100 mit 1 $ je Punkt: 10 % von 100K ~ 0,4); 0 = aus
+input double  InpR9_MaxLots   = 0.6;       // hoechstens so viele Lots je Regel (10 % von 100K bei Kurs 25.000 = 0,4 Lot); 0 = aus
 input double  InpR9_NotStop   = 0.0;       // 0 = kein Stop (getestet); > 0 = Not-Stop in % vom Kurs (NICHT getestet)
 input double  InpR9_MaxSpread = 5.0;       // kein Einstieg bei groesserem Spread (Indexpunkte)
 input int     InpR9_Entscheid = 1558;      // Entscheidung (HHMM NY), Kassaschluss 16:00
@@ -235,7 +238,7 @@ input int     InpR9_EntscheidFr = 1258;    // an US-Feiertagen/Halbtagen
 input ulong   InpR9_Magic     = 20261250;  // Magic D01; die anderen = +1 ... +8
 input group "V3 Rauschband (Verbund r819/r822: 14 Tage, Band x1, VWAP-Trail, alle 30 Min, kein Stop)"
 input bool    InpV3_An        = true;      // V3 aktiv
-input double  InpV3_USD100K   = 7.9;       // $ je Punkt je 100.000 Startkapital (r822: 0,45 x 17,5; 200K -> 15,8 $/Pkt)
+input double  InpV3_USD100K   = 7.9;       // $ je Punkt je 100.000 Startkapital (r822: 0,45 x 17,5; 100K -> 7,9 $/Pkt)
 input int     InpV3_Tage      = 14;        // Rauschband: Tage
 input double  InpV3_Mult      = 1.0;       // Band-Multiplikator
 input bool    InpV3_VWAP      = true;      // Ausstieg an max(Band, VWAP)
