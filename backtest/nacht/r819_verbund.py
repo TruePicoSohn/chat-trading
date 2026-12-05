@@ -2,7 +2,7 @@
 # Aufruf: cd backtest && python3 nacht/r819_verbund.py
 import sys, io, contextlib, warnings; sys.path.insert(0, "nacht"); warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd
-G = {"__name__": "modul"}; exec(open("nacht/r589_kombination.py").read().split('if __name__ == "__main__":')[0], G)
+G = {"__name__": "modul"}; exec(open("nacht/r589_kombination.py").read().rsplit('if __name__ == "__main__":', 1)[0], G)
 K = {"__name__": "modul"}
 with contextlib.redirect_stdout(io.StringIO()):
     exec(open("nacht/r803_ict_kern.py").read().rsplit('if __name__ == "__main__":', 1)[0].replace("@numba.njit(cache=True)", "@numba.njit"), K)
