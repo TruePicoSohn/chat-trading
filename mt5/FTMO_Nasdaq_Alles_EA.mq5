@@ -1,4 +1,12 @@
 //+------------------------------------------------------------------+
+//|  STAND 05.12.2026 SPAET (r828, 2. MT5-Test des Nutzers):           |
+//|  - FTMO zaehlt offene Verluste aus Vortagen gegen die Tagesgrenze   |
+//|    (Kontostand 00:00 - 5 %). Rueckkauf 15 % riss sie oft -> der     |
+//|    Konto-Schutz schloss 73 Rueckkauf-Positionen (-35.116 EUR).      |
+//|  - NEU: Rueckkauf 5 % je Regel (max. 0,3 Lot), Vor-FOMC aus.       |
+//|  r828 je 100K/24 M: Median +33.100 $, Konto verloren 0x.          |
+//+------------------------------------------------------------------+
+//+------------------------------------------------------------------+
 //|  STAND 05.12.2026 (nach MT5-Test des Nutzers Vantage 2026):        |
 //|  - FVG-Teil AUS: Kern/V3/Rueckkauf = Python (Korr. 0,96/0,95), FVG  |
 //|    verlor (-25.800 EUR). Ursache: Python-Sim nahm bei mehreren      |
@@ -240,11 +248,11 @@ input bool    InpR9_D28       = true;      // D28 Z-Wert(20) < -2
 input bool    InpR9_D32       = true;      // D32 Schluss < Vortagestief & IBS < 0,3
 input bool    InpR9_D35       = true;      // D35 unteres Bollinger & RSI2 < 10
 input bool    InpR9_D118      = true;      // D118 > SMA200 & RSI2 < 5
-input double  InpR9_Anteil    = 15.0;      // Nennwert JE REGEL in % (r823 ohne FVG, nur Nasdaq: 15; mit Gold/BTC/USDJPY-EAs: 10)
+input double  InpR9_Anteil    = 5.0;       // Nennwert JE REGEL in % (r828: 5 - groesser reisst die FTMO-Tagesgrenze, weil offene Verluste aus Vortagen zaehlen)
 input double  InpR9_MaxGesamt = 0.0;       // 0 = aus; sonst hoechstens so viel % Gesamt-Nennwert ueber alle Regeln
 input double  InpR9_Basis     = 0;         // feste Basis fuer den Nennwert (0 = aktueller Kontostand)
 input double  InpR9_FesteLots = 0.0;       // > 0: feste Lots je Regel statt Anteil
-input double  InpR9_MaxLots   = 0.9;       // hoechstens so viele Lots je Regel (15 % von 100K bei Kurs 25.000 = 0,6 Lot); 0 = aus
+input double  InpR9_MaxLots   = 0.3;       // hoechstens so viele Lots je Regel (5 % von 100K bei Kurs 25.000 = 0,2 Lot); 0 = aus
 input double  InpR9_NotStop   = 0.0;       // 0 = kein Stop (getestet); > 0 = Not-Stop in % vom Kurs (NICHT getestet)
 input double  InpR9_MaxSpread = 5.0;       // kein Einstieg bei groesserem Spread (Indexpunkte)
 input int     InpR9_Entscheid = 1558;      // Entscheidung (HHMM NY), Kassaschluss 16:00
@@ -275,7 +283,7 @@ input int     InpFV_MaxTag    = 3;         // max. Trades je Tag (Risiko 4-150 P
 input int     InpFV_MSNRAlter = 120;       // MSNR-Level hoechstens so viele 4h-Kerzen alt
 input ulong   InpFV_Magic     = 20261261;  // Magic FVG
 input group "Vor-FOMC (r825: Kauf 15:58 NY am Tag vor der Fed-Erklaerung, Verkauf 13:55 am FOMC-Tag, nur long)"
-input bool    InpFO_An        = true;      // Vor-FOMC aktiv (2010-18 kein Effekt, 2019-26 +0,24 % je Trade; FTMO 100K +1.100 $ Median)
+input bool    InpFO_An        = false;     // Vor-FOMC (r828: bringt mit richtiger FTMO-Regel nur +1.700 $ bei mehr Rueckgang -> aus; schwacher Beleg)
 input double  InpFO_Anteil    = 30.0;      // Nennwert in % vom Kontostand (r825: 30)
 input double  InpFO_MaxLots   = 1.8;       // hoechstens so viele Lots (30 % von 100K bei Kurs 25.000 = 1,2 Lot)
 input int     InpFO_Verkauf   = 1355;      // Verkauf am FOMC-Tag (HHMM NY, Erklaerung 14:00)

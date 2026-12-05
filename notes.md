@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–297) und in den Skripten `backtest/nacht/r79x–r826`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–298) und in den Skripten `backtest/nacht/r79x–r828`.
 
 ---
 
@@ -56,6 +56,8 @@ Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 2
 | Konto verloren in 24 Monaten | 1,8 × | **0,7 ×** |
 
 Netto = nach Gebühren und 80 % Anteil, vor Aufteilung mit dem Investor.
+
+**STAND 05.12.2026 spät (r828): FTMO zählt offene Verluste aus Vortagen gegen die Tagesgrenze → Rückkauf nur 5 %, Vor-FOMC aus.** `FTMO_Nasdaq_Alles_EA` = Kern 0,56 % + V3 7,9 $/Pkt je 100K + Rückkauf 5 % (max. 0,3 Lot). Je 100K/24 M: Median +33.100 $, 0× verloren. Frühere Zahlen (+41.200/+42.200/+53.700/+58.000) überholt.
 
 **STAND 05.12.2026 abends (r824): FVG ist ein Rechenfehler → AUS.** Zu benutzen: `mt5/FTMO_Nasdaq_Alles_EA.mq5` = Kern 0,56 % + V3 7,9 $/Pkt je 100K + Rückkauf 15 %. MT5-Test Vantage 2026 bestätigt Kern/V3/Rückkauf (Korr. 0,91–0,96); FVG −25.800 EUR. Neue Erwartung je 100K/24 M: nur Nasdaq-EA +41.200 $ (verloren 0,09×), mit Gold/BTC/USDJPY (Rückkauf 10 %) +53.700 $ (0,06×). Tabellen unten mit FVG sind überholt. R823-EA veraltet.
 
@@ -133,6 +135,7 @@ Hinweise:
 | r824 | MT5-Test Vantage 2026 je Teil gegen Python | Kern/V3/Rückkauf stimmen (0,91–0,96); FVG −25.800: ict_lib.sim nahm bei überlappenden Limit-Aufträgen den älteren (Zukunftsblick) – kausal PF 0,92 → **FVG raus**; EA-Fehler (Kerze beim 1. Tick) behoben |
 | r825 | Swing-Bausteine (Monatswechsel, Vor-Feiertag, Vor-FOMC, Über-Nacht) + V3-Vol-Steuerung, dann FTMO-100K-Gitter | nur Vor-FOMC besteht (2010-18 aber ohne Effekt); als Teil 5 in den EA (30 %): Median +41.200 → +42.200 $/100K; Rest nicht bestanden |
 | r826 | Rückkauf-9er-Korb auf Nikkei, ASX, DAX, CAC, FTSE, HSI, S&P | nur S&P besteht (Korr. 0,81 zum Nasdaq-Korb); andere im Prüfen 2020-26 weg (Nikkei Sharpe 0,85→0,23); FTMO +1.000 $ = Rauschen → nicht umgesetzt |
+| r827/r828 | 2. MT5-Test (R823-Fassung) + FTMO-Regel mit offenen Verlusten | Kern/V3 stimmen; Konto-Schutz schloss 73 Rückkauf-Positionen (−35.116 €); mit richtiger Regel: Rückkauf 15 % = 4,7× verloren → **Rückkauf 5 %, FOMC aus: +33.100 $/100K, 0×** |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

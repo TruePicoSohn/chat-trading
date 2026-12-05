@@ -1,0 +1,19 @@
+r828 - FTMO 100K Swing, Nasdaq-EA, Tagesgrenze inkl. offener Verluste aus Vortagen (47 Starts je 24 M, Puffer 5.000)
+  Offenbetrag Rueckkauf (10 %/Regel) zum Vortagesschluss: schlimmster -4,347 $, Tage < -2.000 $: 30
+  aktuell (R9 15 %, FOMC 30 %) ALTE Regel  +3,282 $/Mon | Rueckg. 12,389 | Sharpe 1.91 | schlimmster Tag inkl. offen -3,439 | Schutz-Tage/J 0.0 || 24 M Median +42,239 | schl. Start +23,362 | verloren 0.09x
+  aktuell (R9 15 %, FOMC 30 %) NEUE Regel  +3,282 $/Mon | Rueckg. 12,389 | Sharpe 1.91 | schlimmster Tag inkl. offen -7,925 | Schutz-Tage/J 2.7 || 24 M Median +26,448 | schl. Start  +3,720 | verloren 4.74x
+
+  72 Kombinationen, zulaessig 13. Beste Mediane:
+  Kern 1 V3 1 R9 5% FOMC 30%               +2,814 $/Mon | Rueckg. 12,900 | Sharpe 1.89 | schlimmster Tag inkl. offen -4,096 | Schutz-Tage/J 0.0 || 24 M Median +34,810 | schl. Start +13,589 | verloren 0.00x
+  Kern 1 V3 1 R9 5% FOMC 0%                +2,778 $/Mon | Rueckg. 12,584 | Sharpe 1.87 | schlimmster Tag inkl. offen -4,096 | Schutz-Tage/J 0.0 || 24 M Median +33,139 | schl. Start +13,348 | verloren 0.00x
+  Kern 1 V3 1 R9 0% FOMC 30%               +2,580 $/Mon | Rueckg. 13,611 | Sharpe 1.78 | schlimmster Tag inkl. offen -3,888 | Schutz-Tage/J 0.0 || 24 M Median +30,417 | schl. Start  +9,560 | verloren 0.09x
+  Kern 1 V3 0.5 R9 5% FOMC 30%             +2,256 $/Mon | Rueckg. 12,903 | Sharpe 2.04 | schlimmster Tag inkl. offen -3,261 | Schutz-Tage/J 0.0 || 24 M Median +24,368 | schl. Start  +8,592 | verloren 0.09x
+  Kern 0.5 V3 1 R9 5% FOMC 30%             +2,100 $/Mon | Rueckg. 11,315 | Sharpe 1.69 | schlimmster Tag inkl. offen -3,692 | Schutz-Tage/J 0.0 || 24 M Median +24,345 | schl. Start  +8,635 | verloren 0.00x
+  Kern 1 V3 0.5 R9 5% FOMC 0%              +2,220 $/Mon | Rueckg. 12,587 | Sharpe 2.01 | schlimmster Tag inkl. offen -3,261 | Schutz-Tage/J 0.0 || 24 M Median +23,137 | schl. Start  +8,623 | verloren 0.06x
+  Kern 0.5 V3 1 R9 5% FOMC 0%              +2,065 $/Mon | Rueckg. 11,358 | Sharpe 1.67 | schlimmster Tag inkl. offen -3,692 | Schutz-Tage/J 0.0 || 24 M Median +23,133 | schl. Start  +8,018 | verloren 0.00x
+  Kern 0.5 V3 1 R9 0% FOMC 30%             +1,866 $/Mon | Rueckg. 12,037 | Sharpe 1.57 | schlimmster Tag inkl. offen -3,311 | Schutz-Tage/J 0.0 || 24 M Median +19,609 | schl. Start  +2,130 | verloren 0.00x
+  EMPFEHLUNG:
+  Kern 1 V3 1 R9 5% FOMC 0%                +2,778 $/Mon | Rueckg. 12,584 | Sharpe 1.87 | schlimmster Tag inkl. offen -4,096 | Schutz-Tage/J 0.0 || 24 M Median +33,139 | schl. Start +13,348 | verloren 0.00x
+  Empfehlung + Gold/BTC/USDJPY             +4,274 $/Mon | Rueckg. 11,252 | Sharpe 2.40 | schlimmster Tag inkl. offen -4,958 | Schutz-Tage/J 0.3 || 24 M Median +45,900 | schl. Start +34,565 | verloren 0.00x
+
+=============== ERGEBNIS r828: Empfehlung Kern 1 V3 1 R9 5% FOMC 0% | Median +33,139 | verloren 0.00x | Schutz-Tage/J 0.0

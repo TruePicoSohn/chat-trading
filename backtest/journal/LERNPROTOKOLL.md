@@ -2727,3 +2727,16 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Verlustquote, erste Start-Haelfte schlechter) - im Rauschen; mehr S&P-Gewicht erhoeht die Kontoverluste (0,5-1,8x).
   → **Lektion 297: Mean-Reversion nach schwachen Tagen ist (2020-26) vor allem ein US-Index-Effekt. Andere Indizes bringen nach CFD-Kosten nichts.
   Formal "besser" (+1.000 $) lohnt den Mehr-Symbol-Umbau nicht - neue Fehlerquelle ohne echten Streueffekt.**
+
+## Lektion 298 (05.12.2026, r827/r828) - FTMO-Tagesgrenze zaehlt OFFENE Verluste aus Vortagen: Rueckkauf 15 % war viel zu gross
+- 2. MT5-Test des Nutzers (R823-Fassung, NAS100 Vantage, 2025-01..2026-11, 100K EUR): +61.883 EUR, PF 1,15. Je Teil gegen Python (gleiche Groessen):
+  Kern +31.900 vs +25.300 (Korr. Tage 0,92), V3 +32.600 vs +50.700 (0,96 - Hoehe nur 64 %, beim NAS100ft-Test 95 %: Kosten/Kurse des Cash-CFD),
+  FVG -7.400 vs +37.200 (erwartet, r824), Rueckkauf +8.000 vs +16.200 - 73 Rueckkauf-Ausstiege ausserhalb der Regel (-35.116 EUR) durch den Konto-Schutz,
+  oft um 00:00 FTMO-Zeit: die ueber Nacht gehaltenen Positionen lagen im Minus.
+- FTMO (ftmo.com/en/trading-objectives): Grenze = Kontostand 00:00 CE(S)T - 5 %, Equity (inkl. offener Positionen) darf nicht darunter -> offene Verluste aus
+  Vortagen zaehlen voll. flotte (r797) pruefte nur den Tagesverlust -> neu flotte(carry=...). Rueckkauf (10 %/Regel) lag bis -4.347 $ offen zum Vortagesschluss.
+- r828 (72 Kombinationen, richtige Regel): bisherige Empfehlung (Rueckkauf 15 %, Vor-FOMC 30 %) Median +26.400 $ und 4,7x verloren (alte Regel: +42.200 / 0,09x).
+  Neu: Kern 1 / V3 1 / Rueckkauf 5 % / FOMC aus: Median +33.100 $, 0x verloren, Schutz-Tage 0. Mit Gold/BTC/USDJPY +45.900 $ (deren Nachthaltung ohne carry -> optimistisch).
+  Ueberholt: Groessen aus r822/r823/r825/r826 (alle ohne carry).
+  → **Lektion 298: Bei Swing-Konten mit Tagesgrenze muss die Simulation den offenen Verlust der Nachtpositionen zum Tagesbeginn mitzaehlen. Ein Bot-Teil, der in
+  fallende Kurse kauft und haelt, braucht dann viel kleinere Groesse - sonst schliesst der Schutz genau im Tief. Der echte MT5-Test hat es gezeigt.**

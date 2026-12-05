@@ -1,0 +1,9 @@
+2025-01-01..2026-11-23, 100K, Groessen der R823-Fassung:  Python $  |  MT5 EUR (NAS100)  | Korrelation Tage | Korrelation Monate
+  Kern    +25,306  |   +31,939  | 0.92 | 0.94
+  V3      +50,679  |   +32,644  | 0.96 | 0.96
+  FVG     +37,201  |    -7,429  | 0.61 | 0.38
+  R9      +16,157  |    +7,979  | 0.64 | 0.47
+  Summe  +129,344  |   +65,132
+Jahre (Python | MT5): {2025: (60679, 38187), 2026: (68665, 26945)}
+R9 je Jahr (Python | MT5): {2025: (3782, 7814), 2026: (12375, 165)}
+Rueckkauf-Ausstiege ausserhalb 15:58 NY (Konto-Schutz): 73, Summe -35.116 EUR; Swap Rueckkauf -4.169 EUR
