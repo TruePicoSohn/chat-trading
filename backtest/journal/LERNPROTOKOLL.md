@@ -2740,3 +2740,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Ueberholt: Groessen aus r822/r823/r825/r826 (alle ohne carry).
   → **Lektion 298: Bei Swing-Konten mit Tagesgrenze muss die Simulation den offenen Verlust der Nachtpositionen zum Tagesbeginn mitzaehlen. Ein Bot-Teil, der in
   fallende Kurse kauft und haelt, braucht dann viel kleinere Groesse - sonst schliesst der Schutz genau im Tief. Der echte MT5-Test hat es gezeigt.**
+
+## Lektion 299 (05.12.2026, r829) - Mitternachts-Neustart hilft nicht; V3-Luecke im Cash-CFD = Kosten + vom Schutz gesperrte Tage
+- Vorab f5fa61d. Rueckkauf-Positionen im Minus vor dem FTMO-Tageswechsel (01:00 Server, GMT+2+DST laut FTMO) schliessen und neu eroeffnen (Kosten 1,5 Pkt,
+  ~200 $/Jahr bei 10 %): schlimmster Offenbetrag nur -4.347 -> -3.995 $. Gitter (72): beste weiterhin Kern 1 / V3 1 / Rueckkauf 5 % / FOMC 0 - Median +32.956 vs
+  +33.139 $ ohne Neustart -> NICHT besser, nicht eingebaut. Grenze sind die Tagesverluste selbst und die Wochenend-Offenbetraege, nicht die normalen Naechte.
+- Stress V3 x0,65 (MT5 NAS100-Cash lieferte 64 %): Empfehlung Median +27.000 $, verloren 0,06x -> realistische Spanne je 100K/24 M etwa +27.000 bis +33.000 $.
+- V3 MT5 vs Python je Tag (2025-26): Python +4.290 Pkt (1,74 Pkt Kosten/Trade), MT5 +2.969 Kurs-Pkt; gemeinsame Tage -1,96 Pkt je Trade zusaetzlich (Spread des
+  Cash-CFD), dazu fehlende Trend-Tage (04.04.2025 Python +378, MT5 kein Trade - Konto-Schutz hatte nach den grossen Rueckkauf-Verlusten gesperrt).
+  → **Lektion 299: Auf CFDs rechne fuer V3 mit ~3,5-4 Pkt Kosten je Trade statt 1,74. Und ein Teil, der den Konto-Schutz ausloest, kostet auch die anderen Teile -
+  Groesse jedes Teils muss zur gemeinsamen Tagesgrenze passen.**

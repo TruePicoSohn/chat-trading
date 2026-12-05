@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–298) und in den Skripten `backtest/nacht/r79x–r828`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–299) und in den Skripten `backtest/nacht/r79x–r829`.
 
 ---
 
@@ -136,6 +136,7 @@ Hinweise:
 | r825 | Swing-Bausteine (Monatswechsel, Vor-Feiertag, Vor-FOMC, Über-Nacht) + V3-Vol-Steuerung, dann FTMO-100K-Gitter | nur Vor-FOMC besteht (2010-18 aber ohne Effekt); als Teil 5 in den EA (30 %): Median +41.200 → +42.200 $/100K; Rest nicht bestanden |
 | r826 | Rückkauf-9er-Korb auf Nikkei, ASX, DAX, CAC, FTSE, HSI, S&P | nur S&P besteht (Korr. 0,81 zum Nasdaq-Korb); andere im Prüfen 2020-26 weg (Nikkei Sharpe 0,85→0,23); FTMO +1.000 $ = Rauschen → nicht umgesetzt |
 | r827/r828 | 2. MT5-Test (R823-Fassung) + FTMO-Regel mit offenen Verlusten | Kern/V3 stimmen; Konto-Schutz schloss 73 Rückkauf-Positionen (−35.116 €); mit richtiger Regel: Rückkauf 15 % = 4,7× verloren → **Rückkauf 5 %, FOMC aus: +33.100 $/100K, 0×** |
+| r829 | Mitternachts-Neustart der Rückkauf-Positionen + Stress V3 ×0,65 | Neustart bringt nichts (+32.956 vs +33.139 $) → nicht eingebaut; realistisch je 100K/24 M +27.000 bis +33.000 $; V3-Lücke = CFD-Spread (~2 Pkt/Trade) + vom Schutz gesperrte Tage |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
