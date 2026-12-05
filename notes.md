@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–292) und in den Skripten `backtest/nacht/r79x–r821`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–293) und in den Skripten `backtest/nacht/r79x–r822`.
 
 ---
 
@@ -10,7 +10,7 @@ Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 2
 | Konto | Plattform | Bots | Regeln |
 |---|---|---|---|
 | **Lucid 50K Flex** | ATAS (Rithmic), NorthTrader | Kern-Bot MNQ (KernBotIBS) + Gold-Bot MGC (GoldNachtAltNeu) | Verlustgrenze 2.000 $ unter höchstem Tagesschluss, Eval-Ziel 3.000 $, Eval-Konsistenz 40 %, **nichts über Nacht** |
-| **FTMO 200K Swing** (neu, Investor) | MT5 | Nasdaq V2, Gold ALT+NEU, BTC US-Vormittag, USDJPY Monatsletzter, 9 Nasdaq-Rückkauf-Regeln | P1 +10 %, P2 +5 %, Tagesverlust 5 %, Gesamtverlust 10 % (statisch), Halten über Nacht/Wochenende erlaubt |
+| **FTMO 200K Swing** (neu, Investor) | MT5 | **neu: EIN Nasdaq-EA `FTMO_Nasdaq_Alles_EA` (Kern V2 + V3 + FVG-10m + 9 Rückkauf-Regeln, r822)** + Gold ALT+NEU, BTC US-Vormittag, USDJPY Monatsletzter | P1 +10 %, P2 +5 %, Tagesverlust 5 %, Gesamtverlust 10 % (statisch), Halten über Nacht/Wochenende erlaubt |
 | FTMO 100K (alter Plan) | MT5 | wie oben ohne Swing-Teil | wie oben |
 | Vantage | MT5 | Live-Fassungen | – |
 
@@ -56,6 +56,16 @@ Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 2
 | Konto verloren in 24 Monaten | 1,8 × | **0,7 ×** |
 
 Netto = nach Gebühren und 80 % Anteil, vor Aufteilung mit dem Investor.
+
+**NEU r822 – Nasdaq alles in EINEM EA (`mt5/FTMO_Nasdaq_Alles_EA.mq5`, Paket `MT5_FTMO_Nasdaq_Alles.zip`):**
+Kern V2 0,56 % je Trade + V3 Rauschband + FVG-10m-Ziel-MSNR-4h (je 7,9 $/Pkt je 100K) + 9 Rückkauf-Regeln (10 %) + Konto-Schutz 4,5 %/Tag.
+Ersetzt `FTMO_Index_Plan_R9_EA`. Nasdaq-Intraday-Teil ×0,45 = gleiche Schwankung wie V2 allein.
+
+| 24 Monate, Puffer 10.000 $ | Median netto | schlechtester Start | Konto verloren | ohne Verlust |
+|---|---|---|---|---|
+| alter Plan (alle Bots + 9 Regeln) | +125.400 $ | +68.700 $ | 0,72 × | 43 % |
+| **neu: Nasdaq-EA + Gold/BTC/USDJPY** | **+131.900 $** | **+98.100 $** | **0,06 ×** | **94 %** |
+| nur Nasdaq-EA | +103.200 $ | +62.800 $ | 0,09 × | 91 % |
 
 **EA-Einstellungen für 200K (wichtig!):**
 - `FTMO_Index_Plan_R9_EA`: `InpStartKapital = 200000`, `InpR9_Basis = 0` (= Kontostand) oder 200000, `InpR9_MaxLots = 1.2`. EA neu auf den Chart ziehen (MT5 behält alte Werte).
@@ -112,6 +122,7 @@ Hinweise:
 | r819 | Nasdaq-Verbund Kern-Bot + V3 Rauschband + MSNR + FVG-10m (je 1 MNQ) | **3,5 Trades/Tag** (77 % der Tage ≥ 3), Sharpe 0,93/1,81 statt 0,36/1,39, Lucid 47→55 % – Ziel erreicht; ATAS-Bots für V3/MSNR/FVG fehlen noch |
 | r820 | Breakeven-Stop + Lot-Größen (Lucid) | Breakeven hilft nicht; Kern-Bot besser mit 2 statt 3 MNQ (55 vs. 46 % bestanden); Verbund 1 MNQ je Baustein (62 %) |
 | r821 | Verbund erweitern (291 Kandidaten) + Tick-Bestätigung | Erweiterung schlechter (1,81→1,63); Ticks bestätigen Kern, V3, FVG (Minute = Tick), MSNR verliert 2025-26 → weglassen |
+| r822 | Verbund (V3+FVG) + 9 Rückkauf-Regeln im FTMO 200K Swing | volle Größe: Konto 8× verloren; Nasdaq-Teil ×0,45: verloren 0,72× → 0,06×, Median 24 M +131.900 $ → **ein EA `FTMO_Nasdaq_Alles_EA`** |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

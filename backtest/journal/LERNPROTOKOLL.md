@@ -2670,3 +2670,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   Verbund auf Ticks (4 Bausteine, je 1 MNQ): PF (Tage) 1,63, Sharpe 2,50, +1.628 $/Monat.
   → **Lektion 292: Der Verbund-Effekt kommt von WENIGEN, gut begruendeten, schwach korrelierten Bausteinen - nicht davon, moeglichst viele Varianten zu stapeln.
   Fuer die MT5-Umsetzung: Kern-Bot + V3 + FVG-10m-MSNR-4h (alle tick-bestaetigt, zusammen ~3,5 Trades/Tag); MSNR-Durchbruch vorerst weglassen.**
+
+## Lektion 293 (05.12.2026, r822) - Im FTMO zaehlt die Schwankung, nicht der Ertrag: mehr Bausteine nur zum VERTEILEN der Groesse nutzen
+- Vorab 6b9187d (beschreibend, 2021-26 = Pruefzeitraum der Bausteine). FTMO 200K Swing, flotte r797, 47 Starts je 24 Monate, Puffer 10.000 $.
+- V3 + FVG zusaetzlich mit voller Groesse (gleiche $/Pkt wie der Kern-Bot): +19.400 statt +10.300 $/Monat ohne Prop-Regeln, aber 23 Tage < -10.000 $
+  -> Konto 8,2x in 24 Monaten verloren (statt 0,72x), Median netto 24 M nur +132.600 statt +125.400.
+- Gleicher Nasdaq-Intraday-Teil auf die Schwankung des alten V2 allein skaliert (x0,45): Sharpe 2,42 -> 2,51, Rueckgang 47.900 -> 29.100 $,
+  Konto verloren 0,72x -> 0,06x (94 % der Starts ohne Verlust), Median 24 M +131.900, schlechtester Start +98.100 statt +68.700.
+  Nur Nasdaq (V2+V3+FVG x0,45 + 9 Regeln, = EIN EA FTMO_Nasdaq_Alles_EA): verloren 1,15x -> 0,09x, Median +89.300 -> +103.200.
+- Korrelation V3+FVG zu V2 0,23, zu den 9 Rueckkauf-Regeln 0,04, zu Gold/BTC/USDJPY 0,05.
+  → **Lektion 293: Bei festen Verlustgrenzen bringt ein neuer, schwach korrelierter Baustein nur dann etwas, wenn die Gesamtgroesse gleich bleibt
+  (Risiko verteilen statt aufstocken). Dann sinkt die Ruin-Rate stark, der Ertrag bleibt etwa gleich oder steigt leicht.**

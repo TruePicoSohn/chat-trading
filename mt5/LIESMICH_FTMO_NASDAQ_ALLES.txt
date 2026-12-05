@@ -1,0 +1,50 @@
+FTMO_Nasdaq_Alles_EA.mq5 - ALLES IN EINEM BOT fuer FTMO 200K Swing (05.12.2026)
+==============================================================================
+
+EIN EA, EIN Chart (US100/NAS100, M1). Er ersetzt FTMO_Index_Plan_R9_EA und die drei
+Verbund-EAs (Kern / V3 / FVG). NICHT zusaetzlich zu diesen laufen lassen (sonst doppelt).
+
+DIE 4 TEILE (Zeiten New York, jeder Teil eigene Magic Number, einzeln abschaltbar)
+  1 Kern-Bot V2: A Eroeffnungsimpuls 09:45 + B Vortages-Ausbruch bis 12:00, 2R, raus 15:55   Magic 20261230
+  2 V3 Rauschband: alle 30 Min 10:00-15:30, VWAP-Trail, flat 16:00, kein fester Stop      Magic 20261260
+  3 FVG 10 Min: Limit an der Luecke, Ziel naechstes MSNR-4h-Level, max. 3/Tag, raus 15:55   Magic 20261261
+  4 9 Rueckkauf-Regeln: Entscheidung 15:58, nur long, halten ueber Nacht (1-5 Tage)        Magic 20261250-58
+  Zusammen ~3,5 Intraday-Trades je Tag + die Rueckkauf-Positionen.
+
+GROESSE (Standard = FTMO 200K, Ergebnis r822)
+  InpStartKapital  = 200000
+  Kern             InpRisikoProzent = 0,56 % je Trade (frueher 1,25 %)    -> ~1.120 $ bis Stop
+  V3 und FVG       je 7,9 $/Pkt je 100K Startkapital                     -> 15,8 $/Pkt (~15,8 Lot US100)
+  Rueckkauf        10 % Nennwert je Regel vom Kontostand, max. 1,2 Lot je Regel (~0,8 Lot bei Kurs 25.000)
+  Warum kleiner: r822 hat den Nasdaq-Intraday-Teil (Kern + V3 + FVG) auf die Schwankung des alten
+  Kern-Bots allein skaliert (x0,45). Mit voller Groesse waere das Konto ~8x in 24 Monaten verloren gegangen.
+
+KONTO-SCHUTZ (neu, fuer alle 4 Teile zusammen)
+  Faellt das Konto (inkl. offener Positionen) an einem Tag um 4,5 % vom Startkapital (200K: 9.000 $)
+  unter den Stand von Mitternacht Serverzeit, schliesst der EA ALLES und macht bis Mitternacht Pause.
+  FTMO-Grenze ist 5 %. Nicht getestet - im Test war der schlechteste Tag -4,1 % (Tagesschluss).
+
+ERGEBNIS r822 (Python, 2021-01 bis 2026-11, Tagesbasis, FTMO 200K Swing, 47 Starts je 24 Monate, 10.000 $ Puffer)
+                                         Median netto 24 M   schlechtester   Konto verloren   ohne Verlust
+  alt: Nasdaq V2 + 9 Regeln                    +89.341 $        +30.872 $         1,15x           17 %
+  DIESER BOT (V2 + V3 + FVG x0,45 + 9 Regeln)  +103.223 $        +62.825 $         0,09x           91 %
+  dieser Bot + Gold/BTC/USDJPY-EAs             +131.853 $        +98.085 $         0,06x           94 %
+  (alter Plan mit allen Bots: +125.387 $, verloren 0,72x)
+  Netto = nach Gebuehren und 80 % Anteil. 2021-26 liegt im Pruefzeitraum der Bausteine - beschreibend.
+
+EINRICHTEN
+  - HEDGING-Konto noetig (FTMO MT5 ist Hedging): die Teile halten gleichzeitig long und short.
+  - Zeit: InpZeitModus = 1 (FTMO, GMT+2/+3). Terminal muss 09:30-16:00 NY laufen (VPS).
+  - Margin: im ungluenstigsten Fall sind ~50 Lot US100 gleichzeitig offen (~1,2 Mio $ Nennwert).
+    Vorher pruefen, ob der FTMO-Swing-Hebel das traegt (sonst V3/FVG etwas kleiner).
+  - Strategietester: M1-Chart, "Jeder Tick basierend auf echten Ticks", Hedging-Konto,
+    Start mind. 45 Tage nach Beginn der M1-Historie; Rueckkauf braucht 205 Kassa-Tage M30-Verlauf.
+  - Im Journal beim Start pruefen: Zeilen "V3: ... Lots", "FVG: ... Lots", "Rueckkauf 9: ... Lots je Regel".
+  - Gold, BTC und USDJPY laufen weiter als eigene EAs auf ihren Charts (andere Symbole).
+
+WAS ANDERS IST ALS IN DEN EINZEL-EAs
+  - V3 und FVG schliessen an US-Feiertagen/Halbtagen um 12:55 NY (wie der Kern-Teil) - vorher fehlte das.
+  - V3/FVG handeln nie auf alten Kerzen nach einem Verbindungsabbruch (nur Kerzen der letzten 2 Minuten).
+  - Konto-Schutz neu. Sonst gleiche Regeln (Teile 1+4 = FTMO_Index_Plan_R9_EA unveraendert).
+
+Hier NICHT kompiliert (kein MetaEditor). Fehlermeldungen beim Kompilieren einfach schicken. ERST AUF DEMO.
