@@ -1,0 +1,10 @@
+{
+  "runde": "r828",
+  "datum": "2026-12-05",
+  "anlass": "MT5-Test des Nutzers (R823-Fassung, NAS100, 2025-01..2026-11): Kern/V3 laufen wie Python (Korr. 0,92-0,96), aber 73 Rueckkauf-Positionen wurden vom Konto-Schutz geschlossen (-35.116 EUR), oft um 00:00 FTMO-Zeit. FTMO-Regel (ftmo.com/en/trading-objectives): Grenze = Kontostand 00:00 CE(S)T - 5 %, Equity inkl. offener Positionen darf nicht darunter -> offener Verlust aus Vortagen zaehlt. flotte (r797) pruefte nur den Tagesverlust.",
+  "korrektur": "flotte(carry=...): Tagespruefung = Tagesergebnis + offener Gewinn/Verlust der ueber Nacht gehaltenen Positionen zum Vortagesschluss <= -5.000 -> Konto verloren. Rueckkauf und Vor-FOMC liefern ihren Vortages-Offenbetrag.",
+  "zusatz": "Schutz-Tage = Tage mit (Tagesergebnis + Offenbetrag) <= -4.500 (dort schliesst der EA-Konto-Schutz alles) - je Jahr zaehlen.",
+  "gitter": "Kern x0,5/1/1,5 (von 0,56 %), V3 x0,5/1/1,5 (von 7,9 $/Pkt je 100K), Rueckkauf 0/5/10/15 % je Regel, Vor-FOMC 0/30 %. FVG aus. FTMO 100K, 47 Starts 2021-01..2024-11, je 24 M, Puffer 5.000.",
+  "wahlregel": "zulaessig: verloren <= 0,10x, schlechtester Start > 0, Schutz-Tage <= 1 je Jahr. Empfehlung = Median >= 95 % des Besten, kleinster Rueckgang.",
+  "art": "beschreibend (gleiche Daten wie r823/r825), aber mit korrigierter FTMO-Regel; ersetzt die Groessenwahl aus r823/r825."
+}

@@ -19,7 +19,8 @@ def q(*a):
 GEB, SPLIT = 540.0, 0.80
 
 # ACHTUNG: Grenzen fest fuer FTMO 100K (x = Tages-$ eines 100K-Kontos). 200K = 100K-Reihe rechnen und Ergebnis x 2.
-def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand=14, log=None, puffer=0.0):   # puffer: bleibt nach Auszahlung stehen
+def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand=14, log=None, puffer=0.0, carry=None):   # puffer: bleibt nach Auszahlung stehen
+    # carry (r828): offener Gewinn/Verlust ueber-Nacht-Positionen zum Vortagesschluss (FTMO: Grenze = Kontostand 00:00 - 5 %, Equity inkl. offener Positionen)
     L = (lambda *e: log.append(e)) if log is not None else (lambda *e: None)
     n = len(x)
     K = [dict(ph=1, cum=0.0, ht=0, ab=i0, letzte=None, erste=False, tot=False, nr=1)]; L(dt[i0], 1, "gekauft", -GEB)
@@ -30,7 +31,7 @@ def flotte(x, dt, i0, i_end, ab_auszahlung, max_konten, pause=1, frei=3, abstand
             if k["tot"] or j < k["ab"]:
                 continue
             k["cum"] += v; k["ht"] += v != 0
-            if v <= -5000 or k["cum"] <= -10000:
+            if v + (carry[j] if carry is not None else 0.0) <= -5000 or k["cum"] <= -10000:
                 k["tot"] = True; verl += 1; L(dt[j], k["nr"], "verloren", 0.0); continue
             if k["ph"] == 1 and k["cum"] >= 10000 and k["ht"] >= 4:
                 k.update(ph=2, cum=0.0, ht=0, ab=j + 1 + pause); L(dt[j], k["nr"], "Phase 1 bestanden", 0.0)
