@@ -74,3 +74,9 @@ VARIANTE FTMO_Nasdaq_Alles_R823_EA.mq5 (r823-Regel-Wahl, gleiche Logik, nur ande
   r823 mit Gold/BTC/USDJPY: Median 24 M +144.100 $ (Standard +131.800), verloren 0,02x (0,06x), Rueckgang 25.400 (29.100) $,
   aber 6 statt 1 Tage < -8.000 $ am Tagesschluss (V3 groesser) - naeher an der FTMO-Tagesgrenze 10.000 $.
   Rueckkauf bis 9 x 15 % = 135 % Nennwert ueber Nacht -> Margin pruefen. NUR EINE der beiden Fassungen laufen lassen (gleiche Magic Numbers).
+
+LOTS UND SYMBOL (05.12.2026)
+  Die Lots rechnet der EA selbst aus Tick-Wert/Kontraktgroesse des Symbols -> fuer FTMO US100.cash (CFD, 1 Lot = 1 $/Pkt) passt alles.
+  Fuer echte Nasdaq-Futures ist er NICHT gedacht (ganze Kontrakte, Futures-Konten meist Netting -> EA startet dort nicht):
+    MNQ (2 $/Pkt): V3 5 statt 5,9 Kontrakte, FVG 3 statt 3,95, Kern meist 1, Rueckkauf 0 (1 MNQ = ~50.000 $ Nennwert > 15 % von 100K).
+    NQ (20 $/Pkt): V3, FVG, Rueckkauf handeln gar nicht; Kern wuerde 1 NQ = ~2 % Risiko handeln -> jetzt durch "Mindest-Lot bis 1 %" gesperrt.

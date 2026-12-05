@@ -203,7 +203,7 @@ input bool    InpZeichnen   = true;     // Vortages-Hoch/-Tief einzeichnen
 
 input group "Live-Konto Vantage (Zinseszins: Groesse = Risiko in % vom aktuellen Konto)"
 input double  InpRisikoProzent   = 0.56;     // Risiko je Trade in % (r822: 0,45 x 1,25 %) - gilt nur im Risiko-Modus 0 (fest); 0 = feste Lots oben
-input double  InpMaxRisikoMinLot = 25.0;    // Mindest-Lot trotzdem handeln, wenn sein Risiko hoechstens x % ist (0 = nie)
+input double  InpMaxRisikoMinLot = 1.0;     // Mindest-Lot trotzdem handeln, wenn sein Risiko hoechstens x % ist (0 = nie; 1 % verhindert z. B. 1 NQ = ~2 % Risiko)
 input double  InpStartKapital    = 100000;     // Startkapital (FTMO Swing 100K; auch Groesse V3/FVG und Konto-Schutz; 0 = Kontostand beim ersten Start)
 input double  InpKontoStopp      = 0;       // keine neuen Trades unter x % vom Startkapital (0 = aus)
 input double  InpSperreR         = 1.0;     // Tagessperre: geschlossener Tagesverlust >= x Trade-Risiken (getestet: ~1)
