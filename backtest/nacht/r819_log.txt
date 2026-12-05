@@ -1,0 +1,29 @@
+r819 - Nasdaq-Verbund fuer >= 3 Trades/Tag | Vorab nacht/r819_vorab.json (Commit aae042f) | je Baustein 1 MNQ, Kosten 1,74 Pkt
+Tage 4143 | Epoche 2000-01-01 | erster Tag 2010-06-07 | letzter 2026-11-23
+
+=== 2010-18 (2193 Tage)
+  Kern     0.78 Trades/Tag | Tage mit >= 3:   0% | ohne Trade  28% | Sharpe  0.36 | PF (Tage) 1.07 |    +83 $/Monat | Rueckgang   7,091 $ | schlechtester Tag -1,977 $
+  V3       0.32 Trades/Tag | Tage mit >= 3:   1% | ohne Trade  76% | Sharpe  0.80 | PF (Tage) 1.38 |   +115 $/Monat | Rueckgang   2,383 $ | schlechtester Tag -1,110 $
+  MSNR     0.16 Trades/Tag | Tage mit >= 3:   0% | ohne Trade  85% | Sharpe  0.42 | PF (Tage) 1.17 |    +40 $/Monat | Rueckgang   1,548 $ | schlechtester Tag   -303 $
+  FVG      2.13 Trades/Tag | Tage mit >= 3:  46% | ohne Trade   5% | Sharpe  0.79 | PF (Tage) 1.16 |   +140 $/Monat | Rueckgang   2,884 $ | schlechtester Tag   -434 $
+  VERBUND  3.40 Trades/Tag | Tage mit >= 3:  75% | ohne Trade   1% | Sharpe  0.93 | PF (Tage) 1.19 |   +378 $/Monat | Rueckgang   5,621 $ | schlechtester Tag -2,342 $
+
+=== 2019-26 (1950 Tage)
+  Kern     0.72 Trades/Tag | Tage mit >= 3:   0% | ohne Trade  34% | Sharpe  1.39 | PF (Tage) 1.30 |   +315 $/Monat | Rueckgang   4,123 $ | schlechtester Tag   -435 $
+  V3       0.71 Trades/Tag | Tage mit >= 3:   4% | ohne Trade  51% | Sharpe  0.94 | PF (Tage) 1.33 |   +220 $/Monat | Rueckgang   4,227 $ | schlechtester Tag   -707 $
+  MSNR     0.16 Trades/Tag | Tage mit >= 3:   0% | ohne Trade  85% | Sharpe  1.05 | PF (Tage) 1.52 |   +115 $/Monat | Rueckgang   1,078 $ | schlechtester Tag   -441 $
+  FVG      2.05 Trades/Tag | Tage mit >= 3:  44% | ohne Trade   7% | Sharpe  1.15 | PF (Tage) 1.25 |   +222 $/Monat | Rueckgang   2,750 $ | schlechtester Tag   -457 $
+  VERBUND  3.65 Trades/Tag | Tage mit >= 3:  77% | ohne Trade   3% | Sharpe  1.81 | PF (Tage) 1.43 |   +871 $/Monat | Rueckgang   5,142 $ | schlechtester Tag -1,148 $
+
+Korrelation Tagesergebnisse 2019-26:
+      Kern    V3  MSNR   FVG
+Kern  1.00  0.22  0.13  0.15
+V3    0.22  1.00  0.20  0.21
+MSNR  0.13  0.20  1.00  0.08
+FVG   0.15  0.21  0.08  1.00
+
+Lucid 50K Eval 2019-26 (gleiche Schwankung, Verbund x 1.41 MNQ je Baustein):
+  Kern-Bot 3 MNQ  Sharpe 1.39 | +944 $/Monat | bestanden 47% | Tage bis bestanden Median 25
+  Verbund         Sharpe 1.81 | +1,230 $/Monat | bestanden 55% | Tage bis bestanden Median 33
+
+=============== ERGEBNIS r819: Schnitt 3.52 Trades/Tag (>= 3) | beide Zeitraeume Sharpe>0 & PF>1,1: True | Sharpe 2019-26 >= Kern-Bot: True -> ZIEL ERREICHT

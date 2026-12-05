@@ -2638,3 +2638,14 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   B-Staerkemasse (H1 r804, F07 r803, Rauschband r818) verbessern jeweils beide Zeitraeume und halbieren den Rueckgang - die Richtung ist konsistent, aber kein
   einzelner Test schafft die strenge Huerde (Block-Bootstrap der Sharpe-Differenz hat wenig Trennschaerfe). Status: BEOBACHTEN / Vorwaertstest als Schalter
   (H1 ist im ATAS-Bot schon als Schalter "BAbstand" vorhanden), nicht stillschweigend live. Trendfilter bleiben fuer den Kern-Bot schaedlich.**
+
+## Lektion 290 (05.12.2026, r819) - ">= 3 Trades am Tag" auf Nasdaq geht nur als Verbund - und der Verbund ist BESSER als der Kern-Bot allein
+- Vorab aae042f. Feste Gewichte (je Baustein 1 MNQ, nichts optimiert), 16 Jahre, strenge Kosten 1,74 Pkt. Bausteine aus geprueftem Code:
+  Kern-Bot V2 (0,7-0,8 Trades/Tag), V3 Rauschband (0,3-0,7), MSNR-Durchbruch (0,16), FVG-Kante 10 Min mit MSNR-4h-Ziel (2,1).
+- Verbund: 3,40 / 3,65 Trades je Tag (2010-18 / 2019-26), an 75 / 77 % der Tage >= 3 Trades, nur 1-3 % Tage ohne Trade.
+  Sharpe 0,93 / 1,81 (Kern-Bot allein 0,36 / 1,39), PF (Tage) 1,19 / 1,43, Korrelationen untereinander nur 0,08-0,22.
+- Lucid 50K Eval bei GLEICHER Tages-Schwankung wie Kern-Bot 3 MNQ: 47 % -> 55 % bestanden, +944 -> +1.230 $/Monat (Median 25 -> 33 Tage).
+- Grenzen: FVG-Baustein war in r578b "knapp nicht robust" (traegt hier aber in beiden Zeitraeumen); alle Bausteine auf MNQ -> auf einem Konto netten sich
+  Gegenpositionen (Simulation rechnet getrennt); V3/MSNR/FVG gibt es noch nicht als ATAS-Bot.
+  → **Lektion 290: Viele Trades mit Vorsprung entstehen nicht aus EINER schnellen Strategie (Lektion 288), sondern aus mehreren seltenen, schwach korrelierten
+  Bausteinen zu verschiedenen Tageszeiten. Der Verbund erfuellt ">= 3 Trades/Tag" im Schnitt UND verbessert Sharpe in beiden Zeitraeumen.**

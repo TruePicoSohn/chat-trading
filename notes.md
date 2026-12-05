@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–289) und in den Skripten `backtest/nacht/r79x–r818`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–290) und in den Skripten `backtest/nacht/r79x–r819`.
 
 ---
 
@@ -109,6 +109,7 @@ Hinweise:
 | r815 | Reel QuantORB: ORB + Momentum-Filter (Rauschband, Trend, Lücke, Volumen…) | Filter wirken (signifikant), aber ORB+Filter nur PF ~1,0/1,2 → 0 bestanden; Kern-Bot besser |
 | r816 | MNQ Hochfrequenz: 3.600 Varianten auf 10/30/60 s (Indikatoren + Auftragsfluss), Ausstiege auf 5-s-Kerzen | brutto PF ≈ 1,00, netto bester 0,77 → 0 bestanden |
 | r818 | Kern-Bot + Stärke-Bestätigungen (H1, F07, Rauschband, Lücke, Trend) | B mit H1+F07: Sharpe 1,39→1,64, Rückgang halbiert, Lucid 46→55 %; nicht streng bestanden → Vorwärtstest als Schalter |
+| r819 | Nasdaq-Verbund Kern-Bot + V3 Rauschband + MSNR + FVG-10m (je 1 MNQ) | **3,5 Trades/Tag** (77 % der Tage ≥ 3), Sharpe 0,93/1,81 statt 0,36/1,39, Lucid 47→55 % – Ziel erreicht; ATAS-Bots für V3/MSNR/FVG fehlen noch |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
