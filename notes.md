@@ -200,6 +200,21 @@ Hinweise:
 | r891/r891b | **adaptiver** Bestätigungs-Filter ORB (Gewicht 1,5/0,5 nur wenn in letzten 250 Trades wirksam) | NQ 09:00–09:30: gesamt +150 R, p 0,007, aber bis 2017 leicht schlechter → knapp nicht; alle 9 Nachbarn positiv |
 | r892/r892b | adaptiver Filter BTC T1 (Trend-Konsens) / Gold-Nacht (gegen Trend, VIX, COT) | B1 bestanden (p 0,007), aber nur Schwelle 8 (Spitze, 14/27) → nicht robust; G1 nur SMA50 → nicht einbauen |
 | **r893/r893b** | **Kern-A + adaptiver Vor-Eröffnungs-Filter (NQ 09:00–09:30 in Signalrichtung), 2012–2026** | **BESTANDEN**: Sharpe 0,082→0,094, beide Hälften besser, p 0,014, +500→+635 R; Nachbarn 7/9 (09:00/09:15-Fenster alle p < 0,02) → Kandidat für den Nasdaq-EA (nur nach „go“) |
+| r894 | Kern-B + adaptiver Vor-Eröffnungs-Filter (Futures) | beide Hälften besser, p 0,031 → BH knapp verfehlt |
+| **r895** | ORB/Kern-A/Kern-B auf NAS100-CFD (HistData 2013–2026) neu gebaut + adaptiver Filter aus CFD-Kursen | **ORB BESTANDEN** (0,109→0,121, p 0,0007), **KA BESTANDEN** (0,079→0,105, p 0,0006); KB nicht |
+| r896/r896b | FTMO-Wirkung adaptiver Filter (1 Konto 100K, ohne TREND) | 1,25/0,75: 8.147 $/Mon (normal) bei 11 % statt 13 % Verlust; 1,5/0,5: 8.974 $ aber 16 % |
+| r897 | Permutationstest (Bestätigung jahresweise gemischt, 1.000×) | ORB p 0,003 (Fut) / <0,001 (CFD), KA 0,016 / 0,002, KB 0,15 |
+| r898 | CFD-Nachbarn (Fenster 08:30/09:00/09:15 × N 150/250/500) | ORB 7/9, KA 7/9 beide Hälften besser; Filter aktiv seit 2017 |
+| r899 | Orderflow lang: BVC-Delta aus 1-Min-Kerzen (NQ 2010–26), echter Binance-Taker-Fluss (BTC-Bots) | BVC trifft echtes MNQ-Delta (Korr 0,82, Vorzeichen 85 %); KA × BVC-Nacht formal bestanden; BTC-Fluss = Signalrichtung (redundant) |
+| r900 | BVC-Delta gegen reinen Preis Kopf-an-Kopf | **0/8 – geschätztes Delta bringt nichts über den Preis hinaus** (an Divergenz-Tagen gewinnt eher der Preis) |
+| **r901** | echtes Volumen (relatives Volumen, Aufwand/Ergebnis) als adaptiver Filter ORB/KA | **ORB × EFF BESTANDEN** (|Körper 09:30–09:35| / Volumen, relativ 20 Tage > 1): Sharpe 0,118→0,128, beide Hälften, p < 0,0001; b +0,53 R vs nicht +0,14 R |
+| **r902** | Zerlegung EFF: Volumen oder nur Körpergröße? | **EFF schlägt reine Körpergröße** (p 0,034, beide Hälften) → Volumen trägt bei (Wyckoff „Aufwand gegen Ergebnis“); Nachbarn 5/9; 14 von 17 Jahren b > nicht-b; Kombination mit A1 bringt nichts |
+| r903 | FTMO-Wirkung EFF + Tick-Volumen-Tauglichkeit | ORB EFF 1,25/0,5 + KA A1 1,25/0,75: **8.172 $/Mon (normal) bei 9 % Verlust, 12.112 $ (stark) bei 2 %**; 1,5/0,5 reißt Tagesgrenze am 06.08.2024 (−5.014 $) → nie über 1,25; Tradezahl/Preiswechsel stufen EFF zu 98/95 % gleich ein wie Volumen (MT5-tick_volume tauglich, FTMO-Feed selbst ungeprüft) |
+| r904 | EFF auf BTC-Bots (echtes Volumen/Tradezahl) + NQ-Vor-Eröffnung | 0/6 |
+| r905 | Kern-B auf NQ-Futures neu (Korr 0,99) + Aufwand/Ergebnis VOR dem Level-Bruch | 0/4 – keine Absorption am Vortages-Level messbar |
+| r906 | EFF-Fund auf QQQ + 11 Großaktien (Massive, 2 J.) | Richtung gleich (QQQ +0,40 vs +0,01 R; Aktien 7/11), nicht signifikant (p 0,12/0,14) |
+| r907 | EFF 09:30–09:35 für Kern-A/Kern-B | 0/4, aber alle positiv (p 0,05–0,20) |
+| r908 | leichte Bewegung als eigene Strategie (Nacht, Vor-Eröffnung, erste 30 Min) | 0/6; EFF verdoppelt das Mittel beim 30-Min-Momentum im Prüfen, Lernen nicht signifikant |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

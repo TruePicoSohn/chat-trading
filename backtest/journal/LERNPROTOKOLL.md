@@ -2983,3 +2983,16 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   (Sharpe 0,082->0,094, p 0,014, +27 % R), Nachbarn 7/9. BTC-Trend-Konsens bestand formal, aber nur bei einer Schwelle (Spitze) -> verworfen.
   → **Lektion 328: Wenn ein Effekt kommt und geht, ist ein fester Filter falsch, ein adaptiver (nur Vergangenheit) testbar ueber die ganze Historie.
   Bestanden zaehlt erst mit Nachbar-Plateau: Kern-A ja (7/9), BTC-Konsens nein (Spitze bei 8).**
+
+## Lektion 329 (06.12.2026, r894-r898) - Der adaptive Vor-Eroeffnungs-Filter haelt auf der zweiten Datenquelle (CFD) und im Permutationstest
+- CFD (HistData NAS100 2013-2026, alle Signale neu gebaut): ORB p 0,0007, Kern-A p 0,0006, beide Haelften besser; Nachbarn je 7/9; Permutation (Jahre gemischt) ORB p < 0,001, KA 0,002.
+- FTMO: Gewicht 1,25/0,75 bringt ~+1.000 $/Monat bei weniger Kontoverlust; 1,5/0,5 mehr Geld, aber mehr Verlust.
+  → **Lektion 329: Ein Filter zaehlt erst, wenn er auf einer unabhaengigen Datenquelle, mit Nachbarn UND gegen Zufalls-Mischung haelt. Gewicht moderat waehlen - die Tagesgrenze entscheidet.**
+
+## Lektion 330 (06.12.2026, r899-r908) - Orderflow lang: geschaetztes Delta ist nur Preis; echtes Volumen als "Aufwand gegen Ergebnis" wirkt beim ORB
+- BVC-Delta aus 1-Min-Kerzen trifft echtes Tick-Delta gut (Korr 0,82), zeigt aber an 82 % der Tage wie der Preis - Kopf-an-Kopf gegen den Preis 0/8.
+- Echtes Volumen: |Koerper 09:30-09:35| / Volumen (relativ 20 Tage) - leichte Eroeffnung -> ORB +0,53 R statt +0,14 R, 14 von 17 Jahren, schlaegt reine Koerpergroesse (p 0,034).
+- Gleiches Prinzip woanders: Kern-A/Kern-B/30-Min-Momentum alle in gleicher Richtung, aber nicht signifikant; QQQ/Aktien gleiche Richtung (2 J., zu wenig); am Level und bei BTC nichts.
+- FTMO-Simulation: der schlechteste Tag des Plans liegt schon bei -4.745 $ (06.08.2024) - ein 1,5-Gewicht reisst die 5-%-Grenze und die Verlustquote springt von 11 auf 57 %.
+  → **Lektion 330: Orderflow-Schaetzungen aus Kerzen immer gegen den reinen Preis pruefen. Echtes Volumen hilft als "wie leicht bewegt sich der Markt" - nicht als Richtung.
+  Bei FTMO bestimmt der schlechteste Tag die Gewichtung, nicht die Durchschnittsrendite.**
