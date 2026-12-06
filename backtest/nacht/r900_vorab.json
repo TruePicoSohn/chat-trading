@@ -1,0 +1,17 @@
+{
+  "runde": "r900",
+  "datum": "2026-12-06",
+  "frage": "Bringt das geschaetzte Orderflow-Delta (BVC, r899) etwas UEBER den reinen Preis hinaus? Kopf-an-Kopf gegen den gleichen Filter aus Kursen + Divergenz-Tage + Kombination mit A1",
+  "daten": "NQ-Futures 1 Min 2010-2026 (databento), ORB (r866) und Kern-A (r849 KA|Basis), Merkmale wie r899",
+  "hypothesen": {
+    "G1": "KA: adaptiv BVC-Nacht vs adaptiv Preis-Nacht (Vorzeichen Eroeffnung 09:30 - Eroeffnung 18:00 Vortag)",
+    "G2": "ORB: dasselbe",
+    "G3": "KA: adaptiv BVC-V (09:00-09:30) vs adaptiv A1 (Preis 09:00-09:30)",
+    "G4": "ORB: dasselbe",
+    "G5": "KA Divergenz-Tage Nacht: R wenn BVC zustimmt & Preis nicht > R wenn Preis zustimmt & BVC nicht (Welch)",
+    "G6": "ORB: dasselbe",
+    "G7": "KA: Kombination A1 + BVC-Nacht (0/1/2 Zustimmungen -> 0,5/1/1,5, aktiv wenn Mittel(2) - Mittel(0) > 0 in letzten 250) vs A1 allein",
+    "G8": "ORB: dasselbe"
+  },
+  "erfolg": "Kopf-an-Kopf (G1-4, G7-8): gepaarte Differenz der gewichteten Serien einseitig p < 0,05 UND Sharpe besser in beiden Haelften (bis 2017 / ab 2018); G5/G6: Welch einseitig p < 0,05 und gleiches Vorzeichen in beiden Haelften; BH q 0,10 ueber 8"
+}
