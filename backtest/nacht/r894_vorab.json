@@ -1,0 +1,10 @@
+{
+  "runde": "r894",
+  "datum": "2026-12-06",
+  "frage": "Adaptiver Bestaetigungs-Filter (Regel r891/r893: Gewicht 1,5/0,5 nur wenn in den letzten N Trades wirksam) auf weiteren Bots",
+  "hypothesen": {"H1": "Kern-B (KB|Basis r849, Richtung aus der Originallogik) + NQ 09:00-09:30 in KB-Richtung, N 250",
+                 "H2": "Gold-Nacht (r849 GNF|Basis) + Gold 07:50-08:20 in Signalrichtung, N 100",
+                 "H3": "BTC T1 (r855 T1|L20) + BTC 10:30-11:00 in Signalrichtung, N 60",
+                 "H4": "BTC T1 + NQ 09:00-09:30 in BTC-Signalrichtung, N 60"},
+  "erfolg": "Sharpe (gewichtet) > Basis in BEIDEN Haelften (NQ/Gold bis 2017 / ab 2018; BTC bis 2022 / ab 2023) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 4"
+}
