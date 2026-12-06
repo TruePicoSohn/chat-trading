@@ -2768,3 +2768,9 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   besseren Level statt zum Kurs gefuellt. Stops IMMER zum Kurs fuellen und auf Tick-Ebene rechnen, wenn die Abstaende klein sind.
   → **Lektion 301: Werbe-Reels zeigen Minuten mit Gewinn. Mechaniken, die sehr oft handeln (Wenden, Gitter), verlieren den Spread viel schneller,
   als ihr Mini-Vorteil einbringt. Und: ein unglaublich guter Brutto-PF ist fast immer ein Fuellungs-Fehler in der eigenen Simulation.**
+
+## Lektion 302 (06.12.2026, r832) - Auch "optimiert" (Zeitfenster, ATR-Abstaende, Trendrichtung) bekommen die Instagram-Gold-Bots keinen Vorteil
+- Vorab 433917d. 45 Varianten (Gitter 36, Stop-and-Reverse 9), jeder Tick 2009-26, Kosten 0,20 $: im Lernen 2009-17 erreicht KEINE PF > 1,1 -> nichts zu pruefen.
+  Bestes: Gitter ganztags, Abstand 0,1 x ATR14, nur in Trendrichtung (Vortag vs. SMA20), Korb-Ziel 20g ohne Stop: PF 1,05 (Lernen) / 1,04 (Pruefen), bei 0,35 $ 1,01
+  -> der Trend-Filter macht aus dem Zufall einen sehr duennen Trendfolger, nach Kosten praktisch null. London-/NY-Fenster schlechter (Pruefen PF 0,77-0,98).
+  → **Lektion 302: Ein Mechanismus ohne Vorteil wird durch Filter nicht profitabel - er wird nur seltener. Zeit nicht in Werbe-Bots stecken.**

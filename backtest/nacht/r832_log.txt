@@ -1,0 +1,49 @@
+r832 - 4772 Tage | 45 Varianten | Kosten 0,20 $ je Runde | Summe in $ je 0,01 Lot (1 oz)
+  G|W0|0.1|20/-|trend                Tage L 1893 | Runden/Tag    5.3 | brutto PF L 1.13 P 1.09 | netto PF Lernen 1.05 (  +1,112) | Pruefen 1.04 (  +2,069) | Pruefen 0,35: 1.01
+  G|W0|0.05|20/-|trend               Tage L 2046 | Runden/Tag   10.1 | brutto PF L 1.17 P 1.04 | netto PF Lernen 1.03 (    +727) | Pruefen 0.97 (  -1,915) | Pruefen 0,35: 0.92
+  G|W1|0.1|20/-|trend                Tage L 1297 | Runden/Tag    2.1 | brutto PF L 1.17 P 0.90 | netto PF Lernen 0.97 (     -76) | Pruefen 0.80 (  -1,289) | Pruefen 0,35: 0.74
+  G|W0|0.1|20/-|beide                Tage L 2249 | Runden/Tag   10.6 | brutto PF L 1.07 P 1.12 | netto PF Lernen 0.94 (  -2,203) | Pruefen 1.04 (  +2,871) | Pruefen 0,35: 0.99
+  G|W1|0.1|10/10|trend               Tage L 1297 | Runden/Tag    2.2 | brutto PF L 1.11 P 0.86 | netto PF Lernen 0.91 (    -247) | Pruefen 0.77 (  -1,574) | Pruefen 0,35: 0.70
+  G|W2|0.05|20/-|trend               Tage L 2025 | Runden/Tag    6.1 | brutto PF L 1.05 P 1.01 | netto PF Lernen 0.90 (  -1,619) | Pruefen 0.93 (  -2,050) | Pruefen 0,35: 0.87
+  G|W0|0.1|10/10|trend               Tage L 1893 | Runden/Tag    7.0 | brutto PF L 1.04 P 1.03 | netto PF Lernen 0.89 (  -1,936) | Pruefen 0.94 (  -1,859) | Pruefen 0,35: 0.88
+  G|W2|0.1|20/-|trend                Tage L 1759 | Runden/Tag    3.3 | brutto PF L 0.99 P 1.03 | netto PF Lernen 0.89 (  -1,212) | Pruefen 0.97 (    -616) | Pruefen 0,35: 0.92
+  G|W1|0.05|20/-|trend               Tage L 1705 | Runden/Tag    3.8 | brutto PF L 1.07 P 0.92 | netto PF Lernen 0.87 (    -849) | Pruefen 0.82 (  -2,457) | Pruefen 0,35: 0.76
+  G|W1|0.05|20/-|beide               Tage L 2247 | Runden/Tag    6.4 | brutto PF L 1.08 P 1.05 | netto PF Lernen 0.82 (  -1,912) | Pruefen 0.89 (  -2,264) | Pruefen 0,35: 0.78
+  G|W2|0.1|10/10|trend               Tage L 1759 | Runden/Tag    3.6 | brutto PF L 0.94 P 1.06 | netto PF Lernen 0.81 (  -1,838) | Pruefen 0.98 (    -304) | Pruefen 0,35: 0.92
+  G|W1|0.05|10/10|trend              Tage L 1705 | Runden/Tag    4.3 | brutto PF L 1.07 P 0.93 | netto PF Lernen 0.80 (  -1,069) | Pruefen 0.79 (  -2,404) | Pruefen 0,35: 0.69
+  G|W0|0.02|20/-|trend               Tage L 2158 | Runden/Tag   24.7 | brutto PF L 1.10 P 1.04 | netto PF Lernen 0.79 (  -7,247) | Pruefen 0.87 (  -8,796) | Pruefen 0,35: 0.75
+  G|W2|0.02|20/-|trend               Tage L 2149 | Runden/Tag   14.7 | brutto PF L 1.11 P 0.96 | netto PF Lernen 0.78 (  -4,266) | Pruefen 0.79 (  -7,873) | Pruefen 0,35: 0.68
+  G|W1|0.1|10/10|beide               Tage L 2133 | Runden/Tag    2.8 | brutto PF L 0.97 P 0.86 | netto PF Lernen 0.77 (  -1,269) | Pruefen 0.76 (  -2,769) | Pruefen 0,35: 0.69
+  G|W2|0.1|20/-|beide                Tage L 2240 | Runden/Tag    5.5 | brutto PF L 0.86 P 1.01 | netto PF Lernen 0.75 (  -4,813) | Pruefen 0.93 (  -2,113) | Pruefen 0,35: 0.87
+  G|W1|0.05|10/10|beide              Tage L 2247 | Runden/Tag    7.6 | brutto PF L 1.11 P 1.00 | netto PF Lernen 0.74 (  -2,309) | Pruefen 0.77 (  -3,808) | Pruefen 0,35: 0.63
+  S|W1|0.2                           Tage L 1335 | Runden/Tag    1.8 | brutto PF L 0.95 P 0.90 | netto PF Lernen 0.74 (    -543) | Pruefen 0.77 (    -949) | Pruefen 0,35: 0.69
+  G|W1|0.1|20/-|beide                Tage L 2133 | Runden/Tag    2.7 | brutto PF L 0.91 P 1.00 | netto PF Lernen 0.73 (  -1,587) | Pruefen 0.89 (  -1,248) | Pruefen 0,35: 0.81
+  G|W0|0.1|10/10|beide               Tage L 2249 | Runden/Tag   15.0 | brutto PF L 0.94 P 1.09 | netto PF Lernen 0.73 (  -8,044) | Pruefen 0.93 (  -3,164) | Pruefen 0,35: 0.83
+  G|W1|0.02|20/-|trend               Tage L 2005 | Runden/Tag    8.7 | brutto PF L 1.04 P 0.92 | netto PF Lernen 0.72 (  -2,963) | Pruefen 0.74 (  -5,501) | Pruefen 0,35: 0.63
+  G|W2|0.1|10/10|beide               Tage L 2240 | Runden/Tag    6.3 | brutto PF L 0.88 P 1.06 | netto PF Lernen 0.72 (  -4,500) | Pruefen 0.94 (  -1,531) | Pruefen 0,35: 0.85
+  G|W2|0.05|10/10|trend              Tage L 2025 | Runden/Tag    8.7 | brutto PF L 0.98 P 1.04 | netto PF Lernen 0.70 (  -3,604) | Pruefen 0.85 (  -2,860) | Pruefen 0,35: 0.73
+  G|W0|0.05|20/-|beide               Tage L 2249 | Runden/Tag   25.1 | brutto PF L 0.91 P 1.15 | netto PF Lernen 0.69 ( -14,473) | Pruefen 0.97 (  -1,928) | Pruefen 0,35: 0.86
+  G|W2|0.05|20/-|beide               Tage L 2249 | Runden/Tag   13.3 | brutto PF L 0.86 P 1.01 | netto PF Lernen 0.66 (  -9,393) | Pruefen 0.86 (  -5,738) | Pruefen 0,35: 0.76
+  S|W2|0.2                           Tage L 2040 | Runden/Tag    4.0 | brutto PF L 0.89 P 0.94 | netto PF Lernen 0.66 (  -2,124) | Pruefen 0.78 (  -2,394) | Pruefen 0,35: 0.68
+  G|W0|0.05|10/10|trend              Tage L 2046 | Runden/Tag   18.6 | brutto PF L 0.91 P 0.92 | netto PF Lernen 0.59 (  -8,871) | Pruefen 0.70 ( -10,811) | Pruefen 0,35: 0.57
+  S|W0|0.2                           Tage L 2236 | Runden/Tag   10.4 | brutto PF L 0.87 P 0.83 | netto PF Lernen 0.56 (  -5,671) | Pruefen 0.64 (  -8,325) | Pruefen 0,35: 0.52
+  S|W1|0.1                           Tage L 2133 | Runden/Tag    4.9 | brutto PF L 0.97 P 0.85 | netto PF Lernen 0.54 (  -1,915) | Pruefen 0.58 (  -3,421) | Pruefen 0,35: 0.45
+  G|W1|0.02|20/-|beide               Tage L 2247 | Runden/Tag   20.7 | brutto PF L 1.00 P 1.11 | netto PF Lernen 0.49 (  -8,647) | Pruefen 0.74 (  -7,443) | Pruefen 0,35: 0.53
+  G|W2|0.05|10/10|beide              Tage L 2249 | Runden/Tag   21.1 | brutto PF L 0.89 P 0.94 | netto PF Lernen 0.49 ( -10,865) | Pruefen 0.64 ( -11,968) | Pruefen 0,35: 0.49
+  S|W2|0.1                           Tage L 2240 | Runden/Tag   14.2 | brutto PF L 1.18 P 1.02 | netto PF Lernen 0.47 (  -4,796) | Pruefen 0.56 (  -6,736) | Pruefen 0,35: 0.37
+  G|W2|0.02|20/-|beide               Tage L 2249 | Runden/Tag   39.2 | brutto PF L 0.93 P 1.03 | netto PF Lernen 0.46 ( -19,236) | Pruefen 0.67 ( -16,949) | Pruefen 0,35: 0.48
+  G|W1|0.02|10/10|trend              Tage L 2005 | Runden/Tag   14.3 | brutto PF L 1.12 P 0.97 | netto PF Lernen 0.44 (  -4,552) | Pruefen 0.51 (  -6,912) | Pruefen 0,35: 0.32
+  G|W0|0.02|20/-|beide               Tage L 2249 | Runden/Tag   61.5 | brutto PF L 0.86 P 1.01 | netto PF Lernen 0.39 ( -32,141) | Pruefen 0.64 ( -28,685) | Pruefen 0,35: 0.44
+  G|W0|0.05|10/10|beide              Tage L 2249 | Runden/Tag   55.0 | brutto PF L 0.87 P 0.85 | netto PF Lernen 0.36 ( -27,061) | Pruefen 0.48 ( -34,393) | Pruefen 0,35: 0.32
+  G|W2|0.02|10/10|trend              Tage L 2149 | Runden/Tag   30.4 | brutto PF L 1.09 P 0.88 | netto PF Lernen 0.25 ( -11,728) | Pruefen 0.37 ( -15,766) | Pruefen 0,35: 0.20
+  S|W0|0.1                           Tage L 2249 | Runden/Tag   39.8 | brutto PF L 0.99 P 0.85 | netto PF Lernen 0.23 ( -16,450) | Pruefen 0.36 ( -23,042) | Pruefen 0,35: 0.20
+  S|W1|0.05                          Tage L 2247 | Runden/Tag   18.0 | brutto PF L 1.14 P 0.70 | netto PF Lernen 0.21 (  -6,320) | Pruefen 0.22 ( -12,299) | Pruefen 0,35: 0.11
+  G|W1|0.02|10/10|beide              Tage L 2247 | Runden/Tag   39.9 | brutto PF L 1.00 P 0.86 | netto PF Lernen 0.16 ( -15,816) | Pruefen 0.26 ( -22,859) | Pruefen 0,35: 0.12
+  G|W0|0.02|10/10|trend              Tage L 2158 | Runden/Tag   61.3 | brutto PF L 0.98 P 1.00 | netto PF Lernen 0.15 ( -25,520) | Pruefen 0.32 ( -28,467) | Pruefen 0,35: 0.15
+  S|W2|0.05                          Tage L 2249 | Runden/Tag   50.6 | brutto PF L 1.57 P 1.14 | netto PF Lernen 0.11 ( -17,067) | Pruefen 0.19 ( -23,974) | Pruefen 0,35: 0.08
+  G|W2|0.02|10/10|beide              Tage L 2249 | Runden/Tag  117.4 | brutto PF L 1.09 P 1.01 | netto PF Lernen 0.05 ( -47,596) | Pruefen 0.17 ( -57,120) | Pruefen 0,35: 0.07
+  S|W0|0.05                          Tage L 2249 | Runden/Tag  145.8 | brutto PF L 1.20 P 0.83 | netto PF Lernen 0.03 ( -56,051) | Pruefen 0.08 ( -78,813) | Pruefen 0,35: 0.03
+  G|W0|0.02|10/10|beide              Tage L 2249 | Runden/Tag  323.4 | brutto PF L 0.96 P 0.79 | netto PF Lernen 0.01 (-136,456) | Pruefen 0.06 (-170,818) | Pruefen 0,35: 0.02
+
+  zulaessig im Lernen: 0 von 45 | davon in der Pruefung bestanden: 0
+=============== ERGEBNIS r832: KEINE Variante besteht die Pruefung
