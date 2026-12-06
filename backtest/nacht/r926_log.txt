@@ -1,0 +1,4 @@
+r926 - Pfad-Effizienz Gold/BTC | 3 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  S2 BTC_T1 x ER  n 279 | Sharpe 0.094->0.116 | b/nicht +0.233/+0.025 (Anteil 44%) | p 0.0726 | - - nicht
+  S1 GOLD x ER    n 684 | Sharpe 0.083->0.083 | b/nicht +0.494/+0.419 (Anteil 45%) | p 0.2799 | - - nicht
+  S3 BTC_T2 x ER  n  99 | Sharpe 0.203->0.147 | b/nicht +0.226/+0.084 (Anteil 46%) | p 0.8609 | - - nicht
