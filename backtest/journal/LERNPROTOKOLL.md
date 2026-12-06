@@ -2891,3 +2891,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   BTC alle Paare mit 0,09 % Kosten deutlich < 1.
   → **Lektion 316: Die bestandenen Bots leben von SELTENEN, grossen Signalen (GNF > 0,5 ATR, ORB-Koerper, BTC > 1 Schwelle). Senkt man die Schwelle fuer >= 3 Trades/Woche,
   verschwindet der Vorteil in fast allen Sitzungen. Haeufigkeit gibt es nur dort, wo die Kante selbst haeufig ist (ORB 5 Min).**
+
+## Lektion 317 (06.12.2026, r863) - Seltene grosse Asien/London/Wochenend-Signale: knapp daneben; bester Fund ueberschneidet sich mit dem Gold-EA
+- Vorab (r863_vorab.json), 36 Varianten (Wochenend-Luecken > 1 ATR zu selten, < 20 Faelle). 0 in BH-FDR (Rang 1 braucht p <= 0,0028).
+- Bestes: Gold London-Extrem (03:00-09:30 > 1,5 x ATR x Wurzel-Anteil) -> US-Sitzung mitgehen: PF 1,74/1,59, doppelte Kosten 1,53, 110/110 Trades, p 0,005.
+  Aber 48 % dieser Tage sind ohnehin Gold-EA-Tage (Ergebnis-Korrelation 0,66); ohne diese Tage nur PF 1,29 (+6,8 % in 17 J.) -> im Kern derselbe Gold-Nacht-Effekt.
+- NQ Asien-Extrem -> London 1,00/1,43, BTC ueberall < 1 im Pruefen oder nach doppelten Kosten.
+  → **Lektion 317: Ausserhalb NY gibt es fuer Gold einen echten Fortsetzungs-Effekt nach grossen Bewegungen - der Gold-EA nutzt ihn schon. Nasdaq und BTC zeigen ausserhalb
+  ihrer Hauptzeiten nichts Belastbares.**

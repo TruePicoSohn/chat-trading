@@ -1,0 +1,24 @@
+r863 - seltene grosse Asien/London/Wochenend-Signale, 36 Varianten, sortiert nach p (beste 20):
+  GOLD L1 k1.5 mit         n 110/110 | Anteil Tage 0.05 | PF Lernen 1.74 Pruefen 1.59 | doppelte Kosten 1.53 | p 0.0050
+  GOLD L1 k1.0 mit         n 328/307 | Anteil Tage 0.15 | PF Lernen 1.29 Pruefen 1.13 | doppelte Kosten 1.08 | p 0.0437
+  GOLD A2 k1.5 mit         n 16/33 | Anteil Tage 0.01 | PF Lernen 1.93 Pruefen 1.89 | doppelte Kosten 1.85 | p 0.0770
+  NQ A1 k1.0 mit           n 30/80 | Anteil Tage 0.03 | PF Lernen 1.00 Pruefen 1.43 | doppelte Kosten 1.40 | p 0.1849
+  NQ L1 k1.0 gegen         n 133/160 | Anteil Tage 0.07 | PF Lernen 1.07 Pruefen 1.18 | doppelte Kosten 1.17 | p 0.2109
+  GOLD A2 k1.0 mit         n 69/118 | Anteil Tage 0.04 | PF Lernen 1.15 Pruefen 1.20 | doppelte Kosten 1.16 | p 0.2174
+  GOLD A1 k1.5 mit         n 17/33 | Anteil Tage 0.01 | PF Lernen 1.05 Pruefen 1.52 | doppelte Kosten 1.45 | p 0.2544
+  BTC L1 k1.5 gegen        n 60/35 | Anteil Tage 0.03 | PF Lernen 1.48 Pruefen 1.06 | doppelte Kosten 0.94 | p 0.3178
+  BTC A1 k1.5 mit          n 62/38 | Anteil Tage 0.03 | PF Lernen 1.16 Pruefen 0.76 | doppelte Kosten 0.64 | p 0.3746
+  NQ A2 k1.0 gegen         n 30/77 | Anteil Tage 0.03 | PF Lernen 0.99 Pruefen 1.10 | doppelte Kosten 1.09 | p 0.3984
+  NQ L1 k1.5 gegen         n 29/44 | Anteil Tage 0.02 | PF Lernen 1.15 Pruefen 1.01 | doppelte Kosten 1.00 | p 0.4185
+  BTC L1 k1.0 gegen        n 145/108 | Anteil Tage 0.09 | PF Lernen 1.48 Pruefen 0.86 | doppelte Kosten 0.76 | p 0.4297
+  BTC A1 k1.0 mit          n 145/114 | Anteil Tage 0.09 | PF Lernen 1.06 Pruefen 1.12 | doppelte Kosten 0.92 | p 0.4476
+  NQ A2 k1.5 gegen         n 7/22 | Anteil Tage 0.01 | PF Lernen 1.18 Pruefen 1.01 | doppelte Kosten 1.00 | p 0.4665
+  GOLD A1 k1.0 mit         n 70/120 | Anteil Tage 0.04 | PF Lernen 1.22 Pruefen 0.88 | doppelte Kosten 0.84 | p 0.4772
+  NQ A1 k1.5 mit           n 7/24 | Anteil Tage 0.01 | PF Lernen 0.97 Pruefen 0.99 | doppelte Kosten 0.96 | p 0.5151
+  NQ L1 k1.5 mit           n 29/44 | Anteil Tage 0.02 | PF Lernen 1.16 Pruefen 0.83 | doppelte Kosten 0.82 | p 0.5760
+  NQ A2 k1.0 mit           n 30/77 | Anteil Tage 0.03 | PF Lernen 0.83 Pruefen 0.90 | doppelte Kosten 0.89 | p 0.6815
+  GOLD L1 k1.0 gegen       n 328/307 | Anteil Tage 0.15 | PF Lernen 0.89 Pruefen 0.95 | doppelte Kosten 0.91 | p 0.7904
+  BTC A2 k1.0 mit          n 145/114 | Anteil Tage 0.09 | PF Lernen 0.91 Pruefen 0.82 | doppelte Kosten 0.72 | p 0.7925
+
+  BH-FDR q 0,10: 0 Varianten
+=============== ERGEBNIS r863: bestanden keine
