@@ -1,0 +1,9 @@
+{
+  "runde": "r925",
+  "datum": "2026-12-06",
+  "frage": "Pfad-Effizienz (r924) fuer die anderen Nasdaq-Teile (NQ-Futures 2010-2026): leichte Eroeffnung als adaptive Bestaetigung",
+  "merkmale": {"ER5": "Pfad-Effizienz 09:30-09:34 (5 M1-Kerzen), relativ 20 Vortage > 1", "ER15": "Pfad-Effizienz 09:30-09:44 (15 M1-Kerzen), relativ 20 Vortage > 1"},
+  "hypothesen": {"E1": "KA x ER15", "E2": "KA x ER5", "E3": "KB (Einstieg ab 09:35) x ER5", "E4": "V3 (Tagesergebnis) x ER5"},
+  "filter": "adaptiv 1,5/0,5, n 250; p mit Gewichten auf Mittel 1 normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND p < 0,05; BH q 0,10 ueber 4; Bestandenes zusaetzlich auf NAS100-CFD (KA) pruefen"
+}
