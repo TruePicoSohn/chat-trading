@@ -1,0 +1,7 @@
+r879 A - ORB 5 Min auf 11 Aktien, 481 Tage, Kosten je Trade im Schnitt 0.120 R (0,03 %) / 0.598 R (0,15 %)
+  S4: Trades/Tag 2.2 | Lernen n 492 PF 0.85 p 0.8799 | Pruefen n 558 PF 1.04 Mittel +0.042 R doppelte Kosten 0.93 | bei 0,15 % Kosten PF 0.69 | - nicht
+  S1: Trades/Tag 9.1 | Lernen n 2072 PF 0.92 p 0.8799 | Pruefen n 2315 PF 0.95 Mittel -0.051 R doppelte Kosten 0.84 | bei 0,15 % Kosten PF 0.62 | - nicht
+  S3: Trades/Tag 0.7 | Lernen n 157 PF 0.72 p 0.9035 | Pruefen n 166 PF 0.91 Mittel -0.085 R doppelte Kosten 0.81 | bei 0,15 % Kosten PF 0.60 | - nicht
+  S2: Trades/Tag 3.2 | Lernen n 735 PF 0.86 p 0.9124 | Pruefen n 813 PF 0.94 Mittel -0.062 R doppelte Kosten 0.83 | bei 0,15 % Kosten PF 0.62 | - nicht
+  Korrelation Tages-R S2 vs Nasdaq-ORB: 0.18 (gemeinsame Tage 336)
+  Korrelation Tages-R S4 vs Nasdaq-ORB: 0.15 (gemeinsame Tage 336)

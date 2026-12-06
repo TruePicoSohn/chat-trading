@@ -1,0 +1,6 @@
+r879 B - ORB-Tage mit Ticks: 380 (2024-11-25 - 2026-11-23), Ticktage gesamt 514
+  O1: zu wenige (179/6)
+  O2: zu wenige (7/178)
+  O4: zu wenige (6/179)
+  1 Hypothesen | BH: 0 | bestaetigt: 0  (Delta in Richtung bei 96% der ORB-Tage)
+  O3: Lernen n 109/76 R +0.126/+0.790 p 0.9086 | Pruefen R +0.391/+0.269 (n 122) | Sharpe 0.108/0.108 | PF 1.41/1.48 | - -
