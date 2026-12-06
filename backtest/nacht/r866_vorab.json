@@ -1,0 +1,27 @@
+{
+  "runde": "r866",
+  "datum": "2026-12-06",
+  "frage": "Helfen Indikatoren / hoehere Zeiteinheiten als Filter oder Gewichtung fuer die bestehenden FTMO-Bots?",
+  "bots": {
+    "ORB": "NQ 1-Min, ORB 5 Min th 0,05 (r860_R[0.05]), Richtung = Koerper 09:30-09:35, Einstieg 09:35",
+    "GOLD": "XAUUSD 1-Min, Nachtsignal 20:00->08:20 > 0,5 ATR, Einstieg 08:20, R = r849 GNF|Basis",
+    "BTC_T1": "Binance 1-Min, US-Vormittag Teil 1 (k > 1), Einstieg 11:00, R = r855 T1|L20",
+    "BTC_T2": "Binance 1-Min, Teil 2 (k > 1,5), Einstieg 11:00, R = r855 T2|Basis"
+  },
+  "filter_richtung": {
+    "D1": "Vortagesschluss > SMA20 (Tag)", "D2": "> SMA50", "D3": "> SMA200", "D4": "SMA20 > SMA50",
+    "D5": "Vortag gruen (C > O)", "D6": "RSI14 Tag > 50", "D7": "RSI14 Tag nicht gegen (Long nicht > 70, Short nicht < 30)",
+    "D8": "Vortagesschluss > Donchian-20-Mitte", "D9": "MACD-Histogramm (12,26,9) Tag > 0",
+    "W1": "letzte fertige Woche: Schluss > SMA10 (Wochen)", "W2": "letzte fertige Woche gruen",
+    "H1": "Kurs beim Einstieg > EMA20 der fertigen 1-Std-Kerzen", "H4": "Kurs beim Einstieg > EMA20 der fertigen 4-Std-Kerzen",
+    "G1": "Kurs beim Einstieg > Vortagesschluss"
+  },
+  "richtung_regel": "zustimmend = Vorzeichen des Filters == Handelsrichtung (D7: zustimmend = nicht gegen)",
+  "filter_regime": {"R1": "ADX14 Tag > 25", "R2": "ADX14 Tag < 20", "R3": "ATR14/ATR100 > 1", "R4": "ATR14/ATR100 < 1", "R5": "Choppiness14 < 50", "R6": "Choppiness14 > 61,8"},
+  "alle_tageswerte": "nur bis zum Vortag (shift 1), Wochenwerte nur bis zur Vorwoche, Stundenwerte nur fertige Kerzen vor dem Einstieg",
+  "formen": {"hart": "nur zustimmende Trades", "gewicht": "zustimmend x1,5, nicht zustimmend x0,5, unbekannt x1"},
+  "zeitraeume": {"NQ": "Lernen 2010-2017 / Pruefen 2018-2026", "GOLD": "Lernen 2009-2017 / Pruefen 2018-2026", "BTC": "Lernen 2019-2022 / Pruefen 2023-2026"},
+  "test_lernen": "einseitiger Welch-t: mittleres R zustimmend > nicht zustimmend, je Gruppe n >= 30; BH-FDR q 0,10 ueber alle 80 (20 Filter x 4 Bots)",
+  "bestaetigung_pruefen": "Mittel zustimmend > nicht zustimmend UND Gewicht-Form Sharpe je Trade > Basis UND harte Form PF > Basis",
+  "danach": "bestandene Filter in FTMO-Simulation (r865b) mit gleichem Risiko-Rueckgang wie Basis"
+}
