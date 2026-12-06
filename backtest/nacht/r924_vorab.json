@@ -1,0 +1,9 @@
+{
+  "runde": "r924",
+  "datum": "2026-12-06",
+  "frage": "Leichte Eroeffnung ohne Volumen: Pfad-Effizienz (Kaufman) der 5 Ein-Minuten-Kerzen 09:30-09:35 als ORB-Bestaetigung; Kopf-an-Kopf gegen EFF (Volumen)",
+  "merkmal": "ER5 = |c 09:34 - o 09:30| / (|c 09:30 - o 09:30| + Summe |c_k - c_k-1| fuer k = 09:31..09:34); b = ER5 relativ zum Mittel der 20 Vortage > 1",
+  "hypothesen": {"P1": "ORB x ER5 gegen Basis", "P2": "Kopf-an-Kopf EFF gegen ER5", "P3": "Kopf-an-Kopf (ER5 ODER EFF) gegen EFF"},
+  "filter": "adaptiv 1,5/0,5, n 250; p mit Gewichten auf Mittel 1 normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND p < 0,05; BH q 0,10 ueber 3"
+}
