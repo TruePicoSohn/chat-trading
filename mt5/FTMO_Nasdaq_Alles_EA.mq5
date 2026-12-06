@@ -1406,6 +1406,7 @@ void OR_Tick()
       return;
    }
    if(OR_tagErl == heute || !Werktag(ny) || mi < 575 || mi >= 580) return;           // Einstieg nur 09:35-09:39 NY
+   if(FruehSchlussTag(ny)) { OR_meldung = "ORB 5 Min: US-Feiertag/Halbtag - kein Trade (wie im Test)"; OR_tagErl = heute; return; }   // MT5-Test 2026: 19.01. (MLK) gehandelt, Boerse zu
    if(SchutzAktiv()) { OR_meldung = "ORB 5 Min: Konto-Schutz aktiv - kein Einstieg"; OR_tagErl = heute; return; }
    MqlRates r[]; int n = CopyRates(_Symbol, PERIOD_M1, 0, 30, r);                      // aelteste zuerst
    double op = 0, cl = 0; bool opDa = false, clDa = false;

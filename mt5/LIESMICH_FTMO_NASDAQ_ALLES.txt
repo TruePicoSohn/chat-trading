@@ -1,3 +1,10 @@
+NEU 06.12.2026 ABENDS: (1) MT5-Test des Nutzers Nasdaq-Alles-EA MIT ORB (Vantage NAS100 2026-01..11, 100K): +69.862 EUR, PF 1,46,
+  Equity-Rueckgang max 9,4 %. Teile: Kern PF 1,58 (+27.722) | ORB PF 1,64 (+22.909, 135 Trades, Treffer 19 %) | V3 PF 1,25 (+16.165) | Rueckkauf PF 2,06 (+3.065).
+  ORB gegen Python: 129 von 135 Tagen gleich, 96 % gleiches Ergebnis-Vorzeichen, Korrelation 0,95 -> Teil 6 arbeitet wie gerechnet.
+  Korrektur: ORB handelt an US-Feiertagen/Halbtagen nicht mehr (MT5 hatte am 19.01.2026 = MLK-Tag gehandelt).
+  (2) FTMO_Gold_Plan_EA mit neuem Teil TREND (Gold-Trendfolger Tageskerzen, Magic 20261264, 0,5 %, Modus 2): Nutzerwunsch.
+  ACHTUNG: im Test 2009-17 PF 0,87 (Verlust), nur 2018-26 PF 3,44 - funktioniert nur im Gold-Aufwaertstrend. Ausschalten: InpTR_An = false.
+
 NEU 06.12.2026 (r842/r843): TEIL 6 "ORB 5 Min" IM NASDAQ-ALLES-EA (Magic 20261263, Standard AN, 0,25 % je Trade)
 -------------------------------------------------------------------------------------------------------------
   Regel: Kerze 09:30-09:35 New York; Koerper > 0,1 x ATR14 -> um 09:35 Einstieg in Kerzen-Richtung, Stop 0,1 ATR, Ziel 10R (= 1 ATR), sonst raus 15:55.

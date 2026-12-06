@@ -1,4 +1,15 @@
 //+------------------------------------------------------------------+
+//|  STAND 06.12.2026 (Nutzerwunsch, r851): NEU Teil "TREND" - Gold-   |
+//|  Trendfolger auf TAGESKERZEN im selben EA (eigene Magic 20261264). |
+//|  Standard Modus 2: Schluss > 55-Tage-Hoch UND > SMA200 -> long zur |
+//|  naechsten Tageseroeffnung, Stop 2 x ATR20, raus bei Schluss unter |
+//|  20-Tage-Tief. Haelt Tage bis Wochen (FTMO Swing erlaubt).         |
+//|  ACHTUNG Test r851 (2009-2026, Kosten + Swap): 2009-17 PF 0,87     |
+//|  (VERLUST im Gold-Baerenmarkt 2013-15), 2018-26 PF 3,44 - nur im   |
+//|  Aufwaertstrend profitabel, nur ~2 Trades/Jahr. Vorab-Kriterium    |
+//|  NICHT bestanden -> klein: 0,5 % Risiko. NICHT kompiliert.         |
+//+------------------------------------------------------------------+
+//+------------------------------------------------------------------+
 //|  FTMO_Gold_Plan_EA  - FTMO 100K PLAN (29.11.2026, Investor-PDF r750)  |
 //|  Gleiche Regeln wie Gold_Nacht_AltNeu_Vantage_Asien_EA ; nur die Standardwerte sind fuer FTMO   |
 //|  100K eingestellt: NEU 0,625 % + ALT 0,625 % (zusammen 1,25 %), Longs bis 02:00   |
@@ -117,6 +128,13 @@ input int     InpGMTOffset  = 2;       // fester Offset der Serverzeit zu GMT (n
 input group "Sonstiges"
 input ulong   InpMagic      = 20261231; // Magic Number (Vantage-Fassung; Kern Vantage: 20261210)
 input int     InpSlippage   = 50;       // Max. Abweichung (Punkte)
+
+input group "TREND - Gold-Trendfolger Tageskerzen (r851, Vorab NICHT bestanden: nur Aufwaertstrend)"
+input bool    InpTR_An      = true;     // Trendfolger an (Nutzerwunsch)
+input int     InpTR_Modus   = 2;        // 1 = Donchian 55/20 long+short, 2 = Donchian long nur ueber SMA200 (Standard), 3 = SMA20/100 long+short, 4 = SMA20/100 nur long
+input double  InpTR_Risiko  = 0.5;      // Risiko in % vom Konto bis zum Stop
+input double  InpTR_MaxLots = 5.0;      // hoechstens so viele Lots
+input ulong   InpTR_Magic   = 20261264; // Magic Trendfolger (Nacht-Teil hat 20261231)
 
 input group "Live-Konto Vantage (Zinseszins: Risiko in % vom aktuellen Konto, siehe NEU/ALT Risiko)"
 input double  InpMaxRisikoMinLot = 25.0;    // Mindest-Lot trotzdem handeln, wenn sein Risiko hoechstens x % ist (0 = nie)
@@ -410,6 +428,80 @@ void Entscheiden(datetime jetzt, int tagHeute)
 }
 
 //+------------------------------------------------------------------+
+//+------------------------------------------------------------------+ Teil TREND (Tageskerzen, r851)
+CTrade   tradeTR;
+datetime TR_letzteBar = 0;
+int      TR_sperre = 0, TR_letzteRichtung = 0;
+string   TR_meldung = "Trend: wartet auf neue Tageskerze";
+ulong TR_Pos(int &richtung)
+{
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+   {
+      ulong t = PositionGetTicket(i);
+      if(t != 0 && PositionGetString(POSITION_SYMBOL) == _Symbol && (ulong)PositionGetInteger(POSITION_MAGIC) == InpTR_Magic)
+      { richtung = (ENUM_POSITION_TYPE)PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY ? 1 : -1; return t; }
+   }
+   richtung = 0; return 0;
+}
+void TR_Tick()
+{
+   if(!InpTR_An) return;
+   datetime b0 = iTime(_Symbol, PERIOD_D1, 0);
+   if(b0 == 0 || b0 == TR_letzteBar) return;                              // nur einmal je neuer Tageskerze (= Eroeffnung, wie im Test)
+   MqlRates r[]; int n = CopyRates(_Symbol, PERIOD_D1, 1, 260, r);        // fertige Tageskerzen, aelteste zuerst, r[n-1] = gestern
+   if(n < 205) { TR_meldung = "Trend: zu wenig Tageskerzen (" + IntegerToString(n) + ")"; return; }
+   TR_letzteBar = b0;
+   int L = n - 1; double C = r[L].close;
+   double hi55 = r[L - 55].high, lo55 = r[L - 55].low, hi20 = r[L - 20].high, lo20 = r[L - 20].low, sma200 = 0, s20 = 0, s100 = 0, atr = 0;
+   for(int k = L - 55; k < L; k++) { hi55 = MathMax(hi55, r[k].high); lo55 = MathMin(lo55, r[k].low); }
+   for(int k = L - 20; k < L; k++) { hi20 = MathMax(hi20, r[k].high); lo20 = MathMin(lo20, r[k].low); }
+   for(int k = L - 199; k <= L; k++) sma200 += r[k].close; sma200 /= 200.0;
+   for(int k = L - 19; k <= L; k++) s20 += r[k].close; s20 /= 20.0;
+   for(int k = L - 99; k <= L; k++) s100 += r[k].close; s100 /= 100.0;
+   for(int k = L - 19; k <= L; k++) atr += MathMax(r[k].high - r[k].low, MathMax(MathAbs(r[k].high - r[k - 1].close), MathAbs(r[k].low - r[k - 1].close))); atr /= 20.0;
+   int pos; ulong t = TR_Pos(pos);
+   if(pos == 0 && TR_letzteRichtung != 0) TR_sperre = TR_letzteRichtung;     // Position ist weg ohne unser Schliessen -> Stop getroffen
+   int soll = pos;                                                         // Zielrichtung nach der Regel
+   if(InpTR_Modus <= 2)
+   {
+      if(pos == 1 && C < lo20) soll = 0;
+      else if(pos == -1 && C > hi20) soll = 0;
+      else if(pos == 0 && C > hi55 && (InpTR_Modus == 1 || C > sma200)) soll = 1;
+      else if(pos == 0 && InpTR_Modus == 1 && C < lo55) soll = -1;
+      TR_sperre = 0;
+   }
+   else
+   {
+      int want = s20 > s100 ? 1 : (InpTR_Modus == 3 ? -1 : 0);
+      if(want != TR_sperre) TR_sperre = 0;
+      soll = (TR_sperre != 0 && want == TR_sperre && pos == 0) ? 0 : want;
+   }
+   if(pos != 0 && soll != pos)
+   {
+      if(tradeTR.PositionClose(t, InpSlippage)) { TR_meldung = "Trend: geschlossen (Regel)"; Print(TR_meldung); pos = 0; }
+      else { TR_meldung = "Trend: Schliessen fehlgeschlagen " + (string)tradeTR.ResultRetcode(); Print(TR_meldung); }
+   }
+   if(pos == 0 && soll != 0)
+   {
+      bool kauf = soll > 0; double preis = kauf ? SymbolInfoDouble(_Symbol, SYMBOL_ASK) : SymbolInfoDouble(_Symbol, SYMBOL_BID);
+      double R = (InpTR_Modus <= 2 ? 2.0 : 3.0) * atr, sl = NormalizeDouble(kauf ? preis - R : preis + R, _Digits), v1 = 0;
+      if(!OrderCalcProfit(kauf ? ORDER_TYPE_BUY : ORDER_TYPE_SELL, _Symbol, 1.0, preis, sl, v1) || v1 == 0) { TR_meldung = "Trend: Verlust je Lot nicht berechenbar"; Print(TR_meldung); }
+      else
+      {
+         double step = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP), mn = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MIN), mx = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MAX);
+         if(step <= 0) step = 0.01;
+         double v = MathMin(MathFloor(AccountInfoDouble(ACCOUNT_EQUITY) * InpTR_Risiko / 100.0 / MathAbs(v1) / step) * step, MathMin(mx, InpTR_MaxLots));
+         if(v < mn) { TR_meldung = "Trend: Lots unter Mindestgroesse"; Print(TR_meldung); }
+         else if(kauf ? tradeTR.Buy(v, _Symbol, 0, sl, 0, "TREND") : tradeTR.Sell(v, _Symbol, 0, sl, 0, "TREND"))
+         { TR_meldung = StringFormat("Trend: %s %.2f Lot @ %.2f, Stop %.2f (%.1f ATR)", kauf ? "LONG" : "SHORT", v, preis, sl, InpTR_Modus <= 2 ? 2.0 : 3.0); Print(TR_meldung); pos = soll; }
+         else { TR_meldung = "Trend: Einstieg fehlgeschlagen " + (string)tradeTR.ResultRetcode(); Print(TR_meldung); }
+      }
+   }
+   else if(pos == 0) TR_meldung = StringFormat("Trend (Modus %d): kein Signal | Schluss %.2f, 55T-Hoch %.2f, SMA200 %.2f", InpTR_Modus, C, hi55, sma200);
+   TR_letzteRichtung = pos;
+}
+string TR_Status() { int p; TR_Pos(p); return InpTR_An ? TR_meldung + (p != 0 ? (p > 0 ? " | LONG offen" : " | SHORT offen") : "") : "Trend aus"; }
+
 int OnInit()
 {
    {
@@ -420,6 +512,8 @@ int OnInit()
    trade.SetExpertMagicNumber(InpMagic);
    trade.SetDeviationInPoints(InpSlippage);
    trade.SetTypeFillingBySymbol(_Symbol);
+   tradeTR.SetExpertMagicNumber(InpTR_Magic); tradeTR.SetDeviationInPoints(InpSlippage); tradeTR.SetTypeFillingBySymbol(_Symbol);
+   { int p0; TR_Pos(p0); TR_letzteRichtung = p0; }
    if(!InpNeuAktiv && !InpAltAktiv) { Print("GNF: weder NEU noch ALT aktiv"); return INIT_PARAMETERS_INCORRECT; }
    if(InpNeuSchwelle <= 0 || InpAltSchwelle <= 0 || InpStopATR <= 0 || InpATRTage < 2 || InpNeuLots <= 0 || InpAltLots <= 0 ||
       InpNeuRisiko <= 0 || InpNeuRisiko > 5 || InpAltRisiko <= 0 || InpAltRisiko > 5)
@@ -434,6 +528,7 @@ void OnDeinit(const int reason) { Comment(""); }
 
 void OnTick()
 {
+   TR_Tick();                                                              // Teil TREND (Tageskerzen, eigene Magic)
    datetime jetzt = TimeCurrent();
    datetime ny = NY(jetzt);
    int tagHeute = TagId(jetzt), ts = TsMin(MinTag(ny));
@@ -458,6 +553,6 @@ void OnTick()
    }
    Comment(StringFormat("Gold-Nacht-Fortsetzung ALT + NEU   NY %s   Handelstag %s\nATR20 %.2f (%d Tage)  NEU %s ab %.2f  |  ALT %s ab %.2f  |  letzte Nacht %+.2f\n%s",
            TimeToString(ny, TIME_DATE | TIME_MINUTES), TagText(tagHeute), letzteATR, letzteTage, InpNeuAktiv ? "an" : "aus", InpNeuSchwelle * letzteATR,
-           InpAltAktiv ? "an" : "aus", InpAltSchwelle * letzteATR, letzteNacht, meldung) + "\n" + AuszahlungsText());
+           InpAltAktiv ? "an" : "aus", InpAltSchwelle * letzteATR, letzteNacht, meldung) + "\n" + AuszahlungsText() + "\n" + TR_Status());
 }
 //+------------------------------------------------------------------+
