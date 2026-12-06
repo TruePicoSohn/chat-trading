@@ -1,0 +1,10 @@
+{
+  "runde": "r916",
+  "datum": "2026-12-06",
+  "frage": "Orderflow fuer die 9 Rueckkauf-Regeln (Entscheidung 15:58 NY, ueber Nacht): Volumen/Aufwand der letzten Stunde vor dem Kauf als adaptive Bestaetigung (NQ-Futures-Volumen 2010-2026)",
+  "daten": "Trades der 9 Regeln aus r789/r794 (ibs_tage, Rendite je Trade = Ergebnis / Nennwert), gepoolt nach Einstiegstag sortiert",
+  "merkmale": {"RV_L": "Volumen 15:00-15:57 / Mittel der 20 Vortage > 1 (Ausverkauf mit viel Volumen)", "EFF_L": "|c 15:57 - o 15:00| / Volumen 15:00-15:57, relativ 20 Vortage", "RV_T": "Volumen 09:30-15:57 relativ 20 Vortage > 1"},
+  "hypothesen": {"U1": "R9 x RV_L > 1", "U2a": "R9 x EFF_L > 1", "U2b": "R9 x EFF_L < 1", "U3": "R9 x RV_T > 1"},
+  "filter": "adaptiv 1,5/0,5, n 250 (gepoolte Trades), Bewertung ab Trade 250",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND gepaarte Differenz (Gewichte auf Mittel 1 normiert, r915) einseitig p < 0,05; BH q 0,10 ueber 4"
+}
