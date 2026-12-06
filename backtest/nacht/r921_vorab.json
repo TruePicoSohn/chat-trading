@@ -1,0 +1,9 @@
+{
+  "runde": "r921",
+  "datum": "2026-12-06",
+  "frage": "Positionierungs-Fluss BTC (Binance-Funding) als adaptive Bestaetigung fuer BTC_T1/BTC_T2 (Einstieg 11:00 NY): mit oder gegen die ueberfuellte Seite?",
+  "merkmal": "letzte Funding-Rate VOR dem Einstieg minus Median der letzten 90 Funding-Termine (vorher); > 0 = Longs ueberfuellt",
+  "hypothesen": {"F1": "BTC_T1 gegen die Menge (Funding hoch & Short bzw. tief & Long)", "F2": "BTC_T1 mit der Menge", "F3": "BTC_T2 gegen die Menge", "F4": "BTC_T2 mit der Menge"},
+  "filter": "adaptiv 1,5/0,5, n 150 (T1) / 80 (T2); p mit Gewichten auf Mittel 1 normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2022 / ab 2023) UND p < 0,05; BH q 0,10 ueber 4"
+}
