@@ -1,3 +1,12 @@
+NEU 06.12.2026 (r842/r843): TEIL 6 "ORB 5 Min" IM NASDAQ-ALLES-EA (Magic 20261263, Standard AN, 0,25 % je Trade)
+-------------------------------------------------------------------------------------------------------------
+  Regel: Kerze 09:30-09:35 New York; Koerper > 0,1 x ATR14 -> um 09:35 Einstieg in Kerzen-Richtung, Stop 0,1 ATR, Ziel 10R (= 1 ATR), sonst raus 15:55.
+  Gefunden ueber das Paper Zarattini/Aziz (5-Min-ORB) + eigene Pruefung: NQ 2010-2026 PF 1,51/1,55, alle 17 Jahre im Plus, alle 135 Nachbar-
+  Einstellungen PF > 1, echte MNQ-Ticks 2024-26 PF 1,53, zweite Datenquelle (HistData-Nasdaq 2013-26) PF 1,63/1,51. Auf S&P/DAX/FTSE usw. NICHT.
+  Treffer nur ~21 %: 15-20 Verlierer in Folge sind normal (je -0,25 %). FTMO-Plan + ORB 0,25 %: +4.742 statt +3.439 $/Monat (FTMO-Kosten),
+  24 M Median +58.400 statt +40.200 $, 1 Konto ab 2021 mit 10K Puffer: 68 Auszahlungen / 246.800 $ statt 58 / 171.800 $.
+  NICHT zusaetzlich Feierabend_ORB5_EA.mq5 laufen lassen (das ist dieselbe Regel als Einzel-EA) -> sonst doppelt.
+
 STAND 05.12.2026 SPAET (r828) - GILT JETZT: Kern 0,56 % + V3 7,9 $/Pkt je 100K + Rueckkauf 5 % je Regel (max. 0,3 Lot), FVG aus, Vor-FOMC aus.
   Grund: 2. MT5-Test des Nutzers (NAS100, 2025-26, R823-Fassung): Kern/V3 wie Python (Korr. 0,92/0,96), aber der Konto-Schutz schloss 73 Rueckkauf-
   Positionen (-35.116 EUR). FTMO-Regel: Grenze = Kontostand 00:00 MEZ - 5 %, Equity inkl. offener Positionen -> offene Verluste aus Vortagen zaehlen.

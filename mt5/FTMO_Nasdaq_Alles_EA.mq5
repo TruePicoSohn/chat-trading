@@ -1,4 +1,13 @@
 //+------------------------------------------------------------------+
+//|  STAND 06.12.2026 (r842/r843): NEU Teil 6 "ORB 5 Min" (Magic       |
+//|  20261263): Kerze 09:30-09:35 NY, Koerper > 0,1 ATR -> Einstieg    |
+//|  09:35 in Kerzen-Richtung, Stop 0,1 ATR, Ziel 10R, raus 15:55.     |
+//|  NQ 2010-26 PF 1,51/1,55, jedes Jahr plus, Ticks 2024-26 PF 1,53,  |
+//|  zweite Datenquelle (HistData) 2013-26 PF 1,63/1,51. Treffer ~21 %. |
+//|  FTMO-Plan + 0,25 %/Trade: +1.300 $/Monat, 24 M Median +58K statt   |
+//|  +40K, verloren 0,21x statt 0,06x. NICHT kompiliert/MT5-getestet.  |
+//+------------------------------------------------------------------+
+//+------------------------------------------------------------------+
 //|  STAND 05.12.2026 SPAET (r828, 2. MT5-Test des Nutzers):           |
 //|  - FTMO zaehlt offene Verluste aus Vortagen gegen die Tagesgrenze   |
 //|    (Kontostand 00:00 - 5 %). Rueckkauf 15 % riss sie oft -> der     |
@@ -290,6 +299,14 @@ input int     InpFO_Verkauf   = 1355;      // Verkauf am FOMC-Tag (HHMM NY, Erkl
 input string  InpFO_Termine   = "2020.01.29,2020.04.29,2020.06.10,2020.07.29,2020.09.16,2020.11.05,2020.12.16,2021.01.27,2021.03.17,2021.04.28,2021.06.16,2021.07.28,2021.09.22,2021.11.03,2021.12.15,2022.01.26,2022.03.16,2022.05.04,2022.06.15,2022.07.27,2022.09.21,2022.11.02,2022.12.14,2023.02.01,2023.03.22,2023.05.03,2023.06.14,2023.07.26,2023.09.20,2023.11.01,2023.12.13,2024.01.31,2024.03.20,2024.05.01,2024.06.12,2024.07.31,2024.09.18,2024.11.07,2024.12.18,2025.01.29,2025.03.19,2025.05.07,2025.06.18,2025.07.30,2025.09.17,2025.10.29,2025.12.10,2026.01.28,2026.03.18,2026.04.29,2026.06.17,2026.07.29,2026.09.16,2026.10.28,2026.12.09,2027.01.27,2027.03.17,2027.04.28,2027.06.09,2027.07.28,2027.09.15,2027.10.27,2027.11.17,2028.01.26"; // FOMC-Erklaerungstage (JJJJ.MM.TT); 2027 vorlaeufig - jaehrlich ergaenzen (federalreserve.gov)
 input ulong   InpFO_Magic     = 20261262;  // Magic Vor-FOMC
 input int     InpHistTage     = 45;        // Kalendertage M1-Historie beim Start (V3-Band, MSNR-Level, ATR)
+input group "ORB 5 Min (r842/r843: Kerze 09:30-09:35, Koerper > 0,1 ATR -> Einstieg 09:35, Stop 0,1 ATR, Ziel 10R)"
+input bool    InpOR_An        = true;      // Teil 6 ORB 5 Min an (r843: FTMO-Plan +1.300 $/Monat bei 0,25 %)
+input double  InpOR_Risiko    = 0.25;      // Risiko in % vom Konto bis zum Stop (r843: 0,25 - 0,5 verliert schon 1,1x je 24 M)
+input double  InpOR_Koerper   = 0.10;      // Mindest-Koerper der 5-Min-Kerze in x ATR (getestet 0,10)
+input double  InpOR_Stop      = 0.10;      // Stop in x ATR (getestet 0,10)
+input double  InpOR_ZielR     = 10.0;      // Ziel in x Risiko (getestet 10; 0 = nur Ausstieg 15:55)
+input double  InpOR_MaxLots   = 20.0;      // hoechstens so viele Lots
+input ulong   InpOR_Magic     = 20261263;  // Magic ORB 5 Min
 input group "Konto-Schutz (ALLE Teile zusammen, nicht getestet)"
 input double  InpTagesStopp   = 4.5;       // Tagesverlust inkl. offen >= x % vom Startkapital -> alles schliessen, Tag Pause (0 = aus; FTMO-Grenze 5 %)
 input double  InpGesamtStopp  = 9.0;       // Konto inkl. offen unter Startkapital - x % -> alles schliessen, EA handelt NICHT mehr (FTMO-Grenze 10 %; 0 = aus)
@@ -1362,12 +1379,75 @@ void FO_Tick()
 }
 string FO_Status() { return InpFO_An ? FO_meldung + (FO_Pos() != 0 ? " | OFFEN" : "") : "Vor-FOMC aus"; }
 
+//+------------------------------------------------------------------+ Teil 6: ORB 5 Min (r842/r843)
+CTrade tradeOR;
+string OR_meldung = "ORB 5 Min: wartet";
+int    OR_tagErl = -1;                                                    // NY-Tag, an dem schon entschieden wurde
+ulong OR_Pos()
+{
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+   { ulong t = PositionGetTicket(i); if(t != 0 && PositionGetString(POSITION_SYMBOL) == _Symbol && (ulong)PositionGetInteger(POSITION_MAGIC) == InpOR_Magic) return t; }
+   return 0;
+}
+void OR_Schliessen(string grund)
+{
+   ulong t = OR_Pos(); if(t == 0) return;
+   if(tradeOR.PositionClose(t, InpSlippage)) { OR_meldung = "ORB 5 Min raus: " + grund; Print(OR_meldung); }
+   else { OR_meldung = "ORB 5 Min: Schliessen fehlgeschlagen " + (string)tradeOR.ResultRetcode(); Print(OR_meldung); }
+}
+void OR_Tick()
+{
+   if(!InpOR_An) return;
+   datetime jetzt = TimeCurrent(), ny = NY(jetzt); int mi = MinTag(ny), heute = NYTag(jetzt);
+   if(OR_Pos() != 0)
+   {
+      bool frueh = FruehSchlussTag(ny) && mi >= HHMM(InpFruehSchluss);
+      if(frueh || (mi >= HHMM(InpExitHHMM) && mi < 18 * 60) || mi < 570 || MinutenBisSchluss() <= InpVorSchluss) OR_Schliessen("Zeitausstieg");
+      return;
+   }
+   if(OR_tagErl == heute || !Werktag(ny) || mi < 575 || mi >= 580) return;           // Einstieg nur 09:35-09:39 NY
+   if(SchutzAktiv()) { OR_meldung = "ORB 5 Min: Konto-Schutz aktiv - kein Einstieg"; OR_tagErl = heute; return; }
+   MqlRates r[]; int n = CopyRates(_Symbol, PERIOD_M1, 0, 30, r);                      // aelteste zuerst
+   double op = 0, cl = 0; bool opDa = false, clDa = false;
+   for(int i = 0; i < n; i++)
+   {
+      datetime b = NY(r[i].time); if((int)((long)b / 86400) != heute) continue;
+      int m = MinTag(b);
+      if(m == 570) { op = r[i].open; opDa = true; }
+      if(m == 574) { cl = r[i].close; clDa = true; }
+   }
+   if(!opDa || !clDa) { OR_meldung = "ORB 5 Min: Kerzen 09:30/09:34 noch nicht da"; return; }
+   if(!TagesWerte() || atrD <= 0) { OR_meldung = "ORB 5 Min: ATR fehlt (zu wenig M1-Verlauf)"; return; }
+   OR_tagErl = heute;
+   double k = cl - op;
+   if(k == 0 || MathAbs(k) <= InpOR_Koerper * atrD)
+   { OR_meldung = StringFormat("ORB 5 Min %s: Koerper %.1f <= %.1f (%.2f ATR) - heute kein Trade", TimeToString(ny, TIME_DATE), k, InpOR_Koerper * atrD, InpOR_Koerper); return; }
+   bool kauf = k > 0;
+   double ask = SymbolInfoDouble(_Symbol, SYMBOL_ASK), bid = SymbolInfoDouble(_Symbol, SYMBOL_BID);
+   if(ask - bid > InpR9_MaxSpread) { OR_meldung = StringFormat("ORB 5 Min: Spread %.2f zu gross - kein Trade", ask - bid); Print(OR_meldung); return; }
+   double preis = kauf ? ask : bid, R = InpOR_Stop * atrD;
+   double sl = NormalizeDouble(kauf ? preis - R : preis + R, _Digits);
+   double tp = InpOR_ZielR > 0 ? NormalizeDouble(kauf ? preis + InpOR_ZielR * R : preis - InpOR_ZielR * R, _Digits) : 0.0;
+   double v1 = 0;
+   if(!OrderCalcProfit(kauf ? ORDER_TYPE_BUY : ORDER_TYPE_SELL, _Symbol, 1.0, preis, sl, v1) || v1 == 0) { OR_meldung = "ORB 5 Min: Verlust je Lot nicht berechenbar"; Print(OR_meldung); return; }
+   double step = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP), mn = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MIN), mx = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MAX);
+   if(step <= 0) step = 0.01;
+   double v = MathFloor(AccountInfoDouble(ACCOUNT_EQUITY) * InpOR_Risiko / 100.0 / MathAbs(v1) / step) * step;
+   v = MathMin(v, MathMin(mx, InpOR_MaxLots));
+   if(v < mn) { OR_meldung = "ORB 5 Min: Lots unter Mindestgroesse"; Print(OR_meldung); return; }
+   bool ok = kauf ? tradeOR.Buy(v, _Symbol, 0, sl, tp, "ORB5") : tradeOR.Sell(v, _Symbol, 0, sl, tp, "ORB5");
+   OR_meldung = ok ? StringFormat("ORB 5 Min %s %.2f Lot @ %.2f | Stop %.2f (%.1f Pkt) | Ziel %.2f", kauf ? "LONG" : "SHORT", v, preis, sl, R, tp)
+                   : "ORB 5 Min: Einstieg fehlgeschlagen " + (string)tradeOR.ResultRetcode();
+   Print(OR_meldung);
+}
+string OR_Status() { return InpOR_An ? OR_meldung + (OR_Pos() != 0 ? " | OFFEN" : "") : "ORB 5 Min aus"; }
+
 //+------------------------------------------------------------------+ Konto-Schutz: Tagesverlust inkl. offen ueber ALLE Teile (FTMO zaehlt das ganze Konto)
 datetime schutzVersuch = 0;
-int EigenePositionen() { int rr; return Positionen(rr) + (V3_Position() != 0 ? 1 : 0) + (FV_HatPosition() ? 1 : 0) + R9_Offene() + (FO_Pos() != 0 ? 1 : 0); }
+int EigenePositionen() { int rr; return Positionen(rr) + (V3_Position() != 0 ? 1 : 0) + (FV_HatPosition() ? 1 : 0) + R9_Offene() + (FO_Pos() != 0 ? 1 : 0) + (OR_Pos() != 0 ? 1 : 0); }
 void AllesSchliessen(string grund)
 {
-   SchliesseAlle(grund); V3_Schliessen(grund); FV_AuftraegeLoeschen(); FV_Schliessen(grund); FO_Schliessen(grund);
+   SchliesseAlle(grund); V3_Schliessen(grund); FV_AuftraegeLoeschen(); FV_Schliessen(grund); FO_Schliessen(grund); OR_Schliessen(grund);
    for(int k = 0; k < 9; k++) { ulong t = R9_Pos(k); if(t != 0) R9_Schliessen(k, t, grund); }
 }
 void KontoSchutz()
@@ -1417,7 +1497,7 @@ void Anzeige()
            InpA_StopArt == STOP_A_RANGE ? "V2 FTMO (Stop A Range)" : "Fassung 5 (Stop A ATR)", TimeToString(NY(jetzt), TIME_DATE | TIME_MINUTES), einePos ? "nur eine Position" : "gleiche Richtung erlaubt",
            StringSubstr(EnumToString(tf), 7), (tfMin > 1 || InpKerzenschluss) ? (InpKerzenschluss ? ", nur Kerzenschluss (nicht getestet)" : " (nicht getestet)") : "", werte,
            tagGeschl, Offen(), SperreUSD(), gesperrt ? "  GESPERRT" : "", meldung) + "\n" + AuszahlungsText() + "\n" + R9_Status()
-           + "\n" + V3_Status() + "\n" + FV_Status() + "\n" + FO_Status()
+           + "\n" + V3_Status() + "\n" + FV_Status() + "\n" + FO_Status() + "\n" + OR_Status()
            + (InpTagesStopp > 0 ? StringFormat("\nKonto-Schutz: Tagesbeginn %.0f | jetzt %.0f | Grenze %.0f%s", saldo0, AccountInfoDouble(ACCOUNT_EQUITY), saldo0 - InpTagesStopp / 100.0 * StartKap(), SchutzAktiv() ? "  AUSGELOEST - Pause" : "") : "\nKonto-Schutz aus")
            + (gesamtAus ? "\nGESAMT-SCHUTZ AUSGELOEST - EA handelt nicht mehr" : ""));
 }
@@ -1469,6 +1549,7 @@ int OnInit()
    V3_Init();
    FV_Init();
    tradeFO.SetExpertMagicNumber(InpFO_Magic); tradeFO.SetDeviationInPoints(InpSlippage); tradeFO.SetTypeFillingBySymbol(_Symbol);
+   tradeOR.SetExpertMagicNumber(InpOR_Magic); tradeOR.SetDeviationInPoints(InpSlippage); tradeOR.SetTypeFillingBySymbol(_Symbol);
    EventSetTimer(10);
    return INIT_SUCCEEDED;
 }
@@ -1479,7 +1560,7 @@ void OnDeinit(const int reason)
    ObjectDelete(0, "Kern_Vortageshoch"); ObjectDelete(0, "Kern_Vortagestief"); ObjectDelete(0, "Kern_RangeHoch"); ObjectDelete(0, "Kern_RangeTief");
 }
 void OnTrade() { pruefeSperre = true; KontoHoch(); }
-void OnTimer() { R9_Timer(); FO_Tick(); }
+void OnTimer() { R9_Timer(); FO_Tick(); OR_Tick(); }
 
 void OnTick()
 {
@@ -1523,6 +1604,7 @@ void OnTick()
    V3_Tick();                                                                             // V3 Rauschband (eigene Magic)
    FV_Tick();                                                                             // FVG 10 Min / MSNR-4h (eigene Magic)
    FO_Tick();                                                                             // Vor-FOMC (eigene Magic)
+   OR_Tick();                                                                             // ORB 5 Min (eigene Magic, r842)
    Anzeige();
 }
 //+------------------------------------------------------------------+
