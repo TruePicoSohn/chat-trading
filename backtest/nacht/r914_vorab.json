@@ -1,0 +1,8 @@
+{
+  "runde": "r914",
+  "datum": "2026-12-06",
+  "frage": "Gold-Nacht-Bot (GNF, r866 GOLD, 2009-2026): Bestaetigung durch Geldfluss in verwandten Maerkten im SELBEN Signalfenster (20:00 Vortag - 08:19 NY), adaptiv wie beim Nasdaq-Fund",
+  "hypothesen": {"X1": "Silber (XAGUSD) gleiche Richtung wie das Gold-Signal", "X2": "EURUSD gleiche Richtung (Dollar-Schwaeche bei Gold-Long)", "X3": "USDJPY Gegenrichtung (Yen-Staerke = Risiko-Flucht bei Gold-Long)"},
+  "filter": "adaptiv 1,5/0,5, n 100 (wie r892 fuer Gold), Bewertung ab Trade 100",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 3; bei Bestehen Nachbarn (n 60/100/150)"
+}
