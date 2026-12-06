@@ -1,0 +1,12 @@
+{
+  "runde": "r863",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: weiter (nach r862). Seltene, GROSSE Signale ausserhalb NY (Asien, London, Wochenende) - ohne 3-Trades/Woche-Grenze (vom Nutzer nach Hinweis freigegeben: 'weiter').",
+  "paare_NY_zeit": {"A1": "Asien 18:00->03:00 extrem -> Handel 03:00->09:30 (London)", "A2": "Asien 18:00->03:00 extrem -> Handel 03:00->16:00",
+                    "L1": "London 03:00->09:30 extrem -> Handel 09:30->16:00 (US)", "W": "Wochenend-Luecke Fr 17:00 -> So 18:00 extrem -> Handel So 18:00 -> Mo 16:00 (nur NQ, Gold)"},
+  "varianten": "NQ, Gold, BTC (W nur NQ/Gold) x Schwelle k = 1,0 / 1,5 (x ATR20 x Wurzel(Fensterlaenge/1440); W: x ATR20) x mitgehen / dagegen = 3x3x2x2 + 2x2x2 = 44. Not-Stop 0,5 ATR20.",
+  "kosten": "NQ 0,006 %, Gold 0,012 %, BTC 0,09 % je Runde (FTMO); W zusaetzlich 1 Nacht Finanzierung (NQ 0,02 %, Gold 0,015 %).",
+  "zeitraeume": "NQ 2010-17/2018-26, Gold 2009-17/2018-26, BTC 2019-22/2023-26.",
+  "bestehen": "PF > 1,2 in Lernen UND Pruefen, >= 30 Trades je Zeitraum, Pruefen mit doppelten Kosten > 1,0, BH-FDR q 0,10 ueber 44. Danach Korrelation mit bestehenden Bots + FTMO-Wirkung; KEIN EA ohne 'go'.",
+  "art": "vorab festgelegt."
+}
