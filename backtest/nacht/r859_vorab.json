@@ -1,0 +1,14 @@
+{
+  "runde": "r859",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: 1 Std. 'krassere Sachen' suchen. Idee aus r856: Tages-Trend long (Schluss > SMA) als eigener Baustein auf weiteren FTMO-Maerkten; Pruefstein nach Lektion 314 = Zufallsvergleich mit gleichen Haltedauern (vorab festgelegt).",
+  "regeln": {
+    "N50": "Nasdaq (NQ, Tageskerzen 18:00-17:00 NY) long solange Schluss > SMA50, Ein-/Ausstieg naechste Tageseroeffnung.",
+    "N200": "Nasdaq long solange Schluss > SMA200 (Faber).",
+    "E50": "ETH (Binance ETHUSDT, Tage 18:00-17:00 NY) long solange Schluss > SMA50."
+  },
+  "kosten": "NQ 0,006 % je Runde + 0,02 %/Nacht (Index-CFD-Finanzierung); ETH 0,15 % je Runde + 0,05 %/Nacht. Pruefen auch doppelt.",
+  "zeitraeume": "NQ Lernen 2010-2017 / Pruefen 2018-2026; ETH 2018-2021 / 2022-2026.",
+  "bestehen": "PF > 1,15 in Lernen UND Pruefen, >= 10 Trades je Zeitraum, PF Pruefen mit doppelten Kosten > 1,0 UND Rang-p <= 0,05 gegen 2.000 Zufallseinstiege mit denselben Haltedauern (ganzer Zeitraum). Danach FTMO-Plan-Wirkung + Korrelation (ETH vs BTC-Trend).",
+  "art": "vorab festgelegt, 3 Regeln."
+}
