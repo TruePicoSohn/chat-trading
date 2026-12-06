@@ -1,0 +1,44 @@
+r842 - NQ 1-Min 2010-06-25..2026-11-23, 4089 Tage, Kosten 0,006 % je Runde (Pruefen auch fest 3 Pkt), PF der Tage
+  A L5 th0.0 Kerze 10R           Trades/Tag 0.99 | PF Lernen 1.10 Pruefen 1.11 (3 Pkt 1.03) | Bloecke 1.01 1.16 1.11 1.16 1.06 | p 0.0451
+  A L5 th0.0 Kerze Schluss       Trades/Tag 0.99 | PF Lernen 1.08 Pruefen 1.14 (3 Pkt 1.06) | Bloecke 1.00 1.14 1.12 1.15 1.12 | p 0.0292
+  A L5 th0.0 0,1ATR 10R          Trades/Tag 0.99 | PF Lernen 1.22 Pruefen 1.25 (3 Pkt 1.13) | Bloecke 1.06 1.28 1.23 1.26 1.25 | p 0.0004
+  A L5 th0.0 0,1ATR Schluss      Trades/Tag 0.99 | PF Lernen 1.20 Pruefen 1.22 (3 Pkt 1.10) | Bloecke 1.04 1.29 1.23 1.28 1.16 | p 0.0018
+  A L5 th0.1 Kerze 10R           Trades/Tag 0.46 | PF Lernen 1.20 Pruefen 1.22 (3 Pkt 1.15) | Bloecke 1.09 1.22 1.17 1.15 1.29 | p 0.0076
+  A L5 th0.1 Kerze Schluss       Trades/Tag 0.46 | PF Lernen 1.19 Pruefen 1.25 (3 Pkt 1.19) | Bloecke 1.09 1.21 1.16 1.14 1.38 | p 0.0067
+  A L5 th0.1 0,1ATR 10R          Trades/Tag 0.46 | PF Lernen 1.51 Pruefen 1.55 (3 Pkt 1.41) | Bloecke 1.32 1.49 1.48 1.49 1.64 | p 0.0000
+  A L5 th0.1 0,1ATR Schluss      Trades/Tag 0.46 | PF Lernen 1.48 Pruefen 1.48 (3 Pkt 1.34) | Bloecke 1.25 1.52 1.46 1.54 1.45 | p 0.0000
+  A L15 th0.0 Kerze 10R          Trades/Tag 0.99 | PF Lernen 0.92 Pruefen 1.12 (3 Pkt 1.06) | Bloecke 0.89 0.94 0.97 1.19 1.14 | p 0.0507
+  A L15 th0.0 Kerze Schluss      Trades/Tag 0.99 | PF Lernen 0.93 Pruefen 1.13 (3 Pkt 1.07) | Bloecke 0.88 0.95 0.98 1.19 1.16 | p 0.0413
+  A L15 th0.0 0,1ATR 10R         Trades/Tag 0.99 | PF Lernen 1.02 Pruefen 1.16 (3 Pkt 1.05) | Bloecke 1.07 1.04 1.18 1.20 1.10 | p 0.0218
+  A L15 th0.0 0,1ATR Schluss     Trades/Tag 0.99 | PF Lernen 1.01 Pruefen 1.15 (3 Pkt 1.04) | Bloecke 0.95 1.04 1.11 1.23 1.10 | p 0.0389
+  A L15 th0.1 Kerze 10R          Trades/Tag 0.64 | PF Lernen 0.98 Pruefen 1.17 (3 Pkt 1.11) | Bloecke 0.93 1.03 0.99 1.26 1.17 | p 0.0264
+  A L15 th0.1 Kerze Schluss      Trades/Tag 0.64 | PF Lernen 0.98 Pruefen 1.17 (3 Pkt 1.12) | Bloecke 0.93 1.03 0.99 1.26 1.19 | p 0.0242
+  A L15 th0.1 0,1ATR 10R         Trades/Tag 0.64 | PF Lernen 1.19 Pruefen 1.22 (3 Pkt 1.11) | Bloecke 1.18 1.25 1.18 1.41 1.10 | p 0.0065
+  A L15 th0.1 0,1ATR Schluss     Trades/Tag 0.64 | PF Lernen 1.15 Pruefen 1.25 (3 Pkt 1.13) | Bloecke 1.07 1.21 1.16 1.45 1.13 | p 0.0074
+  A L30 th0.0 Kerze 10R          Trades/Tag 0.99 | PF Lernen 1.00 Pruefen 1.13 (3 Pkt 1.07) | Bloecke 1.10 0.99 1.05 1.17 1.13 | p 0.0251
+  A L30 th0.0 Kerze Schluss      Trades/Tag 0.99 | PF Lernen 1.00 Pruefen 1.13 (3 Pkt 1.07) | Bloecke 1.10 0.99 1.04 1.17 1.13 | p 0.0255
+  A L30 th0.0 0,1ATR 10R         Trades/Tag 0.99 | PF Lernen 1.05 Pruefen 1.10 (3 Pkt 1.00) | Bloecke 1.26 0.96 1.15 1.25 0.97 | p 0.0698
+  A L30 th0.0 0,1ATR Schluss     Trades/Tag 0.99 | PF Lernen 1.03 Pruefen 1.09 (3 Pkt 0.98) | Bloecke 1.16 0.99 1.15 1.24 0.93 | p 0.1174
+  A L30 th0.1 Kerze 10R          Trades/Tag 0.72 | PF Lernen 0.98 Pruefen 1.18 (3 Pkt 1.12) | Bloecke 1.02 0.97 1.13 1.22 1.15 | p 0.0138
+  A L30 th0.1 Kerze Schluss      Trades/Tag 0.72 | PF Lernen 0.98 Pruefen 1.18 (3 Pkt 1.13) | Bloecke 1.02 0.97 1.13 1.22 1.16 | p 0.0124
+  A L30 th0.1 0,1ATR 10R         Trades/Tag 0.72 | PF Lernen 1.04 Pruefen 1.19 (3 Pkt 1.08) | Bloecke 1.16 0.98 1.29 1.42 0.98 | p 0.0160
+  A L30 th0.1 0,1ATR Schluss     Trades/Tag 0.72 | PF Lernen 1.03 Pruefen 1.18 (3 Pkt 1.06) | Bloecke 1.10 0.98 1.31 1.42 0.94 | p 0.0279
+  B k2.5 h5                      Trades/Tag 0.22 | PF Lernen 0.88 Pruefen 1.37 (3 Pkt 1.11) | Bloecke 0.71 0.92 0.73 1.54 1.63 | p 0.0916
+  B k2.5 h15                     Trades/Tag 0.21 | PF Lernen 1.08 Pruefen 1.18 (3 Pkt 1.03) | Bloecke 0.96 1.16 1.05 1.29 1.17 | p 0.1932
+  B k2.5 h30                     Trades/Tag 0.21 | PF Lernen 1.20 Pruefen 1.31 (3 Pkt 1.17) | Bloecke 1.21 1.24 1.09 1.61 1.24 | p 0.0630
+  B k3.0 h5                      Trades/Tag 0.08 | PF Lernen 1.21 Pruefen 1.26 (3 Pkt 1.07) | Bloecke 0.81 1.23 1.66 1.05 1.32 | p 0.2060
+  B k3.0 h15                     Trades/Tag 0.07 | PF Lernen 1.16 Pruefen 0.87 (3 Pkt 0.79) | Bloecke 0.82 1.26 1.35 1.06 0.72 | p 0.6354
+  B k3.0 h30                     Trades/Tag 0.07 | PF Lernen 1.77 Pruefen 1.05 (3 Pkt 0.95) | Bloecke 1.40 1.77 1.97 1.02 0.90 | p 0.3444
+  KA                             Trades/Tag 0.49 | PF Lernen 1.08 Pruefen 1.22 (3 Pkt 1.15) | Bloecke 1.17 1.05 0.96 1.21 1.35 | p 0.0026
+
+  BH-FDR q 0,10: 24 Varianten
+=============== ERGEBNIS r842: bestanden ['A L5 th0.0 0,1ATR 10R', 'A L5 th0.0 0,1ATR Schluss', 'A L5 th0.1 Kerze 10R', 'A L5 th0.1 Kerze Schluss', 'A L5 th0.1 0,1ATR 10R', 'A L5 th0.1 0,1ATR Schluss', 'A L15 th0.1 0,1ATR 10R', 'A L15 th0.1 0,1ATR Schluss', 'B k2.5 h30']
+  Korrelation A L5 th0.0 0,1ATR 10R mit Kern-Bot A (Tage): 0.55
+  Korrelation A L5 th0.0 0,1ATR Schluss mit Kern-Bot A (Tage): 0.52
+  Korrelation A L5 th0.1 Kerze 10R mit Kern-Bot A (Tage): 0.45
+  Korrelation A L5 th0.1 Kerze Schluss mit Kern-Bot A (Tage): 0.39
+  Korrelation A L5 th0.1 0,1ATR 10R mit Kern-Bot A (Tage): 0.46
+  Korrelation A L5 th0.1 0,1ATR Schluss mit Kern-Bot A (Tage): 0.43
+  Korrelation A L15 th0.1 0,1ATR 10R mit Kern-Bot A (Tage): 0.49
+  Korrelation A L15 th0.1 0,1ATR Schluss mit Kern-Bot A (Tage): 0.46
+  Korrelation B k2.5 h30 mit Kern-Bot A (Tage): -0.03

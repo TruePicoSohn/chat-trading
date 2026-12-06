@@ -2812,3 +2812,15 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   F3 mit Trendfilter 0,74/1,11, F4 ohne Ziel 0,78/1,06 -> 0 von 4 (erst ab 2021 leicht positiv).
   → **Lektion 307: Hohe Trefferquote mit Mini-Gewinnen und vollen Verlusten ist ein Kosten-Trick, kein Vorteil. Die belastbare Form der Eroeffnungs-Idee ist
   Kern-Bot A (Bewegung 09:30-09:44 > 0,15 ATR, Stop 0,25 ATR, 2R) - schon im Nasdaq-EA.**
+
+## Lektion 308 (06.12.2026, r842-r843) - NEUER FUND: 5-Min-Opening-Range (Zarattini/Aziz) mit engem ATR-Stop - PF ~1,5 auf NQ 2010-2026, auf Ticks bestaetigt
+- Netz: Zarattini/Aziz 2023 (SSRN 4416622) 5-Min-ORB QQQ; Nachbauten auf Index-CFDs "netto null", NQ-Variante mit Gap/Volumen-Filter aussertest verloren.
+- r842 (Vorab 5a96fc7, 30 Varianten, NQ 1-Min 2010-26, Kosten 0,006 % = 1,5 Pkt bei 25.000): bestanden 9, beste "A L5 th0,1 Stop 0,1 ATR Ziel 10R":
+  0,46 Trades/Tag, PF 1,51 (2010-17) / 1,55 (2018-26), Bloecke 1,32/1,49/1,48/1,49/1,64, bei fest 3 Pkt 1,41, p < 0,0001; Korrelation mit Kern-Bot A 0,46.
+  Stop am Kerzen-Extrem (Paper) nur PF ~1,2; Momentum-Burst B k2,5 h30 1,20/1,31 (Korrelation -0,03).
+- r842b echte MNQ-Trades 2024-11..2026-11 (Stop = erster Trade jenseits = echter Schlupf): PF 1,53 vs 1-Min 1,57, Tages-Korrelation 0,99.
+- r842c 135 Nachbarn (L 3/5/10 x Koerper x Stop 0,05-0,2 ATR x Ziel 5R/10R/Schluss): alle PF > 1, Median 1,31, 81 % > 1,2; Gewinner jedes Jahr 2010-2026 im Plus (+9 bis +96 R).
+- r843 FTMO-Plan (mit FTMO-Kosten, Nacht-Verluste): + ORB 0,25 %/Trade: +4.742 statt +3.439 $/Mon, 24 M Median +58.400 statt +40.200, verloren 0,21x statt 0,06x;
+  1 Konto ab 2021 mit 10K Puffer: 68 Auszahlungen / 246.800 $ statt 58 / 171.800 $. 0,5 % -> 1,1x verloren (zu viel; Treffer nur ~21 %, lange Verlustserien).
+  → **Lektion 308: Der Unterschied zu allen frueheren ORB-Tests ist der ENGE Stop (0,1 ATR) mit grossem Ziel (1 ATR) nach einer klaren ersten 5-Min-Kerze -
+  wenige grosse Gewinner bezahlen viele kleine Verluste. Glatt, jedes Jahr positiv, auf Ticks bestaetigt -> EA Feierabend_ORB5 (0,25 %). Erst Demo.**

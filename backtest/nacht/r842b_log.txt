@@ -1,0 +1,3 @@
+r842b - Tick-Pruefung 5-Min-ORB (th 0,1 ATR, Stop 0,1 ATR) auf MNQ-Trades 2024-11-26..2026-11-23, 260 Trades, Punkte, Kosten 1,5 Pkt
+  Ziel 10R: Ticks PF 1.53 (+4,083 Pkt, Treffer 21%) | 1-Min PF 1.57 (+4,354 Pkt) | gleiche Tage, Korrelation 0.99
+  Ziel Schluss: Ticks PF 1.32 (+2,474 Pkt, Treffer 20%) | 1-Min PF 1.36 (+2,745 Pkt) | gleiche Tage, Korrelation 0.99
