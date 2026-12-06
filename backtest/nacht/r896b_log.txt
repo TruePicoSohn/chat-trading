@@ -1,0 +1,5 @@
+Gewicht 1.0/1.0: +4,853 $/Mon, Rueckgang -16,197 | normal: 4 J.  7,164 $/Mon, Verlust 13% | stark: 4 J. 11,022 $/Mon, Verlust  3%
+Gewicht 1.5/0.5: +5,766 $/Mon, Rueckgang -18,792 | normal: 4 J.  8,974 $/Mon, Verlust 16% | stark: 4 J. 13,636 $/Mon, Verlust 11%
+Gewicht 1.25/0.75: +5,310 $/Mon, Rueckgang -17,313 | normal: 4 J.  8,147 $/Mon, Verlust 11% | stark: 4 J. 12,437 $/Mon, Verlust  5%
+Gewicht 1.0/0.5: +4,799 $/Mon, Rueckgang -15,275 | normal: 4 J.  7,163 $/Mon, Verlust  7% | stark: 4 J. 11,234 $/Mon, Verlust  3%
+Gewicht 1.0/0.0: +4,745 $/Mon, Rueckgang -14,354 | normal: 4 J.  7,044 $/Mon, Verlust  8% | stark: 4 J. 11,319 $/Mon, Verlust  5%

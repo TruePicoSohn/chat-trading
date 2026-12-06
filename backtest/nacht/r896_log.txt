@@ -1,0 +1,10 @@
+
+Basis (ORB th0,05 ohne Filter): +4,853 $/Monat je 100K | groesster Rueckgang -16,197
+  NORMAL 21-26: Auszahlung J1 2,253 J2  6,283 $/Mon | 4 J.  7,164 $/Mon | 1. Auszahlung Monat 6 | Konto verloren  13%
+  STARK 25-26: Auszahlung J1 3,804 J2  9,335 $/Mon | 4 J. 11,022 $/Mon | 1. Auszahlung Monat 5 | Konto verloren   3%
+
+mit adaptivem Filter ORB + Kern-A: +5,766 $/Monat je 100K | groesster Rueckgang -18,792
+  NORMAL 21-26: Auszahlung J1 2,981 J2  7,736 $/Mon | 4 J.  8,974 $/Mon | 1. Auszahlung Monat 6 | Konto verloren  16%
+  STARK 25-26: Auszahlung J1 5,101 J2 11,447 $/Mon | 4 J. 13,636 $/Mon | 1. Auszahlung Monat 4 | Konto verloren  11%
+
+  Filter-Beitrag 2021-26: ORB +590 $/Monat, Kern-A +322 $/Monat
