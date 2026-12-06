@@ -170,7 +170,7 @@ Hinweise:
 | r865/r865b | Kontogröße für 10.000 $/Monat (EIN Konto) | ÜBERHOLT durch r868 (BTC-TREND war am Ausstiegstag verbucht → zu optimistisch) |
 | r866 | Indikator-/HTF-Filter (SMA, RSI, MACD, ADX, Choppiness, Woche, 1h/4h-EMA) für ORB, Gold-Nacht, BTC T1/T2 | 0 von 61 (BH 0); Gewichtung ändert Sharpe kaum (ORB 0,116→0,117) |
 | r867 | 8 HTF-Richtung + Indikator-Auslöser-Regeln (RSI2, EMA-Rücksetzer, Donchian 4h, MACD, Supertrend, Bollinger, Innenstab, Vortageshoch) auf 39 FTMO-Märkten | 0 von 312; nur 4h-Trendfolge auf Gold/BTC/ETH leicht positiv (bekannter Trend-Effekt) |
-| r868/r868b | **KORREKTUR BTC-TREND** nach Marktwert: Lots fix beim Einstieg → Position wächst auf > 40 % des Kontos, schlimmster Plan-Tag −5.786 $/100K → 90 % Kontoverlust (2021–26). r858-Tage bis Auszahlung und r865 zu optimistisch | **TREND aus (InpTR_An=false) oder max. 10 %**. Ohne TREND: 100K ~3.800 $/Mon (normal) / 5.300 (stark); **200K ~7.500 / 10.600 $/Mon**, mit Scaling 10K ab Monat ~11; Verlust 12 % in 4 J.; Risiko ×1,15 nicht tragbar |
+| r868/r868b | **KORREKTUR BTC-TREND** nach Marktwert: Lots fix beim Einstieg → Position wächst auf > 40 % des Kontos, schlimmster Plan-Tag −5.786 $/100K → 90 % Kontoverlust (2021–26). r858-Tage bis Auszahlung und r865 zu optimistisch | **TREND aus (InpTR_An=false) oder max. 10 %**. Ohne TREND: 100K ~3.800 $/Mon (normal) / 5.300 (stark); 200K ~7.500 / 10.600 $/Mon (ABER: FTMO Swing gibt es laut Nutzer nicht mehr als 200K → nur 100K; 10K/Monat nur über Scaling: ab Monat ~20 normal / ~13 stark); Verlust 12 % in 4 J.; Risiko ×1,15 nicht tragbar |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
