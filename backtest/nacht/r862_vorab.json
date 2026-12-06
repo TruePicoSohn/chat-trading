@@ -1,0 +1,14 @@
+{
+  "runde": "r862",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: neue Strategien Nasdaq/BTC/Gold, alte+neue Erkenntnisse verbinden, 'muss nicht immer NY sein', mind. 3 Trades/Woche.",
+  "idee": "Gemeinsamer Nenner der bestandenen Bots: GNF (Gold-Nacht -> NY), BTC (US-Vormittag -> Nachmittag), ORB (erste 5 Min -> Tag): eine informative Sitzung setzt sich in der naechsten fort ('Sitzungs-Uebergabe'). Systematisch ueber alle Sitzungswechsel (Asien/London/NY/Abend), mit niedrigen Schwellen fuer >= 3 Trades/Woche.",
+  "paare_NY_zeit": {"P1": "18:00->03:00 | 03:00->09:30 (Asien -> London)", "P2": "18:00->09:30 | 09:30->16:00 (Nacht -> US-Tag)", "P3": "03:00->09:30 | 09:30->16:00 (London -> US)",
+                    "P4": "09:30->11:00 | 11:00->16:00 (US-Vormittag -> Nachmittag)", "P5": "20:00->08:20 | 08:20->16:25 (Nacht -> COMEX-Tag)", "P6": "09:30->16:00 | 16:00->20:00 (US-Tag -> Abend)",
+                    "P7": "11:00->16:00 | 16:00->03:00 (Nachmittag -> Asien-Nacht)"},
+  "varianten": "Maerkte NQ, Gold, BTC x 7 Paare x Schwelle k = 0,25 / 0,5 (x ATR20 x Wurzel(Fensterlaenge/1440)) x Richtung mitgehen / dagegen = 84. Einstieg zum Beginn von Fenster 2, Not-Stop 0,5 ATR20, Ausstieg Ende Fenster 2. NQ/Gold nur Handelstage Mo-Fr, BTC alle Tage.",
+  "kosten": "NQ 0,006 %, Gold 0,012 %, BTC 0,09 % je Runde (FTMO).",
+  "zeitraeume": "Lernen/Pruefen: NQ 2010-17/2018-26, Gold 2009-17/2018-26, BTC 2019-22/2023-26.",
+  "bestehen": ">= 0,6 Trades je Handelstag (~3/Woche), PF > 1,15 in Lernen UND Pruefen, Pruefen mit doppelten Kosten > 1,0, BH-FDR q 0,10 ueber alle 84 (einseitiger t-Test). Bestandene: Korrelation mit bestehenden Bots + FTMO-Plan-Wirkung, KEIN EA ohne 'go' des Nutzers.",
+  "art": "vorab festgelegt."
+}
