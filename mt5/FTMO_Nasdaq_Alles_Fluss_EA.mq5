@@ -32,6 +32,8 @@
 //|  Ersatz 2: InpOR_FilterArt = 1 (Koerper >= 0,10 ATR,                |
 //|  r912: Sharpe 0,118 -> 0,122; EFF 0,128; beide zusammen schlagen den |
 //|  Koerper allein, p 0,013 - das Volumen traegt also zusaetzlich bei). |
+//|  3 Kern B (Einstieg ab 09:35) x leichte Eroeffnung (Pfad-Effizienz, |
+//|    r925/r925b): Futures p 0,020, CFD p 0,006 -> Gewicht 1,25/0,75.  |
 //|  ERST AUF DEMO / IM STRATEGIETESTER. NICHT hier kompiliert.         |
 //+------------------------------------------------------------------+
 //+------------------------------------------------------------------+
@@ -361,6 +363,9 @@ input int     InpOR_FilterArt = 2;         // ORB-Bestaetigung: 2 = Pfad-Effizie
 input double  InpA_GewJa      = 1.25;      // Kern A: Gewicht wenn 09:00->09:30 in Signalrichtung
 input double  InpA_GewNein    = 0.75;      // Kern A: Gewicht sonst
 input int     InpA_VorVon     = 900;       // Kern A: Vor-Eroeffnung ab (HHMM NY, getestet 09:00)
+input bool    InpB_PfadAn     = true;      // Kern B ab 09:35: leichte Eroeffnung (Pfad-Effizienz 09:30-09:34) als Gewicht (r925/r925b: Futures p 0,020, CFD p 0,006)
+input double  InpB_GewJa      = 1.25;      // Kern B: Gewicht bei leichter Eroeffnung (getestet adaptiv 1,5/0,5 - hier vorsichtig 1,25)
+input double  InpB_GewNein    = 0.75;      // Kern B: Gewicht sonst
 input group "Konto-Schutz (ALLE Teile zusammen, nicht getestet)"
 input double  InpTagesStopp   = 4.5;       // Tagesverlust inkl. offen >= x % vom Startkapital -> alles schliessen, Tag Pause (0 = aus; FTMO-Grenze 5 %)
 input double  InpGesamtStopp  = 9.0;       // Konto inkl. offen unter Startkapital - x % -> alles schliessen, EA handelt NICHT mehr (FTMO-Grenze 10 %; 0 = aus)
@@ -382,7 +387,7 @@ int      tagNY = -1;
 bool     werteOk = false;
 double   atrD = 0, vH = 0, vL = 0;
 double   gFaktor = 1.0;                                   // Filter-Gewicht fuer den naechsten Einstieg (Kern A)
-string   FI_meldungA = "Filter Kern A: wartet", FI_meldungOR = "Filter ORB: wartet";
+string   FI_meldungA = "Filter Kern A: wartet", FI_meldungOR = "Filter ORB: wartet", FI_meldungB = "Filter Kern B: wartet";
 double   rO = 0; bool rODa = false;
 double   rgH = 0, rgL = 0; bool rgOk = false; int rgTag = -1;   // Vor-Eroeffnungs-Range (Stop A = Range)
 bool     beruehrtH = false, beruehrtL = false, gesperrt = false, pruefeSperre = true;
@@ -907,6 +912,19 @@ void VerarbeiteKerze(const MqlRates &k, bool handeln)
    }
 }
 
+// Filter NEU Kern B (r925): Einstieg ab 09:35 -> Gewicht nach Pfad-Effizienz 09:30-09:34; setzt gFaktor, gibt Kommentar zurueck ("Kern B J/N long|short")
+string FI_BKommentar(int d, int m)
+{
+   gFaktor = 1.0; string richt = d > 0 ? "long" : "short";
+   if(InpFI_Modus == 0 || !InpB_PfadAn || m < 575) return "Kern B " + richt;
+   string inf1 = "", inf2 = "fest"; int e = FI_EffHeute(NYTag(TimeCurrent()), inf1, 2);
+   if(e < 0) { FI_meldungB = "Filter Kern B: " + inf1 + " -> Gewicht 1,00"; Print(FI_meldungB); return "Kern B " + richt; }
+   int ak = InpFI_Modus == 2 ? FI_Adaptiv(InpMagic, "Kern B", inf2) : 1;
+   gFaktor = FI_Faktor(ak, e == 1, InpB_GewJa, InpB_GewNein);
+   FI_meldungB = StringFormat("Filter Kern B %s: %s -> %s -> Gewicht %.2f (%s)", richt, inf1, e == 1 ? "leichte Eroeffnung" : "schwere Eroeffnung", gFaktor, inf2);
+   Print(FI_meldungB);
+   return StringFormat("Kern B %s %s", e == 1 ? "J" : "N", richt);
+}
 //+------------------------------------------------------------------+ B-Ausloeser je Tick (Stop-Order 1 Tick hinter dem Level, Chartpreis)
 void PruefeB()
 {
@@ -917,13 +935,13 @@ void PruefeB()
    double RB = MathMin(MathMax(InpB_Stop * atrD, InpRMin), InpRMax);
    if(!beruehrtH && bid >= vH + tick && Frei(1))
    {
-      double e = vH + tick; beruehrtH = true;
-      Einstieg(1, InpB_Lots, Runde(e - RB), Runde(e + InpB_Ziel * RB), "Kern B long");
+      double e = vH + tick; beruehrtH = true; string kmB = FI_BKommentar(1, m);
+      Einstieg(1, InpB_Lots, Runde(e - RB), Runde(e + InpB_Ziel * RB), kmB); gFaktor = 1.0;
    }
    if(!beruehrtL && bid <= vL - tick && Frei(-1))
    {
-      double e = vL - tick; beruehrtL = true;
-      Einstieg(-1, InpB_Lots, Runde(e + RB), Runde(e - InpB_Ziel * RB), "Kern B short");
+      double e = vL - tick; beruehrtL = true; string kmB = FI_BKommentar(-1, m);
+      Einstieg(-1, InpB_Lots, Runde(e + RB), Runde(e - InpB_Ziel * RB), kmB); gFaktor = 1.0;
    }
 }
 
@@ -1677,7 +1695,7 @@ void Anzeige()
            StringSubstr(EnumToString(tf), 7), (tfMin > 1 || InpKerzenschluss) ? (InpKerzenschluss ? ", nur Kerzenschluss (nicht getestet)" : " (nicht getestet)") : "", werte,
            tagGeschl, Offen(), SperreUSD(), gesperrt ? "  GESPERRT" : "", meldung) + "\n" + AuszahlungsText() + "\n" + R9_Status()
            + "\n" + V3_Status() + "\n" + FV_Status() + "\n" + FO_Status() + "\n" + OR_Status()
-           + "\n" + (InpFI_Modus > 0 ? FI_meldungA + "\n" + FI_meldungOR : "Filter NEU aus")
+           + "\n" + (InpFI_Modus > 0 ? FI_meldungA + "\n" + FI_meldungOR + "\n" + FI_meldungB : "Filter NEU aus")
            + (InpTagesStopp > 0 ? StringFormat("\nKonto-Schutz: Tagesbeginn %.0f | jetzt %.0f | Grenze %.0f%s", saldo0, AccountInfoDouble(ACCOUNT_EQUITY), saldo0 - InpTagesStopp / 100.0 * StartKap(), SchutzAktiv() ? "  AUSGELOEST - Pause" : "") : "\nKonto-Schutz aus")
            + (gesamtAus ? "\nGESAMT-SCHUTZ AUSGELOEST - EA handelt nicht mehr" : ""));
 }

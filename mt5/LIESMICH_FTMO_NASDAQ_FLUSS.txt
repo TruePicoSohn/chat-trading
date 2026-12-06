@@ -17,6 +17,11 @@ keine Trades dazu und es fallen keine weg.
    Eroeffnung 09:30 minus Eroeffnung 09:00 in Signalrichtung -> Gewicht 1,25, sonst 0,75.
    Test: NQ-Futures p 0,014, NAS100-CFD p 0,0006, Zufalls-Mischung p 0,016 / 0,002.
 
+3) Kern B x leichte Eroeffnung (NEU, r925/r925b)
+   Nur Kern-B-Einstiege ab 09:35: Pfad-Effizienz 09:30-09:34 ueber dem 20-Tage-Mittel -> Gewicht 1,25, sonst 0,75.
+   NQ-Futures: Sharpe 0,080 -> 0,097 (p 0,020); NAS100-CFD: 0,095 -> 0,122 (p 0,006). Schalter InpB_PfadAn.
+   Kennung im Kommentar "Kern B J/N long|short". (In der FTMO-Rechnung oben NICHT enthalten -> eher etwas besser.)
+
 ADAPTIV (wie getestet)
 Die Gewichte gelten nur, wenn in den letzten 250 eigenen Trades des Teils die
 bestaetigten im Mittel besser waren als die unbestaetigten. Der EA liest das aus der
