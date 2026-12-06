@@ -2876,3 +2876,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - r856b (nachtraeglich, beschreibend): T1 gegen Zufallseinstiege mit gleichen Haltedauern: +700 % vs Median +192 %, 95 %-Grenze +541 % -> Rang-p 0,009 (Timing echt, nicht nur Beta).
   Als optionaler Teil TREND im FTMO_BTC_Plan_EA eingebaut, Standard AUS (20 % Nennwert).
   → **Lektion 314: Bei seltenen, schiefen Trend-Trades ist der t-Test schwach; der Zufalls-Vergleich mit gleicher Haltedauer ist der bessere Pruefstein - kuenftig vorab festlegen.**
+
+## Lektion 315 (06.12.2026, r859/r860) - Mind. 3 Trades/Woche: ORB mit kleinerem Mindest-Koerper ist besser; Tages-Trends zu selten
+- r859 (Vorab, Zufallsvergleich als Kriterium): Nasdaq long ueber SMA50 PF 1,20/1,85 aber Rang-p 0,78 (= nur Beta), ueber SMA200 1,06/5,47 Rang-p 0,65 -> durchgefallen;
+  ETH long ueber SMA50 PF 4,15/1,81, Rang-p 0,049 -> BESTANDEN, aber nur ~10 Trades/Jahr (Nutzer will >= 3/Woche) und eng mit BTC-Trend verwandt -> nicht eingebaut.
+- r860 (Vorab): ORB 5 Min Mindest-Koerper 0,05 ATR: 3,6 Trades/Woche, PF 1,38/1,45, Summe Lernen +419 (statt +332), Pruefen +634 (statt +572) R;
+  FTMO-Plan 24 M Median +62.700 statt +58.400 $, verloren 0,11x statt 0,21x -> UEBERNOMMEN (Alles-EA + Feierabend_ORB5). Koerper 0: 4,9/Woche, PF 1,20/1,31.
+  r860b: 0,30 % je Trade -> verloren 0,40x -> Risiko bleibt 0,25 %.
+  → **Lektion 315: Mehr Trades lohnen sich, wenn die Nachbarschaft glatt ist - der etwas niedrigere PF wird durch mehr Gewinner und ruhigere Kurve mehr als ausgeglichen.**

@@ -1,0 +1,8 @@
+r860 - ORB 5 Min, Mindest-Koerper-Varianten, NQ 2010-06-25..2026-11-23, R je Trade
+  th 0.10: 2.3 Trades/Woche | PF Lernen 1.48 (+332 R) | Pruefen 1.62 (+572 R) | Treffer 19%
+  th 0.05: 3.6 Trades/Woche | PF Lernen 1.38 (+419 R) | Pruefen 1.45 (+634 R) | Treffer 18%
+  th 0.00: 4.9 Trades/Woche | PF Lernen 1.20 (+325 R) | Pruefen 1.31 (+584 R) | Treffer 17%
+  Kandidaten mit >= 3/Woche: [0.05, 0.0] -> Lern-Bester th 0.05
+  FTMO-Plan mit Bot-Fassung th 0,10: +4,742 $/Mon | 24 M Median +58,367 | verloren 0.21x
+  FTMO-Plan mit th 0.05: +4,802 $/Mon | 24 M Median +62,733 | verloren 0.11x | Pruefen Summe +634 vs +572 R, PF 1.45
+=============== ERGEBNIS r860: th 0.05 UEBERNEHMEN

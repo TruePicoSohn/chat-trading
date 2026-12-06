@@ -1,3 +1,6 @@
+NEU 06.12.2026 SPAET (r860): ORB 5 Min Mindest-Koerper 0,05 ATR (statt 0,10) im Nasdaq-Alles-EA und Feierabend_ORB5: 3,6 Trades/Woche,
+  NQ 2010-26 PF 1,38/1,45 (Summe hoeher), FTMO-Plan 24 M Median +62.700 $ statt +58.400 $, verloren 0,11x statt 0,21x. Risiko bleibt 0,25 %.
+
 NEU 06.12.2026 ABENDS: (1) MT5-Test des Nutzers Nasdaq-Alles-EA MIT ORB (Vantage NAS100 2026-01..11, 100K): +69.862 EUR, PF 1,46,
   Equity-Rueckgang max 9,4 %. Teile: Kern PF 1,58 (+27.722) | ORB PF 1,64 (+22.909, 135 Trades, Treffer 19 %) | V3 PF 1,25 (+16.165) | Rueckkauf PF 2,06 (+3.065).
   ORB gegen Python: 129 von 135 Tagen gleich, 96 % gleiches Ergebnis-Vorzeichen, Korrelation 0,95 -> Teil 6 arbeitet wie gerechnet.

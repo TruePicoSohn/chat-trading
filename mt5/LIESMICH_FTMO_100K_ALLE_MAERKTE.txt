@@ -1,3 +1,6 @@
+NEU 06.12.2026 SPAET (r860): ORB 5 Min Mindest-Koerper 0,05 ATR (statt 0,10) im Nasdaq-Alles-EA und Feierabend_ORB5: 3,6 Trades/Woche,
+  NQ 2010-26 PF 1,38/1,45 (Summe hoeher), FTMO-Plan 24 M Median +62.700 $ statt +58.400 $, verloren 0,11x statt 0,21x. Risiko bleibt 0,25 %.
+
 NEU 06.12.2026 (r856): FTMO_BTC_Plan_EA hat Teil TREND (auf Nutzerwunsch AN, InpTR_An = true): BTC long solange Tagesschluss > SMA50, 20 % Nennwert.
   Test mit FTMO-Kosten + 0,05 %/Nacht: PF 4,93 / 3,40, gegen Zufall Rang-p 0,009 - vorab-t-Test knapp verfehlt (p 0,059) -> nur Kandidat.
   Wochenende-Mitgehen, Donchian/SMA-Kreuz und Nasdaq-ORB->BTC durchgefallen.

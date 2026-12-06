@@ -23,7 +23,7 @@
 
 input group "Regel (getestet r842)"
 input int     InpOrbMin      = 5;       // Laenge der Eroeffnungskerze in Minuten ab 09:30 NY
-input double  InpKoerperATR  = 0.10;    // Mindest-Koerper der Kerze in x ATR14
+input double  InpKoerperATR  = 0.05;    // Mindest-Koerper der Kerze in x ATR14 (r860: 0,05 -> 3,6 Trades/Woche, besser als 0,10)
 input double  InpStopATR     = 0.10;    // Stop-Abstand in x ATR14
 input double  InpZielR       = 10.0;    // Ziel in x Risiko (0 = kein Ziel, nur Ausstieg 15:55)
 input int     InpATRTage     = 14;      // Tage fuer die ATR (Spanne 09:30-16:00 NY)

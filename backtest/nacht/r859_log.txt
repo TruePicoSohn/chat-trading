@@ -1,0 +1,5 @@
+r859 - Tages-Trend long, Ergebnis in % vom Kurs je Trade (Kosten + Finanzierung je Nacht)
+  N50: Trades 137 | PF Lernen 1.20 (n 66) Pruefen 1.85 (n 71) | doppelte Kosten 1.27 | Summe +86 % | Zufall Median +131 % -> Rang-p 0.779 | im Markt 72% | nicht bestanden
+  N200: Trades 47 | PF Lernen 1.06 (n 27) Pruefen 5.47 (n 20) | doppelte Kosten 2.95 | Summe +138 % | Zufall Median +163 % -> Rang-p 0.654 | im Markt 83% | nicht bestanden
+  E50: Trades 82 | PF Lernen 4.15 (n 39) Pruefen 1.81 (n 43) | doppelte Kosten 1.43 | Summe +573 % | Zufall Median +143 % -> Rang-p 0.049 | im Markt 51% | BESTANDEN
+=============== ERGEBNIS r859: bestanden ['E50']

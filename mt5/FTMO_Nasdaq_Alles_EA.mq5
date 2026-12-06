@@ -1,4 +1,11 @@
 //+------------------------------------------------------------------+
+//|  STAND 06.12.2026 SPAET (r860): ORB 5 Min Mindest-Koerper 0,05 ATR |
+//|  statt 0,10 -> 3,6 statt 2,3 Trades/Woche; NQ 2010-26 PF 1,38/1,45,|
+//|  Pruefen +634 statt +572 R; FTMO-Plan 24 M Median +62.700 statt    |
+//|  +58.400 $, verloren 0,11x statt 0,21x. Risiko bleibt 0,25 % (0,30 |
+//|  -> verloren 0,40x).                                               |
+//+------------------------------------------------------------------+
+//+------------------------------------------------------------------+
 //|  STAND 06.12.2026 (r842/r843): NEU Teil 6 "ORB 5 Min" (Magic       |
 //|  20261263): Kerze 09:30-09:35 NY, Koerper > 0,1 ATR -> Einstieg    |
 //|  09:35 in Kerzen-Richtung, Stop 0,1 ATR, Ziel 10R, raus 15:55.     |
@@ -302,7 +309,7 @@ input int     InpHistTage     = 45;        // Kalendertage M1-Historie beim Star
 input group "ORB 5 Min (r842/r843: Kerze 09:30-09:35, Koerper > 0,1 ATR -> Einstieg 09:35, Stop 0,1 ATR, Ziel 10R)"
 input bool    InpOR_An        = true;      // Teil 6 ORB 5 Min an (r843: FTMO-Plan +1.300 $/Monat bei 0,25 %)
 input double  InpOR_Risiko    = 0.25;      // Risiko in % vom Konto bis zum Stop (r843: 0,25 - 0,5 verliert schon 1,1x je 24 M)
-input double  InpOR_Koerper   = 0.10;      // Mindest-Koerper der 5-Min-Kerze in x ATR (getestet 0,10)
+input double  InpOR_Koerper   = 0.05;      // Mindest-Koerper der 5-Min-Kerze in x ATR (r860: 0,05 = 3,6 Trades/Woche, Pruefen +634 statt +572 R, FTMO verloren 0,11x statt 0,21x)
 input double  InpOR_Stop      = 0.10;      // Stop in x ATR (getestet 0,10)
 input double  InpOR_ZielR     = 10.0;      // Ziel in x Risiko (getestet 10; 0 = nur Ausstieg 15:55)
 input double  InpOR_MaxLots   = 20.0;      // hoechstens so viele Lots
