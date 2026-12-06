@@ -1,0 +1,8 @@
+r873 - Monatsende-Absicherungsfluesse, 7 Hypothesen | BH-FDR q 0,10: 0 | im Pruefen bestaetigt: 0  (Mittel in Basispunkten je Trade)
+  W1 USDJPY   | Lernen n  83 PF 1.34 Mittel  +2.9 bp p 0.1583 | Pruefen n  77 PF 0.38 Mittel -10.0 bp dopp.Kosten -11.0 Treffer 36% | - nicht
+  W1 GBPUSD   | Lernen n  75 PF 1.17 Mittel  +2.0 bp p 0.2837 | Pruefen n  75 PF 0.87 Mittel  -1.7 bp dopp.Kosten  -2.7 Treffer 49% | - nicht
+  Korb W3     | Lernen n  45 PF 0.82 Mittel  -0.9 bp p 0.6717 | Pruefen n  42 PF 0.97 Mittel  -0.2 bp dopp.Kosten  -1.4 Treffer 52% | - nicht
+  Korb W1     | Lernen n  83 PF 0.80 Mittel  -1.4 bp p 0.7835 | Pruefen n  80 PF 0.52 Mittel  -4.9 bp dopp.Kosten  -6.1 Treffer 46% | - nicht
+  Korb W2     | Lernen n  83 PF 0.71 Mittel  -3.5 bp p 0.8253 | Pruefen n  82 PF 0.55 Mittel  -6.6 bp dopp.Kosten  -8.1 Treffer 40% | - nicht
+  W1 EURUSD   | Lernen n  78 PF 0.67 Mittel  -4.3 bp p 0.9072 | Pruefen n  77 PF 0.81 Mittel  -2.4 bp dopp.Kosten  -3.3 Treffer 52% | - nicht
+  W1 AUDUSD   | Lernen n  75 PF 0.62 Mittel  -5.8 bp p 0.9198 | Pruefen n  70 PF 0.84 Mittel  -2.5 bp dopp.Kosten  -4.2 Treffer 44% | - nicht
