@@ -6,7 +6,7 @@ Alle bisherigen Teile bleiben gleich (Kern A + B, V3, 9 Rueckkauf-Regeln, ORB 5 
 Konto-Schutz). Neu sind zwei Filter. Sie aendern NUR die Positionsgroesse - es kommen
 keine Trades dazu und es fallen keine weg.
 
-1) ORB 5 Min x EFF ("Aufwand gegen Ergebnis", Orderflow)
+1) ORB 5 Min x leichte Eroeffnung (Standard: Pfad-Effizienz ohne Volumen; Option: EFF mit Volumen)
    EFF = |Schluss 09:34 - Eroeffnung 09:30| / Tick-Volumen 09:30-09:34.
    Liegt EFF ueber dem Mittel der letzten 20 Handelstage (= der Markt bewegt sich
    leicht, wenig Gegenwehr) -> Gewicht 1,25, sonst 0,5.
@@ -28,7 +28,10 @@ EINSTELLUNGEN (Gruppe "Filter NEU")
   InpFI_Modus   2 = adaptiv (Standard), 1 = Gewichte immer, 0 = aus (= alter Bot)
   InpOR_GewJa / InpOR_GewNein   1,25 / 0,5
   InpA_GewJa  / InpA_GewNein    1,25 / 0,75
-  InpOR_FilterArt  0 = EFF mit Tick-Volumen (Standard, beste Sharpe)
+  InpOR_FilterArt  2 = STANDARD: Pfad-Effizienz der 5 M1-Kerzen 09:30-09:34 (|Koerper| / Summe der Minuten-Schritte),
+                       OHNE Volumen; bestanden auf NQ-Futures (p 0,0006) UND auf dem NAS100-CFD (p 0,020);
+                       FTMO-Plan 8.053 $/Mon bei 11 % Verlust
+                   0 = EFF mit Tick-Volumen (Futures etwas besser: 8.172 $/Mon bei 9 %), aber FTMO-Tick-Volumen ungeprueft
                    1 = Koerper >= 0,10 ATR ohne Volumen (Ersatz, falls das FTMO-Tick-Volumen
                        unbrauchbar aussieht; r912 ebenfalls bestanden, etwas schwaecher)
   NICHT hoeher als 1,25 stellen: der schlechteste Tag des Gesamtplans (06.08.2024)

@@ -24,7 +24,12 @@
 //|  (MNQ-Ticks: Tick-Zahl stuft zu 95-98 % gleich ein - FTMO-Feed      |
 //|  selbst ungeprueft). Kern A mit Range-Stop (V2, wie hier) geprueft  |
 //|  (r922): Sharpe 0,076 -> 0,085 bei 1,25/0,75, p 0,012, beide Haelften|
-//|  Ersatz ohne Volumen: InpOR_FilterArt = 1 (Koerper >= 0,10 ATR,      |
+//|  STANDARD (InpOR_FilterArt = 2): Pfad-Effizienz der fuenf M1-Kerzen  |
+//|  09:30-09:34 = |Koerper| / Summe der Ein-Minuten-Schritte, OHNE      |
+//|  Volumen. NQ-Futures 0,118 -> 0,127 (p 0,0006), NAS100-CFD p 0,020;  |
+//|  FTMO-Plan 8.053 $/Mon bei 11 % Verlust (EFF: 8.172 $ / 9 %, aber das |
+//|  FTMO-Tick-Volumen ist ungeprueft -> EFF nur als Option 0).          |
+//|  Ersatz 2: InpOR_FilterArt = 1 (Koerper >= 0,10 ATR,                |
 //|  r912: Sharpe 0,118 -> 0,122; EFF 0,128; beide zusammen schlagen den |
 //|  Koerper allein, p 0,013 - das Volumen traegt also zusaetzlich bei). |
 //|  ERST AUF DEMO / IM STRATEGIETESTER. NICHT hier kompiliert.         |
@@ -352,7 +357,7 @@ input bool    InpFI_Start     = true;      // adaptiv, solange < N eigene Trades
 input double  InpOR_GewJa     = 1.25;      // ORB: Gewicht bei leichter Eroeffnung (EFF bestaetigt) - NIE 1,5 (Tagesgrenze, r903)
 input double  InpOR_GewNein   = 0.5;       // ORB: Gewicht sonst
 input int     InpOR_EffTage   = 20;        // ORB: EFF-Vergleich mit dem Mittel der letzten x Handelstage (getestet 20)
-input int     InpOR_FilterArt = 0;         // ORB-Bestaetigung: 0 = EFF (Tick-Volumen, beste Sharpe r912), 1 = Koerper >= 0,10 ATR (ohne Volumen, falls Tick-Volumen unbrauchbar; r912 bestanden)
+input int     InpOR_FilterArt = 2;         // ORB-Bestaetigung: 2 = Pfad-Effizienz der 5 M1-Kerzen (STANDARD: ohne Volumen, auf Futures UND CFD bestanden, r924/r924b), 0 = EFF mit Tick-Volumen (Futures-Sharpe 0,128, FTMO-Feed ungeprueft), 1 = Koerper >= 0,10 ATR
 input double  InpA_GewJa      = 1.25;      // Kern A: Gewicht wenn 09:00->09:30 in Signalrichtung
 input double  InpA_GewNein    = 0.75;      // Kern A: Gewicht sonst
 input int     InpA_VorVon     = 900;       // Kern A: Vor-Eroeffnung ab (HHMM NY, getestet 09:00)
@@ -737,29 +742,31 @@ double FI_OpenNY(datetime server, int hhmm)
    for(int i = 0; i < n; i++) { datetime b = NY(r[i].time); if((int)((long)b / 86400) == t && MinTag(b) == mm) return r[i].open; }
    return 0;
 }
-// EFF heute gegen Mittel der letzten InpOR_EffTage Handelstage: 1 = leichte Eroeffnung, 0 = nicht, -1 = unbekannt
-int FI_EffHeute(int heute, string &info)
+// EFF (art 0: |Koerper| / Tick-Volumen) bzw. Pfad-Effizienz (art 2: |Koerper| / Summe der M1-Schritte) heute gegen Mittel der letzten InpOR_EffTage Handelstage
+// 1 = leichte Eroeffnung, 0 = nicht, -1 = unbekannt
+int FI_EffHeute(int heute, string &info, int art = 0)
 {
    MqlRates r[]; datetime bis = TimeCurrent(); int n = CopyRates(_Symbol, PERIOD_M1, bis - 45 * 86400, bis, r);
    if(n <= 0) { info = "keine M1-Historie"; return -1; }
-   double effs[]; int z = 0; double effHeute = -1, op = 0, cl = 0, vs = 0; int tg = -1, k = 0;
+   double effs[]; int z = 0; double effHeute = -1, op = 0, cl = 0, vs = 0, weg = 0, clv = 0; int tg = -1, k = 0;
    for(int i = 0; i <= n; i++)
    {
       int t = -2, m = -1;
       if(i < n) { datetime b = NY(r[i].time); t = (int)((long)b / 86400); m = MinTag(b); }
       if(t != tg)
       {
-         if(tg >= 0 && k >= 4 && vs > 0)
+         double nenner = art == 2 ? weg : vs;
+         if(tg >= 0 && k >= 4 && nenner > 0)
          {
-            double e = MathAbs(cl - op) / vs;
+            double e = MathAbs(cl - op) / nenner;
             if(tg == heute) effHeute = e; else { ArrayResize(effs, z + 1); effs[z] = e; z++; }
          }
-         tg = t; k = 0; vs = 0; op = 0; cl = 0;
+         tg = t; k = 0; vs = 0; op = 0; cl = 0; weg = 0; clv = 0;
       }
       if(i < n && m >= 570 && m <= 574)
       {
-         if(k == 0) op = r[i].open;
-         cl = r[i].close; vs += (double)r[i].tick_volume; k++;
+         if(k == 0) { op = r[i].open; weg += MathAbs(r[i].close - r[i].open); } else weg += MathAbs(r[i].close - clv);
+         cl = r[i].close; clv = r[i].close; vs += (double)r[i].tick_volume; k++;
       }
    }
    if(effHeute < 0) { info = "EFF heute nicht berechenbar"; return -1; }
@@ -767,7 +774,7 @@ int FI_EffHeute(int heute, string &info)
    if(nb < 15) { info = StringFormat("nur %d Vergleichstage", nb); return -1; }
    double s = 0; for(int j = z - nb; j < z; j++) s += effs[j];
    double rel = effHeute / (s / nb);
-   info = StringFormat("EFF %.3f / Mittel %d Tage = %.2f", effHeute, nb, rel);
+   info = StringFormat("%s %.4f / Mittel %d Tage = %.2f", art == 2 ? "Pfad-Eff." : "EFF", effHeute, nb, rel);
    return rel > 1.0 ? 1 : 0;
 }
 // adaptiver Zustand aus der eigenen Konto-Historie: letzte InpFI_N GESCHLOSSENE Positionen (Magic + Kommentar-Anfang, Kennung " J"/" N")
@@ -1597,7 +1604,7 @@ void OR_Tick()
    {
       string inf1 = "", inf2 = "fest"; int e = -1;
       if(InpOR_FilterArt == 1) { e = MathAbs(k) >= 0.10 * atrD ? 1 : 0; inf1 = StringFormat("Koerper %.2f ATR", MathAbs(k) / atrD); }
-      else e = FI_EffHeute(heute, inf1);
+      else e = FI_EffHeute(heute, inf1, InpOR_FilterArt == 2 ? 2 : 0);
       int ak = InpFI_Modus == 2 ? FI_Adaptiv(InpOR_Magic, "ORB5", inf2) : 1;
       if(e >= 0) { fak = FI_Faktor(ak, e == 1, InpOR_GewJa, InpOR_GewNein); kom = e == 1 ? "ORB5 J" : "ORB5 N"; }
       FI_meldungOR = StringFormat("Filter ORB %s: %s -> %s -> Gewicht %.2f (%s)", TimeToString(ny, TIME_DATE), inf1,
