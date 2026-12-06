@@ -1,0 +1,25 @@
+r830 - Spalten tag_bot: ['Nasdaq', 'Gold', 'BTC', 'USDJPY']
+  Gold-Tagesergebnis schlimmster -1,302 $ | vorsichtiger Gold-Offenbetrag schlimmster -1,302 $
+
+EIN KONTO ab 2021-01-04 bis 2026-11-26 (FTMO Swing 100K, 80 %, Auszahlung alle 14 Tage ab 2.000 $ ueber dem Puffer):
+  Vantage-Kosten, Puffer 10.000: 61 Auszahlungen | ausgezahlt 186,734 $ | Gebuehren 540 $ | netto +186,194 $ (+ noch im Konto 7,891) | Konten verloren 0 | 1. Auszahlung 2021-10-04
+  FTMO-Kosten,   Puffer 10.000: 58 Auszahlungen | ausgezahlt 171,759 $ | Gebuehren 540 $ | netto +171,219 $ (+ noch im Konto 7,890) | Konten verloren 0 | 1. Auszahlung 2021-10-04
+  FTMO-Kosten,   Puffer 5.000: 60 Auszahlungen | ausgezahlt 175,759 $ | Gebuehren 540 $ | netto +175,219 $ (+ noch im Konto 3,890) | Konten verloren 0 | 1. Auszahlung 2021-09-07
+  FTMO-Kosten,   Puffer 2.500: 59 Auszahlungen | ausgezahlt 177,759 $ | Gebuehren 540 $ | netto +177,219 $ (+ noch im Konto 1,890) | Konten verloren 0 | 1. Auszahlung 2021-08-30
+
+  Ablauf FTMO-Kosten, Puffer 10.000:
+    2021-01-04 Konto 1: gekauft
+    2021-03-10 Konto 1: Phase 1 bestanden
+    2021-05-20 Konto 1: Phase 2 bestanden
+    2021-05-26 Konto 1: funded (erster Handelstag)
+    2021:  1 Auszahlungen, zusammen    2,744 $ (im Schnitt 2,744 $)
+    2022: 10 Auszahlungen, zusammen   21,936 $ (im Schnitt 2,194 $)
+    2023: 11 Auszahlungen, zusammen   28,755 $ (im Schnitt 2,614 $)
+    2024:  7 Auszahlungen, zusammen   20,796 $ (im Schnitt 2,971 $)
+    2025: 14 Auszahlungen, zusammen   48,249 $ (im Schnitt 3,446 $)
+    2026: 15 Auszahlungen, zusammen   49,279 $ (im Schnitt 3,285 $)
+  ab 1. Auszahlung: 58 Auszahlungen in 62 Monaten = 2,783 $ je Monat | Abstand im Schnitt 33 Tage
+  schlimmster FTMO-Tag inkl. offener Nacht-Verluste -4,573 $ (2025-04-07) | Tage <= -4.500 $: 1
+
+  Empfindlichkeit: FTMO-Kosten x1,5 (falls die Spreads hoeher sind):
+  FTMO-Kosten x1,5, Puffer 10.000: je Monat +3,126 $ | 53 Auszahlungen | ausgezahlt 154,418 $ | netto +153,878 $ | Konten verloren 0
