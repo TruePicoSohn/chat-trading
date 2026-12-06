@@ -1,0 +1,15 @@
+{
+  "runde": "r855",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: BTC-Bot (FTMO_BTC_Plan_EA, US-Vormittag 08:30-11:00 -> 11:00-16:00) mit neuen Erkenntnissen verbessern, ggf. neue BTC-Strategie einbauen. Alles mit FTMO-Kosten (r836: Spread ~17 $ + 0,065 % Kommission ~ 0,09 % je Runde).",
+  "basis": "EA-Regel: Bewegung = Schluss letzte M1 vor 11:00 - Eroeffnung erste M1 ab 08:30 NY (Mo-Fr); Schwelle = k x ATR20 (Wilder, BTC-Tage 18:00-17:00 NY, bis gestern) x Wurzel(2,5/23). Teil 1: > 1,0 Schwelle, Stop 0,5 ATR, raus 16:00. Teil 2: > 1,5 Schwelle, kein Stop, gleiche Lots.",
+  "entscheidungen": {
+    "E_Teil1_Ausstieg": "Stop 0,15/0,25/0,35 ATR x Ziel 3R/5R/16:00 (9) + 'Longs bis 20:00' (r730 A1) gegen Basis.",
+    "K_Teil1_Schwelle": "k1 = 1,25 / 1,5 gegen 1,0 (weniger, groessere Signale - Kosten sind bei FTMO hoch).",
+    "T2_Stop": "Teil 2 mit Stop 0,5 ATR gegen ohne Stop (FTMO-Sicherheit)."
+  },
+  "neu_KAP": "Kapitulations-Kauf (r627-r629/r730): z = 60-Min-Logrendite / (Wurzel(60) x Std der 1-Min-Renditen der letzten 30 Tage) <= -4 -> Kauf naechste Minute, 60 Min halten. K1 ohne Stop, K2 mit Notfall-Stop 3 %. Alle Tage.",
+  "daten": "Binance BTCUSDT 1-Min 2019-2026 (ATR/z brauchen Vorlauf). Lernen 2019-2022, Pruefen 2023-2026.",
+  "auswahl_und_bestehen": "Entscheidungen E/K/T2: beste Variante nach PF im LERNEN (Ergebnis in R bei gleichem Risiko je Trade); uebernommen nur, wenn im PRUEFEN PF UND Summe besser als Basis. Neue Strategie KAP: PF > 1,15 in Lernen UND Pruefen, >= 30 Trades je Zeitraum, Pruefen mit doppelten Kosten > 1,0.",
+  "art": "vorab festgelegt."
+}
