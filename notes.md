@@ -215,6 +215,18 @@ Hinweise:
 | r906 | EFF-Fund auf QQQ + 11 Großaktien (Massive, 2 J.) | Richtung gleich (QQQ +0,40 vs +0,01 R; Aktien 7/11), nicht signifikant (p 0,12/0,14) |
 | r907 | EFF 09:30–09:35 für Kern-A/Kern-B | 0/4, aber alle positiv (p 0,05–0,20) |
 | r908 | leichte Bewegung als eigene Strategie (Nacht, Vor-Eröffnung, erste 30 Min) | 0/6; EFF verdoppelt das Mittel beim 30-Min-Momentum im Prüfen, Lernen nicht signifikant |
+| r909 | Volumen-Schock (NQ-Nacht) als Risikobremse für das FTMO-Konto | nicht bestanden – schlechtester Tag 06.08.2024 hatte normales Nacht-Volumen (1,3×) |
+| r910 | EFF Vortag / Nacht als Bestätigung ORB/KA/KB | 0/6 |
+| r911/r911b | Robustheit EFF: ORB-Ausstiegs-Varianten (Körper > 0,1 ATR) | 0/6 – EFF wirkt vor allem bei kleinen Körpern |
+| **r912** | EFF gegen Körper ≥ 0,10 ATR (ohne Volumen) | Körper besteht (0,118→0,122); **Körper+EFF schlägt Körper allein (p 0,013)** → Volumen trägt zusätzlich bei; EFF beste Sharpe 0,128 → EA-Schalter `InpOR_FilterArt` (1 = Körper als Ersatz) |
+| r913 | COT Nasdaq (Spekulanten-Fluss/-Position) als Bestätigung | 0/6 |
+| r914 | Gold-Nacht × Silber/EURUSD/USDJPY im Signalfenster (adaptiv) | 0/3 (Silber zu 98 % gleich) |
+| **r915** | Selbstprüfung: adaptive Filter mit auf Mittel 1 normierten Gewichten + Jahres-Bootstrap | alle Funde halten (ORB×EFF p 0,0002, KA×A1 Fut 0,016 / CFD 0,0007; Bootstrap 82–99 %) → kein Hebel-Effekt |
+| r916 | Orderflow letzte Stunde für die 9 Rückkauf-Regeln | 0/4 |
+| r917 | EFF-Stundenmomentum Krypto als eigene Strategie | 0/4 (PF 0,72–0,93) |
+| r918 | Orderflow-Tagesbestätigung für V3 Rauschband | 0/4 |
+| r919 | 80 adaptive Filter (alle r866-Indikatoren/HTF × ORB/Gold/BTC) | 0 bestanden, p < 0,05 nur 2 (Zufall ~4) → die adaptive Methode erzeugt keine Scheinfunde |
+| **MT5** | `mt5/FTMO_Nasdaq_Alles_Fluss_EA.mq5` + Paket `mt5/MT5_FTMO_100K_Paket_Fluss.zip` (Nasdaq-Fluss, Gold, BTC, USDJPY) | Filter ORB×EFF 1,25/0,5 + Kern A×Vor-Eröffnung 1,25/0,75 adaptiv aus Konto-Historie; BTC- und Gold-TREND Standard AUS; nicht kompiliert |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
