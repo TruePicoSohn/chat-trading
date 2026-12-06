@@ -1,0 +1,17 @@
+{
+  "runde": "r872",
+  "datum": "2026-12-06",
+  "frage": "Devisen-Querschnitt (staerkste vs schwaechste Waehrung) und mittelfristiges Momentum je Paar auf den 24 FTMO-Devisenpaaren",
+  "daten": "HistData 1-Min 2013-2026, Tagesschluss 17:00 NY; Waehrungsstaerke = Rendite gegen USD (EUR, GBP, AUD, NZD direkt; JPY, CAD, CHF invertiert; USD = 0), minus Querschnittsmittel",
+  "kosten": "Spread je Paar wie r785 (Pips / Kurs) je Runde; Finanzierung 0,003 % je Nacht; ein Paar je Woche: direktes Kreuz falls unter den 24, sonst zwei USD-Beine (doppelte Kosten)",
+  "varianten": {
+    "Q1m": "Freitag 17:00: Rueckblick 1 Woche, long staerkste / short schwaechste, 1 Woche halten",
+    "Q1r": "wie Q1m, aber umgekehrt (Wochen-Umkehr)",
+    "Q4m": "Rueckblick 4 Wochen, Momentum", "Q4r": "Rueckblick 4 Wochen, Umkehr",
+    "Q13m": "Rueckblick 13 Wochen, Momentum", "Q13r": "Rueckblick 13 Wochen, Umkehr",
+    "T13": "Zeitreihen-Momentum je Paar: Vorzeichen 13-Wochen-Rendite, alle 24 Paare, gleiches Risiko (1/Vola 13 Wochen), woechentlich",
+    "T26": "wie T13 mit 26 Wochen"
+  },
+  "zeitraeume": "Lernen 2013-2019 / Pruefen 2020-2026",
+  "test": "Wochenrenditen nach Kosten: einseitiger t-Test Lernen > 0, BH-FDR q 0,10 ueber 8; Pruefen: Sharpe > 0,3 (Jahr) UND Mittel > 0 UND doppelte Kosten Mittel > 0; danach Korrelation zum Gesamtplan und Wirkung auf 100K-Konto"
+}
