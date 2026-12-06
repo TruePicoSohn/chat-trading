@@ -1,0 +1,13 @@
+{
+  "runde": "r902",
+  "datum": "2026-12-06",
+  "frage": "Zerlegung des r901-Treffers ORB x EFF (|Koerper 09:30-09:35| / Volumen, relativ): kommt der Effekt vom Volumen (Orderflow/Absorption) oder nur von der Koerpergroesse?",
+  "hypothesen": {
+    "Z1": "ORB adaptiv mit BODY (|Koerper| relativ zu 20 Vortagen > 1) - Wirkung fuer sich",
+    "Z2": "Kopf-an-Kopf EFF vs BODY (gepaarte Differenz der gewichteten Serien) - nur wenn EFF gewinnt, traegt das Volumen etwas bei",
+    "Z3": "Kopf-an-Kopf EFF vs A1 (Preis 09:00-09:30)",
+    "Z4": "Kombination EFF + A1 (0/1/2 -> 0,5/1/1,5, aktiv wenn Mittel(2) - Mittel(0) > 0 in letzten 250) vs EFF allein"
+  },
+  "nachbarn": "Diagnose EFF: Basis 10/20/50 Vortage x Schwelle 0,8/1,0/1,25 -> Anzahl 'beide Haelften besser' von 9",
+  "erfolg": "Z1: Sharpe besser in beiden Haelften + p < 0,05; Z2-Z4: gepaarte Differenz einseitig p < 0,05 UND Sharpe besser in beiden Haelften (bis 2017 / ab 2018); BH q 0,10 ueber 4"
+}
