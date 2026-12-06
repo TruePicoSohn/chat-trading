@@ -1,0 +1,22 @@
+
+ORB: 185 Trades im Jahr 1, Mittel +0.399 R
+  Nacht-Fluss in Richtung                          ja +0.881 (n  85) | nein -0.011 (n 100) | t +1.83
+  Nacht-Preis in Richtung                          ja +0.694 (n  91) | nein +0.114 (n  94) | t +1.21
+  Nacht: Fluss gegen Preis (Divergenz)             ja -0.198 (n  40) | nein +0.564 (n 145) | t -1.49
+  Vortags-RTH-Fluss in Richtung                    ja +0.622 (n  98) | nein +0.148 (n  87) | t +1.00
+  Eroeffnung 5 Min: viele Grossauftraege (> Median) ja +0.481 (n  92) | nein +0.318 (n  93) | t +0.34
+  Nacht: viele Grossauftraege (> Median)           ja +0.501 (n  92) | nein +0.298 (n  93) | t +0.42
+  Vortag Preiseinfluss hoch (Lambda > 20T-Median)  ja +0.281 (n  95) | nein +0.523 (n  90) | t -0.51
+  Nacht-Volumen hoch (> 20T-Median)                ja +0.271 (n 106) | nein +0.571 (n  79) | t -0.62
+  Eroeffnungs-Volumen hoch                         ja +0.126 (n 109) | nein +0.790 (n  76) | t -1.33
+
+Kern-A: 125 Trades im Jahr 1, Mittel +1.044 R
+  Nacht-Fluss in Richtung                          ja +1.040 (n  59) | nein +1.049 (n  66) | t -0.01
+  Nacht-Preis in Richtung                          ja +0.887 (n  66) | nein +1.220 (n  59) | t -0.52
+  Nacht: Fluss gegen Preis (Divergenz)             ja +1.652 (n  25) | nein +0.892 (n 100) | t +0.91
+  Vortags-RTH-Fluss in Richtung                    ja +1.300 (n  62) | nein +0.793 (n  63) | t +0.78
+  Eroeffnung 5 Min: viele Grossauftraege (> Median) ja +1.339 (n  62) | nein +0.755 (n  63) | t +0.90
+  Nacht: viele Grossauftraege (> Median)           ja +0.896 (n  62) | nein +1.191 (n  63) | t -0.46
+  Vortag Preiseinfluss hoch (Lambda > 20T-Median)  ja +1.152 (n  69) | nein +0.912 (n  56) | t +0.37
+  Nacht-Volumen hoch (> 20T-Median)                ja +0.749 (n  81) | nein +1.588 (n  44) | t -1.25
+  Eroeffnungs-Volumen hoch                         ja +1.049 (n  72) | nein +1.039 (n  53) | t +0.02

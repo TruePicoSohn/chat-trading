@@ -1,0 +1,9 @@
+{
+  "runde": "r882",
+  "datum": "2026-12-06",
+  "frage": "MNQ-Nacht-Orderflow als Hilfe fuer den Nasdaq-ORB (Beobachtung r882b nur Jahr 1: Nacht-Fluss in Richtung +0,88 vs -0,01 R, t 1,83; Divergenz -0,20 vs +0,56, t -1,49)",
+  "merkmal": "on_imb = (aggressiv Kauf - Verkauf) / Volumen, MNQ-Hauptkontrakt, 00:00 UTC bis 09:30 ET; on_ret = Preisbewegung im selben Fenster",
+  "filter": {"N1": "on_imb in ORB-Richtung", "N2": "on_imb in ORB-Richtung UND keine Nacht-Divergenz (Vorzeichen on_imb = on_ret)"},
+  "pruefen": "NUR Jahr 2 (01.12.2025 - 24.11.2026), ORB-Trades th 0,05 (r866)",
+  "test": "Mittel zustimmend > Rest mit einseitigem Welch-p < 0,05 (je Filter; Bonferroni 2 -> p < 0,025) UND Gewicht-Sharpe (x1,5/x0,5) > Basis UND hart PF > Basis"
+}
