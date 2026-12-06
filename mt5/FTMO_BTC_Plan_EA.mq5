@@ -82,7 +82,7 @@ input int    InpZeitModus   = 1;       // 0 = automatisch (nur live), 1 = Broker
 input int    InpGMTOffset   = 2;       // fester Offset der Serverzeit zu GMT (nur Modus 2)
 
 input group "TREND - BTC Tages-Trend long (r856, Kandidat, auf Nutzerwunsch AN)"
-input bool   InpTR_An      = true;      // Teil TREND an (long solange Tagesschluss > SMA50)
+input bool   InpTR_An      = false;     // Teil TREND an (long solange Tagesschluss > SMA50) - r868c: 20 % TREND = 60 % Kontoverlust nach Wochenend-Korrektur -> Standard AUS (Plan ohne TREND gerechnet)
 input double InpTR_Anteil  = 20.0;      // Nennwert in % vom Konto (20 % -> -15 % BTC-Tag = -3 % Konto)
 input int    InpTR_SMA     = 50;        // SMA-Laenge (getestet 50)
 input ulong  InpTR_Magic   = 20261265;  // Magic Teil TREND

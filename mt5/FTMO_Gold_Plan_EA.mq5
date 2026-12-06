@@ -130,7 +130,7 @@ input ulong   InpMagic      = 20261231; // Magic Number (Vantage-Fassung; Kern V
 input int     InpSlippage   = 50;       // Max. Abweichung (Punkte)
 
 input group "TREND - Gold-Trendfolger Tageskerzen (r851, Vorab NICHT bestanden: nur Aufwaertstrend)"
-input bool    InpTR_An      = true;     // Trendfolger an (Nutzerwunsch)
+input bool    InpTR_An      = false;    // Trendfolger an (Nutzerwunsch; 2009-17 PF 0,87, nicht im FTMO-Plan gerechnet -> Standard AUS)
 input int     InpTR_Modus   = 2;        // 1 = Donchian 55/20 long+short, 2 = Donchian long nur ueber SMA200 (Standard), 3 = SMA20/100 long+short, 4 = SMA20/100 nur long
 input double  InpTR_Risiko  = 0.5;      // Risiko in % vom Konto bis zum Stop
 input double  InpTR_MaxLots = 5.0;      // hoechstens so viele Lots
