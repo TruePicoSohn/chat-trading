@@ -1,0 +1,20 @@
+  W24_ETH: zu wenige (28/76)
+r885 - Strategien: 13 | BH-FDR q 0,10: 0 | im Pruefen bestaetigt: 0
+  T_ETH        | Lernen n  940 PF 1.16 Mittel +0.258 % p 0.0590 | Pruefen n  916 PF 0.96 Mittel -0.050 % dopp.K 0.89 Summe -45.4 % | - nicht
+  T_BTC        | Lernen n  884 PF 1.06 Mittel +0.079 % p 0.2735 | Pruefen n  849 PF 0.96 Mittel -0.035 % dopp.K 0.87 Summe -30.0 % | - nicht
+  W4_BTC       | Lernen n   34 PF 1.22 Mittel +0.126 % p 0.3786 | Pruefen n   84 PF 0.77 Mittel -0.075 % dopp.K 0.56 Summe -6.3 % | - nicht
+  S_EU_ETH     | Lernen n  399 PF 0.93 Mittel -0.064 % p 0.6844 | Pruefen n  425 PF 0.95 Mittel -0.044 % dopp.K 0.85 Summe -18.7 % | - nicht
+  S_EU_BTC     | Lernen n  336 PF 0.92 Mittel -0.070 % p 0.6905 | Pruefen n  472 PF 0.77 Mittel -0.174 % dopp.K 0.68 Summe -82.1 % | - nicht
+  S_ASIA_ETH   | Lernen n  404 PF 0.93 Mittel -0.073 % p 0.7012 | Pruefen n  425 PF 1.34 Mittel +0.238 % dopp.K 1.20 Summe +101.4 % | - nicht
+  WE_BTC       | Lernen n  207 PF 0.83 Mittel -0.133 % p 0.8120 | Pruefen n  200 PF 1.16 Mittel +0.106 % dopp.K 1.02 Summe +21.2 % | - nicht
+  W4_ETH       | Lernen n   32 PF 0.44 Mittel -0.692 % p 0.8833 | Pruefen n   92 PF 0.44 Mittel -0.382 % dopp.K 0.37 Summe -35.2 % | - nicht
+  S_ASIA_BTC   | Lernen n  402 PF 0.81 Mittel -0.161 % p 0.9060 | Pruefen n  462 PF 1.06 Mittel +0.037 % dopp.K 0.92 Summe +17.2 % | - nicht
+  N4_BTC       | Lernen n  245 PF 0.76 Mittel -0.235 % p 0.9211 | Pruefen n  116 PF 0.92 Mittel -0.049 % dopp.K 0.79 Summe -5.6 % | - nicht
+  W24_BTC      | Lernen n   30 PF 0.40 Mittel -1.137 % p 0.9490 | Pruefen n   70 PF 1.16 Mittel +0.124 % dopp.K 1.04 Summe +8.7 % | - nicht
+  E_ETH2BTC    | Lernen n  545 PF 0.79 Mittel -0.096 % p 0.9647 | Pruefen n  391 PF 0.63 Mittel -0.113 % dopp.K 0.45 Summe -44.0 % | - nicht
+  N4_ETH       | Lernen n  222 PF 0.63 Mittel -0.470 % p 0.9852 | Pruefen n  143 PF 1.51 Mittel +0.299 % dopp.K 1.33 Summe +42.7 % | - nicht
+
+  ORB-Hilfe (zustimmend / Rest, R je Trade):
+  O_VOR    Lernen +0.457/+0.494 (n 366/384) p 0.5602 | Pruefen +0.530/+0.041 (n 367/364) p 0.0175 | Sharpe 0.091->0.107 | - nicht
+  O_WE     Lernen +0.612/+0.888 (n 85/59) p 0.6746 | Pruefen +0.239/-0.023 (n 59/89) p 0.3089 | Sharpe 0.028->0.040 | - nicht
+  O_NACHT  Lernen +0.382/+0.570 (n 377/373) p 0.7771 | Pruefen +0.359/+0.224 (n 338/393) p 0.2845 | Sharpe 0.091->0.085 | - nicht
