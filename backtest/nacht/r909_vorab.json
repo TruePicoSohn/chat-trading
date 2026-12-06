@@ -1,0 +1,10 @@
+{
+  "runde": "r909",
+  "datum": "2026-12-06",
+  "frage": "Volumen-Schock als Risikobremse fuer das FTMO-Konto: an Tagen mit extremem Nacht-Volumen NQ (18:00-08:00, vor allen Einstiegen bekannt) den ganzen Plan halbieren - sinkt die Verlustquote?",
+  "plan": "empfohlene Variante r903c (alle Bots ohne BTC-TREND, ORB EFF 1,25/0,5, Kern-A A1 1,25/0,75)",
+  "schock": "Volumen 18:00 Vortag - 08:00 > 2,0 x Mittel der 20 Vortage (Nachbarn 1,5 / 2,5 nur berichtet)",
+  "naeherung": "Tagesergebnis des Plans x 0,5 an Schocktagen (Plan liegt nur als Tagessumme vor; Uebernacht-Positionen vom Vortag werden mitgehalbiert -> leicht geschoent)",
+  "diagnose": "Plan-Tagesergebnis an Schock- vs Normaltagen 2021-2026: Mittel, Std, schlechtester Tag",
+  "erfolg": "Schwelle 2,0: Verlustquote (normal 2021-26) mind. 2 Prozentpunkte niedriger UND Auszahlung >= 95 % ohne Bremse"
+}
