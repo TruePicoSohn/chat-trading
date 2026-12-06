@@ -2789,3 +2789,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   Python (r830): Gold +793, USDJPY +256, BTC +447 = deckungsgleich; Nasdaq 23 % darunter (V3-CFD-Kosten, wie r827). Gesamt PF 1,43, +3.716 $/Mon, Tages-Korrelation ~0.
 - FTMO-Simulation (nur geschlossene Trades): Phase 1 Median 74 Tage, Phase 2 bis Tag 140, 1. Auszahlung Tag 176 (Puffer 0) / 196 (2.500) / 217 (5.000).
   Puffer 0 = 0,43x verloren je 24 M, 2.500 und 5.000 = 0,02x -> **2.500 $ Puffer: gleiche Sicherheit, 3 Wochen frueher Geld, mehr netto.**
+
+## Lektion 305 (06.12.2026, r837) - Gold mit >= 0,7 Trades/Tag: auch mit echtem (niedrigerem) Spread keine Regel mit gutem PF
+- Vorab e7fb34e. Neue Daten: XAUUSD 1-Min 2009-2026 aus Ticks (Repo BTC, histdata/XAUUSD_1m). Kosten 0,30 $/oz (FTMO-Schaetzung), auch 0,20/0,40.
+- H1 Asien long jeden Abend 18:05-02:00 NY: 0,97 Trades/Tag, PF 1,10 (2009-17) / 1,04 (2018-26), Bloecke 1,11/1,11/0,85/0,98/1,10, p 0,135; selbst bei 0,20 $ nur 1,06.
+  H2a (nur Trend) 1,00/1,02, H2b (nach fallendem NY-Tag) 1,04/0,93, H3 NY-Vormittag short 0,94/1,00, H4 beide 1,00/1,02 -> 0 von 5 bestanden.
+- Die Asien-Drift ist echt, aber im Schnitt nur ~0,47 $/oz brutto je Nacht bei ~10 $ Schwankung - nach jeder realistischen Kostenannahme bleibt PF ~1,0-1,1.
+  → **Lektion 305: Bei Gold gibt es keine taegliche Regel mit gutem PF - mehr Trades heisst hier PF gegen 1. Mehr Gold-Trades nur ueber weitere seltene, echte Effekte
+  (oder Silber mit gleicher Zeitstruktur), nicht ueber Haeufigkeit.**
