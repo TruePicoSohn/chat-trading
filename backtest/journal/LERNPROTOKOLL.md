@@ -2783,3 +2783,9 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - r833b: Korrelation der Kreuze mit USDJPY 0,77-0,82 (untereinander bis 0,92). Mittel/Std je Trade: USDJPY allein 0,31, Korb aus 4 0,28, nur Kreuze 0,25; schlechtester Tag fast gleich (-0,55 / -0,54 / -0,53 %).
   -> derselbe Yen-Fluss, kein zweiter Vorteil. Die Kreuze bestaetigen, dass der USDJPY-Bot echt ist, bringen aber keine Streuung.
   → **Lektion 303: Ein bestandener Test auf einem verwandten Markt ist oft derselbe Vorteil nochmal. Erst Korrelation pruefen, dann einbauen - Risiko auf 4 Paare verteilen = gleiches Risiko wie 1 Paar groesser.**
+
+## Lektion 304 (06.12.2026, r835) - MT5-Tests aller 4 Bots 2021-2026 bestaetigen die Rechnung; Puffer 2.500 $ ist der beste Kompromiss
+- Nutzer-Tests (Vantage, EUR, Zinseszins) je 100K normiert: Nasdaq-EA PF 1,34 +2.130 $/Mon | Gold 1,69 +790 | BTC 1,51 +566 | USDJPY 2,84 +240.
+  Python (r830): Gold +793, USDJPY +256, BTC +447 = deckungsgleich; Nasdaq 23 % darunter (V3-CFD-Kosten, wie r827). Gesamt PF 1,43, +3.716 $/Mon, Tages-Korrelation ~0.
+- FTMO-Simulation (nur geschlossene Trades): Phase 1 Median 74 Tage, Phase 2 bis Tag 140, 1. Auszahlung Tag 176 (Puffer 0) / 196 (2.500) / 217 (5.000).
+  Puffer 0 = 0,43x verloren je 24 M, 2.500 und 5.000 = 0,02x -> **2.500 $ Puffer: gleiche Sicherheit, 3 Wochen frueher Geld, mehr netto.**

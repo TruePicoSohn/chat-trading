@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–303) und in den Skripten `backtest/nacht/r79x–r834`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–303) und in den Skripten `backtest/nacht/r79x–r835`.
 
 ---
 
@@ -142,6 +142,7 @@ Hinweise:
 | r832 | Instagram-Gold-Bots optimiert (45 Varianten: Zeitfenster, ATR-Abstände, Trendrichtung) | keine besteht das Lernen (PF > 1,1); bestes PF 1,05/1,04 = praktisch null → aufgegeben |
 | r833 | Fixing-Flüsse: Tokio-Fix Monatsletzter auf Yen-Kreuzen, London-Fix Melvin/Prins | EURJPY/CADJPY/CHFJPY bestanden, aber Korrelation 0,77–0,82 mit USDJPY-Bot, Korb nicht besser (0,28 vs 0,31) → nicht zusätzlich eingebaut; London-Fix durchgefallen |
 | r834 | Größe der Yen-Kreuze im FTMO-100K-Plan | je Paar 0,5 %: Median +47.800 $ (statt +45.000), verlorene Konten gleich; 1,0 % verdoppelt sie → EA `mt5/Yen_Kreuze_Tokio_Fixing_EA.mq5` (EURJPY/CHFJPY/CADJPY in einem EA, Magic 20261234) |
+| r835 | 4 MT5-Tests des Nutzers (Vantage 2021–11/2026: Nasdaq-EA, Gold, BTC, USDJPY) gemeinsam, je 100K normiert + FTMO-Simulation | PF gesamt 1,43, +3.716 $/Monat (Python +3.880 mit CFD-Kosten), 79 % Monate im Plus, Rückgang 11.463; FTMO: 1. Auszahlung Median 196 Tage (Puffer 2.500), netto 24 M Median +45.800 $, verloren 0,02× → Puffer 2.500 empfohlen |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

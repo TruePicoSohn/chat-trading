@@ -1,0 +1,84 @@
+r835 - MT5-Tests des Nutzers (Vantage, EUR-Konto, 2021-01-01 bis 2026-11-27), normiert auf 100K ohne Zinseszins
+  Bot          Trades  PF MT5 PF norm  Netto MT5 (Zinseszins)  je 100K/Monat Rueckg. norm Treffer Komm.+Swap
+  BTC             525    1.49    1.51                 +48,307           +566        5,076     54%         +0
+  GOLD            272    1.83    1.69                 +71,782           +790        9,037     54%     -3,418
+  NASDAQ_CASH    3227    1.36    1.34                +335,364         +2,130       15,932     49%     -4,294
+  USDJPY           69    2.83    2.84                 +18,294           +240        2,816     64%         +0
+
+GESAMT (alle 4 zusammen, je 100K, ohne Zinseszins):
+  Trades 4093 | PF gesamt 1.43 (Einstiegs-Kommission +0) | Netto +263,845 in 71 Monaten = +3,716 je Monat
+  Monate im Plus 79% (56/71) | bester Monat +17,566 | schlechtester Monat -6,496 (2024-08)
+  groesster Rueckgang (geschlossene Trades) 11,463 | schlimmster Tag -2,937 (2023-07-31) | Tage < -4.500: 0
+    2021:  +31,978 | Monate im Plus 10/12
+    2022:  +32,280 | Monate im Plus 9/12
+    2023:  +40,922 | Monate im Plus 9/12
+    2024:  +29,371 | Monate im Plus 8/12
+    2025:  +65,974 | Monate im Plus 10/12
+    2026:  +63,319 | Monate im Plus 10/11
+  Korrelation der Tage:
+                  BTC  GOLD  NASDAQ_CASH  USDJPY
+    BTC          1.00  0.01         0.06   -0.02
+    GOLD         0.01  1.00         0.01   -0.04
+    NASDAQ_CASH  0.06  0.01         1.00    0.00
+    USDJPY      -0.02 -0.04         0.00    1.00
+
+FTMO SWING 100K (je Start 1 Konto, bei Verlust neu kaufen; 47 Starts je 24 Monate; Auszahlung alle 14 Tage ab 2.000 $ ueber 5.000 $ Puffer, 80 %):
+  Phase 1 (+10 %) bestanden nach: Median 74 Tage (schnellster 28, langsamster 219)
+  Phase 2 (+5 %)  bestanden nach: Median 140 Tage ab Start
+  ERSTE AUSZAHLUNG nach:          Median 217 Tage ab Kauf = 7.1 Monate (schnellster 107, langsamster 380 Tage)
+  Auszahlungen je 24 Monate: Median 15 | mittlere Auszahlung 2,965 $
+  Netto nach Gebuehren je 24 M: Median +44,895 $ = +1,871 $/Monat im Schnitt | schlechtester Start +33,214 | bester +97,471
+  Konto verloren: 0.02x je 24 M (2% der Starts mind. 1x)
+  Ab funded (ohne Pruefungszeit): Monatsgewinn im Schnitt +3,716 -> 80 % = +2,973 $ Auszahlung je Monat im Schnitt
+    Start 2021-01-04: Phase1   64 T | Phase2  135 T | 1. Auszahlung  246 T | 13 Auszahlungen | netto  +34,462 | verloren 0
+    Start 2021-02-01: Phase1   72 T | Phase2  109 T | 1. Auszahlung  218 T | 14 Auszahlungen | netto  +39,314 | verloren 0
+    Start 2021-03-01: Phase1   70 T | Phase2   95 T | 1. Auszahlung  190 T | 15 Auszahlungen | netto  +37,409 | verloren 0
+    Start 2021-04-01: Phase1   53 T | Phase2  151 T | 1. Auszahlung  186 T | 15 Auszahlungen | netto  +41,014 | verloren 0
+    Start 2021-05-03: Phase1   73 T | Phase2  127 T | 1. Auszahlung  154 T | 15 Auszahlungen | netto  +38,712 | verloren 0
+    Start 2021-06-01: Phase1  108 T | Phase2  125 T | 1. Auszahlung  329 T | 13 Auszahlungen | netto  +34,139 | verloren 0
+    Start 2021-07-01: Phase1   92 T | Phase2  295 T | 1. Auszahlung  341 T | 13 Auszahlungen | netto  +35,064 | verloren 0
+    Start 2021-08-02: Phase1   59 T | Phase2  246 T | 1. Auszahlung  267 T | 15 Auszahlungen | netto  +37,308 | verloren 0
+    Start 2021-09-01: Phase1  202 T | Phase2  237 T | 1. Auszahlung  268 T | 14 Auszahlungen | netto  +40,307 | verloren 0
+    Start 2021-10-01: Phase1  207 T | Phase2  216 T | 1. Auszahlung  343 T | 14 Auszahlungen | netto  +37,186 | verloren 0
+    Start 2021-11-01: Phase1  185 T | Phase2  311 T | 1. Auszahlung  375 T | 12 Auszahlungen | netto  +34,135 | verloren 0
+    Start 2021-12-01: Phase1  146 T | Phase2  155 T | 1. Auszahlung  282 T | 15 Auszahlungen | netto  +42,048 | verloren 0
+    Start 2022-01-03: Phase1  113 T | Phase2  122 T | 1. Auszahlung  249 T | 17 Auszahlungen | netto  +48,705 | verloren 0
+    Start 2022-02-01: Phase1   63 T | Phase2   84 T | 1. Auszahlung  115 T | 18 Auszahlungen | netto  +47,327 | verloren 0
+    Start 2022-03-01: Phase1   56 T | Phase2   65 T | 1. Auszahlung  192 T | 17 Auszahlungen | netto  +43,800 | verloren 0
+    Start 2022-04-01: Phase1   34 T | Phase2  160 T | 1. Auszahlung  224 T | 14 Auszahlungen | netto  +36,283 | verloren 0
+    Start 2022-05-02: Phase1  129 T | Phase2  165 T | 1. Auszahlung  234 T | 12 Auszahlungen | netto  +33,214 | verloren 0
+    Start 2022-06-01: Phase1  138 T | Phase2  169 T | 1. Auszahlung  243 T | 10 Auszahlungen | netto  +34,470 | verloren 0
+    Start 2022-07-01: Phase1   76 T | Phase2  122 T | 1. Auszahlung  158 T | 14 Auszahlungen | netto  +38,860 | verloren 0
+    Start 2022-08-01: Phase1   74 T | Phase2  108 T | 1. Auszahlung  182 T | 13 Auszahlungen | netto  +42,899 | verloren 0
+    Start 2022-09-01: Phase1   70 T | Phase2  141 T | 1. Auszahlung  202 T | 12 Auszahlungen | netto  +34,317 | verloren 0
+    Start 2022-10-03: Phase1   58 T | Phase2  112 T | 1. Auszahlung  170 T | 12 Auszahlungen | netto  +36,891 | verloren 0
+    Start 2022-11-01: Phase1   87 T | Phase2  141 T | 1. Auszahlung  219 T | 10 Auszahlungen | netto  +34,436 | verloren 0
+    Start 2022-12-01: Phase1  106 T | Phase2  133 T | 1. Auszahlung  209 T | 11 Auszahlungen | netto  +39,838 | verloren 0
+    Start 2023-01-02: Phase1   74 T | Phase2  101 T | 1. Auszahlung  177 T | 13 Auszahlungen | netto  +44,895 | verloren 0
+    Start 2023-02-01: Phase1  127 T | Phase2  147 T | 1. Auszahlung  217 T | 12 Auszahlungen | netto  +43,283 | verloren 0
+    Start 2023-03-01: Phase1   35 T | Phase2  112 T | 1. Auszahlung  216 T | 14 Auszahlungen | netto  +49,905 | verloren 0
+    Start 2023-04-03: Phase1  143 T | Phase2  156 T | 1. Auszahlung  196 T | 15 Auszahlungen | netto  +51,477 | verloren 0
+    Start 2023-05-01: Phase1   57 T | Phase2  122 T | 1. Auszahlung  168 T | 17 Auszahlungen | netto  +63,419 | verloren 0
+    Start 2023-06-01: Phase1   84 T | Phase2   97 T | 1. Auszahlung  137 T | 19 Auszahlungen | netto  +62,929 | verloren 0
+    Start 2023-07-03: Phase1  102 T | Phase2  161 T | 1. Auszahlung  380 T | 15 Auszahlungen | netto  +52,880 | verloren 0
+    Start 2023-08-01: Phase1   36 T | Phase2   73 T | 1. Auszahlung  154 T | 17 Auszahlungen | netto  +58,593 | verloren 0
+    Start 2023-09-01: Phase1   94 T | Phase2  280 T | 1. Auszahlung  322 T | 17 Auszahlungen | netto  +56,930 | verloren 0
+    Start 2023-10-02: Phase1   63 T | Phase2  249 T | 1. Auszahlung  291 T | 17 Auszahlungen | netto  +57,385 | verloren 0
+    Start 2023-11-01: Phase1  219 T | Phase2  261 T | 1. Auszahlung  376 T | 17 Auszahlungen | netto  +60,173 | verloren 0
+    Start 2023-12-01: Phase1  189 T | Phase2  231 T | 1. Auszahlung  346 T | 19 Auszahlungen | netto  +64,400 | verloren 0
+    Start 2024-01-01: Phase1  150 T | Phase2  198 T | 1. Auszahlung  315 T | 20 Auszahlungen | netto  +69,333 | verloren 1
+    Start 2024-02-01: Phase1  161 T | Phase2  175 T | 1. Auszahlung  300 T | 21 Auszahlungen | netto  +80,131 | verloren 0
+    Start 2024-03-01: Phase1   98 T | Phase2  140 T | 1. Auszahlung  255 T | 24 Auszahlungen | netto  +92,055 | verloren 0
+    Start 2024-04-01: Phase1   60 T | Phase2  107 T | 1. Auszahlung  224 T | 26 Auszahlungen | netto  +95,261 | verloren 0
+    Start 2024-05-01: Phase1   71 T | Phase2   85 T | 1. Auszahlung  210 T | 25 Auszahlungen | netto  +89,946 | verloren 0
+    Start 2024-06-03: Phase1   52 T | Phase2  161 T | 1. Auszahlung  185 T | 24 Auszahlungen | netto  +88,580 | verloren 0
+    Start 2024-07-01: Phase1   28 T | Phase2  133 T | 1. Auszahlung  157 T | 26 Auszahlungen | netto  +92,251 | verloren 0
+    Start 2024-08-01: Phase1  120 T | Phase2  140 T | 1. Auszahlung  204 T | 22 Auszahlungen | netto  +83,874 | verloren 0
+    Start 2024-09-02: Phase1   70 T | Phase2   94 T | 1. Auszahlung  136 T | 27 Auszahlungen | netto  +92,125 | verloren 0
+    Start 2024-10-01: Phase1   41 T | Phase2   65 T | 1. Auszahlung  107 T | 28 Auszahlungen | netto  +97,471 | verloren 0
+    Start 2024-11-01: Phase1   28 T | Phase2   48 T | 1. Auszahlung  112 T | 28 Auszahlungen | netto  +97,389 | verloren 0
+
+  Variante Puffer (bleibt nach jeder Auszahlung im Konto):
+    Puffer     0 $: 1. Auszahlung Median 176 Tage | Auszahlungen/24 M 17 | netto 24 M Median +47,260 | schlechtester +31,566 | verloren 0.43x
+    Puffer 2,500 $: 1. Auszahlung Median 196 Tage | Auszahlungen/24 M 16 | netto 24 M Median +45,800 | schlechtester +34,135 | verloren 0.02x
+    Puffer 5,000 $: 1. Auszahlung Median 217 Tage | Auszahlungen/24 M 15 | netto 24 M Median +44,895 | schlechtester +33,214 | verloren 0.02x
