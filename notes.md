@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–305) und in den Skripten `backtest/nacht/r79x–r838`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–306) und in den Skripten `backtest/nacht/r79x–r839`.
 
 ---
 
@@ -146,6 +146,7 @@ Hinweise:
 | r836 | MT5-Tests auf FTMO-Kosten umgerechnet (Vantage-Spreads aus den Füllungen gemessen) + 1 Konto ab 01/2021, Puffer 10.000 $ | PF 1,43 → 1,39, +3.439 $/Monat; 58 Auszahlungen, 171.800 $ ausgezahlt, 0 Konten verloren, 1. Auszahlung 04.10.2021; FTMO-Kosten ×1,5: 53 / 154.400 $ |
 | r837 | Gold ≥ 0,7 Trades/Tag (Asien-Drift long, NY-Vormittag short, Filter) mit echtem Spread 0,30 $ | 0 von 5 bestanden; bestes H1 Asien long 0,97/Tag PF 1,10/1,04 → keine tägliche Gold-Regel mit gutem PF |
 | r838 | Prognose 4 Jahre FTMO 100K (Monats-Bootstrap, FTMO-Kosten, Puffer 10.000 $) | stark wie 2025–26: ohne Scaling 55 Auszahlungen / 179.800 $, mit Scaling 65 / 424.800 $ (Konto → 325K); normal wie 2021–26: 110.400 $ bzw. 217.200 $, 6–10 % Pfade mit Kontoverlust |
+| r839 | Stop-and-Reverse-Trailer 1-Min auf Nasdaq (NQ 2010–2026, 4 ATR-Abstände) | 0 von 4 bestanden (netto PF ≤ 1,00 im Prüfzeitraum, Lernen 0,01–0,63) → kein EA |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

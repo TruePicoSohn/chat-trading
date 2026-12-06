@@ -2797,3 +2797,10 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - Die Asien-Drift ist echt, aber im Schnitt nur ~0,47 $/oz brutto je Nacht bei ~10 $ Schwankung - nach jeder realistischen Kostenannahme bleibt PF ~1,0-1,1.
   → **Lektion 305: Bei Gold gibt es keine taegliche Regel mit gutem PF - mehr Trades heisst hier PF gegen 1. Mehr Gold-Trades nur ueber weitere seltene, echte Effekte
   (oder Silber mit gleicher Zeitstruktur), nicht ueber Haeufigkeit.**
+
+## Lektion 306 (06.12.2026, r839) - Stop-and-Reverse-Trailer auf Nasdaq 1-Min: auch hier nach Kosten kein Vorteil
+- Vorab 871b406. NQ 1-Min 2010-06..2026-11, 09:30-15:55, immer im Markt, Stop = bestes Extrem -/+ d, Treffer -> sofort umdrehen. d = 0,05/0,10/0,20/0,30 x ATR14.
+- Netto 1,5 Pkt: PF Lernen 0,01 / 0,02 / 0,30 / 0,63, Pruefen 1,41 / 0,51 / 0,84 / 1,00 (3,0 Pkt: 0,31 / 0,20 / 0,63 / 0,86) -> 0 von 4.
+  Brutto-PF 9-16 bei d = 0,05 ATR ist ein Artefakt (Stop-Fuellung zum Level auf 4-Punkt-Kerzenweg, wie r831 v1) - selbst mit diesem geschenkten Vorteil scheitert es netto.
+  → **Lektion 306: Stop-and-Reverse mit staendigem Trailing ist auf Gold (r831/r832) UND Nasdaq ein Kostenfresser: viele Runden, Brutto nahe PF 1. Der funktionierende
+  Verwandte ist V3 (Rauschband + VWAP-Trail, nur alle 30 Min entscheiden) - wenige, breite Ausbrueche statt jede Minute.**
