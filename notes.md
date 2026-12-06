@@ -171,6 +171,11 @@ Hinweise:
 | r866 | Indikator-/HTF-Filter (SMA, RSI, MACD, ADX, Choppiness, Woche, 1h/4h-EMA) für ORB, Gold-Nacht, BTC T1/T2 | 0 von 61 (BH 0); Gewichtung ändert Sharpe kaum (ORB 0,116→0,117) |
 | r867 | 8 HTF-Richtung + Indikator-Auslöser-Regeln (RSI2, EMA-Rücksetzer, Donchian 4h, MACD, Supertrend, Bollinger, Innenstab, Vortageshoch) auf 39 FTMO-Märkten | 0 von 312; nur 4h-Trendfolge auf Gold/BTC/ETH leicht positiv (bekannter Trend-Effekt) |
 | r868/r868b | **KORREKTUR BTC-TREND** nach Marktwert: Lots fix beim Einstieg → Position wächst auf > 40 % des Kontos, schlimmster Plan-Tag −5.786 $/100K → 90 % Kontoverlust (2021–26). r858-Tage bis Auszahlung und r865 zu optimistisch | **TREND aus (InpTR_An=false) oder max. 10 %**. Ohne TREND: 100K ~3.800 $/Mon (normal) / 5.300 (stark); 200K ~7.500 / 10.600 $/Mon (ABER: FTMO Swing gibt es laut Nutzer nicht mehr als 200K → nur 100K; 10K/Monat nur über Scaling: ab Monat ~20 normal / ~13 stark); Verlust 12 % in 4 J.; Risiko ×1,15 nicht tragbar |
+| r869 A | Indikator-Paare (190 je Bot) + Konsens als Filter/Gewicht für ORB/Gold/BTC | 0 von 580; auffällig (nicht signifikant): BTC-T1 mit Trend-Konsens, Gold-Nacht gegen Trend |
+| r869 B | Bots zusammen (ORB/Gold/BTC/NQ-Bewegung am selben Tag gleich/entgegen) | 0 von 12 |
+| r869 C | Risiko nach Kontostand (Challenge x1,5/x2, Bremse unter Startwert, Boost) | Lern-Wahl C3 (Bremse) im Prüfen 92 % Kontoverlust → nicht bestanden; Challenge x1,5: 1. Auszahlung ~1 Monat früher, aber mehr Neukäufe |
+| r870 | ORB weiterdenken: Stop-and-Reverse, Wiedereinstieg, Gewinner über Nacht | 0 von 4 (PF Prüfen 0,91/0,92/0,88/1,01) → Basis-ORB bleibt |
+| r871 | 16 neue Indikatoren (Kaufman-ER, Hurst, TTM-Squeeze, Aroon, Vortex, Fisher, KAMA, Connors-RSI, Ulcer, Z-Score, Regression, 55-Kanal, Vola-Perzentil, Konsens) als Hilfe | 0 von 49; Gold-Trendfilter kippen 2018 (vorher besser, danach schlechter); ORB bei ER<0,15 PF 1,77 im Prüfen (nicht signifikant) |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

@@ -2919,3 +2919,10 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - Nach Marktwert: 2021 +20.700; die Position waechst mit dem Kurs auf > 40 % des Kontos, ein BTC-Crashtag kostet bis -5,8 % -> FTMO-Tagesgrenze -> 90 % Kontoverlust.
 - Ohne TREND: Plan +4.800 $/Monat je 100K (2021-26), Rueckgang -16.300, Verlust 12 % der Pfade in 4 Jahren; TREND 10 %: +5.070, 14 %.
   → **Lektion 320: Fuer Prop-Regeln zaehlt der schlimmste TAG nach Marktwert. Lange gehaltene Positionen mit festen Lots wachsen in Trends ueber jede Risikogrenze.**
+
+## Lektion 321 (06.12.2026, r869-r871) - 2. Suchblock "schneller auszahlbar": weder Kombinationen noch Kontosteuerung noch ORB-Ausbau bestehen
+- r869 A Indikator-Paare/Konsens 0/580, B Bots zusammen 0/12, C Risiko nach Kontostand: Lern-Sieger (Bremse) im Pruefen 92 % Kontoverlust.
+- r870 ORB Stop-and-Reverse/Wiedereinstieg/ueber Nacht 0/4: ein gescheiterter ORB laeuft NICHT verlaesslich in die Gegenrichtung.
+- r871 16 neue Indikatoren 0/49; Gold-Trendfilter kippen um 2018 (Lernen stark positiv, Pruefen negativ) -> Regimewechsel, kein fester Filter.
+  → **Lektion 321: Mehr Kombinationen = mehr Zufallstreffer, nicht mehr Kante. Fuer ein 100K-Konto bleibt der Scaling-Plan der einzige belegte Weg zu 10.000 $/Monat.
+  Knappe Kandidaten (ORB bei ER < 0,15, BTC-T1 mit Trend-Konsens, Gold-Nacht gegen Trend) nur vorwaerts beobachten, nicht nachtraeglich bauen.**
