@@ -2775,7 +2775,8 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   -> der Trend-Filter macht aus dem Zufall einen sehr duennen Trendfolger, nach Kosten praktisch null. London-/NY-Fenster schlechter (Pruefen PF 0,77-0,98).
   → **Lektion 302: Ein Mechanismus ohne Vorteil wird durch Filter nicht profitabel - er wird nur seltener. Zeit nicht in Werbe-Bots stecken.**
 
-### r833 / r833b - Fixing-Fluesse (Vorab r833_vorab.json, Commit 3e0b3da)
+## Lektion 303 (06.12.2026, r833) - Fixing-Fluesse: Yen-Kreuze bestehen, sind aber derselbe Fluss wie der USDJPY-Bot; London-Fix durchgefallen
+Vorab r833_vorab.json (Commit 3e0b3da).
 - F1 Tokio-Fix Monatsletzter (Verkauf 00:55, raus 02:55 UTC) auf Yen-Kreuzen, netto Pips je Trade, Lernen 2013-19 / Pruefen 2020-26:
   EURJPY PF 1,38/3,99 (p 0,0000) | CADJPY 1,37/1,62 (p 0,033) | CHFJPY 1,56/4,01 (p 0,0000) = bestanden; GBPJPY 1,20/2,73 knapp nicht (Lernen = 1,20); AUDJPY, NZDJPY durchgefallen. USDJPY-Kontrolle 1,90/2,95 (= laufender Bot).
 - F2 London-Fix Monatsletzter, Richtung Melvin/Prins: alle 6 Paare im Lernen PF 0,70-0,97 -> durchgefallen.
