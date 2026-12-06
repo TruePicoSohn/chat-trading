@@ -1,0 +1,10 @@
+{
+  "runde": "r917",
+  "datum": "2026-12-06",
+  "frage": "Aufwand-gegen-Ergebnis als EIGENE Krypto-Strategie (Binance, echtes Volumen 2018-2026): leichte Stundenbewegung (|Rendite| / Volumen weit ueber normal) -> in Richtung der Stunde handeln",
+  "regel": "EFF_h = |c/o - 1| / Volumen der Stunde; relativ zum Mittel der letzten 720 Stunden (vorher); EFF_rel > 2 UND |Rendite| > Mittel |Rendite| der letzten 720 h -> Einstieg naechste Eroeffnung in Richtung, halten 4 bzw. 24 Stunden, nicht ueberlappend",
+  "kosten": "0,09 % je Runde + 0,05 % je Nacht (FTMO-Krypto wie r885)",
+  "hypothesen": {"K1": "BTC 4 h", "K2": "BTC 24 h", "K3": "ETH 4 h", "K4": "ETH 24 h"},
+  "split": "Lernen 2019-2022 / Pruefen 2023-2026",
+  "erfolg": "BH q 0,10 ueber 4 (Lernen) UND Pruefen PF > 1,15, Mittel > 0, doppelte Kosten PF > 1"
+}
