@@ -2996,3 +2996,14 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - FTMO-Simulation: der schlechteste Tag des Plans liegt schon bei -4.745 $ (06.08.2024) - ein 1,5-Gewicht reisst die 5-%-Grenze und die Verlustquote springt von 11 auf 57 %.
   → **Lektion 330: Orderflow-Schaetzungen aus Kerzen immer gegen den reinen Preis pruefen. Echtes Volumen hilft als "wie leicht bewegt sich der Markt" - nicht als Richtung.
   Bei FTMO bestimmt der schlechteste Tag die Gewichtung, nicht die Durchschnittsrendite.**
+
+## Lektion 331 (06.12.2026, r909-r927) - "Leichte Eroeffnung" ist der Kern - und braucht gar kein Volumen
+- Gegenproben zum EFF-Fund: EFF wirkt vor allem bei kleinen ORB-Koerpern (r911); Koerper >= 0,1 ATR allein besteht auch (r912), EFF + Koerper schlaegt Koerper (p 0,013).
+- Pfad-Effizienz der fuenf Minuten-Kerzen (reiner Preis) ist fast gleich gut wie EFF (0,127 vs 0,128, Unterschied p 0,24), besteht auf Futures UND CFD,
+  Nachbarn 6/9 auf beiden -> EA-Standard, unabhaengig vom FTMO-Tick-Volumen. Gleiches Prinzip hilft Kern B nach 09:35 (Futures p 0,020, CFD p 0,006).
+- Kern-A-Vor-Eroeffnungsfilter auch auf der EA-Fassung (Range-Stop) bestanden (r922). Selbstpruefung r915: kein Hebel-Effekt. Breiter Lauf r919 (80 Filter):
+  weniger Treffer als Zufall -> die adaptive Methode erzeugt keine Scheinfunde.
+- Nichts bei: COT, Funding, Gold-Kreuzmaerkte, Tick-Volumen Gold, Rueckkauf-Orderflow, V3, Krypto-EFF, Volumen-Schock-Bremse.
+- FTMO: der schlechteste Plan-Tag (-4.950 $) besteht aus Nasdaq-Tagesverlust + offenen Nacht-Verlusten (Rueckkauf/Gold) -> jede Risiko-Erhoehung reisst die Grenze.
+  → **Lektion 331: Wenn ein Orderflow-Merkmal wirkt, immer pruefen, ob ein reines Preis-Merkmal dasselbe misst - das ist im Live-Betrieb robuster.
+  Ein Fund zaehlt erst mit zweiter Datenquelle (hier: CFD = der Markt, den man wirklich handelt).**

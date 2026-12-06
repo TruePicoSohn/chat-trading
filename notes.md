@@ -226,7 +226,15 @@ Hinweise:
 | r917 | EFF-Stundenmomentum Krypto als eigene Strategie | 0/4 (PF 0,72–0,93) |
 | r918 | Orderflow-Tagesbestätigung für V3 Rauschband | 0/4 |
 | r919 | 80 adaptive Filter (alle r866-Indikatoren/HTF × ORB/Gold/BTC) | 0 bestanden, p < 0,05 nur 2 (Zufall ~4) → die adaptive Methode erzeugt keine Scheinfunde |
-| **MT5** | `mt5/FTMO_Nasdaq_Alles_Fluss_EA.mq5` + Paket `mt5/MT5_FTMO_100K_Paket_Fluss.zip` (Nasdaq-Fluss, Gold, BTC, USDJPY) | Filter ORB×EFF 1,25/0,5 + Kern A×Vor-Eröffnung 1,25/0,75 adaptiv aus Konto-Historie; BTC- und Gold-TREND Standard AUS; nicht kompiliert |
+| r920 | ORB-Grundrisiko 0,30/0,35 % mit Filter | schlechtester Tag reißt 5.000 $ (Verlust 57–60 %) → bleibt 0,25 %; schlechteste Tage = Nasdaq-Tagesverlust + offene Nachtverluste Rückkauf/Gold |
+| r921 | BTC-Funding (gegen/mit der Menge) für BTC-Bots | 0/4 (T1 gegen Menge p 0,033, Daten erst ab 2020 → Beobachtungsliste) |
+| **r922** | A1-Filter auf Kern-A **V2 (Range-Stop wie im EA)** | **BESTANDEN**: 0,076→0,085 (1,25/0,75), p 0,012, beide Hälften |
+| r923 | Gold-Nacht × EFF mit Tick-Volumen (HistData-Ticks 2009–26) | 0/2 |
+| **r924/b/c** | **Pfad-Effizienz** 09:30–09:34 (|Körper| / Summe der Minuten-Schritte, OHNE Volumen) für ORB | **Futures 0,118→0,127 (p 0,0006), CFD p 0,020**; EFF vs ER p 0,24; FTMO 8.053 $/Mon bei 11 % (EFF 8.172 / 9 %) → **EA-Standard** (kein Tick-Volumen nötig) |
+| **r925/b** | Pfad-Effizienz für KA/KB/V3 | **KB (ab 09:35) BESTANDEN: Futures p 0,020, CFD p 0,006** → im EA 1,25/0,75; KA p 0,052 knapp nicht; V3 nichts |
+| r926 | Pfad-Effizienz Gold-Nacht / BTC-Bots | 0/3 |
+| r927 | Nachbarn ORB-Pfad-Effizienz (Bezug 10/20/50 × Schwelle) | Futures 6/9, CFD 6/9 |
+| **MT5** | `mt5/FTMO_Nasdaq_Alles_Fluss_EA.mq5` + Paket `mt5/MT5_FTMO_100K_Paket_Fluss.zip` (Nasdaq-Fluss, Gold, BTC, USDJPY) | Filter ORB × leichte Eröffnung (Standard Pfad-Effizienz, Option EFF/Körper) 1,25/0,5 + Kern A × Vor-Eröffnung 1,25/0,75 + Kern B ab 09:35 × Pfad-Effizienz 1,25/0,75, adaptiv aus Konto-Historie; BTC- und Gold-TREND Standard AUS; nicht kompiliert |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
