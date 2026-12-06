@@ -1,0 +1,9 @@
+{
+  "runde": "r860",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: neue Bausteine mit mind. 3 Trades/Woche. Bestaetigter Kandidat mit genug Haeufigkeit: ORB 5 Min mit kleinerem Mindest-Koerper (r842c-Nachbarschaft war glatt, alle 135 Nachbarn PF > 1).",
+  "varianten": "ORB 5 Min (Stop 0,1 ATR, Ziel 10R) mit Mindest-Koerper th = 0,05 x ATR bzw. 0 (nur Doji aus) gegen Bot-Fassung th 0,10.",
+  "regel_auswahl": "Kandidat nur wenn >= 3 Trades/Woche (>= 0,6/Tag). Unter diesen die Variante mit der hoechsten Summe in R im LERNEN 2010-17. Uebernommen, wenn im PRUEFEN 2018-26 Summe in R > Bot-Fassung, PF > 1,3, und im FTMO-Plan (r843-Art, Risiko je Trade 0,25 %) der Median 24 M hoeher und 'verloren' nicht hoeher als mit der Bot-Fassung.",
+  "daten_kosten": "NQ 1-Min 2010-2026, 0,006 % je Runde.",
+  "art": "vorab festgelegt."
+}
