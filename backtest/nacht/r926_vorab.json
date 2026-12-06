@@ -1,0 +1,10 @@
+{
+  "runde": "r926",
+  "datum": "2026-12-06",
+  "frage": "Pfad-Effizienz (glatte Bewegung im Signalfenster) fuer die anderen FTMO-Bots: Gold-Nacht (20:00-08:19), BTC_T1/T2 (08:30-10:59)",
+  "merkmal": "ER = |Schluss - Eroeffnung| / Summe |Ein-Minuten-Schritte| im Signalfenster; b = ER relativ zum Mittel der letzten 20 Signaltage > 1",
+  "daten": "Gold: HistData-Tick-Minuten (r923a, Mittelkurs); BTC: Binance 1-Min",
+  "hypothesen": {"S1": "GOLD x ER (n 100)", "S2": "BTC_T1 x ER (n 150)", "S3": "BTC_T2 x ER (n 80)"},
+  "filter": "adaptiv 1,5/0,5; p mit Gewichten auf Mittel 1 normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (Gold bis 2017 / ab 2018; BTC bis 2022 / ab 2023) UND p < 0,05; BH q 0,10 ueber 3"
+}
