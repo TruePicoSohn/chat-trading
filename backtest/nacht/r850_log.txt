@@ -1,0 +1,7 @@
+r850 - ORB-Zusatzsignale NQ 2010-06-25..2026-11-23, R je Trade (Einheit Stop 0,1 ATR), Kosten 0,006 %
+  ORB Trades  1894 (0.46/Tag) | PF Lernen 1.48 Pruefen 1.62 (doppelte Kosten ~1.52) | +905 R | p 0.0000
+  S2  Trades   816 (0.20/Tag) | PF Lernen 1.00 Pruefen 1.19 (doppelte Kosten ~1.12) | +70 R | p 0.2071
+  S3  Trades   435 (0.11/Tag) | PF Lernen 0.87 Pruefen 1.06 (doppelte Kosten ~0.99) | -17 R | p 0.6170
+  U1  Trades  1309 (0.32/Tag) | PF Lernen 0.60 Pruefen 0.63 (doppelte Kosten ~0.59) | -478 R | p 1.0000
+  U2  Trades  1309 (0.32/Tag) | PF Lernen 0.89 Pruefen 0.86 (doppelte Kosten ~0.83) | -255 R | p 0.9706
+=============== ERGEBNIS r850: bestanden keine

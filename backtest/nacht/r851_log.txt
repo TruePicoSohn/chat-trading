@@ -1,0 +1,6 @@
+r851 - Gold-Swing-Trendfolger (Tageskerzen 2009-2026), % vom Kurs je Trade netto
+  T1: Trades   68 | PF Lernen 0.57 (n 37) Pruefen 1.49 (n 31) | doppelte Kosten 0.98 | Jahre plus 7/17 | Summe -7 % | p 0.5563
+  T2: Trades   33 | PF Lernen 0.87 (n 15) Pruefen 3.44 (n 18) | doppelte Kosten 2.11 | Jahre plus 9/16 | Summe +50 % | p 0.1186
+  T3: Trades   55 | PF Lernen 0.47 (n 33) Pruefen 2.61 (n 22) | doppelte Kosten 1.69 | Jahre plus 5/15 | Summe +40 % | p 0.3749
+  T4: Trades   28 | PF Lernen 0.70 (n 17) Pruefen 5.15 (n 11) | doppelte Kosten 3.37 | Jahre plus 6/15 | Summe +97 % | p 0.2182
+=============== ERGEBNIS r851: bestanden keine

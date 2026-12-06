@@ -2841,3 +2841,12 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - r848 (Vorab f02b258): Nasdaq Nacht-Long N1-N3 PF 1,02-1,04 / 1,09-1,11 (doppelte Kosten < 1); Gold Asien->London G1/G2 durchgefallen;
   Gold COMEX-90-Min-Bewegung > 0,75 ATR -> bis 16:25 mitgehen (G4) PF 1,42/1,73, aber nur 7 Trades/Jahr, p 0,03 (BH verlangt 0,014) -> nicht bestanden, Beobachtungskandidat.
   → **Lektion 310: Der ORB-Fund ist an den Nasdaq-Kassastart gebunden (Eroeffnungsauktion/Orderfluss der US-Aktien). Gold- und Nasdaq-Nebenzeiten tragen nach Kosten nicht.**
+
+## Lektion 311 (06.12.2026, r849-r851) - Intensive Gold/Nasdaq-Runde: bestehende Ausstiege sind schon die besten, ORB-Kante nur in der ersten 5-Min-Kerze, Gold-Swing = Regime
+- r849 (Vorab b4c9d27, Auswahl im Lernen, Bestaetigung im Pruefen): enger Stop + grosses Ziel auf Kern A (Lern-Bester 0,1/10R: Pruefen PF 1,41 > 1,26, aber Summe 376 < 402 R),
+  Kern B (Pruefen 1,12 < 1,20), Gold-Nachtsignal (1,20 < 1,37) -> ueberall bleibt der bestehende Ausstieg. ORB-Ausstiege: Stop auf Einstieg ab +1R PF 1,81/1,71 (hoeher),
+  aber weniger Gewinn (390 statt 572 R) -> Basis bleibt.
+- r850: ORB-Zusatzsignale: zweite Kerze 09:35-09:40 (S2) 1,00/1,19, dritte (S3) 0,87/1,06, Umkehr nach Stopp U1 0,60/0,63, U2 0,89/0,86 -> 0 von 4.
+- r851: Gold-Swing-Trendfolger (Donchian 55/20, SMA 20/100, je lang+kurz oder nur lang): Lernen 2009-17 PF 0,47-0,87, Pruefen 2018-26 1,49-5,15 -> reiner Gold-Bullenmarkt, 0 von 4.
+  → **Lektion 311: Wenn Verfeinerungen eines bestehenden Bots im Pruefen nicht beides schaffen (PF UND Summe), bleibt er wie er ist. Die Suche nach weiteren Gold/Nasdaq-Bots ist auf den
+  vorhandenen Kursdaten weitgehend ausgeschoepft - Neues braucht neue Information (z. B. Wirtschaftskalender, Optionsdaten, Orderbuch).**

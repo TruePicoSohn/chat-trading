@@ -1,0 +1,46 @@
+r849 - Ausstiegs-Struktur auf bewaehrte Signale, Ergebnis in R (Einheit 0,1 ATR, damit Varianten vergleichbar); Auswahl im LERNEN, Bestaetigung im PRUEFEN
+  KA  Basis      n 2012 | PF Lernen 1.09 (  +135) | Pruefen 1.26 (  +402)
+  KA  0.1/5.0    n 2012 | PF Lernen 1.21 (  +162) | Pruefen 1.22 (  +191)
+  KA  0.1/10.0   n 2012 | PF Lernen 1.21 (  +174) | Pruefen 1.41 (  +376)
+  KA  0.1/0.0    n 2012 | PF Lernen 1.18 (  +153) | Pruefen 1.44 (  +411)
+  KA  0.15/5.0   n 2012 | PF Lernen 1.11 (  +119) | Pruefen 1.32 (  +390)
+  KA  0.15/10.0  n 2012 | PF Lernen 1.12 (  +140) | Pruefen 1.46 (  +568)
+  KA  0.15/0.0   n 2012 | PF Lernen 1.10 (  +108) | Pruefen 1.45 (  +554)
+  KA  0.2/5.0    n 2012 | PF Lernen 1.03 (   +39) | Pruefen 1.37 (  +547)
+  KA  0.2/10.0   n 2012 | PF Lernen 1.01 (   +16) | Pruefen 1.41 (  +605)
+  KA  0.2/0.0    n 2012 | PF Lernen 1.00 (    +2) | Pruefen 1.39 (  +583)
+  -> KA: Lern-Bester 0.1/10.0 | Pruefen PF 1.41 vs Basis 1.26, Summe +376 vs +402 R -> nicht besser
+
+  KB  Basis      n 1799 | PF Lernen 1.10 (  +138) | Pruefen 1.20 (  +302)
+  KB  0.1/5.0    n 1799 | PF Lernen 0.86 (  -102) | Pruefen 0.93 (   -54)
+  KB  0.1/10.0   n 1799 | PF Lernen 0.80 (  -158) | Pruefen 0.99 (   -11)
+  KB  0.1/0.0    n 1799 | PF Lernen 0.76 (  -187) | Pruefen 0.95 (   -46)
+  KB  0.15/5.0   n 1799 | PF Lernen 1.04 (   +39) | Pruefen 1.12 (  +130)
+  KB  0.15/10.0  n 1799 | PF Lernen 0.93 (   -68) | Pruefen 1.12 (  +129)
+  KB  0.15/0.0   n 1799 | PF Lernen 0.95 (   -51) | Pruefen 1.08 (   +91)
+  KB  0.2/5.0    n 1799 | PF Lernen 1.00 (    +3) | Pruefen 1.14 (  +189)
+  KB  0.2/10.0   n 1799 | PF Lernen 1.00 (    +1) | Pruefen 1.10 (  +138)
+  KB  0.2/0.0    n 1799 | PF Lernen 0.99 (   -10) | Pruefen 1.10 (  +134)
+  -> KB: Lern-Bester 0.15/5.0 | Pruefen PF 1.12 vs Basis 1.20, Summe +130 vs +302 R -> nicht besser
+
+  ORB Basis      n 1894 | PF Lernen 1.48 (  +332) | Pruefen 1.62 (  +572)
+  ORB E1         n 1894 | PF Lernen 1.81 (  +299) | Pruefen 1.71 (  +390)
+  ORB E2         n 1894 | PF Lernen 1.60 (  +307) | Pruefen 1.71 (  +507)
+  ORB E3         n 1894 | PF Lernen 1.46 (  +259) | Pruefen 1.45 (  +346)
+  ORB E4         n 1894 | PF Lernen 1.53 (  +339) | Pruefen 1.58 (  +503)
+  ORB E5         n 1894 | PF Lernen 1.50 (  +331) | Pruefen 1.58 (  +517)
+  -> ORB: Lern-Bester E1 | Pruefen PF 1.71 vs Basis 1.62, Summe +390 vs +572 R -> nicht besser
+
+  GNF Basis      n  799 | PF Lernen 1.11 (   +77) | Pruefen 1.37 (  +272)
+  GNF 0.1/5.0    n  799 | PF Lernen 1.16 (   +51) | Pruefen 1.10 (   +37)
+  GNF 0.1/10.0   n  799 | PF Lernen 1.08 (   +27) | Pruefen 1.21 (   +77)
+  GNF 0.1/0.0    n  799 | PF Lernen 1.13 (   +43) | Pruefen 1.25 (   +93)
+  GNF 0.15/5.0   n  799 | PF Lernen 0.97 (   -14) | Pruefen 1.22 (  +107)
+  GNF 0.15/10.0  n  799 | PF Lernen 0.92 (   -37) | Pruefen 1.29 (  +139)
+  GNF 0.15/0.0   n  799 | PF Lernen 0.95 (   -24) | Pruefen 1.29 (  +141)
+  GNF 0.2/5.0    n  799 | PF Lernen 1.10 (   +54) | Pruefen 1.16 (   +93)
+  GNF 0.2/10.0   n  799 | PF Lernen 1.15 (   +78) | Pruefen 1.21 (  +121)
+  GNF 0.2/0.0    n  799 | PF Lernen 1.17 (   +89) | Pruefen 1.20 (  +117)
+  -> GNF: Lern-Bester 0.2/0.0 | Pruefen PF 1.20 vs Basis 1.37, Summe +117 vs +272 R -> nicht besser
+
+=============== ERGEBNIS r849: KA: 0.1/10.0 bleibt, KB: 0.15/5.0 bleibt, ORB: E1 bleibt, GNF: 0.2/0.0 bleibt
