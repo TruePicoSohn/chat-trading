@@ -449,7 +449,8 @@ void TR_Tick()
    datetime b0 = iTime(_Symbol, PERIOD_D1, 0);
    if(b0 == 0 || b0 == TR_letzteBar) return;                              // nur einmal je neuer Tageskerze (= Eroeffnung, wie im Test)
    MqlRates r[]; int n = CopyRates(_Symbol, PERIOD_D1, 1, 260, r);        // fertige Tageskerzen, aelteste zuerst, r[n-1] = gestern
-   if(n < 205) { TR_meldung = "Trend: zu wenig Tageskerzen (" + IntegerToString(n) + ")"; return; }
+   if(n < 205)                                                             // braucht 200 Tage fuer SMA200 - im Tester Start frueher waehlen (z. B. 1 Jahr vorher)
+   { TR_letzteBar = b0; TR_meldung = "Trend: zu wenig Tageskerzen (" + IntegerToString(n) + " von 205) - kein Handel; im Tester Startdatum ~1 Jahr frueher waehlen"; Print(TR_meldung); return; }
    TR_letzteBar = b0;
    int L = n - 1; double C = r[L].close;
    double hi55 = r[L - 55].high, lo55 = r[L - 55].low, hi20 = r[L - 20].high, lo20 = r[L - 20].low, sma200 = 0, s20 = 0, s100 = 0, atr = 0;
