@@ -44,8 +44,8 @@ WICHTIG / UNGEPRUEFT
 - EFF wurde mit echtem CME-Volumen getestet. MT5-CFDs haben nur Tick-Volumen. Auf
   MNQ-Ticks stuft die Tick-Zahl EFF zu 95-98 % gleich ein - der FTMO-Kursfeed selbst
   ist ungeprueft. Bitte im Journal die Zeilen "Filter ORB ..." ansehen.
-- Kern A wurde mit ATR-Stop getestet; dieser Bot nutzt den Range-Stop (V2). Der Filter
-  waehlt nur Tage aus, sollte also genauso wirken (nicht separat getestet).
+- Kern A mit Range-Stop (V2, wie in diesem Bot) separat geprueft (r922): Sharpe 0,076 -> 0,085
+  bei 1,25/0,75, p 0,012, in beiden Haelften besser.
 - NICHT hier kompiliert. Erst im Strategietester ("Jeder Tick basierend auf echten
   Ticks", M1) und auf Demo laufen lassen. Magic Numbers wie bisher.
 - Nicht gleichzeitig mit dem alten FTMO_Nasdaq_Alles_EA auf demselben Konto laufen

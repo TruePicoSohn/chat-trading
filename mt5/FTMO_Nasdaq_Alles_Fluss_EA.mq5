@@ -22,8 +22,8 @@
 //|  dann die FTMO-Tagesgrenze (Verlustquote 57 %).                     |
 //|  EFF getestet mit echtem CME-Volumen; MT5-CFD hat nur Tick-Volumen  |
 //|  (MNQ-Ticks: Tick-Zahl stuft zu 95-98 % gleich ein - FTMO-Feed      |
-//|  selbst ungeprueft). Kern A getestet mit ATR-Stop; der Filter waehlt|
-//|  nur Tage, gilt also fuer den Range-Stop (V2) genauso (ungeprueft). |
+//|  selbst ungeprueft). Kern A mit Range-Stop (V2, wie hier) geprueft  |
+//|  (r922): Sharpe 0,076 -> 0,085 bei 1,25/0,75, p 0,012, beide Haelften|
 //|  Ersatz ohne Volumen: InpOR_FilterArt = 1 (Koerper >= 0,10 ATR,      |
 //|  r912: Sharpe 0,118 -> 0,122; EFF 0,128; beide zusammen schlagen den |
 //|  Koerper allein, p 0,013 - das Volumen traegt also zusaetzlich bei). |
