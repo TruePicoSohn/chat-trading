@@ -2899,3 +2899,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - NQ Asien-Extrem -> London 1,00/1,43, BTC ueberall < 1 im Pruefen oder nach doppelten Kosten.
   → **Lektion 317: Ausserhalb NY gibt es fuer Gold einen echten Fortsetzungs-Effekt nach grossen Bewegungen - der Gold-EA nutzt ihn schon. Nasdaq und BTC zeigen ausserhalb
   ihrer Hauptzeiten nichts Belastbares.**
+
+## Lektion 318 (06.12.2026, r864) - MT5-Test BTC-Plan-EA 2026: Signale 100 % gleich, aber Long20 zahlt Nacht-Swap, den r855 nicht gerechnet hat
+- MT5 Vantage 01.01.-27.11.2026: 122 Trades, +5.129 EUR, PF 1,22 (Teil1 75 / +365, Teil2 37 / +3.836, TREND 10 / +928 nach -1.882 Swap).
+- Bis Python-Datenende 29.10.: Teil1 66/66 Tage gleich, Teil2 32/32, TREND 10/10 Trades gleiche Daten; Korr. 1,00, Vorzeichen 95 % / 100 %.
+  MT5 etwas besser als Python (Vantage-Spread < angesetzte FTMO-Kosten). 2026 ist fuer Teil1 schwach (Python selbst nur +0,4 R; 2025 +0,5 R).
+- Fehler gefunden: Teil1-Longs bis 20:00 NY laufen ueber den Tageswechsel 17:00 NY -> Swap ~0,038 R je Long (30 von 37 Longs 2026). r855 rechnete nur 0,09 %.
+  Nachgerechnet: Long20-Vorteil Pruefen 2023-26 +9,4 R -> nach Swap ~+5,5 R (Lernen +8,7 -> ~+5,6). Bleibt positiv, aber nur gut halb so gross.
+  → **Lektion 318: Jede Haltezeit ueber 17:00 NY (FTMO-Rollover) kostet Swap - auch Intraday-Verlaengerungen wie "bis 20:00". Immer pruefen, ob der Ausstieg nach dem Rollover liegt.**

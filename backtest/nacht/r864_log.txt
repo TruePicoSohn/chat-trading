@@ -1,0 +1,38 @@
+r864 - MT5 BTC-Plan-EA 2026 (Vantage, bis 27.11.): 122 Trades, offen am Ende 0, Summe +5,129 EUR, PF 1.22, Swap -2,804
+        n    Summe  Treffer    PF
+teil                             
+T1     75   364.99     0.45  1.03
+T2     37  3836.43     0.49  1.73
+TREND  10   927.63     0.20  1.24
+
+  T1 bis 2026-10-29: MT5 66 Trades, Python 66 | gleiche Tage 66 | nur MT5 0 [] | nur Python 0 []
+     gleiche Tage: Summe MT5 +2.0 R / Python +0.4 R | PF 1.11 / 1.02 | Korr. 1.00 | Vorzeichen gleich 95%
+     groesste Abweichungen: 2026-10-02 MT5 +1.27 Py +1.15, 2026-08-19 MT5 +5.02 Py +4.93, 2026-04-17 MT5 -0.80 Py -0.71, 2026-09-18 MT5 -0.19 Py -0.12
+
+  T2 bis 2026-10-29: MT5 32 Trades, Python 32 | gleiche Tage 32 | nur MT5 0 [] | nur Python 0 []
+     gleiche Tage: Summe MT5 +7.7 R / Python +6.3 R | PF 2.32 / 1.99 | Korr. 1.00 | Vorzeichen gleich 100%
+     groesste Abweichungen: 2026-08-19 MT5 +3.72 Py +3.60, 2026-09-03 MT5 +1.16 Py +1.05, 2026-05-14 MT5 +0.42 Py +0.36, 2026-01-29 MT5 +0.57 Py +0.51
+
+  TREND: MT5 10 Trades, Summe +928 EUR | Python 10 abgeschlossene Trades 2026 bis 2026-10-29, Summe +9.3 % vom Kurs (x 20 % Nennwert = +1,867 $)
+     MT5 2026-01-03 -> 2026-01-21   -0.7 % Kurs |     -268 EUR
+     MT5 2026-03-16 -> 2026-03-23   -5.0 % Kurs |     -966 EUR
+     MT5 2026-03-24 -> 2026-03-28   -6.9 % Kurs |   -1,293 EUR
+     MT5 2026-04-07 -> 2026-05-23   +8.8 % Kurs |   +1,026 EUR
+     MT5 2026-05-24 -> 2026-05-25   -0.8 % Kurs |     -142 EUR
+     MT5 2026-05-26 -> 2026-05-27   -1.5 % Kurs |     -276 EUR
+     MT5 2026-07-15 -> 2026-08-01   -2.5 % Kurs |     -642 EUR
+     MT5 2026-08-03 -> 2026-08-14   -0.2 % Kurs |     -137 EUR
+     MT5 2026-08-18 -> 2026-10-19  +25.7 % Kurs |   +3,835 EUR
+     MT5 2026-10-20 -> 2026-10-23   -0.9 % Kurs |     -209 EUR
+     Py  Ausstieg 2026-01-21   -2.9 % (nach Kosten)
+     Py  Ausstieg 2026-03-23   -6.3 % (nach Kosten)
+     Py  Ausstieg 2026-03-27   -3.0 % (nach Kosten)
+     Py  Ausstieg 2026-05-23   +6.9 % (nach Kosten)
+     Py  Ausstieg 2026-05-25   -1.0 % (nach Kosten)
+     Py  Ausstieg 2026-05-27   -2.0 % (nach Kosten)
+     Py  Ausstieg 2026-08-01   -3.6 % (nach Kosten)
+     Py  Ausstieg 2026-08-14   -0.8 % (nach Kosten)
+     Py  Ausstieg 2026-10-18  +22.9 % (nach Kosten)
+     Py  Ausstieg 2026-10-23   -0.9 % (nach Kosten)
+
+  MT5 bis Python-Datenende: +6,737 EUR (PF 1.34) | danach (30.10.-27.11.) -1,608 EUR in 14 Trades

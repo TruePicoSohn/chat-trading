@@ -166,6 +166,7 @@ Hinweise:
 | r861 | Nur Gold-EA auf FTMO 100K (MT5-Test, FTMO-Kosten) | 1x: +762 $/Mon, Phase 1 Median 448 T, in 79 % der Starts keine Auszahlung binnen 24 M; 2x/3x schneller, aber 0,66x/2,6x Konten verloren → Gold allein ungeeignet, nur im Verbund |
 | r862 | Sitzungs-Übergabe über alle Sitzungswechsel (Asien/London/NY/Abend) auf NQ/Gold/BTC, ≥ 3 Trades/Woche | 0 von 80; bestes Gold US-Tag→Abend dagegen PF 1,38/1,05 (0,45/Tag) |
 | r863 | Seltene große Asien/London/Wochenend-Signale NQ/Gold/BTC (ohne 3/Woche) | 0 von 36; bestes Gold London-Extrem→US PF 1,74/1,59 (p 0,005, BH verlangt 0,0028), aber 48 % Gold-EA-Tage → gleicher Effekt |
+| r864 | MT5-Test BTC-Plan-EA 2026 (Vantage, Teil1+Long20+Teil2+TREND) gegen Python | +5.129 EUR, PF 1,22; Teil1 66/66, Teil2 32/32, TREND 10/10 gleich (Korr. 1,00) → bestätigt; 2026 schwaches Teil1-Jahr (Python +0,4 R); Long20 zahlt Nacht-Swap (in r855 vergessen): Vorteil nach Swap ~+5,5 statt +9,4 R → bleibt an |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
