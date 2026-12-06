@@ -1,0 +1,20 @@
+{
+  "runde": "r848",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: weitere Bots NUR fuer Gold und Nasdaq.",
+  "nasdaq_nacht": {
+    "N1": "NQ long jeden Werktag 15:58 NY -> 09:31 NY naechster Handelstag (Literatur: Index-Gewinne entstehen ueber Nacht).",
+    "N2": "wie N1, nur wenn der Tag gefallen ist (Schluss 15:58 < Eroeffnung 09:30).",
+    "N3": "wie N1, nur im Aufwaertstrend (Schluss > SMA50 der 15:58-Schluesse)."
+  },
+  "gold_sitzungs_momentum": {
+    "G1": "Asien-Bewegung 18:00 -> 03:00 NY > 0,5 x ATR20 (Tagesspanne) -> 03:00 in diese Richtung, Stop 0,5 ATR, raus 08:15 NY (Fortsetzung in London; Verwandter des Gold-EA-Befunds 'Nachtbewegung setzt sich fort').",
+    "G2": "wie G1 mit Schwelle 0,75 ATR.",
+    "G3": "COMEX-Bewegung 08:20 -> 09:50 NY > 0,5 x ATR20 -> 09:50 in diese Richtung, Stop 0,5 ATR, raus 16:25.",
+    "G4": "wie G3 mit Schwelle 0,75 ATR."
+  },
+  "daten": "NQ 1-Min Databento 2010-06..2026-11 (alle Sitzungen); XAUUSD 1-Min (r837a) 2009-2026. Lernen/Pruefen: NQ 2010-17/2018-26, Gold 2009-17/2018-26.",
+  "kosten": "NQ 0,006 % je Runde + Finanzierung 0,022 % je Nacht (Freitag x3); Gold 0,012 % je Runde (0,30 $ bei 2.500). Pruefen auch mit doppelten Kosten.",
+  "bestehen": "PF > 1,15 in Lernen UND Pruefen, >= 40 Trades je Zeitraum, Pruefen mit doppelten Kosten > 1,0, BH-FDR q 0,10 ueber 7 (t-Test je Trade). Bestandene: Korrelation mit bestehenden Teilen + FTMO-Plan-Wirkung.",
+  "art": "vorab festgelegt, 7 Regeln."
+}
