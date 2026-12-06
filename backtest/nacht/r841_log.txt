@@ -1,0 +1,6 @@
+r841 - Feierabend-ORB 09:30-09:45, 1 Trade/Tag, NQ 1-Min 2010-07-06..2026-11-23, Punkte je Kontrakt, Kosten 1,5 Pkt
+  F1: Trades/Tag 0.99 | Treffer 41% | PF Lernen 0.78 Pruefen 1.06 (3 Pkt 1.03) | Bloecke 0.78 0.79 0.88 1.13 1.08 | Pruefen +5,680 Pkt | 2024-26 PF 1.08
+  F2: Trades/Tag 0.99 | Treffer 38% | PF Lernen 0.78 Pruefen 1.01 (3 Pkt 0.96) | Bloecke 0.81 0.78 0.94 1.04 1.00 | Pruefen +495 Pkt | 2024-26 PF 1.00
+  F3: Trades/Tag 0.65 | Treffer 42% | PF Lernen 0.74 Pruefen 1.11 (3 Pkt 1.07) | Bloecke 0.75 0.78 0.80 1.26 1.13 | Pruefen +6,502 Pkt | 2024-26 PF 1.13
+  F4: Trades/Tag 0.99 | Treffer 39% | PF Lernen 0.78 Pruefen 1.06 (3 Pkt 1.03) | Bloecke 0.79 0.80 0.88 1.17 1.06 | Pruefen +6,051 Pkt | 2024-26 PF 1.06
+=============== ERGEBNIS r841: bestanden keine

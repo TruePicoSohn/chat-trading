@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–306) und in den Skripten `backtest/nacht/r79x–r839`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–307) und in den Skripten `backtest/nacht/r79x–r841`.
 
 ---
 
@@ -147,6 +147,8 @@ Hinweise:
 | r837 | Gold ≥ 0,7 Trades/Tag (Asien-Drift long, NY-Vormittag short, Filter) mit echtem Spread 0,30 $ | 0 von 5 bestanden; bestes H1 Asien long 0,97/Tag PF 1,10/1,04 → keine tägliche Gold-Regel mit gutem PF |
 | r838 | Prognose 4 Jahre FTMO 100K (Monats-Bootstrap, FTMO-Kosten, Puffer 10.000 $) | stark wie 2025–26: ohne Scaling 55 Auszahlungen / 179.800 $, mit Scaling 65 / 424.800 $ (Konto → 325K); normal wie 2021–26: 110.400 $ bzw. 217.200 $, 6–10 % Pfade mit Kontoverlust |
 | r839 | Stop-and-Reverse-Trailer 1-Min auf Nasdaq (NQ 2010–2026, 4 ATR-Abstände) | 0 von 4 bestanden (netto PF ≤ 1,00 im Prüfzeitraum, Lernen 0,01–0,63) → kein EA |
+| r840/r840b | Gold NY ORB Trail (EA von 09/2026) auf Ticks 2009–26, normal und umgedreht | normal PF 0,49–0,87, umgedreht 0,58–0,89, ohne Spread beide ~1,0, 0/18 Jahre im Plus → Ausbruch sagt nichts voraus |
+| r841 | „Feierabend“ (NY-ORB 09:30–09:45 + Trailing 1,5/1,0) optimieren | MT5: 15.300 Trades, 83 % Treffer, PF 0,66, Spread = ganzer Verlust; 1 Trade/Tag mit breiten Ausstiegen PF 0,74–0,78 / 1,01–1,11 → 0 von 4; beste Form = Kern-Bot A |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

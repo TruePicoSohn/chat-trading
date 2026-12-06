@@ -2804,3 +2804,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   Brutto-PF 9-16 bei d = 0,05 ATR ist ein Artefakt (Stop-Fuellung zum Level auf 4-Punkt-Kerzenweg, wie r831 v1) - selbst mit diesem geschenkten Vorteil scheitert es netto.
   → **Lektion 306: Stop-and-Reverse mit staendigem Trailing ist auf Gold (r831/r832) UND Nasdaq ein Kostenfresser: viele Runden, Brutto nahe PF 1. Der funktionierende
   Verwandte ist V3 (Rauschband + VWAP-Trail, nur alle 30 Min entscheiden) - wenige, breite Ausbrueche statt jede Minute.**
+
+## Lektion 307 (06.12.2026, r841) - "Feierabend" (NY-ORB + enges Trailing): 83 % Treffer, aber der Spread frisst alles; auch mit 1 Trade/Tag kaum Vorteil
+- MT5-Test des Nutzers (NAS100 Vantage 2026-01..11, 8 Lot): 15.300 Trades (~68/Tag, 45 s Haltedauer), Gewinner 15 EUR / Verlierer 112 EUR, PF 0,66, -99.712 EUR (Konto weg).
+  Spread ~1 Pkt x 15.300 x 8 Lot ~ 110.000 EUR = der ganze Verlust -> brutto ~0. Ursache: nach jedem Ausstieg sofort Wiedereinstieg + Trailing sichert nur +0,5 Pkt.
+- r841 (Vorab 111e1d5) NQ 1-Min 2010-26, 1 Trade/Tag, breite Ausstiege, 1,5 Pkt: F1 Stop ORB-Gegenseite 2R PF 0,78/1,06, F2 Stop 0,25 ATR 0,78/1,01,
+  F3 mit Trendfilter 0,74/1,11, F4 ohne Ziel 0,78/1,06 -> 0 von 4 (erst ab 2021 leicht positiv).
+  → **Lektion 307: Hohe Trefferquote mit Mini-Gewinnen und vollen Verlusten ist ein Kosten-Trick, kein Vorteil. Die belastbare Form der Eroeffnungs-Idee ist
+  Kern-Bot A (Bewegung 09:30-09:44 > 0,15 ATR, Stop 0,25 ATR, 2R) - schon im Nasdaq-EA.**
