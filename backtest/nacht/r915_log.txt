@@ -1,0 +1,6 @@
+r915 - Hebel-Pruefung: Gewichte auf Mittel 1 normiert | Sharpe-Differenz im Jahres-Bootstrap (1.000x)
+  ORB x EFF (Futures, r901)    mittleres Gewicht 1.058 | normiert: Summe +1034 -> +1308 R, p 0.0002 | Sharpe 0.117 -> 0.128, Bootstrap: besser in 98%
+  ORB x A1 (Futures, r891)     mittleres Gewicht 0.996 | normiert: Summe +1034 -> +1188 R, p 0.0061 | Sharpe 0.117 -> 0.122, Bootstrap: besser in 82%
+  ORB x A1 (CFD, r895)         mittleres Gewicht 0.991 | normiert: Summe +783 -> +994 R, p 0.0005 | Sharpe 0.109 -> 0.121, Bootstrap: besser in 99%
+  KA x A1 (CFD, r895)          mittleres Gewicht 1.004 | normiert: Summe +152 -> +228 R, p 0.0007 | Sharpe 0.079 -> 0.105, Bootstrap: besser in 99%
+  KA x A1 (Futures, r893)      mittleres Gewicht 1.007 | normiert: Summe +500 -> +631 R, p 0.0159 | Sharpe 0.082 -> 0.094, Bootstrap: besser in 96%
