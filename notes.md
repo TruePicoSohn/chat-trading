@@ -191,6 +191,15 @@ Hinweise:
 | r882 | MNQ-Tages-Orderflow (Nacht-Delta, Großaufträge, Kyle-Lambda, Volumen) für ORB/Kern | Nacht-Fluss in ORB-Richtung: J1 +0,88/−0,01 R, J2 (ungesehen) +0,67/+0,04 R, p 0,085 → knapp nicht bestanden; alle Nachbar-Fenster gleiche Richtung, am stärksten 09:00–09:30 (gepoolt t 3,4, nachträglich gewählt) |
 | r883 | Preis-Version 09:00–09:30 in ORB-Richtung auf 14 unberührten Jahren NQ 2010–2024 | NICHT bestanden: 2010–17 umgekehrt (+0,09 vs +0,53 R), 2018–24 mit besser; seit 2021 jedes Jahr „mit“ besser → neues Regime, nur vorwärts beobachten |
 | r884 | Orderflow-Ereignisse (Initiative, Absorption, CVD-Divergenz, FVG mit Fluss, Großaufträge) × Rahmen (60-Min-EMA, VWAP, Tagestrend, Nacht-Fluss) × 1/5/15 Min, MNQ-Ticks | 0 von 58 (nach Fehlerkorrektur); 1. Lauf zeigte FVG PF ~2 = FEHLER (Limit-Füllung zählte Kerzen-Extrem VOR der Füllung) → korrigiert PF 0,86–1,18; Median-PF 1 Min 0,74/0,78, 15 Min 0,97/1,09 |
+| r885 | BTC/ETH-Orderflow 7 J. (Wale, Trade-Schübe, Sitzungs-Übergabe, Fluss-Trend, ETH→BTC, Wochenende) + BTC-Fluss als ORB-Hilfe | 0/13 Strategien, 0/3 Hilfen; BTC-Fluss 09:00–09:30 in ORB-Richtung erst ab 2023 wirksam |
+| r886 | Nasdaq-Tagesstruktur aus Orderflow (erste 30 Min, letzte Stunde, Großaufträge/Tag, 60-Min-Delta, Lücke) | 0/5 |
+| r887 | Stärke des Eröffnungs-Orderflows (|Delta|/Vol, Preiseinfluss, Großaufträge) für ORB/Kern-A | 0/6; Großaufträge in ORB-Richtung beide Jahre besser (p 0,11) |
+| r888 | BTC: institutionelle Teilnahme (Ø Tradegröße), ETH-Bestätigung, Preiseinfluss, Fluss-Stärke | 0/8 |
+| r889 | Orderflow als AUSSTIEG (starke Gegen-Kerze) für ORB/Kern-A | 0/4 (ändert 4–10 % der Trades, ±0) |
+| r890 | Krypto-Fluss 09:30–09:35 als ORB-Bestätigung (7 J.) | 0/4; 6 von 8 Jahren besser, 2023–26 stark |
+| r891/r891b | **adaptiver** Bestätigungs-Filter ORB (Gewicht 1,5/0,5 nur wenn in letzten 250 Trades wirksam) | NQ 09:00–09:30: gesamt +150 R, p 0,007, aber bis 2017 leicht schlechter → knapp nicht; alle 9 Nachbarn positiv |
+| r892/r892b | adaptiver Filter BTC T1 (Trend-Konsens) / Gold-Nacht (gegen Trend, VIX, COT) | B1 bestanden (p 0,007), aber nur Schwelle 8 (Spitze, 14/27) → nicht robust; G1 nur SMA50 → nicht einbauen |
+| **r893/r893b** | **Kern-A + adaptiver Vor-Eröffnungs-Filter (NQ 09:00–09:30 in Signalrichtung), 2012–2026** | **BESTANDEN**: Sharpe 0,082→0,094, beide Hälften besser, p 0,014, +500→+635 R; Nachbarn 7/9 (09:00/09:15-Fenster alle p < 0,02) → Kandidat für den Nasdaq-EA (nur nach „go“) |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

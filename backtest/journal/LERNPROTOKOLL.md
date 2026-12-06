@@ -2974,3 +2974,12 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   Ergebnis: FVG-Limit PF 1,7-2,4 mit 31 Trades/Tag in beiden Jahren (unmoeglich gut). Korrigiert (Stop zuerst, Ziel nur mit dem Extrem NACH der Fuellung): PF 0,86-1,18.
   → **Lektion 327: Limit-Fuellungen in Kerzen-Simulationen sind die gefaehrlichste Fehlerquelle - nach der Fuellung darf nur der Rest der Kerze zaehlen, Stop vorsichtig
   zuerst. Ein PF ueber 1,6 bei vielen Trades/Tag ist IMMER zuerst ein Fehlerverdacht.**
+
+## Lektion 328 (06.12.2026, r885-r893) - Orderflow-Block: kein Einstiegssignal, aber ein Regime - und ein selbst-anpassender Filter faengt es ein
+- r885-r890: Krypto-Orderflow (7 J.), Nasdaq-Tagesstruktur, Fluss-Staerke, institutionelle Teilnahme, Fluss-Ausstiege, Krypto-Bestaetigung: zusammen 0 von ~45.
+- Wiederkehrend: ORB/Kern laufen besser, wenn die Risiko-Stimmung VOR/BEI der Eroeffnung in Signalrichtung zeigt (NQ-Nachtfluss, NQ-Preis 09:00-09:30, BTC-Fluss,
+  Grossauftraege in der ORB-Kerze) - aber nur in manchen Jahren (2010-17 eher umgekehrt, seit 2021/2023 deutlich).
+- Selbst-anpassender Filter (nur Vergangenheit, 250 Trades): ORB gesamt +150 R (p 0,007, vor 2017 leicht schlechter); Kern-A BESTANDEN in beiden Haelften
+  (Sharpe 0,082->0,094, p 0,014, +27 % R), Nachbarn 7/9. BTC-Trend-Konsens bestand formal, aber nur bei einer Schwelle (Spitze) -> verworfen.
+  → **Lektion 328: Wenn ein Effekt kommt und geht, ist ein fester Filter falsch, ein adaptiver (nur Vergangenheit) testbar ueber die ganze Historie.
+  Bestanden zaehlt erst mit Nachbar-Plateau: Kern-A ja (7/9), BTC-Konsens nein (Spitze bei 8).**
