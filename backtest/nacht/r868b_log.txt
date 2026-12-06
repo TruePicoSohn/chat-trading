@@ -1,0 +1,20 @@
+
+OHNE TREND: +4,793 $/Monat je 100K | groesster Rueckgang -16,349 | schlimmster Tag inkl. offen -4,488
+  NORMAL 21-26  100K Scaling nein | Gewinn  +4,793 $/Mon | Auszahlung/Monat J1  2,013 J2  3,763 J3  3,747 J4  3,787 | 10K ab Monat   24 ( 39%) | Konto verloren  12%
+  NORMAL 21-26  100K Scaling ja   | Gewinn  +4,793 $/Mon | Auszahlung/Monat J1  2,188 J2  5,997 J3  8,221 J4 10,877 | 10K ab Monat   20 ( 99%) | Konto verloren  12%
+  NORMAL 21-26  200K Scaling nein | Gewinn  +9,587 $/Mon | Auszahlung/Monat J1  4,026 J2  7,525 J3  7,494 J4  7,575 | 10K ab Monat   11 (100%) | Konto verloren  12%
+  NORMAL 21-26  200K Scaling ja   | Gewinn  +9,587 $/Mon | Auszahlung/Monat J1  4,375 J2 11,995 J3 16,441 J4 21,754 | 10K ab Monat   11 (100%) | Konto verloren  12%
+  STARK 25-26  100K Scaling nein | Gewinn  +6,691 $/Mon | Auszahlung/Monat J1  3,372 J2  5,295 J3  5,372 J4  5,362 | 10K ab Monat   19 ( 81%) | Konto verloren   0%
+  STARK 25-26  100K Scaling ja   | Gewinn  +6,691 $/Mon | Auszahlung/Monat J1  3,964 J2  9,553 J3 14,000 J4 17,918 | 10K ab Monat   13 (100%) | Konto verloren   0%
+  STARK 25-26  200K Scaling nein | Gewinn +13,381 $/Mon | Auszahlung/Monat J1  6,744 J2 10,589 J3 10,745 J4 10,725 | 10K ab Monat    8 (100%) | Konto verloren   0%
+  STARK 25-26  200K Scaling ja   | Gewinn +13,381 $/Mon | Auszahlung/Monat J1  7,928 J2 19,106 J3 28,000 J4 35,835 | 10K ab Monat    8 (100%) | Konto verloren   0%
+
+TREND 10 %: +5,068 $/Monat je 100K | groesster Rueckgang -16,614 | schlimmster Tag inkl. offen -4,488
+  NORMAL 21-26  100K Scaling nein | Gewinn  +5,068 $/Mon | Auszahlung/Monat J1  2,202 J2  3,938 J3  3,915 J4  4,001 | 10K ab Monat   23 ( 51%) | Konto verloren  14%
+  NORMAL 21-26  100K Scaling ja   | Gewinn  +5,068 $/Mon | Auszahlung/Monat J1  2,471 J2  6,555 J3  8,879 J4 11,554 | 10K ab Monat   18 ( 99%) | Konto verloren  14%
+  NORMAL 21-26  200K Scaling nein | Gewinn +10,137 $/Mon | Auszahlung/Monat J1  4,404 J2  7,876 J3  7,831 J4  8,003 | 10K ab Monat   11 (100%) | Konto verloren  14%
+  NORMAL 21-26  200K Scaling ja   | Gewinn +10,137 $/Mon | Auszahlung/Monat J1  4,941 J2 13,110 J3 17,757 J4 23,109 | 10K ab Monat   11 (100%) | Konto verloren  14%
+  STARK 25-26  100K Scaling nein | Gewinn  +6,735 $/Mon | Auszahlung/Monat J1  3,400 J2  5,328 J3  5,441 J4  5,389 | 10K ab Monat   19 ( 84%) | Konto verloren   0%
+  STARK 25-26  100K Scaling ja   | Gewinn  +6,735 $/Mon | Auszahlung/Monat J1  4,022 J2  9,628 J3 14,039 J4 17,957 | 10K ab Monat   13 (100%) | Konto verloren   0%
+  STARK 25-26  200K Scaling nein | Gewinn +13,470 $/Mon | Auszahlung/Monat J1  6,801 J2 10,656 J3 10,882 J4 10,778 | 10K ab Monat    8 (100%) | Konto verloren   0%
+  STARK 25-26  200K Scaling ja   | Gewinn +13,470 $/Mon | Auszahlung/Monat J1  8,044 J2 19,256 J3 28,078 J4 35,913 | 10K ab Monat    8 (100%) | Konto verloren   0%

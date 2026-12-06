@@ -2907,3 +2907,15 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - Fehler gefunden: Teil1-Longs bis 20:00 NY laufen ueber den Tageswechsel 17:00 NY -> Swap ~0,038 R je Long (30 von 37 Longs 2026). r855 rechnete nur 0,09 %.
   Nachgerechnet: Long20-Vorteil Pruefen 2023-26 +9,4 R -> nach Swap ~+5,5 R (Lernen +8,7 -> ~+5,6). Bleibt positiv, aber nur gut halb so gross.
   → **Lektion 318: Jede Haltezeit ueber 17:00 NY (FTMO-Rollover) kostet Swap - auch Intraday-Verlaengerungen wie "bis 20:00". Immer pruefen, ob der Ausstieg nach dem Rollover liegt.**
+
+## Lektion 319 (06.12.2026, r866/r867) - Indikatoren und hoehere Zeiteinheiten helfen weder als Filter noch als eigene Strategie
+- r866: 20 Filter (Tag: SMA20/50/200, SMA-Kreuz, Vortag, RSI, Donchian-Mitte, MACD; Woche; 1h/4h-EMA20; Luecke; Regime ADX/ATR-Verhaeltnis/Choppiness)
+  auf ORB, Gold-Nacht, BTC T1/T2: 0 von 61 in BH; bestes BTC-T1 Vorwoche gruen (p 0,02 Lernen, haelt im Pruefen, aber nicht signifikant).
+- r867: 8 feste Regeln HTF-Richtung + Ausloeser auf 39 FTMO-Maerkten (Devisen, Indizes, Rohstoffe, Krypto): 0 von 312; Median-PF im Pruefen 0,80-0,89.
+  → **Lektion 319: Die bestehenden Kanten sind schon "rein" - Indikator-Filter schneiden Gewinner wie Verlierer. Klassische Indikator-Regeln tragen die FTMO-Kosten nicht.**
+
+## Lektion 320 (06.12.2026, r868) - Positionen mit festen Lots IMMER nach Marktwert pro Tag simulieren, nie am Ausstiegstag verbuchen
+- BTC-TREND (20 % Nennwert beim Einstieg) war in r858/r865 am Ausstiegstag verbucht: 2021 = +120.000 $ je 100K (ein Trade 10/2020 -> 2021, +350 %).
+- Nach Marktwert: 2021 +20.700; die Position waechst mit dem Kurs auf > 40 % des Kontos, ein BTC-Crashtag kostet bis -5,8 % -> FTMO-Tagesgrenze -> 90 % Kontoverlust.
+- Ohne TREND: Plan +4.800 $/Monat je 100K (2021-26), Rueckgang -16.300, Verlust 12 % der Pfade in 4 Jahren; TREND 10 %: +5.070, 14 %.
+  → **Lektion 320: Fuer Prop-Regeln zaehlt der schlimmste TAG nach Marktwert. Lange gehaltene Positionen mit festen Lots wachsen in Trends ueber jede Risikogrenze.**

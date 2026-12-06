@@ -167,6 +167,10 @@ Hinweise:
 | r862 | Sitzungs-Übergabe über alle Sitzungswechsel (Asien/London/NY/Abend) auf NQ/Gold/BTC, ≥ 3 Trades/Woche | 0 von 80; bestes Gold US-Tag→Abend dagegen PF 1,38/1,05 (0,45/Tag) |
 | r863 | Seltene große Asien/London/Wochenend-Signale NQ/Gold/BTC (ohne 3/Woche) | 0 von 36; bestes Gold London-Extrem→US PF 1,74/1,59 (p 0,005, BH verlangt 0,0028), aber 48 % Gold-EA-Tage → gleicher Effekt |
 | r864 | MT5-Test BTC-Plan-EA 2026 (Vantage, Teil1+Long20+Teil2+TREND) gegen Python | +5.129 EUR, PF 1,22; Teil1 66/66, Teil2 32/32, TREND 10/10 gleich (Korr. 1,00) → bestätigt; 2026 schwaches Teil1-Jahr (Python +0,4 R); Long20 zahlt Nacht-Swap (in r855 vergessen): Vorteil nach Swap ~+5,5 statt +9,4 R → bleibt an |
+| r865/r865b | Kontogröße für 10.000 $/Monat (EIN Konto) | ÜBERHOLT durch r868 (BTC-TREND war am Ausstiegstag verbucht → zu optimistisch) |
+| r866 | Indikator-/HTF-Filter (SMA, RSI, MACD, ADX, Choppiness, Woche, 1h/4h-EMA) für ORB, Gold-Nacht, BTC T1/T2 | 0 von 61 (BH 0); Gewichtung ändert Sharpe kaum (ORB 0,116→0,117) |
+| r867 | 8 HTF-Richtung + Indikator-Auslöser-Regeln (RSI2, EMA-Rücksetzer, Donchian 4h, MACD, Supertrend, Bollinger, Innenstab, Vortageshoch) auf 39 FTMO-Märkten | 0 von 312; nur 4h-Trendfolge auf Gold/BTC/ETH leicht positiv (bekannter Trend-Effekt) |
+| r868/r868b | **KORREKTUR BTC-TREND** nach Marktwert: Lots fix beim Einstieg → Position wächst auf > 40 % des Kontos, schlimmster Plan-Tag −5.786 $/100K → 90 % Kontoverlust (2021–26). r858-Tage bis Auszahlung und r865 zu optimistisch | **TREND aus (InpTR_An=false) oder max. 10 %**. Ohne TREND: 100K ~3.800 $/Mon (normal) / 5.300 (stark); **200K ~7.500 / 10.600 $/Mon**, mit Scaling 10K ab Monat ~11; Verlust 12 % in 4 J.; Risiko ×1,15 nicht tragbar |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
