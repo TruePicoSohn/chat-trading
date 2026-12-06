@@ -1,0 +1,10 @@
+{
+  "runde": "r908",
+  "datum": "2026-12-06",
+  "frage": "'Leichte Bewegung' (Ergebnis je Volumen hoch) als EIGENE Strategie auf NQ-Futures 2010-2026: Richtung eines Fensters handeln, wenn EFF des Fensters > 1 (relativ 20 Vortage); jeweils gegen die ungefilterte Fassung",
+  "regeln": {"S1": "Richtung Nacht (o 09:30 - o 18:00 Vortag), Einstieg 09:30", "S2": "Richtung Vor-Eroeffnung (o 09:30 - o 09:00), Einstieg 09:30", "S3": "Richtung erste 30 Min (c 09:59 - o 09:30), Einstieg 10:00"},
+  "ausfuehrung": "Stop 0,25 ATR14 (RTH-Spanne), Ziel 2R, raus 15:55; Kosten 0,006 % je Runde; Bewegung muss > 0,05 ATR sein",
+  "varianten": "je Regel: ungefiltert (U) und gefiltert EFF > 1 (F) -> 6 Varianten",
+  "split": "Lernen 2010-2017 / Pruefen 2018-2026",
+  "erfolg": "BH q 0,10 ueber 6 (Lernen, t-Test Mittel > 0) UND Pruefen PF > 1,15, Mittel > 0, doppelte Kosten PF > 1; fuer F zusaetzlich Pruefen-Mittel F > Pruefen-Mittel U"
+}
