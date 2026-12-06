@@ -1,0 +1,22 @@
+{
+  "runde": "r867",
+  "datum": "2026-12-06",
+  "frage": "Neue Strategien: hoehere Zeiteinheit (Tag/Woche) als Richtung + Indikator-Ausloeser auf 1 Std / 4 Std, alle FTMO-Maerkte mit Daten",
+  "maerkte": "24 Devisen (r785-Kosten in Pips), NSX SPX GRX FRX UKX JPX AUX HKX ETX (r785-Kosten %, ETX 0,015 %), UDX 0,03 %, XAG 0,10 %, WTI 0,05 %, BCO 0,05 %, XAU 0,012 %, BTC 0,09 %, ETH 0,09 %",
+  "finanzierung_je_nacht_17NY": "Devisen 0,003 %, UDX 0,005 %, Indizes 0,02 %, XAU 0,015 %, XAG/WTI/BCO 0,02 %, BTC/ETH 0,05 %",
+  "tagestrend": "auf (ab) = Vortagesschluss > (<) SMA50 UND SMA20 > (<) SMA50; Handelstag ab 17:00 NY; Wochentrend = Vorwoche Schluss > (<) SMA10 Wochen",
+  "regeln": {
+    "R1": "Tagestrend + RSI2 (1 Std) < 10 / > 90 -> Einstieg naechste Std; raus wenn Schluss ueber/unter SMA5 (1 Std), max 24 Std, Notstop 3 ATR14 (1 Std)",
+    "R2": "Tagestrend + Ruecksetzer an EMA20 (1 Std: Tief der Vorkerze <= EMA20) + Schluss ueber Vorkerzen-Hoch und EMA20 -> Stop Tief der 2 Kerzen, Ziel 2R, max 24 Std",
+    "R3": "Tagestrend + 4-Std-Schluss ueber 20-Kerzen-Hoch -> raus bei Schluss unter 10-Kerzen-Tief, Stop 2 ATR14 (4 Std), max 60 Kerzen",
+    "R4": "Wochentrend + MACD(12,26,9) 1 Std kreuzt Signal in Trendrichtung unterhalb/oberhalb 0 -> raus beim Gegenkreuz, Stop 2 ATR14, max 48 Std",
+    "R5": "Tagestrend + Supertrend(10,3) 4 Std wechselt in Trendrichtung -> raus beim Gegenwechsel, max 60 Kerzen",
+    "R6": "Tagestrend + 1-Std-Schluss unter/ueber Bollinger(20,2) gegen den Trend -> raus am Mittelband, Stop 2 ATR14, max 24 Std",
+    "R7": "Tagestrend + 4-Std-Innenstab, naechster Schluss bricht dessen Hoch/Tief in Trendrichtung -> Stop Gegenseite Innenstab, Ziel 2R, max 12 Kerzen",
+    "R8": "Wochentrend + 1-Std-Schluss ueber Vortageshoch (unter Vortagestief), erster je Tag -> Stop 0,5 ATR14 Tag, Ziel 1,5 ATR14 Tag, raus 17:00 NY"
+  },
+  "ausfuehrung": "Signal am Kerzenschluss, Einstieg zur Eroeffnung der naechsten Kerze; Stop/Ziel zum Level, Pfad O -> nahes Extrem -> fernes Extrem; eine Position je Markt und Regel",
+  "zeitraeume": "Lernen 2013-2019 / Pruefen 2020-2026 (BTC/ETH 2019-2022 / 2023-2026)",
+  "test_lernen": "einseitiger t-Test Mittel % je Trade > 0, n >= 30; BH-FDR q 0,10 ueber alle Regel x Markt",
+  "bestaetigung_pruefen": "PF > 1,10 UND Mittel > 0 UND PF mit doppelten Kosten > 1,0"
+}
