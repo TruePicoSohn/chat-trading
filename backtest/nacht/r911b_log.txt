@@ -1,0 +1,2 @@
+r911b Koerper 0,05-0,10 ATR  n  682 Mittel +0.087 | alle: EFF +0.346 (n 135) / nicht +0.023 (n 547) p 0.129 | bis 2017: EFF +0.468 (n 73) / nicht -0.063 (n 246) p 0.091 | ab 2018: EFF +0.202 (n 62) / nicht +0.094 (n 301) p 0.396
+r911b Koerper >= 0,10 ATR    n 1180 Mittel +0.479 | alle: EFF +0.477 (n 939) / nicht +0.490 (n 241) p 0.520 | bis 2017: EFF +0.289 (n 422) / nicht +0.367 (n 112) p 0.587 | ab 2018: EFF +0.630 (n 517) / nicht +0.596 (n 129) p 0.463
