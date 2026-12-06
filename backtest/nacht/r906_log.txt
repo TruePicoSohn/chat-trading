@@ -1,0 +1,16 @@
+r906 - QQQ ORB: 356 Trades PF 1.27 | EFF +0.396 (n 207) vs nicht +0.011 (n 149) | p 0.1185
+  AAPL : n 384 | EFF +0.016 (n 201) vs nicht -0.029 (n 183)
+  AMD  : n 397 | EFF -0.153 (n 226) vs nicht -0.197 (n 171)
+  AMZN : n 372 | EFF +0.086 (n 205) vs nicht -0.323 (n 167)
+  AVGO : n 385 | EFF -0.011 (n 194) vs nicht +0.046 (n 191)
+  COST : n 392 | EFF -0.141 (n 187) vs nicht -0.133 (n 205)
+  GOOGL: n 388 | EFF +0.010 (n 196) vs nicht -0.283 (n 192)
+  META : n 387 | EFF -0.208 (n 187) vs nicht -0.120 (n 200)
+  MSFT : n 387 | EFF -0.171 (n 199) vs nicht -0.089 (n 188)
+  NFLX : n 396 | EFF +0.132 (n 197) vs nicht -0.144 (n 199)
+  NVDA : n 394 | EFF +0.104 (n 211) vs nicht +0.037 (n 183)
+  TSLA : n 373 | EFF +0.171 (n 217) vs nicht +0.101 (n 156)
+  gepoolt: EFF -0.013 (n 2220) vs nicht -0.104 (n 2035) | p 0.1447 | Aktien mit EFF > nicht: 7 von 11
+  Q1: p 0.1185 | - | nicht
+  Q2: p 0.1447 | - | nicht
+  Diagnose NQ gleicher Zeitraum: 351 gemeinsame ORB-Tage | EFF-Einstufung NQ == QQQ an 87% | NQ-R EFF +0.645 vs nicht +0.053
