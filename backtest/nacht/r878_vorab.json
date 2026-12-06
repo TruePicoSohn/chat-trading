@@ -1,0 +1,21 @@
+{
+  "runde": "r878",
+  "datum": "2026-12-06",
+  "frage": "10.000 neue Varianten: 32 Indikator-Regeln x 3 Zeiteinheiten x mit/ohne HTF-Trend x 40 FTMO-Maerkte (7.680) + 61 TA-Lib-Kerzenmuster x 40 Maerkte Tageskerzen (2.440)",
+  "maerkte": "wie r867: 24 Devisen, NSX SPX GRX FRX UKX JPX AUX HKX ETX, UDX, XAG, WTI, BCO, XAU, BTC, ETH (Kosten und Finanzierung wie r867)",
+  "zeiteinheiten": {"H1": "Halten 8 Kerzen", "H4": "Halten 6 Kerzen", "D1": "Halten 5 Kerzen (Handelstag ab 17:00 NY)"},
+  "ausstieg": "fest nach Haltedauer, Notstop 3 x ATR14 der Zeiteinheit; Signal am Schluss, Einstieg naechste Eroeffnung, eine Position je Variante",
+  "htf_filter": "H1/H4: nur in Richtung Tagestrend (Vortag: Schluss > SMA50 und SMA20 > SMA50, bzw. umgekehrt); D1: nur in Richtung Wochentrend (Vorwoche Schluss vs SMA10)",
+  "regeln": ["RSI14 kreuzt 30 hoch long / 70 runter short", "RSI2 < 10 long / > 90 short", "RSI14 kreuzt 50", "Stoch(14,3) K kreuzt D unter 20 / ueber 80",
+             "CCI20 kreuzt -100 hoch long / +100 runter short", "CCI20 kreuzt +100 hoch long / -100 runter short", "Williams %R14 kreuzt -80 hoch / -20 runter",
+             "MACD kreuzt Signal", "MACD-Histogramm wechselt Vorzeichen", "EMA9/21 Kreuz", "EMA20/50 Kreuz", "SMA50/200 Kreuz", "Schluss kreuzt SMA20",
+             "Bollinger 20/2: zurueck ins Band (gegen)", "Bollinger 20/2 Ausbruch (mit)", "Keltner 20/1,5 Ausbruch", "Donchian 20 Ausbruch", "Donchian 55 Ausbruch",
+             "Donchian 20 Ausbruch dagegen", "ADX > 25 und DI-Kreuz", "Aroon 25 Kreuz", "Supertrend 10/3 Wechsel", "Parabolic SAR Wechsel",
+             "Ichimoku Tenkan/Kijun-Kreuz auf der richtigen Wolkenseite", "Heikin-Ashi Farbwechsel", "Innenstab-Ausbruch", "NR7-Ausbruch", "ROC10 Vorzeichenwechsel",
+             "Z-Score20 < -2 long / > 2 short", "3 Schluesse in Folge runter long / hoch short", "Luecke > 0,5 ATR dagegen", "Aussenstab in Schlussrichtung"],
+  "kerzen": "alle 61 talib.CDL*: +100 long, -100 short, Tageskerzen, ohne Filter",
+  "zeitraeume": "Lernen 2013-2019 / Pruefen 2020-2026 (BTC/ETH 2019-2022 / 2023-2026)",
+  "test_lernen": "einseitiger t-Test Mittel % je Trade > 0 (n >= 50); BH-FDR q 0,05 ueber ALLE Varianten (strenger wegen 10.000 Tests)",
+  "bestaetigung_pruefen": "PF > 1,10 UND Mittel > 0 UND PF mit doppelten Kosten > 1,0 UND n >= 30",
+  "zusatz": "Bericht: erwartete Zufallstreffer bei p < 0,01 (1 %) vs. tatsaechliche; je Regel Anteil Maerkte mit PF > 1 im Pruefen"
+}
