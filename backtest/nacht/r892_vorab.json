@@ -1,0 +1,9 @@
+{
+  "runde": "r892",
+  "datum": "2026-12-06",
+  "frage": "Selbst-anpassender Filter (wie r891) fuer die Beobachtungsliste: Gold-Nacht und BTC Teil 1",
+  "regel": "Gewicht 1,5 / 0,5 nur wenn in den letzten N Trades Mittel(bestaetigt) - Mittel(nicht) > 0, sonst 1; Gold N = 100, BTC N = 60",
+  "varianten": {"G1": "Gold-Nacht GEGEN den Tagestrend (Vortag Schluss vs SMA50)", "G2": "Gold-Nacht bei VIX (Vortag) > 20", "G3": "Gold-Nacht GEGEN die COT-Positionierung (Vorzeichen z)",
+                "B1": "BTC T1 mit Trend-Konsens >= 8 (14 Richtungsfilter r866)", "B2": "BTC T1 mit Vorwoche gruen in Richtung (W2)"},
+  "erfolg": "Sharpe (gewichtet) > Basis in BEIDEN Haelften (Gold bis 2017 / ab 2018; BTC bis 2022 / ab 2023) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 5"
+}
