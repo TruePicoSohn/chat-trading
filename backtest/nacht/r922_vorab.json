@@ -1,0 +1,8 @@
+{
+  "runde": "r922",
+  "datum": "2026-12-06",
+  "frage": "Gilt der Vor-Eroeffnungs-Filter (A1, adaptiv) auch fuer die Kern-A-FASSUNG IM EA (V2: Stop an der Gegenseite der Spanne 09:15-09:29)? Bisher nur mit ATR-Stop getestet",
+  "kern_a_v2": "NQ-Futures 2010-2026: Bewegung 09:30 -> Schluss 09:44 > 0,15 ATR14 (RTH-Spannen); Einstieg Eroeffnung 09:45; Stop Gegenseite der Spanne 09:15-09:29 (mind. 5 Kerzen); Risiko 4-150 Pkt (150 x Kurs/20000 vor 2019 skaliert); Ziel 2R; raus 15:55; Kosten 0,006 %",
+  "filter": "A1 = Vorzeichen(o 09:30 - o 09:00) == Richtung; adaptiv 1,5/0,5, n 250; p mit Gewichten auf Mittel 1 normiert; zusaetzlich EA-Gewichte 1,25/0,75",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND p < 0,05"
+}
