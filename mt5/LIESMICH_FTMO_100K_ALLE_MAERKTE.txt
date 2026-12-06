@@ -1,3 +1,7 @@
+NEU 06.12.2026 (r855): FTMO_BTC_Plan_EA - Teil-1-LONGS bis 20:00 NY (statt 16:00), mit FTMO-Kosten vorab getestet:
+  Lernen 2019-22 PF 1,52 -> 1,71, Pruefen 2023-26 PF 1,22 -> 1,32, Summe +16,4 -> +25,8 R. Shorts und Teil 2 unveraendert 16:00. Schalter InpLong20.
+  Nicht uebernommen: enger Stop/Ziel (schlechter), hoehere Schwelle k 1,5 (gleiche Summe), Stop fuer Teil 2 (schlechter), Kapitulations-Kauf (PF 1,28/1,05 mit FTMO-Kosten).
+
 NEU 06.12.2026 ABENDS: (1) MT5-Test des Nutzers Nasdaq-Alles-EA MIT ORB (Vantage NAS100 2026-01..11, 100K): +69.862 EUR, PF 1,46,
   Equity-Rueckgang max 9,4 %. Teile: Kern PF 1,58 (+27.722) | ORB PF 1,64 (+22.909, 135 Trades, Treffer 19 %) | V3 PF 1,25 (+16.165) | Rueckkauf PF 2,06 (+3.065).
   ORB gegen Python: 129 von 135 Tagen gleich, 96 % gleiches Ergebnis-Vorzeichen, Korrelation 0,95 -> Teil 6 arbeitet wie gerechnet.

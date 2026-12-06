@@ -1,0 +1,29 @@
+r855 - BTC US-Vormittag (FTMO-Kosten 0,09 %), 444 Signaltage 2019-2026, Ergebnis in R (Risiko je Trade gleich)
+  E Teil-1-Ausstieg:
+    T1|Basis     n  444 | PF Lernen 1.52 ( +21.2) | Pruefen 1.22 ( +16.4)
+    T1|0.15/3.0  n  444 | PF Lernen 1.15 ( +16.0) | Pruefen 1.09 ( +17.5)
+    T1|0.15/5.0  n  444 | PF Lernen 1.19 ( +21.2) | Pruefen 0.99 (  -1.0)
+    T1|0.15/0.0  n  444 | PF Lernen 1.15 ( +16.9) | Pruefen 1.04 (  +9.4)
+    T1|0.25/3.0  n  444 | PF Lernen 1.44 ( +32.8) | Pruefen 1.09 ( +13.4)
+    T1|0.25/5.0  n  444 | PF Lernen 1.45 ( +34.1) | Pruefen 1.18 ( +25.8)
+    T1|0.25/0.0  n  444 | PF Lernen 1.46 ( +34.8) | Pruefen 1.14 ( +20.5)
+    T1|0.35/3.0  n  444 | PF Lernen 1.51 ( +29.3) | Pruefen 1.25 ( +24.7)
+    T1|0.35/5.0  n  444 | PF Lernen 1.48 ( +27.4) | Pruefen 1.28 ( +28.1)
+    T1|0.35/0.0  n  444 | PF Lernen 1.49 ( +28.3) | Pruefen 1.24 ( +23.8)
+    T1|L20       n  444 | PF Lernen 1.71 ( +30.0) | Pruefen 1.32 ( +25.8)
+  -> E: Lern-Bester T1|L20 | Pruefen PF 1.32 vs 1.22, Summe +25.8 vs +16.4 -> UEBERNEHMEN
+
+  K Teil-1-Schwelle (Trades unter der Schwelle fallen weg -> Summe ueber alle Tage):
+    T1|Basis     n  444 | PF Lernen 1.52 ( +21.2) | Pruefen 1.22 ( +16.4)
+    T1|k1.25     n  444 | PF Lernen 1.55 ( +15.3) | Pruefen 1.16 (  +8.5)
+    T1|k1.5      n  444 | PF Lernen 1.73 ( +13.3) | Pruefen 1.49 ( +16.0)
+  -> K: Lern-Bester T1|k1.5 | Pruefen PF 1.49 vs 1.22, Summe +16.0 vs +16.4 -> Basis bleibt
+
+  T2 Teil-2-Stop:
+    T2|Basis     n  194 | PF Lernen 2.21 ( +19.3) | Pruefen 1.61 ( +18.7)
+    T2|Stop      n  194 | PF Lernen 1.73 ( +13.3) | Pruefen 1.49 ( +16.0)
+  -> T2: Lern-Bester T2|Stop | Pruefen PF 1.49 vs 1.61, Summe +16.0 vs +18.7 -> Basis bleibt
+
+  NEU Kapitulations-Kauf (z <= -4, 60 Min), % vom Kurs:
+    K1 (ohne Stop): Trades 878 | PF Lernen 1.28 (n 429) Pruefen 1.05 (n 449) | doppelte Kosten 0.84 | Summe +89.7 % | nicht bestanden
+    K2 (Notfall-Stop 3 %): Trades 878 | PF Lernen 1.13 (n 429) Pruefen 0.93 (n 449) | doppelte Kosten 0.76 | Summe +25.9 % | nicht bestanden

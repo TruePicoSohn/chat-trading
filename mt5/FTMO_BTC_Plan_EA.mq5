@@ -1,4 +1,12 @@
 //+------------------------------------------------------------------+
+//|  STAND 06.12.2026 (r855, FTMO-Kosten 0,09 %/Runde): NEU Teil-1-    |
+//|  LONGS bleiben bis 20:00 NY offen (statt 16:00), Shorts + Teil 2   |
+//|  weiter 16:00. Test: Lernen 2019-22 PF 1,52 -> 1,71, Pruefen       |
+//|  2023-26 PF 1,22 -> 1,32, Summe +16,4 -> +25,8 R (vorab festgelegt).|
+//|  Ausschalten: InpLong20 = false. Kapitulations-Kauf mit FTMO-Kosten |
+//|  durchgefallen (PF 1,28/1,05) - nicht eingebaut. NICHT kompiliert. |
+//+------------------------------------------------------------------+
+//+------------------------------------------------------------------+
 //|  FTMO_BTC_Plan_EA   - FTMO 100K PLAN (29.11.2026, Investor-PDF r750)  |
 //|  Gleiche Regeln wie BTC_US_Vormittag_V2_EA         ; nur die Standardwerte sind fuer FTMO   |
 //|  100K eingestellt: Risiko Teil 1 = 0,625 % (Teil 2 gleiche Lots), Magic 20261232. |
@@ -43,6 +51,8 @@ input group "Regel (getestet)"
 input int    InpSignalVon   = 830;     // Signal ab (HHMM NY)
 input int    InpEinstieg    = 1100;    // Einstieg / Signal-Ende (HHMM NY)
 input int    InpAusstieg    = 1600;    // Ausstieg (HHMM NY)
+input bool   InpLong20      = true;    // r855: Teil-1-LONGS bis InpLongAus offen lassen (Shorts/Teil 2 bleiben bei InpAusstieg)
+input int    InpLongAus     = 2000;    // Ausstieg Teil-1-Longs (HHMM NY, nach dem 18:00-Tageswechsel)
 input double InpK1          = 1.0;     // Teil 1: Schwelle (x ATR x Wurzel(Fensteranteil))
 input double InpStop1ATR    = 0.5;     // Teil 1: Stop (x ATR20)
 input double InpK2          = 1.5;     // Teil 2: Schwelle
@@ -252,6 +262,13 @@ void OnTick()
    {
       if(!PositionSelectByTicket(tks[i])) continue;
       int posTag = TagId((datetime)PositionGetInteger(POSITION_TIME));
+      bool lang20 = InpLong20 && (ENUM_POSITION_TYPE)PositionGetInteger(POSITION_TYPE) == POSITION_TYPE_BUY && StringFind(PositionGetString(POSITION_COMMENT), "Teil1") >= 0;
+      if(lang20)                                                          // r855: Long Teil 1 bis 20:00 NY (ueber den 18:00-Tageswechsel)
+      {
+         if(posTag != tagHeute && !(tagHeute == posTag + 1 && ts < TsMin(HHMM(InpLongAus))))
+         { if(trade.PositionClose(tks[i])) meldung = "Ausstieg 20:00 (Long Teil 1)"; else Print("BTC-VM: Schliessen fehlgeschlagen - ", trade.ResultRetcodeDescription()); }
+         continue;
+      }
       if(posTag != tagHeute || ts >= TsMin(HHMM(InpAusstieg)))
       { if(trade.PositionClose(tks[i])) meldung = posTag != tagHeute ? "Sitzungswechsel - geschlossen" : "Ausstieg 16:00"; else Print("BTC-VM: Schliessen fehlgeschlagen - ", trade.ResultRetcodeDescription()); }
    }

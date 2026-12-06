@@ -2858,3 +2858,12 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - Filter fuer ORB 5 Min: an Nachrichtentagen nur mit der 08:30-09:29-Richtung (O1) oder ganz auslassen (O2): PF minimal hoeher (1,62 -> 1,63/1,67), aber Summe 905 -> 800/763 R
   -> ORB an Nachrichtentagen ist profitabel, NICHT abschalten.
   → **Lektion 312: Die Nachrichtenkerze um 08:30 laeuft eher zurueck als weiter, aber nicht genug fuer die Kosten. Kalender-Filter kosten den ORB-Teil Gewinn - Nachrichtentage bleiben drin.**
+
+## Lektion 313 (06.12.2026, r855) - BTC-Bot mit FTMO-Kosten: Longs bis 20:00 halten verbessert ihn; enger Stop und Kapitulations-Kauf nicht
+- Vorab 52c6ec7, Binance 1-Min 2019-26, Kosten 0,09 %/Runde, Auswahl im Lernen 2019-22, Bestaetigung im Pruefen 2023-26 (R bei gleichem Risiko).
+- Teil-1-Ausstieg: Lern-Bester "Longs bis 20:00" PF 1,52 -> 1,71 / Pruefen 1,22 -> 1,32, Summe +16,4 -> +25,8 R -> UEBERNOMMEN (bestaetigt r730 A1).
+  Enger Stop 0,15-0,35 ATR mit Ziel 3R/5R: Pruefen PF 0,99-1,28, nicht besser. Schwelle k 1,5: PF 1,49 aber Summe gleich (16,0 vs 16,4) -> Basis.
+  Teil 2 mit Stop 0,5 ATR: schlechter (PF 1,49 vs 1,61) -> ohne Stop bleibt.
+- Kapitulations-Kauf (z <= -4, 60 Min): mit FTMO-Kosten PF 1,28 / 1,05 (doppelte Kosten 0,84), mit 3-%-Stop 1,13 / 0,93 -> NICHT eingebaut.
+  → **Lektion 313: Die "enger Stop + grosses Ziel"-Struktur ist kein Allheilmittel - sie wirkt nur beim Nasdaq-ORB. Bei BTC hilft die Asien-/Abend-Drift
+  (Longs laenger halten); bei 0,09 % FTMO-Kosten ueberleben nur Regeln mit grossen Bewegungen je Trade.**
