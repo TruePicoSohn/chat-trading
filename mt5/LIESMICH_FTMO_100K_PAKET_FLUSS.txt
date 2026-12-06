@@ -5,7 +5,7 @@ FTMO SWING 100K - ALLE BOTS FUER MT5 (Stand 06.12.2026 spaet, r903)
 
 DATEI                          CHART            MAGIC                     EINSTELLUNG
 FTMO_Nasdaq_Alles_Fluss_EA     US100.cash M1    20261230, 50-58, 60, 63   NEU: Kern A+B 0,56 %, V3 7,9 $/Pkt, 9 Rueckkauf je 5 %,
-                                                                          ORB 5 Min 0,25 % + Filter (ORB x EFF 1,25/0,5,
+                                                                          ORB 5 Min 0,25 % + Filter (ORB x leichte Eroeffnung 1,25/0,5,
                                                                           Kern A x Vor-Eroeffnung 1,25/0,75, adaptiv)
 FTMO_Gold_Plan_EA              XAUUSD           20261231                  Gold-Nacht NEU + ALT je 0,625 %; TREND jetzt AUS
 FTMO_BTC_Plan_EA               BTCUSD           20261232                  BTC US-Vormittag 0,625 %, Longs bis 20:00; TREND jetzt AUS
@@ -21,7 +21,7 @@ GEAENDERT GEGENUEBER DEM LETZTEN PAKET
 - Optional weiter moeglich: Yen_Kreuze_Tokio_Fixing_EA (altes Paket) - NICHT in der Rechnung unten.
 
 ERWARTUNG (FTMO Swing 100K, diese 4 EAs, 1.500 Pfade x 4 Jahre aus echten Monaten, Median, r903c)
-                                 Jahr 1    Jahr 2    Schnitt 4 J.   Konto verloren   >= 10.000 $/Mon im Schnitt
+                                 Jahr 1    Jahr 2    Schnitt 4 J.   Konto verloren
   Monate 2021-2026 (normal)      2.582 $   6.981 $   8.053 $/Mon    11 %   (mit EFF-Option: 8.172 $ / 9 %)
   nur Monate 2025-2026 (stark)   4.152 $   9.943 $  11.697 $/Mon     4 %   (mit EFF-Option: 12.112 $ / 2 %)
   (ohne die neuen Filter: 7.164 $/Mon bei 13 % Verlust bzw. 11.022 $ bei 3 %)
