@@ -1,0 +1,14 @@
+{
+  "runde": "r850",
+  "datum": "2026-12-06",
+  "frage": "Mehr aus dem Nasdaq-Eroeffnungs-Fund holen: zusaetzliche Trades an Tagen OHNE ORB-5-Signal bzw. nach einem gestoppten ORB-Trade.",
+  "regeln": {
+    "S2": "Tage ohne ORB-5-Signal (Koerper 09:30-09:35 <= 0,1 ATR): gleiche Regel auf die Kerze 09:35-09:40 (Koerper > 0,1 ATR -> Einstieg 09:40, Stop 0,1 ATR, Ziel 10R, raus 15:55).",
+    "S3": "Tage ohne S1/S2-Signal: gleiche Regel auf 09:40-09:45 -> Einstieg 09:45.",
+    "U1": "ORB-5-Trade bis 10:30 gestoppt -> sofort Gegenrichtung zum Stop-Kurs, Stop 0,1 ATR, Ziel 10R, raus 15:55 (Fehlausbruch kehrt um).",
+    "U2": "wie U1, aber Gegenrichtung mit Stop 0,2 ATR, Ziel 5R."
+  },
+  "daten": "NQ 1-Min Databento 2010-06..2026-11, 09:30-15:55, Kosten 0,006 % je Runde. Lernen 2010-17, Pruefen 2018-26.",
+  "bestehen": "PF > 1,15 in Lernen UND Pruefen, >= 40 Trades je Zeitraum, doppelte Kosten Pruefen > 1,0, BH-FDR q 0,10 ueber 4. Danach Korrelation mit ORB 5 Min + FTMO-Plan-Wirkung.",
+  "art": "vorab festgelegt, 4 Regeln."
+}
