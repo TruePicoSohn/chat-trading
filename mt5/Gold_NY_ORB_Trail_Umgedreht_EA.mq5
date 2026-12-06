@@ -1,8 +1,5 @@
 //+------------------------------------------------------------------+
-//|  Gold_NY_ORB_Trail_Umgedreht_EA.mq5                               |
-//|  UMGEDREHT (Nutzer 06.12.2026): Long-Signal -> SHORT, Short-Signal|
-//|  -> LONG (InpUmdrehen). Stop/Ziel/Trailing unveraendert.          |
-//|  NICHT getestet (auf Wunsch). Original r840: 0/18 Jahre im Plus.  |
+//|  Gold_NY_ORB_Trail_EA.mq5                                         |
 //|  Gleiche Regeln wie das Pine-Skript "MGC Gold NY Open ORB"        |
 //|  (ChatGPT-ORB auf Gold uebertragen, Logik 1:1):                   |
 //|   - ORB = Hoch/Tief 09:15-09:30 New York (einstellbar)            |
@@ -32,7 +29,6 @@ input int     InpHandelBis  = 1600;    // Handel bis / Schluss aller Positionen 
 
 input group "Strategie"
 input bool    InpSchluss    = true;    // Ausbruch nur per Kerzenschluss (false = Docht reicht)
-input bool    InpUmdrehen   = true;    // Umgedreht: Ausbruch nach oben -> Short, nach unten -> Long
 input bool    InpEinProTag  = false;   // Max. 1 Trade pro Tag
 input bool    InpLong       = true;    // Long erlauben
 input bool    InpShort      = true;    // Short erlauben
@@ -50,7 +46,7 @@ input int     InpGMTOffset  = 2;       // fester Offset der Serverzeit zu GMT (n
 input int     InpVorSchluss = 5;       // Minuten vor Ende der Broker-Handelszeit flat
 
 input group "Sonstiges"
-input ulong   InpMagic      = 20260932; // Magic Number (Original 20260931)
+input ulong   InpMagic      = 20260931; // Magic Number
 input int     InpSlippage   = 50;       // Max. Abweichung (Punkte)
 input bool    InpZeichnen   = true;     // ORB einzeichnen
 
@@ -211,8 +207,7 @@ void OnTick()
    {
       bool lang = InpSchluss ? k.close > orbH : k.high > orbH;
       bool kurz = InpSchluss ? k.close < orbL : k.low < orbL;
-      if(InpUmdrehen) { bool tmp = lang; lang = kurz; kurz = tmp; }      // umgedreht: InpLong/InpShort gelten fuer die echte Trade-Richtung
-      int sig = (InpLong && lang) ? 1 : (InpShort && kurz) ? -1 : 0;
+      int sig = (InpLong && kurz) ? 1 : (InpShort && lang) ? -1 : 0;
       if(sig != 0)
       {
          bool kauf = sig > 0;
