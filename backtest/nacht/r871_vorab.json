@@ -1,0 +1,12 @@
+{
+  "runde": "r871",
+  "datum": "2026-12-06",
+  "frage": "Neue/seltenere Indikatoren (Tag, nur bis Vortag) als Hilfe fuer ORB, GOLD, BTC_T1, BTC_T2 (Trades/R aus r866_trades.parquet)",
+  "regime": {"N1": "Kaufman-Effizienz ER10 > 0,3", "N2": "ER10 < 0,15", "N3": "Hurst (R/S, 100 Tage) > 0,55", "N4": "Hurst < 0,45",
+             "N5": "TTM-Squeeze an (Bollinger 20/2 innerhalb Keltner 20/1,5)", "N6": "Squeeze gestern an, heute aus", "N12": "Ulcer-Index 14 > Median 100", "N16": "Vola-Perzentil (20 T in 252 T) > 0,8"},
+  "richtung": {"N7": "Aroon-25-Oszillator > 0", "N8": "Vortex 14: VI+ > VI-", "N9": "Fisher-Transform 10 > 0", "N10": "KAMA(10,2,30) steigt",
+               "N11": "Connors-RSI(3,2,100) < 30 fuer Long / > 70 fuer Short (Ruecksetzer in Handelsrichtung)", "N13": "Z-Score (Schluss-SMA20)/Std20 gegen Handelsrichtung < -1 (ueberdehnt gegen)",
+               "N14": "Regressions-Steigung 20 > 0", "N15": "Schluss im oberen 20 % des 55-Tage-Kanals (Short: unteren 20 %)", "NK": "Konsens: >= 5 von N7,N8,N9,N10,N14,N15 zustimmend"},
+  "test": "wie r866: Welch-t Lernen zustimmend > Rest (n >= 30 je Gruppe), BH-FDR q 0,10 ueber alle; Pruefen: Mittel zustimmend > Rest UND Gewicht-Sharpe > Basis UND hart PF > Basis",
+  "zeitraeume": "NQ/Gold Lernen bis 2017, BTC 2019-2022"
+}
