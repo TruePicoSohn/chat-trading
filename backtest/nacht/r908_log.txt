@@ -1,0 +1,7 @@
+r908 - leichte Bewegung als eigene Strategie | 6 Varianten | BH q 0,10: 0 | BESTANDEN: 0
+  S3F  | Lernen n  830 PF 1.09 Mittel +0.056 p 0.1173 | Pruefen n  961 PF 1.18 Mittel +0.103 dopp.K 1.14 | - nicht
+  S3U  | Lernen n 1604 PF 1.05 Mittel +0.028 p 0.2024 | Pruefen n 1910 PF 1.09 Mittel +0.052 dopp.K 1.06 | - nicht
+  S2U  | Lernen n 1059 PF 1.00 Mittel -0.002 p 0.5205 | Pruefen n 1233 PF 1.09 Mittel +0.058 dopp.K 1.06 | - nicht
+  S2F  | Lernen n  730 PF 1.00 Mittel -0.003 p 0.5206 | Pruefen n  874 PF 1.07 Mittel +0.041 dopp.K 1.04 | - nicht
+  S1F  | Lernen n  598 PF 0.94 Mittel -0.042 p 0.7775 | Pruefen n  729 PF 1.06 Mittel +0.041 dopp.K 1.04 | - nicht
+  S1U  | Lernen n 1289 PF 0.90 Mittel -0.068 p 0.9653 | Pruefen n 1570 PF 0.97 Mittel -0.018 dopp.K 0.95 | - nicht
