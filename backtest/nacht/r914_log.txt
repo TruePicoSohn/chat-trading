@@ -1,0 +1,10 @@
+  Nachbar X1 n=60: n 584 | Sharpe 0.081->0.091 | H1 -0.020->-0.020 | H2 0.117->0.123 | b/nicht +0.485/-0.192 (Anteil 98%) | p 0.0097 | -
+  Nachbar X1 n=150: n 494 | Sharpe 0.094->0.110 | H1 -0.068->-0.068 | H2 0.117->0.131 | b/nicht +0.485/-0.192 (Anteil 98%) | p 0.0026 | -
+  Nachbar X2 n=60: n 583 | Sharpe 0.084->0.088 | H1 -0.020->-0.018 | H2 0.121->0.129 | b/nicht +0.561/+0.314 (Anteil 72%) | p 0.1290 | beide
+  Nachbar X2 n=150: n 493 | Sharpe 0.098->0.092 | H1 -0.068->-0.071 | H2 0.121->0.116 | b/nicht +0.561/+0.314 (Anteil 72%) | p 0.4185 | -
+  Nachbar X3 n=60: n 584 | Sharpe 0.082->0.080 | H1 -0.020->-0.011 | H2 0.118->0.119 | b/nicht +0.419/+0.652 (Anteil 75%) | p 0.1932 | beide
+  Nachbar X3 n=150: n 494 | Sharpe 0.095->0.095 | H1 -0.068->-0.054 | H2 0.118->0.120 | b/nicht +0.419/+0.652 (Anteil 75%) | p 0.2231 | beide
+r914 - Gold-Nacht x verwandte Maerkte | 3 Hypothesen | BH q 0,10: 1 | BESTANDEN: 0
+  X1 n 544 | Sharpe 0.082->0.094 | H1 -0.059->-0.059 | H2 0.117->0.124 | b/nicht +0.485/-0.192 (Anteil 98%) | p 0.0087 | - | BH nicht
+  X3 n 544 | Sharpe 0.083->0.088 | H1 -0.059->-0.035 | H2 0.118->0.124 | b/nicht +0.419/+0.652 (Anteil 75%) | p 0.0985 | beide | - nicht
+  X2 n 543 | Sharpe 0.086->0.084 | H1 -0.059->-0.105 | H2 0.121->0.128 | b/nicht +0.561/+0.314 (Anteil 72%) | p 0.3048 | - | - nicht
