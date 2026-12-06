@@ -1,0 +1,15 @@
+{
+  "runde": "r899",
+  "datum": "2026-12-06",
+  "frage": "Orderflow ueber lange Historie als adaptive Bestaetigung: (a) NQ-Futures 2010-2026 mit geschaetztem Delta (Bulk Volume Classification / Tick-Regel aus 1-Min-Kerzen), vorab gegen echtes MNQ-Tick-Delta geprueft; (b) BTC-Bots 2019-2026 mit ECHTEM Binance-Taker-Fluss",
+  "diagnose": "BVC- und Tick-Regel-Delta vs echtes MNQ-Delta: Korrelation je Kerze, je Fenster 09:00-09:30 und Nacht; Vorzeichen-Gleichheit; Anteil BVC-Vorzeichen == Preis-Vorzeichen (Redundanz zu A1)",
+  "merkmale": {"BVC": "Delta = v * (2*Phi(dp/sigma) - 1), sigma = rollende Std der 1-Min-Aenderung (1000 Kerzen, vorher), nur innerhalb desselben Kontrakts",
+               "TR": "Delta = v * sign(dp)",
+               "Fenster": "V = 09:00-09:30, N = 18:00 Vortag - 09:30",
+               "BTC": "Taker-Ungleichgewicht (2*Taker-Kauf - Volumen)/Volumen 08:30-11:00 NY (= Signalfenster der BTC-Bots), BTC bzw. ETH"},
+  "hypothesen": {"F1": "ORB-Fut x BVC-V", "F2": "KA-Fut x BVC-V", "F3": "ORB-Fut x BVC-N", "F4": "KA-Fut x BVC-N", "F5": "ORB-Fut x TR-V", "F6": "KA-Fut x TR-V",
+                 "F7": "BTC_T1 x BTC-Fluss", "F8": "BTC_T2 x BTC-Fluss", "F9": "BTC_T1 x ETH-Fluss", "F10": "BTC_T2 x ETH-Fluss"},
+  "filter": "Bestaetigung = Vorzeichen Merkmal == Richtung; Gewicht 1,5/0,5 nur wenn in den letzten n Trades Mittel(best.) - Mittel(nicht) > 0; n = 250 (NQ), 150 (BTC_T1), 80 (BTC_T2); Bewertung ab Trade n",
+  "erfolg": "Sharpe gewichtet > Basis in BEIDEN Haelften (NQ bis 2017 / ab 2018; BTC bis 2022 / ab 2023) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 10",
+  "zusatz": "nur bei Bestehen: Wirkung neben dem bestehenden Preis-Filter A1 (Korrelation der Gewichte)"
+}
