@@ -1,0 +1,14 @@
+{
+  "runde": "r901",
+  "datum": "2026-12-06",
+  "frage": "Echtes Volumen (Teilnahme / Aufwand-gegen-Ergebnis) als adaptive Bestaetigung fuer ORB und Kern-A, NQ-Futures 2010-2026",
+  "merkmale": {
+    "RV_E": "relatives Volumen Eroeffnungsfenster (ORB 09:30-09:35, KA 09:30-09:45) / Mittel desselben Fensters der 20 Vortage; b = RV > 1",
+    "RV_P": "relatives Volumen 08:00-09:30 / Mittel der 20 Vortage; b = RV > 1",
+    "EFF": "Ergebnis je Aufwand im Eroeffnungsfenster: |Schluss - Eroeffnung| / Volumen, relativ zum Mittel der 20 Vortage; b = > 1 (wenig Absorption)",
+    "RV_N": "relatives Volumen Nacht 18:00-09:30 / Mittel der 20 Vortage; b = RV > 1"
+  },
+  "hypothesen": {"V1": "ORB x RV_E", "V2": "KA x RV_E", "V3": "ORB x RV_P", "V4": "KA x RV_P", "V5": "ORB x EFF", "V6": "KA x EFF", "V7": "ORB x RV_N", "V8": "KA x RV_N"},
+  "filter": "Gewicht 1,5 (b) / 0,5 (nicht b) nur wenn in den letzten 250 Trades Mittel(b) - Mittel(nicht b) > 0; Bewertung ab Trade 250",
+  "erfolg": "Sharpe gewichtet > Basis in BEIDEN Haelften (bis 2017 / ab 2018) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 8; bei Bestehen Kopf-an-Kopf gegen A1 und Kombination"
+}
