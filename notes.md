@@ -155,6 +155,7 @@ Hinweise:
 | r849–r851 | Intensive Runde Gold/Nasdaq: enger Stop auf Kern A/B/Gold-Signal, ORB-Ausstiege, ORB-Zusatzsignale, Gold-Swing | nichts schlägt die bestehenden Regeln im Prüfzeitraum (PF UND Summe); ORB-Kante nur erste 5-Min-Kerze; Gold-Swing nur Bullenmarkt 2018–26 |
 | r852 | Wirtschaftskalender (08:30-Nachrichtentage aus Daten, FOMC) für Gold + Nasdaq | 0 von 7 Regeln; ORB an Nachrichtentagen weiter handeln (Filter kosten 100–140 R) |
 | r853 | MT5-Test Nasdaq-Alles-EA MIT ORB (Vantage 2026) | +69.862 EUR, PF 1,46; ORB PF 1,64 (+22.909), 129/135 Tage = Python, Korr. 0,95 → bestätigt; Feiertags-Sperre für ORB ergänzt; Gold-Trendfolger als Teil TREND in FTMO_Gold_Plan_EA (Nutzerwunsch, Test nicht bestanden, 0,5 %) |
+| r854 | ORB 5 Min umgedreht (Nutzerfrage, beschreibend) | Original 19 % Treffer PF 1,56 (+905 R); Gegenrichtung gleicher Stop/Ziel 11 % PF 0,75 (−439 R); Spiegelbild (Ziel 1R/Stop 10R) 81 % Treffer PF 0,57 (−1.099 R) → nicht umdrehen |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

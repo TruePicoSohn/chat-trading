@@ -1,0 +1,4 @@
+r854 - ORB 5 Min umgedreht, NQ 2010-2026, R je Trade (1R = 0,1 ATR), Kosten 0,006 %
+  ORB wie im Bot (mit Kerze, Stop 1R, Ziel 10R)        Treffer  19% | PF 1.56 (2010-17 1.48, 2018-26 1.62) | Summe   +905 R | 2026 +96 R
+  (a) Gegenrichtung, Stop 1R, Ziel 10R                 Treffer  11% | PF 0.75 (2010-17 0.80, 2018-26 0.72) | Summe   -439 R | 2026 -48 R
+  (b) Spiegelbild: Gegenrichtung, Ziel 1R, Stop 10R    Treffer  81% | PF 0.57 (2010-17 0.59, 2018-26 0.56) | Summe  -1099 R | 2026 -108 R
