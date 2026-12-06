@@ -1,0 +1,5 @@
+r925 - Pfad-Effizienz fuer KA/KB/V3 | 4 Hypothesen | BH q 0,10: 1 | BESTANDEN: 1
+  E3 KB x ER5    n 1021 | Sharpe 0.080->0.097 | H1 0.046->0.071 | H2 0.098->0.111 | b/nicht +0.170/+0.029 (Anteil 43%) | p 0.0202 | beide BH BESTANDEN
+  E2 KA x ER5    n 1761 | Sharpe 0.082->0.089 | H1 0.042->0.060 | H2 0.107->0.108 | b/nicht +0.407/+0.084 (Anteil 57%) | p 0.0523 | beide - nicht
+  E1 KA x ER15   n 1761 | Sharpe 0.082->0.085 | H1 0.042->0.047 | H2 0.107->0.107 | b/nicht +0.328/+0.030 (Anteil 80%) | p 0.1739 | beide - nicht
+  E4 V3 x ER5    n 1232 | Sharpe 0.095->0.094 | H1 0.059->0.042 | H2 0.101->0.102 | b/nicht +23.989/+19.949 (Anteil 49%) | p 0.5604 | - - nicht
