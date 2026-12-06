@@ -1,0 +1,10 @@
+{
+  "runde": "r889",
+  "datum": "2026-12-06",
+  "frage": "Orderflow als AUSSTIEG fuer ORB und Kern-A (MNQ-Tick-Kerzen r884, beide Varianten auf denselben MNQ-1-Min-Kerzen simuliert)",
+  "basis": {"ORB": "09:35 Einstieg in Richtung 09:30-09:35-Koerper (> 0,05 ATR14), Stop 0,1 ATR, Ziel 10R, raus 15:55", "KA": "09:45 Einstieg in Richtung 09:30-09:45 (> 0,15 ATR), Stop 0,25 ATR, Ziel 2R, raus 15:55"},
+  "ausstieg": {"X5": "nach Schluss einer 5-Min-Kerze mit Delta GEGEN die Position, |Delta|/Vol >= gleitendes 90-%-Quantil (100 Kerzen) und Vol >= 1,5 x Median (20) -> raus zur naechsten Eroeffnung",
+               "X15": "wie X5 mit 15-Min-Kerzen"},
+  "zeitraeume": "Lernen 25.11.2024-30.11.2025 / Pruefen 01.12.2025-24.11.2026",
+  "test": "gepaarter Vergleich R(Ausstieg) - R(Basis) je Trade: einseitiger t-Test Lernen > 0, BH q 0,10 ueber 4; Pruefen: Mittel der Differenz > 0 mit p < 0,05 UND Sharpe besser"
+}
