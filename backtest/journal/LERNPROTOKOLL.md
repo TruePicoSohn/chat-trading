@@ -2926,3 +2926,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - r871 16 neue Indikatoren 0/49; Gold-Trendfilter kippen um 2018 (Lernen stark positiv, Pruefen negativ) -> Regimewechsel, kein fester Filter.
   → **Lektion 321: Mehr Kombinationen = mehr Zufallstreffer, nicht mehr Kante. Fuer ein 100K-Konto bleibt der Scaling-Plan der einzige belegte Weg zu 10.000 $/Monat.
   Knappe Kandidaten (ORB bei ER < 0,15, BTC-T1 mit Trend-Konsens, Gold-Nacht gegen Trend) nur vorwaerts beobachten, nicht nachtraeglich bauen.**
+
+## Lektion 322 (06.12.2026, r872-r877) - 3. Suchblock: neue Informationsquellen (Devisen-Querschnitt, Fixing, VIX, COT) - nichts besteht, aber Gold-Nacht zeigt ein stimmiges Muster
+- r872 Devisen-Querschnitt/Momentum 0/8 (FX-Momentum seit 2013 negativ), r873 Monatsende-Fixing 0/7, r874 ORB-Struktur auf Devisen 0/7, r876 VIX 0/22, r877 COT 0/13.
+- r875 Puffer: 1. Auszahlung bei allen Puffern ~Monat 6; 10 % bleibt (wenig weniger Geld, deutlich weniger Kontoverlust).
+- Gold-Nacht in drei unabhaengigen Quellen besser in "Stress/gegen den Strom": gegen den Tagestrend (r869/r871), bei VIX > 30 (r876), gegen die COT-Positionierung (r877);
+  jeweils Lernen UND Pruefen in gleicher Richtung, aber einzeln nicht signifikant und vermutlich EIN Effekt (Spekulanten folgen dem Trend).
+  → **Lektion 322: Ein Muster, das in mehreren Quellen auftaucht, ist ein Hinweis, kein Beweis - alle Daten 2009-2026 sind gesehen. Nur vorwaerts pruefen
+  (Gold-Nacht-Trades ab jetzt mit Trend-/VIX-/COT-Lage protokollieren), nicht nachtraeglich einbauen.**

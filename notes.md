@@ -176,6 +176,12 @@ Hinweise:
 | r869 C | Risiko nach Kontostand (Challenge x1,5/x2, Bremse unter Startwert, Boost) | Lern-Wahl C3 (Bremse) im Prüfen 92 % Kontoverlust → nicht bestanden; Challenge x1,5: 1. Auszahlung ~1 Monat früher, aber mehr Neukäufe |
 | r870 | ORB weiterdenken: Stop-and-Reverse, Wiedereinstieg, Gewinner über Nacht | 0 von 4 (PF Prüfen 0,91/0,92/0,88/1,01) → Basis-ORB bleibt |
 | r871 | 16 neue Indikatoren (Kaufman-ER, Hurst, TTM-Squeeze, Aroon, Vortex, Fisher, KAMA, Connors-RSI, Ulcer, Z-Score, Regression, 55-Kanal, Vola-Perzentil, Konsens) als Hilfe | 0 von 49; Gold-Trendfilter kippen 2018 (vorher besser, danach schlechter); ORB bei ER<0,15 PF 1,77 im Prüfen (nicht signifikant) |
+| r872 | Devisen-Querschnitt (stärkste vs schwächste Währung, 1/4/13 Wochen, Momentum/Umkehr) + Zeitreihen-Momentum je Paar (24 FTMO-Paare) | 0 von 8; FX-Momentum 2013–26 negativ; 4-Wochen-Umkehr Sharpe 0,21/0,60 (nicht signifikant) |
+| r873 | Monatsende-Absicherungsflüsse zum London-Fixing (Melvin & Prins) | 0 von 7 (seit Fixing-Reform weg) |
+| r874 | 5-Min-Eröffnungsstruktur auf Devisen (London 08:00, NY 08:30, Tokio 09:00) | 0 von 7 (PF 0,60–1,02) → ORB-Kante nur Nasdaq |
+| r875 | Puffer 2,5/5/7,5/10 % (EIN 100K, korrigierter Plan) | 1. Auszahlung ~Monat 6 bei allen; 4 J. ~7.000–7.100 $/Mon (normal) / 11.400–11.700 (stark); Verlust 11 % (10 %) bis 43 % (2,5 %) → 10 % bleibt |
+| r876 | VIX + Laufzeitstruktur als Hilfe (Daten CBOE → btc/cboe/) | 0 von 22; Gold-Nacht bei VIX > 30 besser in beiden Zeiträumen (nicht signifikant) |
+| r877 | COT-Positionierung (CFTC) als Hilfe | 0 von 13; Gold-Nacht GEGEN die Spekulanten besser (+0,80/+1,56 R vs +0,05/+0,47), MIT ihnen schlechter → Beobachtungsliste |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
