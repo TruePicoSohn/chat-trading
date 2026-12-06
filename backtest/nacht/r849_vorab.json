@@ -1,0 +1,16 @@
+{
+  "runde": "r849",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: noch intensiver suchen (Gold + Nasdaq). Lehre aus r842: enger Stop + grosses Ziel nach einem klaren Signal. Hier: diese Ausstiegs-Struktur auf die SCHON BEWAEHRTEN Signale + Ausstiegs-Varianten fuer ORB 5 Min.",
+  "signale": {
+    "KA": "Kern-Bot A: Bewegung 09:30-Eroeffnung bis Schluss 09:44 > 0,15 ATR14 (RTH-Spannen) -> Einstieg 09:45. Basis: Stop 0,25 ATR, Ziel 2R.",
+    "KB": "Kern-Bot B: Stop-Order 1 Tick hinter Vortages-RTH-Hoch/-Tief, 09:30-12:00 (Seite gesperrt, wenn 09:29-Schluss schon jenseits); erste Ausloesung. Basis: Stop 0,3 ATR (4-150 Pkt), Ziel 2R.",
+    "GNF": "Gold-EA-Signal: Nachtbewegung 20:00 NY (Vorabend) -> 08:20 > 0,5 x ATR20 (Tages-True-Range) -> Einstieg 08:20 in Richtung, raus 16:25. Basis: Stop 0,5 ATR, kein Ziel."
+  },
+  "ausstiegs_raster": "je Signal: Stop 0,10 / 0,15 / 0,20 ATR x Ziel 5R / 10R / ohne (Zeitausstieg 15:55 bzw. 16:25) = 9 Varianten + Basis.",
+  "orb5_ausstiege": "ORB 5 Min (r842-Regel, Stop 0,1 ATR, Ziel 10R) Basis gegen: E1 Stop auf Einstieg ab +1R, E2 ab +2R, E3 Nachzieh-Stop 0,2 ATR ab +3R, E4 Zeitausstieg 12:00, E5 Zeitausstieg 13:30.",
+  "daten": "NQ 1-Min Databento 2010-06..2026-11; XAUUSD 1-Min (r837a) 2009-2026. Kursweg O->naeheres Extrem->anderes->C, Stop/Ziel zum Level. KB-Einstieg in der Kerze: Rest der Einstiegskerze pessimistisch (Gegen-Extrem jenseits Stop = gestoppt).",
+  "kosten": "NQ 0,006 % je Runde, Gold 0,012 %.",
+  "auswahl": "Je Signal und fuer ORB-Ausstiege: beste Variante nach PF im LERNEN (NQ 2010-17, Gold 2009-17). Uebernommen nur, wenn im PRUEFEN (2018-26) PF > Basis-PF UND Summe in R > Basis UND (fuer neue Ausstiege) FTMO-Plan-Wirkung nicht schlechter (verloren nicht hoeher).",
+  "art": "vorab festgelegt; 3 x 10 + 6 Varianten."
+}
