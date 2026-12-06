@@ -28,6 +28,9 @@ EINSTELLUNGEN (Gruppe "Filter NEU")
   InpFI_Modus   2 = adaptiv (Standard), 1 = Gewichte immer, 0 = aus (= alter Bot)
   InpOR_GewJa / InpOR_GewNein   1,25 / 0,5
   InpA_GewJa  / InpA_GewNein    1,25 / 0,75
+  InpOR_FilterArt  0 = EFF mit Tick-Volumen (Standard, beste Sharpe)
+                   1 = Koerper >= 0,10 ATR ohne Volumen (Ersatz, falls das FTMO-Tick-Volumen
+                       unbrauchbar aussieht; r912 ebenfalls bestanden, etwas schwaecher)
   NICHT hoeher als 1,25 stellen: der schlechteste Tag des Gesamtplans (06.08.2024)
   reisst mit 1,5 die FTMO-Tagesgrenze (Verlustquote 9 % -> 57 %).
 

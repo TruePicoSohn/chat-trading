@@ -24,6 +24,9 @@
 //|  (MNQ-Ticks: Tick-Zahl stuft zu 95-98 % gleich ein - FTMO-Feed      |
 //|  selbst ungeprueft). Kern A getestet mit ATR-Stop; der Filter waehlt|
 //|  nur Tage, gilt also fuer den Range-Stop (V2) genauso (ungeprueft). |
+//|  Ersatz ohne Volumen: InpOR_FilterArt = 1 (Koerper >= 0,10 ATR,      |
+//|  r912: Sharpe 0,118 -> 0,122; EFF 0,128; beide zusammen schlagen den |
+//|  Koerper allein, p 0,013 - das Volumen traegt also zusaetzlich bei). |
 //|  ERST AUF DEMO / IM STRATEGIETESTER. NICHT hier kompiliert.         |
 //+------------------------------------------------------------------+
 //+------------------------------------------------------------------+
@@ -349,6 +352,7 @@ input bool    InpFI_Start     = true;      // adaptiv, solange < N eigene Trades
 input double  InpOR_GewJa     = 1.25;      // ORB: Gewicht bei leichter Eroeffnung (EFF bestaetigt) - NIE 1,5 (Tagesgrenze, r903)
 input double  InpOR_GewNein   = 0.5;       // ORB: Gewicht sonst
 input int     InpOR_EffTage   = 20;        // ORB: EFF-Vergleich mit dem Mittel der letzten x Handelstage (getestet 20)
+input int     InpOR_FilterArt = 0;         // ORB-Bestaetigung: 0 = EFF (Tick-Volumen, beste Sharpe r912), 1 = Koerper >= 0,10 ATR (ohne Volumen, falls Tick-Volumen unbrauchbar; r912 bestanden)
 input double  InpA_GewJa      = 1.25;      // Kern A: Gewicht wenn 09:00->09:30 in Signalrichtung
 input double  InpA_GewNein    = 0.75;      // Kern A: Gewicht sonst
 input int     InpA_VorVon     = 900;       // Kern A: Vor-Eroeffnung ab (HHMM NY, getestet 09:00)
@@ -1591,7 +1595,9 @@ void OR_Tick()
    double fak = 1.0; string kom = "ORB5";
    if(InpFI_Modus > 0)                                                                      // Filter NEU: EFF (Aufwand gegen Ergebnis)
    {
-      string inf1 = "", inf2 = "fest"; int e = FI_EffHeute(heute, inf1);
+      string inf1 = "", inf2 = "fest"; int e = -1;
+      if(InpOR_FilterArt == 1) { e = MathAbs(k) >= 0.10 * atrD ? 1 : 0; inf1 = StringFormat("Koerper %.2f ATR", MathAbs(k) / atrD); }
+      else e = FI_EffHeute(heute, inf1);
       int ak = InpFI_Modus == 2 ? FI_Adaptiv(InpOR_Magic, "ORB5", inf2) : 1;
       if(e >= 0) { fak = FI_Faktor(ak, e == 1, InpOR_GewJa, InpOR_GewNein); kom = e == 1 ? "ORB5 J" : "ORB5 N"; }
       FI_meldungOR = StringFormat("Filter ORB %s: %s -> %s -> Gewicht %.2f (%s)", TimeToString(ny, TIME_DATE), inf1,
