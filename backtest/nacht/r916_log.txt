@@ -1,0 +1,6 @@
+r916 - 9 Rueckkauf-Regeln: 2035 Trades 2010-06-07 - 2026-11-20, Mittel +0.309 % je Trade
+  4 Hypothesen | BH q 0,10: 1 | BESTANDEN: 0
+  U2a  n 1759 | Sharpe 0.223->0.221 | H1 0.210->0.197 | H2 0.241->0.244 | b/nicht +0.388/+0.239 % (Anteil 51%) | aktiv 58% | p 0.0097 | - BH nicht
+  U1   n 1759 | Sharpe 0.223->0.215 | H1 0.210->0.230 | H2 0.241->0.225 | b/nicht +0.252/+0.466 % (Anteil 70%) | aktiv 38% | p 0.5335 | - - nicht
+  U3   n 1759 | Sharpe 0.223->0.207 | H1 0.210->0.222 | H2 0.241->0.218 | b/nicht +0.290/+0.375 % (Anteil 70%) | aktiv 42% | p 0.6190 | - - nicht
+  U2b  n 1759 | Sharpe 0.223->0.210 | H1 0.210->0.198 | H2 0.241->0.228 | b/nicht +0.239/+0.388 % (Anteil 49%) | aktiv 42% | p 0.7467 | - - nicht
