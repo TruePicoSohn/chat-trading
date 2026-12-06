@@ -1,0 +1,21 @@
+{
+  "runde": "r885",
+  "datum": "2026-12-06",
+  "frage": "Neue BTC/ETH-Orderflow-Ideen (Binance-1m mit Taker-Kaufvolumen und Trade-Anzahl) ueber 7 Jahre + BTC-Fluss als Hilfe fuer den Nasdaq-ORB; NICHT wiederholt: CVD, Divergenz, Absorption, Taker-Quote (r306)",
+  "merkmale": "Stunden-Kerzen: imb = (2 x Taker-Kauf - Vol)/Vol, Durchschnitts-Tradegroesse = Vol/Trades, z-Werte gegen die 720 Vorstunden",
+  "strategien": {
+    "W4_BTC/ETH": "Wal-Stunde: z(log Durchschnittsgroesse) > 3 -> 4 Std in Richtung der Stundenkerze",
+    "W24_BTC/ETH": "wie W4, 24 Std halten",
+    "N4_BTC/ETH": "Trade-Anzahl-Schub: z(log Trades) > 3 -> 4 Std in Kerzenrichtung",
+    "S_ASIA_BTC/ETH": "Fluss 20:00-02:00 NY im oberen/unteren 20-%-Quantil (Vorjahr) -> US-Sitzung 09:30-16:00 in Flussrichtung (Werktage)",
+    "S_EU_BTC/ETH": "wie S_ASIA mit Fenster 03:00-08:00 NY",
+    "T_BTC/ETH": "Tag (ab 18:00 NY): 7-Tage-Fluss > 0 UND Schluss > SMA20 -> long naechster Tag; < 0 UND < SMA20 -> short",
+    "E_ETH2BTC": "ETH-Stunden-imb z > 2 und BTC-imb z < 0 (bzw. gespiegelt) -> BTC 4 Std in ETH-Flussrichtung",
+    "WE_BTC": "Wochenend-Fluss (Fr 17:00 - So 18:00 NY) -> BTC Montag 09:30-16:00 in Flussrichtung"
+  },
+  "orb_hilfe": {"O_NACHT": "BTC-Fluss 20:00-09:30 ET in ORB-Richtung", "O_VOR": "BTC-Fluss 09:00-09:30 ET in ORB-Richtung", "O_WE": "Montags: BTC-Wochenend-Fluss in ORB-Richtung"},
+  "kosten": "BTC/ETH 0,09 % je Runde + 0,05 % je Nacht (17:00 NY); ORB-Hilfe auf r866-ORB-R",
+  "zeitraeume": "Lernen 2019-2022 / Pruefen 2023-2026",
+  "test_strategien": "einseitiger t-Test Lernen > 0 (n >= 30), BH-FDR q 0,10 ueber alle Strategien; Pruefen PF > 1,15 UND Mittel > 0 UND doppelte Kosten PF > 1,0",
+  "test_orb_hilfe": "Welch-t Lernen zustimmend > Rest, BH q 0,10 ueber 3; Pruefen zustimmend > Rest mit p < 0,05 UND Gewicht-Sharpe > Basis UND hart PF > Basis"
+}
