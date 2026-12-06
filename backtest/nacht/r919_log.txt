@@ -1,0 +1,16 @@
+r919 - 80 adaptive Filter | BH q 0,10: 0 | BESTANDEN: 0 | p < 0,05: 2 (Zufall ~4) | beide Haelften besser: 4
+  BTC_T1 G1  n  294 | Sharpe 0.089->0.110 | p 0.0091 | - - nicht
+  BTC_T1 R5  n  294 | Sharpe 0.089->0.114 | p 0.0389 | beide - nicht
+  ORB    D7  n 2684 | Sharpe 0.118->0.120 | p 0.0569 | beide - nicht
+  GOLD   R6  n  699 | Sharpe 0.084->0.098 | p 0.0583 | beide - nicht
+  BTC_T1 D9  n  294 | Sharpe 0.089->0.107 | p 0.0684 | - - nicht
+  BTC_T1 H1  n  294 | Sharpe 0.089->0.098 | p 0.0710 | - - nicht
+  BTC_T2 D5  n  114 | Sharpe 0.181->0.198 | p 0.0770 | - - nicht
+  ORB    R5  n 2683 | Sharpe 0.118->0.118 | p 0.0841 | - - nicht
+  ORB    W2  n 2684 | Sharpe 0.118->0.117 | p 0.1039 | - - nicht
+  ORB    R2  n 2684 | Sharpe 0.118->0.116 | p 0.1339 | - - nicht
+  ORB    H1  n 2684 | Sharpe 0.118->0.116 | p 0.1366 | - - nicht
+  BTC_T2 R5  n  114 | Sharpe 0.181->0.211 | p 0.1440 | - - nicht
+  GOLD   D5  n  699 | Sharpe 0.084->0.089 | p 0.1562 | beide - nicht
+  ORB    D8  n 2680 | Sharpe 0.118->0.117 | p 0.1670 | - - nicht
+  GOLD   G1  n  699 | Sharpe 0.084->0.089 | p 0.1888 | - - nicht
