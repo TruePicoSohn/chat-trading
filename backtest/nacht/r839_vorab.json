@@ -1,0 +1,11 @@
+{
+  "runde": "r839",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: MT5-Bot auf 1-Min-Chart, Stop wird staendig nachgezogen, bei Stop-Treffer sofort umdrehen (Stop-and-Reverse-Trailer).",
+  "vorwissen": "Auf Gold (Ticks 2009-26) in r831 (5 feste Abstaende) und r832 (ATR-Abstaende, Zeitfenster, 9 Varianten) nach Kosten in KEINER Fassung profitabel. Hier: Nasdaq (NQ, Databento 1-Min 2010-06..2026-11).",
+  "regel": "Hauptsitzung 09:30-15:55 NY, Start 09:30 in Richtung der ersten Bewegung um d (wie r831 sar), danach immer im Markt: Long-Stop = bestes Hoch seit Einstieg - d, Short-Stop = bestes Tief + d; Stop-Treffer -> Ausstieg und sofort Gegenposition zum Stop-Kurs (Kerze oeffnet jenseits -> zum Eroeffnungskurs). Kursweg je 1-Min-Kerze: Eroeffnung -> naeheres Extrem -> anderes Extrem -> Schluss. Flat 15:55.",
+  "varianten": "d = f x ATR14 (Mittel der RTH-Spannen der 14 Vortage), f = 0,05 / 0,10 / 0,20 / 0,30 -> 4 Varianten.",
+  "kosten": "1,5 Punkte je Runde (FTMO-US100-Schaetzung), Bericht auch 3,0 (Schlupf an Stops).",
+  "bestehen": "Lernen 2010-2017: PF > 1,1 bei 1,5 Pkt; Pruefen 2018-2026: PF > 1,1 bei 1,5 Pkt UND > 1,0 bei 3,0 Pkt. Sonst kein EA, der Geld verliert.",
+  "art": "vorab festgelegt, 4 Varianten, keine weitere Suche."
+}
