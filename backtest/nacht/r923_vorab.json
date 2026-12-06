@@ -1,0 +1,9 @@
+{
+  "runde": "r923",
+  "datum": "2026-12-06",
+  "frage": "Gold-Nacht-Bot (GNF): Aufwand-gegen-Ergebnis mit TICK-VOLUMEN (Zahl der Kurs-Ticks, wie MT5 tick_volume) aus HistData-Gold-Ticks 2009-2026, Signalfenster 20:00 Vortag - 08:19 NY",
+  "merkmale": {"EFF_G": "|Mittelkurs 08:19 - Mittelkurs 20:00| / Tick-Zahl im Fenster, relativ zum Mittel der 20 Vortage > 1", "RV_G": "Tick-Zahl im Fenster relativ 20 Vortage > 1"},
+  "hypothesen": {"G1": "GOLD x EFF_G", "G2": "GOLD x RV_G"},
+  "filter": "adaptiv 1,5/0,5, n 100, Bewertung ab Trade 100; p mit Gewichten auf Mittel 1 normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND p < 0,05; BH q 0,10 ueber 2; bei Bestehen Nachbarn n 60/150"
+}
