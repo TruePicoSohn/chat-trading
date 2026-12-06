@@ -1,0 +1,5 @@
+r893 - Kern-A adaptiv: 1762 Trades (2012-06-27 - 2026-11-23), Filter aktiv 70%
+  gesamt   : Basis Sharpe 0.082 PF 1.19 Summe +500 R | adaptiv Sharpe 0.094 PF 1.25 Summe +635 R
+  bis 2017 : Basis Sharpe 0.042 PF 1.09 Summe +98 R | adaptiv Sharpe 0.046 PF 1.11 Summe +114 R
+  ab 2018  : Basis Sharpe 0.107 PF 1.26 Summe +402 R | adaptiv Sharpe 0.122 PF 1.34 Summe +521 R
+  gepaarte Differenz p 0.0137 -> BESTANDEN
