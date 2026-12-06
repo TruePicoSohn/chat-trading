@@ -1,0 +1,83 @@
+  EURJPY: 8 Regeln ausgewertet
+  GBPJPY: 8 Regeln ausgewertet
+  AUDJPY: 8 Regeln ausgewertet
+  CADJPY: 8 Regeln ausgewertet
+  CHFJPY: 8 Regeln ausgewertet
+  NZDJPY: 8 Regeln ausgewertet
+  USDJPY: 8 Regeln ausgewertet
+  EURUSD: 8 Regeln ausgewertet
+  GBPUSD: 8 Regeln ausgewertet
+  AUDUSD: 8 Regeln ausgewertet
+  USDCAD: 8 Regeln ausgewertet
+  USDCHF: 8 Regeln ausgewertet
+  NZDUSD: 8 Regeln ausgewertet
+  EURGBP: 8 Regeln ausgewertet
+  EURCHF: 8 Regeln ausgewertet
+  EURAUD: 8 Regeln ausgewertet
+  EURCAD: 8 Regeln ausgewertet
+  GBPAUD: 8 Regeln ausgewertet
+  GBPCAD: 8 Regeln ausgewertet
+  GBPCHF: 8 Regeln ausgewertet
+  AUDCAD: 8 Regeln ausgewertet
+  AUDNZD: 8 Regeln ausgewertet
+  AUDCHF: 8 Regeln ausgewertet
+  NZDCAD: 8 Regeln ausgewertet
+  NSXUSD: 8 Regeln ausgewertet
+  SPXUSD: 8 Regeln ausgewertet
+  GRXEUR: 8 Regeln ausgewertet
+  FRXEUR: 8 Regeln ausgewertet
+  UKXGBP: 8 Regeln ausgewertet
+  JPXJPY: 8 Regeln ausgewertet
+  AUXAUD: 8 Regeln ausgewertet
+  HKXHKD: 8 Regeln ausgewertet
+  ETXEUR: 0 Regeln ausgewertet
+  UDXUSD: 8 Regeln ausgewertet
+  XAGUSD: 8 Regeln ausgewertet
+  WTIUSD: 8 Regeln ausgewertet
+  BCOUSD: 8 Regeln ausgewertet
+  XAUUSD: 8 Regeln ausgewertet
+  BTC: 8 Regeln ausgewertet
+  ETH: 8 Regeln ausgewertet
+
+r867 - 312 Regel x Markt. BH-FDR q 0,10: 0 | im Pruefen bestaetigt: 0
+  Markt   Regel | Lernen n PF      p     | Pruefen n  PF   Mittel %  dopp.Kosten Summe % | Trades/Woche | BH ok
+  ETH     R5   |    69  2.03 0.02765 |    69  1.35 +0.8812  1.31   +60.8 |  0.3 | - -
+  BTC     R5   |    69  1.94 0.03365 |    68  1.02 +0.0438  0.98    +3.0 |  0.3 | - -
+  BTC     R3   |   116  1.46 0.09439 |   104  1.39 +0.6060  1.32   +63.0 |  0.6 | - -
+  XAUUSD  R5   |    86  1.45 0.10117 |   102  1.59 +0.4262  1.57   +43.5 |  0.3 | - -
+  CADJPY  R5   |    76  1.43 0.12654 |    97  0.81 -0.1104  0.78   -10.7 |  0.2 | - -
+  ETH     R4   |   741  1.12 0.12998 |   817  0.87 -0.1048  0.77   -85.6 |  3.9 | - -
+  NSXUSD  R4   |   826  1.11 0.15015 |   861  1.08 +0.0331  1.06   +28.5 |  2.4 | - -
+  ETH     R3   |   132  1.31 0.17561 |   121  0.98 -0.0406  0.95    -4.9 |  0.6 | - -
+  XAUUSD  R3   |   147  1.25 0.17754 |   165  1.16 +0.0964  1.14   +15.9 |  0.4 | - -
+  GBPAUD  R7   |   307  1.13 0.18966 |   223  0.91 -0.0170  0.84    -3.8 |  0.7 | - -
+  UDXUSD  R3   |   155  2.19 0.19509 |   145  1.02 +0.0070  0.93    +1.0 |  0.4 | - -
+  AUDUSD  R1   |  1939  1.06 0.19662 |  1921  0.81 -0.0196  0.67   -37.7 |  5.4 | - -
+  WTIUSD  R5   |    33  1.43 0.20038 |    64  0.99 -0.0302  0.96    -1.9 |  0.3 | - -
+  EURAUD  R7   |   304  1.11 0.22268 |   247  0.97 -0.0055  0.90    -1.4 |  0.8 | - -
+  UDXUSD  R8   |   744  1.54 0.22844 |   747  0.85 -0.0202  0.68   -15.1 |  2.1 | - -
+  CADJPY  R3   |   150  1.18 0.25328 |   160  0.99 -0.0022  0.94    -0.4 |  0.4 | - -
+  USDCAD  R5   |    97  1.19 0.26497 |    92  0.88 -0.0404  0.86    -3.7 |  0.3 | - -
+  GBPJPY  R5   |    83  1.20 0.27231 |    97  0.47 -0.3202  0.45   -31.1 |  0.3 | - -
+  EURUSD  R5   |    95  1.17 0.28032 |   105  0.77 -0.0935  0.75    -9.8 |  0.3 | - -
+  NSXUSD  R3   |   163  1.11 0.29889 |   185  0.69 -0.2514  0.68   -46.5 |  0.5 | - -
+  EURUSD  R6   |  1060  1.04 0.32235 |  1045  1.14 +0.0153  1.05   +16.0 |  3.0 | - -
+  USDJPY  R3   |   156  1.11 0.33160 |   172  1.13 +0.0396  1.10    +6.8 |  0.5 | - -
+  GBPJPY  R3   |   156  1.09 0.34439 |   160  0.75 -0.0864  0.72   -13.8 |  0.4 | - -
+  USDCAD  R1   |  1898  1.03 0.34950 |  1925  0.93 -0.0043  0.76    -8.2 |  5.4 | - -
+  WTIUSD  R7   |   147  1.08 0.35533 |   195  0.83 -0.1974  0.80   -38.5 |  1.0 | - -
+  EURCHF  R6   |  1005  1.03 0.37160 |  1007  0.88 -0.0105  0.71   -10.6 |  2.8 | - -
+  BTC     R1   |  1564  1.02 0.38002 |  1485  0.73 -0.0965  0.53  -143.3 |  7.6 | - -
+  USDJPY  R5   |    95  1.09 0.39081 |   102  1.20 +0.0844  1.18    +8.6 |  0.3 | - -
+  NZDCAD  R5   |    89  1.05 0.42856 |    77  0.48 -0.3224  0.44   -24.8 |  0.2 | - -
+  NZDCAD  R6   |   860  1.01 0.43016 |   877  0.85 -0.0203  0.65   -17.8 |  2.4 | - -
+
+  Je Regel ueber alle Maerkte (Pruefen): Anteil Maerkte mit PF > 1 | Median PF
+    R1: 15% von 39 | Median PF Lernen 0.87 Pruefen 0.84
+    R2: 3% von 39 | Median PF Lernen 0.83 Pruefen 0.80
+    R3: 36% von 39 | Median PF Lernen 0.79 Pruefen 0.87
+    R4: 13% von 39 | Median PF Lernen 0.83 Pruefen 0.85
+    R5: 38% von 39 | Median PF Lernen 0.80 Pruefen 0.89
+    R6: 8% von 39 | Median PF Lernen 0.88 Pruefen 0.87
+    R7: 18% von 39 | Median PF Lernen 0.84 Pruefen 0.83
+    R8: 10% von 39 | Median PF Lernen 0.81 Pruefen 0.83

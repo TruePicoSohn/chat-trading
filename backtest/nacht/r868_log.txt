@@ -1,0 +1,26 @@
+r868 - BTC-TREND nach Marktwert (je 100K) je Jahr: 2021: +20,726, 2022: -13,708, 2023: +17,955, 2024: +12,024, 2025: +275, 2026: +1,760
+        alt (am Ausstiegstag verbucht):  2021: +120,416, 2022: -13,792, 2023: +8,158, 2024: +22,957, 2025: +315, 2026: +1,867
+  ALT (Trend am Ausstiegstag): +6,764 $/Monat je 100K | groesster Rueckgang -15,643 $ | schlimmster Tag -2,674
+  NEU (Trend nach Marktwert): +5,343 $/Monat je 100K | groesster Rueckgang -18,888 $ | schlimmster Tag -5,786
+
+EIN Konto, korrigiert (Puffer 10 % der aktuellen Groesse, 1.500 Pfade x 48 Monate):
+
+NORMAL wie 2021-2026:
+   100K Risiko x1.00 Scaling nein | Gewinn  +5,343 $/Mon | Auszahlung/Monat J1  1,938 J2  3,358 J3  3,201 J4  3,317 | 10K ab Monat   23 ( 54%) | Konto verloren  90%
+   100K Risiko x1.00 Scaling ja   | Gewinn  +5,343 $/Mon | Auszahlung/Monat J1  2,061 J2  4,702 J3  5,114 J4  5,492 | 10K ab Monat   20 ( 92%) | Konto verloren  90% | Groesse Ende 150K
+   100K Risiko x1.15 Scaling nein | Gewinn  +6,145 $/Mon | Auszahlung/Monat J1  2,162 J2  3,441 J3  3,294 J4  3,442 | 10K ab Monat   21 ( 67%) | Konto verloren  98%
+   100K Risiko x1.15 Scaling ja   | Gewinn  +6,145 $/Mon | Auszahlung/Monat J1  2,275 J2  4,625 J3  4,690 J4  4,753 | 10K ab Monat   18 ( 93%) | Konto verloren  98% | Groesse Ende 125K
+   200K Risiko x1.00 Scaling nein | Gewinn +10,686 $/Mon | Auszahlung/Monat J1  3,875 J2  6,716 J3  6,403 J4  6,633 | 10K ab Monat   11 ( 99%) | Konto verloren  90%
+   200K Risiko x1.00 Scaling ja   | Gewinn +10,686 $/Mon | Auszahlung/Monat J1  4,123 J2  9,404 J3 10,228 J4 10,984 | 10K ab Monat   11 (100%) | Konto verloren  90% | Groesse Ende 300K
+   200K Risiko x1.15 Scaling nein | Gewinn +12,289 $/Mon | Auszahlung/Monat J1  4,323 J2  6,882 J3  6,588 J4  6,885 | 10K ab Monat   11 ( 99%) | Konto verloren  98%
+   200K Risiko x1.15 Scaling ja   | Gewinn +12,289 $/Mon | Auszahlung/Monat J1  4,549 J2  9,250 J3  9,380 J4  9,506 | 10K ab Monat   10 (100%) | Konto verloren  98% | Groesse Ende 250K
+
+STARK wie 2025-2026:
+   100K Risiko x1.00 Scaling nein | Gewinn  +6,779 $/Mon | Auszahlung/Monat J1  3,461 J2  5,340 J3  5,452 J4  5,374 | 10K ab Monat   18 ( 84%) | Konto verloren   0%
+   100K Risiko x1.00 Scaling ja   | Gewinn  +6,779 $/Mon | Auszahlung/Monat J1  4,089 J2  9,695 J3 13,977 J4 17,925 | 10K ab Monat   13 (100%) | Konto verloren   0% | Groesse Ende 350K
+   100K Risiko x1.15 Scaling nein | Gewinn  +7,796 $/Mon | Auszahlung/Monat J1  4,194 J2  6,183 J3  6,243 J4  6,178 | 10K ab Monat   14 ( 96%) | Konto verloren   2%
+   100K Risiko x1.15 Scaling ja   | Gewinn  +7,796 $/Mon | Auszahlung/Monat J1  5,101 J2 11,541 J3 16,611 J4 21,189 | 10K ab Monat   11 (100%) | Konto verloren   2% | Groesse Ende 350K
+   200K Risiko x1.00 Scaling nein | Gewinn +13,558 $/Mon | Auszahlung/Monat J1  6,921 J2 10,680 J3 10,903 J4 10,749 | 10K ab Monat    8 (100%) | Konto verloren   0%
+   200K Risiko x1.00 Scaling ja   | Gewinn +13,558 $/Mon | Auszahlung/Monat J1  8,177 J2 19,390 J3 27,954 J4 35,850 | 10K ab Monat    8 (100%) | Konto verloren   0% | Groesse Ende 700K
+   200K Risiko x1.15 Scaling nein | Gewinn +15,592 $/Mon | Auszahlung/Monat J1  8,387 J2 12,366 J3 12,485 J4 12,356 | 10K ab Monat    7 (100%) | Konto verloren   2%
+   200K Risiko x1.15 Scaling ja   | Gewinn +15,592 $/Mon | Auszahlung/Monat J1 10,201 J2 23,082 J3 33,222 J4 42,378 | 10K ab Monat    7 (100%) | Konto verloren   2% | Groesse Ende 700K
