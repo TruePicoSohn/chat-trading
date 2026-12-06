@@ -1,0 +1,7 @@
+r897 - Permutationstest (1000x, Bestaetigung je Jahr vertauscht): t echt | Anteil Zufall >= echt (p) | 95-%-Quantil Zufall
+  ORB NQ-Futures       t +2.45 | p 0.003 | Zufall-95 % +1.42
+  Kern-A NQ-Futures    t +2.21 | p 0.016 | Zufall-95 % +1.66
+r897 - Permutationstest (1000x, Bestaetigung je Jahr vertauscht): t echt | Anteil Zufall >= echt (p) | 95-%-Quantil Zufall
+  ORB NAS100-CFD       t +3.19 | p 0.000 | Zufall-95 % +1.54
+  KA NAS100-CFD        t +3.24 | p 0.002 | Zufall-95 % +1.58
+  KB NAS100-CFD        t +1.05 | p 0.149 | Zufall-95 % +1.69
