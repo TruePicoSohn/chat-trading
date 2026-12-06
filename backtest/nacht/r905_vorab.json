@@ -1,0 +1,12 @@
+{
+  "runde": "r905",
+  "datum": "2026-12-06",
+  "frage": "Orderflow AM LEVEL: Kern-B (erster Bruch Vortages-RTH-Hoch/-Tief 09:30-12:00) auf NQ-Futures 2010-2026 neu gebaut, mit Aufwand-gegen-Ergebnis in den 15 Minuten VOR dem Bruch (Absorption am Level?)",
+  "kb": "wie r895 (Einstieg am Level, Stop 0,3 ATR14 RTH-Spanne, Ziel 2R, raus 15:55, Sperre wenn 09:29 schon jenseits); Kosten 0,006 % je Runde; Abgleich mit r849 KB|Basis (Korrelation je Tag)",
+  "merkmale": {"MOVE": "|c[i-1] - o[i-15]| / ATR (15 Kerzen vor der Bruch-Kerze i)",
+               "RV15": "Volumen der 15 Kerzen / Mittel derselben Uhrzeit-Spanne der 20 Vortage",
+               "EFF": "MOVE / RV15"},
+  "hypothesen": {"K1": "KB x EFF > gleitender Median der letzten 100 KB-Trades (vorher)", "K2": "KB x RV15 > 1", "K3": "KB x MOVE > gleitender Median der letzten 100", "K4": "Kopf-an-Kopf K1 vs K3 (traegt Volumen bei?)"},
+  "filter": "adaptiv 1,5/0,5, n 250, Bewertung ab Trade 250",
+  "erfolg": "K1-K3: Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND gepaarte Differenz einseitig p < 0,05; K4 dasselbe Kopf-an-Kopf; BH q 0,10 ueber 4"
+}
