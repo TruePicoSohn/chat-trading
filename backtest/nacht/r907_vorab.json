@@ -1,0 +1,8 @@
+{
+  "runde": "r907",
+  "datum": "2026-12-06",
+  "frage": "EFF der ersten 5 Minuten (|Koerper 09:30-09:35| / Volumen, relativ 20 Vortage > 1) als Tagesmerkmal fuer die anderen Nasdaq-Bots (NQ-Futures 2010-2026)",
+  "hypothesen": {"J1": "KA x EFF5", "J2": "KB (nur Einstieg ab 09:35) x EFF5", "J3": "KB (ab 09:35) x EFF5 UND Koerper-Richtung == KB-Richtung", "J4": "KA x EFF5 UND Koerper-Richtung == KA-Richtung"},
+  "filter": "adaptiv 1,5/0,5, n 250, Bewertung ab Trade 250",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 4"
+}
