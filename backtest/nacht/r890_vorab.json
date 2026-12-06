@@ -1,0 +1,8 @@
+{
+  "runde": "r890",
+  "datum": "2026-12-06",
+  "frage": "Krypto-Orderflow in denselben 5 Minuten (09:30-09:35 ET) als Bestaetigung der Nasdaq-ORB-Kerze, 7 Jahre",
+  "hypothesen": {"K1": "BTC-Taker-Imbalance 09:30-09:35 in ORB-Richtung", "K2": "BTC-Preisbewegung 09:30-09:35 in ORB-Richtung", "K3": "ETH-Taker-Imbalance 09:30-09:35 in ORB-Richtung", "K4": "K1 UND K3"},
+  "trades": "ORB th 0,05 (r866), 2019-2026",
+  "test": "Welch-t Lernen 2019-2022 zustimmend > Rest, BH q 0,10 ueber 4; Pruefen 2023-2026 zustimmend > Rest mit p < 0,05 UND Gewicht-Sharpe > Basis UND hart PF > Basis"
+}
