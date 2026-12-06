@@ -1,0 +1,10 @@
+{
+  "runde": "r912",
+  "datum": "2026-12-06",
+  "frage": "Nach r911b: Ist EFF nur ein Ersatz fuer 'Koerper >= 0,10 ATR'? Kopf-an-Kopf EFF gegen KOERPER_ATR (ohne Volumen) auf dem r866-ORB (Schwelle 0,05), adaptiv 1,5/0,5 wie r901",
+  "hypothesen": {"Y1": "ORB x KOERPER_ATR (|Koerper| >= 0,10 ATR14) gegen Basis",
+                 "Y2": "Kopf-an-Kopf EFF gegen KOERPER_ATR (gewinnt EFF, traegt Volumen bei)",
+                 "Y3": "Kopf-an-Kopf KOMBI (KOERPER_ATR ODER EFF) gegen KOERPER_ATR (hilft EFF bei kleinen Koerpern zusaetzlich?)"},
+  "erfolg": "Y1: Sharpe besser in beiden Haelften (bis 2017 / ab 2018) + p < 0,05; Y2/Y3: gepaarte Differenz einseitig p < 0,05 UND Sharpe besser in beiden Haelften; BH q 0,10 ueber 3",
+  "folge": "Gewinnt KOERPER_ATR oder Gleichstand -> der EA nutzt besser die Koerpergroesse (kein Tick-Volumen noetig) -> Nutzer informieren und EA anpassen"
+}
