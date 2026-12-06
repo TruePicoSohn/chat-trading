@@ -159,6 +159,7 @@ Hinweise:
 | r855 | BTC-Bot mit FTMO-Kosten verbessern + Kapitulations-Kauf | Teil-1-Longs bis 20:00: Prüfen PF 1,22 → 1,32, Summe +16,4 → +25,8 R → im FTMO_BTC_Plan_EA eingebaut; enger Stop, k 1,5, Teil-2-Stop, Kapitulations-Kauf (PF 1,28/1,05) nicht |
 | r856 | BTC weiter (FTMO-Kosten): Wochenende, Tages-Trend, Nasdaq-ORB→BTC | nur Tages-Trend long (Schluss > SMA50) stark: PF 4,93/3,40, Zufall-Rang-p 0,009, aber vorab-t-Test p 0,059 → Kandidat, als Teil TREND im BTC-EA (Standard AUS) |
 | r857 | MT5-Test Gold-EA mit TREND (Vantage 2026) | +34.243 EUR, PF 5,98; Gold-Nacht 41/41 Python-Tage gleich (+2 nach Datenende) → bestätigt; TREND hat nicht gehandelt (vermutlich zu wenig Tageskerzen-Historie im Tester), Python hätte 2026 2 Verlierer (−3,8 %/−4,3 %, ~−1.000 EUR) gemacht → Hinweis im Journal ergänzt |
+| r858 | Tage bis zur 1. FTMO-Auszahlung mit allen aktuellen Bots | alter Plan 246 T (5K Puffer) / 287 T (10K); + ORB 176 / 226 T; + ORB + BTC-Verbesserungen 161 / 204 T (verloren 0,43x / 0,09x) → 10K Puffer empfohlen |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
