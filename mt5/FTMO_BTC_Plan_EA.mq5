@@ -1,4 +1,13 @@
 //+------------------------------------------------------------------+
+//|  NEU 06.12.2026 (r856): optionaler Teil TREND (Standard AUS):      |
+//|  BTC long, solange der Tagesschluss (17:00 NY) ueber SMA50 liegt;  |
+//|  Einstieg/Ausstieg zur naechsten Tageseroeffnung, Groesse = Anteil |
+//|  vom Konto als Nennwert (Standard 20 %). Test mit FTMO-Kosten +    |
+//|  0,05 %/Nacht: PF 4,93 (2019-22) / 3,40 (2023-26), 74 Trades,     |
+//|  gegen Zufall mit gleicher Haltedauer Rang-p 0,009 - aber der vorab |
+//|  festgelegte t-Test verfehlt (p 0,059) -> nur Kandidat, daher AUS. |
+//+------------------------------------------------------------------+
+//+------------------------------------------------------------------+
 //|  STAND 06.12.2026 (r855, FTMO-Kosten 0,09 %/Runde): NEU Teil-1-    |
 //|  LONGS bleiben bis 20:00 NY offen (statt 16:00), Shorts + Teil 2   |
 //|  weiter 16:00. Test: Lernen 2019-22 PF 1,52 -> 1,71, Pruefen       |
@@ -71,6 +80,12 @@ input double InpMaxRisikoMinLot = 25.0; // Mindest-Lot trotzdem handeln, wenn se
 input group "Zeit (Serverzeit -> UTC)"
 input int    InpZeitModus   = 1;       // 0 = automatisch (nur live), 1 = Broker GMT+2/+3 mit US-Sommerzeit, 2 = fester Offset
 input int    InpGMTOffset   = 2;       // fester Offset der Serverzeit zu GMT (nur Modus 2)
+
+input group "TREND - BTC Tages-Trend long (r856, Kandidat, Standard AUS)"
+input bool   InpTR_An      = false;     // Teil TREND an (long solange Tagesschluss > SMA50)
+input double InpTR_Anteil  = 20.0;      // Nennwert in % vom Konto (20 % -> -15 % BTC-Tag = -3 % Konto)
+input int    InpTR_SMA     = 50;        // SMA-Laenge (getestet 50)
+input ulong  InpTR_Magic   = 20261265;  // Magic Teil TREND
 
 input group "Sonstiges"
 input ulong  InpMagic       = 20261232; // Magic Number
@@ -237,9 +252,45 @@ void Entscheiden(datetime jetzt, int tagHeute)
    Print("BTC-VM: ", meldung);
    Print("BTC-VM Lots: ", lotInfo);
 }
+CTrade   tradeTR;
+datetime TR_bar = 0;
+string   TR_meldung = "Trend: wartet auf Tageskerze";
+ulong TR_Pos()
+{
+   for(int i = PositionsTotal() - 1; i >= 0; i--)
+   { ulong t = PositionGetTicket(i); if(t != 0 && PositionGetString(POSITION_SYMBOL) == _Symbol && (ulong)PositionGetInteger(POSITION_MAGIC) == InpTR_Magic) return t; }
+   return 0;
+}
+void TR_Tick()
+{
+   if(!InpTR_An) return;
+   datetime b0 = iTime(_Symbol, PERIOD_D1, 0);
+   if(b0 == 0 || b0 == TR_bar) return;                                    // einmal je neuer Tageskerze (= Eroeffnung, wie im Test)
+   MqlRates r[]; int n = CopyRates(_Symbol, PERIOD_D1, 1, InpTR_SMA + 5, r); // fertige Tageskerzen, aelteste zuerst
+   if(n < InpTR_SMA) { TR_meldung = "Trend: zu wenig Tageskerzen"; return; }
+   TR_bar = b0;
+   double sma = 0; for(int k = n - InpTR_SMA; k < n; k++) sma += r[k].close; sma /= InpTR_SMA;
+   double C = r[n - 1].close; ulong t = TR_Pos();
+   if(t != 0 && C < sma)
+   { if(tradeTR.PositionClose(t, InpSlippage)) TR_meldung = StringFormat("Trend: geschlossen (Schluss %.0f < SMA%d %.0f)", C, InpTR_SMA, sma); else TR_meldung = "Trend: Schliessen fehlgeschlagen " + (string)tradeTR.ResultRetcode(); Print(TR_meldung); }
+   else if(t == 0 && C > sma)
+   {
+      double ask = SymbolInfoDouble(_Symbol, SYMBOL_ASK), cs = SymbolInfoDouble(_Symbol, SYMBOL_TRADE_CONTRACT_SIZE);
+      double step = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_STEP), mn = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MIN), mx = SymbolInfoDouble(_Symbol, SYMBOL_VOLUME_MAX);
+      if(step <= 0) step = 0.01; if(cs <= 0) cs = 1;
+      double v = MathMin(MathFloor(AccountInfoDouble(ACCOUNT_EQUITY) * InpTR_Anteil / 100.0 / (ask * cs) / step) * step, mx);
+      if(v < mn) TR_meldung = "Trend: Lots unter Mindestgroesse";
+      else if(tradeTR.Buy(v, _Symbol, 0, 0, 0, "BTC-TREND")) TR_meldung = StringFormat("Trend: LONG %.2f Lot @ %.0f (Schluss %.0f > SMA%d %.0f)", v, ask, C, InpTR_SMA, sma);
+      else TR_meldung = "Trend: Kauf fehlgeschlagen " + (string)tradeTR.ResultRetcode();
+      Print(TR_meldung);
+   }
+   else TR_meldung = StringFormat("Trend: %s | Schluss %.0f, SMA%d %.0f", t != 0 ? "LONG offen" : "flat", C, InpTR_SMA, sma);
+}
+
 int OnInit()
 {
    trade.SetExpertMagicNumber(InpMagic); trade.SetDeviationInPoints(InpSlippage); trade.SetTypeFillingBySymbol(_Symbol);
+   tradeTR.SetExpertMagicNumber(InpTR_Magic); tradeTR.SetDeviationInPoints(InpSlippage); tradeTR.SetTypeFillingBySymbol(_Symbol);
    hedging = AccountInfoInteger(ACCOUNT_MARGIN_MODE) == ACCOUNT_MARGIN_MODE_RETAIL_HEDGING;
    if(!hedging) Print("BTC-VM: Netting-Konto - zwei getrennte Positionen nicht moeglich -> nur Teil 2 (ohne Stop) wird gehandelt.");
    PrintFormat("BTC-VM Symbol %s: Kontraktgroesse %.4g | Mindest-Lot %.2f | Schritt %.2f | Tick-Groesse %g | Tick-Wert %g | Konto %.0f %s",
@@ -254,6 +305,7 @@ void OnDeinit(const int reason) { Comment(""); }
 
 void OnTick()
 {
+   TR_Tick();                                                              // Teil TREND (eigene Magic, Standard aus)
    datetime jetzt = TimeCurrent(), ny = NY(jetzt);
    int tagHeute = TagId(jetzt), ts = TsMin(MinTag(ny));
    // 1) Ausstieg 16:00 NY (und Sicherheitsnetz: Positionen vom Vortag sofort schliessen)
@@ -277,6 +329,6 @@ void OnTick()
    if(entschiedenTag != tagHeute && ts >= tsE && ts < tsE + InpFenster && MeinePositionen(tks) == 0)
    { entschiedenTag = tagHeute; Entscheiden(jetzt, tagHeute); }
    Comment(StringFormat("BTC US-Vormittag %s | NY %s | ATR20 %.0f | Bewegung %+.0f | Schwelle %.0f (T1 > %.0f, T2 > %.0f)\n%s",
-           _Symbol, TimeToString(ny, TIME_DATE | TIME_MINUTES), lATR, lBew, lSchw, InpK1 * lSchw, InpK2 * lSchw, meldung));
+           _Symbol, TimeToString(ny, TIME_DATE | TIME_MINUTES), lATR, lBew, lSchw, InpK1 * lSchw, InpK2 * lSchw, meldung) + (InpTR_An ? "\n" + TR_meldung : ""));
 }
 //+------------------------------------------------------------------+

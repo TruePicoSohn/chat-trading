@@ -1,3 +1,7 @@
+NEU 06.12.2026 (r856): FTMO_BTC_Plan_EA hat optionalen Teil TREND (Standard AUS, InpTR_An): BTC long solange Tagesschluss > SMA50, 20 % Nennwert.
+  Test mit FTMO-Kosten + 0,05 %/Nacht: PF 4,93 / 3,40, gegen Zufall Rang-p 0,009 - vorab-t-Test knapp verfehlt (p 0,059) -> nur Kandidat.
+  Wochenende-Mitgehen, Donchian/SMA-Kreuz und Nasdaq-ORB->BTC durchgefallen.
+
 NEU 06.12.2026 (r855): FTMO_BTC_Plan_EA - Teil-1-LONGS bis 20:00 NY (statt 16:00), mit FTMO-Kosten vorab getestet:
   Lernen 2019-22 PF 1,52 -> 1,71, Pruefen 2023-26 PF 1,22 -> 1,32, Summe +16,4 -> +25,8 R. Shorts und Teil 2 unveraendert 16:00. Schalter InpLong20.
   Nicht uebernommen: enger Stop/Ziel (schlechter), hoehere Schwelle k 1,5 (gleiche Summe), Stop fuer Teil 2 (schlechter), Kapitulations-Kauf (PF 1,28/1,05 mit FTMO-Kosten).

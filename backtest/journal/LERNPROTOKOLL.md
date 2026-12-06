@@ -2867,3 +2867,12 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - Kapitulations-Kauf (z <= -4, 60 Min): mit FTMO-Kosten PF 1,28 / 1,05 (doppelte Kosten 0,84), mit 3-%-Stop 1,13 / 0,93 -> NICHT eingebaut.
   → **Lektion 313: Die "enger Stop + grosses Ziel"-Struktur ist kein Allheilmittel - sie wirkt nur beim Nasdaq-ORB. Bei BTC hilft die Asien-/Abend-Drift
   (Longs laenger halten); bei 0,09 % FTMO-Kosten ueberleben nur Regeln mit grossen Bewegungen je Trade.**
+
+## Lektion 314 (06.12.2026, r856) - BTC mit FTMO-Kosten: nur der Tages-Trend (long ueber SMA50) traegt, knapp nicht bestanden
+- Vorab 004c971, Kosten 0,09 %/Runde + 0,05 %/Nacht, Lernen 2019-22 / Pruefen 2023-26.
+- W1 CME-Wochenende mitgehen PF 1,06/0,95; X1 BTC folgt Nasdaq-ORB 1,09/1,02 -> durchgefallen.
+- Tages-Trend long: T1 Schluss > SMA50 PF 4,93/3,40 (74 Trades, doppelte Kosten 2,45), T2 Donchian 20/10 5,10/1,74, T3 SMA 20/100 8,00/2,14 (nur 14 Trades);
+  alle verfehlen den vorab festgelegten t-Test (p 0,06-0,09; wenige, schiefe Trades).
+- r856b (nachtraeglich, beschreibend): T1 gegen Zufallseinstiege mit gleichen Haltedauern: +700 % vs Median +192 %, 95 %-Grenze +541 % -> Rang-p 0,009 (Timing echt, nicht nur Beta).
+  Als optionaler Teil TREND im FTMO_BTC_Plan_EA eingebaut, Standard AUS (20 % Nennwert).
+  → **Lektion 314: Bei seltenen, schiefen Trend-Trades ist der t-Test schwach; der Zufalls-Vergleich mit gleicher Haltedauer ist der bessere Pruefstein - kuenftig vorab festlegen.**

@@ -1,0 +1,7 @@
+r856 - BTC mit FTMO-Kosten (0,09 %/Runde + 0,05 %/Nacht), Ergebnis in % vom Kurs je Trade
+  W1: Trades  408 | PF Lernen 1.06 (n 208) Pruefen 0.95 (n 200) | doppelte Kosten 0.67 | Summe +8 % | p 0.4600
+  T1: Trades   74 | PF Lernen 4.93 (n 35) Pruefen 3.40 (n 39) | doppelte Kosten 2.45 | Summe +700 % | p 0.0588
+  T2: Trades   36 | PF Lernen 5.10 (n 16) Pruefen 1.74 (n 20) | doppelte Kosten 1.27 | Summe +499 % | p 0.0903
+  T3: Trades   14 | PF Lernen 8.00 (n 5) Pruefen 2.14 (n 9) | doppelte Kosten 1.59 | Summe +514 % | p 0.0807
+  X1: Trades  964 | PF Lernen 1.09 (n 494) Pruefen 1.02 (n 470) | doppelte Kosten 0.89 | Summe +38 % | p 0.2731
+=============== ERGEBNIS r856: bestanden keine

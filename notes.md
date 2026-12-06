@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–313) und in den Skripten `backtest/nacht/r79x–r852`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–314) und in den Skripten `backtest/nacht/r79x–r852`.
 
 ---
 
@@ -157,6 +157,7 @@ Hinweise:
 | r853 | MT5-Test Nasdaq-Alles-EA MIT ORB (Vantage 2026) | +69.862 EUR, PF 1,46; ORB PF 1,64 (+22.909), 129/135 Tage = Python, Korr. 0,95 → bestätigt; Feiertags-Sperre für ORB ergänzt; Gold-Trendfolger als Teil TREND in FTMO_Gold_Plan_EA (Nutzerwunsch, Test nicht bestanden, 0,5 %) |
 | r854 | ORB 5 Min umgedreht (Nutzerfrage, beschreibend) | Original 19 % Treffer PF 1,56 (+905 R); Gegenrichtung gleicher Stop/Ziel 11 % PF 0,75 (−439 R); Spiegelbild (Ziel 1R/Stop 10R) 81 % Treffer PF 0,57 (−1.099 R) → nicht umdrehen |
 | r855 | BTC-Bot mit FTMO-Kosten verbessern + Kapitulations-Kauf | Teil-1-Longs bis 20:00: Prüfen PF 1,22 → 1,32, Summe +16,4 → +25,8 R → im FTMO_BTC_Plan_EA eingebaut; enger Stop, k 1,5, Teil-2-Stop, Kapitulations-Kauf (PF 1,28/1,05) nicht |
+| r856 | BTC weiter (FTMO-Kosten): Wochenende, Tages-Trend, Nasdaq-ORB→BTC | nur Tages-Trend long (Schluss > SMA50) stark: PF 4,93/3,40, Zufall-Rang-p 0,009, aber vorab-t-Test p 0,059 → Kandidat, als Teil TREND im BTC-EA (Standard AUS) |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
