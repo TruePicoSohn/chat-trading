@@ -1,0 +1,7 @@
+{
+  "runde": "r893",
+  "datum": "2026-12-06",
+  "frage": "Unabhaengige Pruefung der Regime-Idee aus r891: adaptiver Vor-Eroeffnungs-Filter (NQ-Preis 09:00-09:30 in Signalrichtung) fuer Kern-A statt ORB, NQ 2010-2026",
+  "regel": "wie r891 A1 (Rueckblick 250 Trades, Gewicht 1,5/0,5), Kern-A = KA|Basis (r849), Richtung = NQ 09:30-09:45",
+  "erfolg": "Sharpe (gewichtet) > Basis in BEIDEN Haelften (bis 2017 / ab 2018) UND gepaarte Differenz einseitig p < 0,05"
+}
