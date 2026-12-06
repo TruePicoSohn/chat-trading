@@ -1,0 +1,8 @@
+r905 - Kern-B NQ-Futures neu: 1818 Trades 2010-06-25 - 2026-11-17 | PF 1.15 Mittel +0.079 R | Abgleich r849: 1799 gemeinsame Tage, Korr 0.99
+  Einstiegszeit Median 09:48 | Anteil vor 09:45 45%
+
+  4 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  K2 RV15         Sharpe 0.075->0.075 | H1 0.056->0.065 | H2 0.087->0.081 | b/nicht +0.079/+0.076 (Anteil 70%) | p 0.0556 | - - nicht
+  K3 MOVE         Sharpe 0.075->0.070 | H1 0.056->0.059 | H2 0.087->0.077 | b/nicht +0.098/+0.059 (Anteil 49%) | p 0.4111 | - - nicht
+  K1 EFF          Sharpe 0.075->0.062 | H1 0.056->0.042 | H2 0.087->0.074 | b/nicht +0.076/+0.080 (Anteil 50%) | p 0.8019 | - - nicht
+  K4 EFF vs MOVE  Sharpe 0.070->0.062 | H1 0.059->0.042 | H2 0.077->0.074 | p 0.8901 | - - nicht
