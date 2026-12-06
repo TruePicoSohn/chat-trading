@@ -1,0 +1,11 @@
+{
+  "runde": "r880",
+  "datum": "2026-12-06",
+  "frage": "Oel-Lagerdaten (EIA, Mittwoch 10:30 ET): r842-Struktur ab 10:30 auf Brent (BCOUSD 2017-2026) und WTI (WTIUSD 2017-2023)",
+  "regel": "erste L-Min-Kerze ab 10:30 ET, Koerper > 0,1 x ATR14 (Spanne 10:30-14:25 der letzten 14 Tage), Einstieg in Kerzenrichtung, Stop 0,1 ATR, Ziel 10R, raus 14:25",
+  "hypothesen": {"BCO_EIA5": "Brent, Mittwoch, L=5", "BCO_EIA15": "Brent, Mittwoch, L=15", "WTI_EIA5": "WTI, Mittwoch, L=5", "WTI_EIA15": "WTI, Mittwoch, L=15"},
+  "kontrolle": "dieselben Regeln an Montag/Dienstag/Donnerstag/Freitag (kein EIA) - nicht Teil der Entscheidung",
+  "kosten": "0,05 % je Runde (r785)",
+  "zeitraeume": "Lernen 2017-2021 / Pruefen 2022-2026 (WTI nur bis 11/2023)",
+  "test": "wie r846: BH-FDR q 0,10 ueber 4, PF Lernen und Pruefen > 1,15, n >= 40 je Zeitraum, doppelte Kosten PF > 1,0"
+}
