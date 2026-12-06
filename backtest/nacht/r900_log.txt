@@ -1,0 +1,12 @@
+  KA: Divergenz-Tage Nacht 17%, Vor-Eroeffnung 16%; Einzelwerte Sharpe adaptiv: bvcN 0.099 pN 0.095 bvcV 0.096 pV 0.096 komb 0.093 | Basis 0.082
+  ORB: Divergenz-Tage Nacht 17%, Vor-Eroeffnung 18%; Einzelwerte Sharpe adaptiv: bvcN 0.124 pN 0.122 bvcV 0.125 pV 0.124 komb 0.126 | Basis 0.119
+
+r900 - 8 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  G2 ORB: bvcN vs pN           Sharpe 0.122 -> 0.124 | H1 0.120->0.124 | H2 0.123->0.125 | Summe +1177->+1210 R | p 0.2923 | beide - nicht
+  G1 KA: bvcN vs pN            Sharpe 0.095 -> 0.099 | H1 0.086->0.083 | H2 0.100->0.109 | Summe +628->+657 R | p 0.3120 | - - nicht
+  G4 ORB: bvcV vs pV           Sharpe 0.124 -> 0.125 | H1 0.117->0.121 | H2 0.128->0.127 | Summe +1203->+1213 R | p 0.4292 | - - nicht
+  G8 ORB: komb vs pV           Sharpe 0.124 -> 0.126 | H1 0.117->0.125 | H2 0.128->0.127 | Summe +1203->+1204 R | p 0.4984 | - - nicht
+  G3 KA: bvcV vs pV            Sharpe 0.096 -> 0.096 | H1 0.046->0.033 | H2 0.124->0.132 | Summe +645->+641 R | p 0.5394 | - - nicht
+  G5 KA: Divergenz Nacht       BVC ja/Preis nein: +0.034 (n 163) | Preis ja/BVC nein: +0.234 (n 175) | H1 -0.564/+0.042 H2 +0.670/+0.474 | p 0.7040 | - - nicht
+  G6 ORB: Divergenz Nacht      BVC ja/Preis nein: +0.337 (n 258) | Preis ja/BVC nein: +0.512 (n 237) | H1 +0.356/+0.645 H2 +0.319/+0.376 | p 0.7211 | - - nicht
+  G7 KA: komb vs pV            Sharpe 0.096 -> 0.093 | H1 0.046->0.051 | H2 0.124->0.119 | Summe +645->+603 R | p 0.8086 | - - nicht
