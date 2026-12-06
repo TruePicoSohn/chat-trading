@@ -1,0 +1,8 @@
+{
+  "runde": "r878b",
+  "datum": "2026-12-06",
+  "frage": "Zweiter Block zu r878 (6.881 von 10.120 auswertbar): dieselben 32 Regeln x 3 TF x mit/ohne HTF x 40 Maerkte + 61 Kerzenmuster, aber LANGE Haltedauer",
+  "haltedauer": {"H1": 24, "H4": 18, "D1": 20},
+  "sonst": "alles wie r878_vorab.json",
+  "test": "BH-FDR q 0,05 ueber ALLE Varianten aus r878 UND r878b zusammen; Bestaetigung Pruefen wie r878"
+}

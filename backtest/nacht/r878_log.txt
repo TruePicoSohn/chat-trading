@@ -1,0 +1,102 @@
+  EURJPY: 179 Varianten ausgewertet (gesamt 179)
+  GBPJPY: 183 Varianten ausgewertet (gesamt 362)
+  AUDJPY: 179 Varianten ausgewertet (gesamt 541)
+  CADJPY: 179 Varianten ausgewertet (gesamt 720)
+  CHFJPY: 177 Varianten ausgewertet (gesamt 897)
+  NZDJPY: 179 Varianten ausgewertet (gesamt 1076)
+  USDJPY: 179 Varianten ausgewertet (gesamt 1255)
+  EURUSD: 180 Varianten ausgewertet (gesamt 1435)
+  GBPUSD: 180 Varianten ausgewertet (gesamt 1615)
+  AUDUSD: 181 Varianten ausgewertet (gesamt 1796)
+  USDCAD: 181 Varianten ausgewertet (gesamt 1977)
+  USDCHF: 177 Varianten ausgewertet (gesamt 2154)
+  NZDUSD: 178 Varianten ausgewertet (gesamt 2332)
+  EURGBP: 180 Varianten ausgewertet (gesamt 2512)
+  EURCHF: 175 Varianten ausgewertet (gesamt 2687)
+  EURAUD: 179 Varianten ausgewertet (gesamt 2866)
+  EURCAD: 181 Varianten ausgewertet (gesamt 3047)
+  GBPAUD: 179 Varianten ausgewertet (gesamt 3226)
+  GBPCAD: 182 Varianten ausgewertet (gesamt 3408)
+  GBPCHF: 179 Varianten ausgewertet (gesamt 3587)
+  AUDCAD: 179 Varianten ausgewertet (gesamt 3766)
+  AUDNZD: 176 Varianten ausgewertet (gesamt 3942)
+  AUDCHF: 177 Varianten ausgewertet (gesamt 4119)
+  NZDCAD: 180 Varianten ausgewertet (gesamt 4299)
+  NSXUSD: 182 Varianten ausgewertet (gesamt 4481)
+  SPXUSD: 179 Varianten ausgewertet (gesamt 4660)
+  GRXEUR: 180 Varianten ausgewertet (gesamt 4840)
+  FRXEUR: 179 Varianten ausgewertet (gesamt 5019)
+  UKXGBP: 179 Varianten ausgewertet (gesamt 5198)
+  JPXJPY: 180 Varianten ausgewertet (gesamt 5378)
+  AUXAUD: 181 Varianten ausgewertet (gesamt 5559)
+  HKXHKD: 178 Varianten ausgewertet (gesamt 5737)
+  ETXEUR: 0 Varianten ausgewertet (gesamt 5737)
+  UDXUSD: 179 Varianten ausgewertet (gesamt 5916)
+  XAGUSD: 177 Varianten ausgewertet (gesamt 6093)
+  WTIUSD: 139 Varianten ausgewertet (gesamt 6232)
+  BCOUSD: 142 Varianten ausgewertet (gesamt 6374)
+  XAUUSD: 178 Varianten ausgewertet (gesamt 6552)
+  BTC: 166 Varianten ausgewertet (gesamt 6718)
+  ETH: 163 Varianten ausgewertet (gesamt 6881)
+
+r878 - 6881 Varianten ausgewertet | p < 0,01 im Lernen: 10 (Zufall erwartet ~69) | BH-FDR q 0,05: 0 | im Pruefen bestaetigt: 0
+  Markt   TF  Regel            Filter | Lernen n  PF    p        | Pruefen n  PF   Mittel%  dopp.K | Tr/Wo | BH ok
+  GBPCAD  D1 DREI               HTF  |    91  3.04 4.77e-04 |   101  0.65 -0.1438  0.62 |  0.3 | - -
+  JPXJPY  H4 RSI14_30_70        HTF  |    54  3.71 9.68e-04 |    63  1.24 +0.1077  1.16 |  0.2 | - -
+  GBPJPY  D1 AROON              ohne |    65  2.40 2.43e-03 |    69  0.97 -0.0133  0.94 |  0.2 | - -
+  ETH     H4 BB_MR              HTF  |   143  1.84 3.18e-03 |   151  1.14 +0.1415  1.05 |  0.7 | - -
+  ETH     H4 KELT               HTF  |   198  1.74 3.26e-03 |   171  0.79 -0.2961  0.73 |  0.9 | - -
+  XAGUSD  D1 EMA9_21            ohne |    67  2.40 4.75e-03 |    72  0.54 -1.0198  0.51 |  0.2 | - -
+  GBPJPY  H4 KELT               ohne |   626  1.31 8.18e-03 |   566  0.91 -0.0221  0.84 |  1.7 | - -
+  GBPAUD  D1 PX_SMA20           ohne |   102  1.82 8.78e-03 |   112  0.84 -0.0665  0.81 |  0.3 | - -
+  ETH     H4 KELT               ohne |   406  1.38 9.51e-03 |   369  0.98 -0.0273  0.91 |  1.9 | - -
+  CADJPY  D1 CDL:3OUTSIDE       ohne |    78  1.99 9.73e-03 |    78  1.18 +0.0795  1.12 |  0.2 | - -
+  AUDNZD  D1 AROON              ohne |    61  2.21 1.03e-02 |    62  2.17 +0.1970  1.99 |  0.2 | - -
+  AUDUSD  D1 RSI14_50           HTF  |    57  2.23 1.09e-02 |    57  0.69 -0.1953  0.67 |  0.2 | - -
+  USDJPY  H4 ADX_DI             ohne |   133  1.71 1.19e-02 |   133  0.89 -0.0245  0.85 |  0.4 | - -
+  GBPJPY  D1 DON20              ohne |   103  1.78 1.24e-02 |   107  0.84 -0.0906  0.81 |  0.3 | - -
+  GBPCAD  D1 DREI               ohne |   173  1.61 1.55e-02 |   177  0.93 -0.0250  0.89 |  0.5 | - -
+  BTC     D1 INSIDE             HTF  |    61  2.09 1.67e-02 |    60  0.82 -0.3741  0.79 |  0.3 | - -
+  GBPJPY  H4 KELT               HTF  |   250  1.46 1.86e-02 |   235  0.90 -0.0224  0.82 |  0.7 | - -
+  ETH     D1 CDL:RICKSHAWMAN    ohne |   113  1.67 2.05e-02 |   116  0.82 -0.4449  0.78 |  0.6 | - -
+  AUXAUD  D1 OUTSIDE            ohne |   115  1.62 2.09e-02 |   130  1.15 +0.1138  1.11 |  0.3 | - -
+  AUDJPY  D1 HEIKIN             ohne |   201  1.45 2.23e-02 |   205  1.04 +0.0195  1.00 |  0.6 | - -
+  ETH     H1 EMA20_50           HTF  |   234  1.46 2.30e-02 |   266  0.95 -0.0348  0.82 |  1.3 | - -
+  WTIUSD  H4 BB_TR              ohne |   192  1.47 2.31e-02 |   269  1.04 +0.0425  0.99 |  1.3 | - -
+  USDCAD  H4 RSI14_50           ohne |   545  1.25 2.34e-02 |   551  0.85 -0.0262  0.79 |  1.5 | - -
+  GBPJPY  D1 BB_TR              ohne |    78  1.79 2.37e-02 |    84  0.69 -0.1945  0.66 |  0.2 | - -
+  EURJPY  H4 ICHI               HTF  |   100  1.72 2.38e-02 |   105  1.02 +0.0035  0.96 |  0.3 | - -
+  GBPJPY  D1 CDL:3OUTSIDE       ohne |    81  1.81 2.40e-02 |    92  1.18 +0.0800  1.14 |  0.2 | - -
+  USDJPY  H1 ICHI               HTF  |   332  1.34 2.64e-02 |   368  0.91 -0.0099  0.83 |  1.0 | - -
+  ETH     D1 DON20              HTF  |    53  2.06 2.74e-02 |    50  1.15 +0.4593  1.12 |  0.3 | - -
+  GBPAUD  D1 ROC10              HTF  |    70  1.78 2.78e-02 |    79  1.13 +0.0478  1.09 |  0.2 | - -
+  GBPJPY  D1 OUTSIDE            ohne |   139  1.49 3.10e-02 |   124  0.98 -0.0101  0.94 |  0.4 | - -
+  GBPJPY  H4 ICHI               ohne |   205  1.43 3.17e-02 |   207  0.88 -0.0270  0.82 |  0.6 | - -
+  HKXHKD  D1 SUPERT             ohne |    50  2.08 3.25e-02 |    48  0.81 -0.2529  0.78 |  0.1 | - -
+  EURGBP  D1 CDL:HARAMI         ohne |   110  1.55 3.28e-02 |   109  0.82 -0.0552  0.77 |  0.3 | - -
+  BTC     H4 DON55              HTF  |   140  1.59 3.31e-02 |   105  1.49 +0.4921  1.39 |  0.6 | - -
+  AUDJPY  H4 GAP_FADE           ohne |   120  1.55 3.45e-02 |   138  1.01 +0.0020  0.93 |  0.4 | - -
+  USDCHF  D1 HEIKIN             ohne |   191  1.51 3.77e-02 |   204  1.15 +0.0604  1.11 |  0.5 | - -
+  ETH     D1 CDL:SPINNINGTOP    ohne |   175  1.44 3.80e-02 |   150  0.68 -0.9337  0.65 |  0.8 | - -
+  GBPAUD  D1 OUTSIDE            HTF  |    70  1.84 3.81e-02 |    73  0.86 -0.0585  0.83 |  0.2 | - -
+  WTIUSD  H1 RSI14_30_70        ohne |   455  1.26 3.87e-02 |   564  0.91 -0.0652  0.84 |  2.8 | - -
+  ETH     H4 STOCH              HTF  |   107  1.57 3.96e-02 |   128  0.79 -0.2406  0.72 |  0.6 | - -
+
+  Nur Lernen p < 0,01: davon im Pruefen PF > 1: 30% | alle Varianten: 22%
+
+  Je Regel/TF (Pruefen, ueber Maerkte, ohne Filter): Anteil PF > 1 | Median PF  - beste 15
+    CDL:MARUBOZU       D1:  62% von  16 Maerkten | Median PF 1.11
+    CDL:RICKSHAWMAN    D1:  56% von  39 Maerkten | Median PF 1.05
+    CDL:DOJI           D1:  51% von  39 Maerkten | Median PF 1.04
+    CDL:LONGLEGGEDDOJI D1:  51% von  39 Maerkten | Median PF 1.04
+    RSI14_30_70        D1:  67% von   3 Maerkten | Median PF 1.03
+    GAP_FADE           H4:  53% von  34 Maerkten | Median PF 1.01
+    DREI               D1:  46% von  39 Maerkten | Median PF 0.99
+    GAP_FADE           H1:  46% von  37 Maerkten | Median PF 0.98
+    BB_MR              D1:  49% von  37 Maerkten | Median PF 0.98
+    INSIDE             D1:  43% von  37 Maerkten | Median PF 0.98
+    RSI14_30_70        H4:  41% von  39 Maerkten | Median PF 0.96
+    PSAR               D1:  46% von  39 Maerkten | Median PF 0.96
+    CDL:BELTHOLD       D1:  38% von  39 Maerkten | Median PF 0.95
+    CCI_TR             D1:  41% von  39 Maerkten | Median PF 0.95
+    STOCH              D1:  45% von  38 Maerkten | Median PF 0.94
