@@ -1,0 +1,10 @@
+{
+  "runde": "r887",
+  "datum": "2026-12-06",
+  "frage": "Staerke des Orderflows in der Eroeffnungskerze als Hilfe fuer ORB (09:30-09:35) und Kern-A (09:30-09:45), MNQ-Tick-Kerzen r884",
+  "merkmale": {"S": "|Delta| / Volumen", "P": "Preiseinfluss |Koerper| / |Delta| (Punkte je netto-aggressivem Kontrakt)", "G": "Netto-Grossauftraege (Prints >= 10) / Volumen in Signalrichtung"},
+  "hypothesen": {"F1/K1": "S im oberen Drittel", "F2/K2": "P im oberen Drittel (duennes Buch)", "F3/K3": "G im oberen Drittel"},
+  "drittel": "Grenzen aus Jahr 1 (bis 30.11.2025) berechnet, dann fest",
+  "trades": "ORB th 0,05 (r866), Kern-A KA|Basis (r849) mit Richtung aus NQ 09:30-09:45",
+  "test": "Welch-t Lernen oberes Drittel > Rest, BH q 0,10 ueber 6; Pruefen (ab 01.12.2025): oberes Drittel > Rest mit p < 0,05 UND Gewicht-Sharpe > Basis UND hart PF > Basis"
+}
