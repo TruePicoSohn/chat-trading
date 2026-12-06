@@ -1,0 +1,17 @@
+r881a - BTC-Orderflow BEOBACHTEN (nur 2019-2022)
+  1) gleichzeitig: Korrelation 1-Min-Imbalance mit 1-Min-Rendite 0.33 (erwartet hoch: der Aggressor bewegt den Preis)
+  2) Vorhersage: Imbalance der letzten Minute vs Rendite naechste  1 Min: Korr +0.0012
+  2) Vorhersage: Imbalance der letzten Minute vs Rendite naechste  5 Min: Korr -0.0044
+  2) Vorhersage: Imbalance der letzten Minute vs Rendite naechste 15 Min: Korr -0.0041
+  2) Vorhersage: Imbalance der letzten Minute vs Rendite naechste 60 Min: Korr -0.0026
+  3) Stunden: gleichzeitig Korr 0.35 | Imbalance -> naechste Stunde +0.003 | Rendite -> naechste Stunde -0.017
+  4) Fenster 08:30-11:00 (1041 Tage): Korr Bewegung/Imbalance 0.45; Imbalance in Bewegungsrichtung an 69% der Tage
+     Folge 11-16 Uhr in Richtung der Bewegung: Imbalance MIT +18.7 bp (n 715) | GEGEN +1.8 bp (n 326)
+     nur grosse Bewegungen (oberste 40 %): MIT +27.2 bp (n 326) | GEGEN -1.5 bp (n 90)
+     spaete Imbalance (10:30-11:00) in Richtung: +26.3 bp (n 271) | gegen: +11.0 bp (n 145)
+     |Imbalance| schwach: Folge   -0.8 bp (n 113)
+     |Imbalance| mittel : Folge  +32.6 bp (n 145)
+     |Imbalance| stark  : Folge  +25.9 bp (n 158)
+     Volumen wenig  (vs 20 Tage): Folge  -44.6 bp (n 58)
+     Volumen normal (vs 20 Tage): Folge  +17.8 bp (n 141)
+     Volumen viel   (vs 20 Tage): Folge  +41.4 bp (n 215)

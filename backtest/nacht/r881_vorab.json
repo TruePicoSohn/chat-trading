@@ -1,0 +1,12 @@
+{
+  "runde": "r881",
+  "datum": "2026-12-06",
+  "frage": "BTC-Orderflow (Binance-1m: aggressives Kaufvolumen) im Signalfenster 08:30-11:00 als Hilfe fuer BTC Teil 1 (r855 T1|L20) und Teil 2 (T2|Basis)",
+  "beobachtung": "r881a (nur 2019-2022): grosse Bewegungen MIT Fluss +27 bp Folge, GEGEN Fluss -1,5 bp; schwacher Fluss -0,8 bp; wenig Volumen -45 bp, viel +41 bp",
+  "merkmale": "imb = (2 x Taker-Kauf - Volumen) / Volumen im Fenster 08:30-11:00; vol = Fenster-Volumen / Median der 20 Vortage",
+  "filter": {"F1": "imb in Signalrichtung", "F2": "|imb| >= unteres Drittel-Grenze der Lern-Signaltage (aus 2019-2022 berechnet, dann fest)",
+             "F3": "vol >= 1 (mindestens normales Volumen)", "F4": "F1 UND F3"},
+  "formen": "hart (nur zustimmende) und Gewicht (x1,5 / x0,5)",
+  "zeitraeume": "Lernen 2019-2022 (bereits angesehen, daher nur Plausibilitaet) / PRUEFEN 2023-2026 entscheidet",
+  "test": "BH-FDR q 0,10 ueber 8 (4 Filter x 2 Teile) auf Lern-p; ENTSCHEIDEND im Pruefen: Mittel zustimmend > Rest mit einseitigem Welch-p < 0,05 UND Gewicht-Sharpe > Basis UND hart PF > Basis"
+}
