@@ -1,0 +1,11 @@
+{
+  "runde": "r913",
+  "datum": "2026-12-06",
+  "frage": "Institutioneller Fluss auf Wochenebene (CFTC COT, Nasdaq-Mini 209742, Grossspekulanten netto / Open Interest) als adaptive Bestaetigung fuer ORB, Kern-A, Kern-B (NQ 2010-2026)",
+  "merkmale": {"COT_D": "Vorzeichen der Wochen-Aenderung netto/OI == Signalrichtung (Spekulanten kaufen/verkaufen gerade in Signalrichtung)",
+               "COT_Z": "Vorzeichen des Z-Werts netto/OI gegen 3 Jahre == Signalrichtung (Spekulanten positioniert in Signalrichtung)"},
+  "zeit": "Stand Dienstag, gilt ab dem Montag danach (+6 Tage, nach Veroeffentlichung Freitag)",
+  "hypothesen": {"C1": "ORB x COT_D", "C2": "KA x COT_D", "C3": "KB x COT_D", "C4": "ORB x COT_Z", "C5": "KA x COT_Z", "C6": "KB x COT_Z"},
+  "filter": "adaptiv 1,5/0,5, n 250, Bewertung ab Trade 250",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 6"
+}
