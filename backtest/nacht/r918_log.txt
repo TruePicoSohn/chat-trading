@@ -1,0 +1,6 @@
+r918 - V3 Handelstage 1483 2010-06-29 - 2026-11-20 | Wochentage-Check: {0: 289, 1: 301, 2: 304, 3: 303, 4: 286}
+  4 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  W3 n 1228 | Sharpe 0.096->0.105 | H1 0.066->0.072 | H2 0.101->0.109 | b/nicht +35/+13 (Anteil 40%) | aktiv 70% | p 0.0928 | beide - nicht
+  W4 n 1231 | Sharpe 0.095->0.092 | H1 0.059->0.058 | H2 0.100->0.097 | b/nicht +22/+21 (Anteil 51%) | aktiv 72% | p 0.2930 | - - nicht
+  W1 n 1232 | Sharpe 0.095->0.079 | H1 0.059->0.059 | H2 0.101->0.081 | b/nicht +27/+17 (Anteil 46%) | aktiv 58% | p 0.6521 | - - nicht
+  W2 n 1232 | Sharpe 0.095->0.090 | H1 0.059->0.040 | H2 0.101->0.097 | b/nicht +15/+31 (Anteil 57%) | aktiv 24% | p 0.8749 | - - nicht
