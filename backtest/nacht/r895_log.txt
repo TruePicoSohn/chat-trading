@@ -1,0 +1,4 @@
+r895 - NAS100-CFD (HistData) 2013-2026, adaptiver Vor-Eroeffnungs-Filter: BH 2 | bestanden 2
+  KA  1633 Trades (Basis PF 1.17) | ab Vorlauf 1383: gesamt 0.079->0.105 (Summe +152->+229) | bis 2019 0.038->0.051 | ab 2020 0.111->0.146 | p 0.0006 | BESTANDEN
+  ORB 2411 Trades (Basis PF 1.42) | ab Vorlauf 2161: gesamt 0.109->0.121 (Summe +783->+985) | bis 2019 0.107->0.110 | ab 2020 0.111->0.130 | p 0.0007 | BESTANDEN
+  KB  1486 Trades (Basis PF 1.15) | ab Vorlauf 1236: gesamt 0.066->0.070 (Summe +104->+126) | bis 2019 0.067->0.080 | ab 2020 0.065->0.063 | p 0.1460 | nicht
