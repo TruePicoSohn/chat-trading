@@ -1,0 +1,16 @@
+{
+  "runde": "r856",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: weiter suchen (BTC). Mit FTMO-Kosten 0,09 %/Runde ueberleben nur Regeln mit grossen Bewegungen je Trade -> seltene/laengere Trades und Kreuz-Signal Nasdaq->BTC.",
+  "regeln": {
+    "W1": "CME-Wochenende mitgehen (r299/r555): Richtung = Kurs So 18:00 NY - Fr 17:00 NY; Einstieg So 18:00, Stop = Freitagskurs, Ziel 2R, spaetestens Fr 16:00 raus.",
+    "T1": "Tages-Trend long: Schluss (17:00 NY) > SMA50 -> long zur naechsten Tageseroeffnung, raus wenn Schluss < SMA50.",
+    "T2": "Donchian 20/10 long: Schluss > 20-Tage-Hoch -> long, raus bei Schluss < 10-Tage-Tief.",
+    "T3": "SMA 20/100 long: SMA20 > SMA100 -> long, sonst flat.",
+    "X1": "BTC folgt dem Nasdaq-ORB: an Tagen mit NQ-ORB-Signal (Koerper 09:30-09:35 > 0,1 x NQ-ATR14) BTC 09:35 in dieselbe Richtung, Stop 0,5 x BTC-ATR20, raus 16:00 NY."
+  },
+  "daten": "Binance BTCUSDT 1-Min 2019-2026 (Tageskerzen 18:00-17:00 NY), NQ 1-Min Databento fuer X1. Lernen 2019-2022, Pruefen 2023-2026.",
+  "kosten": "0,09 % je Runde + Haltekosten 0,05 % je Nacht (Stress: doppelt), long und short gleich.",
+  "bestehen": "PF > 1,15 in Lernen UND Pruefen, >= 30 Trades je Zeitraum (T1-T3: >= 10), Pruefen mit doppelten Kosten > 1,0, BH-FDR q 0,10 ueber 5. Danach Korrelation + FTMO-Plan-Wirkung.",
+  "art": "vorab festgelegt, 5 Regeln."
+}
