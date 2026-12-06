@@ -1,0 +1,1 @@
+r924b - NAS100-CFD ORB 2411 Trades | ER b/nicht +0.522/+0.103 (Anteil 63%) | Sharpe 0.109->0.114 | bis 2019 0.107->0.108 | ab 2020 0.111->0.118 | p 0.0197 | BESTANDEN

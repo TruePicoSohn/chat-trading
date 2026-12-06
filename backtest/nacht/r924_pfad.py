@@ -7,7 +7,7 @@ W5["schritt"] = np.where(W5.mi == 570, (W5.c - W5.o).abs(), W5.groupby("tg").c.d
 g = W5.groupby("tg").agg(o=("o", "first"), c=("c", "last"), weg=("schritt", "sum"), n_=("c", "size")); g = g[(g.n_ >= 4) & (g.weg > 0)]
 er = (g.c - g.o).abs() / g.weg; ERr = rel(er); EFr = rel((E5.c - E5.o).abs() / E5.v)
 D = O.copy(); D = D[ERr.reindex(D.index).notna() & EFr.reindex(D.index).notna()]
-D["ER"] = ERr.reindex(D.index) > 1; D["EFF"] = EFr.reindex(D.index) > 1; D["ODER"] = D.ER | D.EFF
+D["ER"] = ERr.reindex(D.index) > 1; D["EFF"] = EFr.reindex(D.index) > 1; D["ODER"] = D.ER | D.EFF; D[["R", "ER", "EFF"]].to_parquet("r924_orb_er.parquet")
 q(f"r924 - ORB {len(D)} Trades | Anteil ER {D.ER.mean():.0%} EFF {D.EFF.mean():.0%} | gleich eingestuft {(D.ER == D.EFF).mean():.0%} | b/nicht ER {D.R[D.ER].mean():+.3f}/{D.R[~D.ER].mean():+.3f}")
 n = 250; ev = np.arange(len(D)) >= n; h1, h2 = (D.index.year <= 2017)[ev], (D.index.year > 2017)[ev]
 W = {k: adaptiv(D.R, D[k], n) for k in ("ER", "EFF", "ODER")}; W["BASIS"] = np.ones(len(D)); H = []

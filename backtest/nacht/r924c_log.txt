@@ -1,0 +1,2 @@
+ORB EFF (Volumen): schlechtester Tag -4,950 | normal: J1 2,612 J2 7,059 | 4 J.  8,172 $/Mon, Verlust  9% | stark: J1 4,331 J2 10,177 | 4 J. 12,112 $/Mon, Verlust  2%
+ORB Pfad-Effizienz (ohne Volumen): schlechtester Tag -4,758 | normal: J1 2,582 J2 6,981 | 4 J.  8,053 $/Mon, Verlust 11% | stark: J1 4,152 J2 9,943 | 4 J. 11,697 $/Mon, Verlust  4%
