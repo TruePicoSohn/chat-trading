@@ -1,3 +1,17 @@
+NEU 06.12.2026 (r833/r834): 5. EA Yen_Kreuze_Tokio_Fixing_EA (optional, zusaetzlich)
+---------------------------------------------------------------------------------
+DATEI                         CHART          MAGIC                EINSTELLUNG
+Yen_Kreuze_Tokio_Fixing_EA    EIN Chart,     20261234             EURJPY + CHFJPY + CADJPY gleichzeitig: Monatsletzter 00:55 UTC short, 2 Std.,
+                              z. B. EURJPY                        je Paar 0,5 % bis Not-Stop 0,70 % (gleiche Regel wie USDJPY-EA)
+  - Handelt alle 3 Paare aus EINEM Chart (Symbol-Endung wird vom Chart uebernommen oder per InpSuffix gesetzt).
+  - Test 2013-19 / 2020-26 (PF netto): EURJPY 1,38/3,99 | CHFJPY 1,56/4,01 | CADJPY 1,37/1,62.
+  - Korrelation mit USDJPY 0,77-0,82 = derselbe Yen-Fluss -> klein halten. FTMO-Plan r834 (alle 5 EAs):
+        je Paar 0,5 %:  Median 24 M +47.800 $ (statt +45.000), schlechtester Start +27.300 (statt +23.600), verlorene Konten gleich
+        je Paar 0,75 %: +48.400 $, aber schlimmster Yen-Tag -4.100 $ | je Paar 1,0 %: Median sinkt, verlorene Konten doppelt -> NICHT
+        schlimmster Yen-Tag (USDJPY 3 % + 3 Kreuze 0,5 %): -3.513 $ am 31.07.2023 (BoJ)
+  - Spread-Sperre 4 Pips je Paar (getestet mit 1,5 / 2,5 / 2,0 Pips Kosten). USDJPY-EA unveraendert weiterlaufen lassen.
+  - Strategietester: Chart EURJPY, "Jeder Tick basierend auf echten Ticks" - der Tester laedt CHFJPY/CADJPY selbst nach.
+
 FTMO SWING 100K - ALLE PROFITABLEN BOTS (Stand 05.12.2026, nach r824-r830)
 =========================================================================
 

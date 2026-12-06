@@ -1,0 +1,9 @@
+r834 - Abgleich: USDJPY-Plan-Tage 69, davon in r833b 69
+  Plan r830 (USDJPY 3 %)                   +4,274 $/Mon | Rueckg. 11,252 | Sharpe 2.40 | schlimmster Tag inkl. offen -5,075 | Schutz-Tage/J 0.5 || 24 M Median +44,964 | schl. Start +23,632 | verloren 0.51x
+  + Kreuze je 0,5 %                        +4,409 $/Mon | Rueckg. 11,099 | Sharpe 2.46 | schlimmster Tag inkl. offen -5,075 | Schutz-Tage/J 0.5 || 24 M Median +47,843 | schl. Start +27,264 | verloren 0.51x
+  + Kreuze je 0,75 %                       +4,476 $/Mon | Rueckg. 11,099 | Sharpe 2.49 | schlimmster Tag inkl. offen -5,075 | Schutz-Tage/J 0.7 || 24 M Median +48,416 | schl. Start +27,575 | verloren 0.51x
+  + Kreuze je 1,0 %                        +4,543 $/Mon | Rueckg. 11,099 | Sharpe 2.51 | schlimmster Tag inkl. offen -5,170 | Schutz-Tage/J 0.7 || 24 M Median +44,692 | schl. Start +14,295 | verloren 1.02x
+  Yen-Korb 4 x 0,75 % (USDJPY 0,75)        +4,284 $/Mon | Rueckg. 11,229 | Sharpe 2.41 | schlimmster Tag inkl. offen -5,075 | Schutz-Tage/J 0.5 || 24 M Median +45,949 | schl. Start +26,475 | verloren 0.51x
+  Yen-Tag USDJPY 3 % + Kreuze je 0.5 %: schlimmster -3,513 $ | Mittel +396 $ | Tage < -3.000 $: 1
+  Yen-Tag USDJPY 3 % + Kreuze je 0.75 %: schlimmster -4,083 $ | Mittel +464 $ | Tage < -3.000 $: 1
+  Yen-Tag USDJPY 3 % + Kreuze je 1.0 %: schlimmster -4,653 $ | Mittel +532 $ | Tage < -3.000 $: 1
