@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–315) und in den Skripten `backtest/nacht/r79x–r852`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–316) und in den Skripten `backtest/nacht/r79x–r852`.
 
 > **Arbeitsregeln des Nutzers (06.12.2026):** (1) Fragt der Nutzer nach Ergebnissen früherer Tests → aus den vorhandenen Logs/Notizen lesen, NICHT neu rechnen. (2) MQ5-Bots erst bauen, wenn der Nutzer ausdrücklich **„go“** sagt – vorher nur testen und mit ihm besprechen.
 
@@ -164,6 +164,7 @@ Hinweise:
 | r858 | Tage bis zur 1. FTMO-Auszahlung mit allen aktuellen Bots | alter Plan 246 T (5K Puffer) / 287 T (10K); + ORB 176 / 226 T; + ORB + BTC-Verbesserungen 161 / 204 T (verloren 0,43x / 0,09x) → 10K Puffer empfohlen |
 | r859–r860 | Tages-Trend Nasdaq/ETH; ORB mit >= 3 Trades/Woche | Nasdaq-Trend = Beta (Rang-p 0,65–0,78); ETH-Trend bestanden (Rang-p 0,049) aber 10/Jahr; **ORB Mindest-Körper 0,05: 3,6/Woche, FTMO Median +62,7K, verloren 0,11x → übernommen** |
 | r861 | Nur Gold-EA auf FTMO 100K (MT5-Test, FTMO-Kosten) | 1x: +762 $/Mon, Phase 1 Median 448 T, in 79 % der Starts keine Auszahlung binnen 24 M; 2x/3x schneller, aber 0,66x/2,6x Konten verloren → Gold allein ungeeignet, nur im Verbund |
+| r862 | Sitzungs-Übergabe über alle Sitzungswechsel (Asien/London/NY/Abend) auf NQ/Gold/BTC, ≥ 3 Trades/Woche | 0 von 80; bestes Gold US-Tag→Abend dagegen PF 1,38/1,05 (0,45/Tag) |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

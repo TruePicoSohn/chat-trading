@@ -1,0 +1,29 @@
+r862 - Sitzungs-Uebergabe, 80 Varianten, sortiert nach p (beste 25):
+  GOLD P6 k0.5 gegen       Trades/Tag 0.45 | PF Lernen 1.38 Pruefen 1.05 | doppelte Kosten 0.90 | p 0.0089
+  GOLD P2 k0.25 mit        Trades/Tag 0.62 | PF Lernen 1.07 Pruefen 1.12 | doppelte Kosten 1.06 | p 0.0395
+  GOLD P2 k0.5 mit         Trades/Tag 0.36 | PF Lernen 1.09 Pruefen 1.13 | doppelte Kosten 1.08 | p 0.0638
+  NQ P4 k0.25 mit          Trades/Tag 0.85 | PF Lernen 1.00 Pruefen 1.11 | doppelte Kosten 1.09 | p 0.0907
+  NQ P4 k0.5 mit           Trades/Tag 0.70 | PF Lernen 0.99 Pruefen 1.12 | doppelte Kosten 1.09 | p 0.0986
+  NQ P3 k0.25 gegen        Trades/Tag 0.59 | PF Lernen 1.11 Pruefen 1.05 | doppelte Kosten 1.03 | p 0.1040
+  GOLD P6 k0.25 gegen      Trades/Tag 0.69 | PF Lernen 1.20 Pruefen 0.96 | doppelte Kosten 0.81 | p 0.1295
+  NQ P3 k0.5 gegen         Trades/Tag 0.29 | PF Lernen 1.02 Pruefen 1.11 | doppelte Kosten 1.10 | p 0.1634
+  GOLD P1 k0.5 mit         Trades/Tag 0.24 | PF Lernen 1.03 Pruefen 1.12 | doppelte Kosten 1.06 | p 0.1732
+  GOLD P3 k0.5 mit         Trades/Tag 0.43 | PF Lernen 1.01 Pruefen 1.12 | doppelte Kosten 1.06 | p 0.1755
+  GOLD P3 k0.25 mit        Trades/Tag 0.69 | PF Lernen 1.00 Pruefen 1.10 | doppelte Kosten 1.04 | p 0.1908
+  NQ P6 k0.5 mit           Trades/Tag 0.59 | PF Lernen 1.08 Pruefen 1.05 | doppelte Kosten 1.01 | p 0.2202
+  GOLD P7 k0.5 gegen       Trades/Tag 0.34 | PF Lernen 1.16 Pruefen 0.97 | doppelte Kosten 0.90 | p 0.2684
+  GOLD P7 k0.25 gegen      Trades/Tag 0.61 | PF Lernen 1.12 Pruefen 0.96 | doppelte Kosten 0.90 | p 0.2858
+  NQ P2 k0.25 gegen        Trades/Tag 0.51 | PF Lernen 1.00 Pruefen 1.05 | doppelte Kosten 1.03 | p 0.3201
+  GOLD P4 k0.5 mit         Trades/Tag 0.57 | PF Lernen 0.95 Pruefen 1.10 | doppelte Kosten 1.01 | p 0.3688
+  NQ P2 k0.5 gegen         Trades/Tag 0.23 | PF Lernen 0.90 Pruefen 1.10 | doppelte Kosten 1.08 | p 0.3930
+  NQ P5 k0.25 mit          Trades/Tag 0.50 | PF Lernen 1.03 Pruefen 1.00 | doppelte Kosten 0.99 | p 0.3984
+  NQ P1 k0.25 gegen        Trades/Tag 0.42 | PF Lernen 1.03 Pruefen 1.01 | doppelte Kosten 0.98 | p 0.4073
+  NQ P6 k0.25 mit          Trades/Tag 0.79 | PF Lernen 0.98 Pruefen 1.03 | doppelte Kosten 0.99 | p 0.4106
+  NQ P2 k0.25 mit          Trades/Tag 0.51 | PF Lernen 1.00 Pruefen 1.00 | doppelte Kosten 0.98 | p 0.5013
+  NQ P3 k0.5 mit           Trades/Tag 0.29 | PF Lernen 0.99 Pruefen 1.00 | doppelte Kosten 0.99 | p 0.5033
+  NQ P5 k0.25 gegen        Trades/Tag 0.50 | PF Lernen 0.93 Pruefen 1.04 | doppelte Kosten 1.03 | p 0.5101
+  NQ P2 k0.5 mit           Trades/Tag 0.23 | PF Lernen 1.11 Pruefen 0.94 | doppelte Kosten 0.93 | p 0.5167
+  GOLD P4 k0.25 mit        Trades/Tag 0.77 | PF Lernen 0.98 Pruefen 1.02 | doppelte Kosten 0.94 | p 0.5183
+
+  BH-FDR q 0,10: 0 Varianten | Haeufigkeit >= 0,6/Tag: 20
+=============== ERGEBNIS r862: bestanden keine

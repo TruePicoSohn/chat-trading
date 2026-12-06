@@ -2884,3 +2884,10 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   FTMO-Plan 24 M Median +62.700 statt +58.400 $, verloren 0,11x statt 0,21x -> UEBERNOMMEN (Alles-EA + Feierabend_ORB5). Koerper 0: 4,9/Woche, PF 1,20/1,31.
   r860b: 0,30 % je Trade -> verloren 0,40x -> Risiko bleibt 0,25 %.
   → **Lektion 315: Mehr Trades lohnen sich, wenn die Nachbarschaft glatt ist - der etwas niedrigere PF wird durch mehr Gewinner und ruhigere Kurve mehr als ausgeglichen.**
+
+## Lektion 316 (06.12.2026, r862) - "Sitzungs-Uebergabe" ueber ALLE Sitzungswechsel (Asien/London/NY/Abend) auf NQ, Gold, BTC: nichts mit >= 3 Trades/Woche
+- Vorab 5f26eba: 7 Sitzungspaare x 3 Maerkte x Schwelle 0,25/0,5 ATR x mitgehen/dagegen = 80 Varianten, FTMO-Kosten.
+- 0 in BH-FDR; bestes Gold "US-Tag -> Abend dagegen" (k 0,5) PF 1,38/1,05, 0,45/Tag; Gold Nacht->US-Tag mit (k 0,25) 1,07/1,12; NQ US-Vormittag->Nachmittag 1,00/1,11;
+  BTC alle Paare mit 0,09 % Kosten deutlich < 1.
+  → **Lektion 316: Die bestandenen Bots leben von SELTENEN, grossen Signalen (GNF > 0,5 ATR, ORB-Koerper, BTC > 1 Schwelle). Senkt man die Schwelle fuer >= 3 Trades/Woche,
+  verschwindet der Vorteil in fast allen Sitzungen. Haeufigkeit gibt es nur dort, wo die Kante selbst haeufig ist (ORB 5 Min).**
