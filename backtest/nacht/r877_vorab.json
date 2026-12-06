@@ -1,0 +1,10 @@
+{
+  "runde": "r877",
+  "datum": "2026-12-06",
+  "frage": "COT-Positionierung der Spekulanten (CFTC Legacy, Noncommercial) als Hilfe fuer GOLD (088691), ORB (209742 E-mini Nasdaq-100), BTC_T1/T2 (133741)",
+  "merkmal": "net = (NC long - NC short) / Open Interest; z = Abweichung vom 156-Wochen-Mittel / Std (BTC 104 Wochen, min. 52); gilt erst ab Montag nach dem Stichtag (+6 Tage, Veroeffentlichung Freitag)",
+  "filter": {"C1": "gegen die Masse: Long bei z < -1, Short bei z > +1", "C2": "mit der Masse: Long bei z > 0, Short bei z < 0", "C3": "Extrem |z| > 1,5 (beide Richtungen)",
+             "C4": "Positionsaenderung 4 Wochen in Handelsrichtung"},
+  "test": "wie r866: Welch-t Lernen zustimmend > Rest (n >= 30 je Gruppe), BH-FDR q 0,10 ueber alle; Pruefen: Mittel zustimmend > Rest UND Gewicht-Sharpe > Basis UND hart PF > Basis",
+  "zeitraeume": "NQ/Gold Lernen bis 2017, BTC 2019-2022"
+}
