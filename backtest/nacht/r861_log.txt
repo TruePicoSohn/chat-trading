@@ -1,0 +1,12 @@
+Gold 1x (0.625 % + 0.625 %): +762 $/Monat, Monate im Plus 56%, schlimmster Tag inkl. offen -3,226
+   Puffer  2,500: Phase 1  448 T | Phase 2  599 T | 1. Auszahlung Median  542 T (75 % bis 644 T, ohne Auszahlung in 24 M: 79%) | netto 24 M Median -540 $ | verloren 0.00x
+   Puffer  5,000: Phase 1  448 T | Phase 2  599 T | 1. Auszahlung Median  542 T (75 % bis 645 T, ohne Auszahlung in 24 M: 79%) | netto 24 M Median -540 $ | verloren 0.00x
+   Puffer 10,000: Phase 1  448 T | Phase 2  599 T | 1. Auszahlung Median  590 T (75 % bis 660 T, ohne Auszahlung in 24 M: 79%) | netto 24 M Median -540 $ | verloren 0.00x
+Gold 2x (1.250 % + 1.250 %): +1,524 $/Monat, Monate im Plus 56%, schlimmster Tag inkl. offen -6,451
+   Puffer  2,500: Phase 1  269 T | Phase 2  428 T | 1. Auszahlung Median  520 T (75 % bis 626 T, ohne Auszahlung in 24 M: 62%) | netto 24 M Median -540 $ | verloren 0.66x
+   Puffer  5,000: Phase 1  269 T | Phase 2  428 T | 1. Auszahlung Median  549 T (75 % bis 657 T, ohne Auszahlung in 24 M: 62%) | netto 24 M Median -540 $ | verloren 0.66x
+   Puffer 10,000: Phase 1  269 T | Phase 2  428 T | 1. Auszahlung Median  568 T (75 % bis 659 T, ohne Auszahlung in 24 M: 64%) | netto 24 M Median -540 $ | verloren 0.66x
+Gold 3x (1.875 % + 1.875 %): +2,286 $/Monat, Monate im Plus 56%, schlimmster Tag inkl. offen -9,677
+   Puffer  2,500: Phase 1  176 T | Phase 2  253 T | 1. Auszahlung Median  533 T (75 % bis 661 T, ohne Auszahlung in 24 M: 70%) | netto 24 M Median -1,620 $ | verloren 2.64x
+   Puffer  5,000: Phase 1  176 T | Phase 2  253 T | 1. Auszahlung Median  533 T (75 % bis 661 T, ohne Auszahlung in 24 M: 70%) | netto 24 M Median -1,620 $ | verloren 2.60x
+   Puffer 10,000: Phase 1  176 T | Phase 2  253 T | 1. Auszahlung Median  530 T (75 % bis 645 T, ohne Auszahlung in 24 M: 79%) | netto 24 M Median -1,620 $ | verloren 2.55x

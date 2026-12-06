@@ -18,7 +18,7 @@ def deals(f):
     T["norm"] = T.net * 100000.0 / vor
     return T
 B = {}
-for f in sorted(glob.glob("../mt5_berichte/2026-12-06_FTMO_*.xlsx")):
+for f in sorted(glob.glob("../mt5_berichte/2026-12-06_FTMO_*_2021_-_heute_*.xlsx")):
     nm = f.split("FTMO_")[1].split("_2021")[0]; B[nm] = deals(f)
 q("r835 - MT5-Tests des Nutzers (Vantage, EUR-Konto, 2021-01-01 bis 2026-11-27), normiert auf 100K ohne Zinseszins")
 q(f"  {'Bot':12s} {'Trades':>6s} {'PF MT5':>7s} {'PF norm':>7s} {'Netto MT5 (Zinseszins)':>23s} {'je 100K/Monat':>14s} {'Rueckg. norm':>12s} {'Treffer':>7s} {'Komm.+Swap':>10s}")

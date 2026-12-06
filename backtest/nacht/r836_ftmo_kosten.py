@@ -7,7 +7,7 @@
 import glob, os, sys, zipfile, io, openpyxl, numpy as np, pandas as pd, warnings; warnings.filterwarnings("ignore")
 sys.path.insert(0, "/home/user/btc"); from lesen import lies, histdata_echt_utc
 src = open("r835_mt5_gesamt.py").read(); exec(src[src.index("LOG = []"):src.index("B = {}")])     # q, pf, deals()
-BER = {f.split("FTMO_")[1].split("_2021")[0]: deals(f) for f in sorted(glob.glob("../mt5_berichte/2026-12-06_FTMO_*.xlsx"))}
+BER = {f.split("FTMO_")[1].split("_2021")[0]: deals(f) for f in sorted(glob.glob("../mt5_berichte/2026-12-06_FTMO_*_2021_-_heute_*.xlsx"))}
 def utc(z): return (pd.Series(z) - pd.Timedelta(hours=7)).dt.tz_localize("America/New_York", ambiguous="NaT", nonexistent="shift_forward").dt.tz_convert("UTC").dt.tz_localize(None)
 def minuten(pfad_glob, t_col="t"):
     K = pd.concat([pd.read_parquet(f) for f in sorted(glob.glob(pfad_glob))]).drop_duplicates(t_col).sort_values(t_col)
@@ -105,4 +105,5 @@ q("\n  Empfindlichkeit: FTMO-Kosten x1,5 (falls die Spreads hoeher sind):")
 D15 = tagesreihe("norm_ftmo15"); r, ev, dt = konto(D15, 10000); az = [b for d, _, w, b in ev if w.startswith("Auszahlung")]
 q(f"  FTMO-Kosten x1,5, Puffer 10.000: je Monat {D15.sum(1).sum() / 71:+,.0f} $ | {len(az)} Auszahlungen | ausgezahlt {r['aus']:,.0f} $ | netto {r['netto']:+,.0f} $ | Konten verloren {r['verl']}")
 pd.DataFrame({"y": Df.sum(1), "carry": (crN + cGold).reindex(Df.index).fillna(0.0)}).to_parquet("r836_tage.parquet")   # fuer r838 (Prognose)
+Df.assign(cR9=crN.reindex(Df.index).fillna(0.0), cGold=cGold.reindex(Df.index).fillna(0.0)).to_parquet("r836_bots.parquet")   # je Bot (r861)
 open("r836_log.txt", "w").write("\n".join(LOG) + "\n")
