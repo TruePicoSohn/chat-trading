@@ -1,0 +1,20 @@
+{
+  "runde": "r884",
+  "datum": "2026-12-06",
+  "frage": "Orderflow-Ereignisse kombiniert mit hoeherer Zeiteinheit, VWAP, Tagestrend, Nacht-Fluss und FVG auf MNQ-Ticks (RTH 09:30-16:00)",
+  "kerzen": "1/5/15 Min aus Ticks (Hauptkontrakt), Delta = aggressiv Kauf - Verkauf, Grossauftraege = Prints >= 10 Kontrakte",
+  "ereignisse": {
+    "E1": "Initiative: |Delta|/Vol >= gleitendes 80-%-Quantil (100 Kerzen) UND Vol >= 1,5 x Median (20 Kerzen) UND Delta in Kerzenrichtung -> mit",
+    "E2": "Absorption: Vol >= 2 x Median UND |Delta|/Vol >= Q80 UND Delta GEGEN Kerzenrichtung -> mit der Kerze (gegen die Aggressoren)",
+    "E3": "Divergenz: Schluss = 20-Kerzen-Hoch UND Delta-Summe 20 Kerzen < 0 -> short (gespiegelt long)",
+    "E4": "FVG mit Fluss: 3-Kerzen-Luecke, mittlere Kerze Delta in Luecken-Richtung und |Delta|/Vol >= Q60 -> Limit an der nahen Kante (20 Kerzen gueltig), Stop ferne Kante - 0,1 ATR",
+    "E5": "Grossauftraege: Netto-Grossauftrags-Anteil |big|/Vol >= Q90 in Kerzenrichtung -> mit"
+  },
+  "rahmen": {"C0": "keiner", "C1": "60-Min: Schluss der letzten fertigen 60-Min-Kerze ueber/unter EMA20 in Richtung", "C2": "Kurs ueber/unter Sitzungs-VWAP in Richtung",
+             "C3": "Vortag: RTH-Schluss ueber/unter SMA20 in Richtung", "C4": "Nacht-Fluss (r882 on_imb) in Richtung"},
+  "zeiteinheiten": [1, 5, 15],
+  "ausfuehrung": "Signal am Kerzenschluss, Markt naechste Eroeffnung (E4 Limit); Stop Kerzenextrem, mindestens 0,5 ATR14 der Zeiteinheit; Ziel 2R; Zeit 30 Kerzen oder Sitzungsende; eine Position je Variante; Pfad O->nahes->fernes Extrem",
+  "kosten": "1,5 Punkte je Runde (FTMO US100 ~0,006 %)",
+  "zeitraeume": "Lernen 25.11.2024-30.11.2025 / Pruefen 01.12.2025-24.11.2026",
+  "test": "einseitiger t-Test R je Trade > 0 im Lernen (n >= 50), BH-FDR q 0,10 ueber 75; Pruefen PF > 1,15 UND Mittel > 0 UND doppelte Kosten PF > 1,0 UND n >= 30"
+}
