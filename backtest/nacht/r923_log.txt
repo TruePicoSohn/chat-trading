@@ -1,0 +1,5 @@
+r923 - Gold-Nacht 784 Trades | Richtung aus Ticks == Bot-Richtung: 100% | EFF-Anteil 40%
+  Hinweis: 20-Tage-Bezug ueber Gold-Signaltage (nicht alle Tage) - vorab nicht festgelegt, Abweichung offen genannt
+  2 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  G2 GOLD x RV_G   n 684 | Sharpe 0.083->0.081 | b/nicht +0.584/+0.326 (Anteil 49%) | p 0.2467 | - - nicht
+  G1 GOLD x EFF_G  n 684 | Sharpe 0.083->0.070 | b/nicht +0.613/+0.343 (Anteil 40%) | p 0.6445 | - - nicht
