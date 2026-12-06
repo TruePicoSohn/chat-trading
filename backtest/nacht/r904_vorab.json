@@ -1,0 +1,11 @@
+{
+  "runde": "r904",
+  "datum": "2026-12-06",
+  "frage": "Aufwand-gegen-Ergebnis (EFF, r901/r902) auf weitere Bots uebertragen: BTC_T1/T2 mit echtem Binance-Volumen bzw. echter Tradezahl im Signalfenster 08:30-11:00; ORB/KA mit EFF der Vor-Eroeffnung 09:00-09:30",
+  "merkmale": {"EFF_v": "|Schluss - Eroeffnung| im Fenster / Volumen, relativ zu 20 Vortagen > 1",
+               "EFF_n": "|Schluss - Eroeffnung| / Zahl der Trades, relativ zu 20 Vortagen > 1",
+               "EFF_pre": "|o 09:30 - o 09:00| / Volumen 09:00-09:30, relativ zu 20 Vortagen > 1"},
+  "hypothesen": {"E1": "BTC_T1 x EFF_v (n 150)", "E2": "BTC_T2 x EFF_v (n 80)", "E3": "BTC_T1 x EFF_n (n 150)", "E4": "BTC_T2 x EFF_n (n 80)", "E5": "ORB x EFF_pre (n 250)", "E6": "KA x EFF_pre (n 250)"},
+  "filter": "Gewicht 1,5 / 0,5 nur wenn in den letzten n Trades Mittel(b) - Mittel(nicht b) > 0; Bewertung ab Trade n",
+  "erfolg": "Sharpe gewichtet > Basis in BEIDEN Haelften (BTC bis 2022 / ab 2023; NQ bis 2017 / ab 2018) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 6"
+}
