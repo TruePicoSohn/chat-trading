@@ -1,0 +1,21 @@
+{
+  "runde": "r879",
+  "datum": "2026-12-06",
+  "A_aktien_im_spiel": {
+    "frage": "ORB 5 Min auf grossen US-Aktien 'im Spiel' (Zarattini/Barbon/Aziz: Stocks in Play) - Massive 1-Min 12/2024-11/2026",
+    "aktien": "AAPL AMD AMZN AVGO COST GOOGL META MSFT NFLX NVDA TSLA",
+    "regel": "erste 5-Min-Kerze ab 09:30 ET, Koerper > 0,05 x ATR14 (RTH-Spannen), Einstieg 09:35 in Kerzenrichtung, Stop 0,1 ATR, Ziel 10R, raus 15:55",
+    "rv": "relatives Volumen = Volumen 09:30-09:35 / Mittel der letzten 14 Tage",
+    "varianten": {"S1": "alle Aktien", "S2": "RV >= 1", "S3": "RV >= 2", "S4": "je Tag die 3 mit hoechstem RV (RV >= 1)"},
+    "kosten": "Entscheidung mit 0,03 % je Runde (Spread ~0,02 % + 2 x 0,004 % Kommission); zusaetzlich berichtet: 0,15 % (falls FTMO 0,065 % je Seite verlangt)",
+    "zeitraeume": "Lernen 12/2024-11/2025 / Pruefen 12/2025-11/2026",
+    "test": "einseitiger t-Test R Lernen > 0, BH-FDR q 0,10 ueber 4; Pruefen PF > 1,15 UND Mittel > 0 UND doppelte Kosten PF > 1,0; Korrelation zum Nasdaq-ORB"
+  },
+  "B_orb_orderflow": {
+    "frage": "MNQ-Ticks (Aggressor-Seite) in der ORB-Kerze 09:30-09:35 als Hilfe fuer den Nasdaq-ORB (r866-Trades, th 0,05)",
+    "filter": {"O1": "Delta (Kaeufer- minus Verkaeufer-Volumen) in ORB-Richtung", "O2": "Delta in ORB-Richtung und |Delta|/Volumen > 0,1",
+               "O3": "Volumen 09:30-09:35 > Median der letzten 20 Tage", "O4": "Delta GEGEN die ORB-Richtung (Absorption)"},
+    "zeitraeume": "Lernen 12/2024-11/2025 / Pruefen 12/2025-11/2026",
+    "test": "wie r866: Welch-t Lernen zustimmend > Rest (n >= 30 je Gruppe), BH-FDR q 0,10 ueber 4; Pruefen Mittel zustimmend > Rest UND Gewicht-Sharpe > Basis UND hart PF > Basis"
+  }
+}
