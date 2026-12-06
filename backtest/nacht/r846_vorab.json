@@ -1,0 +1,22 @@
+{
+  "runde": "r846",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: weitere Bots zum Einbauen suchen. Idee: die r842-Struktur (erste 5-Min-Kerze einer Sitzungs-Eroeffnung, Koerper > 0,1 ATR -> mitgehen, Stop 0,1 ATR, Ziel 10R) an ANDEREN Eroeffnungen/Maerkten.",
+  "kombinationen": {
+    "NQ_0300": "Nasdaq (Databento NQ 1-Min, alle Sitzungen) London-Eroeffnung 03:00 NY, raus 09:25 NY",
+    "NQ_0830": "Nasdaq 08:30 NY (US-Daten), raus 15:55",
+    "NQ_1000": "Nasdaq 10:00 NY, raus 15:55",
+    "XAU_0300": "Gold (XAUUSD 1-Min r837a) 03:00 NY, raus 08:15 NY",
+    "XAU_0820": "Gold COMEX-Eroeffnung 08:20 NY, raus 16:55",
+    "XAU_0930": "Gold 09:30 NY, raus 16:55",
+    "BTC_0930": "BTC (Binance BTCUSDT 1-Min 2019-2026) 09:30 NY, raus 15:55 NY",
+    "BTC_0000": "BTC 00:00 UTC, raus 08:00 UTC",
+    "UJ_2000": "USDJPY (HistData 1-Min 2013-2026) Tokio 09:00 JST = 19:00 NY Winter / 20:00 Sommer -> fest 09:00 Tokio, raus 15:00 Tokio",
+    "UJ_0300": "USDJPY London 08:00 London, raus 12:00 London"
+  },
+  "regel": "unveraendert r842: Koerper der ersten 5 Min > 0,1 x ATR14 (ATR = Mittel der Spanne desselben Fensters der 14 Vortage), Einstieg Eroeffnung der 6. Minute, Stop 0,1 ATR, Ziel 10R, sonst Fensterende. Kursweg O->naeheres Extrem->anderes->C.",
+  "kosten": "je Runde vom Kurs: NQ 0,006 %, Gold 0,012 % (0,30 $ bei 2.500), BTC 0,09 % (FTMO Spread+Kommission r836), USDJPY 0,007 % (1 Pip). Pruefen auch doppelt.",
+  "zeitraeume": "Lernen/Pruefen: NQ 2010-17/2018-26, Gold 2009-17/2018-26, BTC 2019-22/2023-26, USDJPY 2013-19/2020-26.",
+  "bestehen": "PF > 1,15 Lernen UND Pruefen, >= 40 Trades je Zeitraum, PF Pruefen bei doppelten Kosten > 1,0, BH-FDR q 0,10 ueber 10 (t-Test in R). Danach: Korrelation + FTMO-Plan-Wirkung (r843-Art).",
+  "art": "vorab festgelegt, 10 Kombinationen, keine Parameter-Suche."
+}
