@@ -1,0 +1,11 @@
+r852 - Kalender: N08-Tage 859 (52/Jahr) | davon NFP-Regeltage erkannt: 86% von 195 | FOMC ab 2013-03: 119
+  A1: Trades  428 | PF Lernen 0.51 (n 174) Pruefen 0.58 (n 254) | doppelte Kosten ~0.55 | -184 R | p 1.0000
+  A2: Trades  428 | PF Lernen 0.87 (n 174) Pruefen 1.11 (n 254) | doppelte Kosten ~1.05 | +5 R | p 0.4685
+  F1: Trades   74 | PF Lernen 0.90 (n 38) Pruefen 0.62 (n 36) | doppelte Kosten ~0.58 | -16 R | p 0.7655
+  F2: Trades   58 | PF Lernen 1.09 (n 32) Pruefen 0.67 (n 26) | doppelte Kosten ~0.61 | -4 R | p 0.6621
+  G1: Trades  447 | PF Lernen 0.97 (n 194) Pruefen 0.82 (n 253) | doppelte Kosten ~0.77 | -49 R | p 0.8104
+  G2: Trades  447 | PF Lernen 1.17 (n 194) Pruefen 0.91 (n 253) | doppelte Kosten ~0.85 | +10 R | p 0.4343
+  G3: Trades   67 | PF Lernen 3.11 (n 35) Pruefen 1.08 (n 32) | doppelte Kosten ~1.02 | +56 R | p 0.0332
+  Filter O1: ORB 1894 -> 1662 Trades | PF Lernen 1.48 -> 1.49, Pruefen 1.62 -> 1.63 | Summe +905 -> +800 R -> nicht besser
+  Filter O2: ORB 1894 -> 1493 Trades | PF Lernen 1.48 -> 1.52, Pruefen 1.62 -> 1.67 | Summe +905 -> +763 R -> nicht besser
+=============== ERGEBNIS r852: bestanden keine

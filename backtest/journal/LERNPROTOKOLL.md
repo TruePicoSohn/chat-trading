@@ -2850,3 +2850,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - r851: Gold-Swing-Trendfolger (Donchian 55/20, SMA 20/100, je lang+kurz oder nur lang): Lernen 2009-17 PF 0,47-0,87, Pruefen 2018-26 1,49-5,15 -> reiner Gold-Bullenmarkt, 0 von 4.
   → **Lektion 311: Wenn Verfeinerungen eines bestehenden Bots im Pruefen nicht beides schaffen (PF UND Summe), bleibt er wie er ist. Die Suche nach weiteren Gold/Nasdaq-Bots ist auf den
   vorhandenen Kursdaten weitgehend ausgeschoepft - Neues braucht neue Information (z. B. Wirtschaftskalender, Optionsdaten, Orderbuch).**
+
+## Lektion 312 (06.12.2026, r852) - Wirtschaftskalender (08:30-Nachrichten, FOMC) fuer Gold + Nasdaq: kein neuer Bot; ORB an Nachrichtentagen weiter handeln
+- BLS-Archiv blockt (403) -> Nachrichtentage aus den Daten: NQ-Kerze 08:30 Spanne UND Volumen > 4x Median 08:00-08:29 -> 859 Tage (52/Jahr), 86 % der NFP-Regeltage erkannt.
+- Vorab 7051c54: Nasdaq 08:30-Kerze mitgehen A1 PF 0,51/0,58 (klar negativ: Nachrichten-Kerze dreht), Fade A2 0,87/1,11; FOMC 14:00 F1 0,90/0,62, F2 1,09/0,67;
+  Gold 08:30 mitgehen G1 0,97/0,82, Fade G2 1,17/0,91, Gold FOMC G3 3,11/1,08 (Ausreisser) -> 0 von 7.
+- Filter fuer ORB 5 Min: an Nachrichtentagen nur mit der 08:30-09:29-Richtung (O1) oder ganz auslassen (O2): PF minimal hoeher (1,62 -> 1,63/1,67), aber Summe 905 -> 800/763 R
+  -> ORB an Nachrichtentagen ist profitabel, NICHT abschalten.
+  → **Lektion 312: Die Nachrichtenkerze um 08:30 laeuft eher zurueck als weiter, aber nicht genug fuer die Kosten. Kalender-Filter kosten den ORB-Teil Gewinn - Nachrichtentage bleiben drin.**

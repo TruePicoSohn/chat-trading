@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–311) und in den Skripten `backtest/nacht/r79x–r851`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–312) und in den Skripten `backtest/nacht/r79x–r852`.
 
 ---
 
@@ -153,6 +153,7 @@ Hinweise:
 | r844–r845 | ORB 5 Min auf 8 Indizes (Außertest) + Momentum-Burst im FTMO-Plan | nur Nasdaq (2. Datenquelle PF 1,63/1,51) besteht, andere nicht; Burst erhöht Kontoverluste (0,21 → 0,72×) → nicht eingebaut; ORB als Teil 6 im Nasdaq-Alles-EA (0,25 %) |
 | r846–r848 | Weitere Bots: ORB-Struktur an 10 anderen Eröffnungen, USDJPY-Gotobi, Nasdaq Nacht-Long, Gold Sitzungs-Momentum | 0 von 10 / Gotobi PF 1,58/1,51 (Option, nicht eingebaut) / 0 von 7 (Gold G4 PF 1,42/1,73 nur 7 Trades/Jahr, p 0,03) |
 | r849–r851 | Intensive Runde Gold/Nasdaq: enger Stop auf Kern A/B/Gold-Signal, ORB-Ausstiege, ORB-Zusatzsignale, Gold-Swing | nichts schlägt die bestehenden Regeln im Prüfzeitraum (PF UND Summe); ORB-Kante nur erste 5-Min-Kerze; Gold-Swing nur Bullenmarkt 2018–26 |
+| r852 | Wirtschaftskalender (08:30-Nachrichtentage aus Daten, FOMC) für Gold + Nasdaq | 0 von 7 Regeln; ORB an Nachrichtentagen weiter handeln (Filter kosten 100–140 R) |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.
