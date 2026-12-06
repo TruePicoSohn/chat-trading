@@ -1,0 +1,9 @@
+  BCO_EIA5         Trades  294 | PF Lernen 0.53 (n 172) Pruefen 0.90 (n 122) | doppelte Kosten 0.69 | -111 R | p 0.9901
+  BCO_Kontrolle5   Trades  672 | PF Lernen 0.60 (n 336) Pruefen 0.81 (n 336) | doppelte Kosten 0.61 | -232 R | p 0.9992
+  BCO_EIA15        Trades  337 | PF Lernen 1.14 (n 186) Pruefen 0.90 (n 151) | doppelte Kosten 0.69 | +13 R | p 0.4160
+  BCO_Kontrolle15  Trades 1087 | PF Lernen 0.82 (n 575) Pruefen 0.88 (n 512) | doppelte Kosten 0.67 | -185 R | p 0.9705
+  WTI_EIA5         Trades  215 | PF Lernen 0.74 (n 167) Pruefen 0.85 (n 48) | doppelte Kosten 0.69 | -59 R | p 0.9143
+  WTI_Kontrolle5   Trades  444 | PF Lernen 0.95 (n 332) Pruefen 0.85 (n 112) | doppelte Kosten 0.68 | -36 R | p 0.7074
+  WTI_EIA15        Trades  243 | PF Lernen 1.09 (n 189) Pruefen 1.06 (n 54) | doppelte Kosten 0.85 | +21 R | p 0.3386
+  WTI_Kontrolle15  Trades  749 | PF Lernen 1.02 (n 567) Pruefen 0.96 (n 182) | doppelte Kosten 0.78 | +7 R | p 0.4668
+=============== ERGEBNIS r880: bestanden keine

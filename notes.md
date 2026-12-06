@@ -184,6 +184,9 @@ Hinweise:
 | r877 | COT-Positionierung (CFTC) als Hilfe | 0 von 13; Gold-Nacht GEGEN die Spekulanten besser (+0,80/+1,56 R vs +0,05/+0,47), MIT ihnen schlechter → Beobachtungsliste |
 | r878/r878b | **13.279 neue Varianten**: 32 Indikator-Regeln × H1/H4/D1 × mit/ohne HTF-Trend × 40 FTMO-Märkte + 61 Kerzenmuster, kurze und lange Haltedauer | 0 bestanden (BH q 0,05: 0); p < 0,01 im Lernen nur 11 statt ~133 Zufall (Kosten drücken alles ins Minus); Prüfen PF > 1 nur 22 %; 34 mit PF > 1,2 in beiden Zeiträumen (Zufall ~14) = Marktcharakter (Trend bei Gold/BTC/ETH/USDJPY, Seitwärts bei EURGBP/AUDCAD), schon in den Bots |
 | Fehlerprüfung 06.12. | (1) HistData-Zeitstempel geprüft: richtig (US-Daten 12:30/13:30 UTC Sommer/Winter, DAX 09:00 Ortszeit). (2) r868 Wochenend-Fehler → r868c. (3) r878-Satz „schlechter als Zufall“ falsch formuliert: die ~133 erwarteten Treffer gelten ohne Kosten; fair ist „nicht besser als zufällige Einstiege mit gleichen Kosten“ | Schluss „TREND aus oder max. 10 %“ bleibt |
+| r879 A | ORB 5 Min auf 11 US-Mega-Caps „im Spiel“ (relatives Volumen, Massive 12/2024–11/2026) | 0 von 4 (PF 0,72–1,04 bei 0,03 % Kosten; bei 0,15 % ~0,6) → Zarattini-Effekt fehlt bei Mega-Caps |
+| r879 B | ORB + Orderflow-Delta der ORB-Kerze (MNQ-Ticks) | nicht auswertbar: Delta zeigt an 96 % der Tage in Kerzenrichtung (keine Zusatzinformation); hohes Volumen widersprüchlich |
+| r880 | ORB-Struktur zu den EIA-Öldaten (Mi 10:30) auf Brent/WTI | 0 von 4 (PF 0,53–1,14); EIA-Tage nicht besser als Kontrolltage |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

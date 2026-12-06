@@ -2950,3 +2950,10 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - r878: "11 statt ~133 Zufallstreffer" ist kein "schlechter als Zufall" - die 133 gelten fuer Mittel 0 ohne Kosten; zufaellige Einstiege MIT Kosten haetten aehnlich wenige.
 - HistData-Zeitstempel (ftmo-1) direkt geprueft: richtig.
   → **Lektion 324: Bei 24/7-Maerkten zaehlt jeder Kalendertag einzeln fuer die Tagesgrenze. Zufalls-Vergleiche immer gegen Zufallseinstiege mit denselben Kosten formulieren.**
+
+## Lektion 325 (06.12.2026, r879/r880) - Neue Daten (Einzelaktien, Orderflow-Ticks, EIA-Termine) bringen ebenfalls keinen neuen Bot
+- r879 A: Zarattini "Stocks in Play" mit 11 Mega-Caps (2 Jahre): PF 0,72-1,04 - der Effekt lebt von vielen kleineren Aktien mit Nachrichten, nicht von AAPL/NVDA & Co.
+- r879 B: Delta der ORB-Kerze ist fast immer (96 %) in Kerzenrichtung -> Orderflow verdoppelt nur die Kerzeninformation.
+- r880: Oel-EIA-Termin 10:30: weder 5- noch 15-Min-Eroeffnungsstruktur traegt; Kontrolltage gleich schlecht.
+  → **Lektion 325: Die Nasdaq-Eroeffnung ist ein Sonderfall (Kassamarkt oeffnet ueber einem rund um die Uhr gehandelten Future mit sehr vielen Teilnehmern).
+  Weder Einzelaktien noch Nachrichtentermine anderer Maerkte wiederholen diese Struktur.**
