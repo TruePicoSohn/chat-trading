@@ -1,0 +1,11 @@
+{
+  "runde": "r895",
+  "datum": "2026-12-06",
+  "frage": "Zweite Datenquelle (CFD wie bei FTMO): ORB, Kern-A, Kern-B komplett auf HistData NSXUSD 1-Min 2013-2026 neu gebaut + adaptiver Vor-Eroeffnungs-Filter aus CFD-Kursen",
+  "regeln": {"ORB": "Koerper 09:30-09:35 > 0,05 ATR14 (RTH), Einstieg 09:35, Stop 0,1 ATR, Ziel 10R, raus 15:55",
+             "KA": "Bewegung 09:30-09:45 > 0,15 ATR, Einstieg 09:45, Stop 0,25 ATR, Ziel 2R, raus 15:55",
+             "KB": "erster Bruch Vortages-RTH-Hoch/-Tief 09:30-12:00 (Sperre wenn 09:29 schon jenseits), Einstieg am Level, Stop 0,3 ATR, Ziel 2R, raus 15:55"},
+  "filter": "Bestaetigung = Vorzeichen (Eroeffnung 09:30 - Eroeffnung 09:00) == Signalrichtung; Gewicht 1,5/0,5 nur wenn in den letzten 250 Trades Mittel(best.) - Mittel(nicht) > 0",
+  "kosten": "0,01 % je Runde (r785)",
+  "erfolg": "je Strategie: Sharpe gewichtet > Basis in BEIDEN Haelften (bis 2019 / ab 2020) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 3"
+}
