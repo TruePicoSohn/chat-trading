@@ -1,0 +1,15 @@
+{
+  "runde": "r851",
+  "datum": "2026-12-06",
+  "frage": "Gold-Swing (Tageskerzen, haelt ueber Nacht - FTMO Swing erlaubt): langsamer Trendfolger als unabhaengiger Zusatz zum Gold-Intraday-EA.",
+  "regeln": {
+    "T1": "Donchian lang+kurz: Schluss > 55-Tage-Hoch -> long, < 55-Tage-Tief -> short; raus bei 20-Tage-Gegenextrem; Stop 2 ATR20.",
+    "T2": "wie T1 nur long, und nur wenn Schluss > SMA200.",
+    "T3": "SMA 20/100: SMA20 > SMA100 -> long, sonst short (immer im Markt), Stop 3 ATR20 (danach Wiedereinstieg erst bei neuem Kreuz).",
+    "T4": "wie T3 nur long (SMA20 > SMA100), sonst flat."
+  },
+  "daten": "XAUUSD-Tageskerzen aus 1-Min (r837a), Handelstag ab 18:00 NY, 2009-2026. Einstieg/Ausstieg zum naechsten Tagesbeginn (Eroeffnung), Stop intraday zum Level.",
+  "kosten": "0,012 % je Runde + Haltekosten 0,015 % vom Kurs je Nacht (Mittwoch x3), long und short gleich (vorsichtig).",
+  "bestehen": "PF > 1,15 in Lernen (2009-17, inkl. Baerenmarkt 2013-15) UND Pruefen (2018-26), >= 25 Trades je Zeitraum, Pruefen mit doppelten Kosten > 1,0, BH q 0,10 ueber 4.",
+  "art": "vorab festgelegt, klassische Lehrbuch-Regeln, keine Parameter-Suche."
+}
