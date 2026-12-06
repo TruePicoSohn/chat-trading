@@ -1,0 +1,12 @@
+{
+  "runde": "r833",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: 'such noch mehr' - weitere profitable Bots fuer FTMO Swing 100K.",
+  "idee": "Feste Geldfluesse zu bekannten Uhrzeiten (wie der laufende USDJPY-Tokio-Fixing-Bot r762: PF 1,87/3,03, MT5 PF 3,68). Wenige Trades, struktureller Grund.",
+  "daten": "HistData M1 (ftmo-1/histdata_m1, t = UTC) 2013-2026; EURUSD fehlt -> NZDUSD. Lernen 2013-2019, Pruefen 2020-2026.",
+  "F1_Tokio_Fixing_Kreuze": "am letzten Handelstag des Monats (Tokio-Kalender = UTC-Datum des Fixings) Verkauf 00:55 UTC (09:55 Tokio), Ausstieg 02:55 UTC - gleiche Regel wie USDJPY-Bot - auf EURJPY, GBPJPY, AUDJPY, CADJPY, CHFJPY, NZDJPY. Kosten je Runde (Pips): 1,5 / 2,5 / 1,5 / 2,0 / 2,5 / 2,5.",
+  "F2_London_Fix_Melvin_Prins": "letzter Handelstag des Monats, Einstieg 15:00 London, Ausstieg 16:00 London (WM/R-Fix). Richtung: D = Monatsrendite (DAX+FTSE)/2 - Monatsrendite S&P 500, jeweils Kurs 15:00 London letzter Tag vs. 15:00 London letzter Tag Vormonat. D > 0 (Ausland besser) -> USD kaufen, sonst USD verkaufen. Paare GBPUSD, AUDUSD, NZDUSD, USDJPY, USDCHF, USDCAD. Kosten 1,0 Pip (USDJPY/USDCHF/USDCAD 1,2, AUD/NZD 1,2).",
+  "bestehen": "je Paar: >= 40 Trades je Zeitraum, PF > 1,2 in Lernen UND Pruefen, mittlerer Netto-Trade > 0 in beiden, und BH-FDR q 0,10 ueber alle 12 Tests (einseitiger t-Test der Netto-Trades 2013-2026).",
+  "danach": "Bestandene: Korrelation/Ueberschneidung mit dem USDJPY-Bot und FTMO-100K-Wirkung (Tagesgrenze inkl. offener Positionen; Trades sind 1-2 Std. lang, keine Nachtposition).",
+  "art": "vorab festgelegt; keine Parameter-Suche (Zeiten und Richtung aus Literatur/bestehendem Bot)."
+}
