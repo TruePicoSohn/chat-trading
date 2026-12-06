@@ -1,0 +1,9 @@
+r901 - echtes Volumen als adaptive Bestaetigung | 8 Hypothesen | BH q 0,10: 3 | BESTANDEN: 1
+  V5 ORB x EFF     n 2683 | Sharpe 0.118->0.128 | H1 0.121->0.130 | H2 0.116->0.127 | b/nicht +0.533/+0.140 (Anteil 56%) | aktiv 94% | p 0.0000 | beide BH BESTANDEN
+  V1 ORB x RV_E    n 2683 | Sharpe 0.118->0.119 | H1 0.121->0.119 | H2 0.116->0.118 | b/nicht +0.469/+0.230 (Anteil 54%) | aktiv 81% | p 0.0034 | - BH nicht
+  V6 KA x EFF      n 1761 | Sharpe 0.082->0.083 | H1 0.042->0.042 | H2 0.107->0.106 | b/nicht +0.289/+0.208 (Anteil 75%) | aktiv 58% | p 0.0274 | - BH nicht
+  V2 KA x RV_E     n 1761 | Sharpe 0.082->0.082 | H1 0.042->0.046 | H2 0.107->0.105 | b/nicht +0.353/+0.129 (Anteil 62%) | aktiv 70% | p 0.0693 | - - nicht
+  V7 ORB x RV_N    n 2683 | Sharpe 0.118->0.110 | H1 0.121->0.110 | H2 0.116->0.109 | b/nicht +0.379/+0.340 (Anteil 49%) | aktiv 57% | p 0.4143 | - - nicht
+  V3 ORB x RV_P    n 2678 | Sharpe 0.118->0.113 | H1 0.121->0.114 | H2 0.117->0.113 | b/nicht +0.433/+0.310 (Anteil 42%) | aktiv 64% | p 0.4153 | - - nicht
+  V4 KA x RV_P     n 1759 | Sharpe 0.082->0.072 | H1 0.042->0.034 | H2 0.106->0.097 | b/nicht +0.307/+0.231 (Anteil 48%) | aktiv 63% | p 0.6307 | - - nicht
+  V8 KA x RV_N     n 1761 | Sharpe 0.082->0.072 | H1 0.042->0.040 | H2 0.107->0.093 | b/nicht +0.287/+0.247 (Anteil 54%) | aktiv 50% | p 0.6754 | - - nicht
