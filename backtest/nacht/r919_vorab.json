@@ -1,0 +1,8 @@
+{
+  "runde": "r919",
+  "datum": "2026-12-06",
+  "frage": "Breiter adaptiver Lauf: alle r866-Merkmale (14 Richtungs-Merkmale Tag/Woche/H1/H4/VWAP + 6 Regime-Merkmale ADX/Varianz-Verhaeltnis/Choppiness) als selbst-anpassender Filter fuer ORB, Gold-Nacht, BTC_T1, BTC_T2",
+  "merkmale": "aus r866_trades.parquet (zum Einstieg bekannt): Richtung: b = Merkmal == Signalrichtung; Regime: b = Bedingung wahr",
+  "filter": "adaptiv 1,5/0,5, n = 250 (ORB), 100 (Gold), 150 (BTC_T1), 80 (BTC_T2); Bewertung ab Trade n; p mit Gewichten auf Mittel 1 normiert (r915)",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (ORB/Gold bis 2017 / ab 2018; BTC bis 2022 / ab 2023) UND p < 0,05; BH q 0,10 ueber alle 80; bei Bestehen Nachbar-Check (n x 0,6 / x 1,5)"
+}
