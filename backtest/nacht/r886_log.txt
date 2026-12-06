@@ -1,0 +1,7 @@
+  B1b: zu wenige (22/31)
+r886 - Nasdaq-Tagesstruktur aus dem Orderflow: 5 Hypothesen | BH: 0 | bestaetigt: 0  (R = 0,5 ATR)
+  B1a  | Lernen n  215 PF 1.10 Mittel +0.040 R p 0.2775 | Pruefen n  215 PF 1.05 Mittel +0.021 R dopp.K 1.03 | - nicht
+  B2   | Lernen n  229 PF 1.06 Mittel +0.019 R p 0.3682 | Pruefen n  238 PF 0.98 Mittel -0.008 R dopp.K 0.95 | - nicht
+  B4   | Lernen n  182 PF 0.99 Mittel -0.002 R p 0.5220 | Pruefen n  187 PF 0.82 Mittel -0.039 R dopp.K 0.79 | - nicht
+  B5   | Lernen n   51 PF 0.97 Mittel -0.015 R p 0.5397 | Pruefen n   61 PF 0.58 Mittel -0.175 R dopp.K 0.57 | - nicht
+  B3   | Lernen n  229 PF 0.96 Mittel -0.022 R p 0.6018 | Pruefen n  238 PF 1.03 Mittel +0.012 R dopp.K 1.01 | - nicht
