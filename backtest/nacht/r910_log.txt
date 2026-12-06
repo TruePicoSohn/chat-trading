@@ -1,0 +1,7 @@
+r910 - EFF Vortag/Nacht | 6 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  T5 KA x EFF_N    n 1751 | Sharpe 0.084->0.095 | H1 0.044->0.067 | H2 0.108->0.114 | b/nicht +0.511/+0.102 (Anteil 43%) | p 0.0458 | beide - nicht
+  T4 ORB x EFF_N   n 2668 | Sharpe 0.119->0.116 | H1 0.123->0.112 | H2 0.116->0.118 | b/nicht +0.479/+0.278 (Anteil 43%) | p 0.4135 | - - nicht
+  T3 KB x EFF_T    n 1518 | Sharpe 0.075->0.076 | H1 0.056->0.076 | H2 0.087->0.076 | b/nicht +0.066/+0.086 (Anteil 38%) | p 0.4449 | - - nicht
+  T2 KA x EFF_T    n 1760 | Sharpe 0.081->0.076 | H1 0.040->0.052 | H2 0.107->0.091 | b/nicht +0.353/+0.203 (Anteil 44%) | p 0.6017 | - - nicht
+  T1 ORB x EFF_T   n 2682 | Sharpe 0.118->0.112 | H1 0.121->0.113 | H2 0.116->0.111 | b/nicht +0.344/+0.372 (Anteil 44%) | p 0.6481 | - - nicht
+  T6 KB x EFF_N    n 1508 | Sharpe 0.075->0.078 | H1 0.058->0.062 | H2 0.085->0.087 | b/nicht +0.180/+0.037 (Anteil 28%) | p 0.6484 | beide - nicht
