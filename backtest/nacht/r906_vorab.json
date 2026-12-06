@@ -1,0 +1,10 @@
+{
+  "runde": "r906",
+  "datum": "2026-12-06",
+  "frage": "Zweite Datenquelle fuer den EFF-Fund (r901/r902): ORB 5 Min auf QQQ und auf 11 US-Grossaktien (Massive 1-Min mit echtem Volumen und Tradezahl, 12/2024-11/2026); traegt 'leichte Eroeffnungsbewegung' auch dort?",
+  "orb": "wie r895: Koerper 09:30-09:35 > 0,05 ATR14 (RTH-Spanne), Einstieg 09:35, Stop 0,1 ATR, Ziel 10R, raus 15:55; Kosten 0,01 % (QQQ) / 0,03 % (Aktien) je Runde",
+  "merkmal": "EFF = |Koerper 09:30-09:35| / Volumen 09:30-09:35, relativ zu 20 Vortagen > 1 (nicht adaptiv - zu wenige Trades)",
+  "hypothesen": {"Q1": "QQQ: Mittel R (EFF) > Mittel R (nicht EFF), Welch einseitig", "Q2": "11 Aktien gepoolt: dasselbe, zusaetzlich in >= 7 von 11 Aktien Mittel(EFF) > Mittel(nicht)"},
+  "diagnose": "NQ-Futures im selben Zeitraum: EFF-Uebereinstimmung QQQ vs NQ, b/nicht-b R",
+  "erfolg": "Welch einseitig p < 0,05 (Q2 plus 7/11); BH q 0,10 ueber 2"
+}
