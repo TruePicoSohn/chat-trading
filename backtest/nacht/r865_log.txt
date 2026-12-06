@@ -1,0 +1,30 @@
+r865 - Wie gross muss das FTMO-Swing-Kapital sein fuer 10.000 $ Auszahlung/Monat? (aktueller Gesamtplan, FTMO-Kosten, Puffer 10 %, 1.500 Pfade x 48 Monate)
+  $/Monat = Median der Auszahlungen je Monat im jeweiligen Jahr; 'ab Monat' = erster Monat, in dem der 3-Monats-Schnitt >= 10.000 $ ist (Median)
+
+NORMAL wie 2021-2026:
+   100K Risiko x1.0 Scaling nein | Gewinn  +6,764 $/Mon | Auszahlung/Monat J1  2,615 J2  4,823 J3  4,591 J4  4,705 | 10K ab Monat   19 ( 83% der Pfade) | Konto verloren  13%
+   100K Risiko x1.0 Scaling ja   | Gewinn  +6,764 $/Mon | Auszahlung/Monat J1  3,209 J2  8,437 J3 10,991 J4 13,603 | 10K ab Monat   15 (100% der Pfade) | Konto verloren  26% | Groesse Ende 300K
+   200K Risiko x1.0 Scaling nein | Gewinn +13,528 $/Mon | Auszahlung/Monat J1  5,231 J2  9,646 J3  9,181 J4  9,410 | 10K ab Monat   10 (100% der Pfade) | Konto verloren  13%
+   200K Risiko x1.0 Scaling ja   | Gewinn +13,528 $/Mon | Auszahlung/Monat J1  6,418 J2 16,874 J3 21,982 J4 27,205 | 10K ab Monat    9 (100% der Pfade) | Konto verloren  26% | Groesse Ende 600K
+   200K Risiko x1.5 Scaling nein | Gewinn +20,293 $/Mon | Auszahlung/Monat J1  7,444 J2 10,732 J3 10,378 J4 10,513 | 10K ab Monat    8 (100% der Pfade) | Konto verloren  99%
+   200K Risiko x1.5 Scaling ja   | Gewinn +20,293 $/Mon | Auszahlung/Monat J1  8,817 J2 14,905 J3 14,843 J4 14,913 | 10K ab Monat    8 (100% der Pfade) | Konto verloren 100% | Groesse Ende 250K
+   300K Risiko x1.0 Scaling nein | Gewinn +20,293 $/Mon | Auszahlung/Monat J1  7,846 J2 14,469 J3 13,772 J4 14,115 | 10K ab Monat    8 (100% der Pfade) | Konto verloren  13%
+   300K Risiko x1.0 Scaling ja   | Gewinn +20,293 $/Mon | Auszahlung/Monat J1  9,626 J2 25,311 J3 32,973 J4 40,808 | 10K ab Monat    8 (100% der Pfade) | Konto verloren  26% | Groesse Ende 900K
+   400K Risiko x1.0 Scaling nein | Gewinn +27,057 $/Mon | Auszahlung/Monat J1 10,462 J2 19,292 J3 18,362 J4 18,820 | 10K ab Monat    8 (100% der Pfade) | Konto verloren  13%
+   400K Risiko x1.0 Scaling ja   | Gewinn +27,057 $/Mon | Auszahlung/Monat J1 12,835 J2 33,748 J3 43,965 J4 54,411 | 10K ab Monat    8 (100% der Pfade) | Konto verloren  26% | Groesse Ende 1,200K
+   400K Risiko x1.5 Scaling nein | Gewinn +40,585 $/Mon | Auszahlung/Monat J1 14,888 J2 21,464 J3 20,756 J4 21,025 | 10K ab Monat    6 (100% der Pfade) | Konto verloren  99%
+   400K Risiko x1.5 Scaling ja   | Gewinn +40,585 $/Mon | Auszahlung/Monat J1 17,635 J2 29,809 J3 29,687 J4 29,826 | 10K ab Monat    6 (100% der Pfade) | Konto verloren 100% | Groesse Ende 500K
+
+STARK wie 2025-2026:
+   100K Risiko x1.0 Scaling nein | Gewinn  +6,785 $/Mon | Auszahlung/Monat J1  3,446 J2  5,371 J3  5,439 J4  5,406 | 10K ab Monat   20 ( 79% der Pfade) | Konto verloren   0%
+   100K Risiko x1.0 Scaling ja   | Gewinn  +6,785 $/Mon | Auszahlung/Monat J1  4,350 J2 10,413 J3 14,598 J4 18,547 | 10K ab Monat   12 (100% der Pfade) | Konto verloren   0% | Groesse Ende 350K
+   200K Risiko x1.0 Scaling nein | Gewinn +13,571 $/Mon | Auszahlung/Monat J1  6,892 J2 10,741 J3 10,878 J4 10,813 | 10K ab Monat    8 (100% der Pfade) | Konto verloren   0%
+   200K Risiko x1.0 Scaling ja   | Gewinn +13,571 $/Mon | Auszahlung/Monat J1  8,699 J2 20,827 J3 29,195 J4 37,094 | 10K ab Monat    8 (100% der Pfade) | Konto verloren   0% | Groesse Ende 700K
+   200K Risiko x1.5 Scaling nein | Gewinn +20,356 $/Mon | Auszahlung/Monat J1  7,353 J2  9,702 J3  9,706 J4  9,707 | 10K ab Monat    7 (100% der Pfade) | Konto verloren 100%
+   200K Risiko x1.5 Scaling ja   | Gewinn +20,356 $/Mon | Auszahlung/Monat J1  8,264 J2 12,329 J3 12,611 J4 12,507 | 10K ab Monat    7 (100% der Pfade) | Konto verloren 100% | Groesse Ende 200K
+   300K Risiko x1.0 Scaling nein | Gewinn +20,356 $/Mon | Auszahlung/Monat J1 10,339 J2 16,112 J3 16,317 J4 16,219 | 10K ab Monat    7 (100% der Pfade) | Konto verloren   0%
+   300K Risiko x1.0 Scaling ja   | Gewinn +20,356 $/Mon | Auszahlung/Monat J1 13,049 J2 31,240 J3 43,793 J4 55,641 | 10K ab Monat    7 (100% der Pfade) | Konto verloren   0% | Groesse Ende 1,050K
+   400K Risiko x1.0 Scaling nein | Gewinn +27,142 $/Mon | Auszahlung/Monat J1 13,785 J2 21,483 J3 21,755 J4 21,626 | 10K ab Monat    6 (100% der Pfade) | Konto verloren   0%
+   400K Risiko x1.0 Scaling ja   | Gewinn +27,142 $/Mon | Auszahlung/Monat J1 17,399 J2 41,654 J3 58,390 J4 74,188 | 10K ab Monat    6 (100% der Pfade) | Konto verloren   0% | Groesse Ende 1,400K
+   400K Risiko x1.5 Scaling nein | Gewinn +40,712 $/Mon | Auszahlung/Monat J1 14,706 J2 19,405 J3 19,411 J4 19,415 | 10K ab Monat    6 (100% der Pfade) | Konto verloren 100%
+   400K Risiko x1.5 Scaling ja   | Gewinn +40,712 $/Mon | Auszahlung/Monat J1 16,527 J2 24,659 J3 25,222 J4 25,014 | 10K ab Monat    6 (100% der Pfade) | Konto verloren 100% | Groesse Ende 400K
