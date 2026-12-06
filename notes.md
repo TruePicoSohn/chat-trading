@@ -187,6 +187,9 @@ Hinweise:
 | r879 A | ORB 5 Min auf 11 US-Mega-Caps „im Spiel“ (relatives Volumen, Massive 12/2024–11/2026) | 0 von 4 (PF 0,72–1,04 bei 0,03 % Kosten; bei 0,15 % ~0,6) → Zarattini-Effekt fehlt bei Mega-Caps |
 | r879 B | ORB + Orderflow-Delta der ORB-Kerze (MNQ-Ticks) | nicht auswertbar: Delta zeigt an 96 % der Tage in Kerzenrichtung (keine Zusatzinformation); hohes Volumen widersprüchlich |
 | r880 | ORB-Struktur zu den EIA-Öldaten (Mi 10:30) auf Brent/WTI | 0 von 4 (PF 0,53–1,14); EIA-Tage nicht besser als Kontrolltage |
+| r881 | BTC-Orderflow (Binance-Taker 2019–26) im Signalfenster 08:30–11:00 als Hilfe für BTC T1/T2 | Beobachtung 2019–22 klar (getragene Bewegung +27 bp vs −1,5 bp), aber an Signaltagen ist der Fluss schon zu 87 % in Richtung → im Prüfen 2023–26 nicht bestätigt |
+| r882 | MNQ-Tages-Orderflow (Nacht-Delta, Großaufträge, Kyle-Lambda, Volumen) für ORB/Kern | Nacht-Fluss in ORB-Richtung: J1 +0,88/−0,01 R, J2 (ungesehen) +0,67/+0,04 R, p 0,085 → knapp nicht bestanden; alle Nachbar-Fenster gleiche Richtung, am stärksten 09:00–09:30 (gepoolt t 3,4, nachträglich gewählt) |
+| r883 | Preis-Version 09:00–09:30 in ORB-Richtung auf 14 unberührten Jahren NQ 2010–2024 | NICHT bestanden: 2010–17 umgekehrt (+0,09 vs +0,53 R), 2018–24 mit besser; seit 2021 jedes Jahr „mit“ besser → neues Regime, nur vorwärts beobachten |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

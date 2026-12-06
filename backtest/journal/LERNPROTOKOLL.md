@@ -2957,3 +2957,12 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - r880: Oel-EIA-Termin 10:30: weder 5- noch 15-Min-Eroeffnungsstruktur traegt; Kontrolltage gleich schlecht.
   → **Lektion 325: Die Nasdaq-Eroeffnung ist ein Sonderfall (Kassamarkt oeffnet ueber einem rund um die Uhr gehandelten Future mit sehr vielen Teilnehmern).
   Weder Einzelaktien noch Nachrichtentermine anderer Maerkte wiederholen diese Struktur.**
+
+## Lektion 326 (06.12.2026, r881-r883) - Orderflow gezielt: Fluss wirkt nur ueber Stunden und meist schon im Preis; der beste Fund ist ein Regime seit 2021
+- Gelernt im Markt: Fluss erklaert die gleichzeitige Bewegung (BTC Korr 0,33 je Minute, 0,45 je Fenster), sagt die naechsten Minuten nicht voraus (|Korr| < 0,005).
+  Ueber Stunden zaehlt, ob eine Bewegung von Aggressoren GETRAGEN war (BTC: +27 vs -1,5 bp) - aber Signale mit grosser Bewegung sind fast immer getragen.
+- r881 BTC: Filter im Pruefen 2023-26 nicht bestaetigt. r882 MNQ: Nacht-Fluss in ORB-Richtung in BEIDEN Tick-Jahren besser (+0,88/-0,01 und +0,67/+0,04 R),
+  Pruef-p 0,085 (Huerde 0,025) -> knapp nicht; alle Nachbar-Fenster gleiche Richtung.
+- r883: Preis-Version (09:00-09:30) auf 14 unberuehrten Jahren durchgefallen: 2010-17 umgekehrt, seit 2021 jedes Jahr "mit" besser (6/6 inkl. Ticks).
+  → **Lektion 326: Zwei gute Tick-Jahre koennen ein Regime sein, kein Gesetz - lange Minutendaten entlarven das. Ein Effekt, der erst seit 2021 gilt, ist nur
+  vorwaerts zu pruefen. Fuer Orderflow-Regeln auf FTMO (MT5) fehlt ausserdem der Futures-Fluss; man braeuchte ATAS als Datenquelle.**
