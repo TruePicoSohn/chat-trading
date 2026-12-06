@@ -1,0 +1,15 @@
+{
+  "runde": "r832",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: 'versuch zu optimieren' (die Instagram-Gold-Bots aus r831).",
+  "ansatz": "Keine Feinjustage der Zahlen, sondern drei begruendete Hebel, die einen Vorteil schaffen koennten: (1) Zeitfenster mit Trendneigung, (2) Abstaende relativ zur Tagesspanne (ATR14 der Vortage) statt fester $, (3) Gitter nur in Trendrichtung (Vortagesschluss vs. SMA20).",
+  "daten": "HistData XAUUSD jeder Tick 2009-2026, Mittelkurs, Stops zum Kurs gefuellt (wie r831 v2). Kosten 0,20 $ je Runde (Bericht auch 0,10/0,35).",
+  "fenster_utc": "W0 01:00-21:30 (wie r831), W1 London 07:00-10:00, W2 New York 13:00-16:00; flat zum Fensterende.",
+  "varianten": {
+    "Gitter": "N = 11, Abstand g = f x ATR14 mit f = 0,02 / 0,05 / 0,10; Ausstieg Korb 10g/10g oder 20g/kein Stop; beidseitig (wie Reel) oder nur in Trendrichtung -> 3 x 3 x 2 x 2 = 36",
+    "Stop-and-Reverse": "Abstand d = f x ATR14 mit f = 0,05 / 0,10 / 0,20 -> 3 Fenster x 3 = 9"
+  },
+  "auswahl_LERNEN_2009_17": "zulaessig: PF der Tage > 1,1 bei Kosten 0,20 und >= 200 Handelstage. Alle zulaessigen gehen in die Pruefung.",
+  "pruefung_2018_26": "bestanden, wenn PF > 1,1 bei Kosten 0,20 UND > 1,0 bei Kosten 0,35. Bei 45 Varianten werden zufaellig ~2-5 im Lernen 'gut' aussehen - nur die Pruefung zaehlt.",
+  "danach": "Nur Bestandene: FTMO-100K-Wirkung zum bestehenden Plan pruefen (Korrelation, Groesse)."
+}
