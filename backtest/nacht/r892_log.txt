@@ -1,0 +1,6 @@
+r892 - adaptiver Filter: BH 1 | bestanden 1
+  B1: 384 Trades | gesamt Sharpe 0.086->0.120 (Summe +32->+52) | bis 2022 0.069->0.161 | ab 2023 0.091->0.110 | p 0.0068 | BESTANDEN
+  G1: 699 Trades | gesamt Sharpe 0.084->0.097 (Summe +302->+386) | bis 2017 0.021->0.032 | ab 2018 0.123->0.134 | p 0.0591 | nicht
+  B2: 384 Trades | gesamt Sharpe 0.086->0.102 (Summe +32->+43) | bis 2022 0.069->0.144 | ab 2023 0.091->0.091 | p 0.1103 | nicht
+  G3: 699 Trades | gesamt Sharpe 0.084->0.092 (Summe +302->+362) | bis 2017 0.021->0.047 | ab 2018 0.123->0.117 | p 0.1381 | nicht
+  G2: 699 Trades | gesamt Sharpe 0.084->0.097 (Summe +302->+339) | bis 2017 0.021->0.036 | ab 2018 0.123->0.125 | p 0.2649 | nicht
