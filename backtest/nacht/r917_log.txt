@@ -1,0 +1,5 @@
+r917 - EFF-Stundenmomentum Krypto | 4 Varianten | BH q 0,10: 0 | BESTANDEN: 0
+  BTC 24h | Lernen n  877 PF 0.93 Mittel -0.098 % p 0.7832 | Pruefen n  880 PF 0.75 Mittel -0.257 % dopp.K 0.67 | - nicht
+  ETH 24h | Lernen n  895 PF 0.88 Mittel -0.206 % p 0.9063 | Pruefen n  845 PF 0.87 Mittel -0.150 % dopp.K 0.81 | - nicht
+  ETH 4h  | Lernen n 1912 PF 0.84 Mittel -0.115 % p 0.9968 | Pruefen n 1816 PF 0.78 Mittel -0.101 % dopp.K 0.62 | - nicht
+  BTC 4h  | Lernen n 1943 PF 0.76 Mittel -0.145 % p 1.0000 | Pruefen n 1969 PF 0.72 Mittel -0.111 % dopp.K 0.55 | - nicht
