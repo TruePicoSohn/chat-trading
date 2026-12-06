@@ -104,4 +104,5 @@ q(f"  schlimmster FTMO-Tag inkl. offener Nacht-Verluste {yc.min():+,.0f} $ ({yc.
 q("\n  Empfindlichkeit: FTMO-Kosten x1,5 (falls die Spreads hoeher sind):")
 D15 = tagesreihe("norm_ftmo15"); r, ev, dt = konto(D15, 10000); az = [b for d, _, w, b in ev if w.startswith("Auszahlung")]
 q(f"  FTMO-Kosten x1,5, Puffer 10.000: je Monat {D15.sum(1).sum() / 71:+,.0f} $ | {len(az)} Auszahlungen | ausgezahlt {r['aus']:,.0f} $ | netto {r['netto']:+,.0f} $ | Konten verloren {r['verl']}")
+pd.DataFrame({"y": Df.sum(1), "carry": (crN + cGold).reindex(Df.index).fillna(0.0)}).to_parquet("r836_tage.parquet")   # fuer r838 (Prognose)
 open("r836_log.txt", "w").write("\n".join(LOG) + "\n")
