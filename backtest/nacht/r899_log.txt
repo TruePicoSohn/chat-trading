@@ -1,0 +1,18 @@
+r899 - Diagnose: geschaetztes Delta gegen echtes MNQ-Tick-Delta (2024-11 - 2026-11)
+  je 1-Min-Kerze: Korrelation BVC 0.81 | Tick-Regel 0.73 | Vorzeichen gleich BVC 82%
+  Fenster 09:30-09:45 je Tag (n 514): Korr BVC 0.82 | TR 0.75 | Vorzeichen gleich BVC 85% TR 79%
+  Fenster 09:30-10:30 je Tag (n 514): Korr BVC 0.82 | TR 0.78 | Vorzeichen gleich BVC 85% TR 82%
+  Fenster ganze RTH je Tag (n 514): Korr BVC 0.74 | TR 0.69 | Vorzeichen gleich BVC 82% TR 76%
+  Redundanz NQ 2010-2026: Vorzeichen BVC-V == Preis 09:00-09:30 an 82% der Tage, TR-V 78%, BVC-N == Preis Nacht 81%
+
+  10 Hypothesen | BH q 0,10: 8 | BESTANDEN: 3
+  F1 ORB x BVC-V           n 2684 | Sharpe 0.118->0.123 | Haelfte1 0.121->0.119 | Haelfte2 0.116->0.126 | Summe +1042->+1206 | best./nicht +0.427/+0.295 (Anteil 48%) | aktiv 56% | p 0.0049 | - BH nicht
+  F4 KA x BVC-N            n 1762 | Sharpe 0.082->0.099 | Haelfte1 0.042->0.081 | Haelfte2 0.107->0.111 | Summe +500->+661 | best./nicht +0.457/+0.102 (Anteil 46%) | aktiv 80% | p 0.0070 | beide BH BESTANDEN
+  F3 ORB x BVC-N           n 2684 | Sharpe 0.118->0.123 | Haelfte1 0.121->0.120 | Haelfte2 0.116->0.124 | Summe +1042->+1197 | best./nicht +0.465/+0.263 (Anteil 48%) | aktiv 64% | p 0.0117 | - BH nicht
+  F6 KA x TR-V             n 1762 | Sharpe 0.082->0.094 | Haelfte1 0.042->0.043 | Haelfte2 0.107->0.125 | Summe +500->+640 | best./nicht +0.433/+0.110 (Anteil 49%) | aktiv 75% | p 0.0128 | beide BH BESTANDEN
+  F2 KA x BVC-V            n 1762 | Sharpe 0.082->0.095 | Haelfte1 0.042->0.032 | Haelfte2 0.107->0.131 | Summe +500->+640 | best./nicht +0.471/+0.075 (Anteil 48%) | aktiv 74% | p 0.0134 | - BH nicht
+  F5 ORB x TR-V            n 2684 | Sharpe 0.118->0.120 | Haelfte1 0.121->0.121 | Haelfte2 0.116->0.120 | Summe +1042->+1180 | best./nicht +0.394/+0.323 (Anteil 50%) | aktiv 59% | p 0.0165 | beide BH BESTANDEN
+  F10 BTC_T2 x ETH-Fluss   n  114 | Sharpe 0.181->0.194 | Haelfte1 nan->nan | Haelfte2 0.181->0.194 | Summe +17->+25 | best./nicht +0.195/+0.207 (Anteil 89%) | aktiv 80% | p 0.0208 | - BH nicht
+  F8 BTC_T2 x BTC-Fluss    n  114 | Sharpe 0.181->0.176 | Haelfte1 nan->nan | Haelfte2 0.181->0.176 | Summe +17->+23 | best./nicht +0.183/+0.599 (Anteil 97%) | aktiv 73% | p 0.0637 | - BH nicht
+  F7 BTC_T1 x BTC-Fluss    n  294 | Sharpe 0.089->0.073 | Haelfte1 0.044->0.044 | Haelfte2 0.091->0.075 | Summe +26->+28 | best./nicht +0.135/+0.047 (Anteil 90%) | aktiv 52% | p 0.4006 | - - nicht
+  F9 BTC_T1 x ETH-Fluss    n  294 | Sharpe 0.089->0.083 | Haelfte1 0.044->0.044 | Haelfte2 0.091->0.085 | Summe +26->+27 | best./nicht +0.106/+0.229 (Anteil 84%) | aktiv 20% | p 0.4211 | - - nicht
