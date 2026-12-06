@@ -1,0 +1,5 @@
+r924 - ORB 2933 Trades | Anteil ER 63% EFF 56% | gleich eingestuft 78% | b/nicht ER +0.512/+0.095
+  3 Hypothesen | BH q 0,10: 1 | BESTANDEN: 1
+  P1 ER vs BASIS     Sharpe 0.118->0.127 | H1 0.121->0.127 | H2 0.116->0.126 | p 0.0006 | beide BH BESTANDEN
+  P2 EFF vs ER       Sharpe 0.127->0.128 | H1 0.127->0.130 | H2 0.126->0.127 | p 0.2389 | beide - nicht
+  P3 ODER vs EFF     Sharpe 0.128->0.123 | H1 0.130->0.129 | H2 0.127->0.119 | p 0.9785 | - - nicht
