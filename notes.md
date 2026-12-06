@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–309) und in den Skripten `backtest/nacht/r79x–r845`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–310) und in den Skripten `backtest/nacht/r79x–r848`.
 
 ---
 
@@ -151,6 +151,7 @@ Hinweise:
 | r841 | „Feierabend“ (NY-ORB 09:30–09:45 + Trailing 1,5/1,0) optimieren | MT5: 15.300 Trades, 83 % Treffer, PF 0,66, Spread = ganzer Verlust; 1 Trade/Tag mit breiten Ausstiegen PF 0,74–0,78 / 1,01–1,11 → 0 von 4; beste Form = Kern-Bot A |
 | r842–r843 | **5-Min-ORB nach Zarattini/Aziz mit Stop 0,1 ATR, Ziel 10R** (NQ 2010–26, 30 Varianten vorab) | PF 1,51/1,55, alle 17 Jahre plus, 135/135 Nachbarn PF > 1, Ticks 2024–26 PF 1,53; FTMO + 0,25 %: +1.300 $/Mon, 24 M Median +58K statt +40K → EA `mt5/Feierabend_ORB5_EA.mq5` |
 | r844–r845 | ORB 5 Min auf 8 Indizes (Außertest) + Momentum-Burst im FTMO-Plan | nur Nasdaq (2. Datenquelle PF 1,63/1,51) besteht, andere nicht; Burst erhöht Kontoverluste (0,21 → 0,72×) → nicht eingebaut; ORB als Teil 6 im Nasdaq-Alles-EA (0,25 %) |
+| r846–r848 | Weitere Bots: ORB-Struktur an 10 anderen Eröffnungen, USDJPY-Gotobi, Nasdaq Nacht-Long, Gold Sitzungs-Momentum | 0 von 10 / Gotobi PF 1,58/1,51 (Option, nicht eingebaut) / 0 von 7 (Gold G4 PF 1,42/1,73 nur 7 Trades/Jahr, p 0,03) |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

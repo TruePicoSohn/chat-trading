@@ -1,0 +1,12 @@
+r846 - 5-Min-Eroeffnungs-Struktur (Koerper > 0,1 ATR, Stop 0,1 ATR, Ziel 10R) an 10 Eroeffnungen, Ergebnis in R
+  NQ_0300   Trades  1177 | PF Lernen 0.80 (n 595) Pruefen 1.17 (n 582) | doppelte Kosten 1.07 | Jahre plus 9/17 | -28 R | p 0.6065
+  NQ_0830   Trades   649 | PF Lernen 0.58 (n 253) Pruefen 0.67 (n 396) | doppelte Kosten 0.64 | Jahre plus 2/17 | -230 R | p 0.9999
+  NQ_1000   Trades  1570 | PF Lernen 0.93 (n 742) Pruefen 0.94 (n 828) | doppelte Kosten 0.88 | Jahre plus 7/17 | -100 R | p 0.8084
+  XAU_0300  Trades  1331 | PF Lernen 0.95 (n 630) Pruefen 0.84 (n 701) | doppelte Kosten 0.68 | Jahre plus 7/18 | -151 R | p 0.9139
+  XAU_0820  Trades  1291 | PF Lernen 1.01 (n 668) Pruefen 1.01 (n 623) | doppelte Kosten 0.89 | Jahre plus 9/18 | +16 R | p 0.4414
+  XAU_0930  Trades  1428 | PF Lernen 0.88 (n 628) Pruefen 0.88 (n 800) | doppelte Kosten 0.76 | Jahre plus 6/18 | -170 R | p 0.9396
+  BTC_0930  Trades   706 | PF Lernen 0.55 (n 349) Pruefen 0.69 (n 357) | doppelte Kosten 0.49 | Jahre plus 0/10 | -336 R | p 1.0000
+  BTC_0000  Trades   814 | PF Lernen 0.53 (n 584) Pruefen 0.65 (n 230) | doppelte Kosten 0.41 | Jahre plus 1/10 | -458 R | p 1.0000
+  UJ_2000   Trades  1466 | PF Lernen 1.12 (n 687) Pruefen 0.95 (n 779) | doppelte Kosten 0.76 | Jahre plus 9/14 | +41 R | p 0.3657
+  UJ_0300   Trades  1490 | PF Lernen 0.88 (n 759) Pruefen 0.99 (n 731) | doppelte Kosten 0.79 | Jahre plus 5/14 | -108 R | p 0.8155
+=============== ERGEBNIS r846: bestanden keine

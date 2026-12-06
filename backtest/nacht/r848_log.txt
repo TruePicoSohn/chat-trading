@@ -1,0 +1,9 @@
+r848 - Nasdaq Nacht-Long + Gold Sitzungs-Momentum (Ergebnis in % vom Kurs je Trade)
+  N1: Trades  4075 | PF Lernen 1.02 (n 1871) Pruefen 1.09 (n 2204) | doppelte Kosten 0.96 | Jahre plus 12/17 | p 0.1084
+  N2: Trades  1869 | PF Lernen 1.04 (n 846) Pruefen 1.11 (n 1023) | doppelte Kosten 0.99 | Jahre plus 12/17 | p 0.1292
+  N3: Trades  2872 | PF Lernen 1.02 (n 1355) Pruefen 1.09 (n 1517) | doppelte Kosten 0.94 | Jahre plus 11/17 | p 0.1315
+  G1: Trades   354 | PF Lernen 0.97 (n 138) Pruefen 1.20 (n 216) | doppelte Kosten 1.13 | Jahre plus 8/18 | p 0.2807
+  G2: Trades   106 | PF Lernen 1.66 (n 32) Pruefen 0.82 (n 74) | doppelte Kosten 0.77 | Jahre plus 6/18 | p 0.3912
+  G3: Trades   380 | PF Lernen 1.32 (n 191) Pruefen 1.10 (n 189) | doppelte Kosten 1.04 | Jahre plus 14/18 | p 0.0871
+  G4: Trades   122 | PF Lernen 1.42 (n 60) Pruefen 1.73 (n 62) | doppelte Kosten 1.65 | Jahre plus 12/18 | p 0.0308
+=============== ERGEBNIS r848: bestanden keine

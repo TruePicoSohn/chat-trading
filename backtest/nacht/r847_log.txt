@@ -1,0 +1,6 @@
+r847 - USDJPY Gotobi OHNE Monatsletzte, short 00:55-02:55 UTC, netto 1 Pip: 896 Trades (64/Jahr) | PF 2013-19 1.58 | 2020-26 1.51 | Jahre plus 11/14 | schlechtester -0.882 %
+  Plan + ORB 0,25 %                  +4,742 $/Mon | schl. Tag -4,573 | 24 M Median +58,367 | schl. Start +33,458 | verloren 0.21x || 1 Konto ab 2021 (10K Puffer): 246,755 $, verloren 0
+  Plan + ORB 0,25 % + Gotobi 0.5 %   +4,812 $/Mon | schl. Tag -4,573 | 24 M Median +60,025 | schl. Start +33,877 | verloren 0.21x || 1 Konto ab 2021 (10K Puffer): 250,829 $, verloren 0
+  Plan + ORB 0,25 % + Gotobi 1.0 %   +4,883 $/Mon | schl. Tag -4,573 | 24 M Median +61,683 | schl. Start +35,936 | verloren 0.19x || 1 Konto ab 2021 (10K Puffer): 254,904 $, verloren 0
+  Plan + ORB 0,25 % + Gotobi 1.5 %   +4,953 $/Mon | schl. Tag -4,573 | 24 M Median +62,282 | schl. Start +36,653 | verloren 0.53x || 1 Konto ab 2021 (10K Puffer): 258,979 $, verloren 0
+  Plan + ORB 0,25 % + Gotobi 2.0 %   +5,023 $/Mon | schl. Tag -4,573 | 24 M Median +63,184 | schl. Start +38,441 | verloren 0.51x || 1 Konto ab 2021 (10K Puffer): 263,319 $, verloren 0

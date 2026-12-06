@@ -2832,3 +2832,12 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   Median sogar kleiner -> NICHT einbauen.
   → **Lektion 309: Ein Fund, der auf einer zweiten Datenquelle haelt, aber auf Nachbarmaerkten nicht, ist marktspezifisch (Nasdaq-Eroeffnungsmomentum) - trotzdem echt.
   Neue Teile nur einbauen, wenn sie die FTMO-Tagesgrenze nicht reissen: seltene -15R-Tage machen jeden Zusatzgewinn wertlos.**
+
+## Lektion 310 (06.12.2026, r846-r848) - Weitere Bots: die ORB-Struktur wirkt NUR zur Nasdaq-Kassaeroeffnung; Nasdaq-Nacht und Gold-Sitzungsmomentum zu schwach
+- r846 (Vorab e582dd0): 5-Min-Eroeffnungs-Struktur an 10 anderen Eroeffnungen: NQ 03:00/08:30/10:00, Gold 03:00/08:20/09:30, BTC 09:30/00:00 UTC, USDJPY Tokio/London
+  -> 0 von 10 (bestes NQ 03:00 0,80/1,17; Gold 08:20 1,01/1,01; BTC PF 0,5-0,7).
+- r847 (bekannte r762-Variante): USDJPY Gotobi-Tage ohne Monatsletzte PF 1,58/1,51 (64/Jahr); im FTMO-Plan mit 1 %: +140 $/Mon, verloren 0,19x statt 0,21x.
+  Nutzer will nur Gold/Nasdaq -> nicht eingebaut (EA-Aenderung zurueckgenommen), als Option notiert.
+- r848 (Vorab f02b258): Nasdaq Nacht-Long N1-N3 PF 1,02-1,04 / 1,09-1,11 (doppelte Kosten < 1); Gold Asien->London G1/G2 durchgefallen;
+  Gold COMEX-90-Min-Bewegung > 0,75 ATR -> bis 16:25 mitgehen (G4) PF 1,42/1,73, aber nur 7 Trades/Jahr, p 0,03 (BH verlangt 0,014) -> nicht bestanden, Beobachtungskandidat.
+  → **Lektion 310: Der ORB-Fund ist an den Nasdaq-Kassastart gebunden (Eroeffnungsauktion/Orderfluss der US-Aktien). Gold- und Nasdaq-Nebenzeiten tragen nach Kosten nicht.**
