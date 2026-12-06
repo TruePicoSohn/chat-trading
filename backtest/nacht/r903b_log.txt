@@ -1,0 +1,6 @@
+ORB-Filter -   1.0/1.0 (KA A1 aus): +4,853 $/Mon, Rueckgang -16,197 | normal: 4 J.  7,164 $/Mon, Verlust 13% | stark: 4 J. 11,022 $/Mon, Verlust  3%
+ORB-Filter A1  1.25/0.75 (KA A1 1,25/0,75): +5,310 $/Mon, Rueckgang -17,313 | normal: 4 J.  8,147 $/Mon, Verlust 11% | stark: 4 J. 12,437 $/Mon, Verlust  5%
+ORB-Filter EFF 1.25/0.75 (KA A1 1,25/0,75): +5,287 $/Mon, Rueckgang -16,481 | normal: 4 J.  8,137 $/Mon, Verlust 11% | stark: 4 J. 12,106 $/Mon, Verlust  3%
+ORB-Filter EFF 1.5/0.5 (KA A1 1,25/0,75): +5,559 $/Mon, Rueckgang -16,137 | normal: 4 J.  7,375 $/Mon, Verlust 57% | stark: 4 J. 12,742 $/Mon, Verlust  3%
+ORB-Filter EFF 1.0/0.5 (KA A1 1,25/0,75): +4,965 $/Mon, Rueckgang -15,561 | normal: 4 J.  7,535 $/Mon, Verlust  8% | stark: 4 J. 11,427 $/Mon, Verlust  2%
+ORB-Filter EFF 1.25/0.5 (KA A1 1,25/0,75): +5,262 $/Mon, Rueckgang -15,827 | normal: 4 J.  8,172 $/Mon, Verlust  9% | stark: 4 J. 12,112 $/Mon, Verlust  2%
