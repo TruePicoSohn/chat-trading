@@ -1,0 +1,23 @@
+{
+  "runde": "r852",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: Wirtschaftskalender einbeziehen (Gold + Nasdaq). BLS-Archiv blockt (403) -> 08:30-Nachrichtentage aus den Daten selbst erkannt (zum Zeitpunkt 08:31 bekannt), FOMC aus fomc_termine.txt.",
+  "kalender": {
+    "N08": "Tag mit grosser 08:30-Reaktion: NQ-1-Min-Kerze 08:30 hat Spanne > 4 x Median-Spanne UND Volumen > 4 x Median-Volumen der Kerzen 08:00-08:29 (deckt CPI, NFP, PPI, Einzelhandel usw. ab). Gegenprobe: Anteil der NFP-Tage (BLS-Regel: 3. Freitag nach der Woche mit dem 12.) unter N08.",
+    "FOMC": "Erklaerung 14:00 NY, nur ab 2013-03 (vorher 14:15/12:30 uneinheitlich)."
+  },
+  "regeln": {
+    "A1": "Nasdaq N08: Kerze 08:30-08:35 Koerper > 0,1 ATR14 (RTH) -> 08:35 mitgehen, Stop 0,1 ATR, Ziel 10R, raus 15:55.",
+    "A2": "Nasdaq N08: wie A1, aber GEGEN die Kerze (Fade).",
+    "F1": "Nasdaq FOMC: Kerze 14:00-14:05 Koerper > 0,1 ATR -> 14:05 mitgehen, Stop 0,1 ATR, Ziel 10R, raus 15:55.",
+    "F2": "Nasdaq FOMC: Bewegung 14:00 -> Schluss 14:14 > 0,15 ATR -> 14:15 mitgehen, Stop 0,25 ATR, Ziel 2R, raus 15:55 (wie Kern A).",
+    "G1": "Gold N08: Kerze 08:30-08:35 Koerper > 0,1 ATR20 (Tages-True-Range) -> mitgehen, Stop 0,1 ATR, Ziel 10R, raus 16:25.",
+    "G2": "Gold N08: wie G1 als Fade.",
+    "G3": "Gold FOMC: Kerze 14:00-14:05 Koerper > 0,1 ATR -> mitgehen, Stop 0,1 ATR, Ziel 10R, raus 16:55.",
+    "O1_filter": "ORB 5 Min (bestehend) an N08-Tagen NUR, wenn ORB-Richtung = Richtung 08:30 -> 09:29; sonst unveraendert.",
+    "O2_filter": "ORB 5 Min an N08-Tagen auslassen."
+  },
+  "daten_kosten": "NQ 1-Min Databento 2010-06..2026-11 (0,006 %), XAUUSD 1-Min r837a (0,012 %). Lernen/Pruefen: N08 2010-17 / 2018-26; FOMC 2013-19 / 2020-26.",
+  "bestehen": "Regeln A1-G3: PF > 1,15 Lernen UND Pruefen, >= 30 Trades je Zeitraum, doppelte Kosten Pruefen > 1,0, BH-FDR q 0,10 ueber 7. Filter O1/O2: ORB-PF UND ORB-Summe in R in BEIDEN Zeitraeumen besser als ohne Filter.",
+  "art": "vorab festgelegt."
+}
