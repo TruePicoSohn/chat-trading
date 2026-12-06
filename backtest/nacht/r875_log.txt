@@ -1,0 +1,12 @@
+
+NORMAL 2021-26 (EIN 100K-Konto, Scaling an, aktuelle Bots ohne BTC-TREND):
+  Puffer  2.5%: 1. Auszahlung Monat    5 (10 %: 3 | 90 %: 9) | J1 2,817 J2  5,866 $/Mon | 4 J. Summe  304,646 $ ( 6,347/Mon) | Konto verloren  43%
+  Puffer  5.0%: 1. Auszahlung Monat    6 (10 %: 3 | 90 %: 10) | J1 2,659 J2  6,207 $/Mon | 4 J. Summe  339,334 $ ( 7,069/Mon) | Konto verloren  24%
+  Puffer  7.5%: 1. Auszahlung Monat    6 (10 %: 3 | 90 %: 11) | J1 2,444 J2  6,236 $/Mon | 4 J. Summe  342,685 $ ( 7,139/Mon) | Konto verloren  15%
+  Puffer 10.0%: 1. Auszahlung Monat    6 (10 %: 4 | 90 %: 12) | J1 2,202 J2  6,046 $/Mon | 4 J. Summe  337,611 $ ( 7,034/Mon) | Konto verloren  11%
+
+STARK 2025-26 (EIN 100K-Konto, Scaling an, aktuelle Bots ohne BTC-TREND):
+  Puffer  2.5%: 1. Auszahlung Monat    4 (10 %: 2 | 90 %: 7) | J1 4,638 J2  9,605 $/Mon | 4 J. Summe  527,316 $ (10,986/Mon) | Konto verloren   4%
+  Puffer  5.0%: 1. Auszahlung Monat    4 (10 %: 3 | 90 %: 8) | J1 4,495 J2  9,904 $/Mon | 4 J. Summe  559,310 $ (11,652/Mon) | Konto verloren   1%
+  Puffer  7.5%: 1. Auszahlung Monat    5 (10 %: 3 | 90 %: 8) | J1 4,216 J2  9,831 $/Mon | 4 J. Summe  556,683 $ (11,598/Mon) | Konto verloren   1%
+  Puffer 10.0%: 1. Auszahlung Monat    5 (10 %: 3 | 90 %: 8) | J1 3,915 J2  9,601 $/Mon | 4 J. Summe  546,997 $ (11,396/Mon) | Konto verloren   1%

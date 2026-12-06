@@ -1,0 +1,9 @@
+r874 - 5-Min-Eroeffnungs-Struktur (Koerper > 0,1 ATR, Stop 0,1 ATR, Ziel 10R) auf Devisen, Ergebnis in R
+  EU_0800L  Trades  1441 | PF Lernen 0.88 (n 724) Pruefen 0.74 (n 717) | doppelte Kosten 0.56 | Jahre plus 3/14 | -309 R | p 0.9971
+  GU_0800L  Trades  1343 | PF Lernen 0.85 (n 594) Pruefen 0.85 (n 749) | doppelte Kosten 0.65 | Jahre plus 3/14 | -222 R | p 0.9795
+  EJ_0800L  Trades  1405 | PF Lernen 0.97 (n 677) Pruefen 0.86 (n 728) | doppelte Kosten 0.62 | Jahre plus 5/14 | -144 R | p 0.8877
+  EU_0830N  Trades  1473 | PF Lernen 0.69 (n 745) Pruefen 0.76 (n 728) | doppelte Kosten 0.59 | Jahre plus 1/14 | -453 R | p 1.0000
+  GU_0830N  Trades  1445 | PF Lernen 0.60 (n 743) Pruefen 0.67 (n 702) | doppelte Kosten 0.52 | Jahre plus 1/14 | -613 R | p 1.0000
+  UJ_0830N  Trades  1552 | PF Lernen 0.82 (n 797) Pruefen 1.02 (n 755) | doppelte Kosten 0.79 | Jahre plus 7/14 | -153 R | p 0.8920
+  AU_0900T  Trades  1306 | PF Lernen 0.58 (n 602) Pruefen 0.75 (n 704) | doppelte Kosten 0.52 | Jahre plus 1/14 | -552 R | p 1.0000
+=============== ERGEBNIS r874: bestanden keine

@@ -1,0 +1,11 @@
+{
+  "runde": "r876",
+  "datum": "2026-12-06",
+  "frage": "VIX (implizite Vola) und VIX-Laufzeitstruktur als Hilfe fuer ORB, GOLD, BTC_T1, BTC_T2 (Trades/R aus r866_trades.parquet)",
+  "daten": "CBOE VIX_History.csv / VIX3M_History.csv (Datenrepo btc/cboe), Schluss des VORTAGES",
+  "filter": {"V1": "VIX > 20", "V2": "VIX > 30", "V3": "VIX < 15", "V4": "VIX/VIX3M > 1 (Backwardation)", "V5": "VIX/VIX3M < 0,85",
+             "V6": "VIX 5-Tage-Aenderung > +20 %", "V7": "VIX 5-Tage-Aenderung < -15 %", "V8": "VIX-Perzentil 252 Tage > 0,8",
+             "V9": "Richtung: Short wenn VIX > 20, Long wenn VIX <= 20 (zustimmend)"},
+  "test": "wie r866: Welch-t Lernen zustimmend > Rest (n >= 30 je Gruppe), BH-FDR q 0,10 ueber alle; Pruefen: Mittel zustimmend > Rest UND Gewicht-Sharpe > Basis UND hart PF > Basis",
+  "zeitraeume": "NQ/Gold Lernen bis 2017 (VIX3M erst ab 09/2009), BTC 2019-2022"
+}
