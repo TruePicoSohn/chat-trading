@@ -1,0 +1,14 @@
+{
+  "runde": "r870",
+  "datum": "2026-12-06",
+  "frage": "ORB 5 Min (th 0,05, Stop 0,1 ATR, Ziel 10R) weiterdenken: Stop-and-Reverse, Wiedereinstieg, Gewinner ueber Nacht",
+  "basis": "NQ 1-Min (Databento), Koerper 09:30-09:35 > 0,05 x ATR14 (RTH-Spannen), Einstieg 09:35, Stop 0,1 ATR, Ziel 10R, raus 15:55; Kosten 0,006 % je Runde",
+  "varianten_zusatz": {
+    "S1": "nach Stop: einmal Gegenrichtung zum Stop-Kurs (Stop-Order), Stop 0,1 ATR, Ziel 10R, raus 15:55",
+    "S2": "wie S1, nur wenn der Stop vor 11:00 kam",
+    "S3": "nach Stop vor 11:00: einmal Wiedereinstieg gleiche Richtung, wenn der Kurs bis 11:00 zum Einstiegskurs zurueckkommt (Stop-Order), gleicher Stop/Ziel",
+    "H1": "Basis-Trade, der um 15:55 ohne Stop/Ziel offen ist und >= 2R im Plus steht: halten bis 09:30 naechster Handelstag, Stop auf Einstand (Globex), Finanzierung 0,02 %/Nacht; gewertet wird nur die Differenz zum Ausstieg 15:55"
+  },
+  "zeitraeume": "Lernen 2010-2017 / Pruefen 2018-2026",
+  "test": "Zusatz-Ergebnis (R je Zusatz-Trade) einseitiger t-Test Lernen > 0, BH-FDR q 0,10 ueber 4; Pruefen PF > 1,15 UND Mittel > 0 UND doppelte Kosten PF > 1,0; danach Wirkung auf ORB gesamt (PF, Summe, Rueckgang)"
+}
