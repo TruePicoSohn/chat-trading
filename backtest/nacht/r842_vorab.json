@@ -1,0 +1,12 @@
+{
+  "runde": "r842",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: Feierabend (NY-ORB) 'krass' machen - 2 Std. weiter suchen, auch im Netz.",
+  "netz": "Zarattini/Aziz 2023 (SSRN 4416622): 5-Min-ORB auf QQQ - Richtung der ersten 5-Min-Kerze, Einstieg Eroeffnung der 2. Kerze, Stop am Extrem der 1. Kerze, Ziel 10R bzw. Tagesschluss, Doji auslassen; Folgepapier Stop 10 % ATR14. Unabhaengige Nachbauten: auf Index-CFDs brutto ja, netto null; auf NQ-Futures vorab festgelegt aussertest verloren (QuantConnect-Forum). Eigene Vorarbeit: r776 grosse 5-Min-Bewegungen laufen weiter (MNQ 2021-26, nur beschreibend).",
+  "daten": "NQ 1-Min (Databento) 2010-06..2026-11, 09:30-15:55 NY, Kursweg O -> naeheres Extrem -> anderes -> C, Stop/Ziel zum Level, Einstieg zur Eroeffnung der naechsten Minute. Lernen 2010-2017, Pruefen 2018-2026, 5 Bloecke.",
+  "familie_A_ORB_Zarattini": "Laenge L = 5/15/30 Min ab 09:30; Richtung = Schluss - Eroeffnung der L-Kerze; Mindestkoerper th = 0 (nur Doji aus) oder 0,10 x ATR14; Stop = Extrem der L-Kerze oder 0,10 x ATR14; Ziel 10R oder keins (raus 15:55). 3 x 2 x 2 x 2 = 24. Referenz KA = Kern-Bot A (L 15, th 0,15 ATR, Stop 0,25 ATR, 2R) - nicht im Test, nur Vergleich/Korrelation.",
+  "familie_B_Momentum_Burst": "ab 10:00 bis 15:00: Bewegung der letzten 5 Min > k x ATR(1-Min-Spannen, 30) x Wurzel(5), k = 2,5 / 3,0; Einstieg naechste Minute in Bewegungsrichtung, halten h = 5 / 15 / 30 Min, danach neu pruefen. 6 Varianten.",
+  "kosten": "Haupt: 0,006 % vom Kurs je Runde (= 1,5 Pkt bei 25.000, FTMO-Schaetzung, historisch skaliert). Zusatz: fest 3,0 Pkt im Pruefzeitraum.",
+  "bestehen": "PF > 1,15 in Lernen UND Pruefen, PF > 1,0 in >= 4/5 Bloecken, Pruefen bei fest 3,0 Pkt > 1,0, und BH-FDR q 0,10 ueber alle 30 (einseitiger t-Test der Tagesergebnisse 2010-26). Bestandene: Korrelation mit Kern-Bot A; > 0,6 = nichts Neues.",
+  "art": "vorab festgelegt, 30 Varianten."
+}
