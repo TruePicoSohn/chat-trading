@@ -2934,3 +2934,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   jeweils Lernen UND Pruefen in gleicher Richtung, aber einzeln nicht signifikant und vermutlich EIN Effekt (Spekulanten folgen dem Trend).
   → **Lektion 322: Ein Muster, das in mehreren Quellen auftaucht, ist ein Hinweis, kein Beweis - alle Daten 2009-2026 sind gesehen. Nur vorwaerts pruefen
   (Gold-Nacht-Trades ab jetzt mit Trend-/VIX-/COT-Lage protokollieren), nicht nachtraeglich einbauen.**
+
+## Lektion 323 (06.12.2026, r878/r878b) - 13.279 Indikator-/Kerzen-Varianten auf allen FTMO-Maerkten: weniger Treffer als reiner Zufall
+- 32 Indikator-Regeln x H1/H4/D1 x mit/ohne HTF-Trend x 40 Maerkte + 61 TA-Lib-Kerzenmuster; Haltedauer kurz (8/6/5) und lang (24/18/20); FTMO-Kosten + Finanzierung.
+- 13.279 auswertbar (Rest < 50/30 Trades). BH q 0,05: 0. p < 0,01 im Lernen: 11 - bei reinem Zufall waeren ~133 zu erwarten: die Kosten schieben die Verteilung nach links.
+- Pruefen PF > 1 nur bei 22 %. PF > 1,2 in BEIDEN Zeitraeumen (n >= 100): 34 statt ~14 bei Unabhaengigkeit, Korrelation PF Lernen/Pruefen 0,18
+  -> etwas Bestaendigkeit, aber sie kommt aus dem Marktcharakter (Trendmaerkte Gold/BTC/ETH/USDJPY, Seitwaertspaare EURGBP/AUDCAD), nicht aus der Regel.
+  → **Lektion 323: Mehr Varianten finden keine neue Kante - klassische Indikatoren und Kerzenmuster haben nach FTMO-Kosten keinen Vorteil.
+  Die einzige bestaendige Information ist "welcher Markt trendet", und die nutzen Gold- und BTC-Trendteil schon.**

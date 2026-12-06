@@ -182,6 +182,7 @@ Hinweise:
 | r875 | Puffer 2,5/5/7,5/10 % (EIN 100K, korrigierter Plan) | 1. Auszahlung ~Monat 6 bei allen; 4 J. ~7.000–7.100 $/Mon (normal) / 11.400–11.700 (stark); Verlust 11 % (10 %) bis 43 % (2,5 %) → 10 % bleibt |
 | r876 | VIX + Laufzeitstruktur als Hilfe (Daten CBOE → btc/cboe/) | 0 von 22; Gold-Nacht bei VIX > 30 besser in beiden Zeiträumen (nicht signifikant) |
 | r877 | COT-Positionierung (CFTC) als Hilfe | 0 von 13; Gold-Nacht GEGEN die Spekulanten besser (+0,80/+1,56 R vs +0,05/+0,47), MIT ihnen schlechter → Beobachtungsliste |
+| r878/r878b | **13.279 neue Varianten**: 32 Indikator-Regeln × H1/H4/D1 × mit/ohne HTF-Trend × 40 FTMO-Märkte + 61 Kerzenmuster, kurze und lange Haltedauer | 0 bestanden (BH q 0,05: 0); p < 0,01 im Lernen nur 11 statt ~133 Zufall (Kosten drücken alles ins Minus); Prüfen PF > 1 nur 22 %; 34 mit PF > 1,2 in beiden Zeiträumen (Zufall ~14) = Marktcharakter (Trend bei Gold/BTC/ETH/USDJPY, Seitwärts bei EURGBP/AUDCAD), schon in den Bots |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

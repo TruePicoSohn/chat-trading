@@ -1,0 +1,14 @@
+r878 + r878b: 13279 Varianten | p<0,01 Lernen 11 (Zufall ~133) | BH q 0,05: 0 | bestaetigt 0
+          m  tf           r     f   nL   nP       pfL       pfP        mL        mP        p2         p  proWoche     bh     ok   blk
+12   USDCHF  H4      ADX_DI  ohne  141  120  1.642861  1.201010  0.171815  0.053890  1.134326  0.010554  0.362450  False  False  lang
+29      ETH  H4       BB_MR   HTF  134  138  1.582425  1.447313  1.232041  0.643656  1.375243  0.019309  0.684781  False  False  lang
+61      BTC  H4       DON55   HTF  140  105  1.585026  1.494969  0.801291  0.492062  1.388119  0.033087  0.613508  False  False  kurz
+126  AUDCAD  D1  RSI2_10_90  ohne  184  186  1.328681  1.273776  0.118181  0.084213  1.192512  0.054962  0.514531  False  False  kurz
+130  GBPJPY  D1      INSIDE  ohne  106  123  1.547100  1.208975  0.275209  0.098696  1.170839  0.055942  0.320547  False  False  kurz
+132     BTC  H4       BB_TR   HTF  184  161  1.420932  1.272342  0.589949  0.262425  1.170931  0.056613  0.863919  False  False  kurz
+164  USDCHF  D1       STOCH  ohne  115   94  1.666027  1.278769  0.275776  0.093663  1.223818  0.066115  0.294429  False  False  kurz
+175  XAUUSD  H4       DON20   HTF  183  202  1.376866  1.243185  0.185290  0.144259  1.220789  0.071018  0.543107  False  False  lang
+177  XAUUSD  H4        ICHI  ohne  211  192  1.323014  1.348607  0.087898  0.113363  1.306001  0.071601  0.556370  False  False  kurz
+186  EURGBP  D1  DON20_FADE  ohne  114   98  1.412000  1.488100  0.141697  0.120556  1.404484  0.075717  0.296869  False  False  kurz
+191  USDJPY  H4       DON55   HTF  117  136  1.422940  1.499177  0.132992  0.141436  1.457101  0.076744  0.357778  False  False  lang
+198  XAUUSD  H4         NR7   HTF  210  221  1.281786  1.266955  0.137969  0.164018  1.244892  0.078372  0.612702  False  False  lang10298 0.034 0.04 erwartet bei Zufall 14.1 tatsaechlich 34 Korr. PF Lernen/Pruefen 0.18
