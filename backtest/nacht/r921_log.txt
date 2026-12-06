@@ -1,0 +1,6 @@
+r921 - BTC-Funding 7488 Termine 2020-01-01 - 2026-10-31
+  4 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  F1 BTC_T1 gegen Menge  n 184 | Sharpe 0.064->0.111 | b/nicht +0.179/+0.034 (Anteil 52%) | p 0.0328 | - - nicht
+  F2 BTC_T1 mit Menge    n 184 | Sharpe 0.064->0.064 | b/nicht +0.034/+0.179 (Anteil 48%) | p 0.5000 | - - nicht
+  F3 BTC_T2 gegen Menge  n  71 | Sharpe 0.188->0.173 | b/nicht +0.278/+0.168 (Anteil 50%) | p 0.5492 | - - nicht
+  F4 BTC_T2 mit Menge    n  71 | Sharpe 0.188->0.183 | b/nicht +0.168/+0.278 (Anteil 50%) | p 0.7442 | - - nicht
