@@ -1,4 +1,4 @@
-NEU 06.12.2026 (r856): FTMO_BTC_Plan_EA hat optionalen Teil TREND (Standard AUS, InpTR_An): BTC long solange Tagesschluss > SMA50, 20 % Nennwert.
+NEU 06.12.2026 (r856): FTMO_BTC_Plan_EA hat Teil TREND (auf Nutzerwunsch AN, InpTR_An = true): BTC long solange Tagesschluss > SMA50, 20 % Nennwert.
   Test mit FTMO-Kosten + 0,05 %/Nacht: PF 4,93 / 3,40, gegen Zufall Rang-p 0,009 - vorab-t-Test knapp verfehlt (p 0,059) -> nur Kandidat.
   Wochenende-Mitgehen, Donchian/SMA-Kreuz und Nasdaq-ORB->BTC durchgefallen.
 

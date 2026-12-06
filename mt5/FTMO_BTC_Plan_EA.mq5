@@ -1,11 +1,11 @@
 //+------------------------------------------------------------------+
-//|  NEU 06.12.2026 (r856): optionaler Teil TREND (Standard AUS):      |
+//|  NEU 06.12.2026 (r856): Teil TREND - auf Nutzerwunsch jetzt AN:    |
 //|  BTC long, solange der Tagesschluss (17:00 NY) ueber SMA50 liegt;  |
 //|  Einstieg/Ausstieg zur naechsten Tageseroeffnung, Groesse = Anteil |
 //|  vom Konto als Nennwert (Standard 20 %). Test mit FTMO-Kosten +    |
 //|  0,05 %/Nacht: PF 4,93 (2019-22) / 3,40 (2023-26), 74 Trades,     |
 //|  gegen Zufall mit gleicher Haltedauer Rang-p 0,009 - aber der vorab |
-//|  festgelegte t-Test verfehlt (p 0,059) -> nur Kandidat, daher AUS. |
+//|  festgelegte t-Test verfehlt (p 0,059) -> Kandidat. Aus: InpTR_An. |
 //+------------------------------------------------------------------+
 //+------------------------------------------------------------------+
 //|  STAND 06.12.2026 (r855, FTMO-Kosten 0,09 %/Runde): NEU Teil-1-    |
@@ -81,8 +81,8 @@ input group "Zeit (Serverzeit -> UTC)"
 input int    InpZeitModus   = 1;       // 0 = automatisch (nur live), 1 = Broker GMT+2/+3 mit US-Sommerzeit, 2 = fester Offset
 input int    InpGMTOffset   = 2;       // fester Offset der Serverzeit zu GMT (nur Modus 2)
 
-input group "TREND - BTC Tages-Trend long (r856, Kandidat, Standard AUS)"
-input bool   InpTR_An      = false;     // Teil TREND an (long solange Tagesschluss > SMA50)
+input group "TREND - BTC Tages-Trend long (r856, Kandidat, auf Nutzerwunsch AN)"
+input bool   InpTR_An      = true;      // Teil TREND an (long solange Tagesschluss > SMA50)
 input double InpTR_Anteil  = 20.0;      // Nennwert in % vom Konto (20 % -> -15 % BTC-Tag = -3 % Konto)
 input int    InpTR_SMA     = 50;        // SMA-Laenge (getestet 50)
 input ulong  InpTR_Magic   = 20261265;  // Magic Teil TREND
