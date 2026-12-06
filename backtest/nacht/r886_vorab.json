@@ -1,0 +1,17 @@
+{
+  "runde": "r886",
+  "datum": "2026-12-06",
+  "frage": "Nasdaq-Tagesstruktur aus dem Orderflow (MNQ-Tick-Kerzen r884, RTH)",
+  "hypothesen": {
+    "B1a": "erste 30 Min (09:30-10:00): Preis und Delta gleiche Richtung -> 10:00-15:55 mit dem Preis",
+    "B1b": "erste 30 Min: Preis und Delta gegensaetzlich -> 10:00-15:55 gegen den Preis",
+    "B2": "Delta der letzten Stunde (15:00-16:00) -> naechster Tag 09:30-10:30 in Delta-Richtung",
+    "B3": "Netto-Grossauftraege (Prints >= 10) des ganzen RTH-Tages -> naechster Tag 09:30-15:55 in deren Richtung",
+    "B4": "60-Min-Kerze mit |Delta| >= 90-%-Quantil (100 Vorkerzen) und Delta in Kerzenrichtung -> naechste 60 Min mit",
+    "B5": "Luecke 09:30 vs Vortag 16:00 > 0,3 ATR und Delta 09:30-09:45 GEGEN die Luecke -> ab 09:45 auf Schliessung (Ziel Vortagesschluss, Stop 0,5 ATR, raus 15:55)"
+  },
+  "stops": "B1/B3: Stop 0,5 x ATR14 (RTH-Spannen), sonst Zeitausstieg; B2/B4: nur Zeitausstieg",
+  "kosten": "1,5 Pkt je Runde; Ergebnis in Punkten und in R (R = 0,5 ATR)",
+  "zeitraeume": "Lernen 25.11.2024-30.11.2025 / Pruefen 01.12.2025-24.11.2026",
+  "test": "einseitiger t-Test Lernen > 0 (n >= 30), BH-FDR q 0,10 ueber 6; Pruefen PF > 1,15 UND Mittel > 0 UND doppelte Kosten PF > 1,0"
+}
