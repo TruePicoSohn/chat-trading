@@ -1,0 +1,20 @@
+r869 C - Risiko nach Kontostand, EIN 100K-Konto (Scaling an), Plan ohne BTC-TREND, 1.500 Pfade x 48 Monate
+
+LERNEN 2021-23:
+  C0: Auszahlung 4 J. Median  251,043 $ (netto  250,289) =  5,230 $/Mon | J1 1,459 J2  4,616 $/Mon | erste Auszahlung Monat    7 | Konto verloren  13% (Schnitt 0.15x)
+  C1: Auszahlung 4 J. Median  263,821 $ (netto  263,107) =  5,496 $/Mon | J1 1,876 J2  4,800 $/Mon | erste Auszahlung Monat    6 | Konto verloren  27% (Schnitt 0.37x)
+  C2: Auszahlung 4 J. Median  266,889 $ (netto  266,283) =  5,560 $/Mon | J1 2,043 J2  4,866 $/Mon | erste Auszahlung Monat    6 | Konto verloren  49% (Schnitt 0.97x)
+  C3: Auszahlung 4 J. Median  274,824 $ (netto  274,284) =  5,726 $/Mon | J1 1,483 J2  5,067 $/Mon | erste Auszahlung Monat    8 | Konto verloren   8% (Schnitt 0.09x)
+  C4: Auszahlung 4 J. Median  288,454 $ (netto  287,873) =  6,009 $/Mon | J1 1,957 J2  5,374 $/Mon | erste Auszahlung Monat    7 | Konto verloren  22% (Schnitt 0.29x)
+  C5: Auszahlung 4 J. Median  250,681 $ (netto  250,141) =  5,223 $/Mon | J1 1,446 J2  4,546 $/Mon | erste Auszahlung Monat    7 | Konto verloren  14% (Schnitt 0.16x)
+
+PRUEFEN 2024-26:
+  C0: Auszahlung 4 J. Median  431,695 $ (netto  431,093) =  8,994 $/Mon | J1 2,932 J2  7,592 $/Mon | erste Auszahlung Monat    6 | Konto verloren   8% (Schnitt 0.09x)
+  C1: Auszahlung 4 J. Median  442,040 $ (netto  441,485) =  9,209 $/Mon | J1 3,310 J2  7,747 $/Mon | erste Auszahlung Monat    5 | Konto verloren  38% (Schnitt 0.62x)
+  C2: Auszahlung 4 J. Median  453,002 $ (netto  451,435) =  9,438 $/Mon | J1 3,691 J2  7,990 $/Mon | erste Auszahlung Monat    5 | Konto verloren  42% (Schnitt 0.81x)
+  C3: Auszahlung 4 J. Median  276,045 $ (netto  274,269) =  5,751 $/Mon | J1 2,712 J2  5,763 $/Mon | erste Auszahlung Monat    6 | Konto verloren  92% (Schnitt 2.06x)
+  C4: Auszahlung 4 J. Median  284,768 $ (netto  282,610) =  5,933 $/Mon | J1 2,974 J2  5,844 $/Mon | erste Auszahlung Monat    5 | Konto verloren  94% (Schnitt 3.14x)
+  C5: Auszahlung 4 J. Median  300,289 $ (netto  299,332) =  6,256 $/Mon | J1 2,617 J2  6,156 $/Mon | erste Auszahlung Monat    6 | Konto verloren  77% (Schnitt 1.30x)
+
+  Lern-Auswahl (Verlust <= C0 + 5 Pp = 18%): C3
+  Pruefen: C3 Auszahlung 276,045 vs C0 431,695 | Verlust 92% vs 8% | erste 6 vs 6 -> nicht bestanden
