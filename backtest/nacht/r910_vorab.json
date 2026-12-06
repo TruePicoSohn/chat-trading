@@ -1,0 +1,10 @@
+{
+  "runde": "r910",
+  "datum": "2026-12-06",
+  "frage": "Aufwand-gegen-Ergebnis auf hoeherer Zeitebene (Tag/Nacht) als adaptive Bestaetigung fuer ORB, Kern-A, Kern-B (NQ-Futures 2010-2026, echtes Volumen)",
+  "merkmale": {"EFF_T": "Vortag RTH: |Schluss - Eroeffnung| / Volumen, relativ 20 Vortage > 1 (leichter Vortag)",
+               "EFF_N": "Nacht 18:00-09:30: |o 09:30 - o 18:00| / Volumen, relativ 20 Vortage > 1 (leichte Nacht)"},
+  "hypothesen": {"T1": "ORB x EFF_T", "T2": "KA x EFF_T", "T3": "KB x EFF_T", "T4": "ORB x EFF_N", "T5": "KA x EFF_N", "T6": "KB x EFF_N"},
+  "filter": "adaptiv 1,5/0,5, n 250, Bewertung ab Trade 250",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 6"
+}
