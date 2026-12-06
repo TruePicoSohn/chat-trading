@@ -1,0 +1,3 @@
+r922 - Kern-A V2 NQ-Futures: 1850 Trades 2010-06-28 - 2026-11-19 | PF 1.16 Mittel +0.084 R | A1 bestaetigt 49%: +0.141 vs nicht +0.031
+  Gewichte 1.5/0.5: Sharpe 0.076->0.091 | H1 -0.006->-0.004 | H2 0.128->0.149 | p 0.0117 | aktiv 76% | BESTANDEN
+  Gewichte 1.25/0.75: Sharpe 0.076->0.085 | H1 -0.006->-0.005 | H2 0.128->0.143 | p 0.0117 | aktiv 76% | BESTANDEN
