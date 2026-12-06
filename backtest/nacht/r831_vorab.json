@@ -1,0 +1,13 @@
+{
+  "runde": "r831",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: zwei Instagram-Gold-Bots testen ('teste es mal' / 'teste das auch').",
+  "reel_1": "EK99 ROBOT (DgIE9EFAot1): XAUUSD, 0,1 Lot, immer im Markt; Stop dicht hinter dem Kurs und Gegen-Stop-Order am selben Level -> beim Umdrehen Wechsel der Richtung (Stop-and-Reverse-Trailer, Abstand ~0,3-0,6 $).",
+  "reel_2": "Steev GTS (Dd9y5zYCr7m): XAUUSD, je 11 Buy-Stops ueber und 11 Sell-Stops unter dem Kurs im Abstand 0,30 $, je 0,01 Lot; Positionen sammeln sich in Laufrichtung (Stop-Gitter). Ausstieg im Video nicht sichtbar.",
+  "daten": "HistData XAUUSD-Ticks 2009-2026 (btc/histdata/XAUUSD_ticks), Mittelkurs je Sekunde (letzter Tick), Handel 01:00-21:30 UTC, flat zum Tagesende.",
+  "kosten": "feste Kosten je Runde (Ein+Aus) in $ Kurs: 0,10 / 0,20 / 0,35 (ECN-Spread ~0,08 im Video + Kommission); Bewertung je 1 oz (0,01 Lot = 1 $ je 1 $ Kursbewegung).",
+  "varianten_A": "Stop-and-Reverse: Abstand d = 0,3 / 0,5 / 1 / 2 / 5 $. Erste Richtung nach der ersten Bewegung >= d ab 01:00 UTC.",
+  "varianten_B": "Stop-Gitter: N = 11 je Seite, Abstand g = 0,3 / 1 / 3 $, Korb-Ausstieg (Summe aller offenen Positionen in $ je oz): Ziel/Stop = 10g/10g, 30g/30g, 20g/kein Stop (nur Tagesende); danach neues Gitter um den aktuellen Kurs. Fuellung zum Level, bei Spruengen zum Kurs.",
+  "bestehen": "bei Kosten 0,20 $: PF > 1,1 in 2009-17 UND 2018-26 (Tagesergebnisse). Erwartung vorab: beide Mechaniken nach Kosten negativ.",
+  "art": "Pruefung fremder Strategien, keine Optimierung; Werbe-Videos zeigen keine Ausstiegsregeln -> mehrere naheliegende Fassungen."
+}
