@@ -2824,3 +2824,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   1 Konto ab 2021 mit 10K Puffer: 68 Auszahlungen / 246.800 $ statt 58 / 171.800 $. 0,5 % -> 1,1x verloren (zu viel; Treffer nur ~21 %, lange Verlustserien).
   → **Lektion 308: Der Unterschied zu allen frueheren ORB-Tests ist der ENGE Stop (0,1 ATR) mit grossem Ziel (1 ATR) nach einer klaren ersten 5-Min-Kerze -
   wenige grosse Gewinner bezahlen viele kleine Verluste. Glatt, jedes Jahr positiv, auf Ticks bestaetigt -> EA Feierabend_ORB5 (0,25 %). Erst Demo.**
+
+## Lektion 309 (06.12.2026, r844/r845) - ORB 5 Min ist Nasdaq-spezifisch; Momentum-Burst bringt FTMO-Risiko statt Gewinn
+- r844 (Vorab, Regel unveraendert, HistData M1 2013-26, 0,01 %): NSXUSD (2. Nasdaq-Quelle) PF 1,63/1,51, 14/14 Jahre plus = BESTANDEN;
+  S&P 1,34/1,04, DAX 1,50/1,00, FTSE 1,02/0,86, CAC 1,22/0,95, Nikkei 1,53/1,08, Hang Seng 1,21/1,15, ASX 0,99/1,00 -> durchgefallen (wie Lektion 22: Nasdaq-Momentum).
+- r845: r842-B "Momentum-Burst k2,5 h30" (formal bestanden, Korrelation ORB 0,01) im FTMO-Plan: schlimmster Tag -16,8 R -> mit 0,1 % verloren 0,72x statt 0,21x,
+  Median sogar kleiner -> NICHT einbauen.
+  → **Lektion 309: Ein Fund, der auf einer zweiten Datenquelle haelt, aber auf Nachbarmaerkten nicht, ist marktspezifisch (Nasdaq-Eroeffnungsmomentum) - trotzdem echt.
+  Neue Teile nur einbauen, wenn sie die FTMO-Tagesgrenze nicht reissen: seltene -15R-Tage machen jeden Zusatzgewinn wertlos.**

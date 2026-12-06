@@ -1,0 +1,5 @@
+r845 - Burst k2,5 h30 in R (0,1 ATR): Tage mit Trades 765, schlimmster Tag -16.8 R, 1 %-Quantil -6.3 R, Summe +157 R
+  Korrelation Burst mit ORB 0.01 | mit Plan (4 Bots) 0.10
+  Plan + ORB 0,25 %                  +4,742 $/Mon | schl. Tag -4,573 | 24 M Median +58,367 | schl. Start +33,458 | verloren 0.21x
+  Plan + ORB 0,25 % + Burst 0.1 %    +4,850 $/Mon | schl. Tag -5,890 | 24 M Median +55,843 | schl. Start +34,409 | verloren 0.72x
+  Plan + ORB 0,25 % + Burst 0.25 %   +5,013 $/Mon | schl. Tag -7,865 | 24 M Median +59,865 | schl. Start +38,740 | verloren 1.06x
