@@ -2758,3 +2758,13 @@ Nutzer: "such nach allem, keine Regeln - du sagst wo es lang geht". Alle mit ech
   06.08.2024 (Nasdaq -2.662, offener Rueckkauf -1.134, Gold -1.278); der Gold-Verlust war ein voller Stop am 05.08. (verbucht) -> Doppelzaehlung, real kein Riss.
   USDJPY 2 statt 3 % aendert daran nichts -> bleibt 3 %.
   → **Lektion 300: Erst wissen, welcher Teil wann ueber den Tageswechsel haelt, dann den knappsten Tag zerlegen - nicht pauschal Groessen kuerzen.**
+
+## Lektion 301 (06.12.2026, r831) - Instagram-Gold-Bots (Stop-and-Reverse-Trailer, Stop-Gitter): nach Kosten in keiner Fassung profitabel
+- Vorab 81f50d4. Reel 1 (EK99): immer im Markt, Stop + Gegen-Stop dicht hinter dem Kurs. Reel 2 (Steev GTS): 11 Buy-Stops / 11 Sell-Stops im Abstand 0,30 $.
+  HistData-XAUUSD jeder Tick 2009-03..2026-11 (4.559 Tage), Mittelkurs, Stops zum ersten Tick jenseits des Levels gefuellt, Kosten 0,10/0,20/0,35 $ je Runde.
+- Stop-and-Reverse d = 0,3/0,5/1/2/5 $: 20-2.275 Wenden am Tag, brutto ~1 Cent je Wende, netto bei 0,10 $ Kosten PF 0,00-0,65 (Summe -14k bis -910k $ je 0,01 Lot).
+  Stop-Gitter: brutto PF 0,97-1,17 (Zufall), netto bei 0,20 $ PF 0,00-0,99; bestes (g = 3 $, Ziel 20g, kein Stop) 0,99. Bestanden: keine.
+- Methodik: v1 (Sekunden-Raster, Stop-Fuellung zum Level) ergab Brutto-PF bis 223 - Artefakt: zwischen zwei Abtastungen uebersprungene Levels wurden zum
+  besseren Level statt zum Kurs gefuellt. Stops IMMER zum Kurs fuellen und auf Tick-Ebene rechnen, wenn die Abstaende klein sind.
+  → **Lektion 301: Werbe-Reels zeigen Minuten mit Gewinn. Mechaniken, die sehr oft handeln (Wenden, Gitter), verlieren den Spread viel schneller,
+  als ihr Mini-Vorteil einbringt. Und: ein unglaublich guter Brutto-PF ist fast immer ein Fuellungs-Fehler in der eigenen Simulation.**

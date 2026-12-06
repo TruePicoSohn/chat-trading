@@ -1,7 +1,7 @@
 # Notizen – Trading-Bots, Konten, Forschung (Stand 04.12.2026)
 
 Zusammenfassung aller Gespräche dieser Sitzung (inkl. der Teile vor der Kontext-Kürzung).
-Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–300) und in den Skripten `backtest/nacht/r79x–r830`.
+Details stehen im Lernprotokoll `backtest/journal/LERNPROTOKOLL.md` (Lektionen 274–301) und in den Skripten `backtest/nacht/r79x–r831`.
 
 ---
 
@@ -138,6 +138,7 @@ Hinweise:
 | r827/r828 | 2. MT5-Test (R823-Fassung) + FTMO-Regel mit offenen Verlusten | Kern/V3 stimmen; Konto-Schutz schloss 73 Rückkauf-Positionen (−35.116 €); mit richtiger Regel: Rückkauf 15 % = 4,7× verloren → **Rückkauf 5 %, FOMC aus: +33.100 $/100K, 0×** |
 | r829 | Mitternachts-Neustart der Rückkauf-Positionen + Stress V3 ×0,65 | Neustart bringt nichts (+32.956 vs +33.139 $) → nicht eingebaut; realistisch je 100K/24 M +27.000 bis +33.000 $; V3-Lücke = CFD-Spread (~2 Pkt/Trade) + vom Schutz gesperrte Tage |
 | r830 | Gesamtplan FTMO 100K (Nasdaq-EA + Gold + BTC + USDJPY) mit echter Tagesgrenze | Median +45.900 $ (V3 mit CFD-Kosten +42.000 $), 0×; Paket `mt5/MT5_FTMO_100K_Alle_Maerkte.zip` |
+| r831 | 2 Instagram-Gold-Bots (Stop-and-Reverse-Trailer EK99, Stop-Gitter Steev GTS) auf HistData-Ticks 2009-26 | alle 14 Fassungen nach Kosten im Minus (bestes Gitter PF 0,99 bei 0,20 $) → nicht nutzbar |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

@@ -1,0 +1,17 @@
+r831 - 4559 Tage 2009-03-16..2026-11-13 | Netto je 1 oz (0,01 Lot) | PF der Tage | Summe in $ je 0,01 Lot
+  A Stop-and-Reverse d=0.3               Runden/Tag 2275.3 | brutto PF 2.04 | Kosten 0.10: PF 0.00 (0.02/0.00) Summe -910,390 | Kosten 0.20: PF 0.00 (0.00/0.00) Summe -1,947,690 | Kosten 0.35: PF 0.00 (0.00/0.00) Summe -3,503,640
+  A Stop-and-Reverse d=0.5               Runden/Tag 1092.7 | brutto PF 2.03 | Kosten 0.10: PF 0.02 (0.05/0.01) Summe -422,034 | Kosten 0.20: PF 0.00 (0.00/0.00) Summe -920,175 | Kosten 0.35: PF 0.00 (0.00/0.00) Summe -1,667,386
+  A Stop-and-Reverse d=1.0               Runden/Tag  365.3 | brutto PF 1.36 | Kosten 0.10: PF 0.09 (0.20/0.06) Summe -147,076 | Kosten 0.20: PF 0.01 (0.03/0.00) Summe -313,599 | Kosten 0.35: PF 0.00 (0.00/0.00) Summe -563,383
+  A Stop-and-Reverse d=2.0               Runden/Tag  111.2 | brutto PF 0.90 | Kosten 0.10: PF 0.29 (0.45/0.24) Summe  -55,550 | Kosten 0.20: PF 0.10 (0.22/0.07) Summe -106,245 | Kosten 0.35: PF 0.03 (0.08/0.01) Summe -182,286
+  A Stop-and-Reverse d=5.0               Runden/Tag   20.4 | brutto PF 0.87 | Kosten 0.10: PF 0.65 (0.80/0.59) Summe  -13,930 | Kosten 0.20: PF 0.49 (0.69/0.43) Summe  -23,246 | Kosten 0.35: PF 0.33 (0.56/0.26) Summe  -37,219
+  B Gitter g=0.3 Ziel 10g Stop 10g       Runden/Tag 1593.8 | brutto PF 1.17 | Kosten 0.10: PF 0.01 (0.02/0.00) Summe -704,757 | Kosten 0.20: PF 0.00 (0.00/0.00) Summe -1,431,362 | Kosten 0.35: PF 0.00 (0.00/0.00) Summe -2,521,268
+  B Gitter g=0.3 Ziel 30g Stop 30g       Runden/Tag 1030.3 | brutto PF 0.98 | Kosten 0.10: PF 0.07 (0.22/0.04) Summe -473,999 | Kosten 0.20: PF 0.01 (0.04/0.00) Summe -943,720 | Kosten 0.35: PF 0.00 (0.00/0.00) Summe -1,648,301
+  B Gitter g=0.3 Ziel 20g Stop keiner    Runden/Tag   72.8 | brutto PF 0.98 | Kosten 0.10: PF 0.57 (0.59/0.56) Summe  -34,339 | Kosten 0.20: PF 0.30 (0.32/0.28) Summe  -67,532 | Kosten 0.35: PF 0.08 (0.10/0.07) Summe -117,320
+  B Gitter g=1.0 Ziel 10g Stop 10g       Runden/Tag  168.1 | brutto PF 0.98 | Kosten 0.10: PF 0.40 (0.55/0.35) Summe  -78,000 | Kosten 0.20: PF 0.17 (0.34/0.12) Summe -154,626 | Kosten 0.35: PF 0.06 (0.17/0.04) Summe -269,565
+  B Gitter g=1.0 Ziel 30g Stop 30g       Runden/Tag  104.8 | brutto PF 0.97 | Kosten 0.10: PF 0.68 (0.81/0.62) Summe  -51,501 | Kosten 0.20: PF 0.48 (0.68/0.40) Summe  -99,298 | Kosten 0.35: PF 0.30 (0.52/0.22) Summe -170,994
+  B Gitter g=1.0 Ziel 20g Stop keiner    Runden/Tag   30.4 | brutto PF 0.98 | Kosten 0.10: PF 0.85 (0.89/0.83) Summe  -16,209 | Kosten 0.20: PF 0.74 (0.78/0.71) Summe  -30,060 | Kosten 0.35: PF 0.59 (0.63/0.56) Summe  -50,836
+  B Gitter g=3.0 Ziel 10g Stop 10g       Runden/Tag   20.7 | brutto PF 0.99 | Kosten 0.10: PF 0.86 (0.89/0.85) Summe  -10,336 | Kosten 0.20: PF 0.75 (0.82/0.72) Summe  -19,780 | Kosten 0.35: PF 0.62 (0.74/0.56) Summe  -33,946
+  B Gitter g=3.0 Ziel 30g Stop 30g       Runden/Tag   14.2 | brutto PF 1.08 | Kosten 0.10: PF 1.02 (0.96/1.04) Summe   +1,651 | Kosten 0.20: PF 0.95 (0.91/0.97) Summe   -4,805 | Kosten 0.35: PF 0.87 (0.85/0.88) Summe  -14,490
+  B Gitter g=3.0 Ziel 20g Stop keiner    Runden/Tag    9.4 | brutto PF 1.08 | Kosten 0.10: PF 1.03 (1.01/1.04) Summe   +3,003 | Kosten 0.20: PF 0.99 (0.97/0.99) Summe   -1,278 | Kosten 0.35: PF 0.92 (0.90/0.93) Summe   -7,698
+
+=============== ERGEBNIS r831: bestanden (Kosten 0,20, PF > 1,1 in 2009-17 und 2018-26): keine
