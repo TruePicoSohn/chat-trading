@@ -1,0 +1,10 @@
+r912 - ORB 2933 Trades | Anteil EFF 56% KB 65% | gleich eingestuft 78% | Koerper/ATR Median 0.124
+  3 Hypothesen | BH q 0,10: 2 | BESTANDEN: 2
+  Y1 KB vs BASIS       Sharpe 0.118->0.122 | H1 0.121->0.122 | H2 0.116->0.121 | Summe +1043->+1345 R | p 0.0000 | beide BH BESTANDEN
+  Y3 KOMBI vs KB       Sharpe 0.122->0.125 | H1 0.122->0.131 | H2 0.121->0.121 | Summe +1345->+1459 R | p 0.0134 | beide BH BESTANDEN
+  Y2 EFF vs KB         Sharpe 0.122->0.128 | H1 0.122->0.130 | H2 0.121->0.127 | Summe +1345->+1392 R | p 0.2866 | beide - nicht
+  zum Vergleich EFF gegen Basis: Sharpe 0.118 -> 0.128
+  KB ja  EFF ja : n 1448 Mittel +0.506
+  KB ja  EFF nein: n  445 Mittel +0.389
+  KB nein EFF ja : n  190 Mittel +0.734
+  KB nein EFF nein: n  850 Mittel +0.010
