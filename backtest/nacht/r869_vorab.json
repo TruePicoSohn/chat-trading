@@ -1,0 +1,29 @@
+{
+  "runde": "r869",
+  "datum": "2026-12-06",
+  "ziel": "schneller auszahlbar mit EINEM FTMO-Swing-100K-Konto: Indikatoren kombiniert, alte Strategien zusammen, Risiko nach Kontostand",
+  "A_indikatoren_kombiniert": {
+    "daten": "r866_trades.parquet (ORB, GOLD, BTC_T1, BTC_T2 mit 14 Richtungs- + 6 Regime-Filtern, nur Vortag/fertige Kerzen)",
+    "A1": "alle Paare der 20 Filter: beide zustimmend vs Rest; 190 je Bot x 4 = 760; BH-FDR q 0,10 ueber A1",
+    "A2": "Konsens = (#zustimmend - #gegen) der 14 Richtungsfilter; je Bot Konsens >= +4, >= +8, <= -4 vs Rest; 12, BH-FDR q 0,10 ueber A2",
+    "test": "einseitiger Welch-t Lernen (zustimmend > Rest, je Gruppe n >= 30); Pruefen: Mittel zustimmend > Rest UND Gewicht-Form (x1,5/x0,5) Sharpe > Basis UND harte Form PF > Basis",
+    "zeitraeume": "wie r866 (NQ/Gold Lernen bis 2017, BTC 2019-2022)"
+  },
+  "B_alte_strategien_zusammen": {
+    "B2": "ORB-Richtung vs Gold-Nacht-Richtung am selben Tag: a gleich besser, b entgegengesetzt besser",
+    "B3": "BTC-T1-Richtung vs ORB-Richtung (09:35 bekannt vor 11:00): a gleich, b entgegengesetzt",
+    "B4": "BTC-T1 vs NQ-Bewegung 08:30-11:00: a gleich, b entgegengesetzt",
+    "B5": "Gold-Nacht vs NQ-Bewegung 20:00-08:20: a gleich, b entgegengesetzt",
+    "B6": "BTC-T2 vs ORB-Richtung: a gleich, b entgegengesetzt",
+    "B7": "ORB vs BTC-Bewegung 08:30-09:30: a gleich, b entgegengesetzt",
+    "B8": "ORB vs Gold-Bewegung 20:00-09:30: a gleich, b entgegengesetzt",
+    "test": "wie A (Gruppe 'passend' vs Rest), BH-FDR q 0,10 ueber die 14 B-Hypothesen"
+  },
+  "C_risiko_nach_kontostand": {
+    "plan": "Gesamtplan OHNE BTC-TREND (r868b), EIN 100K-Konto, Puffer 10 %, Monats-Bootstrap 48 Monate",
+    "varianten": {"C0": "x1,0 immer", "C1": "Challenge (Phase 1/2) x1,5, finanziert x1,0", "C2": "Challenge x2,0, finanziert x1,0",
+                   "C3": "finanziert x1,25, Bremse x0,5 solange Konto unter Startwert", "C4": "C1 + C3", "C5": "finanziert x1,0, x1,5 wenn >= Puffer + 3 %"},
+    "auswahl_lernen": "Monate 2021-2023: hoechste Median-Auszahlungssumme unter Varianten mit Verlustquote <= C0 + 5 Prozentpunkte",
+    "bestaetigung_pruefen": "Monate 2024-2026: Median-Auszahlung > C0 UND Verlustquote <= C0 + 5 Pp UND erste Auszahlung (Median-Monat) <= C0"
+  }
+}
