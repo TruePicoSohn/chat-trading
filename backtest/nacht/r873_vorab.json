@@ -1,0 +1,13 @@
+{
+  "runde": "r873",
+  "datum": "2026-12-06",
+  "frage": "Monatsende-Absicherungsfluesse (Melvin & Prins 2015): Aktien-Mehrrendite Ausland vs USA im Monat sagt Dollar-Richtung zum 16:00-London-Fixing am letzten Handelstag voraus",
+  "signal": "rel = Monatsrendite (Schluss Vormonat bis Schluss Vortag, 17:00 NY) Auslandsindex minus S&P 500 (SPXUSD); rel > 0 -> Dollar steigt",
+  "paare": {"EURUSD": "GRXEUR (DAX)", "GBPUSD": "UKXGBP (FTSE)", "USDJPY": "JPXJPY (Nikkei)", "AUDUSD": "AUXAUD (ASX)"},
+  "richtung": "rel > 0: EURUSD/GBPUSD/AUDUSD short, USDJPY long; rel < 0 umgekehrt",
+  "fenster": {"W1": "letzter Handelstag 13:00 -> 16:00 London (in das Fixing)", "W2": "Vortag 16:00 London -> letzter Tag 16:00 London", "W3": "nach dem Fixing 16:00 London -> 17:00 NY, GEGEN die W1-Richtung (Umkehr)"},
+  "hypothesen": "W1/W2/W3 als Korb der 4 Paare (gleich gewichtet) + W1 je Paar einzeln = 7",
+  "kosten": "Spread je Paar wie r785 je Runde, W2 + 0,003 % Finanzierung",
+  "zeitraeume": "Lernen 2013-2019 / Pruefen 2020-2026",
+  "test": "einseitiger t-Test Lernen Mittel > 0, BH-FDR q 0,10 ueber 7; Pruefen: PF > 1,15 UND Mittel > 0 UND doppelte Kosten Mittel > 0"
+}
