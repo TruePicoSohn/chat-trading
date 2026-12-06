@@ -1,0 +1,12 @@
+
+TREND 0 % (Wochenende eigene Tage): +4,793 $/Monat je 100K | groesster Rueckgang -16,349 | schlimmster Tag inkl. offen -4,488
+  NORMAL 21-26: Auszahlung J1 2,322 J2  6,488 $/Mon | 4 J.  7,551 $/Mon | 1. Auszahlung Monat 6 | Konto verloren  10%
+  STARK 25-26: Auszahlung J1 4,174 J2 10,322 $/Mon | 4 J. 12,653 $/Mon | 1. Auszahlung Monat 5 | Konto verloren   1%
+
+TREND 10 % (Wochenende eigene Tage): +5,068 $/Monat je 100K | groesster Rueckgang -16,614 | schlimmster Tag inkl. offen -4,488
+  NORMAL 21-26: Auszahlung J1 2,541 J2  7,072 $/Mon | 4 J.  8,214 $/Mon | 1. Auszahlung Monat 6 | Konto verloren  14%
+  STARK 25-26: Auszahlung J1 4,219 J2 10,479 $/Mon | 4 J. 12,758 $/Mon | 1. Auszahlung Monat 5 | Konto verloren   0%
+
+TREND 20 % (Wochenende eigene Tage): +5,343 $/Monat je 100K | groesster Rueckgang -18,888 | schlimmster Tag inkl. offen -6,045
+  NORMAL 21-26: Auszahlung J1 2,487 J2  6,498 $/Mon | 4 J.  7,086 $/Mon | 1. Auszahlung Monat 6 | Konto verloren  60%
+  STARK 25-26: Auszahlung J1 4,317 J2 10,692 $/Mon | 4 J. 12,956 $/Mon | 1. Auszahlung Monat 5 | Konto verloren   0%

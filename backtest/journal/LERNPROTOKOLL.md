@@ -2942,3 +2942,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   -> etwas Bestaendigkeit, aber sie kommt aus dem Marktcharakter (Trendmaerkte Gold/BTC/ETH/USDJPY, Seitwaertspaare EURGBP/AUDCAD), nicht aus der Regel.
   → **Lektion 323: Mehr Varianten finden keine neue Kante - klassische Indikatoren und Kerzenmuster haben nach FTMO-Kosten keinen Vorteil.
   Die einzige bestaendige Information ist "welcher Markt trendet", und die nutzen Gold- und BTC-Trendteil schon.**
+
+## Lektion 324 (06.12.2026, Fehlerpruefung r868c) - Wochenend-Tage bei 24/7-Maerkten einzeln fuehren; "erwartete Zufallstreffer" nur mit gleichen Kosten vergleichen
+- r868 hatte BTC-TREND-Ergebnisse von Sa/So auf den Montag gelegt -> zwei der schlimmsten Tage kuenstlich vergroessert. Mit eigenen Wochenend-Tagen (r868c):
+  TREND 20 % -> 60 % Kontoverlust (statt 90 %), TREND 10 % -> 14 %, ohne TREND -> 10 %. Schlimmster echter Tag bleibt Di 23.02.2021 (-6.045 $/100K) -> Schluss gilt.
+  Achtung: r868c-Absolutwerte (Auszahlung/Monat) sind zu hoch, weil Wochenend-Zeilen die 10-Zeilen-Auszahlungsfrist und das 84-Zeilen-Scaling-Fenster verkuerzen; nur der Vergleich der Trend-Stufen gilt.
+- r878: "11 statt ~133 Zufallstreffer" ist kein "schlechter als Zufall" - die 133 gelten fuer Mittel 0 ohne Kosten; zufaellige Einstiege MIT Kosten haetten aehnlich wenige.
+- HistData-Zeitstempel (ftmo-1) direkt geprueft: richtig.
+  → **Lektion 324: Bei 24/7-Maerkten zaehlt jeder Kalendertag einzeln fuer die Tagesgrenze. Zufalls-Vergleiche immer gegen Zufallseinstiege mit denselben Kosten formulieren.**
