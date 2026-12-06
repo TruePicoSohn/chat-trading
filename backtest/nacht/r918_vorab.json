@@ -1,0 +1,8 @@
+{
+  "runde": "r918",
+  "datum": "2026-12-06",
+  "frage": "Orderflow/Volumen als Tages-Bestaetigung fuer V3 Rauschband (Teil 2 des Nasdaq-EA; erste Pruefung 10:00): Tages-Ergebnis V3 (r819, NQ/MNQ 2010-2026) an Tagen mit leichter/schwerer Eroeffnung",
+  "hypothesen": {"W1": "V3 x EFF 09:30-09:35 > 1", "W2": "V3 x relatives Volumen 09:30-09:35 > 1", "W3": "V3 x EFF Nacht (18:00-09:30) > 1", "W4": "V3 x EFF 09:30-09:45 > 1"},
+  "filter": "adaptiv 1,5/0,5 je V3-Handelstag, n 250, Bewertung ab Tag 250; Gewichte fuer den p-Wert auf Mittel 1 normiert (r915)",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND gepaarte Differenz einseitig p < 0,05; BH q 0,10 ueber 4"
+}
