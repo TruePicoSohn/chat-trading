@@ -1,0 +1,15 @@
+r840 - Gold NY ORB + Trailing (EA-Standard) auf Ticks, 4558 Tage 2009-03-16..2026-11-13, $ je Unze
+  Spread echt  Trailing an  mehrere: Trades/Tag 24.10 | PF 2009-17 0.50 | 2018-26 0.49 | 2024-26 0.45 | Summe -52,865 $/oz | Jahre im Plus 0/18
+  Spread echt  Trailing aus mehrere: Trades/Tag 12.17 | PF 2009-17 0.67 | 2018-26 0.66 | 2024-26 0.62 | Summe -33,278 $/oz | Jahre im Plus 0/18
+  Spread echt  Trailing an  1/Tag : Trades/Tag 0.98 | PF 2009-17 0.52 | 2018-26 0.54 | 2024-26 0.50 | Summe -1,979 $/oz | Jahre im Plus 0/18
+  Spread echt  Trailing aus 1/Tag : Trades/Tag 0.98 | PF 2009-17 0.68 | 2018-26 0.73 | 2024-26 0.72 | Summe -2,256 $/oz | Jahre im Plus 0/18
+  Spread 0.18  Trailing an  mehrere: Trades/Tag 26.25 | PF 2009-17 0.75 | 2018-26 0.77 | 2024-26 0.78 | Summe -19,976 $/oz | Jahre im Plus 0/18
+  Spread 0.18  Trailing aus mehrere: Trades/Tag 12.00 | PF 2009-17 0.83 | 2018-26 0.85 | 2024-26 0.84 | Summe -13,365 $/oz | Jahre im Plus 0/18
+  Spread 0.18  Trailing an  1/Tag : Trades/Tag 0.98 | PF 2009-17 0.76 | 2018-26 0.78 | 2024-26 0.87 | Summe -767 $/oz | Jahre im Plus 1/18
+  Spread 0.18  Trailing aus 1/Tag : Trades/Tag 0.98 | PF 2009-17 0.82 | 2018-26 0.86 | 2024-26 0.93 | Summe -1,137 $/oz | Jahre im Plus 1/18
+  Spread 0.30  Trailing an  mehrere: Trades/Tag 24.92 | PF 2009-17 0.64 | 2018-26 0.65 | 2024-26 0.65 | Summe -32,511 $/oz | Jahre im Plus 0/18
+  Spread 0.30  Trailing aus mehrere: Trades/Tag 12.04 | PF 2009-17 0.76 | 2018-26 0.78 | 2024-26 0.78 | Summe -19,974 $/oz | Jahre im Plus 0/18
+  Spread 0.30  Trailing an  1/Tag : Trades/Tag 0.98 | PF 2009-17 0.62 | 2018-26 0.64 | 2024-26 0.72 | Summe -1,400 $/oz | Jahre im Plus 0/18
+  Spread 0.30  Trailing aus 1/Tag : Trades/Tag 0.98 | PF 2009-17 0.76 | 2018-26 0.79 | 2024-26 0.84 | Summe -1,681 $/oz | Jahre im Plus 1/18
+  je Jahr (Spread 0.18, Trailing an, 1/Tag): 2009:-41 2010:-60 2011:-42 2012:-61 2013:-34 2014:-39 2015:-29 2016:-77 2017:-38 2018:-54 2019:-53 2020:-68 2021:-46 2022:-44 2023:-19 2024:-16 2025:+9 2026:-54
+  je Jahr (Spread 0.30, Trailing an, 1/Tag): 2009:-67 2010:-101 2011:-63 2012:-96 2013:-79 2014:-94 2015:-63 2016:-105 2017:-82 2018:-75 2019:-86 2020:-115 2021:-95 2022:-72 2023:-56 2024:-63 2025:-19 2026:-69
