@@ -1,0 +1,10 @@
+r833b - 167 Monatsletzte 2013-2026, Netto in % je Trade
+  Korrelation:
+          USDJPY  EURJPY  CHFJPY  CADJPY
+  USDJPY    1.00    0.77    0.82    0.82
+  EURJPY    0.77    1.00    0.92    0.85
+  CHFJPY    0.82    0.92    1.00    0.84
+  CADJPY    0.82    0.85    0.84    1.00
+  USDJPY allein   Mittel +0.043 % | Std 0.136 | Mittel/Std 0.31 (2013-19 0.24, 2020-26 0.38) | schlechtester -0.554 % | Treffer 61%
+  Korb 4 gleich   Mittel +0.037 % | Std 0.135 | Mittel/Std 0.28 (2013-19 0.15, 2020-26 0.39) | schlechtester -0.537 % | Treffer 65%
+  Korb 3 Kreuze   Mittel +0.035 % | Std 0.141 | Mittel/Std 0.25 (2013-19 0.13, 2020-26 0.37) | schlechtester -0.532 % | Treffer 64%

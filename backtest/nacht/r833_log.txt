@@ -1,0 +1,22 @@
+r833 - Fixing-Fluesse (netto Pips je Trade, Lernen 2013-19 / Pruefen 2020-26)
+
+F1 Tokio-Fix Monatsletzter, Verkauf 00:55 UTC, raus 02:55 UTC:
+  F1 EURJPY              Lernen n  84 PF  1.38  +2.13 Pips | Pruefen n  83 PF  3.99 +12.12 Pips | t +4.08 p 0.0000
+  F1 GBPJPY              Lernen n  84 PF  1.20  +1.56 Pips | Pruefen n  83 PF  2.73  +9.82 Pips | t +2.76 p 0.0029
+  F1 AUDJPY              Lernen n  84 PF  1.01  +0.10 Pips | Pruefen n  83 PF  1.04  +0.35 Pips | t +0.14 p 0.4444
+  F1 CADJPY              Lernen n  84 PF  1.37  +1.37 Pips | Pruefen n  83 PF  1.62  +2.82 Pips | t +1.84 p 0.0330
+  F1 CHFJPY              Lernen n  84 PF  1.56  +2.46 Pips | Pruefen n  83 PF  4.01  +9.92 Pips | t +4.16 p 0.0000
+  F1 NZDJPY              Lernen n  84 PF  1.36  +2.06 Pips | Pruefen n  83 PF  0.82  -1.37 Pips | t +0.25 p 0.4030
+  F1 USDJPY (Kontrolle)  Lernen n  84 PF  1.90  +2.97 Pips | Pruefen n  83 PF  2.95  +8.00 Pips | t +3.96 p 0.0000
+
+F2 London-Fix Monatsletzter 15:00-16:00 London, Richtung Melvin/Prins (Ausland > S&P -> USD kaufen):
+  Signale: 136 Monate, USD kaufen 56x
+  F2 GBPUSD              Lernen n  65 PF  0.93  -0.94 Pips | Pruefen n  70 PF  1.13  +1.63 Pips | t +0.13 p 0.4490
+  F2 AUDUSD              Lernen n  65 PF  0.97  -0.20 Pips | Pruefen n  70 PF  1.12  +0.87 Pips | t +0.21 p 0.4172
+  F2 NZDUSD              Lernen n  65 PF  0.81  -1.14 Pips | Pruefen n  70 PF  1.04  +0.24 Pips | t -0.31 p 0.6199
+  F2 USDJPY              Lernen n  64 PF  0.70  -2.51 Pips | Pruefen n  69 PF  0.80  -2.42 Pips | t -1.23 p 0.8902
+  F2 USDCHF              Lernen n  65 PF  0.73  -2.77 Pips | Pruefen n  70 PF  1.13  +1.22 Pips | t -0.32 p 0.6273
+  F2 USDCAD              Lernen n  65 PF  0.75  -3.11 Pips | Pruefen n  70 PF  1.04  +0.50 Pips | t -0.48 p 0.6838
+
+  BH-FDR q 0,10: ['F1 CADJPY', 'F1 CHFJPY', 'F1 EURJPY', 'F1 GBPJPY']
+=============== ERGEBNIS r833: bestanden ['F1 EURJPY', 'F1 CADJPY', 'F1 CHFJPY']
