@@ -1,0 +1,5 @@
+r890 - Krypto-Bestaetigung der ORB-Kerze (1466 ORB-Trades 2019-2026; BTC in ORB-Richtung bei 62%) | BH 0 | bestaetigt 0
+  K1 Lernen +0.508/+0.432 (n 454/295) p 0.382 | Pruefen +0.420/+0.030 (n 453/264) p 0.046 | Sharpe 0.088->0.099 | PF hart 1.50 vs 1.32 | - nicht
+  K3 Lernen +0.461/+0.502 (n 441/308) p 0.566 | Pruefen +0.383/+0.114 (n 432/285) p 0.124 | Sharpe 0.088->0.093 | PF hart 1.45 vs 1.32 | - nicht
+  K4 Lernen +0.441/+0.504 (n 310/439) p 0.600 | Pruefen +0.523/+0.075 (n 322/395) p 0.030 | Sharpe 0.088->0.103 | PF hart 1.63 vs 1.32 | - nicht
+  K2 Lernen +0.303/+0.785 (n 477/272) p 0.965 | Pruefen +0.384/+0.055 (n 482/235) p 0.081 | Sharpe 0.088->0.096 | PF hart 1.45 vs 1.32 | - nicht
