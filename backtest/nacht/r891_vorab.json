@@ -1,0 +1,8 @@
+{
+  "runde": "r891",
+  "datum": "2026-12-06",
+  "frage": "Selbst-anpassender Bestaetigungs-Filter fuer den ORB (nur Vergangenheit -> echter Vorwaerts-Test ueber die ganze Historie)",
+  "regel": "Gewicht 1,5 fuer bestaetigte / 0,5 fuer nicht bestaetigte ORB-Trades NUR wenn in den letzten 250 ORB-Trades (vor dem heutigen) Mittel(bestaetigt) - Mittel(nicht) > 0; sonst Gewicht 1 fuer alle",
+  "varianten": {"A1": "Bestaetigung = NQ-Preis 09:00-09:30 in ORB-Richtung, NQ 2010-2026", "A2": "Bestaetigung = BTC- UND ETH-Taker-Fluss 09:30-09:35 in ORB-Richtung, 2019-2026"},
+  "erfolg": "Sharpe je Trade (gewichtet) > Basis in BEIDEN Haelften (A1: bis 2017 / ab 2018; A2: bis 2022 / ab 2023) UND gepaarte Differenz (gewichtet - Basis) ueber alles einseitig p < 0,05"
+}
