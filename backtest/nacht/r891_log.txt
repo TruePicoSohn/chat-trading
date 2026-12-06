@@ -1,0 +1,12 @@
+
+A1 NQ-Preis 09:00-09:30: 2684 Trades nach Vorlauf (2011-12-12 - 2026-11-23), Filter aktiv an 52% der Tage
+  gesamt   : Basis Sharpe 0.118 PF 1.46 Summe +1042 R | adaptiv Sharpe 0.123 PF 1.53 Summe +1192 R
+  bis 2017 : Basis Sharpe 0.121 PF 1.47 Summe +408 R | adaptiv Sharpe 0.114 PF 1.44 Summe +382 R
+  ab 2018  : Basis Sharpe 0.116 PF 1.45 Summe +634 R | adaptiv Sharpe 0.128 PF 1.58 Summe +810 R
+  gepaarte Differenz p 0.0071 -> nicht bestanden
+
+A2 BTC+ETH-Fluss 09:30-09:35: 1231 Trades nach Vorlauf (2020-04-27 - 2026-11-23), Filter aktiv an 66% der Tage
+  gesamt   : Basis Sharpe 0.113 PF 1.43 Summe +452 R | adaptiv Sharpe 0.113 PF 1.49 Summe +473 R
+  bis 2022 : Basis Sharpe 0.143 PF 1.58 Summe +243 R | adaptiv Sharpe 0.127 PF 1.54 Summe +211 R
+  ab 2023  : Basis Sharpe 0.091 PF 1.34 Summe +209 R | adaptiv Sharpe 0.104 PF 1.45 Summe +262 R
+  gepaarte Differenz p 0.3318 -> nicht bestanden
