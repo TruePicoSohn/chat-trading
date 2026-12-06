@@ -1,0 +1,5 @@
+r907 - EFF 09:30-09:35 fuer Kern-A/Kern-B | 4 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  J3 KB x EFF5+Richtung  n 1021 | Sharpe 0.080->0.111 | H1 0.046->0.102 | H2 0.098->0.115 | b/nicht +0.263/+0.023 (Anteil 28%) | p 0.0524 | beide - nicht
+  J1 KA x EFF5           n 1761 | Sharpe 0.082->0.087 | H1 0.042->0.047 | H2 0.107->0.111 | b/nicht +0.380/+0.150 (Anteil 51%) | p 0.0781 | beide - nicht
+  J2 KB x EFF5           n 1021 | Sharpe 0.080->0.094 | H1 0.046->0.074 | H2 0.098->0.104 | b/nicht +0.166/+0.039 (Anteil 40%) | p 0.0894 | beide - nicht
+  J4 KA x EFF5+Richtung  n 1761 | Sharpe 0.082->0.083 | H1 0.042->0.045 | H2 0.107->0.106 | b/nicht +0.377/+0.163 (Anteil 49%) | p 0.1986 | - - nicht
