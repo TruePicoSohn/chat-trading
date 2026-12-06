@@ -1,0 +1,8 @@
+
+Jahr 1 (gesehen): 185 ORB-Trades, Mittel +0.399 R, PF 1.48
+  N1: zustimmend +0.881 R (n 85, PF 2.12) | Rest -0.011 R (n 100, PF 0.99) | p 0.0333 | Sharpe 0.123 -> 0.153 | Summe +73.8 -> hart +74.9 / Gewicht +111.8
+  N2: zustimmend +1.073 R (n 68, PF 2.42) | Rest +0.007 R (n 117, PF 1.01) | p 0.0220 | Sharpe 0.123 -> 0.160 | Summe +73.8 -> hart +73.0 / Gewicht +109.9
+
+JAHR 2 (Test): 195 ORB-Trades, Mittel +0.345 R, PF 1.41
+  N1: zustimmend +0.673 R (n 94, PF 1.82) | Rest +0.040 R (n 101, PF 1.05) | p 0.0845 | Sharpe 0.108 -> 0.127 | Summe +67.4 -> hart +63.3 / Gewicht +97.0 | nicht bestanden
+  N2: zustimmend +0.548 R (n 85, PF 1.66) | Rest +0.189 R (n 110, PF 1.22) | p 0.2227 | Sharpe 0.108 -> 0.113 | Summe +67.4 -> hart +46.6 / Gewicht +80.3 | nicht bestanden

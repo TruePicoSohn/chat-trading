@@ -1,0 +1,9 @@
+{
+  "runde": "r883",
+  "datum": "2026-12-06",
+  "frage": "Vor-Eroeffnungs-Bewegung 09:00-09:30 ET in ORB-Richtung als Hilfe fuer den Nasdaq-ORB - Pruefung auf 14 UNBERUEHRTEN Jahren NQ-1-Min (2010-06 bis 2024-11-22)",
+  "herkunft": "r882d (Diagnose auf MNQ-Ticks 11/2024-11/2026): Fluss 09:00-09:30 in Richtung +1,04/-0,13 R (J1) und +0,87/-0,21 R (J2), Preis-Version J2 t 2,63 - nachtraeglich aus 10 Varianten gewaehlt, daher strenge Huerde",
+  "merkmal": "sign(Eroeffnung 09:30 - Eroeffnung 09:00) == ORB-Richtung (Koerper 09:30-09:35)",
+  "trades": "ORB th 0,05 (r866_trades / r860_R), Tage vor 2024-11-23",
+  "test": "einseitiger Welch-t mit > gegen, p < 0,01 auf 2010-2024 gesamt UND in beiden Teilen 2010-2017 und 2018-2024 'mit' > 'gegen' UND Gewicht-Sharpe (x1,5/x0,5) > Basis in beiden Teilen"
+}
