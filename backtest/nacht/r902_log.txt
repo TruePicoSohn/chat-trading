@@ -1,0 +1,24 @@
+r902 - ORB 2920 Trades | Anteil EFF 56% BODY 60% | Uebereinstimmung EFF/BODY 83%
+  EFF ja  BODY ja : n 1446 Mittel +0.536 R
+  EFF ja  BODY nein: n  188 Mittel +0.478 R
+  EFF nein BODY ja : n  310 Mittel +0.172 R
+  EFF nein BODY nein: n  976 Mittel +0.125 R
+
+  4 Hypothesen | BH q 0,10: 3 | BESTANDEN: 1
+  Z1 BODY vs BASIS   Sharpe 0.117->0.118 | H1 0.120->0.119 | H2 0.116->0.117 | Summe +1034->+1257 R | p 0.0017 | - BH nicht
+  Z3 EFF vs A1       Sharpe 0.122->0.128 | H1 0.113->0.129 | H2 0.128->0.127 | Summe +1184->+1383 R | p 0.0269 | - BH nicht
+  Z2 EFF vs BODY     Sharpe 0.118->0.128 | H1 0.119->0.129 | H2 0.117->0.127 | Summe +1257->+1383 R | p 0.0343 | beide BH BESTANDEN
+  Z4 KOMB vs EFF     Sharpe 0.128->0.127 | H1 0.129->0.118 | H2 0.127->0.132 | Summe +1383->+1231 R | p 0.9871 | - - nicht
+
+  Nachbarn EFF (Basis Vortage x Schwelle): Sharpe gesamt | beide Haelften besser
+    10 Tage, > 0.80: 0.117->0.124 | H1 0.120->0.127 H2 0.116->0.121 | ja
+    10 Tage, > 1.00: 0.117->0.127 | H1 0.120->0.135 H2 0.116->0.123 | ja
+    10 Tage, > 1.25: 0.117->0.117 | H1 0.120->0.129 H2 0.116->0.110 | -
+    20 Tage, > 0.80: 0.117->0.120 | H1 0.120->0.126 H2 0.116->0.117 | ja
+    20 Tage, > 1.00: 0.117->0.128 | H1 0.120->0.129 H2 0.116->0.127 | ja
+    20 Tage, > 1.25: 0.117->0.126 | H1 0.120->0.135 H2 0.116->0.121 | ja
+    50 Tage, > 0.80: 0.117->0.122 | H1 0.120->0.132 H2 0.116->0.115 | -
+    50 Tage, > 1.00: 0.117->0.119 | H1 0.120->0.129 H2 0.116->0.113 | -
+    50 Tage, > 1.25: 0.117->0.116 | H1 0.120->0.120 H2 0.116->0.113 | -
+  -> 5 von 9 in beiden Haelften besser
+  EFF-Filter je Jahr (b-Mittel / nicht-b-Mittel R): 2010:-0.01/-0.27 2011:-0.31/+0.63 2012:+0.44/+0.11 2013:+0.45/-0.12 2014:+0.99/+0.75 2015:+0.41/-0.13 2016:+0.60/+0.30 2017:+0.64/+0.12 2018:+0.76/-0.03 2019:+0.87/+0.08 2020:+0.36/+0.59 2021:+0.91/+0.04 2022:+0.41/+0.38 2023:+0.30/+0.04 2024:+0.67/-0.18 2025:+0.51/-0.01 2026:+0.68/+0.07
