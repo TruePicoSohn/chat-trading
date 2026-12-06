@@ -190,6 +190,7 @@ Hinweise:
 | r881 | BTC-Orderflow (Binance-Taker 2019–26) im Signalfenster 08:30–11:00 als Hilfe für BTC T1/T2 | Beobachtung 2019–22 klar (getragene Bewegung +27 bp vs −1,5 bp), aber an Signaltagen ist der Fluss schon zu 87 % in Richtung → im Prüfen 2023–26 nicht bestätigt |
 | r882 | MNQ-Tages-Orderflow (Nacht-Delta, Großaufträge, Kyle-Lambda, Volumen) für ORB/Kern | Nacht-Fluss in ORB-Richtung: J1 +0,88/−0,01 R, J2 (ungesehen) +0,67/+0,04 R, p 0,085 → knapp nicht bestanden; alle Nachbar-Fenster gleiche Richtung, am stärksten 09:00–09:30 (gepoolt t 3,4, nachträglich gewählt) |
 | r883 | Preis-Version 09:00–09:30 in ORB-Richtung auf 14 unberührten Jahren NQ 2010–2024 | NICHT bestanden: 2010–17 umgekehrt (+0,09 vs +0,53 R), 2018–24 mit besser; seit 2021 jedes Jahr „mit“ besser → neues Regime, nur vorwärts beobachten |
+| r884 | Orderflow-Ereignisse (Initiative, Absorption, CVD-Divergenz, FVG mit Fluss, Großaufträge) × Rahmen (60-Min-EMA, VWAP, Tagestrend, Nacht-Fluss) × 1/5/15 Min, MNQ-Ticks | 0 von 58 (nach Fehlerkorrektur); 1. Lauf zeigte FVG PF ~2 = FEHLER (Limit-Füllung zählte Kerzen-Extrem VOR der Füllung) → korrigiert PF 0,86–1,18; Median-PF 1 Min 0,74/0,78, 15 Min 0,97/1,09 |
 
 **Kernaussagen:**
 - Viele Trades pro Tag mit gutem PF gibt es nicht (MNQ und CFDs): je häufiger, desto näher an PF 1 minus Kosten.

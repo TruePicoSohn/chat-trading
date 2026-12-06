@@ -2966,3 +2966,11 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - r883: Preis-Version (09:00-09:30) auf 14 unberuehrten Jahren durchgefallen: 2010-17 umgekehrt, seit 2021 jedes Jahr "mit" besser (6/6 inkl. Ticks).
   → **Lektion 326: Zwei gute Tick-Jahre koennen ein Regime sein, kein Gesetz - lange Minutendaten entlarven das. Ein Effekt, der erst seit 2021 gilt, ist nur
   vorwaerts zu pruefen. Fuer Orderflow-Regeln auf FTMO (MT5) fehlt ausserdem der Futures-Fluss; man braeuchte ATAS als Datenquelle.**
+
+## Lektion 327 (06.12.2026, r884) - Orderflow x HTF/VWAP/Tagestrend/FVG: nichts; und ein gefaehrlicher Simulationsfehler bei Limit-Fuellungen
+- 5 Orderflow-Ereignisse x 5 Rahmen x 1/5/15 Min (58 auswertbar) auf MNQ-Tick-Kerzen, Kosten 1,5 Pkt: 0 bestanden. Rahmen helfen minimal (Median-PF Pruefen
+  ohne 0,86, mit Tagestrend/Nacht-Fluss 1,00/1,02), 15 Min besser als 1 Min (Kosten), aber nichts traegt.
+- FEHLER im 1. Lauf: Limit-Einstieg im Kerzenverlauf, danach Pfad ab "nahem Extrem" - lag das Hoch VOR der Fuellung am Tief, zaehlte es als Ziel.
+  Ergebnis: FVG-Limit PF 1,7-2,4 mit 31 Trades/Tag in beiden Jahren (unmoeglich gut). Korrigiert (Stop zuerst, Ziel nur mit dem Extrem NACH der Fuellung): PF 0,86-1,18.
+  → **Lektion 327: Limit-Fuellungen in Kerzen-Simulationen sind die gefaehrlichste Fehlerquelle - nach der Fuellung darf nur der Rest der Kerze zaehlen, Stop vorsichtig
+  zuerst. Ein PF ueber 1,6 bei vielen Trades/Tag ist IMMER zuerst ein Fehlerverdacht.**
