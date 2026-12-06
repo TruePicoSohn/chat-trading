@@ -1,0 +1,16 @@
+{
+  "runde": "r841",
+  "datum": "2026-12-06",
+  "frage": "Nutzer: 'Feierabend' (NY-ORB 09:30-09:45 + Trailing 1,5/1,0, SL/TP 20) hat 83 % Trefferquote auf NAS100-Cash, macht aber Minus -> optimieren.",
+  "befund_mt5": "MT5-Test 2026-01..11 (Vantage NAS100, 8 Lot): 15.300 Trades (~68/Tag), Haltedauer 45 s, Gewinner 15 EUR / Verlierer 112 EUR, PF 0,66, -99.712 EUR. Spread ~1 Pkt x 15.300 x 8 Lot ~ 110.000 EUR = der ganze Verlust -> brutto ~0, Ursache Dauer-Wiedereinstieg + enges Trailing.",
+  "daten": "NQ 1-Min (Databento) 2010-06..2026-11, 09:30-15:55 NY, Kursweg je Kerze O -> naeheres Extrem -> anderes -> C, Stop/Ziel zum Level. Lernen 2010-2017, Pruefen 2018-2026, 5 Bloecke.",
+  "varianten": {
+    "F1": "1 Trade/Tag: erster M1-Schluss ausserhalb ORB 09:30-09:45 (bis 12:00), Stop = andere ORB-Seite, Ziel 2R, sonst raus 15:55. Kein Trailing.",
+    "F2": "wie F1, Stop 0,25 x ATR14 (RTH-Spanne), Ziel 2R.",
+    "F3": "wie F1, nur in Trendrichtung (Vortagesschluss > SMA20 der Schluesse -> nur Long, sonst nur Short).",
+    "F4": "wie F1, ohne Ziel (raus 15:55 oder Stop)."
+  },
+  "kosten": "1,5 Pkt je Runde (FTMO-Schaetzung), Bericht auch 3,0.",
+  "bestehen": "PF > 1,15 in Lernen UND Pruefen, PF > 1,0 in >= 4/5 Bloecken, Pruefen bei 3,0 Pkt > 1,0. Danach Korrelation mit Kern-Bot A (Eroeffnungsimpuls 09:30-09:45, laeuft schon).",
+  "art": "vorab festgelegt, 4 Varianten."
+}
