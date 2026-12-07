@@ -1,0 +1,30 @@
+r973 (Daten wie r972) - MNQ 2019-2026: 1950 Tage | Kern-Trades 1715 | ORB-Trades 1399 (EFF bekannt 100%) | ORB $ je 1 MNQ: Summe +19,285, PF 1.31
+
+2019-26:
+  W0 Kern 3 MNQ (jetzt)          | Eval bestanden  46% (Median   24 Tage) | finanziert: Jahr Median  +11,153 $, Konto weg im Jahr  62% | schlechtester Tag -1,305 $
+  W1 Kern 2 MNQ                  | Eval bestanden  55% (Median   42 Tage) | finanziert: Jahr Median   +7,217 $, Konto weg im Jahr  51% | schlechtester Tag -1,108 $
+  W2 Kern 2 + ORB 1 nur EFF      | Eval bestanden  55% (Median   37 Tage) | finanziert: Jahr Median   +9,617 $, Konto weg im Jahr  48% | schlechtester Tag -1,108 $
+  W3 Kern 2, A 3/1 Vor-Er.       | Eval bestanden  57% (Median   41 Tage) | finanziert: Jahr Median   +9,190 $, Konto weg im Jahr  45% | schlechtester Tag -1,140 $
+  W4 W3 + ORB 1 nur EFF          | Eval bestanden  58% (Median   36 Tage) | finanziert: Jahr Median  +11,646 $, Konto weg im Jahr  44% | schlechtester Tag -1,197 $
+  W5 Kern 2 + ORB 1 nur Pfad-Eff. | Eval bestanden  56% (Median   36 Tage) | finanziert: Jahr Median   +9,620 $, Konto weg im Jahr  50% | schlechtester Tag -1,108 $
+  W6 Kern 3 + ORB 1 nur EFF      | Eval bestanden  45% (Median   22 Tage) | finanziert: Jahr Median  +13,559 $, Konto weg im Jahr  59% | schlechtester Tag -1,363 $
+
+2019-22:
+  W0 Kern 3 MNQ (jetzt)          | Eval bestanden  38% (Median   30 Tage) | finanziert: Jahr Median   +4,819 $, Konto weg im Jahr  76% | schlechtester Tag -1,030 $
+  W1 Kern 2 MNQ                  | Eval bestanden  38% (Median   52 Tage) | finanziert: Jahr Median   +3,058 $, Konto weg im Jahr  68% | schlechtester Tag -897 $
+  W2 Kern 2 + ORB 1 nur EFF      | Eval bestanden  42% (Median   45 Tage) | finanziert: Jahr Median   +5,089 $, Konto weg im Jahr  64% | schlechtester Tag -897 $
+  W3 Kern 2, A 3/1 Vor-Er.       | Eval bestanden  47% (Median   51 Tage) | finanziert: Jahr Median   +5,650 $, Konto weg im Jahr  53% | schlechtester Tag -843 $
+  W4 W3 + ORB 1 nur EFF          | Eval bestanden  51% (Median   43 Tage) | finanziert: Jahr Median   +7,640 $, Konto weg im Jahr  51% | schlechtester Tag -843 $
+  W5 Kern 2 + ORB 1 nur Pfad-Eff. | Eval bestanden  45% (Median   45 Tage) | finanziert: Jahr Median   +5,268 $, Konto weg im Jahr  63% | schlechtester Tag -897 $
+  W6 Kern 3 + ORB 1 nur EFF      | Eval bestanden  38% (Median   28 Tage) | finanziert: Jahr Median   +6,826 $, Konto weg im Jahr  72% | schlechtester Tag -1,099 $
+
+2023-26:
+  W0 Kern 3 MNQ (jetzt)          | Eval bestanden  54% (Median   21 Tage) | finanziert: Jahr Median  +17,128 $, Konto weg im Jahr  51% | schlechtester Tag -1,305 $
+  W1 Kern 2 MNQ                  | Eval bestanden  66% (Median   37 Tage) | finanziert: Jahr Median  +11,605 $, Konto weg im Jahr  37% | schlechtester Tag -1,108 $
+  W2 Kern 2 + ORB 1 nur EFF      | Eval bestanden  64% (Median   32 Tage) | finanziert: Jahr Median  +14,146 $, Konto weg im Jahr  38% | schlechtester Tag -1,108 $
+  W3 Kern 2, A 3/1 Vor-Er.       | Eval bestanden  65% (Median   34 Tage) | finanziert: Jahr Median  +12,611 $, Konto weg im Jahr  40% | schlechtester Tag -1,140 $
+  W4 W3 + ORB 1 nur EFF          | Eval bestanden  62% (Median   30 Tage) | finanziert: Jahr Median  +15,357 $, Konto weg im Jahr  39% | schlechtester Tag -1,197 $
+  W5 Kern 2 + ORB 1 nur Pfad-Eff. | Eval bestanden  63% (Median   31 Tage) | finanziert: Jahr Median  +13,734 $, Konto weg im Jahr  40% | schlechtester Tag -1,108 $
+  W6 Kern 3 + ORB 1 nur EFF      | Eval bestanden  52% (Median   19 Tage) | finanziert: Jahr Median  +19,917 $, Konto weg im Jahr  51% | schlechtester Tag -1,363 $
+
+  besser als V0 in allen drei Zeitraeumen (Bestehen UND finanziertes Jahr): 
