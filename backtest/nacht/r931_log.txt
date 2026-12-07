@@ -1,0 +1,6 @@
+ORB 1.25/0.5: schlechtester Tag -4,758 | 21-23:  6,706 $/Mon, Verlust 11% | 24-26:  9,277 $/Mon, Verlust 13% | 21-26:  8,053 $/Mon, Verlust 11%
+ORB 1.0/0.5: schlechtester Tag -4,758 | 21-23:  6,085 $/Mon, Verlust  8% | 24-26:  8,739 $/Mon, Verlust 10% | 21-26:  7,439 $/Mon, Verlust  9%
+ORB 1.0/0.0: schlechtester Tag -4,629 | 21-23:  5,932 $/Mon, Verlust  9% | 24-26:  8,635 $/Mon, Verlust  9% | 21-26:  7,332 $/Mon, Verlust  8%
+ORB 1.25/0.0: schlechtester Tag -4,629 | 21-23:  6,517 $/Mon, Verlust 13% | 24-26:  9,207 $/Mon, Verlust 11% | 21-26:  7,896 $/Mon, Verlust 12%
+ORB 1.5/0.0: schlechtester Tag -4,629 | 21-23:  7,161 $/Mon, Verlust 19% | 24-26:  9,734 $/Mon, Verlust 14% | 21-26:  8,502 $/Mon, Verlust 16%
+ORB 1.25/0.25: schlechtester Tag -4,694 | 21-23:  6,602 $/Mon, Verlust 12% | 24-26:  9,253 $/Mon, Verlust 12% | 21-26:  8,017 $/Mon, Verlust 11%
