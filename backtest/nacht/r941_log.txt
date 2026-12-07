@@ -1,0 +1,5 @@
+r941 - S&P bestaetigt Nasdaq-ORB | 4 Hypothesen | BESTANDEN: 0
+  I2 CFD x S1      n 2159 | Sharpe 0.108->0.113 | H1 0.108->0.112 H2 0.109->0.113 | b/nicht +0.415/+0.103 (Anteil 84%) | p 0.0282 | beide - nicht
+  I1 Futures x S1  n 2198 | Sharpe 0.118->0.119 | H1 0.125->0.137 H2 0.115->0.112 | b/nicht +0.415/+0.211 (Anteil 84%) | p 0.0702 | - - nicht
+  I3 Futures x S2  n 2117 | Sharpe 0.116->0.106 | H1 0.113->0.107 H2 0.117->0.106 | b/nicht +0.390/+0.421 (Anteil 72%) | p 0.8323 | - - nicht
+  I4 CFD x S2      n 2123 | Sharpe 0.109->0.097 | H1 0.110->0.093 H2 0.107->0.099 | b/nicht +0.377/+0.333 (Anteil 72%) | p 0.9131 | - - nicht
