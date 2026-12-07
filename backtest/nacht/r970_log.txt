@@ -1,0 +1,7 @@
+r970 ORB 1.25/0.5: echte 48 Starts: Verluste 5 | 24 M Median 99,536 $ | schlechtester 51,094 $
+r970 ORB 1.0/0.5: echte 48 Starts: Verluste 5 | 24 M Median 91,094 $ | schlechtester 44,646 $
+r970 ORB 1.0/1.0: echte 48 Starts: Verluste 5 | 24 M Median 82,535 $ | schlechtester 41,774 $
+r970 KA 1.25/0.75: echte 48 Starts: Verluste 5 | 24 M Median 99,536 $ | schlechtester 51,094 $
+r970 KA 1.5/0.5: echte 48 Starts: Verluste 5 | 24 M Median 98,579 $ | schlechtester 52,319 $
+r970 KA 1.0/0.5: echte 48 Starts: Verluste 5 | 24 M Median 92,137 $ | schlechtester 46,333 $
+r970 KA 1.0/1.0: echte 48 Starts: Verluste 5 | 24 M Median 93,337 $ | schlechtester 50,427 $
