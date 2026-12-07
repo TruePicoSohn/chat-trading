@@ -1,0 +1,8 @@
+{
+  "runde": "r948",
+  "datum": "2026-12-07",
+  "frage": "Rueckgangs-Bremse (r945) in ECHTER Reihenfolge statt gemischter Monate: ein Kontostart je Monat ab 01/2021, jeweils die tatsaechlichen folgenden 24 Monate (Serien-Abhaengigkeit, Pechstraehnen bleiben erhalten)",
+  "varianten": {"C0": "ohne Bremse", "X4_0.5": "x0,5 ab -4 %", "X3_0.5": "x0,5 ab -3 %", "X4_0.33": "x0,33 ab -4 %"},
+  "kennzahlen": "Anteil Starts mit Kontoverlust, Median/schlechteste Auszahlung in 24 Monaten",
+  "erfolg": "X4_0.5: weniger Starts mit Verlust als C0 UND Median-Auszahlung >= 95 % von C0"
+}
