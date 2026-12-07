@@ -1,0 +1,6 @@
+r954 alle           : Bootstrap  8,053 $/Mon, Verlust 11% | echt 48 Starts: Verluste 5, 24 M Median   99,536 $
+r954 ohne Nasdaq-EA : Bootstrap  3,467 $/Mon, Verlust  7% | echt 48 Starts: Verluste 0, 24 M Median   29,007 $
+r954 ohne Gold      : Bootstrap  6,573 $/Mon, Verlust 13% | echt 48 Starts: Verluste 4, 24 M Median   83,957 $
+r954 ohne BTC       : Bootstrap  7,021 $/Mon, Verlust 14% | echt 48 Starts: Verluste 23, 24 M Median   75,164 $
+r954 ohne USDJPY    : Bootstrap  7,402 $/Mon, Verlust 15% | echt 48 Starts: Verluste 6, 24 M Median   88,468 $
+r954 ohne ORB       : Bootstrap  4,733 $/Mon, Verlust  4% | echt 48 Starts: Verluste 4, 24 M Median   46,628 $
