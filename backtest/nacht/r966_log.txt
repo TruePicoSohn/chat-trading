@@ -1,0 +1,4 @@
+r966 ORB: 129 echte Trades | leichte Eroeffnung: +178 $ je Trade (n 95, PF 1.69) | sonst +252 $ (n 34, PF 1.97) | Summe +25,465 $ -> mit EA-Gewichten +25,411 $
+r966 Kern A: 61 echte Trades | Vor-Eroeffnung bestaetigt: +258 $ je Trade (n 28, PF 2.15) | sonst +140 $ (n 33, PF 1.41) | Summe +11,851 $ -> mit EA-Gewichten +12,501 $
+r966 Kern B ab 09:35: 56 echte Trades | leichte Eroeffnung +96 $ (n 23) | sonst +99 $ (n 33)
+r966 V3: 201 echte Trades | leichte Eroeffnung +58 $ (n 97) | sonst +78 $ (n 104)
