@@ -1,0 +1,9 @@
+{
+  "runde": "r940",
+  "datum": "2026-12-07",
+  "frage": "ORB-Wiedereinstieg an Tagen mit leichter Eroeffnung: wird der ORB-Trade vor 10:30 ausgestoppt und liegt der Kurs zur naechsten Kerze noch in Trade-Richtung jenseits der 09:30-Eroeffnung -> einmal erneut einsteigen (Stop 0,1 ATR, Ziel 10R, raus 15:55)",
+  "daten": "NQ-Futures 2010-2026 (Kosten 0,006 %) und NAS100-CFD 2013-2026 (0,01 %)",
+  "varianten": {"W1": "Futures, nur ER5-Tage", "W2": "CFD, nur ER5-Tage", "W3": "Futures, alle Tage (Vergleich)", "W4": "CFD, alle Tage (Vergleich)"},
+  "split": "Futures Lernen 2010-2017 / Pruefen 2018-2026; CFD bis 2019 / ab 2020",
+  "erfolg": "nur die Wiedereinstiegs-Trades: BH q 0,10 ueber 4 UND PF Lernen und Pruefen > 1,15 UND doppelte Kosten PF > 1 UND n >= 40 je Teil"
+}
