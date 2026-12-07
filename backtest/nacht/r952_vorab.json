@@ -1,0 +1,10 @@
+{
+  "runde": "r952",
+  "datum": "2026-12-07",
+  "frage": "Gegenstueck zur leichten Eroeffnung: an Tagen mit ZERHACKTER Eroeffnung (ER5 relativ 20 Tage < 1) die Eroeffnungs-Luecke Richtung Vortagesschluss handeln (Gap-Fill)",
+  "regel": "Luecke = o 09:30 - Vortagesschluss 15:59 (RTH); |Luecke| > 0,2 ATR14; um 09:35 Einstieg Richtung Vortagesschluss, Ziel = Vortagesschluss, Stop 0,25 ATR, raus 15:55",
+  "varianten": {"F1": "Futures, nur zerhackte Eroeffnung", "F2": "CFD, nur zerhackte Eroeffnung", "F1u/F2u": "ohne ER-Bedingung (nur berichtet)"},
+  "kosten": "Futures 0,006 %, CFD 0,01 %; doppelt",
+  "split": "Futures bis 2017 / ab 2018; CFD bis 2019 / ab 2020",
+  "erfolg": "BH q 0,10 ueber F1/F2 UND PF Lernen und Pruefen > 1,15 UND doppelte Kosten PF > 1 UND n >= 40 je Teil"
+}
