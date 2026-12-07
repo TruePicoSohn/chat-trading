@@ -1,0 +1,3 @@
+r944 - 194 Kontoverluste in 1.500 Pfaden x 48 Monaten (2021-26), Pfade mit Verlust 11%
+  nach Art und Phase: art     phase | Gesamt  1        44 |         2        64 |         3        86
+  Tagesgrenze: Tagesergebnis Median +nan $, offene Nacht-Verluste Median +nan $ (Anteil Faelle mit Carry < -1.000 $: nan%)
