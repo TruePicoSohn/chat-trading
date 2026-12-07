@@ -1,0 +1,5 @@
+  Futures ER30: n 1534 | PF Lernen 0.93 Pruefen 0.87 dopp.K 0.82 | Mittel -0.0117 % | p 0.9204
+  Futures ohne: n 3386 | PF Lernen 0.99 Pruefen 0.90 dopp.K 0.86 | Mittel -0.0065 % | p 0.8753
+  CFD     ER30: n 1238 | PF Lernen 0.89 Pruefen 0.84 dopp.K 0.78 | Mittel -0.0150 % | p 0.9400
+  CFD     ohne: n 2763 | PF Lernen 0.89 Pruefen 0.89 dopp.K 0.82 | Mittel -0.0111 % | p 0.9617
+r960 - Gao + glatte erste halbe Stunde | nicht bestanden
