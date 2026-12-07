@@ -1,0 +1,5 @@
+r951 C0  : ECHT 48 Starts: Verluste 5 | 24 M Median 99,536 $ | 1. Auszahlung Monat 6 || BOOTSTRAP: 8,053 $/Mon, Verlust 11%, 1. Ausz. Monat 6
+r951 L75 : ECHT 48 Starts: Verluste 4 | 24 M Median 84,084 $ | 1. Auszahlung Monat 8 || BOOTSTRAP: 7,763 $/Mon, Verlust 7%, 1. Ausz. Monat 7
+r951 L50 : ECHT 48 Starts: Verluste 4 | 24 M Median 67,932 $ | 1. Auszahlung Monat 10 || BOOTSTRAP: 7,171 $/Mon, Verlust 7%, 1. Ausz. Monat 9
+  -> L75: nicht bestanden
+  -> L50: nicht bestanden
