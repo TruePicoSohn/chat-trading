@@ -1,0 +1,9 @@
+{
+  "runde": "r933",
+  "datum": "2026-12-07",
+  "frage": "Nasdaq-ORB 5 Min zu ANDEREN Zeiten (NQ-Futures 2010-2026) mit leichter Eroeffnung (ER5): London 03:00, US-Daten 08:30, 10:00 (nach ISM/Verbrauchervertrauen), 14:00 (Fed-Zeit)",
+  "regel": "Koerper der 5 Min > 0,05 ATR14 (RTH-Spannen), Einstieg Minute 5, Stop 0,1 ATR, Ziel 10R, raus 15:55 (03:00/08:30: raus 09:25, vor der Kassa-Eroeffnung); nur Tage mit ER5 relativ 20 Tage > 1",
+  "kosten": "0,006 % je Runde, doppelt 0,012 %",
+  "split": "Lernen 2010-2017 / Pruefen 2018-2026",
+  "erfolg": "BH q 0,10 ueber 4 UND PF Lernen und Pruefen > 1,15 UND n >= 40 je Teil UND Pruefen doppelte Kosten PF > 1; ungefiltert berichtet; bei Bestehen Korrelation zum 09:30-ORB"
+}
