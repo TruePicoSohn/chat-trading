@@ -1,0 +1,5 @@
+r947 - glatter Vortag | 4 Hypothesen | BESTANDEN: 0
+  T3 ORB x ER_T+Richtung n 2682 | Sharpe 0.118->0.111 | H1 0.121->0.110 H2 0.116->0.112 | b/nicht +0.331/+0.368 (Anteil 23%) | p 0.5439 | - - nicht
+  T4 KA x ER_T+Richtung  n 1760 | Sharpe 0.081->0.074 | H1 0.040->0.028 H2 0.107->0.101 | b/nicht +0.206/+0.288 (Anteil 22%) | p 0.6152 | - - nicht
+  T2 KA x ER_T           n 1760 | Sharpe 0.081->0.073 | H1 0.040->0.026 H2 0.107->0.103 | b/nicht +0.273/+0.267 (Anteil 45%) | p 0.7272 | - - nicht
+  T1 ORB x ER_T          n 2682 | Sharpe 0.118->0.107 | H1 0.121->0.108 H2 0.116->0.106 | b/nicht +0.331/+0.382 (Anteil 43%) | p 0.8793 | - - nicht
