@@ -1,0 +1,5 @@
+  Futures bis 09:30: n 1606 | PF Lernen 0.85 Pruefen 0.75 dopp.K 0.71 | Mittel -0.067 % | p 0.9992
+  Futures bis 10:00: n 1606 | PF Lernen 0.90 Pruefen 0.73 dopp.K 0.69 | Mittel -0.073 % | p 0.9993
+  CFD     bis 09:30: n 1284 | PF Lernen 0.81 Pruefen 0.71 dopp.K 0.66 | Mittel -0.079 % | p 0.9998
+  CFD     bis 10:00: n 1283 | PF Lernen 0.81 Pruefen 0.70 dopp.K 0.66 | Mittel -0.093 % | p 0.9999
+r958 - leichter Kassa-Schluss ueber Nacht | BESTANDEN: keine
