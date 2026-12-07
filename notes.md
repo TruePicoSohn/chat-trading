@@ -275,6 +275,7 @@ Hinweise:
 | r968 | Gold-Nacht × Bewegung kurz vor dem Einstieg (08:00/07:20 → 08:19) | 0/2 |
 | r969 | Kern-A × Pfad-Effizienz auf CFD (Knapp-Verfehlung r925) | p 0,18 → bestätigt sich nicht |
 | r970 | ORB-/KA-Gewichte in echter Reihenfolge | EA-Standard (ORB 1,25/0,5, KA 1,25/0,75) bester Median 99.500 $; alle Varianten 5/48 Verluste |
+| r971 | optionaler Yen-Kreuze-EA zur Endfassung | Bootstrap +300–500 $/Mon bei +1–2 Pp Verlust, echte Reihenfolge ≈ gleich (98.800–100.600 $) → bleibt optional |
 | **MT5** | `mt5/FTMO_Nasdaq_Alles_Fluss_EA.mq5` + Paket `mt5/MT5_FTMO_100K_Paket_Fluss.zip` (Nasdaq-Fluss, Gold, BTC, USDJPY) | Filter ORB × leichte Eröffnung (Standard Pfad-Effizienz, Option EFF/Körper) 1,25/0,5 + Kern A × Vor-Eröffnung 1,25/0,75 + Kern B ab 09:35 × Pfad-Effizienz 1,25/0,75, adaptiv aus Konto-Historie; BTC- und Gold-TREND Standard AUS; nicht kompiliert |
 
 **Kernaussagen:**
