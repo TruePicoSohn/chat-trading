@@ -1,0 +1,10 @@
+{
+  "runde": "r943",
+  "datum": "2026-12-07",
+  "frage": "Krypto zur US-Kassa-Eroeffnung: 5-Min-ORB 09:30 NY auf BTC/ETH (Binance 1 Min, 2019-2026) mit leichter Eroeffnung",
+  "regel": "Koerper 09:30-09:34 > 0,05 ATR14 (Spanne 09:30-16:00), ER5 relativ 20 Tage > 1, Einstieg 09:35, Stop 0,25 ATR, Ziel 2R, raus 15:55",
+  "kosten": "0,09 % je Runde (FTMO-Krypto), doppelt 0,18 %",
+  "varianten": {"C1": "BTC mit ER5", "C2": "ETH mit ER5", "C1u/C2u": "ohne ER5 (nur berichtet)"},
+  "split": "Lernen 2019-2022 / Pruefen 2023-2026",
+  "erfolg": "BH q 0,10 ueber C1/C2 UND PF Lernen und Pruefen > 1,15 UND doppelte Kosten PF > 1 UND n >= 40 je Teil"
+}
