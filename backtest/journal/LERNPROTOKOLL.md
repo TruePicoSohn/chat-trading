@@ -3007,3 +3007,12 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - FTMO: der schlechteste Plan-Tag (-4.950 $) besteht aus Nasdaq-Tagesverlust + offenen Nacht-Verlusten (Rueckkauf/Gold) -> jede Risiko-Erhoehung reisst die Grenze.
   → **Lektion 331: Wenn ein Orderflow-Merkmal wirkt, immer pruefen, ob ein reines Preis-Merkmal dasselbe misst - das ist im Live-Betrieb robuster.
   Ein Fund zaehlt erst mit zweiter Datenquelle (hier: CFD = der Markt, den man wirklich handelt).**
+
+## Lektion 332 (07.12.2026, r928-r947) - Das Konto stirbt am Rueckgang, nicht am schlechten Tag; eine Bremse halbiert das Risiko fast kostenlos
+- r944: In der FTMO-Simulation gehen ALLE verlorenen Konten ueber die 10-%-Gesamtgrenze, keines ueber die 5-%-Tagesgrenze (bei Grundrisiko).
+- r945: Risiko aller Bots halbieren, solange das Konto >= 4 % unter dem Start liegt: Verlustquote 13 % -> 4 % (Pruefen 2024-26) bei nur 1 % weniger Auszahlung;
+  glattes Plateau ueber Schwelle 2-5 % und Faktor 0,33-0,67. Gegenprobe r946: "Gas" (Risiko hoch im Gewinn) reisst die Tagesgrenze -> 60 % Verlust.
+- Leichte Eroeffnung: wirkt nur an Aktienindex-Kassa-Eroeffnungen (US500, Nasdaq; HK50 nur ohne Kosten), nicht bei Gold/Devisen/Krypto, nicht zu anderen Uhrzeiten;
+  US500-ORB ist ein zweiter Nasdaq-ORB (Korr 0,63) und erhoeht die Verlustquote.
+  → **Lektion 332: Bei Prop-Konten zuerst messen, WORAN Konten scheitern. Gegen die Gesamtgrenze hilft eine Rueckgangs-Bremse, gegen die Tagesgrenze nur
+  kleineres Risiko. Risiko nie im Gewinn erhoehen - der eine schlechte Tag kommt immer.**

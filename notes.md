@@ -234,6 +234,26 @@ Hinweise:
 | **r925/b** | Pfad-Effizienz für KA/KB/V3 | **KB (ab 09:35) BESTANDEN: Futures p 0,020, CFD p 0,006** → im EA 1,25/0,75; KA p 0,052 knapp nicht; V3 nichts |
 | r926 | Pfad-Effizienz Gold-Nacht / BTC-Bots | 0/3 |
 | r927 | Nachbarn ORB-Pfad-Effizienz (Bezug 10/20/50 × Schwelle) | Futures 6/9, CFD 6/9 |
+| r928 | FTMO-Endfassung mit Kern-B-Filter | KB-Filter +11 $/Mon, Verlust 11 → 13 % → im EA Standard AUS (`InpB_PfadAn=false`) |
+| r929 | Bot-Gewichtung (Nasdaq/Gold/BTC/USDJPY/ORB) Lernen 21–23 → Prüfen 24–26 | Auswahl hält nicht → aktuelle Gewichte bleiben |
+| **r930/b/c** | ORB + leichte Eröffnung auf 7 weiteren Index-CFDs | US500 (1,48/1,18) und HK50 bestanden; HK50 mit echten Kosten 0,04 % tot; US500 korreliert 0,63 mit Nasdaq-ORB, im Plan schon 0,10 % → Verlust 11 → 19 % → nicht aufnehmen |
+| r931 | ORB-Gewichte hart/weich im FTMO-Plan | keine Variante dominiert 1,25/0,5 |
+| r932 | ORB + ER5 auf Gold/Devisen-Sitzungen | 0/6 (PF < 1) – Effekt nur an Aktienindex-Kassa-Eröffnungen |
+| r933 | Nasdaq-ORB zu anderen Uhrzeiten (03:00/08:30/10:00/14:00) | 0/4 – nur 09:30 trägt |
+| r934 | Rückkauf × Pfad-Effizienz letzte Stunde | 0/2 |
+| r935 | Auszahlungs-Puffer 4–12 % | 10 % ist optimal |
+| r936 | leichte Eröffnung bei ORB 10/15 Min | 3/6 bestanden, b/nicht überall ≈ +0,35 / 0 R → Mechanismus breit |
+| r937 | EU50 ORB + ER5 | Lernen PF < 1 |
+| r938 | A1 + Pfad-Effizienz kombiniert | 0/4 |
+| r939 | ORB-Pfad-Effizienz je Jahr | Futures 15/17, CFD 11/14 Jahre bestätigt > nicht, 2026 stark |
+| r940 | ORB-Wiedereinstieg nach frühem Stop | 0/4 |
+| r941 | S&P bestätigt Nasdaq-ORB | 0/4 (CFD p 0,028 knapp) |
+| r942 | ORB-Ziel je nach Eröffnungs-Art | 0/2 – 10R bleibt |
+| r943 | Krypto-ORB 09:30 + ER5 | 0/2 |
+| **r944** | Warum gehen FTMO-Konten verloren? | **100 % über die 10-%-Gesamtgrenze**, nie über die Tagesgrenze (Phase 1/2/3: 44/64/86) |
+| **r945/b** | **Rückgangs-Bremse: Risiko aller Bots ×0,5, solange Konto ≤ −4 % unter Start** | **BESTANDEN** (Lernen 21–23 → Prüfen 24–26): Verlust 13 → 4 %, Auszahlung 9.277 → 9.177 $/Mon; 2021–26: 11 → 3 %, 8.053 → 7.882 $; Nachbarn (2–5 % × 0,33–0,67) glattes Plateau – noch NICHT in den EAs (nur nach „go“) |
+| r946 | Bremse + Gas (Risiko hoch bei Gewinn) | katastrophal 2024–26 (Verlust 60–65 %, Tagesgrenze) → nie Gas |
+| r947 | glatter Vortag als Bestätigung | 0/4 |
 | **MT5** | `mt5/FTMO_Nasdaq_Alles_Fluss_EA.mq5` + Paket `mt5/MT5_FTMO_100K_Paket_Fluss.zip` (Nasdaq-Fluss, Gold, BTC, USDJPY) | Filter ORB × leichte Eröffnung (Standard Pfad-Effizienz, Option EFF/Körper) 1,25/0,5 + Kern A × Vor-Eröffnung 1,25/0,75 + Kern B ab 09:35 × Pfad-Effizienz 1,25/0,75, adaptiv aus Konto-Historie; BTC- und Gold-TREND Standard AUS; nicht kompiliert |
 
 **Kernaussagen:**
