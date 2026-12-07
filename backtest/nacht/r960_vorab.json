@@ -1,0 +1,10 @@
+{
+  "runde": "r960",
+  "datum": "2026-12-07",
+  "frage": "Gao-Intraday-Momentum (erste 30 Min sagen letzte 30 Min) nur an Tagen mit GLATTEN ersten 30 Minuten (Pfad-Effizienz 09:30-09:59 relativ 20 Tage > 1) - frueher ohne Filter PF 0,5-0,9",
+  "regel": "Richtung = Vorzeichen(c 09:59 - Vortagesschluss 15:59); |Bewegung| > 0,1 ATR; Einstieg o 15:30, Ausstieg c 15:59; kein Stop",
+  "kosten": "Futures 0,006 %, CFD 0,01 %; doppelt",
+  "varianten": {"G1": "Futures mit ER30", "G2": "CFD mit ER30", "ohne Filter nur berichtet": ""},
+  "split": "Futures bis 2017 / ab 2018; CFD bis 2019 / ab 2020",
+  "erfolg": "BH q 0,10 ueber 2 UND PF Lernen und Pruefen > 1,15 UND doppelte Kosten PF > 1 UND n >= 40 je Teil, Futures UND CFD"
+}
