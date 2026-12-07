@@ -1,0 +1,9 @@
+{
+  "runde": "r935",
+  "datum": "2026-12-07",
+  "frage": "Auszahlungs-Politik im FTMO-Konto: wie viel Puffer (Gewinn, der im Konto bleibt) ist optimal? Puffer 4/6/8/10/12 % vom Konto, Auszahlung ab Puffer + 2 %, fruehestens alle 10 Handelstage",
+  "plan": "EA-Endfassung (ORB Pfad-Effizienz 1,25/0,5 + Kern-A A1 1,25/0,75, KB-Filter aus), alle Bots ohne TREND",
+  "lernen": "Monate 2021-2023 (1.500 Pfade): Auswahl = hoechste Median-Auszahlung mit Verlustquote <= Puffer-10-%-Wert + 2 Pp",
+  "pruefen": "Monate 2024-2026: Auswahl vs 10 %",
+  "erfolg": "Pruefen: Auszahlung hoeher UND Verlustquote <= 10-%-Wert + 2 Prozentpunkte"
+}
