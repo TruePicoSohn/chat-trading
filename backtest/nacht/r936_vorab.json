@@ -1,0 +1,8 @@
+{
+  "runde": "r936",
+  "datum": "2026-12-07",
+  "frage": "Robustheit des Mechanismus 'leichte Eroeffnung': wirkt die Pfad-Effizienz auch bei anderen ORB-Laengen (3/10/15 Min statt 5)? NQ-Futures 2010-2026 und NAS100-CFD 2013-2026",
+  "regel": "ORB L Min: Koerper > 0,05 ATR, Einstieg Minute L, Stop 0,1 ATR, Ziel 10R, raus 15:55; ER_L der L Minuten-Kerzen relativ 20 Tage > 1; adaptiv 1,5/0,5, n 250",
+  "hypothesen": "L = 3, 10, 15 je Futures und CFD (6)",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (Futures bis 2017/ab 2018, CFD bis 2019/ab 2020) UND p < 0,05 (Gewichte normiert); BH q 0,10 ueber 6 - Diagnose der Mechanismus-Breite, KEIN neuer Bot-Teil"
+}
