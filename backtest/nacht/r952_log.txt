@@ -1,0 +1,5 @@
+  Futures zerhackt: n 1341 | PF Lernen 1.08 Pruefen 0.95 dopp.K 0.92 | Mittel +0.004 R | p 0.4593
+  Futures alle    : n 2540 | PF Lernen 1.07 Pruefen 0.99 dopp.K 0.96 | Mittel +0.015 R | p 0.2850
+  CFD     zerhackt: n 1119 | PF Lernen 0.97 Pruefen 0.95 dopp.K 0.90 | Mittel -0.025 R | p 0.7377
+  CFD     alle    : n 2076 | PF Lernen 1.02 Pruefen 0.97 dopp.K 0.93 | Mittel -0.001 R | p 0.5089
+r952 - Gap-Fill bei zerhackter Eroeffnung | BESTANDEN: keine
