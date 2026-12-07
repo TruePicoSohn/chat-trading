@@ -1,0 +1,13 @@
+  XAU_COMEX  ohne: n 2687 | PF Lernen 0.87 (-0.141) Pruefen 1.07 (+0.070) dopp.K 0.93 | p 0.8494
+  XAU_COMEX  ER5 : n 1345 | PF Lernen 0.93 (-0.071) Pruefen 0.98 (-0.016) dopp.K 0.85 | p 0.7308
+  XAU_LON    ohne: n 2683 | PF Lernen 0.77 (-0.279) Pruefen 0.79 (-0.224) dopp.K 0.63 | p 1.0000
+  XAU_LON    ER5 : n 1304 | PF Lernen 0.83 (-0.201) Pruefen 0.74 (-0.285) dopp.K 0.59 | p 0.9977
+  XAU_NY     ohne: n 2837 | PF Lernen 0.82 (-0.199) Pruefen 0.82 (-0.183) dopp.K 0.69 | p 0.9998
+  XAU_NY     ER5 : n 1354 | PF Lernen 0.79 (-0.237) Pruefen 0.83 (-0.172) dopp.K 0.70 | p 0.9966
+  EURUSD_LON ohne: n 2268 | PF Lernen 0.87 (-0.137) Pruefen 0.76 (-0.272) dopp.K 0.58 | p 0.9996
+  EURUSD_LON ER5 : n 1082 | PF Lernen 0.85 (-0.159) Pruefen 0.76 (-0.275) dopp.K 0.58 | p 0.9934
+  GBPUSD_LON ohne: n 2190 | PF Lernen 0.95 (-0.055) Pruefen 0.84 (-0.176) dopp.K 0.66 | p 0.9701
+  GBPUSD_LON ER5 : n 1042 | PF Lernen 0.87 (-0.134) Pruefen 0.95 (-0.052) dopp.K 0.75 | p 0.8387
+  USDJPY_TOK ohne: n 2530 | PF Lernen 0.92 (-0.093) Pruefen 0.81 (-0.217) dopp.K 0.60 | p 0.9957
+  USDJPY_TOK ER5 : n 1174 | PF Lernen 1.05 (+0.061) Pruefen 0.84 (-0.175) dopp.K 0.63 | p 0.7518
+r932 - ORB + ER5 Gold/Devisen: BH keine | BESTANDEN keine
