@@ -1,0 +1,9 @@
+{
+  "runde": "r946",
+  "datum": "2026-12-07",
+  "frage": "Bremse (r945: x0,5 ab -4 %) PLUS Gas: Risiko x1,25 bzw. x1,5, wenn der Phasen-Stand weit im Plus ist - mehr Auszahlung bei weiter niedriger Verlustquote?",
+  "varianten": {"G0": "nur Bremse", "G1": "Gas x1,25 ab +3 % (Challenge) bzw. ab Puffer + 2 % (finanziert)", "G2": "Gas x1,5 ab +3 % / Puffer + 2 %", "G3": "Gas x1,25 nur finanziert ab Puffer + 2 %", "G4": "Gas x1,5 nur finanziert ab Puffer + 2 %"},
+  "lernen": "Monate 2021-2023: Auswahl = hoechste Auszahlung mit Verlustquote <= Basis ohne Bremse (C0)",
+  "pruefen": "Monate 2024-2026",
+  "erfolg": "Pruefen: Auszahlung > Basis C0 UND Verlustquote <= C0"
+}
