@@ -1,0 +1,10 @@
+{
+  "runde": "r945",
+  "datum": "2026-12-07",
+  "frage": "Nach r944 (alle Kontoverluste ueber die 10-%-Gesamtgrenze): Rueckgangs-Bremse - Risiko aller Bots halbieren, solange der Phasen-Stand <= -x % vom Konto ist",
+  "varianten": {"B4": "x = 4 %", "B5": "x = 5 %", "B6": "x = 6 %", "B7": "x = 7 %"},
+  "plan": "EA-Endfassung (ORB Pfad-Effizienz 1,25/0,5, Kern-A 1,25/0,75), alle Bots ohne TREND; Bremse wirkt auf Tagesergebnis und Nacht-Verluste",
+  "lernen": "Monate 2021-2023, 1.500 Pfade: Auswahl = niedrigste Verlustquote mit Auszahlung >= 95 % der Basis",
+  "pruefen": "Monate 2024-2026: Auswahl vs Basis",
+  "erfolg": "Pruefen: Verlustquote mind. 2 Prozentpunkte niedriger UND Auszahlung >= 95 % der Basis"
+}
