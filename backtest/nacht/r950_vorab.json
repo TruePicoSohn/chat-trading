@@ -1,0 +1,8 @@
+{
+  "runde": "r950",
+  "datum": "2026-12-07",
+  "frage": "US500-ORB + leichte Eroeffnung (r930) NUR an Tagen OHNE Nasdaq-ORB-Trade (Nasdaq-Koerper <= 0,05 ATR) - echte Ergaenzung statt Doppelung?",
+  "daten": "SPX- und NSX-CFD (HistData 2013-2026), US500 Kosten 0,01 %",
+  "erfolg_strategie": "US500-Ergaenzungs-Trades: PF Lernen (bis 2019) und Pruefen (ab 2020) > 1,15, doppelte Kosten PF > 1, n >= 40 je Teil, t-Test p < 0,05",
+  "erfolg_ftmo": "falls bestanden: FTMO-Plan + US500-Ergaenzung 0,10/0,25 %: Auszahlung hoeher UND Verlustquote <= Plan + 2 Pp (Monats-Bootstrap) UND in echter Reihenfolge (48 Starts) nicht mehr Verluste"
+}
