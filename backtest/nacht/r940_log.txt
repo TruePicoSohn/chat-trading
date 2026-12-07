@@ -1,0 +1,5 @@
+  Futures ER5 : Wiedereinstiege  972 | PF Lernen 0.98 (n 419) Pruefen 1.08 (n 553) dopp.K 1.02 | p 0.3745
+  Futures alle: Wiedereinstiege 1258 | PF Lernen 1.01 (n 517) Pruefen 0.96 (n 741) dopp.K 0.92 | p 0.5751
+  CFD     ER5 : Wiedereinstiege  776 | PF Lernen 0.91 (n 366) Pruefen 0.96 (n 410) dopp.K 0.89 | p 0.7273
+  CFD     alle: Wiedereinstiege 1016 | PF Lernen 0.90 (n 475) Pruefen 0.93 (n 541) dopp.K 0.86 | p 0.8096
+r940 - ORB-Wiedereinstieg | BESTANDEN: keine
