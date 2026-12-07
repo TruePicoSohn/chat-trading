@@ -1,0 +1,9 @@
+{
+  "runde": "r959",
+  "datum": "2026-12-07",
+  "frage": "Aus r958 (Nasdaq: glatte letzte 30 Min laufen ueber Nacht ZURUECK) die UMKEHR als Strategie - Test NUR auf UNGESEHENEN Maerkten: S&P 500 (SPXUSD), DAX (GRXEUR), FTSE (UKXGBP), Nikkei (JPXJPY), HistData 2013-2026",
+  "regel": "letzte 30 Min vor Kassa-Schluss (SPX 15:30-15:59 NY, DAX 17:00-17:29 Frankfurt, FTSE 16:00-16:29 London, Nikkei 14:30-14:59 Tokio): |Bewegung| > 0,1 ATR14 UND ER30 relativ 20 Tage > 1 -> Einstieg zum Schluss GEGEN die Richtung, Ausstieg zur naechsten Kassa-Eroeffnung, kein Stop",
+  "kosten": "SPX 0,01 %, DAX 0,008 %, FTSE/Nikkei 0,02 % je Runde + 0,01 % je Nacht; doppelt",
+  "split": "Lernen bis 2019 / Pruefen ab 2020",
+  "erfolg": "je Markt: BH q 0,10 ueber 4 UND PF Lernen und Pruefen > 1,15 UND doppelte Kosten PF > 1 UND n >= 40 je Teil; zusaetzlich Korrelation zu den Rueckkauf-Regeln berichten"
+}
