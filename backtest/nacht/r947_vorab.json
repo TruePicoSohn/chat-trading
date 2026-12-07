@@ -1,0 +1,9 @@
+{
+  "runde": "r947",
+  "datum": "2026-12-07",
+  "frage": "Glatter Vortag (Pfad-Effizienz der RTH-Sitzung gestern, 1-Min-Schritte) als Bestaetigung fuer ORB und Kern-A heute",
+  "merkmal": "ER_T = |Schluss - Eroeffnung| / Summe |1-Min-Schritte| 09:30-15:59 des Vortags, relativ 20 Vortage > 1; Richtungs-Variante: zusaetzlich Vortags-Richtung == Signalrichtung",
+  "hypothesen": {"T1": "ORB x ER_T", "T2": "KA x ER_T", "T3": "ORB x ER_T & Vortag gleiche Richtung", "T4": "KA x ER_T & Vortag gleiche Richtung"},
+  "filter": "adaptiv 1,5/0,5, n 250, Gewichte normiert; NQ-Futures, bei Bestehen NAS100-CFD",
+  "erfolg": "Sharpe besser in BEIDEN Haelften UND p < 0,05; BH q 0,10 ueber 4"
+}
