@@ -269,6 +269,8 @@ Hinweise:
 | **r961** | echte Reihenfolge 48 Monate (24 Starts 2021–22) | Jahr 1/2/3/4: 1.840 / 5.372 / 8.532 / 16.195 $/Mon, 0 Verluste; Jahr 4 ≥ 10.000 in allen Starts (Jahre 3–4 = starke 2024–26) |
 | r962 | glatter Vormittag für V3 / späte Kern-B | 0/2 |
 | **r963/r964** | Kosten-Empfindlichkeit ORB / FTMO-Plan | ORB mit Filter PF 1,51/1,38/1,27/1,08 bei 2/4/6/10 Pkt Kosten; je +2 Pkt: −800 $/Mon, +6 Pp Verlust → **Spread zur Eröffnung entscheidend** (EA-Spreadsperre 5 Pkt) |
+| r965 | ORB + Pfad-Effizienz auf echten MNQ-Trades (2 J.) | gleiche Richtung (+0,41 vs +0,23 R), nicht signifikant; 2025 umgekehrt, 2026 stark |
+| **r966** | Filter an den ECHTEN MT5-Trades des Nutzers 2026 (Vantage) | Kern A: bestätigt +258 $ vs +140 $ je Trade (Gewichte +650 $); ORB: leicht +178 $ vs +252 $ (nur 34 unbestätigte, Gewichte ±0); KB/V3 kein Unterschied → in 2026 echten Fills trägt der ORB-Filter nicht, Kern-A-Filter schon |
 | **MT5** | `mt5/FTMO_Nasdaq_Alles_Fluss_EA.mq5` + Paket `mt5/MT5_FTMO_100K_Paket_Fluss.zip` (Nasdaq-Fluss, Gold, BTC, USDJPY) | Filter ORB × leichte Eröffnung (Standard Pfad-Effizienz, Option EFF/Körper) 1,25/0,5 + Kern A × Vor-Eröffnung 1,25/0,75 + Kern B ab 09:35 × Pfad-Effizienz 1,25/0,75, adaptiv aus Konto-Historie; BTC- und Gold-TREND Standard AUS; nicht kompiliert |
 
 **Kernaussagen:**
