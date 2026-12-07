@@ -1,0 +1,11 @@
+{
+  "runde": "r929",
+  "datum": "2026-12-07",
+  "frage": "Gewichtung der Bots im EINEN FTMO-100K-Konto: mehr Auszahlung bei gleicher Verlustquote? (Bots: Nasdaq-EA, Gold, BTC, USDJPY, ORB mit Pfad-Effizienz, Kern-A-Filter wie EA)",
+  "gitter": {"Nasdaq": [0.75, 1.0], "Gold": [0.5, 0.75, 1.0, 1.25], "BTC": [0.5, 1.0, 1.5, 2.0], "USDJPY": [0.5, 1.0, 1.5], "ORB": [0.75, 1.0]},
+  "skalierung": "Gewicht wirkt auf das Tagesergebnis des Bots UND seine offenen Nacht-Verluste (Rueckkauf-Carry mit Nasdaq, Gold-Carry mit Gold, BTC-Swap mit BTC)",
+  "lernen": "Monate 2021-2023, 500 Pfade x 48 Monate: Auswahl = hoechste Median-Auszahlung mit Verlustquote <= Basis (alle 1,0)",
+  "pruefen": "Monate 2024-2026, 1.500 Pfade: Auswahl vs Basis",
+  "erfolg": "Pruefen: Auszahlung hoeher UND Verlustquote <= Basis + 2 Prozentpunkte",
+  "hinweis": "nur Test, kein Bot-Umbau ohne Nutzer"
+}
