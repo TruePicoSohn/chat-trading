@@ -1,0 +1,10 @@
+{
+  "runde": "r932",
+  "datum": "2026-12-07",
+  "frage": "5-Min-ORB + leichte Eroeffnung (ER5) auf Gold und Devisen zu ihren Sitzungs-Eroeffnungen (HistData M1 2010-2026)",
+  "maerkte": {"XAU_COMEX": "XAUUSD 08:20 NY", "XAU_LON": "XAUUSD 03:00 NY", "XAU_NY": "XAUUSD 09:30 NY", "EURUSD_LON": "EURUSD 03:00 NY", "GBPUSD_LON": "GBPUSD 03:00 NY", "USDJPY_TOK": "USDJPY 19:00/20:00 NY = 09:00 Tokio"},
+  "regel": "Koerper der ersten 5 Min > 0,05 ATR14 (Spanne der 5-Stunden-Sitzung), Einstieg Minute 5, Stop 0,1 ATR, Ziel 10R, raus 5 Std. nach Eroeffnung; nur Tage mit ER5 relativ 20 Tage > 1",
+  "kosten": "Gold 0,25 $ + 0,0028 % je Runde (r836); EURUSD 1,1 / GBPUSD 1,3 / USDJPY 1,3 Pips (r873)",
+  "split": "Lernen bis 2019 / Pruefen ab 2020",
+  "erfolg": "BH q 0,10 ueber 6 UND PF Lernen und Pruefen > 1,15 UND n >= 40 je Teil UND Pruefen mit doppelten Kosten PF > 1; ungefiltert nur berichtet"
+}
