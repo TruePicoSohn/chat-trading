@@ -1,0 +1,2 @@
+r950 - US500-Ergaenzung: 251 Trades (von 1470) | PF Lernen 1.62 (n 143) Pruefen 0.63 (n 108) | Mittel +0.160 R | p 0.2055
+  -> Strategie nicht bestanden
