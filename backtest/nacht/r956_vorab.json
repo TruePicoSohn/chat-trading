@@ -1,0 +1,10 @@
+{
+  "runde": "r956",
+  "datum": "2026-12-07",
+  "frage": "Breiter Lauf weiterer Eroeffnungs-Merkmale (Kerze 09:30-09:34, NQ-Futures 2010-2026) als adaptive Bestaetigung fuer ORB, Kern-A, Kern-B (ab 09:35), V3",
+  "merkmale": {"CLV": "Schluss nahe dem Extrem in Signalrichtung: Lage > 0,75 (richtungsbezogen)", "RNG": "Spanne 5 Min / ATR ueber dem gleitenden Median der 20 Vortage", "GAP": "|Luecke zum Vortagesschluss| > 0,2 ATR",
+               "GAPDIR": "Luecke in Signalrichtung", "WICK": "Gegen-Docht < 25 % der Spanne (richtungsbezogen)"},
+  "hypothesen": "ORB, KA, KB je CLV/RNG/GAP/GAPDIR/WICK (15) + V3 je RNG/GAP (2) = 17",
+  "filter": "adaptiv 1,5/0,5, n 250, Gewichte normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND p < 0,05; BH q 0,10 ueber 17; Bestandenes auf NAS100-CFD gegenpruefen (ORB/KA)"
+}
