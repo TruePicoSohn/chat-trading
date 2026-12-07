@@ -1,0 +1,9 @@
+{
+  "runde": "r930",
+  "datum": "2026-12-07",
+  "frage": "5-Min-ORB auf 7 weiteren Index-CFDs (S&P, DAX, FTSE, CAC, Nikkei, Hang Seng, ASX) NUR an Tagen mit leichter Eroeffnung (Pfad-Effizienz der ersten 5 Minuten ueber 20-Tage-Mittel) - r844 ohne Filter: nur Nasdaq bestand",
+  "regel": "wie r844 (Stop 0,1 ATR14, Ziel 10R, raus 5 Min vor Kassa-Schluss), Koerper > 0,05 ATR (wie r860), zusaetzlich ER5 relativ 20 Tage > 1 (hart)",
+  "kosten": "0,01 % je Runde; doppelt 0,02 %",
+  "split": "Lernen 2013-2019 / Pruefen 2020-2026",
+  "erfolg": "BH q 0,10 ueber 7 (t-Test gesamt wie r844) UND PF Lernen und Pruefen > 1,15 UND n >= 40 je Teil UND Pruefen mit 0,02 % PF > 1; zusaetzlich berichtet: gleiche Regel ohne ER-Filter"
+}
