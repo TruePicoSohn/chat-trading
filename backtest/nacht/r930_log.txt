@@ -1,0 +1,15 @@
+  SPXUSD ohne Filter: n 2223 | PF Lernen 1.25 (+0.234 R) Pruefen 1.14 (+0.126 R) dopp.K 1.03 | p 0.0033
+  SPXUSD mit ER5   : n 1470 | PF Lernen 1.48 (+0.428 R) Pruefen 1.18 (+0.165 R) dopp.K 1.07 | p 0.0002
+  GRXEUR ohne Filter: n 2262 | PF Lernen 1.22 (+0.190 R) Pruefen 1.05 (+0.044 R) dopp.K 0.95 | p 0.0299
+  GRXEUR mit ER5   : n 1521 | PF Lernen 1.40 (+0.338 R) Pruefen 1.07 (+0.064 R) dopp.K 0.97 | p 0.0041
+  UKXGBP ohne Filter: n 2566 | PF Lernen 1.09 (+0.078 R) Pruefen 0.87 (-0.123 R) dopp.K 0.78 | p 0.6622
+  UKXGBP mit ER5   : n 1628 | PF Lernen 1.00 (+0.004 R) Pruefen 0.94 (-0.052 R) dopp.K 0.84 | p 0.6350
+  FRXEUR ohne Filter: n 2444 | PF Lernen 1.17 (+0.153 R) Pruefen 0.93 (-0.062 R) dopp.K 0.85 | p 0.2295
+  FRXEUR mit ER5   : n 1602 | PF Lernen 1.10 (+0.087 R) Pruefen 0.93 (-0.066 R) dopp.K 0.84 | p 0.4408
+  JPXJPY ohne Filter: n 2496 | PF Lernen 1.43 (+0.387 R) Pruefen 1.10 (+0.087 R) dopp.K 1.00 | p 0.0002
+  JPXJPY mit ER5   : n 1552 | PF Lernen 1.59 (+0.519 R) Pruefen 1.13 (+0.114 R) dopp.K 1.02 | p 0.0001
+  HKXHKD ohne Filter: n 2596 | PF Lernen 1.19 (+0.170 R) Pruefen 1.08 (+0.069 R) dopp.K 1.00 | p 0.0218
+  HKXHKD mit ER5   : n 1560 | PF Lernen 1.36 (+0.316 R) Pruefen 1.17 (+0.151 R) dopp.K 1.09 | p 0.0015
+  AUXAUD ohne Filter: n 2451 | PF Lernen 1.01 (+0.008 R) Pruefen 0.97 (-0.027 R) dopp.K 0.85 | p 0.5624
+  AUXAUD mit ER5   : n 1561 | PF Lernen 1.02 (+0.023 R) Pruefen 1.03 (+0.030 R) dopp.K 0.90 | p 0.3690
+r930 - ORB + ER5 auf 7 Indizes: BH ['GRXEUR', 'HKXHKD', 'JPXJPY', 'SPXUSD'] | BESTANDEN ['SPXUSD', 'HKXHKD']
