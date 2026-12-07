@@ -1,0 +1,3 @@
+r971 EA-Endfassung (4 EAs)   : Bootstrap 8,053 $/Mon, Verlust 11% | echt 48 Starts: Verluste 5, 24 M Median 99,536 $ | schlechtester Tag -4,758
+r971 + Yen-Kreuze je 0,5 %   : Bootstrap 8,379 $/Mon, Verlust 12% | echt 48 Starts: Verluste 5, 24 M Median 98,794 $ | schlechtester Tag -4,758
+r971 + Yen-Kreuze je 0,75 %  : Bootstrap 8,557 $/Mon, Verlust 13% | echt 48 Starts: Verluste 4, 24 M Median 100,625 $ | schlechtester Tag -4,758
