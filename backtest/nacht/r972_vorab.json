@@ -1,0 +1,10 @@
+{
+  "runde": "r972",
+  "datum": "2026-12-07",
+  "frage": "Lucid 50K Flex (ATAS, MNQ, nichts ueber Nacht): bringen ORB 5 Min (+ leichte Eroeffnung EFF/Pfad-Effizienz) und der Kern-A-Vor-Eroeffnungs-Filter mehr Bestehen / mehr Gewinn als der jetzige KernBotIBS-Kern (V2, 3 MNQ)?",
+  "daten": "MNQ 1 Min 2019-2026 (daten/mnq_1m_db.parquet), Kern-Trades aus r803/kand (V2, wie live, Kosten ~3,5 $ je Kontrakt), ORB neu gebaut (Koerper > 0,05 ATR14, Einstieg 09:35, Stop 0,1 ATR, Ziel 10R, raus 15:55, 3,5 $ Kosten je Kontrakt), ganze Kontrakte",
+  "varianten": {"V0": "Kern 3 MNQ (jetzt)", "V1": "Kern, A 4/2 MNQ nach Vor-Eroeffnung (sonst 3)", "V2": "V0 + ORB 1 MNQ", "V3": "V0 + ORB 2/1 MNQ nach EFF (echtes Volumen)", "V4": "V0 + ORB 2/1 MNQ nach Pfad-Effizienz", "V5": "V1 + ORB 2/1 nach EFF", "V6": "V0 + ORB 1 MNQ nur an EFF-Tagen"},
+  "lucid": "wie r806: Block-Bootstrap 10 Tage, 10.000 Pfade; Eval max. 120 Tage, Tagesgewinn gekappt 1.150 $ (Konsistenz-Deckel des Bots), Ziel +3.000 $, Grenze 2.000 $ unter hoechstem Tagesschluss (steigt bis Startkapital); Not-Aus: Tagesverlust hoechstens -1.500 $; finanziert: Jahrespfad 252 Tage ohne Kappung, Konto weg wenn Rueckgang >= 2.000 $ vom Hoch (bis Start+100 $)",
+  "erfolg": "Variante zaehlt als besser, wenn Eval-Bestehen hoeher UND finanziertes Jahr (Median) hoeher als V0 - im Gesamtzeitraum UND in beiden Teilen 2019-2022 / 2023-2026",
+  "hinweis": "Gold-Bot nicht enthalten (gleich fuer alle Varianten); nur Test, Bau erst nach go"
+}
