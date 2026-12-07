@@ -1,0 +1,7 @@
+  WTI_NY     ohne: n 1159 | PF Lernen 1.17 (+0.165) Pruefen 1.00 (+0.002) dopp.K 0.86 | p 0.2224
+  WTI_NY     ER5 : n  566 | PF Lernen 1.26 (+0.261) Pruefen 1.14 (+0.134) dopp.K 0.98 | p 0.0879
+  BRENT_NY   ohne: n 1663 | PF Lernen 1.03 (+0.036) Pruefen 0.83 (-0.174) dopp.K 0.69 | p 0.9400
+  BRENT_NY   ER5 : n  809 | PF Lernen 1.23 (+0.240) Pruefen 0.90 (-0.107) dopp.K 0.75 | p 0.5363
+  BRENT_LON  ohne: n 1515 | PF Lernen 0.75 (-0.300) Pruefen 1.01 (+0.011) dopp.K 0.80 | p 0.8551
+  BRENT_LON  ER5 : n  724 | PF Lernen 0.79 (-0.250) Pruefen 0.94 (-0.061) dopp.K 0.74 | p 0.8473
+r957 - Oel-ORB + ER5: BH keine | BESTANDEN keine
