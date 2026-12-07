@@ -3019,3 +3019,12 @@ Vorab r833_vorab.json (Commit 3e0b3da).
 - Nachtrag r948: In ECHTER Reihenfolge (rollende Starts) senkt die Bremse x0,5 ab -4 % die Verluste nicht (5 -> 5 von 48) und kostet 15 % Auszahlung;
   erst strengere Bremsen (ab -3 % oder x0,33) verhindern Verluste, kosten aber 15-21 %. Gemischte Monate unterschaetzen, wie lange Pechstraehnen dauern.
   → Zusatz zu Lektion 332: Risiko-Regeln immer auch in echter Reihenfolge pruefen - Monats-Bootstrap zerlegt Pechstraehnen und macht Bremsen zu billig.
+
+## Lektion 333 (07.12.2026, r949-r964) - Echte Reihenfolge bestaetigt die Filter; Kosten zur Eroeffnung sind der groesste Hebel
+- r949: Die EA-Filter halten in echter Reihenfolge (+27 % Auszahlung in 24 Monaten), anders als die Rueckgangs-Bremse (r948).
+- r954: Jeder Bot traegt bei - BTC allein schwach, aber ohne BTC gehen in echter Reihenfolge 23 statt 5 von 48 Konten verloren (Diversifikation 2022).
+- r961: In echter Reihenfolge waechst die Auszahlung mit dem FTMO-Scaling: Jahr 1 ~1.800, Jahr 4 ~16.000 $/Monat (Jahr 3-4 lagen in starken Jahren).
+- r963/r964: ORB verliert je 2 Punkte Spread ~800 $/Monat im Plan und +6 Pp Verlustquote -> die Ausfuehrung zur Eroeffnung zaehlt mehr als jeder weitere Filter.
+- Viele neue Ideen (Gap-Fill, Oel-ORB, Gao, glatter Schluss, Eroeffnungs-Merkmale, Vormittags-Regime) halten auf der zweiten Datenquelle nicht.
+  → **Lektion 333: Jede Konto-Regel und jeden Filter auch in echter Reihenfolge pruefen. Bei einer Eroeffnungs-Strategie zuerst die Kosten zur Eroeffnung
+  messen (Spread, Schlupf) - sie entscheiden ueber Gewinn oder Verlust des ganzen Kontos.**
