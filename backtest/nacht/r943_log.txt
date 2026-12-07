@@ -1,0 +1,5 @@
+  BTC ER5 : n  755 | PF Lernen 0.87 Pruefen 0.68 dopp.K 0.54 | p 0.9998
+  BTC ohne: n 1048 | PF Lernen 0.84 Pruefen 0.76 dopp.K 0.61 | p 0.9998
+  ETH ER5 : n  766 | PF Lernen 0.82 Pruefen 0.83 dopp.K 0.69 | p 0.9938
+  ETH ohne: n 1049 | PF Lernen 0.79 Pruefen 0.84 dopp.K 0.70 | p 0.9992
+r943 - Krypto-ORB 09:30 + ER5 | BESTANDEN: keine
