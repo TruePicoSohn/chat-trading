@@ -1,0 +1,9 @@
+  ORB 03:00 ohne: n 1200 | PF Lernen 0.81 (-0.155) Pruefen 1.10 (+0.080) dopp.K 1.04 | p 0.7181
+  ORB 03:00 ER5 : n 1043 | PF Lernen 0.86 (-0.115) Pruefen 1.14 (+0.110) dopp.K 1.08 | p 0.5026
+  ORB 08:30 ohne: n 1446 | PF Lernen 0.78 (-0.119) Pruefen 0.91 (-0.050) dopp.K 0.84 | p 0.9903
+  ORB 08:30 ER5 : n 1127 | PF Lernen 0.69 (-0.165) Pruefen 1.01 (+0.003) dopp.K 0.93 | p 0.9672
+  ORB 10:00 ohne: n 2503 | PF Lernen 1.08 (+0.067) Pruefen 1.06 (+0.053) dopp.K 1.01 | p 0.1469
+  ORB 10:00 ER5 : n 1753 | PF Lernen 1.06 (+0.052) Pruefen 0.94 (-0.053) dopp.K 0.89 | p 0.5288
+  ORB 14:00 ohne: n 1476 | PF Lernen 0.99 (-0.005) Pruefen 1.02 (+0.013) dopp.K 0.96 | p 0.4610
+  ORB 14:00 ER5 : n 1195 | PF Lernen 0.99 (-0.009) Pruefen 1.10 (+0.074) dopp.K 1.04 | p 0.2696
+r933 - Nasdaq-ORB andere Zeiten + ER5: BH keine | BESTANDEN keine
