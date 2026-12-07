@@ -1,0 +1,6 @@
+r956b - NAS100-CFD Gegenprobe
+  ORB x CLV    n 2161 | Sharpe 0.109->0.107 | bis 2019 0.107->0.114 ab 2020 0.111->0.102 | b/nicht +0.470/+0.113 | p 0.1844 | nicht
+  KA x GAP     n 1383 | Sharpe 0.079->0.086 | bis 2019 0.038->0.040 ab 2020 0.111->0.122 | b/nicht +0.131/+0.047 | p 0.0934 | nicht
+  KA x CLV     n 1383 | Sharpe 0.079->0.076 | bis 2019 0.038->0.044 ab 2020 0.111->0.102 | b/nicht +0.137/+0.049 | p 0.4307 | nicht
+  KB x WICK (Zusatz) n  812 | Sharpe 0.095->0.120 | bis 2019 0.094->0.124 ab 2020 0.096->0.117 | b/nicht +0.202/+0.024 | p 0.0093 | BESTANDEN
+  Ueberlappung ORB: CLV und ER5 gleich eingestuft an 71% der Trades
