@@ -1,0 +1,4 @@
+ohne Filter: schlechtester Tag -4,745 | normal: 4 J. 7,164 $/Mon, Verlust 13% | stark: 11,022 $/Mon, Verlust 3%
+ORB+KA (r924c): schlechtester Tag -4,758 | normal: 8,053 $/Mon, Verlust 11% | stark: 11,697 $/Mon, Verlust 4%
+ORB+KA+KB (EA-Endfassung): schlechtester Tag -4,673 | normal: 7,955 $/Mon, Verlust 13% | stark: 11,862 $/Mon, Verlust 4%
+Kern-B-Filter-Beitrag 2021-26: +11 $/Monat -> bringt im FTMO-Konto nichts, Verlustquote eher hoeher -> im EA Standard AUS

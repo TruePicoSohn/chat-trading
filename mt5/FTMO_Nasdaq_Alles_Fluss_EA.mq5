@@ -363,7 +363,7 @@ input int     InpOR_FilterArt = 2;         // ORB-Bestaetigung: 2 = Pfad-Effizie
 input double  InpA_GewJa      = 1.25;      // Kern A: Gewicht wenn 09:00->09:30 in Signalrichtung
 input double  InpA_GewNein    = 0.75;      // Kern A: Gewicht sonst
 input int     InpA_VorVon     = 900;       // Kern A: Vor-Eroeffnung ab (HHMM NY, getestet 09:00)
-input bool    InpB_PfadAn     = true;      // Kern B ab 09:35: leichte Eroeffnung (Pfad-Effizienz 09:30-09:34) als Gewicht (r925/r925b: Futures p 0,020, CFD p 0,006)
+input bool    InpB_PfadAn     = false;     // (r928: im FTMO-Konto +11 $/Mon, Verlust 11 -> 13 % -> Standard AUS) Kern B ab 09:35: leichte Eroeffnung (Pfad-Effizienz 09:30-09:34) als Gewicht (r925/r925b: Futures p 0,020, CFD p 0,006)
 input double  InpB_GewJa      = 1.25;      // Kern B: Gewicht bei leichter Eroeffnung (getestet adaptiv 1,5/0,5 - hier vorsichtig 1,25)
 input double  InpB_GewNein    = 0.75;      // Kern B: Gewicht sonst
 input group "Konto-Schutz (ALLE Teile zusammen, nicht getestet)"
