@@ -1,0 +1,6 @@
+C0: | 21-23:  6,706 $/Mon, Verlust 11% | 24-26:  9,277 $/Mon, Verlust 13% | 21-26:  8,053 $/Mon, Verlust 11%
+B4: | 21-23:  6,479 $/Mon, Verlust  3% | 24-26:  9,177 $/Mon, Verlust  4% | 21-26:  7,882 $/Mon, Verlust  3%
+B5: | 21-23:  6,562 $/Mon, Verlust  5% | 24-26:  9,225 $/Mon, Verlust  6% | 21-26:  7,913 $/Mon, Verlust  5%
+B6: | 21-23:  6,612 $/Mon, Verlust  7% | 24-26:  9,267 $/Mon, Verlust  8% | 21-26:  7,932 $/Mon, Verlust  8%
+B7: | 21-23:  6,641 $/Mon, Verlust 10% | 24-26:  9,286 $/Mon, Verlust 10% | 21-26:  7,998 $/Mon, Verlust 10%
+  Lern-Auswahl B4: Pruefen Verlust 4% vs 13%, Auszahlung 9,177 vs 9,277 -> BESTANDEN
