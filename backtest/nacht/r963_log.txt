@@ -1,0 +1,4 @@
+  Kosten 0.01 %: ORB ohne Filter PF 1.42 Mittel +0.367 R | mit Gewichten PF 1.51 Mittel +0.430 R | Pruefen ab 2020 PF 1.50 | Kosten je Trade 0.086 R
+  Kosten 0.02 %: ORB ohne Filter PF 1.30 Mittel +0.280 R | mit Gewichten PF 1.38 Mittel +0.346 R | Pruefen ab 2020 PF 1.39 | Kosten je Trade 0.172 R
+  Kosten 0.03 %: ORB ohne Filter PF 1.19 Mittel +0.194 R | mit Gewichten PF 1.27 Mittel +0.262 R | Pruefen ab 2020 PF 1.30 | Kosten je Trade 0.258 R
+  Kosten 0.05 %: ORB ohne Filter PF 1.02 Mittel +0.022 R | mit Gewichten PF 1.08 Mittel +0.095 R | Pruefen ab 2020 PF 1.14 | Kosten je Trade 0.431 R
