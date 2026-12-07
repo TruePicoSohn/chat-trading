@@ -276,6 +276,8 @@ Hinweise:
 | r969 | Kern-A × Pfad-Effizienz auf CFD (Knapp-Verfehlung r925) | p 0,18 → bestätigt sich nicht |
 | r970 | ORB-/KA-Gewichte in echter Reihenfolge | EA-Standard (ORB 1,25/0,5, KA 1,25/0,75) bester Median 99.500 $; alle Varianten 5/48 Verluste |
 | r971 | optionaler Yen-Kreuze-EA zur Endfassung | Bootstrap +300–500 $/Mon bei +1–2 Pp Verlust, echte Reihenfolge ≈ gleich (98.800–100.600 $) → bleibt optional |
+| r972 | **Lucid 50K** (MNQ, 2019–26): Kern 3 MNQ + ORB / Filter | ORB erhöht finanziertes Jahr (+2.500 bis +6.500 $), senkt aber Eval-Bestehen (48 → 38–45 %) – die 2.000-$-Grenze bindet |
+| **r973** | Lucid: kleinerer Kern + ORB nur an leichten Tagen | **Kern 2 MNQ (A 3/1 nach Vor-Eröffnung) + ORB 1 MNQ nur an EFF-Tagen**: Eval 46 → 58 % (2019–22 38 → 51 %, 2023–26 54 → 62 %), Konto weg im finanzierten Jahr 62 → 44 %; Jahresgewinn gesamt 11.150 → 11.650 $, aber 2023–26 17.100 → 15.400 $ → Vorab-Kriterium knapp verfehlt (1 von 6), risikobereinigt klar besser; Kern 2 MNQ allein schon 55 % |
 | **MT5** | `mt5/FTMO_Nasdaq_Alles_Fluss_EA.mq5` + Paket `mt5/MT5_FTMO_100K_Paket_Fluss.zip` (Nasdaq-Fluss, Gold, BTC, USDJPY) | Filter ORB × leichte Eröffnung (Standard Pfad-Effizienz, Option EFF/Körper) 1,25/0,5 + Kern A × Vor-Eröffnung 1,25/0,75 + Kern B ab 09:35 × Pfad-Effizienz 1,25/0,75, adaptiv aus Konto-Historie; BTC- und Gold-TREND Standard AUS; nicht kompiliert |
 
 **Kernaussagen:**
