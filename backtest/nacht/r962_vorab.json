@@ -1,0 +1,9 @@
+{
+  "runde": "r962",
+  "datum": "2026-12-07",
+  "frage": "Leichte Eroeffnung als Regime fuer V3-Rauschband-Tage NACH 10:00: hilft ein glatter VORMITTAG (Pfad-Effizienz 09:30-10:59) den V3-Trades am Nachmittag? Und Kern-B-Ausbrueche nach 11:00?",
+  "daten": "V3 Tagesergebnis (r819) - nur grobe Naeherung, da V3 schon ab 10:00 handelt; KB-Trades mit Einstieg ab 11:00 (r905)",
+  "hypothesen": {"V1": "V3 x ER 09:30-09:59 > 1 (Tagesergebnis)", "V2": "KB (Einstieg >= 11:00) x ER 09:30-10:59 > 1"},
+  "filter": "adaptiv 1,5/0,5, n 250 (KB: n 150 wegen weniger Trades), Gewichte normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND p < 0,05; BH q 0,10 ueber 2"
+}
