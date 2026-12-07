@@ -1,0 +1,9 @@
+{
+  "runde": "r934",
+  "datum": "2026-12-07",
+  "frage": "Pfad-Effizienz der letzten Stunde vor dem Rueckkauf-Kauf (15:00-15:57) fuer die 9 Rueckkauf-Regeln: glatter Ausverkauf oder zerhackter Schluss besser?",
+  "hypothesen": {"Q1": "R9 x ER_L > 1 (glatte letzte Stunde)", "Q2": "R9 x ER_L < 1 (zerhackte letzte Stunde)"},
+  "merkmal": "ER_L = |c 15:57 - o 15:00| / Summe |Minuten-Schritte| 15:00-15:57, relativ 20 Vortage",
+  "filter": "adaptiv 1,5/0,5, n 250 (gepoolte Trades), p mit Gewichten auf Mittel 1 normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND p < 0,05; BH q 0,10 ueber 2"
+}
