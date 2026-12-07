@@ -1,0 +1,9 @@
+{
+  "runde": "r941",
+  "datum": "2026-12-07",
+  "frage": "Intermarket an der Eroeffnung: bestaetigt der S&P 500 (SPX-CFD, HistData) den Nasdaq-ORB in den ersten 5 Minuten?",
+  "merkmale": {"S1": "SPX-Koerper 09:30-09:34 gleiche Richtung wie ORB", "S2": "Nasdaq relativ staerker: |NQ-Koerper|/ATR_NQ > |SPX-Koerper|/ATR_SPX (Nasdaq fuehrt)"},
+  "hypothesen": {"I1": "ORB NQ-Futures x S1", "I2": "ORB NAS100-CFD x S1", "I3": "ORB NQ-Futures x S2", "I4": "ORB NAS100-CFD x S2"},
+  "filter": "adaptiv 1,5/0,5, n 250, Gewichte auf Mittel 1 normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (Futures bis 2017/ab 2018, CFD bis 2019/ab 2020) UND p < 0,05; BH q 0,10 ueber 4"
+}
