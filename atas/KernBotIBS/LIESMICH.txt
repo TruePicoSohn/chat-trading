@@ -28,7 +28,8 @@ NEU IN v6 (07.12.2026, r972/r973 Variante W4)
      - Gegenlaeufig (Kern und ORB gleichzeitig, Konto kippt durch 0): 5 Tage, jeder Teil mit eigenem Stop, am Ende flat.
      Die ORB-ATR zaehlt nur volle Kassatage (Halbtage wie 24.12. nicht) - wie im Backtest.
   VERLAUF: der ORB braucht 15-20 Tage Volumen fuer das EFF-Mittel -> mit 120 Tagen Verlauf (wie fuer RSI) kein Thema.
-  NUR GEGEN ATAS-PLATZHALTER GEBAUT (nicht gegen die echten ATAS-DLLs) -> erst mit build.bat bauen, im Replay/SIM testen.
+  DLL gebaut gegen die echten ATAS-DLLs (Stand 28.11.2026). Erste Fassung vom 07.12. war versehentlich gegen Platzhalter
+  gebaut -> Fehler "Could not load type Utils.Common.Logging.LogExtensions". Nach einem ATAS-Update: build.bat. Erst im Replay/SIM testen.
 
 = Kern-Bot Fassung 6 (siehe atas/KernBotF6/LIESMICH.txt, hier mit Stop A = Range 09:15-09:29 (V2) als Standard)
   PLUS IBS-Folgetag in EINER Strategie (30.11.2026).

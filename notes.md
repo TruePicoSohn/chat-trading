@@ -313,4 +313,5 @@ Hinweise:
 - API-Schlüssel nie speichern, nur über Umgebungsvariablen (DBK, MASSIVE_KEY); keine Databento-Abfrage nach Schlüssel.
 - Investor-Material darf die Handelslogik nicht verraten.
 - ATAS-DLLs nicht ins Repo committen.
+- ATAS-Pakete IMMER gegen die echten DLLs bauen (Scratchpad `atas_lib_echt`, -p:AtasLib=...), nie gegen `stubdlls` (07.12.2026: v6 mit Platzhaltern -> "Could not load type Utils.Common.Logging.LogExtensions").
 - NorthTrader-Skripte nur nach Rückfrage überschreiben.
