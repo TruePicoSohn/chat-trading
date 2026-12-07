@@ -1,0 +1,7 @@
+C0: | 21-23:  6,706 $/Mon, Verlust 11% | 24-26:  9,277 $/Mon, Verlust 13% | 21-26:  8,053 $/Mon, Verlust 11%
+G0: | 21-23:  6,479 $/Mon, Verlust  3% | 24-26:  9,177 $/Mon, Verlust  4% | 21-26:  7,882 $/Mon, Verlust  3%
+G1: | 21-23:  6,521 $/Mon, Verlust  3% | 24-26:  7,086 $/Mon, Verlust 65% | 21-26:  7,126 $/Mon, Verlust 37%
+G2: | 21-23:  6,577 $/Mon, Verlust  4% | 24-26:  7,485 $/Mon, Verlust 64% | 21-26:  7,370 $/Mon, Verlust 35%
+G3: | 21-23:  6,485 $/Mon, Verlust  3% | 24-26:  7,072 $/Mon, Verlust 61% | 21-26:  7,124 $/Mon, Verlust 34%
+G4: | 21-23:  6,570 $/Mon, Verlust  3% | 24-26:  7,502 $/Mon, Verlust 60% | 21-26:  7,384 $/Mon, Verlust 32%
+  Lern-Auswahl G2: Pruefen 7,485 vs 9,277 $/Mon, Verlust 64% vs 13% -> nicht bestanden
