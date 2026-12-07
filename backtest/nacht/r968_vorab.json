@@ -1,0 +1,9 @@
+{
+  "runde": "r968",
+  "datum": "2026-12-07",
+  "frage": "Gold-Nacht (GNF, Einstieg 08:20 NY): Bestaetigung durch die Bewegung KURZ vor dem Einstieg (wie A1 beim Nasdaq) - 08:00-08:19 bzw. 07:20-08:19 in Signalrichtung",
+  "hypothesen": {"V1": "GOLD x Vorzeichen(c 08:19 - o 08:00) == Richtung", "V2": "GOLD x Vorzeichen(c 08:19 - o 07:20) == Richtung"},
+  "daten": "HistData XAUUSD 1 Min, GOLD-Trades r866 (2009-2026)",
+  "filter": "adaptiv 1,5/0,5, n 100, Gewichte normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2017 / ab 2018) UND p < 0,05; BH q 0,10 ueber 2"
+}
