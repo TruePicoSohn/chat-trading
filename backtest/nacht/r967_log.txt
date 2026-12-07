@@ -1,0 +1,5 @@
+r967 - echte ORB-Tage 2026: 129 | Sim-ORB-Tage 2026: 175 | gemeinsam 126 | gleiche Richtung 100% | Korr Ergebnis (echt $ vs Sim R) +0.95
+  Sim an den gemeinsamen Tagen: leicht +0.775 R vs sonst +0.314 R
+  echt an den gemeinsamen Tagen: leicht +182 $ vs sonst +151 $
+  Sim-Tage 2026 ohne echten Trade: 49, echte ohne Sim: 3
+  echt in R (Risiko 0,25 % vom laufenden Konto): leicht +0.603 R (n 95) vs sonst +0.643 R (n 34)
