@@ -252,6 +252,7 @@ Hinweise:
 | r943 | Krypto-ORB 09:30 + ER5 | 0/2 |
 | **r944** | Warum gehen FTMO-Konten verloren? | **100 % über die 10-%-Gesamtgrenze**, nie über die Tagesgrenze (Phase 1/2/3: 44/64/86) |
 | **r945/b** | **Rückgangs-Bremse: Risiko aller Bots ×0,5, solange Konto ≤ −4 % unter Start** | **BESTANDEN** (Lernen 21–23 → Prüfen 24–26): Verlust 13 → 4 %, Auszahlung 9.277 → 9.177 $/Mon; 2021–26: 11 → 3 %, 8.053 → 7.882 $; Nachbarn (2–5 % × 0,33–0,67) glattes Plateau – noch NICHT in den EAs (nur nach „go“) |
+| **r948** | Bremse in ECHTER Reihenfolge (48 rollende 24-Monats-Starts ab 2021) | **nicht bestanden**: X4/0,5 Verluste 5 → 5, Auszahlung −15 %; X3/0,5 5 → 1 bei −15 %; X4/0,33 0 Verluste bei −21 % → in echten Pechsträhnen kostet die Bremse viel Auszahlung (Erholung dauert) – Abwägung Sicherheit gegen Geld, kein Gratis-Gewinn |
 | r946 | Bremse + Gas (Risiko hoch bei Gewinn) | katastrophal 2024–26 (Verlust 60–65 %, Tagesgrenze) → nie Gas |
 | r947 | glatter Vortag als Bestätigung | 0/4 |
 | **MT5** | `mt5/FTMO_Nasdaq_Alles_Fluss_EA.mq5` + Paket `mt5/MT5_FTMO_100K_Paket_Fluss.zip` (Nasdaq-Fluss, Gold, BTC, USDJPY) | Filter ORB × leichte Eröffnung (Standard Pfad-Effizienz, Option EFF/Körper) 1,25/0,5 + Kern A × Vor-Eröffnung 1,25/0,75 + Kern B ab 09:35 × Pfad-Effizienz 1,25/0,75, adaptiv aus Konto-Historie; BTC- und Gold-TREND Standard AUS; nicht kompiliert |

@@ -3016,3 +3016,6 @@ Vorab r833_vorab.json (Commit 3e0b3da).
   US500-ORB ist ein zweiter Nasdaq-ORB (Korr 0,63) und erhoeht die Verlustquote.
   → **Lektion 332: Bei Prop-Konten zuerst messen, WORAN Konten scheitern. Gegen die Gesamtgrenze hilft eine Rueckgangs-Bremse, gegen die Tagesgrenze nur
   kleineres Risiko. Risiko nie im Gewinn erhoehen - der eine schlechte Tag kommt immer.**
+- Nachtrag r948: In ECHTER Reihenfolge (rollende Starts) senkt die Bremse x0,5 ab -4 % die Verluste nicht (5 -> 5 von 48) und kostet 15 % Auszahlung;
+  erst strengere Bremsen (ab -3 % oder x0,33) verhindern Verluste, kosten aber 15-21 %. Gemischte Monate unterschaetzen, wie lange Pechstraehnen dauern.
+  → Zusatz zu Lektion 332: Risiko-Regeln immer auch in echter Reihenfolge pruefen - Monats-Bootstrap zerlegt Pechstraehnen und macht Bremsen zu billig.
