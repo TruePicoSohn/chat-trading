@@ -1,0 +1,3 @@
+r962 - glatter Vormittag | BESTANDEN: 0
+  V1 V3 x ER30         n 1231 | Sharpe 0.095->0.083 | H1 0.059->0.053 H2 0.100->0.088 | b/nicht +23.680/+19.180 | p 0.4984 | - - nicht
+  V2 KB>=11:00 x ER90  n   68 | Sharpe 0.023->-0.031 | H1 nan->nan H2 0.023->-0.031 | b/nicht +0.151/+0.146 | p 0.8942 | - - nicht
