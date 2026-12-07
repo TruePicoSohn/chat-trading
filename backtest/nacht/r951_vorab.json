@@ -1,0 +1,9 @@
+{
+  "runde": "r951",
+  "datum": "2026-12-07",
+  "frage": "Weniger Risiko NUR in der Challenge (Phase 1+2), voll im finanzierten Konto: weniger verlorene Konten bei vertretbar spaeterer Auszahlung? (FTMO Swing ohne Zeitlimit)",
+  "varianten": {"C0": "1,0 / 1,0", "L75": "Challenge x0,75, finanziert x1,0", "L50": "Challenge x0,5, finanziert x1,0"},
+  "plan": "EA-Endfassung",
+  "pruefung": "(a) echte Reihenfolge: 48 rollende 24-Monats-Starts ab 2021; (b) Monats-Bootstrap 2021-26, 1.500 Pfade x 48 Monate",
+  "erfolg": "in (a) UND (b): weniger Kontoverluste als C0 UND Auszahlung >= 90 % von C0"
+}
