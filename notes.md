@@ -272,6 +272,7 @@ Hinweise:
 | r965 | ORB + Pfad-Effizienz auf echten MNQ-Trades (2 J.) | gleiche Richtung (+0,41 vs +0,23 R), nicht signifikant; 2025 umgekehrt, 2026 stark |
 | **r966** | Filter an den ECHTEN MT5-Trades des Nutzers 2026 (Vantage) | Kern A: bestätigt +258 $ vs +140 $ je Trade (Gewichte +650 $); ORB: leicht +178 $ vs +252 $ (nur 34 unbestätigte, Gewichte ±0); KB/V3 kein Unterschied → in 2026 echten Fills trägt der ORB-Filter nicht, Kern-A-Filter schon |
 | r967 | echte MT5-ORB 2026 vs CFD-Simulation an denselben Tagen | Richtung 100 % gleich, Ergebnis-Korr 0,95; Sim: leichte Eröffnung +0,78 vs +0,31 R, echt (in R): +0,60 vs +0,64 R (nur 34 unbestätigte) → kleine Stichprobe, Filter weiter beobachten |
+| r968 | Gold-Nacht × Bewegung kurz vor dem Einstieg (08:00/07:20 → 08:19) | 0/2 |
 | **MT5** | `mt5/FTMO_Nasdaq_Alles_Fluss_EA.mq5` + Paket `mt5/MT5_FTMO_100K_Paket_Fluss.zip` (Nasdaq-Fluss, Gold, BTC, USDJPY) | Filter ORB × leichte Eröffnung (Standard Pfad-Effizienz, Option EFF/Körper) 1,25/0,5 + Kern A × Vor-Eröffnung 1,25/0,75 + Kern B ab 09:35 × Pfad-Effizienz 1,25/0,75, adaptiv aus Konto-Historie; BTC- und Gold-TREND Standard AUS; nicht kompiliert |
 
 **Kernaussagen:**
