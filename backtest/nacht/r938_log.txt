@@ -1,0 +1,5 @@
+r938 - A1 + ER5 kombiniert | 4 Hypothesen | BESTANDEN: 0
+  K4 ORB CFD     n 2161 | Sharpe ER 0.114 -> KOMB 0.120 | H1 0.108->0.110 H2 0.118->0.127 | p 0.3043 | beide - nicht
+  K1 KA Futures  n 1761 | Sharpe A1 0.094 -> KOMB 0.091 | H1 0.046->0.046 H2 0.122->0.118 | p 0.7882 | - - nicht
+  K3 ORB Futures n 2683 | Sharpe ER 0.127 -> KOMB 0.126 | H1 0.127->0.121 H2 0.126->0.130 | p 0.8221 | - - nicht
+  K2 KA CFD      n 1383 | Sharpe A1 0.105 -> KOMB 0.101 | H1 0.051->0.061 H2 0.146->0.132 | p 0.8695 | - - nicht
