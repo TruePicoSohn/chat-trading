@@ -1,0 +1,7 @@
+r936 - leichte Eroeffnung bei ORB 3/10/15 Min | 6 Hypothesen | BESTANDEN: 3
+  CFD ORB 10 Min     n 2343 | Sharpe 0.070->0.085 | H1 0.067->0.082 H2 0.073->0.087 | b/nicht +0.373/+0.027 | p 0.0017 | beide BH BESTANDEN
+  Futures ORB 15 Min n 3064 | Sharpe 0.063->0.074 | H1 0.038->0.040 H2 0.080->0.095 | b/nicht +0.314/+0.002 | p 0.0055 | beide BH BESTANDEN
+  Futures ORB 10 Min n 2952 | Sharpe 0.078->0.086 | H1 0.075->0.068 H2 0.080->0.098 | b/nicht +0.362/+0.040 | p 0.0074 | - BH nicht
+  CFD ORB 15 Min     n 2426 | Sharpe 0.061->0.073 | H1 0.038->0.052 H2 0.080->0.092 | b/nicht +0.343/+0.000 | p 0.0076 | beide BH BESTANDEN
+  Futures ORB  3 Min n 2468 | Sharpe 0.076->0.079 | H1 0.093->0.073 H2 0.065->0.083 | b/nicht +0.338/-0.013 | p 0.0931 | - - nicht
+  CFD ORB  3 Min     n 1989 | Sharpe 0.052->0.048 | H1 0.060->0.049 H2 0.045->0.048 | b/nicht +0.254/+0.028 | p 0.5488 | - - nicht
