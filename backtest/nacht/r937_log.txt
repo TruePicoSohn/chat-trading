@@ -1,0 +1,1 @@
+r937 - EU50 (ETXEUR, Daten nur bis 2019): ORB ohne Filter PF Lernen 0,97, mit ER5 0,94 -> nicht bestanden (keine Pruefdaten)
