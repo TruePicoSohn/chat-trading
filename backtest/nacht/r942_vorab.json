@@ -1,0 +1,8 @@
+{
+  "runde": "r942",
+  "datum": "2026-12-07",
+  "frage": "Ausstieg je nach Eroeffnungs-Art: an schweren Eroeffnungstagen (ER5 <= 1) kleineres Ziel 3R besser als 10R? An leichten (ER5 > 1) ohne Ziel (bis 15:55) besser als 10R?",
+  "daten": "ORB 5 Min (Koerper > 0,05 ATR, Stop 0,1 ATR) auf NQ-Futures 2010-2026 und NAS100-CFD 2013-2026",
+  "hypothesen": {"X1": "schwere Tage: Ziel 3R > Ziel 10R (gepaart je Trade)", "X2": "leichte Tage: ohne Ziel > Ziel 10R (gepaart je Trade)"},
+  "erfolg": "je Hypothese in BEIDEN Datenquellen: gepaarte Differenz Mittel > 0 in beiden Haelften UND gepoolt einseitig p < 0,05; BH q 0,10 ueber 2"
+}
