@@ -1,0 +1,13 @@
+C0      : | 21-23:  6,706 $/Mon, Verlust 11% | 24-26:  9,277 $/Mon, Verlust 13% | 21-26:  8,053 $/Mon, Verlust 11%, J1 2,582, 1. Ausz. Monat 6
+X2_0.33 : | 21-23:  5,770 $/Mon, Verlust  0% | 24-26:  8,724 $/Mon, Verlust  0% | 21-26:  7,341 $/Mon, Verlust  0%, J1 1,912, 1. Ausz. Monat 7
+X2_0.5  : | 21-23:  6,252 $/Mon, Verlust  2% | 24-26:  8,979 $/Mon, Verlust  2% | 21-26:  7,701 $/Mon, Verlust  1%, J1 2,209, 1. Ausz. Monat 7
+X2_0.67 : | 21-23:  6,464 $/Mon, Verlust  5% | 24-26:  9,161 $/Mon, Verlust  6% | 21-26:  7,848 $/Mon, Verlust  5%, J1 2,416, 1. Ausz. Monat 6
+X3_0.33 : | 21-23:  6,049 $/Mon, Verlust  1% | 24-26:  8,905 $/Mon, Verlust  0% | 21-26:  7,549 $/Mon, Verlust  0%, J1 2,064, 1. Ausz. Monat 7
+X3_0.5  : | 21-23:  6,380 $/Mon, Verlust  3% | 24-26:  9,103 $/Mon, Verlust  3% | 21-26:  7,817 $/Mon, Verlust  2%, J1 2,260, 1. Ausz. Monat 6
+X3_0.67 : | 21-23:  6,530 $/Mon, Verlust  6% | 24-26:  9,201 $/Mon, Verlust  7% | 21-26:  7,932 $/Mon, Verlust  6%, J1 2,423, 1. Ausz. Monat 6
+X4_0.33 : | 21-23:  6,228 $/Mon, Verlust  1% | 24-26:  9,004 $/Mon, Verlust  1% | 21-26:  7,746 $/Mon, Verlust  0%, J1 2,221, 1. Ausz. Monat 7
+X4_0.5  : | 21-23:  6,479 $/Mon, Verlust  3% | 24-26:  9,177 $/Mon, Verlust  4% | 21-26:  7,882 $/Mon, Verlust  3%, J1 2,407, 1. Ausz. Monat 6
+X4_0.67 : | 21-23:  6,570 $/Mon, Verlust  7% | 24-26:  9,240 $/Mon, Verlust  8% | 21-26:  8,000 $/Mon, Verlust  7%, J1 2,488, 1. Ausz. Monat 6
+X5_0.33 : | 21-23:  6,417 $/Mon, Verlust  2% | 24-26:  9,116 $/Mon, Verlust  2% | 21-26:  7,786 $/Mon, Verlust  1%, J1 2,387, 1. Ausz. Monat 6
+X5_0.5  : | 21-23:  6,562 $/Mon, Verlust  5% | 24-26:  9,225 $/Mon, Verlust  6% | 21-26:  7,913 $/Mon, Verlust  5%, J1 2,464, 1. Ausz. Monat 6
+X5_0.67 : | 21-23:  6,634 $/Mon, Verlust  7% | 24-26:  9,254 $/Mon, Verlust  9% | 21-26:  8,022 $/Mon, Verlust  9%, J1 2,520, 1. Ausz. Monat 6
