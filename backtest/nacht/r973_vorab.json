@@ -1,0 +1,8 @@
+{
+  "runde": "r973",
+  "datum": "2026-12-07",
+  "frage": "Nach r972 (die 2.000-$-Grenze bindet): kleinerer Kern (2 MNQ) + ORB nur an leichten Tagen bzw. Kern-A-Filter - mehr Bestehen UND mehr Gewinn als jetzt (Kern 3 MNQ)?",
+  "varianten": {"W0": "Kern 3 MNQ (jetzt)", "W1": "Kern 2 MNQ", "W2": "Kern 2 MNQ + ORB 1 MNQ nur EFF-Tage", "W3": "Kern 2 MNQ, A 3/1 nach Vor-Eroeffnung", "W4": "W3 + ORB 1 MNQ nur EFF-Tage", "W5": "Kern 2 MNQ + ORB 1 MNQ nur Pfad-Eff.-Tage", "W6": "Kern 3 MNQ + ORB 1 nur EFF-Tage, Eval-Deckel 1.150 bleibt"},
+  "lucid": "wie r972",
+  "erfolg": "besser als W0 bei Eval-Bestehen UND finanziertem Jahr (Median) in 2019-26, 2019-22 UND 2023-26"
+}
