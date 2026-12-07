@@ -1,0 +1,10 @@
+{
+  "runde": "r958",
+  "datum": "2026-12-07",
+  "frage": "Kassa-Schluss statt Eroeffnung: 'leichte' letzte 30 Minuten (Pfad-Effizienz 15:30-15:59) -> Fortsetzung ueber Nacht bis zur naechsten Eroeffnung bzw. bis 10:00 (Index-CFD haelt ueber Nacht, FTMO Swing erlaubt das)",
+  "regel": "Richtung = Vorzeichen(c 15:59 - o 15:30); nur wenn |Bewegung| > 0,1 ATR UND ER30 relativ 20 Tage > 1; Einstieg 15:59 (Schluss), Ausstieg o 09:30 (S1) bzw. c 09:59 (S2) des naechsten Handelstags; kein Stop",
+  "kosten": "Futures 0,006 % + Finanzierung 0,01 % je Nacht; CFD 0,01 % + 0,01 % je Nacht; doppelt",
+  "varianten": {"S1": "bis 09:30, Futures", "S2": "bis 10:00, Futures", "S3": "bis 09:30, CFD", "S4": "bis 10:00, CFD"},
+  "split": "Futures bis 2017 / ab 2018; CFD bis 2019 / ab 2020",
+  "erfolg": "BH q 0,10 ueber 4 UND PF Lernen und Pruefen > 1,15 UND doppelte Kosten PF > 1 UND n >= 40 je Teil; Futures UND CFD derselben Haltedauer muessen beide bestehen"
+}
