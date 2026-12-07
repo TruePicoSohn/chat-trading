@@ -1,0 +1,9 @@
+{
+  "runde": "r938",
+  "datum": "2026-12-07",
+  "frage": "Zwei Bestaetigungen kombinieren: Vor-Eroeffnung (A1) + leichte Eroeffnung (ER5) - besser als jede allein? Futures und CFD",
+  "hypothesen": {"K1": "Kern-A: KOMB (A1 + ER5: 0/1/2 Zustimmungen -> 0,5/1/1,5) gegen A1 allein - Futures", "K2": "dasselbe - CFD",
+                 "K3": "ORB: KOMB (ER5 + A1) gegen ER5 allein - Futures", "K4": "dasselbe - CFD"},
+  "filter": "adaptiv n 250 (KOMB aktiv wenn Mittel(2) - Mittel(0) > 0 in den letzten 250; Einzel wie bisher 1,5/0,5); Gewichte auf Mittel 1 normiert",
+  "erfolg": "Kopf-an-Kopf: Sharpe besser in BEIDEN Haelften UND gepaarte Differenz p < 0,05; BH q 0,10 ueber 4; nur Test"
+}
