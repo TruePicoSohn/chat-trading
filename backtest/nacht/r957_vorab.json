@@ -1,0 +1,9 @@
+{
+  "runde": "r957",
+  "datum": "2026-12-07",
+  "frage": "Oel (FTMO USOIL/UKOIL) zur Parkett-/Hauptsitzungs-Eroeffnung: 5-Min-ORB + leichte Eroeffnung (ER5) - WTI 09:00 NY (NYMEX), Brent 09:00 NY und 03:00 NY (London)",
+  "regel": "wie r932 (Koerper > 0,05 ATR, Stop 0,1 ATR, Ziel 10R, raus 5 Std. nach Eroeffnung), nur ER5 relativ 20 Tage > 1",
+  "kosten": "0,04 % je Runde (FTMO-Oel ca. 3 Cent bei ~70 $), doppelt 0,08 %",
+  "split": "Lernen bis 2019 / Pruefen ab 2020",
+  "erfolg": "BH q 0,10 ueber 3 UND PF Lernen und Pruefen > 1,15 UND doppelte Kosten PF > 1 UND n >= 40 je Teil"
+}
