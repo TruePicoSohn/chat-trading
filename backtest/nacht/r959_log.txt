@@ -1,0 +1,5 @@
+  SPXUSD: n 1357 | PF Lernen 0.94 (n 695) Pruefen 1.04 (n 662) dopp.K 0.95 | Mittel -0.001 % | p 0.5123
+  GRXEUR: n 1250 | PF Lernen 0.90 (n 679) Pruefen 0.34 (n 571) dopp.K 0.33 | Mittel -0.240 % | p 0.8648
+  UKXGBP: n 1344 | PF Lernen 0.89 (n 711) Pruefen 1.00 (n 633) dopp.K 0.85 | Mittel -0.011 % | p 0.7381
+  JPXJPY: n 1241 | PF Lernen 1.07 (n 628) Pruefen 0.72 (n 613) dopp.K 0.66 | Mittel -0.061 % | p 0.9645
+r959 - Umkehr nach glattem Kassa-Schluss (ungesehene Indizes) | BESTANDEN: keine
