@@ -1,7 +1,7 @@
 #nullable enable
 // Deterministische Simulation des Kern-Bots F5 gegen einen Platzhalter-Broker (nur Test, nicht fuer ATAS).
 //   dotnet run -c Release -- <minuten.csv> <fills.csv> [einePosition 1/0] [gebuehrJeSeite] [Einstellung=Wert ...]
-// Minuten-CSV: t (Unix-Sekunden UTC, Kerzenbeginn), o, h, l, c.  Pfad je Kerze: Eroeffnung -> naeheres Extrem ->
+// Minuten-CSV: t (Unix-Sekunden UTC, Kerzenbeginn), o, h, l, c[, v].  Pfad je Kerze: Eroeffnung -> naeheres Extrem ->
 // anderes Extrem -> Schluss, Tick fuer Tick (0,25, Extrem immer dabei). Ruhende Orders, die zur Eroeffnung schon ueberschritten sind,
 // werden zur Eroeffnung gefuellt (Luecke), sonst genau am Ausloeser. Markt-Orders zum aktuellen Kurs, ohne Schlupf.
 using System;
@@ -81,6 +81,7 @@ internal sealed class Sim
             var p = line.Split(',');
             var t = DateTimeOffset.FromUnixTimeSeconds(long.Parse(p[0])).UtcDateTime;
             decimal o = decimal.Parse(p[1], Inv), h = decimal.Parse(p[2], Inv), l = decimal.Parse(p[3], Inv), c = decimal.Parse(p[4], Inv);
+            decimal v = p.Length > 5 ? decimal.Parse(p[5], Inv) : 0m;                    // Volumen (optional, fuer ORB-EFF)
             _now = t;
             _price = o;
             var k = new IndicatorCandle { Open = o, High = o, Low = o, Close = o, Time = t };
@@ -109,7 +110,7 @@ internal sealed class Sim
                     if (_active.Count == 0) break;
                 }
             }
-            k.High = h; k.Low = l; k.Close = c; _price = c;
+            k.High = h; k.Low = l; k.Close = c; k.Volume = v; _price = c;
         }
         _s.SimStop();
         _out.Flush();

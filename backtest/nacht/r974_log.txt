@@ -1,0 +1,10 @@
+r974 - ORB-Teil (nur EFF-Tage) C#-Sim gegen Python, MNQ 2019-06-05 - 2026-11-23
+  Python 810 Trades | C# 829 | gemeinsam 810 | nur Python 0 | nur C# 19
+  Richtung gleich 100.0% | Punkte je Trade: Python +13.59, C# +13.94 | |Diff| <= 1 Pkt: 97.2%
+  Summe Punkte gemeinsam: Python +11,011 | C# +11,289 || alle: Python +11,011 | C# +10,967
+  Beispiele nur Python: [] | nur C#: ['2019-09-02', '2019-12-24', '2020-11-27', '2020-12-24', '2021-11-26', '2022-11-25', '2023-05-29', '2023-11-24']
+  groesste Abweichungen: [('2024-04-03', np.float64(-17.4), np.float64(173.2)), ('2021-02-23', np.float64(-15.9), np.float64(158.5)), ('2024-06-12', np.float64(59.0), np.float64(-21.2)), ('2024-05-13', np.float64(-3.2), np.float64(-21.5)), ('2020-03-09', np.float64(-27.0), np.float64(-22.5)), ('2020-09-08', np.float64(-24.2), np.float64(-22.0))]
+
+  Kern A (voll, v6-Standard): 666 Einstiege | Menge wie Python-Regel (3 wenn 09:00->09:30 in Signalrichtung, sonst 1): 100.0% | 3er 330, 1er 336
+  Kern B: 705 Einstiege, Mengen [2] | ORB im Vollauf: 829 Einstiege (ORB-Lauf allein 829)
+  Position am Tagesende != 0: 3 Tage | gleichzeitig gegenlaeufig (Kern und ORB): 5 Vorzeichenwechsel in einer Fuellung

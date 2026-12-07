@@ -301,7 +301,7 @@ Hinweise:
 ## 6. Offene Punkte / Nächste Schritte
 
 1. **FTMO 200K:** EAs mit den neuen Einstellungen auf den Chart, im Tester Lots prüfen, Swing-Hebel und Teilauszahlung bei FTMO klären, Puffer-Regel 10.000 $ anwenden.
-2. **Lucid:** Paket v5 installieren (beide Bots, gleiches Konto), Gold auf festes Risiko 250 $ je Teil stellen.
+2. **Lucid:** Paket v6 (07.12.2026, r973 W4 + r974 Abgleich: Kern 2 MNQ, A 3/1 nach Vor-Eroeffnung, ORB 1 MNQ nur EFF-Tage; ORB 810/810 Trades = Python) erst im Replay/SIM testen, dann installieren (beide Bots, gleiches Konto), Gold auf festes Risiko 250 $ je Teil stellen.
 3. **Demo/Vorwärtstest:** H1 (B-Abstand 0,25) und ggf. Nikkei-Rückkauf mitlaufen lassen.
 4. Feiertagsliste der ATAS-Bots vor Ende 2027 verlängern.
 5. Weitere Forschung nur mit neuen Daten (VIX-Laufzeitstruktur, Quartalszahlen-Termine, FRED-Makro) oder eigener konkreter Idee – weitere Kataloge auf denselben Daten bringen nach ~30.000 Varianten nichts mehr.

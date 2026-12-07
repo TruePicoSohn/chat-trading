@@ -1,5 +1,34 @@
-Kern-Bot MNQ V2 + IBS (Lucid 50K)  -  ATAS Windows
-==================================================
+Kern-Bot MNQ V2 + IBS + ORB (Lucid 50K, v6)  -  ATAS Windows
+============================================================
+
+NEU IN v6 (07.12.2026, r972/r973 Variante W4)
+  1. Kern kleiner: A und B mit 2 MNQ statt 3.
+  2. Kern A nach Vor-Eroeffnung: lief der Kurs von der 09:00- zur 09:30-Eroeffnung (NY) in die Richtung des A-Signals
+     -> 3 MNQ, sonst 1 MNQ. Schalter "A: Groesse nach Vor-Eroeffnung" (Gruppe 1). Gilt nur bei festen Kontrakten.
+  3. NEUER TEIL "ORB 5 Min" (Gruppe 8), 1 MNQ, nur an "leichten" Tagen:
+       Koerper = Schluss 09:34 - Eroeffnung 09:30. Groesser als 0,05 x ATR UND
+       EFF = |Koerper| / Volumen 09:30-09:34 groesser als das Mittel der letzten 20 Tage
+       -> 09:35 Markt in Koerperrichtung, Stop 0,1 x ATR, Ziel 10R, raus 15:55 (wie Kern). Nicht an Feiertagen.
+     Eigene Buchfuehrung (Orders "ORB ..."). Zaehlt NICHT zur Kern-Tagessperre, aber zum Konsistenz-Deckel 1.150 $
+     und zum gemeinsamen Not-Aus -1.500 $ (MNQ + Gold).
+     ORB und Kern koennen gleichzeitig offen sein, auch gegenlaeufig (z. B. ORB long 1, Kern A short 2 -> Konto -1).
+     Jeder Teil hat seine eigenen Stop/Ziel-Orders; beim Zeitausstieg wird jeder Teil fuer sich geschlossen.
+     Log je Tag: "ORB <Datum>: Koerper ..., EFF x Mittel -> ..." (warum gehandelt oder nicht).
+  ERGEBNIS r973 (Lucid-Simulation MNQ 2019-26, 10.000 Pfade, ohne IBS):
+                                 Eval bestanden   Konto weg im finanz. Jahr   finanz. Jahr Median
+     v5 Kern 3 MNQ               46 %             62 %                        +11.153 $
+     v6 (W4)                     58 %             44 %                        +11.646 $
+     2023-26 allein: v6 62 % / 39 % / +15.357 $  gegen v5 54 % / 51 % / +17.128 $  -> sicherer, aber weniger Gewinn.
+     Das vorab festgelegte Kriterium (in ALLEN Zeitraeumen besser) wurde knapp verfehlt (2023-26 Gewinn kleiner).
+  GEPRUEFT (r974, C#-Simulation gegen ATAS-Platzhalter, MNQ-Minuten mit Volumen 06/2019-11/2026, ohne Feiertagsliste):
+     - ORB: 810 von 810 Python-Trades (r972) mit gleichem Tag und gleicher Richtung; 97 % auf +-1 Punkt genau,
+       Summe +11.289 Pkt (Python +11.011). Die 19 Extra-Trades der Simulation liegen nur an Feiertagen/Halbtagen,
+       die live die Liste "Kein Handel an" sperrt.
+     - Kern A: 666 Einstiege, Menge 3/1 zu 100 % wie die Python-Regel. Kern B immer 2.
+     - Gegenlaeufig (Kern und ORB gleichzeitig, Konto kippt durch 0): 5 Tage, jeder Teil mit eigenem Stop, am Ende flat.
+     Die ORB-ATR zaehlt nur volle Kassatage (Halbtage wie 24.12. nicht) - wie im Backtest.
+  VERLAUF: der ORB braucht 15-20 Tage Volumen fuer das EFF-Mittel -> mit 120 Tagen Verlauf (wie fuer RSI) kein Thema.
+  NUR GEGEN ATAS-PLATZHALTER GEBAUT (nicht gegen die echten ATAS-DLLs) -> erst mit build.bat bauen, im Replay/SIM testen.
 
 = Kern-Bot Fassung 6 (siehe atas/KernBotF6/LIESMICH.txt, hier mit Stop A = Range 09:15-09:29 (V2) als Standard)
   PLUS IBS-Folgetag in EINER Strategie (30.11.2026).
@@ -26,7 +55,7 @@ STARTEN
   1. Chart MNQ (aktueller Kontrakt, Dez 2026 = MNQZ26; um den 10.12. auf Maerz 2027 wechseln), 1 Minute, alle Sitzungen.
   2. Verlauf: in den Chart-Einstellungen die Zahl der geladenen Tage auf 120 stellen (ATR braucht 14 Kassatage,
      RSI21 mind. 22 - mit 120 Tagen stimmt der RSI mit dem Backtest ueberein).
-  3. Strategien -> "Kern-Bot MNQ V2 + IBS (Lucid 50K)" -> Konto waehlen, erst "Handel aktiv" = AUS.
+  3. Strategien -> "Kern-Bot MNQ V2 + IBS + ORB (Lucid 50K, v6)" -> Konto waehlen, erst "Handel aktiv" = AUS.
      Im Log: "Neuer Tag ... ATR ..." und um 09:29 NY (15:29 deutsch) "IBS ...: IBS Vortag x | RSI21 y (Chart) -> ...".
      Steht dort "RSI21 fehlt" -> mehr Tage laden oder Feld "RSI von Hand" fuellen.
   4. Dann "Handel aktiv" einschalten.
@@ -44,7 +73,8 @@ KEIN TRADE? SO FINDEST DU DEN GRUND (ab 02.12.2026: der Bot schreibt jetzt jeden
   Im Schnitt macht der Bot ~0,75 Kern-Trades je Tag; zwei Tage ohne Trade kommen regelmaessig vor.
 
 EINSTELLUNGEN LUCID 50K FLEX
-  Kontrakte A / B ............ Eval 3 / 3, Funded 2 / 2  (wie r749)
+  Kontrakte A / B ............ v6: A 3/1 nach Vor-Eroeffnung, B 2 (Eval und Funded); ORB 1 nur EFF-Tage
+                               (v5 war: Eval 3 / 3, Funded 2 / 2 - wie r749)
   Tagessperre ................ 100 Punkte je Kontrakt (= 600 $ bei 3 MNQ)
   Stop A an der Range (V2) ... an
   IBS-Folgetag aktiv ......... an, 1 Kontrakt, Grenze 0,25, RSI 21 < 45, Not-Stop 1,5 %

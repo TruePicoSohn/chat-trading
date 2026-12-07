@@ -1,6 +1,15 @@
 #nullable enable
 
 // ============================================================================
+//  PAKET v6 (07.12.2026, r973 W4): Kern 2 MNQ (A und B), A 3 MNQ wenn die Vor-Eroeffnung (Eroeffnung 09:00 -> 09:30) in
+//  Signalrichtung lief, sonst 1 MNQ. NEU: ORB-5-Min-Teil mit 1 MNQ nur an "leichten" Tagen (EFF):
+//    Koerper 09:30-09:34 (Schluss 09:34 - Eroeffnung 09:30) > 0,05 x ATR UND EFF = |Koerper| / Volumen 09:30-09:34 groesser als
+//    das Mittel der letzten 20 Tage -> 09:35 Markt in Koerperrichtung, Stop 0,1 x ATR, Ziel 10R, raus 15:55. Eigene Buchfuehrung
+//    (Orders "ORB ..."), zaehlt nicht zur Kern-Tagessperre, aber zum Konsistenz-Deckel und zum gemeinsamen Not-Aus.
+//    Kern- und ORB-Teil koennen gegenlaeufig offen sein (Netting: das Konto zeigt die Summe, jeder Teil hat eigene Stop/Ziel-Orders).
+//  r973 (Lucid-Simulation MNQ 2019-26): Eval bestanden 46 -> 58 %, Konto weg im finanzierten Jahr 62 -> 44 %; 2023-26 Jahresgewinn
+//  kleiner als mit Kern 3 MNQ (Vorab-Kriterium knapp verfehlt).
+//  ----------------------------------------------------------------------------------------------
 //  KERN-BOT MNQ V2 + IBS-FOLGETAG fuer ATAS (ChartStrategy) - Lucid 50K Flex (30.11.2026, r792)
 //  = Kern-Bot Fassung 6 (unten beschrieben, hier mit Stop A = Range (V2) als Standard) PLUS IBS-Folgetag:
 //  IBS-FOLGETAG (r788 D06, Tagesvariante): Kassa-Schluss im unteren Viertel der Spanne 09:30-16:00 (IBS < 0,25) UND
@@ -51,7 +60,7 @@ using Utils.Common.Logging;
 
 namespace MNQStrategies
 {
-    [DisplayName("Kern-Bot MNQ V2 + IBS (Lucid 50K)")]
+    [DisplayName("Kern-Bot MNQ V2 + IBS + ORB (Lucid 50K, v6)")]
     public class KernBotIBS : ChartStrategy
     {
         // ------------------------------------------------------------ Einstellungen
@@ -91,9 +100,26 @@ namespace MNQStrategies
         [OFT.Attributes.Parameter]
         public decimal AZiel { get; set; } = 2m;
 
-        [Display(Name = "Kontrakte A", GroupName = "1 A - Eroeffnungsimpuls", Order = 15)]
+        [Display(Name = "Kontrakte A (ohne Vor-Eroeffnungs-Filter)", GroupName = "1 A - Eroeffnungsimpuls", Order = 15)]
         [OFT.Attributes.Parameter]
-        public int AKontrakte { get; set; } = 3;
+        public int AKontrakte { get; set; } = 2;
+
+        // r973 W3/W4 (Kern A): lief der Kurs von der 09:00- zur 09:30-Eroeffnung in Signalrichtung -> mehr Kontrakte. Nur bei festen Kontrakten.
+        [Display(Name = "A: Groesse nach Vor-Eroeffnung (09:00 -> 09:30 in Signalrichtung)", GroupName = "1 A - Eroeffnungsimpuls", Order = 19)]
+        [OFT.Attributes.Parameter]
+        public bool AVorFilter { get; set; } = true;
+
+        [Display(Name = "A: Kontrakte, wenn Vor-Eroeffnung in Signalrichtung", GroupName = "1 A - Eroeffnungsimpuls", Order = 191)]
+        [OFT.Attributes.Parameter]
+        public int AKontrakteJa { get; set; } = 3;
+
+        [Display(Name = "A: Kontrakte sonst", GroupName = "1 A - Eroeffnungsimpuls", Order = 192)]
+        [OFT.Attributes.Parameter]
+        public int AKontrakteNein { get; set; } = 1;
+
+        [Display(Name = "A: Vor-Eroeffnung ab (HH:mm NY)", GroupName = "1 A - Eroeffnungsimpuls", Order = 193)]
+        [OFT.Attributes.Parameter]
+        public string AVorVon { get; set; } = "09:00";
 
         [Display(Name = "B aktiv", GroupName = "2 B - Vortages-Ausbruch", Order = 20)]
         [OFT.Attributes.Parameter]
@@ -109,7 +135,7 @@ namespace MNQStrategies
 
         [Display(Name = "Kontrakte B", GroupName = "2 B - Vortages-Ausbruch", Order = 23)]
         [OFT.Attributes.Parameter]
-        public int BKontrakte { get; set; } = 3;
+        public int BKontrakte { get; set; } = 2;
 
         [Display(Name = "B: nur Beruehrungen bis (HH:mm NY)", GroupName = "2 B - Vortages-Ausbruch", Order = 24)]
         [OFT.Attributes.Parameter]
@@ -233,6 +259,34 @@ namespace MNQStrategies
         [OFT.Attributes.Parameter]
         public string IbsVorgaben { get; set; } = "";
 
+        [Display(Name = "ORB aktiv", GroupName = "8 ORB 5 Min (nur leichte Tage, EFF)", Order = 80)]
+        [OFT.Attributes.Parameter]
+        public bool OrbAktiv { get; set; } = true;
+
+        [Display(Name = "ORB: Kontrakte", GroupName = "8 ORB 5 Min (nur leichte Tage, EFF)", Order = 81)]
+        [OFT.Attributes.Parameter]
+        public int OrbKontrakte { get; set; } = 1;
+
+        [Display(Name = "ORB: Mindest-Koerper 09:30-09:34 (x ATR)", GroupName = "8 ORB 5 Min (nur leichte Tage, EFF)", Order = 82)]
+        [OFT.Attributes.Parameter]
+        public decimal OrbKoerper { get; set; } = 0.05m;
+
+        [Display(Name = "ORB: Stop (x ATR)", GroupName = "8 ORB 5 Min (nur leichte Tage, EFF)", Order = 83)]
+        [OFT.Attributes.Parameter]
+        public decimal OrbStop { get; set; } = 0.1m;
+
+        [Display(Name = "ORB: Ziel (x Risiko)", GroupName = "8 ORB 5 Min (nur leichte Tage, EFF)", Order = 84)]
+        [OFT.Attributes.Parameter]
+        public decimal OrbZiel { get; set; } = 10m;
+
+        [Display(Name = "ORB: nur wenn EFF (|Koerper| / Volumen) ueber dem Mittel der letzten Tage", GroupName = "8 ORB 5 Min (nur leichte Tage, EFF)", Order = 85)]
+        [OFT.Attributes.Parameter]
+        public bool OrbNurEff { get; set; } = true;
+
+        [Display(Name = "ORB: EFF-Mittel ueber (Tage)", GroupName = "8 ORB 5 Min (nur leichte Tage, EFF)", Order = 86)]
+        [OFT.Attributes.Parameter]
+        public int OrbEffTage { get; set; } = 20;
+
         // ------------------------------------------------------------ Zustand
         private sealed class Klammer
         {
@@ -280,6 +334,18 @@ namespace MNQStrategies
         private decimal? _rsiVorgabe;
         private decimal _ibsPos, _ibsAvg;
         private readonly HashSet<Order> _ibsOrders = new();
+        // Vor-Eroeffnung (Kern A) und ORB 5 Min
+        private decimal _o900;
+        private bool _o900Da, _orbErste;
+        private decimal _orbO, _orbC, _orbV;
+        private int _orbN;
+        private readonly Queue<decimal> _effHist = new();
+        private int _rthN;                                                     // RTH-Kerzen heute (ORB-ATR nur aus vollen Tagen, wie r972)
+        private readonly Queue<decimal> _spannenVoll = new();
+        private decimal _atrVoll;
+        private bool _atrVollOk;
+        private decimal _orbPos, _orbAvg, _tagOrbRealisiert;
+        private readonly HashSet<Order> _orbOrders = new();
 
         private readonly Dictionary<Order, Klammer> _einstiege = new();   // Einstieg -> Klammer (Stop/Ziel erst nach Fuellung)
         private readonly Dictionary<Order, Klammer> _ausstiege = new();   // Stop-/Ziel-Order -> Klammer
@@ -294,7 +360,8 @@ namespace MNQStrategies
             lock (_sync)
             {
                 Log($"Gestartet | Handel {(HandelAktiv ? "AKTIV" : "aus (nur Log)")} | Stop A {(AStopRange ? $"Range {RangeVon}-{RangeBis} (V2)" : $"{AStop} x ATR (Fassung 5)")} | " +
-                    (FestesRisiko ? $"festes Risiko {RisikoJeTrade} $ je Trade (max. {MaxKontrakte})" : $"A {AKontrakte} / B {BKontrakte} Kontrakte") +
+                    (FestesRisiko ? $"festes Risiko {RisikoJeTrade} $ je Trade (max. {MaxKontrakte})" : $"A {(AVorFilter ? $"{AKontrakteJa}/{AKontrakteNein} nach Vor-Eroeffnung ab {AVorVon}" : AKontrakte.ToString())} / B {BKontrakte} Kontrakte") +
+                    $" | ORB {(OrbAktiv ? $"an ({OrbKontrakte} Kontrakt(e), Koerper > {OrbKoerper} ATR, Stop {OrbStop} ATR, Ziel {OrbZiel}R{(OrbNurEff ? $", nur EFF > Mittel {OrbEffTage} Tage" : "")})" : "aus")}" +
                     $" | Tagessperre {TagessperrePunkte} Pkt je Kontrakt | {(EinePosition ? "nur eine Position" : "gleiche Richtung erlaubt")}" +
                     $" | IBS {(IbsAktiv ? $"an ({IbsKontrakte} Kontrakt(e), IBS < {IbsGrenze}, RSI{RsiLaenge} < {RsiGrenze}, Stop {IbsStopProzent} %)" : "aus")}");
                 if (CurrentPosition != 0)
@@ -307,7 +374,7 @@ namespace MNQStrategies
             lock (_sync)
             {
                 StreicheB(0);
-                if (_buchPos != 0 || _ibsPos != 0)
+                if (_buchPos != 0 || _ibsPos != 0 || _orbPos != 0)
                     Log("Strategie gestoppt - offene Position bleibt mit Stop/Ziel beim Broker liegen.");
             }
             base.OnStopping();
@@ -344,7 +411,9 @@ namespace MNQStrategies
                 if (myTrade.Order == null || !_meine.Contains(myTrade.Order))
                     return;
                 decimal q = myTrade.OrderDirection == OrderDirections.Buy ? myTrade.Volume : -myTrade.Volume;
-                if (_ibsOrders.Contains(myTrade.Order)) BuchenIbs(q, myTrade.Price); else Buchen(q, myTrade.Price);
+                if (_ibsOrders.Contains(myTrade.Order)) BuchenTeil("IBS", q, myTrade.Price, ref _ibsPos, ref _ibsAvg, ref _tagIbsRealisiert, ref _bildPnlIbs);
+                else if (_orbOrders.Contains(myTrade.Order)) BuchenTeil("ORB", q, myTrade.Price, ref _orbPos, ref _orbAvg, ref _tagOrbRealisiert, ref _bildPnlOrb);
+                else Buchen(q, myTrade.Price);
             }
         }
 
@@ -407,6 +476,7 @@ namespace MNQStrategies
                 else { _hHeute = Math.Max(_hHeute, c.High); _lHeute = Math.Min(_lHeute, c.Low); }
                 if (!_rODa) { _rO = c.Open; _rODa = true; }
                 _cHeute = c.Close;
+                _rthN++;
             }
             if (m >= HHMM(RangeVon, 555) && m < HHMM(RangeBis, 570))           // Vor-Eroeffnungs-Range (nur fuer Stop A = Range)
             {
@@ -414,6 +484,14 @@ namespace MNQStrategies
                 else { _rgH = Math.Max(_rgH, c.High); _rgL = Math.Min(_rgL, c.Low); }
                 _rgN++;
             }
+            if (!_o900Da && m >= HHMM(AVorVon, 540) && m < 570) { _o900 = c.Open; _o900Da = true; }   // Vor-Eroeffnung fuer Kern A
+            if (m >= 570 && m < 575)                                           // ORB-Fenster 09:30-09:34 (Koerper und Volumen)
+            {
+                if (_orbN == 0) { _orbO = c.Open; _orbErste = m == 570; _orbV = 0m; }
+                _orbC = c.Close; _orbV += c.Volume; _orbN++;
+            }
+            if (m < 575 && ende >= 575)
+                OrbPruefen(c, ny, live, werktag, feiertag);
 
             // A: Kerze, in deren Schluss 09:30 + Messfenster liegt -> Einstieg zur naechsten Eroeffnung
             if (AAktiv && werktag && _werteOk && _rODa && !_gesperrt && _nA < 1 && m < 570 + AMinuten && ende >= 570 + AMinuten)
@@ -434,8 +512,15 @@ namespace MNQStrategies
                     {
                         _nA++;
                         decimal sl = Runden(c.Close - d * R), tp = AZiel > 0 ? Runden(c.Close + d * AZiel * R) : 0m;
-                        int menge = Menge(AKontrakte, Math.Abs(c.Close - sl));        // Risiko aus der gerundeten Stopweite
-                        Log($"A-Signal {(d > 0 ? "LONG" : "SHORT")} {ny:yyyy-MM-dd HH:mm} Bewegung {mv} > {ASchwelle * _atr:F1}, Stop {sl} ({Math.Abs(c.Close - sl):F2} Pkt), Ziel {tp}, {menge} Kontrakte");
+                        int festA = AKontrakte; string vorTxt = "";
+                        if (AVorFilter)                                       // r973: Vor-Eroeffnung in Signalrichtung -> 3, sonst 1
+                        {
+                            bool best = _o900Da && Math.Sign(_rO - _o900) == d;
+                            festA = best ? AKontrakteJa : AKontrakteNein;
+                            vorTxt = _o900Da ? $" | Vor-Eroeffnung {_o900} -> {_rO} {(best ? "in" : "gegen/ohne")} Signalrichtung" : " | Vor-Eroeffnung fehlt";
+                        }
+                        int menge = Menge(festA, Math.Abs(c.Close - sl));            // Risiko aus der gerundeten Stopweite
+                        Log($"A-Signal {(d > 0 ? "LONG" : "SHORT")} {ny:yyyy-MM-dd HH:mm} Bewegung {mv} > {ASchwelle * _atr:F1}, Stop {sl} ({Math.Abs(c.Close - sl):F2} Pkt), Ziel {tp}, {menge} Kontrakte{vorTxt}");
                         if (live && !feiertag)
                             Einstieg("KernA", d, menge, sl, tp);
                         else if (!live)
@@ -467,7 +552,7 @@ namespace MNQStrategies
                     $"{(feiertag ? " | heute kein Handel" : "")} -> {(ok ? $"KAUF {IbsKontrakte} Kontrakt(e), Not-Stop {slI} - keine Kern-Shorts, solange IBS offen" : "kein IBS-Trade")}");
                 if (ok)
                 {
-                    if (live) EinstiegIbs(IbsKontrakte, slI);
+                    if (live) EinstiegTeil("IBS", 1, IbsKontrakte, slI, 0m);
                     else Log("IBS-Signal auf einer Verlaufs-Kerze (nicht live) - nicht gehandelt");
                 }
                 _ibsV = null;
@@ -505,6 +590,13 @@ namespace MNQStrategies
             {
                 _spannen.Enqueue(_hHeute - _lHeute);
                 while (_spannen.Count > Math.Max(2, AtrTage)) _spannen.Dequeue();
+                if (_rthN >= 300 / Math.Max(1, KerzenMinuten))                 // Halbtage (z. B. 24.12.) zaehlen fuer die ORB-ATR nicht
+                {
+                    _spannenVoll.Enqueue(_hHeute - _lHeute);
+                    while (_spannenVoll.Count > Math.Max(2, AtrTage)) _spannenVoll.Dequeue();
+                    _atrVollOk = _spannenVoll.Count == Math.Max(2, AtrTage);
+                    if (_atrVollOk) { decimal sv = 0m; foreach (var x in _spannenVoll) sv += x; _atrVoll = sv / _spannenVoll.Count; }
+                }
                 _vH = _hHeute;
                 _vL = _lHeute;
                 _vC = _cHeute; _vCOk = true;
@@ -531,12 +623,14 @@ namespace MNQStrategies
             _nA = 0;
             _rgN = 0;
             _tagRealisiert = _tagPunkte = 0m;
-            _tagIbsRealisiert = 0m;
+            _tagIbsRealisiert = _tagOrbRealisiert = 0m;
+            _o900Da = false; _orbN = 0; _rthN = 0;
             _deckelErreicht = _notAusGem = false;
             _bLongHand = _bShortHand = false;
             if (Vorgabe(datum, out decimal vAtr, out decimal vH, out decimal vL))   // Replay/Test: zu wenig Verlauf -> Werte vorgeben
             {
                 _atr = vAtr; _vH = vH; _vL = vL; _werteOk = true; _vCOk = false;   // Vorgabe ohne Schlusskurs -> Abstand-Filter aus
+                _atrVoll = vAtr; _atrVollOk = true;
                 Log($"Vorgabe {datum:yyyy-MM-dd} (Replay/Test): ATR {_atr:F1}, Vortag Hoch {_vH} / Tief {_vL}");
             }
             if (_werteOk)
@@ -572,7 +666,7 @@ namespace MNQStrategies
             int m = ny.Hour * 60 + ny.Minute;
             DeckelPruefen(c.Close, ny);
             BildMit();
-            if ((m >= 960 || m < 570) && bar != _ausRthBar && (_buchPos != 0 || _ibsPos != 0 || _ausstiege.Count > 0 || BAktivOrder()))
+            if ((m >= 960 || m < 570) && bar != _ausRthBar && (_buchPos != 0 || _ibsPos != 0 || _orbPos != 0 || _ausstiege.Count > 0 || BAktivOrder()))
             {
                 _ausRthBar = bar;                                              // z. B. verkuerzter Handelstag: nie ueber Nacht halten
                 AllesSchliessen("ausserhalb RTH");
@@ -594,7 +688,7 @@ namespace MNQStrategies
             if (d < 0 && IbsBlock()) return false;                            // IBS hat Vorrang: keine Kern-Shorts, solange IBS long ist
             bool wartend = false;
             foreach (var kv in _einstiege)
-                if (kv.Key.Type == OrderTypes.Market && kv.Value.Name != "IBS") wartend = true;   // Kern-Markt-Einstieg noch nicht gefuellt
+                if (kv.Key.Type == OrderTypes.Market && Satz(kv.Value.Name) == null) wartend = true;   // Kern-Markt-Einstieg noch nicht gefuellt
             if (_buchPos == 0 && !wartend) return true;
             if (EinePosition) return false;
             return _buchPos == 0 || Math.Sign(_buchPos) == d;
@@ -711,18 +805,19 @@ namespace MNQStrategies
 
         private void NachEinstieg(Klammer kl, Order einstieg)
         {
-            bool ibs = kl.Name == "IBS";
-            if (!ibs) StreicheB(kl.Richtung);
+            var satz = Satz(kl.Name);                                          // null = Kern, sonst eigener Teil (IBS/ORB)
+            string teil = satz == null ? "Kern" : kl.Name;
+            if (satz == null) StreicheB(kl.Richtung);
             if (kl.Name == "KernB") { if (kl.Richtung > 0) _beruehrtH = true; else _beruehrtL = true; }
             decimal menge = einstieg.QuantityToFill;
             decimal kurs = GetCandle(CurrentBar - 1).Close;
-            decimal einPx = ibs ? _ibsAvg : _buchAvg;
-            BildNeu(kl.Name, kl.Richtung, menge, einPx > 0 ? einPx : kurs, kl.Stop, kl.Ziel, ibs);
+            decimal einPx = teil == "IBS" ? _ibsAvg : teil == "ORB" ? _orbAvg : _buchAvg;
+            BildNeu(kl.Name, kl.Richtung, menge, einPx > 0 ? einPx : kurs, kl.Stop, kl.Ziel, teil);
             bool stopDurch = kl.Richtung > 0 ? kurs <= kl.Stop : kurs >= kl.Stop;
             bool zielDurch = kl.Ziel > 0 && (kl.Richtung > 0 ? kurs >= kl.Ziel : kurs <= kl.Ziel);
             if (stopDurch || zielDurch)
             {
-                Markt(-kl.Richtung, menge, kl.Name + (stopDurch ? " Stop" : " Ziel") + " (Luecke)", ibs);
+                Markt(-kl.Richtung, menge, kl.Name + (stopDurch ? " Stop" : " Ziel") + " (Luecke)", teil);
                 return;
             }
             var stop = new Order
@@ -738,7 +833,7 @@ namespace MNQStrategies
             kl.StopOrder = stop;
             _ausstiege[stop] = kl;
             _meine.Add(stop);
-            if (ibs) _ibsOrders.Add(stop);
+            satz?.Add(stop);
             OpenOrder(stop);
             if (kl.Ziel > 0 && _ausstiege.ContainsKey(stop))
             {
@@ -755,11 +850,14 @@ namespace MNQStrategies
                 kl.ZielOrder = ziel;
                 _ausstiege[ziel] = kl;
                 _meine.Add(ziel);
+                satz?.Add(ziel);
                 OpenOrder(ziel);
             }
         }
 
-        private void Markt(int d, decimal menge, string kommentar, bool ibs = false)
+        private HashSet<Order>? Satz(string teil) => teil == "IBS" ? _ibsOrders : teil == "ORB" ? _orbOrders : null;
+
+        private void Markt(int d, decimal menge, string kommentar, string teil = "Kern")
         {
             if (menge <= 0) return;
             var o = new Order
@@ -772,7 +870,7 @@ namespace MNQStrategies
                 Comment = kommentar
             };
             _meine.Add(o);
-            if (ibs) _ibsOrders.Add(o);
+            Satz(teil)?.Add(o);
             OpenOrder(o);
         }
 
@@ -782,31 +880,34 @@ namespace MNQStrategies
                 if (Aktiv(o)) Streiche(o);
             _ausstiege.Clear();
             StreicheB(0);
-            decimal soll = _buchPos + _ibsPos, ist = CurrentPosition;
+            decimal soll = _buchPos + _ibsPos + _orbPos, ist = CurrentPosition;
             if (soll != 0 && (ist == 0 || Math.Sign(ist) != Math.Sign(soll)))    // Konto passt nicht zur eigenen Buchfuehrung
             {
                 Log($"{grund}: Konto zeigt Position {ist}, Bot rechnete mit {soll} -> NICHTS gesendet (sonst entstuende eine neue Gegenposition)");
                 return;
             }
-            decimal rest = Math.Abs(ist);                                      // nie mehr schliessen, als im Konto liegt
-            if (_buchPos != 0)
-            {
-                decimal q = Math.Min(Math.Abs(_buchPos), rest); rest -= q;
-                Log($"{grund}: schliesse {Math.Sign(_buchPos) * q}" + (q < Math.Abs(_buchPos) ? $" (Bot rechnete mit {_buchPos})" : ""));
-                Markt(-Math.Sign(_buchPos), q, grund);
-            }
-            if (_ibsPos != 0)
-            {
-                decimal q = Math.Min(Math.Abs(_ibsPos), rest);
-                Log($"{grund}: schliesse IBS {Math.Sign(_ibsPos) * q}" + (q < Math.Abs(_ibsPos) ? $" (Bot rechnete mit {_ibsPos})" : ""));
-                Markt(-Math.Sign(_ibsPos), q, grund + " (IBS)", true);
-            }
+            // Konto == Summe der Teile -> jeden Teil ganz schliessen (auch gegenlaeufige Teile, z. B. ORB long + Kern short);
+            // sonst nie mehr schliessen, als im Konto liegt
+            bool passt = ist == soll;
+            decimal rest = Math.Abs(ist);
+            SchliesseTeil(grund, "", _buchPos, ref rest, passt, "Kern");
+            SchliesseTeil(grund, " (IBS)", _ibsPos, ref rest, passt, "IBS");
+            SchliesseTeil(grund, " (ORB)", _orbPos, ref rest, passt, "ORB");
+        }
+
+        private void SchliesseTeil(string grund, string zusatz, decimal pos, ref decimal rest, bool passt, string teil)
+        {
+            if (pos == 0) return;
+            decimal q = passt ? Math.Abs(pos) : Math.Min(Math.Abs(pos), rest);
+            rest = Math.Max(0m, rest - q);
+            Log($"{grund}: schliesse{zusatz} {Math.Sign(pos) * q}" + (q < Math.Abs(pos) ? $" (Bot rechnete mit {pos})" : ""));
+            Markt(-Math.Sign(pos), q, grund + zusatz, teil);
         }
 
         // Position ausserhalb des Bots geschlossen (z. B. ATAS-SL/TP-Vorlage, Hand)? -> eigene Stop/Ziel-Orders streichen
         private void Abgleich()
         {
-            decimal soll = _buchPos + _ibsPos;
+            decimal soll = _buchPos + _ibsPos + _orbPos;
             bool marktOffen = false;
             foreach (var o in _meine)
                 if (o.Type == OrderTypes.Market && Aktiv(o)) { marktOffen = true; break; }
@@ -817,15 +918,16 @@ namespace MNQStrategies
             foreach (var o in new List<Order>(_ausstiege.Keys))
                 if (Aktiv(o)) Streiche(o);
             _ausstiege.Clear();
-            _buchPos = 0m; _buchAvg = 0m; _tradeMenge = 0m; _ibsPos = 0m; _ibsAvg = 0m;
+            _buchPos = 0m; _buchAvg = 0m; _tradeMenge = 0m; _ibsPos = 0m; _ibsAvg = 0m; _orbPos = 0m; _orbAvg = 0m;
             _flatZaehler = 0;
         }
 
         // ------------------------------------------------------------ Lucid-Eval: Konsistenz-Deckel (gemeinsam mit dem Gold-Bot)
         private void DeckelPruefen(decimal kurs, DateTime ny)
         {
-            decimal offen = (_buchPos != 0 ? (kurs - _buchAvg) * _buchPos * DollarJePunkt : 0m) + (_ibsPos != 0 ? (kurs - _ibsAvg) * _ibsPos * DollarJePunkt : 0m);
-            decimal eigen = _tagRealisiert + _tagIbsRealisiert + offen;
+            decimal offen = (_buchPos != 0 ? (kurs - _buchAvg) * _buchPos * DollarJePunkt : 0m) + (_ibsPos != 0 ? (kurs - _ibsAvg) * _ibsPos * DollarJePunkt : 0m)
+                          + (_orbPos != 0 ? (kurs - _orbAvg) * _orbPos * DollarJePunkt : 0m);
+            decimal eigen = _tagRealisiert + _tagIbsRealisiert + _tagOrbRealisiert + offen;
             string tag = ny.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
             TagDateiSchreiben(tag, eigen);                                     // immer schreiben: der Gold-Bot braucht den Wert auch bei Deckel 0 (Not-Aus)
             decimal fremd = (DeckelGemeinsam || NotAusGemeinsam > 0) ? TagDateiLesen("GNF", tag) : 0m;
@@ -885,10 +987,12 @@ namespace MNQStrategies
         }
 
         // ------------------------------------------------------------ IBS-Folgetag
-        private bool IbsWartet()
+        private bool IbsWartet() => Wartet("IBS");
+
+        private bool Wartet(string name)
         {
             foreach (var kv in _einstiege)
-                if (kv.Value.Name == "IBS") return true;
+                if (kv.Value.Name == name) return true;
             return false;
         }
 
@@ -917,41 +1021,77 @@ namespace MNQStrategies
             return null;
         }
 
-        private void EinstiegIbs(int menge, decimal sl)
+        // Einstieg fuer einen eigenen Teil (IBS oder ORB) mit eigener Buchfuehrung; Stop/Ziel folgen nach der Fuellung
+        private void EinstiegTeil(string name, int d, int menge, decimal sl, decimal tp)
         {
-            if (!HandelAktiv) { Log("IBS: Handel aus - nur Signal."); return; }
+            if (!HandelAktiv) { Log($"{name}: Handel aus - nur Signal."); return; }
             if (menge <= 0) return;
-            if (Aktiv(_bShort)) Streiche(_bShort!);                         // Vorrang: keine Kern-Short-Order neben IBS
+            if (name == "IBS" && Aktiv(_bShort)) Streiche(_bShort!);       // Vorrang: keine Kern-Short-Order neben IBS
             var o = new Order
             {
                 Portfolio = Portfolio,
                 Security = Security,
-                Direction = OrderDirections.Buy,
+                Direction = d > 0 ? OrderDirections.Buy : OrderDirections.Sell,
                 Type = OrderTypes.Market,
                 QuantityToFill = menge,
-                Comment = "IBS Einstieg"
+                Comment = name + " Einstieg"
             };
-            _einstiege[o] = new Klammer { Name = "IBS", Richtung = 1, Stop = sl, Ziel = 0m };
+            _einstiege[o] = new Klammer { Name = name, Richtung = d, Stop = sl, Ziel = tp };
             _meine.Add(o);
-            _ibsOrders.Add(o);
+            Satz(name)!.Add(o);
             OpenOrder(o);
+        }
+
+        // ------------------------------------------------------------ ORB 5 Min (r972/r973): Kerze, in deren Schluss 09:35 liegt
+        private void OrbPruefen(IndicatorCandle c, DateTime ny, bool live, bool werktag, bool feiertag)
+        {
+            bool daten = _orbErste && _orbN >= Math.Max(1, 4 / Math.Max(1, KerzenMinuten));
+            decimal body = _orbC - _orbO;
+            decimal? effRel = null;
+            if (daten && _orbV > 0)                                            // EFF = |Koerper| / Volumen, relativ zum Mittel der Vortage
+            {
+                decimal eff = Math.Abs(body) / _orbV;
+                int n = Math.Max(2, OrbEffTage);
+                if (_effHist.Count >= Math.Max(1, n * 3 / 4))
+                {
+                    decimal s = 0m;
+                    foreach (var x in _effHist) s += x;
+                    decimal mittel = s / _effHist.Count;
+                    if (mittel > 0) effRel = eff / mittel;
+                }
+                _effHist.Enqueue(eff);
+                while (_effHist.Count > n) _effHist.Dequeue();
+            }
+            if (!OrbAktiv || !werktag) return;
+            if (!_atrVollOk || !daten) { Log($"ORB {ny:yyyy-MM-dd}: {(!_atrVollOk ? "ATR fehlt (zu wenig volle Tage Verlauf)" : "Kerzen 09:30-09:34 fehlen")} -> kein ORB"); return; }
+            string effTxt = effRel.HasValue ? $"EFF {effRel.Value:F2} x Mittel" : "EFF fehlt (zu wenig Verlauf/Volumen)";
+            if (Math.Abs(body) <= OrbKoerper * _atrVoll) { Log($"ORB {ny:yyyy-MM-dd}: Koerper {body} <= {OrbKoerper * _atrVoll:F1} ({effTxt}) -> kein ORB"); return; }
+            if (OrbNurEff && !(effRel.HasValue && effRel.Value > 1m)) { Log($"ORB {ny:yyyy-MM-dd}: Koerper {body}, {effTxt} -> kein leichter Tag, kein ORB"); return; }
+            int d = body > 0 ? 1 : -1;
+            decimal R = OrbStop * _atrVoll;
+            decimal sl = Runden(c.Close - d * R), tp = OrbZiel > 0 ? Runden(c.Close + d * OrbZiel * R) : 0m;
+            bool frei = _orbPos == 0 && !Wartet("ORB") && !_deckelErreicht;
+            Log($"ORB-Signal {(d > 0 ? "LONG" : "SHORT")} {ny:yyyy-MM-dd HH:mm}: Koerper {body} > {OrbKoerper * _atrVoll:F1}, {effTxt}, Stop {sl}, Ziel {tp}, {OrbKontrakte} Kontrakt(e)" +
+                (feiertag ? " | Feiertag/Halbtag -> nicht gehandelt" : !frei ? " | ORB offen oder Deckel/Not-Aus -> nicht gehandelt" : !live ? " | Verlaufs-Kerze (nicht live) -> nicht gehandelt" : ""));
+            if (live && frei && !feiertag && R > 0)
+                EinstiegTeil("ORB", d, OrbKontrakte, sl, tp);
         }
 
 
         // ------------------------------------------------------------ Chart: Trade mit Einstieg (grau), Stop (rot), Ziel (gruen) und Ergebnis einzeichnen
         // Nur Anzeige: jeder Fehler beim Zeichnen wird geschluckt und darf den Handel nie stoeren.
-        private sealed class Bild { public TrendLine? E, S, Z; public bool Ibs; }
+        private sealed class Bild { public TrendLine? E, S, Z; public string Teil = ""; }
         private readonly List<Bild> _bilder = new();
         private readonly Queue<(TrendLine? L, string? T)> _gezeichnet = new();
-        private decimal _bildPnl, _bildPnlIbs;
+        private decimal _bildPnl, _bildPnlIbs, _bildPnlOrb;
 
-        private void BildNeu(string name, int d, decimal menge, decimal ein, decimal sl, decimal tp, bool ibs)
+        private void BildNeu(string name, int d, decimal menge, decimal ein, decimal sl, decimal tp, string teil)
         {
             if (!Zeichnen) return;
             try
             {
                 int b = CurrentBar - 1;
-                var x = new Bild { Ibs = ibs };
+                var x = new Bild { Teil = teil };
                 x.E = Linie(b, ein, System.Drawing.Color.Silver, System.Drawing.Drawing2D.DashStyle.Dash);
                 if (sl > 0) x.S = Linie(b, sl, System.Drawing.Color.Red, System.Drawing.Drawing2D.DashStyle.Solid);
                 if (tp > 0) x.Z = Linie(b, tp, System.Drawing.Color.LimeGreen, System.Drawing.Drawing2D.DashStyle.Solid);
@@ -969,16 +1109,16 @@ namespace MNQStrategies
             catch { }
         }
 
-        private void BildEnde(bool ibs, decimal pnl, decimal px)
+        private void BildEnde(string teil, decimal pnl, decimal px)
         {
             try
             {
                 BildMit();
                 bool offen = false;
-                foreach (var x in _bilder) if (x.Ibs == ibs) offen = true;
+                foreach (var x in _bilder) if (x.Teil == teil) offen = true;
                 if (!offen) return;
-                _bilder.RemoveAll(x => x.Ibs == ibs);
-                Schrift($"Erg_{CurrentBar}_{(ibs ? "I" : "K")}", $"{(pnl >= 0 ? "+" : "")}{pnl:F0} $", pnl < 0, CurrentBar - 1, px,
+                _bilder.RemoveAll(x => x.Teil == teil);
+                Schrift($"Erg_{CurrentBar}_{teil}",$"{(pnl >= 0 ? "+" : "")}{pnl:F0} $", pnl < 0, CurrentBar - 1, px,
                         pnl >= 0 ? System.Drawing.Color.LimeGreen : System.Drawing.Color.Red);
             }
             catch { }
@@ -1009,24 +1149,24 @@ namespace MNQStrategies
             }
         }
 
-        // IBS-Position getrennt vom Kern-Bot (zaehlt nicht zur Tagessperre)
-        private void BuchenIbs(decimal q, decimal px)
+        // IBS- und ORB-Position getrennt vom Kern-Bot (zaehlen nicht zur Tagessperre, aber zu Deckel und Not-Aus gemeinsam)
+        private void BuchenTeil(string teil, decimal q, decimal px, ref decimal pos, ref decimal avg, ref decimal real, ref decimal bild)
         {
             if (q == 0) return;
-            if (_ibsPos == 0 || Math.Sign(_ibsPos) == Math.Sign(q))
+            if (pos == 0 || Math.Sign(pos) == Math.Sign(q))
             {
-                _ibsAvg = (_ibsAvg * Math.Abs(_ibsPos) + px * Math.Abs(q)) / (Math.Abs(_ibsPos) + Math.Abs(q));
-                _ibsPos += q;
+                avg = (avg * Math.Abs(pos) + px * Math.Abs(q)) / (Math.Abs(pos) + Math.Abs(q));
+                pos += q;
                 return;
             }
-            decimal zu = Math.Min(Math.Abs(q), Math.Abs(_ibsPos));
-            decimal pnl = ((px - _ibsAvg) * Math.Sign(_ibsPos) * DollarJePunkt - 2m * GebuehrJeSeite) * zu;
-            _ibsPos += q;
-            if (_ibsPos == 0) _ibsAvg = 0m;
-            _tagIbsRealisiert += pnl;
-            _bildPnlIbs += pnl;
-            if (_ibsPos == 0) { BildEnde(true, _bildPnlIbs, px); _bildPnlIbs = 0m; }
-            Log($"IBS geschlossen {zu} @ {px}: {pnl:F0} $ (zaehlt nicht zur Kern-Tagessperre)");
+            decimal zu = Math.Min(Math.Abs(q), Math.Abs(pos));
+            decimal pnl = ((px - avg) * Math.Sign(pos) * DollarJePunkt - 2m * GebuehrJeSeite) * zu;
+            pos += q;
+            if (pos == 0) avg = 0m;
+            real += pnl;
+            bild += pnl;
+            if (pos == 0) { BildEnde(teil, bild, px); bild = 0m; }
+            Log($"{teil} geschlossen {zu} @ {px}: {pnl:F0} $ (zaehlt nicht zur Kern-Tagessperre)");
         }
 
         // eigene Position und Tagesergebnis (nur Fuellungen eigener Orders)
@@ -1049,7 +1189,7 @@ namespace MNQStrategies
             if (Math.Abs(q) > zu) { _buchAvg = px; _tradeMenge = Math.Abs(_buchPos); }
             else if (_buchPos == 0) { _buchAvg = 0m; _tradeMenge = 0m; }
             _bildPnl += pnl;
-            if (_buchPos == 0 || Math.Abs(q) > zu) { BildEnde(false, _bildPnl, px); _bildPnl = 0m; }
+            if (_buchPos == 0 || Math.Abs(q) > zu) { BildEnde("Kern", _bildPnl, px); _bildPnl = 0m; }
             Log($"Geschlossen {zu} @ {px}: {pnl:F0} $ | Tag {_tagRealisiert:F0} $ = {_tagPunkte:F2} Pkt je Kontrakt");
             if (TagessperrePunkte > 0 && !_gesperrt && _tagPunkte <= -TagessperrePunkte)
             {
