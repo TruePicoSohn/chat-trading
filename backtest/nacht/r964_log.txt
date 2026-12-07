@@ -1,0 +1,3 @@
+r964 ORB-Zusatzkosten 0.000 R/Trade: Bootstrap 8,053 $/Mon, Verlust 11% | echt 48 Starts: Verluste 5, 24 M Median 99,536 $
+r964 ORB-Zusatzkosten 0.086 R/Trade: Bootstrap 7,276 $/Mon, Verlust 17% | echt 48 Starts: Verluste 6, 24 M Median 81,603 $
+r964 ORB-Zusatzkosten 0.172 R/Trade: Bootstrap 6,506 $/Mon, Verlust 23% | echt 48 Starts: Verluste 7, 24 M Median 68,354 $
