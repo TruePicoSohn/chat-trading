@@ -3,7 +3,7 @@
   "datum": "2026-12-07",
   "frage": "Nachtrag zu r930: EuroStoxx50 (ETXEUR, FTMO EU50) - 5-Min-ORB + leichte Eroeffnung zur Kassa-Eroeffnung 09:00 Frankfurt",
   "regel": "wie r930 (Koerper > 0,05 ATR, Stop 0,1 ATR, Ziel 10R, raus 5 Min vor 17:30, ER5 relativ 20 Tage > 1)",
-  "kosten": "aus r785 fuer ETXEUR, doppelt",
+  "kosten": "0,025 % je Runde (ETXEUR nicht in r785; FTMO-EU50-Spread ca. 1,2 Pkt bei ~4.800), doppelt 0,05 %",
   "split": "Lernen bis 2019 / Pruefen ab 2020",
   "erfolg": "t-Test p < 0,05 UND PF Lernen und Pruefen > 1,15 UND Pruefen doppelte Kosten PF > 1"
 }
