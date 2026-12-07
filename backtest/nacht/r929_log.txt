@@ -1,0 +1,5 @@
+r929 - Basis LERNEN 2021-23: 6,669 $/Mon, Verlust 12% | 192 Kombinationen
+  beste 5 im Lernen (Verlust <= Basis): N1.0 G0.5 B1.5 U1.0 O1.0: 6,841 $ (11%) | N1.0 G0.75 B1.5 U0.5 O1.0: 6,693 $ (11%) | N1.0 G1.0 B1.0 U1.0 O1.0: 6,669 $ (12%) | N1.0 G0.75 B1.0 U1.0 O1.0: 6,642 $ (11%) | N1.0 G0.5 B1.5 U0.5 O1.0: 6,629 $ (11%)
+PRUEFEN Basis (1, 1, 1, 1, 1): | 2024-26: 9,277 $/Mon, Verlust 13% | 2021-26: 8,053 $/Mon, Verlust 11% | schlechtester Tag 2021-26 -4,758
+PRUEFEN Auswahl (1.0, 0.5, 1.5, 1.0, 1.0): | 2024-26: 8,471 $/Mon, Verlust 16% | 2021-26: 7,760 $/Mon, Verlust 15% | schlechtester Tag 2021-26 -4,119
+  -> nicht bestanden
