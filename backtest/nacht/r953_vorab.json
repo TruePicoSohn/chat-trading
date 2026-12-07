@@ -1,0 +1,8 @@
+{
+  "runde": "r953",
+  "datum": "2026-12-07",
+  "frage": "Leichte Eroeffnung als Tages-Regime fuer den Gold-Nacht-Bot und BTC am selben Tag? (Nasdaq-ER5 09:30-09:34 ist erst NACH dem Gold-Einstieg 08:20 bekannt -> nur fuer BTC_T1/T2, Einstieg 11:00)",
+  "hypothesen": {"Q1": "BTC_T1 x Nasdaq-ER5 > 1 (Risiko-Stimmung: glatte Aktien-Eroeffnung)", "Q2": "BTC_T2 x Nasdaq-ER5 > 1", "Q3": "BTC_T1 x Nasdaq-ER5 > 1 UND Nasdaq-Koerper-Richtung == BTC-Richtung", "Q4": "BTC_T2 dasselbe"},
+  "filter": "adaptiv 1,5/0,5, n 150 (T1) / 80 (T2), Gewichte normiert",
+  "erfolg": "Sharpe besser in BEIDEN Haelften (bis 2022 / ab 2023) UND p < 0,05; BH q 0,10 ueber 4"
+}
