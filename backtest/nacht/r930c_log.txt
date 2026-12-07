@@ -1,0 +1,4 @@
+US500-ORB 0.00 %: schlechtester Tag -4,758 | normal:  8,053 $/Mon, Verlust 11% | stark: 11,697 $/Mon, Verlust  4%
+US500-ORB 0.10 %: schlechtester Tag -4,758 | normal:  8,311 $/Mon, Verlust 19% | stark: 12,389 $/Mon, Verlust  7%
+US500-ORB 0.15 %: schlechtester Tag -4,758 | normal:  8,425 $/Mon, Verlust 22% | stark: 12,615 $/Mon, Verlust 10%
+US500-ORB 0.25 %: schlechtester Tag -4,758 | normal:  8,507 $/Mon, Verlust 33% | stark: 13,241 $/Mon, Verlust 18%

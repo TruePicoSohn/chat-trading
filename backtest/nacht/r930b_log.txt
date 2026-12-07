@@ -1,0 +1,13 @@
+  NSXUSD ohne Filter: n 2415 | PF Lernen 1.41 (+0.368 R) Pruefen 1.42 (+0.363 R) dopp.K 1.32 | p 0.0000
+  NSXUSD mit ER5   : n 1510 | PF Lernen 1.65 (+0.561 R) Pruefen 1.57 (+0.483 R) dopp.K 1.45 | p 0.0000
+  SPXUSD ohne Filter: n 2223 | PF Lernen 1.25 (+0.234 R) Pruefen 1.14 (+0.126 R) dopp.K 1.03 | p 0.0033
+  SPXUSD mit ER5   : n 1470 | PF Lernen 1.48 (+0.428 R) Pruefen 1.18 (+0.165 R) dopp.K 1.07 | p 0.0002
+  HKXHKD ohne Filter: n 2596 | PF Lernen 0.90 (-0.111 R) Pruefen 0.88 (-0.126 R) dopp.K 0.70 | p 0.9788
+  HKXHKD mit ER5   : n 1560 | PF Lernen 1.03 (+0.036 R) Pruefen 0.96 (-0.041 R) dopp.K 0.76 | p 0.5114
+
+  r930b - Kosten r785 (US500 0,01 %, HK50 0,04 %), Werte oben = mit diesen Kosten; dopp.K = doppelte Kosten
+  Korrelation Tages-R SPXUSD vs NSXUSD (beide mit ER5): +0.63 | gemeinsame Tage 952 von 1470
+  Korrelation Tages-R HKXHKD vs NSXUSD (beide mit ER5): +0.07 | gemeinsame Tage 657 von 1560
+  Korrelation Tages-R SPXUSD vs HKXHKD (beide mit ER5): +0.03 | gemeinsame Tage 641 von 1470
+  SPXUSD mit ER5 je Jahr (R): 2013:+44 2014:+87 2015:+48 2016:+33 2017:+14 2018:+13 2019:+81 2020:+1 2021:+28 2022:+45 2023:-6 2024:-29 2025:+33 2026:+47 | Jahre im Plus 12/14
+  HKXHKD mit ER5 je Jahr (R): 2013:+13 2014:+63 2015:+31 2016:-7 2017:-75 2018:+23 2019:-20 2020:-6 2021:-1 2022:+7 2023:-33 2024:+16 2025:-24 2026:+9 | Jahre im Plus 7/14
