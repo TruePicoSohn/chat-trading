@@ -1,0 +1,5 @@
+r948 C0      : 48 Starts | Starts mit Kontoverlust 10% (5) | Auszahlung 24 M Median 99,536 $ (4,147 $/Mon) | schlechtester Start 51,094 $
+r948 X4_0.5  : 48 Starts | Starts mit Kontoverlust 10% (5) | Auszahlung 24 M Median 84,505 $ (3,521 $/Mon) | schlechtester Start 31,961 $
+r948 X3_0.5  : 48 Starts | Starts mit Kontoverlust 2% (1) | Auszahlung 24 M Median 84,332 $ (3,514 $/Mon) | schlechtester Start 35,011 $
+r948 X4_0.33 : 48 Starts | Starts mit Kontoverlust 0% (0) | Auszahlung 24 M Median 78,278 $ (3,262 $/Mon) | schlechtester Start 25,989 $
+  -> X4_0.5: nicht bestanden
