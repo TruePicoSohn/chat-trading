@@ -1,0 +1,6 @@
+Puffer 4%: | 21-23:  6,560 $/Mon, Verlust 28% | 24-26:  8,585 $/Mon, Verlust 38% | 21-26:  7,687 $/Mon, Verlust 33%
+Puffer 6%: | 21-23:  6,858 $/Mon, Verlust 19% | 24-26:  9,182 $/Mon, Verlust 25% | 21-26:  8,082 $/Mon, Verlust 21%
+Puffer 8%: | 21-23:  6,848 $/Mon, Verlust 14% | 24-26:  9,325 $/Mon, Verlust 17% | 21-26:  8,122 $/Mon, Verlust 15%
+Puffer 10%: | 21-23:  6,706 $/Mon, Verlust 11% | 24-26:  9,277 $/Mon, Verlust 13% | 21-26:  8,053 $/Mon, Verlust 11%
+Puffer 12%: | 21-23:  6,527 $/Mon, Verlust 10% | 24-26:  9,119 $/Mon, Verlust 11% | 21-26:  7,843 $/Mon, Verlust 10%
+  Lern-Auswahl: Puffer 10% -> Pruefen 9,277 vs 9,277 $/Mon, Verlust 13% vs 13% -> nicht bestanden
