@@ -1,0 +1,5 @@
+r953 - Nasdaq-ER5 fuer BTC-Bots | BESTANDEN: 0
+  Q4 BTC_T2 +Richtung  n 114 | Sharpe 0.181->0.198 | b/nicht +0.387/+0.123 (Anteil 28%) | p 0.4140 | - - nicht
+  Q3 BTC_T1 +Richtung  n 291 | Sharpe 0.097->0.093 | b/nicht +0.244/+0.089 (Anteil 27%) | p 0.5852 | - - nicht
+  Q2 BTC_T2            n 114 | Sharpe 0.181->0.179 | b/nicht +0.218/+0.176 (Anteil 47%) | p 0.5911 | - - nicht
+  Q1 BTC_T1            n 291 | Sharpe 0.097->0.075 | b/nicht +0.135/+0.126 (Anteil 46%) | p 0.8487 | - - nicht
