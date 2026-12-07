@@ -1,0 +1,18 @@
+r956 - Eroeffnungs-Merkmale | 17 Hypothesen | BH: 6 | BESTANDEN: 4 | p < 0,05: 7
+  ORB x CLV     n 2684 | Sharpe 0.118->0.125 | H1 0.121->0.132 H2 0.116->0.120 | b/nicht +0.460/+0.127 (Anteil 70%) | p 0.0011 | beide BH BESTANDEN
+  KB x GAP      n 1021 | Sharpe 0.080->0.107 | H1 0.046->0.045 H2 0.098->0.137 | b/nicht +0.212/-0.016 (Anteil 46%) | p 0.0023 | - BH nicht
+  KA x GAP      n 1762 | Sharpe 0.082->0.096 | H1 0.042->0.053 H2 0.107->0.122 | b/nicht +0.410/-0.015 (Anteil 66%) | p 0.0071 | beide BH BESTANDEN
+  ORB x GAP     n 2684 | Sharpe 0.118->0.121 | H1 0.121->0.117 H2 0.116->0.123 | b/nicht +0.488/+0.123 (Anteil 65%) | p 0.0123 | - BH nicht
+  KA x CLV      n 1762 | Sharpe 0.082->0.092 | H1 0.042->0.063 H2 0.107->0.111 | b/nicht +0.369/+0.119 (Anteil 59%) | p 0.0238 | beide BH BESTANDEN
+  KB x WICK     n 1021 | Sharpe 0.080->0.097 | H1 0.046->0.060 H2 0.098->0.114 | b/nicht +0.143/+0.041 (Anteil 48%) | p 0.0242 | beide BH BESTANDEN
+  KB x CLV      n 1021 | Sharpe 0.080->0.094 | H1 0.046->0.048 H2 0.098->0.116 | b/nicht +0.186/+0.028 (Anteil 39%) | p 0.0430 | beide - nicht
+  KA x GAPDIR   n 1762 | Sharpe 0.082->0.089 | H1 0.042->0.053 H2 0.107->0.110 | b/nicht +0.463/+0.100 (Anteil 46%) | p 0.0602 | beide - nicht
+  ORB x GAPDIR  n 2684 | Sharpe 0.118->0.118 | H1 0.121->0.114 H2 0.116->0.120 | b/nicht +0.428/+0.299 (Anteil 46%) | p 0.0654 | - - nicht
+  KA x WICK     n 1762 | Sharpe 0.082->0.087 | H1 0.042->0.052 H2 0.107->0.109 | b/nicht +0.358/+0.125 (Anteil 61%) | p 0.0968 | beide - nicht
+  ORB x WICK    n 2684 | Sharpe 0.118->0.116 | H1 0.121->0.121 H2 0.116->0.113 | b/nicht +0.454/+0.195 (Anteil 63%) | p 0.1474 | - - nicht
+  KB x GAPDIR   n 1021 | Sharpe 0.080->0.083 | H1 0.046->0.045 H2 0.098->0.103 | b/nicht +0.132/+0.044 (Anteil 52%) | p 0.2427 | - - nicht
+  V3 x GAP      n 1232 | Sharpe 0.095->0.096 | H1 0.059->0.058 H2 0.101->0.102 | b/nicht +23.531/+19.434 (Anteil 61%) | p 0.5402 | - - nicht
+  KA x RNG      n 1762 | Sharpe 0.082->0.073 | H1 0.042->0.037 H2 0.107->0.094 | b/nicht +0.263/+0.274 (Anteil 62%) | p 0.6939 | - - nicht
+  V3 x RNG      n 1232 | Sharpe 0.095->0.075 | H1 0.059->0.028 H2 0.101->0.082 | b/nicht +17.475/+28.011 (Anteil 58%) | p 0.7731 | - - nicht
+  KB x RNG      n 1021 | Sharpe 0.080->0.066 | H1 0.046->0.033 H2 0.098->0.084 | b/nicht +0.073/+0.104 (Anteil 45%) | p 0.8757 | - - nicht
+  ORB x RNG     n 2684 | Sharpe 0.118->0.103 | H1 0.121->0.115 H2 0.116->0.095 | b/nicht +0.346/+0.378 (Anteil 60%) | p 0.9030 | - - nicht
