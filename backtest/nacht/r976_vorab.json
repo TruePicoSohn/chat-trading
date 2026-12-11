@@ -1,0 +1,16 @@
+{
+  "runde": "r976",
+  "datum": "2026-12-11",
+  "frage": "Neue Daten: VIX-Laufzeitstruktur (FRED VIXCLS, VXVCLS = VIX3M, VXNCLS = Nasdaq-VIX) als adaptiver Regime-Filter fuer ORB 5 Min (alle Tage), ORB nur EFF-Tage, Kern A, Kern B",
+  "daten": "NQ 2010-2018 + MNQ 2019-2026 Minuten; FRED-Schlusswerte, je Trade der letzte Wert VOR dem Handelstag (kein Blick in die Zukunft)",
+  "merkmale": {
+    "H1 ts_back": "VIX/VIX3M > 1 (Backwardation)",
+    "H2 ts_hoch": "VIX/VIX3M > Median der letzten 250 Werte",
+    "H3 vxn_hoch": "VXN > Median der letzten 250 Werte",
+    "H4 vix_sprung": "VIX-Tagesaenderung > +10 %",
+    "H5 vxn_praemie": "VXN - VIX > Median der letzten 250 Werte"
+  },
+  "methode": "adaptiv beidseitig (N = 250 Trades): ist im Fenster mean(R | Merkmal) > mean(R | nicht) -> Gewicht 1,5 fuer Merkmal-Tage und 0,5 sonst, umgekehrt bei <; Gewichte auf Mittel 1 normiert (wie r915); R in Risiko-Einheiten nach Kosten (Kern 1,74 Pkt x f, ORB 1,75 Pkt x f)",
+  "hypothesen": "5 Merkmale x 4 Teile = 20",
+  "bestanden": "Sharpe besser in beiden Haelften (bis 2017 / ab 2018) UND p < 0,05 (gepaarte Differenz) UND BH-FDR q 0,10"
+}
