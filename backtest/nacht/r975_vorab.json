@@ -1,0 +1,10 @@
+{
+  "runde": "r975",
+  "datum": "2026-12-11",
+  "frage": "Eine-Kerze-spaeter-Test (Reel 'Backtest-Bugs'): bleiben Kern A, Kern B und ORB 5 Min (alle Tage und nur EFF-Tage) profitabel, wenn jeder Einstieg eine 1-Min-Kerze spaeter zur Eroeffnung erfolgt (Stop/Ziel-Niveaus wie beim Signal)?",
+  "daten": "NQ 2010-2018 (skaliert wie r604c) und MNQ 2019-2026, Minuten, *_adj",
+  "kosten": "Kern 1,74 Pkt x f je Trade, ORB 1,75 Pkt x f (3,5 $ je MNQ)",
+  "selbsttest": "Verzoegerung 0 muss kand() (r803 BASIS) bzw. r972-ORB exakt nachbilden",
+  "bestanden": "je Teil in BEIDEN Zeitraeumen: PF verzoegert > 1,10 UND Summe verzoegert >= 50 % der Summe ohne Verzoegerung",
+  "kollaps": "PF verzoegert < 1,0 in einem Zeitraum -> Verdacht auf Blick in die Zukunft"
+}
