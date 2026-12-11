@@ -1,0 +1,8 @@
+r977 - kein Trade am Tag nach VIX-Sprung > +10 % (CFD-ORB, HistData 2013-2026)
+  SPXUSD 2013-19: n 749 (Sprung-Tage 66) | R Sprung +0.270 vs uebrige +0.443 | Sharpe alle 0.126 -> ohne Sprung-Tage 0.131
+  SPXUSD 2020-26: n 721 (Sprung-Tage 72) | R Sprung -0.730 vs uebrige +0.264 | Sharpe alle 0.054 -> ohne Sprung-Tage 0.084
+  SPXUSD alle: n 1470 (Sprung-Tage 138) | R Sprung -0.252 vs uebrige +0.356 | Sharpe alle 0.092 -> ohne Sprung-Tage 0.109
+  -> SPXUSD BESTANDEN
+  NSXUSD 2013-19: n 763 (Sprung-Tage 64) | R Sprung +0.911 vs uebrige +0.529 | Sharpe alle 0.158 -> ohne Sprung-Tage 0.151
+  NSXUSD 2020-26: n 747 (Sprung-Tage 72) | R Sprung -0.396 vs uebrige +0.577 | Sharpe alle 0.141 -> ohne Sprung-Tage 0.165
+  NSXUSD alle: n 1510 (Sprung-Tage 136) | R Sprung +0.219 vs uebrige +0.553 | Sharpe alle 0.150 -> ohne Sprung-Tage 0.158

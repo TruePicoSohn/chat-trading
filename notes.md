@@ -311,6 +311,12 @@ Hinweise:
 - MNQ 2019-26: A 95 %, B 87 %, ORB alle 103 %, ORB EFF 109 % der Summe; NQ 2010-18: A 82 %, B 154 %, ORB 65 % / 74 %.
 - Vorab-Kriterium: ORB (alle/EFF) bestanden; Kern A/B nicht bestanden, weil schon OHNE Verzoegerung PF 1,08/1,05 in NQ 2010-18 (bekannt seit r604), nicht wegen der Verzoegerung.
 
+## 6c. r976/r977 VIX-Laufzeitstruktur (FRED, neue Daten, 11.12.2026)
+- r976: VIX/VIX3M, VXN, VXN-Praemie, VIX-Sprung als adaptiver Filter fuer ORB/ORB-EFF/Kern A/Kern B (NQ+MNQ 2010-26): 0/20.
+- Auffaellig: Tag nach VIX-Sprung > +10 % (~9 % der Tage): ORB +0,02 vs +0,35 R, ORB-EFF +0,05 vs +0,53 R, Kern A -0,04 vs +0,09 R.
+- r977 (vorab, CFD 2013-26): SPXUSD-ORB bestanden (Sprung -0,25 vs +0,36 R, Sharpe beide Haelften hoeher); NSXUSD gemischt (2013-19 umgekehrt, 2020-26 bestaetigt).
+- -> Beobachtungsliste, nicht in die Bots. Umsetzung waere einfach (Datum in 'Kein Handel an' / Feiertagsliste eintragen).
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
