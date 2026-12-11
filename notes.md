@@ -306,6 +306,11 @@ Hinweise:
 4. Feiertagsliste der ATAS-Bots vor Ende 2027 verlängern.
 5. Weitere Forschung nur mit neuen Daten (VIX-Laufzeitstruktur, Quartalszahlen-Termine, FRED-Makro) oder eigener konkreter Idee – weitere Kataloge auf denselben Daten bringen nach ~30.000 Varianten nichts mehr.
 
+## 6b. r975 Eine-Kerze-spaeter-Test (11.12.2026, Reel 'Backtest-Bugs')
+- Jeder Einstieg 1 Min spaeter (Niveaus vom Signal): kein Kollaps -> kein Blick-in-die-Zukunft-Fehler.
+- MNQ 2019-26: A 95 %, B 87 %, ORB alle 103 %, ORB EFF 109 % der Summe; NQ 2010-18: A 82 %, B 154 %, ORB 65 % / 74 %.
+- Vorab-Kriterium: ORB (alle/EFF) bestanden; Kern A/B nicht bestanden, weil schon OHNE Verzoegerung PF 1,08/1,05 in NQ 2010-18 (bekannt seit r604), nicht wegen der Verzoegerung.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
