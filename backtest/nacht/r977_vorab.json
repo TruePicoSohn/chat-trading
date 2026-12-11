@@ -1,0 +1,8 @@
+{
+  "runde": "r977",
+  "datum": "2026-12-11",
+  "anlass": "r976: an Tagen nach einem VIX-Sprung (> +10 % am Vortag, ~9 % der Tage) lagen ORB, ORB-EFF und Kern A auf NQ/MNQ nahe 0 R (adaptiver Test nicht bestanden, p 0,01 nur Kern A ohne beide Haelften)",
+  "regel": "feste Regel: kein Trade am Tag nach VIX-Tagesaenderung > +10 % (FRED VIXCLS, Wert vor dem Handelstag)",
+  "pruefung": "andere Instrumente (CFD, HistData): SPXUSD-ORB und NSXUSD-ORB aus nacht/r930b_orb_er.parquet, 2013-2026; gleiche Kalendertage -> nur schwache Unabhaengigkeit",
+  "bestanden": "SPXUSD: mittleres R an Sprung-Tagen < uebrige Tage UND Sharpe ohne Sprung-Tage hoeher in beiden Haelften (2013-2019 / 2020-2026); NSXUSD nur berichtet"
+}

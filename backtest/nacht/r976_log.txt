@@ -1,0 +1,23 @@
+r976 - FRED 2008-12-01 - 2026-12-09 | Anteil Merkmal-Tage: H1 8%, H2 46%, H3 46%, H4 9%, H5 52%
+
+  20 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  Kern A x H4 vix_sprung       n 1596 | Sharpe 0.072->0.088 | H1 -0.019->-0.018 | H2 0.132->0.136 | R Merkmal -0.039 vs nicht +0.094 (Anteil 9%) | p 0.0097 | beide - nicht
+  Kern A x H2 ts_hoch          n 1596 | Sharpe 0.072->0.083 | H1 -0.019->0.008 | H2 0.132->0.133 | R Merkmal +0.094 vs nicht +0.070 (Anteil 48%) | p 0.0351 | beide - nicht
+  ORB alle x H5 vxn_praemie    n 2602 | Sharpe 0.105->0.104 | H1 0.112->0.114 | H2 0.100->0.099 | R Merkmal +0.292 vs nicht +0.347 (Anteil 53%) | p 0.0838 | - - nicht
+  Kern B x H3 vxn_hoch         n 1686 | Sharpe 0.047->0.054 | H1 -0.000->0.035 | H2 0.079->0.067 | R Merkmal +0.143 vs nicht -0.021 (Anteil 46%) | p 0.1289 | - - nicht
+  Kern A x H3 vxn_hoch         n 1596 | Sharpe 0.072->0.076 | H1 -0.019->0.011 | H2 0.132->0.119 | R Merkmal +0.129 vs nicht +0.041 (Anteil 46%) | p 0.1317 | - - nicht
+  Kern A x H5 vxn_praemie      n 1596 | Sharpe 0.072->0.073 | H1 -0.019->0.003 | H2 0.132->0.121 | R Merkmal +0.112 vs nicht +0.049 (Anteil 52%) | p 0.2065 | - - nicht
+  Kern B x H2 ts_hoch          n 1686 | Sharpe 0.047->0.047 | H1 -0.000->0.024 | H2 0.079->0.062 | R Merkmal +0.124 vs nicht -0.002 (Anteil 45%) | p 0.2861 | - - nicht
+  Kern B x H1 ts_back          n 1686 | Sharpe 0.047->0.048 | H1 -0.000->0.008 | H2 0.079->0.067 | R Merkmal +0.049 vs nicht +0.055 (Anteil 6%) | p 0.2933 | - - nicht
+  ORB EFF x H3 vxn_hoch        n 1367 | Sharpe 0.159->0.151 | H1 0.171->0.170 | H2 0.153->0.141 | R Merkmal +0.619 vs nicht +0.337 (Anteil 51%) | p 0.2979 | - - nicht
+  ORB alle x H2 ts_hoch        n 2602 | Sharpe 0.105->0.097 | H1 0.112->0.107 | H2 0.100->0.091 | R Merkmal +0.328 vs nicht +0.308 (Anteil 48%) | p 0.2990 | - - nicht
+  Kern A x H1 ts_back          n 1596 | Sharpe 0.072->0.071 | H1 -0.019->-0.030 | H2 0.132->0.130 | R Merkmal -0.044 vs nicht +0.090 (Anteil 6%) | p 0.3239 | - - nicht
+  ORB alle x H4 vix_sprung     n 2602 | Sharpe 0.105->0.097 | H1 0.112->0.086 | H2 0.100->0.103 | R Merkmal +0.019 vs nicht +0.349 (Anteil 10%) | p 0.5200 | - - nicht
+  ORB EFF x H5 vxn_praemie     n 1367 | Sharpe 0.159->0.144 | H1 0.171->0.154 | H2 0.153->0.139 | R Merkmal +0.563 vs nicht +0.382 (Anteil 54%) | p 0.5511 | - - nicht
+  ORB EFF x H1 ts_back         n 1367 | Sharpe 0.159->0.141 | H1 0.171->0.159 | H2 0.153->0.136 | R Merkmal +0.310 vs nicht +0.493 (Anteil 7%) | p 0.6273 | - - nicht
+  ORB EFF x H2 ts_hoch         n 1367 | Sharpe 0.159->0.137 | H1 0.171->0.166 | H2 0.153->0.122 | R Merkmal +0.524 vs nicht +0.434 (Anteil 50%) | p 0.6612 | - - nicht
+  ORB EFF x H4 vix_sprung      n 1367 | Sharpe 0.159->0.143 | H1 0.171->0.130 | H2 0.153->0.150 | R Merkmal +0.048 vs nicht +0.529 (Anteil 10%) | p 0.6868 | - - nicht
+  Kern B x H4 vix_sprung       n 1686 | Sharpe 0.047->0.034 | H1 -0.000->-0.002 | H2 0.079->0.052 | R Merkmal +0.090 vs nicht +0.051 (Anteil 8%) | p 0.7038 | - - nicht
+  Kern B x H5 vxn_praemie      n 1686 | Sharpe 0.047->0.034 | H1 -0.000->-0.029 | H2 0.079->0.080 | R Merkmal +0.093 vs nicht +0.012 (Anteil 53%) | p 0.7465 | - - nicht
+  ORB alle x H3 vxn_hoch       n 2602 | Sharpe 0.105->0.084 | H1 0.112->0.102 | H2 0.100->0.072 | R Merkmal +0.380 vs nicht +0.258 (Anteil 49%) | p 0.8536 | - - nicht
+  ORB alle x H1 ts_back        n 2602 | Sharpe 0.105->0.086 | H1 0.112->0.086 | H2 0.100->0.086 | R Merkmal +0.135 vs nicht +0.333 (Anteil 8%) | p 0.9413 | - - nicht
