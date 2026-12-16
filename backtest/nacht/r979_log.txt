@@ -67,3 +67,8 @@ ORB S3 C2    n  122 | Stopweite Median  16.38 Pkt (25-75 %: 8.94-27.50) | ohne K
 ORB S3 P99   n  209 | Stopweite Median   1.25 Pkt (25-75 %: 0.50-2.75) | ohne Kosten +0.306 R, PF 1.54
 ORB S3 P999  n  244 | Stopweite Median   3.50 Pkt (25-75 %: 1.75-6.75) | ohne Kosten +0.119 R, PF 1.19
 -> S3-Stops liegen 2-14 Ticks vom Einstieg: Kosten 1,75 Pkt > 1 R; auf 1-Min-Kerzen ist bei so engen Stops die Reihenfolge Stop/Ziel geraten (Reel-Fehler 4) -> Brutto-Plus nicht belastbar.
+
+KORREKTUR 16.12.2026 (Fehlerpruefung): Gleitkomma-Rest bei Gold-Preisen (Tick 0,01) ergab vereinzelt R ~ 1e-13 -> absurde R-Werte
+(Gold NY P99 S3 'R -2729284184'). Jetzt: Trade nur bei R >= 1/2 Tick. Gold neu gerechnet -> nacht/r979_log_Gold_korr.txt:
+Gold NY P99 S3 jetzt n 140, PF 0,18, -1,77 R (vorher 1 Trade mit R ~ 0); alle anderen Gold-Zeilen unveraendert. MNQ betroffen nicht
+(Preise in 0,25-Schritten sind im Rechner exakt). Ergebnis bleibt 0 bestanden.

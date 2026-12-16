@@ -42,7 +42,7 @@ def handel(O, H, L, C, fl, kost, tick):
         for snm, sl, gilt in stops:
             if not gilt or not np.isfinite(sl): continue
             R = d * (e - sl)
-            if R <= 0: continue
+            if R < tick / 2: continue                                          # Gleitkomma-Rest (~1e-13 bei Gold) = kein Risiko -> kein Trade
             x = lauf(O, H, L, C, k0, d, e, sl, e + d * 2 * R, AUS[1])
             out.append(dict(art=f"ORB {snm}", r=(d * (x - e) - kost) / R, **flags))
         for kr in range(kb + 1, min(kb + 4, AUS[1])):                          # Umkehr bei Absorption wie r978
@@ -52,7 +52,7 @@ def handel(O, H, L, C, fl, kost, tick):
                 while k1 < N and np.isnan(O[k1]): k1 += 1
                 if k1 >= AUS[1]: break
                 ext = np.nanmax(H[kb:kr + 1]) if d == 1 else np.nanmin(L[kb:kr + 1]); sl = ext + d * tick; e2 = O[k1]; R = d * (sl - e2)
-                if R > 0:
+                if R >= tick / 2:
                     x = lauf(O, H, L, C, k1, -d, e2, sl, e2 - d * 2 * R, AUS[1])
                     out.append(dict(art="Umkehr", r=(-d * (x - e2) - kost) / R, **flags))
                 break
@@ -107,8 +107,9 @@ SITZ = {"Globex": ("America/New_York", 18, 0, {6, 0, 1, 2, 3}), "Asien": ("Asia/
         "NY": ("America/New_York", 9, 30, {0, 1, 2, 3, 4}), "COMEX": ("America/New_York", 8, 20, {0, 1, 2, 3, 4})}
 MARKT = {"MNQ": ("/home/user/btc/databento/MNQ_trades/20*/*.parquet", 1, ("Globex", "Asien", "London", "NY"), 1.75, 0.25, 30000),
          "Gold": ("/home/user/btc/binance/XAUUSDT_perp_ticks/*.parquet", 10**6, ("Globex", "Asien", "London", "NY", "COMEX"), 0.35, 0.01, 1000)}
+WAHL = [x for x in sys.argv[1:] if x in MARKT] or list(MARKT)
 HYP = []
-for mk, (muster, fak, sitz, kost, tick, minimum) in MARKT.items():
+for mk, (muster, fak, sitz, kost, tick, minimum) in [(k, MARKT[k]) for k in WAHL]:
     ld = Lader(muster, fak); ds = sorted(ld.dat); Z = {s: [] for s in sitz}; hist = {s: collections.deque(maxlen=20) for s in sitz}; nr = {s: 0 for s in sitz}
     q(f"r979 - {mk}: {ds[0]} - {ds[-1]} ({len(ds)} Tagesdateien)")
     for tag in pd.date_range(pd.Timestamp(ds[0]) + pd.Timedelta(days=1), pd.Timestamp(ds[-1]) - pd.Timedelta(days=1), freq="D"):
@@ -134,4 +135,4 @@ H = pd.DataFrame(HYP).sort_values("p").reset_index(drop=True); m = len(H)
 H["bh"] = H.p <= 0.10 * (np.arange(m) + 1) / m; H["bh"] = H.bh[::-1].cummax()[::-1]; H["best"] = H.ok & H.bh
 q(f"\n{m} Hypothesen | Kriterien erfuellt: {int(H.ok.sum())} | BESTANDEN (mit BH): {int(H.best.sum())}")
 for r in H.head(12).itertuples(): q(f"  {r.k:30s} p {r.p:.4f} | {'Kriterien ok' if r.ok else '-'} {'BH' if r.bh else '-'} -> {'BESTANDEN' if r.best else 'nicht'}")
-open("nacht/r979_log.txt", "w").write("\n".join(LOG) + "\n")
+open("nacht/r979_log.txt" if len(WAHL) == len(MARKT) else f"nacht/r979_log_{'_'.join(WAHL)}_korr.txt", "w").write("\n".join(LOG) + "\n")

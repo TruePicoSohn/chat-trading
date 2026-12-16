@@ -48,7 +48,7 @@ def handel(O, H, L, C, flags, rbis, aus, kost, tick):
         e = O[k0]
         for snm, sl in (("S1", RL if d == 1 else RH), ("S2", (RH + RL) / 2)):
             R = d * (e - sl)
-            if R <= 0: continue
+            if R < tick / 2: continue                                          # Gleitkomma-Rest (~1e-13 bei Gold) = kein Risiko -> kein Trade
             x = lauf(O, H, L, C, k0, d, e, sl, e + d * 2 * R, aus[1])
             out.append(dict(art=f"ORB {snm}", r=(d * (x - e) - kost) / R, **big))
         # Umkehr: Fehlausbruch (Schluss zurueck in der Range innerhalb von 3 Kerzen nach dem Ausbruch)
@@ -59,7 +59,7 @@ def handel(O, H, L, C, flags, rbis, aus, kost, tick):
                 while k1 < len(O) and np.isnan(O[k1]): k1 += 1
                 if k1 >= aus[1]: break
                 ext = np.nanmax(H[kb:kr + 1]) if d == 1 else np.nanmin(L[kb:kr + 1]); sl = ext + d * tick; e = O[k1]; R = d * (sl - e)
-                if R > 0:
+                if R >= tick / 2:
                     x = lauf(O, H, L, C, k1, -d, e, sl, e - d * 2 * R, aus[1])
                     out.append(dict(art="Umkehr", r=(-d * (x - e) - kost) / R, **big))
                 break
@@ -98,9 +98,10 @@ def filter_fn(ords, a, n, hist):
         return dict(P99=bool((ords[2][w] > p99).any()), P999=bool((ords[2][w] > p999).any()), C2=bool(d * s2[kb] > c2))
     return ok, fl, (ords[2], np.abs(s2[1:]))
 
+NUR_GOLD = 'gold' in sys.argv[1:]
 # ---------------- MNQ: echte CME-Trades, Range 09:30-09:44, Ausbruch 09:45-11:59, raus 15:55
 Z = []; hist = collections.deque(maxlen=20); nr = 0
-for f in sorted(glob.glob("/home/user/btc/databento/MNQ_trades/20*/*.parquet")):
+for f in ([] if NUR_GOLD else sorted(glob.glob("/home/user/btc/databento/MNQ_trades/20*/*.parquet"))):
     tag = pd.Timestamp(f[-18:-8])
     if tag.day_of_week >= 5: continue
     a = (tag + pd.Timedelta(hours=9, minutes=30)).tz_localize("America/New_York").tz_convert("UTC").value; b = a + 390 * 60 * NS
@@ -115,9 +116,11 @@ for f in sorted(glob.glob("/home/user/btc/databento/MNQ_trades/20*/*.parquet")):
         for x in handel(O, H, L, C, fl, 15, (150, 385), 1.75, 0.25): Z.append(dict(nr=nr, **x))
         nr += 1
     hist.append(h)
-gr = np.concatenate([h[0] for h in hist])
-q(f"r978/r978b - MNQ-Trades {sorted(glob.glob('/home/user/btc/databento/MNQ_trades/20*/*.parquet'))[0][-18:-8]} ... | Schwellen zuletzt: P99 {np.percentile(gr, 99):.0f}, P99,9 {np.percentile(gr, 99.9):.0f} Kontrakte, C2 {np.percentile(np.concatenate([h[1] for h in hist]), 99):.0f} netto")
-HYP = auswerten("MNQ", Z)
+HYP = []
+if not NUR_GOLD:
+  gr = np.concatenate([h[0] for h in hist])
+  q(f"r978/r978b - MNQ-Trades {sorted(glob.glob('/home/user/btc/databento/MNQ_trades/20*/*.parquet'))[0][-18:-8]} ... | Schwellen zuletzt: P99 {np.percentile(gr, 99):.0f}, P99,9 {np.percentile(gr, 99.9):.0f} Kontrakte, C2 {np.percentile(np.concatenate([h[1] for h in hist]), 99):.0f} netto")
+  HYP = auswerten("MNQ", Z)
 
 # ---------------- Gold: Binance XAUUSDT-Perp, Range 18:00-18:59 NY, Ausbruch 19:00-23:59, raus 16:25 NY am Folgetag
 fs = sorted(glob.glob("/home/user/btc/binance/XAUUSDT_perp_ticks/*.parquet"))
@@ -130,7 +133,7 @@ def tagdaten(ds):
         CACHE[ds] = x
     return CACHE[ds]
 q(f"\nGold-Perp (Binance XAUUSDT) {fs[0][-18:-8]} - {fs[-1][-18:-8]}, {len(fs)} Tagesdateien")
-Z = []; hist = collections.deque(maxlen=20); nr = 0; n = 22 * 60 + 25                  # 18:00 NY bis 16:25 NY am Folgetag
+Z = []; hist = collections.deque(maxlen=20); nr = 0; n = 22 * 60 + 26                  # 18:00 NY bis 16:25 NY am Folgetag (Ausstieg Eroeffnung Minute n-1 = 16:25)
 for tag in pd.date_range(pd.Timestamp(fs[0][-18:-8]) + pd.Timedelta(days=1), pd.Timestamp(fs[-1][-18:-8]) - pd.Timedelta(days=1), freq="D"):
     if tag.day_of_week in (4, 5): continue                                 # Sitzung beginnt So-Do 18:00 NY
     a = (tag + pd.Timedelta(hours=18)).tz_localize("America/New_York").tz_convert("UTC").value
@@ -151,4 +154,4 @@ H = pd.DataFrame(HYP).sort_values("p").reset_index(drop=True); m = len(H)
 H["bh"] = H.p <= 0.10 * (np.arange(m) + 1) / m; H["bh"] = H.bh[::-1].cummax()[::-1]; H["best"] = H.ok & H.bh
 q(f"\n{m} Hypothesen | BESTANDEN: {int(H.best.sum())}")
 for r in H.itertuples(): q(f"  {r.k:32s} p {r.p:.4f} | {'Kriterien ok' if r.ok else '-'} {'BH' if r.bh else '-'} -> {'BESTANDEN' if r.best else 'nicht'}")
-open("nacht/r978_log.txt", "w").write("\n".join(LOG) + "\n")
+open("nacht/r978_log_gold_korr.txt" if NUR_GOLD else "nacht/r978_log.txt", "w").write("\n".join(LOG) + "\n")

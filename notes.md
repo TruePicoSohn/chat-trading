@@ -329,6 +329,12 @@ Hinweise:
 - Stop unter dem Big Trade (S3): Stop nur 0,5-3 Pkt (P99) vom Einstieg -> nach Kosten -1 bis -2,4 R je Trade; brutto auf 1-Min-Kerzen nicht belastbar.
 - Nahe dran (nicht bestanden, Mehrfachtest): MNQ Asien P99,9 Stop Mitte (PF 1,15, p 0,035).
 
+## 6f. Fehlerpruefung r975-r979 (16.12.2026)
+- Fehler 1: Gleitkomma-Rest bei Gold (Tick 0,01) -> R ~ 1e-13 -> absurde R-Vielfache (r979 Gold NY S3). Behoben (Trade nur bei R >= 1/2 Tick), Gold neu gerechnet, Ergebnis gleich.
+- Fehler 2: r978 Gold-Zeitausstieg 16:24 statt 16:25 (1 Minute). Behoben, Abweichung <= 0,001 R.
+- Geprueft ohne Befund: Einstieg erst zur naechsten Eroeffnung, Big-Trade-Fenster nur VOR dem Einstieg, Schwellen nur aus Vortagen, FRED-Wert vom Vortag (r976), UTC-Tagesdateien, Hauptkontrakt-Filter (keine Spreads), BH-Verfahren, Selbsttest r975 (Verzoegerung 0 = kand()).
+- Grenze (kein Fehler): 1-Min-Kerzen raten bei sehr engen Stops die Reihenfolge Stop/Ziel (S3 mit 1-3 Pkt Stop).
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.

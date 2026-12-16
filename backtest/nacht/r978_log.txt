@@ -47,3 +47,6 @@ Gold-Perp: 218 Tage mit Ausbruch
   Gold-Perp P99 Umkehr             p 0.9409 | - - -> nicht
   MNQ P99 ORB S1                   p 1.0000 | - - -> nicht
   MNQ P99 ORB S2                   p 1.0000 | - - -> nicht
+
+KORREKTUR 16.12.2026 (Fehlerpruefung): Gold-Zeitausstieg lag 1 Minute zu frueh (16:24 statt 16:25), dazu Schutz gegen Gleitkomma-R
+(wie r979). Gold neu gerechnet -> nacht/r978_log_gold_korr.txt: Abweichungen <= 0,001 R, Ergebnis unveraendert 0 bestanden.

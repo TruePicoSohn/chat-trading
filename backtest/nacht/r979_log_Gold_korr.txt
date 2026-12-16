@@ -1,0 +1,40 @@
+r979 - Gold: 2025-12-11 - 2026-11-18 (343 Tagesdateien)
+
+Gold Globex: 211 Ausbruchstage | ohne Filter: S1 PF 0.79 (-0.135 R), S2 PF 0.83 (-0.122 R)
+  P99  | S1 mit 150 (71%) PF 0.72 -0.18 vs ohne -0.03 p 0.76 | S2 mit 150 (71%) PF 0.85 -0.10 vs ohne -0.17 p 0.37 | Umkehr n 77 PF 0.57 -0.39 p 0.99 | S3 unter Big n 122 PF 0.33 -1.07 R p 1.00 Haelften -1.13/-1.00
+  P999 | S1 mit 43 (20%) PF 0.62 -0.23 vs ohne -0.11 p 0.72 | S2 mit 43 (20%) PF 1.03 +0.02 vs ohne -0.16 p 0.23 | Umkehr n 18 PF 0.45 -0.51 p 0.94 | S3 unter Big n 34 PF 0.75 -0.26 R p 0.71 Haelften -0.84/+0.32
+  C2   | S1 mit 10 (5%) PF 1.85 +0.34 vs ohne -0.16 p 0.13 | S2 mit 10 (5%) PF 2.86 +0.76 vs ohne -0.17 p 0.05 | Umkehr n 2 PF 0.00 -1.15 p 1.00 | S3 unter Big n 8 PF 1.35 +0.24 R p 0.36 Haelften +0.25/+0.19
+
+Gold Asien: 219 Ausbruchstage | ohne Filter: S1 PF 1.12 (+0.074 R), S2 PF 1.26 (+0.164 R)
+  P99  | S1 mit 171 (78%) PF 1.14 +0.08 vs ohne +0.04 p 0.43 | S2 mit 171 (78%) PF 1.32 +0.19 vs ohne +0.06 p 0.29 | Umkehr n 69 PF 1.04 +0.03 p 0.44 | S3 unter Big n 124 PF 0.25 -1.38 R p 1.00 Haelften -0.99/-1.71
+  P999 | S1 mit 63 (29%) PF 0.94 -0.04 vs ohne +0.12 p 0.78 | S2 mit 63 (29%) PF 1.15 +0.09 vs ohne +0.19 p 0.68 | Umkehr n 23 PF 0.89 -0.08 p 0.61 | S3 unter Big n 43 PF 0.96 -0.03 R p 0.55 Haelften +0.07/-0.13
+  C2   | S1 mit 9 (4%) PF 0.26 -0.64 vs ohne +0.10 p 0.97 | S2 mit 9 (4%) PF 0.24 -0.69 vs ohne +0.20 p 0.99 | Umkehr n 4 PF 5.73 +1.20 p 0.10 | S3 unter Big n 8 PF 0.76 -0.17 R p 0.63 Haelften -0.70/+1.43
+
+Gold London: 221 Ausbruchstage | ohne Filter: S1 PF 0.76 (-0.169 R), S2 PF 0.67 (-0.260 R)
+  P99  | S1 mit 170 (77%) PF 0.73 -0.20 vs ohne -0.08 p 0.71 | S2 mit 170 (77%) PF 0.65 -0.27 vs ohne -0.21 p 0.61 | Umkehr n 85 PF 0.54 -0.41 p 1.00 | S3 unter Big n 132 PF 0.18 -1.53 R p 1.00 Haelften -1.35/-1.71
+  P999 | S1 mit 53 (24%) PF 0.73 -0.19 vs ohne -0.16 p 0.55 | S2 mit 53 (24%) PF 0.59 -0.32 vs ohne -0.24 p 0.66 | Umkehr n 25 PF 0.53 -0.41 p 0.93 | S3 unter Big n 43 PF 0.24 -1.05 R p 1.00 Haelften -1.05/-1.05
+  C2   | S1 mit 6 (3%) PF 0.44 -0.41 vs ohne -0.16 p 0.68 | S2 mit 6 (3%) PF 0.92 -0.06 vs ohne -0.27 p 0.38 | Umkehr n 3 PF 0.00 -1.12 p 1.00 | S3 unter Big n 5 PF 0.00 -1.41 R p 1.00 Haelften -1.27/-1.63
+
+Gold NY: 221 Ausbruchstage | ohne Filter: S1 PF 0.88 (-0.066 R), S2 PF 0.94 (-0.037 R)
+  P99  | S1 mit 208 (94%) PF 0.88 -0.07 vs ohne -0.05 p 0.52 | S2 mit 208 (94%) PF 0.93 -0.05 vs ohne +0.10 p 0.63 | Umkehr n 108 PF 0.91 -0.07 p 0.68 | S3 unter Big n 140 PF 0.18 -1.77 R p 1.00 Haelften -2.28/-1.31
+  P999 | S1 mit 103 (47%) PF 0.83 -0.10 vs ohne -0.04 p 0.63 | S2 mit 103 (47%) PF 0.79 -0.15 vs ohne +0.06 p 0.87 | Umkehr n 55 PF 0.73 -0.21 p 0.87 | S3 unter Big n 75 PF 0.22 -1.49 R p 0.99 Haelften -1.51/-1.47
+  C2   | S1 mit 17 (8%) PF 1.28 +0.14 vs ohne -0.08 p 0.25 | S2 mit 17 (8%) PF 0.97 -0.02 vs ohne -0.04 p 0.48 | Umkehr n 8 PF 1.78 +0.41 p 0.24 | S3 unter Big n 14 PF 0.00 -1.18 R p 1.00 Haelften -1.21/-1.13
+
+Gold COMEX: 216 Ausbruchstage | ohne Filter: S1 PF 0.80 (-0.128 R), S2 PF 0.92 (-0.055 R)
+  P99  | S1 mit 186 (86%) PF 0.78 -0.14 vs ohne -0.04 p 0.65 | S2 mit 186 (86%) PF 0.90 -0.07 vs ohne +0.03 p 0.64 | Umkehr n 96 PF 0.82 -0.14 p 0.83 | S3 unter Big n 140 PF 0.25 -1.19 R p 1.00 Haelften -0.74/-1.61
+  P999 | S1 mit 79 (37%) PF 0.96 -0.02 vs ohne -0.19 p 0.17 | S2 mit 79 (37%) PF 1.08 +0.05 vs ohne -0.12 p 0.20 | Umkehr n 37 PF 0.83 -0.13 p 0.71 | S3 unter Big n 62 PF 0.62 -0.34 R p 0.96 Haelften -0.57/-0.11
+  C2   | S1 mit 6 (3%) PF 1.03 +0.01 vs ohne -0.13 p 0.38 | S2 mit 6 (3%) PF 0.44 -0.42 vs ohne -0.04 p 0.76 | Umkehr n 2 PF 1.86 +0.45 p 1.00 | S3 unter Big n 5 PF 3.95 +1.08 R p 0.11 Haelften +1.75/+0.63
+
+60 Hypothesen | Kriterien erfuellt: 1 | BESTANDEN (mit BH): 0
+  Gold Globex C2 ORB S2          p 0.0459 | Kriterien ok - -> nicht
+  Gold Asien C2 Umkehr           p 0.1013 | - - -> nicht
+  Gold COMEX C2 ORB S3           p 0.1069 | - - -> nicht
+  Gold Globex C2 ORB S1          p 0.1308 | - - -> nicht
+  Gold COMEX P999 ORB S1         p 0.1683 | - - -> nicht
+  Gold COMEX P999 ORB S2         p 0.1951 | - - -> nicht
+  Gold Globex P999 ORB S2        p 0.2264 | - - -> nicht
+  Gold NY C2 Umkehr              p 0.2405 | - - -> nicht
+  Gold NY C2 ORB S1              p 0.2548 | - - -> nicht
+  Gold Asien P99 ORB S2          p 0.2853 | - - -> nicht
+  Gold Globex C2 ORB S3          p 0.3578 | - - -> nicht
+  Gold Globex P99 ORB S2         p 0.3746 | - - -> nicht
