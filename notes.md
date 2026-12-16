@@ -323,6 +323,12 @@ Hinweise:
 - Big-Trade P99 je Aggressor-Order filtert nicht (100 % der Tage, P99 = 11 Kontrakte); P99,9 98 %; 2-Min-Netto-Cluster 26 %: kein Vorteil. Umkehr bei Absorption PF 0,92-0,94.
 - Gold: P99 S2 +0,14 vs -0,20 R (p 0,07) knapp nicht. 0/18 bestanden.
 
+## 6e. r979 Big-Trade-ORB zu allen Sitzungen + Stop unter dem Big Trade (16.12.2026)
+- MNQ Globex/Asien/London/NY, Gold (Binance-Perp) Globex/Asien/London/NY/COMEX, Range 15 Min, Ziel 2R: 0/99 bestanden.
+- ORB ohne Filter: MNQ Asien PF 1,07, NY 1,06, London 0,99, Globex 0,86; Gold Asien 1,12/1,26 (S1/S2, 1 Jahr Binance), sonst < 1.
+- Stop unter dem Big Trade (S3): Stop nur 0,5-3 Pkt (P99) vom Einstieg -> nach Kosten -1 bis -2,4 R je Trade; brutto auf 1-Min-Kerzen nicht belastbar.
+- Nahe dran (nicht bestanden, Mehrfachtest): MNQ Asien P99,9 Stop Mitte (PF 1,15, p 0,035).
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
