@@ -1,0 +1,21 @@
+{
+  "runde": "r978",
+  "datum": "2026-12-16",
+  "frage": "Nutzer-Idee: ORB 15 Min mit Ausbruch per 1-Min-Schluss, bestaetigt durch einen Big Trade (Aggressor-Order ueber dem 99. Perzentil) in Ausbruchsrichtung; Stop Range-Gegenrand oder Range-Mitte, Ziel 2R; dazu Umkehr bei Absorption",
+  "daten": {
+    "MNQ": "echte CME-Trades (Databento, jede Fuellung mit Aggressor-Seite), 2024-11-24 bis 2026-11-24, Hauptkontrakt je Tag (meistes Volumen)",
+    "Gold": "Binance XAUUSDT-Perpetual aggTrades mit Aggressor-Seite, 2025-12-11 bis 2026-11-18 (KEIN COMEX-MGC, nur Ersatz)"
+  },
+  "range": {"MNQ": "09:30-09:44 NY (Hoch/Tief der 1-Min-Kerzen)", "Gold": "18:00-18:59 NY (erste Stunde nach Sitzungsbeginn; Annahme fuer 'deine 18-19-Uhr-Range')"},
+  "ausbruch": "erster 1-Min-Schluss ueber dem Range-Hoch (long) bzw. unter dem Range-Tief (short); MNQ 09:45-11:59, Gold 19:00-23:59; hoechstens 1 Trade je Tag; Einstieg zur Eroeffnung der naechsten Minute (kein Blick in die Zukunft)",
+  "big_trade": "Aggressor-Order = Summe aller Fuellungen derselben Seite mit identischem Zeitstempel (MNQ ns, Binance ms). Big = Groesse > 99. Perzentil aller Aggressor-Orders der letzten 20 Handelstage (MNQ 09:30-16:00, Gold ganzer Tag), Tage davor ohne Blick in die Zukunft. Bestaetigt = mindestens ein Big in Ausbruchsrichtung in den 2 Minuten bis zum Ausbruchs-Schluss (Ausbruchskerze + Kerze davor)",
+  "stops": {"S1": "Range-Gegenrand", "S2": "Range-Mitte"},
+  "ziel": "2R ab Einstieg; sonst Zeitausstieg MNQ 15:55, Gold 16:25 NY; Pfad je Minute: Eroeffnung, naeheres Extrem, anderes Extrem (wie r870)",
+  "umkehr_absorption": "Big in Ausbruchsrichtung bestaetigt UND innerhalb der naechsten 3 Minuten schliesst eine 1-Min-Kerze wieder innerhalb der Range -> Einstieg Gegenrichtung zur naechsten Eroeffnung, Stop 1 Tick hinter dem Extrem seit Ausbruch, Ziel 2R; Vergleich: Fehlausbruch OHNE Big",
+  "kosten": "MNQ 1,75 Pkt je Trade (3,5 $), Gold 0,35 $/oz je Trade (MGC-Gebuehr + 1 Tick je Seite)",
+  "hypothesen": {
+    "H1/H2 (MNQ S1/S2), H4/H5 (Gold S1/S2)": "mittleres R bestaetigt > nicht bestaetigt (Welch, einseitig p < 0,05), gleiche Richtung in beiden Haelften (erste/zweite Haelfte der Tage), PF bestaetigt > 1,1",
+    "H3 (MNQ), H6 (Gold) Umkehr": "mittleres R > 0 (p < 0,05), PF > 1,1, beide Haelften > 0"
+  },
+  "bestanden": "Kriterien oben UND BH-FDR q 0,10 ueber 6 Hypothesen"
+}
