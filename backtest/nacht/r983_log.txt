@@ -1,0 +1,17 @@
+r983 - Nasdaq-Deals gepaart: 3227 | Teile {'V3': 1341, 'IBS': 821, 'KB': 577, 'KA': 488} | an Sprung-Folgetagen eroeffnet: {'V3': 135, 'IBS': 128, 'KB': 47, 'KA': 39}
+  KA : Sprung-Folgetag     -82 $/Trade (n 39) vs sonst    +137 $/Trade
+  KB : Sprung-Folgetag    +231 $/Trade (n 47) vs sonst     +69 $/Trade
+  V3 : Sprung-Folgetag     +50 $/Trade (n 135) vs sonst     +28 $/Trade
+  IBS: Sprung-Folgetag      +1 $/Trade (n 128) vs sonst      +7 $/Trade
+  Sprung-Folgetage 2021-26: 135 | ORB dort -8,230 $ (-61/Tag) vs sonst +87/Tag
+
+E0 Endfassung: echte Reihenfolge 48 Starts: Verluste 5/48 | 24 M Median 99,536 $ (4,147 $/Mon) | schlechtester 51,094 $
+   Bootstrap 2021-26: 8,053 $/Mon (4 J.), Konto verloren 11%
+
+N1 ohne Kern A + ORB: echte Reihenfolge 48 Starts: Verluste 5/48 | 24 M Median 103,296 $ (4,304 $/Mon) | schlechtester 55,207 $
+   Bootstrap 2021-26: 8,475 $/Mon (4 J.), Konto verloren 12%
+
+N2 ohne alle Tagesteile: echte Reihenfolge 48 Starts: Verluste 5/48 | 24 M Median 97,722 $ (4,072 $/Mon) | schlechtester 50,591 $
+   Bootstrap 2021-26: 7,900 $/Mon (4 J.), Konto verloren 12%
+  N1 ohne Kern A + ORB: nicht bestanden
+  N2 ohne alle Tagesteile: nicht bestanden

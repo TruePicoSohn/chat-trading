@@ -341,6 +341,12 @@ Hinweise:
 - r981: dieselben Nacht-ORB als Fade: 0/6 (PF 0,62-0,84) -> nachts frisst der Spread beide Richtungen.
 - r982: VIX-Sprung-Regel (kein Handel am Tag nach VIX > +10 %, 9 % der Tage) im Lucid-Plan BESTANDEN (in-sample): v6 Eval 57 -> 64 %, Konto weg 45 -> 37 %, finanziertes Jahr +11.520 -> +12.372 $; alle 3 Zeitraeume besser; 6 von 8 Jahren schlechter an Sprung-Tagen (2019, 2025 nicht). Kandidat: manuell ueber 'Kein Handel an'.
 
+## 6h. r983 VIX-Sprung-Regel im FTMO-100K-Plan (16.12.2026)
+- Basis reproduziert r949 exakt (5/48 Verluste, Median 99.536 $, Bootstrap 8.053 $/Mon, 11 %).
+- N1 (Kern A + ORB an Sprung-Folgetagen aus): echte Reihenfolge Median 103.296 $ (+3,8 %), schlechtester 51.094 -> 55.207 $, Verluste 5/48 gleich; Bootstrap 8.475 $/Mon, aber Verlust 11 -> 12 % -> NICHT bestanden (vorab: Verlust nicht hoeher).
+- N2 (+ Kern B, V3 aus): schlechter - Kern B (+231 vs +69 $/Trade) und V3 (+50 vs +28) laufen an Sprung-Folgetagen sogar besser.
+- Fazit FTMO: Regel nicht einbauen (hoechstens Kern A + ORB, Wirkung klein). Lucid (r982) dagegen deutlich besser.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
