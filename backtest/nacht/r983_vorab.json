@@ -1,0 +1,12 @@
+{
+  "runde": "r983",
+  "datum": "2026-12-16",
+  "frage": "VIX-Sprung-Regel (r976/r977/r982) im FTMO-100K-Plan (EA-Endfassung wie r945/r949: Nasdaq-EA + ORB mit Pfad-Eff.-Gewicht + Kern-A-A1-Gewicht + Gold + BTC + USDJPY + BTC-Long20)",
+  "regel": "am Handelstag nach einer VIX-Tagesaenderung > +10 % (FRED VIXCLS, Wert vor dem Tag) keine Einstiege der Tagesteile",
+  "varianten": {"E0": "Endfassung (wie r949)", "N1": "ohne Kern A (Trades + A1-Gewichtsbeitrag) und ohne ORB an Sprung-Folgetagen (dort wurde der Effekt beobachtet)", "N2": "N1 + ohne Kern B und V3"},
+  "nicht_betroffen": "IBS-Rueckkauf (Einstieg vor dem Kassaschluss des Vortags = vor dem VIX-Schluss), Gold, BTC, USDJPY",
+  "umsetzung": "MT5-Deals NASDAQ_CASH (2026-12-06_FTMO_NASDAQ_CASH...xlsx), Ausstieg <- Einstieg per FIFO wie r836; Einstiegstag NY = Serverzeit - 7 h; entfernt wird der normierte Deal-Betrag (Vantage-Kosten, Naeherung) am Ausstiegstag der Tagesreihe",
+  "simulation": "wie r945 (Bootstrap 1.500 Pfade x 48 Monate, 2021-26) und r949 (echte Reihenfolge, 48 rollende 24-Monats-Starts ab 2021)",
+  "achtung": "Regel stammt aus denselben Jahren (In-Sample)",
+  "bestanden": "echte Reihenfolge: Median-Auszahlung 24 M hoeher UND Starts mit Verlust nicht mehr; Bootstrap: Verlust-Anteil nicht hoeher UND $/Monat nicht niedriger"
+}
