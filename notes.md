@@ -335,6 +335,12 @@ Hinweise:
 - Geprueft ohne Befund: Einstieg erst zur naechsten Eroeffnung, Big-Trade-Fenster nur VOR dem Einstieg, Schwellen nur aus Vortagen, FRED-Wert vom Vortag (r976), UTC-Tagesdateien, Hauptkontrakt-Filter (keine Spreads), BH-Verfahren, Selbsttest r975 (Verzoegerung 0 = kand()).
 - Grenze (kein Fehler): 1-Min-Kerzen raten bei sehr engen Stops die Reihenfolge Stop/Ziel (S3 mit 1-3 Pkt Stop).
 
+## 6g. r980-r982 (16.12.2026)
+- Daten neu aufgebaut (nacht/db_minuten_aus_repo.py): MNQ 2.664.867 / NQ 5.576.992 Minuten, Kern 1.715 / ORB 1.399 Trades = wie frueher.
+- r980: 5-Min-ORB (10R) an Globex 18:00 / Tokio 09:00 / Hongkong 09:30: 0/6 (PF 0,64-0,91 in beiden Zeitraeumen); Kontrolle NY 09:30 PF 1,34/1,35 (ER 1,51/1,49) = bekannt.
+- r981: dieselben Nacht-ORB als Fade: 0/6 (PF 0,62-0,84) -> nachts frisst der Spread beide Richtungen.
+- r982: VIX-Sprung-Regel (kein Handel am Tag nach VIX > +10 %, 9 % der Tage) im Lucid-Plan BESTANDEN (in-sample): v6 Eval 57 -> 64 %, Konto weg 45 -> 37 %, finanziertes Jahr +11.520 -> +12.372 $; alle 3 Zeitraeume besser; 6 von 8 Jahren schlechter an Sprung-Tagen (2019, 2025 nicht). Kandidat: manuell ueber 'Kein Handel an'.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.

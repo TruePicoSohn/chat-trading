@@ -1,0 +1,38 @@
+r972 - MNQ 2019-2026: 1950 Tage | Kern-Trades 1715 | ORB-Trades 1399 (EFF bekannt 100%) | ORB $ je 1 MNQ: Summe +19,285, PF 1.31
+VIX-Sprung-Tage (Folgetag) in 2019-26: 175 von 1950 (9.0%)
+  W0 Kern 3 MNQ (alt)          Summe 2019-26    +87,634 $ | an Sprung-Tagen   -5,492 $ (-31 $/Tag) vs sonst +52 $/Tag
+  W0 ohne VIX-Sprung-Tage      Summe 2019-26    +93,126 $ | an Sprung-Tagen       +0 $ (+0 $/Tag) vs sonst +52 $/Tag
+  W4 v6                        Summe 2019-26    +91,754 $ | an Sprung-Tagen   -5,758 $ (-33 $/Tag) vs sonst +55 $/Tag
+  W4 v6 ohne VIX-Sprung-Tage   Summe 2019-26    +97,512 $ | an Sprung-Tagen       +0 $ (+0 $/Tag) vs sonst +55 $/Tag
+
+2019-26:
+  W0 Kern 3 MNQ (alt)          | Eval bestanden  46% (Median   25 Tage) | finanziert: Jahr Median  +10,972 $, Konto weg im Jahr  63%
+  W0 ohne VIX-Sprung-Tage      | Eval bestanden  50% (Median   27 Tage) | finanziert: Jahr Median  +11,740 $, Konto weg im Jahr  57%
+  W4 v6                        | Eval bestanden  57% (Median   35 Tage) | finanziert: Jahr Median  +11,520 $, Konto weg im Jahr  45%
+  W4 v6 ohne VIX-Sprung-Tage   | Eval bestanden  64% (Median   38 Tage) | finanziert: Jahr Median  +12,372 $, Konto weg im Jahr  37%
+
+2019-22:
+  W0 Kern 3 MNQ (alt)          | Eval bestanden  38% (Median   30 Tage) | finanziert: Jahr Median   +4,897 $, Konto weg im Jahr  75%
+  W0 ohne VIX-Sprung-Tage      | Eval bestanden  43% (Median   34 Tage) | finanziert: Jahr Median   +6,657 $, Konto weg im Jahr  67%
+  W4 v6                        | Eval bestanden  52% (Median   43 Tage) | finanziert: Jahr Median   +7,728 $, Konto weg im Jahr  52%
+  W4 v6 ohne VIX-Sprung-Tage   | Eval bestanden  60% (Median   48 Tage) | finanziert: Jahr Median   +9,197 $, Konto weg im Jahr  38%
+
+2023-26:
+  W0 Kern 3 MNQ (alt)          | Eval bestanden  53% (Median   21 Tage) | finanziert: Jahr Median  +17,408 $, Konto weg im Jahr  50%
+  W0 ohne VIX-Sprung-Tage      | Eval bestanden  56% (Median   23 Tage) | finanziert: Jahr Median  +17,365 $, Konto weg im Jahr  47%
+  W4 v6                        | Eval bestanden  62% (Median   30 Tage) | finanziert: Jahr Median  +15,581 $, Konto weg im Jahr  39%
+  W4 v6 ohne VIX-Sprung-Tage   | Eval bestanden  66% (Median   32 Tage) | finanziert: Jahr Median  +15,781 $, Konto weg im Jahr  34%
+
+  W0 ohne VIX-Sprung-Tage: BESTANDEN (Eval hoeher UND Konto-weg niedriger in allen drei Zeitraeumen)
+
+  W4 v6 ohne VIX-Sprung-Tage: BESTANDEN (Eval hoeher UND Konto-weg niedriger in allen drei Zeitraeumen)
+
+W4 je Jahr an Sprung-Folgetagen:
+  2019: 18 Tage    +271 $ (  +15/Tag, sonst   +6)
+  2020: 22 Tage  -1,189 $ (  -54/Tag, sonst   -7)
+  2021: 24 Tage  -1,483 $ (  -62/Tag, sonst  +68)
+  2022: 24 Tage  -3,136 $ ( -131/Tag, sonst  +84)
+  2023: 13 Tage    -131 $ (  -10/Tag, sonst  +29)
+  2024: 20 Tage  -1,205 $ (  -60/Tag, sonst  +45)
+  2025: 26 Tage  +2,388 $ (  +92/Tag, sonst  +79)
+  2026: 28 Tage  -1,274 $ (  -45/Tag, sonst +130)
