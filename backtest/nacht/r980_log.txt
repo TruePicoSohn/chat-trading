@@ -1,0 +1,24 @@
+  NQ 2010-18 NY (Kontrolle)  alle: n 1475 | PF 1.34 (+0.299 R) | doppelte Kosten PF 1.23 (+0.217 R)
+  NQ 2010-18 NY (Kontrolle)  ER  : n  963 | PF 1.51 (+0.439 R) | doppelte Kosten PF 1.38 (+0.356 R)
+  NQ 2010-18 Globex          alle: n 1440 | PF 0.72 (-0.312 R) | doppelte Kosten PF 0.57 (-0.573 R)
+  NQ 2010-18 Globex          ER  : n  932 | PF 0.64 (-0.394 R) | doppelte Kosten PF 0.51 (-0.652 R)
+  NQ 2010-18 Tokio           alle: n 1089 | PF 0.79 (-0.231 R) | doppelte Kosten PF 0.62 (-0.502 R)
+  NQ 2010-18 Tokio           ER  : n  765 | PF 0.80 (-0.220 R) | doppelte Kosten PF 0.63 (-0.489 R)
+  NQ 2010-18 Hongkong        alle: n  976 | PF 0.76 (-0.265 R) | doppelte Kosten PF 0.61 (-0.518 R)
+  NQ 2010-18 Hongkong        ER  : n  678 | PF 0.82 (-0.198 R) | doppelte Kosten PF 0.66 (-0.450 R)
+  MNQ 2019-26 NY (Kontrolle)  alle: n 1420 | PF 1.35 (+0.309 R) | doppelte Kosten PF 1.23 (+0.222 R)
+  MNQ 2019-26 NY (Kontrolle)  ER  : n  882 | PF 1.49 (+0.425 R) | doppelte Kosten PF 1.36 (+0.337 R)
+  MNQ 2019-26 Globex          alle: n 1450 | PF 0.86 (-0.149 R) | doppelte Kosten PF 0.69 (-0.385 R)
+  MNQ 2019-26 Globex          ER  : n  937 | PF 0.80 (-0.207 R) | doppelte Kosten PF 0.64 (-0.444 R)
+  MNQ 2019-26 Tokio           alle: n 1234 | PF 0.86 (-0.150 R) | doppelte Kosten PF 0.68 (-0.407 R)
+  MNQ 2019-26 Tokio           ER  : n  849 | PF 0.87 (-0.134 R) | doppelte Kosten PF 0.70 (-0.388 R)
+  MNQ 2019-26 Hongkong        alle: n 1013 | PF 0.89 (-0.115 R) | doppelte Kosten PF 0.71 (-0.364 R)
+  MNQ 2019-26 Hongkong        ER  : n  785 | PF 0.91 (-0.093 R) | doppelte Kosten PF 0.73 (-0.337 R)
+
+6 Hypothesen | BESTANDEN: 0
+  Hongkong ER      PF 0.82 n 678 | PF 0.91 n 785 | p 0.9648 | - - -> nicht
+  Tokio ER         PF 0.80 n 765 | PF 0.87 n 849 | p 0.9916 | - - -> nicht
+  Hongkong alle    PF 0.76 n 976 | PF 0.89 n 1013 | p 0.9978 | - - -> nicht
+  Tokio alle       PF 0.79 n 1089 | PF 0.86 n 1234 | p 0.9990 | - - -> nicht
+  Globex alle      PF 0.72 n 1440 | PF 0.86 n 1450 | p 1.0000 | - - -> nicht
+  Globex ER        PF 0.64 n 932 | PF 0.80 n 937 | p 1.0000 | - - -> nicht

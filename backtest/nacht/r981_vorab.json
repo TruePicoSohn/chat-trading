@@ -1,0 +1,9 @@
+{
+  "runde": "r981",
+  "datum": "2026-12-16",
+  "anlass": "r980: 5-Min-ORB an Globex/Tokio/Hongkong in BEIDEN Zeitraeumen negativ (PF 0,64-0,91) -> Gegenrichtung pruefen. ACHTUNG: aus denselben Daten abgeleitet, daher nur schwacher Beleg; bei Bestehen vor Einsatz unabhaengige Bestaetigung (anderer Index) noetig",
+  "regel": "Signal wie r980 (Koerper Minuten 0-4 > 0,05 ATR); Einstieg GEGEN den Koerper zur Eroeffnung Minute 5; Stop 1,0 ATR (= Ziel des ORB), Ziel 0,1 ATR (= Stop des ORB); Zeitausstieg Minute 385; R = 1,0 ATR",
+  "kosten": "1,75 Pkt x f je Trade (und doppelt berichtet)",
+  "hypothesen": "Globex, Tokio, Hongkong x {alle, ER > Mittel} = 6; NY als Kontrolle (muss negativ sein)",
+  "bestanden": "PF nach Kosten > 1,10 in NQ 2010-18 UND MNQ 2019-26, p < 0,05, BH q 0,10"
+}
