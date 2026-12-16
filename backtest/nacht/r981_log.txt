@@ -1,0 +1,24 @@
+  NQ 2010-18 NY (Kontrolle)  alle: n 1475 | PF 0.62 (-0.046 R) | doppelte Kosten PF 0.56 (-0.055 R)
+  NQ 2010-18 NY (Kontrolle)  ER  : n  963 | PF 0.55 (-0.060 R) | doppelte Kosten PF 0.49 (-0.069 R)
+  NQ 2010-18 Globex          alle: n 1440 | PF 0.76 (-0.021 R) | doppelte Kosten PF 0.48 (-0.047 R)
+  NQ 2010-18 Globex          ER  : n  932 | PF 0.84 (-0.012 R) | doppelte Kosten PF 0.53 (-0.038 R)
+  NQ 2010-18 Tokio           alle: n 1089 | PF 0.67 (-0.031 R) | doppelte Kosten PF 0.41 (-0.058 R)
+  NQ 2010-18 Tokio           ER  : n  765 | PF 0.67 (-0.032 R) | doppelte Kosten PF 0.41 (-0.059 R)
+  NQ 2010-18 Hongkong        alle: n  976 | PF 0.73 (-0.024 R) | doppelte Kosten PF 0.47 (-0.049 R)
+  NQ 2010-18 Hongkong        ER  : n  678 | PF 0.68 (-0.031 R) | doppelte Kosten PF 0.44 (-0.056 R)
+  MNQ 2019-26 NY (Kontrolle)  alle: n 1420 | PF 0.61 (-0.048 R) | doppelte Kosten PF 0.54 (-0.057 R)
+  MNQ 2019-26 NY (Kontrolle)  ER  : n  882 | PF 0.55 (-0.060 R) | doppelte Kosten PF 0.49 (-0.069 R)
+  MNQ 2019-26 Globex          alle: n 1450 | PF 0.66 (-0.032 R) | doppelte Kosten PF 0.44 (-0.056 R)
+  MNQ 2019-26 Globex          ER  : n  937 | PF 0.71 (-0.027 R) | doppelte Kosten PF 0.47 (-0.050 R)
+  MNQ 2019-26 Tokio           alle: n 1234 | PF 0.64 (-0.036 R) | doppelte Kosten PF 0.41 (-0.062 R)
+  MNQ 2019-26 Tokio           ER  : n  849 | PF 0.63 (-0.037 R) | doppelte Kosten PF 0.40 (-0.063 R)
+  MNQ 2019-26 Hongkong        alle: n 1013 | PF 0.62 (-0.038 R) | doppelte Kosten PF 0.41 (-0.063 R)
+  MNQ 2019-26 Hongkong        ER  : n  785 | PF 0.62 (-0.040 R) | doppelte Kosten PF 0.41 (-0.064 R)
+
+6 Hypothesen | BESTANDEN: 0
+  Globex ER        PF 0.84 n 932 | PF 0.71 n 937 | p 0.9993 | - - -> nicht
+  Hongkong ER      PF 0.68 n 678 | PF 0.62 n 785 | p 1.0000 | - - -> nicht
+  Hongkong alle    PF 0.73 n 976 | PF 0.62 n 1013 | p 1.0000 | - - -> nicht
+  Tokio ER         PF 0.67 n 765 | PF 0.63 n 849 | p 1.0000 | - - -> nicht
+  Globex alle      PF 0.76 n 1440 | PF 0.66 n 1450 | p 1.0000 | - - -> nicht
+  Tokio alle       PF 0.67 n 1089 | PF 0.64 n 1234 | p 1.0000 | - - -> nicht

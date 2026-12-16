@@ -1,0 +1,9 @@
+{
+  "runde": "r982",
+  "datum": "2026-12-16",
+  "frage": "Beobachtung r976/r977 (Tag nach VIX-Sprung > +10 % ~ 0 R) praktisch: was bringt 'an diesen Tagen kein Handel' im Lucid-50K-Plan (v6 = W4) und beim alten Plan (W0)?",
+  "regel": "kein Kern- und kein ORB-Trade am Handelstag nach einer VIX-Tagesaenderung > +10 % (FRED VIXCLS, letzter Wert VOR dem Handelstag)",
+  "simulation": "wie r973 (10-Tage-Bloecke, 10.000 Pfade, Eval 120 Tage / Ziel 3.000 / Deckel 1.150 / Grenze 2.000 trailing; finanziert 252 Tage), aber gleiche Zufallsbloecke fuer alle Varianten (gemeinsame Zufallszahlen)",
+  "achtung": "Regel aus denselben MNQ-Daten 2019-26 beobachtet (r976) -> In-Sample; nur als Entscheidungshilfe",
+  "bestanden": "Eval bestanden hoeher UND Konto weg im finanzierten Jahr niedriger in 2019-26, 2019-22 UND 2023-26"
+}
