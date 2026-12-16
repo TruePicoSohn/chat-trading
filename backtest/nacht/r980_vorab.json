@@ -1,0 +1,12 @@
+{
+  "runde": "r980",
+  "datum": "2026-12-16",
+  "frage": "Traegt der bewaehrte 5-Min-ORB (Koerper > 0,05 ATR, Einstieg Minute 5, Stop 0,1 ATR, Ziel 10R) auch an den Abend-/Asien-Eroeffnungen? (r933 testete nur 03:00/08:30/10:00/14:00 NY; r979 MNQ Asien 15-Min-ORB 1:2 PF 1,07 in 2 Jahren)",
+  "sitzungen": {"Globex": "18:00 America/New_York (So-Do)", "Tokio": "09:00 Asia/Tokyo (Mo-Fr)", "Hongkong": "09:30 Asia/Hong_Kong (Mo-Fr)", "Kontrolle NY": "09:30 America/New_York (Mo-Fr), keine Hypothese, muss das bekannte ORB-Ergebnis zeigen"},
+  "regeln": "Fenster 390 Min ab Sitzungsbeginn; Range = Minuten 0-4 (mind. 4 Kerzen, erste in Minute 0); Koerper = Schluss Minute 4 - Eroeffnung Minute 0; |Koerper| > 0,05 x ATR; ATR = Mittel der Fenster-Spannen (Hoch-Tief) der letzten 14 Sitzungen mit >= 250 Kerzen; Einstieg Eroeffnung Minute 5 (sonst naechste Kerze bis Minute 7), Stop 0,1 ATR, Ziel 10R, Zeitausstieg Minute 385; Pfad je Minute wie r978",
+  "filter_ER": "Pfad-Effizienz der Minuten 0-4 (|Koerper| / (|C0-O0| + Summe |dC|)) > Mittel der letzten 20 Sitzungen",
+  "kosten": "1,75 Pkt x f (f = Jahresmedian Kurs / 20.000 bei NQ, 1 bei MNQ); zusaetzlich berichtet mit doppelten Kosten (Nachtspreads)",
+  "zeitraeume": {"Entwicklung": "NQ 2010-2018", "Pruefung": "MNQ 2019-2026"},
+  "hypothesen": "3 Sitzungen x {alle Tage, nur ER > Mittel} = 6",
+  "bestanden": "PF nach Kosten > 1,10 in BEIDEN Zeitraeumen UND mittleres R > 0 mit p < 0,05 (einseitig, beide Zeitraeume zusammen) UND BH-FDR q 0,10; n >= 200 je Zeitraum"
+}
