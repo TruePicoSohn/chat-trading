@@ -1,0 +1,11 @@
+{
+  "runde": "r978b",
+  "datum": "2026-12-16",
+  "anlass": "r978 (P99 je Aggressor-Order) filtert auf MNQ nicht: in 2 Minuten um den Ausbruch gab es an 100 % der 490 Ausbruchstage eine Order > P99 (P99 = 11 Kontrakte) -> Filter wirkungslos. Gold lief wegen Speichermangel nicht durch (Lauf wird je Sitzung wiederholt, Regeln unveraendert).",
+  "zusaetzliche_definitionen": {
+    "P999": "mindestens eine Aggressor-Order > 99,9. Perzentil (letzte 20 Tage) in Ausbruchsrichtung in den 2 Minuten bis zum Ausbruchs-Schluss",
+    "C2": "Aggressor-Cluster = Netto-Aggressor-Volumen (Kaeufe - Verkaeufe) der Ausbruchskerze + Kerze davor; bestaetigt, wenn in Ausbruchsrichtung > 99. Perzentil von |Netto 2 Min| aller 2-Min-Fenster der letzten 20 Tage (MNQ 09:30-16:00, Gold ganze Sitzung)"
+  },
+  "sonst": "alles wie r978 (Range, Ausbruch, Einstieg, Stops S1/S2, Ziel 2R, Umkehr, Kosten, Kriterien)",
+  "hypothesen": "je Filter (P999, C2) x Markt (MNQ, Gold) x {ORB S1, ORB S2, Umkehr} = 12; BH-FDR q 0,10 ueber alle 18 (inkl. r978 P99)"
+}
