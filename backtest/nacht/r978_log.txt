@@ -1,0 +1,49 @@
+r978/r978b - MNQ-Trades 2024-11-24 ... | Schwellen zuletzt: P99 11, P99,9 37 Kontrakte, C2 3126 netto
+
+MNQ: 490 Tage mit Ausbruch
+  ORB S1 ohne Filter: n 490, PF 1.05, +0.025 R je Trade
+  ORB S2 ohne Filter: n 490, PF 0.94, -0.042 R je Trade
+  P99  ORB S1: mit Big n 490 (100%), PF 1.05, +0.025 R | ohne Big n 0, PF 0.00, +nan R | p 1.000 | Haelften Diff +nan/+nan
+  P99  ORB S2: mit Big n 490 (100%), PF 0.94, -0.042 R | ohne Big n 0, PF 0.00, +nan R | p 1.000 | Haelften Diff +nan/+nan
+  P99  Umkehr bei Absorption: n 248, PF 0.92, -0.060 R, p 0.747, Haelften -0.152/+0.029 | Fehlausbruch ohne Big: n 0, PF 0.00, +nan R
+  P999 ORB S1: mit Big n 479 (98%), PF 1.05, +0.025 R | ohne Big n 11, PF 1.09, +0.040 R | p 0.517 | Haelften Diff -0.123/+0.409
+  P999 ORB S2: mit Big n 479 (98%), PF 0.93, -0.048 R | ohne Big n 11, PF 1.35, +0.202 R | p 0.705 | Haelften Diff -0.638/+0.918
+  P999 Umkehr bei Absorption: n 243, PF 0.93, -0.050 R, p 0.708, Haelften -0.119/+0.015 | Fehlausbruch ohne Big: n 5, PF 0.41, -0.534 R
+  C2   ORB S1: mit Big n 126 (26%), PF 1.01, +0.007 R | ohne Big n 364, PF 1.07, +0.032 R | p 0.585 | Haelften Diff -0.156/+0.104
+  C2   ORB S2: mit Big n 126 (26%), PF 0.85, -0.100 R | ohne Big n 364, PF 0.97, -0.022 R | p 0.713 | Haelften Diff -0.171/+0.008
+  C2   Umkehr bei Absorption: n 56, PF 0.94, -0.046 R, p 0.593, Haelften -0.099/+0.020 | Fehlausbruch ohne Big: n 192, PF 0.91, -0.064 R
+
+Gold-Perp (Binance XAUUSDT) 2025-12-11 - 2026-11-18, 343 Tagesdateien
+
+Gold-Perp: 218 Tage mit Ausbruch
+  ORB S1 ohne Filter: n 218, PF 0.94, -0.039 R je Trade
+  ORB S2 ohne Filter: n 218, PF 1.11, +0.068 R je Trade
+  P99  ORB S1: mit Big n 173 (79%), PF 0.99, -0.006 R | ohne Big n 45, PF 0.77, -0.170 R | p 0.239 | Haelften Diff +0.124/+0.208
+  P99  ORB S2: mit Big n 173 (79%), PF 1.22, +0.139 R | ohne Big n 45, PF 0.73, -0.202 R | p 0.074 | Haelften Diff +0.377/+0.300
+  P99  Umkehr bei Absorption: n 79, PF 0.69, -0.265 R, p 0.941, Haelften -0.140/-0.408 | Fehlausbruch ohne Big: n 22, PF 0.20, -0.912 R
+  P999 ORB S1: mit Big n 60 (28%), PF 0.87, -0.083 R | ohne Big n 158, PF 0.97, -0.023 R | p 0.615 | Haelften Diff +0.146/-0.322
+  P999 ORB S2: mit Big n 60 (28%), PF 0.81, -0.135 R | ohne Big n 158, PF 1.23, +0.146 R | p 0.907 | Haelften Diff +0.232/-0.881
+  P999 Umkehr bei Absorption: n 25, PF 1.06, +0.042 R, p 0.447, Haelften -0.151/+0.386 | Fehlausbruch ohne Big: n 76, PF 0.44, -0.553 R
+  C2   ORB S1: mit Big n 12 (6%), PF 1.72, +0.347 R | ohne Big n 206, PF 0.91, -0.062 R | p 0.183 | Haelften Diff +0.537/+0.026
+  C2   ORB S2: mit Big n 12 (6%), PF 0.66, -0.256 R | ohne Big n 206, PF 1.14, +0.087 R | p 0.794 | Haelften Diff -0.013/-1.206
+  C2   Umkehr bei Absorption: n 4, PF 0.52, -0.445 R, p 0.693, Haelften -0.066/-1.583 | Fehlausbruch ohne Big: n 97, PF 0.56, -0.404 R
+
+18 Hypothesen | BESTANDEN: 0
+  Gold-Perp P99 ORB S2             p 0.0736 | - - -> nicht
+  Gold-Perp C2 ORB S1              p 0.1826 | - - -> nicht
+  Gold-Perp P99 ORB S1             p 0.2391 | - - -> nicht
+  Gold-Perp P999 Umkehr            p 0.4466 | - - -> nicht
+  MNQ P999 ORB S1                  p 0.5174 | - - -> nicht
+  MNQ C2 ORB S1                    p 0.5847 | - - -> nicht
+  MNQ C2 Umkehr                    p 0.5934 | - - -> nicht
+  Gold-Perp P999 ORB S1            p 0.6145 | - - -> nicht
+  Gold-Perp C2 Umkehr              p 0.6926 | - - -> nicht
+  MNQ P999 ORB S2                  p 0.7053 | - - -> nicht
+  MNQ P999 Umkehr                  p 0.7085 | - - -> nicht
+  MNQ C2 ORB S2                    p 0.7135 | - - -> nicht
+  MNQ P99 Umkehr                   p 0.7465 | - - -> nicht
+  Gold-Perp C2 ORB S2              p 0.7941 | - - -> nicht
+  Gold-Perp P999 ORB S2            p 0.9075 | - - -> nicht
+  Gold-Perp P99 Umkehr             p 0.9409 | - - -> nicht
+  MNQ P99 ORB S1                   p 1.0000 | - - -> nicht
+  MNQ P99 ORB S2                   p 1.0000 | - - -> nicht

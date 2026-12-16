@@ -317,6 +317,12 @@ Hinweise:
 - r977 (vorab, CFD 2013-26): SPXUSD-ORB bestanden (Sprung -0,25 vs +0,36 R, Sharpe beide Haelften hoeher); NSXUSD gemischt (2013-19 umgekehrt, 2020-26 bestaetigt).
 - -> Beobachtungsliste, nicht in die Bots. Umsetzung waere einfach (Datum in 'Kein Handel an' / Feiertagsliste eintragen).
 
+## 6d. r978/r978b Big-Trade-ORB (Nutzer-Idee, 16.12.2026)
+- ORB 15 Min (09:30-09:44), Ausbruch per 1-Min-Schluss, Stop Range-Rand (S1) / Mitte (S2), Ziel 2R; echte MNQ-Trades 2024-11..2026-11 (490 Ausbruchstage); Gold = Binance XAUUSDT-Perp 18:00-18:59 NY (218 Tage).
+- Basis MNQ: S1 PF 1,05 (+0,03 R), S2 PF 0,94 -> der 15-Min-ORB mit 1:2 ist auf MNQ 2024-26 kaum profitabel (unser 5-Min-ORB mit 10R: PF 1,3-1,6).
+- Big-Trade P99 je Aggressor-Order filtert nicht (100 % der Tage, P99 = 11 Kontrakte); P99,9 98 %; 2-Min-Netto-Cluster 26 %: kein Vorteil. Umkehr bei Absorption PF 0,92-0,94.
+- Gold: P99 S2 +0,14 vs -0,20 R (p 0,07) knapp nicht. 0/18 bestanden.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
