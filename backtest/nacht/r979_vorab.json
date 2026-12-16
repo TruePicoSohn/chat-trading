@@ -1,0 +1,17 @@
+{
+  "runde": "r979",
+  "datum": "2026-12-16",
+  "frage": "Big-Trade-ORB (r978/r978b) zu allen Sitzungs-Eroeffnungen: Globex-Start, Asien, London, New York (+ COMEX fuer Gold)",
+  "maerkte": {"MNQ": "echte CME-Trades 2024-11..2026-11 (Hauptkontrakt je Fenster)", "Gold": "Binance XAUUSDT-Perp 2025-12..2026-11 (Ersatz, kein COMEX)"},
+  "sitzungen": {
+    "Globex": "18:00 America/New_York (So-Do)",
+    "Asien": "09:00 Asia/Tokyo (Mo-Fr Tokio)",
+    "London": "08:00 Europe/London (Mo-Fr)",
+    "NY": "09:30 America/New_York (Mo-Fr) - fuer MNQ schon in r978, hier nur Gold",
+    "COMEX": "08:20 America/New_York (Mo-Fr) - nur Gold"
+  },
+  "regeln": "je Sitzung: Range = erste 15 Minuten; Ausbruch per 1-Min-Schluss in Minute 15-149; Einstieg naechste Eroeffnung; Stop S1 Gegenrand / S2 Mitte; Ziel 2R; Zeitausstieg Minute 385; Umkehr bei Absorption wie r978; Filter P99 / P999 / C2 wie r978b, Schwellen aus den letzten 20 Tagen DESSELBEN Sitzungsfensters (385 Min)",
+  "kosten": "MNQ 1,75 Pkt, Gold 0,35 $/oz je Trade",
+  "hypothesen": "MNQ 3 Sitzungen + Gold 5 Sitzungen = 8 x 9 (3 Filter x ORB S1/ORB S2/Umkehr) = 72; Kriterien wie r978; BH-FDR q 0,10 ueber alle 72",
+  "hinweis": "r932/r933: ORB ohne Filter zu anderen Uhrzeiten und auf Gold schon 0/10 -> Erwartung niedrig"
+}
