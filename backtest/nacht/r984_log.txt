@@ -1,0 +1,16 @@
+r984 - Gold M5-Zonen (HistData 1-Min), Kosten 0.35 $/oz je Teil | Zonen-Trades 25327
+
+Entwicklung 2013-19: n 14260 (2037/Jahr)
+  H1 einzeln, Ziel 2R:      PF 0.39 | -0.684 R/Trade | Treffer 32%
+  H2 Nachkaufen 3 Teile:    PF 0.41 | -0.815 R (Gesamtrisiko) | Teile gefuellt im Schnitt 2.56
+  Kontrolle gespiegelt (H1): PF 0.39 | -0.669 R | echt - gespiegelt -0.015 R
+
+Pruefung 2020-26: n 10710 (1530/Jahr)
+  H1 einzeln, Ziel 2R:      PF 0.64 | -0.303 R/Trade | Treffer 33%
+  H2 Nachkaufen 3 Teile:    PF 0.72 | -0.268 R (Gesamtrisiko) | Teile gefuellt im Schnitt 2.53
+  Kontrolle gespiegelt (H1): PF 0.64 | -0.304 R | echt - gespiegelt +0.001 R
+
+H1: nicht bestanden (PF > 1,1 beide Zeitraeume: False, echt > gespiegelt p 0.491) | H2: nicht bestanden
+
+Hinweis: Kontrolle (Spiegel) wurde vor der Auswertung korrigiert - erste Fassung fuellte den Spiegel zur Eroeffnung der Beruehrungsminute
+(vor der Zonenberuehrung = Blick in die Zukunft, ergab faelschlich PF 1,33/1,12). Jetzt Einstieg zur naechsten Minute. H1/H2 unveraendert.

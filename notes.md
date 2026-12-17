@@ -347,6 +347,11 @@ Hinweise:
 - N2 (+ Kern B, V3 aus): schlechter - Kern B (+231 vs +69 $/Trade) und V3 (+50 vs +28) laufen an Sprung-Folgetagen sogar besser.
 - Fazit FTMO: Regel nicht einbauen (hoechstens Kern A + ORB, Wirkung klein). Lucid (r982) dagegen deutlich besser.
 
+## 6i. r984 Reel DhBMVRdy8Gz: Gold-M5-Zonen mit Nachkaufen (17.12.2026)
+- Reel: Gold M5, Indikator-Zonen (Regel unbekannt, kein Ton/Text), Kauf/Verkauf in der Zone, Nachkaufen 0,02 Lot, Ziel Gegen-Zone; KI-Sprecherin, Werbung.
+- Auslegung klassische Angebots-/Nachfragezone (Impuls >= 1,5 ATR, letzte Gegenkerze), HistData 2013-26, 25.327 Trades: einzeln PF 0,39 / 0,64, Nachkaufen PF 0,41 / 0,72.
+- Gegenrichtung genauso schlecht (Differenz -0,015 / +0,001 R) -> Zonen haben KEINE Richtungsaussage; Verlust = Kosten. Eigener Kontrollfehler (Spiegel-Fuellung vor Beruehrung) vor Auswertung behoben.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
