@@ -1,0 +1,8 @@
+{
+  "runde": "r985",
+  "datum": "2026-12-17",
+  "frage": "US500-ORB + leichte Eroeffnung (r930, im Plan abgelehnt: Verlust 11 -> 19 % bei 0,10 %) zusammen mit der VIX-Sprung-Regel (r977 auf US500 bestanden) - passt er jetzt in den FTMO-100K-Plan?",
+  "varianten": {"E0": "EA-Endfassung (r949)", "U05": "+ US500-ORB 0,05 % ohne VIX-Regel", "U05V": "+ US500-ORB 0,05 %, nicht am Tag nach VIX-Sprung > +10 %", "U10": "0,10 % ohne", "U10V": "0,10 % mit VIX-Regel"},
+  "simulation": "wie r983 (echte Reihenfolge 48 Starts x 24 Monate ab 2021; Bootstrap 1.500 x 48 Monate 2021-26)",
+  "bestanden": "je Variante gegen E0: echte Reihenfolge Median hoeher UND Starts mit Verlust nicht mehr; Bootstrap Verlust-Anteil nicht hoeher UND $/Monat nicht niedriger"
+}
