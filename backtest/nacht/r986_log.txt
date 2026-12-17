@@ -1,0 +1,26 @@
+r972 - MNQ 2019-2026: 1950 Tage | Kern-Trades 1715 | ORB-Trades 1399 (EFF bekannt 100%) | ORB $ je 1 MNQ: Summe +19,285, PF 1.31
+VIX-Sprung-Tage (Folgetag) in 2019-26: 175 von 1950 (9.0%)
+
+2019-26:
+  Sperre 300 $ + VIX                     | Eval bestanden  62% | finanziert: Jahr Median  +11,476 $, Konto weg  40% | Summe   +90,997 $
+  Sperre 450 $ + VIX                     | Eval bestanden  63% | finanziert: Jahr Median  +12,241 $, Konto weg  37% | Summe   +96,651 $
+  Sperre 600 $ + VIX                     | Eval bestanden  64% | finanziert: Jahr Median  +12,372 $, Konto weg  37% | Summe   +97,512 $
+  Sperre 900 $ + VIX                     | Eval bestanden  64% | finanziert: Jahr Median  +12,364 $, Konto weg  37% | Summe   +97,406 $
+  Kontrolle: Sperre 600, ohne VIX (= W4) | Eval bestanden  57% | finanziert: Jahr Median  +11,520 $, Konto weg  45% | Summe   +91,754 $
+
+2019-22:
+  Sperre 300 $ + VIX                     | Eval bestanden  57% | finanziert: Jahr Median   +8,669 $, Konto weg  42% | Summe   +33,148 $
+  Sperre 450 $ + VIX                     | Eval bestanden  60% | finanziert: Jahr Median   +9,256 $, Konto weg  38% | Summe   +35,131 $
+  Sperre 600 $ + VIX                     | Eval bestanden  60% | finanziert: Jahr Median   +9,197 $, Konto weg  38% | Summe   +34,957 $
+  Sperre 900 $ + VIX                     | Eval bestanden  60% | finanziert: Jahr Median   +9,112 $, Konto weg  39% | Summe   +34,681 $
+  Kontrolle: Sperre 600, ohne VIX (= W4) | Eval bestanden  52% | finanziert: Jahr Median   +7,728 $, Konto weg  52% | Summe   +29,421 $
+
+2023-26:
+  Sperre 300 $ + VIX                     | Eval bestanden  63% | finanziert: Jahr Median  +14,601 $, Konto weg  37% | Summe   +57,849 $
+  Sperre 450 $ + VIX                     | Eval bestanden  66% | finanziert: Jahr Median  +15,540 $, Konto weg  35% | Summe   +61,520 $
+  Sperre 600 $ + VIX                     | Eval bestanden  66% | finanziert: Jahr Median  +15,781 $, Konto weg  34% | Summe   +62,555 $
+  Sperre 900 $ + VIX                     | Eval bestanden  66% | finanziert: Jahr Median  +15,845 $, Konto weg  34% | Summe   +62,725 $
+  Kontrolle: Sperre 600, ohne VIX (= W4) | Eval bestanden  62% | finanziert: Jahr Median  +15,581 $, Konto weg  39% | Summe   +62,334 $
+  Sperre 300 $ + VIX: nicht bestanden gegen Sperre 600 $ + VIX
+  Sperre 450 $ + VIX: nicht bestanden gegen Sperre 600 $ + VIX
+  Sperre 900 $ + VIX: nicht bestanden gegen Sperre 600 $ + VIX

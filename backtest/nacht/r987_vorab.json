@@ -1,0 +1,14 @@
+{
+  "runde": "r987",
+  "datum": "2026-12-17",
+  "frage": "Weitere FRED-Tagesdaten (neu) als adaptiver Regime-Filter fuer ORB alle / ORB EFF / Kern A / Kern B (wie r976)",
+  "merkmale": {
+    "H1 zins_sprung": "10-jaehrige US-Rendite (DGS10) Tagesaenderung >= +0,10 Prozentpunkte",
+    "H2 kredit_sprung": "Baa-Aufschlag (BAA10Y) Tagesaenderung >= +0,05 Prozentpunkte",
+    "H3 dollar_sprung": "Dollar-Index breit (DTWEXBGS) Tagesaenderung >= +0,5 %",
+    "H4 kurve_invers": "Zinskurve 10J-2J (T10Y2Y) < 0"
+  },
+  "methode": "wie r976: je Trade der letzte FRED-Wert VOR dem Handelstag; adaptiv beidseitig N = 250, Gewichte 1,5/0,5 auf Mittel 1 normiert; NQ 2010-18 + MNQ 2019-26",
+  "hypothesen": "4 Merkmale x 4 Teile = 16",
+  "bestanden": "Sharpe besser in beiden Haelften (bis 2017 / ab 2018) UND p < 0,05 UND BH-FDR q 0,10"
+}

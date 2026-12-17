@@ -352,6 +352,11 @@ Hinweise:
 - Auslegung klassische Angebots-/Nachfragezone (Impuls >= 1,5 ATR, letzte Gegenkerze), HistData 2013-26, 25.327 Trades: einzeln PF 0,39 / 0,64, Nachkaufen PF 0,41 / 0,72.
 - Gegenrichtung genauso schlecht (Differenz -0,015 / +0,001 R) -> Zonen haben KEINE Richtungsaussage; Verlust = Kosten. Eigener Kontrollfehler (Spiegel-Fuellung vor Beruehrung) vor Auswertung behoben.
 
+## 6j. r985-r987 (17.12.2026)
+- r985: US500-ORB im FTMO-Plan auch mit VIX-Regel 0/4 (0,05 %: Verlust 11 -> 14-15 %, 0,10 %: 19 %) -> bleibt draussen.
+- r986: Lucid-Kern-Tagessperre 300/450/600/900 $ (mit VIX-Regel): 600 $ bleibt (300 schlechter, 450/900 gleich). Kontrolle bestaetigt r982 (57 -> 64 % Eval).
+- r987: FRED Zins-/Kredit-/Dollar-Sprung, inverse Zinskurve als adaptiver Filter: 0/16.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.

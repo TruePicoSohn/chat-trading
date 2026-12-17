@@ -1,0 +1,19 @@
+r987 - FRED 2009-06-01 - 2026-12-16 | Anteil Merkmal-Tage: H1 4%, H2 3%, H3 6%, H4 12%
+
+  16 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  ORB alle x H2 kredit_sprung  n 2602 | Sharpe 0.105->0.106 | H1 0.112->0.105 | H2 0.100->0.107 | R Merkmal +0.390 vs nicht +0.315 (Anteil 3%) | p 0.0428 | - - nicht
+  Kern A x H4 kurve_invers     n 1596 | Sharpe 0.072->0.080 | H1 -0.019->-0.019 | H2 0.132->0.137 | R Merkmal +0.162 vs nicht +0.069 (Anteil 13%) | p 0.0564 | - - nicht
+  Kern A x H3 dollar_sprung    n 1596 | Sharpe 0.072->0.072 | H1 -0.019->-0.001 | H2 0.132->0.106 | R Merkmal +0.177 vs nicht +0.076 (Anteil 5%) | p 0.2011 | - - nicht
+  ORB EFF x H2 kredit_sprung   n 1367 | Sharpe 0.159->0.149 | H1 0.171->0.173 | H2 0.153->0.137 | R Merkmal +0.850 vs nicht +0.469 (Anteil 3%) | p 0.2298 | - - nicht
+  ORB EFF x H4 kurve_invers    n 1367 | Sharpe 0.159->0.154 | H1 0.171->0.171 | H2 0.153->0.145 | R Merkmal +0.270 vs nicht +0.515 (Anteil 15%) | p 0.2583 | - - nicht
+  ORB alle x H3 dollar_sprung  n 2602 | Sharpe 0.105->0.097 | H1 0.112->0.112 | H2 0.100->0.087 | R Merkmal +0.294 vs nicht +0.319 (Anteil 5%) | p 0.2983 | - - nicht
+  Kern B x H2 kredit_sprung    n 1686 | Sharpe 0.047->0.047 | H1 -0.000->-0.002 | H2 0.079->0.077 | R Merkmal +0.327 vs nicht +0.047 (Anteil 3%) | p 0.3175 | - - nicht
+  Kern B x H3 dollar_sprung    n 1686 | Sharpe 0.047->0.046 | H1 -0.000->0.013 | H2 0.079->0.070 | R Merkmal +0.089 vs nicht +0.053 (Anteil 5%) | p 0.3279 | - - nicht
+  Kern B x H4 kurve_invers     n 1686 | Sharpe 0.047->0.048 | H1 -0.000->-0.000 | H2 0.079->0.077 | R Merkmal +0.050 vs nicht +0.055 (Anteil 14%) | p 0.3375 | - - nicht
+  ORB alle x H1 zins_sprung    n 2602 | Sharpe 0.105->0.095 | H1 0.112->0.102 | H2 0.100->0.090 | R Merkmal +0.517 vs nicht +0.310 (Anteil 3%) | p 0.4392 | - - nicht
+  ORB EFF x H1 zins_sprung     n 1367 | Sharpe 0.159->0.143 | H1 0.171->0.156 | H2 0.153->0.136 | R Merkmal +0.601 vs nicht +0.475 (Anteil 4%) | p 0.4905 | - - nicht
+  ORB EFF x H3 dollar_sprung   n 1367 | Sharpe 0.159->0.139 | H1 0.171->0.163 | H2 0.153->0.125 | R Merkmal +0.440 vs nicht +0.482 (Anteil 6%) | p 0.7192 | - - nicht
+  ORB alle x H4 kurve_invers   n 2602 | Sharpe 0.105->0.097 | H1 0.112->0.112 | H2 0.100->0.087 | R Merkmal +0.107 vs nicht +0.351 (Anteil 14%) | p 0.8222 | - - nicht
+  Kern B x H1 zins_sprung      n 1686 | Sharpe 0.047->0.034 | H1 -0.000->-0.002 | H2 0.079->0.065 | R Merkmal -0.015 vs nicht +0.057 (Anteil 4%) | p 0.8430 | - - nicht
+  Kern A x H2 kredit_sprung    n 1596 | Sharpe 0.072->0.052 | H1 -0.019->-0.021 | H2 0.132->0.105 | R Merkmal +0.101 vs nicht +0.081 (Anteil 4%) | p 0.9137 | - - nicht
+  Kern A x H1 zins_sprung      n 1596 | Sharpe 0.072->0.041 | H1 -0.019->-0.011 | H2 0.132->0.091 | R Merkmal +0.043 vs nicht +0.083 (Anteil 4%) | p 0.9952 | - - nicht
