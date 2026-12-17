@@ -1,0 +1,12 @@
+{
+  "runde": "r984",
+  "datum": "2026-12-17",
+  "quelle": "Instagram-Reel DhBMVRdy8Gz (xadia.kareem): Gold M5, vorgezeichnete Kauf-/Verkaufszonen (Indikator unbekannt, kein Ton/Text), Einstieg in der Zone, Nachkaufen mit 0,02 Lot, Ziel Gegen-Zone",
+  "auslegung": "uebliche Angebots-/Nachfragezone: Impulskerze M5 mit |Koerper| >= 1,5 x ATR14(M5); Zone = letzte Gegenkerze in den 3 Kerzen davor (Hoch-Tief), Hoehe 0,1-1,5 ATR, Kurs bei Entstehung jenseits der Zone; gueltig 24 h bis zur ersten Beruehrung",
+  "H1_einzeln": "Limit an der nahen Zonenkante, Stop ferne Kante -/+ 0,25 ATR, Ziel 2R, Zeitausstieg 24 h bzw. vor Wochenend-/Datenluecken > 60 Min",
+  "H2_nachkaufen": "3 gleiche Teile als Limits an naher Kante, Mitte, ferner Kante (wie im Video), gleicher Stop, Ziel = naher Einstieg + 2R; Ergebnis in Einheiten des Gesamtrisikos der gefuellten Teile",
+  "kontrolle": "H1 gespiegelt (Gegenrichtung, gleicher Einstiegspreis, gleiches R, Ziel 2R): Zonenrichtung muss besser sein als die Gegenrichtung",
+  "daten": "HistData XAUUSD 1-Min (Bid), Entwicklung 2013-2019, Pruefung 2020-2026; Pfad je Minute Eroeffnung -> naeheres Extrem -> anderes Extrem -> Schluss",
+  "kosten": "0,35 $/oz je Teil und Runde",
+  "bestanden": "PF nach Kosten > 1,10 in BEIDEN Zeitraeumen UND (nur H1) mittleres R echt - gespiegelt > 0 mit p < 0,05 (gepaart) im Pruefzeitraum; BH q 0,10 ueber 2"
+}
