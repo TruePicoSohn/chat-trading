@@ -1,0 +1,10 @@
+r985 - US500-ORB 1470 Trades, an VIX-Sprung-Folgetagen 138 (-0.252 R vs sonst +0.356 R)
+E0   : echt 48 Starts Verluste 5/48, 24 M Median 99,536 $, schlechtester 51,094 $ | Bootstrap 8,053 $/Mon, Verlust 11%
+U05  : echt 48 Starts Verluste 6/48, 24 M Median 96,841 $, schlechtester 49,994 $ | Bootstrap 8,156 $/Mon, Verlust 15%
+U05V : echt 48 Starts Verluste 6/48, 24 M Median 95,561 $, schlechtester 50,543 $ | Bootstrap 8,216 $/Mon, Verlust 14%
+U10  : echt 48 Starts Verluste 8/48, 24 M Median 96,011 $, schlechtester 38,546 $ | Bootstrap 8,311 $/Mon, Verlust 19%
+U10V : echt 48 Starts Verluste 9/48, 24 M Median 97,300 $, schlechtester 39,227 $ | Bootstrap 8,497 $/Mon, Verlust 19%
+  U05: nicht bestanden
+  U05V: nicht bestanden
+  U10: nicht bestanden
+  U10V: nicht bestanden

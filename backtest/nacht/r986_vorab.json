@@ -1,0 +1,9 @@
+{
+  "runde": "r986",
+  "datum": "2026-12-17",
+  "frage": "Lucid 50K, v6 (W4) mit VIX-Sprung-Regel (r982): bringt eine andere Kern-Tagessperre (geschlossener Tagesverlust in $) mehr bestandene Evals und weniger verlorene Konten?",
+  "varianten": "Sperre 300 / 450 / 600 (bisher, = 100 Pkt x 3 MNQ) / 900 $ - jeweils mit VIX-Regel; ORB-Teil unveraendert",
+  "simulation": "wie r982 (gleiche Zufallsbloecke, Eval 120 Tage / Ziel 3.000 / Deckel 1.150 / Grenze 2.000; finanziert 252 Tage)",
+  "achtung": "In-Sample, Sperre wirkt nur auf Kern-Trades (Reihenfolge je Tag nach Einstiegsminute)",
+  "bestanden": "eine Sperre != 600 ist besser als 600 bei Eval UND Konto-weg in 2019-26, 2019-22 UND 2023-26"
+}
