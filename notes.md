@@ -362,6 +362,11 @@ Hinweise:
 - Kleine Ziele: 0,02 ATR (~5 Pkt) trifft 91/84 %, Ergebnis nach Kosten aber -0,02/-0,06 R; auch mit Stop 0,25 ATR (96 % Treffer) negativ. 10R bleibt klar am besten (+0,43/+0,23 R).
 - Tick-Pruefung 378 Tage: Trefferquoten 1-Min = Ticks (max. 1 Pp Abweichung) -> Minuten-Backtest fuer ORB genau.
 
+## 6l. r989 Stop/Ziel-Raster alle Bots, '70-80 % Treffer und profitabel?' (20.12.2026)
+- ORB, Kern A, Kern B (NQ 2010-18 Suche / MNQ 2019-26 Pruefung), Gold-Nacht (2013-19 / 2020-26), je 20 Kombinationen: ALLE Kombinationen mit >= 70 % Treffern liegen bei -0,05 bis +0,02 R nach Kosten.
+- Einziger Kandidat (Kern A Stop 1,0 / Ziel 0,2 ATR, 75 %, +0,019 R) faellt in der Pruefung auf +0,001 R -> 0 bestanden.
+- Plus nur bei grossen Zielen/niedriger Trefferquote (ORB 10R bleibt bestes). Beobachtung (nicht vorab): Gold-Nacht Stop 0,5 / Ziel 0,5 ATR +0,14 / +0,13 R in beiden Zeitraeumen -> evtl. eigener Test gegen GNF ohne Ziel.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
