@@ -1,0 +1,11 @@
+{
+  "runde": "r993",
+  "datum": "2026-12-20",
+  "idee": "Quartalszahlen der Nasdaq-Schwergewichte (neu): Termine aus SEC-EDGAR 8-K Punkt 2.02 mit Annahmezeit; Reaktionstag = erster Kassatag danach (nach 16:00 ET -> naechster Handelstag, vor 09:30 -> derselbe Tag)",
+  "werte": "AAPL, MSFT, AMZN, GOOGL (vor 2015 Google Inc.), META, NVDA, TSLA, NFLX, AVGO (vorher Avago/Broadcom Ltd.), INTC",
+  "H1_filter": "Reaktionstag als adaptiver Filter (Methode r976) fuer ORB alle / ORB EFF / Kern A / Kern B",
+  "H2_gap_fortsetzung": "nur Reaktionstage: |Luecke 16:00 Vortag -> 09:30| > 0,1 ATR -> 09:35 in Lueckenrichtung, Stop 0,1 ATR, Ziel 1,0 ATR, raus 15:55",
+  "H3_gap_fade": "wie H2, aber gegen die Luecke",
+  "zeitraeume": "NQ 2010-18 / MNQ 2019-26; Kosten 1,75 Pkt x f",
+  "bestanden": "H1 wie r976 (beide Haelften, p < 0,05, BH); H2/H3: PF > 1,15 in beiden Zeitraeumen UND p < 0,05; BH q 0,10 ueber alle 6"
+}
