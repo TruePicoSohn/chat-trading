@@ -1,0 +1,19 @@
+r992 - OPEX 194 Termine 2010-06 - 2026-11 | Anteil Merkmal-Tage: H1 5%, H2 23%, H3 23%
+
+  12 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  Kern A x H2 opex_woche       n 1594 | Sharpe 0.073->0.073 | H1 -0.017->0.017 | H2 0.132->0.103 | R Merkmal +0.135 vs nicht +0.067 (Anteil 22%) | p 0.2151 | - - nicht
+  Kern A x H1 opex_tag         n 1594 | Sharpe 0.073->0.069 | H1 -0.017->0.007 | H2 0.132->0.106 | R Merkmal +0.180 vs nicht +0.077 (Anteil 5%) | p 0.3039 | - - nicht
+  Kern B x H2 opex_woche       n 1680 | Sharpe 0.047->0.047 | H1 0.001->0.004 | H2 0.079->0.079 | R Merkmal +0.037 vs nicht +0.060 (Anteil 23%) | p 0.3115 | beide - nicht
+  Kern B x H3 woche_danach     n 1680 | Sharpe 0.047->0.046 | H1 0.001->0.019 | H2 0.079->0.069 | R Merkmal -0.003 vs nicht +0.070 (Anteil 22%) | p 0.3645 | - - nicht
+  ORB alle x H3 woche_danach   n 2602 | Sharpe 0.105->0.096 | H1 0.112->0.110 | H2 0.100->0.086 | R Merkmal +0.274 vs nicht +0.330 (Anteil 22%) | p 0.3769 | - - nicht
+  ORB EFF x H3 woche_danach    n 1367 | Sharpe 0.159->0.145 | H1 0.171->0.168 | H2 0.153->0.132 | R Merkmal +0.466 vs nicht +0.483 (Anteil 23%) | p 0.3787 | - - nicht
+  Kern B x H1 opex_tag         n 1680 | Sharpe 0.047->0.044 | H1 0.001->-0.029 | H2 0.079->0.095 | R Merkmal +0.038 vs nicht +0.055 (Anteil 4%) | p 0.4458 | - - nicht
+  ORB alle x H2 opex_woche     n 2602 | Sharpe 0.105->0.093 | H1 0.112->0.099 | H2 0.100->0.093 | R Merkmal +0.281 vs nicht +0.328 (Anteil 22%) | p 0.5189 | - - nicht
+  ORB EFF x H1 opex_tag        n 1367 | Sharpe 0.159->0.135 | H1 0.171->0.156 | H2 0.153->0.123 | R Merkmal +0.982 vs nicht +0.461 (Anteil 4%) | p 0.5929 | - - nicht
+  ORB EFF x H2 opex_woche      n 1367 | Sharpe 0.159->0.141 | H1 0.171->0.149 | H2 0.153->0.138 | R Merkmal +0.400 vs nicht +0.502 (Anteil 22%) | p 0.6633 | - - nicht
+  Kern A x H3 woche_danach     n 1594 | Sharpe 0.073->0.056 | H1 -0.017->-0.018 | H2 0.132->0.110 | R Merkmal +0.081 vs nicht +0.082 (Anteil 23%) | p 0.8159 | - - nicht
+  ORB alle x H1 opex_tag       n 2602 | Sharpe 0.105->0.078 | H1 0.112->0.077 | H2 0.100->0.079 | R Merkmal +0.488 vs nicht +0.310 (Anteil 4%) | p 0.9652 | - - nicht
+
+Teil 2 - Wochen-Bot (Wochenergebnis NQ in %, Montag 09:30 -> Freitag 16:00):
+  W1 long OPEX-Woche: NQ 2010-18: +0.075 % vs andere Wochen +0.117 % (n 103) | MNQ 2019-26: -0.233 % vs andere Wochen +0.342 % (n 91) | p 0.9651 -> nicht bestanden
+  W2 short Woche nach OPEX: NQ 2010-18: -0.280 % vs andere Wochen -0.067 % (n 102) | MNQ 2019-26: -0.424 % vs andere Wochen -0.171 % (n 90) | p 0.9379 -> nicht bestanden
