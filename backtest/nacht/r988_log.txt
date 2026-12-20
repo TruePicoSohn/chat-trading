@@ -1,0 +1,43 @@
+r988 - MNQ ORB-Trades 1399 (2019-26), ATR im Mittel 253 Pkt (2019-22 210, 2023-26 293)
+
+Teil 1 - Wie weit laeuft der Kurs nach dem Einstieg MINDESTENS in Trade-Richtung? (Anteil der Trades, der die Hoehe erreicht)
+  bis 15:55, ohne Stop      : erreicht in 95 % der Trades 0.047 ATR | 90 %: 0.085 | 80 %: 0.154 | 50 %: 0.419 ATR
+  bevor Stop 0,1 ATR faellt : erreicht in 95 % der Trades 0.009 ATR | 90 %: 0.015 | 80 %: 0.030 | 50 %: 0.117 ATR
+  in Punkten (bis 15:55, ohne Stop): 95 % 9.5 | 90 % 17.2 | 80 % 32.8 | 50 % 98.0 Pkt
+
+Teil 2 - Ziel-Raster (Ergebnis je Trade in Stop-Einheiten R nach 1,75 Pkt Kosten; Treffer = Ziel vor Stop/Zeit)
+  Stop 0.10 ATR, Ziel 0.02 ATR (=  0.2R): Treffer  91% /  84% | -0.019 / -0.064 R je Trade | je 0,1-ATR-Risiko -0.019 / -0.064
+  Stop 0.10 ATR, Ziel 0.05 ATR (=  0.5R): Treffer  72% /  67% | -0.026 / -0.068 R je Trade | je 0,1-ATR-Risiko -0.026 / -0.068
+  Stop 0.10 ATR, Ziel 0.10 ATR (=  1.0R): Treffer  57% /  49% | +0.030 / -0.079 R je Trade | je 0,1-ATR-Risiko +0.030 / -0.079
+  Stop 0.10 ATR, Ziel 0.20 ATR (=  2.0R): Treffer  39% /  35% | +0.068 / -0.017 R je Trade | je 0,1-ATR-Risiko +0.068 / -0.017
+  Stop 0.10 ATR, Ziel 0.30 ATR (=  3.0R): Treffer  32% /  29% | +0.169 / +0.086 R je Trade | je 0,1-ATR-Risiko +0.169 / +0.086
+  Stop 0.10 ATR, Ziel 0.50 ATR (=  5.0R): Treffer  20% /  19% | +0.194 / +0.172 R je Trade | je 0,1-ATR-Risiko +0.194 / +0.172
+  Stop 0.10 ATR, Ziel 1.00 ATR (= 10.0R): Treffer   7% /   6% | +0.428 / +0.233 R je Trade | je 0,1-ATR-Risiko +0.428 / +0.233   <- jetzt (10R)
+  Stop 0.25 ATR, Ziel 0.02 ATR (=  0.1R): Treffer  96% /  93% | -0.012 / -0.023 R je Trade | je 0,1-ATR-Risiko -0.029 / -0.057
+  Stop 0.25 ATR, Ziel 0.05 ATR (=  0.2R): Treffer  86% /  84% | -0.011 / -0.015 R je Trade | je 0,1-ATR-Risiko -0.028 / -0.037
+  Stop 0.25 ATR, Ziel 0.10 ATR (=  0.4R): Treffer  76% /  73% | +0.017 / -0.008 R je Trade | je 0,1-ATR-Risiko +0.041 / -0.020
+  Stop 0.25 ATR, Ziel 0.20 ATR (=  0.8R): Treffer  59% /  56% | +0.015 / -0.017 R je Trade | je 0,1-ATR-Risiko +0.038 / -0.042
+  Stop 0.25 ATR, Ziel 0.30 ATR (=  1.2R): Treffer  48% /  46% | +0.027 / +0.029 R je Trade | je 0,1-ATR-Risiko +0.068 / +0.072
+  Stop 0.25 ATR, Ziel 0.50 ATR (=  2.0R): Treffer  31% /  32% | +0.045 / +0.070 R je Trade | je 0,1-ATR-Risiko +0.112 / +0.175
+  Stop 0.25 ATR, Ziel 1.00 ATR (=  4.0R): Treffer  10% /  10% | +0.134 / +0.091 R je Trade | je 0,1-ATR-Risiko +0.335 / +0.226
+
+  Vergleich gegen jetzt (10R) bei GLEICHEM Risiko je Trade (Ergebnis je 0,1-ATR-Risiko), 2019-22 / 2023-26:
+    s0.1_z0.02  : -0.019 / -0.064 vs +0.428 / +0.233 | p 1.0000 
+    s0.1_z0.05  : -0.026 / -0.068 vs +0.428 / +0.233 | p 1.0000 
+    s0.1_z0.1   : +0.030 / -0.079 vs +0.428 / +0.233 | p 1.0000 
+    s0.1_z0.2   : +0.068 / -0.017 vs +0.428 / +0.233 | p 1.0000 
+    s0.1_z0.3   : +0.169 / +0.086 vs +0.428 / +0.233 | p 0.9987 
+    s0.1_z0.5   : +0.194 / +0.172 vs +0.428 / +0.233 | p 0.9980 
+    s0.25_z0.02 : -0.029 / -0.057 vs +0.428 / +0.233 | p 1.0000 
+    s0.25_z0.05 : -0.028 / -0.037 vs +0.428 / +0.233 | p 1.0000 
+    s0.25_z0.1  : +0.041 / -0.020 vs +0.428 / +0.233 | p 0.9999 
+    s0.25_z0.2  : +0.038 / -0.042 vs +0.428 / +0.233 | p 0.9999 
+    s0.25_z0.3  : +0.068 / +0.072 vs +0.428 / +0.233 | p 0.9987 
+    s0.25_z0.5  : +0.112 / +0.175 vs +0.428 / +0.233 | p 0.9861 
+    s0.25_z1.0  : +0.335 / +0.226 vs +0.428 / +0.233 | p 0.7312 
+
+Teil 3 - Tick-Pruefung, 378 Tage 2024-11..2026-11: Trefferquote Ziel-vor-Stop 1-Min-Rechnung vs echte Ticks
+  Stop 0.1 ATR - Ziel 0.02: 81%/81% | 0.05: 66%/66% | 0.1: 49%/49% | 0.2: 36%/35% | 0.3: 30%/30% | 0.5: 20%/20% | 1.0: 6%/7%
+  Stop 0.25 ATR - Ziel 0.02: 93%/93% | 0.05: 85%/85% | 0.1: 73%/73% | 0.2: 57%/57% | 0.3: 47%/47% | 0.5: 32%/32% | 1.0: 10%/10%
+
+Ergebnis: keine Ziel/Stop-Kombination schlaegt 10R (vorab-Kriterium)

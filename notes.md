@@ -357,6 +357,11 @@ Hinweise:
 - r986: Lucid-Kern-Tagessperre 300/450/600/900 $ (mit VIX-Regel): 600 $ bleibt (300 schlechter, 450/900 gleich). Kontrolle bestaetigt r982 (57 -> 64 % Eval).
 - r987: FRED Zins-/Kredit-/Dollar-Sprung, inverse Zinskurve als adaptiver Filter: 0/16.
 
+## 6k. r988 ORB-Zielhoehe 'fast immer erreicht' (20.12.2026)
+- MNQ 2019-26, 1.399 ORB-Trades: ohne Stop erreichen 95 % mind. 0,047 ATR (~9,5 Pkt), 90 % 0,085 ATR (~17 Pkt); VOR dem Stop 0,1 ATR nur 0,009 ATR (~2 Pkt).
+- Kleine Ziele: 0,02 ATR (~5 Pkt) trifft 91/84 %, Ergebnis nach Kosten aber -0,02/-0,06 R; auch mit Stop 0,25 ATR (96 % Treffer) negativ. 10R bleibt klar am besten (+0,43/+0,23 R).
+- Tick-Pruefung 378 Tage: Trefferquoten 1-Min = Ticks (max. 1 Pp Abweichung) -> Minuten-Backtest fuer ORB genau.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
