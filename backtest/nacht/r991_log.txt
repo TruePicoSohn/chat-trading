@@ -1,0 +1,7 @@
+r991 - Gold-Nacht (ALT, q > 0,5), Stop 0,5 ATR: ohne Ziel (jetzt) vs Ziel 0,5 ATR; Ergebnis je Trade in R nach Kosten
+  Gold 2013-19                 n  107 | ohne Ziel PF 1.43 +0.132 R | mit Ziel PF 1.47 +0.138 R | Differenz +0.006 R, p 0.4510
+  Gold 2020-26                 n  138 | ohne Ziel PF 1.84 +0.270 R | mit Ziel PF 1.41 +0.125 R | Differenz -0.145 R, p 0.9935
+  Gold gesamt                  n  245 | ohne Ziel PF 1.67 +0.210 R | mit Ziel PF 1.43 +0.131 R | Differenz -0.079 R, p 0.9806
+  Silber 2013-26 (Gegenprobe)  n  186 | ohne Ziel PF 1.00 -0.002 R | mit Ziel PF 0.88 -0.049 R | Differenz -0.047 R, p 0.8488
+
+r991: nicht bestanden

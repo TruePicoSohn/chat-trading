@@ -367,6 +367,10 @@ Hinweise:
 - Einziger Kandidat (Kern A Stop 1,0 / Ziel 0,2 ATR, 75 %, +0,019 R) faellt in der Pruefung auf +0,001 R -> 0 bestanden.
 - Plus nur bei grossen Zielen/niedriger Trefferquote (ORB 10R bleibt bestes). Beobachtung (nicht vorab): Gold-Nacht Stop 0,5 / Ziel 0,5 ATR +0,14 / +0,13 R in beiden Zeitraeumen -> evtl. eigener Test gegen GNF ohne Ziel.
 
+## 6m. r990/r991 (20.12.2026)
+- r990 Umkehr nach gescheitertem NY-ORB (70 % der ORB werden bis 10:30 ausgestoppt): 3 Varianten PF 0,85-0,92 in NQ 2010-18 UND MNQ 2019-26 -> 0/3.
+- r991 Gold-Nacht mit Ziel 0,5 ATR vs ohne Ziel: ohne Ziel besser (gesamt +0,21 vs +0,13 R; 2020-26 PF 1,84 vs 1,41), Silber ohne Wirkung -> GNF bleibt ohne Ziel. Nachbau bestaetigt GNF (PF 1,43 / 1,84).
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
