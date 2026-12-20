@@ -1,0 +1,11 @@
+{
+  "runde": "r992",
+  "datum": "2026-12-20",
+  "idee": "Optionsverfall-Kalender (OPEX = dritter Freitag des Monats; ist er kein Handelstag, der Handelstag davor) - neu, nur aus dem Kalender",
+  "teil1_filter": {"methode": "wie r976 (adaptiv beidseitig N 250, Gewichte 1,5/0,5 normiert), Teile ORB alle / ORB EFF / Kern A / Kern B, NQ 2010-18 + MNQ 2019-26",
+    "merkmale": {"H1 opex_tag": "Handelstag = OPEX", "H2 opex_woche": "Mo-Fr der OPEX-Woche", "H3 woche_danach": "Mo-Fr der Woche nach OPEX"},
+    "bestanden": "Sharpe besser in beiden Haelften UND p < 0,05 UND BH q 0,10 ueber 12"},
+  "teil2_wochenbot": {"W1": "NQ long Montag 09:30 -> Freitag 16:00 der OPEX-Woche", "W2": "NQ short Montag 09:30 -> Freitag 16:00 der Woche nach OPEX",
+    "messung": "Wochenergebnis in % minus Mittel aller anderen Wochen (gleiche Halte-Struktur), Kosten 1,75 Pkt x f",
+    "bestanden": "Differenz > 0 in NQ 2010-18 UND MNQ 2019-26, gesamt p < 0,05/2 (Welch einseitig)"}
+}
