@@ -1,0 +1,11 @@
+{
+  "runde": "r989",
+  "datum": "2026-12-20",
+  "frage": "Nutzer: Stop UND Ziel variieren - gibt es bei unseren Bots Kombinationen, die 70-80 % treffen und nach Kosten profitabel sind? Dann nur diese mit mehr Lots.",
+  "bots": {"ORB": "5-Min-ORB 09:35 (r972)", "Kern A": "Eroeffnungsimpuls 09:45 (kand, Einstieg wie bisher)", "Kern B": "Vortages-Ausbruch (kand, Einstieg wie bisher)", "Gold-Nacht": "GNF ALT: Nachtbewegung 20:00 -> 08:19 / ATR20 > 0,5, Einstieg 08:20 in Nachtrichtung, raus 16:25"},
+  "raster": "Stop 0,1 / 0,25 / 0,5 / 1,0 x ATR (Nasdaq: Mittel RTH-Spannen 14 Tage; Gold: Wilder-ATR20 Tagesspannen) x Ziel 0,05 / 0,1 / 0,2 / 0,3 / 0,5 x ATR = 20 je Bot, 80 gesamt; Zeitausstieg wie der Bot",
+  "kosten": "Nasdaq 1,75 Pkt x f (NQ skaliert wie r975); Gold 0,35 $/oz",
+  "zeitraeume": {"Suche": "NQ 2010-2018, Gold 2013-2019", "Pruefung": "MNQ 2019-2026, Gold 2020-2026"},
+  "kandidat": "in der Suche Trefferquote >= 70 % UND mittleres R nach Kosten > 0 mit p < 0,05",
+  "bestanden": "Kandidat in der Pruefung: Trefferquote >= 65 % UND mittleres R > 0 mit p < 0,05 / Anzahl Kandidaten"
+}
