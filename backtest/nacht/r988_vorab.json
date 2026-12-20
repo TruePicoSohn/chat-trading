@@ -1,0 +1,9 @@
+{
+  "runde": "r988",
+  "datum": "2026-12-20",
+  "frage": "Nutzer: Gibt es beim ORB eine Hoehe, die der Kurs nach dem Einstieg fast immer erreicht? Dann als Ziel nehmen und mit voller Groesse handeln.",
+  "teil1_beschreibung": "MNQ 2019-26 (1-Min), ORB wie v6/r972 (Einstieg 09:35, Richtung Koerper 09:30-09:34): maximale guenstige Bewegung (MFE) bis 15:55 und bis zum Stop 0,1 ATR, in Punkten und ATR-Anteilen; Quantile 50/80/90/95 %",
+  "teil2_ziele": "Ziel-Raster 0,02 / 0,05 / 0,1 / 0,2 / 0,3 / 0,5 / 1,0 ATR mit Stop 0,1 ATR (jetzt) und 0,25 ATR; Ergebnis je Trade in Stop-Einheiten nach Kosten 1,75 Pkt; Vergleich mit dem jetzigen Ziel 10R (1,0 ATR bei Stop 0,1)",
+  "teil3_ticks": "Pruefung mit echten MNQ-Trades 2024-11..2026-11: Trefferquote Ziel-vor-Stop je Kombination Tick fuer Tick gegen die 1-Min-Rechnung",
+  "bestanden": "eine Ziel/Stop-Kombination schlaegt 10R beim mittleren Ergebnis je Risiko-Einheit in 2019-22 UND 2023-26 UND die Tick-Trefferquote weicht <= 3 Prozentpunkte ab; 14 Kombinationen -> Bonferroni p < 0,05/14 fuer den Unterschied"
+}
