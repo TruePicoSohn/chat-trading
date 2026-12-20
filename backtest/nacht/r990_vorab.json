@@ -1,0 +1,10 @@
+{
+  "runde": "r990",
+  "datum": "2026-12-20",
+  "idee": "Umkehr nach gescheitertem NY-ORB: der 5-Min-ORB (r972) wird bis 10:30 ausgestoppt (0,1 ATR) -> Einstieg GEGEN die ORB-Richtung am Stop-Kurs (Stop-Order, bei Luecke Eroeffnung der Minute)",
+  "varianten": {"U1": "Stop 0,1 ATR jenseits des ORB-Einstiegs (= alter Einstieg), Ziel 0,5 ATR", "U2": "gleicher Stop, Ziel 1,0 ATR", "U3": "Stop am Tagesextrem seit 09:30 in alter ORB-Richtung + 1 Tick, Ziel 2R"},
+  "ausstieg": "Ziel/Stop oder 15:55; 1 Umkehr je Tag",
+  "kosten": "1,75 Pkt x f",
+  "zeitraeume": {"Entwicklung": "NQ 2010-2018", "Pruefung": "MNQ 2019-2026"},
+  "bestanden": "PF nach Kosten > 1,15 in BEIDEN Zeitraeumen UND mittleres R > 0 mit p < 0,05/3 (Pruefung) UND n >= 150 je Zeitraum"
+}

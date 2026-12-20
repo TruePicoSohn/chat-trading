@@ -1,0 +1,9 @@
+{
+  "runde": "r991",
+  "datum": "2026-12-20",
+  "anlass": "r989 (Raster, Beobachtung): Gold-Nacht Stop 0,5 / Ziel 0,5 ATR +0,14 / +0,13 R in beiden Zeitraeumen",
+  "frage": "Ist der Gold-Nacht-Bot (GNF ALT, q > 0,5) mit Ziel 0,5 ATR besser als ohne Ziel (jetzt: Stop 0,5 ATR, raus 16:25)?",
+  "regel": "wie r989-Nachbau: Nachtbewegung Eroeffnung 20:00 -> Schluss 08:19 / Wilder-ATR20 > 0,5, Einstieg 08:20 in Nachtrichtung, Stop 0,5 ATR, Ziel 0,5 ATR vs kein Ziel, raus 16:25; Kosten Gold 0,35 $/oz",
+  "gegenprobe": "Silber (HistData XAGUSD 1-Min, gleiche Regel, Kosten 0,03 $/oz) 2013-2026 - unabhaengig von der Gold-Beobachtung",
+  "bestanden": "Gold: mittleres R mit Ziel > ohne Ziel in 2013-19 UND 2020-26 (gepaart, p < 0,05 gesamt); Silber: Differenz > 0 (p < 0,05)"
+}
