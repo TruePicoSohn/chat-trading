@@ -371,6 +371,11 @@ Hinweise:
 - r990 Umkehr nach gescheitertem NY-ORB (70 % der ORB werden bis 10:30 ausgestoppt): 3 Varianten PF 0,85-0,92 in NQ 2010-18 UND MNQ 2019-26 -> 0/3.
 - r991 Gold-Nacht mit Ziel 0,5 ATR vs ohne Ziel: ohne Ziel besser (gesamt +0,21 vs +0,13 R; 2020-26 PF 1,84 vs 1,41), Silber ohne Wirkung -> GNF bleibt ohne Ziel. Nachbau bestaetigt GNF (PF 1,43 / 1,84).
 
+## 6n. r992/r993 neue Familien (20.12.2026)
+- r992 Optionsverfall (3. Freitag): Filter fuer ORB/Kern 0/12; Wochen-Bot (long OPEX-Woche / short Woche danach) 0/2 - OPEX-Woche 2019-26 sogar schlechter.
+- r993 Quartalszahlen der Nasdaq-Schwergewichte (SEC 8-K 2.02, daten/earnings_8k_202.csv, 780 Meldungen -> 556 Reaktionstage): Filter 0/4, Luecken-Bot 0/2.
+  Beobachtungsliste: ORB an Reaktionstagen +0,55 vs +0,28 R (ORB-EFF +0,92 vs +0,40), adaptiv p 0,09 nicht beide Haelften; Luecken-Fade an Reaktionstagen PF 1,22 / 1,30 (p 0,059) knapp verfehlt.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.

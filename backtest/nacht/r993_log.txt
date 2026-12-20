@@ -1,0 +1,11 @@
+r993 - Quartalszahlen: 780 Meldungen -> 556 Reaktionstage | Anteil Merkmal-Tage: H1 13%
+
+  4 Hypothesen | BH q 0,10: 0 | BESTANDEN: 0
+  ORB alle x H1 reaktionstag   n 2602 | Sharpe 0.105->0.101 | H1 0.112->0.099 | H2 0.100->0.107 | R Merkmal +0.551 vs nicht +0.279 (Anteil 14%) | p 0.0895 | - - nicht
+  ORB EFF x H1 reaktionstag    n 1367 | Sharpe 0.159->0.144 | H1 0.171->0.140 | H2 0.153->0.147 | R Merkmal +0.924 vs nicht +0.403 (Anteil 15%) | p 0.1417 | - - nicht
+  Kern B x H1 reaktionstag     n 1680 | Sharpe 0.047->0.038 | H1 0.001->-0.002 | H2 0.079->0.070 | R Merkmal -0.050 vs nicht +0.069 (Anteil 12%) | p 0.7568 | - - nicht
+  Kern A x H1 reaktionstag     n 1594 | Sharpe 0.073->0.044 | H1 -0.017->-0.025 | H2 0.132->0.105 | R Merkmal +0.122 vs nicht +0.075 (Anteil 15%) | p 0.9471 | - - nicht
+
+H2/H3 Luecken-Bot an Reaktionstagen (R je Trade nach Kosten):
+  H2 Luecke mit: NQ 2010-18 n 252 PF 0.70 -0.289 R | MNQ 2019-26 n 218 PF 1.46 +0.415 R | p 0.3931 -> nicht bestanden
+  H3 Luecke gegen: NQ 2010-18 n 252 PF 1.22 +0.205 R | MNQ 2019-26 n 218 PF 1.30 +0.270 R | p 0.0592 -> nicht bestanden
