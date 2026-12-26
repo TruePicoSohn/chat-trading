@@ -1,0 +1,10 @@
+{
+  "runde": "r994",
+  "datum": "2026-12-26",
+  "frage": "Unabhaengige Gegenprobe zu r993 H3 (Luecken-Fade an Quartalszahlen-Reaktionstagen der Nasdaq-Schwergewichte, NQ PF 1,22 / MNQ 1,30, p 0,059) auf dem US500-CFD",
+  "daten": "HistData SPXUSD 1-Min (ftmo-1/histdata_m1, Zeit bereits UTC-korrigiert, r784) 2013-2026; Reaktionstage aus daten/earnings_8k_202.csv wie r993",
+  "regel": "unveraendert: |Luecke Schluss 15:59 Vortag -> Eroeffnung 09:30| > 0,1 ATR (ATR = Mittel der RTH-Spannen 14 Tage) -> 09:35 GEGEN die Luecke, Stop 0,1 ATR, Ziel 1,0 ATR, raus 15:55",
+  "kosten": "0,01 % vom Kurs je Trade (wie r930 'r1'), zusaetzlich 0,02 % berichtet",
+  "kontrolle": "derselbe Fade an allen anderen Tagen (nicht Reaktionstag)",
+  "bestanden": "PF > 1,15 gesamt UND mittleres R > 0 mit p < 0,05 (einseitig) UND beide Haelften (2013-19 / 2020-26) mittleres R > 0"
+}
