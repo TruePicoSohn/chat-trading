@@ -1,0 +1,5 @@
+r994 - US500-CFD 2013-01 - 2026-11: Fade-Signale 2567, davon an Reaktionstagen 386 (Reaktionstage im Zeitraum 489)
+  Reaktionstage           : n  386 | PF 1.02 (+0.017 R) | doppelte Kosten PF 0.91 | 2013-19 +0.061 R (n 193) | 2020-26 -0.028 R (n 193)
+  Kontrolle: andere Tage  : n 2181 | PF 0.99 (-0.011 R) | doppelte Kosten PF 0.88 | 2013-19 +0.023 R (n 1090) | 2020-26 -0.046 R (n 1091)
+
+  p (R > 0) 0.4573 -> nicht bestanden

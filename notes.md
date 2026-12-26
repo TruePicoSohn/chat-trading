@@ -376,6 +376,8 @@ Hinweise:
 - r993 Quartalszahlen der Nasdaq-Schwergewichte (SEC 8-K 2.02, daten/earnings_8k_202.csv, 780 Meldungen -> 556 Reaktionstage): Filter 0/4, Luecken-Bot 0/2.
   Beobachtungsliste: ORB an Reaktionstagen +0,55 vs +0,28 R (ORB-EFF +0,92 vs +0,40), adaptiv p 0,09 nicht beide Haelften; Luecken-Fade an Reaktionstagen PF 1,22 / 1,30 (p 0,059) knapp verfehlt.
 
+- r994 Gegenprobe US500-CFD 2013-26 (Luecken-Fade an Zahlen-Tagen): PF 1,02 (+0,02 R, n 386), andere Tage 0,99; 2020-26 negativ -> nicht bestanden, Nasdaq-Knapp-Fund (r993 H3) war wohl Zufall.
+
 ## 7. Feste Regeln (vom Nutzer)
 
 - Immer auf Deutsch antworten, Credits sparen.
